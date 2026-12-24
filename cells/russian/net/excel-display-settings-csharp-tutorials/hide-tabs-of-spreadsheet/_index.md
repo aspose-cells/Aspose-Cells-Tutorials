@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть вкладки электронной таблицы
 
 ## Введение
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Является ли Aspose.Cells лучшим инструментом для программного управления файлами Excel?  
 Aspose.Cells — одна из самых мощных библиотек для работы с файлами Excel в .NET. Она предоставляет широкий спектр функций и работает без необходимости установки Microsoft Excel на компьютере.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

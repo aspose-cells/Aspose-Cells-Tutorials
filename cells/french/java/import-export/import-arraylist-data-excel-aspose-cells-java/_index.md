@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment importer des données d'une liste de tableaux dans Excel à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -175,11 +168,3 @@ Pour une exploration plus approfondie, envisagez d'expérimenter des fonctionnal
 - **Licence temporaire :** Demandez une évaluation prolongée via [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Ce guide devrait vous permettre d'utiliser efficacement Aspose.Cells pour Java dans vos projets, améliorant ainsi la gestion des données et la productivité. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Tabelas Dinâmicas no Excel com Aspose.Cells para Java: Um Guia Completo para Análise de Dados
 
 ## Como carregar, salvar e modificar tabelas dinâmicas no Excel usando Aspose.Cells para Java
@@ -175,12 +168,3 @@ Como próximo passo, considere explorar recursos adicionais do Aspose.Cells, com
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie die Größe und Position des Diagramms in Excel mit Aspose.Cells 
 Aspose.Cells für .NET bietet eine leistungsstarke API für die programmgesteuerte Arbeit mit Excel-Dateien. Dieses Beispiel zeigt, wie Sie mit Aspose.Cells die Größe und Position eines Diagramms in einer Excel-Arbeitsmappe ändern. Ob Sie die Diagrammabmessungen anpassen oder es an eine bestimmte Position verschieben möchten – dieses Tutorial führt Sie mit leicht verständlichem C#-Code durch den Vorgang. Mit Aspose.Cells können Sie Excel-Diagramme nahtlos bearbeiten und so sicherstellen, dass Ihre Berichte und visuellen Datenpräsentationen präzise formatiert sind.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-chart-size-and-position" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen:  
 
 Um Aspose.Cells für .NET zu verwenden, führen Sie die folgenden Schritte aus:  
@@ -55,11 +44,3 @@ Für eine kostenlose Testversion besuchen Sie [Kostenlose Aspose-Testversion](ht
 Um eine Lizenz zu erwerben, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).  
 Die vollständige Dokumentation finden Sie unter [Aspose.Cells für .NET-Dokumentation](https://docs.aspose.com/cells/net/).  
 Um die vollständige API-Referenz zu erkunden, schauen Sie sich an [Aspose.Cells für .NET API-Referenz](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

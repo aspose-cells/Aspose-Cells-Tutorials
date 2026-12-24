@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός: Χειρισμός δεδομένων με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -226,11 +219,3 @@ PM> Install-Package Aspose.Cells
 
 4. **Μπορώ να προσαρμόσω τη μορφή εξόδου των αναφορών μου;**
    - Απολύτως! Το Aspose.Cells προσφέρει εκτεταμένες επιλογές μορφοποίησης για να προσαρμόσετε τις αναφορές σας όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

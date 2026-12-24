@@ -35,10 +35,6 @@ title: Java'da wrapcols nasıl kullanılır – Excel'de dizi yeniden şekillend
 url: /tr/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da wrapcols nasıl kullanılır – Excel'de dizi yeniden şekillendirme
 
 Düz bir değer listesini çok‑satırlı bir aralığa dönüştürmek için **how to use wrapcols**'a ihtiyacınız varsa, bu kılavuz size tam adımları gösterir. **excel wrapcols example**'ı göreceksiniz; bu örnek 1‑D bir diziyi 3 satır × 2 sütunluk bir bloğa yeniden şekillendirir ve Aspose.Cells ile **save workbook to file**'ı nasıl yapacağınızı öğreneceksiniz.
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java için Aspose.Cells kullanarak Excel Dosyası Açma: Tam Kılavuz](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Java için Aspose.Cells ile Excel Çalışma Kitapları Oluşturma ve Birleştirme | Tam Kılavuz](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Java için Aspose.Cells ile Excel Sayfalarını Görüntü Olarak Render Etme (Çalışma Kitabı İşlemleri)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

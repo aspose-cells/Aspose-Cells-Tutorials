@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la personalización de gráficos con Aspose.Cells: Mostrar rangos de celdas como etiquetas de datos
 
 ## Introducción
@@ -164,11 +157,3 @@ Ya domina la vinculación dinámica de rangos de celdas a etiquetas de datos de 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora la documentación y los recursos disponibles para mejorar tus habilidades con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

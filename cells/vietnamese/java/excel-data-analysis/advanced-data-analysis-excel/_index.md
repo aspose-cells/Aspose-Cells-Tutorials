@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích dữ liệu nâng cao Excel
-
 
 ## Giới thiệu
 
@@ -208,11 +201,3 @@ Có, bạn có thể tự động hóa các tác vụ Excel, bao gồm cả vi�
 ### Tôi có thể xuất kết quả phân tích của mình sang những định dạng nào?
 
 Aspose.Cells for Java hỗ trợ xuất kết quả phân tích sang nhiều định dạng khác nhau, bao gồm PDF và CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

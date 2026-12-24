@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng thuộc tính Sheet_SheetId của OpenXml trong Worksheet
 
 ## Giới thiệu
@@ -97,12 +91,3 @@ Không, nhưng hiểu biết về OpenXml có thể nâng cao trải nghiệm c�
 Bạn có thể nhận được hỗ trợ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tạo tệp Excel từ đầu bằng Aspose.Cells không?
 Hoàn toàn có thể! Aspose.Cells cho phép bạn tạo, chỉnh sửa và chuyển đổi các tệp Excel theo chương trình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

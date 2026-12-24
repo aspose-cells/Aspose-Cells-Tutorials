@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menonaktifkan Komentar yang Diungkapkan Downlevel saat Menyimpan ke HTML
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Anda dapat dengan mudah mengajukan permohonan lisensi sementara dengan mengunjun
 Tidak, menonaktifkan komentar yang ditampilkan di tingkat bawah tidak akan memengaruhi tampilan visual keluaran HTML. Ini hanya mencegah munculnya informasi tambahan yang ditujukan untuk peramban lama.
 ### Bisakah saya menyimpan buku kerja dalam format lain selain HTML?
 Ya, Aspose.Cells mendukung berbagai format output seperti PDF, CSV, dan TXT. Anda dapat menjelajahi lebih banyak pilihan di [dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

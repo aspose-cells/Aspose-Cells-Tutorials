@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni papírméret megvalósítása a munkalapon rendereléshez
 
 ## Bevezetés
@@ -95,11 +89,3 @@ A munkafüzetet különféle formátumokban mentheti, többek között XLSX, XLS
 Az Aspose.Cells ingyenes próbaverziót kínál; azonban a próbaidőszakon túli további használathoz licenc vásárlása szükséges. További információért látogasson el a következő oldalra: [itt](https://purchase.aspose.com/buy).
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Támogatást kaphatsz és kapcsolatba léphetsz a közösséggel a következő oldalon: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में स्लाइसर हटाएँ
 
 ## परिचय
@@ -101,11 +95,3 @@ Console.WriteLine("Removing Slicer executed successfully.");
 Aspose.Cells प्रदान करता है एक [मुफ्त परीक्षण](https://releases.aspose.com/) संस्करण, लेकिन पूर्ण कार्यक्षमता के लिए आपको सशुल्क लाइसेंस की आवश्यकता होगी।
 ### क्या मैं .NET कोर अनुप्रयोगों के साथ Aspose.Cells का उपयोग कर सकता हूँ?
 हां, Aspose.Cells .NET Core का समर्थन करता है, इसलिए आप इसे अपने .NET Core प्रोजेक्ट्स के साथ उपयोग कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्पार्कलाइन का उपयोग करना
 
 ## परिचय
@@ -175,11 +169,3 @@ Console.WriteLine("UsingSparklines executed successfully.");
 
 ### क्या कोई निःशुल्क परीक्षण उपलब्ध है?
 हां, आप Aspose.Cells का निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

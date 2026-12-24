@@ -7,12 +7,6 @@ weight: 10
 url: /net/unprotect-excel-sheet/unlock-password-protected-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unlock Password Protected Excel Worksheet
 
 ## Introduction
@@ -154,11 +148,3 @@ You can install it via NuGet or download it directly from [here](https://release
 
 ### Where can I get support for Aspose.Cells?  
 You can find community-driven support on the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

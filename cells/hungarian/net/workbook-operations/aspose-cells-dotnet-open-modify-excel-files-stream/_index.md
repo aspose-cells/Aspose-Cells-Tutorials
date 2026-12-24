@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Stream-alapú Excel fájlkezelés
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Következő lépésként fontold meg az Aspose.Cells fejlettebb funkcióinak fel
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az oktatóanyag segített abban, hogy kihasználd az Aspose.Cells erejét az Excellel kapcsolatos projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

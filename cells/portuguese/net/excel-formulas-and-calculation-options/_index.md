@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fórmulas e opções de cálculo do Excel
 
 ## Introdução
@@ -109,11 +103,3 @@ Aprenda a criar uma pasta de trabalho Excel em C# e aplicar fórmulas usando Asp
 Aprenda a criar uma pasta de trabalho Excel em C# usando fórmulas de matriz dinâmica com Aspose.Cells.
 ### [Avaliar fórmula do Excel com intervalo de soma dinâmico usando variáveis](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 Aprenda a avaliar fórmulas do Excel com intervalos de soma dinâmicos usando variáveis no Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

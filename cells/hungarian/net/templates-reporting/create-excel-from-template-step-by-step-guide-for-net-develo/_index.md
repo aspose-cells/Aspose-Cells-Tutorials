@@ -25,10 +25,6 @@ title: Excel létrehozása sablonból – Lépésről‑lépésre útmutató .NE
 url: /hu/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel létrehozása sablonból – Teljes .NET útmutató
 
 Valaha is szükséged volt **Excel sablonból történő létrehozásra**, de elakadtál a JSON adatok és a munkalapnevek összehangolásában? Nem vagy egyedül. Sok jelentéskészítő projektben a sablon tartalmazza a elrendezést, míg a JSON payload adja a tényleges értékeket, és ezek összehangolása gyakran fejfájást okoz.  
@@ -270,8 +266,3 @@ Nyugodtan kísérletezz különböző JSON struktúrákkal, átnevezési minták
 Mindent áttekintettünk, ami a **create excel from template**, **map JSON to Excel**, **populate Excel from JSON**, a **dynamic worksheet naming excel**, és végül a **generate Excel using JSON** témakörökhöz szükséges. A kód teljes, a magyarázatok elmagyarázzák, *miért* fontos minden sor, és most már van egy szilárd alapod a nagyobb jelentéscsővezetékek építéséhez.
 
 Van egy saját ötleted, amit meg szeretnél valósítani? Írj egy megjegyzést alul, és segítünk a megoldásban. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

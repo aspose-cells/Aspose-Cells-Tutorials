@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai một Nhà máy MemoryStream tùy chỉnh trong .NET với Aspose.Cells
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có thể thành thạo tùy chỉnh `MemoryStream` triển khai trong các ứng dụng .NET với Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

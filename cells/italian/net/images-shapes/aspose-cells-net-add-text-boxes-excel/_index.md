@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere e accedere alle caselle di testo in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -193,11 +186,3 @@ Sperimenta integrando queste tecniche nei tuoi progetti o esplora altre funziona
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida completa, sarai pronto per iniziare ad aggiungere e gestire caselle di testo nelle tue cartelle di lavoro Excel utilizzando Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

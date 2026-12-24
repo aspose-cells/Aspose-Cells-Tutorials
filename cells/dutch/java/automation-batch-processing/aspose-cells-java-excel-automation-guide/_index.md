@@ -11,12 +11,6 @@ url: /nl/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een benoemd bereik in Excel met Aspose Cells Java
 
 ## Introductie
@@ -236,11 +230,3 @@ A: Ja, het is pure Java en draait op Windows, Linux en macOS met elke JDK 8+.
 **Laatst bijgewerkt:** 2026-03-04  
 **Getest met:** Aspose.Cells 25.3 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

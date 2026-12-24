@@ -75,10 +75,6 @@ url: /el/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη γραμμής τάσης σε γράφημα και εξαγωγή του ως εικόνα
 
 Σε αυτό το tutorial θα μάθετε πώς να **προσθέσετε γραμμή τάσης σε γράφημα**, να εμφανίσετε την τιμή R‑squared και να εξάγετε το οπτικό σε αρχείο PNG ή JPEG χρησιμοποιώντας το Aspose.Cells for Java. Θα δείτε γιατί οι γραμμές τάσης είναι σημαντικές, πώς να προετοιμάσετε το βιβλίο εργασίας και τα ακριβή βήματα για τη δημιουργία μιας εικόνας υψηλής ανάλυσης που μπορεί να ενσωματωθεί σε αναφορές, email ή ιστοσελίδες.
@@ -201,10 +197,3 @@ A: Ναι. Μπορείτε να καθορίσετε το DPI κατά την �
 - [Προσθήκη ετικετών δεδομένων σε γράφημα Excel με Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Πώς να εξάγετε γραφήματα Excel ως SVG χρησιμοποιώντας Aspose.Cells Java για διανυσματικά γραφικά](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Εξαγωγή γραφημάτων Excel σε PDF χρησιμοποιώντας Aspose.Cells for Java&#58; Οδηγός προσαρμοσμένων μεγεθών σελίδας](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

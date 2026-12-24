@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 对大型 Excel 文件加载进行基准测试
 
 ## 介绍
@@ -192,12 +185,3 @@ Aspose.Cells 可以与数据库或 Web 服务集成，增强自动化功能。
 - **支持论坛：** [访问 Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了使用 Aspose.Cells for .NET 对大型 Excel 文件进行基准测试的知识，请尝试一下，看看它如何简化您的数据处理任务！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

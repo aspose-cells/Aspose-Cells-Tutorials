@@ -21,10 +21,6 @@ title: Excel データのエクスポート方法 – ステップバイステ�
 url: /ja/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel データのエクスポート方法 – 完全 C# ガイド
 
 スプレッドシートを手動で開かずに **Excel データをエクスポート** したいことはありませんか？レガシーシステム向けにテーブルをシンプルなテキストファイルにダンプしたい場合や、データ分析パイプライン用に手早く CSV を出力したい場合に役立ちます。このチュートリアルでは、**文字列を書き込む** 方法を実演しながら、C# を使って **Excel テーブルをデリミテッドテキスト形式に変換** する実践的なエンドツーエンドのソリューションを解説します。
@@ -242,8 +238,3 @@ using (StreamWriter writer = new StreamWriter(outputPath))
 さらにシナリオがありますか？たとえば **非同期で文字列を書き込む**、または出力をリアルタイムで zip 圧縮するなど。次回は *C# の非同期ファイル I/O* と *.NET でのファイル圧縮* に関するチュートリアルをご覧ください。
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

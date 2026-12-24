@@ -51,10 +51,6 @@ title: Εξαγωγή Excel σε HTML – Πλήρης Οδηγός με Παγ�
 url: /el/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – Πλήρης Οδηγός με Παγωμένα Πάνελ
 
 Need to **export Excel to HTML**? You’re not the only one chasing that perfect web‑ready spreadsheet. In this tutorial we’ll walk through how to **export Excel to HTML** using Aspose.Cells for Java, and we’ll also show you how to **save Excel as HTML** while keeping those handy frozen panes intact.
@@ -211,8 +207,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Εξαγωγή Excel σε HTML Διατηρώντας Στυλ Περιγραμμάτων χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

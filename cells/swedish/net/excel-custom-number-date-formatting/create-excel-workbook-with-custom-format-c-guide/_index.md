@@ -77,10 +77,6 @@ title: Skapa Excel-arbetsbok med anpassat format – C#‑guide
 url: /sv/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok med anpassat format – C#‑guide
 
 Har du någonsin behövt **create excel workbook** från grunden, lägga in ett tal i en cell och sedan skicka den filen som en CSV? Du är inte ensam. I många rapporteringspipeline är hela poängen med att generera en Excel‑fil att överlämna den till ett annat system som bara förstår CSV, och att få formatet rätt kan vara besvärligt.  
@@ -224,8 +220,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

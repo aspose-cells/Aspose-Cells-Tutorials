@@ -49,10 +49,6 @@ title: SmartMarker를 사용하여 Excel 시트 연결하기 – 단계별 가�
 url: /ko/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 SmartMarker로 시트 연결하기 – 단계별 가이드
 
 Ever wondered **시트를 연결하는 방법** in Excel without manually copying rows or writing endless VBA loops? You're not alone. Most developers hit a wall when they need a clean master‑detail report that stays in sync as data changes. The good news? SmartMarkerProcessor does the heavy lifting for you, turning a few lines of C# into a fully‑fledged master‑detail workbook.
@@ -200,8 +196,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Putting everything together, here’s a complete, copy‑paste‑ready program you can run immediately.
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -209,8 +203,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for Java를 사용한 Excel 외부 링크 수식 마스터](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Aspose.Cells와 함께하는 Java 동적 Excel 시트 마스터: 종합 가이드](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Aspose.Cells Java를 사용한 동적 Excel 보고서 마스터: 명명된 범위 및 복합 수식](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

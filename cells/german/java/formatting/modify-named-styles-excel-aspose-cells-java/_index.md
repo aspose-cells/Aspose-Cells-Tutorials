@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benannte Stile in Excel effizient ändern mit Aspose.Cells für Java
 
 ## Einführung
@@ -171,12 +164,3 @@ Entdecken Sie mehr mit diesen Ressourcen:
 - **Kostenlose Testversion**: [Testlizenz herunterladen](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

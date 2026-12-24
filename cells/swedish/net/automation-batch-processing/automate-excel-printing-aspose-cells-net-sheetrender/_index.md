@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skriva ut Excel-ark med Aspose.Cells.NET och SheetRender
 
 ## Introduktion
@@ -202,11 +195,3 @@ A5: Medan `SheetRender` är utformad för Excel-ark kan du utforska att konverte
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att du finner den här guiden användbar på din resa med Aspose.Cells för .NET. Lycka till med kodning och utskrift!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

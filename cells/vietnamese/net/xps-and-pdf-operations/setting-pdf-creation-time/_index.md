@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập thời gian tạo PDF trong .NET
 
 ## Giới thiệu
@@ -82,11 +76,3 @@ Bạn có thể thiết lập nhiều thuộc tính PDF khác nhau bằng cách 
 Có, bạn có thể lặp qua danh sách các tệp và áp dụng cùng một quy trình chuyển đổi cho từng tệp.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

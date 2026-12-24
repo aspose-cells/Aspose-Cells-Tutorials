@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트에서 탭 숨기기 또는 표시
 
 ## 소개
@@ -129,11 +123,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 전담 지원 포럼에서 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

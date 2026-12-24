@@ -50,10 +50,6 @@ title: Πώς να κλειδώσετε τη γραμμή κεφαλίδας τ�
 url: /el/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κλειδώσετε τη γραμμή κεφαλίδας του Excel με το Aspose.Cells σε C#
 
 Αν χρειάζεστε **κλείδωμα της γραμμής κεφαλίδας του Excel** ώστε οι χρήστες να μην μπορούν να επεξεργαστούν τους τίτλους των στηλών, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να προστατεύσετε την κεφαλίδα ενός πίνακα, να επαληθεύσετε την προστασία και **να αποθηκεύσετε το προστατευμένο βιβλίο εργασίας** χωρίς πρόσθετη διαμόρφωση.
@@ -199,17 +195,10 @@ foreach (Table tbl in ws.Tables)
 
 *Έτοιμοι να αυτοματοποιήσετε περισσότερες εργασίες Excel; Εξερευνήστε τα tutorials μας για **πώς να κλειδώσετε κεφαλίδες**, να εφαρμόσετε επικύρωση δεδομένων και να δημιουργήσετε γραφήματα απευθείας από C#.*
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

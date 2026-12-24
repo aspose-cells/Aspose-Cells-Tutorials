@@ -25,10 +25,6 @@ title: Ustaw pogrubiony tekst w TextBoxie w Excelu za pomocą C# – Przewodnik 
 url: /pl/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pogrubić tekst w TextBox w Excelu przy użyciu C# – Przewodnik krok po kroku
 
 Potrzebujesz **pogrubić tekst w TextBox** w pliku Excel przy użyciu C#? W tym poradniku pokażemy dokładnie, jak *wczytać skoroszyt Excel*, **zmienić rozmiar czcionki TextBoxa** i sformatować tekst kształtu przy pomocy Aspose.Cells.  
@@ -214,8 +210,3 @@ Co dalej? Spróbuj przeiterować wszystkie arkusze, aby pogrubić wszystkie text
 Masz własny pomysł, którym chcesz się podzielić, lub napotkałeś nieoczekiwany błąd? Dodaj komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania! 
 
 ![pogrubienie tekstu w textboxie w Excelu przy użyciu C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

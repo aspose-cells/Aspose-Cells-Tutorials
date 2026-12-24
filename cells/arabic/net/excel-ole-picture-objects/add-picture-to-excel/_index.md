@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة إلى ورقة عمل Excel
 
 ## مقدمة
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls"); // حفظ في الدليل المحدد.
 تأكد من أن مسار الصورة صحيح وأن ملف الصورة موجود في الدليل المحدد.
 ### هل يمكنني وضع الصور على خلايا متعددة؟
 نعم! يمكنك وضع الصور لتغطية عدة خلايا بتحديد مؤشرات الصفوف والأعمدة المطلوبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

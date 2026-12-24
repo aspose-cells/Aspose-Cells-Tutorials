@@ -36,12 +36,6 @@ url: /sv/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till skivare i pivottabell i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -212,17 +206,8 @@ Redo att implementera dessa tekniker i ditt eget projekt? Prova det idag!
 **Testad med:** Aspose.Cells 25.3 for Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Behärska Aspose.Cells för Java: Ladda och få åtkomst till pivottabeller i Excel effektivt](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Spara Excel‑fil Java & uppdatera skivare med Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Uppdatera Excel‑skivare och anpassa med Aspose.Cells för Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

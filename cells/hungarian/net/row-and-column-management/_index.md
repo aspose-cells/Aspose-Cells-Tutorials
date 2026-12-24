@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor- és oszlopkezelés
 
 ## Bevezetés
@@ -105,10 +101,3 @@ Ismerje meg, hogyan adhat hozzá több sort a GridJs rácshoz hatékonyan, lép�
 Ismerje meg, hogyan hozhat létre dinamikusan sorokat az Excelben C# segítségével az elemek ismétléséhez.
 ### [Cellák felfelé mozgatása Excelben C#-val – Teljes útmutató](./shift-cells-up-in-excel-with-c-complete-guide/)
 Ismerje meg, hogyan mozgathatja felfelé a cellákat Excelben C# segítségével lépésről lépésre útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

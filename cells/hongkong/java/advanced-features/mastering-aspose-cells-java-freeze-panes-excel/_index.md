@@ -33,12 +33,6 @@ url: /zh-hant/java/advanced-features/mastering-aspose-cells-java-freeze-panes-ex
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel (Java) 中使用 Aspose.Cells 凍結窗格
 
 ## 介紹
@@ -186,11 +180,3 @@ workbook.save(outDir + "FreezePanes_out.xls");
 - [精通 Java 工作簿操作：載入 Excel 檔案與管理命名範圍（Aspose.Cells）](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [使用 Aspose.Cells 儲存 Excel 檔案（Java）——精通工作簿自動化](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [使用 Aspose.Cells for Java 從 Excel 提取 URL——載入資料連接](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

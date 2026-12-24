@@ -23,10 +23,6 @@ title: Maak nieuw werkboek en exporteer Excel naar TXT met precisie
 url: /nl/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak nieuw werkboek – Exporteer Excel naar TXT met precieze numerieke opmaak
 
 Heb je je ooit afgevraagd hoe je **nieuw werkboek** objecten in C# kunt **maken** en direct kunt wegschrijven naar een platte‑tekst‑bestand? Je bent niet de enige. In veel data‑pipeline‑scenario’s moeten we **Excel naar TXT exporteren** terwijl we cijfers leesbaar houden, wat betekent dat we het aantal cijfers achter de decimale komma moeten beperken.  
@@ -217,8 +213,3 @@ Voel je vrij om te experimenteren—verander de waarde van `SignificantDigits`, 
 ---
 
 ![Voorbeeld nieuw werkboek](/images/create-new-workbook.png "Schermafbeelding van een C#‑IDE met de code voor het maken van een nieuw werkboek")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

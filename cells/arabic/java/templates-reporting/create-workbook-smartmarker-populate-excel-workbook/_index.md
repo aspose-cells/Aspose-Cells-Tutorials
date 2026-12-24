@@ -38,10 +38,6 @@ title: إنشاء دفتر عمل SmartMarker – تعبئة دفتر عمل Exc
 url: /ar/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Workbook SmartMarker – تعبئة دفتر Excel
 
 هل احتجت يوماً إلى **إنشاء workbook smartmarker** لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه العقبة عند محاولة إنشاء ملفات Excel في الوقت الفعلي. الخبر السار؟ العملية بسيطة جداً بمجرد فهم الفكرتين الأساسيتين: تهيئة دفتر عمل يدعم SmartMarker ثم تزويده بالبيانات لتتمكن من *تعبئة خلايا دفتر Excel* تلقائيًا.
@@ -174,8 +170,3 @@ public class SmartMarkerDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

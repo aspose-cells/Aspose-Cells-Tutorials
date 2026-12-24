@@ -57,10 +57,6 @@ title: Jak kopírovat oblast pomocí CopyOptions v Aspose.Cells
 url: /cs/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kopírovat oblast pomocí CopyOptions v Aspose.Cells
 
 Pokud potřebujete **copy range using CopyOptions** v Aspose.Cells, tento průvodce vám přesně ukáže, jak duplikovat blok buněk při zachování veškerého formátování a vložených kontingenčních tabulek. Mnoho vývojářů má potíže se zachováním stylu při přesunu dat mezi listy a třída `CopyOptions` tento problém řeší bez dalších ručních kroků.
@@ -266,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

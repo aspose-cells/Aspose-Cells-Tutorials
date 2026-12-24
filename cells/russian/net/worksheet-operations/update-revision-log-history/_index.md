@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление истории журнала изменений в общей рабочей книге
 
 ## Введение
@@ -95,12 +89,3 @@ Aspose.Cells для .NET — мощная библиотека, предназн
 Если вам нужна помощь, посетите [Форум Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Как купить Aspose.Cells?
 Вы можете купить его безопасно [здесь](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

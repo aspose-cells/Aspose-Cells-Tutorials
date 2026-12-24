@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-stijlen programmatisch wijzigen met Aspose.Cells voor .NET - C#-zelfstudie
 
 ## Invoering
@@ -172,11 +165,3 @@ Zorg ervoor dat uw Aspose.Cells-versie up-to-date is, controleer de stijlnamen e
 - **Gratis proefperiode:** [Probeer de gratis versie](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

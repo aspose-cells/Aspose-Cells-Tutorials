@@ -22,10 +22,6 @@ title: C#에서 새 워크북 만들기 – 마크다운을 엑셀로 가져오�
 url: /ko/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – 마크다운을 Excel로 가져오기
 
 마크다운 소스에서 **create new workbook**을(를) 만들면서 머리를 쥐어뜯는 생각을 해본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 텍스트 문서를 깔끔하게 포맷된 Excel 시트로 변환해야 할 때 벽에 부딪히곤 합니다, 특히 데이터가 `.md` 파일에 있을 때는 더욱 그렇습니다.  
@@ -259,8 +255,3 @@ class Program
 시도해 보고, 서식을 조정하며 스프레드시트 자동화가 무거운 작업을 대신하도록 하세요. 질문이 있거나 가져오기가 안 되는 특이한 마크다운 파일이 있나요? 아래에 댓글을 남겨 주세요—코딩 즐겁게!
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipuláció elsajátítása Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -235,11 +228,3 @@ Nagy adathalmazokkal vagy összetett munkafüzetekkel való munka során vegye f
 - **Párhuzamos feldolgozás**: Használja ki a Java párhuzamos működési funkcióit a nagy adathalmazok hatékonyabb feldolgozásához.
 
 Ezen technikák elsajátításával javíthatja Excel automatizálási feladatainak teljesítményét és megbízhatóságát az Aspose.Cells használatával Java-ban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

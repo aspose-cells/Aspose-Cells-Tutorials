@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel с помощью Aspose.Cells для Java: управление свойствами и сохранение файлов
 
 ## Введение
@@ -206,12 +199,3 @@ A4: Новые версии могут обладать улучшенной п�
 - **Форум поддержки**: [Присоединяйтесь к сообществу](https://forum.aspose.com/c/cells/9)
 
 Отправьтесь в путешествие с Aspose.Cells для Java и откройте новые возможности автоматизации Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

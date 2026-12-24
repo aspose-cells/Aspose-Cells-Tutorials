@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Αποτελεσματική διαχείριση βιβλίων εργασίας στη μνήμη
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ license.setLicense("path/to/your/license/file.lic");
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Λήψη Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Αγορά Άδειας Χρήσης](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

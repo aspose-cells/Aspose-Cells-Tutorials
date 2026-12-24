@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер управления пользовательскими шрифтами в Aspose.Cells .NET для форматирования документов Excel
 
 Вы ищете эффективные решения для управления ресурсами шрифтов при создании документов Excel с помощью Aspose.Cells .NET? Это подробное руководство проведет вас через настройку пользовательских папок шрифтов, чтобы гарантировать, что ваши приложения будут отображать документы точно и согласованно.
@@ -173,11 +166,3 @@ FontConfigs.SetFontSubstitutes("Arial", new string[] { "Times New Roman", "Calib
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

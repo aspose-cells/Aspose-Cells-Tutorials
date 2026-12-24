@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 통합 문서에서 선행 아포스트로피 허용
 
 ## 소개
@@ -120,11 +114,3 @@ Aspose.Cells for .NET을 다음에서 다운로드할 수 있습니다. [다운�
 에이 `WorkbookDesigner` 는 데이터 바인딩을 위한 스마트 마커가 포함된 템플릿 Excel 파일을 다루는 데 사용되는 Aspose.Cells의 클래스입니다.
 ### 질문이 있을 경우 어디에서 지원을 받을 수 있나요?  
 Aspose 지원 포럼을 방문할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9) 질문이나 문제가 있으면 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

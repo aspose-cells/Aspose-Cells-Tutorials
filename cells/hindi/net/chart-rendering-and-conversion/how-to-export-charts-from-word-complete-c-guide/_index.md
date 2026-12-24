@@ -23,10 +23,6 @@ title: Word से चार्ट निर्यात करने का त
 url: /hi/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से चार्ट निर्यात करने का तरीका – पूर्ण C# गाइड
 
 क्या आपको कभी Word दस्तावेज़ से **how to export charts** निकालने की ज़रूरत पड़ी लेकिन शुरू कहाँ से करें, समझ नहीं आया? आप अकेले नहीं हैं; कई डेवलपर्स रिपोर्ट ऑटोमेशन में इस समस्या का सामना करते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक, अंत‑से‑अंत समाधान दिखाएंगे जो न केवल आपको **how to export charts** दिखाता है, बल्कि **how to include charts** को निर्यातित फ़ाइल में शामिल करने की व्याख्या भी करता है। अंत तक आप केवल कुछ ही C# लाइनों से Word से चार्ट निर्यात कर पाएँगे।
@@ -157,8 +153,3 @@ A: Aspose.Words एक कमर्शियल लाइब्रेरी ह�
 अब क्या अगला कदम? केवल चयनित चार्ट्स निकालें, उन्हें वेब उपयोग के लिए PNG में बदलें, या एक बैच प्रोसेस ऑटोमेट करें जो फ़ोल्डर में मौजूद सभी Word फ़ाइलों को पार कर उनके चार्ट्स को एक साथ निर्यात करे। इन सभी विस्तारों का आधार वही कोर तकनीक है जिसे आपने अभी सीखा है।
 
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ें, या बताएं कि आपने इस पैटर्न को अपने प्रोजेक्ट में कैसे अनुकूलित किया। हैप्पी कोडिंग, और आपके चार्ट हमेशा परिपूर्ण रूप से रेंडर हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

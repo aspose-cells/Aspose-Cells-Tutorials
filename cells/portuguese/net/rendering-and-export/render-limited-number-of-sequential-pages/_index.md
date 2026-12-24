@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar páginas sequenciais em Aspose.Cells
 
 ## Introdução
@@ -105,11 +99,3 @@ Para arquivos grandes, considere dividir a renderização em seções menores pa
 Sim, `ImageOrPrintOptions` permite definir DPI para resolução personalizada usando `HorizontalResolution` e `VerticalResolution`.
 ### E se eu precisar renderizar apenas uma parte de uma página?  
 Você pode usar o `PrintArea` propriedade em `PageSetup` para definir áreas específicas em uma planilha para renderizar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Libro de trabajo del proyecto VBA
 
 ## Introducción
@@ -44,11 +38,3 @@ Aprenda a copiar eficientemente el Diseñador de formularios de usuario de macro
 Aprenda a comprobar el estado de protección de un proyecto de VBA en Excel con Aspose.Cells para .NET, desde su creación hasta su verificación. Guía sencilla con ejemplos de código.
 ### [Proteger con contraseña el proyecto VBA del libro de Excel usando Aspose.Cells](./password-protect-vba-project/)
 Proteja fácilmente su proyecto de VBA en Excel con contraseña usando Aspose.Cells para .NET. Siga esta guía paso a paso para mayor seguridad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

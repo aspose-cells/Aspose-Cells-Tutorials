@@ -73,10 +73,6 @@ title: How to copy range and preserve a pivot table in Java
 url: /java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy range and preserve a pivot table in Java
 
 If you need to **how to copy range** that contains a pivot table, this guide shows you a reliable way to keep the pivot intact. Many developers struggle with losing the pivot when they export data, but the approach below lets you **copy pivot table** data without breaking its functionality. By the end of this tutorial you’ll be able to **preserve pivot table** structure, **export pivot table** files, and understand **how to preserve pivot** in different scenarios.
@@ -260,17 +256,10 @@ Next steps you might explore include:
 * Automating the copy for multiple sheets (use the secondary keyword **copy pivot table** in a loop).
 * Converting the exported workbook to CSV while keeping raw data (still **preserve pivot table** logic for the source).
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

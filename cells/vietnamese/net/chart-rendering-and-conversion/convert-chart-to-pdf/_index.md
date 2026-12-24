@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi biểu đồ sang PDF
 
 ## Giới thiệu
@@ -175,11 +169,3 @@ Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) �
 
 ### Có phiên bản dùng thử miễn phí không?
 Có! Bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

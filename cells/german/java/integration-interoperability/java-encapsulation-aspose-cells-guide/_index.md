@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren gekapselter Datenobjekte in Java mit Aspose.Cells
 
 ## Einführung
@@ -219,11 +212,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie gekapselte Datenobjekte in Java e
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen für weitere Informationen und Unterstützung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

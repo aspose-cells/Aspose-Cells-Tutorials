@@ -21,10 +21,6 @@ title: Excel 工作表轉 PNG – 在 C# 中將樞紐分析表匯出為 PNG
 url: /zh-hant/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel 工作表轉 png – 在 C# 中將樞紐分析表匯出為 PNG
 
 有沒有曾經需要將 **excel 工作表轉成 png**，卻不確定如何只捕捉到樞紐分析表？你並不孤單。在許多報告流程中，樞紐分析的視覺效果是主角，將它匯出為 PNG 可以讓你在電郵、儀表板或文件中嵌入，而不必帶整個活頁簿。
@@ -219,8 +215,3 @@ namespace PivotToPngDemo
 有任何想法想分享嗎？留下評論，或期待下一篇教學，我們將探討 **export worksheet to image**，用於整張工作表的快照，包括圖表與條件格式化。祝程式開發愉快！  
 
 <img src="pivot.png" alt="excel sheet to png 範例：樞紐分析表匯出">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

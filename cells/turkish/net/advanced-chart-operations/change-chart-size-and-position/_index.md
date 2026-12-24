@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Boyutunu ve Pozisyonunu Değiştir
 
 ## giriiş
@@ -139,11 +133,3 @@ Evet, Aspose.Cells'i herhangi bir .NET uyumlu IDE'de kullanabilirsiniz, ancak Vi
 
 ### Geçici lisans var mı?  
 Evet, Aspose.Cells'i kısa bir süreliğine değerlendirmek için geçici bir lisans edinebilirsiniz; bu lisans şu anda mevcuttur: [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

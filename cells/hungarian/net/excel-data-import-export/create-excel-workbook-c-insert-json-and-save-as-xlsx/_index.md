@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#‑ban – JSON beszúrása és mentés
 url: /hu/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C# – JSON beszúrása és mentés XLSX‑ként
 
 Valaha is szükséged volt **Excel munkafüzet létrehozására C#‑ban**, és egy JSON‑t közvetlenül egy cellába helyezni? Nem vagy egyedül – a fejlesztők gyakran szembesülnek ezzel a problémával, amikor API‑payloadokkal vagy konfigurációs fájlokkal kell egy táblázatba kerülniük jelentés vagy megosztás céljából.  
@@ -245,8 +241,3 @@ Most már tudod, hogyan **hozz létre excel munkafüzetet c#‑ban**, ágyazz be
 Készen állsz a következő lépésre? Próbáld meg a JSON tömböt egy megfelelő táblává konvertálni (`ArrayAsSingle = false` beállítással), vagy kísérletezz a lap formázásával a beszúrás után. Ugyanez a megközelítés működik CSV, XML vagy akár egyedi objektumok esetén – csak a Smart Marker típusát kell módosítanod.  
 
 Boldog kódolást, és nyugodtan kísérletezz! Ha elakadsz, írj egy megjegyzést alább, vagy nézd meg az Aspose hivatalos dokumentációját a Smart Markerekről szóló részletesebb anyagokért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

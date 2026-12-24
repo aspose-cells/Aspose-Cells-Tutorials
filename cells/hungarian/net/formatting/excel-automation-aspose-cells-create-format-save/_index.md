@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása az Aspose.Cells .NET segítségével: Munkafüzetek létrehozása, formázása és mentése
 
 ## Bevezetés
@@ -199,12 +192,3 @@ Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet elmerülni
 - **Letöltés**Az Aspose.Cells használatának megkezdése a következő használatával: [kiadások oldala](https://releases.aspose.com/cells/net/)
 - **Vásárlás**: Fedezze fel a licencelési lehetőségeket a következő oldalon: [vásárlási oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Töltsön le egy próbaverziót a funkciók teszteléséhez a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

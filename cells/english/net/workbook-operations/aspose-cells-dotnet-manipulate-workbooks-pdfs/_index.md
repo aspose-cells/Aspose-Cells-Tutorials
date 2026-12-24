@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Workbook and PDF Bookmark Manipulation
 
 In today's digital landscape, data management is crucial for businesses aiming to streamline their operations and improve efficiency. Whether you're dealing with large datasets or need a systematic way to organize information in documents, managing Excel workbooks and configuring PDF bookmarks effectively can save time and enhance productivity. This tutorial will guide you through the process of leveraging Aspose.Cells .NET to manipulate workbook cells and create structured bookmarks within PDFs.
@@ -250,11 +243,3 @@ A5: Use streaming and batch processing techniques to manage memory usage effecti
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells .NET today and unlock the full potential of Excel and PDF manipulation in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

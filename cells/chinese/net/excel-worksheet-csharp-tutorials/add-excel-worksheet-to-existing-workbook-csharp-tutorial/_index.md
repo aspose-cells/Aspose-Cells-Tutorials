@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 工作表添加到现有工作簿 C# 教程
 
 ## 介绍
@@ -152,11 +146,3 @@ Aspose.Cells 为用户提供免费试用，方便他们在购买前测试产品�
 
 ### 如何获得 Aspose.Cells 的临时许可证？
 您可以从 Aspose 网站申请临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

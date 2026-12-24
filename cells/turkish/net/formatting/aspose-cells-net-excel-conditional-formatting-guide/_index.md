@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Koşullu Biçimlendirme için Aspose.Cells .NET'te Ustalaşma
 
 ## giriiş
@@ -180,12 +173,3 @@ Tebrikler! Excel dosyalarına güçlü koşullu biçimlendirme eklemek için Asp
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Excel veri işleme süreçlerinizi kolaylaştırmak için bugün Aspose.Cells'i kullanmaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

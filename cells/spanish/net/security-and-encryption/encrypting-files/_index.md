@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrado de archivos en .NET
 
 ## Introducción
@@ -90,11 +84,3 @@ Sí, puedes descargar una prueba gratuita desde su [sitio web](https://releases.
 Se puede acceder al soporte a través del foro de Aspose en [Soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo compro Aspose.Cells?
 Puede adquirir una licencia en [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Excel Automation を使用した .NET でのマスター ディレクトリとワークブックの管理
 
 ## 導入
@@ -196,11 +189,3 @@ Aspose.Cells は、XLS、XLSX、CSV など、幅広い Excel 形式をサポー�
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/cells/9)
 
 このガイドを読めば、.NET で Aspose.Cells を使用してディレクトリを作成・管理し、Excel ブックをカスタマイズできるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

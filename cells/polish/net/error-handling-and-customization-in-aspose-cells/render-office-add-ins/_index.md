@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderuj dodatki pakietu Office w programie Excel do formatu PDF za pomocą Aspose.Cells
 
 ## Wstęp
@@ -80,11 +74,3 @@ Chociaż możesz używać wersji próbnej, możesz również uzyskać tymczasow�
 Sprawdź, czy możesz zaimportować przestrzeń nazw Aspose.Cells bez błędów. Możesz również zapoznać się z [dokumentacja](https://reference.aspose.com/cells/net/) Aby uzyskać więcej szczegółów.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Pomocy możesz uzyskać od społeczności Aspose i forum wsparcia, które znajdziesz [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

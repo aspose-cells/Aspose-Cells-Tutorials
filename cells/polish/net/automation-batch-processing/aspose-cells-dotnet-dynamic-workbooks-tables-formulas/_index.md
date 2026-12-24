@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamiczne skoroszyty programu Excel z Aspose.Cells .NET
 
 ## Wstęp
@@ -182,11 +175,3 @@ Ten samouczek zawiera kompleksowy przewodnik po tworzeniu dynamicznych skoroszyt
    - Potężna biblioteka umożliwiająca programistom pracę z arkuszami kalkulacyjnymi Excel w środowisku .NET, oferująca funkcje takie jak tworzenie skoroszytów, manipulowanie danymi i obliczanie formuł.
 2. **Jak zainstalować Aspose.Cells dla .NET?**
    - Użyj poleceń .NET CLI lub konsoli Menedżera pakietów podanych powyżej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

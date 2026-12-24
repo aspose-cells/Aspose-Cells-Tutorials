@@ -23,10 +23,6 @@ title: Cách Nhúng Phông Chữ trong Xuất Excel bằng C# – Hướng Dẫn
 url: /vi/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông Chữ trong Xuất Excel bằng C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** trong một file Excel export sao cho kết quả hiển thị giống hệt trên mọi máy chưa? Bạn không phải là người duy nhất. Khi bạn gửi một worksheet cho khách hàng không có cùng các phông chữ được cài đặt, tài liệu có thể bị lỗi hiển thị, đặc biệt nếu nó chứa các ký tự Unicode đặc biệt. Trong tutorial này chúng ta sẽ thực hành một giải pháp không chỉ **hiển thị cách nhúng phông chữ**, mà còn bao gồm **export excel to svg**, **cách viết unicode**, và **cách export xps** bằng Aspose.Cells.  
@@ -172,8 +168,3 @@ Chúng ta đã đi qua **cách nhúng phông chữ** trong cả xuất XPS và S
 Sẵn sàng cho thử thách tiếp theo? Hãy thử nhúng một phông TrueType tùy chỉnh chưa được cài trên server, hoặc thử xuất sang PDF trong khi vẫn giữ phông chữ được nhúng. Cả hai đều dựa trên những nguyên tắc chúng ta đã khám phá ở đây.
 
 Chúc lập trình vui vẻ, và mong các tài liệu xuất của bạn luôn hoàn hảo pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

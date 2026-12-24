@@ -85,12 +85,6 @@ url: /nl/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstreeksen combineren in Excel met Aspose.Cells voor Java
 
 In deze tutorial leer je hoe je **tekstreeksen combineert in Excel** met behulp van de krachtige **Aspose.Cells for Java** bibliotheek. We lopen door het maken van een Excel-werkmap in Java, het schrijven van een `CONCATENATE`-formule, het toepassen van de functie, het opnieuw berekenen van formules en uiteindelijk het opslaan van het bestand. Aan het einde heb je een herbruikbare codefragment die je in elk Java‑project kunt plaatsen dat Excel‑tekst moet manipuleren.
@@ -211,11 +205,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Excel-formules en -functies tutorials voor Aspose.Cells Java](/cells/java/formulas-functions/)
 - [Excel-formules berekenen Java: optimaliseren met Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Een Excel-werkmap maken met Aspose.Cells in Java: een stapsgewijze handleiding](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

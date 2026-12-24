@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan dan Menata Bentuk di Excel Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Bereksperimenlah dengan berbagai jenis dan gaya bentuk atau integrasikan perpust
 - **Letöltés:** Akses rilis Aspose.Cells dari [itt](https://releases.aspose.com/cells/java/).
 - **Vásárlás:** Untuk fitur lengkap, pertimbangkan untuk membeli lisensi [itt](https://purchase.aspose.com/buy).
 - **Támogatás:** Cari bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@ weight: 10
 url: "/net/data-analysis/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Analysis in Excel
 
 Data analysis is the cornerstone of informed decision-making, and Excel provides robust tools to transform raw data into meaningful insights. Aspose.Cells for .NET offers developers a comprehensive suite of APIs to automate and enhance data analysis workflows. These tutorials will teach you how to leverage advanced features like PivotTables, sophisticated filtering, custom sorting, scenario management, and complex data grouping techniques. Whether you're working on financial reporting, business intelligence, or scientific research, you'll learn how to programmatically extract, manipulate, and visualize data with unprecedented efficiency and precision.    
@@ -145,13 +139,3 @@ A code tutorial for Aspose.Cells Net
 
 ### [Styling Pivot Tables with Aspose.Cells for .NET](./styling-pivot-tables-aspose-cells-dotnet)
 A code tutorial for Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer het kopiëren van rijen in Excel met Aspose.Cells .NET: een complete handleiding
 
 ## Invoering
@@ -157,12 +150,3 @@ A5: De prestaties zijn over het algemeen vergelijkbaar, maar testen in uw specif
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Nu je alle informatie bij de hand hebt, waarom zou je deze technieken dan niet in je volgende project implementeren? Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

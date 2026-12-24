@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppeling naar inhoudsdocumenteigenschap configureren in .NET
 
 ## Invoering
@@ -152,11 +146,3 @@ Ja, maar de gratis versie heeft beperkingen. Je kunt een [tijdelijke licentie](h
 
 ### Kan ik deze functie gebruiken met andere documentformaten, zoals CSV?
 Nee, deze functie is specifiek voor Excel-bestanden, aangezien CSV-bestanden geen aangepaste documenteigenschappen ondersteunen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの最初のページ番号を設定する
 
 ## 導入
@@ -125,11 +119,3 @@ Aspose.Cellsは以下からダウンロードできます。 [Webサイト](http
 
 ### Aspose.Cells をクラウド環境で使用できますか?
 はい、.NET ランタイムがサポートされている限り、Aspose.Cells はクラウドベースのセットアップを含むあらゆる .NET アプリケーションに統合できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

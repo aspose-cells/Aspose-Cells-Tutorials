@@ -40,10 +40,6 @@ title: Hoe speciale tekens in Excel invoegen – Stapsgewijze handleiding
 url: /nl/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe speciale tekens in Excel in te voegen – Complete C#‑tutorial
 
 Heb je je ooit afgevraagd **hoe je speciale tekens in Excel kunt invoegen** zonder te kopiëren‑en‑plakken vanaf een webpagina? Je bent niet de enige. In veel rapportagescenario’s heb je een muzieknoot, een handelsmerk‑symbool of zelfs een variatie‑selector nodig direct in een cel, en daarna wil je dat blad misschien delen als een vectorafbeelding.  
@@ -254,7 +250,6 @@ Heb je meer vragen over **Unicode‑tekens gebruiken in Excel‑cellen** of heb 
 
 ![voorbeeld van speciale tekens invoegen in Excel](https://example.com/images/unicode-excel.png "voorbeeld van speciale tekens invoegen in Excel")
 
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -262,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hoe Excel‑grafieken exporteren als SVG met Aspose.Cells Java voor schaalbare vectorafbeeldingen](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Hoe Excel‑grafieken converteren naar SVG met Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके गैर-अनुक्रमित रेंज बनाएं
 
 ## परिचय
@@ -195,11 +188,3 @@ Workbook workbook = new Workbook();
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस ट्यूटोरियल का अनुसरण करके, आप .NET के लिए Aspose.Cells का उपयोग करके Excel में गैर-अनुक्रमित श्रेणियों को कुशलतापूर्वक प्रबंधित करने और उनका लाभ उठाने के अपने रास्ते पर हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

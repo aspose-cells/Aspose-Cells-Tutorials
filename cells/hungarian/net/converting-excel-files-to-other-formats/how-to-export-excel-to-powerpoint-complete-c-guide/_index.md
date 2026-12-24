@@ -67,10 +67,6 @@ title: Hogyan exportáljunk Excel-t PowerPointba – Teljes C# útmutató
 url: /hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t PowerPoint-ba – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel** adatokat közvetlenül egy PowerPoint prezentációba a formázás elvesztése nélkül? Nem vagy egyedül. Sok jelentési folyamatban a szűk keresztmetszet a diagramok és táblázatok áthelyezése egy Excel munkafüzetből egy elegáns diakészletbe. A jó hír? Néhány C# sorral **konvertálhatod az Excelt PowerPoint-ba**, generálhatsz egy teljesen szerkeszthető PPTX-et, és még a diagramok hűségét is megőrizheted.
@@ -277,8 +273,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk Excel-t PowerPoint-ba Aspose.Cells for .NET‑el: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hogyan exportáljunk Excel diagramokat PDF-be Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal Aspose.Cells for .NET‑el](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

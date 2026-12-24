@@ -24,10 +24,6 @@ title: format datetime to iso in C# – Complete Guide
 url: /net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # format datetime to iso in C# – Complete Guide
 
 Ever needed to **format datetime to iso** but the source lives inside an Excel workbook? Maybe the cell contains a Japanese era like “令和3年5月1日” and you’re scratching your head wondering how to turn that into a clean `2021‑05‑01` string. You’re not alone. In this tutorial we’ll **extract date from excel**, parse the Japanese era, and then **display iso date** on the console—all with a few lines of C# and Aspose.Cells.
@@ -220,8 +216,3 @@ Next, you might want to:
 Feel free to experiment with different date formats, time zones, or even custom calendars. The flexibility of Aspose.Cells means you rarely hit a wall.
 
 Happy coding, and may all your dates be perfectly ISO‑compliant!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

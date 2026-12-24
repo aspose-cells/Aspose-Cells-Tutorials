@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ ورقة عمل Excel من مصنف آخر
 
 ## مقدمة
@@ -149,11 +143,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 
 ### هل هناك أي دعم متاح لمستخدمي Aspose.Cells؟  
 بالتأكيد! يمكنك الحصول على الدعم من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

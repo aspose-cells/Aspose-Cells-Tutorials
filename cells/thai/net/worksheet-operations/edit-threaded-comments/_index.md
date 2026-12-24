@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขความคิดเห็นแบบเธรดในเวิร์กชีต
 
 ## การแนะนำ
@@ -103,12 +97,3 @@ Console.WriteLine("EditThreadedComments executed successfully.");
 คุณสามารถเข้าถึงเอกสารฉบับสมบูรณ์ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
 ### จะเกิดอะไรขึ้นหากฉันประสบปัญหาขณะใช้ Aspose.Cells?
 หากมีคำถามหรือต้องการความช่วยเหลือ โปรดไปที่ฟอรัมสนับสนุน [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

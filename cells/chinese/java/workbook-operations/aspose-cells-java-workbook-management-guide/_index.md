@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java 中的工作簿管理
 ## 介绍
 您是否希望在 Java 应用程序中高效管理 Excel 工作簿的版本和格式？本指南将帮助您检索版本信息、配置严格的 Open XML 合规性，并使用强大的 Aspose.Cells 库无缝添加数据。无论您是经验丰富的开发人员，还是 Java Excel 操作新手，本教程都将帮助您掌握有效文档管理的基本技能。
@@ -172,12 +165,3 @@ A5：访问官方文档 [Aspose 文档](https://reference.aspose.com/cells/java/
 ## 资源
 - **文档**：探索综合指南和 API 参考 [Aspose 文档](https://reference。aspose.com/cells/java/).
 - **下载**：从访问最新版本的 Aspose.Cells for Java [下载页面](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

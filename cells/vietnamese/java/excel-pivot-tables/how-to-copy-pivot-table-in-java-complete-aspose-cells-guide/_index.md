@@ -66,10 +66,6 @@ title: Cách sao chép Pivot Table trong Java – Hướng dẫn đầy đủ As
 url: /vi/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép Pivot Table trong Java – Hướng dẫn đầy đủ Aspose.Cells
 
 Bạn đã bao giờ tự hỏi **cách sao chép pivot table** từ một workbook Excel sang workbook khác bằng Java chưa? Tin tốt là Aspose.Cells giúp bạn **sao chép phạm vi giữa các workbook** một cách dễ dàng trong khi vẫn giữ nguyên mọi chi tiết của pivot.  
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Cập nhật Nguồn Pivot Table Excel với Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cách Tạo Pivot Table trong Excel Sử dụng Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cách Triển khai Slicer trong Pivot Table Sử dụng Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

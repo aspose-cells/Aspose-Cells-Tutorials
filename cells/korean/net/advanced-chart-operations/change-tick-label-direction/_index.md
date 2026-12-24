@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 눈금 레이블 방향 변경
 
 ## 소개
@@ -148,11 +142,3 @@ Aspose.Cells는 XLSX, XLS, CSV 등 다양한 형식을 지원합니다!
 
 ### 임시면허를 받을 수 있나요?  
 네, 임시 면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

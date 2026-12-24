@@ -59,10 +59,6 @@ title: Eksportowanie tabeli przestawnej jako obrazu w C# – Kompletny przewodni
 url: /pl/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport tabeli przestawnej jako obrazu w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **wyeksportować tabelę przestawną jako obraz** bezpośrednio z skoroszytu Excel, pomijając zrzut ekranu? Nie jesteś sam. W wielu scenariuszach raportowania — myśl o automatycznych pulpitach nawigacyjnych lub załącznikach e‑mail — posiadanie wyraźnego obrazu tabeli przestawnej jest znacznie wygodniejsze niż surowy plik `.xlsx`.  
@@ -261,8 +257,3 @@ Masz więcej pytań lub trudny scenariusz? zostaw komentarz poniżej i powodzeni
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

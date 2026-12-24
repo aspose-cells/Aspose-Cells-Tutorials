@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatação condicional do Excel
 
 ## Introdução
@@ -25,8 +19,6 @@ Com o Aspose.Cells para .NET, aplicar formatação condicional é incrivelmente 
 
 Quer explorar mais exemplos? Mergulhe no [aplicando formatação condicional em tempo de execução no Excel](./applying-conditional-formatting-at-runtime/) guia para dominar esse recurso.
 
-
-
 ## Tutoriais de formatação condicional do Excel
 ### [Aplicando formatação condicional em tempo de execução no Excel](./applying-conditional-formatting-at-runtime/)
 Aprenda a aplicar formatação condicional em tempo de execução no Excel com o Aspose.Cells para .NET neste guia abrangente passo a passo.
@@ -35,11 +27,3 @@ Aprenda a criar formatação condicional no Excel usando Aspose.Cells neste guia
 
 ### [Criar Pasta de Trabalho Excel em C# – Guia passo a passo com formatação condicional](./create-excel-workbook-c-step-by-step-guide-with-conditional/)
 Aprenda a criar uma pasta de trabalho Excel em C# com formatação condicional neste guia passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

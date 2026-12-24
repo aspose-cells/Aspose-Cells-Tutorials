@@ -33,10 +33,6 @@ title: كيفية إنشاء ملف إكسل من قالب باستخدام C# �
 url: /ar/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Excel من قالب في C# – دليل خطوة بخطوة كامل
 
 إذا كنت بحاجة إلى **إنشاء Excel من قالب** في مشروع .NET، يوضح لك هذا الدليل حلاً جاهزًا للتنفيذ. باستخدام Aspose.Cells Smart Markers يمكنك ملء دفتر عمل مُصمم مسبقًا ببيانات رئيس‑تفصيل وإنتاج تقرير مصقول دون كتابة أي صيغ خاصة بـ Excel بنفسك.
@@ -319,8 +315,3 @@ namespace ExcelTemplateDemo
 - [كيفية إنشاء تقرير Excel بدمج قالب Excel مع Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [كيفية إنشاء تقرير Excel في C# – دليل كامل باستخدام SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: إنشاء Excel من نموذج في C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

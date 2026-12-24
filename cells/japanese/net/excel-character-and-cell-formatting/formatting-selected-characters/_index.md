@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで選択した文字の書式設定
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Cells は、Microsoft Excel を必要とせずに Excel ファイルを�
 ぜひチェックしてみてください [ドキュメント](https://reference.aspose.com/cells/net/) より詳しい例とチュートリアルについては、こちらをご覧ください。
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスを取得するには、 [一時ライセンスリンク](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

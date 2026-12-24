@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afdrukvoorbeeld van werkmap met Aspose.Cells
 
 ## Invoering
@@ -93,11 +87,3 @@ Ja, u kunt beginnen met een gratis proefperiode die beschikbaar is [hier](https:
 Nee, Aspose.Cells werkt onafhankelijk en heeft geen Excel nodig.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Ondersteuning is beschikbaar op hun [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

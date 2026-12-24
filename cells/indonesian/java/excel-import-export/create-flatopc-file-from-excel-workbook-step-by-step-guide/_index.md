@@ -46,10 +46,6 @@ title: Buat File FlatOPC dari Buku Kerja Excel – Panduan Langkah demi Langkah
 url: /id/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat File FlatOPC dari Workbook Excel – Tutorial Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat file FlatOPC** langsung dari workbook Excel tanpa harus mengutak‑atik XML secara manual? Anda bukan satu‑satunya. Dalam banyak skenario perusahaan Anda memerlukan representasi flat OPC untuk kontrol versi atau perbandingan otomatis, dan melakukannya secara manual sangat merepotkan.
@@ -306,8 +302,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

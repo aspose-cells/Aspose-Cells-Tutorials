@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中取消隐藏行和列
 
 ## 介绍
@@ -108,11 +102,3 @@ Aspose.Cells 支持多种格式，包括 XLS、XLSX、CSV 等。您可以无缝�
 您可以在循环中取消隐藏多行，并根据需要指定不同的高度。只需记住在循环中调整行索引即可。
 ### 如果在使用 Excel 文件时遇到错误，该怎么办？  
 如果遇到问题，请检查错误消息以获取线索。您也可以从 Aspose 支持论坛寻求帮助以进行故障排除。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

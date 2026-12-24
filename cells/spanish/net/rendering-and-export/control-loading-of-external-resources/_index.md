@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlar recursos externos en Excel a PDF en Aspose.Cells
 
 ## Introducción
@@ -115,11 +109,3 @@ Puede descargar la última versión de Aspose.Cells desde [Enlace de descarga](h
 Para cualquier consulta relacionada con soporte, puede visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Cells?  
 Puede solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير خرائط XML في Excel باستخدام Aspose.Cells لـ .NET
 ## كيفية تصدير خرائط Excel XML بكفاءة باستخدام Aspose.Cells لـ .NET
 
@@ -124,12 +117,3 @@ global for (int i = 0; i < workbook.Worksheets.XmlMaps.Count; i++) {
 - **منتدى الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يساعدك هذا البرنامج التعليمي في الاستفادة من إمكانيات Aspose.Cells لـ .NET في مشاريعك. تواصل معنا إذا كانت لديك أي أسئلة أو كنت بحاجة إلى مزيد من المساعدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

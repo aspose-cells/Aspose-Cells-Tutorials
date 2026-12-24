@@ -22,10 +22,6 @@ title: 從 Excel 建立 Word – 快速 C# 指南
 url: /zh-hant/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 建立 Word – 完整程式教學
 
 有沒有曾經需要 **create word from excel**，卻不確定要使用哪個 API？你並不孤單——許多開發者在嘗試把試算表轉成精緻的 Word 報告時，都會卡在同一個問題上。
@@ -173,8 +169,3 @@ static void BatchConvert(string sourceFolder, string targetFolder)
 - 在 DOCX 步驟之後 **匯出 PDF**，取得唯讀版本（`doc.Save(pdfPath, SaveFormat.Pdf)`）。  
 
 盡情實驗吧，若遇到本文未涵蓋的情境，歡迎留言討論。祝開發順利，玩得開心，將試算表變成精緻的 Word 報告！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

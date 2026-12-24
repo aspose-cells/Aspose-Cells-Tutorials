@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή επιπέδου συμπίεσης στο βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ Console.WriteLine("AdjustCompressionLevel executed successfully.");
 Ναι! Μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Για οποιεσδήποτε ερωτήσεις ή υποστήριξη, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

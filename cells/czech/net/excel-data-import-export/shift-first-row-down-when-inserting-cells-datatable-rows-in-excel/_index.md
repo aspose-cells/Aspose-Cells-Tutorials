@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posunout první řádek dolů při vkládání řádků DataTable v Excelu
 
 ## Zavedení
@@ -182,11 +176,3 @@ Můžete vytvářet různé formáty souborů Excelu, včetně XLSX, XLS, CSV a 
 
 ### Kde mohu získat podporu pro Aspose.Cells?
 Můžete se zeptat nebo vyhledat pomoc v [Fóra Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

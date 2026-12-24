@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή του Slicer σε PDF χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -73,11 +67,3 @@ Console.WriteLine("ExportSlicerToPDF executed successfully.");
 Το Aspose.Cells είναι συμβατό με το .NET Standard, πράγμα που σημαίνει ότι λειτουργεί σε διάφορες υλοποιήσεις .NET.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη μέσω των διαθέσιμων φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

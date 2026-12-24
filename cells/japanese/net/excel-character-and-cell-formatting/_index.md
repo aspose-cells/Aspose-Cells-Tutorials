@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの文字とセルの書式設定
 
 ## 導入
@@ -36,11 +30,3 @@ Excelセル内のテキストの一部だけ、スタイルや外観を変更し
 ステップバイステップのチュートリアルで、Aspose.Cells for .NET を使用して Excel で選択した文字をフォーマットする方法を学びます。
 ### [Excel でプログラム的にセルをアクティブにする](./making-a-cell-active/)
 この包括的なガイドでは、Aspose.Cells for .NET を使用して Excel でアクティブ セルをプログラムで設定する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

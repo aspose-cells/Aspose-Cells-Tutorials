@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sao chép hình dạng giữa các trang tính Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -146,11 +139,3 @@ Bạn đã sẵn sàng áp dụng những gì đã học chưa? Hãy thử áp d
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Khám phá các tài nguyên này để biết thêm các chức năng nâng cao và hỗ trợ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

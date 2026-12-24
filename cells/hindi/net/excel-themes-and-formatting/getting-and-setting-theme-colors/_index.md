@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में थीम रंग प्राप्त करना और सेट करना
 
 ## परिचय
@@ -103,11 +97,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 हां, यदि आप डिफ़ॉल्ट थीम रंगों पर वापस लौटना चाहते हैं, तो आप उन्हीं GetThemeColor और SetThemeColor विधियों का उपयोग करके उन्हें पुनः प्राप्त और रीसेट कर सकते हैं।
 ### क्या मैं एकाधिक कार्यपुस्तिकाओं के लिए इस प्रक्रिया को स्वचालित कर सकता हूँ?
 बिल्कुल! Aspose.Cells आपको बैच प्रक्रिया में कई कार्यपुस्तिकाओं में थीम परिवर्तन को प्रोग्रामेटिक रूप से लागू करने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

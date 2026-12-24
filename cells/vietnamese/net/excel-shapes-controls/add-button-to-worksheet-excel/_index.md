@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm nút vào trang tính trong Excel
 
 ## Giới thiệu
@@ -123,11 +117,3 @@ Sử dụng `PlacementType.Move` thuộc tính cho phép nút thay đổi kích 
 Chắc chắn rồi! Bạn có thể thêm bao nhiêu nút tùy thích bằng cách gọi `AddButton` phương pháp nhiều lần.
 ### Tôi có thể tùy chỉnh thêm giao diện của nút không?
 Có, bạn có thể sửa đổi nhiều thuộc tính, bao gồm màu nền, kiểu đường viền, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

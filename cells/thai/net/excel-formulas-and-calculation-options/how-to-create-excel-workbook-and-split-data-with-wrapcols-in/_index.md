@@ -55,10 +55,6 @@ title: วิธีสร้างเวิร์กบุ๊ก Excel และ
 url: /th/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook และแยกข้อมูลด้วย WRAPCOLS ใน C#
 
 หากคุณต้องการ **สร้าง Excel workbook** ด้วยโปรแกรมนี้ คู่มือจะแสดงให้คุณเห็นขั้นตอนทั้งหมดและวิธี **แยกข้อมูลอาร์เรย์** ไปยังคอลัมน์ต่าง ๆ ด้วยฟังก์ชัน `WRAPCOLS` คุณจะได้ตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสร้างไฟล์ `.xlsx` พร้อมข้อมูลที่กระจายไปในสามคอลัมน์
@@ -255,8 +251,3 @@ class ExcelWrapColsDemo
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

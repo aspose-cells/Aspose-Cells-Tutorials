@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Sayfaları Tek Bir Metin Dosyasında Nasıl Birleştirilir
 
 ## giriiş
@@ -188,12 +181,3 @@ Daha fazla bilgi ve kaynak için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 .NET uygulamalarında Excel veri yönetiminde ustalaşmak için bu araçları ve teknikleri deneyin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

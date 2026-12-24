@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetl lub ukryj linie siatki w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -86,12 +80,3 @@ Aspose.Cells oferuje bezpłatny okres próbny, ale do szerokiego wykorzystania l
 Oczywiście! Aspose.Cells jest bardzo wszechstronny i zapewnia szeroki wachlarz właściwości do manipulowania arkuszami kalkulacyjnymi, takich jak formatowanie komórek, dodawanie formuł i wiele więcej.
 ### Gdzie mogę uzyskać pomoc dotyczącą korzystania z Aspose.Cells?
 Aby uzyskać pomoc lub zadać pytania dotyczące Aspose.Cells, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

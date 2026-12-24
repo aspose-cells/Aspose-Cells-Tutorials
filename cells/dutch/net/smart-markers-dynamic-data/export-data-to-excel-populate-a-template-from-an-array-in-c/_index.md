@@ -24,10 +24,6 @@ title: 'Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in 
 url: /nl/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in C#
 
 Heb je ooit **gegevens naar Excel moeten exporteren** maar wist je niet hoe je een eenvoudige array omtovert tot een mooi opgemaakt werkboek? Je bent niet de enige—de meeste ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst data willen delen met niet‑technische belanghebbenden. Het goede nieuws is dat je met een paar regels C# een **Excel‑sjabloon kunt laden**, je data kunt toevoegen en direct een **professioneel uitziend Excel‑rapport** kunt **genereren**.
@@ -228,8 +224,3 @@ We hebben zojuist een volledige oplossing doorlopen voor **export data to Excel*
 Wat nu? Probeer het anonieme type te vervangen door een echte `Order`‑klasse, voeg complexere markers toe zoals `${OrderDate:MM/dd/yyyy}`, of integreer deze logica in een Web API die het bestand on‑demand retourneert. Hetzelfde patroon werkt voor facturen, voorraadbladen, of elke tabeloutput die je moet delen.
 
 Heb je vragen of een lastig scenario? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 파일 버전을 검색하는 방법: 개발자 가이드
 
 ## 소개
@@ -225,11 +218,3 @@ Java에서 Aspose.Cells를 사용하는 동안 성능을 최적화하려면:
    - 네, 사용할 수 있습니다 `Workbook` 와 함께 `LoadOptions` 비밀번호를 지정하기 위한 객체입니다.
 3. **다양한 Excel 버전을 사용할 때 흔히 저지르는 함정은 무엇인가요?**
    - VBA 프로젝트나 매크로 처리 등 버전 간 파일 형식 사양의 차이점을 알고 있어야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

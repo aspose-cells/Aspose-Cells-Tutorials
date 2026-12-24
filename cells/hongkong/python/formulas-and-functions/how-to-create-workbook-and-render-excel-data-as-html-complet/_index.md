@@ -68,10 +68,6 @@ title: 如何建立工作簿並將 Excel 資料呈現為 HTML – 完整指南
 url: /zh-hant/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立 Workbook 並將 Excel 資料轉換為 HTML – 完整指南
 
 有沒有想過 **如何以程式方式建立 workbook**，然後在瀏覽器中顯示該試算表，而不需要笨重的 Excel 外掛程式？你並不孤單。許多開發者需要即時 *將 Excel 轉換為 HTML*，尤其在建構儀表板或報表入口網站時。本文將一步步示範如何建立 workbook、**將工作表填入資料**，最後使用 lazy‑loading 的 GridJs 渲染器 **以網頁友善的方式顯示 Excel 資料**。
@@ -251,7 +247,6 @@ A: 渲染器只會顯示 *計算後的值*，不會顯示公式本身。如果�
 
 ![如何建立 workbook HTML 網格範例](excel_grid_example.png "顯示完成 workbook 步驟後的 HTML 網格截圖")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步延伸本章所示技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
@@ -259,8 +254,3 @@ A: 渲染器只會顯示 *計算後的值*，不會顯示公式本身。如果�
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | Workbook 操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells Java 匯出 Excel 資料至 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [如何在 Java 中使用 Aspose.Cells 高效過濾資料載入 Excel 工作簿](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

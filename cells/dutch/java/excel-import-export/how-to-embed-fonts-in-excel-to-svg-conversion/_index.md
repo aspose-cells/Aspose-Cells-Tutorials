@@ -56,10 +56,6 @@ title: Hoe lettertypen in Excel-naar-SVG-conversie in te sluiten
 url: /nl/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij Excel‑naar SVG‑conversie
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inbedden** bij het omzetten van een Excel‑werkmap naar een SVG‑afbeelding? Je bent niet de enige—ontwikkelaars lopen vaak tegen een probleem aan wanneer de resulterende SVG de oorspronkelijke lettertype‑styling verliest of variatie‑selectoren weglaat. Het goede nieuws is dat je met een paar regels code elk glyph precies kunt behouden zoals het in de spreadsheet verschijnt.
@@ -174,8 +170,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel naar SVG converteren met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Hoe lettertypen uit Excel‑bestanden te extraheren met Aspose.Cells voor .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Hoe lettertype‑stijlen in te stellen in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

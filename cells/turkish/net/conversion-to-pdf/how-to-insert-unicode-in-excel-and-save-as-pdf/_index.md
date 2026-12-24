@@ -46,10 +46,6 @@ title: Excel'de Unicode Nasıl Eklenir ve PDF Olarak Kaydedilir
 url: /tr/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Unicode Nasıl Eklenir ve PDF Olarak Kaydedilir
 
 Hiç **unicode nasıl eklenir** sorusunu, Excel çalışma sayfasına bozulmuş metin gelmeden ekleyebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler nadir karakterleri (emoji ya da tarihi glifler gibi) saklamak zorunda kaldıklarında sık sık bir çıkmaza giriyorlar. İyi haber? Birkaç satır C# kodu ile **unicode nasıl eklenir** ve ardından **excel'i pdf olarak kaydet** işlemini tek, temiz bir iş akışında gerçekleştirebilirsiniz.
@@ -217,8 +213,3 @@ Deneyin, font boyutunu ayarlayın, bir resim ekleyin ve PDF’inizin hayat bulma
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

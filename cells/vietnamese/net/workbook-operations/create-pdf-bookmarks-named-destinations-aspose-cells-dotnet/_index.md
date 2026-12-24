@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo dấu trang PDF với đích đến được đặt tên bằng Aspose.Cells .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ A5: Hoàn toàn được! Bạn có thể lặp qua các thư mục và xử lý
 - **Mua & Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí hoặc mua giấy phép tại [Mua Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/cells/net/).
 - **Đơn xin cấp giấy phép tạm thời:** Nhận quyền truy cập tạm thời vào các tính năng đầy đủ bằng cách đăng ký giấy phép [đây](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ:** Tham gia cộng đồng hoặc tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

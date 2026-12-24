@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea oggetti elenco Excel con Aspose.Cells .NET
 
 Creare fogli di lavoro Excel dinamici e interattivi è essenziale per attività di analisi dei dati, reporting e automazione efficaci. Con Aspose.Cells per .NET, è possibile aggiungere in modo efficiente oggetti elenco, come tabelle con totali e filtri, ai file Excel. Questa guida dettagliata illustra come utilizzare Aspose.Cells per creare e manipolare oggetti elenco in Excel.
@@ -167,12 +160,3 @@ In questo tutorial, hai imparato a creare e configurare oggetti elenco di Excel 
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/net/)
 
 Esplora queste risorse per ampliare ulteriormente la tua comprensione e le tue capacità con Aspose.Cells. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

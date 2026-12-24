@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java 中的內建樣式：綜合指南
 
 ## 介紹
@@ -164,12 +157,3 @@ A5：使用批次和高效能樣式應用技術來有效管理資源使用情況
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 準備好使用內建樣式增強您的 Excel 檔案了嗎？實作這些技術並探索 Aspose.Cells for Java 的全部潛力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e estilizar intervalos nomeados no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -177,12 +170,3 @@ Agora você domina a criação e o estilo de intervalos nomeados no Excel usando
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este guia ajude você a gerenciar e estilizar seus dados do Excel com eficiência usando o Aspose.Cells .NET. Se tiver alguma dúvida, sinta-se à vontade para entrar em contato pelo fórum de suporte ou explorar a documentação adicional fornecida pelo Aspose. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

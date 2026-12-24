@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 提取条件格式颜色
 
 ## 介绍
@@ -186,12 +179,3 @@ Console.WriteLine(c.Name);
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 进一步探索并立即开始在您的项目中实施 Aspose.Cells！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

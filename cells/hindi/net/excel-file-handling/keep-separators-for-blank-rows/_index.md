@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में रिक्त पंक्तियों के लिए विभाजक रखें
 
 ## परिचय
@@ -83,11 +77,3 @@ Aspose.Cells CSV, XLSX, PDF, आदि सहित विभिन्न प्
 आप व्यापक संदर्भ ले सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) और सामुदायिक सहायता मंच [यहाँ](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 आप मूल्यांकन प्रयोजनों के लिए एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

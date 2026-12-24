@@ -74,12 +74,6 @@ url: /el/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκμάθηση Συναρτήσεων Ημερομηνίας Excel
 
 Σε αυτό το ολοκληρωμένο tutorial, **calculate date difference java** είναι το κύριο θέμα μας. Θα περάσουμε από το πώς να χρησιμοποιήσετε το Aspose.Cells for Java για εργασία με τις συναρτήσεις ημερομηνίας του Excel, από τη δημιουργία ημερομηνιών μέχρι την ανάκτηση της τρέχουσας ημέρας, τον υπολογισμό διαφορών και την εύρεση τέλους μήνα. Είτε βελτιώνετε μια μηχανή αναφορών είτε αυτοματοποιείτε λογιστικά φύλλα, αυτές οι τεχνικές θα σας εξοικονομήσουν χρόνο και θα μειώσουν τα σφάλματα. Ας βουτήξουμε!
@@ -257,20 +251,11 @@ A: Όλες οι λειτουργίες είναι διαθέσιμες από �
 **Συγγραφέας:** Aspose  
 **Σχετικοί Πόροι:** API Reference [εδώ](https://reference.aspose.com/cells/java/) | Download Free Trial [εδώ](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικοί Οδηγοί
 
 - [Κατακτήστε το σύστημα ημερομηνίας 1904 στο Excel χρησιμοποιώντας το Aspose.Cells Java για αποτελεσματικές λειτουργίες κελιών](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Αριστεία στην Παρουσίαση Δεδομένων στο Excel: Αριθμητική και Προσαρμοσμένη Μορφοποίηση Ημερομηνίας με το Aspose.Cells for Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Οδηγοί Συναρτήσεων και Τύπων Excel για το Aspose.Cells Java](/cells/java/formulas-functions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

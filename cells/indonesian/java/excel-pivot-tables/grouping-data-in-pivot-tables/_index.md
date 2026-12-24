@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengelompokan Data dalam Tabel Pivot
-
 
 Tabel pivot merupakan alat yang ampuh untuk menganalisis dan meringkas data dalam spreadsheet. Tabel pivot memungkinkan Anda mengelompokkan dan mengkategorikan data untuk mendapatkan wawasan yang berharga. Dalam artikel ini, kita akan membahas cara mengelompokkan data secara efektif dalam tabel pivot menggunakan Aspose.Cells untuk Java, beserta contoh kode sumbernya.
 
@@ -110,11 +103,3 @@ Anda dapat menyesuaikan pengelompokan data dalam tabel pivot menggunakan `PivotF
 ### 3. Dapatkah saya mengotomatiskan pembuatan tabel pivot menggunakan Aspose.Cells untuk Java?
 
 Ya, Anda dapat mengotomatiskan pembuatan tabel pivot di Excel menggunakan Aspose.Cells untuk Java, seperti yang ditunjukkan dalam contoh kode sumber yang disediakan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

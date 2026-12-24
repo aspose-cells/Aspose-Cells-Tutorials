@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用中斷監視器停止轉換或載入
 
 ## 介紹
@@ -126,11 +120,3 @@ Thread.Sleep() 在觸發中斷之前會產生延遲，從而為轉換的開始�
 ### 中斷過程是否會影響效能？  
 影響很小，對於管理長期運作的流程非常有益。
 欲了解更多信息，請參閱 [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)。如果您需要協助，請查看 [支援論壇](https://forum.aspose.com/c/cells/9) 或得到 [免費試用](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

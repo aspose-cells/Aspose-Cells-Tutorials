@@ -47,10 +47,6 @@ title: XLSX fájl megnyitása Java-ban – Teljes útmutató a munkafüzet betö
 url: /hu/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX fájl megnyitása Java-ban – Teljes útmutató a munkafüzet betöltéséhez és a képletek újraszámításához
 
 Valaha is szükséged volt **XLSX fájl megnyitására** Java-ban, de nem tudtad, melyik könyvtárat válaszd, vagy hogyan frissítsd automatikusan a képleteket? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor *Excel fájl olvasása Java-ban* feladatokhoz, például jelentéskészítéshez vagy adat‑migrációhoz próbálkozik.
@@ -244,8 +240,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel fájlkezelés mestersége Aspose.Cells használatával Java-ban | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Excel fájl műveletek mestersége Java-ban Aspose.Cells használatával](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [Excel XLSB fájlkezelés mestersége Java-ban Aspose.Cells segítségével: DB kapcsolatok betöltése és módosítása](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel のシート間で画像をコピーする
 
 ## 導入
@@ -203,11 +196,3 @@ workbook.save(outDir + "CPfOneWToAnother_out.xls");
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースを活用することで、Aspose.Cells for Java をより深く理解し、Excel の自動化機能を強化できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

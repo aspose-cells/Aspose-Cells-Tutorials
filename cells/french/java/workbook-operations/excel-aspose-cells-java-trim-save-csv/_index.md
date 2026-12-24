@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Découper et enregistrer des fichiers Excel au format CSV avec Aspose.Cells en Java
 
 Dans l'environnement actuel axé sur les données, gérer et convertir efficacement les fichiers Excel au format CSV est essentiel pour un traitement et une intégration fluides des données. Ce tutoriel vous guidera dans l'utilisation de la bibliothèque Aspose.Cells en Java pour charger un classeur Excel, supprimer les lignes et colonnes vides inutiles et l'enregistrer au format CSV, le tout sans compromettre les performances ni la précision.
@@ -154,11 +147,3 @@ Pour une exploration plus approfondie, envisagez de plonger dans des fonctionnal
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/java/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

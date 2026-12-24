@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie Excel-Seitenränder mit Aspose.Cells in Java fest
 
 ## Einführung
@@ -173,11 +166,3 @@ Diese Anleitung vermittelt Ihnen das Wissen, wie Sie Excel-Seitenränder program
    - Es bietet umfassende Funktionalität mit hoher Leistung und Unterstützung für verschiedene Excel-Formate und ist somit vielseitig für unterschiedliche Anforderungen geeignet.
 5. **Wie behebe ich Fehler im Zusammenhang mit fehlenden Abhängigkeiten in meinem Projekt?**
    - Stellen Sie sicher, dass Ihre Build-Konfiguration (Maven oder Gradle) den richtigen Abhängigkeitseintrag für Aspose.Cells enthält.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

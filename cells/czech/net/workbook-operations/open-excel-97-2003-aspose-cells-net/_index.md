@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít soubory Microsoft Excel 97-2003 pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -182,11 +175,3 @@ Vyzkoušejte implementovat toto řešení ve svých projektech a uvidíte, jak z
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na adrese [Aspose.Cells pro .NET ke stažení](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci prostřednictvím [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

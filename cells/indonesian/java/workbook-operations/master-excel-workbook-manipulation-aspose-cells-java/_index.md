@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Manipulasi Buku Kerja Excel di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -237,11 +230,3 @@ Dalam panduan ini, kami mengeksplorasi dasar-dasar penggunaan Aspose.Cells untuk
 
 1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
    - Gunakan Maven atau Gradle untuk memasukkannya ke dalam proyek Anda langsung dari repositori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

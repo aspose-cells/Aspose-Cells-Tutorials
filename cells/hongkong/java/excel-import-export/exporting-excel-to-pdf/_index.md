@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 匯出為 PDF
-
 
 在本綜合指南中，我們將引導您完成使用 Aspose.Cells for Java 程式庫將 Excel 檔案匯出為 PDF 文件的過程。該程式庫使 Java 開發人員能夠以程式設計方式處理 Excel 文件，並為包括 PDF 在內的各種文件格式提供強大的支援。透過遵循這些詳細的步驟，您將深入了解如何將 Excel 檔案無縫轉換為 PDF 格式。
 
@@ -108,11 +101,3 @@ Q2：我可以自訂 PDF 輸出格式嗎？
 問題5：在哪裡可以找到有關 Aspose.Cells 的更多文件和範例？
 
 探索 Aspose.Cells API 文檔 [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) 提供全面的文檔和豐富的範例，以進一步擴展您的知識。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

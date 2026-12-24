@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar Kopiera Excel-rad med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -170,11 +163,3 @@ Du har nu lärt dig hur du effektivt kopierar rader i Excel med Aspose.Cells fö
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser och stegen som beskrivs ovan är du redo att använda Aspose.Cells för .NET för att förbättra dina automatiseringsuppgifter i Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení nebo skrytí posuvníků v listu
 
 ## Zavedení
@@ -95,11 +89,3 @@ Ačkoli Aspose.Cells nabízí bezplatnou zkušební verzi, pro odemknutí všech
 Knihovna podporuje širokou škálu funkcí, jako je čtení, psaní, formátování tabulek a provádění složitých výpočtů.
 ### Kde najdu další dokumentaci?  
 Najdete zde komplexní dokumentaci ke všem funkcím a možnostem Aspose.Cells. [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentwerkmap- en werkbladeigenschappen exporteren in HTML
 
 ## Invoering
@@ -144,11 +138,3 @@ Aspose.Cells ondersteunt verschillende formaten, waaronder PDF, CSV, XML en ande
 
 ### Is er een proefversie beschikbaar?  
 Ja, u kunt een gratis proefversie van Aspose.Cells verkrijgen via de [website](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

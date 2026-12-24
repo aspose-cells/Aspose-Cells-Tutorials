@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování znaků a buněk v Excelu
 
 ## Zavedení
@@ -36,11 +30,3 @@ Představte si, že pracujete na prodejní zprávě a chcete, aby se fokus při 
 Naučte se, jak formátovat vybrané znaky v Excelu pomocí Aspose.Cells pro .NET v našem podrobném tutoriálu.
 ### [Programové aktivování buňky v Excelu](./making-a-cell-active/)
 Naučte se, jak programově nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro .NET v tomto komplexním průvodci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

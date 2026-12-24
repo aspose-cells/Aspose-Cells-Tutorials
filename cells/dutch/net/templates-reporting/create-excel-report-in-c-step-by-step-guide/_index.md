@@ -23,10 +23,6 @@ title: Excel‑rapport maken in C# – Stapsgewijze handleiding
 url: /nl/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-rapport maken in C# – Stapsgewijze gids
 
 Moet je **excel rapport maken** vanuit live data? Je bent niet de enige die zich daar zorgen over maakt. In deze tutorial lopen we door **hoe je excel vult** met een SmartMarker‑geactiveerde template, en vervolgens **data exporteren naar excel** als een gepolijste werkmap die je aan belanghebbenden kunt overhandigen.  
@@ -232,8 +228,3 @@ Je hebt nu een volledige, klaar‑om‑te‑kopiëren‑en‑plakken gids om **e
 Probeer het, pas de gegevensbron aan, en zie het rapport binnen enkele seconden opnieuw genereren. Vervolgens kun je overwegen om grafieken, voorwaardelijke opmaak toe te voegen, of zelfs direct PDF's te genereren vanuit de werkmap—elk een natuurlijke uitbreiding van de concepten die je zojuist onder de knie hebt.
 
 Heb je vragen of een lastig scenario? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

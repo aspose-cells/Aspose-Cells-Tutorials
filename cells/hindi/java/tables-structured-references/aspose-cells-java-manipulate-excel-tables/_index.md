@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel तालिका हेरफेर में महारत हासिल करना
 
 ## परिचय
@@ -173,12 +166,3 @@ Aspose.Cells कार्यात्मकताओं की एक विस�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप अपनी परियोजनाओं में Aspose.Cells for Java की पूरी क्षमता का उपयोग करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

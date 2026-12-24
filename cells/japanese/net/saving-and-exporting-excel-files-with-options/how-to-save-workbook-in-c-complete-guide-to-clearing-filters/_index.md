@@ -21,10 +21,6 @@ title: C#でブックを保存する方法 – フィルターのクリアとExc
 url: /ja/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックを保存する方法 – フィルターのクリアと Excel エクスポートの完全ガイド
 
 フィルター矢印を片付けた後に **ブックを保存する方法** を考えたことはありませんか？ あなただけではありません。多くの開発者が、フィルターをプログラムで削除し、C# で Excel ファイルを読み取り、データを失わずに変更を永続化しようとすると壁にぶつかります。良いニュースは、正しい手順さえ分かればかなりシンプルだということです。
@@ -221,8 +217,3 @@ namespace ExcelFilterDemo
 質問や難しい Excel シナリオがありますか？ コメントで教えてください。一緒にトラブルシューティングしましょう。ハッピーコーディング！
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

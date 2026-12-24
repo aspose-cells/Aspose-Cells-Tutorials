@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 工作簿优化
 
 ## 介绍
@@ -190,12 +183,3 @@ Aspose.Cells for Java 可用于多种场景：
 - **购买或免费试用：** 详细了解购买选项和免费试用版，请访问 [Aspose 购买](https://purchase.aspose.com/buy) 和 [免费试用](https://releases.aspose.com/cells/java/)
 
 本指南为您使用 Java 中的 Aspose.Cells 优化 Excel 工作簿奠定了坚实的基础。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

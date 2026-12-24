@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -228,11 +221,3 @@ public class CellStyling {
    - نعم، يمكنك تطبيق الأنماط على النطاقات باستخدام `StyleFlag` فصل.
 3. **ما هي تنسيقات الملفات التي يدعمها Aspose.Cells لـ Java؟**
    - إنه يدعم تنسيقات Excel المختلفة، بما في ذلك XLSX وCSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

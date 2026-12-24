@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中刷新 OLE 对象
 
 ## 介绍
@@ -76,11 +70,3 @@ OLE 对象允许将不同类型的文件（如图像、Word 文档）嵌入到 E
 Aspose.Cells 并非免费，但有免费试用版。您可以下载 [这里](https://releases。aspose.com/).
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 Aspose 支持论坛是解决任何您可能需要帮助的问题或故障排除的绝佳资源（[支持论坛](https://forum.aspose.com/c/cells/9)）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

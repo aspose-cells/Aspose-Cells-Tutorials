@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使って Java でピボットテーブルをマスターする
 
 ## 導入
@@ -185,12 +178,3 @@ Aspose.Cells for Javaを習得することで、ピボットテーブルを含�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、データ処理タスクでAspose.Cells for Javaを効果的に使用するために必要なスキルを習得できます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

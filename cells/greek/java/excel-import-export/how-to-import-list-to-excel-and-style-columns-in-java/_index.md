@@ -57,10 +57,6 @@ title: Πώς να εισάγετε λίστα στο Excel και να μορφ
 url: /el/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε λίστα σε Excel και να μορφοποιήσετε στήλες σε Java
 
 Αν χρειάζεστε **import list to Excel** από μια εφαρμογή Java, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να δημιουργήσετε ένα Excel workbook, να εισάγετε μια λίστα χαρτών ως πίνακα δεδομένων, να εφαρμόσετε έντονο στυλ σε μια συγκεκριμένη στήλη και να αποθηκεύσετε το αποτέλεσμα ως αρχείο **xlsx**.
@@ -235,8 +231,3 @@ public class ImportListToExcelFull {
 - [Πώς να δημιουργήσετε μια λίστα επικύρωσης δεδομένων Excel με Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Δημιουργία & Εισαγωγή δεδομένων XML σε Excel χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Μαθήματα εισαγωγής και εξαγωγής δεδομένων Excel για Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

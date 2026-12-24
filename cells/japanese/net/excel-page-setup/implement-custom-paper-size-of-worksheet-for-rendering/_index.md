@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レンダリング用のワークシートのカスタム用紙サイズを実装する
 
 ## 導入
@@ -145,11 +139,3 @@ Asposeサポートフォーラムからお問い合わせください [ここ](h
 
 ### Aspose.Cells を使用してワークシートの他の側面をカスタマイズできますか?
 もちろんです! Aspose.Cells は、スタイル、数式など、ワークシートをカスタマイズするための強力な機能セットを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

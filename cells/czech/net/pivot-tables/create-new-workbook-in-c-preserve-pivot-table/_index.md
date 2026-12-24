@@ -23,10 +23,6 @@ title: Vytvořit nový sešit v C# – zachovat kontingenční tabulku
 url: /cs/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu v C# – Zachování kontingenční tabulky
 
 Už jste někdy potřebovali **vytvořit nový sešit** v C#, který obsahuje přesnou kopii kontingenční tabulky z jiného souboru? Nejste v tom sami. V mnoha reportingových řetězcích je kontingenční tabulka srdcem analýzy a ztráta její definice při přesunu dat je noční můra.
@@ -187,8 +183,3 @@ Ukázali jsme, jak **vytvořit nový sešit** v C# a **zkopírovat kontingenč
 Další kroky? Zkuste rozšířit zkopírovanou oblast o grafy, které odkazují na stejnou kontingenční tabulku, nebo experimentujte s `PasteOptions` pro přesné zachování formátování. Stejný vzor funguje i pro jiné objekty Aspose.Cells, jako jsou tabulky a pojmenované oblasti, takže můžete rozšířit jeho využití.
 
 Máte nějaký specifický problém — například kontingenční tabulku, která čerpá data z externí DB, nebo sešit uložený v cloudu? Zanechte komentář níže a společně to vyřešíme. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

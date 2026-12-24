@@ -35,10 +35,6 @@ title: Use expand function in Aspose.Cells Java – step‑by‑step guide
 url: /java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use expand function in Aspose.Cells Java – step‑by‑step guide
 
 If you need to **use expand function** in an Excel workbook generated with Java, this tutorial shows you how to do it with Aspose.Cells. You’ll learn how to **create excel workbook java**, apply the `EXPAND` function, **retrieve first array value**, **read cell value java**, and finally **write excel file aspose** to disk.
@@ -211,17 +207,10 @@ You now know how to **use expand function** in Aspose.Cells for Java, **create e
 
 Next, explore related topics such as **dynamic named ranges**, **conditional formatting with spilled arrays**, and **exporting to CSV with Aspose.Cells**. Experiment with different source values and array dimensions to see how the `EXPAND` function can simplify complex spreadsheet calculations in your Java applications.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook Button Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

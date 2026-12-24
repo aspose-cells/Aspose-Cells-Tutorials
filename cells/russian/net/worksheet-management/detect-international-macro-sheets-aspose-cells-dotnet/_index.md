@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обнаружить международные макролисты с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -184,12 +177,3 @@ Console.WriteLine("Sheet Type: " + sheetType);
 - [Форум поддержки и сообщества](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы будете хорошо подготовлены к внедрению обнаружения международных макролистов в ваши приложения .NET с использованием Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

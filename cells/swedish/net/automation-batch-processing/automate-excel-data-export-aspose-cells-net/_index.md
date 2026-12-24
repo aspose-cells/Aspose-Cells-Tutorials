@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man exporterar namngivna områdesdata med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -164,11 +157,3 @@ Redo att dyka djupare? Implementera den här lösningen i ditt projekt idag!
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfälliga licenser](https://releases.aspose.com/cells/net/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

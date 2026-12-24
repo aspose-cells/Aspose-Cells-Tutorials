@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet-automatizálás elsajátítása az Aspose.Cells .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -181,11 +174,3 @@ A2: Igen, egyéni stílusokat alkalmazhat és képleteket használhat egyszerre 
 A3: Használat `FindOptions` a `LookInType = LookInType.OriginalValues` lehetőség az értékek eredeti tartalmuk alapján történő megkeresésére.
 **4. kérdés: Milyen gyakorlati tanácsokat lehet használni a teljesítmény optimalizálására nagyméretű Excel-fájlok használatakor?**
 A4: Hatékony memóriakezelési technikák alkalmazása, a felesleges újraszámítások minimalizálása és az Aspose.Cells metódusainak kihasználása a big data kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

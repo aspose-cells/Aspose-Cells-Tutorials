@@ -50,10 +50,6 @@ title: วิธีเติมข้อมูลลงในเทมเพล�
 url: /th/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเติมข้อมูลลงในเทมเพลต Excel ด้วย Aspose.Cells
 
 หากคุณต้องการ **เติมข้อมูลลงในเทมเพลต Excel** คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณยังจะได้เห็นวิธี **สร้างรายงาน Excel จากเทมเพลต** หลังจากที่เครื่องหมายตัวชี้ถูกแทนที่แล้ว เพื่อให้คุณสามารถส่งมอบไฟล์เวิร์กบุ๊กที่สมบูรณ์ให้กับผู้ใช้หรือระบบ downstream ได้
@@ -266,8 +262,3 @@ for (int i = 0; i < customerGroups.size(); i++) {
 - [Template Data Binding in Excel: Populate Templates with C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [repeat data in excel – Populate template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo filtrar gráficos de libros de Excel con Aspose.Cells .NET para un procesamiento de datos mejorado
 
 ## Introducción
@@ -165,11 +158,3 @@ Visitar regularmente el [Documentación de Aspose](https://reference.aspose.com/
 - **Documentación:** Explora las guías en [Documentación de Aspose](https://reference.aspose.com/cells/net/).
 - **Descargar:** Obtenga la última versión de Aspose.Cells desde [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/).
 - **Compra y prueba:** Considere una compra o prueba gratuita a través de [Compra de Aspose](https://purchase.aspose.com/buy) y [Prueba gratuita](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

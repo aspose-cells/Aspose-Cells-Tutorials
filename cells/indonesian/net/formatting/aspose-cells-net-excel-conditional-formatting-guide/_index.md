@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET untuk Pemformatan Bersyarat Excel
 
 ## Bevezetés
@@ -180,12 +173,3 @@ Selamat! Anda telah mempelajari cara menggunakan Aspose.Cells for .NET untuk men
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menggunakan Aspose.Cells hari ini untuk menyederhanakan proses penanganan data Excel Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

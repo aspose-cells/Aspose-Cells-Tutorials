@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Sayfa Sonu Önizlemesi
 
 ## giriiş
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Yeni Bir C# Dosyası Oluşturun
 
 Visual Studio'nuzu veya IDE'nizi açın ve henüz yapmadıysanız yeni bir C# dosyası oluşturun. Uygulama kodumuzu burada yazacağız.
-
 
 Şimdi Excel dosyalarında sayfa sonu önizlemesini etkinleştirmek için kodu adım adım parçalayalım.
 
@@ -135,11 +128,3 @@ Kesinlikle! Yardımı şu şekilde alabilirsiniz: [Aspose destek forumu](https:/
 
 ### Sayfa sonu önizlemelerini birden fazla çalışma sayfasına uygulayabilir miyim?
 Evet, çalışma kitabınızın çalışma sayfaları arasında dolaşabilir ve aynı özelliği her birine ayrı ayrı uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

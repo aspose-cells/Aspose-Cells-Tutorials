@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 스피너 컨트롤 추가
 
 ## 소개
@@ -128,11 +122,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 프로덕션 환경에서 �
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 질문을 하고 답변을 찾을 수 있는 곳입니다.
 ### 동일한 워크시트에 여러 개의 스피너를 추가할 수 있나요?
 물론입니다! 각 컨트롤에 대해 동일한 단계를 따라 필요한 만큼 스피너를 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

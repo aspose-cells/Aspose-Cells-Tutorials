@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Bilder und Formeln in Excel-Arbeitsmappen hinzufügen
 
 ## Einführung
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - Stellen Sie sicher, dass der Code sauber und modular ist, um die Wartung zu erleichtern.
 - Aktualisieren Sie Aspose.Cells regelmäßig, um die neuesten Funktionen und Leistungsverbesserungen zu nutzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

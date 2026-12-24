@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Power Query Formül Öğesini Güncelle
 
 ## giriiş
@@ -131,11 +125,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Aspose Cells
 
 ### Aspose.Cells için nasıl destek alabilirim?
 Desteğe şu şekilde erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9)Topluluk ve Aspose ekibinden sorular sorabileceğiniz ve yanıtlar bulabileceğiniz yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

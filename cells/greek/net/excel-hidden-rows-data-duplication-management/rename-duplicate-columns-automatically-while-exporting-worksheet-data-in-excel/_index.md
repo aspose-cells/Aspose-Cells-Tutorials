@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη μετονομασία διπλότυπων στηλών κατά την εξαγωγή δεδομένων Excel
 
 ## Εισαγωγή
@@ -105,11 +99,3 @@ for (int i = 0; i < dataTable.Columns.Count; i++)
 Το φόρουμ της κοινότητας Aspose είναι ένας εξαιρετικός πόρος για την αντιμετώπιση προβλημάτων και συμβουλές: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9).
 ### Υπάρχει διαθέσιμη κάποια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Ναι! Μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/) για να δοκιμάσετε όλες τις λειτουργίες χωρίς περιορισμούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

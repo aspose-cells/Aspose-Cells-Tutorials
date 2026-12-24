@@ -59,10 +59,6 @@ title: เพิ่มคอมเมนต์ในเซลล์ Excel ด้
 url: /th/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเซลล์คอมเมนต์ใน Excel ด้วย Aspose.Cells Smart Marker
 
 เคยต้องการ **add comment cell** เนื้อหาโดยโปรแกรมและสงสัยว่าจะทำให้ข้อความคอมเมนต์ยืดหยุ่นได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องสร้างรายงานที่ต้องการบันทึกหมายเหตุของผู้ตรวจสอบหรือร่องรอยการตรวจสอบ ข่าวดีคือคุณสมบัติ **Smart Marker** ของ Aspose.Cells ทำให้การ **populate Excel comment** เป็นเรื่องง่ายบนการทำงานแบบเรียลไทม์
@@ -225,8 +221,3 @@ Happy coding, and may your spreadsheets always be as informative as they are bea
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

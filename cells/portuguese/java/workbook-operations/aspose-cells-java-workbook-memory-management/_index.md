@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Gerenciamento Eficiente de Pastas de Trabalho em Memória
 
 ## Introdução
@@ -188,11 +181,3 @@ Incentivamos você a explorar mais a fundo e implementar essas soluções em seu
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Licença de compra](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

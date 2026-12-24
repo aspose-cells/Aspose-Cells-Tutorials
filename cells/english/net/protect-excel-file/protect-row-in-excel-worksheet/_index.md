@@ -7,12 +7,6 @@ weight: 60
 url: /net/protect-excel-file/protect-row-in-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Row In Excel Worksheet
 
 ## Introduction
@@ -142,11 +136,3 @@ Absolutely! Aspose.Cells can convert and save workbooks into various formats, in
 
 ### Where can I get support for Aspose.Cells?
 You can visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) for assistance and community guidance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

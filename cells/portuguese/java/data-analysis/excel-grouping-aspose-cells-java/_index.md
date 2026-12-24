@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agrupamento eficiente de linhas e colunas no Excel em Java usando Aspose.Cells
 
 ## Introdução
@@ -181,12 +174,3 @@ Neste tutorial, abordamos as etapas de agrupamento e ocultação de linhas e col
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para Java e transforme a maneira como você gerencia dados do Excel em seus aplicativos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

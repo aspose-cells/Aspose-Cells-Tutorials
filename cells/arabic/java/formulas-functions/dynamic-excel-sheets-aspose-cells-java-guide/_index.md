@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول بيانات Excel الديناميكية في Java باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -189,11 +182,3 @@ workbook.save(outDir + "/TAVertical_out.xls");
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استغل قوة Aspose.Cells لـ Java في مشروعك التالي وقم بترقية قدرات أتمتة Excel لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

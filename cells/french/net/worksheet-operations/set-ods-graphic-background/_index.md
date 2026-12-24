@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'arrière-plan graphique dans le fichier ODS
 
 ## Introduction
@@ -162,12 +156,3 @@ Absolument ! Vous pouvez répéter les étapes pour chaque feuille de calcul de
 
 ### Existe-t-il un support disponible pour Aspose.Cells ?
 Oui, vous pouvez trouver du soutien sur le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

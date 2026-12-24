@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で OLE オブジェクト ラベルにアクセスする
 
 ## 導入
@@ -131,11 +125,3 @@ OLE オブジェクトは、他の Microsoft Office アプリケーションの�
 もちろんです！ループできます `ws.OleObjects` ワークシート内のすべての埋め込まれた OLE オブジェクトにアクセスします。
 ### Aspose.Cells のライセンスを購入するにはどうすればよいですか?  
 ライセンスは直接購入できます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

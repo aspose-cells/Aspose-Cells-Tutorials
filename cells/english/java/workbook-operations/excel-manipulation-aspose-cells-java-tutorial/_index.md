@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Instantiation and Cell Styling with Aspose.Cells for Java
 
 ## Introduction
@@ -188,11 +181,3 @@ A: Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to
 - **Free Trial**: Start with a free trial from [Aspose Downloads](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Secure your temporary license at [Aspose Temporary Licenses](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the community or get help via [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

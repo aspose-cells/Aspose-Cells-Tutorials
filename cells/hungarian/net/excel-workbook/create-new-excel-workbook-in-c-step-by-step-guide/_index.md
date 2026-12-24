@@ -23,10 +23,6 @@ title: Új Excel munkafüzet létrehozása C#-ban – Lépésről lépésre útm
 url: /hu/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Excel munkafüzet létrehozása C#‑ban – Teljes programozási útmutató
 
 Valaha is szükséged volt **új Excel munkafüzet** létrehozására kódból, és nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával jelentések automatizálásakor vagy adatcsővezetékek építésekor. Ebben az útmutatóban pontosan megmutatjuk, hogyan hozhatsz létre új Excel munkafüzetet, írj néhány menő képletet, majd **munkafüzetet fájlba mented** későbbi ellenőrzéshez.
@@ -199,8 +195,3 @@ Nyugodtan kísérletezz—cseréld le a `SEQUENCE` argumentumot, próbálj ki k�
 ---
 
 *Boldog kódolást! Ha bármilyen problémába ütköztél, hagyj megjegyzést alább vagy írj nekem a Twitteren @YourHandle. Szívesen segítek.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

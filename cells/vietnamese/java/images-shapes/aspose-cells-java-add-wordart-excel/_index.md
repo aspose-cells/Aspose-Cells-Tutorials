@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm WordArt vào Tệp Excel Sử dụng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -158,11 +151,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm văn b�
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

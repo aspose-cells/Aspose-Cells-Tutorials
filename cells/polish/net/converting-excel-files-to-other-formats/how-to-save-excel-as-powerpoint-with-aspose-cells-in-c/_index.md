@@ -39,10 +39,6 @@ title: Jak zapisać Excel jako PowerPoint przy użyciu Aspose.Cells w C#
 url: /pl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Excel jako PowerPoint przy użyciu Aspose.Cells w C#
 
 Jeśli potrzebujesz **zapisać Excel jako PowerPoint** programowo, ten tutorial dostarcza kompletną, gotową do uruchomienia rozwiązanie. Niezależnie od tego, czy tworzysz silnik raportowania, czy automatyczny generator slajdów, poniższe kroki pozwolą Ci przekonwertować arkusz Excel na edytowalny slajd PPTX w zaledwie kilku linijkach kodu.
@@ -209,8 +205,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać Excel jako PowerPoint przy użyciu C# i Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Jak zapisać PPTX z Excela – Kompletny przewodnik po eksporcie arkusza Excel do PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Konwertuj Excel na PowerPoint – Pełny przewodnik krok po kroku](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: C#'ta Aspose.Cells ile Excel'den CSV nasıl oluşturulur
 url: /tr/net/csv-file-handling/how-to-create-csv-from-excel-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den CSV Oluşturma: Aspose.Cells ile C# Kullanarak
 
 Bir .NET projesinde **Excel'den CSV oluşturmanız** gerekiyorsa, bu rehber size bir kaç satır C# kodu ile bir Excel çalışma kitabını CSV dosyasına nasıl dönüştüreceğinizi tam olarak gösterir. **Excel'i CSV'ye dönüştürmeyi**, anlamlı basamak sayısını yapılandırmayı ve **Excel'i CSV olarak kaydetmeyi** büyük, üretim‑düzeyinde dosyalar için çalışan bir şekilde göreceksiniz.
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C#'ta Çalışma Kitabını CSV Olarak Kaydet – Excel'i CSV'ye Dışa Aktar](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Aspose.Cells .NET ile Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose.Cells for Java ile CSV'yi Excel'e Dönüştür – Çalışma Kitabı ve Hücre İşlemleri Rehberi](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

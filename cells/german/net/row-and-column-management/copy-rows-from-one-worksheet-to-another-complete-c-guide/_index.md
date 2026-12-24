@@ -52,10 +52,6 @@ title: Zeilen von einem Arbeitsblatt in ein anderes kopieren – Vollständiger 
 url: /de/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen von einem Arbeitsblatt in ein anderes kopieren – Vollständiger C# Leitfaden
 
 Haben Sie jemals **Zeilen von einem Arbeitsblatt in ein anderes kopieren** müssen, waren sich aber nicht sicher, wie Sie Formeln und Pivot‑Tabellen intakt halten? Sie sind nicht allein. In vielen Reporting‑Pipelines müssen wir einen Ausschnitt von Daten aus einem Master‑Sheet ziehen und in eine neue Arbeitsmappe für die nachgelagerte Verarbeitung einfügen. Die gute Nachricht? Mit Aspose.Cells können Sie das programmgesteuert erledigen, und der gesamte Vorgang benötigt nur ein paar Zeilen.
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Wie man Zeilen in Excel mit Aspose.Cells für .NET kopiert : Ein C#‑Leitfaden](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Arbeitsblatt von einer Arbeitsmappe in eine andere mit Aspose.Cells kopieren](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

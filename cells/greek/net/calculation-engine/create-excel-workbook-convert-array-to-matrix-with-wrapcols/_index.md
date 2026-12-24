@@ -24,10 +24,6 @@ title: Δημιουργία βιβλίου εργασίας Excel – Μετατ
 url: /el/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Βιβλίου Εργασίας Excel – Μετατροπή Πίνακα σε Μήτρα με WRAPCOLS
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε βιβλίο εργασίας Excel** από το μηδέν και ξαφνικά να κολλήσετε όταν προσπαθείτε να επανασχηματίσετε δεδομένα; Δεν είστε μόνοι. Πολλοί προγραμματιστές ξεκινούν με έναν απλό πίνακα, μόνο για να ανακαλύψουν ότι το Excel απαιτεί μια σωστή 2‑Δ περιοχή.  
@@ -192,8 +188,3 @@ class Program
 ---
 
 **Συμπέρασμα:** Έχετε τώρα έναν σύντομο, πλήρως λειτουργικό τρόπο για να δημιουργήσετε ένα αρχείο Excel, να επανασχηματίσετε επίπεδα δεδομένα με `WRAPCOLS`, να εξασφαλίσετε ότι οι τιμές υπολογίζονται, και να γράψετε το αποτέλεσμα στο δίσκο. Πάρτε τον κώδικα, τροποποιήστε τον πίνακα, και αφήστε την επόμενη εργασία εξαγωγής δεδομένων να γίνει παιχνιδάκι. Καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappen-Verschlüsselungsmethoden
-
 
 ## Einführung in Arbeitsmappen-Verschlüsselungsmethoden
 
@@ -104,11 +97,3 @@ Nein, die Entschlüsselung einer verschlüsselten Arbeitsmappe ist ohne das rich
 ### Unterstützt Aspose.Cells für Java die Verschlüsselung für andere Dateiformate?
 
 Aspose.Cells für Java konzentriert sich hauptsächlich auf Excel-Arbeitsmappen, bietet aber möglicherweise auch Verschlüsselungsunterstützung für andere Dateiformate. Weitere Informationen finden Sie in der Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

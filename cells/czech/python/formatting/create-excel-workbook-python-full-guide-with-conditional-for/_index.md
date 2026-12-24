@@ -36,10 +36,6 @@ title: Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s podmíněn
 url: /cs/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s podmíněným formátováním
 
 Už jste se někdy zamysleli, jak **create excel workbook python** skripty, které vypadají profesionálně, aniž byste museli ručně otevírat Excel? Nejste v tom sami. V mnoha projektech založených na datech potřebujeme generovat tabulky, barvit buňky a dokonce označovat data, která spadají do konkrétního rozsahu – vše z čistého Python kódu.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Vytvoření a uložení Excel sešitu Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Vytvoření a uložení Excel sešitu Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

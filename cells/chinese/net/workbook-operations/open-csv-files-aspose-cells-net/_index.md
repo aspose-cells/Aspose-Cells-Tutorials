@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 打开 CSV 文件：分步指南
 
 打开和管理 CSV 文件是数据处理中的常见任务，但如果没有合适的工具，这项工作可能会非常复杂。本教程将指导您使用 Aspose.Cells for .NET，这是一个高效的库，可以简化 C# 中 CSV 文件的处理。通过利用这个强大的工具，您将增强应用程序无缝处理大型数据集的能力。
@@ -144,11 +137,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - **免费试用**： [免费试用 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

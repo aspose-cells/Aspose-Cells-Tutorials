@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trovare e aggiornare tabelle pivot nidificate o figlie in .NET
 
 ## Introduzione
@@ -94,11 +88,3 @@ Assolutamente! Oltre alle tabelle pivot, puoi manipolare grafici, formule e form
 Per utilizzare in modo efficace Aspose.Cells è utile una conoscenza di base di C# o .NET.
 ### Come posso ottenere assistenza se riscontro dei problemi?
 Puoi controllare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza o supporto dalla comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

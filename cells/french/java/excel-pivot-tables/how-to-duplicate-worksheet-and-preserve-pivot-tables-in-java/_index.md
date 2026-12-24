@@ -54,10 +54,6 @@ title: Comment dupliquer une feuille de calcul et préserver les tableaux crois�
 url: /fr/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dupliquer une feuille de calcul et préserver les tableaux croisés dynamiques en Java
 
 Dupliquer une feuille de calcul tout en conservant son tableau croisé dynamique intact est un besoin fréquent lorsque vous automatisez les rapports Excel. Ce guide vous montre comment copier un tableau croisé dynamique vers un nouveau classeur à l'aide d'Aspose.Cells for Java, et couvre également comment préserver le tableau croisé dynamique lorsque vous créez un classeur à partir d'une feuille.
@@ -182,8 +178,6 @@ En ajoutant la feuille à un nouveau `Workbook` après que le tableau croisé dy
 
 Voici le programme complet qui intègre toutes les étapes décrites. Enregistrez-le sous le nom `CopyPivotTable.java`, ajustez les chemins de fichiers, et exécutez-le avec votre IDE préféré ou via `javac`/`java`.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -191,8 +185,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer des tableaux croisés dynamiques dans Excel à l'aide d'Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Comment implémenter des segments (slicers) dans les tableaux croisés dynamiques à l'aide d'Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

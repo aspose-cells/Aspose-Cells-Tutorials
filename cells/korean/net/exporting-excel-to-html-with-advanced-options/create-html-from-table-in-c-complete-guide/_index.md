@@ -47,10 +47,6 @@ title: C#에서 테이블을 HTML로 생성하기 – 완전 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 테이블로부터 HTML 만들기 – 완전 가이드
 
 Excel 워크북 안에 있는 **create HTML from table** 데이터를 어떻게 만들 수 있을지 궁금하셨나요? 스프레드시트 스타일의 테이블을 웹 페이지에 삽입하고 싶거나, 무거운 Excel 파일 없이 읽기 전용 뷰를 빠르게 공유하고 싶을 때가 있습니다. 이 튜토리얼에서는 **exports excel table html**, **converts excel table html**, 그리고 마지막으로 **saves excel table html** 를 디스크에 파일로 저장하는 실용적인 엔드‑투‑엔드 솔루션을 몇 줄의 C# 코드만으로 진행해 보겠습니다.
@@ -216,17 +212,10 @@ class Program
 
 행복한 코딩 되세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

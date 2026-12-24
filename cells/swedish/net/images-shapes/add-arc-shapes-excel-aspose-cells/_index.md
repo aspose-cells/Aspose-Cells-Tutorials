@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till bågformer i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -193,12 +186,3 @@ För vidare utforskning, överväg att integrera den här funktionen i större a
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ta din Excel-automatisering till nästa nivå genom att experimentera med dessa kraftfulla funktioner i `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

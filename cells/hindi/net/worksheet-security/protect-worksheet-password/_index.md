@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके संपूर्ण वर्कशीट को पासवर्ड से सुरक्षित करें
 
 ## परिचय
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 बिल्कुल! आप आसानी से कॉल कर सकते हैं `Unprotect` जब आप सुरक्षा हटाना चाहते हैं तो कार्यपत्रक पर विधि का उपयोग करें।
 ### क्या मैं खरीदने से पहले Aspose.Cells का परीक्षण कर सकता हूँ?
 हाँ! Aspose.Cells एक प्रदान करता है [मुफ्त परीक्षण](https://releases.aspose.com/) ताकि आप इसकी क्षमताओं का पता लगा सकें.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Vytvořte Excel sešit v Pythonu pomocí podmíněného formátování
 url: /cs/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Excel sešit v Pythonu pomocí podmíněného formátování
 
 Pokud potřebujete **create Excel workbook python** skripty, které automaticky zvýrazní data, tento průvodce vám ukáže přesně jak. Uvidíte, jak **set cell background color**, přidat pravidlo „Yesterday“ a uložit soubor — vše s Aspose.Cells pro Python.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství v formátování buněk Excel a správě sešitů s Aspose.Cells pro .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

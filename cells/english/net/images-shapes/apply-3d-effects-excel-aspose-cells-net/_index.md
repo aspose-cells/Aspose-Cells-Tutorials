@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Apply 3D Effects in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -198,11 +191,3 @@ Ready to give it a try? Download the latest version of Aspose.Cells and start en
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you'll be well-equipped to apply 3D effects in Excel using Aspose.Cells for .NET, enhancing your data presentation and visualization capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Menghapus baris di lembar kerja dengan Java – Panduan Lengkap
 url: /id/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus baris di worksheet – Tutorial Java Lengkap
 
 Pernah perlu **menghapus baris di worksheet** tetapi terhalang karena header tabel menolak bergerak? Anda bukan satu-satunya. Dalam banyak skenario otomatisasi Excel, baris pertama merupakan bagian dari tabel terstruktur, dan pemanggilan `deleteRows` yang naïf melemparkan pengecualian atau hanya membiarkan header tidak tersentuh.  
@@ -270,14 +266,8 @@ Langkah selanjutnya? Cobalah menggabungkan teknik‑teknik ini dengan logika ber
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

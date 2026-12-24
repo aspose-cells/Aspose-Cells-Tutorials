@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الملفات
 
 ## مقدمة
@@ -36,11 +30,3 @@
 تعرف على كيفية حفظ ملف Excel في مجرى باستخدام Aspose.Cells لـ .NET باستخدام هذا الدليل خطوة بخطوة المليء بالأمثلة.
 ### [حفظ ملف نصي باستخدام فاصل مخصص](./file-saving-text-file-with-custom-separator/)
 تعرّف على كيفية حفظ ملف نصي بفاصل مخصص باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة ونصائح مُضمنة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Wie man ein Arbeitsbuch in C# als CSV mit benutzerdefinierter Formatierun
 url: /de/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Arbeitsmappe als CSV mit benutzerdefinierter Formatierung in C# speichert
 
 Wenn Sie die **Arbeitsmappe als CSV speichern** müssen, während Sie die Dezimalgenauigkeit steuern, Werte in Anführungszeichen setzen und japanische Ära‑Daten verarbeiten, zeigt Ihnen dieses Tutorial, wie das mit Aspose.Cells für .NET funktioniert. Sie lernen, **Excel nach CSV zu exportieren**, **Excel‑Nummernformat festzulegen** und **CSV‑Werte zu quoten**, sodass die Ausgabe den üblichen Daten‑Austausch‑Anforderungen entspricht.
@@ -196,8 +192,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Arbeitsmappe als CSV speichern – Vollständige Anleitung zum Export von Excel nach CSV mit kontrollierter](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Arbeitsmappe als CSV in C# speichern – Excel nach CSV exportieren](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Excel‑Arbeitsmappe in ASP.NET mit Aspose.Cells als PDF erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

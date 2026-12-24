@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar diagram i Excel med Aspose.Cells för .NET: En utvecklarguide
 
 ## Introduktion
@@ -236,11 +229,3 @@ Implementera dessa tekniker i ditt nästa projekt och se hur de kan effektiviser
    - Ja, det stöder ett brett utbud av diagramtyper, inklusive kolumn-, linje-, cirkel- och mer.
 4. **Vilka programmeringsspråk kan användas med Aspose.Cells?**
    - Den stöder främst C# och VB.NET men erbjuder även API:er för Java, Python och andra språk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

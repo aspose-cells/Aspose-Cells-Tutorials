@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ověřit heslo šifrovaného souboru aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -201,11 +194,3 @@ Jste připraveni ponořit se hlouběji? Zkuste implementovat řešení a prozkou
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu byste nyní měli být dobře vybaveni pro práci se šifrovanými soubory Excelu ve vašich .NET aplikacích pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

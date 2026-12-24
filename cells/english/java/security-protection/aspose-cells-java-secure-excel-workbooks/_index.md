@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Secure Excel Workbooks with Aspose.Cells for Java: Password Protection & Encryption
 
 ## Introduction
@@ -162,11 +155,3 @@ In this tutorial, you've learned how to secure your Excel workbooks using Aspose
    - Ensure that all paths are correctly specified and that you have write permissions for your output directory.
 5. **Is Aspose.Cells compatible with different versions of Excel files?**
    - Yes, Aspose.Cells supports a wide range of Excel file formats, including older versions like `.xls` and newer ones like `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo sổ làm việc Excel với RadioButtons bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ A: Có, hãy cân nhắc sử dụng danh sách thả xuống hoặc hộp kiể
 Để biết thêm thông tin và tài nguyên, hãy truy cập các liên kết sau:
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Tài liệu tham khảo API Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

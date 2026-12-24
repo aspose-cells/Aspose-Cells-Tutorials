@@ -31,10 +31,6 @@ title: C# में वर्कशीट का नाम बदलने क�
 url: /hi/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Worksheet का नाम कैसे बदलें – पूर्ण गाइड
 
 क्या आपने कभी **worksheet का नाम प्रोग्रामेटिकली कैसे बदलें** के बारे में सोचा है बिना Excel खोले? आप अकेले नहीं हैं। कई डेवलपर्स को ऑन‑द‑फ़्लाई रिपोर्ट बनानी होती है, और उनका पहला सवाल यही होता है कि worksheet का नाम “Report” जैसे अर्थपूर्ण नाम पर कैसे बदला जाए। इस गाइड में हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से दिखाएंगे कि worksheet का नाम कैसे बदलें, साथ ही कुछ अतिरिक्त ट्रिक्स जैसे Excel workbook बनाना, worksheet का नाम सेट करना, और यहाँ तक कि एक रिपोर्ट worksheet बनाना जो बाद में पुनः उपयोग किया जा सके।
@@ -228,8 +224,3 @@ namespace WorksheetDemo
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

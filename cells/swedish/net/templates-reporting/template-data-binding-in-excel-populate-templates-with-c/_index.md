@@ -24,10 +24,6 @@ title: 'Databindning av mallar i Excel: Fyll i mallar med C#'
 url: /sv/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mallbindning av data i Excel – Fyll mallar med C#
 
 Har du någonsin undrat hur man gör **template data binding** i Excel utan att skriva ändlösa VBA‑loopar? Du är inte ensam. Många utvecklare stöter på problem när de måste fylla i en Excel‑rapport från kod, särskilt när layouten redan är designad. Den goda nyheten? Med några rader C# kan du fylla i en Excel‑mall, automatisera Excel‑rapportering och generera en rapport från mallen på sekunder.
@@ -236,8 +232,3 @@ Experimentera, bryt saker, och reparera dem sedan—för det är så du verklige
 Har du frågor eller ett knepigt scenario? Lämna en kommentar nedan, och lycka till med kodandet! 
 
 ![exempel på mallbindning av data i Excel](https://example.com/images/template-data-binding.png "exempel på mallbindning av data i Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

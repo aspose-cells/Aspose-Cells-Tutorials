@@ -27,10 +27,6 @@ title: HTMLにフォントを埋め込む – Aspose.CellsでExcelブックをHT
 url: /ja/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML にフォントを埋め込む – Aspose.Cells で Excel ワークブックを HTML にエクスポート
 
 Excel シートをエクスポートするときに **HTML にフォントを埋め込む** 方法を考えたことはありますか？ あなただけではありません。生成された HTML が元の Excel のスタイルではなく汎用のサンセリフで表示されて壁にぶつかる開発者は多いです。良いニュースは、数行のコードで **ワークブックを HTML として保存** し、すべてのフォントをそのまま保持できることです。
@@ -178,8 +174,3 @@ saveOptions.CssClassPrefix = "myExcel_";
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

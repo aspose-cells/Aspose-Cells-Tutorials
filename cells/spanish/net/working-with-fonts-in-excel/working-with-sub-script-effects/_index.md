@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con efectos de subíndice en Excel
 
 ## Introducción
@@ -108,11 +102,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para un uso prolongado, necesitar�
 Puede encontrar ayuda y hacer preguntas en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo obtengo una licencia temporal para Aspose.Cells?
 Puede solicitar una licencia temporal a través de [Página de licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

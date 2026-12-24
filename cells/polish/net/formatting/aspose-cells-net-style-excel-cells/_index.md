@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Łatwe stylizowanie komórek programu Excel za pomocą Aspose.Cells .NET: Kompletny przewodnik dla programistów C#
 
 Odkryj, jak usprawnić proces stylizacji komórek programu Excel za pomocą Aspose.Cells dla platformy .NET, poprawiając zarówno wygląd, jak i funkcjonalność arkuszy kalkulacyjnych.
@@ -190,11 +183,3 @@ Teraz nauczyłeś się, jak tworzyć i stylizować zakres komórek za pomocą As
 - **Wsparcie**:Włącz się w społeczność lub poszukaj pomocy na forum Aspose. 
 
 Zacznij już dziś przekształcać swoje pliki Excel za pomocą Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

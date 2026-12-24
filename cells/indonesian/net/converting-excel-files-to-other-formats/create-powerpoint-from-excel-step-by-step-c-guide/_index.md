@@ -24,10 +24,6 @@ title: Buat PowerPoint dari Excel – Panduan C# Langkah demi Langkah
 url: /id/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PowerPoint dari Excel – Tutorial C# Lengkap
 
 Pernah membutuhkan untuk **create PowerPoint from Excel** tetapi tidak yakin perpustakaan mana yang dapat menjaga grafik Anda tetap dapat diedit? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda ingin mengubah spreadsheet menjadi deck slide tanpa kehilangan kemampuan mengubah kotak teks nanti. Panduan ini menunjukkan secara tepat cara **convert Excel to PowerPoint** menggunakan Aspose.Cells dan Aspose.Slides, sekaligus membahas cara **export worksheet as image** dan akhirnya **save presentation as PPTX**.
@@ -247,8 +243,3 @@ Anda sekarang tahu cara **create PowerPoint from Excel** menggunakan API kuat As
 - **Styling lanjutan:** Terapkan latar belakang slide khusus, transisi, atau animasi melalui Aspose.Slides.
 
 Silakan bereksperimen—ubah DPI, ganti `ShapeType.Ellipse` dengan picture frame melingkar, atau bahkan sematkan beberapa gambar per slide. Langit adalah batasnya ketika Anda memiliki kontrol programatik atas
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar estilos de celda en Excel usando Aspose.Cells para .NET
 
 ## Introducción
@@ -187,11 +180,3 @@ Los próximos pasos podrían incluir explorar opciones de formato condicional o 
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estarás en el camino correcto para dominar la aplicación de estilos de celda en Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

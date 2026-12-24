@@ -63,10 +63,6 @@ title: Excel munkafüzet létrehozása C#-ban – Teljes útmutató az Expand fu
 url: /hu/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Teljes útmutató az EXPAND függvénnyel
 
 Gondolkodtál már azon, hogyan **hozz létre Excel munkafüzetet C#‑ban** anélkül, hogy COM interop‑tal küzdenél vagy XML‑et írnál? Nem vagy egyedül. Sok .NET projektben szükség van egy táblázat generálására, képletek kitöltésére, majd a nem‑technikai felhasználók számára történő átadásra. A jó hír? Egy modern könyvtárral, mint az **Aspose.Cells**, ez a folyamat gyerekjáték.
@@ -240,8 +236,3 @@ A következő oktatóanyagok szorosan kapcsolódnak ehhez a témához, és a bem
 - [Hogyan hozzunk létre munkafüzet‑szintű névvel ellátott tartományokat Excelben az Aspose.Cells .NET segítségével](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Hogyan hozzunk létre és használjunk unió‑tartományokat Excelben az Aspose.Cells .NET (C# útmutató) segítségével](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET‑el | Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

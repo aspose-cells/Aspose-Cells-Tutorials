@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extend Excel with Aspose.Cells: Register and Call User-Defined Functions (UDFs) in .NET
 
 ## Introduction
@@ -153,12 +146,3 @@ You are now equipped to extend Excel's capabilities using Aspose.Cells to regist
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you're well-equipped to harness the power of UDFs in Excel workbooks using Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

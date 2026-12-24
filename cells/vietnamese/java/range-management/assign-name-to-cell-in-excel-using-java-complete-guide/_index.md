@@ -45,10 +45,6 @@ title: Gán Tên cho Ô trong Excel bằng Java – Hướng Dẫn Toàn Diện
 url: /vi/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gán Tên cho Ô trong Excel bằng Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **gán tên cho ô** trong một bảng tính Excel mà không cần mở giao diện người dùng? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách lập trình để gắn nhãn cho một ô duy nhất để các công thức và mã khác có thể tham chiếu tới nó bằng một định danh thân thiện. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp Java sạch sẽ không chỉ gán tên cho ô mà còn chỉ cho bạn cách **thêm phạm vi có tên trong Excel**, **tạo ô có tên**, và cuối cùng **lưu workbook dưới dạng XLSX**.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Chuyển Đổi Tên Ô Excel thành Chỉ Số Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Thành Thạo Thao Tác Ô Workbook với Aspose.Cells trong Java: Hướng Dẫn Toàn Diện về Tự Động Hóa Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Lặp lại Workbook và Ô Excel với Aspose.Cells Java: Hướng Dẫn Dành cho Nhà Phát Triển](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить префикс к стилям таблиц в HTML с помощью Aspose.Cells для Java
 
 ## Введение
@@ -180,12 +173,3 @@ wb.save(outDir + "outputTableCssId.html", opts);
 - **Бесплатная пробная версия:** [Начните с бесплатной пробной версии](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Присоединяйтесь к форуму Aspose для получения помощи](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

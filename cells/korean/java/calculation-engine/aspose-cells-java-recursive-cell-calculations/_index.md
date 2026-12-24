@@ -49,12 +49,6 @@ url: /ko/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Gradle을 사용한 Java에서의 재귀 셀 계산
 
 ## 소개
@@ -218,17 +212,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells를 사용한 Java Excel 로드 최적화: 향상된 성능을 위한 사용자 정의 워크시트 필터 구현](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [Aspose.Cells Java 마스터하기: Excel 자동화를 위한 스마트 마커 및 수식 구현](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Aspose.Cells Java를 활용한 Excel 자동화: 워크북 속성 관리 및 파일 효율적 저장](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

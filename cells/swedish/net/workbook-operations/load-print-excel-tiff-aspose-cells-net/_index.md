@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar och skriver ut Excel-arbetsböcker som TIFF med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -180,12 +173,3 @@ Testa att implementera dessa lösningar idag och se hur de kan revolutionera din
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Kontakta gärna forumet om du har ytterligare frågor eller behöver hjälp med Aspose.Cells för .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

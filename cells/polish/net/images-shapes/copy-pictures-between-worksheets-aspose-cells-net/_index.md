@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiowanie obrazków między arkuszami kalkulacyjnymi programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -165,11 +158,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie 
 - [Bezpłatne pobieranie wersji próbnych](https://releases.aspose.com/cells/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

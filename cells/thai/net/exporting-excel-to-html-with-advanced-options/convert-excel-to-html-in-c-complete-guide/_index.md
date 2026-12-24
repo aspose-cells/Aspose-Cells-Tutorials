@@ -47,10 +47,6 @@ title: แปลง Excel เป็น HTML ด้วย C# – คู่มื�
 url: /th/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel เป็น HTML ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **convert Excel to HTML** ในแอปพลิเคชัน .NET แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อพวกเขาต้องการแสดงข้อมูลสเปรดชีตบนเว็บเพจโดยไม่ต้องดึงไลบรารีฝั่งไคลเอนท์ที่หนัก  
@@ -248,8 +244,3 @@ Workbook successfully converted to HTML at: YOUR_DIRECTORY\output.html
 - [วิธีแปลงไฟล์ Excel เป็น HTML ด้วย Aspose.Cells สำหรับ .NET: ซ่อนเนื้อหาที่ซ้อนทับ](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [แปลง HTML เป็น Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

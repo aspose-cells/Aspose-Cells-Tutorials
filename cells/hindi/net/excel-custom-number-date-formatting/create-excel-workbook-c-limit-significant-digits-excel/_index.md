@@ -28,10 +28,6 @@ title: C# में Excel वर्कबुक बनाएं – Excel मे
 url: /hi/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Limit Significant Digits Excel
 
 क्या आपको कभी **create excel workbook c#** बनाना पड़ा लेकिन संख्याओं को साफ़ रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। जब आप एक कच्चा double किसी सेल में डालते हैं, तो Excel हर दशमलव स्थान दिखाता है—वैज्ञानिकों के लिए बढ़िया, लेकिन व्यापारिक रिपोर्टों के लिए नहीं।
@@ -163,8 +159,3 @@ Happy coding!
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

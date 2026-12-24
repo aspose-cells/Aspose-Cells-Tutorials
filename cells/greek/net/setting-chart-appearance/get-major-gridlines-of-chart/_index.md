@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη κύριων γραμμών πλέγματος του γραφήματος
 
 ## Εισαγωγή
@@ -173,11 +167,3 @@ workbook.Save(outputDir + "outputMajorGridlinesOfChart.xlsx");
 
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;
 Ναι! Μπορείτε να το δοκιμάσετε κατεβάζοντάς το από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

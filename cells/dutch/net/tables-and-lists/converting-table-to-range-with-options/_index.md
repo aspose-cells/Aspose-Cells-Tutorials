@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer tabel naar bereik met opties
 
 ## Invoering
@@ -86,11 +80,3 @@ U kunt een gratis proefversie downloaden om de functies uit te proberen, maar al
 Absoluut! Dankzij de uitgebreide documentatie en talloze voorbeelden kunnen beginners snel wennen aan het gebruik van de bibliotheek.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Je kunt een schat aan kennis vinden, vragen stellen en met de community interacteren in de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

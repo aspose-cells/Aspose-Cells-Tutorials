@@ -21,10 +21,6 @@ title: カスタムプロパティ付きXLSBを保存する方法 – ステッ�
 url: /ja/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB をカスタム プロパティで保存する方法 – 完全 C# チュートリアル
 
 シートにメタデータを付与した後、**XLSB を保存する方法**を考えたことはありますか？たとえば、財務ダッシュボードを構築していて各ワークシートに部門タグを付けたい場合や、セルのデータに含まれない追加情報を埋め込みたい場合です。要するに、**XLSB ファイルを開き**、**カスタム プロパティを作成**し、バイナリ形式を壊さずに**ブックを保存**する必要があります。
@@ -236,11 +232,4 @@ A: 同じ方法で取得します: `var dept = worksheet.CustomProperties["Depar
 
 このチュートリアルが役立ったら、いいねやシェア、コメントでご感想をお聞かせください。コーディングを楽しみながら、スプレッドシートが常に適切に注釈付けされていることを願っています！  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

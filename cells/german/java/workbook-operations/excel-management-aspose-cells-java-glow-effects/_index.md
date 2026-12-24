@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Verwaltung von Excel-Arbeitsmappen und Arbeitsblättern mit Aspose.Cells für Java
 ## Einführung
 Die Verwaltung komplexer Excel-Arbeitsmappen kann eine Herausforderung darstellen, insbesondere beim Anwenden komplizierter visueller Effekte wie Leuchten auf Formen in Tabellenkalkulationen. **Aspose.Cells für Java** vereinfacht diese Aufgaben durch seine robuste API. Ob Sie die Präsentation Ihrer Excel-Dateien verbessern oder Arbeitsmappenmanipulationen in Java-Anwendungen automatisieren möchten – Aspose.Cells bietet eine nahtlose Lösung.
@@ -127,11 +120,3 @@ A3: Ja, Aspose.Cells unterstützt über seine vielseitige API verschiedene Forma
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich auf die Reise zur Beherrschung der Excel-Dateibearbeitung mit Aspose.Cells für Java und verbessern Sie Ihre datengesteuerten Anwendungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avgör om pappersstorleken för kalkylbladet är automatisk
 
 ## Introduktion
@@ -119,11 +113,3 @@ Som visas i guiden kan du kontrollera `IsAutomaticPaperSize` egendomen tillhöra
 
 ### Var kan jag hitta mer information om Aspose.Cells?
 Du hittar omfattande dokumentation och handledningar [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

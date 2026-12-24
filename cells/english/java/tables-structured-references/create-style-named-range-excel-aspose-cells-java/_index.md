@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create & Style Named Ranges in Excel Using Aspose.Cells for Java: A Complete Guide
 
 ## Introduction
@@ -197,11 +190,3 @@ A5: Utilize efficient memory management practices and consider breaking down dat
 - **Support and Community Forum:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for Java, you can elevate your Excel automation tasks to a new level of efficiency and clarity. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

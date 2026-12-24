@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでフォントの下線タイプを使用する
 
 ## 導入
@@ -124,11 +118,3 @@ Visual Studio の NuGet パッケージ マネージャー経由でインスト�
 Aspose.Cells は、XLS、XLSX、CSV などさまざまな形式をサポートしています。
 ### Aspose.Cells のヘルプやサポートはどこで受けられますか?
 Aspose Web サイトのコミュニティ サポートとフォーラムにアクセスできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

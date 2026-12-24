@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memisahkan Baris dan Kolom di Excel dengan Aspose.Cells
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Setelah Anda menyimpan berkas Excel, keadaan sebelumnya tidak dapat dipulihkan k
 Anda dapat menemukan dukungan dengan mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/cells/9), tempat Anda dapat mengajukan pertanyaan dan menemukan solusi.
 ### Használhatom az Aspose.Cells-t licenc nélkül?
 Ya, Anda dapat menggunakan Aspose.Cells secara gratis dengan batasan tertentu, dan Anda dapat memulai dengan [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk fungsionalitas penuh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

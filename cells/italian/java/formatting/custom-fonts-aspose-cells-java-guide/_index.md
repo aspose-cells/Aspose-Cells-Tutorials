@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementazione di font personalizzati in Aspose.Cells per Java: garantire un rendering coerente della cartella di lavoro
 
 ## Introduzione
@@ -200,11 +193,3 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti. Per qu
 
 4. **Come posso aggiornare Aspose.Cells in Maven?**
    - Cambia il numero di versione nel tuo `pom.xml` file alla versione più recente e aggiorna le dipendenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में एक्सेल शीट को आसानी से स्थानांतरित करें: एक व्यापक गाइड
 ## परिचय
 आज की डेटा-संचालित दुनिया में, एक्सेल वर्कबुक को कुशलतापूर्वक प्रबंधित करना डेवलपर्स के लिए रिपोर्ट को स्वचालित करने या एक्सेल फ़ाइलों को अनुप्रयोगों में एकीकृत करने के लिए आवश्यक है। यह ट्यूटोरियल आपको दिखाता है कि एक्सेल वर्कशीट को प्रभावी ढंग से लोड करने, एक्सेस करने, स्थानांतरित करने और सहेजने के लिए जावा के लिए Aspose.Cells का उपयोग कैसे करें।
@@ -129,11 +122,3 @@ A5: हाँ, आप के माध्यम से समर्थन तक
 - **खरीदना:** लाइसेंस खरीदें [अब](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** सुविधाओं का पता लगाने के लिए निःशुल्क परीक्षण से शुरुआत करें [यहाँ](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** पूर्ण कार्यक्षमता के लिए अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

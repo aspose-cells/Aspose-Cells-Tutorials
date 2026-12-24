@@ -23,10 +23,6 @@ title: Create Excel Workbook – Wrap Columns and Save as XLSX
 url: /net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook – Wrap Columns and Save as XLSX
 
 Ever needed to **create Excel workbook** programmatically and wondered how to make the data fit nicely into a multi‑column layout? You're not alone. In this tutorial we'll walk through creating the workbook, applying the `WRAPCOLS` formula to **wrap columns in Excel**, forcing the engine to calculate the result, and finally **save workbook as XLSX** so you can open it in any spreadsheet program.
@@ -206,8 +202,3 @@ You now know **how to create Excel workbook** objects in C#, apply the powerful 
 - Integrate this logic into an ASP.NET Core endpoint so users can download a customized report with a single click.
 
 Feel free to tweak the column count, source range, or output path to match your own project needs. If you hit any snags, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

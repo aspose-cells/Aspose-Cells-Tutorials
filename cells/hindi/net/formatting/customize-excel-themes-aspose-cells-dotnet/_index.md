@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel थीम्स को कस्टमाइज़ करें: प्रोग्रामर्स के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -156,11 +149,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - **मुफ्त परीक्षण:** सुविधाओं का मूल्यांकन करने के लिए एक परीक्षण से शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 
 .NET के लिए Aspose.Cells का उपयोग करके Excel में कस्टम थीम लागू करने से आपकी डेटा प्रस्तुति बदल सकती है। इसे आज़माएँ और अपने प्रोजेक्ट में अंतर देखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

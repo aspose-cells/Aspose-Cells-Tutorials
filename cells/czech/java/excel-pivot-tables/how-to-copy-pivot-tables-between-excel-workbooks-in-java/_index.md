@@ -64,10 +64,6 @@ title: Jak zkopírovat kontingenční tabulky mezi sešity Excelu v Javě
 url: /cs/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kopírovat kontingenční tabulky mezi sešity Excelu v Javě
 
 Pokud potřebujete **how to copy pivot** tabulky z jednoho souboru Excel do druhého, tento průvodce vám poskytne připravené řešení. Na konci prvních dvou vět budete přesně vědět, které volání API zachovají definici kontingenční tabulky při kopírování datového rozsahu.
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

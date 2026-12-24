@@ -20,10 +20,6 @@ title: 在 C# 中创建单元格样式 – 如何将样式应用于单元格并�
 url: /zh/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建单元格样式 – 应用样式和居中文本的完整指南
 
 是否曾经需要在 Excel 工作表中 **create cell style**，但不知从何入手？你并不孤单。在许多自动化项目中，**apply style to cell** 对象的能力决定了电子表格是平淡无奇还是精致报告。  
@@ -242,8 +238,3 @@ class Program
 记住，样式不仅关乎美观，更关系可读性。多实验、不断迭代，你的电子表格很快就会和代码一样专业。
 
 *编码愉快！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

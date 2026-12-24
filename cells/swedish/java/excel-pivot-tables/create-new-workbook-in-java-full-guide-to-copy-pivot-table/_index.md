@@ -49,10 +49,6 @@ title: Skapa ny arbetsbok i Java – Fullständig guide för att kopiera pivotta
 url: /sv/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i Java – Fullständig guide för att kopiera pivottabell
 
 Har du någonsin funderat på hur man **skapar ny arbetsbok** i Java samtidigt som man bevarar en komplex pivottabell? Du är inte ensam om att klia dig i huvudet över detta. I många rapporteringsappar måste du flytta en pivottabell från en källfil till en ny arbetsbok, kanske för att skicka den till en kund eller för att köra ytterligare beräkningar. Den goda nyheten? Med några få rader kod kan du göra exakt det—utan manuellt kopiera‑klistra.
@@ -241,14 +237,8 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.Cells‑
 
 ## Vad bör du lära dig härnäst?
 
-
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

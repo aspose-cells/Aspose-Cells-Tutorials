@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sichern Sie Excel-Arbeitsmappen in .NET mit Aspose.Cells: Implementieren Sie Schreibschutz und Autorenzuordnung
 
 ## Einführung
@@ -164,11 +157,3 @@ A5: Ja, es lässt sich nahtlos in verschiedene .NET-Komponenten integrieren und 
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich auf die Reise, um Excel-Arbeitsmappen mit Aspose.Cells .NET effektiv zu sichern und zu verwalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

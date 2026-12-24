@@ -56,10 +56,6 @@ title: कंडीशनल फ़ॉर्मेटिंग और सेल 
 url: /hi/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel workbook python बनाएं शर्तीय स्वरूपण और सेल बैकग्राउंड रंग के साथ
 
 यदि आपको **create Excel workbook python** जल्दी से बनाना है, तो यह गाइड आपको ठीक‑ठीक दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो **excel conditional formatting python** जोड़ता है, **cell background color python** बदलता है, और “Yesterday” हाइलाइट के लिए **format cells date python** करता है।  
@@ -287,8 +283,3 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Excel Workbook Python बनाएं – लैम्ब्डा के साथ पूर्ण गाइड](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [ASP.NET में Aspose.Cells का उपयोग करके Excel Workbook को PDF के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET का उपयोग करके Excel Workbook को ODS के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

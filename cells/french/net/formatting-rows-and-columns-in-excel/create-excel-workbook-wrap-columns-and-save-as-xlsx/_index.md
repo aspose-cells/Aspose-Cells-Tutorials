@@ -25,10 +25,6 @@ title: Créer un classeur Excel – Envelopper les colonnes et enregistrer en XL
 url: /fr/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel – Envelopper les colonnes et enregistrer en XLSX
 
 Vous avez déjà eu besoin de **créer un classeur Excel** de façon programmatique et vous vous êtes demandé comment faire tenir les données proprement dans une mise en page à plusieurs colonnes ? Vous n'êtes pas seul. Dans ce tutoriel, nous allons parcourir la création du classeur, appliquer la formule `WRAPCOLS` pour **envelopper les colonnes dans Excel**, forcer le moteur à calculer le résultat, puis **enregistrer le classeur au format XLSX** afin de pouvoir l’ouvrir dans n’importe quel programme de tableur.
@@ -208,8 +204,3 @@ Vous savez maintenant **comment créer des classeurs Excel** en C#, appliquer la
 - Intégrez cette logique dans un point de terminaison ASP.NET Core afin que les utilisateurs puissent télécharger un rapport personnalisé en un seul clic.
 
 N’hésitez pas à ajuster le nombre de colonnes, la plage source ou le chemin de sortie pour qu’ils correspondent à vos besoins de projet. Si vous rencontrez le moindre problème, laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

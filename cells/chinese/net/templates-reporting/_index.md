@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 模板和报告生成
 
 ## 介绍
@@ -76,11 +70,3 @@ Aspose.Cells Net 代码教程
 学习如何使用 C# 和 Aspose.Cells 从模板生成 Excel 文件，实现自动化报表。
 
 ### [使用 Aspose.Cells 填充 Excel 模板并生成多个工作表](./how-to-populate-excel-template-and-generate-multiple-sheets)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

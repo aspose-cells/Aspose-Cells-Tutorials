@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị Tab trong Worksheet bằng Aspose.Cells
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Bạn có thể mua giấy phép trực tiếp từ [Trang mua hàng của Aspos
 Không, Aspose.Cells được thiết kế để hoạt động độc lập với Microsoft Excel.
 ### Tôi có thể tìm thêm hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ hoặc đặt câu hỏi trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

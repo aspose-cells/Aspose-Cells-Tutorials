@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 텍스트 줄바꿈 구현
 
 ## 소개
@@ -220,11 +213,3 @@ A5: 커뮤니티 멤버와 전문가가 도움을 제공하는 Aspose 포럼에�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이제 모든 도구와 지식을 갖추었으니 Aspose.Cells for .NET을 사용하여 Excel 프로젝트에서 텍스트 래핑을 구현해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-copy-worksheet/excel-copy-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Copy Worksheet
 
 ## Introduction
@@ -134,11 +128,3 @@ Yes, to avoid watermarks and unlock the full potential of the library, you need 
 
 ### Can I run Aspose.Cells on .NET Core?
 Yes, Aspose.Cells is fully compatible with both .NET Framework and .NET Core, making it versatile for cross-platform applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

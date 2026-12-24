@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la protection des colonnes Excel avec Aspose.Cells pour Java
 
 Exploitez tout le potentiel de vos classeurs Excel en maîtrisant les fonctionnalités de protection des colonnes avec Aspose.Cells pour Java. Ce guide complet vous explique comment déverrouiller et verrouiller des colonnes, ainsi que protéger des feuilles de calcul entières.
@@ -223,11 +216,3 @@ En maîtrisant Aspose.Cells pour Java, vous avez appris à déverrouiller et ver
 - [Télécharger la dernière version](https://releases.aspose.com/cells/java/)
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Pack d'essai gratuit](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

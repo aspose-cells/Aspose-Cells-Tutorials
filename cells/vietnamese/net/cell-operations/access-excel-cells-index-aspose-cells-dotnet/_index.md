@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Truy cập các ô Excel theo chỉ mục bằng cách sử dụng Aspose.Cells cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách truy cập các ô Excel theo chỉ số hàng và cột của chúng bằng Aspose.Cells cho .NET. Nếu bạn đang tìm cách thao tác hoặc trích xuất dữ liệu theo chương trình từ các tệp Excel, hướng dẫn này sẽ cung cấp cho bạn các công cụ và kỹ thuật cần thiết.
@@ -131,11 +124,3 @@ A: Hãy cân nhắc sử dụng tính năng phát trực tuyến của Aspose.Ce
 - **Diễn đàn hỗ trợ:** Đối với bất kỳ thắc mắc nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 
 Hãy bắt đầu hành trình cùng Aspose.Cells for .NET ngay hôm nay và cách mạng hóa cách bạn xử lý các tệp Excel trong ứng dụng của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

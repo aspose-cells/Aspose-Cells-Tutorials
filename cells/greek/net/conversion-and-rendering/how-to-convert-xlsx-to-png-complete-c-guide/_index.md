@@ -41,10 +41,6 @@ title: Πώς να μετατρέψετε XLSX σε PNG – Πλήρης οδη�
 url: /el/net/conversion-and-rendering/how-to-convert-xlsx-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε XLSX σε PNG – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε xlsx σε png** χωρίς να ανοίξετε το Excel χειροκίνητα; Δεν είστε ο μόνος. Σε πολλά έργα—γεννήτριες αναφορών, πίνακες ελέγχου ή αυτοματοποιημένα email—χρειάζεστε ένα στιγμιότυπο μιας περιοχής του φύλλου εργασίας, και η προγραμματιστική εκτέλεση εξοικονομεί ώρες.
@@ -258,8 +254,3 @@ imgOptions.Margin = new MarginInfo(5, 5, 5, 5);
 - [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Οδηγός Βήμα‑Βήμα)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Πώς να Μετατρέψετε Διαγράμματα Excel σε SVG Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑Βήμα)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Πώς να Μετατρέψετε Excel σε PDF/A Χρησιμοποιώντας Aspose.Cells για .NET (Πλήρης Οδηγός)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

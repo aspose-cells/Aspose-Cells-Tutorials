@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de kleur van het lettertype in Excel kunt wijzigen met Aspose.Cells voor Java
 
 ## Invoering
@@ -184,12 +177,3 @@ kunt een breed scala aan kleuren gebruiken die de Color-klasse van Java biedt, i
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Probeer deze technieken vandaag nog in uw Java-toepassingen en ontdek hoe Aspose.Cells uw Excel-gegevensverwerkingsmogelijkheden kan verbeteren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Smart Marker ile Verileri Excel'e Aktarma – Tam C# Rehberi
 url: /tr/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e Veri Aktarma Smart Marker ile – Tam C# Rehberi
 
 Excel'e **veri aktarmayı** COM interop ile uğraşmadan ya da sonsuz döngülerle mücadele etmeden hiç merak ettiniz mi? Yalnız değilsiniz. Birçok iş uygulamasında en büyük sorun, nesneler koleksiyonunu şık bir elektronik tabloya dönüştürmek—faturalar, envanter listeleri veya satış panoları gibi.  
@@ -209,8 +205,3 @@ Kodlamaktan keyif alın ve elektronik tablolarınızın her zaman hatasız olmas
 - [Aspose.Cells Java Kullanarak Excel Verilerini HTML5'e Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Aspose.Cells Java ile Excel'den XML Verisi Aktarma: Adım Adım Kılavuz](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel Hücrelerinden Veri Alma: Kapsamlı Rehber](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

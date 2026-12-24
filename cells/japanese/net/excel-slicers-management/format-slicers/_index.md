@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET でスライサーをフォーマットする
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Cells は、開発者が Excel ファイルをプログラムで管理で
 もちろんです！スライサーを使用すると、ユーザーは Excel ファイル内のデータをインタラクティブにフィルタリングして探索できます。
 ### ワークブックはどのような形式で保存できますか?  
 Aspose.Cells は、XLSX、XLS、CSV などさまざまな形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

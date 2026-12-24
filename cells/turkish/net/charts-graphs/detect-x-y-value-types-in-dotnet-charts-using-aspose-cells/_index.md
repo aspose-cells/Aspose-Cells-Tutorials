@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET Grafiklerinde X ve Y Değer Türlerini Algılama: Kapsamlı Bir Kılavuz
 ## giriiş
 Grafiğinizin veri noktalarının tam doğasını anlamak, veri görselleştirmede çok önemlidir. İster iş analisti ister geliştirici olun, grafiğinizin X ve Y değerlerinin tarih, kategori veya sayı olup olmadığını bilmek analiz ve karar alma süreçlerini etkileyebilir. Bu kılavuz, Excel grafiklerinde bu değer türlerini etkili bir şekilde belirlemek için Aspose.Cells for .NET'i kullanma konusunda size yol gösterir.
@@ -121,11 +114,3 @@ Ziyaret etmek [Aspose'un destek forumu](https://forum.aspose.com/c/cells/9) Topl
 - **Lisans Satın Al**: Lisans satın alma veya ücretsiz deneme edinme hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Destek ve Forumlar**: Ek yardım için topluluk desteğine ve forumlara erişin.
 Bu kaynaklarla, .NET uygulamalarında Aspose.Cells'i kullanarak veri görselleştirme yeteneklerinizi geliştirmeye hazırsınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

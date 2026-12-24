@@ -7,12 +7,6 @@ weight: 21
 url: /net/worksheet-security/unprotect-protect-sheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unprotect Protect Sheet using Aspose.Cells
 
 ## Introduction
@@ -96,12 +90,3 @@ Absolutely! Aspose.Cells is compatible with VB.NET, F#, and other .NET languages
 If the password is incorrect, an exception is thrown, preventing unauthorized access. Make sure the password provided matches the one used to protect the sheet.
 ### Is Aspose.Cells compatible with different Excel file formats?  
 Yes, Aspose.Cells supports various Excel formats, including XLSX, XLS, and XLSM, giving you flexibility in working with different file types.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Διαγραφή γραμμών σε φύλλο εργασίας με Jav
 url: /el/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή γραμμών σε φύλλο εργασίας – Πλήρες Java Tutorial
 
 Έχετε χρειαστεί ποτέ να **διαγράψετε γραμμές σε φύλλο εργασίας** αλλά να συναντήσετε εμπόδιο επειδή η κεφαλίδα του πίνακα αρνείται να κινηθεί; Δεν είστε οι μόνοι. Σε πολλές περιπτώσεις αυτοματοποίησης του Excel η πρώτη γραμμή ανήκει σε έναν δομημένο πίνακα, και μια αφελής κλήση στο `deleteRows` ρίχνει μια εξαίρεση ή απλώς αφήνει την κεφαλίδα αμετάβλητη.
@@ -274,8 +270,3 @@ public class DeleteRowsInWorksheetFullDemo {
 - [Αποτελεσματική Διαχείριση Γραμμών σε Excel με Aspose.Cells for Java: Εισαγωγή και Διαγραφή Γραμμών](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Πώς να Αφαιρέσετε Κενές Γραμμές από Αρχεία Excel χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Πώς να Διαγράψετε Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells for Java | Οδηγός & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

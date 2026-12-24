@@ -24,10 +24,6 @@ title: Как экспортировать Excel – Полное руковод
 url: /ru/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel – Полное руководство для разработчиков C#
 
 Когда‑то задавались вопросом **как экспортировать Excel** из приложения C# без борьбы с COM‑interop или грязными CSV‑хаками? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно быстро генерировать отшлифованные таблицы, особенно если результат должен соответствовать заранее подготовленному шаблону.  
@@ -262,8 +258,3 @@ using (var ms = new MemoryStream())
 --- 
 
 ![how to export excel example](excel-export.png){alt="пример экспорта Excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

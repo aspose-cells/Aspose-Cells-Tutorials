@@ -21,10 +21,6 @@ title: C# 中的 Excel 自定义数字格式 – 完整指南
 url: /zh/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义数字格式 Excel – 全栈 C# 教程
 
 有没有想过如何直接在 C# 中应用 **custom number format excel** 样式？也许你已经尝试将 `DataTable` 导出到电子表格，却只能看到普通数字，没有颜色，也没有货币格式。这是一个常见的痛点——尤其在需要为利益相关者提供精美报告时。
@@ -286,8 +282,3 @@ Aspose 会对没有匹配样式的列使用默认样式。为避免意外，建�
 ## 结论
 
 我们已经覆盖了从 C# **custom number format excel** 文件所需的全部内容：从 `DataTable` 中提取数据、**import datatable to excel**、**set column background color**、**format column as currency**，以及最终 **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

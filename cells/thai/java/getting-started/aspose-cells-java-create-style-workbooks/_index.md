@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและปรับแต่งเวิร์กบุ๊ก Excel ด้วย Aspose.Cells Java
 ## การแนะนำ
 การสร้างสเปรดชีตที่มีโครงสร้างสวยงามและดึงดูดสายตาถือเป็นสิ่งสำคัญในโลกของการจัดการข้อมูล ไม่ว่าคุณจะเป็นนักพัฒนาที่สร้างระบบรายงานอัตโนมัติหรือเพียงแค่ต้องการปรับปรุงเวิร์กบุ๊ก Excel ของคุณด้วยโปรแกรม Aspose.Cells สำหรับ Java ก็มีโซลูชันที่มีประสิทธิภาพ คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells ในการสร้างเวิร์กบุ๊ก ปรับแต่งเซลล์ และบันทึกเอกสารเป็น PDF พร้อมตัวเลือกการปรับแต่งขั้นสูง
@@ -145,11 +138,3 @@ workbook.save(outDir + "/CFOnSUCharacters2_out.pdf", opts);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

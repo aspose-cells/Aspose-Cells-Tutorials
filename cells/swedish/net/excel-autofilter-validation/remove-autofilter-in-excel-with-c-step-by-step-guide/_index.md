@@ -66,10 +66,6 @@ title: Ta bort AutoFilter i Excel med C# – steg‑för‑steg guide
 url: /sv/net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort AutoFilter i Excel med C# – steg‑för‑steg guide
 
 Om du behöver **ta bort AutoFilter i Excel**, visar den här guiden hur du tar bort filtret med C#. Du får också lära dig hur du rensar Excel‑tabellfilter, sparar Excel efter filter och laddar Excel‑arbetsbok C# utan att förlora data. Lösningen fungerar med Aspose.Cells for .NET‑biblioteket, som erbjuder ett rikt API för Excel‑manipulering.
@@ -262,8 +258,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knapp](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Ta bort AutoFilter från Excel – Komplett C#‑guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [Lägg till tabell i Excel med C# – Rensa Autofilter och spara fil](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

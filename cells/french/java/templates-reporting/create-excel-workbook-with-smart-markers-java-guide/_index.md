@@ -64,10 +64,6 @@ title: Créer un classeur Excel avec des marqueurs intelligents – Guide Java
 url: /fr/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec Smart Markers – Guide Java
 
 Vous avez déjà eu besoin de **créer un classeur Excel** à partir de zéro mais vous ne saviez pas comment injecter des données dynamiques sans écrire un code interminable cellule par cellule ? Vous n'êtes pas seul. Dans de nombreux projets d'entreprise, le même schéma se répète : un modèle se trouve sur un lecteur partagé, une liste d'objets provient d'un service, et le fichier Excel final doit être prêt à être téléchargé en quelques secondes.  
@@ -268,8 +264,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

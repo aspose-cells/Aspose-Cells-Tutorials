@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ सेव विकल्पों के लिए डिफ़ॉल्ट फ़ॉन्ट सेट करें
 
 ## परिचय
@@ -110,11 +104,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 Aspose.Cells एक व्यावसायिक उत्पाद है, लेकिन आप इसे सीमित परीक्षण संस्करण के साथ निःशुल्क आज़मा सकते हैं। पूर्ण कार्यक्षमता के लिए, आपको लाइसेंस खरीदना होगा।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप Aspose.Cells के लिए समर्थन यहाँ पर जाकर पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9), जहां आप प्रश्न पूछ सकते हैं और अन्य उपयोगकर्ताओं और डेवलपर्स के साथ अंतर्दृष्टि साझा कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

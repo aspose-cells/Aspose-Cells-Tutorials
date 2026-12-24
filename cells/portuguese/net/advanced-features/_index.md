@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recursos avançados do Excel no Aspose.Cells para .NET
 
 Quando a manipulação básica de planilhas não for suficiente, o Aspose.Cells para .NET oferece suporte abrangente para os recursos mais sofisticados do Excel. Estes tutoriais exploram funcionalidades avançadas que transformam pastas de trabalho padrão em poderosas ferramentas de negócios com interatividade, conectividade de dados e recursos de automação aprimorados. Aprenda a implementar soluções profissionais do Excel que aproveitam todo o potencial da plataforma de planilhas da Microsoft.
@@ -19,7 +12,6 @@ Quando a manipulação básica de planilhas não for suficiente, o Aspose.Cells 
 Você descobrirá técnicas para trabalhar com segmentadores para criar painéis de dados interativos, gerenciar hiperlinks para melhorar a navegação, lidar com conexões externas para manter feeds de dados ativos, manipular macros VBA para automação e implementar funções personalizadas para ampliar os recursos de cálculo. Esses recursos avançados permitem criar soluções em Excel mais sofisticadas que atendem melhor aos complexos requisitos de negócios e às expectativas dos usuários.
 
 Se você precisa aprimorar a filtragem de dados com segmentadores, manter relacionamentos de documentos com hiperlinks, automatizar tarefas com código VBA ou estender a funcionalidade do Excel com implementações personalizadas, estes tutoriais fornecem a orientação necessária para dominar esses recursos avançados programaticamente com o Aspose.Cells para .NET.
-
 
 ## Tutoriais de recursos avançados
 
@@ -112,11 +104,3 @@ Aprenda a atualizar programaticamente itens do segmentador do Excel usando o Asp
 
 ### [Como remover o autofiltro de uma tabela e lidar com tarefas avançadas de pasta de trabalho em C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Aprenda a remover o autofiltro de tabelas e executar tarefas avançadas de manipulação de pastas de trabalho usando Aspose.Cells para .NET em C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

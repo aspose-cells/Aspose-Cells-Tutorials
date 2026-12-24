@@ -43,10 +43,6 @@ title: Tạo Lưới Dữ liệu Tương tác với Grid.js – Hướng Dẫn C
 url: /vi/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Lưới Dữ Liệu Tương Tác với Grid.js – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi làm sao **tạo lưới dữ liệu tương tác** cho phép người dùng sắp xếp, tìm kiếm và phân trang các hàng mà không cần viết backend chưa? Bạn không phải là người duy nhất. Trong nhiều bảng điều khiển, vấn đề lớn nhất là biến một file JSON tĩnh thành một bảng tìm kiếm mượt mà—giống như một bảng tính nhưng chạy hoàn toàn trong trình duyệt.
@@ -272,7 +268,6 @@ Dưới đây là file HTML hoàn chỉnh mà bạn có thể lưu dưới tên 
 </html
 ```
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -280,8 +275,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo Danh Sách Xác Thực Dữ Liệu Excel với Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Cách Tạo Hộp Kiểm Tra trong Excel bằng Aspose.Cells cho .NET | Tutorial Xác Thực Dữ Liệu](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Tạo & Nhập Dữ Liệu XML vào Excel Sử Dụng Aspose.Cells cho Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

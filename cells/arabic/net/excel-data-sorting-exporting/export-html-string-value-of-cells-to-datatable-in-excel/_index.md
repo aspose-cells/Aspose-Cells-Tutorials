@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير قيمة سلسلة HTML للخلايا إلى جدول البيانات في Excel
 
 ## مقدمة
@@ -142,11 +136,3 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية لـ Aspose.Cells؟  
 يمكنك العثور على وثائق موسعة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

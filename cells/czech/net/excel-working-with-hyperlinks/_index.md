@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s hypertextovými odkazy v Excelu
 
 ## Zavedení
@@ -35,11 +29,3 @@ Naučte se, jak přidat odkazy na externí soubory v Excelu pomocí Aspose.Cells
 Naučte se přidávat interní odkazy do buněk v excelových listech pomocí Aspose.Cells pro .NET. Vylepšete navigaci v tabulkách bez námahy.
 ### [Přidat odkaz k URL v Excelu](./add-link-to-url/)
 Zjistěte, jak snadno přidat hypertextový odkaz URL v Excelu pomocí Aspose.Cells pro .NET v tomto podrobném návodu. Zjednodušte si své tabulky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

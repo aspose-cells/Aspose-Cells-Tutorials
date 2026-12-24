@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Üstbilgi ve Altbilgiyi Uygula
 
 ## giriiş
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Burada bir tane oluşturduk `Workbook` Excel dosyamızı temsil eden nesne. `PageSetup` Çalışma sayfasının üst bilgi ve alt bilgi seçeneklerini değiştirebileceğimiz kısmıdır.
 
-
 ## Adım 2: Çalışma Sayfası ve Sayfa Düzeni Özelliklerine Erişim
 
 Aspose.Cells'de her çalışma sayfasının bir `PageSetup` Başlıklar ve altbilgiler dahil olmak üzere düzen özelliklerini kontrol eden özellik. Hadi başlayalım `PageSetup` Çalışma sayfamız için bir nesne.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Bununla birlikte, `pageSetup` Artık başlık ve altbilgileri özelleştirmek için gereken tüm ayarları barındırıyor.
 
-
 ## Adım 3: Başlığın Sol Bölümünü Ayarlayın
 
 Excel'deki başlıklar üç bölüme ayrılır: sol, orta ve sağ. Çalışma sayfası adını görüntülemek için sol bölümü ayarlayarak başlayalım.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Kullanarak `&A` çalışma sayfası adını dinamik olarak görüntülemenize olanak tanır. Bu, özellikle bir çalışma kitabında birden fazla sayfanız varsa ve her başlığın sayfa başlığını yansıtmasını istiyorsanız yararlıdır.
-
 
 ## Adım 4: Başlığın Merkezine Tarih ve Saat Ekleyin
 
@@ -96,7 +87,6 @@ Bu kodda:
 - `&T` geçerli saati ekler.
 - `"Times New Roman,Bold"` Bu öğelere Times New Roman koyu yazı tipi uygulanır.
 
-
 ## Adım 5: Dosya Adını Başlığın Sağ Bölümünde Görüntüle
 
 Başlığı tamamlamak için sağ tarafta dosya adını ve yazı tipini ayarlayalım.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` dosya adını temsil eder ve yazdırılan sayfaların hangi dosyaya ait olduğunu açıkça gösterir.
 - `&12` Bu bölüm için yazı tipi boyutunu 12 olarak değiştirir.
 
-
 ## Adım 6: Sol Altbilgi Bölümüne Özel Yazı Tipiyle Metin Ekleyin
 
 Altbilgilere geçiyoruz! Sol altbilgi bölümünü özel metin ve belirtilen bir yazı tipi stiliyle ayarlayarak başlayacağız.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 The `&\"Courier New\"&14` Yukarıdaki koddaki ayar, belirtilen metne 14 punto büyüklüğünde "Courier New" yazı tipini uygular (`123`). Metnin geri kalanı varsayılan altbilgi yazı tipinde kalır.
-
 
 ## Adım 7: Sayfa Numarasını Altbilginin Ortasına Ekleyin
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Burada, `&P` geçerli sayfa numarasını altbilginin orta bölümüne ekler. Küçük bir ayrıntıdır, ancak profesyonel görünümlü belgeler için önemlidir.
 
-
 ## Adım 8: Sağ Alt Bilgi Bölümünde Toplam Sayfa Sayısını Göster
 
 Son olarak sağ bölümde toplam sayfa sayısını görüntüleyerek alt bilgiyi tamamlayalım.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` toplam sayfa sayısını vererek okuyuculara belgenin ne kadar uzun olduğunu bildirir.
 
-
 ## Adım 9: Çalışma Kitabını Kaydedin
 
 Başlıklarınızı ve altbilgilerinizi ayarladıktan sonra, çalışma kitabını kaydetme zamanı geldi. Bu, tamamen özelleştirilmiş başlıklar ve altbilgiler içeren bir Excel dosyası oluşturmanın son adımıdır.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Bu satır, dosyayı özel üstbilgi ve altbilgilerle birlikte belirlediğiniz dizine kaydeder.
-
 
 ## Çözüm
 
@@ -178,11 +163,3 @@ Evet, çeşitli dinamik kodları kullanabilirsiniz (örneğin `&D` tarih veya `&
 
 ### Üstbilgi veya altbilgi yüksekliğini nasıl ayarlayabilirim?  
 Aspose.Cells, aşağıdakiler içinde seçenekler sunar: `PageSetup` Başlık ve altbilgi kenar boşluklarını ayarlayarak aralıklar üzerinde kontrol sahibi olmanızı sağlayan sınıf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

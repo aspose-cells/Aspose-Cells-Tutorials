@@ -49,10 +49,6 @@ url: /vi/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách dán giá trị với các tùy chọn sao chép và dán của Aspose.Cells
 
 Tự động hoá báo cáo Excel trong Java có nghĩa là bạn có thể tạo, hợp nhất và định dạng các workbook mà không cần mở Excel thủ công. Với **Aspose.Cells** bạn có toàn quyền kiểm soát công thức, các hàng ẩn và giá trị ô, vì vậy báo cáo của bạn luôn chính xác và nhẹ nhàng. Trong hướng dẫn này, bạn sẽ học cách sử dụng **CopyOptions.ReferToDestinationSheet** để giữ công thức đúng và **PasteOptions** để dán chỉ các giá trị hiển thị mà bạn cần.
@@ -221,11 +217,3 @@ A: Có, bạn có thể nối chúng bằng cách sao chép đầu tiên với `
 - [Đọc tệp Excel Java – Thao tác ô Workbook nâng cao với Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Thêm dữ liệu vào ô trong Excel bằng Aspose.Cells cho Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Chuyển đổi chỉ số hàng cột ô Excel với Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

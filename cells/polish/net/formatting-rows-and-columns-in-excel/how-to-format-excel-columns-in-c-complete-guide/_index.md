@@ -31,10 +31,6 @@ title: Jak formatować kolumny Excela w C# – Kompletny przewodnik
 url: /pl/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak formatować kolumny w Excelu w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak formatować kolumny w Excelu** w C# bez tracenia włosów? Nie jesteś sam. Niezależnie od tego, czy generujesz raport sprzedaży, czy zrzucasz dump bazy danych do arkusza, uporządkowane kolumny mogą zrobić różnicę między „meh” a „wow”.
@@ -223,8 +219,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

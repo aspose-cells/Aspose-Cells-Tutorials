@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa các trang tính Excel theo tên bằng Aspose.Cells trong .NET
 
 ## Giới thiệu
@@ -160,11 +153,3 @@ A5: Các vấn đề thường gặp bao gồm đường dẫn tệp không đú
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells cho .NET, bạn có thể quản lý hiệu quả các tệp Excel và hợp lý hóa các hoạt động dữ liệu của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Come eliminare in modo sicuro una riga di tabella Excel usando Aspose.Cel
 url: /it/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eliminare in modo sicuro una riga di tabella Excel usando Aspose.Cells
 
 Se hai bisogno di **come eliminare una riga di tabella Excel** senza rompere la struttura della tabella, questa guida mostra un approccio affidabile con Aspose.Cells per Java. Vedrai un esempio completo e eseguibile che cattura l'eccezione di sicurezza e salva la cartella di lavoro dopo il tentativo di eliminazione.
@@ -287,8 +283,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Come eliminare una colonna in Excel usando Aspose.Cells .NET in C# - Guida completa](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

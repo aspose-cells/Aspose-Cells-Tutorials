@@ -47,10 +47,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS στη Java – 
 url: /el/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το WRAPCOLS σε Java – Πλήρης Οδηγός για Συναρτήσεις Πίνακα του Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το WRAPCOLS** όταν αυτοματοποιείτε λογιστικά φύλλα από τη Java; Δεν είστε μόνοι. Είτε μετατρέπετε μια επίπεδη λίστα τιμών σε έναν τακτοποιημένο πίνακα 3 στηλών, είτε χρειάζεστε απλώς έναν γρήγορο τρόπο για να αναδιαμορφώσετε δεδομένα, η συνάρτηση WRAPCOLs είναι σωτήρας.
@@ -229,8 +225,3 @@ public class FullWrapExample {
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

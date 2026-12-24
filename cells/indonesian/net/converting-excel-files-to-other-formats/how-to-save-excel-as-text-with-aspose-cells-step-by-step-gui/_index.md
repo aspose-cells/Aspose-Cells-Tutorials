@@ -63,10 +63,6 @@ title: Cara menyimpan Excel sebagai teks dengan Aspose.Cells – panduan langkah
 url: /id/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Excel sebagai teks dengan Aspose.Cells – panduan langkah demi langkah
 
 Jika Anda perlu **menyimpan Excel sebagai teks** dengan cepat, tutorial ini menunjukkan secara tepat cara melakukannya di C# dengan Aspose.Cells. Anda akan melihat cara **mengonversi Excel ke txt**, mengontrol presisi numerik, dan menangani kasus tepi umum—semua dalam satu contoh yang dapat dijalankan.
@@ -270,8 +266,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Menyimpan Excel sebagai File Teks dengan Pemisah Kustom menggunakan Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Menyimpan Excel sebagai txt – Panduan C# Lengkap untuk Mengekspor Angka dengan Digit Signifikan](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells .NET (Panduan 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 高效复制 Excel 中的单列
 
 ## 介绍
@@ -144,12 +137,3 @@ workbook.save(outDir + "CSingleColumn_out.xlsx");
 - 临时执照： [在此请求](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.Cells Java 深入编程 Excel 自动化的世界，并以前所未有的方式简化您的数据处理任务！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

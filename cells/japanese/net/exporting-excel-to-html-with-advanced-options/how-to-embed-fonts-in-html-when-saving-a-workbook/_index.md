@@ -44,10 +44,6 @@ title: ワークブックを保存するときにHTMLにフォントを埋め込
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ブックブックを保存する際のHTMLへのフォント埋め込み方法
 
 スプレッドシートをエクスポートする際に **how to embed fonts in HTML** が必要な場合、このチュートリアルでは完全で実行可能なソリューションを示します。レポートポータルやクライアント側の分析ビューを構築している場合でも、フォントを埋め込むことで、閲覧者のインストール済みフォントに関係なく、レンダリングされたHTMLが元のブックブックとまったく同じに見えることが保証されます。
@@ -288,8 +284,3 @@ class Program
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

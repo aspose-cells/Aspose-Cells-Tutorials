@@ -20,10 +20,6 @@ title: 如何在 C# 中建立工作簿並將字串轉換為日期
 url: /zh-hant/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立工作簿並將字串轉換為日期
 
 Ever wondered **如何建立工作簿** that turns a plain text like `"R3-04-01"` into a real `DateTime` value? You're not the only one—many developers hit this snag when pulling data from legacy systems or user input. The good news? With a few lines of C# and Aspose.Cells you can do it in a snap, no manual parsing required.
@@ -183,8 +179,3 @@ From here you can extend the logic to entire columns, import CSV data, or even g
 Ready to level up? Try applying a custom number format (`Number = 22`) to display dates as `yyyy-mm-dd`, or explore Aspose.Cells’ `DateTimeConversion` utilities for more complex scenarios.
 
 祝編程愉快！🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

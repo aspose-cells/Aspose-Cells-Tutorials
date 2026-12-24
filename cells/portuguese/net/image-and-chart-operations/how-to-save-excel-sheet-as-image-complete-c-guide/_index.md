@@ -76,10 +76,6 @@ title: Como salvar planilha do Excel como imagem – Guia completo de C#
 url: /pt/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar Planilha do Excel como Imagem – Guia Completo em C#
 
 Se você já se perguntou **como salvar planilha excel como imagem**, está no lugar certo. Seja porque você precisa de uma captura rápida para um relatório ou quer incorporar um gráfico em uma página web, transformar uma planilha do Excel em PNG é surpreendentemente fácil com a biblioteca certa. Neste tutorial também abordaremos como **exportar tabela dinâmica como imagem**, como **salvar pasta de trabalho como png**, e até como **converter intervalo excel para imagem** para aqueles cenários de caso‑borda.
@@ -291,8 +287,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Criar Gráfico Excel com Linha de Tendência e Exportar para Imagem usando Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Exportar Pasta de Trabalho Excel como Imagem Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Exportar Pasta de Trabalho Excel como Imagem Usando Aspose Cells para Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

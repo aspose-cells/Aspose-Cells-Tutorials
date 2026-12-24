@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie i konwersja wykresów
 
 ## Wstęp
@@ -58,11 +52,3 @@ Eksportuj wykresy Excela do PowerPoint przy użyciu C# i Aspose.Cells, zgodnie z
 Dowiedz się, jak osadzić wykres Excel w dokumencie Word przy pomocy Aspose.Cells w C#.
 ### [Jak wyeksportować wykresy Excel do PowerPoint przy użyciu C#](./how-to-export-excel-charts-to-powerpoint-using-c/)
 Dowiedz się, jak wyeksportować wykresy z Excela do PowerPoint przy użyciu C# i Aspose.Cells, krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

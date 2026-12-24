@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 實作具有工作簿範圍的命名範圍
 
 ## 介紹
@@ -149,11 +142,3 @@ A4：使用依賴管理工具，如 Maven 或 Gradle，如上所示。
 A5：確保範圍名稱在整個工作簿中唯一且有效，以避免衝突。
 
 如需了解更多信息，請訪問以下資源 [Aspose 下載](https://releases.aspose.com/cells/java/) 並考慮獲取全功能存取的臨時許可證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

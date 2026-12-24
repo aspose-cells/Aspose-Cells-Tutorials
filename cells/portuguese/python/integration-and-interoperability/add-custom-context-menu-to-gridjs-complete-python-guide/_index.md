@@ -32,10 +32,6 @@ title: Adicionar Menu de Contexto Personalizado ao GridJs – Guia Completo de P
 url: /pt/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Menu de Contexto Personalizado ao GridJs – Guia Completo em Python
 
 Já se perguntou como **adicionar itens de menu de contexto personalizados** a uma tabela GridJs que tem como base uma planilha Excel? Você não está sozinho. Em muitos aplicativos com grande volume de dados, você precisa desse menu de clique‑direito para permitir que os usuários sinalizem linhas, marquem itens como revisados ou iniciem uma ação no servidor — sem sair da grade.
@@ -290,17 +286,10 @@ def index():
 def command(name):
 ```
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

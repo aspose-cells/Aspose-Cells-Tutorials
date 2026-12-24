@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand opslaan in 2007 xlsb-indeling
 
 ## Invoering
@@ -75,11 +69,3 @@ Het xls-formaat is ouder en gebaseerd op de binaire bestandsstructuur. xlsb is e
 U kunt een licentie rechtstreeks bij de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
 ### Hoe kan ik ondersteuning krijgen voor problemen met Aspose.Cells?
 Als u problemen ondervindt of vragen heeft, kunt u gerust de website bezoeken [ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

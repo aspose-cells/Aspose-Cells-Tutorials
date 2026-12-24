@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके नामित गंतव्यों के साथ PDF बुकमार्क कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -183,11 +176,3 @@ A5: बिल्कुल! आप निर्देशिकाओं के �
 - **खरीदें और निःशुल्क परीक्षण करें:** निःशुल्क परीक्षण के साथ आरंभ करें या लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy) और [निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस आवेदन:** लाइसेंस के लिए आवेदन करके संपूर्ण सुविधाओं तक अस्थायी पहुंच प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच:** समुदाय के साथ जुड़ें या मदद लें [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

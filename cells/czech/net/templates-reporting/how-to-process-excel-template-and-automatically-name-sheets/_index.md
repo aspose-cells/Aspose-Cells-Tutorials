@@ -55,10 +55,6 @@ title: Jak zpracovat šablonu Excel a automaticky pojmenovat listy v C#
 url: /cs/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zpracovat šablonu Excel a automaticky pojmenovat listy v C#
 
 Pokud potřebujete **zpracovat šablonu Excel** v .NET aplikaci, tento průvodce vám ukáže spolehlivý způsob, jak generovat sešity a **automaticky pojmenovávat listy**. Pomocí `SmartMarkerProcessor` z GroupDocs.Parser můžete svázat data s šablonou, vytvářet detailní listy za běhu a udržet sešit přehledný bez ručního přejmenování.
@@ -296,8 +292,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel ze šablony – krok za krokem průvodce pro .NET vývojáře](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak propojit listy v Excelu pomocí SmartMarker – krok za krokem průvodce](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

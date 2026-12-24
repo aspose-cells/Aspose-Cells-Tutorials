@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai ngắt dòng và ngắt dòng trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -163,11 +156,3 @@ Hướng dẫn này hướng dẫn bạn cách triển khai ngắt dòng và b�
 - **Mua giấy phép:** Khám phá các tùy chọn cấp phép trên [trang mua hàng](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời:** Hãy thử các tính năng mà không cần cam kết tại [Phần giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Tham gia diễn đàn cộng đồng để được hỗ trợ và thảo luận liên quan đến Aspose.Cells tại [trang diễn đàn](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

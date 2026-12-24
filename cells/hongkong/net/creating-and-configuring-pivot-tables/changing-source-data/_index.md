@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式變更資料透視表的來源數據
 
 ## 介紹
@@ -113,11 +107,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於處理 Excel 文件
 Aspose.Cells 提供免費試用版，但要獲得完整功能，您必須購買授權。您可以找到詳細信息 [這裡](https://purchase。aspose.com/buy).
 ### 在哪裡可以找到更多範例和支援？
 如需更多範例和支持，請查看 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 以及他們的社群論壇 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

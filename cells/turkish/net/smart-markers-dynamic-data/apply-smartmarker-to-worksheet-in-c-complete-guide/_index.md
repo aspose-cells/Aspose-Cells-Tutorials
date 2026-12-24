@@ -44,10 +44,6 @@ title: C#'ta SmartMarker'ı Çalışma Sayfasına Uygulama – Tam Rehber
 url: /tr/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çalışma Sayfasına SmartMarker Uygulama – Tam Kılavuz
 
 Düşük seviyeli hücre referanslarıyla uğraşmadan **SmartMarker'ı çalışma sayfasına uygulamayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda, bir ana‑detay veri modeline sahipsiniz ve elektronik tablonun otomatik olarak genişlemesini istiyorsunuz—tam da SmartMarker'ın parladığı nokta.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Excel Otomasyonu .NET'te: Aspose.Cells ile FileStream Oluşturma ve Çalışma Sayfası Koruması](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Excel'de Çalışma Sayfası Bölmeleri Nasıl Bölünür Aspose.Cells .NET ile Gelişmiş Veri Analizi için](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET ile Excel Çalışma Sayfası Küçük Resimleri Oluşturma | Adım Adım Kılavuz](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

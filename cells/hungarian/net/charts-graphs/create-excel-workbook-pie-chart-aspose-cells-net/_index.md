@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet létrehozása kördiagrammal az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -234,11 +227,3 @@ Az Aspose.Cells for .NET használatával kördiagramokat tartalmazó Excel-munka
 - "Aspose.Cells .NET-hez"
 - "Excel munkafüzet létrehozása"
 - "Excel kördiagram"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

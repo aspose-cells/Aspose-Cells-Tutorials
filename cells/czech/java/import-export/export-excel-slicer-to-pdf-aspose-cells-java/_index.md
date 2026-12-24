@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel Slicer do PDF pomocí Aspose.Cells pro Javu
 
 ### Zavedení
@@ -136,12 +129,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně exportovat grafy 
 - **Podpora**Pro další pomoc navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním těchto pokynů a používáním Aspose.Cells pro Javu budete dobře vybaveni k efektivní transformaci vašich slicerů z Excelu do PDF. Začněte toto řešení implementovat ve svých projektech ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

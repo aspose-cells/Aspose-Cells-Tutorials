@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chybové zprávy ověření dat
-
 
 ## Úvod do chybových zpráv ověřování dat: Komplexní průvodce
 
@@ -109,11 +102,3 @@ Ano, proces generování chybových zpráv na základě specifických ověřovac
 ### Jak mohu v aplikaci elegantně ošetřit chyby validace?
 
 Můžete zachytit chyby ověřování a zobrazit uživatelům přizpůsobené chybové zprávy, které je nasměrují k opravě jejich zadaných údajů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

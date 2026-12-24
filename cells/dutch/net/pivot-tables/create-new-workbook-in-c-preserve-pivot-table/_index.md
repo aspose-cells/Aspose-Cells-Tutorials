@@ -23,10 +23,6 @@ title: Maak een nieuw werkboek in C# – Behoud draaitabel
 url: /nl/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe Werkmap Maken in C# – Pivot‑tabel Behouden
 
 Heb je ooit moeten **create new workbook** in C# die een exacte kopie van een pivot‑tabel uit een ander bestand bevat? Je bent niet de enige. In veel rapportage‑pijplijnen is de pivot‑tabel het hart van de analyse, en het verliezen van de definitie ervan wanneer je data verplaatst is een nachtmerrie.
@@ -187,8 +183,3 @@ We hebben zojuist laten zien hoe je **create new workbook** in C# kunt **copy pi
 Volgende stappen? Probeer het gekopieerde bereik aan te passen zodat het grafieken omvat die naar dezelfde pivot verwijzen, of experimenteer met `PasteOptions` om opmaak exact te behouden. Hetzelfde patroon werkt voor andere Aspose.Cells‑objecten zoals tabellen en benoemde bereiken, dus voel je vrij om het uit te breiden.
 
 Heb je een uitdaging waar je mee worstelt—misschien een pivot die data uit een externe DB haalt, of een werkmap die in de cloud staat? Laat een reactie achter hieronder, en we pakken het samen aan. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

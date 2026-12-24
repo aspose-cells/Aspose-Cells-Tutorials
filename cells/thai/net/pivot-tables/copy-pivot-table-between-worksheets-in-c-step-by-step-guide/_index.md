@@ -32,10 +32,6 @@ title: คัดลอก Pivot Table ระหว่างแผ่นงาน
 url: /th/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก pivot table ระหว่าง worksheets ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **copy pivot table** จากแผ่นงานหนึ่งไปยังอีกแผ่นงานในไฟล์ .xlsx คู่มือนี้จะแสดงให้คุณทราบอย่างชัดเจนว่าทำอย่างไรด้วย C# คุณจะได้เรียนรู้วิธี **load Excel workbook C#**, กำหนดช่วงที่ตรงกัน, และ **copy range to worksheet** พร้อมคง pivot ไว้ไม่เสียหาย โซลูชันนี้ทำงานร่วมกับ Aspose.Cells .NET ซึ่งเป็นไลบรารีที่รักษาการกำหนด pivot ไว้ระหว่างการคัดลอก
@@ -168,8 +164,3 @@ Sheet1 (original)          Sheet2 (copy)
 - [สร้าง Workbook ใหม่ – วิธีคัดลอก Worksheet ที่มี Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [สร้าง Excel Workbook ใหม่ – คัดลอกและทำสำเนา Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [วิธีคัดลอกช่วงพร้อม pivot tables ใน C# – คู่มือเต็ม](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

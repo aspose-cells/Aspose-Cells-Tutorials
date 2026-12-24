@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar minigráficos no Excel usando Aspose.Cells .NET: um guia completo para desenvolvedores C#
 ### Gráficos e tabelas
 
@@ -160,11 +153,3 @@ Explore outros recursos do Aspose.Cells, como manipulação de gráficos ou opç
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells .NET hoje mesmo e eleve suas capacidades de manipulação de arquivos do Excel para o próximo nível!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

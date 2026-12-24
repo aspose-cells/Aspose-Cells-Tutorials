@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Adlandırılmış Aralıklarla Değerleri Toplama: Kapsamlı Bir Eğitim
 
 ## giriiş
@@ -179,11 +172,3 @@ Bu eğitim, Java için Aspose.Cells'de SUM işlevleriyle adlandırılmış aral�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitim size Java için Aspose.Cells kullanarak adlandırılmış aralıkları ve toplam işlevlerini uygulama konusunda kapsamlı bir anlayış sunar. Uygulamalarınızda Excel otomasyonunun tüm potansiyelinden yararlanmak için deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpieczanie skoroszytów programu Excel za pomocą Aspose.Cells dla języka Java: ochrona hasłem i szyfrowanie
 
 ## Wstęp
@@ -157,11 +150,3 @@ tym samouczku dowiedziałeś się, jak zabezpieczyć skoroszyty programu Excel z
    - Sprawdź, czy wszystkie ścieżki są poprawnie określone i czy masz uprawnienia do zapisu w katalogu wyjściowym.
 5. **Czy Aspose.Cells jest kompatybilny z różnymi wersjami plików Excel?**
    - Tak, Aspose.Cells obsługuje szeroką gamę formatów plików Excel, w tym starsze wersje, takie jak `.xls` nowsze takie jak `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

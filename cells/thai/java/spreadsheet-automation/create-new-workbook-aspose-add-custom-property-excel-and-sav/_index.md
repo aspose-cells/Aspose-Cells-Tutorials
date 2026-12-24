@@ -55,10 +55,6 @@ title: สร้างเวิร์กบุ๊กใหม่ด้วย Asp
 url: /th/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง workbook ใหม่ Aspose – เพิ่ม custom property Excel และบันทึกเป็น XLSB
 
 หากคุณต้องการ **create new workbook Aspose** ในแอปพลิเคชัน Java คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้วิธี **add custom property Excel**, ดึงค่ากลับมา, และ **save workbook as XLSB** โดยไม่สูญเสียเมตาดาต้าใด ๆ
@@ -227,8 +223,3 @@ public class CustomPropertiesXlsb {
 - [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [สร้าง Excel Workbook และเพิ่ม Labels ด้วย Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

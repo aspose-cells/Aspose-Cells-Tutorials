@@ -59,10 +59,6 @@ title: 將 Excel 轉換為 PDF – 完整 Java 指南（使用 Aspose.Cells）
 url: /zh-hant/java/excel-import-export/convert-excel-to-pdf-complete-java-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 轉換為 PDF – 完整 Java 指南（使用 Aspose.Cells）
 
 是否曾需要 **convert Excel to PDF** 但不斷遇到缺字體警告或字元亂碼？你並非唯一遭遇者。無論你是在構建報表引擎、發票產生器，或是資料匯出功能，將試算表轉換成忠實的 PDF 是許多 Java 開發人員的日常需求。
@@ -286,8 +282,3 @@ public class ExcelToPdfConverter {
 - [將 Excel 轉換為最佳化 PDF（使用 Aspose.Cells Java）：逐步指南](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [將 Excel 轉換為符合 PDF/A 的 PDF（使用 Aspose.Cells Java）：完整指南](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [將 Excel 轉換為 PDF（欄寬自動調整）使用 Aspose.Cells（Java）](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

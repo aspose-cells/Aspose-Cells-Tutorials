@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معلومات امتداد الويب للوصول
 
 ## مقدمة
@@ -131,11 +125,3 @@ Aspose.Cells عبارة عن مكتبة قوية للتعامل مع جداول 
 
 ### هل يمكنني تجربة Aspose.Cells مجانًا؟
 بالتأكيد! يمكنك الحصول على نسخة تجريبية مجانية بزيارة [هذا الرابط](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

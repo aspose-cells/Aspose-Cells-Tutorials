@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET で Aspose.Cells を使用して Excel を自動化する
 
 ## 導入
@@ -189,11 +182,3 @@ Aspose.Cells for .NETを使ってExcelのタスクを効率的に自動化する
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースを参照して、Aspose.Cells for .NET に関する理解と能力をさらに高めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a detecção de arquivos e verificações de criptografia com Aspose.Cells Java
 
 ## Introdução
@@ -187,11 +180,3 @@ Pronto para colocar essas habilidades em prática? Tente implementá-las no seu 
 - **Fórum de suporte:** [Suporte Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Leve sua programação Java para o próximo nível aproveitando o poder do Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

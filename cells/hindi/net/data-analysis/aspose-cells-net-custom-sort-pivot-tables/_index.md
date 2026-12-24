@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ PivotTables में कस्टम सॉर्टिंग
 
 ## परिचय
@@ -165,11 +158,3 @@ Aspose.Cells पर अधिक विस्तृत जानकारी औ
 - **अस्थायी लाइसेंस**: मूल्यांकन के लिए पूर्ण सुविधाओं को अनलॉक करने के लिए एक अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET में गोता लगाएँ और आज अपने Excel डेटा हेरफेर कौशल में क्रांतिकारी बदलाव लाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

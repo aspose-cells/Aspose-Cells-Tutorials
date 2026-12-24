@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มกล่องรายการลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 ใช่ เพียงแค่เปลี่ยน `LinkedCell` คุณสมบัติไปยังเซลล์อื่นที่คุณต้องการแสดงค่าที่เลือก
 ### ฉันจะเพิ่มรายการเพิ่มเติมลงในกล่องรายการได้อย่างไร  
 เพียงอัปเดตช่วงอินพุตโดยแทรกค่าเพิ่มเติมลงในเซลล์ที่ระบุ และกล่องรายการจะอัปเดตโดยอัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

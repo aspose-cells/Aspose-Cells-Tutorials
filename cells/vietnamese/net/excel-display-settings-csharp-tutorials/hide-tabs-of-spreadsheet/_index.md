@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn Tab của Bảng tính
 
 ## Giới thiệu
@@ -123,11 +117,3 @@ Không, việc ẩn tab chỉ dành riêng cho các định dạng tệp Excel n
 
 ### Aspose.Cells có phải là công cụ tốt nhất để xử lý các tệp Excel theo chương trình không?  
 Aspose.Cells là một trong những thư viện mạnh mẽ nhất để thao tác các tệp Excel trong .NET. Nó cung cấp nhiều tính năng và hoạt động mà không cần cài đặt Microsoft Excel trên máy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

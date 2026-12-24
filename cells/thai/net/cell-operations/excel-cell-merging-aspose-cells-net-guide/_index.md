@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการผสานเซลล์ Excel ด้วย Aspose.Cells .NET: คู่มือสำหรับนักพัฒนา
 
 Excel เป็นเครื่องมือที่ขาดไม่ได้สำหรับการจัดการและวิเคราะห์ข้อมูล การผสานเซลล์สามารถปรับปรุงการนำเสนอข้อมูล ทำให้สามารถอ่านและจัดระเบียบข้อมูลได้ง่ายขึ้น คู่มือนี้จะแนะนำคุณเกี่ยวกับการผสานเซลล์ในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนในการทำงานกับสเปรดชีตด้วยโปรแกรม
@@ -163,11 +156,3 @@ A: Aspose.Cells รองรับรูปแบบต่างๆ รวมถ
 - **ฟอรั่มสนับสนุน**: เข้าร่วมการสนทนาและรับความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 พร้อมที่จะลองใช้งานหรือยัง ดาวน์โหลด Aspose.Cells วันนี้และเริ่มปรับปรุงไฟล์ Excel ของคุณด้วยโปรแกรม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

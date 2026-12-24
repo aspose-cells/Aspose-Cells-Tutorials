@@ -43,10 +43,6 @@ title: Maak een Excel-werkmap in Java – Complete stapsgewijze handleiding
 url: /nl/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken in Java – Complete stap‑voor‑stap gids
 
 Heb je ooit **een Excel-werkmap** vanaf nul in Java moeten **maken**, maar wist je niet waar je moest beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de eerste eis is “celwaarde weergeven” na het toepassen van een complexe formule. In deze tutorial lopen we een praktijkvoorbeeld door dat je precies laat zien hoe je **een Excel-formule** kunt **instellen**, een **array naar een Excel-bereik** kunt omzetten, en uiteindelijk **celwaarde weergeven** met de krachtige `WRAPROWS`‑functie.
@@ -231,8 +227,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-werkmap maken met Aspose.Cells Java - Complete gids](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Hoe een actieve cel instellen in Excel met Aspose.Cells voor Java: Een complete gids](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Hoe een benoemd bereik implementeren met werkmap‑scope in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

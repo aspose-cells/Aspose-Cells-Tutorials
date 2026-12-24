@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Image Rendering di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Cara Mengatur Format Pixel dan Merender Gambar Menggunakan Aspose.Cells untuk .NET
@@ -161,12 +154,3 @@ Anda kini telah menguasai pengaturan Aspose.Cells untuk .NET guna mengontrol per
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk bereksperimen dengan kode dan konfigurasi yang sesuai dengan kebutuhan spesifik Anda, dan jangan ragu untuk menghubungi forum Aspose jika Anda mengalami masalah apa pun. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

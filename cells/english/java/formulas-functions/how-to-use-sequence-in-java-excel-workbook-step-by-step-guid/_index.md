@@ -44,10 +44,6 @@ title: How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide
 url: /java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide
 
 Ever wondered **how to use sequence** to fill a range of cells without writing a loop? You're not the only one. In modern Excel, the `SEQUENCE` function creates a spill‑range of numbers, and with Java you can push that power straight into a workbook.  
@@ -212,17 +208,10 @@ We’ve covered everything you need to know about **how to use sequence** in a J
 
 Give the example a spin, tweak the parameters, and watch Excel do the heavy lifting for you. If you run into any quirks—whether it’s a version mismatch or a library limitation—drop a comment below. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

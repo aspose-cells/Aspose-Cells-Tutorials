@@ -47,10 +47,6 @@ title: Excel dosyalarını SVG ve PowerPoint'e dönüştürürken SVG'ye fontlar
 url: /tr/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel dosyalarını SVG ve PowerPoint'e Dönüştürürken SVG'ye Yazı Tipi Gömme  
 
 If you need to **embed fonts in SVG** while converting an Excel workbook, this guide shows you exactly how to do it. You’ll also learn how to **export Excel chart to PowerPoint**, and how to **convert XLSX to SVG** and **convert XLSX to PPTX** with editable charts.  
@@ -353,8 +349,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET Kullanarak Excel Grafiklerini SVG'ye Dönüştürme (Adım Adım Kılavuz)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

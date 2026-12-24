@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Position de l'image (proportionnelle) dans Excel
 
 ## Introduction
@@ -111,11 +105,3 @@ Vous pouvez accéder à l'intégralité [documentation](https://reference.aspose
 Aspose.Cells prend en charge divers formats, notamment JPEG, PNG, BMP, GIF et TIFF.
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Pour toute question, n'hésitez pas à visiter le [forum d'assistance](https://forum.aspose.com/c/cells/9) où vous pouvez poser vos questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

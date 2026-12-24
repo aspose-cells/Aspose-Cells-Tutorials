@@ -45,10 +45,6 @@ title: Marqueurs intelligents Aspose Cells – Remplir le modèle Excel
 url: /fr/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers – Remplir le modèle Excel
 
 Vous vous êtes déjà demandé comment **populate excel template** sans écrire des boucles infinies et des affectations cellule par cellule ? La réponse est souvent **Aspose Cells Smart Markers**, une façon déclarative de lier vos objets Java directement dans un classeur Excel. Dans ce tutoriel, nous allons parcourir le chargement d’un classeur, la définition d’un modèle de smart‑marker maître‑détail, l’alimentation avec un modèle de données, et enfin enregistrer le résultat sous forme d’un fichier **generate excel report** entièrement rempli.
@@ -222,8 +218,6 @@ Remarquez comment les lignes maître‑détail sont générées automatiquement�
 ### 1. Gestion de grands ensembles de données
 When you need to generate a report with tens of thousands of rows, enable streaming:
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -231,8 +225,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Maîtriser Aspose.Cells Java : implémenter les Smart Markers et les formules pour l’automatisation d’Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Remplir Excel avec des données en utilisant Aspose.Cells et les Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

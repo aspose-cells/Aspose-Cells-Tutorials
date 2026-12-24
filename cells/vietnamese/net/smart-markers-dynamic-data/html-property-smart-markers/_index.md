@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Thuộc tính HTML trong Smart Markers Aspose.Cells .NET
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Có, miễn là bạn định dạng các dấu thông minh đúng cách, bạn 
 Nó chủ yếu hoạt động với các định dạng Excel như XLS, XLSX và CSV.
 ### Aspose.Cells có dịch vụ hỗ trợ khách hàng không?
 Có, bạn có thể truy cập hỗ trợ từ [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

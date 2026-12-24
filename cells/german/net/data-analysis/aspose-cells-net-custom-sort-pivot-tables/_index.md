@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Sortierung in PivotTables mit Aspose.Cells für .NET
 
 ## Einführung
@@ -165,11 +158,3 @@ Ausführlichere Informationen und Dokumentation zu Aspose.Cells:
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz, um alle Funktionen zur Evaluierung freizuschalten von [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/)
 
 Tauchen Sie ein in Aspose.Cells .NET und revolutionieren Sie noch heute Ihre Fähigkeiten zur Excel-Datenmanipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

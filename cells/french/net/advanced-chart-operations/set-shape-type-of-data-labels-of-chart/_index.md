@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le type de forme des étiquettes de données du graphique
 
 ## Introduction
@@ -162,11 +156,3 @@ Aspose.Cells est un produit commercial, mais ils proposent un essai gratuit, que
 
 ### Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Cells ?  
 Si vous rencontrez des problèmes, leur [forum d'assistance](https://forum.aspose.com/c/cells/9) est une excellente ressource pour obtenir l’aide d’experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

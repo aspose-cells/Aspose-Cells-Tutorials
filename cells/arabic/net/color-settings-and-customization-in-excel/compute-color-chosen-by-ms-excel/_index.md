@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب اللون الذي تم اختياره بواسطة MS Excel برمجيًا
 
 ## مقدمة
@@ -93,11 +87,3 @@ Console.WriteLine(c.Name);
 يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Cells لـ .NET من [هنا](https://releases.aspose.com/).
 ### كيف أتعامل مع ملفات Excel الكبيرة باستخدام Aspose.Cells؟
 تم تحسين أداء Aspose.Cells، حتى عند التعامل مع ملفات كبيرة. يمكنك استخدام واجهات برمجة التطبيقات المتدفقة للتعامل مع البيانات الكبيرة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

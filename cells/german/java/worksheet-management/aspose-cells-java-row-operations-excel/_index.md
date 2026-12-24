@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zeilenoperationen in Excel mit Aspose.Cells für Java meistern
 
 ## Einführung
@@ -162,11 +155,3 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Cells wie die Z
 - [Kostenloser Testzugang](https://releases.aspose.com/cells/java/)
 - [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

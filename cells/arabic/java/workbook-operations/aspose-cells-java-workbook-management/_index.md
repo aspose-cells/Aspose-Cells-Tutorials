@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لإدارة المصنفات باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -150,12 +143,3 @@ A5: تحقق من سجلات الأخطاء بحثًا عن أي استثناء�
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا الدليل مفيدًا لك. انغمس في عالم أتمتة Excel مع Aspose.Cells لجافا، واكتشف إمكانياته الكاملة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

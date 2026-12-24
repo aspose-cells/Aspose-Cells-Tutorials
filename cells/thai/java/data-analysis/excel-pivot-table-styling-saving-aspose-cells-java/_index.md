@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ทำให้ตารางสรุปข้อมูล Excel เป็นแบบอัตโนมัติและบันทึกด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -207,11 +200,3 @@ workbook.save(outDir + "/FPTCells_out.xlsx");
 ## ทรัพยากร
 - [เอกสาร Java ของ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 22
 url: /net/working-with-fonts-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Fonts in Excel
 
 ## Introduction
@@ -74,11 +68,3 @@ Learn how to embed fonts in Excel exports using Aspose.Cells for .NET in C# with
 Learn how to copy font from an Excel cell to a TextBox using Aspose.Cells for .NET in this step‑by‑step guide.
 ### [Apply Bold Font to a Textbox – Step‑by‑Step C# Guide](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Learn how to apply bold font to a textbox in Excel using Aspose.Cells for .NET with this step‑by‑step C# guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

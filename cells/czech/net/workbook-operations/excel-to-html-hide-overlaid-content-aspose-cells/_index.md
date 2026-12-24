@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést soubory Excelu do HTML pomocí Aspose.Cells pro .NET: Skrytí překrývajícího se obsahu
 
 V dnešním světě založeném na datech je převod složitých souborů aplikace Excel do webových formátů, jako je HTML, nezbytný. Tento tutoriál se zaměřuje na použití Aspose.Cells pro .NET k načtení souboru aplikace Excel a jeho uložení jako HTML a zároveň ke správě překryvného obsahu skrytím konkrétních prvků. Naučíte se, jak konfigurovat `HtmlSaveOptions` Abyste této funkce dosáhli, zajistěte, aby vaše převedené soubory byly vizuálně přitažlivé i funkční.
@@ -140,11 +133,3 @@ A: Postupujte podle pokynů dodaných s vaším nákupem a nastavte a použijte 
 - **Bezplatná zkušební verze:** [Bezplatná zkušební verze Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

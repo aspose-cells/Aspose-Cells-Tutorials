@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-Objekt in Excel aktualisieren
 
 ## Einführung
@@ -76,11 +70,3 @@ Ja, jede IDE, die C# und .NET-Frameworks unterstützt, funktioniert einwandfrei,
 Aspose.Cells ist nicht kostenlos, aber es gibt eine kostenlose Testversion. Sie können es herunterladen [Hier](https://releases.aspose.com/).
 ### Wo erhalte ich Support für Aspose.Cells?
 Das Aspose-Supportforum ist eine hervorragende Ressource für alle Fragen oder Fehlerbehebungen, bei denen Sie möglicherweise Unterstützung benötigen ([Support-Forum](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

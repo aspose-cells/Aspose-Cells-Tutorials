@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrazione delle versioni dei file Excel con Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -173,11 +166,3 @@ Pronti a fare il passo successivo? Implementate questa soluzione nei vostri prog
 - [Accesso di prova gratuito](https://releases.aspose.com/cells/net/)
 - [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าไดเร็กทอรีและสร้างเวิร์กบุ๊กโดยใช้ Aspose.Cells .NET
 
 ในการพัฒนาซอฟต์แวร์สมัยใหม่ การจัดการไดเรกทอรีไฟล์อย่างมีประสิทธิภาพและการสร้างเวิร์กบุ๊ก Excel อัตโนมัติถือเป็นทักษะที่จำเป็นสำหรับงานประมวลผลข้อมูล บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างไดเรกทอรีด้วยโปรแกรมและการใช้ Aspose.Cells สำหรับ .NET เพื่อสร้างและจัดการเวิร์กบุ๊ก Excel โดยไม่ต้องติดตั้ง Microsoft Office
@@ -244,11 +237,3 @@ license.SetLicense("path_to_your_license_file");
 - **ทดลองใช้งานฟรี**- [Aspose.Cells ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

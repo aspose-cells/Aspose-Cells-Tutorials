@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java で Excel の印刷設定をマスターする
 
 ## 導入
@@ -183,11 +176,3 @@ Aspose.Cells Javaを使用してこれらの印刷設定機能を習得するこ
    - ページ サイズ、向き、余白などの印刷設定を確認し、期待どおりであることを確認します。
 4. **Aspose.Cells は大規模な Excel 処理に適していますか?**
    - そうです！大規模なデータセットを効率的に処理できるように設計されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

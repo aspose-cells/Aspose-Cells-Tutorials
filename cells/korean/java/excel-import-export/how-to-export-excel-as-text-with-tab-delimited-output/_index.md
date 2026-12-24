@@ -53,10 +53,6 @@ title: Excel을 탭 구분 텍스트 파일로 내보내는 방법
 url: /ko/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to export Excel as text with tab‑delimited output
 
 Excel를 **텍스트로 내보내야** 할 때, 이 튜토리얼은 워크북에서 탭‑구분 파일을 만드는 전체 과정을 단계별로 안내합니다. 데이터 마이그레이션 파이프라인을 구축하거나 다운스트림 처리를 위한 빠른 CSV‑스타일 덤프가 필요할 때, 아래 단계들을 통해 **스프레드시트 텍스트를** 구분자와 인용 부호를 완벽히 제어하면서 저장할 수 있습니다.
@@ -204,8 +200,3 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 - [how to export excel – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Voeg HTML Rich Text toe aan Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -204,11 +197,3 @@ Om verder te ontdekken wat Aspose.Cells te bieden heeft, kunt u zich verdiepen i
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze handleiding bent u nu klaar om uw Excel-bestanden te verbeteren met Aspose.Cells voor .NET. Ontdek de mogelijkheden en maak vandaag nog dynamischere en visueel aantrekkelijkere documenten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

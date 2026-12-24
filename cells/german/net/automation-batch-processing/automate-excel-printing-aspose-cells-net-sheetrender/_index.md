@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Drucken von Excel-Tabellen mit Aspose.Cells.NET und SheetRender
 
 ## Einführung
@@ -202,11 +195,3 @@ A5: Während `SheetRender` ist für Excel-Tabellen konzipiert, Sie können jedoc
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dass Ihnen dieser Leitfaden bei Ihrer Arbeit mit Aspose.Cells für .NET hilfreich ist. Viel Spaß beim Programmieren und Drucken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Fyll i Excel‑mallen med data – Skapa Excel‑rapport från mallen
 url: /sv/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fyll i Excel‑mall med data – Skapa Excel‑rapport från mall
 
 Har du någonsin behövt **populate Excel template with data** men varit osäker på vilket bibliotek som kan hantera det tunga arbetet? Du är inte ensam. När du bygger månatliga instrumentpaneler, fakturor eller någon form av datadrivet kalkylblad blir det snabbt en mardröm att göra det för hand.  
@@ -303,8 +299,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Fyll i Excel med nästlad data med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Exportera XML‑data från Excel med Aspose.Cells i Java: Steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

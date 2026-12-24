@@ -22,10 +22,6 @@ title: C# में नया वर्कबुक बनाएं – फ़�
 url: /hi/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – फ़ॉर्मूला जोड़ें और Excel फ़ाइल सहेजें
 
 क्या आपने कभी सोचा है कि **create new workbook** ऑब्जेक्ट कोड से बिना Excel खोले कैसे बनाएं? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें तुरंत एक स्प्रेडशीट जेनरेट करनी होती है—शायद रिपोर्ट, एक्सपोर्ट, या तेज़ डेटा डंप के लिए।  
@@ -228,8 +224,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 अगला कदम? कॉन्स्टेंट एरे को रेंज रेफ़रेंस से बदलें, विभिन्न `EXPAND` डाइमेंशन के साथ प्रयोग करें, या कई शीट्स में फ़ॉर्मूले चेन करें। यही पैटर्न चार्ट्स, स्टाइलिंग, और पिवट टेबल्स के लिए भी काम करता है—तो एक्सप्लोर करते रहें।
 
 यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें। हैप्पी कोडिंग, और प्रोग्रामेटिक Excel की शक्ति का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Kopiowanie tabeli przestawnej w C# z Aspose.Cells – kompletny przewodni
 url: /pl/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skopiuj tabelę przestawną w C# przy użyciu Aspose.Cells – kompletny przewodnik
 
 Jeśli potrzebujesz **skopiować tabelę przestawną** z jednego miejsca do drugiego w skoroszycie Excel przy użyciu C#, ten tutorial pokaże Ci, jak to zrobić. Zobaczysz zwięzłe, kompleksowe rozwiązanie, które ładuje skoroszyt, duplikuje tabelę przestawną i zachowuje każdy szczegół formatowania.
@@ -206,8 +202,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nowy skoroszyt Excel – kopiowanie i duplikowanie tabeli przestawnej](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Efektywna zmiana układów tabeli przestawnej w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

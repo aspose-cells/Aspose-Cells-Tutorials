@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Récupérer les identifiants uniques des feuilles de calcul à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -185,12 +178,3 @@ Pour plus d'informations détaillées :
 - **Forum d'assistance**: [Forum des cellules Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez à exploiter Aspose.Cells pour Java dès aujourd’hui pour améliorer vos capacités de manipulation de données Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

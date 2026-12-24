@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Teks Coretan di Excel Menggunakan Aspose.Cells .NET dengan C#
 
 ## Bevezetés
@@ -168,11 +161,3 @@ V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk be
 - **Ingyenes próbaverzió**:Coba Aspose.Cells dengan uji coba gratis yang tersedia [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Ajukan permohonan lisensi sementara melalui [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**:Untuk pertanyaan apa pun, kunjungi [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

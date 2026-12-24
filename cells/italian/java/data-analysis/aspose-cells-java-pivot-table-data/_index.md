@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells per Java: accedere ai dati della tabella pivot nei file Excel
 
 ## Introduzione
@@ -180,11 +173,3 @@ Esplora ulteriormente le funzionalità e le potenzialità aggiuntive di Aspose.C
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/java/)
 
 Approfondisci Aspose.Cells, amplia le tue competenze Java e rivoluziona il modo in cui interagisci con i dati Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

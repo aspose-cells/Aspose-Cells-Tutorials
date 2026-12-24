@@ -59,10 +59,6 @@ title: Wie man das Trennzeichen festlegt und mit Aspose.Cells als CSV speichert
 url: /de/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man das Trennzeichen festlegt und als CSV mit Aspose.Cells speichert
 
 Wenn Sie **wie man das Trennzeichen festlegt** beim Exportieren von Daten aus einer Excel‑Arbeitsmappe benötigen, zeigt Ihnen dieser Leitfaden eine vollständige End‑to‑End‑Lösung mit Aspose.Cells für Java. Sie lernen, wie Sie das CSV‑Trennzeichen konfigurieren, die Anzahl signifikanter Stellen begrenzen, einen CSV‑String exportieren und dynamische Array‑Formeln nach dem Laden einer Arbeitsmappe aktualisieren.
@@ -305,8 +301,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel als CSV mit Aspose.Cells für Java lädt und speichert: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Wie man eine CSV‑Datei mit Aspose.Cells für Java lädt: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Wie man CSV‑Dateien mit benutzerdefinierten Parsern in Java mit Aspose.Cells lädt](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

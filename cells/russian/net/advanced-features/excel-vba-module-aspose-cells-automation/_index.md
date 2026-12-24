@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel: добавление модуля VBA в книги Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -156,11 +149,3 @@ Aspose.Cells для .NET — это библиотека, которая поз�
 - **Форум поддержки:** [Поддержка ячеек Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим всеобъемлющим руководством вы будете хорошо подготовлены к внедрению модулей VBA в Excel с использованием Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

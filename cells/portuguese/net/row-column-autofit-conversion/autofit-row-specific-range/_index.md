@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuste automático de linha em intervalo específico Aspose.Cells .NET
 
 ## Introdução
@@ -95,12 +89,3 @@ Você pode conferir o [Documentação do Aspose.Cells](https://reference.aspose.
 Com certeza! Você pode obter um [licença temporária](https://purchase.aspose.com/temporary-license/) para explorar totalmente os recursos da biblioteca sem limitações.
 ### Como posso obter suporte para o Aspose.Cells?  
 Para obter suporte, você pode visitar o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) onde você pode fazer perguntas e compartilhar ideias com outros usuários.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

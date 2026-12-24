@@ -32,10 +32,6 @@ title: Docker legújabb kép letöltése és konténer indítása porttérképez
 url: /hu/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker legújabb kép letöltése és konténer futtatása porttérképezéssel
 
 Gondoltad már, hogyan lehet **docker pull latest image** és azonnal egy szolgáltatás legyen hallgatózva a gépeden? Nem vagy egyedül – sok fejlesztő találkozik ezzel a problémával, amikor először indít el egy konténert. A jó hír? Gyerekjáték, ha ismered a pontos parancsokat.
@@ -191,8 +187,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan adjunk képet egy diagramhoz az Aspose.Cells for .NET: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Excel képpé konvertálása Java‑ban: Lépésről‑lépésre útmutató az Aspose.Cells használatával](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Excel munkafüzet exportálása képként az Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

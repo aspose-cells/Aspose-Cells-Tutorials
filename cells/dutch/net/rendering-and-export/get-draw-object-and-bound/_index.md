@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teken objectgrenzen met Aspose.Cells
-
 
 ## Invoering
 
@@ -162,11 +155,3 @@ U kunt meer voorbeelden en gedetailleerde documentatie bekijken op hun site: [As
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 Voor ondersteuning, bezoek de [Aspose Forum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen en hulp kunt krijgen van de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

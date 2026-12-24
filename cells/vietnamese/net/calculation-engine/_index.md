@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Công cụ tính toán Excel cho các ứng dụng .NET
 
 ## Tổng quan
@@ -70,13 +65,3 @@ Hướng dẫn cách mở rộng mảng trong Excel bằng Aspose.Cells, kèm v�
 - Các giải pháp trí tuệ kinh doanh yêu cầu triển khai công thức tùy chỉnh
 
 Khám phá hướng dẫn của chúng tôi để làm chủ khả năng tính toán của công cụ trong Aspose.Cells cho .NET và đưa khả năng tự động hóa Excel của bạn lên một tầm cao mới.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

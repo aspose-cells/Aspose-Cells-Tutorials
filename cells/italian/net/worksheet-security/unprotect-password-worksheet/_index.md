@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi la protezione da un foglio di lavoro protetto da password utilizzando Aspose.Cells
 
 ## Introduzione
@@ -93,11 +87,3 @@ Certamente, rimuovere la protezione dal tuo foglio di lavoro utilizzando una pas
 Puoi esplorare il completo [Documentazione qui](https://reference.aspose.com/cells/net/).
 ### Come posso acquistare Aspose.Cells?
 Puoi acquistare Aspose.Cells direttamente su [questo link di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

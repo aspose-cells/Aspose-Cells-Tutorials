@@ -23,10 +23,6 @@ title: 如何在匯出 Excel 時於 HTML 嵌入字型 – 完整指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在匯出 Excel 時於 HTML 中嵌入字型 – 完整指南
 
 有沒有想過在將 Excel 活頁簿轉換成可上網的頁面時，**如何在 HTML 中嵌入字型**？你並非唯一有此疑問的人。許多開發者會遇到這樣的情況：產生的 HTML 在自己的機器上看起來沒問題，但在瀏覽器中卻顯示為通用的備援字型。好消息是，只要幾行 C# 程式碼加上正確的儲存選項，就能將你在 Excel 中設計的字型完整地一起發佈。
@@ -188,8 +184,3 @@ A: 完全沒問題。公式會在產生 HTML 前先被計算，顯示的值是�
 A: 可以。將 `htmlOptions.ExportToSingleFile = false` 設為 false，Aspose.Cells 會產生一個資料夾，內含分離的 CSS 與字型檔案，部分團隊喜歡這樣做以便版本控制。
 
 **Q: 如果我需要嵌入**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

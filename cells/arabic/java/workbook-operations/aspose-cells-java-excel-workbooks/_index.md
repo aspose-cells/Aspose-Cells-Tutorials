@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: أتمتة مصنفات Excel
 
 ## مقدمة
@@ -214,11 +207,3 @@ public class SaveWorkbook {
 
 3. **هل هناك دعم لتنسيقات ملفات Excel الأخرى إلى جانب XLSX؟**
    - بالتأكيد! يدعم Aspose.Cells تنسيقات متعددة، بما في ذلك XLS وCSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

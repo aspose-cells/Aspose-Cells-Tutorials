@@ -68,10 +68,6 @@ title: 피벗 테이블을 새 워크북에 복사하고, 도형을 PowerPoint�
 url: /ko/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블을 새 워크북으로 복사하고, 도형을 PowerPoint로 내보내기
 
 피벗 테이블을 기능을 유지한 채 **새 워크북으로 복사**해야 한다면, 이 가이드는 Aspose.Cells를 사용하여 정확히 수행하는 방법을 보여줍니다. 또한 **편집 가능한 도형을 PowerPoint로 내보내는** 가장 빠른 방법을 확인할 수 있으며, 변환 후에도 텍스트 상자가 편집 가능하게 유지됩니다.
@@ -233,8 +229,3 @@ Microsoft PowerPoint에서 `Presentation.pptx`를 열면 첫 번째 슬라이드
 - [새 워크북 만들기 – 피벗 테이블이 포함된 워크시트 복사 방법](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [피벗 테이블 복사 및 Excel을 PPTX로 내보내기 (Aspose.Cells 사용)](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [C#에서 새 워크북 만들기 – 피벗 테이블 복사](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

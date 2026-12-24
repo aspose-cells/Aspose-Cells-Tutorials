@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo leer las etiquetas de los ejes de un gráfico con Aspose.Cells para .NET
 
 ## Introducción
@@ -164,11 +157,3 @@ Para una mayor exploración, considere profundizar en las funciones más avanzad
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells y desbloquee el potencial de la manipulación de archivos de Excel en .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo ajustar automáticamente filas en celdas fusionadas con Aspose.Cells para .NET
 
 ## Introducción
@@ -209,11 +202,3 @@ Sigue nuestra guía de configuración y explora [Documentación de Aspose](https
 - **Prueba gratuita**Pruebe las funciones con la descarga de prueba gratuita.
 - **Licencia temporal**:Solicite capacidades de prueba ampliadas.
 - **Apoyo**:Únase a las discusiones o busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

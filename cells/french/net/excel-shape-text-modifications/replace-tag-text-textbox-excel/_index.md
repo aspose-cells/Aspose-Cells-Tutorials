@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer la balise par du texte dans la zone de texte dans Excel
 
 ## Introduction
@@ -128,11 +122,3 @@ Aspose.Cells traite principalement du texte. Cependant, vous pouvez manipuler de
 Vous pouvez l'enregistrer dans différents formats, notamment XLSX, PDF, CSV, etc.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez trouver du soutien et poser des questions sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

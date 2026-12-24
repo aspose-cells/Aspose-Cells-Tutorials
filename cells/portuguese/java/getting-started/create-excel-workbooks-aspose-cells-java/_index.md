@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e estilizar uma pasta de trabalho do Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -199,12 +192,3 @@ Explore mais recursos do Aspose.Cells mergulhando no [documentação](https://re
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Com este guia completo, você está pronto para aproveitar todo o potencial do Aspose.Cells para Java em seus projetos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Créer un tableau vertical Excel avec Java – Guide complet étape par �
 url: /fr/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un tableau vertical Excel avec Java – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé comment **créer un tableau vertical Excel** directement depuis du code Java ? Vous n'êtes pas le seul — de nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une liste dynamique de nombres sans les taper manuellement dans les cellules. La bonne nouvelle ? En quelques lignes de Java et la bonne formule, vous pouvez générer ce tableau en un clin d'œil.
@@ -237,8 +233,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση και εξαγωγή
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@
 Μάθετε πώς να δημιουργήσετε εικόνα PNG από Pivot Table σε C# με αναλυτικές οδηγίες βήμα προς βήμα.
 ### [Πώς να ορίσετε περιοχή εκτύπωσης στο Excel και να εξάγετε PNG](./how-to-set-print-area-in-excel-and-export-png/)
 Μάθετε πώς να ορίσετε την περιοχή εκτύπωσης σε ένα φύλλο Excel και να εξάγετε το αποτέλεσμα ως εικόνα PNG.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

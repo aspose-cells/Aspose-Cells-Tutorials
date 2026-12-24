@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo acceder a rangos con nombre en Excel usando Aspose.Cells para .NET
 ## Introducción
 Acceder eficientemente a rangos de datos específicos es crucial al trabajar con hojas de cálculo complejas. Ya sea que esté automatizando informes o extrayendo información, identificar rangos con nombre se vuelve esencial. Esta guía le guiará en el uso de Aspose.Cells para .NET para acceder y manipular un rango con nombre específico en un archivo de Excel con C#. Al finalizar este tutorial, podrá optimizar sus tareas con hojas de cálculo fácilmente.
@@ -133,11 +126,3 @@ Siguiendo esta guía, ha aprendido a acceder a rangos con nombre específicos de
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Sumérjase en el mundo de la automatización de Excel con Aspose.Cells y desbloquee un nuevo nivel de productividad!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

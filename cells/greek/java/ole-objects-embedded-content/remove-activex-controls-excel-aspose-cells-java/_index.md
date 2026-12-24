@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αφαιρέσετε τα στοιχεία ελέγχου ActiveX από βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -190,11 +183,3 @@ workbook.save(outDir + "/RemoveActiveXControl_out.xlsx", SaveFormat.XLSX);
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells Java σήμερα και ξεκλειδώστε όλες τις δυνατότητες του χειρισμού αρχείων Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf den Wert von Dokumenteigenschaften in .NET
 
 ## Einführung
@@ -91,11 +85,3 @@ Ja, Sie können mithilfe der Dokumenteigenschaftensammlung sowohl auf benutzerde
 Dokumenteigenschaften können unterschiedlicher Art sein, darunter Zeichenfolgen, Zahlen, Datumsangaben und Boolesche Werte.
 ### Gibt es eine kostenlose Testversion für Aspose.Cells?
 Absolut! Die kostenlose Testversion finden Sie unter [dieser Link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

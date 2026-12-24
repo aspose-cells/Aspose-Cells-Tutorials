@@ -33,10 +33,6 @@ title: C#를 사용하여 Excel 테이블에서 자동 필터 제거하는 방�
 url: /ko/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel 테이블에서 자동 필터 제거하는 방법
 
 Excel에서 **자동 필터를 제거**해야 하는 경우, 이 가이드는 C#를 사용하여 프로그래밍 방식으로 수행하는 방법을 보여줍니다. 필터 화살표를 숨기고 테이블 필터를 비활성화하여 워크시트를 깔끔하게 만드는 방법을 배울 수 있습니다.
@@ -218,8 +214,3 @@ namespace ExcelFilterRemoval
 - [C#로 Excel 필터 화살표 숨기기 – 전체 가이드](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [C#로 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [C# Excel 자동화에서 AutoFilter 사용 방법 – 전체 단계별 가이드](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

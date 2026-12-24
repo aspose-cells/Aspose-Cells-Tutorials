@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में डेटाटेबल पंक्तियाँ सम्मिलित करते समय पहली पंक्ति को नीचे खिसकाएँ
 
 ## परिचय
@@ -182,11 +176,3 @@ Aspose.Cells for .NET एक प्रोग्रामिंग लाइब�
 
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप प्रश्न पूछ सकते हैं या सहायता पा सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

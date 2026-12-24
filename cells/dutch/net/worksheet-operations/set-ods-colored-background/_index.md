@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gekleurde achtergrond instellen in ODS-bestand
 
 ## Invoering
@@ -105,11 +99,3 @@ Je kunt het downloaden van de [Aspose.Cells downloadpagina](https://releases.asp
 Absoluut! Je kunt Aspose.Cells gratis uitproberen via de [Aspose.Cells proefpagina](https://releases.aspose.com/).
 ### Welke bestandstypen kan ik maken met Aspose.Cells?
 U kunt verschillende spreadsheetformaten maken, waaronder XLSX, XLS, ODS en nog veel meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

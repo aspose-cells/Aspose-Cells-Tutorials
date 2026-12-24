@@ -53,10 +53,6 @@ title: Hoe WRAPCOLS te gebruiken om een rij in kolommen te splitsen in C#
 url: /nl/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe WRAPCOLS te gebruiken om een rij in kolommen te splitsen in C#
 
 Als je **how to use WRAPCOLS** nodig hebt in een C#-project, laat deze gids je een complete, uitvoerbare oplossing zien. Je ziet hoe je een rij in kolommen splitst, een Excel-werkmap automatiseert, Excel-formuleberekening triggert, en uiteindelijk het Excel‑bestand opslaat in C#‑stijl.
@@ -244,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

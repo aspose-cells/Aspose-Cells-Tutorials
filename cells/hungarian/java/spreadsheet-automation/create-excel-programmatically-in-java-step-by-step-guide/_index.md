@@ -45,10 +45,6 @@ title: Excel programozott létrehozása Java-ban – Lépésről lépésre útmu
 url: /hu/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel programozott létrehozása Java-ban – Teljes útmutató
 
 Valaha is szükséged volt **Excel programozott létrehozására**, de nem tudtad, hol kezdj? Tapasztalatom szerint a legnagyobb akadály az, hogy hogyan *írjunk numerikus értéket* a pontos pontossággal, miközben **workbook Excel** fájlokat is hibátlanul **menthetünk**.
@@ -226,8 +222,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG-ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be az Aspose.Cells Java segítségével | Workbook Operations útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan hozzunk létre Excel fájlt Java-ban és formázzuk az Aspose.Cells segítségével](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

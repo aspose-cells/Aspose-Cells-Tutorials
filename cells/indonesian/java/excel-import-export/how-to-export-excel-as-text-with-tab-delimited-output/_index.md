@@ -55,10 +55,6 @@ title: Cara mengekspor Excel sebagai teks dengan output berformat tab-delimited
 url: /id/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor Excel sebagai teks dengan output ber‑delimiter tab
 
 Jika Anda perlu **mengekspor Excel sebagai teks**, tutorial ini memandu Anda melalui proses lengkap membuat file ber‑delimiter tab dari sebuah workbook. Baik Anda sedang membangun pipeline migrasi data atau membutuhkan dump gaya CSV cepat untuk pemrosesan downstream, langkah‑langkah di bawah ini memungkinkan Anda **menyimpan teks spreadsheet** dengan kontrol penuh atas delimiter dan quoting.
@@ -201,14 +197,8 @@ Setelah menjalankan program:
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang erat kaitannya dan membangun atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [cara mengekspor excel – Panduan Teks Ber‑Delimiter Tab](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Simpan Excel sebagai File Teks dengan Pemisah Kustom menggunakan Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Cara menyimpan Excel sebagai teks dengan Aspose.Cells – panduan langkah‑demi‑langkah](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

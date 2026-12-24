@@ -36,10 +36,6 @@ title: 워크북 스마트마커 만들기 – 엑셀 워크북 채우기
 url: /ko/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북 SmartMarker 만들기 – Excel 워크북 채우기
 
 Excel 파일을 즉석에서 생성하려고 할 때 **워크북 SmartMarker** 로직을 만들어야 하는데 어디서 시작해야 할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 Excel 파일을 동적으로 생성하려다 이 문제에 부딪힙니다. 좋은 소식은? 두 가지 핵심 개념—SmartMarker가 적용된 워크북을 초기화하고 데이터를 공급해 *Excel 워크북* 셀을 자동으로 채우는 것—만 이해하면 꽤 간단합니다.
@@ -172,8 +168,3 @@ SmartMarker는 *템플릿*—`${Name}` 같은 플레이스홀더를 포함한 �
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

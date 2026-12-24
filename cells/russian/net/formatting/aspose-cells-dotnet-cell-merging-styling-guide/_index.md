@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение слияния и стилизации ячеек в Aspose.Cells для .NET: руководство разработчика
 
 ## Введение
@@ -224,11 +217,3 @@ A4: Хотя прямой предварительный просмотр нед
 
 **В5: Как эффективно обрабатывать большие наборы данных с помощью Aspose.Cells?**
 A5: Для оптимальной производительности при работе с большими наборами данных рассмотрите возможность использования методов, эффективно использующих память, таких как потоковая обработка данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

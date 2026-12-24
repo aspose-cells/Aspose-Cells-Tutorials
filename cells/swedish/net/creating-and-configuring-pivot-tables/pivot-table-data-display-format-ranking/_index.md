@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rankning av visningsformat för pivottabelldata i .NET
 
 ## Introduktion
@@ -107,11 +101,3 @@ Ja, Aspose.Cells erbjuder robusta funktioner för att skapa och hantera pivottab
 Du kan hänvisa till den omfattande [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerad vägledning och API-referenser.
 ### Vad händer om jag stöter på problem?
 Om du stöter på några problem är du välkommen att kontakta gemenskapen och be om stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

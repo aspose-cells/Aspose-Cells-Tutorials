@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni papírméret megvalósítása a munkalaphoz rendereléshez
 
 ## Bevezetés
@@ -145,11 +139,3 @@ Az Aspose támogatási fórumán keresztül is elérhetsz minket. [itt](https://
 
 ### Testreszabhatom a munkalap más aspektusait az Aspose.Cells segítségével?
 Abszolút! Az Aspose.Cells robusztus funkciókat kínál a munkalapok testreszabásához, beleértve a stílusokat, képleteket és sok mást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

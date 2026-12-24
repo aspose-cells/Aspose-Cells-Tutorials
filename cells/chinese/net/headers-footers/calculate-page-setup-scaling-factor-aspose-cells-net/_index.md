@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 计算页面设置缩放因子
 
 ## 介绍
@@ -163,11 +156,3 @@ Console.WriteLine($"Scaling Factor: {strPageScale}");
 - **免费试用**：立即开始免费试用 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **临时执照**：从以下机构获取延长测试的临时许可证 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入社区并获得支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

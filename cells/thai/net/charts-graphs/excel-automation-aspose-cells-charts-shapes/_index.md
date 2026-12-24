@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel: สร้างแผนภูมิและรูปร่างในสมุดงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -171,12 +164,3 @@ Aspose.Cells ยังสามารถเปิดใช้งานการ�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมสร้างเวิร์กบุ๊ก Excel ที่ซับซ้อนโดยใช้ Aspose.Cells สำหรับ .NET แล้ว เริ่มสำรวจและขยายความสามารถในการทำงานอัตโนมัติของคุณได้แล้ววันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arkusz roboczy „Ukryj i pokaż”
 
 ## Wstęp
@@ -150,11 +144,3 @@ Oczywiście! Możesz zaimplementować logikę warunkową w swoim kodzie, aby okr
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9) w razie pytań lub problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

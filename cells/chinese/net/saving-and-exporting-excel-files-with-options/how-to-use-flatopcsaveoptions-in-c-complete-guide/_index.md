@@ -63,10 +63,6 @@ title: 如何在 C# 中使用 FlatOpcSaveOptions – 完整指南
 url: /zh/net/saving-and-exporting-excel-files-with-options/how-to-use-flatopcsaveoptions-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 FlatOpcSaveOptions – 完整指南
 
 是否曾经想过 **如何使用 FlatOpcSaveOptions** 来获取 Excel 工作簿的 XML 表示？你并不孤单。许多开发者在尝试将电子表格导出为 Flat OPC 格式时遇到瓶颈，因为文档分散且示例不够完整。
@@ -311,8 +307,3 @@ A: 完全适合。由于它是纯文本，你可以对比、合并更改并存�
 - [如何使用 Aspose.Cells 将 .NET 工作簿保存为 Strict Open XML](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
 - [如何使用 Aspose.Cells .NET 将 Excel 文件保存为多种格式（2023 指南）](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [如何使用 Aspose.Cells for .NET 将 XML 数据导入 Excel：分步指南](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

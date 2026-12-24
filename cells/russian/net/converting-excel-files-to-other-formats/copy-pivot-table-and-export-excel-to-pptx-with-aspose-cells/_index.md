@@ -37,10 +37,6 @@ title: Копировать сводную таблицу и экспортир�
 url: /ru/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать сводную таблицу и экспортировать Excel в PPTX с помощью Aspose.Cells
 
 Если вам нужно скопировать сводную таблицу с одного листа на другой, а затем экспортировать файл Excel в презентацию PowerPoint, это руководство покажет, как это сделать. С помощью Aspose.Cells вы можете создать редактируемый PPTX и сохранить рабочую книгу как PPTX всего за несколько строк кода на C#.
@@ -196,8 +192,3 @@ Pivot table copied and workbook exported to PPTX successfully.
 - [Как скопировать сводную таблицу в C# – Конвертировать Excel в PPTX, копировать диапазон и создавать текстовое поле](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Создать новую рабочую книгу Excel – Копировать и дублировать сводную таблицу](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Создать сводную таблицу в Excel с помощью Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

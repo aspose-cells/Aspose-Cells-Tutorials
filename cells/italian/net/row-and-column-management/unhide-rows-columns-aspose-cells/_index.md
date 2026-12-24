@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scopri righe e colonne in Aspose.Cells .NET
 
 ## Introduzione
@@ -108,11 +102,3 @@ Assolutamente! Puoi scaricare una versione di prova gratuita da [Sito web di Asp
 È possibile visualizzare più righe in un ciclo, specificando altezze diverse a seconda delle esigenze. Ricordatevi solo di regolare gli indici di riga nel ciclo.
 ### Cosa devo fare se riscontro un errore mentre lavoro con i file Excel?  
 In caso di problemi, controlla il messaggio di errore per trovare indizi. Puoi anche chiedere aiuto al forum di supporto di Aspose per la risoluzione dei problemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

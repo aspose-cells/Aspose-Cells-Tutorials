@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yeni Sayfa Ekleme C# Eğitimi
 
 ## giriiş
@@ -134,11 +128,3 @@ Kesinlikle! Kütüphanenin özelliklerini kullanarak çalışma sayfalarınıza 
 
 ### Daha fazla bilgi ve desteği nereden bulabilirim?  
 Keşfedebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar için ve topluluk desteğine katılın [forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace zapouzdřených datových objektů v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -219,11 +212,3 @@ Dodržováním tohoto návodu jste se naučili, jak vytvářet zapouzdřené dat
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Neváhejte a prozkoumejte tyto zdroje, kde najdete další informace a podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

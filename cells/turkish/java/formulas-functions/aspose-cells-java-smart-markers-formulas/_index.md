@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel Otomasyonu için Akıllı İşaretleyiciler ve Formüller Uygulama
 
 ## giriiş
@@ -205,11 +198,3 @@ Bu eğitimde ele alınan özellikleri uygulayarak, Java için Aspose.Cells'in g�
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/java/).
 - **Satın almak:** Farklı lisanslama seçeneklerine şu şekilde erişin: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans:** Ücretsiz denemeyle başlayın veya geçici bir lisans edinin [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/java/) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

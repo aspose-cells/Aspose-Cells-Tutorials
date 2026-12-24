@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Textrichtung von Excel-Kommentaren mit Aspose.Cells für Java
 
 Im Datenmanagement ist die Präsentation entscheidend. Das Ändern der Textrichtung in Excel-Kommentaren verbessert die Lesbarkeit und sorgt für Klarheit über verschiedene sprachliche Hintergründe hinweg. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für Java zum Anpassen der Textrichtung von Kommentaren und unterstützt von rechts nach links geschriebene Sprachen wie Arabisch oder Hebräisch.
@@ -154,12 +147,3 @@ Ausführlichere Informationen finden Sie in der offiziellen Aspose-Dokumentation
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit dem Experimentieren mit Aspose.Cells für Java und verändern Sie die Art und Weise, wie Sie Excel-Dokumente in Ihren Anwendungen verarbeiten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

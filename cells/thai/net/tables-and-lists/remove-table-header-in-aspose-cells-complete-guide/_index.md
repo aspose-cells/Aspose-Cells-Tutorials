@@ -23,10 +23,6 @@ title: ลบหัวตารางใน Aspose.Cells – คู่มือ�
 url: /th/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remove table header in Aspose.Cells – Complete Guide
 
 Need to **remove table header** in an Excel worksheet using Aspose.Cells? You’re not alone. Many developers stumble when they try to **how to delete rows** from a ListObject and end up with an `InvalidOperationException`.  
@@ -184,8 +180,3 @@ We’ve covered everything you need to **remove table header** in Aspose.Cells, 
 What’s next? Try combining these techniques with **delete rows excel table** automation scripts that process multiple sheets, or explore `ListObject.Clear()` for a one‑liner clear operation. You might also look into **how to delete rows** based on a condition (e.g., delete rows where a column value is null) – the same principles apply.
 
 Got a twist on this problem? Drop a comment, and let’s keep the conversation going. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

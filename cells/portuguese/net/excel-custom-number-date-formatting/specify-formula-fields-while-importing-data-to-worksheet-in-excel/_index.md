@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar campos de fórmula ao importar dados para uma planilha do Excel
 
 ## Introdução
@@ -186,12 +180,3 @@ Exemplos e documentação adicionais podem ser encontrados em [Página de docume
 
 ### E se eu tiver problemas ao usar o Aspose?
 Você pode buscar ajuda no fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε δεκαδική επικύρωση σε κελιά Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ bool isValidForThirty = cell.GetValidationValue(); // Αναμενόμενο: ψ
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις τεχνικές σήμερα για να βελτιστοποιήσετε τις διαδικασίες διαχείρισης δεδομένων του Excel με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

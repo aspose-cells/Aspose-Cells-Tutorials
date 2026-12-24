@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra pivottabeller i Java med Aspose.Cells
 
 ## Introduktion
@@ -185,12 +178,3 @@ Genom att bemästra Aspose.Cells för Java kan du automatisera komplexa uppgifte
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden får du de färdigheter som behövs för att effektivt använda Aspose.Cells för Java i dina databehandlingsuppgifter. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

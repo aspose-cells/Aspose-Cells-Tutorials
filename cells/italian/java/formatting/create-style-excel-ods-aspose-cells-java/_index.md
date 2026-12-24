@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare e formattare file Excel/ODS con Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -170,12 +163,3 @@ Esplora le funzionalità più avanzate di Aspose.Cells, come la creazione di gra
 - **Prova gratuita**: [Prova gratuita di Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

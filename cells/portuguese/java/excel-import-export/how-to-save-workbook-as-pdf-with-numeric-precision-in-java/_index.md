@@ -34,10 +34,6 @@ title: Como salvar a pasta de trabalho como PDF com precisão numérica em Java
 url: /pt/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar uma pasta de trabalho como PDF com precisão numérica em Java
 
 Se você precisa **salvar a pasta de trabalho como PDF** preservando o formato numérico exato, este guia mostra exatamente como fazer. Você aprenderá a **exportar Excel para PDF**, controlar o número de dígitos significativos e garantir que o PDF resultante corresponda à precisão da sua planilha.
@@ -159,8 +155,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como Exportar PDF do Excel – Guia Completo para Salvar Pasta de Trabalho como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Como Definir Opções de PDF em C# – Exportar Excel para PDF com Controle Total](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Salvar Pasta de Trabalho como PDF em C# – Exportar Excel para PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

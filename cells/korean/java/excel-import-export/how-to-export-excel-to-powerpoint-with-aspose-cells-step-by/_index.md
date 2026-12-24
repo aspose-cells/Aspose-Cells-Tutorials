@@ -58,10 +58,6 @@ title: Aspose.Cells를 사용하여 Excel을 PowerPoint로 내보내는 방법 �
 url: /ko/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 내보내는 방법 – Aspose.Cells 단계별 가이드
 
 PowerPoint 프레젠테이션으로 **Excel을 내보내는 방법**이 필요하다면, 이 튜토리얼은 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 처음 두 문장을 읽고 나면 `.xlsx` 파일을 편집 가능한 `.pptx` 로 변환하는 API 호출이 정확히 어떤 것인지 알 수 있습니다. 이 접근 방식은 차트, 그림 또는 기타 도형을 포함하는 모든 워크북에서 작동하며 Java 코드 몇 줄만 필요합니다.
@@ -288,8 +284,3 @@ public class ExcelToPowerPoint {
 - [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel을 PowerPoint로 내보내는 방법 – 단계별 가이드](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [C#를 사용하여 Excel을 PowerPoint로 내보내는 방법 – 완전 가이드](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية تحويل تاريخ العصر الياباني إلى ال�
 url: /ar/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل تاريخ العصر الياباني إلى التاريخ الميلادي في C#
 
 إذا كنت بحاجة إلى **convert Japanese era date** سلاسل إلى تواريخ ميلادية في C#، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. سواءً كنت تعالج بيانات قديمة، أو تقرأ مدخلات المستخدم، أو تولد تقارير، فإن مكتبة Aspose.Cells تجعل التحويل بسيطًا. بالإضافة إلى ذلك، ستكتشف أفضل طريقة لـ **how to convert Japanese calendar** القيم عند العمل مع جداول البيانات.
@@ -225,8 +221,3 @@ InvalidEra 1/01/01 → conversion failed
 - [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

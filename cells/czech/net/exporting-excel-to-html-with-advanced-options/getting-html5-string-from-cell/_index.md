@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání HTML5 řetězce z buňky v Excelu programově
 
 ## Zavedení
@@ -92,11 +86,3 @@ Aspose.Cells podporuje více programovacích jazyků včetně C#, Javy a Pythonu
 Aspose.Cells je optimalizován pro výkon a dokáže efektivně zpracovávat velké tabulky, takže je vhodný pro podnikové aplikace.
 ### Kde najdu další příklady použití Aspose.Cells?  
 Můžete se odvolat na kompletní [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro další příklady a podrobné návody.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

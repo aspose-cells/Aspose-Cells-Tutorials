@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε το LightCellsDataHandler σε Java χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -200,11 +193,3 @@ public boolean processCell(Cell cell) {
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε την επεξεργασία αρχείων Excel σε Java με το Aspose.Cells. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

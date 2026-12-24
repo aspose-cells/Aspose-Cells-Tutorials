@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie nagłówka i stopki w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Tutaj stworzyliśmy `Workbook` obiekt, który reprezentuje nasz plik Excel. `PageSetup` arkusza kalkulacyjnego, gdzie możemy modyfikować opcje nagłówka i stopki.
 
-
 ## Krok 2: Uzyskaj dostęp do właściwości arkusza kalkulacyjnego i ustawień strony
 
 W Aspose.Cells każdy arkusz ma `PageSetup` właściwość, która kontroluje funkcje układu, w tym nagłówki i stopki. Zdobądźmy `PageSetup` obiekt dla naszego arkusza kalkulacyjnego.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Dzięki temu, `pageSetup` zawiera teraz wszystkie ustawienia potrzebne do dostosowania nagłówków i stopek.
 
-
 ## Krok 3: Ustaw lewą sekcję nagłówka
 
 Nagłówki w programie Excel są podzielone na trzy sekcje: lewą, środkową i prawą. Zacznijmy od ustawienia lewej sekcji, aby wyświetlała nazwę arkusza kalkulacyjnego.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Używanie `&A` pozwala na dynamiczne wyświetlanie nazwy arkusza. Jest to szczególnie pomocne, jeśli masz wiele arkuszy w skoroszycie i chcesz, aby każdy nagłówek odzwierciedlał tytuł arkusza.
-
 
 ## Krok 4: Dodaj datę i godzinę do środka nagłówka
 
@@ -96,7 +87,6 @@ W tym kodzie:
 - `&T` wstawia aktualny czas.
 - `"Times New Roman,Bold"` stosuje do tych elementów czcionkę Times New Roman pogrubioną.
 
-
 ## Krok 5: Wyświetl nazwę pliku w prawej części nagłówka
 
 Aby dokończyć nagłówek, pokażmy po prawej stronie nazwę pliku i dostosujmy czcionkę.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` reprezentuje nazwę pliku, dzięki czemu wiadomo, do którego pliku należą wydrukowane strony.
 - `&12` zmienia rozmiar czcionki na 12 dla tej sekcji.
 
-
 ## Krok 6: Dodaj tekst z niestandardową czcionką do sekcji lewej stopki
 
 Przejdźmy do stopek! Zaczniemy od skonfigurowania lewej sekcji stopki z niestandardowym tekstem i określonym stylem czcionki.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 Ten `&\"Courier New\"&14` ustawienie w powyższym kodzie stosuje czcionkę „Courier New” o rozmiarze 14 do określonego tekstu (`123`). Reszta tekstu pozostaje w domyślnej czcionce stopki.
-
 
 ## Krok 7: Wstaw numer strony na środku stopki
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Tutaj, `&P` dodaje bieżący numer strony do środkowej sekcji stopki. To mały szczegół, ale kluczowy dla profesjonalnie wyglądających dokumentów.
 
-
 ## Krok 8: Wyświetl całkowitą liczbę stron w prawej stopce
 
 Na koniec uzupełnijmy stopkę, wyświetlając w prawej sekcji całkowitą liczbę stron.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` podaje całkowitą liczbę stron, pozwalając czytelnikom zorientować się, jak długi jest dokument.
 
-
 ## Krok 9: Zapisz skoroszyt
 
 Po skonfigurowaniu nagłówków i stopek nadszedł czas na zapisanie skoroszytu. To ostatni krok w celu wygenerowania pliku Excel z całkowicie dostosowanymi nagłówkami i stopkami.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Ten wiersz zapisuje plik w wyznaczonym katalogu z ustawionymi niestandardowymi nagłówkami i stopkami.
-
 
 ## Wniosek
 
@@ -178,11 +163,3 @@ Tak, możesz używać różnych kodów dynamicznych (takich jak `&D` na datę lu
 
 ### Jak mogę dostosować wysokość nagłówka lub stopki?  
 Aspose.Cells zapewnia opcje w ramach `PageSetup` Klasa umożliwiająca dostosowanie marginesów nagłówka i stopki, co daje Ci kontrolę nad odstępami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

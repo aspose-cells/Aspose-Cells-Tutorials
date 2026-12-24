@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Slicer ke PDF menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Aspose.Cells mendukung berbagai format, termasuk XLSX, XLS, CSV, PDF, dan banyak
 Aspose.Cells kompatibel dengan .NET Standard, yang berarti ia berfungsi pada berbagai implementasi .NET.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan melalui forum Aspose yang tersedia [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

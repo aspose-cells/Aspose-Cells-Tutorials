@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förhandsgranskning av arbetsbok
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du kan utforska omfattande dokumentation på [Aspose.Cells-dokumentation](https:
 
 ### Vad händer om jag stöter på problem när jag använder Aspose.Cells?
 Om du stöter på problem eller har frågor kan du söka support via Aspose-forumet: [Aspose-stöd](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

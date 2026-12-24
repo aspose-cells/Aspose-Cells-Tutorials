@@ -13,12 +13,6 @@ keywords:
 - export workbook excel
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Column Chart with Aspose.Cells Java
 
 In today’s data‑driven applications, **generating a column chart** quickly and programmatically can turn raw numbers into clear visual insights. Whether you’re building a reporting dashboard, an analytics tool, or a simple export feature, Aspose.Cells for Java gives you a fluent API to **create chart java** projects without dealing with the Excel UI. In this tutorial you’ll learn how to set up the library, **populate Excel cells**, add a **chart sheet**, customize the **chart title**, and finally **export workbook excel** to a file.
@@ -242,11 +236,3 @@ A: Populate cells using `cells.importArray()` and minimize chart redraws by crea
 - [Free Trial](https://releases.aspose.com/cells/java/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

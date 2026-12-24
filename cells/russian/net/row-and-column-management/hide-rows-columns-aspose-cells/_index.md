@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть строки и столбцы в Aspose.Cells .NET
 
 ## Введение
@@ -102,11 +96,3 @@ fstream.Close();
 Да, пройдя по циклу `Worksheets` коллекции в рабочей книге, вы можете применять действия по скрытию и отображению для нескольких листов.
 ### Нужна ли мне лицензия для использования Aspose.Cells для .NET?  
 Aspose предлагает вариант временной лицензии [здесь](https://purchase.aspose.com/temporary-license/) если вы хотите попробовать. Для полной лицензии, проверьте [подробности о ценах](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel Pivot Dinamis
-
 
 Tabel pivot merupakan alat yang ampuh dalam analisis data, yang memungkinkan Anda meringkas dan memanipulasi data dalam spreadsheet. Dalam tutorial ini, kita akan mempelajari cara membuat tabel pivot dinamis menggunakan Aspose.Cells for Java API.
 
@@ -109,11 +102,3 @@ Ya, Anda dapat menerapkan filter ke tabel pivot untuk menampilkan subset data te
 ### Q5: Apakah Aspose.Cells mendukung fitur tabel pivot tingkat lanjut Excel?
 
 Ya, Aspose.Cells menyediakan dukungan luas untuk fitur tabel pivot Excel yang canggih, memungkinkan Anda membuat tabel pivot yang kompleks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

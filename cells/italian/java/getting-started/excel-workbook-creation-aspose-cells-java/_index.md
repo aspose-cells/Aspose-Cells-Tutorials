@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione e lo stile delle cartelle di lavoro di Excel con Aspose.Cells per Java
 Nell'attuale mondo basato sui dati, gestire i fogli di calcolo in modo efficiente è fondamentale. Se desideri automatizzare o migliorare le tue attività in Excel utilizzando Java, "Aspose.Cells per Java" offre un potente toolkit. Questo tutorial ti guiderà nella creazione e nell'impostazione di stili per cartelle di lavoro Excel, aggiungendo e configurando caselle di testo con stili WordArt preimpostati.
 
@@ -168,11 +161,3 @@ Per approfondire ulteriormente, si consiglia di integrare queste tecniche in app
 - **Prova gratuita**: [Prova Aspose.Cells gratuitamente](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

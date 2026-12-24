@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Grafikleri PDF'e Nasıl Aktarılır
 
 ## giriiş
@@ -153,12 +146,3 @@ Aspose.Cells'in yeni grafikler oluşturma veya elektronik tablo verilerini doğr
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Anlayışınızı derinleştirmek ve uygulama sürecinizi kolaylaştırmak için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

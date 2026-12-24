@@ -35,10 +35,6 @@ title: Jak exportovat Excel do TXT pomocí Aspose.Cells a řídit desetinnou př
 url: /cs/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel do TXT pomocí Aspose.Cells a řídit desetinnou přesnost
 
 Pokud potřebujete **exportovat Excel do TXT** a zajistit, aby výstup respektoval konkrétní počet desetinných míst, tento návod poskytuje kompletní řešení. Uvidíte, jak omezit desetinná místa, zachovat významné číslice a **uložit sešit jako TXT** pomocí knihovny Aspose.Cells pro Java.
@@ -184,8 +180,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Uložit Excel jako Text – Kompletní C# průvodce exportem Excel do TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Exportovat Excel sešit jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

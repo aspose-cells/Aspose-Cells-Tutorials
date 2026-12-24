@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Tạo và lưu sổ làm việc Excel - Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -202,11 +195,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng Aspose
 
 2. **Tôi có thể sử dụng Aspose.Cells với các công cụ xây dựng khác ngoài Maven/Gradle không?**
    - Có, bạn có thể tải xuống và thêm thủ công các tệp JAR vào classpath của dự án.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

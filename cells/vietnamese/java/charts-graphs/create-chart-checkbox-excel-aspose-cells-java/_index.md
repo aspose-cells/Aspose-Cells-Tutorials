@@ -48,10 +48,6 @@ url: /vi/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ Excel tương tác với các hộp kiểm
 
 ## Giới thiệu
@@ -341,12 +337,3 @@ A: Thực tế, bạn có thể thêm hàng chục; hiệu năng vẫn ổn đ�
 - [Cách thêm hộp kiểm trong Excel bằng Aspose.Cells for Java: Hướng dẫn từng bước](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Tạo biểu đồ Excel động với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Thêm nhãn dữ liệu vào biểu đồ Excel với Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε στοιχεία ελέγχου ActiveX στο Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ wb.save(dataDir + "AAXControl_out.xlsx", SaveFormat.XLSX);
 - **Αγορά**Αγοράστε μια άδεια χρήσης μέσω [Ιστότοπος αγοράς της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με δωρεάν ή προσωρινή πρόσβαση μέσω των παρεχόμενων συνδέσμων.
 - **Υποστήριξη**Συμμετέχετε σε συζητήσεις ή υποβάλετε ερωτήσεις σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

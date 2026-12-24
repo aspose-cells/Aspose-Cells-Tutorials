@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดต Slicers ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -111,11 +105,3 @@ Slicers คือเครื่องมือกราฟิกที่ช่
 ใช่ คุณสามารถค้นหาการสนับสนุนและเชื่อมต่อกับชุมชนผ่านทาง [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถบันทึกสมุดงานของฉันในรูปแบบใดได้บ้าง
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ อีกมากมาย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

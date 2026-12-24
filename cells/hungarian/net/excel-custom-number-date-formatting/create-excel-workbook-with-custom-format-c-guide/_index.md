@@ -78,10 +78,6 @@ title: Excel munkafüzet létrehozása egyedi formátummal – C# útmutató
 url: /hu/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása egyedi formátummal – C# útmutató
 
 Valaha is szükséged volt **create excel workbook**-ra a semmiből, egy szám beillesztésére egy cellába, majd a fájl CSV‑ként történő továbbítására? Nem vagy egyedül. Sok jelentéskészítő folyamatban az Excel‑fájl generálásának lényege, hogy egy másik rendszernek adjuk át, amely csak CSV‑t ért, és a formázás megfelelő beállítása gyakran fájdalmas feladat.
@@ -225,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

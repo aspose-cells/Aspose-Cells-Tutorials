@@ -49,10 +49,6 @@ title: C#'ta yeni çalışma kitabı oluştur – Markdown'ı hızlıca Excel'e 
 url: /tr/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta yeni çalışma kitabı oluşturma – Markdown'ı Hızlıca Excel'e Dönüştürme
 
 Ever wondered how to **yeni çalışma kitabı oluşturma** from a Markdown source without pulling your hair out? You're not the only one. Turning a simple `.md` file into a fully‑fledged Excel sheet is a surprisingly common need—think weekly reports, data‑driven newsletters, or even a quick budget tracker.  
@@ -284,15 +280,8 @@ class MarkdownToExcel
 
 **Beklenen çıktı** (konsol):
 
-
-
 ## İlgili Öğreticiler
 
 - [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma: Adım Adım Kılavuz](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel'i Markdown'a Dönüştürme: Kapsamlı Rehber](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'e Dizi Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

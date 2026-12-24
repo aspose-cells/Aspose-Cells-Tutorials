@@ -54,12 +54,6 @@ url: /de/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Aspose.Cells Java erstellen – Vollständige Anleitung
 
 ## Einleitung
@@ -259,11 +253,3 @@ A: Sie können eine temporäre Evaluationslizenz, eine unbefristete Lizenz oder 
 - [Meisterhafte Zellmanipulation im Arbeitsbuch mit Aspose.Cells in Java: Eine vollständige Anleitung zur Excel‑Automatisierung](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)  
 - [Meisterhaftes Styling von Arbeitsmappen in Excel mit Aspose.Cells Java: Ein umfassender Leitfaden für Entwickler](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)  
 - [Excel‑Automatisierung und Batch‑Verarbeitung Tutorials für Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

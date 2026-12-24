@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerinin HTML'ye Nasıl Aktarılacağı
 
 ## giriiş
@@ -176,12 +169,3 @@ Denemeye hazır mısınız? Çözümü bugün projelerinize uygulayın!
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i kullanarak Excel'den HTML'e aktarımları hassasiyet ve verimlilikle yönetebilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

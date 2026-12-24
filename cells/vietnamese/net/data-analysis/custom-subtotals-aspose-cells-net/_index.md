@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Tổng phụ tùy chỉnh trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -166,12 +159,3 @@ Hướng dẫn này khám phá cách triển khai tổng phụ tùy chỉnh vớ
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị để khai thác sức mạnh của Aspose.Cells cho .NET trong việc tạo tổng phụ tùy chỉnh và hơn thế nữa. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicers opmaken in Aspose.Cells .NET
 
 ## Invoering
@@ -114,11 +108,3 @@ U kunt een licentie kopen [hier](https://purchase.aspose.com/buy) of een tijdeli
 Absoluut! Met slicers kunnen gebruikers interactief gegevens in uw Excel-bestanden filteren en verkennen.
 ### In welke formaten kan ik mijn werkmap opslaan?  
 Aspose.Cells ondersteunt verschillende formaten, zoals onder andere XLSX, XLS en CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

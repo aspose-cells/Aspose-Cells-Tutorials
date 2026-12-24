@@ -32,10 +32,6 @@ title: Docker Pull nieuwste image en start container met poortkoppeling
 url: /nl/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image en Container Uitvoeren met Poortmapping
 
 Heb je je ooit afgevraagd hoe je **docker pull latest image** kunt uitvoeren en meteen een service op je machine laat luisteren? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst een container opstarten. Het goede nieuws? Het is een fluitje van een cent zodra je de exacte commando's kent.
@@ -191,8 +187,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een afbeelding toe te voegen aan een grafiek met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Excel naar afbeelding conversie in Java: Een stapsgewijze handleiding met Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

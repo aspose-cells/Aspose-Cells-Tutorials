@@ -44,10 +44,6 @@ title: Munkalapok létrehozása listából – C# Excel sablon útmutató
 url: /hu/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok létrehozása listából – C# Excel sablon útmutató
 
 Valaha szükséged volt **munkalapok létrehozása listából**, de nem tudtad, hogyan alakíts egy egyszerű gyűjteményt teljes értékű Excel fájlra? Nem vagy egyedül. Sok jelentés‑ vagy HR‑helyzetben egyetlen sablonnal kezded, betáplálsz egy osztályok listáját, és minden bejegyzéshez egy új munkalapot vársz – mindezt anélkül, hogy manuálisan másolnád a lapokat.
@@ -279,8 +275,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemut
 - [Excel listaobjektumok létrehozása Aspose.Cells .NET‑tel: Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Munkalapok egyesítése Excelben Aspose.Cells for .NET‑tel: Átfogó útmutató](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [Excel munkalapok feloldása és védelme Aspose.Cells for .NET‑tel](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verhindern Sie den Export versteckter Arbeitsblätter mit Aspose.Cells Java
 
 In der heutigen datengetriebenen Welt ist die effiziente, programmgesteuerte Verwaltung von Excel-Dateien für Unternehmen und Entwickler entscheidend. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für Java, um den Export versteckter Arbeitsblätter aus einer Excel-Datei zu verhindern und saubere Ausgaben zu gewährleisten.
@@ -177,11 +170,3 @@ A5: Absolut. Aspose.Cells verwaltet und exportiert Blätter mit komplexen Formel
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
 - **Herunterladen**: Holen Sie sich die neueste Version von Aspose.Cells von [Veröffentlichungen](https://releases.aspose.com/cells/java/).
 - **Kaufen**: Für den vollständigen Zugriff sollten Sie eine Lizenz erwerben über [Aspose Kauf](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

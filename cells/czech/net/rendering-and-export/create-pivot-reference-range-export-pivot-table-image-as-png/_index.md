@@ -26,10 +26,6 @@ title: Vytvořit referenční oblast kontingenční tabulky – Exportovat obrá
 url: /cs/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření referenčního rozsahu kontingenční tabulky – Export obrázku kontingenční tabulky jako PNG
 
 Potřebujete **vytvořit referenční rozsah kontingenční tabulky** v sešitu Excel pomocí C#? Můžete také **exportovat obrázek kontingenční tabulky** a **uložit rozsah Excelu jako png** pomocí jen několika řádků kódu. Podle mé zkušenosti je převod živé kontingenční tabulky na statický obrázek praktický způsob, jak vložit analytiku do zpráv, e‑mailů nebo dashboardů, aniž byste museli přenášet celý sešit.
@@ -230,8 +226,3 @@ Nyní jste se naučili, jak **vytvořit referenční rozsah kontingenční tabul
 Odtud můžete zkoumat hromadný export, různé formáty obrázků (SVG, JPEG) nebo dokonce vložení PNG do PDF či Word dokumentů. Možnosti jsou neomezené, jakmile máte kontingenční tabulku zachycenou jako statický grafický prvek.
 
 Máte otázky nebo složitý scénář? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

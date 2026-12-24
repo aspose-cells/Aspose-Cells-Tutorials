@@ -23,10 +23,6 @@ title: Cara Membuat Workbook di C# – Menulis Nilai & Memformat Angka
 url: /id/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook di C# – Menulis Nilai & Memformat Angka
 
 Membuat workbook di C# adalah tugas umum ketika Anda perlu menghasilkan file Excel secara dinamis. Dalam panduan ini kami akan memandu Anda cara menulis nilai ke sel dan memformat angka sel sehingga lembar akhir terlihat rapi.
@@ -225,8 +221,3 @@ Anda sekarang tahu **cara membuat workbook** objek di C#, **menulis nilai ke sel
 Selanjutnya, Anda mungkin ingin menjelajahi **format cell number** untuk tanggal, persentase, atau pemformatan bersyarat—masing‑masing dibangun di atas prinsip yang sama yang kami bahas. Selami dokumentasi Aspose.Cells untuk opsi styling yang lebih mendalam, atau coba menggabungkan beberapa worksheet menjadi satu workbook untuk laporan yang lebih kaya.
 
 Selamat coding, dan ingat: spreadsheet yang terformat dengan baik hanyalah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

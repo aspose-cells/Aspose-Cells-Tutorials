@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man tar bort tomma rader i Excel med hjälp av Aspose.Cells .NET för datarensning
 
 ## Introduktion
@@ -171,11 +164,3 @@ A5: Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - **Gratis provperiod**Testa funktionerna med en gratis provperiod som finns tillgänglig på deras webbplats.
 - **Tillfällig licens**Ansök om en tillfällig licens för att utvärdera den fulla funktionaliteten.
 - **Stöd**För ytterligare hjälp, besök Asposes supportforum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

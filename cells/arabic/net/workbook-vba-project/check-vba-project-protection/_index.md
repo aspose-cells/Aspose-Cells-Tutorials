@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق مما إذا كان مشروع VBA محميًا ومغلقًا للعرض
 
 ## مقدمة
@@ -72,12 +66,3 @@ Aspose.Cells هي مكتبة .NET قوية تستخدم لإنشاء ملفات 
 يمكنك شراء Aspose.Cells من خلال زيارة [صفحة الشراء](https://purchase.aspose.com/buy).
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 لأي استفسارات أو مشاكل، قم بزيارة [منتديات Aspose](https://forum.aspose.com/c/cells/9) للحصول على مساعدة مهنية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

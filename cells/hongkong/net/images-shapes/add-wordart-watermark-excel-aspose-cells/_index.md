@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 為 Excel 工作表新增藝術字浮水印
 
 ## 介紹
@@ -187,11 +180,3 @@ workbook.Save(outputDir + "outputAddWordArtWatermarkToWorksheet.xlsx");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for .NET 邁出 Excel 自動化之旅的下一步，並探索其全面的功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

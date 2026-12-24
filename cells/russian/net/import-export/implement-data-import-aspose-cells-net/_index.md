@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать импорт данных в .NET с помощью Aspose.Cells для интеграции с Excel
 
 ## Введение
@@ -203,11 +196,3 @@ book.Save(outputDir + "/DataImport.out.xls");
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/net/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

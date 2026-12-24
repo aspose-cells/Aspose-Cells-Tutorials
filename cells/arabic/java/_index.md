@@ -48,10 +48,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج ملفات Excel باستخدام Aspose.Cells for Java
 
 Aspose.Cells for Java يتيح لك **كيفية دمج Excel** دفاتر العمل بسرعة وموثوقية، دون الحاجة إلى تثبيت Microsoft Excel. في هذا الدليل ستتعلم كيفية إعداد المكتبة، إنشاء دفاتر عمل جديدة، إضافة البيانات، تطبيق التنسيق، واستخدام واجهة برمجة التطبيقات المدمجة `Workbook.merge` لدمج ملفات متعددة في جدول بيانات واحد جاهز للنشر.
@@ -210,10 +206,3 @@ Aspose.Cells for Java يتيح لك **كيفية دمج Excel** دفاتر ال�
 - [إنشاء والوصول إلى أوراق Excel، إضافة إشارات PDF باستخدام Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [إتقان معالجة خلايا دفتر العمل باستخدام Aspose.Cells في Java: دليل شامل لأتمتة Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [إتقان Aspose.Cells Java: إنشاء دفاتر العمل واستخدام العلامات الذكية لمعالجة البيانات](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

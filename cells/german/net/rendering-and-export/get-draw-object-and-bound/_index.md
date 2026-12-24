@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeichnen Sie Objektgrenzen mit Aspose.Cells
-
 
 ## Einführung
 
@@ -162,11 +155,3 @@ Weitere Beispiele und ausführliche Dokumentation finden Sie auf der Website unt
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Für Unterstützung besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9) wo Sie Fragen stellen und Hilfe von der Community erhalten können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak osadzić czcionki w HTML z skoroszytu Excel – Java
 url: /pl/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML z skoroszytu Excel – Java
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki** w HTML podczas konwertowania skoroszytu Excel przy użyciu Javy? Nie jesteś sam — wielu programistów napotyka problem, gdy wygenerowany HTML przechodzi na czcionki domyślne, psując projekt, który starannie przygotowali w Excelu.  
@@ -193,14 +189,8 @@ Teraz krok **load excel workbook java** podwaja się jako sposób zapewnienia, �
 
 ## Co powinieneś się nauczyć dalej?
 
-
 Poniższe samouczki obejmują powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak ładować i wyodrębniać czcionki z plików Excel przy użyciu Aspose.Cells Java: kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Konwertuj Excel do HTML przy użyciu Aspose.Cells Java: przewodnik krok po kroku](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Jak eksportować dane Excel do HTML5 przy użyciu Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

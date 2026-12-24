@@ -50,10 +50,6 @@ title: Java와 JSON 데이터를 사용해 Excel 워크북 만드는 방법
 url: /ko/java/excel-import-export/how-to-create-excel-workbook-in-java-with-json-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 JSON 데이터를 사용하여 Excel 워크북 만들기
 
 Excel 워크북을 **create Excel workbook java** 해야 하는 경우, 개발자들은 종종 JSON 데이터를 스프레드시트에 로드하는 어려움에 직면합니다. 이 가이드는 **populate Excel from JSON** 방법을 보여주며, **convert JSON array excel** 및 **populate workbook from json**을 깔끔하고 반복 가능한 방식으로 수행하는 방법을 포함합니다.
@@ -266,8 +262,3 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 - [Create Excel from JSON – Full Java Guide with Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
 - [How to use aspose smart markers to convert JSON to Excel in Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
 - [Load JSON File Java – Full Guide to Convert JSON to Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

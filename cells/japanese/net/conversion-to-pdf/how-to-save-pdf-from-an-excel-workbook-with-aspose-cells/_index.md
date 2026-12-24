@@ -67,10 +67,6 @@ title: Aspose.Cells を使用して Excel ブックから PDF を保存する方
 url: /ja/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した Excel ワークブックから PDF を保存する方法
 
 Excel ワークブックから **PDF を保存する方法** が必要な場合、このガイドでは Aspose.Cells for .NET を使用した本番環境向けのワークフローを示します。範囲を動的に拡張する方法、保存時に Unicode フォントバリエーションセレクタを保持する方法、Markdown ドキュメントを直接ワークシートにインポートする方法、条件式を使用した Smart Marker ロジックの適用方法を学びます。
@@ -275,8 +271,3 @@ class Program
 - [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF に保存する方法](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel から PDF をエクスポートする完全ガイド – ワークブックを PDF として保存する方法](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

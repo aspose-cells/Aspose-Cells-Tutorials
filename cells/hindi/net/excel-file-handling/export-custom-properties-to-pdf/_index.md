@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल से कस्टम गुण को पीडीएफ में निर्यात करें
 
 ## परिचय
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 आप Aspose फ़ोरम में समुदाय का समर्थन पा सकते हैं और प्रश्न पूछ सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### क्या मैं सहेजे गए पीडीएफ आउटपुट को अनुकूलित कर सकता हूं?
 बिलकुल! `PdfSaveOptions` क्लास विभिन्न गुण प्रदान करता है जो पीडीएफ आउटपुट के विस्तृत अनुकूलन की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

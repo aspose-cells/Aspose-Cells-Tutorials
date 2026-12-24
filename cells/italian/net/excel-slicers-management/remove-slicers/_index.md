@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovere le affettatrici in Aspose.Cells .NET
 
 ## Introduzione
@@ -101,11 +95,3 @@ Assolutamente sì! Aspose.Cells consente di lavorare con vari formati Excel, inc
 Aspose.Cells offre un [prova gratuita](https://releases.aspose.com/) versione, ma per usufruire di tutte le funzionalità è necessaria una licenza a pagamento.
 ### Posso usare Aspose.Cells con le applicazioni .NET Core?
 Sì, Aspose.Cells supporta .NET Core, quindi puoi utilizzarlo con i tuoi progetti .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

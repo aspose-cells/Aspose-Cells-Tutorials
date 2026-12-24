@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić style czcionek w programie Excel za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -173,11 +166,3 @@ Gotowy na podniesienie poziomu swoich plików Excel? Zacznij eksperymentować z 
 - **Bezpłatna wersja próbna**:Testuj funkcje bez ograniczeń. [Zacznij tutaj](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**:Przedłuż okres próbny za pomocą licencji tymczasowej. [Złóż wniosek teraz](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do społeczności, aby zadawać pytania i dyskutować. [Odwiedź forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

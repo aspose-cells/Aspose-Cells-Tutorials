@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Phát hiện tham chiếu vòng tròn trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Các `CircularMonitor` lớp có thể theo dõi các tham chiếu vòng tròn t
 
 **Câu hỏi 4: Tính toán lặp trong Aspose.Cells là gì?**
 Tính toán lặp cho phép các công thức phụ thuộc vào các ô tính toán khác được đánh giá nhiều lần cho đến khi có kết quả ổn định hoặc đạt đến số lần lặp tối đa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

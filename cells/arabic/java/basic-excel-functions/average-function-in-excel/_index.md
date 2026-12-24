@@ -53,12 +53,6 @@ url: /ar/java/basic-excel-functions/average-function-in-excel/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب المتوسط في Excel باستخدام Aspose.Cells for Java
 
 ## مقدمة عن دالة AVERAGE في Excel
@@ -213,12 +207,3 @@ try {
 - [دروس أتمتة Excel ومعالجة الدفعات لـ Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [إتقان تعديل خلايا المصنف باستخدام Aspose.Cells في Java: دليل شامل لأتمتة Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [بيانات فرز مزدوج فعّالة في Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

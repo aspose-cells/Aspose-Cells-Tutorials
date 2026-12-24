@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据依赖与计算
-
 
 ## 介绍
 Excel 自动化最重要的方面之一是理解数据依赖关系——一个单元格的值如何受到其他单元格的影响。Aspose.Cells for .NET 提供了出色的功能来处理这些场景。无论您是处理简单的计算还是复杂的数据驱动依赖关系，这些教程都能为您提供帮助。
@@ -26,11 +19,3 @@ Excel 自动化最重要的方面之一是理解数据依赖关系——一个�
 ## Excel 数据依赖关系和计算教程
 ### [在 Excel 中追踪依赖单元格](./tracing-dependent-cells-in-excel/)
 通过这个简单易懂的教程学习如何使用 Aspose.Cells for .NET 跟踪 Excel 中的依赖单元格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

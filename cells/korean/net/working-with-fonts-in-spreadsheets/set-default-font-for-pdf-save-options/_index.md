@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 저장 옵션에 대한 기본 글꼴 설정
 
 ## 소개
@@ -110,11 +104,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 Aspose.Cells는 상용 제품이지만, 제한된 체험판을 통해 무료로 사용해 보실 수 있습니다. 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose.Cells에 대한 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9)다른 사용자 및 개발자와 질문을 하고 통찰력을 공유할 수 있는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

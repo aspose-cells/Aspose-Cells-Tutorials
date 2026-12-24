@@ -54,10 +54,6 @@ title: C# के साथ Excel में कॉलम बैकग्राउ
 url: /hi/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में कॉलम बैकग्राउंड सेट करना C# के साथ – पूर्ण गाइड
 
 क्या आपको C# से Excel वर्कशीट में **set column background** सेट करने की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—बहुत से डेवलपर्स को प्रोग्रामेटिकली स्प्रेडशीट को स्टाइल करने की कोशिश में यही समस्या आती है। अच्छी खबर? कुछ ही लाइनों के कोड से आप **style specific column**, **background color excel column** बदल सकते हैं, और यहाँ तक कि **import datatable excel** भी एक ही सहज ऑपरेशन में कर सकते हैं।
@@ -274,8 +270,3 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 - [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

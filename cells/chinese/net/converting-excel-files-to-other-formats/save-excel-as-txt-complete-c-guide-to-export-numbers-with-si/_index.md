@@ -20,10 +20,6 @@ title: 将 Excel 保存为 txt – 完整的 C# 指南：导出带有效数字�
 url: /zh/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 保存为 txt – 完整的 C# 指南：导出带有效数字的数字
 
 是否曾经想要 **将 Excel 保存为 txt**，但担心数字会失去精度？你并不孤单。许多开发者在尝试将 Excel 导出为 txt 时会遇到小数位过多或被四舍五入的困扰。  
@@ -257,8 +253,3 @@ class Program
 
 *图片：生成的 `Numbers.txt` 文件截图，显示已四舍五入的数值。*  
 *替代文字：“Numbers.txt 文件显示 12350、0.0001235 和 -98800，使用 4 个有效数字保存 Excel 为 txt”。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

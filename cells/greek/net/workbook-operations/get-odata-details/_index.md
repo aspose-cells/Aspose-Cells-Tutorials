@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη λεπτομερειών OData από βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ Console.WriteLine("GetOdataDetails executed successfully.");
 Αν χρειάζεστε βοήθεια, το καλύτερο μέρος για να επισκεφθείτε είναι το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9), όπου μπορείτε να κάνετε ερωτήσεις και να συνδεθείτε με άλλους χρήστες.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells για εμπορικούς σκοπούς;  
 Ναι, μπορείτε! Απλώς λάβετε υπόψη ότι θα χρειαστεί να αγοράσετε μια άδεια χρήσης. Μπορείτε να ελέγξετε τις επιλογές τιμολόγησης στο [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

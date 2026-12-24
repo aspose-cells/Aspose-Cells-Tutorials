@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να καθορίσετε τη γλώσσα ενός αρχείου Excel χρησιμοποιώντας το Aspose.Cells .NET
 Στο σημερινό παγκόσμιο επιχειρηματικό περιβάλλον, η διαχείριση εγγράφων σε πολλές γλώσσες είναι ζωτικής σημασίας. Είτε προετοιμάζετε αναφορές για διεθνή ενδιαφερόμενα μέρη είτε διασφαλίζετε τη συμμόρφωση με τους τοπικούς κανονισμούς, ο ορισμός της γλώσσας των αρχείων Excel μπορεί να είναι μια απλή αλλά απαραίτητη εργασία. Αυτός ο οδηγός θα σας καθοδηγήσει στη χρήση του Aspose.Cells για .NET για να καθορίσετε εύκολα τη γλώσσα ενός αρχείου Excel.
 
@@ -141,11 +134,3 @@ wb.Save(outputDir + "outputSpecifyLanguageOfExcelFileUsingBuiltInDocumentPropert
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells δωρεάν](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Hogyan használjuk az Excelt a körlevélhez – Teljes C# útmutató
 url: /hu/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Excelt levélkörökhez – Teljes C# útmutató
 
 Valaha is elgondolkodtál **hogyan használjuk az Excelt levélkörökhez** anélkül, hogy minden alkalommal manuálisan megnyitnád az Excelt? Nem vagy egyedül. Sok vállalati irányítópulton adatot kell beillesztenünk egy előre formázott táblázatba, majd az eredményt elküldeni egy ügyfélnek vagy jelentési rendszernek. A jó hír? Néhány C# sorral egy üres munkafüzetből teljes funkcionalitású levélkör‑sablont készíthetsz, és a motor elvégzi a nehéz munkát.
@@ -260,8 +256,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

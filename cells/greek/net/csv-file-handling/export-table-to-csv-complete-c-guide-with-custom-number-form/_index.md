@@ -25,10 +25,6 @@ title: Εξαγωγή Πίνακα σε CSV – Πλήρης Οδηγός C# μ�
 url: /el/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πίνακα σε CSV – Πλήρης Οδηγός C# με Προσαρμοσμένες Μορφές Αριθμών
 
 Έχετε ποτέ χρειαστεί να **εξάγετε πίνακα σε CSV** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τους αριθμούς σας τακτοποιημένους; Δεν είστε μόνοι. Σε πολλές περιπτώσεις εξαγωγής δεδομένων θέλετε οι αριθμοί να μορφοποιούνται όμορφα, το CSV να γράφεται στο δίσκο και το βιβλίο εργασίας να παραμένει συγχρονισμένο με τυχόν τύπους. Αυτό το σεμινάριο σας δείχνει ακριβώς **πώς να εξάγετε πίνακα σε CSV**, πώς να **ορίσετε προσαρμοσμένη μορφή αριθμού**, πώς να **γράψετε CSV σε αρχείο**, και πώς να **ενεργοποιήσετε τον αυτόματο υπολογισμό** ώστε όλα να παραμένουν ενημερωμένα.
@@ -254,8 +250,3 @@ class Program
 ## Σύνοψη
 
 Έχουμε καλύψει πώς να **export table to csv** διατηρώντας μια **custom number format**, πώς να **write csv to file**, και πώς να **enable automatic calculation** ώστε το βιβλίο εργασίας σας να παραμένει συγχρονισμένο. Επιπλέον, προσθέσαμε μια γρήγορη επίδειξη ανάλυσης ιαπωνικής‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

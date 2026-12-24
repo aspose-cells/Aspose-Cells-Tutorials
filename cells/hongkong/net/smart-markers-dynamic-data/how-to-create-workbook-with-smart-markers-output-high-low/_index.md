@@ -21,10 +21,6 @@ title: 如何使用智慧標記建立工作簿 – 輸出高低
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用智慧標記建立工作簿 – 輸出高低
 
 有沒有想過 **how to create workbook** 會自動判斷數值是「High」或「Low」？也許你正在建立財務儀表板，需要將此邏輯直接寫入 Excel 檔案。在本教學中，我們將一步步說明——使用 Aspose.Cells 智慧標記來 **output high low** 值、**create Excel programmatically**，最後 **save workbook xlsx** 以供分發。
@@ -180,8 +176,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **Add styling** – 使用 `Style` 物件將 “High” 儲存格染成紅色，“Low” 儲存格染成綠色。
 
 歡迎盡情嘗試、挑戰，之後有任何問題再回來詢問。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Arbeitsmappen in .NET meistern: Zeilen und Spalten mit Aspose.Cells öffnen und Gruppierung aufheben
 
 ## Einführung
@@ -145,11 +138,3 @@ Tauchen Sie ein in die erweiterten Funktionen von Aspose.Cells, um Ihre Excel-Au
 - [Kostenloser Testdownload](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

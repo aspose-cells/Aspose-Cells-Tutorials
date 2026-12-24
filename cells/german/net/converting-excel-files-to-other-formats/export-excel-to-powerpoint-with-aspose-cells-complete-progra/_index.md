@@ -68,10 +68,6 @@ title: Excel nach PowerPoint exportieren mit Aspose.Cells – vollständiger Pro
 url: /de/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nach PowerPoint mit Aspose.Cells exportieren – vollständiger Programmierleitfaden
 
 Wenn Sie **Excel nach PowerPoint** programmgesteuert exportieren müssen, zeigt Ihnen dieses Handbuch genau, wie Sie dies mit Aspose.Cells für .NET erledigen. Sie lernen außerdem, wie Sie **Excel‑Formeln im Code berechnen**, Pivot‑Tabellen kopieren, ohne Definitionen zu verlieren, und die neue Office‑365 EXPAND‑Funktion für dynamische Arrays verwenden.
@@ -219,7 +215,6 @@ Probieren Sie gern verschiedene Bereiche aus, erkunden Sie weitere Office‑365�
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -227,8 +222,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Datenexport automatisieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET nach PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel‑Zellen mit Aspose.Cells .NET in ein Bild exportieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

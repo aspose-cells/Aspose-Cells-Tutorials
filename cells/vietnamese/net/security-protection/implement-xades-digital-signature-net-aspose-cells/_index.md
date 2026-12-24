@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai chữ ký số XAdES trong .NET với Aspose.Cells
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ Bạn đã sẵn sàng bắt đầu chưa? Hãy áp dụng các bước sau đ�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể triển khai hiệu quả chữ ký số XAdES trong các ứng dụng .NET của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

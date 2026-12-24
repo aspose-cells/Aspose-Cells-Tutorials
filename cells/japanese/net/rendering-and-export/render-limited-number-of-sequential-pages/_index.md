@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells で連続ページをレンダリングする
 
 ## 導入
@@ -105,11 +99,3 @@ Aspose.CellsはJPEG、BMP、TIFF、GIFなど、様々なフォーマットをサ
 はい、 `ImageOrPrintOptions` カスタム解像度のDPIを設定できます。 `HorizontalResolution` そして `VerticalResolution`。
 ### ページの一部だけをレンダリングする必要がある場合はどうすればよいですか?  
 使用することができます `PrintArea` 不動産の `PageSetup` レンダリングするワークシート上の特定の領域を定義します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

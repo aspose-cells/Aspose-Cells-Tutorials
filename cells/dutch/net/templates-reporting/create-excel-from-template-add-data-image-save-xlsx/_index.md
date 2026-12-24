@@ -31,10 +31,6 @@ title: Excel maken vanuit sjabloon – Voeg gegevens, afbeelding toe, sla XLSX o
 url: /nl/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel maken vanuit sjabloon – Complete C# Gids
 
 Moet je **create Excel from template** in C#? Je bent niet de enige—veel ontwikkelaars lopen tegen dit exacte obstakel aan bij het automatiseren van rapporten, facturen of dashboards. In deze tutorial lopen we stap‑voor‑stap door een hands‑on, end‑to‑end oplossing die laat zien hoe je een sjabloon laadt, **add data to Excel**, een **image into Excel** plaatst, en uiteindelijk **save workbook as XLSX** zodat je het bestand kunt leveren aan gebruikers of downstream‑systemen.
@@ -100,15 +96,8 @@ Een sjabloon laat ontwerpers werken in de Excel‑UI, stijlen toepassen, cellen 
 
 Met het werkboek in het geheugen, is de volgende logische stap om **add data to Excel**. Stel je hebt een lijst met verkoopcijfers die je in een tabel wilt plaatsen die begint bij cel `A2`. Hier is een beknopte manier om dat te doen:
 
-
-
 ## Gerelateerde tutorials
 
 - [Hoe afbeeldingen in Excel in te voegen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Excel-werkboek maken met grafieken met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel-werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

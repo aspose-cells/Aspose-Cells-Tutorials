@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή σειράς σελίδων σε φύλλο εργασίας
 
 ## Εισαγωγή
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "SetPageOrder_out.xls");
 Ενώ το Aspose.Cells επιτρέπει τη ρύθμιση εκτύπωσης, θα χρειαστεί να ανοίξετε το αποθηκευμένο αρχείο στο Excel για να το δείτε σε προεπισκόπηση, καθώς δεν υπάρχει άμεση προεπισκόπηση στο Aspose.
 ### Είναι αυτή η ρύθμιση σειράς σελίδων συμβατή με άλλες μορφές όπως το PDF;
 Ναι, μόλις οριστεί, η σειρά σελίδων θα ισχύει για τις εξαγωγές PDF ή άλλες υποστηριζόμενες μορφές, διασφαλίζοντας συνεπή ροή σελίδων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benoemd bereik in Excel verwijderen
 
 ## Invoering
@@ -222,11 +216,3 @@ Het ondersteunt voornamelijk .NET-talen zoals C# en VB.NET.
 
 ### Waar kan ik terecht voor ondersteuning als ik problemen heb?
 U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp bij eventuele vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

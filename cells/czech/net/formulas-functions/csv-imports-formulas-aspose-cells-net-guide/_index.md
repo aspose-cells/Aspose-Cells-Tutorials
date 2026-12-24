@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní import CSV se vzorci pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -136,11 +129,3 @@ Nyní byste měli mít solidní představu o tom, jak importovat soubory CSV obs
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu ke zjednodušení importu dat s Aspose.Cells pro .NET ještě dnes a odemkněte plný potenciál svých datových sad CSV v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

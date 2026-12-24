@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri İşaretleyici Grafiği ile Çizgi Oluştur
 
 ## giriiş
@@ -204,11 +198,3 @@ Evet, grafikleri doğrudan resim olarak dışa aktarabilirsiniz. `Chart.ToImage`
 
 ### Aspose.Cells 3D grafikleri destekliyor mu?  
 Evet, Aspose.Cells 3D grafikler de dahil olmak üzere çok çeşitli grafik türlerini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -228,11 +221,3 @@ public class CellStyling {
    - Ναι, μπορείτε να εφαρμόσετε στυλ σε εύρη χρησιμοποιώντας το `StyleFlag` τάξη.
 3. **Ποιες μορφές αρχείων υποστηρίζει το Aspose.Cells για Java;**
    - Υποστηρίζει διάφορες μορφές Excel, συμπεριλαμβανομένων των XLSX και CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

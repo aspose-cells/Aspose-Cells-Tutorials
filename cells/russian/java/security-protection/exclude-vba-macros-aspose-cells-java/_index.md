@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как исключить макросы VBA из книг Excel с помощью Aspose.Cells для Java: руководство по безопасности
 
 ## Введение
@@ -198,11 +191,3 @@ The `save()` Метод записывает измененную книгу н�
 
 3. **Что делать, если после фильтрации моя рабочая книга по-прежнему содержит VBA?**
    - Убедитесь, что указан правильный путь к файлу и проверьте, что `LoadOptions` настроены правильно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

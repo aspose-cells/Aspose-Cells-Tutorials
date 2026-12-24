@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định số hàng tối đa của công thức được chia sẻ trong Excel
 
 ## Giới thiệu
@@ -105,11 +99,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để tiếp tục
 Aspose.Cells cho phép thao tác liền mạch các tệp Excel, bao gồm tạo, sửa đổi và chuyển đổi tệp mà không cần cài đặt Microsoft Excel.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể khám phá tài liệu toàn diện [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

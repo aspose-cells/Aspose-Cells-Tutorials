@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε αναλυτές Excel σε PDF χρησιμοποιώντας Aspose.Cells για .NET
 ## Εισαγωγή
 Δυσκολεύεστε να εξαγάγετε αποτελεσματικά αναλυτές Excel σε μορφή PDF; Αυτός ο οδηγός θα σας βοηθήσει! Με τη βιβλιοθήκη Aspose.Cells στο .NET, η εξαγωγή αναλυτών Excel σε PDF είναι απλή. Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για να βελτιστοποιήσετε τη διαδικασία μετατροπής εγγράφων.
@@ -100,11 +93,3 @@ workbook.Save(OutputDir + "SampleSlicerChart.pdf", SaveFormat.Pdf);
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells δωρεάν](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

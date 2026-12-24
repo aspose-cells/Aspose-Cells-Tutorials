@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट की विशिष्ट आईडी प्राप्त करें
 
 ## परिचय
@@ -85,11 +79,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 आप XLSX, XLS, CSV आदि सहित विभिन्न एक्सेल प्रारूपों के साथ काम कर सकते हैं।
 ### क्या Aspose.Cells के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
 हाँ! आप लाइसेंस खरीदने से पहले इसे मुफ़्त में आज़मा सकते हैं। निःशुल्क परीक्षण देखें [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

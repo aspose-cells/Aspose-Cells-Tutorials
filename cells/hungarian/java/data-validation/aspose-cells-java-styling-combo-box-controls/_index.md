@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Cellák formázása és ComboBox vezérlők hozzáadása
 ## Bevezetés
 Nehezen automatizálja az Excel-feladatokat, vagy fejleszti a táblázatkezelő funkciókat Java segítségével? **Aspose.Cells Java-hoz** Lehetővé teszi Excel-munkalapok programozott létrehozását, formázását és kezelését. Ez az oktatóanyag végigvezeti Önt az olyan alapvető funkciókon, mint a cellák formázása és a kombinált lista vezérlők hozzáadása Excel-munkalapokhoz az Aspose.Cells for Java használatával.
@@ -136,11 +129,3 @@ Próbálja meg ezeket a megoldásokat megvalósítani a projektjeiben, hogy megt
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásra az Aspose.Cells for Java segítségével, és hozd ki az Excel automatizálásában rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل ملفات نصية باستخدام فواصل مخصصة باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -173,12 +166,3 @@ using Aspose.Cells;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم، واكتشف إمكانات التعامل الفعال مع ملفات النصوص في تطبيقاتك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

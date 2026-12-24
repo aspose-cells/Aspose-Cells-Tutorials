@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hivatkozástípusok észlelése a munkafüzetben
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Igen, létrehozhat olyan tartományokat, amelyek teljes munkalapokat, adott soro
 Győződjön meg arról, hogy az Excel-fájlban vannak hivatkozások, és hogy a munkalap megfelelő tartományára mutat.
 ### Hol találok több információt az Aspose.Cells-ről?
 A [dokumentáció](https://reference.aspose.com/cells/net/) fantasztikus forrás, ha többet szeretnél megtudni a funkcióiról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

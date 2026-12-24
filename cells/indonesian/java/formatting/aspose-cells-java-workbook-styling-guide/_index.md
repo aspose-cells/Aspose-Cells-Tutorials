@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penataan Buku Kerja di Java dengan Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -220,11 +213,3 @@ A teljesítmény optimalizálása Aspose.Cells használatakor:
 
 ## Következtetés
 Sepanjang tutorial ini, Anda telah mempelajari cara membuat dan menata dokumen Excel dengan Aspose.Cells untuk Java. Dengan menguasai teknik-teknik ini, Anda dapat meningkatkan kemampuan aplikasi Anda secara signifikan untuk menangani tugas-tugas spreadsheet yang rumit secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

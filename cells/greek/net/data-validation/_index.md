@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Επικύρωση δεδομένων με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -136,11 +129,3 @@
 4. **Κανόνες Επικύρωσης Εγγράφων**: Διατηρήστε σαφή τεκμηρίωση των εφαρμοσμένων επικυρώσεων
 
 Κατακτώντας αυτές τις τεχνικές επικύρωσης δεδομένων με το Aspose.Cells για .NET, μπορείτε να δημιουργήσετε υπολογιστικά φύλλα Excel που καθοδηγούν τους χρήστες προς την ακριβή εισαγωγή δεδομένων, αποτρέπουν σφάλματα και διατηρούν υψηλή ποιότητα δεδομένων—όλα αυτά μέσω προγραμματισμού χωρίς να απαιτείται εγκατάσταση του Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

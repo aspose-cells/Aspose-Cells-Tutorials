@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ในรูปแบบ ODS
 
 ## การแนะนำ
@@ -77,11 +71,3 @@ ODS ย่อมาจาก Open Document Spreadsheet เป็นรูปแ�
 ใช่ คุณสามารถรับ Aspose.Cells รุ่นทดลองใช้งานฟรีได้จาก [เว็บไซต์](https://releases-aspose.com/).
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร  
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

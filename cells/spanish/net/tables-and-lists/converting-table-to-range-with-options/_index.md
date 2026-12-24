@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir tabla en rango con opciones
 
 ## Introducción
@@ -86,11 +80,3 @@ Si bien puedes descargar una versión de prueba gratuita para probar sus funcion
 ¡Por supuesto! Gracias a la amplia documentación y a los numerosos ejemplos, los principiantes pueden familiarizarse rápidamente con la biblioteca.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede encontrar una gran cantidad de conocimientos, hacer preguntas e interactuar con la comunidad en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

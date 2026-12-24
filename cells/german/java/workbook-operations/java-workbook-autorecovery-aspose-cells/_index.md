@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatische Wiederherstellung von Java-Arbeitsmappen: Verwalten von Excel-Dateien mit Aspose.Cells
 
 **Einführung**
@@ -180,11 +173,3 @@ Bereit, die Kontrolle über Ihre Excel-Dateien zu übernehmen? Versuchen Sie, di
 - **Kostenlose Testversion**: Starten Sie mit einer 30-tägigen Testversion mit vollem Funktionsumfang über [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz**: Besorgen Sie sich ein Exemplar zur Evaluierung [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Beteiligen Sie sich an der Diskussion und suchen Sie Hilfe im [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Converter Pasta de Trabalho do Excel para CSV – Guia Completo de C#
 url: /pt/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Pasta de Trabalho Excel para CSV – Guia Completo em C#
 
 Já se perguntou como **converter pasta de trabalho Excel para CSV** sem perder a precisão que você precisa? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo ao tentar *escrever dados do Excel em um arquivo CSV* e acabam com números corrompidos ou delimitadores quebrados.
@@ -238,8 +234,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Converter Excel para CSV usando Aspose.Cells .NET: Um Guia Completo](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Como Converter Arquivos Excel para MHTML Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Como Converter Planilhas Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 13
 url: /net/workbook-settings/implement-cell-formula-local-similar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Cell Formula Local Similar to Range Formula Local
 
 ## Introduction
@@ -89,12 +83,3 @@ Yes, you can reset the function names by either removing the custom `Globalizati
 No, the `GlobalizationSettings` class is designed to override the behavior of built-in Excel functions, not to create custom functions. If you need to create custom functions, you can use the `UserDefinedFunction` class in Aspose.Cells.
 ### Is this feature available in all versions of Aspose.Cells for .NET?
 Yes, the `GlobalizationSettings` class and the ability to customize function names is available in all versions of Aspose.Cells for .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

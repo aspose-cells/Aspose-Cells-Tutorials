@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกแผนภูมิ Excel ไปยัง SVG โดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การนำเสนอข้อมูลในรูปแบบภาพสามารถช่วยเพิ่มความเข้าใจและกระบวนการตัดสินใจได้อย่างมาก อย่างไรก็ตาม การส่งออกข้อมูลภาพเหล่านี้จาก Excel เป็นรูปแบบที่เป็นมิตรกับเว็บมากขึ้น เช่น SVG (Scalable Vector Graphics) มักประสบปัญหาเนื่องจากปัญหาความเข้ากันได้และความจำเป็นในการรักษาคุณภาพในขนาดต่างๆ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อส่งออกแผนภูมิ Excel เป็นไฟล์ SVG ได้อย่างราบรื่น
@@ -125,11 +118,3 @@ Console.WriteLine("ExportChartToSvgWithViewBox executed successfully.");
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

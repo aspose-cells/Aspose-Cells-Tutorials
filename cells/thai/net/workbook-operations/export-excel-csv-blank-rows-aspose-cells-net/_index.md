@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกไฟล์ Excel เป็น CSV พร้อมตัวคั่นแถวว่างโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -133,12 +126,3 @@ wb.Save(System.IO.Path.Combine(outputDir, "output.csv"), options);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 อย่าลังเลที่จะเจาะลึกทรัพยากรที่จัดเตรียมไว้และสำรวจความสามารถมากมายของ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

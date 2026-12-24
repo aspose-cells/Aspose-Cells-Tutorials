@@ -53,10 +53,6 @@ title: C# का उपयोग करके Excel में डुप्लि
 url: /hi/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Excel में डुप्लिकेटेड डिटेल शीट्स बनाएं
 
 यदि आपको एक Excel वर्कबुक में **डुप्लिकेटेड डिटेल शीट्स** बनानी हैं, तो यह गाइड पूरी प्रक्रिया को चरण‑दर‑चरण दिखाता है। आप देखेंगे कि **मास्टर‑डिटेल डेटा सेट** से कई वर्कशीट्स कैसे जेनरेट करें और टेबल्स से सीधे एक पॉलिश्ड Excel रिपोर्ट कैसे बनाएं।
@@ -305,7 +301,6 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -313,8 +308,3 @@ namespace ExcelDetailSheetsDemo
 - [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

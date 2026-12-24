@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Çalışma Sayfalarını SVG'ye Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -171,12 +164,3 @@ Daha fazla bilgi için:
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzla, Aspose.Cells for .NET kullanarak Excel çalışma sayfalarını SVG'ye dönüştürmeye başlamak için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

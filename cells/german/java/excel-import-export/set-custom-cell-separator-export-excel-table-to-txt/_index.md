@@ -37,10 +37,6 @@ title: Benutzerdefiniertes Zellen‑Trennzeichen festlegen – Excel‑Tabelle n
 url: /de/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierten Zelltrenner festlegen – Excel‑Tabelle nach TXT exportieren
 
 Der benutzerdefinierte Zelltrenner ist das geheime Gewürz, das Sie benötigen, wenn Sie einen übersichtlichen Text‑Dump aus einem Excel‑Blatt erhalten wollen. Haben Sie sich schon einmal gefragt, wie man **excel table to txt exportiert**, ohne am Ende ein Durcheinander aus Kommas und Zeilenumbrüchen zu erhalten? In diesem Tutorial führen wir Sie Schritt für Schritt durch den gesamten Prozess mit Aspose.Cells für Java – vom Laden einer Arbeitsmappe bis zum **save worksheet as txt file** mit einem von Ihnen gewählten Trennzeichen.
@@ -175,8 +171,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

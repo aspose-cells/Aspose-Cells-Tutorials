@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा विश्लेषण एक्सेल पिवट
-
 
 ## Java के लिए Aspose.Cells का परिचय
 
@@ -118,11 +111,3 @@ pivotTable.getField(1).setDisplayAutomaticSubtotals(false); // स्वचा�
 ### क्या Java के लिए Aspose.Cells हेतु कोई लाइसेंसिंग आवश्यकताएं हैं?
 
 हां, Aspose.Cells for Java एक व्यावसायिक लाइब्रेरी है, और आपको इसे अपने प्रोजेक्ट में उपयोग करने के लिए वैध लाइसेंस की आवश्यकता होगी। लाइसेंसिंग विवरण और मूल्य निर्धारण जानकारी के लिए Aspose वेबसाइट पर जाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

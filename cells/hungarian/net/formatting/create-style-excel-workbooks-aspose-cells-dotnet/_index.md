@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek létrehozása és formázása az Aspose.Cells for .NET használatával (2023-as útmutató)
 
 ## Bevezetés
@@ -215,11 +208,3 @@ A5: A [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) átfogó k
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/net/)
 - **Vásárlás**Vásároljon licencet vagy szerezzen be próbaverziót a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Kezdje ingyenes próbaverzióval itt: [Aspose letöltések](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

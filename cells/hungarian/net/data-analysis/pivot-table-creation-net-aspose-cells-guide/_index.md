@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblák létrehozása .NET-ben az Aspose.Cells használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -173,12 +166,3 @@ További információkért és támogatásért:
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9) 
 
 Használd ki ezeket az erőforrásokat az Aspose.Cells megértésének elmélyítéséhez és az alkalmazásaid fejlesztéséhez. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

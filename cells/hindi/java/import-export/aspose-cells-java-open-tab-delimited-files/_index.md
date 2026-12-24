@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # टैब-डिलीमिटेड फ़ाइलों के लिए Aspose.Cells Java में महारत हासिल करना
 
 ## परिचय
@@ -134,11 +127,3 @@ Aspose.Cells एक वाणिज्यिक उत्पाद है, ल�
 - **मुफ्त परीक्षण:** उनके पास उपलब्ध निःशुल्क परीक्षण के साथ सुविधाओं को आज़माएं [रिलीज़ पेज](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस के लिए आवेदन करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** प्रश्नों के लिए कृपया यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

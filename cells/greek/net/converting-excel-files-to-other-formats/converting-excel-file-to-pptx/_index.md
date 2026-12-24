@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου Excel σε PPTX μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -107,11 +101,3 @@ Console.WriteLine("ConvertExcelFileToPptx executed successfully.");
 
 ### Είναι δυνατόν να αυτοματοποιήσω τη μετατροπή για πολλά αρχεία;
 Ναι, μπορείτε να αυτοματοποιήσετε αυτήν τη διαδικασία περιηγούμενοι σε μια λίστα αρχείων Excel και μετατρέποντάς τα σε PPTX χρησιμοποιώντας τα ίδια βήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare e personalizzare cartelle di lavoro di Excel utilizzando Aspose.Cells Java: una guida passo passo
 
 ## Introduzione
@@ -184,12 +177,3 @@ Pronti a iniziare l'implementazione? Richiedete subito una prova gratuita o una 
 - **Prova gratuita**: [Inizia la tua prova gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

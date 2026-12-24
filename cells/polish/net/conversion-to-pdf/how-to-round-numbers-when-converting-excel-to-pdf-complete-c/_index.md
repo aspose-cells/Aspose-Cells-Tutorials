@@ -66,10 +66,6 @@ title: Jak zaokrąglać liczby przy konwertowaniu Excela do PDF – Kompletny pr
 url: /pl/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaokrąglać liczby przy konwersji Excel do PDF – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak zaokrąglać liczby** przy konwersji skoroszytu Excel do PDF? Nie jesteś jedyny — programiści często muszą utrzymać dane finansowe w porządku lub dane naukowe czytelne, a domyślna konwersja może pozostawić Cię z masą nieporęcznych miejsc po przecinku.  
@@ -255,8 +251,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak konwertować Excel do PDF/A przy użyciu Aspose.Cells dla .NET (Kompletny przewodnik)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

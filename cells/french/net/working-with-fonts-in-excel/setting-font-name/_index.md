@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du nom de la police dans Excel
 
 ## Introduction
@@ -124,11 +118,3 @@ Aspose.Cells est un produit commercial, mais vous pouvez commencer avec un [essa
 Absolument ! Vous pouvez itérer `workbook.Worksheets` pour accéder et modifier plusieurs feuilles de calcul dans le même classeur.
 ### Où puis-je trouver de l’aide si je rencontre des problèmes ?  
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide concernant toute question ou tout problème que vous rencontrez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Ulang data di Excel – Isi template dengan SmartMarker
 url: /id/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengulang data di excel – Mengisi templat dengan SmartMarker
 
 Pernah membutuhkan untuk **mengulang data di Excel** tetapi tidak yakin bagaimana menghindari penyalinan‑tempel manual? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda memiliki daftar item yang harus berkembang menjadi baris secara otomatis, dan melakukannya secara manual adalah resep untuk kesalahan.
@@ -209,8 +205,3 @@ class Program
 ## Kesimpulan
 
 Anda kini tahu cara **mengulang data di excel** secara efisien dengan memanfaatkan SmartMarkerProcessor. Dengan mendefinisikan objek data sederhana, memuat workbook templat, dan memanggil `Process`, Anda dapat **mengisi templat excel**, **mengulang baris di excel**, dan secara umum **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

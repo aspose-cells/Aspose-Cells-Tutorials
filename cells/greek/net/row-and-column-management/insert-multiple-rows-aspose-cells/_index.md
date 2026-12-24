@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πολλαπλών γραμμών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ fstream.Close();
 Μπορείτε να αγοράσετε μια άδεια χρήσης από το [Σελίδα αγοράς](https://purchase.aspose.com/buy) ή να ζητήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και υποστήριξη;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/) και κάντε ερωτήσεις στο φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

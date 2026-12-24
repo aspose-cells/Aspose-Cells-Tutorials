@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 删除 Excel 中的空白列
 
 在当今数据驱动的环境中，高效管理电子表格对企业和开发人员都至关重要。通过删除不必要的空白列来清理数据可以显著增强您的 Excel 文件组织。本指南将向您展示如何使用 Aspose.Cells 和 Java 无缝地消除这些未使用的空间。
@@ -161,12 +154,3 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 - **购买和许可：** 详细了解购买选项，请访问 [Aspose 购买](https://purchase.aspose.com/buy) 或从 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **免费试用：** 从免费试用开始测试 [发布页面](https://releases.aspose.com/cells/java/)
 - **支持：** 参与社区支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

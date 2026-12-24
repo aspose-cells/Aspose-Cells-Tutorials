@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása HTML-lé Java-ban az Aspose.Cells használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -158,11 +151,3 @@ További információkért és forrásokért tekintse meg az alábbi linkeket:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel-HTML konverziók egyszerűsítésének útját még ma az Aspose.Cells for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

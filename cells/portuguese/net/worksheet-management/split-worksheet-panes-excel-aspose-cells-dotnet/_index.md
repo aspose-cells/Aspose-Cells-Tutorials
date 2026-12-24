@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como dividir painéis de planilha no Excel usando Aspose.Cells .NET
 
 **Aprimore sua análise de dados dividindo painéis de planilhas com Aspose.Cells para .NET**
@@ -181,11 +174,3 @@ Otimize o desempenho limitando o número de divisões e usando estruturas de dad
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para .NET e revolucione a maneira como você lida com dados do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

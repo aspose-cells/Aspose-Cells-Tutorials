@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie die Spaltenansichtsbreite in Pixeln mit Aspose.Cells für .NET fest
 
 ## Einführung
@@ -85,11 +79,3 @@ Ja! Aspose.Cells ist für die effiziente Verarbeitung großer Excel-Dateien bei 
 Absolut! Sie können eine kostenlose Testversion von Aspose.Cells erhalten [Hier](https://releases.aspose.com/).
 ### Wo finde ich Hilfe oder Unterstützung?
 Für Unterstützung besuchen Sie das Aspose-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

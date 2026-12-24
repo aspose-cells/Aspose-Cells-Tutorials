@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sablonok és jelentéskészítés
 
 ## Bevezetés
@@ -77,11 +71,3 @@ Pelajari cara mengekspor data ke file Excel menggunakan templat C# dengan Aspose
 
 ### [Cara mengisi template Excel dan menghasilkan beberapa lembar dengan Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Pelajari cara mengisi template Excel dan secara otomatis membuat beberapa lembar kerja menggunakan Aspose.Cells dengan C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Tabelas Dinâmicas em Java com Aspose.Cells
 
 ## Introdução
@@ -218,11 +211,3 @@ R: Carregue apenas planilhas necessárias ou use APIs de streaming para processa
 
 **P: Quais são algumas armadilhas comuns ao configurar tabelas dinâmicas em Java usando Aspose.Cells?
 UM:** Certifique-se de que os índices e posições corretos estejam definidos para evitar erros de cálculo. Sempre teste suas configurações com dados de amostra antes de aplicá-los às pastas de trabalho de produção.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET で複数の行を挿入する
 
 ## 導入
@@ -86,11 +80,3 @@ Aspose.Cellsは商用製品ですが、試用版で無料で試すことがで�
 ライセンスは以下から購入できます。 [購入ページ](https://purchase.aspose.com/buy) または一時ライセンスを申請する [ここ](https://purchase。aspose.com/temporary-license/).
 ### さらに詳しい情報やサポートはどこで入手できますか?
 詳細なドキュメントは以下をご覧ください [ここ](https://reference.aspose.com/cells/net/) サポートフォーラムで質問する [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: जावा में एक्सेल फ़ाइल बनाएं
 url: /hi/java/workbook-operations/java-create-excel-file-add-custom-property-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java एक्सेल फ़ाइल बनाएं, कस्टम प्रॉपर्टी जोड़ें और XLSB के रूप में सहेजें
 
 यदि आपको अतिरिक्त मेटाडेटा वाले **java create excel file** की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक बताता है। Aspose.Cells for Java का उपयोग करके आप एक वर्कशीट में कस्टम प्रॉपर्टी जोड़ सकते हैं और फिर **save workbook as xlsb** केवल तीन सरल चरणों में कर सकते हैं।
@@ -221,8 +217,3 @@ if (!projectId.equals(expectedId)) {
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

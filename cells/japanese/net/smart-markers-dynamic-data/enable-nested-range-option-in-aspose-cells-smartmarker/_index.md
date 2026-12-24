@@ -29,10 +29,6 @@ title: Aspose.Cells SmartMarker のネストされた範囲オプションを有
 url: /ja/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells SmartMarker でネストされた範囲オプションを有効にする
 
 Aspose.Cells SmartMarkerProcessor で **ネストされた範囲オプションを有効にする** 方法を考えたことがありますか？この機能を有効にすると、注文や明細行のような階層データを問題なく扱えるようになります。  
@@ -243,8 +239,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Smart Markers でネストされたオブジェクトを処理する Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Aspose.Cells for Java を使用したネストされたデータで Excel を埋める：包括的ガイド](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Excel のネストされたデータを埋める Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

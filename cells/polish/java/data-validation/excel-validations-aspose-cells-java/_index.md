@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie walidacji danych w programie Excel w języku Java z Aspose.Cells
 ## Wstęp
 Zapewnienie integralności danych jest kluczowe podczas zarządzania złożonymi zestawami danych w programie Excel. Nieprawidłowe lub niespójne wpisy mogą prowadzić do błędów w analizie i podejmowaniu decyzji. Aspose.Cells for Java to potężna biblioteka, która umożliwia automatyzację zadań programu Excel bezpośrednio z aplikacji Java. Ten samouczek przeprowadzi Cię przez proces używania Aspose.Cells do ładowania skoroszytów, uzyskiwania dostępu do arkuszy, zarządzania regułami walidacji, definiowania obszarów komórek do walidacji i zapisywania zmian — wszystko z łatwością.
@@ -147,12 +140,3 @@ Nauczyłeś się, jak ładować skoroszyty programu Excel, uzyskiwać dostęp do
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 Ten przewodnik pomoże Ci wdrożyć walidacje Excela przy użyciu Aspose.Cells w aplikacjach Java. W przypadku dalszych pytań zapoznaj się z FAQ lub skontaktuj się ze społecznością wsparcia Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

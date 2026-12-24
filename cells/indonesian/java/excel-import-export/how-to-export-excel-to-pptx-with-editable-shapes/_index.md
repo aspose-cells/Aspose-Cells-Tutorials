@@ -73,10 +73,6 @@ title: Cara mengekspor Excel ke PPTX dengan bentuk yang dapat diedit
 url: /id/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor Excel ke PPTX dengan bentuk yang dapat diedit
 
 Jika Anda perlu **how to export Excel** file ke PowerPoint sambil mempertahankan kotak teks dan bentuk yang dapat diedit, panduan ini akan memandu Anda melalui proses lengkap. Anda juga akan belajar cara **set print area** untuk slide yang terfokus dan cara **convert Excel chart** objek sehingga tetap sepenuhnya dapat diedit setelah ekspor.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menetapkan print area excel dan mengekspor ke PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Konversi Excel ke PowerPoint dan set print area](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Set Print Area di Excel dan Ekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

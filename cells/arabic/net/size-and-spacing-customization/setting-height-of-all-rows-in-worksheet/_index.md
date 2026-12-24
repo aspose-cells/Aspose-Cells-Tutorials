@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين ارتفاع الصف في ورقة العمل باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -85,11 +79,3 @@ Aspose.Cells هي مكتبة قوية لمعالجة ملفات Excel في تط�
 بالتأكيد! يمكنك حساب الارتفاع بناءً على محتوى الخلايا، ثم ضبطه باستخدام حلقة لضبط كل صف حسب الحاجة.
 ### أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك العثور على وثائق موسعة [هنا](https://reference.aspose.com/cells/net/) لمساعدتك في التعامل مع Excel بشكل أكبر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

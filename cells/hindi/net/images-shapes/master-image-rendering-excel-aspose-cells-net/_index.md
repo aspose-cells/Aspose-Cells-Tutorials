@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में मास्टर इमेज रेंडरिंग
 
 ## .NET के लिए Aspose.Cells का उपयोग करके पिक्सेल प्रारूप कैसे सेट करें और छवियों को रेंडर करें
@@ -161,12 +154,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी विशिष्ट आवश्यकताओं के अनुरूप कोड और कॉन्फ़िगरेशन के साथ प्रयोग करने के लिए स्वतंत्र महसूस करें, और यदि आपको कोई समस्या आती है तो Aspose फ़ोरम पर पहुँचने में संकोच न करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

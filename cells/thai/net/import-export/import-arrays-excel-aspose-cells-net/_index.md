@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการนำเข้าอาร์เรย์ไปยัง Excel โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 คุณเบื่อกับการป้อนข้อมูลลงในสเปรดชีต Excel ด้วยตนเองหรือไม่ การทำให้การทำงานนี้เป็นอัตโนมัติจะช่วยประหยัดเวลาและลดข้อผิดพลาดได้ คู่มือนี้จะแสดงวิธีใช้ Aspose.Cells สำหรับ .NET เพื่อนำเข้าอาร์เรย์ลงในไฟล์ Excel โดยตรง
@@ -180,12 +173,3 @@ workbook.Save(dataDir + "DataImport.out.xls");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วที่จะใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

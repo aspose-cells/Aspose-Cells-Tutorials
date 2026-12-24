@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppnar fil med endast data
 
 ## Introduktion
@@ -83,11 +77,3 @@ Aspose.Cells är en kommersiell produkt, men du kan prova den med en gratisversi
 Du hittar fler exempel och handledningar i Aspose.Cells-dokumentationen.
 ### Hur får jag support för Aspose.Cells?
 För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) för att få hjälp från samhället eller supportkanalerna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

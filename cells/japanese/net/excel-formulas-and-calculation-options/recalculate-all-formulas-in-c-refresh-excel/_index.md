@@ -20,10 +20,6 @@ title: C#で全ての数式を再計算 – Excelをリフレッシュ
 url: /ja/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で全ての数式を再計算 – Excel をリフレッシュ
 
 Excel ワークブックを手動で開かずに **全ての数式を再計算** したいことはありませんか？ あなただけではありません。開発者はコードから動的配列やその他の計算を最新の状態に保つ方法を常に必要としています。このチュートリアルでは、Excel ファイルを読み込み、全数式のリフレッシュを強制し、再度保存または開くまでの手順を詳しく解説します。
@@ -242,8 +238,3 @@ A1 after recalculation: 12345
 <img src="placeholder.png" alt="Recalculate all formulas in Excel workbook using C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

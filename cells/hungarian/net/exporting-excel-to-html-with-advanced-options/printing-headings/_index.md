@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címsorok programozott nyomtatása Excelben
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Bár az Aspose.Cells ingyenes próbaverzióval is használható, hosszú távú 
 Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/cells/9) minden kérdésére és hibaelhárítási igényére.
 ### Használható az Aspose.Cells más programozási nyelvekkel?  
 Igen, az Aspose.Cells rendelkezik Java, Python és más nyelvekhez készült verziókkal, így sokoldalú fejlesztést tesz lehetővé a platformok között.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

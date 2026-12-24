@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スプレッドシートのタブを表示
 
 ## 導入
@@ -101,11 +95,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells の無料トライアルはありますか?
 はい、ダウンロードできます [無料トライアルはこちら](https://releases.aspose.com/) 購入前に Aspose.Cells の全機能をご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

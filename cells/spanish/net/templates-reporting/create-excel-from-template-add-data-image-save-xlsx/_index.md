@@ -31,10 +31,6 @@ title: Crear Excel a partir de una plantilla – Añadir datos, imagen, guardar 
 url: /es/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel a partir de una plantilla – Guía completa en C#
 
 ¿Necesitas **crear Excel a partir de una plantilla** en C#? No estás solo—muchos desarrolladores se encuentran con este mismo obstáculo al automatizar informes, facturas o paneles. En este tutorial recorreremos una solución práctica, de extremo a extremo, que te muestra cómo cargar una plantilla, **agregar datos a Excel**, insertar una **imagen en Excel**, y finalmente **guardar el libro como XLSX** para que puedas enviar el archivo a los usuarios o a sistemas posteriores.
@@ -98,15 +94,8 @@ Una plantilla permite a los diseñadores trabajar en la interfaz de Excel, aplic
 
 Con el libro en memoria, el siguiente paso lógico es **agregar datos a Excel**. Imagina que tienes una lista de cifras de ventas que deseas colocar en una tabla que comienza en la celda `A2`. Aquí tienes una forma concisa de hacerlo:
 
-
-
 ## Tutoriales relacionados
 
 - [Cómo insertar imágenes en Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Crear libro de Excel con gráficos usando Aspose.Cells .NET | Guía paso a paso](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

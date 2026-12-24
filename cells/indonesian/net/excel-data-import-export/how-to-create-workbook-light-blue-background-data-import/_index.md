@@ -23,10 +23,6 @@ title: Cara Membuat Workbook – Latar Belakang Biru Muda, Impor Data
 url: /id/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook – Latar Belakang Biru Muda, Impor Data
 
 Pernah bertanya‑tanya **how to create workbook** di C# yang terlihat sedikit lebih cantik langsung dari awal? Mungkin Anda telah mengambil `DataTable` dari basis data dan bosan dengan sel putih default yang membosankan. Dalam tutorial ini kami akan menjelaskan cara membuat workbook baru, menambahkan latar belakang biru‑muda pada sebuah kolom, dan mengimpor data dengan header—semua sambil menggunakan gaya default yang disediakan Excel.
@@ -192,8 +188,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Contoh Lengkap yang Berfungsi (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

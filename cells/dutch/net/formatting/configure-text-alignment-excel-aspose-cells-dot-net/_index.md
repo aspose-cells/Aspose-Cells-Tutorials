@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekstuitlijning instellen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -165,11 +158,3 @@ A: Ontdek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor
 - **Ondersteuningsforum:** [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Nu u beschikt over kennis over tekstuitlijning in Excel met behulp van Aspose.Cells voor .NET, kunt u deze vaardigheden toepassen op uw projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

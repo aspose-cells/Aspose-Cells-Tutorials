@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cập nhật ngày lưu giữ lịch sử nhật ký sửa đổi trong sổ làm việc được chia sẻ bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách qu�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để quản lý nhật ký sửa đổi trong sổ làm việc được chia sẻ hiệu quả bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

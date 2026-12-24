@@ -53,10 +53,6 @@ title: ExcelをHTMLとして保存 – 書式付きでExcelをエクスポート
 url: /ja/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML として保存 – フォーマット付き Excel エクスポートの完全ガイド
 
 Ever wondered how to **save Excel as HTML** without losing the colors, borders, or number formats? You're not the only one. In many reporting scenarios you need a web‑ready view of a workbook, and the quickest way is to export the file directly to HTML.  
@@ -294,8 +290,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for Java を使用して罫線スタイルを保持しながら Excel を HTML にエクスポートする](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Aspose.Cells .NET を使用して HTML を Excel に変換する包括的ガイド](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

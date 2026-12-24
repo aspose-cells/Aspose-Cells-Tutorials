@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA makrók és felhasználói űrlapok másolása az Aspose.Cells .NET használatával
 
 mai adatvezérelt világban az Excelben a VBA-makrók használatával automatizált feladatok jelentősen növelhetik a termelékenységet. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells .NET használatán, amellyel könnyedén másolhat VBA-makrókat és felhasználói űrlapokat Excel-fájlok között.
@@ -201,11 +194,3 @@ Készen állsz arra, hogy Excel-projektjeidet a következő szintre emeld? Prób
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

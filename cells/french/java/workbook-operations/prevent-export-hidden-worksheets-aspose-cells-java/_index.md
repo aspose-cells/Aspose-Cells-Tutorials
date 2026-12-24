@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment empêcher l'exportation de feuilles de calcul masquées avec Aspose.Cells Java
 
 Dans un monde où les données sont omniprésentes, gérer efficacement les fichiers Excel par programmation est crucial pour les entreprises et les développeurs. Ce tutoriel vous guide dans l'utilisation d'Aspose.Cells pour Java afin d'empêcher l'exportation de feuilles de calcul masquées depuis un fichier Excel et de garantir des résultats impeccables.
@@ -177,11 +170,3 @@ A5 : Absolument. Aspose.Cells gère et exporte efficacement des feuilles conten
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/java/).
 - **Télécharger**: Obtenez la dernière version d'Aspose.Cells à partir de [Communiqués](https://releases.aspose.com/cells/java/).
 - **Achat**:Pour un accès complet, pensez à acheter une licence via [Achat Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

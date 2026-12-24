@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание динамических отчетов Excel с помощью интеллектуальных маркеров и диаграмм с использованием Aspose.Cells для .NET
 
 ## Введение
@@ -183,11 +176,3 @@ A3: Проблемы включают потребление памяти и н�
 - **Поддерживать**: Если у вас есть вопросы, посетите [Форум Aspose](https://forum.aspose.com/c/cells/9).
 
 Теперь, когда вы вооружены этими знаниями, реализуйте эти функции в своих проектах, чтобы оптимизировать отчетность по данным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

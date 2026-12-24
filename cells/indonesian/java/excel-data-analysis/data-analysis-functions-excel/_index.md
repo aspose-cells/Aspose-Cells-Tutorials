@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fungsi Analisis Data Excel
-
 
 ## Pengenalan Fungsi Analisis Data di Excel menggunakan Aspose.Cells untuk Java
 
@@ -115,11 +108,3 @@ Anda dapat menyesuaikan tampilan tabel pivot dengan memodifikasi berbagai proper
 ### Di mana saya dapat menemukan contoh dan sumber daya yang lebih maju?
 
 Untuk contoh, tutorial, dan sumber daya yang lebih canggih tentang Aspose.Cells untuk Java, silakan kunjungi [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)Anda akan menemukan banyak informasi untuk membantu Anda menguasai analisis data Excel dengan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में स्क्रॉल बार जोड़ें
 
 ## परिचय
@@ -147,11 +141,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 Aspose.Cells मुख्यतः .NET भाषाओं का समर्थन करता है, जिसमें C# और VB.NET शामिल हैं।
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कहां से प्राप्त कर सकता हूं?
 आप यहां पर सहायता ले सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) आपके किसी भी प्रश्न या चिंता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

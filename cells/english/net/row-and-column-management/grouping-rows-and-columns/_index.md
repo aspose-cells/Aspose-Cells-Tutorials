@@ -7,12 +7,6 @@ weight: 12
 url: /net/row-and-column-management/grouping-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Group Rows and Columns in Excel with Aspose.Cells
 
 ## Introduction
@@ -106,12 +100,3 @@ Absolutely. Call the `GroupRows` or `GroupColumns` method on each range you want
 Yes, while a trial version is available, you’ll need a license to unlock full functionality. You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Can I group rows and columns with conditional logic?  
 Yes! You can create conditional grouping by incorporating logic into your code before grouping, depending on the data in each row or column.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

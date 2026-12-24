@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de datos mediante la función de matriz en Excel
 
 ## Introducción
@@ -120,11 +114,3 @@ Sí, las alternativas incluyen EPPlus y NPOI, pero Aspose.Cells es conocido por 
 Puede obtener ayuda en el foro de Aspose [aquí](https://forum.aspose.com/c/cells/9) Para cualquier solución de problemas o consultas específicas.
 ### ¿Dónde puedo encontrar documentación detallada?
 La documentación detallada está disponible [aquí](https://reference.aspose.com/cells/net/) para todas las características y funcionalidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

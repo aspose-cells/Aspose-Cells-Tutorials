@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 데이터 분석을 위한 통합 문서 생성 및 피벗 테이블 통합 마스터링
 
 기존 Excel 파일에서 통합 문서를 만들고 Average 및 DistinctCount와 같은 강력한 통합 함수를 적용하여 Aspose.Cells .NET의 잠재력을 최대한 활용해 보세요. 이 포괄적인 가이드는 각 단계를 안내하여 .NET 환경에서 데이터 조작 능력을 향상시켜 줍니다.
@@ -196,11 +189,3 @@ Excel 자동화를 한 단계 더 발전시킬 준비가 되셨나요? 이 솔�
 - **다운로드:** [Aspose.Cells 출시](https://releases.aspose.com/cells/net/)
 - **라이센스 구매:** [Aspose.Cells 구매](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스:** [Aspose 무료 체험판](https://releases.aspose.com/cells/net/), [임시 면허](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

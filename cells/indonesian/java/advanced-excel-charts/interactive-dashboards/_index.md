@@ -50,12 +50,6 @@ url: /id/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dasbor interaktif Excel dengan tombol
 
 Dalam dunia keputusan berbasis data yang bergerak cepat, **membuat dasbor interaktif Excel** memungkinkan Anda mengubah lembar kerja statis menjadi pusat pelaporan swalayan. Dengan menambahkan tombol ke lembar, Anda memberi pengguna akhir kontrol klik‑untuk‑jalankan yang secara instan menyegarkan diagram atau menjalankan logika Java khusus—semua tanpa meninggalkan Excel. Tutorial langkah‑demi‑langkah ini menunjukkan cara menyiapkan workbook kosong, mengimpor data, membuat diagram kolom, menempelkan tombol penyegaran diagram, dan akhirnya mengekspor dasbor ke PDF menggunakan Aspose.Cells for Java.
@@ -204,11 +198,3 @@ Anda kini telah mempelajari cara **menambahkan tombol ke Excel**, membuat diagra
 - [Buat Workbook Excel dengan Tombol menggunakan Aspose.Cells for Java: Panduan Komprehensif](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Buat Diagram Interaktif di Excel dengan Kotak Centang Menggunakan Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Buat Diagram Excel Dinamis dengan Aspose.Cells Java: Panduan Komprehensif untuk Pengembang](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

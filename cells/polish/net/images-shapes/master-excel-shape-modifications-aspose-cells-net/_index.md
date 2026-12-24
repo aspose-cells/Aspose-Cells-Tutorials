@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie modyfikacji kształtów w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -226,11 +219,3 @@ A5: Chociaż nie ma ścisłego limitu, wydajność może się różnić w przypa
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś usprawnianie modyfikacji kształtów w programie Excel dzięki Aspose.Cells dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: HTML में फ़ॉन्ट एम्बेड करें – Exc
 url: /hi/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड करें – Excel को HTML में बदलें और वर्कबुक सहेजें
 
 क्या आपको कभी **HTML में फ़ॉन्ट एम्बेड** करने की ज़रूरत पड़ी है जब आप *Excel को HTML में बदलते* हैं? शायद आप एक रिपोर्टिंग पोर्टल बना रहे हैं और डिफ़ॉल्ट वेब फ़ॉन्ट पर्याप्त नहीं हैं। अच्छी खबर यह है कि आपको साधारण, सामान्य लुक से समझौता नहीं करना पड़ेगा—Aspose.Cells आपको स्प्रेडशीट में उपयोग किए गए सटीक टाइपफ़ेस को सीधे जेनरेटेड HTML फ़ाइल में पैक करने देता है।
@@ -236,8 +232,3 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

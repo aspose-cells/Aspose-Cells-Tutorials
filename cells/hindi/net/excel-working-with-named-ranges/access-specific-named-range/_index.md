@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में विशिष्ट नामित श्रेणी तक पहुँचें
 
 ## परिचय
@@ -67,11 +61,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 हां, Aspose.Cells .xls, .xlsx, आदि सहित विभिन्न प्रारूपों का समर्थन करता है।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?  
 आप Aspose.Cells के लिए समर्थन यहाँ पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

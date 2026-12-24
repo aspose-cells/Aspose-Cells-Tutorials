@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 동적 Excel 보고서 만들기 및 PDF 책갈피 구성
 
 ## 소개
@@ -197,11 +190,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [라이센스 구매](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

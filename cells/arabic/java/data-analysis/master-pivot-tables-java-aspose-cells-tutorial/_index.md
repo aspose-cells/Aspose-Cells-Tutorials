@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المحورية في جافا باستخدام Aspose.Cells
 
 ## مقدمة
@@ -185,12 +178,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكتسب المهارات اللازمة لاستخدام Aspose.Cells لـ Java بفعالية في مهام معالجة البيانات. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

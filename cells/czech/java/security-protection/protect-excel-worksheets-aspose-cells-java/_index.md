@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak chránit pracovní listy aplikace Excel pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -198,11 +191,3 @@ V tomto tutoriálu jsme prozkoumali, jak lze Aspose.Cells pro Javu efektivně po
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/)
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

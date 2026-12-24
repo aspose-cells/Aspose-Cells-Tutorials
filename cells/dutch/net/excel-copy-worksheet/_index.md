@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Kopieer Werkblad
 
 ## Invoering
@@ -47,11 +41,3 @@ Aspose.Cells voor .NET biedt krachtige functionaliteit voor het bewerken van Exc
 | [Werkmap Kopiëren in C# – Tabel Exporteren naar Een Ander Werkblad](./copy-workbook-in-c-export-table-to-another-worksheet/) | Leer hoe u een tabel van een werkmap exporteert naar een ander werkblad met Aspose.Cells voor .NET in C#. |  
 | [Gedupliceerde detailbladen maken in Excel met C#](./create-duplicated-detail-sheets-in-excel-using-c/) | Leer hoe u met Aspose.Cells voor .NET detailbladen dupliceert in Excel via C#. |  
 | [Werkblad met draaitabel kopiëren in C# met Aspose.Cells](./copy-worksheet-with-pivot-in-c-using-aspose-cells/) | Leer hoe u een werkblad met een draaitabel kopieert in C# met Aspose.Cells. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

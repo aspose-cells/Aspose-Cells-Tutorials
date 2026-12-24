@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Validación dinámica de datos de listas de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -202,12 +195,3 @@ Para obtener más ayuda, únase a [Foro de la comunidad de Aspose](https://forum
 - **Compra**: [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Pruebe Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

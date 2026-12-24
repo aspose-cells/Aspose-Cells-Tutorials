@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 将 Excel 工作表转换为 XPS 格式
 
 ## 介绍
@@ -190,11 +183,3 @@ A5：参观 [Aspose 的临时许可证页面](https://purchase.aspose.com/tempor
 - **购买：** 直接通过购买许可证 [Aspose 购买页面](https://purchase.aspose.com/buy) 如果需要的话。
 - **免费试用：** 先免费试用一下，评估一下软件的功能 [Aspose 免费试用](https://releases。aspose.com/cells/java/).
 - **支持：** 加入讨论并寻求帮助 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มพื้นที่ตรวจสอบลงในเซลล์ใน Excel
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ Aspose นำเสนอไลบรารีสำหรับภาษาก�
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถขอความช่วยเหลือได้ผ่านช่องทางเหล่านี้ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

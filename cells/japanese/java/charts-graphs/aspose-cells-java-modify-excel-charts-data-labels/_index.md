@@ -62,12 +62,6 @@ url: /ja/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java を使用してチャート データ ラベルを変更し、Excel チャートを修正する方法
 
 ## はじめに
@@ -268,17 +262,8 @@ A: はい、Maven/Gradle 依存関係を追加し、ワークブック処理コ�
 **テスト環境:** Aspose.Cells 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Cells for Java を使用して Excel のチャート データ ラベルを自動リサイズする方法](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Aspose.Cells for Java を使用して Excel チャートにラベルを追加する方法](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Aspose.Cells Java で Excel チャート カスタマイズをマスターする完全ガイド](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

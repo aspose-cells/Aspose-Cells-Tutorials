@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel のテキスト ボックス操作をマスターする
 
 ## 導入
@@ -190,12 +183,3 @@ Excel自動化プロジェクトを強化するために、グラフ操作やピ
 
 ## リソース
 - **ドキュメント**詳細なガイドをご覧ください 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

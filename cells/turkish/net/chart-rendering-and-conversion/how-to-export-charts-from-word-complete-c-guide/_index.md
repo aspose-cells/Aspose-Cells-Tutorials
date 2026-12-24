@@ -24,10 +24,6 @@ title: Word'den Grafikleri Dışa Aktarma – Tam C# Rehberi
 url: /tr/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Grafikleri Dışa Aktarma – Tam C# Kılavuzu
 
 Word belgesinden **grafikleri nasıl dışa aktaracağınızı** hiç merak ettiniz mi ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici raporları otomatikleştirirken bu soruna takılıyor. Bu öğreticide, sadece **grafikleri nasıl dışa aktaracağınızı** göstermekle kalmayıp aynı zamanda dışa aktarılan dosyada **grafiklerin nasıl dahil edileceğini** de açıklayan pratik, uçtan uca bir çözüm üzerinden ilerleyeceğiz. Sonunda, sadece birkaç C# satırıyla Word'den grafikleri dışa aktarabileceksiniz.
@@ -158,8 +154,3 @@ Aspose.Words kullanarak bir Word belgesinden **grafikleri nasıl dışa aktaraca
 Sıradaki adım ne? Sadece seçili grafikleri çıkarmayı, web kullanımı için PNG'ye dönüştürmeyi ya da bir klasördeki Word dosyalarından geçerek grafiklerini toplu olarak dışa aktaran bir toplu işlem otomasyonu yapmayı deneyin. Bu uzantıların her biri, az önce öğrendiğiniz temel tekniğe dayanıyor.
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin ya da bu deseni kendi projelerinizde nasıl uyarladığınızı paylaşın. Kodlamanın tadını çıkarın ve grafiklerinizin her zaman mükemmel render edilmesini dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyayı Akış Üzerinden Açma
 
 ## giriiş
@@ -78,11 +72,3 @@ Destek ve topluluk yardımı bulabilirsiniz [Aspose Forum](https://forum.aspose.
 Kesinlikle! Şunu kontrol edebilirsiniz [ücretsiz deneme](https://releases.aspose.com/) İhtiyaçlarınızı karşılayıp karşılamadığını görmek için.
 ### Aspose.Cells'i nasıl satın alabilirim?
 Aspose.Cells'i doğrudan şu adresten satın alabilirsiniz: [satın alma bağlantısı](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブック内の国際マクロシートを検出する
 
 ## 導入
@@ -84,11 +78,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 Aspose.Cellsは、次のようなさまざまなExcel形式をサポートしています。 `.xls`、 `.xlsx`、 `.xlsm`、 `.csv`、などなど。
 ### Aspose.Cells のサポートはどこで受けられますか?
 Asposeフォーラムを通じてサポートにアクセスできます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

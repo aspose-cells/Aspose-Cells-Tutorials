@@ -46,10 +46,6 @@ title: Como incorporar fontes em HTML ao salvar uma pasta de trabalho
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar fontes em HTML ao salvar uma pasta de trabalho
 
 Se você precisa **como incorporar fontes em HTML** ao exportar uma planilha, este tutorial mostra uma solução completa, pronta‑para‑executar. Seja construindo um portal de relatórios ou uma visualização de análise do lado do cliente, incorporar fontes garante que o HTML renderizado tenha exatamente a mesma aparência da pasta de trabalho original, independentemente das fontes instaladas no visualizador.
@@ -290,8 +286,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como incorporar fontes em HTML – Guia completo em C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Como exportar Excel para HTML – Guia passo a passo](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Como incorporar fontes em PDF – Salvar pasta de trabalho como PDF em C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

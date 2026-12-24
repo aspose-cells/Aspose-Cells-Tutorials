@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zmiana źródła danych wykresu programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -175,11 +168,3 @@ Gotowy do zastosowania tego, czego się nauczyłeś? Wdrażaj te rozwiązania w 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby zwiększyć zrozumienie i zastosowanie Aspose.Cells w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

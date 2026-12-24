@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση γραφήματος γραμμών
 
 ## Εισαγωγή
@@ -166,11 +160,3 @@ Console.WriteLine("ModifyLineChart executed successfully.");
 
 ### Τι γίνεται αν αντιμετωπίσω κάποιο πρόβλημα κατά τη χρήση του Aspose.Cells;
 Φροντίστε να ζητήσετε βοήθεια στο φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

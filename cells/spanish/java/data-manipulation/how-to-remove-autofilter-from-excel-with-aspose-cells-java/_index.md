@@ -37,10 +37,6 @@ title: Cómo eliminar el autofiltro de Excel con Aspose.Cells Java
 url: /es/java/data-manipulation/how-to-remove-autofilter-from-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar el autofiltro de Excel con Aspose.Cells Java
 
 Si necesitas eliminar el autofiltro de Excel, esta guía muestra los pasos exactos que puedes seguir con Aspose.Cells for Java. Verás cómo borrar el autofiltro en el libro de trabajo, eliminar el filtro adjunto a una tabla de Excel y guardar el resultado sin perder datos.
@@ -214,8 +210,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Borrar UI de filtro en Excel con C# – Eliminar botón AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Implementar Autofiltro 'Ends With' en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [Implementar AutoFilter 'Begins With' en Excel usando Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

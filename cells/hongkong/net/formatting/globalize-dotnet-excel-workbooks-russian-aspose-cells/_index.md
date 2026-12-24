@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 將 .NET Excel 工作簿全球化為俄語
 
 ## 介紹
@@ -205,11 +198,3 @@ public class ApplyGlobalizationSettingsToWorkbook
 
 5. **如果我遇到 Aspose.Cells 問題，我可以在哪裡獲得支援？**
    訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 為社區和專業人士提供應對常見挑戰的支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

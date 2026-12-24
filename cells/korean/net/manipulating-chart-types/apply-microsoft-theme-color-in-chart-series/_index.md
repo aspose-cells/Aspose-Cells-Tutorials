@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 시리즈에 Microsoft 테마 색상 적용
 
 ## 소개
@@ -176,11 +170,3 @@ Aspose.Cells 문서를 탐색할 수 있습니다. [여기](https://reference.as
 
 ### 문제가 발생하면 지원을 받을 수 있나요?
 네! Aspose 포럼을 방문하실 수 있습니다. [여기](https://forum.aspose.com/c/cells/9) 커뮤니티 지원을 받고 질문에 대한 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

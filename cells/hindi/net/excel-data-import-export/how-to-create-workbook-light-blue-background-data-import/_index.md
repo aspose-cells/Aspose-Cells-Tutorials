@@ -24,10 +24,6 @@ title: वर्कबुक कैसे बनाएं – हल्का �
 url: /hi/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Workbook – Light Blue Background, Data Import
 
 क्या आपने कभी सोचा है **how to create workbook** C# में ऐसा बनाने के बारे में जो बॉक्स से बाहर निकलते ही थोड़ा अधिक आकर्षक दिखे? शायद आपने डेटाबेस से एक `DataTable` निकाला है और आप साधे, डिफ़ॉल्ट‑सफ़ेद सेल्स से थक चुके हैं। इस ट्यूटोरियल में हम एक नया वर्कबुक बनाना, किसी कॉलम में हल्का‑नीला बैकग्राउंड जोड़ना, और हेडर के साथ डेटा इम्पोर्ट करना—सब कुछ Excel द्वारा प्रदान किए गए डिफ़ॉल्ट स्टाइल का उपयोग करके—का चरण‑दर‑चरण विवरण देंगे।
@@ -193,8 +189,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Full Working Example (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

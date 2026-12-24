@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia katalogów i stylów kształtów w programie Excel z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -222,11 +215,3 @@ W tym samouczku zbadaliśmy, jak Java może być skutecznie zintegrowana z Aspos
 
 3. **Czy mogę dostosować styl myślnika poza wstępnie zdefiniowanymi opcjami w Aspose.Cells?**
    - Choć istnieją standardowe style, takie jak linia ciągła lub linia przerywana, dostosowania mogą wymagać dodatkowej logiki poza wbudowanymi metodami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

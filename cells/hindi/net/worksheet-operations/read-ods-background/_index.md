@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS पृष्ठभूमि छवि पढ़ें
 
 ## परिचय
@@ -98,11 +92,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 बिल्कुल! Aspose.Cells XLS, XLSX, CSV, आदि जैसे कई प्रारूपों का समर्थन करता है।
 ### अगर मैं फंस जाऊं तो मुझे सहायता कहां मिल सकती है?
 आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) समुदाय और डेवलपर्स से सहायता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

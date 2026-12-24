@@ -54,10 +54,6 @@ title: C# के साथ एक्सेल रिपोर्ट बनाए
 url: /hi/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Excel Report – Complete C# Tutorial
 
 क्या आपको कभी **generate Excel report** की जरूरत पड़ी है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई लाइन‑ऑफ़‑बिज़नेस ऐप्स में सबसे बड़ी समस्या यह है कि कच्चे ऑब्जेक्ट्स को एक सुंदर फ़ॉर्मेटेड स्प्रेडशीट में बदलना, जिसे नॉन‑टेक्निकल यूज़र एक क्लिक में खोल सके।  
@@ -328,8 +324,3 @@ detail.Cells["A1"].PutValue("Order Summary");
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

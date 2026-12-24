@@ -60,10 +60,6 @@ title: XLSX를 PPTX로 변환 – 편집 가능한 도형 내보내기 완전 �
 url: /ko/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX를 PPTX로 변환 – 편집 가능한 도형 내보내기 완전 가이드
 
 아름다운 차트와 다이어그램을 평면 이미지로 바꾸지 않고 **XLSX를 PPTX로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 수신자가 도형을 조정하고, 텍스트 상자의 크기를 변경하거나, 연결선을 수정할 수 있는 PowerPoint 파일이 필요할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose가 이 과정을 손쉽게 만들어 주며, 이번 튜토리얼에서는 **도형을 내보내는 방법**과 **변환 중 도형을 편집 가능하게 유지하는 방법**을 정확히 보여드립니다.
@@ -253,8 +249,3 @@ PPTX를 열어 도형을 편집하려고 하면 PowerPoint에서 새로 도형�
 - [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Aspose.Cells를 사용한 Java에서 SmartArt를 그룹 도형으로 변환하기: 종합 가이드](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [Aspose.Cells Java를 사용하여 Excel에 도형 추가 및 스타일링하는 방법](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Otomatik Filtreyi Yeniledikten Sonra Gizli Satır Endekslerini Alın
 
 ## giriiş
@@ -138,11 +132,3 @@ Aspose topluluğundan destek almak için şu yolu kullanabilirsiniz: [Aspose for
 
 ### Aspose.Cells'in dokümanlarını nerede bulabilirim?
 Tam dokümantasyon mevcuttur [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

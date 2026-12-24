@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler Efeito de Brilho de Forma no Excel
 
 ## Introdução
@@ -91,11 +85,3 @@ Documentação mais detalhada pode ser encontrada em [Página de referência do 
 Você pode buscar ajuda no fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/cells/9).
 ### Existe uma maneira de obter uma licença temporária para o Aspose.Cells?  
 Sim! Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Печать таблиц Excel с использованием Aspose.Cells.NET и SheetRender
 
 ## Введение
@@ -202,11 +195,3 @@ A2: Будет выдано исключение. Убедитесь, что и�
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Надеемся, это руководство будет вам полезно в вашем путешествии с Aspose.Cells for .NET. Приятного кодирования и печати!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

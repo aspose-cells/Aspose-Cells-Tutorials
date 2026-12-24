@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild als Textur in Form kacheln in Excel
 
 ## Einführung
@@ -92,11 +86,3 @@ Absolut! Sie können die Schritte wiederholen, um verschiedenen Formen in Ihrem 
 Sie können im Support-Forum von Aspose Hilfe zur Lösung eventuell auftretender Probleme oder Fragen suchen.
 ### Wo kann ich eine Lizenz für Aspose.Cells erwerben?
 Sie können eine Lizenz direkt von der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

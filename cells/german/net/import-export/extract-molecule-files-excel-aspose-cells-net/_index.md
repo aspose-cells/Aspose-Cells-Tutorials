@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie eingebettete Moleküldateien aus Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -171,12 +164,3 @@ Absolut! Aspose.Cells für .NET ist hochgradig kompatibel mit verschiedenen .NET
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dieser Leitfaden war hilfreich. Versuchen Sie, die Lösung zu implementieren und erkunden Sie weitere Möglichkeiten, Ihre Datenverarbeitung mit Aspose.Cells für .NET zu verbessern!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

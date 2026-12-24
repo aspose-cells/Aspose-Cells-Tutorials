@@ -34,10 +34,6 @@ title: Xuất các ô đã chọn sang CSV trong Java – hướng dẫn đầy 
 url: /vi/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất các ô đã chọn sang CSV trong Java – hướng dẫn đầy đủ
 
 Nếu bạn cần **export selected cells to CSV** từ một workbook Excel, hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Khi kết thúc, bạn sẽ có thể **export Excel range to CSV** với độ chính xác chữ số tùy chỉnh, giúp đầu ra sạch sẽ cho các quy trình xử lý tiếp theo.
@@ -199,8 +195,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

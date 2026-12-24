@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bestandsindelingen van versleutelde Excel-bestanden detecteren met Aspose.Cells voor .NET
 ## Invoering
 In de huidige datagedreven wereld is het veilig omgaan met versleutelde bestanden een veelvoorkomende uitdaging voor ontwikkelaars en IT-professionals. Of het nu gaat om het waarborgen van de vertrouwelijkheid van gevoelige informatie of het controleren van de compatibiliteit van de opmaak van een versleuteld document met andere software, deze taken kunnen complex zijn. Aspose.Cells voor .NET vereenvoudigt deze processen.
@@ -146,11 +139,3 @@ We hebben onderzocht hoe u de indeling van versleutelde Excel-bestanden kunt det
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

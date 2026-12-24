@@ -31,10 +31,6 @@ title: Come usare Excel per la stampa unione – Guida completa C#
 url: /it/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Excel per Mail Merge – Guida completa C#
 
 Ti sei mai chiesto **come usare Excel per mail merge** senza aprire Excel manualmente ogni volta? Non sei l'unico. In molti cruscotti aziendali dobbiamo spargere dati in un foglio di calcolo pre‑formattato, poi inviare il risultato a un cliente o a un sistema di reporting. La buona notizia? Con poche righe di C# puoi trasformare una cartella di lavoro vuota in un modello di mail‑merge completo e lasciare che il motore faccia il lavoro pesante.
@@ -257,8 +253,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

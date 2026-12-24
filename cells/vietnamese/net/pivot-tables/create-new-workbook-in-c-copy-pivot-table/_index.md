@@ -47,10 +47,6 @@ title: Tạo sổ làm việc mới trong C# – Sao chép bảng Pivot
 url: /vi/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Mới trong C# – Sao chép Pivot Table
 
 Bạn đã bao giờ cần **create new workbook** trong C# chỉ để di chuyển một phần dữ liệu bao gồm pivot table chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, bạn lấy một vài hàng, có thể một vài cột, và bạn mong muốn pivot vẫn giữ nguyên như trước—không có tham chiếu bị phá vỡ, không có công thức thiếu.
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

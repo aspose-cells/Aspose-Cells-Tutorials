@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come unire celle di Excel con Aspose.Cells .NET: guida per sviluppatori
 
 Excel è uno strumento indispensabile per la gestione e l'analisi dei dati. L'unione di celle può migliorare la presentazione dei dati, rendendoli più leggibili e organizzati. Questa guida illustra come unire celle in un foglio di lavoro Excel utilizzando Aspose.Cells per .NET, una potente libreria che semplifica l'utilizzo dei fogli di calcolo a livello di programmazione.
@@ -163,11 +156,3 @@ A: Aspose.Cells supporta vari formati tra cui XLSX, CSV, HTML, PDF, ecc. Fare ri
 - **Forum di supporto**: Partecipa alle discussioni e ricevi aiuto su [Forum di Aspose](https://forum.aspose.com/c/cells/9)
 
 Pronti a provarlo? Scaricate Aspose.Cells oggi stesso e iniziate a migliorare i vostri file Excel programmandoli!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

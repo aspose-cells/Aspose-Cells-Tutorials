@@ -75,10 +75,6 @@ url: /el/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγράμματα καταρράκτη
 
 ## Εισαγωγή στα διαγράμματα καταρράκτη χρησιμοποιώντας το Aspose.Cells για Java
@@ -171,14 +167,6 @@ A: Ναι. Αφού τροποποιήσετε τις τιμές των κελι
 **Δοκιμάστηκε με:** Aspose.Cells για Java (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -223,11 +211,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Προσαρμογή ετικετών δεδομένων διαγράμματος Excel χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Προσθήκη ετικετών δεδομένων σε διάγραμμα Excel με Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Πώς να δημιουργήσετε και να εξάγετε διαγράμματα σε Java χρησιμοποιώντας το Aspose.Cells: Πλήρης οδηγός](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

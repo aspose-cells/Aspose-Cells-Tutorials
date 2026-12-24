@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java для файлов ODS: полное руководство по операциям с рабочей книгой
 
 ## Введение
@@ -234,11 +227,3 @@ ImageIO.write(image, "png", new File(outDir + "/background.png"));
 ## Заключение
 
 Теперь вы освоили загрузку и обработку файлов ODS с помощью Aspose.Cells для Java. От доступа к рабочим листам до извлечения фоновых данных вы готовы улучшить свои приложения с помощью сложных возможностей обработки электронных таблиц.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

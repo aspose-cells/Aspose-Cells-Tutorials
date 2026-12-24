@@ -33,10 +33,6 @@ title: Aspose.Cells を使用して Excel から PowerPoint を作成する – 
 url: /ja/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PowerPoint を作成する – Aspose.Cells を使ったステップバイステップガイド
 
 Excel から **PowerPoint を作成** したい場合は、このチュートリアルで Aspose.Cells for .NET を使用した方法をご紹介します。**Excel を PowerPoint にエクスポート** し、XLSX ワークブックを PPTX プレゼンテーションに変換し、C# プロジェクト内でスライドをカスタマイズする方法を学びます。
@@ -212,8 +208,3 @@ Aspose.Cells for .NET を使って **Excel から PowerPoint を作成** する�
 - [Excel を PowerPoint に変換 (Aspose Cells .NET)](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel を PowerPoint に変換 (Aspose Cells .NET)](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel を PowerPoint に変換 (Aspose Cells .NET)]( /cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

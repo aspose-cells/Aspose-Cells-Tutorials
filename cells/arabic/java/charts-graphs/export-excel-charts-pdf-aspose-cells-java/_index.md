@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ Java: دليل أحجام الصفحات المخصصة
 
 أتقن فن تصدير مخططات Excel كملفات PDF عالية الجودة مع الحفاظ على أحجام الصفحات المخصصة باستخدام Aspose.Cells لجافا. سيرشدك هذا البرنامج التعليمي خلال العملية، مما يضمن أن تكون مستنداتك جذابة بصريًا ومنسقة بشكل احترافي.
@@ -176,12 +169,3 @@ ch.toPdf(outDir + "/outputCreateChartPDFWithDesiredPageSize.pdf", 7, 7,
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells for Java اليوم وقم بتغيير طريقة تعاملك مع بيانات Excel في مشاريعك المهنية أو الأكاديمية!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

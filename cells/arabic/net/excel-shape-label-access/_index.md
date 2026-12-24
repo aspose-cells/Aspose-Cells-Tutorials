@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الأشكال والتسميات في Excel
 
 ## مقدمة
@@ -36,11 +30,3 @@
 تعرّف على كيفية الوصول إلى تسميات كائنات OLE وتعديلها في Excel باستخدام Aspose.Cells لـ .NET. دليل مبسط مع أمثلة برمجية.
 ### [تحديد ما إذا كان الشكل فنًا ذكيًا في Excel](./determine-smart-art-shape-excel/)
 تعلّم بسهولة كيفية التحقق من أن شكلًا في Excel هو Smart Art باستخدام Aspose.Cells لـ .NET من خلال هذا الدليل المفصل. مثالي لأتمتة مهام Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

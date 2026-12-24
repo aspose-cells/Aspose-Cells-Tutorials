@@ -57,10 +57,6 @@ title: Ekspor diagram Excel ke PowerPoint dengan C# – panduan lengkap Aspose.C
 url: /id/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor diagram Excel ke PowerPoint dengan C# – panduan lengkap Aspose.Cells
 
 Jika Anda perlu **mengekspor diagram Excel ke PowerPoint**, tutorial ini menunjukkan cara melakukannya dengan Aspose.Cells dan Aspose.Slides di C#. Anda akan mendapatkan file PPTX yang dapat diedit sepenuhnya, yang mempertahankan data dan bentuk diagram, sehingga konversi siap untuk pekerjaan desain lebih lanjut.
@@ -276,8 +272,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Mengekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

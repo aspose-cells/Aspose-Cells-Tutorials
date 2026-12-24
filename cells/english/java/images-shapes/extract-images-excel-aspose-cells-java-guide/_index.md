@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Images from Excel Using Aspose.Cells Java: A Developer’s Guide
 
 ## Introduction
@@ -170,12 +163,3 @@ You can further manipulate the image using Java’s native image libraries like 
 - **Purchase**: [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License**: [Download and Licensing](https://releases.aspose.com/cells/java/) / [Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

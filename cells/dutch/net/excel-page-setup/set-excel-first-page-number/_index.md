@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eerste paginanummer in Excel instellen
 
 ## Invoering
@@ -125,11 +119,3 @@ Voor alle ondersteuningsgerelateerde vragen kunt u terecht op de [Aspose-forum](
 
 ### Kan ik Aspose.Cells in een cloudomgeving gebruiken?
 Ja, Aspose.Cells kan worden geïntegreerd in elke .NET-toepassing, inclusief cloud-gebaseerde installaties, zolang .NET-runtime wordt ondersteund.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

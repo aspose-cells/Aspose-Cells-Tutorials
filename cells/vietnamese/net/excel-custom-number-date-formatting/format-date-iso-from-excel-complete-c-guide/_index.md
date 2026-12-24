@@ -24,10 +24,6 @@ title: Định dạng ngày ISO từ Excel – Hướng dẫn C# đầy đủ
 url: /vi/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng ngày iso từ Excel – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **định dạng ngày iso** khi lấy ngày từ một bảng Excel chưa? Có thể bạn đang xử lý các ngày theo niên hiệu Nhật Bản, hoặc bạn chỉ muốn một chuỗi `yyyy‑MM‑dd` sạch sẽ cho payload API. Trong tutorial này, bạn sẽ thấy chính xác cách **đọc Excel datetime** từ các ô, **trích xuất datetime Excel**, và chuyển chúng thành định dạng ISO‑8601 — không cần đoán mò.
@@ -211,8 +207,3 @@ Chúng ta đã bao quát mọi thứ cần thiết để **định dạng ngày 
 Bước tiếp theo? Thử lặp qua toàn bộ cột ngày, ghi lại kết quả ISO vào một sheet mới, hoặc đưa chúng trực tiếp vào payload JSON cho một web service. Nếu bạn muốn khám phá các hệ thống lịch khác (Do Thái, Hồi giáo), Aspose.Cells và `CultureInfo` của .NET cũng hỗ trợ dễ dàng.
 
 Có câu hỏi hoặc định dạng ngày khó khăn mà bạn chưa giải quyết? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

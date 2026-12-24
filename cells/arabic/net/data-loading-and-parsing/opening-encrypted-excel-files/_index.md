@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ملفات Excel المشفرة
 
 ## مقدمة
@@ -87,11 +81,3 @@ Aspose.Cells ليس مجانيًا؛ ومع ذلك، يمكنك البدء بـ 
 نعم، Aspose.Cells متوافق مع .NET Core و.NET Framework.
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك طلب المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)حيث يناقش كل من المستخدمين والمطورين القضايا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

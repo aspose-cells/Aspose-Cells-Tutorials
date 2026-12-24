@@ -23,10 +23,6 @@ title: c# skapa Excel‑fil – Steg‑för‑steg‑guide med villkorlig logik
 url: /sv/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# skapa excel‑fil – Komplett handledning med villkorslogik
 
 Har du någonsin behövt **c# create excel file** som automatiskt märker priser som “High” eller “Low” utan att skriva ett makro? Du är inte ensam. I många rapporteringsscenario har du en lista med siffror, men affärsregeln — price > 100 → “High”, annars “Low” — måste inbäddas direkt i kalkylbladet.  
@@ -196,8 +192,3 @@ Nästa steg kan vara:
 - Kombinera Smart Markers med diagram för rikare instrumentpaneler.
 
 Prova, justera villkoren och se hur snabbt du kan förvandla råa siffror till en polerad Excel‑rapport. Om du stöter på problem, lämna en kommentar nedan – lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

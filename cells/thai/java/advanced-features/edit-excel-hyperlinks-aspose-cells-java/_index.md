@@ -53,12 +53,6 @@ url: /th/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขลิงก์ Excel ด้วย Java – ประมวลผลหลายไฟล์
 
 เมื่อคุณต้องการ **edit Excel hyperlinks Java** ในหลาย workbook, การทำด้วยตนเองเสี่ยงต่อข้อผิดพลาดและใช้เวลามาก ไม่ว่าคุณจะกำลังย้ายเว็บไซต์ขององค์กร, แก้ไข URL ที่ล้าสมัย, หรือทำความสะอาดลิงก์ที่เสียหลังจากการย้ายข้อมูล, Aspose.Cells for Java จะช่วยให้คุณโหลดอ็อบเจ็กต์ Excel workbook Java ด้วยโปรแกรม, แก้ไข URL ของลิงก์, และลบลิงก์ Excel ที่เสียอย่างปลอดภัย — ทั้งหมดในรอบการทำงานอัตโนมัติเดียว คู่มือนี้จะพาคุณผ่านขั้นตอนทั้งหมด ตั้งแต่การตั้งค่าโครงการจนถึงการบันทึกไฟล์ที่อัปเดต
@@ -268,17 +262,8 @@ dataDir + "EHOfWorksheet_out.xlsx";
 **ทดสอบกับ:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เชี่ยวชาญ Aspose.Cells for Java&#58; โหลดและแก้ไข Excel Workbooks อย่างมีประสิทธิภาพ](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [เชี่ยวชาญ Aspose.Cells for Java&#58; โหลดและบันทึกไฟล์ Excel อย่างมีประสิทธิภาพ](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [ดึง URL จาก Excel ด้วย Aspose.Cells for Java – โหลดการเชื่อมต่อข้อมูล](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -25,10 +25,6 @@ title: Cách sử dụng Lambda trong C# với công thức Excel – Hướng d
 url: /vi/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Lambda trong C# với Công Thức Excel – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách sử dụng lambda** khi tự động hóa Excel từ C# chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần kết hợp sức mạnh của các hàm mảng động mới của Excel với khả năng `LAMBDA` của C#. Tin tốt là gì? Thực tế nó khá đơn giản một khi bạn thấy các thành phần khớp nhau.
@@ -250,8 +246,3 @@ Bạn có thể tự do điền `B1:C2` với các số của mình trước khi
 - **Trường hợp đặc biệt:** Khi workbook chứa các công thức phụ thuộc vào hàm volatile (ví dụ `NOW()`), hãy gọi `workbook.Calculate()` sau khi đặt tất cả công thức để đảm bảo mọi thứ được cập nhật.
 - **Lưu ý hiệu năng:** Đối với các spill lớn, cân nhắc giới hạn kích thước trong lời gọi `EXPAND`; nếu không, bạn có thể cấp phát quá nhiều bộ nhớ.
 - **Tương thích:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

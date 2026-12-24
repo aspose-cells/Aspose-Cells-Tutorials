@@ -34,10 +34,6 @@ title: C#에서 인쇄 영역을 설정하고 Excel 시트를 PNG로 내보내�
 url: /ko/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 인쇄 영역을 설정하고 Excel 시트를 PNG로 내보내기
 
 Excel 시트를 PNG로 내보내기 전에 **인쇄 영역을 설정**해야 하는 경우, 이 가이드에서 방법을 보여드립니다. 이미지 내보내기 옵션을 구성하고, 워크시트의 인쇄 영역을 조정한 뒤 결과를 이미지로 저장하는 완전한 C# 예제를 확인할 수 있습니다.
@@ -202,8 +198,3 @@ if (worksheet.Pictures.Count == 0)
 - [Excel을 PNG로 내보내는 방법 – 전체 단계별 가이드](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [C#와 Aspose.Cells를 사용하여 Excel 범위를 이미지로 내보내는 방법](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sheet to png – C#에서 피벗 테이블을 PNG로 내보내기](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

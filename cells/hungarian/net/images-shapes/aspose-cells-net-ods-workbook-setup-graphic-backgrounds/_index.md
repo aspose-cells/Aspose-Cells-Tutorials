@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS munkafüzet beállítása és grafikus hátterek hozzáadása az Aspose.Cells for .NET programban
 
 ## Bevezetés
@@ -174,11 +167,3 @@ A5: Használja a `Workbook` osztálymetódusok különféle tulajdonságok, pél
 - **Ingyenes próbaverzió**: [Aspose kiadások .NET-hez](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Aspose ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Appliquer un format de nombre personnalisé dans l'exportation de feuille
 url: /fr/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer un format numérique personnalisé dans l'exportation de feuille de calcul C# – Tutoriel complet
 
 Vous avez déjà eu besoin d'**appliquer un format numérique personnalisé** à une cellule puis d'extraire cette chaîne formatée d'une feuille de calcul ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils découvrent que la valeur brute est renvoyée au lieu de la chaîne jolie et adaptée à la locale qu'ils attendent. Dans ce guide, nous vous montrerons exactement comment **formater un nombre dans une feuille de calcul** et comment exporter la valeur d'une cellule en tant que chaîne formatée en utilisant une bibliothèque de feuilles de calcul C# populaire.
@@ -209,8 +205,3 @@ Vous savez maintenant comment **appliquer un format numérique personnalisé** �
 Prêt pour le prochain défi ? Essayez de combiner cette technique avec **comment formater une cellule numérique** pour les dates, les symboles monétaires ou le formatage conditionnel. Ou explorez l'exportation de plusieurs cellules en CSV tout en conservant le format personnalisé de chaque cellule. Le ciel est la limite, et avec ces bases vous avez une fondation solide.
 
 Bon codage, et n'oubliez pas d'expérimenter—parfois les meilleures réponses apparaissent lorsque vous ajustez légèrement la chaîne de format !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

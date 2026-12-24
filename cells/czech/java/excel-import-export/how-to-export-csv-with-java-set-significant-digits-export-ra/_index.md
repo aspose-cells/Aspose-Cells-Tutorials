@@ -24,10 +24,6 @@ title: Jak exportovat CSV v Javě – nastavit významné číslice a exportovat
 url: /cs/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat CSV pomocí Javy – Nastavit významné číslice a exportovat oblast do CSV
 
 Už jste se někdy zamysleli **jak exportovat csv** z Java sešitu, aniž byste ztratili číselnou přesnost? Možná jste zkusili rychlé `toString()` a skončili s nepořádkem zaokrouhlovacích chyb. To je častý problém, zejména když potřebujete **nastavit významné číslice** pro finanční data nebo vědecké výsledky.  
@@ -261,8 +257,3 @@ Na disku také najdete `output/pivot.png` (pokud kontingenční tabulka existova
 
 - **Co když můj list používá jinou lokalizaci pro čísla?**  
   Před exportem nastavte `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))`; tím se přepne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

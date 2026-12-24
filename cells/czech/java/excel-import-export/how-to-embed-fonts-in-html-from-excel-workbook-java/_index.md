@@ -54,10 +54,6 @@ title: Jak vložit písma do HTML z Excel sešitu – Java
 url: /cs/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do HTML z Excel sešitu – Java
 
 Už jste se někdy zamýšleli **jak vložit písma** do HTML při převodu Excel sešitu pomocí Javy? Nejste sami — mnoho vývojářů narazí na problém, když vygenerované HTML přejde na generická písma a rozbije tak design, který pečlivě vytvořili v Excelu.  
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst a extrahovat písma ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Převod Excelu do HTML pomocí Aspose.Cells Java: Krok za krokem](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Jak exportovat data z Excelu do HTML5 pomocí Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

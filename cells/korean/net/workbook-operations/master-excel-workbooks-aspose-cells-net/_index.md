@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET으로 Excel 통합 문서 마스터하기
 ## Aspose.Cells .NET을 사용하여 Excel 통합 문서를 만들고 관리하는 방법
 ### 소개
@@ -147,12 +140,3 @@ Aspose.Cells for .NET은 실제 애플리케이션에서 엄청난 유연성을 
    - XLSX 외에도 CSV, PDF 등 다양한 형식을 지원하여 출력 옵션에 있어 유연성을 제공합니다.
 5. **수식이 올바르게 계산되지 않는 문제를 해결하려면 어떻게 해야 하나요?**
    - 모든 참조가 정확한지 확인하십시오. `book.CalculateFormula()` 강제로 다시 계산하고, 수식 구문에 오류가 있는지 확인합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XLSB konvertálása XLSM-mé Aspose.Cells használatával Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -171,12 +164,3 @@ További olvasmányokért és forrásokért:
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdje el a megoldás bevezetését még ma, és fejlessze Excel fájlkezelését Java segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

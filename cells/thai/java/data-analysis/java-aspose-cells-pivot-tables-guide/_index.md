@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างตารางสรุปข้อมูลใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -218,11 +211,3 @@ pivotField.setNumber(10);  // ใช้รูปแบบที่กำหน�
 
 **ถาม: ข้อผิดพลาดทั่วไปบางประการเมื่อกำหนดค่าตารางสรุปข้อมูลใน Java โดยใช้ Aspose.Cells มีอะไรบ้าง
 ก:** ตรวจสอบให้แน่ใจว่าได้ตั้งค่าดัชนีและตำแหน่งที่ถูกต้องเพื่อหลีกเลี่ยงข้อผิดพลาดในการคำนวณ ทดสอบการกำหนดค่าของคุณด้วยข้อมูลตัวอย่างเสมอ ก่อนที่จะนำไปใช้กับสมุดงานการผลิต
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

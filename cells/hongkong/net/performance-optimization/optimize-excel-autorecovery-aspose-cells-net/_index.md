@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 優化工作簿自動恢復設定
 
 ## 介紹
@@ -139,11 +132,3 @@ A5：參觀 [Aspose 的支援論壇](https://forum.aspose.com/c/cells/9) 尋求�
 - **下載 Aspose.Cells：** 取得最新版本 [Aspose 的發佈頁面](https://releases。aspose.com/cells/net/).
 - **購買和授權：** 如需完整存取權限，請訪問 [Aspose的購買頁面](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證：** 開始免費試用或取得臨時許可證 [Aspose 的許可頁面](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

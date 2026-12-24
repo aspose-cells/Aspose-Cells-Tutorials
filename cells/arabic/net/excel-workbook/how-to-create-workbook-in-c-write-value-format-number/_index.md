@@ -22,10 +22,6 @@ title: كيفية إنشاء دفتر عمل في C# – كتابة القيمة
 url: /ar/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل في C# – كتابة قيمة وتنسيق الرقم
 
 إنشاء دفتر عمل في C# مهمة شائعة عندما تحتاج إلى توليد ملفات Excel في الوقت الفعلي. في هذا الدليل سنرشدك إلى كيفية كتابة قيمة إلى خلية وتنسيق رقم الخلية بحيث يبدو الورق النهائي مصقلاً.
@@ -224,8 +220,3 @@ range.ApplyStyle(new Style() { Number = 2 });
 في الخطوة التالية، قد تستكشف **تنسيق رقم الخلية** للتواريخ أو النسب المئوية أو التنسيق الشرطي—كل منها يبني على المبادئ التي غطيناها. استعرض وثائق Aspose.Cells لمزيد من خيارات التنسيق المتقدمة، أو جرّب دمج أوراق عمل متعددة في دفتر واحد لتقارير أكثر غنى.
 
 برمجة سعيدة، وتذكر: جدول بيانات منسق جيدًا هو مجرد
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

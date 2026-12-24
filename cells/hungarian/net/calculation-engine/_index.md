@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel számítási motor .NET alkalmazásokhoz
 
 ## Áttekintés
@@ -69,13 +64,3 @@ Ismerje meg, hogyan kényszerítheti a képlet újraszámítását C#-ban az Asp
 - Egyedi képletek megvalósítását igénylő üzleti intelligencia megoldások
 
 Tekintse meg oktatóanyagainkat, hogy elsajátítsa az Aspose.Cells for .NET számítási motorjának képességeit, és a következő szintre emelje Excel-automatizálását.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

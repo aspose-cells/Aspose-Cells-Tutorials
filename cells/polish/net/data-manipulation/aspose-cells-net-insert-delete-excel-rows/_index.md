@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Efektywne wstawianie i usuwanie wierszy programu Excel
 
 ## Wstęp
@@ -167,11 +160,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi funkcja
 - **Kup licencję:** Do użytku komercyjnego należy rozważyć zakup licencji [Tutaj](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję [Tutaj](https://releases.aspose.com/cells/net/) I [Tutaj](https://purchase.aspose.com/temporary-license/), odpowiednio.
 - **Wsparcie:** Aby uzyskać pomoc, odwiedź forum Aspose pod adresem [Wsparcie Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

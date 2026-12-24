@@ -56,10 +56,6 @@ title: Jak zkopírovat kontingenční tabulku do nového sešitu v Javě
 url: /cs/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat kontingenční tabulku do nového sešitu v Javě
 
 Pokud potřebujete **copy pivot table** z jednoho souboru Excel do druhého, tento průvodce vám ukáže kompletní, spustitelné řešení. Uvidíte, jak zachovat definici kontingenční tabulky, udržet veškeré formátování a vyhnout se běžným úskalím při kopírování rozsahu v Excelu.
@@ -189,8 +185,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový sešit v Javě – Kompletní průvodce kopírováním kontingenční tabulky](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Kopírovat kontingenční tabulku mezi sešity – Krok za krokem Java průvodce](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Jak zkopírovat rozsah a zachovat kontingenční tabulku v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

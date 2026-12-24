@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเข้าถึงเซลล์ Excel โดยใช้ดัชนีโดยใช้ Aspose.Cells สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการเข้าถึงเซลล์ Excel ตามดัชนีแถวและคอลัมน์โดยใช้ Aspose.Cells สำหรับ .NET หากคุณต้องการจัดการหรือดึงข้อมูลจากไฟล์ Excel ด้วยโปรแกรม บทช่วยสอนนี้จะมอบเครื่องมือและเทคนิคที่จำเป็นให้กับคุณ
@@ -131,11 +124,3 @@ A: ใช่แล้ว คุณสามารถใช้ `worksheet.Cells["
 - **ฟอรั่มการสนับสนุน:** หากมีข้อสงสัยใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells สำหรับ .NET วันนี้ และปฏิวัติวิธีการจัดการไฟล์ Excel ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

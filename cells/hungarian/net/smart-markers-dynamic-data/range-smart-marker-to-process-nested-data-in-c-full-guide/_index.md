@@ -73,10 +73,6 @@ title: Range okos marker a C#-ban lévő beágyazott adatok feldolgozásához �
 url: /hu/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Range smart marker to process nested data in C# – Complete Tutorial  
 
 Gondolkodtál már azon, hogyan lehet **range smart marker to process nested data** anélkül, hogy végtelen ciklusokat írnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor az Excel sablonjaiknak hierarchikus objektumokat, például rendeléseket tétel sorokkal kell tükrözniük.  
@@ -285,8 +281,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

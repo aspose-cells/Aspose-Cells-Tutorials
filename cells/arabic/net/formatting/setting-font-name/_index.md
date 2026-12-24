@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين اسم الخط في Excel باستخدام Aspose.Cells
 
 يُعدّ تعيين اسم الخط في ملف Excel أمرًا أساسيًا للحفاظ على تنسيق مستند احترافي ومتناسق. باستخدام Aspose.Cells لـ .NET، يمكنك بسهولة إنشاء مصنف Excel، وإضافة ورقة عمل، وتعديل أنماط الخلايا. يشرح هذا البرنامج التعليمي عملية تعيين اسم خط مخصص لخلية معينة في C#. اتبع الدليل خطوة بخطوة لتحسين تنسيق مستند Excel الخاص بك بسهولة.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 لاستخدام Aspose.Cells لـ .NET، اتبع الخطوات التالية:  
@@ -49,11 +38,3 @@
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

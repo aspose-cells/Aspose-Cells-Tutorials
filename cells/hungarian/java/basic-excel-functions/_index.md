@@ -48,12 +48,6 @@ url: /hu/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alap Excel függvények
 
 ## Bevezetés az alap Excel függvényekhez
@@ -108,8 +102,6 @@ Unlock the secrets of Excel text functions with Aspose.Cells for Java. Learn to 
 ### [Excel Date Functions Tutorial](./excel-date-functions-tutorial/)
 Learn Excel Date Functions using Aspose.Cells for Java. Explore step-by-step tutorials with source code.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Melyik alap Excel függvényt használjam egy számoszlop összegzéséhez?**  
@@ -138,10 +130,3 @@ A: Nem, az Aspose.Cells saját képletmotort valósít meg, így minden alap Exc
 - [Hatékony Excel munkafüzet-kezelés Java-ban az Aspose.Cells használatával](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Excel adatkezelési tutorialok az Aspose.Cells Java számára](/cells/java/data-manipulation/)
 - [Excel automatizálás és kötegelt feldolgozás tutorialok az Aspose.Cells Java számára](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

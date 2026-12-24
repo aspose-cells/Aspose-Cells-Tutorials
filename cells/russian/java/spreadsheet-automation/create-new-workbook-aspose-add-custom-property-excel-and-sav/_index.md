@@ -56,10 +56,6 @@ title: Создать новую рабочую книгу Aspose – доба
 url: /ru/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новую книгу Aspose – добавить пользовательское свойство Excel и сохранить как XLSB
 
 Если вам нужно **create new workbook Aspose** в Java‑приложении, это руководство покажет, как именно это сделать. Вы узнаете, как **add custom property Excel**, получить значение и **save workbook as XLSB** без потери каких-либо метаданных.
@@ -228,8 +224,3 @@ public class CustomPropertiesXlsb {
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

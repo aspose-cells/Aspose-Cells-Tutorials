@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementare array di variabili con marcatori intelligenti Aspose.Cells
 
 ## Introduzione
@@ -94,12 +88,3 @@ Assolutamente sì! Gli Smart Marker possono essere utilizzati per qualsiasi tipo
 Puoi trovare supporto su [Forum di Aspose](https://forum.aspose.com/c/cells/9), dove la comunità e lo staff possono aiutarti con la tua richiesta.
 ### È disponibile una prova gratuita per Aspose.Cells?  
 Sì, puoi provare Aspose.Cells gratuitamente scaricando la versione di prova! [Scaricalo qui](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

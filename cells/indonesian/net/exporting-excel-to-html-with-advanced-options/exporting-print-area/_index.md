@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor Area Cetak ke HTML di Excel Secara Terprogram
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Meskipun Aspose.Cells menawarkan uji coba gratis, lisensi diperlukan untuk pengg
 Tentu saja! Aspose.Cells memungkinkan kemungkinan otomatisasi yang kuat untuk berbagai operasi Excel.
 ### Di mana saya dapat menemukan bantuan atau dokumentasi lebih lanjut?
 Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) vagy látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

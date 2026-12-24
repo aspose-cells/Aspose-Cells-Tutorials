@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo di stili e formattazione predefiniti di Excel
 
 ## Introduzione
@@ -106,11 +100,3 @@ La versione di prova potrebbe limitare alcune funzionalità, ma è un ottimo mod
 Puoi personalizzare caratteri, colori, bordi e molto altro, ottenendo così un'ampia personalizzazione dei tuoi fogli di calcolo.
 ### Dove posso trovare una documentazione più dettagliata?
 Controlla la versione completa [documentazione](https://reference.aspose.com/cells/net/) per ulteriori esempi e funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

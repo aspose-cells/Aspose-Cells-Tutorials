@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové aktivování buňky v Excelu
 
 ## Zavedení
@@ -115,12 +109,3 @@ Rozhodně! Aspose.Cells je navržen pro efektivní zpracování velkých soubor�
 Ne, Aspose.Cells funguje nezávisle na aplikaci Microsoft Excel, což vám umožňuje vytvářet a manipulovat s excelovými soubory na jakémkoli serveru nebo prostředí.
 ### Jak mohu získat podporu pro Aspose.Cells?
 Podporu pro Aspose.Cells získáte prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9), kde můžete klást otázky a sdílet zkušenosti s ostatními uživateli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

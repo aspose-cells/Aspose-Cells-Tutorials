@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Girinti Ayarlarını Yapılandırma
 
 ## giriiş
@@ -109,11 +103,3 @@ Evet, Aspose.Cells .NET Core'u destekler ve Linux ortamlarında da kullanmanıza
 Aspose.Cells, Excel 97-2003 gibi eski sürümler de dahil olmak üzere çeşitli Excel formatlarını destekler.
 ### Daha fazla dokümanı nerede bulabilirim?
 Kapsamlı belgeleri şu adreste bulabilirsiniz: [Aspose'un referans sayfası](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

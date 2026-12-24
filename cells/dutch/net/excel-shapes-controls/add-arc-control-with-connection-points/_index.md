@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg boogcontrole toe met verbindingspunten
 
 ## Invoering
@@ -115,11 +109,3 @@ kunt verschillende klassen gebruiken die beschikbaar zijn in de Aspose.Cells.Dra
 U kunt verschillende Excel-indelingen maken en bewerken, waaronder XLS, XLSX, CSV en meer.
 ### Is er technische ondersteuning beschikbaar voor Aspose.Cells?
 Absoluut! Je hebt toegang tot de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

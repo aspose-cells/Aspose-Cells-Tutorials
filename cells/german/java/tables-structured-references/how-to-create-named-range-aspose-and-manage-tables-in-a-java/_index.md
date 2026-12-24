@@ -37,10 +37,6 @@ title: Wie man benannte Bereiche mit Aspose erstellt und Tabellen in einer Java-
 url: /de/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man benannte Bereiche mit Aspose erstellt und Tabellen in einer Java‑Arbeitsmappe verwaltet
 
 Wenn Sie **benannte Bereiche mit Aspose** beim Arbeiten mit Excel‑Dateien in Java erstellen müssen, zeigt Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen, wie Sie eine Tabelle hinzufügen, der Tabelle einen Anzeigenamen geben, einen separaten benannten Bereich definieren, einen Namenskonflikt behandeln und schließlich **Arbeitsmappe xlsx speichern**. Am Ende haben Sie ein funktionierendes **Aspose‑Arbeitsmappen‑Beispiel**, das Sie in Ihr Projekt kopieren können.
@@ -194,8 +190,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

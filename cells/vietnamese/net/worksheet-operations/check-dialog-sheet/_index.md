@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra xem Worksheet có phải là Dialog Sheet không
 
 ## Giới thiệu
@@ -133,12 +127,3 @@ Kiểm tra lại đường dẫn tệp được chỉ định trong mã của b�
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể nhận được sự giúp đỡ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

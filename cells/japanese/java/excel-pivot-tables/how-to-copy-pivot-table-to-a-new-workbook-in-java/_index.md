@@ -53,10 +53,6 @@ title: Javaでピボットテーブルを新しいブックにコピーする方
 url: /ja/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでピボットテーブルを新しいブックにコピーする方法
 
 Excelファイル間で **copy pivot table** を行う必要がある場合、このガイドでは完全な実行可能なソリューションを示します。ピボットの定義を保持し、すべての書式を保ち、Excel範囲をコピーする際の一般的な落とし穴を回避する方法が分かります。
@@ -186,8 +182,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [Javaで新しいブックを作成 – ピボットテーブルコピー完全ガイド](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [ブック間でピボットテーブルをコピー – ステップバイステップ Java ガイド](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Javaで範囲をコピーしピボットテーブルを保持する方法](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

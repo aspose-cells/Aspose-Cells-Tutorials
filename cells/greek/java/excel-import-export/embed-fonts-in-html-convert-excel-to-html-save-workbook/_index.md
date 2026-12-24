@@ -51,10 +51,6 @@ title: Ενσωμάτωση γραμματοσειρών σε HTML – Μετα�
 url: /el/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση Γραμματοσειρών σε HTML – Μετατροπή Excel σε HTML & Αποθήκευση Βιβλίου Εργασίας
 
 Έχετε ποτέ χρειαστεί να **ενσωματώσετε γραμματοσειρές σε HTML** όταν *μετατρέπετε το Excel σε HTML*; Ίσως να δημιουργείτε μια πύλη αναφορών και οι προεπιλεγμένες γραμματοσειρές web δεν είναι επαρκείς. Τα καλά νέα είναι ότι δεν χρειάζεται να συμβιβαστείτε με την απλή, γενική εμφάνιση — το Aspose.Cells σας επιτρέπει να συσκευάσετε τις ακριβείς γραμματοσειρές που χρησιμοποιήσατε στο φύλλο εργασίας απευθείας στο παραγόμενο αρχείο HTML.
@@ -239,8 +235,3 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

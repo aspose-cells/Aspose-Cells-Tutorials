@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中載入 Excel 檔案時解析資料透視表快取記錄
 
 ## 介紹
@@ -131,11 +125,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於以程式設計方�
 您可以找到詳細的文檔 [這裡](https://reference。aspose.com/cells/net/).
 ### 如何獲得 Aspose.Cells 的支援？
 如需支持，您可以造訪 Aspose 論壇尋求協助 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

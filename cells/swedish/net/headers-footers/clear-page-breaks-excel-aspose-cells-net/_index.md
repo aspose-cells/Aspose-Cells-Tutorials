@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rensa sidbrytningar i Excel med Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -149,11 +142,3 @@ Vi uppmuntrar dig att prova den här lösningen och utforska Aspose.Cells omfatt
 - **Supportforum:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för .NET kan du förbättra din Excel-filhantering och säkerställa en sömlös datapresentation i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

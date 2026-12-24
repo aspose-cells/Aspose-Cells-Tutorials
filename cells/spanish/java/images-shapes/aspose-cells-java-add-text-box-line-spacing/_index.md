@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar un cuadro de texto y establecer el interlineado en Excel usando Aspose.Cells para Java
 
 ## Introducción
@@ -280,12 +273,3 @@ Has aprendido a agregar un cuadro de texto y a configurar el interlineado en un 
 - "Establecer el interlineado en Excel"
 - Libro de Excel con texto con estilo
 - Java y Aspose.Cells
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

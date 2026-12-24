@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij- en kolomautomatisch aanpassen
 
 ## Invoering
@@ -50,11 +44,3 @@ Leer hoe u rijen en kolommen in Excel automatisch kunt aanpassen met Aspose.Cell
 Leer hoe u rijen voor samengevoegde cellen effectief automatisch kunt aanpassen met Aspose.Cells voor .NET en uw Excel-automatiseringsvaardigheden kunt verbeteren.
 ### [Tekst naar kolommen converteren in Aspose.Cells .NET](./convert-text-to-columns/)
 Leer hoe u moeiteloos tekst naar kolommen kunt converteren met Aspose.Cells voor .NET in deze gedetailleerde stapsgewijze zelfstudie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

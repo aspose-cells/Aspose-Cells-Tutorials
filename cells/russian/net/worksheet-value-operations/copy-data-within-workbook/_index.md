@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование данных в рабочей книге с помощью Aspose.Cells
 
 ## Введение
@@ -80,11 +74,3 @@ Aspose.Cells не поддерживает копирование несколь
 The `AddCopy` Метод сохраняет все содержимое и форматирование, поэтому скопированный лист будет выглядеть точно так же, как оригинал.
 ### Что делать, если я хочу скопировать лист в другую книгу?
 Вы можете использовать `Copy` метод со ссылкой на другую книгу, например `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

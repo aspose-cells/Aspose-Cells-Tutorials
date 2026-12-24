@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : manipulation de classeurs et de signets PDF
 
 Dans le paysage numérique actuel, la gestion des données est cruciale pour les entreprises qui souhaitent optimiser leurs opérations et gagner en efficacité. Que vous traitiez de grands volumes de données ou que vous ayez besoin d'une méthode systématique pour organiser les informations dans vos documents, gérer efficacement vos classeurs Excel et configurer vos signets PDF peut vous faire gagner du temps et améliorer votre productivité. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells .NET pour manipuler les cellules de vos classeurs et créer des signets structurés dans vos PDF.
@@ -243,11 +236,3 @@ A5 : Utilisez des techniques de streaming et de traitement par lots pour gérer
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells .NET et libérez tout le potentiel de manipulation d'Excel et de PDF dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

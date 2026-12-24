@@ -24,10 +24,6 @@ title: Создание книги Excel на C# – вставка JSON и со
 url: /ru/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать книгу Excel C# – Вставить JSON и сохранить как XLSX
 
 Когда‑нибудь нужно было **создать книгу Excel C#** и сразу поместить JSON в ячейку? Вы не одиноки — разработчики часто сталкиваются с такой задачей, когда нужно перенести API‑payload или файлы конфигурации в таблицу для отчётов или совместного использования.  
@@ -246,8 +242,3 @@ workbook.Save("JsonSingleCell.xls", SaveFormat.Excel97To2003);
 Готовы к следующему шагу? Попробуйте преобразовать массив JSON в полноценную таблицу (установив `ArrayAsSingle = false`) или поиграйте со стилизацией листа после вставки. Тот же подход работает и для CSV, XML, и даже пользовательских объектов — просто измените тип Smart Marker.
 
 Приятного кодинга и экспериментируйте! Если возникнут вопросы, оставляйте комментарий ниже или загляните в официальную документацию Aspose для более глубокого изучения Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

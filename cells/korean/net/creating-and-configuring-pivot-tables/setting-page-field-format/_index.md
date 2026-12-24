@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 페이지 필드 형식 설정
 
 ## 소개
@@ -116,11 +110,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 자세한 지원 및 포럼은 다음에서 확인하실 수 있습니다. [Aspose 지원](https://forum.aspose.com/c/cells/9).
 ### 임시면허를 받으려면 어떻게 해야 하나요?
 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

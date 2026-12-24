@@ -56,10 +56,6 @@ title: 如何在 C# 中保存工作簿 – 完整编程指南
 url: /zh/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存工作簿 – 完整编程指南
 
 是否曾想过 **如何在编程后保存工作簿**？也许你已经加载了一个 Excel 表，修改了几个单元格，现在需要把文件写回磁盘——*且*不丢失最新的公式结果。好消息是，这相当简单，尤其是使用像 Aspose.Cells 这样的强大库。
@@ -205,8 +201,3 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

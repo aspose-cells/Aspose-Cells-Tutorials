@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel のワークシート ペインを分割する方法
 
 **Aspose.Cells for .NET でワークシート ペインを分割してデータ分析を強化**
@@ -181,11 +174,3 @@ Aspose.Cells では Microsoft Office をインストールする必要がない�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET で旅に乗り出し、Excel データの処理方法に革命を起こしましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

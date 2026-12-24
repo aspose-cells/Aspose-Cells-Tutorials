@@ -44,10 +44,6 @@ title: C#での和暦変換 – 完全ガイド
 url: /ja/net/excel-custom-number-date-formatting/japanese-calendar-conversion-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# における日本暦変換 – 完全ガイド
 
 Excel シートからデータを取得する際に **japanese calendar conversion** が必要になったことはありませんか？「Reiwa 3‑04‑01」を正しい .NET `DateTime` に変換する方法に頭を抱えているのはあなただけではありません。このチュートリアルでは、日本の元号日付を変換するだけでなく、Aspose.Cells を使用して **extract datetime from excel** セルから取得する方法も解説します。最後まで読めば、すぐに実行できるコンソールアプリが手に入り、カルチャ設定が重要な理由をしっかり理解できるようになります。
@@ -264,8 +260,3 @@ for (int i = 0; i < worksheet.Cells.MaxDataRow + 1; i++)
 - [Aspose.Cells Java を使用した Excel の 1904 日付システムのマスターと効果的なセル操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Aspose.Cells .NET を使用した Excel セル参照変換：包括的ガイド](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した HTML から Excel への変換マスター](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

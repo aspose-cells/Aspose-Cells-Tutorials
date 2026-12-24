@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 中的数据透视表：数据分析综合指南
 
 ## 如何使用 Aspose.Cells for Java 在 Excel 中加载、保存和修改数据透视表
@@ -175,12 +168,3 @@ Aspose.Cells for Java 可以在各种场景中成为强大的盟友：
 
 ## 资源
 - [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

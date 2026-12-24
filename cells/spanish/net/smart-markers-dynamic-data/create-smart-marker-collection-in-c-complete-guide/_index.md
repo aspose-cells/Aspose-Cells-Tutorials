@@ -23,10 +23,6 @@ title: Crear colección de marcadores inteligentes en C# – Guía completa
 url: /es/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Smart Marker Collection – Tutorial completo en C#
 
 ¿Alguna vez necesitaste **create smart marker collection** en una hoja de cálculo pero no estabas seguro por dónde empezar? No eres el único—muchos desarrolladores se encuentran con el mismo obstáculo cuando intentan inyectar variables y fórmulas en una hoja de Excel de forma programática.  
@@ -250,8 +246,3 @@ Ahora sabes cómo **create smart marker collection** en C# y **define discount v
 ¿Listo para el siguiente paso? Prueba agregar formato condicional basado en el precio con descuento, o extrae las tasas de descuento de un archivo de configuración JSON. Explorar esas variantes profundizará tu dominio de los smart markers de Aspose.Cells y hará que tu automatización de Excel sea realmente flexible.
 
 ¡Feliz codificación, y siéntete libre de experimentar—no hay límite a lo que puedes automatizar con smart markers!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

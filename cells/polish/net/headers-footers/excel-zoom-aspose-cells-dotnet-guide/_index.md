@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj dostosowywanie powiększenia arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 Czy chcesz ulepszyć swoje prezentacje plików Excel, dostosowując powiększenie arkusza kalkulacyjnego? Ten przewodnik pokaże Ci, jak bez wysiłku modyfikować współczynnik powiększenia arkuszy kalkulacyjnych, korzystając z potężnej biblioteki Aspose.Cells w środowisku .NET, dzięki czemu Twoje dane będą bardziej dostępne i atrakcyjne wizualnie.
@@ -159,11 +152,3 @@ A5: Poziomy powiększenia zwykle mieszczą się w zakresie od 10% do 400%. Aby z
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

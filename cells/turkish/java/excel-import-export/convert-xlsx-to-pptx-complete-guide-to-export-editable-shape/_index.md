@@ -62,10 +62,6 @@ title: XLSX'i PPTX'e Dönüştür – Düzenlenebilir Şekilleri Dışa Aktarma 
 url: /tr/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX'i PPTX'e Dönüştürme – Düzenlenebilir Şekilleri Dışa Aktarma Tam Kılavuzu
 
 Hiç **XLSX'i PPTX'e dönüştürürken** güzel grafik ve diyagramlarınızı düz görüntülere çevirip çevirmediğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, alıcının hâlâ şekilleri ayarlayabildiği, metin kutularını yeniden boyutlandırabildiği veya bağlayıcıları düzenleyebildiği bir PowerPoint sunumu gerektiğinde bir çıkmaza giriyor. İyi haber? Aspose bu süreci sorunsuz hâle getiriyor ve bu öğreticide **şekilleri nasıl dışa aktaracağınızı** ve **dönüşüm sırasında şekilleri nasıl düzenlenebilir tutacağınızı** tam olarak göstereceğiz.
@@ -257,8 +253,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

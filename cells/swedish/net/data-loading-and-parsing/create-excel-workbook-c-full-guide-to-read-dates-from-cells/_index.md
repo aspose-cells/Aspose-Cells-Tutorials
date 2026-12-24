@@ -48,10 +48,6 @@ title: Skapa Excel-arbetsbok i C# – Fullständig guide för att läsa datum fr
 url: /sv/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel Workbook C# – Fullständig guide för att läsa datum från celler
 
 Har du någonsin behövt **create Excel workbook C#** men varit osäker på hur du hämtar ett datum från en cell? Du är inte ensam. Oavsett om du läser in legacy‑data, bygger ett rapporteringsverktyg eller bara automatiserar ett kalkylblad, kan hantering av datum vara en riktig huvudvärk—särskilt när källan använder en icke‑gregoriansk kalender.
@@ -275,8 +271,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

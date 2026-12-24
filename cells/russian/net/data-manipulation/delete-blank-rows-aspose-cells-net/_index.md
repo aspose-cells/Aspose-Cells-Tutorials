@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить пустые строки в Excel с помощью Aspose.Cells .NET для очистки данных
 
 ## Введение
@@ -171,11 +164,3 @@ A5: Посетите [Документация Aspose.Cells](https://reference.a
 - **Бесплатная пробная версия**: Протестируйте функции с помощью бесплатной пробной версии, доступной на их веб-сайте.
 - **Временная лицензия**: Подайте заявку на временную лицензию, чтобы оценить полную функциональность.
 - **Поддерживать**: Для получения дополнительной помощи посетите форум поддержки Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

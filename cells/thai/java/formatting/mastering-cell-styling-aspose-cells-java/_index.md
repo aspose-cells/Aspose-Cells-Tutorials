@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญการจัดรูปแบบเซลล์ Excel ใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -170,12 +163,3 @@ Aspose.Cells สำหรับ Java สามารถใช้ได้ใน�
 - **ฟอรั่มการสนับสนุน:** https://forum.aspose.com/c/cells/9
 
 บทช่วยสอนนี้ควรช่วยให้คุณเริ่มต้นใช้รูปแบบเซลล์ Excel ใน Java โดยใช้ Aspose.Cells ได้ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

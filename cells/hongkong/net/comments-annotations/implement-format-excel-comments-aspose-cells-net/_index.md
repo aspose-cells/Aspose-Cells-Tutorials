@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 實作和格式化 Excel 註解：逐步指南
 
 以程式設計方式管理 Excel 檔案可能具有挑戰性，尤其是在添加既實用又具有視覺吸引力的註釋時。使用 Aspose.Cells for .NET，您可以輕鬆建立工作簿、新增工作表並精確管理註解。本教學將引導您完成使用 Aspose.Cells for .NET 實作和格式化 Excel 註解的過程。
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - **下載**： [最新發布](https://releases.aspose.com/cells/net/)
 - **購買和試用**：探索選項 [購買頁面](https://purchase.aspose.com/buy) 和 [免費試用版下載](https://releases。aspose.com/cells/net/).
 - **許可證管理**：從 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

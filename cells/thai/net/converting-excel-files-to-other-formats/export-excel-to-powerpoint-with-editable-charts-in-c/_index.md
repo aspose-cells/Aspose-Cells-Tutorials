@@ -67,10 +67,6 @@ title: ส่งออก Excel ไปยัง PowerPoint พร้อมแผ
 url: /th/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel ไปยัง PowerPoint พร้อมแผนภูมิที่แก้ไขได้ใน C#
 
 การส่งออก Excel ไปยัง PowerPoint พร้อมแผนภูมิที่แก้ไขได้เป็นความต้องการทั่วไปเมื่อคุณต้องการใช้ภาพจากสเปรดชีตในงานนำเสนอซ้ำได้ คู่มือฉบับนี้จะแสดงวิธี **ส่งออก Excel ไปยัง PowerPoint** พร้อมคงความสามารถในการแก้ไขแผนภูมิ โดยใช้ Aspose.Cells for .NET
@@ -229,8 +225,3 @@ namespace ExcelToPowerPointDemo
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
 - [วิธีแปลง Excel ไปยัง PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

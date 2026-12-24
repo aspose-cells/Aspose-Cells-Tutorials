@@ -36,10 +36,6 @@ title: Jak vytvořit sešit Excel a zapsat datum do buňky pomocí Aspose.Cells 
 url: /cs/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit excel sešit a zapsat datum do buňky pomocí Aspose.Cells v Javě
 
 Pokud potřebujete **vytvořit excel sešit** programově, tento tutoriál vám ukáže přesně jak. Uvidíte kompletní Java příklad, který načte datum v japonském období a zapíše výslednou hodnotu `DateTime` do buňky listu. Na konci průvodce budete schopni replikovat řešení v libovolném Java projektu, který používá Aspose.Cells.
@@ -207,7 +203,6 @@ Tyto rozšíření prohloubí vaše znalosti **jak používat aspose** pro šir�
 
 *Naučili jste se, jak programově generovat Excel soubor, parsovat kulturu‑specifické datum a uložit jej do buňky listu – vše pomocí jediné, stručné Java třídy.*
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -215,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak vytvořit excel sešit s japonskými daty období v Javě](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [Jak vytvořit a formátovat Excel buňky pomocí Aspose.Cells pro Java: průvodce krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

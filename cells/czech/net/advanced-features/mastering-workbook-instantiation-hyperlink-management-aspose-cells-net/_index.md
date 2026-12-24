@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vytváření instancí sešitů a správy hypertextových odkazů pomocí Aspose.Cells .NET
 
 dnešním světě založeném na datech je efektivní správa a manipulace s excelovými soubory programově převratná pro firmy i vývojáře. Díky síle Aspose.Cells pro .NET můžete tyto úkoly bez námahy zefektivnit. Tato komplexní příručka vás provede vytvářením sešitů, získáváním odkazů na pracovní listy, přidáváním hypertextových odkazů a ukládáním vaší práce pomocí Aspose.Cells. Na konci tohoto tutoriálu zvládnete základní funkce, které vylepší vaše možnosti práce s excelovými soubory.
@@ -167,11 +160,3 @@ Prozkoumejte pokročilejší funkce v [Dokumentace k Aspose.Cells](https://refer
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a odemkněte plný potenciál automatizace souborů Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

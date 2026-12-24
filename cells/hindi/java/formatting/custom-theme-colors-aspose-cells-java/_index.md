@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में कस्टम थीम रंगों में महारत हासिल करना: एक व्यापक ट्यूटोरियल
 ## परिचय
 क्या आप कस्टम थीम रंग लागू करके अपनी एक्सेल रिपोर्ट की दृश्य अपील को बढ़ाना चाहते हैं? Aspose.Cells for Java के साथ, एक वैयक्तिकृत रंग योजना बनाना सरल और प्रभावी दोनों है। यह ट्यूटोरियल आपको Java का उपयोग करके प्रोग्रामेटिक रूप से कस्टम थीम रंग सेट अप करने और लागू करने के बारे में मार्गदर्शन करेगा। इस चरण-दर-चरण प्रक्रिया का पालन करके, आप सीखेंगे कि अपनी स्प्रेडशीट की सौंदर्य गुणवत्ता को आसानी से कैसे बढ़ाया जाए।
@@ -133,11 +126,3 @@ workbook.save(outDir + "/CustomizingThemes_out.xlsx");
 - लाइसेंस खरीदें: [खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - मुफ्त परीक्षण: [Aspose को निःशुल्क आज़माएँ](https://releases.aspose.com/cells/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

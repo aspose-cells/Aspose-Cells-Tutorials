@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 Odata 详细信息
 
 ## 介绍
@@ -135,11 +129,3 @@ Power Query 公式允许用户在 Excel 中连接、组合和转换来自各种�
 
 ### 在哪里可以买到 Aspose.Cells？
 您可以从他们的 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

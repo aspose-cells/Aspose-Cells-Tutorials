@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 进行范围管理
 
 ## 介绍
@@ -164,11 +157,3 @@ Excel 区域是单元格的集合，构成了电子表格中数据组织和操�
 - **允许编辑范围**：在受保护的工作表中定义特定的可编辑区域
 
 通过掌握这些先进的范围管理技术，您可以创建更高效的 Excel 自动化解决方案，该解决方案处理逻辑数据组而不是单个单元格，从而降低代码复杂性并提高性能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

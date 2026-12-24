@@ -23,10 +23,6 @@ title: Como Incorporar Fontes em Exportações Excel em C# – Guia Completo
 url: /pt/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em Exportações Excel C# – Guia Completo
 
 Já se perguntou **como incorporar fontes** em uma exportação Excel para que o resultado tenha exatamente a mesma aparência em qualquer máquina? Você não está sozinho. Quando você envia uma planilha para um cliente que não tem os mesmos tipos de letra instalados, o documento pode ficar distorcido, especialmente se contiver símbolos Unicode especiais. Neste tutorial vamos percorrer uma solução prática que não só mostra **como incorporar fontes**, mas também aborda **export excel to svg**, **how to write unicode**, e **how to export xps** usando Aspose.Cells.  
@@ -172,8 +168,3 @@ Cobremos **como incorporar fontes** tanto em exportações XPS quanto SVG, demon
 Pronto para o próximo desafio? Experimente incorporar uma fonte TrueType personalizada que não esteja instalada no servidor, ou teste a exportação para PDF preservando fontes incorporadas. Ambos os caminhos se baseiam nos mesmos princípios que exploramos aqui.
 
 Feliz codificação, e que seus documentos exportados estejam sempre pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

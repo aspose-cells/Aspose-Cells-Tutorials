@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasına Resim Ekleme
 
 ## giriiş
@@ -94,11 +88,3 @@ Evet! Satın alma yapmadan önce Aspose.Cells'i ücretsiz deneyebilirsiniz. Sade
 Görüntü yolunun doğru olduğundan ve görüntü dosyasının belirtilen dizinde bulunduğundan emin olun.
 ### Birden fazla hücreye resim yerleştirebilir miyim?
 Evet! İstediğiniz satır ve sütun indekslerini belirterek resimleri birden fazla hücreyi kapsayacak şekilde konumlandırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

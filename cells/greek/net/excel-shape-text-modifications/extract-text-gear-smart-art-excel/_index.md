@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από το Gear Type Smart Art στο Excel
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ Console.WriteLine("ExtractTextFromGearTypeSmartArtShape executed successfully.")
 Απολύτως! Μπορείτε να βρείτε υποστήριξη από την κοινότητα στο [Φόρουμ Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να εξαγάγω άλλους τύπους SmartArt χρησιμοποιώντας αυτήν τη μέθοδο;
 Ναι, με μικρές τροποποιήσεις, μπορείτε να εξαγάγετε κείμενο από διάφορα σχήματα SmartArt αλλάζοντας τις συνθήκες στον κώδικά σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

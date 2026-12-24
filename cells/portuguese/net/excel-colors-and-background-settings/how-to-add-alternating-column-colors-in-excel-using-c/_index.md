@@ -36,10 +36,6 @@ title: Como adicionar cores alternadas nas colunas do Excel usando C#
 url: /pt/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar cores alternadas nas colunas no Excel usando C#
 
 Se você precisa de **alternating column colors excel** em um relatório gerado a partir da sua aplicação, este guia mostra uma solução completa. Você verá como criar um arquivo Excel a partir de um `DataTable`, definir a cor de fundo da célula C# style e importar datatable to excel aplicando um estilo distinto a cada coluna.
@@ -254,8 +250,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

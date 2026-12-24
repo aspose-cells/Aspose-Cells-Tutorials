@@ -70,10 +70,6 @@ title: Embed Fonts in HTML – Complete Guide to Converting DOCX to HTML with Fu
 url: /hu/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása HTML-ben – Teljes útmutató a DOCX HTML-re konvertálásához teljes betűtípus‑támogatással
 
 Gondolkodtál már azon, hogyan lehet betűtípusokat beágyazni HTML-be, amikor egy Word‑dokumentumot konvertálsz? Nem vagy egyedül. Sok fejlesztő szembesül azzal a problémával, hogy az exportált HTML a saját gépén rendben néz ki, de egy másik gépen összeomlik, mert a betűtípusok hiányoznak. A jó hír? A betűtípusok beágyazása HTML-be gyerekjáték, ha ismered a megfelelő beállításokat.
@@ -306,8 +302,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

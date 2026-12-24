@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका रेंडरिंग के लिए फ़ॉन्ट निर्दिष्ट करें
 
 ## परिचय
@@ -99,11 +93,3 @@ Console.WriteLine("SpecifyIndividualOrPrivateSetOfFontsForWorkbookRendering exec
 यदि आप फ़ॉन्ट फ़ोल्डर निर्दिष्ट नहीं करते हैं या फ़ोल्डर गलत है, तो आउटपुट पीडीएफ वांछित फ़ॉन्ट को ठीक से प्रस्तुत नहीं कर सकता है।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?  
 आप सहायता प्राप्त कर सकते हैं या प्रश्न पूछ सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

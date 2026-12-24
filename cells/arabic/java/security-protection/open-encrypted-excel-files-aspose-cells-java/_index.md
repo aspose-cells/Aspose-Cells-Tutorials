@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # فتح ملفات Excel المشفرة باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -169,11 +162,3 @@ System.out.println("Encrypted workbook has been opened successfully.");
 - **شراء:** للحصول على الوصول الكامل، قم بشراء ترخيص من [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية لاستكشاف الميزات دون أي التزام.
 - **يدعم:** انضم إلى مجتمع Aspose في منتديات الدعم الخاصة بهم للحصول على المساعدة والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

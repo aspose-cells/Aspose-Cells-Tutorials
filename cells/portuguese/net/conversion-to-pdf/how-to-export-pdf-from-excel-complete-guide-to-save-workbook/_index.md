@@ -45,10 +45,6 @@ title: Como Exportar PDF do Excel – Guia Completo para Salvar a Pasta de Traba
 url: /pt/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar PDF do Excel – Guia Completo para Salvar Pasta de Trabalho como PDF
 
 Já se perguntou **como exportar PDF** diretamente de uma pasta de trabalho do Excel sem lidar com ferramentas online de terceiros? Você não está sozinho. Em muitas aplicações corporativas, você precisa transformar uma planilha em um PDF com aparência profissional em tempo real, e fazer isso programaticamente economiza muito esforço manual.
@@ -235,8 +231,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Converter Excel para PDF/A Usando Aspose.Cells para .NET (Guia Abrangente)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Como Salvar Páginas Específicas de um Arquivo Excel como PDF Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Como Otimizar o Tamanho de Arquivo Excel para PDF Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

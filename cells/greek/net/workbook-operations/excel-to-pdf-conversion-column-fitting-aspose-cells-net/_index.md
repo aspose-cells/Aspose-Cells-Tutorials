@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη μετατροπή από Excel σε PDF: Aspose.Cells .NET για τέλεια προσαρμογή στηλών
 
 ## Εισαγωγή
@@ -143,11 +136,3 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμαστική περίοδο για να εξερευνήσετε τις λειτουργίες [εδώ](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος των φόρουμ της κοινότητας Aspose για βοήθεια και συζητήσεις στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания рабочих книг и реализация сводных таблиц с использованием Aspose.Cells для Java
 
 ## Введение
@@ -176,11 +169,3 @@ Aspose.Cells для Java можно интегрировать в различн
 ## Ресурсы
 - **Документация:** [Документация Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Загрузки:** Загрузите последнюю версию Aspose.Cells для Java с официального сайта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

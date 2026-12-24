@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में 3D आकार स्वरूपण कैसे लागू करें
 
 ## परिचय
@@ -170,12 +163,3 @@ The `save` विधि सभी परिवर्तनों को नि�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) 
 
 आज ही अपने Excel डेटा प्रस्तुति को रूपांतरित करने के लिए Aspose.Cells Java की शक्ति का उपयोग करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

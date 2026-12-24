@@ -21,10 +21,6 @@ title: 새 워크북 만들기 및 Excel을 정밀하게 TXT로 내보내기
 url: /ko/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 워크북 만들기 – 정확한 숫자 형식으로 Excel을 TXT로 내보내기
 
 C#에서 **create new workbook** 객체를 만들고 바로 평문 파일로 내보내는 방법이 궁금하신가요? 여러분만 그런 것이 아닙니다. 많은 데이터 파이프라인 시나리오에서 **export Excel to TXT**하면서 숫자를 읽기 쉽게 유지해야 하는데, 이는 소수점 이하에 표시되는 자릿수를 제한한다는 의미입니다.  
@@ -215,8 +211,3 @@ class Program
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

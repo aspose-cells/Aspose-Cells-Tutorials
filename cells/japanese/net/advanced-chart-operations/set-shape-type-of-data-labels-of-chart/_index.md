@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフのデータラベルの形状の種類を設定する
 
 ## 導入
@@ -162,11 +156,3 @@ Aspose.Cellsは商用製品ですが、無料トライアルも提供されて�
 
 ### Aspose.Cells で問題が発生した場合、どこでサポートを受けることができますか?  
 何か問題が発生した場合は、 [サポートフォーラム](https://forum.aspose.com/c/cells/9) 専門家からの支援を得るための素晴らしいリソースです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

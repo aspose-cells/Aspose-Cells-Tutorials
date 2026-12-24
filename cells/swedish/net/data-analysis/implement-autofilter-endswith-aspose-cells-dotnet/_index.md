@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar Excel Autofilter "EndsWith" med Aspose.Cells för .NET
 
 I dagens datadrivna värld är det avgörande för både företag och utvecklare att effektivt filtrera och hantera stora datamängder. Oavsett om du arbetar med finansiella rapporter eller försäljningsanalyser kan rätt verktyg effektivisera dina arbetsflöden avsevärt. En kraftfull funktion inom detta område är Excels autofilterfunktion, som gör det möjligt för användare att filtrera data baserat på specifika kriterier sömlöst. I den här handledningen går vi in på hur du kan implementera ett "EndsWith"-filter med Aspose.Cells för .NET – ett robust bibliotek som förenklar arbetet med Excel-filer programmatiskt.
@@ -156,11 +149,3 @@ För vidare utforskning och stöd:
 - **Gratis provperiod**Kom igång med en gratisversion från [Aspose-utgåvor](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**Ansök om fullständig åtkomst till funktioner via en tillfällig licens på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Gå med i gemenskapen och ställ frågor om [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

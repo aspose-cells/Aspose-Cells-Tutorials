@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přistupovat k pojmenovaným oblastem v Excelu pomocí Aspose.Cells pro .NET
 ## Zavedení
 Efektivní přístup k konkrétním datovým rozsahům je při práci se složitými tabulkami klíčový. Ať už automatizujete reporty nebo získáváte informace, přesné určení pojmenovaných rozsahů se stává nezbytným. Tato příručka vás provede používáním Aspose.Cells for .NET k přístupu a manipulaci s konkrétním pojmenovaným rozsahem v souboru Excelu pomocí C#. Po absolvování tohoto tutoriálu budete schopni snadno zefektivnit úkoly s tabulkami.
@@ -133,11 +126,3 @@ Jste připraveni prozkoumat více? Zkuste toto řešení implementovat ve svých
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Ponořte se do světa automatizace Excelu s Aspose.Cells a odemkněte novou úroveň produktivity!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

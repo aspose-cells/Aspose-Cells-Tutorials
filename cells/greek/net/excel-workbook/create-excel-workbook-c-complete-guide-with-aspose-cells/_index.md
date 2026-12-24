@@ -45,10 +45,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Πλή�
 url: /el/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Πλήρης Οδηγός με Aspose.Cells
 
 Κάποτε χρειάστηκε να **δημιουργήσετε Excel workbook C#** από το μηδέν και αναρωτηθήκατε πώς να ενσωματώσετε ζωντανείς τύπους χωρίς να ανοίξετε το Excel; Δεν είστε ο μόνος. Είτε δημιουργείτε μια μηχανή αναφορών, έναν δημιουργό τιμολογίων, είτε απλώς αυτοματοποιείτε την επεξεργασία δεδομένων, η κατανόηση του πώς να **γράφετε Excel τύπους** προγραμματιστικά εξοικονομεί ώρες χειροκίνητης δουλειάς.
@@ -254,8 +250,3 @@ namespace ExcelAutomationDemo
 - [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

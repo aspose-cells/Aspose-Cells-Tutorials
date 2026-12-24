@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके C# में नामित रेंज की प्रतिलिपि बनाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -167,12 +160,3 @@ A5: अपवादों को सुचारू रूप से प्र�
 - **सहयता मंच**: [Aspose.Cells सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपनी यात्रा शुरू करें और .NET अनुप्रयोगों के भीतर Excel डेटा को प्रबंधित करने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

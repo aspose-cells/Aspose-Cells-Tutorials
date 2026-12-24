@@ -59,10 +59,6 @@ title: Guardar libro de trabajo como CSV – Guía completa para exportar Excel 
 url: /es/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Libro de Trabajo como CSV – Guía Completa para Exportar Excel a CSV en C#
 
 ¿Alguna vez te has preguntado cómo **save workbook as CSV** sin perder precisión? Tal vez hayas intentado arrastrar un archivo de Excel a un editor de texto y terminaste con números desordenados. Esa frustración es real, especialmente cuando necesitas que la notación científica se mantenga intacta para análisis posteriores. En este tutorial repasaremos los pasos exactos para **export Excel to CSV** usando C#, configuraremos la salida para que los números mantengan su precisión de cinco dígitos significativos, y responderemos la pregunta “how to save Excel as CSV” de una vez por todas.
@@ -272,8 +268,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cargar Guardar Excel Csv Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Cargar Guardar Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Recortar Guardar Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

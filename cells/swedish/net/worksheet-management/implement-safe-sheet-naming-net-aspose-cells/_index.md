@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar säker arknamngivning i .NET med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -146,11 +139,3 @@ A5: Implementera ytterligare logik för att lägga till unika identifierare för
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Implementera den här lösningen i ditt nästa projekt och utforska Aspose.Cells fulla potential för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpečte své sešity aplikace Excel pomocí Aspose.Cells v Javě
 
 ## Jak vytvořit a ochránit sešit s autorem proti zápisu pomocí Aspose.Cells v Javě
@@ -134,11 +127,3 @@ Dodržováním tohoto návodu jste se naučili, jak zabezpečit sešit aplikace 
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

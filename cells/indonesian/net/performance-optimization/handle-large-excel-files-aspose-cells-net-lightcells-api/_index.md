@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menangani File Excel Besar dengan Mudah Menggunakan Aspose.Cells .NET dan LightCells API
 
 ## Bevezetés
@@ -218,11 +211,3 @@ A5: Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

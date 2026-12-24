@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beveilig Excel-werkmappen in .NET met Aspose.Cells: schrijfbeveiliging en auteurstoewijzing implementeren
 
 ## Invoering
@@ -164,11 +157,3 @@ A5: Ja, het integreert naadloos met verschillende .NET-componenten voor een robu
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Ga aan de slag om Excel-werkmappen effectief te beveiligen en beheren met Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

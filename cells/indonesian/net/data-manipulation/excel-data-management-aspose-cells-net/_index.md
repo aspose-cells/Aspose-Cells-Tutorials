@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manajemen Data Excel yang Efisien dengan Aspose.Cells .NET: Memuat, Mengakses, dan Memvalidasi Data dalam File ODS
 
 ## Bevezetés
@@ -149,11 +142,3 @@ Untuk menjelajahi lebih jauh fitur-fitur Aspose.Cells, pertimbangkan untuk menye
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda akan dapat menguasai manajemen data Excel dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

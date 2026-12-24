@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 통합 문서를 만들고 서식을 지정하는 포괄적인 가이드
 
 ## 소개
@@ -188,11 +181,3 @@ Aspose.Cells에 대한 이해를 심화하려면 다음을 탐색하세요. [공
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/) 
 
 Aspose.Cells for Java를 사용하여 여정을 시작하고 애플리케이션에서 Excel 자동화의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

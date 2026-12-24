@@ -24,10 +24,6 @@ title: Hoe een werkmap maken – Lichtblauwe achtergrond, gegevensimport
 url: /nl/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Workbook te maken – Lichtblauwe achtergrond, gegevens importeren
 
 Heb je je ooit afgevraagd **hoe je een workbook maakt** in C# die er meteen net iets mooier uitziet? Misschien heb je een `DataTable` uit een database gehaald en ben je het beu om die saaie, standaard‑witte cellen te zien. In deze tutorial lopen we stap voor stap door het maken van een nieuw workbook, het toevoegen van een lichtblauwe achtergrond aan een kolom, en het importeren van gegevens met kopteksten — allemaal met de standaardstijl die Excel biedt.
@@ -193,8 +189,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Volledig werkend voorbeeld (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt nền đồ họa trong tệp ODS
 
 ## Giới thiệu
@@ -162,12 +156,3 @@ Hoàn toàn được! Bạn có thể lặp lại các bước cho từng bài t
 
 ### Có hỗ trợ nào cho Aspose.Cells không?
 Có, bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

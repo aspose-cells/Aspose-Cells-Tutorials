@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 增強 Excel 視覺效果：使用 Aspose.Cells for .NET 將反射效果套用於形狀
 
 ## 介紹
@@ -189,12 +182,3 @@ A5：訪問資源部分提供的 Aspose 論壇和文件鏈接，以探索更多�
 - **免費試用：** [免費試用 Aspose](https://releases.aspose.com/cells/net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

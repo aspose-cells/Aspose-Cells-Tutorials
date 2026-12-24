@@ -16,12 +16,6 @@ url: /hi/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ डायनेमिक एक्सेल डैशबोर्ड के लिए एक्सेल DB कनेक्शन प्रबंधित करें
 
 आज के डेटा‑ड्रिवन एप्लिकेशन्स में, **Excel DB कनेक्शन प्रबंधन** एक महत्वपूर्ण कौशल है, विशेष रूप से जब आप एक **डायनेमिक एक्सेल डैशबोर्ड** बनाना चाहते हैं जो लाइव डेटाबेस से स्वचालित रूप से रिफ्रेश हो। यह ट्यूटोरियल आपको Aspose.Cells for Java का उपयोग करके **excel डेटा कनेक्शन सूचीबद्ध करने**, **db कनेक्शन विवरण प्राप्त करने**, और **excel db कनेक्शन** पैरामीटर को **संशोधित करने** के माध्यम से दिखाता है ताकि आपके डैशबोर्ड मैन्युअल हस्तक्षेप के बिना अद्यतन रहें।
@@ -206,11 +200,3 @@ A: `dbConn.setCommand("NEW SQL QUERY")` का उपयोग करें औ�
 **अंतिम अपडेट:** 2026-03-17  
 **परीक्षित संस्करण:** Aspose.Cells for Java 25.3  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

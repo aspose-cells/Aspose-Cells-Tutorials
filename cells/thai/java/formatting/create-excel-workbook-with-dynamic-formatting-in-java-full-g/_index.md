@@ -29,10 +29,6 @@ title: สร้าง Excel Workbook พร้อมการจัดรูป
 url: /th/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วยการจัดรูปแบบแบบไดนามิกใน Java – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **สร้าง excel workbook** ด้วยโปรแกรมโดยอัตโนมัติพร้อมกับการจัดรูปแบบตัวเลขแบบ *conditional*? บางทีคุณอาจกำลังสร้างเครื่องมือรายงานที่ต้องไฮไลท์ราคาที่เกินเกณฑ์บางค่า หรือคุณแค่ต้องการสร้างใบแจ้งหนี้โดยไม่ต้องแก้ไขด้วยมือ ข่าวดีคือ? เพียงไม่กี่บรรทัดของ Java ร่วมกับ Aspose.Cells คุณก็ทำได้โดยไม่ต้องเปิด Excel UI เลย
@@ -243,8 +239,3 @@ public class Main {
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Save an Excel Workbook Using Aspose.Cells .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ A5: Visit their official documentation at [Aspose.Cells Documentation](https://r
 - **Support**: Join discussions on the [Aspose Forum](https://forum.aspose.com/c/cells/9) for community support. 
 
 Embark on your journey to create dynamic Excel solutions using Aspose.Cells for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

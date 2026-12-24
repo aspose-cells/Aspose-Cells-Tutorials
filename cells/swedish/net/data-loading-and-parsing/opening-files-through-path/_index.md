@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppna filer via sökvägen
 
 ## Introduktion
@@ -86,11 +80,3 @@ Absolut! Du kan skapa flera `Workbook` objekt för olika filer på liknande sät
 Aspose.Cells kan öppna .xls, .xlsx, .csv och andra Excel-format.
 ### Var kan jag hitta Aspose.Cells-dokumentationen?
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

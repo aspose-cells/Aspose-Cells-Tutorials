@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Çalışma Sayfası Formülleri Nasıl Görüntülenir
 
 ## giriiş
@@ -141,11 +134,3 @@ C: Aspose.Cells son derece uyumludur ve Spring, Hibernate veya herhangi bir Java
 - **Ücretsiz Deneme Sürümü**: [Ücretsiz deneyin](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans Talebi**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

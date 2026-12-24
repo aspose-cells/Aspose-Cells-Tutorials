@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή μορφής 3D σε γράφημα
 
 ## Εισαγωγή
@@ -220,11 +214,3 @@ Console.WriteLine("Applying3DFormat executed successfully.");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια και βοήθεια στην κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

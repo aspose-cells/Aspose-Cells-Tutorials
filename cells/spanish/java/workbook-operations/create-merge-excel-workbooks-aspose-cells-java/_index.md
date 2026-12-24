@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y combinar libros de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -167,11 +160,3 @@ Seguir las mejores prácticas en la gestión de memoria de Java garantiza un fun
 - **Prueba gratuita:** [Comience con una prueba gratuita](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

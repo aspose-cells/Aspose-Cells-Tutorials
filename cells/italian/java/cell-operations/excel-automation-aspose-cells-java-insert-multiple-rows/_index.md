@@ -12,12 +12,6 @@ url: /it/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire più righe in Excel usando Aspose.Cells per Java
 
 Excel è uno strumento ampiamente utilizzato per la manipolazione e l'analisi dei dati, ma attività manuali come **insert multiple rows Excel** possono richiedere molto tempo e essere soggette a errori. Questo tutorial dimostra come automatizzare questo processo in modo efficiente usando **Aspose.Cells for Java**, offrendoti un metodo affidabile per gestire scenari di **excel automation java**.
@@ -165,11 +159,3 @@ R: Aggiungi la dipendenza Maven/Gradle, configura la licenza come bean e utilizz
 - [Free Trial Downloads](https://releases.aspose.com/cells/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

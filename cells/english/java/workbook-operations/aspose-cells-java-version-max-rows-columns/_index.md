@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java: Checking Version & Excel Limits
 
 ## Introduction
@@ -190,12 +183,3 @@ Visit the official [Aspose Documentation](https://reference.aspose.com/cells/jav
 ## Resources
 - **Documentation**: [Aspose Cells for Java Reference](https://reference.aspose.com/cells/java/)
 - **Download**: [Aspose Cells Releases](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

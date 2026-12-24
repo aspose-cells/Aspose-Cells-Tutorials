@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar fórmulas de intervalo nomeado no .NET usando Aspose.Cells
 
 ## Introdução
@@ -174,12 +167,3 @@ Agora você aprendeu a implementar fórmulas de intervalo nomeado em um contexto
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Leve sua automação do Excel para o próximo nível implementando fórmulas de intervalo nomeado com o Aspose.Cells para .NET hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

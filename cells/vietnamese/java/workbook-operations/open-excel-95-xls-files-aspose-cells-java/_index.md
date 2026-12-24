@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mở các tệp Excel 95/5.0 trong Java bằng Aspose.Cells
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Mở các tệp Excel 95/5.0 XLS bằng Aspose.Cells Java là một quá trình 
 - **Dùng thử miễn phí**: Kiểm tra Aspose.Cells với bản dùng thử miễn phí [đây](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để thử nghiệm mở rộng [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia diễn đàn cộng đồng để đặt câu hỏi và chia sẻ hiểu biết [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

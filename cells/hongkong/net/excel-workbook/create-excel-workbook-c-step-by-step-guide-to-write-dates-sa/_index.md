@@ -22,10 +22,6 @@ title: 使用 C# 建立 Excel 活頁簿 – 寫入日期與另存為 XLSX 的逐
 url: /zh-hant/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 寫入日期並儲存為 XLSX
 
 是否曾需要從頭 **create Excel workbook C#**，卻不確定如何在儲存格中寫入正確的日期值？你並不孤單。在許多商業應用程式中，第一件事就是輸出試算表，而當你嘗試插入日本元號日期時，API 會拋出異常。  
@@ -233,8 +229,3 @@ class Program
 準備好進一步了嗎？試著匯出整張資料表、加入公式或產生圖表——全部都可以使用相同的 Aspose.Cells API。若遇到奇怪的行為，Aspose 社群相當活躍，官方文件也提供更深入的樣式、樞紐分析表等說明。
 
 祝程式開發順利，願你的試算表永遠不會出現「We found a problem」的警告！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

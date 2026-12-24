@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här demonterar du celler i Excel med Aspose.Cells för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -151,11 +144,3 @@ Redo att ta dina kunskaper inom kalkylbladshantering till nästa nivå? Försök
 - **Tillfällig licens**Erhåll en tillfällig licens för utökad provning från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Med den här guiden är du väl rustad för att hantera Excel-operationer i Java med Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

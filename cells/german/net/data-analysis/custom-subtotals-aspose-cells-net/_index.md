@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie benutzerdefinierte Zwischensummen in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -166,12 +159,3 @@ In diesem Tutorial wurde die Implementierung benutzerdefinierter Zwischensummen 
 - [Community-Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun in der Lage, die Leistungsfähigkeit von Aspose.Cells für .NET zu nutzen, um benutzerdefinierte Zwischensummen und mehr zu erstellen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

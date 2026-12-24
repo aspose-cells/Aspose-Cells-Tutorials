@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar en arbetsbok med specifikt CultureInfo-nummerformat med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -167,11 +160,3 @@ Som nästa steg, experimentera med olika kulturer eller utforska ytterligare fun
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för .NET idag och ta dig an utmaningar med regional formatering med självförtroende!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

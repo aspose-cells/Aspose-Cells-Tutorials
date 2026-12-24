@@ -14,12 +14,6 @@ url: /vi/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tìm các liên kết bên ngoài ẩn trong sổ làm việc Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -202,11 +196,3 @@ A: Tải sổ làm việc với mật khẩu bằng `Workbook(String fileName, L
 **Cập nhật lần cuối:** 2026-05-03  
 **Đã kiểm tra với:** Aspose.Cells for Java 25.3  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

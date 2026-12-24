@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zastosuj indeksy dolne w programie Excel za pomocą Aspose.Cells dla języka Java
 
 W dzisiejszym świecie opartym na danych, jasne i dokładne przedstawianie informacji jest kluczowe. Jednym z powszechnych wyzwań, z jakimi mierzą się programiści podczas automatyzacji zadań w programie Excel, jest programowe stosowanie specjalnego formatowania tekstu, takiego jak indeksy dolne lub górne w komórkach. Ten kompleksowy przewodnik pokaże Ci, jak używać biblioteki Aspose.Cells w Javie, aby bez wysiłku stosować formatowanie indeksów dolnych.
@@ -148,11 +141,3 @@ Następne kroki obejmują eksplorację innych opcji formatowania tekstu, takich 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Eksperymentuj z Aspose.Cells dla Java, aby odblokować potężne możliwości automatyzacji w programie Excel. Nie wahaj się przejrzeć szczegółowej dokumentacji w celu uzyskania dalszych informacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

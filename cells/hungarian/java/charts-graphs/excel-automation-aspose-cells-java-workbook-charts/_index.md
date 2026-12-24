@@ -63,10 +63,6 @@ url: /hu/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Excel automatizálás mestersége: munkafüzetek és diagramok létrehozása az Aspose.Cells Java-val
 
 ## Bevezetés
@@ -322,10 +318,3 @@ A: Látogassa meg az [Aspose fórumot](https://forum.aspose.com/c/cells/9) a kö
 - [Aspose.Cells Java: Excel munkafüzetek létrehozása és mentése – Lépésről lépésre útmutató](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Hogyan módosítsa a diagram adatcímkéket és változtassa meg az Excel diagramokat az Aspose.Cells for Java használatával](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel automatizálás az Aspose.Cells Java-val: adatok betöltése és keresése munkafüzetekben](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

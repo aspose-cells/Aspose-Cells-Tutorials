@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 电子表格自动化
-
 
 在我们的电子表格自动化教程中探索 Aspose.Cells for Java 的强大功能。学习如何简化数据任务、操作电子表格并轻松生成报告。
 
@@ -81,11 +74,3 @@
 ### [如何使用 Java 从 Excel 表格中删除自动筛选](./how-to-remove-autofilter-from-table-in-excel-using-java/)
 
 ### [如何在 Java 中使用智能标记从列表创建工作表](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

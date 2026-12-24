@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Redimensione e reposicione gráficos do Excel com Aspose.Cells para Java
 ## Como carregar, redimensionar e reposicionar gráficos do Excel usando Aspose.Cells para Java
 ### Introdução
@@ -148,11 +141,3 @@ Os próximos passos podem incluir a criação de gráficos do zero ou a personal
 - **Comprar**: Para comprar uma licença, visite o [Página de compra](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Experimente o Aspose.Cells baixando uma versão de avaliação gratuita ou obtendo uma licença temporária nos respectivos links.
 Explore estes recursos para dominar a manipulação de gráficos em arquivos do Excel com o Aspose.Cells para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

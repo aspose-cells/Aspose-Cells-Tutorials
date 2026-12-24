@@ -49,10 +49,6 @@ title: Buat Workbook Excel di C# – Panduan Pemrograman Lengkap
 url: /id/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create Excel workbook** di C# tanpa harus berurusan dengan COM interop atau trik CSV yang berantakan? Anda tidak sendirian. Banyak pengembang membutuhkan cara yang bersih, .NET‑native untuk membuat file .xlsx, menaruh angka ke dalam sel, dan kemudian mengekspor nilai tersebut sebagai string yang diformat dengan baik.  
@@ -275,8 +271,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditu
 - [Menguasai Operasi Workbook di Aspose.Cells .NET: Memuat File Excel dan Melacak Precedent Sel Secara Efektif](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Menguasai Pemformatan Sel Excel dan Manajemen Workbook dengan Aspose.Cells untuk .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Menguasai Aspose.Cells untuk .NET: Manajemen Workbook dan Sel Excel Tingkat Lanjut](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

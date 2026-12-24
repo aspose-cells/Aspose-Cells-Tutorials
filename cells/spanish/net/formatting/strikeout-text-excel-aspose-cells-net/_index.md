@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar texto tachado en Excel usando Aspose.Cells .NET con C#
 
 ## Introducción
@@ -168,11 +161,3 @@ A: Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para compartir
 - **Prueba gratuita**:Pruebe Aspose.Cells con su versión de prueba gratuita disponible [aquí](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Solicite una licencia temporal a través de [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para cualquier pregunta, diríjase a la [foro de soporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

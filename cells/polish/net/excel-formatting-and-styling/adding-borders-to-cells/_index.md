@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie obramowań do komórek w programie Excel
 
 ## Wstęp
@@ -118,11 +112,3 @@ Aby uzyskać pomoc, odwiedź witrynę Aspose.Cells [forum wsparcia](https://foru
 Tak, możesz poprosić o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Czy za pomocą Aspose.Cells mogę dostosować coś więcej niż tylko obramowanie?
 Oczywiście! Możesz zmieniać kolory komórek, czcionki, formuły i wiele więcej. Możliwości są nieograniczone.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

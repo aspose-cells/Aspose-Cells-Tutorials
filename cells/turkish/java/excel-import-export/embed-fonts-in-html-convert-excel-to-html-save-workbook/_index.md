@@ -50,10 +50,6 @@ title: HTML'ye Yazı Tipi Göm – Excel'i HTML'ye Dönüştür ve Çalışma Ki
 url: /tr/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'de Yazı Tiplerini Göm – Excel'i HTML'ye Dönüştür ve Çalışma Kitabını Kaydet
 
 Ever needed to **embed fonts in HTML** when you *convert Excel to HTML*? Maybe you’re building a reporting portal and the default web fonts just don’t cut it. The good news is you don’t have to settle for the bland, generic look—Aspose.Cells lets you pack the exact typefaces you used in the spreadsheet right into the generated HTML file.
@@ -238,8 +234,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

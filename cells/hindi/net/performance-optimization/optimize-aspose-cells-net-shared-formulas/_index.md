@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में Excel संचालन को अनुकूलित करें: साझा सूत्रों में महारत हासिल करें
 
 ## परिचय
@@ -169,12 +162,3 @@ Aspose.Cells for .NET में साझा किए गए फ़ार्म
 - सहयता मंच: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 
 अपने अगले प्रोजेक्ट में इन तकनीकों को लागू करना शुरू करें और देखें कि Aspose.Cells आपकी डेटा प्रोसेसिंग क्षमताओं को कैसे बढ़ा सकता है!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

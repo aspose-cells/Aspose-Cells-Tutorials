@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impostare il colore della scheda del foglio di lavoro di Excel utilizzando Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -164,12 +157,3 @@ I prossimi passi includono la sperimentazione di altre funzionalità offerte da 
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/java/)
 
 Esplora queste risorse per approfondire la tua conoscenza ed espandere le potenzialità delle tue manipolazioni di file Excel con Aspose.Cells per Java. Buon divertimento!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

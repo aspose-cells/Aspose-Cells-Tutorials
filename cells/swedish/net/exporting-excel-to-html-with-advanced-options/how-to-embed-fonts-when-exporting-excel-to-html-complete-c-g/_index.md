@@ -50,10 +50,6 @@ title: Hur man bäddar in typsnitt vid export av Excel till HTML – Komplett C#
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du bäddar in typsnitt när du exporterar Excel till HTML – Komplett C#‑guide
 
 Har du någonsin undrat **hur du bäddar in typsnitt** i den HTML du genererar från en Excel‑arbetsbok? Kanske bygger du ett rapporteringsportal och behöver att de exporterade tabellerna ser exakt ut som i det ursprungliga kalkylbladet—ner till de anpassade teckensnitten. I den här handledningen går vi igenom hela processen, från att läsa in en `.xlsx`‑fil till att spara den som en HTML‑sida med alla typsnitt inbäddade. Inga externa CSS‑knep, inga saknade tecken.
@@ -222,8 +218,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur du exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hur du exporterar liknande kantlinjestilar från Excel till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Konvertera Excel till HTML med verktygstips med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

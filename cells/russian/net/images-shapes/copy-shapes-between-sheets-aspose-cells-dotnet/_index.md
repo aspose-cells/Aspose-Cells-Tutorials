@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Копирование фигур между листами Excel с помощью Aspose.Cells для .NET: полное руководство
 
 ## Введение
@@ -146,11 +139,3 @@ workbook.Save(outputDir + "outputCopyControls.xlsx");
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Изучите эти ресурсы для получения более продвинутых функций и поддержки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

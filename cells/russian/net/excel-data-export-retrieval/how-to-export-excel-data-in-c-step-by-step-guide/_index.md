@@ -25,10 +25,6 @@ title: Как экспортировать данные Excel в C# – пош
 url: /ru/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать данные Excel в C# – Полное руководство по программированию
 
 Когда‑нибудь задумывались **как экспортировать excel** данные без потери исходного форматирования? Возможно, вы пробовали быстро скопировать‑вставить и получили даты в виде «44728» или пропавшие заголовки столбцов. Это раздражает, верно? В этом руководстве вы увидите чистый, сквозной способ чтения листа Excel, сохранения числового формата, экспорта с именами столбцов и даже выбора только нужных строк.
@@ -275,8 +271,3 @@ namespace ExcelExportDemo
 Готовы к следующему вызову? Попробуйте экспортировать напрямую в CSV, всё ещё сохраняя оригинальное числовое форматирование, или передать `DataTable` в контекст Entity Framework Core для массовой вставки в базу данных. Оба сценария опираются на те же фундаментальные принципы, которые мы рассмотрели здесь.
 
 Если вам был полезен этот гид
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

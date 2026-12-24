@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání a export souborů aplikace Excel s možnostmi
 
 ## Zavedení
@@ -59,10 +55,3 @@ Kompletní návod, jak v C# uložit sešit pomocí Aspose.Cells, včetně nastav
 ### [Jak vytvořit soubor xlsb s vlastními vlastnostmi listu v C#](./how-to-create-xlsb-file-with-custom-worksheet-properties-in/)
 ### [Vytvořit sešit Excel v C# a uložit jako XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 Naučte se, jak pomocí Aspose.Cells v C# vytvořit sešit Excel a uložit jej ve formátu XLSB.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

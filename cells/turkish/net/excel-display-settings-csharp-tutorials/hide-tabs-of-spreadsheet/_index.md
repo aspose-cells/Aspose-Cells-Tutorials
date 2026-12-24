@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-tablonun Sekmelerini Gizle
 
 ## giriiş
@@ -123,11 +117,3 @@ Hayır, sekmeleri gizlemek Excel dosya biçimlerine özgüdür. `.xls` Ve `.xlsx
 
 ### Aspose.Cells Excel dosyalarını program aracılığıyla düzenlemek için en iyi araç mıdır?  
 Aspose.Cells, .NET'te Excel dosyalarını düzenlemek için en güçlü kütüphanelerden biridir. Çok çeşitli özellikler sunar ve makineye Microsoft Excel'in yüklenmesine gerek kalmadan çalışır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

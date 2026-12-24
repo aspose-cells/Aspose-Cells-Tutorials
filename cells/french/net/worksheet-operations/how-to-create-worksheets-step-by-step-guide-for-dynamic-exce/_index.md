@@ -25,10 +25,6 @@ title: Comment créer des feuilles de calcul – Guide étape par étape pour la
 url: /fr/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des feuilles de calcul – Tutoriel complet C#
 
 Vous vous êtes déjà demandé **comment créer des feuilles de calcul** à la volée sans ouvrir Excel manuellement à chaque fois ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent **générer des feuilles Excel** à partir de sources de données et souhaitent que chaque feuille porte un nom dynamique et significatif. Bonne nouvelle ? Avec Aspose.Cells, vous pouvez automatiser tout le processus, **traiter la feuille maître**, et enfin **enregistrer le classeur au format XLSX** en quelques lignes de code seulement.
@@ -273,8 +269,3 @@ Chacune de ces extensions repose sur le même concept de **process master sheet*
 Nous avons couvert l’ensemble du pipeline : depuis l’initialisation d’un classeur, l’insertion d’un smart‑marker, la configuration de **noms de feuilles dynamiques**, le traitement de la feuille maître pour **générer des feuilles Excel**, et enfin **l’enregistrement du classeur au format XLSX**. L’exemple est complet, exécutable, et illustre les meilleures pratiques tant en termes de performance que de maintenabilité.  
 
 Essayez‑le, modifiez le modèle de nommage, alimentez‑le avec de vraies données métier, et voyez votre automatisation Excel décoller. Si vous rencontrez le moindre problème, laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

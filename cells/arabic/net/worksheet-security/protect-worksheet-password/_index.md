@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية ورقة العمل بأكملها بكلمة مرور باستخدام Aspose.Cells
 
 ## مقدمة
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 بالتأكيد! يمكنك بسهولة الاتصال بـ `Unprotect` الطريقة الموجودة في ورقة العمل عندما تريد رفع الحماية.
 ### هل يمكنني اختبار Aspose.Cells قبل الشراء؟
 نعم! يوفر Aspose.Cells [نسخة تجريبية مجانية](https://releases.aspose.com/) حتى تتمكن من استكشاف قدراته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

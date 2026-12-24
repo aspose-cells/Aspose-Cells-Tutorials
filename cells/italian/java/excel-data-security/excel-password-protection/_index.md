@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protezione con password di Excel
-
 
 ## Introduzione alla protezione tramite password di Excel
 
@@ -131,11 +124,3 @@ Sì, puoi cambiare la password di un file Excel già protetto caricando il file,
 ### Esistono limitazioni alla protezione tramite password nei file Excel?
 
 La protezione tramite password nei file Excel è una potente misura di sicurezza, ma è essenziale scegliere password complesse e mantenerle riservate per massimizzare la sicurezza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

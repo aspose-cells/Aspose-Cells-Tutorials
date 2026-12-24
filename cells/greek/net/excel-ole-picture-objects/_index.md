@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικείμενα OLE και εικόνας στο Excel
 
 ## Εισαγωγή
@@ -46,11 +40,3 @@
 Μάθετε πώς να τοποθετείτε εικόνες αναλογικά στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Κάντε τα υπολογιστικά σας φύλλα πιο οπτικά ελκυστικά.
 ### [Κελί εικόνας αναφοράς στο Excel](./reference-picture-cell-excel/)
 Μάθετε πώς να αναφέρετε ένα κελί εικόνας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το βήμα προς βήμα εκπαιδευτικό βίντεο. Βελτιώστε τα υπολογιστικά σας φύλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

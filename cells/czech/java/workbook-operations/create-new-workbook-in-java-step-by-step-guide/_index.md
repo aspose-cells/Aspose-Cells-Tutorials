@@ -29,10 +29,6 @@ title: Vytvořte nový sešit v Javě – krok za krokem
 url: /cs/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu v Javě – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit nový sešit** v Javě, aniž byste se museli potýkat s nízkoúrovňovými souborovými proudy? Nejste v tom sami. Ať už budujete reportingový engine nebo potřebujete dodat projektově specifický Excel soubor, schopnost programově vytvořit Excel sešit je nezbytná dovednost.  
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

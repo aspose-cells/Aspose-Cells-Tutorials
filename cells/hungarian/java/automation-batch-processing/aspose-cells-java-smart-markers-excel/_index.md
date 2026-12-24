@@ -71,12 +71,6 @@ url: /hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan automatizáljuk az Excel okos jelölőket az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -233,17 +227,8 @@ A: Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, csak a szükséges 
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Az Aspose.Cells for Java elsajátítása: Excel fájlok hatékony betöltése és mentése](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Az Aspose.Cells Java elsajátítása: Okos jelölők és képletek megvalósítása az Excel automatizáláshoz](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Dinamikus Excel jelentések létrehozása Aspose.Cells Java és okos jelölők használatával](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

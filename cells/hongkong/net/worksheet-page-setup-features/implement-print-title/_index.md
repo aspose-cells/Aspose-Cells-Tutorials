@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中實作列印標題
 
 ## 介紹
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "SetPrintTitle_out.xls");
 您可以從下載 [此連結](https://releases。aspose.com/cells/net/).
 ### 有沒有辦法獲得 Aspose.Cells 的支援？
 是的，如需支持，您可以訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

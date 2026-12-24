@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-tablo Otomasyonu
-
 
 Aspose.Cells for Java'nın gücünü Spreadsheet Automation Tutorials'ımızda keşfedin. Veri görevlerini kolaylaştırmayı, elektronik tabloları yönetmeyi ve raporları zahmetsizce oluşturmayı öğrenin.
 
@@ -83,11 +76,3 @@ Java ve Aspose.Cells ile Excel'de dizi genişletmeyi adım adım öğrenin.
 
 ### [Java ile Akıllı İşaretçiler Kullanarak Listeden Sayfa Oluşturma](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Java ve Aspose.Cells ile Akıllı İşaretçiler sayesinde bir listeden birden çok sayfa oluşturmayı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

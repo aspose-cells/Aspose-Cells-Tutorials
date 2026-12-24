@@ -23,10 +23,6 @@ title: Cara Mengekspor Data Excel – Panduan C# Langkah demi Langkah
 url: /id/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Data Excel – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara mengekspor data Excel** tanpa membuka spreadsheet secara manual? Mungkin Anda perlu mengekspor sebuah tabel ke file teks sederhana untuk sistem legacy, atau Anda menginginkan ekspor CSV cepat untuk pipeline analisis data. Dalam tutorial ini kami akan membahas solusi praktis end‑to‑end yang **menulis string ke file** dan menunjukkan secara tepat cara **mengonversi tabel Excel** menjadi format teks berdelimiter menggunakan C#.
@@ -244,8 +240,3 @@ Silakan bereksperimen—ganti delimiter, sertakan header, atau lakukan loop pada
 Ada skenario lain yang ingin Anda tangani? Mungkin Anda perlu **write string to file** secara asynchronous, atau ingin meng-zip output secara langsung. Lihat tutorial berikutnya tentang *asynchronous file I/O in C#* dan *zipping files with .NET* untuk melanjutkan momentum.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

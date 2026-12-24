@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones con valores de la hoja de trabajo
 
 ## Introducción
@@ -48,11 +42,3 @@ Aprenda a copiar hojas de cálculo entre libros de Excel con Aspose.Cells para .
 Aprenda a mover hojas de cálculo en libros de Excel con Aspose.Cells para .NET con este tutorial paso a paso. Mejore su gestión de archivos de Excel.
 ### [Eliminar un salto de página específico de una hoja de cálculo usando Aspose.Cells](./remove-specific-page-break/)
 Aprenda a eliminar saltos de página específicos en hojas de cálculo de Excel usando Aspose.Cells para .NET con esta guía detallada paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Найти тип значений X и Y в точках диаграммы с помощью Aspose.Cells  
 
 В этом уроке вы узнаете, как определить типы значений X и Y для точек диаграммы в файле Excel с помощью Aspose.Cells для .NET. Это полезно при динамическом анализе данных диаграммы в приложении .NET. Мы начнем с загрузки файла Excel, содержащего диаграмму, получим доступ к рабочему листу и диаграмме, вычислим данные диаграммы и извлечем типы значений из определенной точки данных. Наконец, мы выведем эти значения на консоль для проверки.  
@@ -19,11 +13,6 @@ Aspose.Cells для .NET упрощает программную работу с
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 Чтобы использовать Aspose.Cells для .NET в своем проекте, выполните следующие действия:  
@@ -58,11 +47,3 @@ using Aspose.Cells.Charts;
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

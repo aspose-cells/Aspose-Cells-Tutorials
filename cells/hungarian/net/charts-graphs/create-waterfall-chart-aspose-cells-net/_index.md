@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vízesésdiagram létrehozása .NET-ben az Aspose.Cells használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -174,11 +167,3 @@ V: Használat `chart.NSeries[0].UpBars.Area.ForegroundColor` és `chart.NSeries[
 
 **K: Használhatom az Aspose.Cells for .NET-et webes alkalmazásban?**
 V: Igen, az Aspose.Cells for .NET integrálható különféle alkalmazásokba, beleértve a webes alkalmazásokat is. Győződjön meg arról, hogy rendelkezik a szükséges engedélyekkel és konfigurációkkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

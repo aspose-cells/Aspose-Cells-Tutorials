@@ -37,10 +37,6 @@ title: Hur man sparar arbetsbok som CSV med exakt numerisk formatering i Java
 url: /sv/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du arbetsbok som CSV med exakt numerisk formatering i Java
 
 Om du behöver **save workbook as CSV** och hålla numeriska värden under kontroll, visar den här guiden exakt hur du gör det. Oavsett om du exporterar Excel till CSV för efterföljande datapipelines eller konverterar en arbetsbok till CSV för rapportering, ger stegen nedan en komplett, färdig‑att‑köra lösning.
@@ -218,8 +214,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara arbetsbok som CSV – Komplett Java‑guide för att exportera Excel till CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Spara arbetsbok som CSV med Aspose.Cells för Java – steg‑för‑steg‑guide](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

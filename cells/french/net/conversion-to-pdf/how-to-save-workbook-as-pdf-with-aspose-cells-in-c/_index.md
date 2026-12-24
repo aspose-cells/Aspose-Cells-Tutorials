@@ -39,10 +39,6 @@ title: Comment enregistrer un classeur au format PDF avec Aspose.Cells en C#
 url: /fr/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format PDF avec Aspose.Cells en C#
 
 Si vous devez **enregistrer un classeur au format PDF** rapidement, ce tutoriel vous montre le code exact et le raisonnement derrière chaque étape. Que vous construisiez un service de reporting, une fonction d’exportation pour une application web, ou un job batch automatisé, vous apprendrez comment convertir Excel en PDF de manière fiable avec Aspose.Cells.
@@ -238,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Enregistrer un classeur Excel au format PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Enregistrer un classeur au format PDF en C# – Exporter Excel vers PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställ in villkorliga cellgränser i .NET med hjälp av Aspose.Cells
 
 Inom datahantering är det avgörande att presentera information tydligt. Villkorlig formatering låter dig visuellt urskilja specifika data utan ansträngning med Aspose.Cells för .NET. Oavsett om du förbereder rapporter eller analyserar kalkylblad, förbättrar villkorlig formatering effektiviteten och den visuella attraktionskraften.
@@ -152,11 +145,3 @@ Du har lärt dig hur man använder villkorsstyrd formatering med streckade kante
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kan du effektivt använda Aspose.Cells för att förbättra dina Excel-filer med villkorlig formatering, vilket förbättrar både datasynlighet och beslutsprocesser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

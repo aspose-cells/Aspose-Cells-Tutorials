@@ -22,10 +22,6 @@ title: Java에서 피벗 테이블 복사 – 유지하고 PPTX로 내보내기
 url: /ko/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 피벗 테이블 복사 – 유지하고 PPTX로 내보내기
 
 하나의 워크북에서 다른 워크북으로 **copy pivot table**을 복사하면서 기본 피벗 정의를 잃어버린 적이 있나요? 당신만 그런 고민을 하는 것이 아닙니다. 실제 프로젝트에서는 데이터를 옮기는 경우가 많으며, 실행 시 오류를 일으키는 손상된 피벗을 원하지 않을 것입니다.  
@@ -194,8 +190,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

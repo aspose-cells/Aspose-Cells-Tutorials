@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo comprobar si el código VBA está firmado usando Aspose.Cells para .NET
 
 ## Introducción
@@ -158,11 +151,3 @@ Siguiendo esta guía, ha aprendido a comprobar si el código VBA está firmado c
 - **Licencia temporal**:Obtenga una licencia temporal a través de [Página de licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 ¡Embárquese en su viaje para proteger y administrar proyectos VBA en archivos Excel de manera efectiva con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

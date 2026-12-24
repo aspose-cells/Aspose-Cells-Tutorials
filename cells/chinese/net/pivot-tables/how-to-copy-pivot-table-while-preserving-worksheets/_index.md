@@ -69,10 +69,6 @@ title: 如何在保留工作表的情况下复制数据透视表
 url: /zh/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在保留工作表的情况下复制数据透视表
 
 如果您需要 **how to copy pivot table** 从一个工作簿复制到另一个工作簿而不丢失底层的 pivot cache，本指南提供了可直接运行的解决方案。您还将看到如何 **copy worksheet with pivot** 以及如何 **save workbook as pptx** 同时保持可编辑的文本框完整。所有示例均使用最新的 Aspose.Cells for .NET，您可以将代码直接放入任何 C# 项目并立即看到效果。
@@ -325,8 +321,3 @@ class Program
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη οβάλ σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -118,11 +112,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Ναι, μπορείτε να αλλάξετε το χρώμα της γραμμής του οβάλ χρησιμοποιώντας το `Line.Color` ιδιοκτησία.
 ### Είναι απαραίτητο να έχω άδεια χρήσης για το Aspose.Cells;
 Ενώ μπορείτε να δοκιμάσετε το Aspose.Cells με δωρεάν δοκιμαστική έκδοση, θα χρειαστείτε ένα [άδεια](https://purchase.aspose.com/buy) για μακροχρόνια χρήση ή για πρόσβαση σε προηγμένες λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

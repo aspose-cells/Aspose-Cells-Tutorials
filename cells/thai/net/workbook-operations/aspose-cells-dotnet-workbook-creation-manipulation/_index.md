@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างและจัดการสมุดงานโดยใช้ Aspose.Cells .NET
 
 จัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพภายในแอปพลิเคชัน .NET ด้วยไลบรารี Aspose.Cells อันทรงพลัง คำแนะนำโดยละเอียดนี้จะแนะนำคุณเกี่ยวกับการสร้างเวิร์กบุ๊กใหม่ การเข้าถึงเวิร์กชีต การเพิ่มข้อมูลลงในเซลล์ การแทรกภาพด้วยการอ้างอิงเซลล์ และการบันทึกงานของคุณอย่างราบรื่น
@@ -168,11 +161,3 @@ Aspose.Cells สำหรับ .NET เป็นเครื่องมือ�
 - **ทดลองใช้งานฟรีและใบอนุญาต:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 พร้อมที่จะนำแอปพลิเคชัน .NET ของคุณไปสู่อีกระดับด้วยระบบอัตโนมัติของ Excel แล้วหรือยัง เริ่มทดลองได้แล้ววันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

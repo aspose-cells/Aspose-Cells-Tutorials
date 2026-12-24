@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szyfrowanie i deszyfrowanie plików ODS przy użyciu Aspose.Cells dla Java
 
 dzisiejszym świecie opartym na danych zabezpieczenie poufnych informacji jest najważniejsze. Niezależnie od tego, czy masz do czynienia ze sprawozdaniami finansowymi, czy danymi osobowymi, zapewnienie ochrony plików jest kluczowe. Ten kompleksowy przewodnik przeprowadzi Cię przez proces szyfrowania i odszyfrowywania plików ODS przy użyciu Aspose.Cells for Java — solidnej biblioteki, która upraszcza te zadania.
@@ -172,11 +165,3 @@ Teraz wiesz, jak szyfrować i deszyfrować pliki ODS za pomocą Aspose.Cells dla
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do implementacji szyfrowania i deszyfrowania plików w swoich aplikacjach Java przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

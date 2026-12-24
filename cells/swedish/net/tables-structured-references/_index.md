@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabeller och strukturerade referenser i Excel
 
 Tabeller och strukturerade referenser är kraftfulla Excel-funktioner som omvandlar rådata till organiserad, dynamisk och lätthanterlig information. Aspose.Cells för .NET ger utvecklare möjlighet att automatisera komplexa tabelloperationer, skapa dynamiska namngivna områden och implementera sofistikerade datahanteringsstrategier. Dessa handledningar guidar dig genom att utnyttja strukturerade referenser för att förbättra arbetsflöden för dataanalys, rapportering och Business Intelligence. Lär dig hur du programmatiskt skapar, formaterar och manipulerar Excel-tabeller, implementerar anpassade dataområden och låser upp den fulla potentialen hos Excels dataorganisationsfunktioner med minimal kodningsansträngning.    
@@ -40,13 +34,3 @@ Lär dig hur du implementerar och optimerar anpassade datatabeller i Excel med A
 
 ### [Så här hämtar du resultat från frågetabeller med Aspose.Cells för .NET: En omfattande guide](./retrieve-query-table-results-aspose-cells-net)
 Lär dig hur du effektivt hämtar frågetabelresultat från Excel-filer med hjälp av Aspose.Cells för .NET med den här omfattande guiden.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

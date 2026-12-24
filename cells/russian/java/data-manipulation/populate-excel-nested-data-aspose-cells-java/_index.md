@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Заполнение Excel вложенными данными с помощью Aspose.Cells для Java
 
 ## Введение
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Следуя этому руководству, вы узнали, как эффективно управлять и заполнять книги Excel вложенными данными с помощью Aspose.Cells для Java. Этот подход не только упрощает обработку сложных наборов данных, но и повышает гибкость ваших процессов управления данными.
 
 Для дальнейшего изучения рассмотрите возможность погружения в более продвинутые функции Aspose.Cells или экспериментов с различными типами структур данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

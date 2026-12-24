@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλων Excel σε PDF χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -200,11 +193,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++) {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Τώρα που είστε εξοπλισμένοι με τις γνώσεις για να μετατρέψετε φύλλα Excel σε PDF χρησιμοποιώντας το Aspose.Cells για .NET, ξεκινήστε να αυτοματοποιείτε τη ροή εργασίας σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

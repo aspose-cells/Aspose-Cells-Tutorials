@@ -23,10 +23,6 @@ title: Buat Objek Data Master – Panduan Langkah-demi-Langkah untuk Menghasilka
 url: /id/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Objek Data Master – Tutorial Lengkap
 
 Pernah perlu **membuat objek data master** untuk lembar kerja Excel tetapi tidak yakin bagaimana menghubungkannya ke lembar detail SmartMarker? Anda tidak sendirian. Dalam banyak skenario pelaporan, objek master menggerakkan lembar detail yang dinamis, dan mengatur sambungannya dapat terasa seperti menyusun puzzle tanpa gambar.  
@@ -210,8 +206,3 @@ Dari sini Anda dapat menjelajahi:
 - Mengekspor workbook yang dihasilkan ke PDF dengan `workbook.SaveAsPdf(...)`
 
 Silakan bereksperimen, memecahkan sesuatu, dan kemudian menyatukannya kembali. Itu cara tercepat untuk menguasai otomatisasi lembar kerja. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

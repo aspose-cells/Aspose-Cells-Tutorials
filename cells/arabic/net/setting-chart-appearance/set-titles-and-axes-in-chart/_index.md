@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين العناوين والمحاور في الرسم البياني
 
 ## مقدمة
@@ -221,11 +215,3 @@ Aspose.Cells هي مكتبة قوية تسمح لك بإنشاء جداول بي
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على دعم المجتمع في [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Kontrol Persegi Panjang Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang serba cepat saat ini, mengotomatiskan tugas dalam Excel dapat menghemat waktu dan mengurangi kesalahan secara signifikan. Menambahkan elemen interaktif seperti kontrol persegi panjang meningkatkan interaksi dan fungsionalitas pengguna. Tutorial ini akan memandu Anda dalam mengintegrasikan kontrol persegi panjang ke dalam aplikasi .NET Anda menggunakan Aspose.Cells.
@@ -149,11 +142,3 @@ A5: Pastikan Anda telah menetapkan berkas lisensi yang valid di proyek Anda untu
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap untuk mengintegrasikan fungsi kontrol persegi panjang Aspose.Cells ke dalam aplikasi .NET Anda secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

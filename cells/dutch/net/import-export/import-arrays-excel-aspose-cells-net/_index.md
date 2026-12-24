@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Arrays importeren in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 Bent u het beu om handmatig gegevens in uw Excel-spreadsheets in te voeren? Door deze taak te automatiseren, bespaart u tijd en vermindert u de kans op fouten. Deze handleiding laat zien hoe u Aspose.Cells voor .NET gebruikt om arrays rechtstreeks in Excel-bestanden te importeren.
@@ -180,12 +173,3 @@ Je hebt geleerd hoe je gegevensinvoer in Excel kunt automatiseren met Aspose.Cel
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze uitgebreide handleiding bent u nu klaar om Aspose.Cells voor .NET in uw projecten te gebruiken. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

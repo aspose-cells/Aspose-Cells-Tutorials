@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erkennen Sie internationale Makroblätter mit Aspose.Cells für .NET
 
 ## Einführung
@@ -184,12 +177,3 @@ Weitere Informationen und Ressourcen finden Sie unter:
 - [Support- und Community-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, um die Erkennung internationaler Makroblätter in Ihren .NET-Anwendungen mit Aspose.Cells zu implementieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

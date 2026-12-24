@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 將 Excel 文件儲存為帶有自訂分隔符號的文字文件
 
 ## 介紹
@@ -181,11 +174,3 @@ wb.Save(outputFilePath, options);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells for .NET，您可以有效地管理 Excel 資料並將其無縫整合到您的應用程式中。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

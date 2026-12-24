@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมเซลล์ในช่วงที่ตั้งชื่อใน Excel
 
 ## การแนะนำ
@@ -185,11 +179,3 @@ wb1.Save(dataDir + "outputMergeCellsInNamedRange.xlsx");
 
 ### ฉันจะเข้าถึงเซลล์ที่ผสานหลังจากการผสานได้อย่างไร  
 หลังจากผสานแล้ว คุณยังสามารถเข้าถึงเซลล์ที่ผสานได้โดยใช้พิกัดที่มุมบนซ้าย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

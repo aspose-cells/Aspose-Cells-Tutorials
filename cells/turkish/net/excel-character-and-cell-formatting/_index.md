@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Karakter ve Hücre Biçimlendirme
 
 ## giriiş
@@ -36,11 +30,3 @@ Bir satış raporu üzerinde çalıştığınızı ve birisi belgeyi açtığın
 Aspose.Cells for .NET kullanarak Excel'de seçili karakterleri nasıl biçimlendireceğinizi adım adım anlatan eğitimimiz ile öğrenin.
 ### [Excel'de Bir Hücreyi Programatik Olarak Aktif Hale Getirme](./making-a-cell-active/)
 Bu kapsamlı kılavuzla, Aspose.Cells for .NET kullanarak Excel'de etkin bir hücrenin nasıl programlı olarak ayarlanacağını öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

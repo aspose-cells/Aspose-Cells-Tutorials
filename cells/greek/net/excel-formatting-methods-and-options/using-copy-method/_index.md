@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση της μεθόδου αντιγραφής μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ fstream.Close();
 Μπορείτε να ζητήσετε βοήθεια μέσω του φόρουμ υποστήριξης Aspose που βρίσκεται [εδώ](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να κατεβάσω τη βιβλιοθήκη Aspose.Cells;
 Μπορείτε να κατεβάσετε τη βιβλιοθήκη από τη σελίδα κυκλοφοριών [εδώ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

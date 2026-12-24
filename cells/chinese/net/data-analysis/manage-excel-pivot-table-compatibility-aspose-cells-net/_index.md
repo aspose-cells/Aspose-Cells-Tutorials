@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何管理 Excel 数据透视表与 Aspose.Cells for .NET 的兼容性
 ## 介绍
 使用 Excel 文件时，跨不同 Excel 版本或平台处理数据透视表时经常会遇到兼容性问题。Excel 2003 等旧版本与新版本之间数据处理的差异可能会导致问题。本指南将向您展示如何使用 Aspose.Cells for .NET 解决这些问题。
@@ -163,12 +156,3 @@ wb.Save("SpecifyCompatibility_out.xlsx", SaveFormat.Xlsx);
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始使用 Aspose.Cells for .NET 掌握 Excel 文件管理！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

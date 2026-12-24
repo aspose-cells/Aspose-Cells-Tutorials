@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie optymalizacji tabel przestawnych za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -158,11 +151,3 @@ Gotowy na udoskonalenie swoich możliwości analizy danych? Wdróż rozwiązanie
 - **Zakup**:Uzyskaj licencję za pośrednictwem [Portal zakupów Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję, korzystając z odpowiednich linków.
 - **Wsparcie**:W przypadku pytań odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

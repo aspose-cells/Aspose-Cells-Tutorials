@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cập nhật các mục Excel Slicer bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -204,12 +197,3 @@ Trong hướng dẫn này, bạn đã học cách cập nhật các mục slicer
 - **Dùng thử miễn phí**Kiểm tra các tính năng với bản dùng thử miễn phí bằng cách tải xuống từ [Tải xuống Aspose](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời để đánh giá tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Truy cập hỗ trợ thông qua diễn đàn Aspose hoặc liên hệ với dịch vụ khách hàng của họ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

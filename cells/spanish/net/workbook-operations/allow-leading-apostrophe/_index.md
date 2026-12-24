@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Permitir apóstrofe inicial en el libro de trabajo usando Aspose.Cells
 
 ## Introducción
@@ -120,11 +114,3 @@ Puede descargar Aspose.Cells para .NET desde [Enlace de descarga](https://releas
 A `WorkbookDesigner` es una clase en Aspose.Cells que se utiliza para trabajar con archivos de plantilla de Excel que contienen marcadores inteligentes para el enlace de datos.
 ### ¿Dónde puedo encontrar ayuda si tengo preguntas?  
 Puedes visitar el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/cells/9) para ayudar con cualquier pregunta o problema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

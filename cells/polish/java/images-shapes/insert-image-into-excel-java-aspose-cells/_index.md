@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawiać obrazy do programu Excel za pomocą języka Java i Aspose.Cells
 
 ## Wstęp
@@ -235,11 +228,3 @@ A4: Upewnij się, że ścieżki do katalogów istnieją i mają odpowiednie upra
 
 **P5: Czy Aspose.Cells obsługuje różne formaty obrazów?**
 A5: Tak, obsługuje różne formaty, w tym JPEG, PNG, BMP, GIF i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

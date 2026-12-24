@@ -48,10 +48,6 @@ title: Incorpora i font in SVG ed esporta Excel in PowerPoint con C#
 url: /it/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporare i font in SVG ed esportare Excel in PowerPoint con C#
 
 Se hai bisogno di **incorporare i font in SVG** mentre lavori con file Excel in C#, questa guida ti mostra una soluzione completa, end‑to‑end. Imparerai anche come **esportare Excel in PowerPoint**, **salvare la cartella di lavoro come SVG** e **popolare Excel da JSON** usando Aspose.Cells per .NET.
@@ -229,18 +225,10 @@ Smart Marker analizza il modello alla ricerca di segnaposto racchiusi tra `${}`.
 
 Di seguito è riportata una minima applicazione console che dimostra tutti e quattro gli scenari in un unico eseguibile. Puoi eseguirla dopo aver adeguato i percorsi dei file.
 
-
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to embed fonts in SVG when converting Excel files to SVG and PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Embed Fonts in HTML – Export Excel Workbook to HTML with Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

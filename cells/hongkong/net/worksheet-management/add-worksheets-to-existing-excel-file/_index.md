@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 將工作表新增至現有 Excel 文件
 
 ## 介紹
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 如果您正在使用許可版本，請套用您的許可證來釋放該程式庫的全部潛力。臨時許可，請檢查 [此連結](https://purchase。aspose.com/temporary-license/).
 
-
 ## 導入包
 
 在深入研究程式碼之前，請確保您已匯入必要的 Aspose.Cells 套件和 System.IO 來進行檔案處理。
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 讓我們將這個過程分解成清晰的步驟，以幫助您了解各個步驟是如何組合在一起的。
-
 
 ## 步驟 1：定義檔案路徑
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 此目錄應該指向您的 `book1.xls` 文件已儲存。如果您不確定路徑，請使用絕對路徑（例如， `C:\\Users\\YourName\\Documents\\`）。
 
-
 ## 步驟 2：以 FileStream 形式開啟 Excel 文件
 
 若要使用現有的 Excel 文件，請將其作為 `FileStream`。這使得 Aspose.Cells 能夠讀取和操作檔案資料。
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 這裡， `FileMode.Open` 如果檔案存在則告訴程式開啟該檔案。確保 `book1.xls` 正確命名並放置在您的目錄中以避免錯誤。
-
 
 ## 步驟 3：實例化工作簿對象
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 現在， `workbook` 儲存您的 Excel 文件，以便進行修改。
 
-
 ## 步驟 4：在工作簿新增工作表
 
 建立工作簿實例後，下一步是新增新的工作表。這裡，Aspose.Cells 提供了一個簡單的 `Add()` 方法來處理這個問題。
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 這 `Add()` 方法傳回新新增的工作表的索引，您可以使用該索引來存取和修改它。
-
 
 ## 步驟5：透過索引存取新新增的工作表
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 這裡， `worksheet` 代表工作簿中的新空白表。
 
-
 ## 步驟 6：重新命名新工作表
 
 命名工作表有助於組織，尤其是在處理多張工作表時。使用 `Name` 財產。
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 您可以隨意將其重新命名為對您的專案上下文有意義的名稱。
-
 
 ## 步驟7：儲存修改後的Excel文件
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 另存為 `output.out.xls` 保持原始文件不變。如果您想覆蓋現有文件，只需使用與輸入文件相同的文件名稱。
 
-
 ## 步驟8：關閉FileStream
 
 最後關閉FileStream以釋放資源。
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 關閉流對於防止記憶體洩漏至關重要，特別是當您在一個程式中處理大檔案或多個流時。
-
 
 ## 結論
 
@@ -165,11 +149,3 @@ fstream.Close();
 
 ### Aspose.Cells 是否支援其他文件格式，例如 CSV 或 PDF？
 是的，Aspose.Cells 支援多種文件格式，包括 CSV、PDF、HTML 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

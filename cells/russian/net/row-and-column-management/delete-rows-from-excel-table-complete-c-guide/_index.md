@@ -46,10 +46,6 @@ title: Удаление строк из таблицы Excel — полно�
 url: /ru/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление строк из таблицы Excel – полное руководство по C#
 
 Если вам нужно **удалить строки из таблицы Excel** в проекте .NET, это руководство покажет надёжный способ сделать это. Независимо от того, очищаете ли вы импортированные данные или сокращаете отчёт, вы увидите, как удалить строки данных в Excel, при этом API автоматически **protect header row excel** от случайного удаления.
@@ -213,8 +209,3 @@ Deletion prevented: Cannot delete the header row of a table.
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

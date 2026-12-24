@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서 및 워크시트 속성을 HTML로 내보내는 방법
 
 ## 소개
@@ -176,12 +169,3 @@ Excel 속성을 HTML로 내보내는 것이 유용한 실제 시나리오는 다
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 활용하면 Excel에서 HTML로의 내보내기 작업을 정확하고 효율적으로 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

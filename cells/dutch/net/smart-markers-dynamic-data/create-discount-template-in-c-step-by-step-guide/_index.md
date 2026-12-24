@@ -23,10 +23,6 @@ title: Maak kortingssjabloon in C# – Stapsgewijze handleiding
 url: /nl/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Kortingssjabloon – Volledige C# Uitleg
 
 Heb je ooit een **create discount template** nodig gehad voor een verkooprapport, maar wist je niet hoe je de cijfers automatisch in een spreadsheet kon invoeren? Je bent niet de enige. In deze tutorial laten we je precies zien hoe je **create discount template**, vervolgens **apply discount in spreadsheet** cellen, **inject data into template**, en zelfs **define variable prefix** voor je smart markers—alles met nette C# code.
@@ -232,8 +228,3 @@ Klaar voor het volgende niveau? Probeer:
 Die uitbreidingen behouden de kernidee, terwijl ze de bruikbaarheid van je kortingssjabloon uitbreiden.
 
 Heb je vragen of een cool use‑case? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

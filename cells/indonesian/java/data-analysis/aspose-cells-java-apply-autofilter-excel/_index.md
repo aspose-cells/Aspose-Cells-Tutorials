@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Pemfilteran Excel dengan Aspose.Cells di Java: Panduan Lengkap
 
 ## Bevezetés
@@ -154,11 +147,3 @@ Anda telah menguasai otomatisasi tugas penyaringan Excel menggunakan Aspose.Cell
 - **Letöltés**: Szerezd meg a legújabb kiadást innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás és próba**Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) untuk lisensi dan [Ingyenes próbaverziók](https://releases.aspose.com/cells/java/) hogy elkezdhessük.
 - **Támogatás**: Bergabunglah dengan forum komunitas di [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

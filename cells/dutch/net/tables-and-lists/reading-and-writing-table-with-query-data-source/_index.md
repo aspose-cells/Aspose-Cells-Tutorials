@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees- en schrijftabel met querygegevensbron
 
 ## Invoering
@@ -97,11 +91,3 @@ Er is een tijdelijke licentie beschikbaar [hier](https://purchase.aspose.com/tem
 De volledige documentatie vindt u hier [hier](https://reference.aspose.com/cells/net/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?  
 Voor vragen of problemen kunt u terecht op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

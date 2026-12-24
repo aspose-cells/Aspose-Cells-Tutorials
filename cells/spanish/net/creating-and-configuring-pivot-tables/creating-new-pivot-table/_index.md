@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una nueva tabla dinámica mediante programación en .NET
 
 ## Introducción
@@ -137,11 +131,3 @@ Puedes comprobarlo [documentación](https://reference.aspose.com/cells/net/) par
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede obtener ayuda a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

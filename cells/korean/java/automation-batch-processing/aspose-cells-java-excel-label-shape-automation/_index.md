@@ -68,12 +68,6 @@ url: /ko/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 Excel 워크북 만들기: 레이블 도형 추가
 
 ## 소개
@@ -284,12 +278,3 @@ A: [Aspose's Support Forum](https://forum.aspose.com/c/cells/9) 커뮤니티 포
 - [Aspose.Cells Java: Excel 워크북 만들기 및 저장 - 단계별 가이드](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Aspose.Cells for Java를 사용하여 버튼이 있는 Excel 워크북 만들기: 종합 가이드](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 워크북 만들기 - 완전 가이드](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

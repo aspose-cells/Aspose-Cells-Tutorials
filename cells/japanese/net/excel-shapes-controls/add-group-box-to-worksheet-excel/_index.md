@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のワークシートにグループ ボックスを追加する
 
 ## 導入
@@ -151,11 +145,3 @@ Aspose.Cells は、Excel ファイルを管理し、プログラムによるス�
 はい！無料でお試しいただけます。 [Aspose 無料トライアル](https://releases。aspose.com/).
 ### Aspose.Cells に関するその他のリソースやサポートはどこで入手できますか?
 その [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) は、コミュニティで助けを求めたり知識を共有したりするのに最適な場所です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

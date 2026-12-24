@@ -10,12 +10,6 @@ url: /ja/java/charts-graphs/add-pictures-to-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した Java チャートへの画像の追加方法
 
 ## はじめに
@@ -170,11 +164,3 @@ A5: はい。Java の `HttpURLConnection` や Apache HttpClient などのライ�
 **最終更新日:** 2026-03-31  
 **テスト環境:** Aspose.Cells for Java 25.3  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

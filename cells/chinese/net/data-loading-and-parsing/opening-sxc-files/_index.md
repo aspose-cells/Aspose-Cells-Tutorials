@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打开SXC文件
 
 ## 介绍
@@ -95,11 +89,3 @@ Aspose.Cells 是一款高级产品，虽然提供免费试用，但需要许可�
 是的！将 SXC 文件加载到 Workbook 对象后，您就可以轻松操作其单元格内的数据。
 ### 在哪里可以找到有关 Aspose.Cells 的更多信息？
 有关更多详细信息和高级功能，请参阅 [文档](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

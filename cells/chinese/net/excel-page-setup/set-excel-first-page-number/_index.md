@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Excel 首页页码
 
 ## 介绍
@@ -125,11 +119,3 @@ Aspose.Cells 是一个 .NET 库，旨在创建、操作和转换 Excel 文件，
 
 ### 我可以在云环境中使用 Aspose.Cells 吗？
 是的，只要支持 .NET 运行时，Aspose.Cells 就可以集成到任何 .NET 应用程序中，包括基于云的设置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

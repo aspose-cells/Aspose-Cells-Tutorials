@@ -34,10 +34,6 @@ title: Tạo Excel từ JSON bằng Aspose Cells – Hướng dẫn Java đầy 
 url: /vi/java/excel-import-export/create-excel-from-json-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel từ JSON – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ **create Excel from JSON** nhưng không chắc thư viện nào sẽ giữ cho mã sạch sẽ và đầu ra đáng tin cậy? Bạn không đơn độc. Trong nhiều dự án doanh nghiệp, chúng ta nhận được luồng payload JSON—như phản hồi API, dump cấu hình, hoặc dữ liệu do người dùng tạo—phải được đưa vào một bảng tính XLSX gọn gàng để báo cáo hoặc xử lý tiếp downstream.  
@@ -282,8 +278,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

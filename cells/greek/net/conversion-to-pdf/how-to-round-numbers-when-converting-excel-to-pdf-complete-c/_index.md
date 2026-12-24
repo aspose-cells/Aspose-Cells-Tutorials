@@ -67,10 +67,6 @@ title: Πώς να στρογγυλοποιείτε αριθμούς κατά τ
 url: /el/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Στρογγυλοποιήσετε Αριθμούς Κατά τη Μετατροπή Excel σε PDF – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να στρογγυλοποιήσετε αριθμούς** όταν μετατρέπετε ένα βιβλίο εργασίας Excel σε PDF; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά χρειάζονται να διατηρούν τα οικονομικά στοιχεία τακτοποιημένα ή τα επιστημονικά δεδομένα ευανάγνωστα, και η προεπιλεγμένη μετατροπή μπορεί να σας αφήσει με έναν τοίχο από ακατάστατες δεκαδικές.
@@ -238,8 +234,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

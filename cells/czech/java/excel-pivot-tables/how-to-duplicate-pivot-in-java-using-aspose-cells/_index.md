@@ -56,10 +56,6 @@ title: Jak duplikovat kontingenční tabulku v Javě pomocí Aspose.Cells
 url: /cs/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak duplikovat kontingenční tabulku v Javě pomocí Aspose.Cells
 
 Pokud potřebujete **jak duplikovat kontingenční tabulku** v Java aplikaci, tento průvodce vám ukáže přesné kroky. Načtením Excel sešitu, definováním oblasti buněk kontingenční tabulky a zkopírováním této oblasti do nového sešitu můžete přesunout kontingenční tabulku, aniž byste ztratili její definici nebo data.
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Skupinování polí kontingenční tabulky v Excel sešitech pomocí Aspose.Cells pro Java – Komplexní průvodce](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

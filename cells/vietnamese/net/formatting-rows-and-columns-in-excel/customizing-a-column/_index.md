@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh cài đặt định dạng của cột
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Bạn có thể tải xuống phiên bản mới nhất từ [đây](https://rel
 Có, Aspose.Cells cho .NET hỗ trợ cả .NET Framework và .NET Core.
 ### Tôi có thể dùng thử Aspose.Cells trước khi mua không?  
 Vâng, bạn có thể nhận được một [dùng thử miễn phí](https://releases.aspose.com/) hoặc yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

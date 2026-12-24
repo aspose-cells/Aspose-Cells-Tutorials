@@ -40,10 +40,6 @@ title: Jak wstawiać znaki specjalne w Excelu – przewodnik krok po kroku
 url: /pl/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawiać znaki specjalne w Excel – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś **jak wstawiać znaki specjalne w Excel** bez kopiowania i wklejania ze stron internetowych? Nie jesteś sam. W wielu scenariuszach raportowych potrzebny jest znak nuty, znak towarowy lub nawet selektor wariacji bezpośrednio w komórce, a potem możesz chcieć udostępnić arkusz jako grafikę wektorową.  
@@ -254,17 +250,10 @@ Masz więcej pytań o **using Unicode characters in Excel cells** lub potrzebuje
 
 ![jak wstawiać znaki specjalne w excel przykład](https://example.com/images/unicode-excel.png "jak wstawiać znaki specjalne w excel przykład")
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ancho de columna en píxeles con Aspose.Cells para .NET
 
 ## Introducción
@@ -90,12 +84,3 @@ No, cambiar el ancho de la columna solo afectará la hoja de trabajo específica
 Aspose.Cells está diseñado principalmente para lenguajes .NET, pero también tiene versiones para Java, Android y otras plataformas.
 ### ¿Hay alguna manera de revertir los cambios que he realizado?
 Si guarda los cambios en un archivo nuevo, el original no se modificará. Conserve siempre copias de seguridad al realizar modificaciones.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

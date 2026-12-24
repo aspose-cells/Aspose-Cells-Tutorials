@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-werkmap maken en opslaan met Aspose.Cells .NET
 
 ## Invoering
@@ -172,11 +165,3 @@ A5: Bezoek hun officiële documentatie op [Aspose.Cells-documentatie](https://re
 - **Steun**: Neem deel aan discussies op de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap. 
 
 Begin vandaag nog met het maken van dynamische Excel-oplossingen met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

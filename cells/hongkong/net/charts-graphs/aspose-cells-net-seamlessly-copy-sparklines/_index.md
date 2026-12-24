@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中複製迷你圖：C# 開發人員綜合指南
 ### 圖表和圖形
 
@@ -160,11 +153,3 @@ Aspose.Cells 處理迷你圖的能力可用於各種場景：
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells .NET 之旅，將您的 Excel 文件處理能力提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

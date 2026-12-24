@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μηχανή υπολογισμού Excel για εφαρμογές .NET
 
 ## Επισκόπηση
@@ -76,13 +71,3 @@
 - Λύσεις επιχειρηματικής ευφυΐας που απαιτούν προσαρμοσμένες εφαρμογές τύπων
 
 Εξερευνήστε τα εκπαιδευτικά μας βοηθήματα για να εξοικειωθείτε με τις δυνατότητες της μηχανής υπολογισμών στο Aspose.Cells για .NET και να αναβαθμίσετε τον αυτοματισμό του Excel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

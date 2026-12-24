@@ -51,10 +51,6 @@ title: Gridjs 만들기 방법 – 완전한 JavaScript 그리드 가이드
 url: /ko/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gridjs 만들기 – 완전한 JavaScript 그리드 가이드
 
 Ever wondered **how to create gridjs** and instantly see a slick data table on your page? You're not the only one. Many developers hit a wall when they first try to wire up Gridjs, especially around the configuration object and the render call. The good news? It’s actually a piece of cake once you know the right steps.
@@ -272,8 +268,6 @@ Gridjs는 Promise가 해결될 때까지 로딩 스피너를 표시하고, 이�
 
 아래는 `gridjs-demo.html`로 저장하고 브라우저에서 바로 열 수 있는 전체 HTML 파일입니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -281,8 +275,3 @@ Gridjs는 Promise가 해결될 때까지 로딩 스피너를 표시하고, 이�
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

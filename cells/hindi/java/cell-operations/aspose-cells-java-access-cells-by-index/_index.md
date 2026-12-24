@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके इंडेक्स द्वारा Excel कक्षों तक पहुँचना
 
 डेटा हेरफेर के क्षेत्र में, एक्सेल फ़ाइल में प्रोग्रामेटिक रूप से विशिष्ट सेल तक पहुँचना रिपोर्ट को स्वचालित करने या विभिन्न स्रोतों से डेटा को एकीकृत करने जैसे कार्यों के लिए आवश्यक है। यह ट्यूटोरियल आपको जावा के लिए Aspose.Cells का उपयोग करके उनके पंक्ति और स्तंभ सूचकांकों द्वारा कोशिकाओं तक कुशलतापूर्वक पहुँचने के लिए मार्गदर्शन करेगा। अंत तक, आप अपने जावा अनुप्रयोगों में Aspose.Cells का लाभ उठाने में कुशल हो जाएँगे।
@@ -176,12 +169,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस ट्यूटोरियल का अनुसरण करके, आप Aspose.Cells for Java में महारत हासिल करने की दिशा में आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

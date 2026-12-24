@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come combinare cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -166,11 +159,3 @@ Per migliorare ulteriormente le tue competenze, esplora altre funzionalità di A
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplorando queste risorse, puoi approfondire la tua comprensione e competenza con Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

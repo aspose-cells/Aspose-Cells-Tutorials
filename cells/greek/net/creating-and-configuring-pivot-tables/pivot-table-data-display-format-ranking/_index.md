@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάταξη μορφής εμφάνισης δεδομένων Συγκεντρωτικού Πίνακα στο .NET
 
 ## Εισαγωγή
@@ -107,11 +101,3 @@ Console.WriteLine("PivotTableDataDisplayFormatRanking executed successfully.");
 Μπορείτε να ανατρέξετε στο ολοκληρωμένο [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για λεπτομερή καθοδήγηση και αναφορές API.
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μη διστάσετε να επικοινωνήσετε με την κοινότητα και την υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja programu Excel z ręcznym obliczaniem formuł przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -155,11 +148,3 @@ Ustawiając tryb obliczania formuły w skoroszycie programu Excel na ręczny prz
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Celem tego samouczka jest zapewnienie solidnych podstaw do optymalizacji skoroszytów programu Excel przy użyciu pakietu Aspose.Cells, co pozwoli Ci zwiększyć wydajność i funkcjonalność swoich aplikacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

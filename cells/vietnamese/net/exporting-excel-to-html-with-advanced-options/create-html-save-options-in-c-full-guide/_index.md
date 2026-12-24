@@ -56,10 +56,6 @@ title: Tạo tùy chọn lưu HTML trong C# – Hướng dẫn đầy đủ
 url: /vi/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tùy chọn Lưu HTML trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo tùy chọn lưu HTML** sao cho mọi phông chữ đều hiển thị chính xác như trong Excel? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rắc rối khi HTML xuất ra mất các phông chữ tùy chỉnh, khiến trang trông nhợt nhạt. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể **nhúng tất cả phông chữ vào HTML** và **lưu workbook dưới dạng HTML** mà không gặp vấn đề.
@@ -232,8 +228,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Prefixing Table Elements Styles with Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

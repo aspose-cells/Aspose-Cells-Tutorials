@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ordinamento personalizzato nelle tabelle pivot con Aspose.Cells per .NET
 
 ## Introduzione
@@ -165,11 +158,3 @@ Per informazioni più dettagliate e documentazione su Aspose.Cells:
 - **Licenza temporanea**: Ottieni una licenza temporanea per sbloccare tutte le funzionalità per la valutazione da [Pagina della licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 
 Scopri Aspose.Cells .NET e rivoluziona subito le tue competenze di manipolazione dei dati Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

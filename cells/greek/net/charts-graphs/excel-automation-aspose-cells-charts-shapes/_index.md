@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό του Excel: Δημιουργία γραφημάτων και σχημάτων σε βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ workbook.Save(outputDir + "/AddCheckboxToChart_out.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να δημιουργείτε εξελιγμένα βιβλία εργασίας Excel χρησιμοποιώντας το Aspose.Cells για .NET. Ξεκινήστε την εξερεύνηση και την επέκταση των δυνατοτήτων αυτοματισμού σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

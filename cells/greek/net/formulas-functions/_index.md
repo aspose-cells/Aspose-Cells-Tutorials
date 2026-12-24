@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Τύποι και συναρτήσεις Excel με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -97,11 +90,3 @@
 ### [Πώς να χρησιμοποιήσετε τη SEQUENCE σε C# – Δημιουργία βιβλίου εργασίας Excel](./how-to-use-sequence-in-c-create-excel-workbook/)
 
 ### [Γράψτε τύπο πίνακα σε C# – Πλήρης οδηγός προγραμματισμού](./write-array-formula-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

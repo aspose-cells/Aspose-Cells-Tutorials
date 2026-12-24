@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh Pivot Table Globalization & PDF Export trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -188,12 +181,3 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy bắt đ�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thực hiện bước tiếp theo trong hành trình quản lý dữ liệu của bạn với Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

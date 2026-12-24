@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter l'en-tête et le pied de page dans la feuille de calcul
 
 ## Introduction
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Ici, nous avons créé un `Workbook` objet, qui représente notre fichier Excel. Le `PageSetup` de la feuille de calcul est l'endroit où nous pouvons modifier les options d'en-tête et de pied de page.
 
-
 ## Étape 2 : Accéder aux propriétés de la feuille de calcul et de la mise en page
 
 Dans Aspose.Cells, chaque feuille de calcul possède un `PageSetup` Propriété qui contrôle les fonctionnalités de mise en page, notamment les en-têtes et les pieds de page. `PageSetup` objet pour notre feuille de travail.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Avec cela, `pageSetup` contient désormais tous les paramètres nécessaires pour personnaliser les en-têtes et les pieds de page.
 
-
 ## Étape 3 : Définir la section gauche de l'en-tête
 
 Dans Excel, les en-têtes sont divisés en trois sections : gauche, centre et droite. Commençons par définir la section gauche pour afficher le nom de la feuille de calcul.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 En utilisant `&A` Vous permet d'afficher dynamiquement le nom de la feuille de calcul. Ceci est particulièrement utile si vous avez plusieurs feuilles dans un classeur et que vous souhaitez que chaque en-tête reflète le titre de la feuille.
-
 
 ## Étape 4 : Ajouter la date et l’heure au centre de l’en-tête
 
@@ -96,7 +87,6 @@ Dans ce code :
 - `&T` insère l'heure actuelle.
 - `"Times New Roman,Bold"` applique Times New Roman en gras à ces éléments.
 
-
 ## Étape 5 : Afficher le nom du fichier dans la section de droite de l'en-tête
 
 Pour compléter l'en-tête, affichons le nom du fichier sur le côté droit, ainsi qu'un ajustement de police.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` représente le nom du fichier, indiquant clairement à quel fichier appartiennent les pages imprimées.
 - `&12` modifie la taille de la police à 12 pour cette section.
 
-
 ## Étape 6 : ajouter du texte avec une police personnalisée à la section du pied de page gauche
 
 Passons maintenant aux pieds de page ! Nous commencerons par configurer la section de pied de page gauche avec un texte personnalisé et une police spécifique.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 Le `&\"Courier New\"&14` le paramètre dans le code ci-dessus applique la police « Courier New » avec la taille 14 au texte spécifié (`123`). Le reste du texte reste dans la police de pied de page par défaut.
-
 
 ## Étape 7 : Insérer le numéro de page au centre du pied de page
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Ici, `&P` Ajoute le numéro de la page actuelle au centre du pied de page. C'est un détail mineur, mais essentiel pour des documents d'aspect professionnel.
 
-
 ## Étape 8 : Afficher le nombre total de pages dans la section de pied de page de droite
 
 Enfin, complétons le pied de page en affichant le nombre total de pages dans la section de droite.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` fournit le nombre total de pages, permettant aux lecteurs de savoir quelle est la longueur du document.
 
-
 ## Étape 9 : Enregistrer le classeur
 
 Une fois vos en-têtes et pieds de page configurés, il est temps d'enregistrer le classeur. C'est la dernière étape pour générer un fichier Excel avec des en-têtes et pieds de page entièrement personnalisés.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Cette ligne enregistre le fichier dans votre répertoire désigné avec les en-têtes et pieds de page personnalisés en place.
-
 
 ## Conclusion
 
@@ -178,11 +163,3 @@ Oui, vous pouvez utiliser différents codes dynamiques (comme `&D` pour la date 
 
 ### Comment puis-je ajuster la hauteur de l'en-tête ou du pied de page ?  
 Aspose.Cells fournit des options dans le `PageSetup` classe pour ajuster les marges d'en-tête et de pied de page, vous donnant le contrôle de l'espacement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

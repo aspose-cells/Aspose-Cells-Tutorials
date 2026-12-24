@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kết xuất hình ảnh chính trong Excel bằng Aspose.Cells cho .NET
 
 ## Cách thiết lập định dạng pixel và hiển thị hình ảnh bằng Aspose.Cells cho .NET
@@ -161,12 +154,3 @@ Bây giờ bạn đã thành thạo việc thiết lập Aspose.Cells cho .NET �
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái thử nghiệm mã và cấu hình để phù hợp với nhu cầu cụ thể của bạn và đừng ngần ngại liên hệ trên diễn đàn Aspose nếu bạn gặp bất kỳ vấn đề nào. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

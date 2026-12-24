@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 용지 크기가 자동인지 확인하세요
 
 ## 소개
@@ -94,11 +88,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 문서 형식을 조작하�
 XLS, XLSX, CSV 등 다양한 Excel 형식으로 작업할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 지원 포럼과 리소스를 찾을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nakonfigurovat pořadí stránek v Excelu pomocí Aspose.Cells .NET
 
 Konfigurace pořadí stránek v dokumentu aplikace Excel je nezbytná pro dosažení požadovaného rozvržení, zejména při přípravě zpráv nebo prezentací. Aspose.Cells pro .NET nabízí výkonné nástroje, které tento proces ve vašich aplikacích usnadňují. Tato příručka vás provede konfigurací nastavení pořadí stránek pomocí Aspose.Cells pro .NET, abyste zajistili přesnou kontrolu nad rozvržením tisku vašeho sešitu.
@@ -164,11 +157,3 @@ Zkuste implementovat toto řešení ve svém dalším projektu a odemkněte nov�
 - **Bezplatná zkušební verze a dočasná licence**: [Žádost zde](https://releases.aspose.com/cells/net/)
 
 Pro podporu se neváhejte obrátit prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

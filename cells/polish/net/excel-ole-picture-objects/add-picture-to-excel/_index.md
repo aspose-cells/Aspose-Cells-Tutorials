@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obraz do arkusza kalkulacyjnego Excel
 
 ## Wstęp
@@ -94,11 +88,3 @@ Tak! Możesz wypróbować Aspose.Cells za darmo przed dokonaniem zakupu. Po pros
 Sprawdź, czy ścieżka do obrazu jest prawidłowa i czy plik obrazu znajduje się w określonym katalogu.
 ### Czy mogę umieszczać obrazy nad wieloma komórkami?
 Tak! Możesz pozycjonować obrazy tak, aby obejmowały wiele komórek, określając żądane indeksy wierszy i kolumn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

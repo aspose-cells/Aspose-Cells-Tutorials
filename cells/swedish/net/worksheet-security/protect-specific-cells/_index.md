@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda specifika celler i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -106,11 +100,3 @@ Ja, Aspose.Cells låter dig låsa hela rader eller kolumner genom att ändra `Is
 För att avskydda ett kalkylblad, använd `Unprotect()` metod, valfritt att ange lösenordet om ett sådant ställdes in under skyddet.
 ### Kan jag använda Aspose.Cells för andra Excel-manipulationer, som att lägga till formler eller diagram?
 Absolut! Aspose.Cells är ett robust bibliotek som låter dig utföra en mängd olika Excel-operationer, inklusive att lägga till formler, skapa diagram och mycket mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

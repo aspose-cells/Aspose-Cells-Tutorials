@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Phạm vi với Liên kết ngoài trong Bảng tính
 
 ## Giới thiệu
@@ -103,12 +97,3 @@ Nó hỗ trợ nhiều định dạng tệp, bao gồm XLS, XLSX, CSV và nhiề
 Có, bạn có thể sử dụng `GetReferredAreas` phương pháp truy cập các tham chiếu bên ngoài được liên kết đến một phạm vi được đặt tên.
 ### Có bản dùng thử miễn phí Aspose.Cells không?
 Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí tại đây](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

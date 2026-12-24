@@ -43,10 +43,6 @@ title: C#에서 SmartMarker를 워크시트에 적용하기 – 완전 가이드
 url: /ko/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크시트에 SmartMarker 적용 – 완전 가이드
 
 셀을 일일이 참조하는 번거로움 없이 **워크시트에 SmartMarker 적용** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 마스터‑디테일 데이터 모델을 사용하며, 스프레드시트가 자동으로 확장되기를 원합니다—바로 SmartMarker가 뛰어난 부분입니다.
@@ -238,8 +234,3 @@ smartMarkerOptions.PostProcess = (processor, sheet) =>
 - [Excel 자동화 in .NET: Aspose.Cells를 사용한 FileStream 생성 및 워크시트 보호](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Aspose.Cells .NET를 사용하여 Excel 워크시트 창 나누기 – 데이터 분석 향상](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET를 사용한 Excel 워크시트 썸네일 생성 | 단계별 가이드](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

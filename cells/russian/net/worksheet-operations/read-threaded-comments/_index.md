@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Читать комментарии в цепочке на рабочем листе
 
 ## Введение
@@ -92,12 +86,3 @@ Aspose.Cells — мощная библиотека для создания, об
 Конечно! Вы можете задать вопросы и получить помощь в [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Где я могу купить Aspose.Cells?
 Если вы решили приобрести Aspose.Cells, вы можете сделать это [здесь](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

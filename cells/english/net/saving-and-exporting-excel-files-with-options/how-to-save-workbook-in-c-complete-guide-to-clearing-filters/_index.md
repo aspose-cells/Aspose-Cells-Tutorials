@@ -26,10 +26,6 @@ title: How to Save Workbook in C# – Complete Guide to Clearing Filters and Exp
 url: /net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Workbook in C# – Complete Guide to Clearing Filters and Exporting Excel
 
 Ever wondered **how to save workbook** after you’ve cleaned up those pesky filter arrows? You’re not alone. Many developers hit a wall when they need to programmatically remove a filter, read an Excel file in C#, and then persist the changes without losing data. The good news? It’s pretty straightforward once you know the right steps.
@@ -226,8 +222,3 @@ Give it a spin, tweak the paths, and experiment with additional tables or worksh
 Got questions or a tricky Excel scenario? Drop a comment below, and let’s troubleshoot together. Happy coding!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hozz létre egy SEO-gazdag címet:
 **Munkafüzet betöltésének optimalizálása egyéni szűrőkkel az Aspose.Cells .NET használatával**
 
@@ -211,11 +204,3 @@ Következő lépések:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével hatékonyan és szelektíven be tudja tölteni az Excel-munkafüzeteket az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

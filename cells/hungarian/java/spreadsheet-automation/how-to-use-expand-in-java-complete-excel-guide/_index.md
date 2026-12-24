@@ -48,10 +48,6 @@ title: Hogyan használjuk az Expand-et Java-ban – Teljes Excel útmutató
 url: /hu/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Expand-et Java-ban – Teljes Excel útmutató
 
 Gondoltad már valaha, **hogyan kell használni az expand-et**, amikor Java-val automatizálod az Excelt? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik, hogyan lehet egy tömböt sorokká bővíteni anélkül, hogy végtelen ciklusokat írnának. A jó hír, hogy ezt egyetlen képlettel megteheted, és a Java kód, amely ezt a képletet egy munkafüzetbe helyezi, meglepően rövid.
@@ -267,8 +263,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan szúrjunk be sorokat Excel munkafüzetekbe az Aspose.Cells for Java használatával](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Hogyan mentsünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

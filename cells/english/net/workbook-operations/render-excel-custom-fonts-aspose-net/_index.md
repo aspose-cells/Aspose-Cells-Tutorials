@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Render Excel Files to PNG, TIFF, and PDF with Custom Fonts Using Aspose.Cells for .NET
 
 ## Introduction
@@ -195,12 +188,3 @@ Explore additional features offered by Aspose.Cells to enhance document handling
 - **Purchase**: [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

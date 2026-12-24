@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خط باستخدام مخطط علامة البيانات
 
 ## مقدمة
@@ -204,11 +198,3 @@ workbook.Save(outputDir + @"LineWithDataMarkerChart.xlsx", Aspose.Cells.SaveForm
 
 ### هل يدعم Aspose.Cells المخططات ثلاثية الأبعاد؟  
 نعم، يدعم Aspose.Cells مجموعة واسعة من أنواع المخططات، بما في ذلك المخططات ثلاثية الأبعاد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

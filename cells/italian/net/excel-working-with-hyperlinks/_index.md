@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con i collegamenti ipertestuali in Excel
 
 ## Introduzione
@@ -35,11 +29,3 @@ Scopri come aggiungere collegamenti a file esterni in Excel utilizzando Aspose.C
 Impara ad aggiungere collegamenti interni alle celle nei fogli Excel utilizzando Aspose.Cells per .NET. Migliora la navigazione nei tuoi fogli di calcolo senza sforzo.
 ### [Aggiungi collegamento all'URL in Excel](./add-link-to-url/)
 Scopri come aggiungere facilmente un collegamento ipertestuale URL in Excel utilizzando Aspose.Cells per .NET con questo tutorial dettagliato. Semplifica i tuoi fogli di calcolo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

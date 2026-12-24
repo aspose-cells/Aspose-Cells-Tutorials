@@ -47,10 +47,6 @@ title: Rozšíření chytrých značek listu v C# pro šablony Excelu
 url: /cs/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozšíření smart markerů listu v C# pro šablony Excelu
 
 Pokud potřebujete **rozšířit smart markery listu** v C# aplikaci, tento průvodce vám přesně ukáže, jak na to. Naučíte se **procházet kolekce listů Excel** a **vyplňovat šablony Excel v C#** projektech, aniž byste museli psát ruční smyčky nebo kód buňka‑po‑buňce.
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimice la configuración de recuperación automática del libro de trabajo con Aspose.Cells para .NET
 
 ## Introducción
@@ -139,11 +132,3 @@ A5: Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para 
 - **Descargar Aspose.Cells:** Obtenga la última versión de [Página de lanzamiento de Aspose](https://releases.aspose.com/cells/net/).
 - **Compra y Licencia:** Para acceder completamente, visite [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal:** Comience con una prueba gratuita u obtenga una licencia temporal en [Página de licencias de Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

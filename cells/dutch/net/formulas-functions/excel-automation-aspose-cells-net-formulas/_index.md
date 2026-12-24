@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen: formules maken en beheren met Aspose.Cells .NET
 
 ## Invoering
@@ -203,11 +196,3 @@ Klaar om je nieuwe kennis in de praktijk te brengen? Probeer vandaag nog een opl
 - **Steun:** Hulp nodig? Bekijk de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9). 
 
 Begin vandaag nog met uw Excel-automatiseringsreis met Aspose.Cells en transformeer de manier waarop u gegevens efficiënt verwerkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

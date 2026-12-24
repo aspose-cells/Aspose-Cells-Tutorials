@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在.NET中加密ODS文件
 
 ## 介紹
@@ -114,11 +108,3 @@ encryptedWorkbook.Save(dataDir + "DencryptedBook1.out.ods");
 是的，商業使用需要許可證，但您可以探索可用的免費試用選項。
 ### 在哪裡可以找到有關 Aspose.Cells 功能的更多資訊？
 您可以查看廣泛的 [文件](https://reference.aspose.com/cells/net/) 了解有關特性和功能的更多資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

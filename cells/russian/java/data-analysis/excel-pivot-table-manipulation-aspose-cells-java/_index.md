@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с рабочими книгами и сводными таблицами с помощью Aspose.Cells Java
 
 ## Введение
@@ -208,12 +201,3 @@ license.setLicense("Path to your Aspose.Cells license file");
    - Конечно! Он хорошо интегрируется в различные среды и фреймворки Java.
 
 Узнайте больше на [Официальные ресурсы Aspose](https://releases.aspose.com/cells/java/) и если вам нужна помощь, не стесняйтесь обращаться к сообществу на их [форум поддержки](https://forum.aspose.com/c/cells/9). Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

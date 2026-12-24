@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中追蹤依賴儲存格
 
 ## 介紹
@@ -148,11 +142,3 @@ Aspose.Cells 是一個用於在 .NET 應用程式中處理 Excel 檔案的強大
 
 ### 我可以購買 Aspose.Cells 嗎？
 是的！您可以透過他們的 [購買頁面](https://purchase.aspose.com/buy) 提供靈活的許可選項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,12 +49,6 @@ url: /es/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un panel interactivo de Excel con un botón
 
 En el mundo acelerado de la toma de decisiones basada en datos, **crear un panel interactivo de Excel** le permite convertir una hoja de cálculo estática en un centro de informes de autoservicio. Al agregar un botón a la hoja, brinda a los usuarios finales un control familiar de clic‑para‑ejecutar que actualiza instantáneamente los gráficos o ejecuta lógica Java personalizada, todo sin salir de Excel. Este tutorial paso a paso le muestra cómo configurar un libro de trabajo en blanco, importar datos, crear un gráfico de columnas, adjuntar un botón de actualización de gráfico y, finalmente, exportar el panel a PDF usando Aspose.Cells for Java.
@@ -205,11 +199,3 @@ Ahora ha aprendido cómo **agregar un botón a Excel**, crear un gráfico de col
 - [Crear un libro de Excel con un botón usando Aspose.Cells for Java: Guía completa](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Crear gráficos interactivos en Excel con casillas de verificación usando Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Crear gráficos dinámicos de Excel con Aspose.Cells Java: Guía completa para desarrolladores](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

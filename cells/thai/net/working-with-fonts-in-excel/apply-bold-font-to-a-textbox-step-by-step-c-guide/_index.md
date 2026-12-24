@@ -22,10 +22,6 @@ title: ใช้ฟอนต์หนาในกล่องข้อควา�
 url: /th/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ฟอนต์หนาใน Textbox – การสอน C# ฉบับสมบูรณ์
 
 เคยต้องการ **apply bold font** ให้กับ textbox แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย UI framework API ดูเหมือนกระจัดกระจาย และคำว่า “bold” อาจซ่อนอยู่ใน property เช่น `Bold`, `Weight` หรือแม้แต่ enum `FontStyle` แยกต่างหาก.  
@@ -231,8 +227,3 @@ namespace BoldFontDemo
 ทดลอง, ปรับปรุง, และให้ UI ของคุณพูดได้ดังขึ้นด้วยข้อความหนาตรงที่สำคัญ. Happy coding!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

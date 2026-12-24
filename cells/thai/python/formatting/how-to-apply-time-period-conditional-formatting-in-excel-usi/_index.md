@@ -77,10 +77,6 @@ title: วิธีใช้การจัดรูปแบบตามเง�
 url: /th/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้การจัดรูปแบบตามเงื่อนไขช่วงเวลาใน Excel ด้วย Python
 
 หากคุณต้องการ **time period conditional formatting** ในไฟล์ Excel, บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าทำอย่างไรด้วย Python คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสร้าง workbook, ไฮไลต์วันที่ของเมื่อวาน, และ **save workbook as XLSX** เพียงไม่กี่บรรทัดของโค้ด
@@ -253,8 +249,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells .NET : คู่มือเชิงลึก](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [ทำความเชี่ยวชาญ Aspose.Cells .NET : ใช้การจัดรูปแบบตามเงื่อนไขกับแถวสลับใน Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [ทำความเชี่ยวชาญการจัดรูปแบบตามเงื่อนไขด้วยฟอนต์กำหนดเองใน Excel โดยใช้ Aspose.Cells สำหรับ .NET และ C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

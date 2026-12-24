@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บทช่วยสอนการตรวจสอบข้อมูล Excel สำหรับ Aspose.Cells Java
 
 บทช่วยสอนการตรวจสอบข้อมูลของเราสาธิตวิธีการตรวจสอบความสมบูรณ์ของข้อมูลในสเปรดชีต Excel โดยใช้ Aspose.Cells สำหรับ Java คำแนะนำทีละขั้นตอนเหล่านี้จะสอนคุณถึงวิธีการสร้างกฎการตรวจสอบต่างๆ ปรับแต่งข้อความอินพุต กำหนดค่าการแจ้งเตือนข้อผิดพลาด และควบคุมพฤติกรรมการตรวจสอบด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่สมบูรณ์สำหรับสถานการณ์การตรวจสอบทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่แนะนำให้ผู้ใช้ป้อนข้อมูลอย่างถูกต้องในขณะที่ป้องกันไม่ให้ป้อนข้อมูลที่ไม่ถูกต้อง
@@ -22,7 +15,6 @@
 - การนำไปใช้ทีละขั้นตอนพร้อมตัวอย่างโค้ดที่สมบูรณ์
 - แนวทางปฏิบัติที่ดีที่สุดและเทคนิคการเพิ่มประสิทธิภาพ
 - แนวทางแก้ไขความท้าทายทั่วไปในการตรวจสอบข้อมูล
-
 
 ## บทช่วยสอนที่พร้อมใช้งาน
 
@@ -56,8 +48,6 @@
 ### [วิธีการตรวจสอบรายการดร็อปดาวน์ของ Excel โดยใช้ Aspose.Cells สำหรับ Java](./validate-excel-dropdowns-aspose-cells-java/)
 เรียนรู้วิธีการตรวจสอบรายการดรอปดาวน์ในเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ Java ปรับปรุงกระบวนการตรวจสอบข้อมูลของคุณด้วยคู่มือที่ครอบคลุมของเรา
 
-
-
 ## แหล่งข้อมูลเพิ่มเติม
 
 - [เอกสารประกอบ Aspose.Cells สำหรับ Java](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://releases.aspose.com/cells/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rozdzielanie komórek Excela w Javie za pomocą Aspose.Cells: przewodnik krok po kroku
 
 ## Wstęp
@@ -172,11 +165,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie 
 - **Bezpłatna wersja próbna:** Zacznij eksperymentować z wersją próbną od [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa:** Złóż wniosek o rozszerzone testy za pośrednictwem [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Zaangażuj się w społeczność i uzyskaj pomoc pod adresem [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel फ़ाइल मैनिपुलेशन में महारत हासिल करें: पंक्ति और स्तंभ समूहीकरण
 
 ## परिचय
@@ -194,11 +187,3 @@ Aspose.Cells में पंक्ति और स्तंभ समूही
 - **सहायता**सहायता के लिए Aspose समुदाय फोरम में शामिल हों।
 
 अपने Excel फ़ाइल प्रबंधन कौशल को अगले स्तर पर ले जाने के लिए तैयार हैं? आज ही Aspose.Cells के साथ इन शक्तिशाली सुविधाओं को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

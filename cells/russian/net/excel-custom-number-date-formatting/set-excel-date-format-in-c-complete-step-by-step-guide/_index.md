@@ -23,10 +23,6 @@ title: Установка формата даты в Excel с помощью C#�
 url: /ru/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка формата даты в Excel – Полное руководство C#
 
 Когда‑то сталкивались с проблемой **установки формата даты в Excel** при генерации таблиц «на лету»? Вы не одиноки. Многие разработчики наталкиваются на стену, когда ячейка отображает сырую строку вместо корректной даты, особенно с датами японской эры или пользовательскими строками локали.  
@@ -178,8 +174,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **Дата с учётом часового пояса:** Комбинируйте `DateTimeOffset` с серийными номерами Excel для глобальных приложений.
 
 Экспериментируйте, добавляйте условное форматирование или сохраняйте даты в базе данных. Если возникнут вопросы, оставляйте комментарий — приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

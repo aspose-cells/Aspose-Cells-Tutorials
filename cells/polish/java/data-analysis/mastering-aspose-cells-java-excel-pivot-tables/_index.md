@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells dla języka Java: ulepsz swoje skoroszyty programu Excel za pomocą dynamicznych tabel przestawnych
 
 ## Wstęp
@@ -212,11 +205,3 @@ A5: Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/cells/9)
 
 Życzymy przyjemnego kodowania i zapraszamy do odkrywania Aspose.Cells dla Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

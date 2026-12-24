@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مصنفات العمل في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -190,11 +183,3 @@ Workbook workbook = new Workbook(dataDir + "/BookStyles.xls");
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells واستكشف الإمكانات الكاملة لأتمتة Excel في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa nhiều hàng trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -139,11 +132,3 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy triển khai giải pháp này ngay hôm nay và xem Aspose.Cells for .NET có thể nâng cao khả năng xử lý dữ liệu Excel của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

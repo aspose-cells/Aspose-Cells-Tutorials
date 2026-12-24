@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 导出为 HTML 时排除未使用的样式
 
 ## 介绍
@@ -109,11 +103,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员以编程方式创建、操�
 您可以从 Aspose.Cells 社区和支持论坛获得帮助 [这里](https://forum。aspose.com/c/cells/9).
 ### 如果我需要的话，可以包含未使用的样式吗？  
 当然！只需设置 `opts.ExcludeUnusedStyles` 到 `false` 包括所有样式，无论使用过还是未使用过。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

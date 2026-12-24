@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć zakresy nazwane skoroszytu w programie Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -161,11 +154,3 @@ celu dalszego zgłębiania tematu, rozważ zintegrowanie Aspose.Cells z innymi b
 - **Bezpłatna wersja próbna**: [Licencja tymczasowa](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Wie man ein Arbeitsbuch in C# als CSV speichert – Schritt‑für‑Schr
 url: /de/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch als CSV in C# speichert – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **ein Arbeitsbuch als CSV** schnell speichern müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie sehen ein vollständiges, ausführbares Beispiel, das eine Excel‑Datei in eine CSV‑Datei konvertiert und dabei die numerische Präzision begrenzt.  
@@ -240,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Arbeitsbuch als CSV speichern – Vollständiger Leitfaden zum Export von Excel nach CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [Wie man ein Excel‑Arbeitsbuch mit Aspose.Cells in C# nach CSV exportiert](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [Wie man ein Arbeitsbuch als CSV mit präziser Formatierung unter Verwendung von Aspose.Cells speichert](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

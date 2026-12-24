@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Excel Çalışma Kitabı Düzenlemede Ustalaşın
 
 ## giriiş
@@ -237,11 +230,3 @@ Bu kılavuzda, Excel çalışma kitaplarını etkili bir şekilde yönetmek içi
 
 1. **Java için Aspose.Cells'i nasıl yüklerim?**
    - Maven veya Gradle'ı kullanarak doğrudan deponuzdan projenize dahil edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

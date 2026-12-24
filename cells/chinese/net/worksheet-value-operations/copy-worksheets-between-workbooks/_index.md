@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在两个工作簿之间复制工作表
 
 ## 介绍
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 当然！复制后，使用 `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` 重命名工作表。
 ### 我需要许可证才能使用 Aspose.Cells 吗？  
 您可以尝试使用 Aspose.Cells [免费临时驾照](https://purchase.aspose.com/temporary-license/) 或购买完整许可证以获得不受限制的访问。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

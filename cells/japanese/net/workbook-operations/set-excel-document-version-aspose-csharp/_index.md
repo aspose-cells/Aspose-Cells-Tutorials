@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel ドキュメントのバージョン管理をマスターする
 
 ## 導入
@@ -174,11 +167,3 @@ A: 明示的な制限はありませんが、多数のカスタム プロパテ�
 - **サポートフォーラム**ヘルプを入手し、洞察を共有する [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 
 この包括的なガイドを読めば、Aspose.Cells for .NET を使用して Excel ドキュメントのバージョンを効果的に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

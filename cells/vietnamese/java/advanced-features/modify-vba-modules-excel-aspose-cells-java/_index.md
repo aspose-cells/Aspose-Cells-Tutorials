@@ -12,12 +12,6 @@ url: /vi/java/advanced-features/modify-vba-modules-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải và chỉnh sửa mô-đun VBA trong một workbook Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -212,14 +206,6 @@ Chúng tôi đã trình bày cách **aspose cells vba** cho phép bạn tải m�
 - [Free Trial Version](https://releases.aspose.com/cells/java/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

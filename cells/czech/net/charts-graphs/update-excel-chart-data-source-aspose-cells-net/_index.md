@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Změna zdroje dat grafu v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -175,11 +168,3 @@ Jste připraveni aplikovat to, co jste se naučili? Implementujte tato řešení
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste si lépe porozuměli a lépe využili Aspose.Cells ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

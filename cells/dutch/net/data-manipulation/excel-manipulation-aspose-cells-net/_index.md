@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestandsmanipulatie onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -157,11 +150,3 @@ A5: Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor communityo
 - **Aankoop:** Om een licentie te kopen, bezoek [Aspose Aankoopportaal](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** Begin met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan bij de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

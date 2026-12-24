@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamiczne listy rozwijane w programie Excel
-
 
 ## Wprowadzenie do dynamicznych list rozwijanych w programie Excel
 
@@ -113,11 +106,3 @@ Tak, możesz chronić arkusz kalkulacyjny, jednocześnie pozwalając użytkownik
 ### Czy istnieją jakieś ograniczenia co do liczby elementów na liście rozwijanej?
 
 Liczba elementów na liście rozwijanej jest ograniczona maksymalnym rozmiarem arkusza kalkulacyjnego programu Excel. Jednak dobrą praktyką jest zachowanie zwięzłości listy i jej adekwatności do kontekstu, aby poprawić wrażenia użytkownika.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

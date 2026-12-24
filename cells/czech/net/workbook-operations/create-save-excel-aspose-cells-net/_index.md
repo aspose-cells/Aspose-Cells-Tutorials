@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Průvodce vytvářením a ukládáním souborů aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -165,11 +158,3 @@ Pro podrobnější pomoc navštivte [Fórum podpory Aspose](https://forum.aspose
 - **Nákup:** Máte zájem o plnou licenci? Navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** Požádejte o dočasnou licenci pro prodloužené hodnocení na adrese [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

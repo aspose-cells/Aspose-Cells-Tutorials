@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή μηνύματος στην επικύρωση δεδομένων
-
 
 ## Εισαγωγή στην Επικύρωση Δεδομένων
 
@@ -151,11 +144,3 @@ validation.setType(DataValidationType.DATE);
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells για Java;
 
 Για περισσότερες πληροφορίες σχετικά με το Aspose.Cells για Java και τις δυνατότητές του, μπορείτε να επισκεφθείτε την τεκμηρίωση στη διεύθυνση [εδώ](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

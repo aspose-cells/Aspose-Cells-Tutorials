@@ -24,10 +24,6 @@ title: Extrair data do Excel em C# – Guia completo passo a passo
 url: /pt/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair data do Excel – Guia completo de programação
 
 Já precisou **extrair data do Excel** mas não sabia como lidar com formatos específicos de cultura? Você não está sozinho. Seja extraindo um período fiscal de uma planilha japonesa ou simplesmente normalizando datas para um pipeline de relatórios, o truque é carregar a pasta de trabalho corretamente, ler a célula certa e informar ao .NET qual cultura usar.
@@ -214,8 +210,3 @@ Bom código, e que toda planilha que você encontrar forneça datas limpas e cor
 ---  
 
 ![Extract date from Excel example](image.png "Extrair data do Excel"){: alt="extrair data do excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

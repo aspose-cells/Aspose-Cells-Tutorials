@@ -34,10 +34,6 @@ title: Как создать книгу Excel в C# и задать формул
 url: /ru/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу Excel в C# и задать формулы
 
 Если вам нужно **create Excel workbook C#** код, который записывает формулу в ячейку, это руководство покажет, как это сделать. Вы увидите, как задать формулу в листе, использовать встроенную функцию PI и вычислить котангенс угла — всё с помощью Aspose.Cells.
@@ -177,8 +173,3 @@ Cotangent of PI/4 = 1
 - [Как вычислить котангенс в Excel с C# – создать рабочую книгу, использовать EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Как использовать WRAPCOLS в C# – создать рабочую книгу Excel с функциями Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с помощью Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

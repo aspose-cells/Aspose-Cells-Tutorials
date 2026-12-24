@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel 통합 문서 만들기 및 저장 - 단계별 가이드
 
 ## 소개
@@ -202,11 +195,3 @@ Aspose.Cells의 기능을 더 자세히 알아보려면 데이터 가져오기/�
 
 2. **Maven/Gradle 외의 다른 빌드 도구와 함께 Aspose.Cells를 사용할 수 있나요?**
    - 네, JAR 파일을 수동으로 다운로드하여 프로젝트의 클래스 경로에 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

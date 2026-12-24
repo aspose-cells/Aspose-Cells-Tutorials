@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Excel 파일을 로드하는 동안 경고가 발생합니다.
 
 ## 소개
@@ -92,11 +86,3 @@ Aspose.Cells를 직접 구매할 수 있습니다. [구매 페이지](https://pu
 중복 정의된 이름, 수식 경고, 스타일 경고와 같은 다양한 경고를 다음을 사용하여 처리할 수 있습니다. `WarningCallback`.
 ### Aspose.Cells에 대한 문서는 어디에서 찾을 수 있나요?
 포괄적인 내용을 확인할 수 있습니다. [여기 문서](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

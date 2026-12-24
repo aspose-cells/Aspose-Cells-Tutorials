@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε το Aspose.Cells Java για τη συγχώνευση δεδομένων με ειδοποιήσεις
 
 ## Εισαγωγή
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μάθατε πώς να χρησιμοποιείτε αποτελεσματικά το Aspose.Cells για Java για να συγχωνεύετε δεδομένα σε πρότυπα Excel, ενώ παράλληλα λαμβάνετε ειδοποιήσεις σε πραγματικό χρόνο. Αυτή η λειτουργικότητα είναι ανεκτίμητη σε σενάρια που απαιτούν δυναμικές ενημερώσεις περιεχομένου με επίβλεψη σε κάθε βήμα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

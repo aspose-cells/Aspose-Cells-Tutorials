@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp văn bản với dấu phân cách tùy chỉnh
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Có! Bạn có thể tạo, chỉnh sửa và lưu các tệp Excel hiện có b
 Kiểm tra đường dẫn tệp của bạn và đảm bảo rằng các tệp Excel của bạn không mở trong chương trình khác. Nếu sự cố vẫn tiếp diễn, bạn có thể tìm kiếm trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể lưu ở định dạng khác ngoài CSV không?
 Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS và thậm chí cả PDF. Bạn chỉ cần thay đổi phần mở rộng tệp cho phù hợp khi lưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

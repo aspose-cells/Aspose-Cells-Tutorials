@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Uyumluluk Denetleyicisi Nasıl Devre Dışı Bırakılır
 
 ## giriiş
@@ -175,12 +168,3 @@ C5: Dizin izinlerini kontrol edin, doğru yolların belirtildiğinden emin olun 
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel dosya yönetimini kolaylaştırma yolculuğunuza bugün başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างเซลล์ให้ทำงานตามโปรแกรมใน Excel
 
 ## การแนะนำ
@@ -115,12 +109,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 ไม่ Aspose.Cells ทำงานแยกจาก Microsoft Excel โดยอนุญาตให้คุณสร้างและจัดการไฟล์ Excel บนเซิร์ฟเวอร์หรือสภาพแวดล้อมใดๆ ได้
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?
 คุณสามารถเข้าถึงการสนับสนุนสำหรับ Aspose.Cells ได้ผ่านทาง [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)ซึ่งคุณสามารถถามคำถามและแบ่งปันประสบการณ์กับผู้ใช้รายอื่นได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

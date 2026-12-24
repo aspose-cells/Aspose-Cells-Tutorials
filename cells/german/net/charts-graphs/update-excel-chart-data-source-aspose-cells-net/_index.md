@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ändern Sie die Datenquelle des Excel-Diagramms mit Aspose.Cells .NET
 
 ## Einführung
@@ -175,11 +168,3 @@ Bereit, das Gelernte anzuwenden? Implementieren Sie diese Lösungen noch heute i
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und die Anwendung von Aspose.Cells in Ihren Projekten zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Objetos OLE de Excel y contenido incrustado en Aspose.Cells .NET
 
 Trabajar con objetos OLE (vinculación e incrustación de objetos) y contenido incrustado es esencial para crear documentos de Excel completos e interactivos. Aspose.Cells para .NET ofrece potentes funciones para gestionar estos elementos mediante programación con precisión y flexibilidad. Estos tutoriales le guiarán en la incrustación de diversos tipos de archivos, la extracción de objetos OLE, la gestión de componentes XML personalizados y el manejo de controles ActiveX en sus libros de Excel.
@@ -19,7 +12,6 @@ Trabajar con objetos OLE (vinculación e incrustación de objetos) y contenido i
 La tecnología OLE le permite incorporar diversos tipos de contenido, como archivos de audio, documentos o aplicaciones, directamente en sus hojas de cálculo, manteniendo su funcionalidad original. Al dominar estas técnicas, creará documentos de Excel más dinámicos e interactivos, mejorará la presentación de datos y optimizará los flujos de trabajo. Ya sea que necesite incrustar archivos WAV, extraer objetos incrustados o manipular partes XML personalizadas, Aspose.Cells para .NET ofrece soluciones integrales para automatizar estos procesos sin necesidad de instalar Microsoft Excel.
 
 Siga estos tutoriales paso a paso para aprender a trabajar sin problemas con objetos OLE, contenido incrustado, archivos vinculados y adjuntos en sus aplicaciones .NET.
-
 
 ## Tutoriales sobre objetos OLE y contenido incrustado
 
@@ -55,13 +47,3 @@ Aprenda a eliminar fácilmente controles ActiveX de Excel con Aspose.Cells para 
 
 ### [Actualizar un cuadro combinado ActiveX en Excel con Aspose.Cells para .NET: guía paso a paso](./update-active-x-combobox-aspose-cells-dotnet)
 Aprenda a actualizar un control ActiveX ComboBox en Excel usando Aspose.Cells para .NET con esta guía completa. Ideal para desarrolladores que necesitan soluciones de datos dinámicos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

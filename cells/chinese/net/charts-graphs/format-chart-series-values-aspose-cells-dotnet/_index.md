@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中格式化图表系列值
 
 ## 介绍
@@ -183,11 +176,3 @@ A5：查看详细指南和代码示例 [Aspose 文档](https://reference。aspos
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 有了这些资源，您就能在项目中充分运用 Aspose.Cells for .NET 了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

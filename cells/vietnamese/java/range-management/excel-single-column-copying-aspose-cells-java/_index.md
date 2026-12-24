@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sao chép hiệu quả một cột duy nhất trong Excel bằng cách sử dụng Aspose.Cells Java
 
 ## Giới thiệu
@@ -144,12 +137,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - Giấy phép tạm thời: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Khám phá thế giới tự động hóa Excel theo chương trình với Aspose.Cells Java và hợp lý hóa các tác vụ xử lý dữ liệu của bạn hơn bao giờ hết!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

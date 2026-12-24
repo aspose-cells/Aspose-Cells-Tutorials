@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 셀 크기를 픽셀 단위로 조정하는 방법
 
 Aspose.Cells for .NET을 사용하여 셀 크기를 픽셀 단위로 조정하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 동적 크기 조정을 마스터하여 프레젠테이션이나 보고서의 스프레드시트 레이아웃을 완벽하게 만들어 보세요.
@@ -147,11 +140,3 @@ Aspose.Cells for .NET을 사용하여 셀 크기를 동적으로 관리하는 �
 - [무료 체험판 액세스](https://releases.aspose.com/cells/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

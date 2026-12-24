@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel दस्तावेज़ गुणों में महारत हासिल करना
 
 आज की डेटा-संचालित दुनिया में, Excel में दस्तावेज़ गुणों को प्रबंधित करने से संगठन और पहुँच में काफ़ी सुधार हो सकता है। यह ट्यूटोरियल आपको सिखाएगा कि कस्टम दस्तावेज़ गुणों को कैसे जोड़ा और पुनर्प्राप्त किया जाए **.NET के लिए Aspose.Cells**—एक शक्तिशाली लाइब्रेरी जो आपकी एक्सेल फ़ाइल प्रबंधन क्षमताओं को बेहतर बनाने के लिए डिज़ाइन की गई है।
@@ -176,11 +169,3 @@ A5: जबकि यह गाइड कस्टम गुणों पर क�
 - **सहायता**: शामिल होना [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता और मार्गदर्शन के लिए।
 
 इन क्षमताओं में निपुणता प्राप्त करके, आप .NET के साथ Aspose.Cells का उपयोग करके उन्नत Excel फ़ाइल प्रबंधन कार्यों को संभालने के लिए अच्छी तरह से सुसज्जित होंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

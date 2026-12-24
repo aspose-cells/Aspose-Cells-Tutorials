@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие CSV-файлов с помощью предпочтительного парсера
 
 ## Введение
@@ -134,11 +128,3 @@ oExcelWorkBook.Save(outputDir + "outputsamplePreferredParser.xlsx");
 Вы можете определить конкретный формат даты с помощью пользовательского анализатора, обеспечивающего правильный анализ значений даты.
 ### Могу ли я сохранить рабочую книгу в других форматах?
 Да, Aspose.Cells позволяет сохранять книгу в различных форматах, таких как XLSX, CSV, PDF и других.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

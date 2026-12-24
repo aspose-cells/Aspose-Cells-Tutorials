@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บันทึกสมุดงาน Excel ในรูปแบบต่างๆ ด้วย Aspose.Cells .NET: คู่มือที่ครอบคลุม
 ## การแนะนำ
 กำลังดิ้นรนที่จะแปลงสมุดงาน Excel เป็นรูปแบบเช่น PDF, HTML หรือ Excel เวอร์ชันเก่าๆ อยู่หรือไม่ ในระบบที่เชื่อมต่อกันในปัจจุบัน การแปลงไฟล์อย่างราบรื่นถือเป็นสิ่งสำคัญสำหรับเวิร์กโฟลว์ที่มีประสิทธิภาพ คู่มือที่ครอบคลุมนี้จะแสดงให้คุณเห็นถึงวิธีการใช้ Aspose.Cells สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ออกแบบมาเพื่อจัดการงานเหล่านี้ได้อย่างง่ายดาย
@@ -180,11 +173,3 @@ Workbook workbook = new Workbook();
 - **ดาวน์โหลด:** [การเปิดตัว Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ซื้อ:** [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [รับทดลองใช้ Aspose.Cells ฟรี](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

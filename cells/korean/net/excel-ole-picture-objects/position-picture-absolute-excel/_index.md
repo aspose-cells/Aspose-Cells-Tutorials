@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 그림 위치(절대)
 
 ## 소개
@@ -95,11 +89,3 @@ Aspose.Cells는 상용 제품이지만 무료 평가판을 통해 시작할 수 
 임시 면허 신청은 다음을 통해 할 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) Aspose에서 제공함.
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 그만큼 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 코드 예제와 보다 자세한 기능을 포함한 광범위한 리소스가 포함되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

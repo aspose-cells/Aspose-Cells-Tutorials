@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recortar e colar células na planilha
 
 ## Introdução
@@ -94,11 +88,3 @@ Com certeza! O Aspose.Cells permite que você manipule intervalos facilmente, fa
 Você pode encontrar ampla documentação [aqui](https://reference.aspose.com/cells/net/) para recursos e exemplos adicionais.
 ### Como posso obter suporte se tiver problemas?  
 Se precisar de ajuda, você sempre pode entrar em contato pelo [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e especializada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: إضافة قائمة سياق مخصصة إلى GridJs – دليل كا
 url: /ar/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة قائمة سياق مخصصة إلى GridJs – دليل كامل
 
 هل تريد **إضافة قائمة سياق مخصصة** إلى مكوّن GridJs؟ في هذا الدرس سنرشدك خطوة بخطوة إلى ذلك، وسنوضح لك كيفية **تصدير الشبكة إلى CSV** باستخدام **download CSV file blob**. سواءً كنت تبني لوحة تحكم إدارية سريعة أو لوحة تقارير متكاملة، فإن قائمة النقر بزر الفأرة الأيمن التي تسمح للمستخدمين باستخراج البيانات كملف CSV يمكن أن تكون دفعة حقيقية للإنتاجية.
@@ -276,7 +272,6 @@ def index():
     <head>
 ```
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -284,8 +279,3 @@ def index():
 - [Load Csv Files Custom Parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv Export Java Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Отображение страниц Excel в виде изображений с помощью Aspose.Cells для .NET
 В современном мире, где все основано на данных, представление информации в визуально привлекательной форме имеет решающее значение. Преобразование листов Excel в изображения повышает читабельность и доступность, что делает их идеальными для обмена отчетами или презентациями. Это всеобъемлющее руководство покажет вам, как визуализировать определенные страницы файла Excel в виде изображений с помощью мощной библиотеки Aspose.Cells для .NET.
 
@@ -168,11 +161,3 @@ for (int i = opts.PageIndex; i < opts.PageIndex + opts.PageCount; i++)
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

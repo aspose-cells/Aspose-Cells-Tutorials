@@ -7,12 +7,6 @@ weight: 16
 url: /net/workbook-operations/create-shared-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Shared Workbook using Aspose.Cells
 
 ## Introduction
@@ -89,11 +83,3 @@ Aspose.Cells offers a free trial. However, continued use will require purchasing
 Absolutely! Aspose.Cells is designed to handle large data sets efficiently.
 ### Where can I get support for Aspose.Cells?  
 You can access the support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट के पैन फ़्रीज़ करें
 
 ## परिचय
@@ -146,11 +140,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 
 ### क्या मैं Aspose.Cells को विभिन्न प्लेटफार्मों पर उपयोग कर सकता हूं?
 Aspose.Cells for .NET को .NET फ्रेमवर्क, .NET कोर और .NET स्टैंडर्ड के साथ काम करने के लिए डिज़ाइन किया गया है, जो इसे विभिन्न अनुप्रयोगों के लिए बहुमुखी बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

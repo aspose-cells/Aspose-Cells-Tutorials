@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bewerten Sie IsBlank mit Smart Markers in Aspose.Cells
 
 ## Einführung
@@ -118,11 +112,3 @@ Wenn der Datensatz leer ist, werden die Smartmarker nicht mit Daten gefüllt und
 Obwohl eine kostenlose Testversion verfügbar ist, ist für die weitere Nutzung eine Lizenz erforderlich. Weitere Details finden Sie unter [Hier](https://purchase.aspose.com/buy).
 ### Wo erhalte ich Support für Aspose.Cells?
 Unterstützung finden Sie im [Aspose-Forum](https://forum.aspose.com/c/cells/9) wo die Community und der technische Support aktiv sind.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /tr/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel grafiğini resim olarak kaydetme ve Java'da 3D pasta grafikler oluşturma
 
 ## 3D Grafiklere Giriş
@@ -189,13 +185,6 @@ A: Yes. Use `chart.toImage("chart.pdf", ImageFormat.getPdf())` or save the entir
 - [aspose cells java – Açıklamalı Excel Grafik Oluşturma](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Aspose.Cells Java ile Excel Grafiğine Veri Etiketleri Ekleme](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -240,10 +229,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Diagrammoperationen
 
 ## Einführung
@@ -75,11 +69,3 @@ Erfahren Sie anhand einer detaillierten Schritt-für-Schritt-Anleitung, wie Sie 
 Erfahren Sie in diesem ausführlichen Schritt-für-Schritt-Tutorial, wie Sie den Werteformatcode von Diagrammreihen in Aspose.Cells für .NET festlegen. Perfekt für Anfänger.
 ### [Verwenden von Sparklines](./using-sparklines/)
 Erfahren Sie, wie Sie Sparklines in Excel mit Aspose.Cells für .NET effektiv nutzen. Eine Schritt-für-Schritt-Anleitung sorgt für ein reibungsloses Erlebnis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

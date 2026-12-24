@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม TextBox ลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -158,11 +152,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 แน่นอน! หากคุณต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
 ### ฉันสามารถใช้ Aspose.Cells โดยไม่ต้องมีใบอนุญาตได้หรือไม่?
 แม้ว่าคุณจะใช้เวอร์ชันทดลองใช้งานฟรีได้ แต่หากต้องการเข้าถึงฟังก์ชันทั้งหมด คุณจะต้องซื้อใบอนุญาต ตรวจสอบราคา [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

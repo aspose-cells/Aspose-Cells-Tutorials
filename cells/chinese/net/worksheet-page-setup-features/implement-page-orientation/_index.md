@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中实现页面方向
 
 ## 介绍
@@ -83,12 +77,3 @@ Aspose.Cells 支持多个版本的 .NET，包括 .NET Framework、.NET Core 和 
 如需支持，您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 社区和团队可以为您提供帮助。
 ### 在哪里可以找到完整的文档？
 您可以找到 Aspose.Cells 的综合文档 [这里](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

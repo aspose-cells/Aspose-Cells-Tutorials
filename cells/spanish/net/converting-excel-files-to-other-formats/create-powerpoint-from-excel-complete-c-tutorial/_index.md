@@ -24,10 +24,6 @@ title: Crear PowerPoint desde Excel – Tutorial completo de C#
 url: /es/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PowerPoint desde Excel – Tutorial completo en C#
 
 ¿Alguna vez necesitaste **crear PowerPoint desde Excel** pero no estabas seguro de qué API usar? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando quieren convertir una hoja de cálculo rica en datos en una presentación pulida, especialmente cuando necesitan que los cuadros de texto permanezcan editables después de la conversión.  
@@ -216,8 +212,3 @@ Ahora sabes cómo **crear PowerPoint desde Excel** usando Aspose.Cells, con cont
 ¿Listo para el próximo desafío? Prueba combinar este enfoque con **Aspose.Slides** para agregar transiciones, notas del presentador o incluso incrustar las diapositivas generadas en una presentación más grande de forma programática. O experimenta convirtiendo todo un libro en una presentación de varias diapositivas—perfecto para pipelines de informes automatizados.
 
 ¿Tienes preguntas o descubriste un truco ingenioso? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

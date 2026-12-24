@@ -43,10 +43,6 @@ title: Buat Grid Data Interaktif dengan Grid.js – Panduan Lengkap Langkah demi
 url: /id/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Grid Data Interaktif dengan Grid.js – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat grid data interaktif** yang memungkinkan pengguna mengurutkan, mencari, dan menelusuri baris tanpa menulis backend? Anda tidak sendirian. Di banyak dasbor, titik sakit terbesar adalah mengubah dump JSON statis menjadi tabel yang halus dan dapat dicari—sesuatu yang terasa semulus spreadsheet tetapi berjalan sepenuhnya di browser.
@@ -272,7 +268,6 @@ Berikut adalah file HTML lengkap yang dapat Anda simpan sebagai `index.html`. Bu
 </html
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -280,8 +275,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Membuat Daftar Validasi Data Excel dengan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Buat & Impor Data XML ke Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

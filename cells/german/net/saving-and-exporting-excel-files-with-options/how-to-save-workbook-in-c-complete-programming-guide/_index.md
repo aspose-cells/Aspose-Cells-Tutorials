@@ -60,10 +60,6 @@ title: Wie man ein Arbeitsbuch in C# speichert – Vollständiger Programmierlei
 url: /de/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsmappe in C# – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **wie man Arbeitsmappe** nach programmatischer Änderung speichert? Vielleicht haben Sie ein Excel‑Blatt geladen, ein paar Zellen angepasst und benötigen jetzt die Datei wieder auf der Festplatte – *ohne* die neuesten Formel‑Ergebnisse zu verlieren. Die gute Nachricht? Es ist ziemlich einfach, besonders mit einer soliden Bibliothek wie Aspose.Cells.
@@ -209,8 +205,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

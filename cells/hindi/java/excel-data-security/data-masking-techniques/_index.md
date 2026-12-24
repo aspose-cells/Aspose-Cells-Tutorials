@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा मास्किंग तकनीक
-
 
 ## परिचय
 
@@ -131,11 +124,3 @@ Aspose.Cells मुख्य रूप से जावा को लक्ष�
 ### मैं डेटा मास्किंग की सर्वोत्तम प्रथाओं के बारे में अधिक कैसे जान सकता हूँ?
 
 डेटा मास्किंग और डेटा सुरक्षा के लिए सर्वोत्तम प्रथाओं का पता लगाने के लिए, उद्योग-विशिष्ट दिशानिर्देशों का संदर्भ लें और डेटा सुरक्षा विशेषज्ञों से परामर्श करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

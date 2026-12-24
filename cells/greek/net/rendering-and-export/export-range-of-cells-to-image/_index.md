@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή περιοχής κελιών σε εικόνα με το Aspose.Cells
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ Console.WriteLine("ExportRangeOfCellsInWorksheetToImage executed successfully.\r
 Απολύτως! Μπορείτε να ενσωματώσετε αυτόν τον κώδικα σε μεγαλύτερες εφαρμογές ή σενάρια για να αυτοματοποιήσετε τις εργασίες σας στο Excel.
 ### Πού μπορώ να λάβω επιπλέον υποστήριξη;
 Για περαιτέρω βοήθεια, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

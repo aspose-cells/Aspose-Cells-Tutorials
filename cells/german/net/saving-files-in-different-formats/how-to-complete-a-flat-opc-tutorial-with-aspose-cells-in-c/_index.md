@@ -53,10 +53,6 @@ title: Wie man ein Flat‑OPC‑Tutorial mit Aspose.Cells in C# abschließt
 url: /de/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC Tutorial – Excel-Arbeitsmappe als Flat OPC mit Aspose.Cells speichern
 
 Wenn Sie nach einem **Flat OPC Tutorial** suchen, zeigt Ihnen dieser Leitfaden genau, wie Sie **eine Excel‑Arbeitsmappe laden** und sie mit Aspose.Cells für C# in das Flat‑OPC‑Dateiformat exportieren. Egal, ob Sie eine leichtgewichtige, XML‑basierte Darstellung einer XLSX‑Datei für Versions‑Control oder benutzerdefinierte Verarbeitung benötigen – die nachfolgenden Schritte liefern eine vollständige, ausführbare Lösung.
@@ -236,17 +232,10 @@ Als Nächstes könnten Sie:
 
 Experimentieren Sie gern mit verschiedenen Quelldateien, passen Sie die Sichtbarkeit von Arbeitsblättern an oder kombinieren Sie diesen Ansatz mit anderen Aspose.Cells‑Funktionen wie Diagramm‑Extraktion oder Formelauswertung. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

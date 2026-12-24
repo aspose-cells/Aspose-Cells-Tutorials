@@ -50,10 +50,6 @@ title: Lire un fichier Excel C# – Comment charger efficacement un classeur Exc
 url: /fr/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire un fichier Excel C# – Guide complet pour charger un classeur Excel
 
 Vous êtes‑vous déjà demandé comment **lire un fichier Excel C#** sans vous battre avec l’interop COM ou les astuces CSV désordonnées ? Vous n’êtes pas seul. Dans de nombreux projets—qu'il s'agisse d'un générateur de rapports financiers ou d'un outil de migration de données—vous aurez besoin de **charger un classeur Excel C#** rapidement, en toute sécurité et avec une fidélité totale.  
@@ -285,8 +281,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Gestion efficace des fichiers Excel : charger des fichiers sans graphiques avec Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

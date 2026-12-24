@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi XLSB sang XLSM bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -160,11 +153,3 @@ Bạn đã học thành công cách chuyển đổi tệp XLSB sang XLSM bằng 
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

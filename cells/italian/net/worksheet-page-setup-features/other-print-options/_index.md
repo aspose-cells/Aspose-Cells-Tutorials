@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Altre opzioni di stampa nel foglio di lavoro
 
 ## Introduzione
@@ -112,11 +106,3 @@ Sì, supporta un'ampia gamma di formati, tra cui XLSX, CSV e HTML.
 È possibile ottenere una licenza temporanea da Aspose [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
 ### Dove posso trovare supporto per Aspose.Cells?  
 Puoi ottenere aiuto dalla comunità Aspose su [Forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 中的錯誤處理與自訂
 
 ## 介紹
@@ -36,11 +30,3 @@
 了解如何使用 Aspose.Cells for .NET 將 Excel 中的 Office 外掛程式呈現為 PDF。按照我們的逐步教程，實現高效的文檔轉換。
 ### [使用 Aspose.Cells 忽略 Excel 到 PDF 渲染中的錯誤](./ignore-errors-while-rendering/)
 使用 Aspose.Cells 輕鬆地在 C# 中將 Excel 轉換為 PDF，同時忽略轉換錯誤，並簡化您的工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

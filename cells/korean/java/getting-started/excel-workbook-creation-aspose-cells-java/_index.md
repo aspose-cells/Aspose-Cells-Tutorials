@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 활용한 Excel 통합 문서 생성 및 스타일링 마스터하기
 오늘날 데이터 중심 사회에서는 스프레드시트를 효율적으로 관리하는 것이 매우 중요합니다. Java를 사용하여 Excel 작업을 자동화하거나 향상시키고 싶다면 "Aspose.Cells for Java"가 강력한 툴킷을 제공합니다. 이 튜토리얼에서는 미리 설정된 WordArt 스타일을 사용하여 텍스트 상자를 추가하고 구성하여 Excel 통합 문서를 만들고 스타일을 지정하는 방법을 안내합니다.
 
@@ -168,11 +161,3 @@ tb.getFont().setSize(44);
 - **무료 체험**: [Aspose.Cells를 무료로 사용해 보세요](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

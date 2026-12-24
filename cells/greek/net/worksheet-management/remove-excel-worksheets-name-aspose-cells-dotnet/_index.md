@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αφαιρέσετε φύλλα εργασίας Excel με βάση το όνομα χρησιμοποιώντας το Aspose.Cells στο .NET
 
 ## Εισαγωγή
@@ -160,11 +153,3 @@ A5: Συνηθισμένα προβλήματα περιλαμβάνουν εσ�
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας το Aspose.Cells για .NET, μπορείτε να διαχειρίζεστε αποτελεσματικά αρχεία Excel και να βελτιστοποιείτε τις λειτουργίες δεδομένων σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

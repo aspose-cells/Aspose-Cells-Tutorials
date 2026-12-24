@@ -23,10 +23,6 @@ title: ส่งออกตารางเป็น CSV – คู่มือ 
 url: /th/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกตารางเป็น CSV – คู่มือ C# ฉบับสมบูรณ์พร้อมรูปแบบตัวเลขแบบกำหนดเอง
 
 เคยต้องการ **export table to CSV** แต่ไม่แน่ใจว่าจะทำให้ตัวเลขของคุณดูเรียบร้อยได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายสถานการณ์การส่งออกข้อมูลคุณต้องการให้ตัวเลขถูกจัดรูปแบบอย่างสวยงาม, CSV ถูกเขียนลงดิสก์, และเวิร์กบุ๊กยังคงซิงค์กับสูตรใด ๆ คำแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่า **how to export table to CSV** อย่างไร, วิธี **set custom number format**, วิธี **write CSV to file**, และวิธี **enable automatic calculation** เพื่อให้ทุกอย่างสดใหม่อยู่เสมอ
@@ -252,8 +248,3 @@ class Program
 ## สรุป
 
 เราได้อธิบายวิธี **export table to csv** พร้อมกับการรักษา **custom number format**, วิธี **write csv to file**, และวิธี **enable automatic calculation** เพื่อให้เวิร์กบุ๊กของคุณคงซิงค์อยู่. เรายังได้สาธิตอย่างรวดเร็วการแยกวิเคราะห์วันที่แบบญี่ปุ่น‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

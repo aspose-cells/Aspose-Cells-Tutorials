@@ -35,10 +35,6 @@ title: Jak odstranit automatický filtr z tabulky v Excelu pomocí Javy
 url: /cs/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit automatický filtr z tabulky v Excelu pomocí Javy
 
 Pokud potřebujete **odstranit automatický filtr z tabulky** v sešitu Excel, tento průvodce vám přesně ukáže, jak na to. Naučíte se **zakázat automatický filtr v Excelu**, načíst sešit pomocí Javy a případně skrýt šipky filtrů pro čistší vzhled.
@@ -150,8 +146,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Odstranění automatického filtru z Excelu pomocí Javy – Kompletní průvodce](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [Jak vymazat automatický filtr v Excelu pomocí Javy – Kompletní průvodce](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [Jak vypnout automatický filtr v Excelu pomocí Javy – Kompletní průvodce](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

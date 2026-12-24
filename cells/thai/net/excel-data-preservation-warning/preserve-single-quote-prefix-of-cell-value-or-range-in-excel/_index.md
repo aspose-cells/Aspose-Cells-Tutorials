@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รักษาคำนำหน้าเครื่องหมายคำพูดเดี่ยวของค่าเซลล์หรือช่วงใน Excel
 
 ## การแนะนำ
@@ -205,11 +199,3 @@ Console.WriteLine("Quote Prefix of Cell A1: " + st.QuotePrefix);
 
 ### ฉันสามารถทดลองใช้ Aspose.Cells ได้โดยไม่ต้องซื้อหรือไม่?  
 แน่นอน! คุณสามารถเข้าถึงการทดลองใช้ฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

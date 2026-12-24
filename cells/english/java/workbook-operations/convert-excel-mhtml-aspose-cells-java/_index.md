@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel to MHTML Using Aspose.Cells for Java: A Comprehensive Guide
 
 In today's digital age, converting complex spreadsheets into web-friendly formats is crucial for seamless data sharing and integration. This tutorial will guide you through using Aspose.Cells for Java to convert an Excel file into MHTML format efficiently.
@@ -121,11 +114,3 @@ You now have the tools to convert Excel files to MHTML using Aspose.Cells for Ja
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Dive into the world of Excel conversions with ease using Aspose.Cells, and transform how you share and manage data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Spara arbetsbok som CSV – Komplett guide för att exportera Excel till 
 url: /sv/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som CSV – Komplett guide för att exportera Excel till CSV i C#
 
 Har du någonsin undrat hur du **save workbook as CSV** utan att förlora precision? Kanske har du provat att dra en Excel‑fil till en textredigerare och fått förvrängda siffror. Den frustrationen är verklig, särskilt när du behöver att vetenskaplig notation förblir intakt för efterföljande analyser. I den här tutorialen går vi igenom de exakta stegen för att **export Excel to CSV** med C#, konfigurerar utskriften så att siffrorna behåller sin fem‑signifikanta‑siffrors noggrannhet, och svarar på frågan “how to save Excel as CSV” en gång för alla.
@@ -267,17 +263,10 @@ Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub, dela 
 
 ![illustration för spara arbetsbok som CSV](https://example.com/images/save-workbook-as-csv.png "spara arbetsbok som CSV")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

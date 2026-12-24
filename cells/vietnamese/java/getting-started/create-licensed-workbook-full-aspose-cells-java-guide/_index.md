@@ -23,10 +23,6 @@ title: Tạo Workbook có giấy phép – Hướng dẫn đầy đủ Aspose.Ce
 url: /vi/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook có Giấy phép – Hướng dẫn đầy đủ Aspose.Cells Java
 
 Bạn đã bao giờ tự hỏi **cách tạo workbook có giấy phép** mà không gặp lỗi cấp phép chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi mới bắt đầu dùng Aspose.Cells. Tin tốt là gì? Giải pháp rất đơn giản, và hướng dẫn này sẽ đưa bạn qua từng bước một.
@@ -215,8 +211,3 @@ Tiếp theo, bạn có thể khám phá:
 - Xử lý tập dữ liệu lớn – dùng `WorkbookDesigner` để tạo mẫu.
 
 Hãy thoải mái thử nghiệm, và nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

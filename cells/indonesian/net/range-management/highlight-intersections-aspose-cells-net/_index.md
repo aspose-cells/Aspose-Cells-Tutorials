@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyorot Rentang yang Berpotongan di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -166,11 +159,3 @@ Anda kini telah menguasai cara mendeteksi dan menyorot rentang yang berpotongan 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Sekarang, giliran Anda untuk menerapkan solusi ini dan meningkatkan manajemen lembar kerja Excel Anda dengan Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

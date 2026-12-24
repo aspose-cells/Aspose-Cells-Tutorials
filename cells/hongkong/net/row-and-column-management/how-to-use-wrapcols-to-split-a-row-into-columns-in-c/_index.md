@@ -48,10 +48,6 @@ title: 如何在 C# 中使用 WRAPCOLS 將列拆分為欄位
 url: /zh-hant/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS 將列拆分為多欄
 
 如果你需要在 C# 專案中 **how to use WRAPCOLS**，本指南會提供完整、可執行的範例。你將會看到如何將列拆分為多欄、如何自動化 Excel 活頁簿、觸發 Excel 公式計算，最後以 C# 方式儲存 Excel 檔案。
@@ -241,8 +237,3 @@ class WrapColsDemo
 - [如何在 C# 中使用 wrapcols – 完整指南，涵蓋 Excel WRAPROWS 與重新計算公式](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [如何使用 WRAPCOLS – C# Excel 自動化完整指南](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [如何在 C# 中使用 WRAPCOLS – 在 Excel 中將陣列重塑為矩陣](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

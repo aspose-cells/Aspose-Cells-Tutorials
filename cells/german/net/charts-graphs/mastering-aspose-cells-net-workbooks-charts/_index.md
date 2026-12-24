@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Arbeitsmappen und Liniendiagramme erstellen und anpassen
 
 Möchten Sie Ihre Excel-Automatisierungskenntnisse mit C# verbessern? Ob Sie Geschäftsanwendungen entwickeln, Berichte automatisieren oder Datenvisualisierungsfunktionen erkunden – die Beherrschung von Aspose.Cells für .NET kann Ihren Workflow erheblich optimieren. Dieses Tutorial führt Sie durch die Erstellung einer Arbeitsmappe und das Hinzufügen anpassbarer Liniendiagramme in Ihren Arbeitsblättern mit Aspose.Cells für .NET.
@@ -220,12 +213,3 @@ Erwägen Sie als nächsten Schritt die Erkundung erweiterter Diagrammtypen, die 
 
 5. **Wo finde ich zusätzliche Ressourcen zum Erlernen von Aspose.Cells?**
    - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

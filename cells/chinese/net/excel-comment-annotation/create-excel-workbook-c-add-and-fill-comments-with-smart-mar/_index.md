@@ -20,10 +20,6 @@ title: 创建 Excel 工作簿 C# – 添加并填充带智能标记的批注
 url: /zh/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 添加并填充带有智能标记的批注
 
 是否曾经需要 **create Excel workbook C#** 并想知道如何嵌入一个能够自动更新的批注？你并不是唯一的需求者。在许多报表场景中，你希望单元格批注显示类似 *“Created by Alice on 2024‑07‑15”*，而不必每次都硬编码姓名或日期。  
@@ -232,8 +228,3 @@ A: 获取目标工作表 (`workbook.Worksheets["MySheet"]`) 并在该工作表�
 我们刚刚完整演示了使用 Smart Markers **create excel workbook c#**、**add comment to excel** 和 **fill excel comment** 的全过程。该方案简洁、可复用，已可投入生产。
 
 试一试，调整占位符，让库来完成繁重的工作。如果遇到任何问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

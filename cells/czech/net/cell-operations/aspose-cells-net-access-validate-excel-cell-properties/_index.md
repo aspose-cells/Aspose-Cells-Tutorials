@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přistupovat k vlastnostem buněk a ověřit je v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -168,11 +161,3 @@ A: Ano, můžete vytvořit a použít nové `Validation` objekty do buněk dle p
 - [Fórum podpory komunity](https://forum.aspose.com/c/cells/9)
 
 Pokud potřebujete další pomoc, neváhejte se ponořit do dokumentace nebo komunitních fór. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ Excel फ़ाइलों को कैसे मिलाएँ
 
 Aspose.Cells for Java आपको **Excel को कैसे मिलाएँ** कार्यपुस्तिकाओं को तेज़ी और भरोसेमंद तरीके से बनाने देता है, बिना Microsoft Excel स्थापित किए। इस गाइड में आप सीखेंगे कि लाइब्रेरी कैसे सेटअप करें, नई कार्यपुस्तिकाएँ बनाएं, डेटा जोड़ें, फ़ॉर्मेटिंग लागू करें, और अंतर्निहित `Workbook.merge` API का उपयोग करके कई फ़ाइलों को एकल, प्रकाशित‑तैयार स्प्रेडशीट में संयोजित करें।
@@ -211,10 +207,3 @@ A: एक `Validation` ऑब्जेक्ट बनाएं, उसका `T
 - [Excel शीट बनाएं और एक्सेस करें, Aspose.Cells for Java का उपयोग करके PDF बुकमार्क जोड़ें](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells in Java के साथ वर्कबुक सेल मैनीपुलेशन में महारत: Excel ऑटोमेशन के लिए पूर्ण गाइड](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells Java में महारत: वर्कबुक इंस्टैंसिएट करना और डेटा मैनीपुलेशन के लिए स्मार्ट मार्कर्स का उपयोग](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

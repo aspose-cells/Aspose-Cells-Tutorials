@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo importar matrices de forma eficiente a un libro de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -191,11 +184,3 @@ A: Familiarícese con los conceptos básicos de Java y configure un entorno de d
 - [Descargar Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Información sobre prueba gratuita y licencia temporal](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

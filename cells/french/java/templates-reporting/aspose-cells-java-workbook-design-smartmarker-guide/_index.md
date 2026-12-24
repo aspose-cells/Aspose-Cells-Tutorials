@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la conception de classeurs et le traitement des SmartMarker avec Aspose.Cells Java
 
 Bienvenue dans le guide ultime sur l'utilisation d'Aspose.Cells pour Java pour concevoir des classeurs et traiter efficacement les marqueurs intelligents ! Si vous souhaitez optimiser les tâches d'automatisation Excel, notamment pour les rapports basés sur les données, ce tutoriel vous expliquera tout ce dont vous avez besoin. À la fin de ce parcours, vous maîtriserez la création de rapports Excel dynamiques grâce à la technologie SmartMarker.
@@ -202,11 +195,3 @@ Les prochaines étapes incluent l'expérimentation de modèles plus complexes ou
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Adoptez la puissance d'Aspose.Cells pour Java et transformez vos tâches de traitement de données en toute simplicité !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

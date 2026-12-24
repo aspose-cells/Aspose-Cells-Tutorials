@@ -7,12 +7,6 @@ weight: 30
 url: /net/excel-security/specify-author-while-write-protecting-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Author While Write Protecting Excel Workbook
 
 ## Introduction
@@ -119,11 +113,3 @@ Absolutely! Aspose.Cells works seamlessly in both desktop and web applications u
 
 ### What should I do if I need support?  
 For questions and troubleshooting, the Aspose community is very helpful. You can visit their [support forum](https://forum.aspose.com/c/cells/9) for assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

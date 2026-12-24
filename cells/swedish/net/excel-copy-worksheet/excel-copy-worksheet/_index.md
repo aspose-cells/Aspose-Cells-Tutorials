@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-kopieringsark
 
 ## Introduktion
@@ -134,11 +128,3 @@ Ja, för att undvika vattenstämplar och frigöra bibliotekets fulla potential b
 
 ### Kan jag köra Aspose.Cells på .NET Core?
 Ja, Aspose.Cells är helt kompatibel med både .NET Framework och .NET Core, vilket gör det mångsidigt för plattformsoberoende applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

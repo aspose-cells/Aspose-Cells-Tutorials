@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lösenordsskydda eller avaktivera skyddet för delad arbetsbok
 
 ## Introduktion
@@ -126,11 +120,3 @@ Aspose.Cells stöder främst .NET, men de har även bibliotek för Java och andr
 
 ### Hur får jag support för Aspose.Cells?
 Du kan be om hjälp via deras supportforum: [Aspose-stöd](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

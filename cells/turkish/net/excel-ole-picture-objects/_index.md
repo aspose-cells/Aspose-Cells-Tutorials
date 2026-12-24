@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE ve Resim Nesneleri
 
 ## giriiş
@@ -46,11 +40,3 @@ Bu kapsamlı adım adım eğitimle Aspose.Cells for .NET kullanarak Excel'de gö
 Aspose.Cells for .NET kullanarak Excel'de görselleri orantılı olarak nasıl konumlandıracağınızı öğrenin. Elektronik tablolarınızı görsel olarak daha çekici hale getirin.
 ### [Excel'de Referans Resim Hücresi](./reference-picture-cell-excel/)
 Bu adım adım eğitimle Aspose.Cells for .NET kullanarak Excel'de bir resim hücresine nasıl başvurulacağını öğrenin. Elektronik tablolarınızı geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

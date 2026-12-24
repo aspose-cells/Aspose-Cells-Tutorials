@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Leuchteffekte mit Aspose.Cells .NET meistern: Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -175,12 +168,3 @@ Für weitere Informationen können Sie tiefer in die umfangreiche API-Dokumentat
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Ihre Excel-Dateien mit Aspose.Cells für .NET zu optimieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

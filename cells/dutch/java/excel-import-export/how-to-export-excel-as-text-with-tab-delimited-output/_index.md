@@ -55,10 +55,6 @@ title: Hoe Excel exporteren als tekst met tab‑gescheiden output
 url: /nl/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel exporteren als tekst met tab‑gescheiden uitvoer
 
 Als je **Excel wilt exporteren als tekst**, leidt deze tutorial je door het volledige proces van het maken van een tab‑gescheiden bestand vanuit een werkmap. Of je nu een data‑migratie‑pipeline bouwt of een snelle CSV‑achtige dump nodig hebt voor downstream verwerking, de onderstaande stappen laten je **spreadsheet‑tekst opslaan** met volledige controle over scheidingstekens en aanhalingstekens.
@@ -204,8 +200,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [hoe excel exporteren – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Excel opslaan als tekstbestand met aangepaste scheidingsteken met Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Hoe Excel opslaan als tekst met Aspose.Cells – stap‑voor‑stap gids](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

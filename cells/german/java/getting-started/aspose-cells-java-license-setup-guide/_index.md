@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren und überprüfen Sie die Aspose.Cells Java-Lizenz: Ein umfassender Leitfaden
 
 ## Einführung
@@ -196,11 +189,3 @@ Sind Sie bereit, diese Lösungen in Ihren Projekten zu implementieren? Besuchen 
 - **Kaufen**Entdecken Sie Kaufoptionen und Upgrade-Pfade unter [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie über die bereitgestellten Links eine temporäre Lizenz an.
 - **Unterstützung**: Brauchen Sie Hilfe? Die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) ist Ihre Anlaufstelle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

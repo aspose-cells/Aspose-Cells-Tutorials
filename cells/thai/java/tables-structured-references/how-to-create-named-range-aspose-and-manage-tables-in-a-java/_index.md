@@ -35,10 +35,6 @@ title: วิธีสร้าง Named Range ด้วย Aspose และจ�
 url: /th/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง named range aspose และจัดการตารางใน Java workbook
 
 หากคุณต้องการ **สร้าง named range aspose** ขณะทำงานกับไฟล์ Excel ใน Java, บทแนะนำนี้จะแสดงวิธีแก้ปัญหาที่พร้อมใช้งาน คุณจะได้เห็นวิธีเพิ่มตาราง, ตั้งชื่อแสดงของตาราง, กำหนด named range แยกต่างหาก, จัดการความขัดแย้งของชื่อ, และสุดท้าย **บันทึก workbook xlsx**. เมื่อทำครบแล้ว คุณจะมี **ตัวอย่าง aspose workbook** ที่ทำงานได้และสามารถคัดลอกไปใช้ในโปรเจกต์ของคุณได้ทันที
@@ -192,8 +188,3 @@ public class DefineNameConflictDemo {
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

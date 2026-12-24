@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Pivot Alanlarını Programatik Olarak Temizleme
 
 ## giriiş
@@ -156,11 +150,3 @@ XLS, XLSX, CSV ve daha birçok Excel formatıyla çalışabilirsiniz.
 
 ### Aspose.Cells konusunda yardım alabileceğiniz bir topluluk var mı?
 Kesinlikle! Aspose topluluk desteği bulunabilir [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

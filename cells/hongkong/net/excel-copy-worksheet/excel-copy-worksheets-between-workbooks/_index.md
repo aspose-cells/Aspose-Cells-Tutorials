@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 在工作簿之間複製工作表
 
 ## 介紹
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 這行簡單的程式碼導入了 Aspose.Cells 庫，它是您通往我們即將使用的所有 Excel 魔法的門戶。
-
 
 現在您已完成所有設置，讓我們逐步了解在 Excel 工作簿之間複製工作表的過程。每個步驟都被分解以便於理解。因此，即使您是 Aspose.Cells 的新手，您也能夠跟上。
 
@@ -127,11 +120,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 ### 如何將工作表複製到新工作簿中的特定位置？
 
 您可以使用 `Worksheets.AddCopy` 方法，可以更好地控制工作表的去向。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

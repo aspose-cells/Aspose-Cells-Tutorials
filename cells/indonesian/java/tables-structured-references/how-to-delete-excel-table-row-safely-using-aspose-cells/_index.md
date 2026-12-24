@@ -48,10 +48,6 @@ title: Cara menghapus baris tabel Excel dengan aman menggunakan Aspose.Cells
 url: /id/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus baris tabel Excel dengan aman menggunakan Aspose.Cells
 
 Jika Anda perlu **cara menghapus baris tabel Excel** tanpa merusak struktur tabel, panduan ini menunjukkan pendekatan yang dapat diandalkan dengan Aspose.Cells untuk Java. Anda akan melihat contoh lengkap yang dapat dijalankan, yang menangkap pengecualian keamanan dan menyimpan workbook setelah percobaan penghapusan.
@@ -281,14 +277,8 @@ Bereksperimenlah dengan berbagai tata letak tabel, formula, dan aturan validasi 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

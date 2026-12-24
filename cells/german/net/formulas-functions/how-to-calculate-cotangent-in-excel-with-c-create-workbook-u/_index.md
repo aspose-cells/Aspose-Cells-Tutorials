@@ -24,10 +24,6 @@ title: Wie man den Kotangens in Excel mit C# berechnet – Arbeitsmappe erstelle
 url: /de/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Kotangens in Excel mit C# berechnet – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man den Kotangens** direkt in einer von C# erzeugten Excel-Datei berechnet? Vielleicht erstellen Sie ein Finanzmodell, einen wissenschaftlichen Bericht oder automatisieren nur eine langweilige Tabellenkalkulationsaufgabe. Die gute Nachricht? Sie können es in wenigen Codezeilen erledigen – ohne manuelle Formeln, ohne Copy‑Paste‑Akrobatik.
@@ -213,8 +209,3 @@ Wir haben **wie man den Kotangens** in einem von C# erzeugten Excel‑Sheet bere
 Nächste Schritte? Ersetzen Sie den Winkel in der `COT`‑Formel durch eine Referenzzelle (`=COT(PI()*A1/180)`), damit Benutzer Grad eingeben können. Oder erkunden Sie weitere mathematische Funktionen wie `SIN`, `COS` und `ATAN2` – sie funktionieren alle gleich innerhalb eines generierten Workbooks.
 
 Viel Spaß beim Programmieren und möge Ihre Tabellenkalkulation fehlerfrei bleiben! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

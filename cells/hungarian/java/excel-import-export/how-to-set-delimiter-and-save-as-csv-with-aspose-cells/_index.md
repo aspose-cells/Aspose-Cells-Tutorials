@@ -61,10 +61,6 @@ title: Hogyan állítsuk be az elválasztót, és mentsük CSV‑ként az Aspose
 url: /hu/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a határolót és mentsünk CSV‑t az Aspose.Cells‑szel
 
 Ha **hogyan állítsuk be a határolót** kell az Excel munkafüzetből történő adatexportálás során, ez az útmutató egy teljes, vég‑től‑végig megoldást mutat be az Aspose.Cells for Java használatával. Megtanulja, hogyan konfigurálja a CSV határolót, korlátozza a jelentős számjegyek számát, exportálja a CSV karakterláncot, és frissíti a dinamikus‑tömb képleteket a munkafüzet betöltése után.
@@ -307,8 +303,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Load a CSV File Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [How to Load CSV Files Using Custom Parsers in Java with Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Java'da Özel Özelliklerle Excel Çalışma Kitabı Oluşturma – Adım
 url: /tr/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Özel Özelliklerle Excel Çalışma Kitabı Oluşturma – adım adım rehber
 
 Programlı olarak **Excel çalışma kitabı** oluşturmanız gerekiyorsa, bu öğretici size tam olarak nasıl yapılacağını gösterir. Bir yazar gibi özel bir özellik eklemeyi, dosyayı XLSB çalışma kitabı olarak kaydetmeyi ve özelliğin kalıcı olduğunu doğrulamayı göreceksiniz.  
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Cells for Java ile Excel Çalışma Kitabı Oluşturma ve Etiket Ekleme](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Aspose.Cells Java Kullanarak Excel’i HTML’ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java ile Excel’e Çalışma Sayfası Ekleme: Tam Kılavuz](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

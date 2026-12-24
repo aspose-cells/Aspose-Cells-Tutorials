@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de Satır ve Sütunların Gruplandırılmasını Kaldırma
 
 ## giriiş
@@ -102,11 +96,3 @@ Bir Excel dosyasını kaydettikten sonra, orijinal dosyanın bir yedeğine sahip
 Ziyaret ederek destek alabilirsiniz. [Aspose Destek forumu](https://forum.aspose.com/c/cells/9)Sorularınızı sorabileceğiniz ve çözüm bulabileceğiniz yer.
 ### Lisans olmadan Aspose.Cells'i kullanabilir miyim?
 Evet, Aspose.Cells'i belirli sınırlamalarla ücretsiz olarak kullanabilirsiniz ve bir başlangıç yapabilirsiniz. [geçici lisans](https://purchase.aspose.com/temporary-license/) tam işlevsellik için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

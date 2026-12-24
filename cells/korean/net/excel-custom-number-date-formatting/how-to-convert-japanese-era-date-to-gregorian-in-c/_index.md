@@ -51,10 +51,6 @@ title: C#에서 일본 연호 날짜를 그레고리력으로 변환하는 방�
 url: /ko/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 일본 연호 날짜를 그레고리력으로 변환하는 방법
 
 C#에서 **Japanese era date** 문자열을 그레고리력 날짜로 변환해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 레거시 데이터를 처리하거나, 사용자 입력을 읽거나, 보고서를 생성할 때도 Aspose.Cells 라이브러리를 사용하면 변환이 간단합니다. 또한 스프레드시트 작업 시 **how to convert Japanese calendar** 값을 변환하는 최적의 방법도 알아볼 수 있습니다.
@@ -229,8 +225,3 @@ Happy coding, and feel free to adapt the sample to your own data‑processing wo
 - [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

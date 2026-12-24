@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloquear celdas en la hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Entorno de desarrollo: Este tutorial asume que utiliza un entorno de desarrollo .NET (como Visual Studio). Asegúrese de que esté configurado y listo para ejecutar código C#.
 
 3. Configuración de la licencia (opcional): Aunque Aspose.Cells se puede usar con una prueba gratuita, necesitará una licencia para disfrutar de todas sus funciones. Puede obtener una [licencia temporal aquí](https://purchase.aspose.com/temporary-license/) Si desea probar el conjunto completo de funciones.
-
 
 ## Importar paquetes
 
@@ -116,11 +109,9 @@ Este código:
 - Guarda el libro de trabajo, con las celdas bloqueadas, en un nuevo archivo llamado `output.xlsx` en el directorio especificado.
 - Si desea sobrescribir el archivo original, puede utilizar el nombre del archivo original en su lugar.
 
-
 ## Conclusión
 
 ¡Listo! Has bloqueado celdas específicas en una hoja de cálculo con Aspose.Cells para .NET. Siguiendo estos pasos, puedes proteger datos importantes en tus archivos de Excel, asegurándote de que solo las celdas que elijas sean editables. Aspose.Cells facilita la incorporación de esta funcionalidad con un mínimo código, lo que hace que tus documentos sean más seguros y profesionales.
-
 
 ## Preguntas frecuentes
 
@@ -138,12 +129,3 @@ Puedes configurar `IsLocked` a `false` en el estilo de la celda para desbloquear
 
 ### ¿Es posible proteger con contraseña la hoja de trabajo?
 Sí, Aspose.Cells le permite agregar una contraseña cuando protege la hoja de trabajo, agregando una capa adicional de seguridad.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

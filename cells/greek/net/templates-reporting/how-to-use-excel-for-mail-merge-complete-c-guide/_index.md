@@ -34,10 +34,6 @@ title: Πώς να χρησιμοποιήσετε το Excel για συγχών
 url: /el/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Excel για Mail Merge – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Excel για mail merge** χωρίς να ανοίγετε το Excel χειροκίνητα κάθε φορά; Δεν είστε οι μόνοι. Σε πολλά εταιρικά dashboards χρειάζεται να ρίξουμε δεδομένα σε ένα προδιαμορφωμένο φύλλο εργασίας, ώστε να στείλουμε το αποτέλεσμα σε έναν πελάτη ή σε σύστημα αναφορών. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να μετατρέψετε ένα κενό βιβλίο εργασίας σε ένα πλήρως εξοπλισμένο πρότυπο mail‑merge και να αφήσετε τη μηχανή να κάνει το βαριά δουλειά.
@@ -262,8 +258,3 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

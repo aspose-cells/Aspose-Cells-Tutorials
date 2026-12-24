@@ -51,10 +51,6 @@ url: /cs/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak extrahovat hypertextové odkazy z Excelu – pokročilá správa
 
 V dnešním datově řízeném světě je **jak rychle a spolehlivě extrahovat hypertextové odkazy z Excelu** základní požadavek pro každého, kdo automatizuje reportování v Excelu. Ať už vytváříte finanční dashboard, nástroj pro migraci dat nebo službu pro generování dokumentů, práce s sešity plnými hypertextových odkazů může být častou výzvou. V tomto tutoriálu se naučíte, jak načíst Excel sešit, přistupovat k jeho listům a **získat hypertextové odkazy z Excelu** pomocí Aspose.Cells pro Java. Na konci budete připraveni integrovat zpracování odkazů do vlastních aplikací a dokonce **hromadně zpracovávat Excel soubory** pro scénáře velkého rozsahu.
@@ -276,11 +272,3 @@ Pokud máte další otázky, navštivte prosím [Aspose support forum](https://f
 - [Jak přidat hypertextový odkaz do Excelu pomocí Aspose.Cells pro Java – krok za krokem](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Zpracování velkých Excel souborů: správa hypertextových odkazů pomocí Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Jak najít skryté externí odkazy v Excel sešitech pomocí Aspose.Cells pro Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

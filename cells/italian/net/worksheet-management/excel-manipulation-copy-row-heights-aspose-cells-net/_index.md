@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione di Excel: copiare le altezze delle righe con Aspose.Cells per .NET
 
 Excel è uno strumento potente utilizzato dai professionisti di tutto il mondo per gestire i dati in modo efficiente. Tuttavia, mantenere una formattazione coerente su più fogli può essere difficile. Questo tutorial ti guiderà nell'utilizzo di **Aspose.Cells per .NET** per copiare senza problemi le altezze delle righe da un intervallo all'altro in Excel, garantendo uniformità e migliorando il flusso di lavoro.
@@ -198,11 +191,3 @@ Esplora altre funzionalità di Aspose.Cells per automatizzare e ottimizzare ulte
 - **Prova gratuita e licenza temporanea**: Valuta il prodotto con una prova gratuita o una licenza temporanea [Qui](https://releases.aspose.com/cells/net/).
 
 Intraprendi oggi stesso il tuo percorso per padroneggiare Excel, sfruttando la potenza di Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

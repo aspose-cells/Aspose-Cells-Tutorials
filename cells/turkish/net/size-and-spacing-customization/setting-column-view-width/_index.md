@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells ile Sütun Görünüm Genişliğini Piksel Olarak Ayarlama
 
 ## giriiş
@@ -85,11 +79,3 @@ Evet! Aspose.Cells, performansı korurken büyük Excel dosyalarını verimli bi
 Kesinlikle! Aspose.Cells'in ücretsiz deneme sürümünü edinebilirsiniz [Burada](https://releases.aspose.com/).
 ### Yardım veya desteği nereden bulabilirim?
 Destek için Aspose forumuna göz atın [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

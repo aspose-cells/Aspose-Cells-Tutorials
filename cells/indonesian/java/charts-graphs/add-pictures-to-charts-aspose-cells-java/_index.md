@@ -12,12 +12,6 @@ url: /id/java/charts-graphs/add-pictures-to-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Gambar ke Diagram Java Menggunakan Aspose.Cells
 
 ## Pendahuluan
@@ -172,11 +166,3 @@ A5: Ya – unduh gambar dengan `HttpURLConnection` Java atau perpustakaan sepert
 **Terakhir Diperbarui:** 2026-03-31  
 **Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

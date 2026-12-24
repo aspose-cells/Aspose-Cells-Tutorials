@@ -24,10 +24,6 @@ title: 'Sjabloongegevensbinding in Excel: Sjablonen vullen met C#'
 url: /nl/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sjabloongegevensbinding in Excel – Sjablonen vullen met C#
 
 Heb je je ooit afgevraagd hoe je **template data binding** in Excel kunt doen zonder eindeloze VBA‑lussen te schrijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een Excel‑rapport vanuit code moeten vullen, vooral wanneer de lay‑out al is ontworpen. Het goede nieuws? Met een paar regels C# kun je een Excel‑sjabloon vullen, Excel‑rapportage automatiseren en in enkele seconden een rapport uit een sjabloon genereren.
@@ -236,8 +232,3 @@ Experimenteer, breek dingen, en los ze vervolgens op—omdat dat de manier is om
 Heb je vragen of een lastig scenario? Laat een reactie achter, en happy coding! 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

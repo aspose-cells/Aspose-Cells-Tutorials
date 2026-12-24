@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить определенный разрыв страницы из рабочего листа с помощью Aspose.Cells
 
 ## Введение
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 Да! Вы можете скачать бесплатную пробную версию с сайта [Страница выпуска Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Как мне получить поддержку, если у меня возникнут проблемы?
 Вы можете обратиться к [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) для помощи с любыми вопросами или проблемами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

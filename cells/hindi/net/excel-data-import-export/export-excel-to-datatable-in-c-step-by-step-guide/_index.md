@@ -24,10 +24,6 @@ title: C# में Excel को DataTable में निर्यात क�
 url: /hi/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to DataTable in C# – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **export Excel to DataTable** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन से फ़्लैग सेट करने हैं? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे पहली बार स्प्रेडशीट डेटा को `DataTable` में लाने की कोशिश करते हैं।  
@@ -257,8 +253,3 @@ class Program
 ---
 
 ![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

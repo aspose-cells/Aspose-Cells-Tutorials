@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng và danh sách
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Hướng dẫn chi tiết cách xóa hàng và đổi tên bảng trong Excel b�
 
 ### [Cách xóa bảng trong Excel bằng C# – hướng dẫn từng bước](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 Hướng dẫn chi tiết cách xóa bảng trong Excel bằng Aspose.Cells cho .NET, giúp bạn quản lý dữ liệu hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

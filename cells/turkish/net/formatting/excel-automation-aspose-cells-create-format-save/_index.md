@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Otomasyonunda Ustalaşma: Çalışma Kitapları Oluşturun, Biçimlendirin ve Kaydedin
 
 ## giriiş
@@ -199,12 +192,3 @@ Aspose.Cells özelliklerini daha fazla keşfetmek için kapsamlı incelemesine g
 - **İndirmek**: Aspose.Cells'i kullanarak başlayın [sürüm sayfası](https://releases.aspose.com/cells/net/)
 - **Satın almak**: Lisanslama seçeneklerini keşfedin [satın alma sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Özellikleri test etmek için bir deneme sürümü indirin [Aspose Sürümleri](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

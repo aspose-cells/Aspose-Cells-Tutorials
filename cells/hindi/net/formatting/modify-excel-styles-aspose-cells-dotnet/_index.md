@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.Cells का उपयोग करके Excel शैलियों को कैसे संशोधित करें
 
 ## परिचय
@@ -177,12 +170,3 @@ cells["C8"].PutValue(43105); // एक्सेल सीरियल नंब�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अधिक गहन जानकारी और सहायता के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

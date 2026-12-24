@@ -64,10 +64,6 @@ title: JavaでShapeExportOptionsを使用してシェイプをエクスポート
 url: /ja/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでShapeExportOptionsを使用してシェイプをエクスポートする方法
 
 Excelブックから **ShapeExportOptionsでシェイプをエクスポート** する必要がある場合、このガイドでは正確な手順を示します。PPTXファイルに変換する際にシェイプを編集可能なままに保つ方法が分かります。これはPowerPointでの後続編集に不可欠です。
@@ -252,8 +248,3 @@ public class ExportShapeExample {
 - [Aspose.Cells for Java を使用して Excel のシェイプ余白を調整する方法](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [Aspose.Cells for Java を使用して Excel の 3D シェイプ書式設定を適用する方法](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java ワークブック シェイプ コピー ガイド](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

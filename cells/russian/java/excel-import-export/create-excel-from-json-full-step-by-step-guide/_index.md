@@ -29,10 +29,6 @@ title: Создание Excel из JSON – Полное пошаговое р�
 url: /ru/java/excel-import-export/create-excel-from-json-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel из JSON – Полное пошаговое руководство
 
 Когда‑то задумывались, как **создать Excel из JSON** без написания собственного CSV‑парсера? Вы не одиноки. Во многих приложениях, работающих с данными, вы получаете JSON‑полезную нагрузку от веб‑сервиса и нуждаетесь в аккуратной таблице для отчётов или дальнейшего анализа.  
@@ -271,17 +267,10 @@ public class JsonToExcelDemo {
 *Изображение, иллюстрирующее поток данных от JSON → SmartMarkerProcessor → Excel‑файл*  
 ![диаграмма создания excel из json](https://example.com/diagram.png
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

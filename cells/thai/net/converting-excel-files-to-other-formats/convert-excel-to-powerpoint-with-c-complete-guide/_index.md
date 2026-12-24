@@ -33,10 +33,6 @@ title: แปลง Excel เป็น PowerPoint ด้วย C# – คู่�
 url: /th/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel เป็น PowerPoint ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **แปลง Excel เป็น PowerPoint** แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องการเปลี่ยนสเปรดชีตให้เป็นชุดสไลด์โดยไม่ต้องคัดลอกข้อมูลด้วยตนเอง  
@@ -296,8 +292,3 @@ Added custom title slide and saved final_output.pptx
 - [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [แปลง Excel เป็น PowerPoint ด้วย Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [แปลง Excel เป็น PowerPoint ด้วย Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

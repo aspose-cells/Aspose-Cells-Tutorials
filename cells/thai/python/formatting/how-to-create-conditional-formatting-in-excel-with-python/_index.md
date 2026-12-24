@@ -35,10 +35,6 @@ title: วิธีสร้างการจัดรูปแบบตาม�
 url: /th/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Python
 
 หากคุณต้องการ **สร้างการจัดรูปแบบตามเงื่อนไข** ในไฟล์ Excel ขณะทำงานด้วย Python คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้การ **สร้าง excel workbook python**‑style, กำหนดช่วงการจัดรูปแบบ, และไฮไลต์วันที่โดยไม่ต้องออกจาก IDE
@@ -207,8 +203,3 @@ print(f"Workbook saved to {output_path}")
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

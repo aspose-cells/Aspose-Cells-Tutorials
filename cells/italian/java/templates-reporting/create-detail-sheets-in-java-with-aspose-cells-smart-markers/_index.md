@@ -62,10 +62,6 @@ title: Crea fogli di dettaglio in Java con i marker intelligenti di Aspose.Cells
 url: /it/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea fogli di dettaglio in Java con i marker intelligenti di Aspose.Cells
 
 Se hai bisogno di **creare fogli di dettaglio** in un'applicazione Java, questo tutorial ti mostra come farlo con i marker intelligenti di Aspose.Cells. Vedrai un esempio completo e eseguibile che **java create worksheets**, deriva il **sheet name from field** e **process data source** in poche righe di codice.
@@ -255,7 +251,6 @@ public class DuplicateDetailSheets {
             "A
 ```
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -263,8 +258,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea grafici dinamici con marker intelligenti in Aspose.Cells per Java | Guida passo‑passo](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Crea e accedi a fogli Excel, aggiungi segnalibri PDF usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Come creare e unire cartelle di lavoro Excel usando Aspose.Cells per Java | Guida completa](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

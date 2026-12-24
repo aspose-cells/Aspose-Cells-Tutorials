@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémenter le filtre automatique « Se termine par » dans Excel à l'aide d'Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -157,12 +150,3 @@ Prêt à approfondir vos compétences en automatisation ? Explorez la documenta
 - [Version d'essai gratuite](https://releases.aspose.com/cells/java/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

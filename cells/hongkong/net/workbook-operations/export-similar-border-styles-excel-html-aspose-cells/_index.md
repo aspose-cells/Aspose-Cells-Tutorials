@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET：將類似的邊框樣式從 Excel 匯出到 HTML
 
 ## 介紹
@@ -140,11 +133,3 @@ Console.WriteLine("ExportSimilarBorderStyle executed successfully.");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells for .NET 之旅，改變您處理 Excel 資料匯出的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

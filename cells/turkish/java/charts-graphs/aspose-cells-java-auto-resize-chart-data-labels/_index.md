@@ -12,12 +12,6 @@ url: /tr/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Grafiklerinde Etiketleri Yeniden Boyutlandırma - Aspose.Cells for Java
 
 ## Giriş
@@ -220,11 +214,3 @@ C: Kesinlikle. Grafik oluşturduktan sonra aynı `setResizeShapeToFitText(true)`
 **Last Updated:** 2026-03-31  
 **Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

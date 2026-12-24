@@ -71,10 +71,6 @@ title: 如何在 Java 中复制范围并保留数据透视表
 url: /zh/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何复制范围并在 Java 中保留数据透视表
 
 如果您需要 **how to copy range** 包含数据透视表的范围，本指南将向您展示一种可靠的方法来保持数据透视表完整。许多开发者在导出数据时会失去数据透视表，但下面的方法可以让您 **copy pivot table** 数据而不破坏其功能。完成本教程后，您将能够 **preserve pivot table** 结构、**export pivot table** 文件，并了解在不同场景下 **how to preserve pivot** 的方法。
@@ -263,8 +259,3 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 - [在 Java 中复制数据透视表 – 保留并导出为 PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：综合指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [如何在 C# 中将数据透视表导出为图像 – 步骤指南](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

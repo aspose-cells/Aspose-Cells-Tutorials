@@ -64,10 +64,6 @@ title: Tạo Sổ làm việc Excel với Smart Markers – Hướng dẫn Java
 url: /vi/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ làm việc Excel với Smart Markers – Hướng dẫn Java
 
 Bạn đã bao giờ cần **tạo sổ làm việc Excel** từ đầu nhưng không chắc làm sao chèn dữ liệu động mà không phải viết mã cell‑by‑cell vô tận? Bạn không đơn độc. Trong nhiều dự án doanh nghiệp, mẫu Excel nằm trên một ổ đĩa chung, danh sách đối tượng được lấy từ một dịch vụ, và tệp Excel cuối cùng phải sẵn sàng để tải xuống trong vài giây.  
@@ -270,8 +266,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập hình dạng và nhãn Excel
 
 ## Giới thiệu
@@ -36,11 +30,3 @@ Cơ chế này rất đơn giản. Với các đoạn mã phù hợp, bạn sẽ
 Tìm hiểu cách truy cập và sửa đổi nhãn Đối tượng OLE trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn đơn giản có kèm ví dụ về mã.
 ### [Xác định xem Shape có phải là Smart Art trong Excel không](./determine-smart-art-shape-excel/)
 Học cách dễ dàng kiểm tra xem hình dạng trong Excel có phải là Smart Art hay không bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Hoàn hảo để tự động hóa các tác vụ Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

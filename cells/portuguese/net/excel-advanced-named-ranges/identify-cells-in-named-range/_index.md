@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificar células em um intervalo nomeado no Excel
 
 ## Introdução
@@ -135,11 +129,3 @@ Embora não seja obrigatório, ter conhecimento básico de C# ou .NET ajudará v
 
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?
 Verifique o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

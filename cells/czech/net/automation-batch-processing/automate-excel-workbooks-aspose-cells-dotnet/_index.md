@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte sešity aplikace Excel efektivně s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -200,11 +193,3 @@ A5: Prozkoumat [Dokumentace Aspose](https://reference.aspose.com/cells/net/) neb
 - **Fórum podpory**: [Připojte se k fóru komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte svou cestu s Aspose.Cells pro .NET a vylepšete své automatizační schopnosti v Excelu ještě dnes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Διαγραφή γραμμών από πίνακα Excel – πλήρη�
 url: /el/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή γραμμών από πίνακα Excel – πλήρης οδηγός C#
 
 Αν χρειάζεστε να **διαγράψετε γραμμές από πίνακα Excel** σε ένα έργο .NET, αυτό το tutorial σας δείχνει έναν αξιόπιστο τρόπο για να το κάνετε. Είτε καθαρίζετε εισαγόμενα δεδομένα είτε μειώνετε ένα αναφορά, θα δείτε πώς να αφαιρέσετε γραμμές δεδομένων Excel ενώ το API αυτόματα **protect header row excel** από τυχαία διαγραφή.
@@ -213,8 +209,3 @@ Deletion prevented: Cannot delete the header row of a table.
 - [Διαγραφή πολλαπλών γραμμών σε Excel με Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός για τη διαχείριση δεδομένων](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Πώς να εισάγετε και να διαγράψετε γραμμές σε Excel με Aspose.Cells για .NET: Ένας ολοκληρωμένος οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Πώς να διαγράψετε κενές γραμμές σε Excel χρησιμοποιώντας Aspose.Cells .NET για καθαρισμό δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

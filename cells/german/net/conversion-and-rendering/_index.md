@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertierung und Rendering
 
 ## Einführung
@@ -51,13 +47,6 @@ Erfahren Sie, wie Sie Word‑Dokumente mit Aspose.Words in SVG konvertieren und 
 ### [Schriftarten in HTML einbetten – Vollständige Anleitung für .NET-Entwickler](./embed-fonts-in-html-complete-guide-for-net-developers/)
 Erfahren Sie, wie Sie mit Aspose.Cells Schriftarten in HTML einbetten, um konsistente Darstellung in .NET-Anwendungen zu gewährleisten.
 
-
-
-
-
-
-
-
 ### [Excel-Blatt zu PNG – Pivot‑Tabelle als PNG exportieren in C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells eine Pivot‑Tabelle aus einem Excel‑Blatt in ein PNG‑Bild in C# exportieren.
 
@@ -86,10 +75,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells aus Markdown-Dateien Excel-Tabellen in C#
 
 ### [Wie man Markdown nach Excel konvertiert und die Expand‑Funktion nutzt](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
 Erfahren Sie, wie Sie mit Aspose.Cells Markdown-Dateien nach Excel konvertieren und dabei die Expand‑Funktion nutzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

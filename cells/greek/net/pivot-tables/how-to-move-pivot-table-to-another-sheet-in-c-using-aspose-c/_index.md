@@ -60,10 +60,6 @@ title: Πώς να μετακινήσετε έναν συγκεντρωτικό 
 url: /el/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετακινήσετε έναν πίνακα Pivot σε άλλο φύλλο σε C# χρησιμοποιώντας Aspose.Cells
 
 Αν χρειάζεστε **μετακίνηση πίνακα Pivot σε άλλο φύλλο** σε αρχείο .xlsx, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε επίσης πώς να **φορτώνετε βιβλίο εργασίας Excel C#** με το Aspose.Cells, να αντιγράψετε τον σχετικό πίνακα Pivot και να αποθηκεύσετε το αποτέλεσμα χωρίς να χάσετε συνδέσεις δεδομένων.
@@ -285,8 +281,3 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 - [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

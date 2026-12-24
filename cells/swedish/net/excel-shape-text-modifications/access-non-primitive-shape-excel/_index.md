@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till icke-primitiva former i Excel
 
 ## Introduktion
@@ -128,11 +122,3 @@ Ja, du kan hämta en gratis provperiod från deras webbplats för att utforska d
 Aspose.Cells erbjuder kraftfulla funktioner för att manipulera Excel-kalkylblad programmatiskt utan att Excel behöver installeras på din dator.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få hjälp och stöd från Aspose communityforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

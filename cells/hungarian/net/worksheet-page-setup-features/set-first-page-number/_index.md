@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap első oldalszámának beállítása
 
 ## Bevezetés
@@ -79,12 +73,3 @@ Igen, a teljes funkcionalitás eléréséhez éles környezetben licencre van sz
 Igen, az Aspose.Cells lehetővé teszi a munkalap különböző tulajdonságainak, például a fejlécek, láblécek és margók szabályozását.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?  
 Részletes útmutatókért és API-referenciákért látogassa meg a következőt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

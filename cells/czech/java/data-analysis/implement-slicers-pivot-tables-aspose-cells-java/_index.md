@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat slicery v kontingenčních tabulkách pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -210,11 +203,3 @@ Přístup k sliceru umožňuje další úpravy nebo kontroly.
 **Vysvětlení:**
 - **Parametry a návratové hodnoty:** Vezme si `Worksheet` a `PivotTable` jako vstupy a nevrací žádnou hodnotu, ale upravuje list přidáním sliceru.
 - **Účel:** Přidá slicer pro vylepšení interaktivity dat v rámci kontingenční tabulky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

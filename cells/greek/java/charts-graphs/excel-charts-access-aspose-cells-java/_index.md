@@ -65,10 +65,6 @@ url: /el/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση βιβλίου εργασίας Excel java και αυτοματοποίηση πρόσβασης σε διαγράμματα
 
 ## Εισαγωγή
@@ -234,11 +230,3 @@ Chart chart = worksheet.getCharts().get(0);
 - [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Δημιουργία δυναμικών διαγραμμάτων Excel με Aspose.Cells Java: Πλήρης οδηγός για προγραμματιστές](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Προσαρμογή ετικετών δεδομένων διαγράμματος Excel χρησιμοποιώντας Aspose.Cells for Java: Οδηγός βήμα‑βήμα](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

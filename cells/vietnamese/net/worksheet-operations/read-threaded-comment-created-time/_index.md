@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Thời gian tạo của Bình luận có chủ đề trong Bảng tính
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Có, bạn có thể dùng thử Aspose.Cells miễn phí bằng cách truy cậ
 Chắc chắn rồi! Bạn có thể sửa đổi tham chiếu ô trong `GetThreadedComments` phương pháp truy cập vào các bình luận từ bất kỳ ô nào.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

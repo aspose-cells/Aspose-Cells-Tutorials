@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen Vereinigungsbereich von Zellen in Excel
 
 ## Einführung
@@ -88,11 +82,3 @@ Für Hilfe besuchen Sie bitte die [Aspose-Forum](https://forum.aspose.com/c/cell
 Ja! Aspose.Cells ist für mehrere Sprachen verfügbar, darunter Java, Python und mehr. Unterstützung für Ihre bevorzugte Sprache finden Sie in der Aspose-Dokumentation.
 ### Gibt es eine Möglichkeit, eine temporäre Lizenz für Aspose.Cells zu erhalten?
 Ja, Sie erhalten eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) zu Auswertungszwecken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

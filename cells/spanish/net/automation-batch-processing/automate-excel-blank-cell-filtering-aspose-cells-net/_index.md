@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizar el filtrado de celdas en blanco de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -141,11 +134,3 @@ A: Proporcione la contraseña al cargar el libro de trabajo utilizando `Workbook
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje con Aspose.Cells para .NET y mejore sus capacidades de gestión de datos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

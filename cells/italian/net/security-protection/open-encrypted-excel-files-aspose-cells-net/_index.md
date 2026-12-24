@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aprire file Excel crittografati utilizzando Aspose.Cells per .NET: una guida sicura
 
 L'apertura di file Excel crittografati è fondamentale per gli sviluppatori che gestiscono dati sensibili. Con Aspose.Cells per .NET, è possibile gestire questa attività in modo sicuro ed efficiente. Questa guida illustra l'utilizzo di Aspose.Cells per aprire file Excel crittografati.
@@ -126,11 +119,3 @@ Esplora ulteriormente su [Documentazione di Aspose](https://reference.aspose.com
 - **Prova gratuita**: Inizia con una prova gratuita per testarne le funzionalità [Qui](https://releases.aspose.com/cells/net/).
 - **Licenza temporanea**: Richiedi una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alla discussione e ricevi aiuto dalla comunità su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

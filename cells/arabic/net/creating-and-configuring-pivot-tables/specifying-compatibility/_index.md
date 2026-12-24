@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد توافق ملف Excel برمجيًا في .NET
 
 ## مقدمة
@@ -248,11 +242,3 @@ Aspose.Cells هي مكتبة .NET مصممة لمساعدة المطورين ع�
 
 ### هل يمكنني تخصيص تنسيق الخلية بما يتجاوز ارتفاع الصف وعرضه؟  
 بالتأكيد! يتيح لك Aspose.Cells تنسيقًا شاملًا للخلايا. يمكنك تغيير أنماط الخطوط والألوان والحدود وتنسيقات الأرقام وغير ذلك الكثير من خلال `Style` فصل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

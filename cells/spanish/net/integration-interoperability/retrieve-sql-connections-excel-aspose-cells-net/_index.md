@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo recuperar conexiones SQL en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -183,12 +176,3 @@ Esta guía ha demostrado cómo recuperar datos de conexión SQL mediante Aspose.
 - **Prueba gratuita**: [Obtenga una prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

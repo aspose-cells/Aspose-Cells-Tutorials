@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML मानचित्र संचालन
 
 ## परिचय
@@ -38,11 +32,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके Excel में सूची ऑब्जेक्ट तालिका से XML पथ प्राप्त करना सीखें। .NET डेवलपर्स के लिए चरण-दर-चरण मार्गदर्शिका।
 ### [Aspose.Cells का उपयोग करके XML मानचित्र पथ पर मैप किए गए सेल क्षेत्रों की क्वेरी करें](./query-cell-areas-mapped-to-xml-map-path/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel में XML-मैप किए गए सेल क्षेत्रों को क्वेरी करना सीखें। यह चरण-दर-चरण मार्गदर्शिका आपको संरचित XML डेटा को सहजता से निकालने में मदद करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

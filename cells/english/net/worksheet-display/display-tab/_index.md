@@ -7,12 +7,6 @@ weight: 14
 url: /net/worksheet-display/display-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Display Tab in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -80,11 +74,3 @@ You can purchase a license directly from [Aspose's purchase page](https://purcha
 No, Aspose.Cells is designed to work independently of Microsoft Excel.
 ### Where can I find additional support for Aspose.Cells?
 You can get support or ask questions in the [Aspose forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

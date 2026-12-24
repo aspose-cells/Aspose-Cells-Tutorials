@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไฟล์ Excel เป็นรูปแบบอื่น
 
 ## การแนะนำ
@@ -139,10 +133,3 @@ Aspose.Cells สำหรับ .NET ทำให้การแปลงเอ�
 เรียนรู้วิธีฝังฟอนต์ในไฟล์ SVG และส่งออกไฟล์ Excel เป็น PowerPoint โดยใช้ C# กับ Aspose.Cells
 ### [สร้าง PowerPoint จาก Excel ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
 เรียนรู้วิธีสร้าง PowerPoint จากข้อมูล Excel ด้วย Aspose.Cells อย่างละเอียดตามขั้นตอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

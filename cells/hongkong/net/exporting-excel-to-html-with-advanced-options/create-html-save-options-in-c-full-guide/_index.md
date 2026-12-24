@@ -52,10 +52,6 @@ title: 在 C# 中建立 HTML 儲存選項 – 完整指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 HTML 儲存選項 – 完整教學
 
 有沒有想過如何 **建立 HTML 儲存選項**，讓每種字型在 Excel 中的顯示效果在 HTML 中保持完全相同？你並不孤單。許多開發者在匯出 HTML 時會遇到自訂字型遺失的問題，導致頁面顯得平淡。好消息是，只要幾行 C# 程式碼，就能 **在 HTML 中嵌入所有字型**，並 **將活頁簿儲存為 HTML**，毫無障礙。
@@ -228,8 +224,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [使用 Html Save Options 為表格元素樣式加上前綴](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [在 Excel 轉 HTML 轉換中設定預設字型（Aspose.Cells for .NET）| 活頁簿操作指南](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 將 Excel 活頁簿與工作表屬性匯出為 HTML](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

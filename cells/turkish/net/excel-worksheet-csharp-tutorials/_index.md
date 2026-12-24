@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfası C# Eğitimleri
 
 ## giriiş
@@ -40,11 +34,3 @@ Belirli çalışma sayfalarına isme veya dizine göre erişmek bazen samanlıkt
 | [Excel Çalışma Sayfasını Adına Göre Alın C# Eğitimi](./get-excel-worksheet-by-name-csharp-tutorial/) | Aspose.Cells for .NET'i kullanarak adım adım kılavuzla C# dilinde Excel çalışma sayfalarına adlarına göre erişin ve daha iyi kod verimliliği elde edin. |  
 | [C# ile Yeni Çalışma Sayfası Oluşturma – Dinamik Dizi Formüllerine Tam Kılavuz](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Aspose.Cells for .NET kullanarak C# ile dinamik dizi formülleri içeren yeni bir çalışma sayfası oluşturmayı adım adım öğrenin. |  
 | [Listeden Çalışma Sayfaları Oluşturma – C# Excel Şablon Kılavuzu](./create-worksheets-from-list-c-excel-template-guide/) | Aspose.Cells for .NET kullanarak bir listeden birden fazla çalışma sayfası oluşturmayı adım adım öğrenin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中添加按钮控件
 
 在当今数据驱动的世界中，在 Excel 电子表格中自动执行任务可以显著提高生产力。本教程将指导您使用 Aspose.Cells for .NET 和 C# 将动态按钮控件集成到 Excel 工作表中。按照以下步骤操作，您将能够直接在 Excel 文件中简化工作流程。
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

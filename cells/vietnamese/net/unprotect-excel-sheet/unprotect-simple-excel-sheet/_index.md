@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ bảo vệ bảng tính Excel đơn giản
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí của Aspose.Ce
 
 ### Tôi có thể tìm thêm thông tin về cách sử dụng Aspose.Cells ở đâu?
 Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

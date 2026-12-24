@@ -50,10 +50,6 @@ title: Удаление строк в листе Excel с помощью Java �
 url: /ru/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление строк в листе – Полный Java‑урок
 
 Когда‑нибудь вам нужно было **delete rows in worksheet**, но вы столкнулись с проблемой, потому что заголовок таблицы отказывается двигаться? Вы не одиноки. Во многих сценариях автоматизации Excel первая строка принадлежит структурированной таблице, и наивный вызов `deleteRows` бросает исключение или просто оставляет заголовок нетронутым.  
@@ -275,8 +271,3 @@ public class DeleteRowsInWorksheetFullDemo {
 - [Эффективное управление строками в Excel с помощью Aspose.Cells for Java: вставка и удаление строк](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Как удалить пустые строки из файлов Excel с помощью Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Как удалить строки в Excel с помощью Aspose.Cells for Java | Руководство и учебник](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

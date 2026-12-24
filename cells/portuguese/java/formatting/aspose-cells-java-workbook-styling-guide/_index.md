@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o estilo de pasta de trabalho em Java com Aspose.Cells: um guia completo
 
 ## Introdução
@@ -220,11 +213,3 @@ Para otimizar o desempenho ao usar Aspose.Cells:
 
 ## Conclusão
 Ao longo deste tutorial, você aprendeu a criar e estilizar documentos do Excel com o Aspose.Cells para Java. Ao dominar essas técnicas, você poderá aprimorar significativamente a capacidade do seu aplicativo de lidar com tarefas complexas de planilhas com eficiência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

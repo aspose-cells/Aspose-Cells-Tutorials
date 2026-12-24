@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar archivos en diferentes formatos
 
 ## Introducción
@@ -66,11 +60,3 @@ Aprenda a guardar archivos XLS fácilmente con Aspose.Cells para .NET. Incluye u
 Descubre cómo guardar archivos XLSX con Aspose.Cells para .NET con esta guía paso a paso. Optimiza la gestión de Excel sin esfuerzo.
 ### [Cómo completar un tutorial OPC plano con Aspose.Cells en C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Aprenda a completar un tutorial OPC plano usando Aspose.Cells en C# con esta guía paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

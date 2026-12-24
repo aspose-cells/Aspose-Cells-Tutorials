@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kelola Buku Kerja dan Pemotong Excel dengan Aspose.Cells untuk Java
 ## Bevezetés
 Apakah Anda lelah mengelola buku kerja Excel yang rumit yang penuh dengan pemotong secara manual? Baik Anda seorang analis data, profesional bisnis, atau pengembang perangkat lunak, mengotomatiskan tugas-tugas ini dapat menghemat waktu Anda yang tak terhitung banyaknya. Panduan lengkap ini akan menunjukkan kepada Anda cara menggunakan pustaka Aspose.Cells for Java yang canggih untuk mengelola file Excel Anda secara terprogram.
@@ -185,11 +178,3 @@ Langkah Berikutnya: Terapkan proyek kecil menggunakan fungsi-fungsi ini untuk me
    - Slicer menyediakan cara interaktif untuk memfilter data dan memvisualisasikannya dalam tabel pivot.
 3. **Használhatom az Aspose.Cells-t licenc nélkül?**
    - Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara atau permanen untuk fitur lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

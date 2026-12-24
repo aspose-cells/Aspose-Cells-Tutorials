@@ -24,10 +24,6 @@ title: Excel Dosyasını Programlı Olarak Oluştur – Yorumlar Ekle ve XLSX Ol
 url: /tr/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programatik Olarak Excel Dosyası Oluşturma – Tam Kılavuz
 
 Programatik olarak **Excel dosyası oluşturma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Belki boş bir çalışma sayfasına bakıp, *“Excel'i açmadan B2 hücresine nasıl yorum ekleyebilirim?”* diye düşündünüz. Tek başınıza değilsiniz. Bu öğreticide, bir `.xlsx` dosyası oluşturmak, Smart Markers kullanarak bir hücreye yorum eklemek ve son olarak sonucu diske kaydetmek için tam adımları göstereceğiz.
@@ -193,8 +189,3 @@ Bunların hepsi, bir çalışma kitabını yükleme, veri sağlama ve sonucu kal
 **Programatik olarak bir Excel dosyası oluşturma** sürecinin tüm aşamalarını, şablon yüklemeden, **hücreye yorum eklemeye**, **Smart Markers** kullanımına ve son olarak **workbook'ı XLSX olarak kaydetmeye** kadar adım adım gösterdik. Kod kısa, kavramlar net ve QA raporları, finansal özetler ya da günlük panolar gibi herhangi bir otomasyon senaryosuna uyarlayabilirsiniz.
 
 Deneyin, yorum metnini değiştirin, bir marker koleksiyonu deneyin ve UI'ı hiç açmadan ne kadar hızlı şık Excel dosyaları üretebileceğinizi görün. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın; iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

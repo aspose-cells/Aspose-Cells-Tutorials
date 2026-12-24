@@ -7,12 +7,6 @@ weight: 10
 url: /net/protect-excel-file/allow-user-to-edit-ranges-in-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allow User To Edit Ranges In Excel Worksheet
 
 ## Introduction
@@ -150,11 +144,3 @@ Yes, Aspose provides a free trial that you can utilize to explore the features b
 
 ### Where can I find more information on Aspose.Cells?
 You can check the [documentation](https://reference.aspose.com/cells/net/) for detailed guides and references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

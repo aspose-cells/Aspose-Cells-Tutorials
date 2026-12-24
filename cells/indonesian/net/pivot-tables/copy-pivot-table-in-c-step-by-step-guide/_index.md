@@ -24,10 +24,6 @@ title: Salin tabel pivot di C# – Panduan Langkah demi Langkah
 url: /id/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin tabel pivot di C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **menyalin tabel pivot** dari satu bagian workbook ke bagian lain, tetapi tidak yakin cara melakukannya tanpa kehilangan koneksi data yang mendasarinya? Anda tidak sendirian. Banyak pengembang mengalami kendala ini saat mengotomatisasi laporan Excel, terutama ketika pivot berada di dalam blok data yang lebih besar. Kabar baiknya? Dengan Aspose.Cells Anda dapat menyalin tabel pivot **tepat seperti tampilannya**, dan Anda juga akan belajar cara **menyalin rentang excel**, **menggandakan pivot excel**, serta bahkan **menyalin pivot ke sheet** hanya dengan beberapa baris kode C#.
@@ -236,8 +232,3 @@ Kami baru saja membahas cara **menyalin tabel pivot** di C# menggunakan Aspose.C
 Silakan bereksperimen: ubah koordinat target, salin ke workbook baru, atau bahkan loop melalui beberapa lembar kerja untuk membuat laporan terpusat. Kemungkinannya tak terbatas, dan dengan fondasi yang kini Anda miliki, Anda dapat menyesuaikan kode untuk hampir semua tugas otomasi Excel.
 
 Selamat coding, semoga pivot Anda selalu sinkron dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

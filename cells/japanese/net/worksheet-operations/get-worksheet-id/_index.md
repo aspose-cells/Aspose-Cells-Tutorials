@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの一意のIDを取得する
 
 ## 導入
@@ -85,11 +79,3 @@ Visual StudioのNuGetパッケージマネージャーを使ってインスト�
 XLSX、XLS、CSV など、さまざまな Excel 形式を扱うことができます。
 ### Aspose.Cells の無料トライアルはありますか?
 はい！ライセンスを購入する前に無料でお試しいただけます。無料トライアルをお試しください [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

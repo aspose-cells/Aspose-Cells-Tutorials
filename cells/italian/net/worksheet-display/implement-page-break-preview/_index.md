@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementa l'anteprima delle interruzioni di pagina nel foglio di lavoro
 
 ## Introduzione
@@ -97,11 +91,3 @@ Certo che puoi! Basta cambiare l'indice del foglio di lavoro o usare il nome del
 Sì, Aspose.Cells è compatibile con .NET Framework e .NET Core, il che lo rende versatile per varie applicazioni .NET.
 ### Come posso ottenere supporto se riscontro dei problemi?  
 Aspose fornisce [forum di supporto](https://forum.aspose.com/c/cells/9) dove puoi ottenere assistenza per qualsiasi problema o domanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbetsbladsoperationer
 
 ## Introduktion
@@ -78,11 +72,3 @@ Lär dig uppdatera revisionslogghistorik i delade arbetsböcker med Aspose.Cells
 Lås upp kraften i Excel med Aspose.Cells för .NET. Lär dig att manipulera ark-ID:n effektivt med vår steg-för-steg-guide.
 ### [Skapa kalkylblad per objekt – Hur man upprepar kalkylblad i C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Lär dig hur du automatiskt skapar ett nytt kalkylblad för varje objekt i en samling med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

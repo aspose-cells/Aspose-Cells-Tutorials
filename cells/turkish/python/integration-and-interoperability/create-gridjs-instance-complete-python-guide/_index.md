@@ -31,10 +31,6 @@ title: GridJs Örneği Oluştur – Tam Python Rehberi
 url: /tr/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs Örneği Oluşturma – Tam Python Rehberi
 
 Python'dan **create gridjs instance** oluşturmayı hiç düşündünüz mü, saçınızı yolmadan? Tek başınıza değilsiniz. İster bir yönetim paneli, ister bir ürün kataloğu, ister hızlı bir elektronik tablo oluşturuyor olun, GridJs'i kurup çalıştırmak ilk engeldir.  
@@ -251,8 +247,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

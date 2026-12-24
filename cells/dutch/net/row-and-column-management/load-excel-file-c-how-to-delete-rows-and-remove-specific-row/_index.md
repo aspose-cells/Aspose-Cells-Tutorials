@@ -24,10 +24,6 @@ title: Excel-bestand laden C# – Hoe rijen te verwijderen en specifieke rijen t
 url: /nl/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand laden met C# – Hoe rijen te verwijderen en specifieke rijen te verwijderen
 
 Heb je ooit **Excel-bestand laden C#** nodig gehad en vervolgens rijen die je niet nodig hebt weggesneden? Misschien ben je een data‑dump aan het opschonen, of heb je een sjabloon waarbij bepaalde rijen moeten verdwijnen voordat je de werkmap naar een klant verzendt. Hoe dan ook, het probleem is hetzelfde: je hebt een `.xlsx` op schijf, je wilt het openen in .NET, en je moet **rijen verwijderen** zonder verborgen tabellen of lijstobjecten te breken.
@@ -201,8 +197,3 @@ We hebben een praktisch scenario van **load excel file c#** doorlopen, laten zie
 Probeer het op een echte dataset—misschien een verkooprapport opschonen of test‑rijen uit een sjabloon strippen. Zodra je er vertrouwd mee bent, experimenteer je met conditionele verwijderingen en tabel‑bewuste bewerkingen. De API is robuust genoeg voor zowel eenvoudige scripts als enterprise‑grade batch‑processoren.
 
 Happy coding, en voel je vrij om een reactie achter te laten als je ergens tegenaan loopt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 워크시트를 이미지로 변환
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells는 JPEG, PNG, BMP, GIF 등 다양한 이미지 형식을 지원합�
 Aspose.Cells에 대한 지원 포럼에 접속할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?
 임시 면허는 해당 기관을 방문하여 취득할 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Как экспортировать Excel в TXT с помощью Aspose
 url: /ru/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в TXT с помощью Aspose.Cells и контролировать точность десятичных знаков
 
 Если вам нужно **экспортировать Excel в TXT** и гарантировать, что вывод будет соответствовать определённому количеству десятичных знаков, это руководство предоставляет полное решение. Вы увидите, как ограничить количество десятичных знаков, сохранить значимые цифры и **сохранить книгу как TXT** с помощью библиотеки Aspose.Cells для Java.
@@ -186,8 +182,3 @@ public class ExportExcelToTxtDemo {
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Сохранить Excel как текст – Полное руководство C# по экспорту Excel в TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Экспорт книги Excel как изображения с помощью Aspose.Cells for Java: Пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

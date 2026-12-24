@@ -12,12 +12,6 @@ url: /zh-hant/java/automation-batch-processing/aspose-cells-java-two-three-color
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 自動化 Excel 報表
 
 ## 介紹
@@ -228,11 +222,3 @@ A: 在建立 workbook 前呼叫 `License license = new License(); license.setLic
 **最後更新：** 2026-03-09  
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

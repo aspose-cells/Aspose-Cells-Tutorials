@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertáljunk szöveget oszlopokká .NET-ben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -161,12 +154,3 @@ Próbáld ki, és nézd meg, hogyan egyszerűsítheti ez a funkció az adatfeldo
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ha további kérdéseid vannak, vagy segítségre van szükséged az Aspose.Cells-szel kapcsolatban, nyugodtan keress minket a támogatási fórumon. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

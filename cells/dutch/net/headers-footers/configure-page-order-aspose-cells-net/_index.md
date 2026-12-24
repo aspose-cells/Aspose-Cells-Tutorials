@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Paginavolgorde configureren in Excel met Aspose.Cells .NET
 
 Het configureren van de paginavolgorde van een Excel-document is essentieel voor het bereiken van de gewenste lay-out, vooral bij het voorbereiden van rapporten of presentaties. Aspose.Cells voor .NET biedt krachtige tools die dit proces naadloos laten verlopen binnen uw applicaties. Deze handleiding begeleidt u bij het configureren van de paginavolgorde met Aspose.Cells voor .NET, zodat u de afdruklay-out van uw werkmap nauwkeurig kunt bepalen.
@@ -164,11 +157,3 @@ Probeer de oplossing in uw volgende project uit en ontdek nieuwe mogelijkheden v
 - **Gratis proefversie en tijdelijke licentie**: [Hier aanvragen](https://releases.aspose.com/cells/net/)
 
 Voor ondersteuning kunt u gerust contact opnemen via de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

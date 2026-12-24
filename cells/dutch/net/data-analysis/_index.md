@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensanalyse in Excel
 
 Data-analyse is de hoeksteen van weloverwogen besluitvorming en Excel biedt robuuste tools om ruwe data om te zetten in zinvolle inzichten. Aspose.Cells voor .NET biedt ontwikkelaars een uitgebreide reeks API's om workflows voor data-analyse te automatiseren en te verbeteren. Deze tutorials leren u hoe u geavanceerde functies zoals draaitabellen, geavanceerde filtering, aangepaste sortering, scenariobeheer en complexe technieken voor gegevensgroepering kunt benutten. Of u nu werkt aan financiële rapportage, business intelligence of wetenschappelijk onderzoek, u leert hoe u data programmatisch kunt extraheren, bewerken en visualiseren met ongekende efficiëntie en precisie.    
@@ -145,13 +139,3 @@ Een codetutorial voor Aspose.Cells Net
 
 ### [Draaitabellen stylen met Aspose.Cells voor .NET](./styling-pivot-tables-aspose-cells-dotnet)
 Een codetutorial voor Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

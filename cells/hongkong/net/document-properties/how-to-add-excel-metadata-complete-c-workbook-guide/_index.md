@@ -41,10 +41,6 @@ title: 如何新增 Excel 元資料 – 完整 C# 工作簿指南
 url: /zh-hant/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何新增 Excel 中繼資料 – 完整 C# 工作簿指南
 
 有沒有想過 **如何在不開啟試算表的情況下為 Excel 檔案加入中繼資料**？你並不是唯一一個對此感到困惑的人。在許多商業應用程式中，你需要為工作簿標記專案 ID、擁有者名稱或版本號等資訊，而以程式方式完成這件事可以節省大量重複性的工作時間。
@@ -219,7 +215,6 @@ namespace ExcelMetadataDemo
 
 ![Screenshot showing Excel file properties with custom metadata – how to add excel metadata](/images/excel-metadata-screenshot.png "如何新增 Excel 中繼資料")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能在此基礎上延伸技術，並提供完整的程式碼範例與逐步說明，協助你掌握更多 API 功能或探索其他實作方式。
@@ -227,8 +222,3 @@ namespace ExcelMetadataDemo
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

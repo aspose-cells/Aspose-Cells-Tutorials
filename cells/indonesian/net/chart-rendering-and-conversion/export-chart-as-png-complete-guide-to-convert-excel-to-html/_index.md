@@ -57,10 +57,6 @@ title: Ekspor Grafik sebagai PNG – Panduan Lengkap Mengonversi Excel ke HTML d
 url: /id/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Diagram sebagai PNG – Panduan Lengkap Mengonversi Excel ke HTML dengan Aspose.Cells
 
 Pernah bertanya-tanya bagaimana cara **export chart as PNG** langsung dari workbook Excel sekaligus mengubah seluruh lembar menjadi HTML yang bersih dan responsif? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan laporan siap web yang menampilkan diagram tanpa harus mengelola file gambar terpisah. Kabar baiknya, Aspose.Cells membuat ini menjadi sangat mudah.
@@ -311,8 +307,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekspor Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Ekspor Excel ke HTML Tanpa Skrip Frame Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

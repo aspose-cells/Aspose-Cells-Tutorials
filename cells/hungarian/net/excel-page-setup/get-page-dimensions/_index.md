@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalméretek lekérése
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Igen! Ingyenes próbaverziót szerezhetsz be innen: [Aspose.Cells ingyenes prób
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Segítséget kérhetsz az Aspose támogatási fórumán: [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

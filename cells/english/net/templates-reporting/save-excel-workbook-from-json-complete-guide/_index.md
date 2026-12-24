@@ -22,10 +22,6 @@ title: Save Excel Workbook from JSON – Complete Guide
 url: /net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel Workbook from JSON – Complete Guide
 
 Ever needed to **save Excel workbook** that’s driven by dynamic JSON data? You’re not the only one. In many reporting scenarios the data lives in a web service, yet the business users still want a polished Excel file—complete with a template layout and a separate detail sheet for each record.
@@ -227,8 +223,3 @@ Got questions or want to share your own variations? Drop a comment below—happy
 ![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中實現自動篩選
 
 ## 介紹
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "/outSourceSampleCountryNames.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 試驗這些概念並在您的專案中探索 Aspose.Cells for .NET 的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

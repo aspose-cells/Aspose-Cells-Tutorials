@@ -46,10 +46,6 @@ title: Cách nhúng phông chữ vào HTML từ Excel – Hướng dẫn đầy 
 url: /vi/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ vào HTML từ Excel – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** khi cần chia sẻ một bảng tính dưới dạng trang web chưa? Bạn không phải là người duy nhất. Khi bạn xuất một workbook Excel sang HTML, hành vi mặc định thường bỏ qua các kiểu chữ gốc, để lại cho bạn các phông chữ hệ thống chung không giống gì nguồn gốc.  
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

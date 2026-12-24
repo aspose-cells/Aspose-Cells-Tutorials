@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เปลี่ยนเค้าโครงตารางสรุปข้อมูล Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การจัดการและนำเสนอชุดข้อมูลที่ซับซ้อนอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเป็นนักวิเคราะห์ธุรกิจหรือผู้พัฒนาซอฟต์แวร์ การเรียนรู้การจัดการโปรแกรมของไฟล์ Excel จะช่วยให้คุณเปลี่ยนแปลงทุกอย่างได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเปลี่ยนเค้าโครง PivotTable โดยใช้ Aspose.Cells สำหรับ .NET ใน C# ด้วยการใช้ประโยชน์จากไลบรารีอันทรงพลังนี้ คุณจะปรับปรุงเวิร์กโฟลว์การวิเคราะห์ข้อมูลของคุณให้มีประสิทธิภาพยิ่งขึ้น
@@ -177,11 +170,3 @@ A5: เยี่ยมชม [เว็บไซต์อาโพส](https://p
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณจะพร้อมปรับปรุงการนำเสนอ PivotTable ของคุณโดยใช้ Aspose.Cells .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

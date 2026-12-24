@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit sloupce v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce
 
 ## Zavedení
@@ -176,11 +169,3 @@ A: Stáhněte si JAR z [Soubory ke stažení Aspose](https://releases.aspose.com
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Podpora fóra Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

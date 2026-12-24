@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Ενημέρωση κελιών εμπλουτισμένου κειμένου και ρυθμίσεων γραμματοσειράς
 
 ## Εισαγωγή
@@ -201,12 +194,3 @@ A5: Ενσωματώστε το με εφαρμογές ιστού που βασ
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Δοκιμάστε να εφαρμόσετε αυτήν τη λύση στο επόμενο έργο σας στην Java και ζήστε από πρώτο χέρι τη δύναμη του Aspose.Cells!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

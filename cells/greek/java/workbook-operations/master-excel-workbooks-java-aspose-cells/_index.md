@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: Φόρτωση, αποθήκευση βιβλίων εργασίας Excel και σχημάτων φύλλων εργασίας Access
 
 ## Εισαγωγή
@@ -196,11 +189,3 @@ Shape sh = ws.getShapes().get(0);
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και κάντε ερωτήσεις σχετικά με το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
 
 Είστε έτοιμοι να εφαρμόσετε τη λύση σας; Ακολουθήστε αυτά τα βήματα, εξερευνήστε τους παρεχόμενους πόρους και ξεκινήστε να βελτιώνετε τις εφαρμογές Java σας με το Aspose.Cells σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

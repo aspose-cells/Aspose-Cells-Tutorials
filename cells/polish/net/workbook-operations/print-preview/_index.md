@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podgląd wydruku skoroszytu przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -93,11 +87,3 @@ Tak, możesz zacząć od bezpłatnego okresu próbnego [Tutaj](https://releases.
 Nie, Aspose.Cells działa niezależnie i nie wymaga programu Excel.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Pomoc jest dostępna na ich stronie [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

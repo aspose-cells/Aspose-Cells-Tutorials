@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy souborů v Excelu v .NET s Aspose.Cells
 
 ## Zavedení
@@ -153,11 +146,3 @@ Vyzkoušejte implementovat toto řešení ještě dnes a uvidíte, jak vám zjed
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Aspose Releases](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory a komunity**Zapojte se do diskusí a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

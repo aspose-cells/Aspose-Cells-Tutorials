@@ -37,10 +37,6 @@ title: Cara menambahkan warna kolom bergantian di Excel menggunakan C#
 url: /id/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan warna kolom bergantian di Excel menggunakan C#
 
 Jika Anda membutuhkan **alternating column colors excel** dalam laporan yang dihasilkan dari aplikasi Anda, panduan ini menunjukkan solusi lengkap. Anda akan melihat cara membuat file Excel dari `DataTable`, mengatur warna latar belakang sel dengan gaya C#, dan mengimpor datatable ke excel sambil menerapkan gaya berbeda pada setiap kolom.
@@ -255,8 +251,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Set Kolom Latar Belakang di Excel dengan C# – Panduan Lengkap](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Tambah warna latar belakang excel – Gaya Baris Bergantian di C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Buat Workbook C# – Impor DataTable ke Excel dengan Gaya](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

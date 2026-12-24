@@ -72,10 +72,6 @@ title: Hoe een werkmap te maken en Excel-gegevens als HTML weer te geven – Com
 url: /nl/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkmap te Maken en Excel-gegevens als HTML te Renderen – Complete Gids
 
 Heb je je ooit afgevraagd **how to create workbook** programmatically en vervolgens die spreadsheet in een browser te tonen zonder een zware Excel‑add‑in? Je bent niet de enige. Veel ontwikkelaars moeten *convert Excel to HTML* on the fly, vooral bij het bouwen van dashboards of rapportageportalen. In deze tutorial lopen we door het bouwen van een werkmap, **populate worksheet with data**, en uiteindelijk **display Excel data web**‑friendly met een lazy‑loading GridJs renderer.
@@ -262,8 +258,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel naar HTML te maken en exporteren met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hoe Excel-gegevens te exporteren naar HTML5 met Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Hoe data efficiënt te filteren tijdens het laden van Excel-werkmappen met Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel の OLE オブジェクト ラベルを変更および検証する
 
 ## 導入
@@ -239,11 +232,3 @@ Aspose.Cells for Java を使用する際に最適なパフォーマンスを確�
 ## 結論
 
 このガイドでは、Aspose.Cells for Java を使用して OLE オブジェクトのラベルを変更および検証する方法を学習しました。これらのスキルは、様々な業務シナリオにおいて Excel ファイルをより効率的に管理するのに役立ちます。さらに詳しく知りたい場合は、Aspose.Cells の他の機能もぜひご活用ください。データ管理タスクの可能性をさらに広げるお手伝いをいたします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hur man exporterar Excel till HTML samtidigt som man bevarar frysta rutor
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till HTML samtidigt som du bevarar frysta rutor
 
 Om du behöver exportera Excel till HTML och behålla de frysta rutorna synliga, visar den här guiden exakt hur du gör det. Du kommer att lära dig att konvertera Excel till HTML, spara arbetsboken som HTML och bevara frysta rutor utan extra efterbehandling.
@@ -187,8 +183,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara Excel som HTML med frysta rutor – Komplett C#‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Hur man exporterar Excel till HTML – Bevara frysta rutor i C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Exportera Excel till HTML – Bevara frysta rader i C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

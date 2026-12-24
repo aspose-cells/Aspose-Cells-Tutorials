@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 인쇄 옵션 마스터하기: 종합 가이드
 
 ## 소개
@@ -215,11 +208,3 @@ Aspose.Cells를 대규모 프로젝트에 통합하거나 데이터 조작 및 �
 
 **질문: Aspose.Cells를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 하나요?**
 A: 처리 작업을 분할하거나 시스템 리소스를 늘려 대용량 파일을 효과적으로 관리하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

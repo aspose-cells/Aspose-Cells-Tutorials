@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonfigurasi dan Menyimpan Buku Kerja .NET untuk Dicetak Menggunakan Aspose.Cells: Panduan FitToPages
 
 ## Bevezetés
@@ -179,11 +172,3 @@ A5: Forum dukungan Aspose tersedia di [Aspose Fórum](https://forum.aspose.com/c
 - **Vásárlás**Teljes hozzáférésért látogasson el ide: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Mulailah dengan uji coba atau minta lisensi sementara di [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Butuh bantuan? Bergabunglah dalam diskusi komunitas di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

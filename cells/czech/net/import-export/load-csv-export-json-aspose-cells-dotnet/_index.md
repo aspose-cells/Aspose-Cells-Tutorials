@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Načtení CSV a export do JSON pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -173,12 +166,3 @@ A: Rozhodně. Aspose.Cells podporuje více formátů, jako například XLSX, ODS
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET a odemkněte nové možnosti ve správě a transformaci dat. Šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

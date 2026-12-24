@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák és tartományok védelme a munkalapban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -104,11 +98,3 @@ A teljes lap védelméhez egyszerűen használd a `Protect()` jelszóval vagy an
 Természetesen! Annyi szerkeszthető tartományt adhatsz hozzá, amennyire szükséged van a `` meghívásával` ... `allowRanges.Add()` többször is.
 ### Milyen egyéb biztonsági funkciókat kínál az Aspose.Cells?
 Az Aspose.Cells különféle biztonsági funkciókat támogat, például a munkafüzet titkosítását, a fájljelszavak beállítását, valamint a cellák és munkalapok védelmét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

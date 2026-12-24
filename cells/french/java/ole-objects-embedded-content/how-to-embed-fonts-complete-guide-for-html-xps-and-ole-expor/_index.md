@@ -25,10 +25,6 @@ title: Comment intégrer des polices – Guide complet pour l’exportation HTML
 url: /fr/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices – Guide complet pour HTML, XPS et export OLE
 
 Vous vous êtes déjà demandé **comment intégrer des polices** lorsque vous transformez un classeur Excel en page web ou en document imprimable ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque le rendu est correct sur leur machine mais se casse ailleurs parce que les polices requises sont absentes.  
@@ -228,8 +224,3 @@ Un nouveau classeur (`smartMarkerResult.xlsx`) où les espaces réservés du mod
 1. Ouvrez `embeddedFonts.html` dans Chrome/Firefox. Le tableau doit s’afficher avec la police intégrée (par ex., Arial) même si cette police n’est pas installée sur la machine.  
 2. Ouvrez `withVariations.xps` dans le Visionneur XPS de Windows. Les emoji tels que 👍 doivent se rendre correctement.  
 3. Ouvrez `oleEditable.pptx` dans PowerPoint. Double‑cliquez la forme OLE ;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

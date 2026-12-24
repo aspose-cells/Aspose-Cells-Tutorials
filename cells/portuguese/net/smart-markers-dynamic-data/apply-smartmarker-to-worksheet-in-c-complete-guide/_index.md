@@ -43,10 +43,6 @@ title: Aplicar SmartMarker à Planilha em C# – Guia Completo
 url: /pt/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar SmartMarker à Planilha em C# – Guia Completo
 
 Já se perguntou como **aplicar SmartMarker à planilha** sem lutar com referências de célula de baixo nível? Você não está sozinho. Em muitos cenários de relatórios, você tem um modelo de dados mestre‑detalhe e precisa que a planilha se expanda automaticamente — exatamente onde o SmartMarker brilha.
@@ -242,8 +238,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Automação Excel em .NET: Usando Aspose.Cells para Criação de FileStream e Proteção de Planilha](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Como Dividir Painéis de Planilha no Excel Usando Aspose.Cells .NET para Análise de Dados Aprimorada](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Gerar Miniaturas de Planilhas Excel Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

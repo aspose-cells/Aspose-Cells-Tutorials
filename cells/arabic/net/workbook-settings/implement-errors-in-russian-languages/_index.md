@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ الأخطاء والقيمة المنطقية باللغة الروسية أو اللغات الأخرى
 
 ## مقدمة
@@ -110,12 +104,3 @@ public class ImplementErrorsAndBooleanValueInRussianOrAnyOtherLanguage
 نعم، `GlobalizationSettings` الفئة ميزة شائعة في مختلف منتجات Aspose، بما في ذلك Aspose.Cells لـ .NET وAspose.Cells لـ .NET وAspose.PDF لـ .NET. يمكنك إنشاء فئة إعدادات عولمة مخصصة مشابهة واستخدامها مع منتجات Aspose الأخرى لضمان تجربة لغوية متسقة في جميع تطبيقاتك.
 ### أين يمكنني العثور على مزيد من المعلومات والموارد حول Aspose.Cells لـ .NET؟
 يمكنك العثور على مزيد من المعلومات والموارد حول Aspose.Cells لـ .NET على [موقع توثيق Aspose](https://reference.aspose.com/cells/net/)هنا، يمكنك العثور على مراجع مفصلة لواجهة برمجة التطبيقات، وأدلة المستخدم، والأمثلة، والموارد المفيدة الأخرى لمساعدتك في رحلة التطوير الخاصة بك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

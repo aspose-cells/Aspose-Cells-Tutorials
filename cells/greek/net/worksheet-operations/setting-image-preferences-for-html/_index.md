@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προτιμήσεων εικόνας για HTML σε .NET
 
 ## Εισαγωγή
@@ -159,11 +153,3 @@ book.Save(dataDir + "output.html", saveOptions);
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου η κοινότητα και οι ομάδες υποστήριξης μπορούν να σας βοηθήσουν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

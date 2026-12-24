@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中指定遠東和拉丁字體
 
 ## 介紹
@@ -107,11 +101,3 @@ Aspose.Cells 是一個 .NET 函式庫，用於建立和管理 Excel 電子表格
 您可以尋求支持並找到寶貴的資源 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 ### 哪裡可以買到 Aspose.Cells？
 您可以直接從 [Aspose 網站](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

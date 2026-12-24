@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 创建并保存 ODS 格式的数据透视表
 ## 数据分析工具
 在快节奏的数据分析领域，拥有强大的工具来管理和解读海量数据集至关重要。无论您是在处理财务报告还是分析市场趋势，创建富有洞察力的数据透视表都能将原始数据转化为切实可行的洞察。本教程将指导您使用 Aspose.Cells for Java（一个功能强大的库，可简化 Java 应用程序中的 Excel 自动化）创建数据透视表并将其保存为 ODS 文件。
@@ -155,11 +148,3 @@ Aspose.Cells for Java 可用于各种场景，例如：
 - [免费试用](https://releases.aspose.com/cells/java/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

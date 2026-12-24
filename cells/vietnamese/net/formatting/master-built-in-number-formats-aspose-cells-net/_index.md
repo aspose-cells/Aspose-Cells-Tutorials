@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các định dạng số tích hợp trong Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc tạo và quản lý các tệp Excel theo chương trình là một kỹ năng quan trọng đối với các nhà phát triển. Nếu bạn được giao nhiệm vụ định dạng số trong tệp Excel bằng C#, thì hướng dẫn toàn diện này về việc triển khai các định dạng số tích hợp với Aspose.Cells cho .NET chính là giải pháp hoàn hảo dành cho bạn. Hướng dẫn này sẽ hướng dẫn bạn cách thiết lập và sử dụng Aspose.Cells để tùy chỉnh màn hình số, đảm bảo rằng bản trình bày dữ liệu của bạn vừa chính xác vừa hấp dẫn về mặt hình ảnh.
@@ -175,11 +168,3 @@ A: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí từ [Tải xuống Aspose](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Nhận giấy phép tạm thời để đánh giá đầy đủ tính năng tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Nhận trợ giúp về [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

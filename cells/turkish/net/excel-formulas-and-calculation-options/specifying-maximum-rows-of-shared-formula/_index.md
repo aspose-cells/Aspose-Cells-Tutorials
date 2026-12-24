@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Paylaşılan Formülün Maksimum Satır Sayısını Belirleme
 
 ## giriiş
@@ -105,11 +99,3 @@ Aspose.Cells ücretsiz deneme sunuyor, ancak sürekli kullanım için bir lisans
 Aspose.Cells, Microsoft Excel'in kurulmasına gerek kalmadan Excel dosyalarının oluşturulması, değiştirilmesi ve dönüştürülmesi gibi işlemlerin sorunsuz bir şekilde gerçekleştirilmesine olanak tanır.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Kapsamlı belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

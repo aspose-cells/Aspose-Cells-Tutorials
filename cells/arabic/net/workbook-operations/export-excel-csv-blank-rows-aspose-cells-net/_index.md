@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير ملفات Excel بتنسيق CSV مع فواصل الصفوف الفارغة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -133,12 +126,3 @@ wb.Save(System.IO.Path.Combine(outputDir, "output.csv"), options);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في التعمق في الموارد المُقدمة واستكشاف الإمكانات الواسعة لـ Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

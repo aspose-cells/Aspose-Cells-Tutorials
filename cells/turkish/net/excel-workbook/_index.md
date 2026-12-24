@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı
 
 ## giriiş
@@ -63,7 +59,6 @@ Excel sayfalarınızdaki tanımlı adlar, verilerinizi yönetmenin kullanışlı
 
 Öyleyse Excel becerilerinizi geliştirmek için bu fırsatı neden değerlendirmiyorsunuz? Her eğitim yalnızca talimat vermekle kalmaz, aynı zamanda sizi öğrenme sürecine de dahil eder. Bu araçlar parmaklarınızın ucunda olduğunda, yolunuza çıkan her türlü zorluğun üstesinden gelmek için iyi donanımlı olacaksınız. 
 
-
 ## Eğitimler 
 | Başlık | Açıklama |
 | --- | --- |
@@ -93,21 +88,7 @@ Excel sayfalarınızdaki tanımlı adlar, verilerinizi yönetmenin kullanışlı
 | [C# ile Çalışma Kitabı Oluşturma – Adım Adım Kılavuz](./how-to-create-workbook-in-c-step-by-step-guide/) | Aspose.Cells for .NET kullanarak C# ile yeni bir çalışma kitabı oluşturmayı adım adım öğrenin. |
 | [C# ile Excel Çalışma Kitabı Oluşturma ve Dosyaya Kaydetme](./create-excel-workbook-and-save-it-to-file-in-c/) | Aspose.Cells for .NET kullanarak C# ile yeni bir Excel çalışma kitabı oluşturup dosyaya kaydetmeyi adım adım öğrenin. |
 
-
-
-
-
-
-
-
 | [Stilize Tabloyla Excel Çalışma Kitabı Oluşturma – Adım Adım Rehber](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Aspose.Cells for .NET kullanarak stilize bir tablo içeren Excel çalışma kitabını adım adım oluşturmayı öğrenin. |  
-
-
-
-
-
-
-
 
 | [C#'ta Yeni Çalışma Kitabı Oluştur – Formül Ekle ve Excel Dosyasını Kaydet](./create-new-workbook-in-c-add-formula-and-save-excel-file/) | Aspose.Cells for .NET kullanarak C# ile yeni bir çalışma kitabı oluşturup, formül ekleyip, dosyayı kaydetmeyi öğrenin. |
 | [Excel Çalışma Kitabı Oluştur C# – JSON'dan XLSX Oluştur](./create-excel-workbook-c-generate-xlsx-from-json/) | Aspose.Cells for .NET ile JSON verilerinden XLSX dosyası oluşturmayı adım adım öğrenin. |
@@ -122,10 +103,3 @@ Excel sayfalarınızdaki tanımlı adlar, verilerinizi yönetmenin kullanışlı
 | [Aspose.Cells ile Excel Çalışma Kitabı Oluşturma – Tam Kılavuz](./create-excel-workbook-with-aspose-cells-full-guide/) | Aspose.Cells for .NET kullanarak sıfırdan tam bir Excel çalışma kitabı oluşturmayı adım adım öğrenin. |  
 | [C# ile Excel Çalışma Kitabı Oluşturma ve Veri Yazma – Tam Adım Adım Kılavuz](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Aspose.Cells for .NET kullanarak C# ile bir Excel çalışma kitabı oluşturup veri yazmayı adım adım öğrenin. |  
 | [C# ile Excel çalışma kitabı oluştur ve çalışma sayfasına tarih ekle](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | C# ve Aspose.Cells kullanarak yeni bir Excel çalışma kitabı oluşturup hücreye tarih eklemeyi öğrenin. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

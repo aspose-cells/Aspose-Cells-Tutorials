@@ -53,10 +53,6 @@ title: Bädda in teckensnitt i SVG vid export av Excel till SVG
 url: /sv/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in typsnitt i SVG vid export av Excel till SVG
 
 Om du behöver **embed fonts in SVG while exporting Excel to SVG**, visar den här handledningen exakt hur du gör det med Aspose.Cells for Java. Vi kommer också att gå igenom hur du **set print area**, **set print options**, och **use WRAPCOLS function** för att formatera data utan att förlora layout.
@@ -225,8 +221,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

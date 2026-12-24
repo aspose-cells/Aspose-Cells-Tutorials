@@ -51,10 +51,6 @@ url: /pl/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wklejać wartości przy użyciu opcji kopiowania i wklejania Aspose.Cells
 
 Automatyzacja raportowania Excel w Javie oznacza, że możesz generować, konsolidować i formatować skoroszyty bez ręcznego otwierania Excela. Dzięki **Aspose.Cells** masz pełną kontrolę nad formułami, ukrytymi wierszami i wartościami komórek, dzięki czemu Twoje raporty pozostają dokładne i lekkie. W tym samouczku dowiesz się, jak używać **CopyOptions.ReferToDestinationSheet**, aby utrzymać poprawność formuł oraz **PasteOptions**, aby wklejać tylko widoczne wartości, które są potrzebne.
@@ -223,11 +219,3 @@ A: Tak, możesz je łączyć, najpierw kopiując przy użyciu `CopyOptions`, a n
 - [Odczyt pliku Excel w Java – Manipulacja komórkami głównego skoroszytu przy użyciu Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Dodaj dane do komórki w Excelu przy użyciu Aspose.Cells dla Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Konwertuj indeksy wierszy i kolumn komórek Excel przy użyciu Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

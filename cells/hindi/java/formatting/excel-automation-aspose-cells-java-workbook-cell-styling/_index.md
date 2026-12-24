@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel स्वचालन में महारत हासिल करना
 
 ## परिचय
@@ -228,11 +221,3 @@ Aspose.Cells for Java वास्तविक दुनिया के अन�
    - हां, आप इसका उपयोग करके श्रेणियों पर शैलियाँ लागू कर सकते हैं `StyleFlag` कक्षा।
 3. **Aspose.Cells Java के लिए कौन से फ़ाइल स्वरूपों का समर्थन करता है?**
    - यह XLSX और CSV सहित विभिन्न एक्सेल प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

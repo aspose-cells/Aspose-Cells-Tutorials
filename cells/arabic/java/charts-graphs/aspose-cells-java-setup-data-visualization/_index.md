@@ -61,10 +61,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير البيانات إلى Excel في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -269,11 +265,3 @@ workbook.save(outDir + "/SettingCategoryData_out.xls", SaveFormat.EXCEL_97_TO_20
 - [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [كيفية إنشاء وتصدير المخططات في Java باستخدام Aspose.Cells: دليل شامل](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [أتمتة Excel باستخدام Aspose.Cells Java: إدارة خصائص دفتر العمل وحفظ الملفات بكفاءة](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

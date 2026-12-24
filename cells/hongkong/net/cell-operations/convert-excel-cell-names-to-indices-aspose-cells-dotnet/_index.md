@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 儲存格名稱轉換為行和列索引
 
 ## 介紹
@@ -158,12 +151,3 @@ A5：試用版包含所有功能，但會在輸出中加入浮水印。無水印
 - [社群支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅並增強您的 .NET 應用程式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

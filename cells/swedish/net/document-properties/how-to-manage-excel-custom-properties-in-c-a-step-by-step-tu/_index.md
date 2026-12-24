@@ -56,10 +56,6 @@ title: Hur du hanterar anpassade egenskaper i Excel med C# – en steg‑för‑
 url: /sv/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel custom properties tutorial – komplett guide för C#‑utvecklare
 
 Om du behöver lagra metadata såsom granskarnamn, versionsnummer eller projektidentifierare i en Excel‑arbetsbok, visar denna **excel custom properties tutorial** exakt hur du gör det med C#. I slutet av handledningen kommer du att kunna lägga till, hämta och bevara anpassade egenskaper i en *.xlsb*-fil med hjälp av Aspose.Cells‑biblioteket.
@@ -256,8 +252,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Excel‑arbetsbok – Lägg till anpassade egenskaper och spara som XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Hur man får åtkomst till anpassade dokumentegenskaper i Excel med Aspose.Cells för .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Behärska Excel‑anpassade egenskaper med Aspose.Cells .NET för förbättrad datahantering](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

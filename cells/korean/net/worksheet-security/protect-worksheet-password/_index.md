@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 전체 워크시트를 암호로 보호
 
 ## 소개
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 물론입니다! 쉽게 전화하실 수 있습니다. `Unprotect` 보호를 해제하려면 워크시트에서 다음 방법을 사용하세요.
 ### 구매하기 전에 Aspose.Cells를 테스트해 볼 수 있나요?
 네! Aspose.Cells는 다음을 제공합니다. [무료 체험](https://releases.aspose.com/) 그래서 당신은 그 기능을 탐색할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

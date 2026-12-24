@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة مصنفات Excel باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 هل ترغب في تبسيط عملية إنشاء مصنفات Excel وتصميمها في تطبيقات .NET؟ هل تواجه صعوبة في إدارة قيم الخلايا وأنماطها برمجيًا؟ لا داعي للبحث أكثر! سيرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Cells for .NET، وهي مكتبة فعّالة تُبسّط هذه المهام. باستخدام Aspose.Cells for .NET، يمكنك إنشاء مصنفات بكفاءة، والوصول إلى خلايا محددة، وتعيين قيمها، وتطبيق تقليص حجم النص ليناسب حجمها، وحفظ ملفاتك بسهولة.
@@ -149,11 +142,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/book1.out.xls", SaveFormat.Excel97To2003);
 - **تحميل:** احصل على أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/cells/net/).
 - **الشراء والتجربة المجانية:** تعرف على المزيد حول خيارات الترخيص على [صفحة الشراء](https://purchase.aspose.com/buy) و [تنزيلات تجريبية مجانية](https://releases.aspose.com/cells/net/).
 - **يدعم:** انضم إلى المناقشات أو اطلب المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

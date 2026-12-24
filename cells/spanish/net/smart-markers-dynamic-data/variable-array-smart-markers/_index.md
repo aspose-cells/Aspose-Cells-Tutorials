@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar una matriz de variables con marcadores inteligentes Aspose.Cells
 
 ## Introducción
@@ -94,12 +88,3 @@ No, puedes definir marcadores inteligentes en tu código como se muestra en este
 Puede encontrar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9), donde la comunidad y el personal pueden ayudarle con su consulta.
 ### ¿Hay una prueba gratuita disponible para Aspose.Cells?  
 Sí, puedes probar Aspose.Cells gratis descargando su versión de prueba. [Descárgalo aquí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

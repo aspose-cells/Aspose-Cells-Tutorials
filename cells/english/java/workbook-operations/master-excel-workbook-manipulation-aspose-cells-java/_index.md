@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Workbook Manipulation in Java with Aspose.Cells
 
 ## Introduction
@@ -242,11 +235,3 @@ In this guide, we explored the essentials of using Aspose.Cells for Java to mani
 
 1. **How do I install Aspose.Cells for Java?**
    - Use Maven or Gradle to include it in your project directly from the repository.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

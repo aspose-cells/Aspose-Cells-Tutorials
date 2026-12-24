@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bookmark PDF dengan Tujuan Bernama di Aspose.Cells
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Anda dapat membeli lisensi langsung dari mereka [vásárlási oldal](https://pur
 Dapat bekerja dengan berbagai format, termasuk XLSX, XLS, CSV, PDF, dan banyak lainnya.
 ### Di mana saya bisa mendapatkan bantuan jika saya mengalami masalah?
 Támogatást találhatsz a [Aspose fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

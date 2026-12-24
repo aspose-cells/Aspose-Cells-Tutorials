@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maneje sin esfuerzo archivos grandes de Excel usando Aspose.Cells .NET y la API LightCells
 
 ## Introducción
@@ -218,11 +211,3 @@ A5: Echa un vistazo a la [Documentación de Aspose](https://reference.aspose.com
 - **Prueba gratuita**: [Empezar](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Bagan Garis
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Lihat dokumentasinya [itt](https://reference.aspose.com/cells/net/).
 
 ### Mi van, ha problémába ütközöm az Aspose.Cells használata közben?
 Pastikan untuk mencari bantuan di forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

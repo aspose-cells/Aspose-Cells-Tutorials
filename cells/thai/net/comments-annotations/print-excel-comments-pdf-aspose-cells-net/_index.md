@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # พิมพ์ความคิดเห็นของ Excel ในรูปแบบ PDF โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -145,12 +138,3 @@ Console.WriteLine("PrintCommentWhileSavingToPdf executed successfully.");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยการบูรณาการ Aspose.Cells เข้ากับโปรเจ็กต์ .NET คุณจะสามารถปลดล็อกความสามารถอันทรงพลังสำหรับการประมวลผล Excel และการสร้าง PDF ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

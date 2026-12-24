@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draaitabellen maken en configureren
 
 ## Invoering
@@ -93,11 +87,3 @@ Leer hoe u draaitabelrecords in .NET kunt parseren met Aspose.Cells. Een eenvoud
 Leer hoe u draaitabellen programmatisch sorteert in .NET met Aspose.Cells. Een stapsgewijze handleiding voor het instellen, configureren, sorteren en opslaan van resultaten als Excel- en PDF-bestanden.
 ### [Rangschikking van draaitabelgegevensweergaveformaten in .NET](./pivot-table-data-display-format-ranking/)
 Leer hoe u met behulp van Aspose.Cells de rangschikking van gegevensweergaveformaten in draaitabellen in .NET kunt maken en beheren met behulp van deze stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: SmartMarkerOptions ArrayAsSingle in C# für JSON‑Arrays konfigurieren
 url: /de/net/smart-markers-dynamic-data/configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerOptions ArrayAsSingle in C# für JSON-Arrays konfigurieren
 
 Wenn Sie **SmartMarkerOptions ArrayAsSingle** beim Erstellen von Excel-Dateien mit Aspose.Cells konfigurieren müssen, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie sehen, wie Sie ein JSON-Array in einer Zelle intakt halten, anstatt seine Elemente über mehrere Zeilen zu verteilen.
@@ -230,8 +226,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe aus JSON erstellen – Vollständiger Aspose.Cells Leitfaden](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Excel-Arbeitsmappe mit Aspose Cells .NET konfigurieren](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

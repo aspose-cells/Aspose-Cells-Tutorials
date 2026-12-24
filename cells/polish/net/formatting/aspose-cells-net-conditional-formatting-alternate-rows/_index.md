@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: stosowanie formatowania warunkowego do naprzemiennych wierszy
 
 ## Wstęp
@@ -191,12 +184,3 @@ Eksperymentuj z różnymi stylami i warunkami, aby jeszcze bardziej dostosować 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania formatowania warunkowego w Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

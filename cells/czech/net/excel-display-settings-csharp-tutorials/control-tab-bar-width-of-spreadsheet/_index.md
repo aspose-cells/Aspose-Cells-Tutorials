@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šířka panelu ovládacích karet tabulky
 
 ## Zavedení
@@ -115,11 +109,3 @@ Jednoduše resetujte `workbook.Settings.SheetTabBarWidth` na výchozí hodnotu (
 
 ### Podporuje Aspose.Cells další možnosti přizpůsobení pro karty?
 Ano, barvu karty, viditelnost a další možnosti zobrazení můžete také ovládat pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export buněk aplikace Excel do obrázku pomocí Aspose.Cells .NET
 
 ## Jak exportovat oblast buněk z listu aplikace Excel do obrázku pomocí Aspose.Cells .NET
@@ -194,12 +187,3 @@ Prozkoumejte [Dokumentace Aspose](https://reference.aspose.com/cells/net/) pro p
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Zvládnutím této techniky budete nyní vybaveni k snadnému a přesnému zvládání specializovaných úkolů exportu dat z Excelu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

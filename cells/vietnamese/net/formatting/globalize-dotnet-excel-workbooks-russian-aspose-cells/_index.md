@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toàn cầu hóa sổ làm việc .NET Excel bằng tiếng Nga bằng cách sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -205,11 +198,3 @@ Sẵn sàng triển khai? Hãy thử giải pháp này trong dự án tiếp the
 
 5. **Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.Cells?**
    Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để cộng đồng và chuyên gia hỗ trợ giải quyết những thách thức chung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

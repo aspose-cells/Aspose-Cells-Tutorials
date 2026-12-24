@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญเวิร์กบุ๊ก Excel ด้วย Aspose.Cells .NET
 ## วิธีการสร้างและจัดการเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells .NET
 ### การแนะนำ
@@ -147,12 +140,3 @@ Aspose.Cells สำหรับ .NET มอบความยืดหยุ่�
    - นอกจาก XLSX แล้ว ยังรองรับรูปแบบต่างๆ มากมาย รวมทั้ง CSV, PDF และอื่นๆ อีกมากมาย ซึ่งทำให้มีความยืดหยุ่นในการเลือกเอาต์พุต
 5. **ฉันจะแก้ไขปัญหาเกี่ยวกับสูตรที่ไม่สามารถคำนวณได้อย่างถูกต้องได้อย่างไร**
    - ให้แน่ใจว่าการอ้างอิงทั้งหมดถูกต้องใช้ `book.CalculateFormula()` เพื่อบังคับให้คำนวณใหม่ และตรวจสอบข้อผิดพลาดในรูปแบบสูตร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

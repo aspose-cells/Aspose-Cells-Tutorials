@@ -24,10 +24,6 @@ title: Cara Menyegarkan Pivot di C# – Ekspor dan Sisipkan sebagai Gambar
 url: /id/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyegarkan Pivot di C# – Ekspor dan Sisipkan sebagai Gambar
 
 Cara menyegarkan pivot di C# adalah tantangan umum ketika Anda mengotomatisasi laporan Excel. Dalam panduan ini Anda akan melihat **cara menyegarkan pivot**, mengekspornya sebagai PNG, dan menempatkan gambar tersebut ke dalam placeholder lembar kerja—semua dengan satu program yang dapat dijalankan.
@@ -258,8 +254,3 @@ Anda kini tahu **cara menyegarkan pivot** di C#, mengekspor tampilan yang telah 
 Siap untuk tantangan berikutnya? Cobalah menggabungkan **cara mengekspor pivot** dengan pemrosesan batch banyak file, atau jelajahi **kode menyegarkan tabel pivot** untuk sumber data dinamis seperti basis data atau umpan CSV. Pola yang sama berlaku: muat, segarkan, ekspor, sisipkan, simpan.
 
 Selamat coding, semoga automasi Excel Anda tetap segar dan gambar‑sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: HTML 中嵌入字型 – 完整指南：將 DOCX 轉換為 HTML 並完整
 url: /zh-hant/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 HTML 中嵌入字型 – 完整的 DOCX 轉 HTML 並完整支援字型指南
 
 有沒有想過在將 Word 文件轉成 HTML 時，如何在 HTML 中嵌入字型？你並不孤單。許多開發者都會遇到這樣的情況：匯出的 HTML 在自己的機器上看起來沒問題，但在別的電腦上卻因為缺少字型而變形。好消息是，只要掌握正確的選項，將字型嵌入 HTML 其實非常簡單。
@@ -303,8 +299,3 @@ using (MemoryStream htmlStream = new MemoryStream())
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

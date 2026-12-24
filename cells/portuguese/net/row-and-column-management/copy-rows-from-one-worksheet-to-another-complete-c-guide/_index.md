@@ -52,10 +52,6 @@ title: Copiar linhas de uma planilha para outra – Guia Completo de C#
 url: /pt/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar linhas de uma planilha para outra – Guia Completo em C#
 
 Já precisou **copiar linhas de uma planilha para outra** mas não sabia como manter as fórmulas e tabelas dinâmicas intactas? Você não está sozinho. Em muitos pipelines de relatórios precisamos extrair um recorte de dados de uma planilha mestre e inseri‑lo em uma nova pasta de trabalho para processamento posterior. A boa notícia? Com Aspose.Cells você pode fazer isso programaticamente, e toda a operação leva apenas algumas linhas de código.
@@ -226,8 +222,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

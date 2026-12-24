@@ -85,12 +85,6 @@ url: /pl/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Połącz ciągi tekstowe w Excelu przy użyciu Aspose.Cells dla Javy
 
 W tym samouczku nauczysz się **łączyć ciągi tekstowe w Excelu** przy użyciu potężnej biblioteki **Aspose.Cells for Java**. Przeprowadzimy Cię przez tworzenie skoroszytu Excel w Javie, zapisywanie formuły `CONCATENATE`, zastosowanie funkcji, przeliczanie formuł i w końcu zapisanie pliku. Na końcu będziesz mieć gotowy fragment kodu, który możesz wkleić do dowolnego projektu Java potrzebującego manipulacji tekstem w Excelu.
@@ -211,11 +205,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Samouczki formuł i funkcji Excel dla Aspose.Cells Java](/cells/java/formulas-functions/)
 - [Obliczanie formuł Excel w Javie: optymalizacja z Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Tworzenie skoroszytu Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

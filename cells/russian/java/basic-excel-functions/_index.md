@@ -48,12 +48,6 @@ url: /ru/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Базовые функции Excel
 
 ## Введение в базовые функции Excel
@@ -106,8 +100,6 @@ Unlock the secrets of Excel text functions with Aspose.Cells for Java. Learn to 
 ### [Учебник по датовым функциям Excel](./excel-date-functions-tutorial/)
 Learn Excel Date Functions using Aspose.Cells for Java. Explore step-by-step tutorials with source code.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Часто задаваемые вопросы
 
 **Q: Какую базовую функцию Excel следует использовать для суммирования столбца чисел?**  
@@ -136,10 +128,3 @@ A: Нет, Aspose.Cells реализует собственный движок �
 - [Эффективное управление рабочими книгами Excel в Java с использованием Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Учебники по манипуляции данными Excel для Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Учебники по автоматизации и пакетной обработке Excel для Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lösenordsskydda VBA-projektet i Excel-arbetsboken med Aspose.Cells
 
 ## Introduktion
@@ -76,12 +70,3 @@ Om du glömmer lösenordet kommer du inte att kunna komma åt VBA-projektet utan
 Ja, du kan avskydda VBA-projektet med hjälp av `Unprotect` metod genom att ange rätt lösenord.
 ### Fungerar lösenordsskyddet för alla Excel-versioner?
 Ja, så länge Excel-filen är i ett lämpligt format (.xlsm) bör lösenordsskyddet fungera i olika Excel-versioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में ग्रेडिएंट फिल प्रभाव लागू करना
 
 ## परिचय
@@ -137,11 +131,3 @@ Aspose.Cells .NET के लिए एक मजबूत लाइब्रे�
 निःशुल्क परीक्षण में कुछ सीमाएँ हैं, जिसमें आउटपुट फ़ाइलों पर वॉटरमार्क शामिल है। पूर्ण कार्यक्षमता के लिए लाइसेंस खरीदने पर विचार करें।
 ### मैं Aspose.Cells दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

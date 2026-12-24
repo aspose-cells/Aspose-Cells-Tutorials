@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：以编程方式创建和设置 Excel 工作簿的样式
 
 在当今数据驱动的商业环境中，自动化 Excel 任务可以显著提高效率和生产力。使用 Aspose.Cells for .NET，您可以以编程方式创建和设置 Excel 文件样式，从而节省时间并确保整个工作流程的一致性。本教程将指导您使用 Aspose.Cells 精确管理 Excel 工作簿。
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "styled_workbook.xlsx");
 - [免费试用版](https://releases.aspose.com/cells/net/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Criar Excel programaticamente usando Marcadores Inteligentes do Aspose.Ce
 url: /pt/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Excel Programaticamente Usando Aspose.Cells Smart Markers
 
 Já se perguntou como **criar Excel programaticamente** sem se afogar em código tedioso célula por célula? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo ao tentar *escrever arquivo Excel* cujo conteúdo deve se adaptar a conjuntos de dados em constante mudança. A boa notícia? Os **smart markers** do Aspose.Cells permitem definir uma fórmula uma única vez e deixar a biblioteca preencher os números para você.  
@@ -221,8 +217,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Preencher Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Como Implementar Aspose.Cells Smart Markers em C# para Relatórios Dinâmicos de Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Gerar Relatórios Excel Dinâmicos Usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export oblasti tisku do HTML v Excelu programově
 
 ## Zavedení
@@ -104,11 +98,3 @@ Ačkoli Aspose.Cells nabízí bezplatnou zkušební verzi, pro další použív�
 Rozhodně! Aspose.Cells umožňuje robustní automatizační možnosti pro různé operace v Excelu.
 ### Kde mohu najít další pomoc nebo dokumentaci?
 Podívejte se na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) nebo navštivte [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

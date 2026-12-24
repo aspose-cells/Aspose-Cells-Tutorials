@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε το γέμισμα με διαβάθμιση του Excel σε HTML χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -143,11 +136,3 @@ A5: Ναι, επαναλαμβάνω έναν κατάλογο αρχείων Ex
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Κάντε το επόμενο βήμα στην εκμάθηση του Aspose.Cells για Java και αξιοποιήστε πλήρως τις δυνατότητές του για να βελτιώσετε τα έργα παρουσίασης δεδομένων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

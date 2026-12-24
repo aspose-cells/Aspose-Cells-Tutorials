@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieren Sie Arbeitsblätter zwischen zwei Arbeitsmappen mit Aspose.Cells
 
 ## Einführung
@@ -92,11 +86,3 @@ Ja, Sie können ein Arbeitsblatt in eine vorhandene Arbeitsmappe kopieren, indem
 Natürlich! Nach dem Kopieren verwenden `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` , um das Arbeitsblatt umzubenennen.
 ### Benötige ich eine Lizenz, um Aspose.Cells zu verwenden?  
 Sie können Aspose.Cells mit einem [kostenlose temporäre Lizenz](https://purchase.aspose.com/temporary-license/) oder erwerben Sie eine Volllizenz für uneingeschränkten Zugriff.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

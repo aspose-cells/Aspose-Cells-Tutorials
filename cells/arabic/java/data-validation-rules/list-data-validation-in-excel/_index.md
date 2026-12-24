@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة بيانات القائمة في Excel
-
 
 ## مقدمة للتحقق من صحة بيانات القائمة في Excel
 
@@ -136,11 +129,3 @@ workbook.save("validated_data.xlsx");
 ### هل يمكنني تخصيص مظهر رسائل الخطأ في Excel؟
 
 نعم، يمكنك تخصيص رسائل الخطأ التي تظهر عند إدخال المستخدمين بيانات غير صحيحة. يتيح لك Aspose.Cells لـ Java إعداد رسائل خطأ مخصصة لتقديم تعليمات واضحة للمستخدمين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

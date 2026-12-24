@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение обработки данных в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -211,12 +204,3 @@ Aspose.Cells для Java можно применять в различных р�
 - **Покупка и лицензирование**: Изучите варианты покупки и получите временную лицензию на [Страница покупки Aspose](https://purchase.aspose.com/buy).
 
 Поэкспериментируйте с тем, что вы узнали сегодня, и не стесняйтесь обращаться к [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) для любых вопросов или помощи. Счастливого кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

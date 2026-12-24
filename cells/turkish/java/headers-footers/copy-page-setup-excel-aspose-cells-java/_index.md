@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Çalışma Sayfaları Arasında Sayfa Kurulum Ayarlarını Kopyalama
 
 ## giriiş
@@ -179,11 +172,3 @@ Bir sonraki adım olarak, uygulamalarınızı daha da geliştirmek için Aspose.
 - **Ücretsiz Deneme:** [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** [Geçici Olarak Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

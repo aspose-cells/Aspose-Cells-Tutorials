@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells 마스터하기: 통합 문서 버전 및 로드 옵션 관리
 
 ## 소개
@@ -173,11 +166,3 @@ workbook.save(outDir + "/outputFilterDefinedNamesWhileLoadingWorkbook.xlsx");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java에 대한 이해와 역량을 심화할 수 있는 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

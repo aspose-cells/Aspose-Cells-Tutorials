@@ -23,10 +23,6 @@ title: Jak načíst Markdown do Excelu – import souboru Markdown pomocí Aspos
 url: /cs/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst Markdown do Excelu – kompletní C# tutoriál
 
 Už jste se někdy zamýšleli **jak načíst markdown** do sešitu Excelu, aniž byste museli balancovat třetími konvertory? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují načíst soubor `.md` přímo do tabulky pro reportování nebo analýzu dat. Dobrá zpráva? S Aspose.Cells můžete **importovat markdown soubor** jediným voláním, poté **převést markdown** na list Excelu a mít vše přehledně uspořádané.
@@ -295,8 +291,3 @@ A: Aspose.Cells v současnosti nabízí jen import, ne export. Můžete iterovat
 ## Závěr
 
 Probrali jsme **jak načíst markdown** do Excel sešitu pomocí Aspose.Cells, ukázali **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

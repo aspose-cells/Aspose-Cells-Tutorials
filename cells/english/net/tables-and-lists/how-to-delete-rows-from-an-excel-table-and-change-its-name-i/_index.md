@@ -35,10 +35,6 @@ title: How to delete rows from an Excel table and change its name in C#
 url: /net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to delete rows from an Excel table and change its name in C#
 
 If you need to **delete rows from an Excel table** while working with C#, this guide shows the exact steps required. You will see how to **load an Excel workbook in C#**, remove specific rows from a table, and then **update the Excel table name** so the file remains consistent.
@@ -244,17 +240,10 @@ You now know how to **delete rows from an Excel table** and **change the Excel t
 
 Next, explore related topics such as **updating cell values in an Excel table**, **adding new rows programmatically**, and **exporting table data to CSV**. Mastering these operations will give you full control over Excel files from within your C# applications.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

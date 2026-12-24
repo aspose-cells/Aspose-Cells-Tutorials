@@ -35,10 +35,6 @@ title: C# में कस्टम फ़ॉर्मेटिंग के स
 url: /hi/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम फ़ॉर्मेटिंग के साथ वर्कबुक को CSV के रूप में सहेजने का तरीका
 
 यदि आपको **वर्कबुक को CSV के रूप में सहेजना** है तथा दशमलव सटीकता को नियंत्रित करना, मानों को कोट करना, और जापानी‑इरा तिथियों को संभालना है, तो यह ट्यूटोरियल Aspose.Cells for .NET के साथ यह कैसे करें दिखाता है। आप सीखेंगे **Excel को CSV में एक्सपोर्ट करना**, **Excel नंबर फ़ॉर्मेट सेट करना**, और **CSV मानों को कोट करना** ताकि आउटपुट सामान्य डेटा‑एक्सचेंज आवश्यकताओं से मेल खाए।
@@ -194,8 +190,3 @@ using (MemoryStream ms = new MemoryStream())
 - [वर्कबुक को CSV के रूप में सहेजें – Excel को CSV में नियंत्रित एक्सपोर्ट करने की पूर्ण गाइड](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [C# में वर्कबुक को CSV के रूप में सहेजें – Excel को CSV में एक्सपोर्ट करें](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [ASP.NET में Aspose.Cells का उपयोग करके Excel वर्कबुक को PDF के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

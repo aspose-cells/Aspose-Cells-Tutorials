@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: Excel グラフのリンクされた図形を C# で効率的に更新する
 
 ## 導入
@@ -183,11 +176,3 @@ Excel スキルを次のレベルに引き上げる準備はできています�
 - [Aspose.Cells for .NET をダウンロード](https://releases.aspose.com/cells/net/)
 - [Aspose.Cells ライセンスを購入](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Aspose.CellsでExcelブックを作成する – 完全ガイド
 url: /ja/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成 – 完全な Aspose.Cells チュートリアル
 
 **excel workbook** をプログラムで **作成** しようとして、出力が地味だったり PDF のフォントが失われたりしたことはありませんか？ あなただけではありません。実務プロジェクト—たとえば月次売上レポートや自動化された財務ダッシュボード—では、洗練されたスプレッドシート **と** 企業ブランディングを尊重した PDF が必要です。
@@ -235,8 +231,3 @@ PDF/A‑1b 仕様ではすべてのフォント埋め込みが求められます
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

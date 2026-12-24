@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera utsnitt i Aspose.Cells .NET
 
 ## Introduktion
@@ -104,11 +98,3 @@ Ja! Du kan börja med en gratis provperiod [här](https://releases.aspose.com/).
 Ja, du kan ställa in utskriftsområdet till ett område som innehåller flera utsnitt och rendera dem tillsammans.
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan få stöd från samhället på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

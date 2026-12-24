@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تخصيص اسم علامة تبويب ورقة واحدة في HTML باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -149,12 +142,3 @@ Console.WriteLine("Export executed successfully.");
 - **يدعم:** [دعم منتدى Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا الدليل مفيدًا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

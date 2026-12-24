@@ -50,10 +50,6 @@ title: C#에서 Excel 자동 필터 제거 – 완전 가이드
 url: /ko/net/excel-autofilter-validation/remove-autofilter-from-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 자동 필터 제거 – 완전 가이드
 
 프로그램으로 파일을 처리하면서 **Excel에서 자동 필터를 제거**해야 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. Aspose.Cells 라이브러리를 사용하여 Excel 필터를 끄는 가장 빠른 방법, Excel 테이블 필터 삭제, Excel 테이블 자동 필터 지우는 방법을 배울 수 있습니다.
@@ -243,8 +239,3 @@ namespace RemoveExcelAutoFilter
 - [C#로 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Aspose.Cells for .NET을 사용해 Excel에서 AutoFilter 구현하기 (데이터 분석 가이드)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용해 Excel 자동 필터 'EndsWith' 구현하기](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

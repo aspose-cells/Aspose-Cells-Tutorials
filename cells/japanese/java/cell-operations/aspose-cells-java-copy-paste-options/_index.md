@@ -49,10 +49,6 @@ url: /ja/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells のコピーと貼り付けオプションで値を貼り付ける方法
 
 Automating Excel reporting in Java means you can generate, consolidate, and format workbooks without ever opening Excel manually. With **Aspose.Cells** you get full control over formulas, hidden rows, and cell values, so your reports stay accurate and lightweight. In this tutorial you’ll learn how to use **CopyOptions.ReferToDestinationSheet** to keep formulas correct and **PasteOptions** to paste only the visible values you need.
@@ -220,10 +216,3 @@ A: はい、まず `CopyOptions` でコピーし、次に対象範囲に `PasteO
 - [Excel ファイルの読み取り（Java） – Aspose.Cells を使用したマスターワークブックセル操作](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel のセルにデータを追加（Java 用 Aspose.Cells）](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose.Cells Java で Excel セルの行列インデックスを変換](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何使用 Aspose.Cells 將工作簿另存為 CSV 並保留精確格式
 url: /zh-hant/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 以精確格式將活頁簿儲存為 CSV
 
 如果您需要 **將活頁簿儲存為 CSV** 並只保留特定的有效位數，本教學將一步步示範。您將學會設定 **CSV 匯出選項**、設定 **有效位數**，以及僅用幾行 C# 程式碼產生乾淨的數值 CSV 檔案。
@@ -217,8 +213,3 @@ namespace CsvExportDemo
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

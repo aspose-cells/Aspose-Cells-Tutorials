@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 하위 스크립트 효과 작업
 
 ## 소개
@@ -108,11 +102,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 장기간 사용하려면 �
 도움을 받고 질문할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 임시면허는 다음을 통해 신청할 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

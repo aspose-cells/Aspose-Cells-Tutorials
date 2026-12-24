@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Bağımlı Hücreleri İzleme
 
 ## giriiş
@@ -148,11 +142,3 @@ Kesinlikle! Aspose.Cells, büyük Excel dosyalarıyla etkili bir şekilde çalı
 
 ### Aspose.Cells'i satın alabilir miyim?
 Evet! Aspose.Cells'i şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy) esnek lisanslama seçenekleri için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

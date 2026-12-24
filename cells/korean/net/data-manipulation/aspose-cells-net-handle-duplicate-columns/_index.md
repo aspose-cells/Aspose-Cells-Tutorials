@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 중복 열 관리
 ## 소개
 스프레드시트에서 데이터를 효율적으로 관리하는 것은 필수적이며, 특히 Excel 파일에서 중복 열을 처리할 때는 더욱 그렇습니다. 통합 문서 생성, 열 이름 작성, 데이터 삽입 및 내보내기 작업을 자동화하면서 중복 열을 처리하는 것은 어려울 수 있습니다. 다행히 Aspose.Cells for .NET은 이러한 작업을 간소화하는 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 통합 문서를 생성하고, 데이터를 원활하게 관리하고, 중복 열을 효과적으로 처리하는 방법을 살펴보겠습니다.
@@ -137,11 +130,3 @@ Aspose.Cells for .NET은 다양한 시나리오에서 사용될 수 있습니다
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

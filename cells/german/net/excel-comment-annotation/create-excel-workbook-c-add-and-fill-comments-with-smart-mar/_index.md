@@ -25,10 +25,6 @@ title: Excel-Arbeitsmappe in C# erstellen – Kommentare mit Smart-Markern hinzu
 url: /de/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit C# erstellen – Kommentare hinzufügen und füllen mit Smart Markers
 
 Haben Sie jemals **Excel-Arbeitsmappe mit C# erstellen** müssen und sich gefragt, wie man einen Kommentar einbettet, der sich automatisch aktualisiert? Sie sind nicht allein. In vielen Reporting‑Szenarien möchte man einen Zellenkommentar, der lautet *“Created by Alice on 2024‑07‑15”* ohne jedes Mal den Namen oder das Datum fest zu codieren.  
@@ -243,8 +239,3 @@ Experimentieren Sie mit den Snippets, tauschen Sie die Datenquelle aus, und Sie 
 Wir haben gerade den gesamten Prozess von **Excel‑Arbeitsmappe erstellen mit C#**, **Kommentar zu Excel hinzufügen** und **Excel‑Kommentar füllen** mit Smart Markers durchlaufen. Die Lösung ist kompakt, wiederverwendbar und produktionsreif.  
 
 Probieren Sie es aus, passen Sie die Platzhalter an, und lassen Sie die Bibliothek die schwere Arbeit übernehmen. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /ar/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان **aspose cells java**: تقسيم الأسماء إلى أعمدة
 
 مرحبًا بكم في دليل **aspose cells java** الشامل. في هذا الشرح ستتعلم **كيفية تقسيم الأسماء** المخزنة في عمود Excel واحد إلى عمودين منفصلين — الاسم الأول والاسم الأخير — باستخدام ميزة النص‑إلى‑أعمدة القوية. سواءً كنت تقوم بتنظيف قائمة جهات الاتصال، أو إعداد البيانات لاستيراد إلى نظام CRM، أو تحتاج فقط إلى طريقة سريعة لإعادة هيكلة الجداول، يوضح لك هذا الدليل بالضبط كيفية **save workbook xlsx** بعد التحويل.
@@ -171,14 +165,6 @@ wb.save(outDir + "outputTextToColumns.xlsx");
 - **الترخيص المؤقت**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 نتمنى لك برمجة ممتعة، واستمتع بالاستفادة من القوة الكاملة لـ **aspose cells java** في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

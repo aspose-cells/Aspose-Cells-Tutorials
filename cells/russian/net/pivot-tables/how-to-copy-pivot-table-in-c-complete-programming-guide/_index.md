@@ -68,10 +68,6 @@ title: Как скопировать сводную таблицу в C# – П�
 url: /ru/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу в C# – Полное руководство по программированию
 
 Когда‑нибудь задумывались **как скопировать сводную таблицу** из одного файла Excel в другой, не теряя базовую модель данных? Вы не одиноки. Во многих конвейерах отчётности необходимо дублировать сводную таблицу, отправлять её клиенту или сохранять в архив — по‑сути любой сценарий, когда один и тот же анализ находится в другой книге.  
@@ -262,8 +258,3 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

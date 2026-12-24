@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zapisać plik Excela jako plik tekstowy z niestandardowym separatorem za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -181,11 +174,3 @@ Gotowy wdrożyć to rozwiązanie w swoich projektach? Zacznij już dziś!
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz sprawnie zarządzać danymi Excela i bezproblemowo integrować je ze swoimi aplikacjami. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

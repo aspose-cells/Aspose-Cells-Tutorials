@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java-zelfstudie: tekstvakken toevoegen en opmaken in Excel
 
 In het domein van gegevensbeheer is het effectief presenteren van informatie cruciaal. Of u nu gedetailleerde rapporten of interactieve dashboards maakt, een goed gestructureerd Excel-bestand kan het verschil maken. Deze handleiding begeleidt u bij het toevoegen en stylen van tekstvakken met Aspose.Cells voor Java, een krachtige bibliotheek die uw applicaties naadloos verbindt met Microsoft Excel-bestanden.
@@ -189,11 +182,3 @@ Probeer deze technieken vandaag nog in uw projecten uit en ervaar de verbeterde 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

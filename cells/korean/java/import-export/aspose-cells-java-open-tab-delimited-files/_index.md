@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 탭으로 구분된 파일을 위한 Aspose.Cells Java 마스터링
 
 ## 소개
@@ -134,11 +127,3 @@ Aspose.Cells를 사용하여 탭으로 구분된 파일을 여는 것이 특히 
 - **무료 체험:** 무료 체험판을 통해 기능을 시험해보세요. [출시 페이지](https://releases.aspose.com/cells/java/).
 - **임시 면허:** 임시 면허 신청은 다음을 통해 신청하세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 문의사항은 다음 사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

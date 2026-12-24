@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Opsi Cetak Excel
 
 ## Bevezetés
@@ -164,11 +158,3 @@ Kunjungi forum Aspose untuk mendapatkan dukungan [itt](https://forum.aspose.com/
 
 ### Apakah Aspose.Cells cocok untuk file Excel berukuran besar?  
 Tentu saja! Aspose.Cells dirancang untuk menangani file Excel berukuran besar secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

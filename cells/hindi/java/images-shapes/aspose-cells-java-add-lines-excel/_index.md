@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में लाइनें जोड़ें
 
 ## परिचय
@@ -190,11 +183,3 @@ System.out.println("Excel file with lines saved successfully!");
 - **सहायता:** [Aspose.Cells फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का उद्देश्य आपको अपने एक्सेल दस्तावेज़ों को बेहतर बनाने के लिए Aspose.Cells Java का प्रभावी ढंग से उपयोग करने के लिए आवश्यक ज्ञान और उपकरणों से लैस करना है। आज ही इन तकनीकों को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

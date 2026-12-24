@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajuste automático de linhas no Excel com Aspose.Cells para .NET: um guia completo
 
 ## Introdução
@@ -167,12 +160,3 @@ Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para ass
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Este guia equipou você com o conhecimento necessário para aprimorar seus documentos do Excel usando o Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

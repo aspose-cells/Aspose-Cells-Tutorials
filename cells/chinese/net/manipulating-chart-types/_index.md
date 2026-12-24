@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 操作图表类型
 
 ## 介绍
@@ -55,11 +49,3 @@
 通过本详细的分步指南了解如何使用 Aspose.Cells for .NET 修改 Excel 中的折线图。
 ### [修改饼图](./modify-pie-chart/)
 解锁 Aspose.Cells for .NET 的强大功能，轻松修改您的 Excel 饼图。请按照本教程获取分步指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

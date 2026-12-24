@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-utskrift med Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -171,11 +164,3 @@ Nu har du kunskaperna att skriva ut specifika sidor från Excel-arbetsböcker oc
 - **Köpa**: Skaffa en licens genom [Asposes köpportal](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Testa funktioner med en gratis provperiod tillgänglig på deras [nedladdningssida](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Ansök om en via [sidan om tillfälliga licenser](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

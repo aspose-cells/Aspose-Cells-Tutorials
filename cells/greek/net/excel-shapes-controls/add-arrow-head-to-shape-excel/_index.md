@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κεφαλής βέλους σε σχήμα στο Excel
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 Απολύτως! Το Aspose.Cells υποστηρίζει διάφορα σχήματα, όπως ορθογώνια, ελλείψεις και άλλα.
 ### Πού μπορώ να βρω επιπλέον τεκμηρίωση;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση σχετικά με τη χρήση του Aspose.Cells για .NET [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

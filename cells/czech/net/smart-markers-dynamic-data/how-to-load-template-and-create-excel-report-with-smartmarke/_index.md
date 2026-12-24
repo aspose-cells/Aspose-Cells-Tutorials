@@ -23,10 +23,6 @@ title: Jak načíst šablonu a vytvořit Excel report pomocí SmartMarkeru
 url: /cs/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst šablonu a vytvořit Excel report pomocí SmartMarker
 
 Už jste se někdy zamýšleli, **jak načíst šablonu** a proměnit ji v elegantní Excel report během několika řádků C#? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když poprvé zkusí automatizovat reportování. Dobrou zprávou je, že s Aspose.Cells SmartMarker můžete **zpracovat excel šablonu**, automaticky přejmenovávat listy podle potřeby a vytvořit hotový sešit, aniž byste kdy otevřeli Excel.
@@ -244,8 +240,3 @@ Jste připraveni na další výzvu? Zkuste předat procesoru `DataTable` načten
 Máte otázky nebo jste narazili na obtížný okrajový případ? Zanechte komentář níže — pokračujme v diskusi. Šťastné kódování! 
 
 ![Jak načíst šablonu v Excelu pomocí SmartMarker](/images/how-to-load-template-excel.png "jak načíst šablonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

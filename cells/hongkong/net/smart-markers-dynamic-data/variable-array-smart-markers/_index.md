@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用智慧標記 Aspose.Cells 實現變數數組
 
 ## 介紹
@@ -94,12 +88,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員在其 .NET 應用程�
 您可以在 [Aspose 論壇](https://forum.aspose.com/c/cells/9)，社區和工作人員可以在這裡幫助您解答疑問。
 ### Aspose.Cells 有免費試用版嗎？  
 是的，您可以免費下載試用版來試用 Aspose.Cells！ [點此下載](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: чтение и запись табличных данных с помощью QueryTable DataSource
 
 ## Введение
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "SampleTableWithQueryTable_out.xls");
 - [Поддержка сообщества](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете на пути к использованию всей мощи Aspose.Cells для .NET в управлении файлами Excel с источниками данных запросов. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την Αρχικοποίηση Βιβλίου Εργασίας και την Τροποποίηση Κελιών με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -187,12 +180,3 @@ public class ExcelDemo {
 
 ## Πόροι
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#でセルスタイルを作成 – セルにスタイルを適用し、
 url: /ja/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でセルスタイルを作成 – スタイル適用とテキストのセンタリング完全ガイド
 
 Excel のワークシートで **セルスタイルを作成** したいと思ったことはありませんか？でもどこから始めればいいか分からないことも多いでしょう。多くの自動化プロジェクトでは、**セルにスタイルを適用** できるかどうかが、味気ないスプレッドシートと洗練されたレポートの違いになります。
@@ -242,8 +238,3 @@ class Program
 スタイリングは可読性と美観の両方を高める重要な作業です。試行錯誤を重ね、やがてスプレッドシートがコードと同じくらいプロフェッショナルに見えるようになるでしょう。
 
 *Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

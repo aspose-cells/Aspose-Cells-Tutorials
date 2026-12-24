@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljuk az AutoFilter „Begins With” funkciót Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Részletesebb információkért és további forrásokért:
 - **Támogatás:** [Aspose Fórum Támogatásért](https://forum.aspose.com/c/cells/9)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdhesd használni az Aspose.Cells-t a Java-alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

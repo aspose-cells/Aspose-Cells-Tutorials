@@ -23,10 +23,6 @@ title: Akıllı işaretçi koleksiyonu oluşturun – Tam C# Kılavuzu
 url: /tr/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyici Koleksiyonu Oluşturma – Tam C# Kılavuzu
 
 Bir elektronik tabloda **akıllı işaretleyici koleksiyonu** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici Aspose.Cells’ın SmartMarkers özelliğiyle ilk kez çalıştıklarında aynı engelle karşılaşıyor. İyi haber? Deseni gördüğünüzde oldukça basit ve adım adım size anlatacağım.
@@ -235,8 +231,3 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da akıllı işaret
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

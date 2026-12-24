@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorteren op celkleur implementeren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -165,11 +158,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog in uw proj
 - **Tijdelijke licentie:** Zorg voor een tijdelijke licentie voor uitgebreid testen en ontwikkelen.
 
 Met deze bronnen heb je alles wat je nodig hebt om aan de slag te gaan met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

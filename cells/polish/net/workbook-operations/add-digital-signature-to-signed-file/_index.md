@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj podpis cyfrowy do podpisanego pliku Excel
 
 ## Wstęp
@@ -111,12 +105,3 @@ Oczywiście! Możesz utworzyć certyfikat podpisany przez siebie do celów rozwo
 Jeśli spróbujesz dodać podpis cyfrowy do dokumentu, który nie został jeszcze podpisany, operacja przebiegnie bez problemów, ale oryginalny podpis nie będzie obecny.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?
 Możesz sprawdzić [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

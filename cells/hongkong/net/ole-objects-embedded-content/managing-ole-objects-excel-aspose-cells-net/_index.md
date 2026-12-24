@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中管理 OLE 物件的指南
 
 ## 如何使用 Aspose.Cells for .NET 取得和設定嵌入式 OLE 物件的類別標識符
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **免費試用**：下載試用版以測試 Aspose.Cells 功能 [這裡](https://releases。aspose.com/cells/net/).
 - **臨時執照**：申請臨時許可證以進行評估 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：如需進一步幫助，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

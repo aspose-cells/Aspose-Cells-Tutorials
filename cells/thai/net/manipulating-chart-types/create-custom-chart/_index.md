@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิที่กำหนดเอง
 
 ## การแนะนำ
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 บรรทัดนี้จะเข้าถึงเวิร์กชีตแรก (ดัชนี 0) Aspose.Cells ช่วยให้คุณสามารถมีเวิร์กชีตได้หลายแผ่น ดังนั้นคุณจึงเลือกได้ตามความเหมาะสม
 
 ## ขั้นตอนที่ 4: การเพิ่มข้อมูลตัวอย่างลงในเวิร์กชีต
-
 
 เมื่อเตรียมเวิร์กชีตเสร็จแล้ว ก็ได้เวลาเพิ่มข้อมูลตัวอย่างลงในเซลล์ของคุณ ชุดข้อมูลที่เรียบง่ายจะช่วยให้เราแสดงภาพผ่านแผนภูมิได้อย่างมีประสิทธิภาพมากขึ้น
 
@@ -173,11 +166,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 คุณสามารถสำรวจเอกสารฉบับเต็มได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

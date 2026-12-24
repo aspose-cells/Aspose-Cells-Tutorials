@@ -47,10 +47,6 @@ title: Tworzenie dokumentu Word z Excela – Kompletny przewodnik eksportu plik�
 url: /pl/java/excel-import-export/create-word-from-excel-complete-guide-to-exporting-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z Excela – Kompletny przewodnik po eksportowaniu XLSX
 
 Czy kiedykolwiek potrzebowałeś **create word from excel**, ale nie byłeś pewien, która biblioteka może to zrobić bez miliona obejść? Nie jesteś sam. Wielu programistów napotyka ten sam problem, gdy próbują **convert excel to word** w celach raportowania lub dokumentacji.  
@@ -216,8 +212,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak przekonwertować Excel do PDF w Javie przy użyciu Aspose.Cells&#58; przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Jak przekonwertować arkusze Excel do formatu XPS przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# vytvořit excel soubor – krok za krokem průvodce s podmíněnou log
 url: /cs/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Kompletní tutoriál s podmíněnou logikou
 
 Už jste někdy potřebovali **c# create excel file**, který automaticky označí ceny jako „High“ nebo „Low“ bez psaní makra? Nejste v tom sami. V mnoha scénářích reportování máte seznam čísel, ale obchodní pravidlo — price > 100 → „High“, jinak „Low“ — musí být vloženo přímo do tabulky.
@@ -196,8 +192,3 @@ Další kroky mohou zahrnovat:
 - Kombinování Smart Markerů s grafy pro bohatší dashboardy.
 
 Vyzkoušejte to, upravte podmínky a sledujte, jak rychle můžete proměnit surová čísla v elegantní Excel report. Pokud narazíte na problémy, zanechte komentář níže — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

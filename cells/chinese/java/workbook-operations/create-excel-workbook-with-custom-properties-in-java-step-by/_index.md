@@ -34,10 +34,6 @@ title: 在 Java 中创建带自定义属性的 Excel 工作簿——一步一步
 url: /zh/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建带自定义属性的 Excel 工作簿 – 步骤指南
 
 如果您需要以编程方式 **创建 Excel 工作簿**，本教程将完整演示。您将看到如何添加诸如作者的自定义属性，将文件保存为 XLSB 工作簿，并验证属性是否持久化。  
@@ -236,8 +232,3 @@ Loaded Author: Alice
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

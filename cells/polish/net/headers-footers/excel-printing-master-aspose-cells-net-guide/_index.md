@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie drukowania w programie Excel za pomocą Aspose.Cells dla platformy .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -171,11 +164,3 @@ Posiadasz teraz umiejętności drukowania określonych stron z skoroszytów i ar
 - **Zakup**:Uzyskaj licencję za pośrednictwem [Portal zakupowy Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Przetestuj funkcje za pomocą bezpłatnej wersji próbnej dostępnej na ich stronie [strona do pobrania](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Złóż wniosek za pośrednictwem [strona licencji tymczasowych](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

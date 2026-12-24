@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta hyperlänkar inom ett område i .NET
 
 ## Introduktion
@@ -113,11 +107,3 @@ Testversionen kan ha vissa funktionsbegränsningar, till exempel vattenstämplar
 Grundläggande programmeringskunskaper i C# eller .NET rekommenderas för att effektivt kunna använda biblioteket.
 ### Hur kan jag få support om jag har problem med Aspose.Cells?
 Du kan komma åt supportforumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

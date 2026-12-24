@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Stylování excelových tabulek a přidávání přepínačů
 
 ## Zavedení
@@ -200,11 +193,3 @@ V tomto tutoriálu jsme se seznámili s tím, jak vytvořit a upravit pracovní 
 
 ## Zdroje
 - **Dokumentace**Komplexní průvodce a reference API naleznete na adrese [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler imagem de fundo do ODS
 
 ## Introdução
@@ -98,11 +92,3 @@ Sim, você pode percorrer várias planilhas e seus respectivos fundos para extra
 Com certeza! O Aspose.Cells suporta diversos formatos, como XLS, XLSX, CSV e muito mais.
 ### Onde posso encontrar ajuda se eu ficar preso?
 Você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade e dos desenvolvedores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

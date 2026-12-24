@@ -23,10 +23,6 @@ title: Hur man skapar arbetsbok – ljusblå bakgrund, dataimport
 url: /sv/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en arbetsbok – ljusblå bakgrund, dataimport
 
 Har du någonsin funderat **hur man skapar en arbetsbok** i C# som ser lite snyggare ut direkt ur lådan? Kanske har du hämtat en `DataTable` från en databas och är trött på de tråkiga, standardvita cellerna. I den här handledningen går vi igenom hur du skapar en ny arbetsbok, lägger till en ljusblå bakgrund på en kolumn och importerar data med rubriker – allt med den standardstil som Excel levererar.
@@ -192,8 +188,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Fullt fungerande exempel (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

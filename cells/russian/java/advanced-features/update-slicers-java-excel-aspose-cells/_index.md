@@ -13,12 +13,6 @@ url: /ru/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить файл Excel Java и обновить срезы с помощью Aspose.Cells for Java
 
 ## Введение
@@ -248,11 +242,3 @@ Aspose.Cells for Java универсален и позволяет реализ�
 **Последнее обновление:** 2026-02-27  
 **Тестировано с:** Aspose.Cells for Java 25.3  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

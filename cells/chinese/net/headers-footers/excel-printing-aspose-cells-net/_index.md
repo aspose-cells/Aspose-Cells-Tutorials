@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 打印功能
 
 ## 介绍
@@ -236,11 +229,3 @@ workbook.Save(OutputDir + "/PrintCellErrorsAsNA_out.xls");
 4. **教育材料**：制作用于教育用途的清晰印刷材料。
 
 通过掌握这些功能，您可以显著提高 Excel 文档演示的质量和有效性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

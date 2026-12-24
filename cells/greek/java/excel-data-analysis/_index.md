@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση Δεδομένων Excel
-
 
 ## Εισαγωγή στην ανάλυση δεδομένων Excel με το Aspose.Cells για Java
 
@@ -39,11 +32,3 @@
 Ξεκλειδώστε την αριστεία στην ανάλυση δεδομένων με το Aspose.Cells για Java. Δημιουργήστε εκπληκτικά γραφήματα και αναφορές Excel.
 ### [Τύποι ανάλυσης δεδομένων στο Excel](./data-analysis-excel-formulas/)
 Ξεκλειδώστε τη δύναμη της ανάλυσης δεδομένων στο Excel με το Aspose.Cells για Java. Μάθετε βασικούς τύπους και τεχνικές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 순차적 페이지 렌더링
 
 ## 소개
@@ -105,11 +99,3 @@ Aspose.Cells는 JPEG, BMP, TIFF, GIF 등 다양한 형식을 지원합니다. `I
 예, `ImageOrPrintOptions` 다음을 사용하여 사용자 정의 해상도에 대한 DPI를 설정할 수 있습니다. `HorizontalResolution` 그리고 `VerticalResolution`.
 ### 페이지의 일부만 렌더링해야 하는 경우는 어떻게 되나요?  
 당신은 사용할 수 있습니다 `PrintArea` 에 있는 재산 `PageSetup` 워크시트에서 렌더링할 특정 영역을 정의합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Funzionalità avanzate di Excel in Aspose.Cells per .NET
 
 Quando la manipolazione di base dei fogli di calcolo non è sufficiente, Aspose.Cells per .NET offre un supporto completo per le funzionalità più sofisticate di Excel. Questi tutorial esplorano funzionalità avanzate che trasformano le cartelle di lavoro standard in potenti strumenti aziendali con interattività avanzata, connettività dati e capacità di automazione. Scopri come implementare soluzioni Excel di livello professionale che sfruttano appieno il potenziale della piattaforma di fogli di calcolo Microsoft.
@@ -19,7 +12,6 @@ Quando la manipolazione di base dei fogli di calcolo non è sufficiente, Aspose.
 Imparerai tecniche per utilizzare gli slicer per creare dashboard di dati interattive, gestire i collegamenti ipertestuali per una navigazione migliore, gestire le connessioni esterne per mantenere feed di dati in tempo reale, manipolare macro VBA per l'automazione e implementare funzioni personalizzate per estendere le capacità di calcolo. Queste funzionalità avanzate ti consentono di creare soluzioni Excel più sofisticate che soddisfano al meglio i requisiti aziendali più complessi e le aspettative degli utenti.
 
 Che tu voglia migliorare il filtraggio dei dati con gli slicer, gestire le relazioni tra documenti con collegamenti ipertestuali, automatizzare attività con codice VBA o estendere le funzionalità di Excel con implementazioni personalizzate, questi tutorial forniscono le indicazioni necessarie per padroneggiare queste funzionalità avanzate a livello di programmazione con Aspose.Cells per .NET.
-
 
 ## Tutorial sulle funzionalità avanzate
 
@@ -111,11 +103,3 @@ Scopri come semplificare le tue cartelle di lavoro di Excel rimuovendo i filtri 
 Scopri come aggiornare a livello di programmazione gli elementi dell'affettatrice di Excel utilizzando Aspose.Cells per .NET, con una guida dettagliata sulla configurazione, l'implementazione e il salvataggio delle modifiche.
 
 ### [Come rimuovere l'autofiltro da una tabella e gestire attività avanzate del workbook in C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar una fila en Aspose.Cells .NET
 
 ## Introducción
@@ -87,12 +81,3 @@ Usar `worksheet.Cells.DeleteColumn(columnIndex)` dónde `columnIndex` es el índ
 Por supuesto. Puedes usar sentencias condicionales para identificar y eliminar filas según los datos o valores de celdas específicas.
 ### ¿Cómo puedo obtener Aspose.Cells gratis?  
 Puedes probar Aspose.Cells gratis obteniendo una [licencia temporal](https://purchase.aspose.com/temporary-license/) o descargar el [versión de prueba gratuita](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Belirli CultureInfo Sayı Biçimine Sahip Bir Çalışma Kitabını Yükleme
 
 ## giriiş
@@ -167,11 +160,3 @@ Sonraki adımlar olarak, farklı kültürleri deneyin veya uygulamalarınızı d
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bugün Aspose.Cells for .NET ile yolculuğunuza başlayın ve bölgesel biçimlendirme zorluklarının üstesinden güvenle gelin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

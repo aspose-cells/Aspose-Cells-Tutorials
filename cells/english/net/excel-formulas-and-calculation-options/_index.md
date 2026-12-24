@@ -7,12 +7,6 @@ weight: 32
 url: /net/excel-formulas-and-calculation-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Formulas and Calculation Options
 
 ## Introduction
@@ -110,11 +104,3 @@ Explore how to generate an Excel workbook in C# using a dynamic array formula wi
 Learn how to evaluate an Excel formula with a dynamic sum range using variables in Aspose.Cells for .NET.
 ### [How to create Excel workbook in C# and set formulas](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 Learn how to generate an Excel workbook in C# and apply formulas using Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

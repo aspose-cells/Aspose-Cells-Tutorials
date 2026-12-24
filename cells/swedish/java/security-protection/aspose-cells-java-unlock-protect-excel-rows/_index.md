@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man låser upp och skyddar kalkylbladsrader i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -180,11 +173,3 @@ A5: Den kostnadsfria provperioden ger fullständig åtkomst men lägger till en 
 - **Ladda ner**Senaste versionen från [Asposes nedladdningssida](https://releases.aspose.com/cells/java/).
 - **Köpa**Köp en licens direkt via [Asposes köpportal](https://purchase.aspose.com/buy) för oavbruten åtkomst.
 - **Stöd**Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för eventuella frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

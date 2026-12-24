@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの印刷タイトルを設定する
 
 ## 導入
@@ -141,11 +135,3 @@ XLS、XLSX、CSV など、さまざまな形式をサポートしています。
 
 ### さらに詳しい情報はどこで入手できますか?
 ドキュメントを閲覧することができます [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

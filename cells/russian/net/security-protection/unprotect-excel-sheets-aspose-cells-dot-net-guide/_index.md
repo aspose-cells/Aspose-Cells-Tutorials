@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как снять защиту с листов Excel с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -172,11 +165,3 @@ tWorkbook = new Workbook(sourceDir + "/book1.xls");
 - **Приобрести лицензию:** [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Начать](https://releases.aspose.com/cells/net/) и [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** Если у вас есть вопросы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

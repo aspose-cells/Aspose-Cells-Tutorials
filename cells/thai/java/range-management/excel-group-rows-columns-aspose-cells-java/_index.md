@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดกลุ่มและร่างโครงร่างแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ license.setLicense("path_to_license_file");
 
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสาร Java ของ Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

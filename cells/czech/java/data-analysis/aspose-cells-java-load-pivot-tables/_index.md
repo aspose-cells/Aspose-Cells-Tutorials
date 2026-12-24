@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Efektivní načítání a přístup k kontingenčním tabulkám v Excelu
 
 ## Zavedení
@@ -199,11 +192,3 @@ A1: U velkých souborů zvažte optimalizaci využití paměti načtením pouze 
 
 **Q2: Mohu používat Aspose.Cells pro Javu s cloudovými službami?**
 A2: Ano, Aspose.Cells lze integrovat do aplikací hostovaných na různých cloudových platformách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

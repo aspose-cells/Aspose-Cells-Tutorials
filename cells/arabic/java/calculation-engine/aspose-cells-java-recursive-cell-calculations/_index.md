@@ -49,12 +49,6 @@ url: /ar/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب الخلايا المتكرر باستخدام Aspose.Cells Gradle في Java
 
 ## مقدمة
@@ -208,17 +202,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحسين تحميل Excel في Java باستخدام Aspose.Cells : تنفيذ فلاتر أوراق العمل المخصصة لأداء محسّن](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [إتقان Aspose.Cells Java : تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [أتمتة Excel باستخدام Aspose.Cells Java : إدارة خصائص دفتر العمل وحفظ الملفات بكفاءة](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

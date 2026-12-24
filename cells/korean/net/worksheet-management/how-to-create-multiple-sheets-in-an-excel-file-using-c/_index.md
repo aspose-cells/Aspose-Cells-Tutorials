@@ -51,10 +51,6 @@ title: C#를 사용하여 Excel 파일에 여러 시트를 만드는 방법
 url: /ko/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel 파일에 여러 시트를 만드는 방법
 
 C#에서 Excel 워크북에 **여러 시트 만들기**가 필요하다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. 가이드를 끝까지 따라하면 마스터 시트를 생성하고, 스마트 마커를 통해 상세 시트를 만들며, 결과를 **XLSX** 파일로 저장하는 프로그램을 만들 수 있습니다—그리고 **중복 시트 이름**을 안전하게 처리합니다.
@@ -245,8 +241,3 @@ JSON, XML, 데이터베이스 등 다양한 데이터 소스로 실험해보고,
 - [C#로 Excel 워크북 만들기 – 날짜 쓰기 및 XLSX 저장 단계별 가이드](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [C#로 Excel 워크북 생성 및 파일에 저장](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

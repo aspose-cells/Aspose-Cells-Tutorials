@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemformatan Angka Desimal Kustom dengan Aspose.Cells di Java
 Manfaatkan kekuatan pemformatan angka ala Excel dalam aplikasi Java Anda menggunakan Aspose.Cells. Panduan lengkap ini akan memandu Anda menerapkan pemformatan Angka Desimal (DBNum) kustom, sehingga penyajian data Anda menjadi akurat dan profesional.
 
@@ -179,11 +172,3 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan fitur-fitur ini dal
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini dan tingkatkan cara Anda menangani data Excel di Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

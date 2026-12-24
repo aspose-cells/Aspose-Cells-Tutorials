@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML5-tekenreeks programmatisch uit een cel in Excel halen
 
 ## Invoering
@@ -92,11 +86,3 @@ Aspose.Cells ondersteunt meerdere programmeertalen, waaronder C#, Java en Python
 Aspose.Cells is geoptimaliseerd voor prestaties en kan grote spreadsheets efficiënt verwerken, waardoor het geschikt is voor toepassingen op ondernemingsniveau.
 ### Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?  
 U kunt de volledige versie raadplegen [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor meer voorbeelden en diepgaande tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

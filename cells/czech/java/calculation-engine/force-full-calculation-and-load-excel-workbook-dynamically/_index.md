@@ -33,10 +33,6 @@ title: Vynutit úplný výpočet a dynamicky načíst sešit Excelu
 url: /cs/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vynutit úplný výpočet a načíst sešit Excel dynamicky
 
 Pokud potřebujete **vynutit úplný výpočet** při práci se soubory Excel v C#, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells. Ať už váš sešit obsahuje dynamické pole vzorců, volatilní funkce nebo vlastní logiku podobnou VBA, úplná přepočet zaručuje, že každá buňka odráží nejnovější data.
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vynutit výpočet vzorců v Javě s Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Jak načíst sešit Excel bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Jak vynutit výpočet vzorců a použít lambda v Excelu s C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

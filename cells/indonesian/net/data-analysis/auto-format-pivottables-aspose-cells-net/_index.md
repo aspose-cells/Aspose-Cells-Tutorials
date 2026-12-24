@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Format Otomatis PivotTable di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -130,11 +123,3 @@ Dengan menguasai fitur pemformatan otomatis PivotTable dengan Aspose.Cells untuk
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Bereksperimenlah dengan sumber daya ini untuk memperdalam pemahaman dan kemampuan Anda dalam menangani file Excel secara terprogram menggunakan Aspose.Cells untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

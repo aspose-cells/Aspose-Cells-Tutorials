@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar Aspose.Cells .NET för att tillämpa avancerade Excel-filter
 
 ## Introduktion
@@ -173,11 +166,3 @@ Aspose.Cells är optimerad för prestanda, men tänk alltid på intervallspecifi
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att förbättra din förståelse och tillämpning av Aspose.Cells i .NET-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

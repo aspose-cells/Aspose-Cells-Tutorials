@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizzare l'ordinamento dei dati di Excel in Java con Aspose.Cells: una guida completa
 
 ## Introduzione
@@ -230,11 +223,3 @@ Prova ad estendere questa funzionalità integrandola in sistemi più grandi o sp
 - [Versione di prova gratuita](https://releases.aspose.com/cells/java/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

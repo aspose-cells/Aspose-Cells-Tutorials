@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट की कागज़ की चौड़ाई और ऊंचाई प्राप्त करें
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Cells कस्टम पेपर आकार सेट करने �
 
 ### मैं और अधिक उदाहरण कहां पा सकता हूं?
 The [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) उदाहरणों और ट्यूटोरियल्स का खजाना प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

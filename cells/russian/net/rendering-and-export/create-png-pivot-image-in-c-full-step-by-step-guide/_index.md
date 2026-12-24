@@ -55,10 +55,6 @@ title: Создание PNG‑изображения Pivot в C# – Полно�
 url: /ru/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG‑изображения сводной таблицы в C# – Полное пошаговое руководство
 
 Хотите **создать PNG‑изображение сводной таблицы** напрямую из рабочей книги Excel с помощью C#? В этом руководстве мы покажем, как **экспортировать изображение сводной таблицы**, отрисовать **сводную таблицу в PNG** и **сохранить изображение сводной таблицы** всего в три строки кода.  
@@ -254,8 +250,3 @@ output/
 - [Создать сводную таблицу в Excel с помощью Aspose.Cells для .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Создать срез для сводной таблицы в Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Программно создать новую сводную таблицу в .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

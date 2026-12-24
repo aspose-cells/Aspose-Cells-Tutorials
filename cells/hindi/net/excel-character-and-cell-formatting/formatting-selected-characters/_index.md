@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में चयनित वर्णों का प्रारूपण
 
 ## परिचय
@@ -96,11 +90,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 आप इसकी जांच कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) अधिक गहन उदाहरणों और ट्यूटोरियल्स के लिए.
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 आप इसके माध्यम से अस्थायी लाइसेंस प्राप्त कर सकते हैं [अस्थायी लाइसेंस लिंक](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

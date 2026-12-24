@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعلام عن مناطق الخلايا المرسومة على مسار خريطة XML باستخدام Aspose.Cells
 
 ## مقدمة
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 بالتأكيد! يمكنك استخراج البيانات المُستَعلم عنها وكتابتها في ملف Excel آخر أو أي تنسيق آخر يدعمه Aspose.Cells.
 ### هل من الممكن الاستعلام عن خرائط XML بتنسيقات أخرى غير Excel (.xlsx)؟  
 يُدعم تعيين XML في ملفات .xlsx. بالنسبة للتنسيقات الأخرى، قد تكون الوظيفة محدودة أو غير مدعومة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

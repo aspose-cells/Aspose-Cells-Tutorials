@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire file Excel in PNG, TIFF e PDF utilizzando Aspose.Cells per Java
 
 Nell'attuale contesto aziendale basato sui dati, convertire i file Excel in diversi formati, come immagini o PDF, è essenziale per migliorare la qualità dei report condivisi con gli stakeholder. Questo tutorial completo ti guiderà nella trasformazione fluida dei tuoi fogli di calcolo Excel in formati immagine come PNG e TIFF o nel loro salvataggio in PDF utilizzando Aspose.Cells per Java.
@@ -185,11 +178,3 @@ Ora hai imparato a convertire file Excel nei formati PNG, TIFF e PDF utilizzando
 - **Forum di supporto:** [Supporto per le celle Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, ora sei pronto a convertire file Excel in formati PNG, TIFF e PDF utilizzando Aspose.Cells per Java. Migliora le tue capacità di condivisione dei dati con queste versatili tecniche di conversione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

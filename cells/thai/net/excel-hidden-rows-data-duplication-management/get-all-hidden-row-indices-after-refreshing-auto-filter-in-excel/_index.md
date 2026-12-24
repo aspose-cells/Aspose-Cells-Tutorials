@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับดัชนีแถวที่ซ่อนอยู่หลังจากรีเฟรชตัวกรองอัตโนมัติใน Excel
 
 ## การแนะนำ
@@ -138,11 +132,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 
 ### ฉันสามารถค้นหาเอกสารสำหรับ Aspose.Cells ได้ที่ไหน
 เอกสารประกอบฉบับสมบูรณ์พร้อมให้บริการแล้ว [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

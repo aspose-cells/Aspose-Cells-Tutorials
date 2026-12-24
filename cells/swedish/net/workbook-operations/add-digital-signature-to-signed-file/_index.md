@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till digital signatur till signerad Excel-fil
 
 ## Introduktion
@@ -111,12 +105,3 @@ Absolut! Du kan skapa ett självsignerat certifikat för utvecklings- och testä
 Om du försöker lägga till en digital signatur i ett dokument som inte redan är signerat kommer det att fungera utan problem, men den ursprungliga signaturen kommer inte att finnas kvar.
 ### Var kan jag hitta mer information om Aspose.Cells?
 Du kan kontrollera [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och API-referenser.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

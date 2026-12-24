@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างแผนภูมิใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -236,11 +229,3 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
    - ใช่ รองรับแผนภูมิประเภทต่างๆ มากมาย เช่น แผนภูมิคอลัมน์ แผนภูมิเส้น แผนภูมิวงกลม และอื่นๆ อีกมากมาย
 4. **ภาษาโปรแกรมอะไรบ้างที่สามารถใช้กับ Aspose.Cells ได้?**
    - รองรับ C# และ VB.NET เป็นหลัก แต่ยังมี API สำหรับ Java, Python และภาษาอื่นๆ อีกด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel ファイルをさまざまな形式で保存する方法
 
 ## 導入
@@ -174,11 +167,3 @@ Excel ファイルを複数の形式で保存すると便利な実際のシナ�
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java での旅に乗り出し、さまざまな形式の Excel ファイルの管理方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

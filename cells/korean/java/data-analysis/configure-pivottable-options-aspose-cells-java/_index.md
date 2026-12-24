@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 피벗 테이블 옵션 구성: 포괄적인 가이드
 
 ## 소개
@@ -167,11 +160,3 @@ Aspose.Cells for Java를 사용하여 피벗 테이블 옵션을 구성하는 �
 - **무료 체험**: 테스트 기능 [무료 체험판](https://releases.aspose.com/cells/java/)
 
 이 가이드를 통해 Aspose.Cells for Java의 모든 기능을 활용하여 피벗 테이블을 효과적으로 구성하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

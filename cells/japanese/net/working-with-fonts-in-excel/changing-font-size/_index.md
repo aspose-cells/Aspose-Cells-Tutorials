@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでフォントサイズを変更する
 
 ## 導入
@@ -123,11 +117,3 @@ Aspose.Cells は、.NET アプリケーションで Excel ファイルを作成�
 XLS、XLSX、CSV など、さまざまな形式で保存できます。
 ### Aspose.Cells はどこで購入できますか?
 ライセンスは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

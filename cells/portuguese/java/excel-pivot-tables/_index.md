@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelas dinâmicas do Excel
 
 As Tabelas Dinâmicas do Excel são ferramentas poderosas para análise de dados e geração de relatórios. Com o Aspose.Cells para Java, você pode explorar todo o seu potencial e se tornar um especialista em Tabelas Dinâmicas. Neste tutorial, guiaremos você pelos conceitos e operações essenciais.
@@ -115,11 +109,3 @@ Aprenda a copiar uma tabela dinâmica para outra pasta de trabalho usando Aspose
 Aprenda a copiar uma Tabela Dinâmica em Java, preservando seu formato e exportando para PPTX com Aspose.Cells.
 ### [Como copiar tabelas dinâmicas entre pastas de trabalho do Excel em Java](./how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 Aprenda a copiar tabelas dinâmicas entre arquivos Excel usando Aspose.Cells para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

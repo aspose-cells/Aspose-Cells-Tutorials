@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में पृष्ठ विराम साफ़ करें: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -149,11 +142,3 @@ workbook.Save(OutputDir + "/ClearAllPageBreaks_out.xls");
 - **सहयता मंच:** [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells का लाभ उठाकर, अपने Excel फ़ाइल प्रबंधन को बढ़ाएं और अपनी परियोजनाओं में निर्बाध डेटा प्रस्तुति सुनिश्चित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

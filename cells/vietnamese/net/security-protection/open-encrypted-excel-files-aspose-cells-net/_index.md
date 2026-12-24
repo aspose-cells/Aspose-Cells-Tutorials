@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở tệp Excel được mã hóa bằng Aspose.Cells cho .NET: Hướng dẫn an toàn
 
 Mở các tệp Excel được mã hóa là điều quan trọng đối với các nhà phát triển xử lý dữ liệu nhạy cảm. Với Aspose.Cells cho .NET, bạn có thể quản lý tác vụ này một cách an toàn và hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells để mở các tệp Excel được mã hóa.
@@ -126,11 +119,3 @@ Khám phá thêm tại [Tài liệu Aspose](https://reference.aspose.com/cells/n
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để kiểm tra các tính năng của nó [đây](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Xin cấp giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia thảo luận và nhận trợ giúp từ cộng đồng tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

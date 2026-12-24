@@ -34,10 +34,6 @@ title: วิธีสร้างเวิร์กบุ๊ก Excel ด้ว
 url: /th/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook ใน C# และตั้งสูตร
 
 หากคุณต้องการ **create Excel workbook C#** code ที่เขียนสูตรลงในเซลล์ คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณจะได้เห็นวิธีตั้งสูตรใน worksheet, ใช้ฟังก์ชัน PI ที่มีในตัว, และคำนวณ cotangent ของมุม—ทั้งหมดด้วย Aspose.Cells
@@ -175,8 +171,3 @@ Cotangent of PI/4 = 1
 - [วิธีคำนวณ Cotangent ใน Excel ด้วย C# – สร้าง Workbook, ใช้ EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [วิธีใช้ WRAPCOLS ใน C# – สร้าง Excel Workbook ด้วยฟังก์ชัน Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

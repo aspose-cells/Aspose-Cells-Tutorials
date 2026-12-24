@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xác thực dữ liệu với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -136,11 +129,3 @@ Trước khi triển khai các quy tắc xác thực:
 4. **Quy tắc xác thực tài liệu**: Giữ tài liệu rõ ràng về các xác thực đã triển khai
 
 Bằng cách thành thạo các kỹ thuật xác thực dữ liệu này với Aspose.Cells cho .NET, bạn có thể tạo các bảng tính Excel hướng dẫn người dùng nhập dữ liệu chính xác, ngăn ngừa lỗi và duy trì chất lượng dữ liệu cao - tất cả đều được lập trình mà không cần cài đặt Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

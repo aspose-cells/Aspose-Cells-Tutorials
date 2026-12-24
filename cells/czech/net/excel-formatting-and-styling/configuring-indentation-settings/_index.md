@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace nastavení odsazení v Excelu
 
 ## Zavedení
@@ -109,11 +103,3 @@ Bezplatnou zkušební verzi si můžete stáhnout z [Aspose site](https://releas
 Aspose.Cells podporuje řadu formátů Excelu, včetně starších verzí, jako je Excel 97-2003.
 ### Kde najdu další dokumentaci?
 Komplexní dokumentaci naleznete na [Referenční stránka Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

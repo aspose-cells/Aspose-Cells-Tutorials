@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Application de différents styles de polices dans Excel
 
 ## Introduction
@@ -123,11 +117,3 @@ Aspose.Cells propose un essai gratuit. Pour une utilisation prolongée, vous dev
 Aspose.Cells prend en charge divers formats, notamment XLSX, XLS, CSV, etc.
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Vous pouvez demander de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour toute question relative à la bibliothèque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

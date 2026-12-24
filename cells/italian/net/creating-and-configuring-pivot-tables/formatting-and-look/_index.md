@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione e aspetto delle tabelle pivot a livello di programmazione in .NET
 
 ## Introduzione
@@ -109,11 +103,3 @@ Aspose.Cells fornisce vari stili predefiniti, a cui è possibile accedere tramit
 È possibile creare una tabella pivot in Excel utilizzando la scheda "Inserisci" nella barra degli strumenti e selezionando "Tabella pivot" dalle opzioni.
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi trovare assistenza sul forum Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

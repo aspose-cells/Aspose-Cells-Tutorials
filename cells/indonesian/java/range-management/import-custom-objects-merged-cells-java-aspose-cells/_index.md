@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengimpor Objek Kustom ke dalam Sel Excel yang Digabungkan dengan Aspose.Cells untuk Java
 ## Bevezetés
 Pernahkah Anda menghadapi tantangan mengimpor data secara efisien ke dalam file Excel, khususnya saat menangani sel yang digabungkan? Tugas ini bisa jadi sulit tanpa alat yang tepat. Untungnya, dengan Aspose.Cells untuk Java, Anda dapat menyederhanakan proses ini dengan mudah. Panduan lengkap ini memandu Anda mengimpor objek kustom ke dalam area yang digabungkan dalam lembar Excel menggunakan Aspose.Cells. Dengan menguasai fungsi ini, Anda akan meningkatkan kemampuan penanganan data dalam aplikasi Java.
@@ -164,12 +157,3 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan teknik ini dalam proyek Anda
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 Sekarang Anda telah dilengkapi dengan pengetahuan dan alat, mulailah proyek Anda dan lihat bagaimana Aspose.Cells dapat mengubah kemampuan penanganan data Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

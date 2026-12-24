@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desabilitar a faixa de opções da tabela dinâmica programaticamente no .NET
 
 ## Introdução
@@ -93,11 +87,3 @@ Com certeza! Você pode tirar dúvidas e obter conselhos sobre o Aspose [fórum]
 O Aspose.Cells suporta uma infinidade de formatos, incluindo XLS, XLSX, ODS e muitos outros.
 ### Como posso adquirir uma licença temporária para o Aspose.Cells?
 Você pode obter uma licença temporária visitando o [página de licença temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

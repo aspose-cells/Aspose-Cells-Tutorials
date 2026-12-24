@@ -59,10 +59,6 @@ title: C# में वर्कबुक को कैसे सहेजें
 url: /hi/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Workbook को कैसे सहेजें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी प्रोग्रामेटिकली बदलाव करने के बाद **how to save workbook** के बारे में सोचा है? शायद आपने एक Excel शीट लोड की है, कुछ सेल्स को बदल दिया है, और अब आपको फ़ाइल को डिस्क पर वापस चाहिए—*बिना* नवीनतम फ़ॉर्मूला परिणाम खोए। अच्छी खबर? यह काफी सरल है, विशेषकर Aspose.Cells जैसी मजबूत लाइब्रेरी के साथ।
@@ -196,8 +192,3 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 - [Aspose.Cells .NET का उपयोग करके कई फ़ॉर्मेट में Excel फ़ाइलें कैसे सहेजें (2023 गाइड)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Aspose.Cells for .NET का उपयोग करके परिभाषित नामों के बिना Excel Workbook कैसे लोड करें](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel फ़ाइल के विशिष्ट पेजों को PDF के रूप में कैसे सहेजें](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

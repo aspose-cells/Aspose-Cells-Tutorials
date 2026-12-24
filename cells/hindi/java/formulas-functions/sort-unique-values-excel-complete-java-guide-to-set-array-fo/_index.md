@@ -63,10 +63,6 @@ title: एक्सेल में अद्वितीय मानों क
 url: /hi/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में यूनिक वैल्यूज़ को सॉर्ट करें – एरे फ़ॉर्मूला सेट करने के लिए पूर्ण जावा गाइड
 
 क्या आप कभी सोचते थे कि **sort unique values Excel** को फ़ॉर्मूले खींचे बिना कैसे किया जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको विशिष्ट प्रविष्टियों की साफ़, वर्णक्रमानुसार सॉर्टेड सूची चाहिए, और इसे मैन्युअल रूप से करना कष्टदायक है।  
@@ -325,8 +321,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

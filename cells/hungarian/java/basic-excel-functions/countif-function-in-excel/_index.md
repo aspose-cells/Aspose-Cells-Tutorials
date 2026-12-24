@@ -50,12 +50,6 @@ url: /hu/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl létrehozása Java‑ban – COUNTIF függvény használata Excelben
 
 ## Bevezetés a COUNTIF függvénybe Excelben az Aspose.Cells for Java használatával
@@ -224,12 +218,3 @@ A: Haladó útmutatókat és dokumentációt az Aspose.Cells for Java‑hoz a [h
 - [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Hogyan hozzunk létre hiperhivatkozásokat Excelben az Aspose.Cells for Java használatával – Lépésről‑lépésre útmutató](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Az Aspose.Cells for Java elsajátítása: Excel munkafüzetek és pivot táblák hatékony létrehozása](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

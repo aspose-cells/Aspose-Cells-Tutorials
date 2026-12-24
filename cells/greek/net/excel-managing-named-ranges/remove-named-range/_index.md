@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση ονομασμένης περιοχής στο Excel
 
 ## Εισαγωγή
@@ -222,11 +216,3 @@ Console.WriteLine("RemoveNamedRange executed successfully.");
 
 ### Πού μπορώ να αναζητήσω υποστήριξη αν αντιμετωπίσω κάποιο πρόβλημα;
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια με τυχόν απορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel में पंक्तियों और स्तंभों को समूहीकृत करें
 
 ## परिचय
@@ -106,12 +100,3 @@ fstream.Close();
 हां, जबकि एक परीक्षण संस्करण उपलब्ध है, आपको पूर्ण कार्यक्षमता अनलॉक करने के लिए लाइसेंस की आवश्यकता होगी। आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### क्या मैं सशर्त तर्क के साथ पंक्तियों और स्तंभों को समूहीकृत कर सकता हूँ?  
 हाँ! आप समूहीकरण से पहले अपने कोड में तर्क को शामिल करके, प्रत्येक पंक्ति या कॉलम में डेटा के आधार पर सशर्त समूहीकरण बना सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

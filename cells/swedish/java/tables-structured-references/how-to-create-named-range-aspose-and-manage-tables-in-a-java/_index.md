@@ -34,10 +34,6 @@ title: Hur man skapar ett namngivet område i Aspose och hanterar tabeller i en 
 url: /sv/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar namngivet område aspose och hanterar tabeller i en Java‑arbetsbok
 
 Om du behöver **skapa namngivet område aspose** när du arbetar med Excel‑filer i Java, visar den här handledningen en färdig‑att‑köra‑lösning. Du får se hur du lägger till en tabell, ger tabellen ett visningsnamn, definierar ett separat namngivet område, hanterar en namnkrock och slutligen **sparar arbetsbok xlsx**. När du är klar har du ett fungerande **aspose arbetsboksexempel** som du kan kopiera in i ditt projekt.
@@ -191,8 +187,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger vidare 
 - [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Skapa stil‑namngivet område Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

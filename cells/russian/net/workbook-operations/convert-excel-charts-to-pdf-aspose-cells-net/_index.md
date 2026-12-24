@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте диаграммы Excel в PDF с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -190,12 +183,3 @@ chart.ToPdf(ms);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Используя Aspose.Cells для .NET, вы можете легко интегрировать данные Excel в свои приложения и делиться ими в общедоступных форматах, таких как PDF. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

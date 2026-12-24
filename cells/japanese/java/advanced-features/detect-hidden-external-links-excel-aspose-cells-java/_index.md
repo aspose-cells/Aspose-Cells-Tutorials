@@ -11,12 +11,6 @@ url: /ja/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java を使用した Excel ワークブックの隠し外部リンクの検出方法
 
 ## はじめに
@@ -205,11 +199,3 @@ A: `Workbook(String fileName, LoadOptions options)` でパスワードを指定�
 **最終更新日:** 2026-05-03  
 **テスト環境:** Aspose.Cells for Java 25.3  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

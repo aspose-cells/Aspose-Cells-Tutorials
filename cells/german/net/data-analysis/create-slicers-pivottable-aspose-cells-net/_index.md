@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie Slicer in PivotTables mit Aspose.Cells für .NET
 
 ## Einführung
@@ -195,12 +188,3 @@ Ausführlichere Informationen und zusätzliche Ressourcen:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mithilfe dieser Ressourcen können Sie Ihre Fähigkeiten im Umgang mit Aspose.Cells zur dynamischen Excel-Datenmanipulation weiter verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

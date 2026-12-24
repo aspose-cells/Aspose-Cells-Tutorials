@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 实现包含 Excel 数据过滤
 
 ## 介绍
@@ -197,11 +190,3 @@ A5：访问 [Aspose 临时许可证页面](https://purchase.aspose.com/temporary
 - **支持**：获取帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 
 有了这份全面的指南，您就能在项目中高效地应用 Aspose.Cells for Java。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

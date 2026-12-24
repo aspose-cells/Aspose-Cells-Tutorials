@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 여러 행 삭제
 
 ## 소개
@@ -139,11 +132,3 @@ fstream.Close();
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘 이 솔루션을 구현하고 Aspose.Cells for .NET이 Excel 데이터 처리 기능을 어떻게 향상시킬 수 있는지 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

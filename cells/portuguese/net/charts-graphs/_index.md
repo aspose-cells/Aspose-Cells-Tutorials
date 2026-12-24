@@ -5,17 +5,10 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráficos e tabelas no Excel
 
 Gráficos e tabelas são ferramentas visuais poderosas que transformam dados complexos em insights facilmente compreensíveis. O Aspose.Cells para .NET oferece aos desenvolvedores um kit de ferramentas abrangente para criar, manipular e aprimorar programaticamente gráficos do Excel com flexibilidade incomparável. Estes tutoriais guiarão você por técnicas avançadas de criação de gráficos, desde a criação básica até a personalização e automação sofisticadas. Aprenda a gerar gráficos dinâmicos, aplicar estilos personalizados, interagir com elementos gráficos e exportar visualizações em vários formatos. Seja criando painéis de negócios, relatórios científicos ou apresentações de dados interativas, você descobrirá como aproveitar o Aspose.Cells para dar vida aos seus dados com representações visuais de nível profissional.
     
-
 ## Tutoriais de gráficos e tabelas
 
 ### [Como adicionar rótulos personalizados a pontos de dados de gráficos usando Aspose.Cells para .NET](./add-custom-labels-chart-data-points-aspose-cells-net)
@@ -200,13 +193,3 @@ Aprenda a automatizar a conversão de gráficos do Excel em documentos PDF de al
 
 ### [Alterar a fonte de dados do gráfico do Excel usando Aspose.Cells .NET: um guia completo](./update-excel-chart-data-source-aspose-cells-net)
 Aprenda a atualizar a fonte de dados do seu gráfico do Excel usando o Aspose.Cells para .NET com este guia detalhado. Perfeito para automatizar conjuntos de dados dinâmicos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

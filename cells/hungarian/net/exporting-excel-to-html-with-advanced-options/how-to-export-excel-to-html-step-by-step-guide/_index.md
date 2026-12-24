@@ -24,10 +24,6 @@ title: Hogyan exportáljuk az Excelt HTML-be – Lépésről lépésre útmutat�
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t HTML-be – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel** fájlokat úgy, hogy böngészőben megtekinthetők legyenek Excel telepítése nélkül? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy táblázatot kell megosztani nem‑technikai érintettekkel, és az Excel „mentés HTML‑ként” opciója egyszerűen nem elegendő nagy munkafüzetek vagy rögzített panelek esetén.
@@ -235,8 +231,3 @@ A következő lépések lehetnek:
 Próbáld ki, kísérletezz, majd finomítsd a beállításokat. Minél többet játszol vele, annál jobban értékeled majd, mennyire rugalmas az Aspose.Cells API.
 
 Boldog kódolást! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Πώς να αποδώσετε το Gridjs – Οδηγός βήμα‑β
 url: /el/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Απεικονίσετε το Gridjs – Οδηγός Βήμα‑βήμα για Δυναμικούς Πίνακες
 
 Έχετε αναρωτηθεί ποτέ **πώς να απεικονίσετε το Gridjs** σε μια απλή σελίδα HTML χωρίς να ενσωματώσετε ένα βαρύ framework; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν ελαφρύ, ταξινομήσιμο πίνακα που μπορεί να τροφοδοτηθεί με δεδομένα από αρχείο JSON, και το Gridjs το κάνει παιχνιδάκι. Σε αυτό το tutorial θα περάσουμε από κάθε γραμμή που χρειάζεστε, από τη φόρτωση του CDN της βιβλιοθήκης Gridjs μέχρι τη λήψη ενός αρχείου ρυθμίσεων JSON με lazy loading και, τέλος, την κλήση της μεθόδου render.
@@ -302,8 +298,3 @@ url: /el/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dy
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

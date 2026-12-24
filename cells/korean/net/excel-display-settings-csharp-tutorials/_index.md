@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 표시 설정
 
 ## 소개
@@ -69,11 +63,3 @@ Aspose.Cells for .NET에 대한 통찰력 있는 튜토리얼을 살펴보면 �
 | [워크시트 페이지 나누기 미리보기](./page-break-preview-of-worksheet/) | 간단한 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel 워크시트에서 페이지 나누기 미리 보기를 활성화하는 방법을 알아보세요. |  
 | [워크시트 창 제거](./remove-panes-of-worksheet/) Aspose.Cells for .NET을 사용하여 단계별 가이드를 통해 Excel 워크시트에서 창을 손쉽게 제거하는 방법을 알아보세요. |  
 | [워크시트의 분할 창](./split-panes-of-worksheet/) | Aspose.Cells for .NET에서 워크시트 창을 분할하는 방법을 단계별 가이드를 통해 알아보세요. 이 간단한 튜토리얼을 통해 Excel 파일 탐색 기능을 개선해 보세요. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

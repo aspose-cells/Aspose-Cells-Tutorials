@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportar gráficos do Excel para PDF usando Aspose.Cells para Java: Guia de tamanhos de página personalizados
 
 Domine a arte de exportar gráficos do Excel como PDFs de alta qualidade, mantendo tamanhos de página personalizados, com o Aspose.Cells para Java. Este tutorial guiará você pelo processo, garantindo que seus documentos sejam visualmente atraentes e formatados profissionalmente.
@@ -176,12 +169,3 @@ R: Personalize opções de renderização como resolução e escala nas configur
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para Java hoje mesmo e transforme a maneira como você lida com dados do Excel em seus projetos profissionais ou acadêmicos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

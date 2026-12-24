@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательских цветов темы в Aspose.Cells Java: подробное руководство
 ## Введение
 Хотите повысить визуальную привлекательность отчетов Excel, внедрив пользовательские цвета темы? С Aspose.Cells для Java создание персонализированной цветовой схемы одновременно простое и эффективное. Это руководство проведет вас через настройку и применение пользовательских цветов темы программным способом с помощью Java. Следуя этому пошаговому процессу, вы узнаете, как без усилий улучшить эстетическое качество ваших электронных таблиц.
@@ -133,11 +126,3 @@ workbook.save(outDir + "/CustomizingThemes_out.xlsx");
 - Приобрести лицензию: [Страница покупки](https://purchase.aspose.com/buy)
 - Бесплатная пробная версия: [Попробуйте Aspose бесплатно](https://releases.aspose.com/cells/java/)
 - Временная лицензия: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

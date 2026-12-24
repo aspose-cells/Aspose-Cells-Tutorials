@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中插入一行
 
 ## 介紹
@@ -94,11 +88,3 @@ Aspose.Cells 支援各種 Excel 檔案格式，包括 XLS、XLSX、CSV 等。
 Aspose.Cells 提供免費試用，但對於生產用途，需要許可證。您可以獲得一個 [這裡](https://purchase。aspose.com/buy).
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以在 [Aspose.Cells論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

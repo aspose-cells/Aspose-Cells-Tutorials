@@ -24,10 +24,6 @@ title: Kopieer draaitabel in C# – Complete stap‑voor‑stap gids
 url: /nl/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer draaitabel in C# – Complete stapsgewijze handleiding
 
 Heb je ooit een **draaitabel kopiëren** nodig gehad van het ene werkboek naar het andere en je afgevraagd of de draaitabel‑logica de verplaatsing overleeft? Je bent niet de enige. In veel rapportage‑pijplijnen genereren we een master‑werkboek en sturen vervolgens een lichtgewicht kopie die eindgebruikers nog steeds in staat stelt de gegevens te slicen. Het goede nieuws? Met een paar regels C# en Aspose.Cells kun je precies dat doen—geen handmatig gedoe nodig.
@@ -231,8 +227,3 @@ We’ve covered everything you need to **copy pivot table** using C# and Aspose.
 Now that you know *hoe je een draaitabel programmatically kunt kopiëren*, you can automate report distribution, build template generators, or integrate Excel analytics into larger .NET services. Next up you might explore **export pivot table file** to other formats (PDF, CSV) or embed the workbook into a web API for on‑the‑fly analytics.
 
 Got a twist you’d like to share—perhaps copying pivots across different Excel versions or handling PowerPivot models? Drop a comment, and let’s keep the conversation going. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Tabel Pivot di .NET Menggunakan Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -193,12 +186,3 @@ A: Gunakan praktik manajemen memori yang efisien, seperti membuang objek yang ti
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés:** [Aspose.Cells .NET-hez](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 实现 Excel 自动化：主工作簿创建和列/行可见性
 
 ## 介绍
@@ -225,12 +218,3 @@ System.out.println("2nd row set as the first visible row!");
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 
 现在您已经拥有了所有资源和知识，请继续使用 Aspose.Cells for Java 开始优化您的 Excel 工作流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Obnovit kontingenční tabulku v Excelu v C# – Exportovat jako PNG obr�
 url: /cs/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovit kontingenční tabulku Excel v C# – Exportovat jako PNG obrázek
 
 Už jste někdy potřebovali **refresh an Excel pivot table** z aplikace v C# a pak ji převést na obrázek? Nejste jediní, kdo nad tím přemýšlí. V tomto tutoriálu vás provedeme přesně tím, jak **refresh Excel pivot table**, **load Excel workbook C#**, a nakonec **export pivot as image** — vše v čistém, spustitelném úryvku.
@@ -226,8 +222,3 @@ Dále můžete prozkoumat **export pivot as image** v jiných formátech (PDF, S
 Neváhejte experimentovat, zkoušet nové věci a klást otázky v komentářích — šťastné programování! 
 
 ![Snímek obrazovky obnovení kontingenční tabulky Excel](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la conception de classeurs à l'aide de SmartMarkers dans Aspose.Cells .NET
 
 ## Introduction
@@ -205,11 +198,3 @@ Envisagez de traiter les classeurs par lots plus petits et d’utiliser des stru
 
 **Q3 : Puis-je utiliser SmartMarkers pour des formats de fichiers autres qu'Excel ?**
 Aspose.Cells est principalement conçu pour les fichiers Excel ; cependant, vous pouvez convertir d’autres formats de fichiers en Excel avant d’appliquer SmartMarkers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

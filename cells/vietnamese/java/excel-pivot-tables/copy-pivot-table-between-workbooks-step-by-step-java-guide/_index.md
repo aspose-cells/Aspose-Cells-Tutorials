@@ -33,10 +33,6 @@ title: Sao chép Bảng Pivot giữa các Sổ làm việc – Hướng dẫn Ja
 url: /vi/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Bảng Pivot Giữa Các Sổ Làm Việc – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ cần **copy pivot table** từ một workbook sang workbook khác và tự hỏi tại sao các thủ thuật copy‑paste thông thường luôn làm hỏng bố cục? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, pivot tồn tại trong một tệp master, nhưng các quy trình hạ nguồn yêu cầu một bản sao nhẹ.  
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Thao tác Bảng Pivot Excel với Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Cách Cập nhật Nguồn Bảng Pivot Excel với Aspose.Cells for Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Tự động Định dạng và Lưu Bảng Pivot Excel với Aspose.Cells for Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

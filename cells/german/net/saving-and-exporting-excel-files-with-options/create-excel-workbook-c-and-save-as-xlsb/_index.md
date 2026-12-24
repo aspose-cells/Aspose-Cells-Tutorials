@@ -52,10 +52,6 @@ title: Excel‑Arbeitsmappe in C# erstellen und als XLSB speichern
 url: /de/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen und als XLSB speichern
 
 Wenn Sie eine **create Excel workbook C#** für einen Reporting‑Ablauf erstellen müssen, möchten Sie wahrscheinlich auch, dass die Datei zusätzliche Metadaten wie den Berichtseigentümer speichert. Dieses Tutorial zeigt Ihnen, wie Sie **set worksheet custom property** und anschließend **save workbook as XLSB** in einem einzigen, reproduzierbaren Workflow.
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe in C# erstellen – Benutzerdefinierte Eigenschaft hinzufügen & als XLSB speichern](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Excel-Arbeitsmappe erstellen – Benutzerdefinierte Eigenschaften hinzufügen und als XLSB speichern](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Wie man eine Excel-Arbeitsmappe in C# mit benutzerdefinierter Formatierung erstellt und als XLSX speichert](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

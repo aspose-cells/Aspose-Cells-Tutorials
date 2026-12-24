@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De aangepaste DrawObject-gebeurtenisafhandeling in Aspose.Cells .NET onder de knie krijgen
 
 Verbeter de weergave van uw Excel-documenten door een aangepaste DrawObject-gebeurtenishandler te implementeren in Aspose.Cells voor .NET. Deze tutorial begeleidt u bij het maken van een aangepaste handler voor het verwerken en aanpassen van tekenbewerkingen, met de focus op cellen en afbeeldingen.
@@ -170,11 +163,3 @@ A: Wijzig de `Draw` methode om informatie naar een bestand of een ander logmecha
 - [Ontvang een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

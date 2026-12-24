@@ -47,10 +47,6 @@ title: Как отключить AutoFilter в Excel с помощью Java –
 url: /ru/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отключить AutoFilter в Excel с помощью Java – Полное руководство
 
 Когда‑нибудь задавались вопросом **how to turn off AutoFilter in Excel** при автоматизации таблиц из Java? Возможно, вы импортировали книгу и увидели назойливую кнопку выпадающего фильтра на каждой таблице, а вам хотелось бы, чтобы лист выглядел чисто для конечных пользователей. В этом руководстве мы подробно покажем, как удалить кнопку фильтра из таблицы Excel, а также продемонстрируем лучший способ **load Excel workbook using Java**. Без лишних слов, только практическое, готовое к запуску решение.
@@ -244,8 +240,3 @@ Workbook largeWb = new Workbook(inputPath, opts);
 - [Как эффективно фильтровать данные при загрузке Excel книг с помощью Aspose.Cells в Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Как загружать Excel файлы без диаграмм с помощью Aspose.Cells для Java&#58; Полное руководство](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells для Java&#58; Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

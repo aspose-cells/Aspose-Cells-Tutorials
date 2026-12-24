@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carregue e modifique arquivos do Excel de forma eficiente com Aspose.Cells para .NET
 
 ## Introdução
@@ -236,11 +229,3 @@ R4: O Aspose.Cells suporta vários formatos de arquivo do Excel, incluindo vers�
 
 **P5: Posso gerar gráficos usando o Aspose.Cells para .NET?**
 R5: Sim, o Aspose.Cells fornece recursos abrangentes de gráficos para visualizar dados de forma eficaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สร้าง Excel Workbook จาก JSON – คู่มือ Aspo
 url: /th/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook จาก JSON – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง Excel workbook** จาก JSON ชิ้นหนึ่งแต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อมี payload JSON และต้องการสเปรดชีตที่เป็นระเบียบสำหรับการรายงานหรือการแลกเปลี่ยนข้อมูล  
@@ -251,8 +247,3 @@ workbook.Worksheets[0].Cells["A1"].SetStyle(style);
 หากคุณมีคำถามหรือเจออุปสรรคใด ๆ โปรดแสดงความคิดเห็นด้านล่าง ขอให้เขียนโค้ดอย่างสนุกสนานและเพลิดเพลินกับการแปลง JSON ให้เป็นสเปรดชีตที่สวยงาม! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でPDFオプションを設定する方法 – ExcelをPDFにエクス�
 url: /ja/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF オプションを設定する方法 – Excel を PDF にエクスポート
 
 C# で Excel ワークブックを PDF にエクスポートする際に、**PDF の設定**をどうすれば良いか疑問に思ったことはありませんか？ あなただけではありません。デフォルトの PDF 出力は見た目は問題なくても、コンプライアンスチェックに合格しなかったり、細かい書式が失われたりして壁にぶつかる開発者は多いです。
@@ -272,8 +268,3 @@ C# で **PDF の設定方法** を学び、**ワークブックを PDF として
 - フォルダー内の Excel ファイルを一括変換するバッチ処理の自動化
 
 オプションを自由に試してみて、どのバリエーションが最も時間を節約できたかコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

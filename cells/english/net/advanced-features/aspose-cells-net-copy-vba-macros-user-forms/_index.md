@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy VBA Macros and User Forms Using Aspose.Cells .NET
 
 In today's data-driven world, automating tasks in Excel using VBA macros can significantly enhance productivity. This tutorial guides you through using Aspose.Cells .NET to copy VBA Macros and User Forms between Excel files effortlessly.
@@ -206,11 +199,3 @@ Ready to take your Excel projects to the next level? Try implementing this solut
 - [Free Trial Download](https://releases.aspose.com/cells/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

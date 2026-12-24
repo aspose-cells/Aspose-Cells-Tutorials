@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать рабочую книгу и задать индивидуальный размер бумаги с помощью Aspose.Cells для Java
 
 ## Введение
@@ -173,12 +166,3 @@ import com.aspose.cells.Workbook;
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Погрузитесь в Aspose.Cells для Java и выведите свои проекты автоматизации Excel на новый уровень уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

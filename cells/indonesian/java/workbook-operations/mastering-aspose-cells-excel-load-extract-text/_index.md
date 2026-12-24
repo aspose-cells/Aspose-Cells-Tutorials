@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells untuk Java: Memuat dan Mengekstrak Teks dari Buku Kerja Excel Secara Efisien
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur tambahan Aspose.Cells, sepe
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk Java hari ini dan buka potensi penuh pemrosesan file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa ett pyramiddiagram i Excel med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -181,11 +174,3 @@ Ja, Aspose.Cells stöder export av data till olika format som PDF, HTML och bild
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för .NET idag och förändra hur du hanterar datavisualisering i Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

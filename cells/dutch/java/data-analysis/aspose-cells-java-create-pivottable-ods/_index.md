@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een draaitabel maken en opslaan met Aspose.Cells Java in ODS-indeling
 ## Gegevensanalysehulpmiddelen
 In de snelle wereld van data-analyse is het cruciaal om robuuste tools te hebben voor het beheren en interpreteren van enorme datasets. Of u nu werkt aan financiële rapporten of marketingtrends analyseert, met behulp van inzichtelijke draaitabellen kunt u ruwe data omzetten in bruikbare inzichten. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor Java – een krachtige bibliotheek die Excel-automatisering in Java-applicaties vereenvoudigt – om een draaitabel te maken en op te slaan als een ODS-bestand.
@@ -155,11 +148,3 @@ Je beheerst nu het maken en opslaan van een draaitabel met Aspose.Cells voor Jav
 - [Gratis proeftoegang](https://releases.aspose.com/cells/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

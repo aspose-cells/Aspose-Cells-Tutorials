@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impostare i margini di pagina in Excel utilizzando Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -173,12 +166,3 @@ Perché non provarci? Inizia subito a implementare queste soluzioni nelle tue ap
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a utilizzare Aspose.Cells per .NET e migliora le tue capacità di gestione dei documenti Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

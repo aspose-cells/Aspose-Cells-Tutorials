@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imprimindo títulos programaticamente no Excel
 
 ## Introdução
@@ -79,11 +73,3 @@ Embora você possa usar o Aspose.Cells com um teste gratuito, uma licença tempo
 Você pode acessar o fórum de suporte [aqui](https://forum.aspose.com/c/cells/9) para todas as suas dúvidas e necessidades de solução de problemas.
 ### O Aspose.Cells pode ser usado com outras linguagens de programação?  
 Sim, o Aspose.Cells apresenta versões para Java, Python e outras linguagens, permitindo um desenvolvimento versátil em todas as plataformas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

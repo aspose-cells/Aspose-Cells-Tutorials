@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ověřovací oblasti do buněk v Excelu
 
 ## Zavedení
@@ -134,11 +128,3 @@ Aspose nabízí knihovny pro různé programovací jazyky, včetně C#, Javy, Py
 
 ### Kde mohu získat podporu pro Aspose.Cells?
 Můžete požádat o pomoc prostřednictvím jejich [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

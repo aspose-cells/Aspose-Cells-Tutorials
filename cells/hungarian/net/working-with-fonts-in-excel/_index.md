@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok használata az Excelben
 
 ## Bevezetés
@@ -58,11 +52,3 @@ Fedezze fel, hogyan alkalmazhat félkövér betűtípust egy szövegdobozra az A
 
 ### [Betű másolása Excel cellából szövegdobozba – Lépésről‑lépésre útmutató](./how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/)
 Ismerje meg, hogyan másolhatja át a betűformázást egy Excel celláról egy szövegdobozba az Aspose.Cells for .NET segítségével, lépésről‑lépésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

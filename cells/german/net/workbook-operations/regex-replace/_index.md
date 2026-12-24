@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex-Ersetzung in Arbeitsmappe mit Aspose.Cells
 
 ## Einführung
@@ -136,11 +130,3 @@ Aspose.Cells ist für .NET konzipiert; Sie können .NET-Anwendungen jedoch auf m
 
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie erhalten Unterstützung durch den Besuch der [Aspose Forum](https://forum.aspose.com/c/cells/9) für Hilfe und Fragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

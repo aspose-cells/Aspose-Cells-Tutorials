@@ -60,10 +60,6 @@ title: Как использовать wrapcols для преобразован�
 url: /ru/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать wrapcols для преобразования списка в несколько столбцов в Java
 
 Если вам нужно **how to use wrapcols** в Java‑проекте, это руководство покажет точные шаги. Вы узнаете, как задать формулу, **convert list to columns**, и создать **create multi‑column layout** без ручного копирования‑вставки.
@@ -223,8 +219,3 @@ Item 3    Item 36    Item 69    Item 102
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

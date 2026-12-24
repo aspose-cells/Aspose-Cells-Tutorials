@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة النطاقات في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -164,12 +157,3 @@ System.out.println("Entire Row: " + rng.getEntireRow().getAddress());
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا الدليل مفيدًا ويشجعك على التعمق أكثر في إمكانيات Aspose.Cells لجافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

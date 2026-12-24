@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение стилей ячеек Excel с помощью Aspose.Cells для Java
 ## Введение
 Проблемы с форматированием ячеек Excel в Java? Точная стилизация ячеек имеет решающее значение при создании отчетов или программной обработке данных. Это руководство проведет вас через стилизацию ячеек в файлах Excel с помощью Aspose.Cells для Java, мощной библиотеки, разработанной для таких задач.
@@ -142,11 +135,3 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 - [Лицензия на покупку](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/java/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

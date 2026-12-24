@@ -53,10 +53,6 @@ title: Πώς να μετατρέψετε ημερομηνία ιαπωνική�
 url: /el/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε ημερομηνία ιαπωνικής εποχής σε Γρηγοριανή σε C#
 
 Αν χρειάζεστε να **convert Japanese era date** strings σε Γρηγοριανές ημερομηνίες σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Είτε επεξεργάζεστε παλαιά δεδομένα, διαβάζετε είσοδο χρήστη ή δημιουργείτε αναφορές, η βιβλιοθήκη Aspose.Cells κάνει τη μετατροπή απλή. Επιπλέον, θα ανακαλύψετε τον καλύτερο τρόπο για **how to convert Japanese calendar** τιμές όταν εργάζεστε με λογιστικά φύλλα.
@@ -229,8 +225,3 @@ InvalidEra 1/01/01 → conversion failed
 - [Ανάλυση ημερομηνίας ιαπωνικής εποχής σε C# με Aspose.Cells – Πλήρης Οδηγός](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Ενεργοποίηση ανάλυσης ιαπωνικής εποχής σε C# με Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [Πώς να δημιουργήσετε βιβλίο εργασίας και να μετατρέψετε συμβολοσειρά σε ημερομηνία σε C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

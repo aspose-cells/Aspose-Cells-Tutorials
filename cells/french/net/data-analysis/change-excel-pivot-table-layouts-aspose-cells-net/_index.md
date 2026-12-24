@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modifiez efficacement la disposition des tableaux croisés dynamiques Excel avec Aspose.Cells pour .NET
 
 Dans un monde où les données sont omniprésentes, gérer et présenter efficacement des ensembles de données complexes est crucial. Que vous soyez analyste commercial ou développeur de logiciels, maîtriser la manipulation programmatique des fichiers Excel peut changer la donne. Ce tutoriel vous guidera dans la modification de la disposition des tableaux croisés dynamiques avec Aspose.Cells pour .NET en C#. En tirant parti de cette puissante bibliothèque, vous rationaliserez vos workflows d'analyse de données.
@@ -177,11 +170,3 @@ Pour plus de lectures et de ressources :
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide, vous êtes prêt à améliorer vos présentations de tableaux croisés dynamiques avec Aspose.Cells .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

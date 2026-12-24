@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementar e validar assinaturas digitais em .NET usando Aspose.Cells
 
 ## Introdução
@@ -155,12 +148,3 @@ Outras bibliotecas como EPPlus e NPOI oferecem funcionalidades semelhantes, mas 
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você estará preparado para implementar e validar assinaturas digitais em .NET usando Aspose.Cells de forma eficaz. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

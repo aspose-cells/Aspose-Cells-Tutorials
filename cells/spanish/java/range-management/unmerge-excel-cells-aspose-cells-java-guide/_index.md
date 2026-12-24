@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Descomponer celdas de Excel en Java con Aspose.Cells: guía paso a paso
 
 ## Introducción
@@ -172,11 +165,3 @@ Ya domina el proceso de descomponer celdas con Aspose.Cells para Java. Esta pote
 - **Prueba gratuita:** Comience a experimentar con una versión de prueba desde [Prueba gratuita de Aspose](https://releases.aspose.com/cells/java/).
 - **Licencia temporal:** Solicite una prueba extendida a través de [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Interactúe con la comunidad y obtenga ayuda en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener la ruta XML de la tabla de objetos de lista usando Aspose.Cells
 
 ## Introducción
@@ -84,11 +78,3 @@ Sí, Aspose.Cells le permite administrar y modificar datos XML en archivos Excel
 Sí, Aspose.Cells es totalmente compatible con .NET Core, .NET Framework y varias otras plataformas, lo que lo hace versátil para diferentes proyectos.
 ### ¿Necesito una licencia para usar Aspose.Cells para .NET?
 Sí, Aspose.Cells requiere una licencia para su uso en producción. Puede obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/) o compre una licencia completa de [Página de compra de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sao chép hình ảnh giữa các trang tính trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -203,11 +196,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách khám phá các tài nguyên này, bạn có thể tìm hiểu sâu hơn về Aspose.Cells for Java và nâng cao khả năng tự động hóa Excel của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

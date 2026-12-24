@@ -44,10 +44,6 @@ title: Delete rows from Excel table – complete C# guide
 url: /net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete rows from Excel table – complete C# guide
 
 If you need to **delete rows from Excel table** in a .NET project, this tutorial shows you a reliable way to do it. Whether you’re cleaning up imported data or trimming a report, you’ll see how to remove data rows Excel while the API automatically **protect header row excel** from accidental deletion.
@@ -206,17 +202,10 @@ You now know how to **delete rows from Excel table** safely using C#. The guide 
 
 Feel free to experiment with different row counts, multiple tables, or conditional deletions. If you run into edge cases, refer back to the error handling shown in **Step 3**—the library will always protect the header row for you. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

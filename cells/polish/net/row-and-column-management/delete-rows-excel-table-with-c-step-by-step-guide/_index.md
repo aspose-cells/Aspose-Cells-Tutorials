@@ -23,10 +23,6 @@ title: Usuwanie wierszy w tabeli Excel przy użyciu C# – Przewodnik krok po kr
 url: /pl/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie wierszy z tabeli Excel przy użyciu C# – Kompletny samouczek programistyczny
 
 Czy kiedykolwiek potrzebowałeś **delete rows excel table** z skoroszytu, ale nie byłeś pewien, którego wywołania API użyć? Nie jesteś jedyny — większość programistów napotyka tę samą przeszkodę, gdy po raz pierwszy próbuje programowo zmniejszyć tabelę.
@@ -235,8 +231,3 @@ Pełne rozwiązanie znajduje się w powyższym fragmencie kodu — skopiuj, wkle
 * Zautomatyzuj masowe aktualizacje w dziesiątkach skoroszytów, używając prostej pętli `foreach (var file in Directory.GetFiles(...))`.
 
 Masz więcej pytań o automatyzację Excela w C#? Dodaj komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

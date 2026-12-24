@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convalida dinamica dei dati degli elenchi Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -202,12 +195,3 @@ Per ulteriore assistenza, unisciti a [Forum della comunità Aspose](https://foru
 - **Acquistare**: [Acquista Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Prova Aspose.Cells gratuitamente](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

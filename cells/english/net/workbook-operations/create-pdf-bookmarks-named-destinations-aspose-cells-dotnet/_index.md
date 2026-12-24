@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create PDF Bookmarks with Named Destinations Using Aspose.Cells .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -188,11 +181,3 @@ A5: Absolutely! You can loop through directories and process each file using sim
 - **Purchase & Free Trial:** Start with a free trial or purchase licenses at [Aspose Purchase](https://purchase.aspose.com/buy) and [Free Trials](https://releases.aspose.com/cells/net/).
 - **Temporary License Application:** Get temporary access to full features by applying for a license [here](https://purchase.aspose.com/temporary-license/).
 - **Support Forum:** Engage with the community or seek help on [Aspose Forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

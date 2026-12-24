@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel Çalışma Kitaplarını PDF'ye Yükleme ve Dönüştürme
 
 ## giriiş
@@ -172,11 +165,3 @@ A: Kesinlikle! Excel dosyalarının bir koleksiyonu üzerinde kolayca yineleme y
 
 **S: PDF'ye dönüştürürken farklı yerel ayarları veya sayı biçimlerini nasıl işlerim?**
 A: Aspose.Cells, kaydetme işlemi sırasında yapılandırabileceğiniz çeşitli yerel ayarları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

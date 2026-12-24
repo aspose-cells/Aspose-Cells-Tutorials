@@ -33,10 +33,6 @@ title: Créer un classeur Excel de manière programmatique à l'aide des Smart M
 url: /fr/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel programmé à l'aide de Smart Markers
 
 Si vous devez **créer un classeur Excel programmé**, ce guide vous montre exactement comment le faire avec Aspose.Cells .NET. Vous découvrirez également **comment créer plusieurs feuilles de détail** à partir d'une source de données unique et enfin **enregistrer le classeur au format xlsx** sans aucune étape manuelle.  
@@ -251,8 +247,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un classeur Excel C# – Ajouter un commentaire et enregistrer en XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Créer un classeur Excel C# – Insérer du JSON et enregistrer en XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

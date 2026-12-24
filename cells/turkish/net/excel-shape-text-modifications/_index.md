@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Şekil ve Metin Değişiklikleri
 
 ## giriiş
@@ -73,11 +67,3 @@ Aspose.Cells for .NET'i kullanarak Excel'de OLE nesnelerini adım adım nasıl y
 
 ### [Excel'de Metin Kutusu Yazı Tipi Boyutunu Değiştirme – Tam Kılavuz](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Aspose.Cells for .NET kullanarak Excel'de metin kutularının yazı tipi boyutunu nasıl değiştireceğinizi öğrenin. Adım adım kılavuz ve kod örnekleri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

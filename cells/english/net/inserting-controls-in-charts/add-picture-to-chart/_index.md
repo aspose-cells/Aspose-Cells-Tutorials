@@ -7,12 +7,6 @@ weight: 11
 url: /net/inserting-controls-in-charts/add-picture-to-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Picture to Chart
 
 ## Introduction
@@ -166,11 +160,3 @@ Aspose.Cells offers a free trial, but for full features, a license is required. 
 
 ### Where can I find more examples?
 Check out the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for more detailed examples and functionalities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

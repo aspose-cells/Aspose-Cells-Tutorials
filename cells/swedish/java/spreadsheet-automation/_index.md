@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalkylbladsautomation
-
 
 Upptäck kraften i Aspose.Cells för Java i våra handledningar för kalkylbladsautomation. Lär dig att effektivisera datauppgifter, manipulera kalkylblad och generera rapporter utan ansträngning.
 
@@ -78,11 +71,3 @@ Lär dig hur du tar bort autofilter från en Excel-tabell med Java och Aspose.Ce
 Lär dig hur du lägger till en anpassad egenskap i en arbetsbok och sparar den som XLSB med Aspose.Cells för Java.
 ### [Skapa blad från lista i Java med Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Lär dig hur du använder Smart Markers för att automatiskt skapa flera kalkylblad från en lista i Java med Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

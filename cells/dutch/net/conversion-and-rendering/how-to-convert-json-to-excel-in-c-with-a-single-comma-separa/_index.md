@@ -49,10 +49,6 @@ title: Hoe JSON naar Excel te converteren in C# met één komma‑gescheiden cel
 url: /nl/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JSON naar Excel converteren in C# met één komma‑gescheiden cel
 
 Als je **JSON naar Excel wilt converteren** in een C#‑project, laat deze gids je een complete, kant‑klaar oplossing zien. Je leert hoe je **JSON‑bestand laadt in C#**, **JSON‑string‑array deserialiseert**, en **JSON opslaat als Excel** waarbij de gehele array verschijnt als een **komma‑gescheiden Excel‑cel**. De aanpak maakt gebruik van de Smart Marker‑functie van Aspose.Cells, die handmatig itereren elimineert en de code beknopt houdt.
@@ -255,8 +251,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [json data to excel – Volledige gids om JSON‑array naar Excel te converteren](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [JSON naar Excel converteren met C# – Stapsgewijze gids](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Excel‑werkboek maken C# – JSON invoegen en opslaan als XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

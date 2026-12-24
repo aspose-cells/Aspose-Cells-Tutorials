@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη περιεχομένου με σταυροειδή απόκρυψη δεξιά κατά την αποθήκευση σε μορφή HTML
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ Console.WriteLine("HidingOverlaidContentWithCrossHideRightWhileSavingToHtml exec
 Μπορείτε να βρείτε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου μπορείτε να κάνετε ερωτήσεις και να μοιραστείτε εμπειρίες.
 ### Πώς μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να αγοράσετε το Aspose.Cells μεταβαίνοντας στο [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

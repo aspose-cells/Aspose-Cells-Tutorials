@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara filen i HTML-format
 
 ## Introduktion
@@ -85,11 +79,3 @@ Med Aspose.Cells kan du spara filer i olika format, inklusive PDF, HTML, CSV och
 Absolut! Du kan få hjälp i [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 ### Hur får jag en tillfällig licens?
 Du kan ansöka om en tillfällig licens via den här länken: [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

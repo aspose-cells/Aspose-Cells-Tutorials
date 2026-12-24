@@ -48,10 +48,6 @@ title: Aspose.Cells を使用して新しいワークシートを作成し、Exc
 url: /ja/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して新しいワークシートを作成し、Excel 範囲をコピーする
 
 Excel ファイル内でデータを移動し、**create new worksheet** が必要な場合、Aspose.Cells はシンプルに実行できます。このガイドでは、範囲内のピボットテーブルを保持したまま、あるシートから別のシートへ Excel 範囲をコピーする方法を正確に示します。
@@ -219,8 +215,3 @@ public class ExcelRangeCopy {
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

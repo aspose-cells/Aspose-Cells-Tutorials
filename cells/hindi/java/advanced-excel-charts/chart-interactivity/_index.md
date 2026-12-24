@@ -47,12 +47,6 @@ url: /hi/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel चार्ट में डेटा लेबल जोड़ें और चार्ट प्रकार बदलें – Aspose.Cells Java
 
 इंटरैक्टिव चार्ट्स आपके Excel रिपोर्ट्स को नई अंतर्दृष्टि प्रदान करते हैं, और **टूलटिप्स कैसे जोड़ें** जानकारी को तुरंत पढ़ने योग्य बनाता है। इस ट्यूटोरियल में आप सीखेंगे कैसे **Excel चार्ट में डेटा लेबल जोड़ें**, **चार्ट प्रकार बदलें**, और Aspose.Cells के साथ इंटरैक्टिव Java समाधान बनाएं। हम आपको टूलटिप्स और एक सरल ड्रिल‑डाउन हाइपरलिंक जोड़ने का तरीका भी दिखाएंगे ताकि आपका दर्शक डेटा को गहराई से एक्सप्लोर कर सके।
@@ -207,12 +201,3 @@ workbook.save("interactive_chart_output.xlsx");
 - [Aspose.Cells for Java का उपयोग करके Excel चार्ट और डेटा लेबल कैसे संशोधित करें](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Aspose.Cells Java का उपयोग करके Excel चार्ट एक्सिस लेबल निकालें: एक व्यापक गाइड](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Aspose.Cells for Java का उपयोग करके Excel में बबल चार्ट बनाएं: चरण‑दर‑चरण गाइड](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

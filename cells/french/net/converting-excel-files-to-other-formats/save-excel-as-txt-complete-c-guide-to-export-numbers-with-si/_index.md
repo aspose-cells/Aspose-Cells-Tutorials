@@ -26,10 +26,6 @@ title: Enregistrer Excel au format txt – Guide complet C# pour exporter les no
 url: /fr/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Excel en txt – Guide complet C# pour exporter les nombres avec chiffres significatifs
 
 Vous avez déjà eu besoin d’**enregistrer Excel en txt** mais vous craigniez que les nombres perdent leur précision ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils essaient d’exporter Excel en txt et se retrouvent avec soit trop de décimales, soit un arrondi désordonné.  
@@ -263,8 +259,3 @@ N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, 
 
 *Image : Une capture d’écran du fichier `Numbers.txt` généré montrant les valeurs arrondies.*  
 *Texte alternatif : “Fichier Numbers.txt affichant 12350, 0,0001235 et -98800 après avoir enregistré Excel en txt avec 4 chiffres significatifs.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Javaで数式を含むエクスポート – Excelセルをテキスト�
 url: /ja/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで数式エクスポートを含める – Excelセルをテキストに変換
 
 Excelブックからデータを取得するときに **include formulas export** が必要になったことはありませんか？元の数式を保持しつつ、整ったテキストブロブを提供しなければならないレポーティングサービスを構築しているかもしれません。その場合は正しい場所に来ています。このガイドでは、Aspose.Cells for Java を使用して、Excelセルをプレーンテキストに変換する方法—*埋め込まれた数式も含めて*—を説明します。
@@ -272,8 +268,3 @@ eto.setSeparator(',');
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة أوراق العمل حسب الاسم باستخدام Aspose.Cells
 
 ## مقدمة
@@ -85,11 +79,3 @@ workbook.Save(dataDir + "output.out.xls");
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك الحصول على ترخيص مؤقت من [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/).
 مع Aspose.Cells لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

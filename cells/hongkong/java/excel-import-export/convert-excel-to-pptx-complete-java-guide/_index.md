@@ -43,10 +43,6 @@ title: 將 Excel 轉換為 PPTX：完整 Java 指南
 url: /zh-hant/java/excel-import-export/convert-excel-to-pptx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 轉換為 PPTX：完整 Java 教學
 
 有沒有曾經需要 **convert Excel to PPTX**，卻不確定哪個函式庫能保留文字方塊和圖形的可編輯性？你並不孤單。在本教學中，我們將以 **Aspose.Cells for Java** 為例，示範一個實作方案，不僅將活頁簿轉換為 PowerPoint 簡報，還能保留可編輯的物件，讓你之後可以自行調整。
@@ -223,17 +219,10 @@ for (int i = 0; i < sheetCount; i++) {
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 以下教學與本指南緊密相關，能進一步擴展你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或探索其他實作方式。
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

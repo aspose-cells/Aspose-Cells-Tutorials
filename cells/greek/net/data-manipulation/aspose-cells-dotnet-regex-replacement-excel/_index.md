@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την αντικατάσταση Regex στο Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -162,12 +155,3 @@ workbook.Save(outputDir + "/RegexReplace_out.xlsx");
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Cells για .NET στα έργα αυτοματισμού του Excel. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

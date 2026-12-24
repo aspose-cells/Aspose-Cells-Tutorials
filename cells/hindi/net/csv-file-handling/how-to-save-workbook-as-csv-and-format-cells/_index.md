@@ -62,10 +62,6 @@ title: वर्कबुक को CSV के रूप में कैसे 
 url: /hi/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save workbook as CSV and format cells
 
 यदि आपको संख्यात्मक सटीकता को बनाए रखते हुए **वर्कबुक को CSV के रूप में सहेजना** है, तो यह गाइड आपको ठीक‑ठीक दिखाएगा। हम यह भी प्रदर्शित करेंगे कि **सेल** मानों के पहले अपॉस्ट्रॉफी कैसे जोड़ें और जापानी युग तिथियों के लिए **CultureInfo ja-JP** कैसे सेट करें, सभी Aspose.Cells .NET के साथ।
@@ -268,8 +264,3 @@ class Program
 
 - [Aspose.Cells का उपयोग करके सटीक फ़ॉर्मेटिंग के साथ वर्कबुक को CSV के रूप में सहेजें](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [C# में Aspose.Cells के साथ Excel वर्कबुक को CSV में निर्यात करें](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

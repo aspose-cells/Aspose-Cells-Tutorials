@@ -35,10 +35,6 @@ title: Hoe een draaitabel te kopiëren in Java met Aspose.Cells
 url: /nl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren in Java met Aspose.Cells
 
 Als je een **copy pivot table** van het ene werkboek naar het andere moet kopiëren, laat deze gids je precies zien hoe je dat in Java doet. Of je nu een rapportage‑engine bouwt of gegevens migreert, je ziet een betrouwbare manier om de cache, velden en opmaak van de draaitabel te behouden.
@@ -187,8 +183,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe bereik te kopiëren en een draaitabel te behouden in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Hoe een draaitabel tussen werkbladen te kopiëren in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
 - [Hoe een draaitabel naar een nieuw werkboek te kopiëren in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

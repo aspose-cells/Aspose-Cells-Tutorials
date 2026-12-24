@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java
 
 ## Introduction
@@ -197,11 +190,3 @@ A: Yes, Aspose.Cells supports a wide range of Excel functions, allowing you to c
 - **Support Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Now that you have all the information and resources, go ahead and start creating dynamic Excel files with Aspose.Cells in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

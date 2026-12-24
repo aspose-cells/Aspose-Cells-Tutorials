@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-comment-annotation/add-comments-to-cells-or-shapes-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comments to Cells or Shapes in Excel
 
 ## Introduction
@@ -114,11 +108,3 @@ Aspose.Cells offers a free trial, but for full features, you may need to purchas
 You can get support by visiting the [Aspose forum](https://forum.aspose.com/c/cells/9).
 ### How can I obtain a temporary license for Aspose.Cells?
 A temporary license can be obtained from the [Aspose license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

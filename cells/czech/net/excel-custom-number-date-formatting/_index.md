@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní formátování čísel a data v Excelu
 
 ## Zavedení
@@ -55,9 +51,6 @@ Naučte se, jak v C# pomocí Aspose.Cells převést a zpracovat japonské datum 
 ### [Jak vytvořit Excel sešit a rozparsovat japonská data v C#](./how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
 Naučte se, jak pomocí Aspose.Cells v C# vytvořit Excel sešit a rozparsovat japonská data.
 
-
-
-
 ### [Parsování DateTime s japonským císařským obdobím pomocí Aspose.Cells](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 Naučte se, jak pomocí Aspose.Cells zpracovat datum a čas podle japonského císařského kalendáře v C#.
 ### [Jak vytvořit Excel sešit v C# s vlastním číselným formátováním](./how-to-create-excel-workbook-c-with-custom-number-formatting/)
@@ -65,18 +58,8 @@ Kompletní průvodce vytvořením Excel sešitu v C# a aplikací vlastního čí
 ### [Jak převést japonské datum v éře na gregoriánské v C#](./how-to-convert-japanese-era-date-to-gregorian-in-c/)
 Naučte se, jak pomocí Aspose.Cells v C# převést japonské datum v éře na gregoriánský formát.
 
-
-
-
 ### [Nastavení vlastního formátu buňky v C# – Kompletní průvodce zápisem a čtením dat v Excelu](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 V tomto podrobném tutoriálu se naučíte, jak nastavit vlastní formát buňky a pracovat s daty v Excelu pomocí Aspose.Cells pro .NET.
-
-
-
-
-
-
-
 
 ### [Převod řetězce na DateTime v C# – Zápis a čtení dat v Excelu](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 Naučte se, jak převést řetězec na DateTime a zapisovat a číst data v Excelu pomocí Aspose.Cells pro .NET.
@@ -104,10 +87,3 @@ Naučte se, jak pomocí Aspose.Cells v C# zapisovat data do Excelu s využitím 
 Naučte se, jak při importu dat do Excelu nastavit formát měny pomocí Aspose.Cells v C#.
 ### [Nastavte formát čísla buňky a převádějte japonská data v C#](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 Naučte se, jak nastavit formát čísla buňky a převádět japonská data v C# pomocí Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

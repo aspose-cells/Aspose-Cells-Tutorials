@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java para consultas web en Excel
 
 ## Introducción
@@ -177,11 +170,3 @@ Al dominar Aspose.Cells para Java, podrá abrir libros de trabajo y gestionar co
 - **Prueba gratuita:** [Pruébalo](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Únete a la comunidad](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: إنشاء صورة Docker وتشغيل حاوية Docker – دليل ك
 url: /ar/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة Docker وتشغيل حاوية Docker – دليل كامل
 
 هل تساءلت يوماً كيف **build docker image** لتطبيق ويب بسيط ثم تشغيله دون أي مشاكل؟ لست وحدك—الكثير من المطورين يواجهون نفس الصعوبة عندما يبدؤون في التعامل مع الحاويات. في هذا الدرس سنستعرض العملية بالكامل، من كتابة Dockerfile إلى كشف المنفذ الصحيح وأخيرًا استخدام `docker run` لتعيين ذلك المنفذ إلى جهازك. في النهاية ستعرف بالضبط كيف **run docker container** مع تعيين المنفذ بشكل صحيح، وستدرك لماذا يعتبر كشف المنفذ في Docker مهمًا.
@@ -284,8 +280,3 @@ docker rmi myflaskapp
 - [إتقان عرض الصور في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [كيفية إضافة صورة إلى مخطط باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [كيفية إضافة روابط تشعبية للصور في دفاتر عمل .NET باستخدام Aspose.Cells لتعزيز التفاعل](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

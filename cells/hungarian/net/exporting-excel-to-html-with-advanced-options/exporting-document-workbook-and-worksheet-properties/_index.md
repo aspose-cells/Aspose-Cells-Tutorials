@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum munkafüzet és munkalap tulajdonságainak exportálása HTML-ben
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Az Aspose.Cells számos formátumot támogat, beleértve a PDF, CSV, XML és má
 
 ### Van elérhető próbaverzió?  
 Igen, letöltheti az Aspose.Cells ingyenes próbaverzióját a következő helyről: [weboldal](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

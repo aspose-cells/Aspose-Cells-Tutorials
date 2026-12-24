@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange HTML CrossType i utdata-HTML programmatiskt i .NET
 
 ## Introduktion
@@ -95,11 +89,3 @@ Du kan installera Aspose.Cells via NuGet Package Manager i Visual Studio genom a
 Du hittar omfattande dokumentation om Aspose.Cells [här](https://reference.aspose.com/cells/net/).
 ### Vad ska jag göra om jag stöter på ett fel när jag sparar HTML-filen?  
 Se till att sökvägarna till katalogen är korrekta och att du har skrivbehörighet för utdatakatalogen. Om problemet kvarstår kan du söka i Asposes supportforum för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

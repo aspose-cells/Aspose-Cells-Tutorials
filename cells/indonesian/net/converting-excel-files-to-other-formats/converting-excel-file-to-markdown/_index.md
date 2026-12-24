@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi File Excel ke Markdown Secara Terprogram di .NET
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi untuk fitur lengkap, Anda memerl
 Tentu saja. Anda dapat mengulang beberapa file Excel dalam satu direktori dan mengonversinya ke Markdown atau format lainnya.
 ### Apakah perpustakaan mendukung format Excel yang lebih lama?  
 Ya, ini mendukung format lama seperti `.xls` serta yang lebih baru seperti `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

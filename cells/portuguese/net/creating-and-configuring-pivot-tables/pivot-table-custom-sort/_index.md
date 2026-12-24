@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação personalizada de classificação de tabela dinâmica em .NET
 
 ## Introdução
@@ -136,11 +130,3 @@ Sim! Você pode experimentar gratuitamente visitando o [Link de teste gratuito](
 Com certeza! Você pode adicionar e classificar vários campos de acordo com suas necessidades.
 ### Onde posso encontrar suporte para o Aspose.Cells?
 A comunidade é bastante ativa e você pode fazer perguntas no fórum deles [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

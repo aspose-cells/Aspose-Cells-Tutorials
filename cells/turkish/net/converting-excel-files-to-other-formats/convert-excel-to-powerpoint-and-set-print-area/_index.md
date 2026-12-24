@@ -37,10 +37,6 @@ title: Excel'i PowerPoint'e dönüştür ve yazdırma alanını ayarla
 url: /tr/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Dönüştürme ve Yazdırma Alanını Ayarlama
 
 If you need to **convert Excel to PowerPoint**, this guide shows you exactly how to do it in C#. By defining a print area first, you control which cells appear on each slide, and the final PPTX file matches your layout expectations. The solution also answers “how to export Excel” and “how to set print area” using the same code base.
@@ -321,7 +317,6 @@ Dosyayı PowerPoint'te açarak düzenin tanımlanan yazdırma alanına uygun old
 
 You now know how to **convert Excel to PowerPoint** while precisely **set print area excel** using Aspose.Cells in C#. The tutorial covered **how to export Excel**, demonstrated **how to set print area**, and showed the full **convert excel to pptx**
 
-
 Artık Aspose.Cells kullanarak C#'ta **convert Excel to PowerPoint** yaparken **set print area excel**'i kesin bir şekilde ayarlamayı biliyorsunuz. Öğreticide **how to export Excel** ele alındı, **how to set print area** gösterildi ve tam **convert excel to pptx** örneği sunuldu.
 
 ## What Should You Learn Next?
@@ -335,8 +330,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel'de Yazdırma Alanı Ayarlama ve PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Yazdırma Alanı Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

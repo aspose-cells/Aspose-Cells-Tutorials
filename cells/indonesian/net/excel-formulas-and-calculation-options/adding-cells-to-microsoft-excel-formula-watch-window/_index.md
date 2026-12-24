@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Sel ke Jendela Pengawas Rumus Microsoft Excel
 
 ## Bevezetés
@@ -156,12 +150,3 @@ Anda dapat menemukan dokumentasi terperinci di Aspose.Cells [itt](https://refere
 
 ### Bagaimana saya dapat melaporkan masalah atau mencari dukungan untuk Aspose.Cells?  
 Anda bisa mendapatkan bantuan dari komunitas Aspose di [Forum dukungan](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

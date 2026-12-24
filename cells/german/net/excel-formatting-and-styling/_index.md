@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Formatierung und -Stil
 
 ## Einführung
@@ -82,11 +76,3 @@ Lernen Sie, wie Sie Zellstile anwenden und ein DataTable mit Formatierung import
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET in C# eine Excel-Arbeitsmappe erstellen, benutzerdefiniert formatieren und als XLSX speichern.
 ### [Excel-Datei in C# erstellen – Zellen formatieren und Währungsformat festlegen](./create-excel-file-c-style-cells-and-set-currency-format/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Datei in C# erstellen, Zellen formatieren und das Währungsformat anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

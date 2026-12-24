@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق التأثيرات ثلاثية الأبعاد في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -191,11 +184,3 @@ wb.Save(outputDir + "/outputShape3DEffect.xlsx");
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 من خلال اتباع هذا الدليل الشامل، ستكون مجهزًا بشكل جيد لتطبيق التأثيرات ثلاثية الأبعاد في Excel باستخدام Aspose.Cells لـ .NET، مما يعزز قدرات عرض البيانات وتصورها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

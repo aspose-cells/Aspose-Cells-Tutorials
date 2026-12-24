@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accéder efficacement aux feuilles de calcul Excel par nom avec Aspose.Cells en Java
 
 ## Introduction
@@ -151,11 +144,3 @@ Pour des informations et une documentation plus détaillées :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à explorer ces ressources pour poursuivre votre apprentissage d'Aspose.Cells et de Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak propojit listy v Excelu pomocí SmartMarker – krok za krokem
 url: /cs/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak propojit listy v Excelu pomocí SmartMarker – krok za krokem průvodce
 
 Už jste se někdy zamysleli, **jak propojit listy** v Excelu bez ručního kopírování řádků nebo psaní nekonečných smyček VBA? Nejste v tom sami. Většina vývojářů narazí na problém, když potřebují čistou master‑detail zprávu, která zůstane synchronizovaná při změnách dat. Dobrá zpráva? SmartMarkerProcessor za vás udělá těžkou práci a z několika řádků C# vytvoří plnohodnotný master‑detail sešit.
@@ -200,8 +196,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Spojením všeho dohromady získáte kompletní, připravený program ke kopírování a vložení, který můžete spustit okamžitě.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
@@ -209,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovské externí vzorce v Excelu pomocí Aspose.Cells pro Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Mistrovské dynamické listy Excelu v Java s Aspose.Cells: komplexní průvodce](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Mistrovské dynamické Excel zprávy pomocí Aspose.Cells Java: pojmenované oblasti a složité vzorce](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

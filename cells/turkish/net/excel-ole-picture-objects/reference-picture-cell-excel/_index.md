@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Referans Resim Hücresi
 
 ## giriiş
@@ -112,11 +106,3 @@ Kesinlikle! Ücretsiz denemeyi şuradan edinebilirsiniz: [Aspose Ücretsiz Denem
 Aspose.Cells, XLSX, XLS, CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 ### Sorun yaşarsam nasıl destek alabilirim?
 Destek almak için: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)Topluluğun ve Aspose personelinin sorularınıza yardımcı olabileceği yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET Excel Otomasyonunda Ustalaşma: Aspose.Cells ile Köprüler Ekleme
 
 ## giriiş
@@ -199,11 +192,3 @@ Aspose.Cells'in diğer işlevlerini keşfedin veya bu çözümü daha büyük pr
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklarla, Aspose.Cells ile Excel otomasyonuna daha derinlemesine dalmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

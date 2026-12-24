@@ -50,10 +50,6 @@ title: كيفية حفظ ملف قالب إكسل – دليل خطوة بخطو
 url: /ar/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملف قالب Excel – دليل C# كامل
 
 هل تساءلت يومًا **كيفية حفظ ملف قالب Excel** حتى تتمكن من إعادة استخدام نفس التخطيط مرارًا وتكرارًا؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة نظيفة لتوزيع جدول بيانات يتم ملؤه لاحقًا ببيانات حقيقية، والحيلة هي تضمين العناصر النائبة مباشرة داخل المصنف.
@@ -258,8 +254,3 @@ class ExcelTemplateDemo
 - [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [كيفية حفظ ملفات Excel بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

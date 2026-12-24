@@ -73,10 +73,6 @@ title: संपादन योग्य आकृतियों के सा
 url: /hi/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PPTX में संपादन योग्य आकारों के साथ निर्यात करने का तरीका
 
 यदि आपको **how to export Excel** फ़ाइलों को PowerPoint में निर्यात करने की आवश्यकता है जबकि संपादन योग्य टेक्स्ट बॉक्स और आकारों को संरक्षित रखा जाए, तो यह गाइड आपको पूरी प्रक्रिया से परिचित कराएगा। आप यह भी सीखेंगे कि **set print area** को कैसे सेट करें ताकि स्लाइड केंद्रित रहे और **convert Excel chart** ऑब्जेक्ट्स को कैसे बदलें ताकि निर्यात के बाद वे पूरी तरह से संपादन योग्य रहें।
@@ -237,8 +233,3 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 - [Excel में प्रिंट एरिया सेट करें और PowerPoint में निर्यात करें](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Excel को PowerPoint में बदलें और प्रिंट एरिया सेट करें](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Excel में प्रिंट एरिया सेट करें और PowerPoint में निर्यात करें – चरण‑दर‑चरण गाइड](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

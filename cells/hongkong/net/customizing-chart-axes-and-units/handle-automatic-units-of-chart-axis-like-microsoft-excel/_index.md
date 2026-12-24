@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 像 Microsoft Excel 一樣處理圖表軸的自動單位
 
 ## 介紹
@@ -160,11 +154,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於建立、操作和�
 
 ### 如果我遇到問題，我可以在哪裡找到支援？
 您可以向 Aspose 社群尋求協助 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

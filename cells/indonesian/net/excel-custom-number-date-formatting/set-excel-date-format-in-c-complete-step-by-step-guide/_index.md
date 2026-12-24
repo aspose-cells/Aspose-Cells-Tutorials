@@ -23,10 +23,6 @@ title: Mengatur format tanggal Excel di C# – Panduan Lengkap Langkah demi Lang
 url: /id/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set excel date format – Panduan Lengkap C#
 
 Pernah mengalami kesulitan untuk **set excel date format** saat Anda membuat spreadsheet secara dinamis? Anda tidak sendirian. Banyak pengembang menemui kendala ketika sel menampilkan string mentah alih-alih tanggal yang tepat, terutama dengan tanggal era Jepang atau string lokal khusus.  
@@ -178,8 +174,3 @@ Kami telah membahas semua yang Anda perlukan untuk **set excel date format**, **
 - **Tanggal yang sadar zona waktu:** Gabungkan `DateTimeOffset` dengan nomor seri Excel untuk aplikasi global.
 
 Silakan bereksperimen, tambahkan pemformatan bersyarat, atau masukkan tanggal ke dalam basis data. Jika Anda menemukan kendala, tinggalkan komentar—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

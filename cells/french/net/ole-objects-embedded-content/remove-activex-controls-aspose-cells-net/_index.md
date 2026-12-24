@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Supprimer les contrôles ActiveX d'Excel avec Aspose.Cells .NET
 
 ## Comment supprimer les contrôles ActiveX avec Aspose.Cells pour .NET
@@ -157,11 +150,3 @@ En suivant ce guide, vous avez appris à supprimer efficacement les contrôles A
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour obtenir des informations plus détaillées et de l'aide. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

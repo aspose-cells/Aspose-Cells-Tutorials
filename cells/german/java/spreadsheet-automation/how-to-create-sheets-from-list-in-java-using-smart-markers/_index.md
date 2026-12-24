@@ -57,10 +57,6 @@ title: Wie man in Java mit Smart Markers Tabellen aus einer Liste erstellt
 url: /de/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Tabellen aus einer Liste in Java mit Smart Markers erstellt
 
 Wenn Sie in einer Java‑Anwendung **Sheets aus einer Liste erstellen** müssen, zeigt Ihnen dieser Leitfaden eine komplette, sofort einsetzbare Lösung. Durch die Verwendung von Aspose.Cells Smart Markers können Sie **Sheet‑Vorlagen wiederholen** für jedes Objekt in einer Sammlung, **die Erstellung von Sheets automatisieren** und **Excel‑Arbeitsmappen befüllen**, ohne manuelle Schleifen.
@@ -289,8 +285,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

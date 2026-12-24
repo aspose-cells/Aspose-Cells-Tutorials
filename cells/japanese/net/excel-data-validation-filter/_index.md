@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelデータの入力規則とフィルター
 
 ## 導入
@@ -32,11 +26,3 @@ Excelはデータ管理において強力なツールですが、さらに輝き
 C#とAspose.Cellsを使用してExcelで高度なフィルターを適用する方法を学びます。ステップバイステップのガイドが付属しており、簡単に実装できます。
 ### [Excelのセルに検証領域を追加する](./add-validation-area-to-cells-in-excel/)
 Aspose.Cells for .NET を使用して Excel に検証領域を追加する方法をステップバイステップガイドで学びましょう。データの整合性を強化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

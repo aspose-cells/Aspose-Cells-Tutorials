@@ -23,10 +23,6 @@ title: วิธีฝังฟอนต์ใน HTML เมื่อส่ง�
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML เมื่อส่งออก Excel – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์ใน HTML** ขณะแปลงเวิร์กบุ๊ก Excel ให้เป็นหน้าเว็บที่พร้อมใช้งานหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อ HTML ที่สร้างขึ้นดูดีบนเครื่องของพวกเขาแต่แสดงด้วยฟอนต์สำรองทั่วไปในเบราว์เซอร์ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และตัวเลือกการบันทึกที่เหมาะสม คุณสามารถส่งมอบการจัดรูปแบบตัวอักษรที่ออกแบบใน Excel ได้อย่างแม่นยำ
@@ -190,8 +186,3 @@ A: แน่นอน. สูตรจะถูกประมวลผลก่
 A: ได้. ตั้งค่า `htmlOptions.ExportToSingleFile = false` แล้ว Aspose.Cells จะสร้างโฟลเดอร์ที่มีไฟล์ CSS และฟอนต์แยกกัน, ซึ่งบางทีมชอบใช้สำหรับการควบคุมเวอร์ชัน.
 
 **Q: ถ้าฉันต้องการฝัง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

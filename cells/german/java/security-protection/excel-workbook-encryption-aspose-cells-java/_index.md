@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verschlüsselung und Schutz von Excel-Arbeitsmappen mit Aspose.Cells Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -179,11 +172,3 @@ Versuchen Sie als Nächstes, diese Techniken in Ihren Projekten zu implementiere
    - Stellen Sie sicher, dass sie das richtige Passwort haben, und prüfen Sie, ob zusätzliche Berechtigungen festgelegt werden müssen.
 3. **Kann ich Aspose.Cells für die Stapelverarbeitung von Dateien verwenden?**
    - Ja, es unterstützt Stapelverarbeitungsvorgänge, die die Produktivität bei der Verarbeitung mehrerer Dateien erheblich steigern können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

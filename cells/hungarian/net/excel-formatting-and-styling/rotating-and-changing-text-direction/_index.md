@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegirány forgatása és módosítása Excelben
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Az Aspose.Cells különféle formátumokat támogat, például XLSX, CSV és PDF
 Csak az Aspose.Cells könyvtárat kell hozzáadni a projekthez.
 ### Hol találok további információt az Aspose.Cells-ről?  
 Ellenőrizheti a [dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 在網格中更改文字方塊字型 – 完整逐步指南
 url: /zh-hant/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在資料格中變更文字方塊字型 – 完整逐步指南
 
 是否曾經需要 **變更資料格內文字方塊的字型**，卻不確定要調整哪個屬性？你並不孤單——大多數開發者在建立可編輯表格或儀表板時都會碰到這個問題。在本教學中，我們將一步步說明如何變更文字方塊字型、以程式方式設定其顏色，甚至逐格調整字型大小。
@@ -288,8 +284,3 @@ textbox.font = original; // revert
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

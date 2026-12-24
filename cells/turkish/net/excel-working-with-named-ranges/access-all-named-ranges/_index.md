@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'deki Tüm Adlandırılmış Aralıklara Erişim
 
 ## giriiş
@@ -81,11 +75,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak tam kullanım için lisans gerekiyor
 Ziyaret edebilirsiniz [Aspose belgeleri](https://reference.aspose.com/cells/net/) Daha detaylı bilgi için.
 ### Sorunla karşılaşırsam ne yapmalıyım?
 Herhangi bir sorunla karşılaşırsanız, destek alabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

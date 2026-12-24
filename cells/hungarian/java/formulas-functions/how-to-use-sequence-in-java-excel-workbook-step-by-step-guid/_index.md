@@ -46,10 +46,6 @@ title: Hogyan használjuk a SEQUENCE‑t a Java Excel munkafüzetben – Lépés
 url: /hu/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a SEQUENCE függvényt Java Excel munkafüzetben – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan használjuk a sequence** függvényt a cellatartomány kitöltésére ciklus írása nélkül? Nem vagy egyedül. A modern Excelben a `SEQUENCE` függvény egy számokból álló spill‑tartományt hoz létre, és Java-val ezt az erőt közvetlenül egy munkafüzetbe juttathatod.
@@ -221,8 +217,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel munkafüzet mentése Aspose.Cells for Java‑val – Teljes útmutató](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Hogyan töltsünk be és mentsünk Excel-t CSV‑ként Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; XML térképek hozzáadása és mentés XLSX‑ként (2023-as útmutató)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

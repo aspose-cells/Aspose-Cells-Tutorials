@@ -79,10 +79,6 @@ url: /ar/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخططات ديناميكية جافا باستخدام مكتبة Aspose.Cells
 
 ## مقدمة
@@ -316,11 +312,3 @@ implementation(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [إتقان مخططات Pivot في Java: إنشاء تصورات Excel ديناميكية باستخدام Aspose.Cells](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
 - [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java والعلامات الذكية](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 在 Python 中加入自訂右鍵功能表 – 完整指南
 url: /zh-hant/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中新增自訂右鍵功能表 – 完整指南
 
 有沒有想過如何在由 Python 提供的試算表格子上 **add custom context menu** 項目？也許你需要一個快速的「Mark as Reviewed」按鈕，當使用者右鍵點擊儲存格時彈出，寫入值到 Excel 儲存格，然後儲存更新後的工作簿——全部在網頁介面內完成。  
@@ -260,8 +256,3 @@ if __name__ == "__main__":
 - [保留 Excel 儲存格或範圍的單引號前綴](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [保留 Excel 儲存格或範圍的單引號前綴（德文）](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [保留 Excel 儲存格或範圍的單引號前綴（法文）](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

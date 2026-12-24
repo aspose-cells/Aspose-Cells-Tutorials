@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダーフッターに画像を挿入
 
 ## 導入
@@ -157,11 +151,3 @@ Aspose.Cellsは無料トライアルを提供していますが、フルアク�
 
 ### Aspose.Cells の追加ドキュメントはどこで入手できますか?
 詳細なドキュメントは以下をご覧ください [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

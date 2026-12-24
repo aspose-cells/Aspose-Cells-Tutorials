@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Diagramme in .NET meistern: Ein umfassender Leitfaden mit Aspose.Cells
 
 ## Einführung
@@ -187,12 +180,3 @@ Weitere Informationen und Tools finden Sie in diesen Ressourcen:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung der Excel-Dateibearbeitung mit Aspose.Cells für .NET und verbessern Sie die Datenverarbeitungsfunktionen Ihrer Anwendung!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

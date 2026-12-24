@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка высоты строки в Excel с помощью Aspose.Cells
 
 ## Введение
@@ -95,11 +89,3 @@ Aspose.Cells поддерживает множество форматов, та�
 Конечно! Aspose.Cells предназначен для обработки различных приложений, включая обработку на стороне сервера.
 ### Где я могу найти дополнительную документацию?
 Вы можете ознакомиться с подробной документацией по Aspose.Cells [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

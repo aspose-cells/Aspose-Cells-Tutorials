@@ -43,10 +43,6 @@ title: Skapa arbetsblad från lista – C# Excel‑mallguide
 url: /sv/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa kalkylblad från lista – C# Excel‑mallguide
 
 Har du någonsin behövt **create worksheets from list** men varit osäker på hur du omvandlar en enkel samling till en fullfjädrad Excel‑fil? Du är inte ensam. I många rapport‑ eller HR‑scenarier börjar du med en enda mall, matar in en lista med avdelningar och förväntar dig ett nytt kalkylblad för varje post – utan att manuellt kopiera blad.
@@ -278,8 +274,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Excel‑listobjekt med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Hur man slår ihop kalkylblad i Excel med Aspose.Cells för .NET&#58; En omfattande guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [Hur man låser upp och skyddar Excel‑kalkylblad med Aspose.Cells för .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

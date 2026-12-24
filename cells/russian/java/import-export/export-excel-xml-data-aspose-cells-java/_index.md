@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать XML-данные из Excel с помощью Aspose.Cells в Java
 
 ## Введение
@@ -153,11 +146,3 @@ for (int i = 0; i < wb.getWorksheets().getXmlMaps().getCount(); i++) {
 - **Покупка**: Приобретите коммерческую лицензию через [Покупка Aspose](https://purchase.aspose.com/buy) для полного доступа к продукту.
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы оценить возможности [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/java/).
 - **Временная лицензия**: Получите временную лицензию от [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: PNG létrehozása Pivotból Java‑ban – Teljes lépésről‑lépésre
 url: /hu/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása pivotból Java-ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre PNG-t pivotból** anélkül, hogy manuálisan megnyitnád az Excelt? Lehet, hogy egy pivot diagramot kell beágyaznod egy jelentésbe, vagy egy irányítópultot építesz, amely élő adatokat húz egy .xlsx fájlból. A jó hír, hogy nem kell COM objektumokkal vagy képernyőkaparással bajlódnod – a Java tisztán meg tudja csinálni.
@@ -213,8 +209,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet exportálása képként Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Pivot tábla lokalizáció és PDF export testreszabása Java-ban Aspose.Cells segítségével](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [Hogyan kezeld az Excel pivot tábla kompatibilitást Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre il testo da SmartArt di tipo ingranaggio in Excel
 
 ## Introduzione
@@ -121,11 +115,3 @@ Aspose.Cells offre una prova gratuita, ma per un utilizzo prolungato è richiest
 Assolutamente! Puoi trovare supporto dalla comunità su [Forum di Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Posso estrarre altri tipi di SmartArt utilizzando questo metodo?
 Sì, con piccole modifiche puoi estrarre il testo da varie forme SmartArt cambiando le condizioni nel codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

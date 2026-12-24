@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή ρυθμίσεων διαμόρφωσης σελίδας από άλλο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ wb.Save("CopiedPageSetupExample.xlsx");
 
 ### Μπορώ να λάβω προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Απολύτως! Μπορείτε να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για να αξιολογήσετε το προϊόν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

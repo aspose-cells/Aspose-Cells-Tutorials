@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で Excel を MHTML に変換する
 
 ## 導入
@@ -119,11 +113,3 @@ Aspose.Cells は非常に強力ですが、特定の機能には無料トライ�
 
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスを取得するには、 [このリンク](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

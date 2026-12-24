@@ -29,10 +29,6 @@ title: Převod Excelu do PowerPointu – kompletní průvodce Java
 url: /cs/java/integration-interoperability/convert-excel-to-powerpoint-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do PowerPointu – Kompletní průvodce v Javě
 
 Už jste se někdy zamýšleli, jak **převést Excel do PowerPointu** bez ručního kopírování každého grafu? Nejste jediní – týmy, které každodenně vytvářejí týdenní reporty, často tráví příliš mnoho času přetvářením vizualizací do snímků.  
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Farbeinstellungen und Anpassung in Excel
 
 ## Einführung
@@ -28,11 +22,3 @@ Eine faszinierende Funktion von Excel ist die bedingte Formatierung. Excel wähl
 ## Farbeinstellungen und Anpassung in Excel-Tutorials
 ### [Berechnen Sie die von MS Excel gewählte Farbe programmgesteuert](./compute-color-chosen-by-ms-excel/)
 Erfahren Sie, wie Sie die von MS Excel gewählte Farbe mit Aspose.Cells für .NET berechnen. Folgen Sie dieser Schritt-für-Schritt-Anleitung, um programmgesteuert auf die bedingte Formatierungsfarbe von Excel zuzugreifen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

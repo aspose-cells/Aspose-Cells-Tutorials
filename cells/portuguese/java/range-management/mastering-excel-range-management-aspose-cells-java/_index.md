@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de intervalos do Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -164,12 +157,3 @@ Para leitura adicional e recursos:
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este guia tenha sido esclarecedor e o incentive a se aprofundar nos recursos do Aspose.Cells para Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

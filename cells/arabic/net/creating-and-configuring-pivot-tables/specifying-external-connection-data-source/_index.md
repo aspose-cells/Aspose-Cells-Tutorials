@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد مصدر بيانات الاتصال الخارجي في .NET
 
 ## مقدمة
@@ -90,11 +84,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 نعم! يوفر Aspose.Cells وظائف لقراءة وتعديل وإنشاء جداول البيانات المحورية، بالإضافة إلى التفاعل مع مصادر البيانات الخارجية.
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟  
 يمكنك التقدم بطلب للحصول على [رخصة مؤقتة هنا](https://purchase.aspose.com/temporary-license/) لأغراض التقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

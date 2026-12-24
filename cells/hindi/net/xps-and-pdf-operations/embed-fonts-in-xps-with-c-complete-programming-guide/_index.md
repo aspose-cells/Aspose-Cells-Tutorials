@@ -31,10 +31,6 @@ title: C# के साथ XPS में फ़ॉन्ट एम्बेड �
 url: /hi/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ XPS में फ़ॉन्ट एम्बेड करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **XPS में फ़ॉन्ट एम्बेड** करने की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि कौन‑से API फ़्लैग्स बदलने हैं? आप अकेले नहीं हैं—कई डेवलपर्स को PDF या अन्य दस्तावेज़ों को XPS फ़ॉर्मेट में एक्सपोर्ट करते समय यही समस्या आती है। अच्छी खबर? कुछ ही पंक्तियों के C# कोड और सही विकल्पों के साथ, आप फ़ॉन्ट्स को XPS फ़ाइल में लॉक कर सकते हैं और हर जगह समान रेंडरिंग की गारंटी दे सकते हैं।
@@ -219,8 +215,3 @@ class EmbedFontsInXpsDemo
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

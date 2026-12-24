@@ -56,10 +56,6 @@ title: Hogyan kényszerítsük a képlet számítását és használjunk lambda�
 url: /hu/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kényszerítsük a képlet számítását és használjuk a lambda függvényt az Excelben C#-al
 
 Ha C#-ból kell **kényszeríteni a képlet számítását** egy Excel munkafüzetben, ez az útmutató egy teljes, futtatható megoldást mutat be. A tutorial végére megtanulja, hogyan **generáljon spill range-et Excelben**, **használja a lambda függvényt Excelben**, és hogyan dolgozzon **dinamikus tömbfüggvényekkel C#-ban** az Aspose.Cells könyvtár segítségével.
@@ -216,8 +212,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Képlet számításának kényszerítése C#-ban – Teljes útmutató az Excel automatizáláshoz](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Egyedi számítási motor megvalósítása Aspose.Cells for .NET használatával | Excel képlet fejlesztés](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Excel munkafüzetek optimalizálása manuális képletszámítás beállításával az Aspose.Cells for .NET-ben](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

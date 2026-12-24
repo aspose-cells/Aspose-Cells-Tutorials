@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir archivos de Excel a HTML con Aspose.Cells para .NET: Cómo ocultar contenido superpuesto
 
 En el mundo actual, dominado por los datos, convertir archivos complejos de Excel a formatos web como HTML es esencial. Este tutorial se centra en el uso de Aspose.Cells para .NET para cargar un archivo de Excel y guardarlo como HTML, a la vez que se gestiona el contenido superpuesto ocultando elementos específicos. Aprenderá a configurar `HtmlSaveOptions` Para lograr esta funcionalidad, asegúrese de que sus archivos convertidos sean visualmente atractivos y funcionales.
@@ -140,11 +133,3 @@ R: Siga las instrucciones proporcionadas con su compra para configurar y aplicar
 - **Prueba gratuita:** [Prueba gratuita de Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

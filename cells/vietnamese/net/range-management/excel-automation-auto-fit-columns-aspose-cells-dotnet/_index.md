@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa độ rộng cột Excel: Tự động điều chỉnh cột bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Sẵn sàng tự động hóa nhiều hơn? Hãy thử triển khai các giải 
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

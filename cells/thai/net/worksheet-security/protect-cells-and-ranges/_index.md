@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปกป้องเซลล์และช่วงในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 แน่นอน! คุณสามารถเพิ่มช่วงที่แก้ไขได้มากเท่าที่คุณต้องการโดยเรียก `allowRanges.Add()` หลายครั้ง
 ### Aspose.Cells มีฟีเจอร์ด้านความปลอดภัยอื่น ๆ อะไรอีกบ้าง?
 Aspose.Cells รองรับคุณลักษณะด้านความปลอดภัยต่างๆ เช่น การเข้ารหัสเวิร์กบุ๊ก การตั้งรหัสผ่านไฟล์ และการปกป้องเซลล์และชีต
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

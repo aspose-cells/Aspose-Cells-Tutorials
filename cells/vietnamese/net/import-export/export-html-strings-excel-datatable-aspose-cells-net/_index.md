@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất chuỗi HTML từ Excel sang DataTable bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Bạn có muốn chuyển đổi dữ liệu từ bảng tính Excel sang định dạng thân thiện với web một cách liền mạch không? `Aspose.Cells` thư viện cho .NET đơn giản hóa quá trình này. Hướng dẫn từng bước này sẽ hướng dẫn bạn cách xuất các giá trị chuỗi HTML của các ô trong tệp Excel vào DataTable bằng Aspose.Cells cho .NET. Cuối cùng, bạn sẽ thành thạo trong việc chuyển đổi dữ liệu giữa Excel và các định dạng tương thích với web.
@@ -130,11 +123,3 @@ Khám phá thêm `ExportTableOptions` thiết lập để điều chỉnh đầu
 - **Dùng thử miễn phí**: [Phiên bản dùng thử](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

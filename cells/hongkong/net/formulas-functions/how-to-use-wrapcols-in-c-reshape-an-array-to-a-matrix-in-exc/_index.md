@@ -48,10 +48,6 @@ title: 如何在 C# 中使用 WRAPCOLS – 在 Excel 中將陣列重新塑造成
 url: /zh-hant/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS – 在 Excel 中將陣列重新塑形為矩陣
 
 有沒有想過 **如何使用 WRAPCOLS** 把一長列數字轉換成 Excel 中整齊的表格？你並不孤單。無論是建立報表工具或只是玩玩資料，將陣列重新塑形為矩陣都能為你省下大量手動複製貼上的時間。
@@ -280,8 +276,3 @@ catch (Exception ex)
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

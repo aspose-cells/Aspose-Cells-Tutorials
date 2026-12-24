@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementando classificação de tabela dinâmica personalizada em Aspose.Cells com Java
 
 ## Introdução
@@ -184,11 +177,3 @@ Para leitura adicional e suporte, consulte estes recursos:
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a explorar o Aspose.Cells hoje mesmo e aprimore seus recursos de manipulação de dados com Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

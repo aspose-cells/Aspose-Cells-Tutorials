@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Objek OLE ke Excel
 
 ## Bevezetés
@@ -132,11 +126,3 @@ Anda dapat menggunakan berbagai format termasuk gambar (JPEG, PNG), dokumen Word
 Aspose.Cells for .NET pada dasarnya dirancang untuk platform .NET. Namun, fungsionalitasnya mungkin berbeda di berbagai lingkungan Windows, Mac, atau cloud.
 ### Bagaimana saya bisa mendapatkan bantuan jika saya menemui masalah?
 A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https://forum.aspose.com/c/cells/9) tempat pengembang berbagi wawasan dan solusi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

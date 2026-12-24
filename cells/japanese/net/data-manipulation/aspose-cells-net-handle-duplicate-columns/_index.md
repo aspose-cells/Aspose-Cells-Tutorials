@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel の重複列を管理する
 ## 導入
 スプレッドシートでデータを効率的に管理することは不可欠です。特にExcelファイルで重複列を処理する場合はなおさらです。ワークブックの作成、列名の記述、データの挿入、そして重複列の処理を自動化するのは難しい場合があります。Aspose.Cells for .NETは、これらの作業を効率化する強力なソリューションを提供します。このチュートリアルでは、Aspose.Cellsを使用してワークブックを作成し、データをシームレスに管理し、重複列を効果的に処理する方法を説明します。
@@ -137,11 +130,3 @@ Aspose.Cells for .NET はさまざまなシナリオで使用できます。
 - [無料トライアル](https://releases.aspose.com/cells/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

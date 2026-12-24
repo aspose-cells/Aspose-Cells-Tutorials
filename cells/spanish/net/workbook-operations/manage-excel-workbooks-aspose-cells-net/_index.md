@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la gestión de libros de Excel con Aspose.Cells para .NET
 ## Una guía paso a paso
 ### Introducción
@@ -153,11 +146,3 @@ Ya aprendió a administrar libros de Excel con Aspose.Cells para .NET, desde la 
 - **Licencia de compra:** [Comprar una licencia](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** [Introducción a Aspose.Cells](https://releases.aspose.com/cells/net/)
 Explore estos recursos para profundizar su comprensión de Aspose.Cells para .NET y mejorar sus habilidades de administración de libros de Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

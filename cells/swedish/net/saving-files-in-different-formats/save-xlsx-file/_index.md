@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara XLSX-fil
 
 ## Introduktion
@@ -89,11 +83,3 @@ Absolut! Du kan ladda befintliga XLSX-filer genom att ange sökvägen till `Work
 Om du inte använder en webbmiljö kan du helt enkelt spara arbetsboken till en filsökväg utan att använda `HttpResponse`.
 ### Var kan jag hitta ytterligare stöd?
 Du kan komma åt [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för eventuella frågor eller problem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

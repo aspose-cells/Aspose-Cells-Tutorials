@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Rumus Excel dengan Rumus Propagasi di Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -208,11 +201,3 @@ Jangan ragu untuk bereksperimen dan mengeksplorasi berbagai kemampuan yang ditaw
 ## GYIK szekció
 1. **Apa itu rumus propagasi di Excel?**
    Rumus perambatan secara otomatis diperbarui saat baris data baru ditambahkan, memastikan keakuratan berkelanjutan tanpa campur tangan manual.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

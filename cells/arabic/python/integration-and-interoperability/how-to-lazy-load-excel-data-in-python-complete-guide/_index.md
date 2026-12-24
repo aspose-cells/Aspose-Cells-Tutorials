@@ -50,10 +50,6 @@ title: كيفية التحميل الكسول لبيانات إكسل في با�
 url: /ar/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحميل الكسول لبيانات Excel في بايثون – دليل كامل
 
 كيفية التحميل الكسول لدفاتر Excel الكبيرة في بايثون هي تحدٍ شائع لأي شخص يتعامل مع مليارات الصفوف. هل فتحت جدولًا ورقيًا وشاهدت سكريبتك يتوقف؟ في هذا الدرس ستكتشف **how to lazy load** للبيانات بكفاءة، **how to bind worksheet** للكائنات، **how to limit columns**، و **how to get config** لمكوّن GridJs على جانب العميل—كل ذلك باستخدام سير عمل `load excel workbook python` السهل.
@@ -256,8 +252,3 @@ if __name__ == "__main__":
 - [كيفية تحميل ملفات Excel بكفاءة باستخدام Aspose.Cells في .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [كيفية تحميل ملفات Excel بدون مخططات باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [كيفية تحميل وتعديل ملفات Excel باستخدام Aspose.Cells للـ .NET: دليل شامل](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

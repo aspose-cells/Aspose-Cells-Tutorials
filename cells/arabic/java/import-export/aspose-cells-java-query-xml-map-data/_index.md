@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: الاستعلام عن بيانات خريطة XML ومعالجتها في Excel
 
 ## مقدمة
@@ -149,11 +142,3 @@ for (Object obj : ret) {
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، ستكون جاهزًا تمامًا للاستفادة من قوة Aspose.Cells لـ Java في استعلام بيانات خريطة XML داخل ملفات Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

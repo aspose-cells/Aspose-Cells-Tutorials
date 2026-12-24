@@ -53,12 +53,6 @@ url: /vi/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa Siêu liên kết Excel Java – Xử lý Nhiều Tệp
 
 Khi bạn cần **edit Excel hyperlinks Java** trên một loạt workbook, thực hiện thủ công dễ gây lỗi và tốn thời gian. Dù bạn đang di chuyển một trang web doanh nghiệp, sửa các URL lỗi thời, hoặc làm sạch các liên kết hỏng sau quá trình di chuyển dữ liệu, Aspose.Cells for Java cho phép bạn tải các đối tượng Excel workbook Java một cách lập trình, sửa đổi URL của siêu liên kết và an toàn loại bỏ các liên kết Excel bị hỏng — tất cả trong một lần chạy tự động. Hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình, từ cài đặt dự án đến lưu các tệp đã cập nhật.
@@ -272,17 +266,8 @@ A: Thường xuyên kiểm tra trạng thái đăng ký trên bảng điều khi
 **Kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thành thạo Aspose.Cells cho Java: Tải và Chỉnh sửa Workbook Excel một cách hiệu quả](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Thành thạo Aspose.Cells cho Java: Tải và Lưu tệp Excel một cách hiệu quả](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Trích xuất URL từ Excel bằng Aspose.Cells cho Java – Tải kết nối dữ liệu](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

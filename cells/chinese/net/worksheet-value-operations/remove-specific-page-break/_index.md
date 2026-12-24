@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 从工作表中删除特定分页符
 
 ## 介绍
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 是的！您可以从 [Aspose.Cells 发布页面](https://releases。aspose.com/cells/net/).
 ### 如果我遇到问题，如何获得支持？
 您可以联系 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 以获得有关任何疑问或问题的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phụ thuộc dữ liệu Excel và tính toán
-
 
 ## Giới thiệu
 Một trong những khía cạnh quan trọng nhất của tự động hóa Excel là hiểu được sự phụ thuộc dữ liệu—cách giá trị của một ô có thể bị ảnh hưởng bởi những ô khác. Aspose.Cells for .NET cung cấp chức năng tuyệt vời để xử lý các tình huống này. Cho dù bạn đang làm việc trên các phép tính đơn giản hay các phụ thuộc phức tạp dựa trên dữ liệu, các hướng dẫn này có thể giúp bạn.
@@ -26,11 +19,3 @@ Bạn đã bao giờ tự hỏi làm thế nào để theo dõi những ô nào 
 ## Hướng dẫn tính toán và phụ thuộc dữ liệu Excel
 ### [Theo dõi các ô phụ thuộc trong Excel](./tracing-dependent-cells-in-excel/)
 Tìm hiểu cách theo dõi các ô phụ thuộc trong Excel bằng Aspose.Cells cho .NET với hướng dẫn dễ làm theo này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

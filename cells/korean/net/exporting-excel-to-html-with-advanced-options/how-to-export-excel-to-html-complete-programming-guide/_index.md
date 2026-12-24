@@ -56,10 +56,6 @@ title: Excel을 HTML로 내보내는 방법 – 완전 프로그래밍 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내는 방법 – 완전 프로그래밍 가이드
 
 Ever wondered **how to export Excel** files directly to a web‑ready format without losing layout quirks? You’re not alone—developers constantly need to share spreadsheets with users who may not have Excel installed. The good news is that with a few lines of code you can **convert spreadsheet to HTML**, keep frozen panes intact, and end up with a clean HTML file that browsers love.
@@ -271,8 +267,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel에서 HTML로 유사한 테두리 스타일을 내보내는 방법](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북 및 워크시트 속성을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

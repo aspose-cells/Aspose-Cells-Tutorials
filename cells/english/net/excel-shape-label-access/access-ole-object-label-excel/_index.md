@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-shape-label-access/access-ole-object-label-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access OLE Object Label in Excel
 
 ## Introduction
@@ -131,11 +125,3 @@ Yes! You can try it out [here](https://releases.aspose.com/).
 Absolutely! You can loop through `ws.OleObjects` to access all embedded OLE objects in a worksheet.
 ### How do I purchase a license for Aspose.Cells?  
 You can buy a license directly from [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

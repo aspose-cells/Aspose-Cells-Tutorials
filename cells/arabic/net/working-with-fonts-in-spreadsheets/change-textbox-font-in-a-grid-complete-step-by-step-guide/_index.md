@@ -53,10 +53,6 @@ title: تغيير خط مربع النص في شبكة – دليل خطوة‑�
 url: /ar/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير خط صندوق النص داخل شبكة – دليل خطوة‑بخطوة كامل
 
 هل احتجت يوماً إلى **تغيير خط صندوق النص** داخل شبكة بيانات لكنك لم تكن متأكدًا أي خاصية يجب تعديلها؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عند بناء جداول قابلة للتحرير أو لوحات تحكم. في هذا الدرس سنستعرض خطوة بخطوة كيفية تغيير خط صندوق النص، ضبط لونه برمجيًا، وحتى تعديل حجم الخط خلية‑بخلية.
@@ -290,8 +286,3 @@ textbox.font = original; // revert
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

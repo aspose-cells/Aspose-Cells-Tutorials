@@ -23,10 +23,6 @@ title: Tạo Sổ làm việc Excel từ JSON – Hướng dẫn từng bước
 url: /vi/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel từ JSON – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **tạo excel workbook** từ một payload JSON nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn khi họ cố gắng chuyển dữ liệu API thành một bảng tính gọn gàng. Tin tốt? Chỉ với vài dòng C# và Aspose.Cells, bạn có thể **export json to xlsx**, **generate excel from json**, và **populate excel from json** mà không cần dùng các bộ chuyển đổi bên thứ ba.
@@ -238,8 +234,3 @@ Bây giờ bạn đã biết **cách tạo excel workbook** từ một chuỗi J
 Bước tiếp theo? Hãy thử thay thế JSON tĩnh bằng một cuộc gọi API, thêm định dạng có điều kiện dựa trên điểm, hoặc tạo nhiều sheet cho các miền dữ liệu khác nhau. Mẫu tương tự cũng hoạt động cho CSV, XML, hoặc thậm chí các tập kết quả từ cơ sở dữ liệu — chỉ cần thay đổi chuỗi nguồn và điều chỉnh token SmartMarker.
 
 Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn gọn gàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

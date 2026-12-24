@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ التوقيعات الرقمية XAdES في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -192,11 +185,3 @@ workbook.Save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، يمكنك تطبيق التواقيع الرقمية XAdES بفعالية في تطبيقات .NET الخاصة بك باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

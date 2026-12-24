@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して ODS ファイルにグラフィック背景を設定する
 
 ## 導入
@@ -192,11 +185,3 @@ A5: 無料トライアルには評価用の透かしと使用制限が含まれ�
 - **サポートフォーラム:** [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells を使用して、視覚的に美しい ODS ファイルを作成してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

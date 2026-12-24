@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Güvenli Excel Çalışma Kitapları: Parola Koruması ve Şifreleme
 
 ## giriiş
@@ -157,11 +150,3 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel çalışma kitaplarınızı
    - Tüm yolların doğru şekilde belirtildiğinden ve çıktı dizininiz için yazma izinlerine sahip olduğunuzdan emin olun.
 5. **Aspose.Cells farklı Excel dosya sürümleriyle uyumlu mudur?**
    - Evet, Aspose.Cells, eski sürümler de dahil olmak üzere çok çeşitli Excel dosya biçimlerini destekler. `.xls` ve daha yenileri gibi `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

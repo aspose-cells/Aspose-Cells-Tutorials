@@ -23,10 +23,6 @@ title: كيفية تصدير Excel إلى DataTable في C# – دليل خطو�
 url: /ar/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel إلى DataTable في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تصدر بيانات Excel** إلى `DataTable` دون فقدان التنسيق؟ لست وحدك—المطورون يحتاجون باستمرار إلى استخراج جزء من جدول البيانات إلى الذاكرة للتقارير، والتحقق، أو عمليات الإدخال الجماعي. الخبر السار؟ ببضع أسطر من C# يمكنك تصدير نطاق محدد (مثلاً *A1:F11*), وإجبار كل خلية على أن تُعامل كسلسلة نصية، وحتى تطبيق تنسيق رقم مخصص.
@@ -269,8 +265,3 @@ Aspose.Cells لا يدعم النطاقات المتقطعة في استدعاء
 - **تنسيق الخلايا عند التصدير** – استكشف `ExportTableOptions` أكثر لتنسيقات التاريخ، إعدادات الثقافة المخصصة، وأكثر.
 
 هل لديك أسئلة أو حالة استخدام مختلفة؟ اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

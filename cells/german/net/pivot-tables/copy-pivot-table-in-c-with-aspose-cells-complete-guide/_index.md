@@ -52,10 +52,6 @@ title: Pivot‑Tabelle in C# mit Aspose.Cells kopieren – vollständige Anleitu
 url: /de/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot-Tabelle in C# mit Aspose.Cells kopieren – vollständige Anleitung
 
 Wenn Sie **copy pivot table** von einem Ort zum anderen in einer Excel-Arbeitsmappe mit C# kopieren müssen, zeigt Ihnen dieses Tutorial, wie es geht. Sie sehen eine prägnante, durchgängige Lösung, die die Arbeitsmappe lädt, die Pivot-Tabelle dupliziert und jedes Formatierungsdetail beibehält.
@@ -204,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Excel-Arbeitsbuch erstellen – Pivot‑Tabelle kopieren & duplizieren](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Pivot‑Tabelle in Excel mit Aspose.Cells für .NET erstellen](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Excel‑Pivot‑Tabellen‑Layouts effizient ändern mit Aspose.Cells für .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

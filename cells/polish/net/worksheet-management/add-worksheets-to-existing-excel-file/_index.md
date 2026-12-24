@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie arkuszy kalkulacyjnych do istniejącego pliku Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 Jeśli pracujesz nad wersją licencjonowaną, zastosuj swoją licencję, aby odblokować pełny potencjał biblioteki. W przypadku licencji tymczasowej sprawdź [ten link](https://purchase.aspose.com/temporary-license/).
 
-
 ## Importuj pakiety
 
 Zanim zagłębisz się w kod, upewnij się, że zaimportowałeś niezbędny pakiet Aspose.Cells i System.IO do obsługi plików.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Przedstawimy ten proces w przejrzysty sposób, aby pomóc Ci zrozumieć, jak wszystko się ze sobą łączy.
-
 
 ## Krok 1: Określ ścieżkę pliku
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 Ten katalog powinien wskazywać miejsce, w którym znajduje się Twój `book1.xls` plik jest zapisany. Jeśli nie jesteś pewien ścieżki, użyj ścieżki bezwzględnej (np. `C:\\Users\\YourName\\Documents\\`).
 
-
 ## Krok 2: Otwórz plik Excela jako FileStream
 
 Aby pracować z istniejącym plikiem Excel, otwórz go jako `FileStream`Dzięki temu Aspose.Cells może odczytywać i manipulować danymi pliku.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 Tutaj, `FileMode.Open` mówi programowi, aby otworzył plik, jeśli istnieje. Upewnij się, `book1.xls` jest poprawnie nazwany i umieszczony w katalogu, co pozwala uniknąć błędów.
-
 
 ## Krok 3: Utwórz obiekt skoroszytu
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 Teraz, `workbook` przechowuje plik Excel, gotowy do modyfikacji.
 
-
 ## Krok 4: Dodaj nowy arkusz do skoroszytu
 
 Po utworzeniu instancji skoroszytu następnym krokiem jest dodanie nowego arkusza. W tym przypadku Aspose.Cells zapewnia łatwe `Add()` metoda poradzenia sobie z tym.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 Ten `Add()` Metoda zwraca indeks nowo dodanego arkusza, dzięki któremu można uzyskać do niego dostęp i go modyfikować.
-
 
 ## Krok 5: Uzyskaj dostęp do nowo dodanego arkusza kalkulacyjnego według indeksu
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 Tutaj, `worksheet` reprezentuje nowy pusty arkusz w skoroszycie.
 
-
 ## Krok 6: Zmień nazwę nowego arkusza kalkulacyjnego
 
 Nadanie nazwy arkuszowi roboczemu może pomóc w organizacji, zwłaszcza podczas obsługi wielu arkuszy. Ustaw nazwę za pomocą `Name` nieruchomość.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 Możesz zmienić nazwę na taką, która będzie pasować do kontekstu Twojego projektu.
-
 
 ## Krok 7: Zapisz zmodyfikowany plik Excela
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 Zapisywanie jako `output.out.xls` zachowuje oryginalny plik nietknięty. Jeśli chcesz nadpisać istniejący plik, po prostu użyj tej samej nazwy pliku, co plik wejściowy.
 
-
 ## Krok 8: Zamknij FileStream
 
 Na koniec zamknij FileStream, aby zwolnić zasoby.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 Zamknięcie strumienia jest niezbędne, aby zapobiec wyciekom pamięci, zwłaszcza jeśli pracujesz z dużymi plikami lub wieloma strumieniami w jednym programie.
-
 
 ## Wniosek
 
@@ -165,11 +149,3 @@ Tak, możesz ustawić hasło za pomocą `workbook.Settings.Password = "yourPassw
 
 ### Czy Aspose.Cells obsługuje inne formaty plików, np. CSV lub PDF?
 Tak, Aspose.Cells obsługuje szeroką gamę formatów plików, w tym CSV, PDF, HTML i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φιλτράρισμα καθορισμένων ονομάτων κατά τη φόρτωση του βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ Console.WriteLine("FilterDefinedNamesWhileLoadingWorkbook executed successfully.
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και περισσότερα παραδείγματα στη σελίδα αναφοράς του Aspose.Cells. [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

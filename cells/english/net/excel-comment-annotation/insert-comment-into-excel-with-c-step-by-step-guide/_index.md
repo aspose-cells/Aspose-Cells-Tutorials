@@ -75,10 +75,6 @@ title: Insert comment into Excel with C# – step‑by‑step guide
 url: /net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert comment into Excel with C# – step‑by‑step guide
 
 If you need to **insert comment into Excel** from a C# application, this guide shows you a complete, ready‑to‑run solution. By using a reusable workbook template you can **populate Excel template** cells, add a comment with a smart marker, and finally **save Excel file C#**‑style without manual editing.
@@ -293,17 +289,10 @@ You now know how to **insert comment into Excel** by **populate excel template**
 
 Feel free to experiment with different comment texts, multiple placeholders, or even dynamic font styling inside the comment. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

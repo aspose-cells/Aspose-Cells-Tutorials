@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Excel Şekillerine Hakim Olmak: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -192,11 +185,3 @@ Aspose.Cells'in daha gelişmiş özelliklerini inceleyerek veya Excel'de farklı
 - **Ücretsiz Deneme**: Bugün ücretsiz deneme sürümünü denemeye başlayın.
 - **Geçici Lisans**: Özelliklere geçici tam erişim için başvurun.
 - **Destek Forumu**: Tartışmalara katılın ve yardım isteyin [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

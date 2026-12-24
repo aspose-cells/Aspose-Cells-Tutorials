@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : Création d'un classeur Excel avec des graphiques et des données
 
 ## Introduction
@@ -214,11 +207,3 @@ A5 : Utilisation `PlotArea.Area.FillFormat.ImageData` propriété, garantissant 
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Obtenez la dernière version](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

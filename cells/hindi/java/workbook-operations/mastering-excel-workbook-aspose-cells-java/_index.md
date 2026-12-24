@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में Excel वर्कबुक बनाना और स्टाइल करना
 
 ## परिचय
@@ -254,12 +247,3 @@ Java के लिए Aspose.Cells का उपयोग करते समय
 - प्राथमिक कीवर्ड: "Aspose.Cells Java"
 - द्वितीयक कीवर्ड 1: "Excel कार्यपुस्तिका निर्माण"
 - द्वितीयक कीवर्ड 2: "जावा के साथ एक्सेल सेल्स की स्टाइलिंग"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

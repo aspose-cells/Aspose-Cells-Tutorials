@@ -52,10 +52,6 @@ title: C#에서 Excel 워크북을 생성하고 파일로 저장하기
 url: /ko/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북 생성 및 파일 저장
 
 If you need to **create excel workbook** from scratch, this tutorial shows you how to do it in C# using Aspose.Cells. You’ll see a concise, end‑to‑end example that not only creates the workbook but also **save workbook to file** and demonstrates how to **create excel file programmatically**.
@@ -220,8 +216,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 생성 및 저장](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

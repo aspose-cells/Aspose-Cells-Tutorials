@@ -7,12 +7,6 @@ weight: 13
 url: /net/inserting-controls-in-charts/insert-checkbox-in-chart-sheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Checkbox in Chart Sheet
 
 ## Introduction
@@ -149,11 +143,3 @@ You can purchase Aspose.Cells from their [purchase link](https://purchase.aspose
 
 ### How can I get support if I run into issues?  
 Aspose provides a support forum where you can ask questions and find solutions. Check out their [support page](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

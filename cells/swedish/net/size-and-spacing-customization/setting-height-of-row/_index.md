@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in radhöjd i Excel med Aspose.Cells
 
 ## Introduktion
@@ -95,11 +89,3 @@ Aspose.Cells stöder många format som XLSX, XLS, CSV och mer.
 Absolut! Aspose.Cells är utformat för att hantera en mängd olika applikationer, inklusive serversidesbehandling.
 ### Var kan jag hitta mer dokumentation?
 Du kan läsa den detaljerade dokumentationen för Aspose.Cells [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

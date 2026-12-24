@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel'e Spinner Denetimi Ekleyin
 
 ## giriiş
@@ -157,12 +150,3 @@ C5: Şekil eklemeleri veya hücre bağlantılarıyla ilgili istisnaları yakalam
 - **Destek Forumu**: [Aspose.Cells Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitimi takip ederek, Aspose.Cells for .NET kullanarak dinamik ve etkileşimli Excel uygulamaları oluşturma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

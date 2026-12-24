@@ -54,10 +54,6 @@ title: Aspose.Cells के साथ Java में wrapcols का उपयो
 url: /hi/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use wrapcols in Java with Aspose.Cells
 
 यदि आपको **how to use wrapcols** की आवश्यकता है ताकि Excel वर्कबुक में डेटा को पुनः आकार दिया जा सके, तो यह ट्यूटोरियल पूरी प्रक्रिया दिखाता है। आप देखेंगे कि WRAPCOLS फ़ॉर्मूला एक वर्टिकल रेंज को कई कॉलम में कैसे बदलता है, जिससे सूची को साइड‑बाय‑साइड प्रस्तुत करना आसान हो जाता है।
@@ -207,17 +203,10 @@ WRAPCOLS फ़ॉर्मूला Excel 365 में पेश किए �
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [How to use wrapcols to convert a list into multiple columns in Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

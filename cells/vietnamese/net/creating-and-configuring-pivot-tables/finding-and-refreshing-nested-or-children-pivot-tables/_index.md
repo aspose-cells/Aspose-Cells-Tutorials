@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm và làm mới các bảng Pivot lồng nhau hoặc con trong .NET
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Chắc chắn rồi! Ngoài bảng trục, bạn có thể thao tác biểu đ�
 Kiến thức cơ bản về C# hoặc .NET sẽ có lợi cho việc sử dụng Aspose.Cells hiệu quả.
 ### Tôi có thể nhận trợ giúp như thế nào nếu gặp vấn đề?
 Bạn có thể kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ hoặc giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

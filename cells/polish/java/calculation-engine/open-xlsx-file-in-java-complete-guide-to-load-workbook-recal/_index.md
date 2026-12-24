@@ -47,10 +47,6 @@ title: Otwórz plik XLSX w Javie – Kompletny przewodnik po ładowaniu skoroszy
 url: /pl/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otwieranie pliku XLSX w Javie – Kompletny przewodnik po ładowaniu skoroszytu i przeliczaniu formuł
 
 Czy kiedykolwiek potrzebowałeś **otworzyć plik XLSX** w Javie, ale nie wiedziałeś, którą bibliotekę wybrać lub jak sprawić, by formuły aktualizowały się automatycznie? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy próbują *odczytać plik Excel w Javie* w celu raportowania lub migracji danych.
@@ -243,8 +239,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Mistrzowska manipulacja plikami Excel przy użyciu Aspose.Cells dla Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Mistrzowskie operacje na plikach Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [Mistrzowskie zarządzanie plikami Excel XLSB w Javie z Aspose.Cells: Ładowanie i modyfikacja połączeń DB](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

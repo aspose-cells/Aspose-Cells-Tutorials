@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การพิมพ์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -171,11 +164,3 @@ using Aspose.Cells;
 - **ซื้อ**:รับใบอนุญาตผ่าน [พอร์ทัลการซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:ทดสอบฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [หน้าดาวน์โหลด](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:สมัครได้ผ่านทาง [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

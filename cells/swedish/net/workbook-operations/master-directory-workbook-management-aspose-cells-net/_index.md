@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hantering av huvudkataloger och arbetsböcker i .NET med Aspose.Cells för Excel-automation
 
 ## Introduktion
@@ -196,11 +189,3 @@ Kolla in [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och utf
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Med den här guiden är du nu rustad för att skapa och hantera kataloger och anpassa Excel-arbetsböcker med hjälp av Aspose.Cells i .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

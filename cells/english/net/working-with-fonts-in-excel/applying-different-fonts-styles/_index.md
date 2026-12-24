@@ -7,12 +7,6 @@ weight: 13
 url: /net/working-with-fonts-in-excel/applying-different-fonts-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applying Different Fonts Styles in Excel
 
 ## Introduction
@@ -123,11 +117,3 @@ Aspose.Cells offers a free trial. For extended use, you'll need to purchase a li
 Aspose.Cells supports various formats, including XLSX, XLS, CSV, and more.
 ### Where can I find support for Aspose.Cells?  
 You can seek help on the [Aspose forum](https://forum.aspose.com/c/cells/9) for any queries related to the library.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание сценариев Excel с использованием Aspose.Cells для Java: подробное руководство
 
 ## Введение
@@ -183,11 +176,3 @@ Aspose.Cells для Java может значительно улучшить за
 - **Документация**: Изучите подробные руководства на [Документация Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Скачать**: Получите последнюю версию с сайта [Загрузки Aspose](https://releases.aspose.com/cells/java/)
 - **Покупка**: Купите лицензию напрямую на [Покупка Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

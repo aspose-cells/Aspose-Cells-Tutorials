@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-filsäkerhet: Ladda och validera lösenord med Aspose.Cells för .NET
 ## Introduktion
 dagens datadrivna miljö är det avgörande att skydda känslig information. Oavsett om du hanterar finansiella rapporter eller konfidentiella projektdokument är det av största vikt att skydda dina Excel-filer från obehörig åtkomst. Den här handledningen guidar dig genom hur du laddar krypterade Excel-arbetsböcker och validerar lösenord med Aspose.Cells för .NET för att stärka säkerheten sömlöst.
@@ -122,11 +115,3 @@ Redo att implementera? Testa dessa tekniker och höj säkerheten för din Excel-
 - **Gratis provperiod**: [Prova Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells Java: werkmappen laden en querytabelresultaten ophalen
 
 ## Invoering
@@ -186,12 +179,3 @@ Klaar om de volgende stap te zetten? Probeer deze oplossingen vandaag nog in uw 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Omarm de kracht van automatisering met Aspose.Cells Java en transformeer de manier waarop u met Excel-bestanden in uw applicaties werkt. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

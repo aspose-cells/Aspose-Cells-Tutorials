@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschieben Sie das Arbeitsblatt innerhalb der Arbeitsmappe mit Aspose.Cells
 
 ## Einführung
@@ -91,11 +85,3 @@ Ja, Sie können ein Arbeitsblatt an eine beliebige Position in der Arbeitsmappe 
 Aspose.Cells unterstützt verschiedene Excel-Formate, darunter XLS, XLSX, CSV und viele mehr.
 ### Gibt es eine kostenlose Version von Aspose.Cells?  
 Ja, Aspose.Cells bietet eine kostenlose Testversion an, die Sie vor dem Kauf testen können. Überprüfen Sie die [Link zur kostenlosen Testversion](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

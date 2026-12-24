@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zaimplementować sumy częściowe i sumy końcowe w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -203,11 +196,3 @@ Aby poznać dokładniej funkcje Aspose.Cells, zapoznaj się z [Dokumentacja Aspo
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9) 
 
 Wykorzystaj potencjał pakietu Aspose.Cells for Java i przenieś automatyzację zadań w programie Excel na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

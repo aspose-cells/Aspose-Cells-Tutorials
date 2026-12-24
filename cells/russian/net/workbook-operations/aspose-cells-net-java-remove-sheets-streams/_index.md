@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: управление и потоковая передача файлов Excel на Java
 
 В современном мире, управляемом данными, эффективное управление и манипуляция файлами Excel является важнейшим навыком для разработчиков. Это руководство проведет вас через использование Aspose.Cells .NET для управления листами Excel с помощью Java, уделяя особое внимание удалению листов по индексу и эффективной обработке потоков файлов.
@@ -168,11 +161,3 @@ fstream.close();
 - **Покупка и бесплатная пробная версия**: Изучите варианты лицензирования и начните с бесплатной пробной версии на [Покупка Aspose](https://purchase.aspose.com/buy)
 
 Выведите управление файлами Excel на новый уровень, используя Aspose.Cells for .NET в своих приложениях Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

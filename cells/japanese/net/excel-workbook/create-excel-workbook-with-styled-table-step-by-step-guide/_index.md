@@ -20,10 +20,6 @@ title: スタイル付きテーブルでExcelブックを作成する – ステ
 url: /ja/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成 – 完全プログラミングチュートリアル
 
 Ever needed to **create excel workbook** that looks polished straight out of code? Maybe you’re pulling data from a database, and you want the dates to show up in proper format without fiddling in Excel later. That’s a common pain point—especially when the output lands in a client’s inbox and they expect everything to be ready to use.
@@ -302,8 +298,3 @@ You now have a complete, end‑to‑end recipe to **create excel workbook**, **i
 Ready for the next challenge? Try adding conditional formatting, inserting charts, or converting the
 
 次のチャレンジに備えましたか？条件付き書式の追加、チャートの挿入、または変換を試してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

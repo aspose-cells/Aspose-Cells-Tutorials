@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat oválné tvary do pracovních listů aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -236,12 +229,3 @@ V tomto tutoriálu jsme prozkoumali, jak přidávat a konfigurovat oválné tvar
 ## Zdroje
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Stáhnout Aspose.Cells pro .NET](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

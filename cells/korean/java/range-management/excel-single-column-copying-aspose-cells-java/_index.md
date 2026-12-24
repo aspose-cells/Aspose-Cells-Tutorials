@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 단일 열을 효율적으로 복사하기
 
 ## 소개
@@ -144,12 +137,3 @@ workbook.save(outDir + "CSingleColumn_out.xlsx");
 - 임시 면허: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells Java를 사용하여 프로그래밍 방식의 Excel 자동화 세계에 뛰어들어 그 어느 때보다 데이터 처리 작업을 간소화해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

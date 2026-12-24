@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi tệp Excel sang DOCX bằng Aspose.Cells cho .NET
 
 Bạn có thấy mệt mỏi khi phải chuyển đổi thủ công các bảng tính Excel của mình thành các tài liệu Word không? Việc chuyển đổi các tệp Excel sang Word có thể tốn thời gian và dễ xảy ra lỗi, đặc biệt là với các tập dữ liệu lớn hoặc định dạng phức tạp. Hướng dẫn này sẽ chỉ cho bạn cách tự động hóa quy trình này bằng Aspose.Cells cho .NET trong C#. Bằng cách tận dụng các tính năng mạnh mẽ của Aspose.Cells, bạn có thể dễ dàng chuyển đổi hiệu quả các bảng tính của mình thành các tài liệu Word có thể chỉnh sửa.
@@ -149,11 +142,3 @@ A5: Hoàn toàn được! Tự động hóa quy trình chuyển đổi bằng c�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng khả năng của Aspose.Cells trong ứng dụng của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 使用 Python 创建 Excel 工作簿 – 完整的逐步指南
 url: /zh/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 Python – 完整分步指南
 
 需要 **create Excel workbook python** 风格的示例吗？在本教程中，我们将从零开始构建工作簿，**向单元格添加公式**，**使用逗号连接范围**，**计算工作簿公式**，最后 **读取单元格值 python**。  
@@ -247,8 +243,3 @@ python excel_textjoin.py
 - [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

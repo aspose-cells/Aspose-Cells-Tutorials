@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java：创建和保存 Excel 工作簿 - 分步指南
 
 ## 介绍
@@ -202,11 +195,3 @@ workbook.save(outDir + "/SettingPageSetupProperties_out.xls");
 
 2. **我可以将 Aspose.Cells 与 Maven/Gradle 之外的其他构建工具一起使用吗？**
    - 是的，您可以手动下载并将 JAR 文件添加到项目的类路径中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

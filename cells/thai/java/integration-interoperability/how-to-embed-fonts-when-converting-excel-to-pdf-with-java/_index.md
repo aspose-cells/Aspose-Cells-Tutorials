@@ -30,10 +30,6 @@ title: วิธีฝังฟอนต์เมื่อแปลง Excel เ
 url: /th/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF ด้วย Java
 
 เคยสงสัย **วิธีฝังฟอนต์** เพื่อให้ PDF ของคุณดูเหมือนกับแผ่น Excel ดั้งเดิมบนคอมพิวเตอร์ใดก็ได้หรือไม่? คุณไม่ได้เป็นคนเดียว—หลายคนเจอปัญหาที่ PDF ที่สร้างขึ้นกลับไปใช้ฟอนต์เริ่มต้น ทำให้เลย์เอาต์เสียหาย ข่าวดีคือด้วยไม่กี่บรรทัดของโค้ด Aspose.Cells Java คุณสามารถ **แปลง Excel เป็น PDF** และคงฟอนต์ทั้งหมดไว้ได้อย่างสมบูรณ์
@@ -221,17 +217,10 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 
 ![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "แผนผังการฝังฟอนต์ในกระบวนการแปลง Excel เป็น PDF ด้วย Java")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

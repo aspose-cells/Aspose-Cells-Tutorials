@@ -36,10 +36,6 @@ title: Как создать условное форматирование в Ex
 url: /ru/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать условное форматирование в Excel с помощью Python
 
 Если вам нужно **создать условное форматирование** в файле Excel, работая в Python, это руководство покажет, как это сделать. Вы научитесь **создавать excel workbook python**‑стиль, определять диапазон форматирования и выделять даты, не покидая IDE.
@@ -203,14 +199,8 @@ print(f"Workbook saved to {output_path}")
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и изучить альтернативные подходы реализации в ваших проектах.
 
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

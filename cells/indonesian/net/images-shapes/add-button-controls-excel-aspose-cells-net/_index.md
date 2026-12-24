@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Kontrol Tombol di Excel Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengotomatiskan tugas dalam lembar kerja Excel dapat meningkatkan produktivitas secara signifikan. Tutorial ini akan memandu Anda dalam mengintegrasikan kontrol tombol dinamis ke dalam lembar kerja Excel Anda menggunakan Aspose.Cells for .NET dengan C#. Dengan mengikuti langkah-langkah ini, Anda akan dapat menyederhanakan alur kerja secara langsung dalam file Excel Anda.
@@ -165,11 +158,3 @@ Siap untuk mencobanya? Terapkan teknik-teknik ini dalam proyek Anda dan rasakan 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

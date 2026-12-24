@@ -36,10 +36,6 @@ title: วิธีบันทึกเวิร์กบุ๊กเป็น 
 url: /th/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเวิร์กบุ๊กเป็น CSV และส่งออก Excel เป็น TXT พร้อมรูปแบบกำหนดเองใน C#
 
 หากคุณต้องการ **บันทึกเวิร์กบุ๊กเป็น CSV** พร้อมกับส่งออกแผ่นงานเป็นข้อความธรรมดาและกำหนดรูปแบบตัวเลขแบบกำหนดเอง คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมรันได้ทันที คุณจะได้เห็นวิธีรักษาความแม่นยำของตัวเลข, แปลงค่าทุกเซลล์เป็นตัวพิมพ์ใหญ่, และจัดการกับวันที่แบบยุคญี่ปุ่น—ทั้งหมดด้วย Aspose.Cells for .NET
@@ -251,17 +247,10 @@ Japanese era date formatted: 4/1/2021
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

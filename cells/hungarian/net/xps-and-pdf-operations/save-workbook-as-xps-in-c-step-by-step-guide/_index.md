@@ -47,10 +47,6 @@ title: Munkafüzet mentése XPS formátumba C#‑ban – Lépésről‑lépésre
 url: /hu/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése XPS formátumban C#‑ban – Teljes programozási útmutató
 
 Próbált már **munkafüzetet XPS‑ként menteni**, és elakadt, mert a dokumentáció homályos volt? Nem Ön az egyetlen. Akár egy nyomtatható XPS verzióra van szüksége egy pénzügyi jelentéshez, akár csak a vektor‑alapú formátumokkal kísérletezik, egy Excel munkafüzet XPS dokumentummá alakítása meglepően egyszerű – ha ismeri a megfelelő API hívásokat.
@@ -258,8 +254,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

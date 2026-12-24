@@ -25,10 +25,6 @@ title: Exportera arbetsbok till PDF – Komplett C#‑guide
 url: /sv/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera arbetsbok till PDF – Komplett C#-guide
 
 Att exportera en arbetsbok till PDF är ett vanligt krav när du behöver dela rapporter med intressenter som kanske inte har Excel installerat. I den här handledningen visar vi också hur du **exporterar diagram till PowerPoint**, kopierar ett **pivot‑tabellblad**, och bäddar in teckensnitt så att PDF-filen ser exakt ut som din skärm‑design.  
@@ -223,8 +219,3 @@ Kopieringsoperationen inkluderar cachen, inte den externa anslutningen. Pivot‑
 
 - **Dynamiska datakällor** – Lär dig hur du matar JSON eller en DataTable i Smart Markers för realtidsrapportering.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

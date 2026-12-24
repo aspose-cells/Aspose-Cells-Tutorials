@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le fichier au format HTML
 
 ## Introduction
@@ -85,11 +79,3 @@ Avec Aspose.Cells, vous pouvez enregistrer des fichiers dans différents formats
 Absolument ! Vous trouverez de l'aide dans le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Comment obtenir un permis temporaire ?
 Vous pouvez demander une licence temporaire via ce lien : [Permis temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

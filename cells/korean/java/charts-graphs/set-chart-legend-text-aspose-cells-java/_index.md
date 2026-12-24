@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java에서 차트 범례 텍스트를 설정하는 방법
 ## 차트 및 그래프
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **구입**: 프로덕션 사용을 위한 라이센스를 구매하세요 [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 체험판이나 임시 라이선스로 기능을 평가해 보세요.
 - **지원하다**도움이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij obiekt OLE z programu Excel
 
 ## Wstęp
@@ -120,11 +114,3 @@ Tak, Aspose.Cells może zarządzać różnymi obiektami OLE, w tym dokumentami W
 Możesz zainstalować Aspose.Cells, pobierając go ze strony [strona wydania](https://releases.aspose.com/cells/net/).
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Wsparcie dla Aspose.Cells można uzyskać na ich stronie [forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

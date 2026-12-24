@@ -45,10 +45,6 @@ title: Establecer el nombre de la tabla en Excel con Java – Guía completa
 url: /es/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el nombre de tabla en Excel con Java – Guía completa
 
 ¿Quieres **set table name** en un libro de Excel con Java? Estás en el lugar correcto. Ya sea que estés construyendo un motor de informes o simplemente necesites una hoja de cálculo ordenada, saber *how to create table* estructuras y *add named range* referencias hace que tu código sea mucho más mantenible.
@@ -195,8 +191,3 @@ Si intentaras añadir otro named range llamado “Sales”, la consola habría i
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

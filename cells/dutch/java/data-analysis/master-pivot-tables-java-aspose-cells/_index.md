@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -247,11 +240,3 @@ Je beheerst nu de basisprincipes van het opzetten en bewerken van draaitabellen 
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze uitgebreide handleiding te volgen, bent u goed op weg om de krachtige functies van Aspose.Cells voor Java te benutten in uw datagestuurde projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

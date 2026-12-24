@@ -31,10 +31,6 @@ title: 'Excel REDUCE-functie voorbeeld: Factorial berekenen met Python'
 url: /nl/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE-functie voorbeeld: Faculteit berekenen met Python
 
 Heb je je ooit afgevraagd hoe je een helder **Excel REDUCE function example** kunt krijgen zonder te worstelen met VBA‑macro's? Je bent niet de enige. In deze gids lopen we stap voor stap door het gebruik van de REDUCE‑functie samen met de SEQUENCE‑functie om een faculteit te berekenen—alles vanuit een Python‑script dat communiceert met een Excel‑werkmap.
@@ -157,8 +153,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

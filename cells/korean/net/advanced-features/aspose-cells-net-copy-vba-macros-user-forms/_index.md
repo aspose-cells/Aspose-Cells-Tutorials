@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 VBA 매크로 및 사용자 양식을 복사하는 방법
 
 오늘날 데이터 중심 환경에서 VBA 매크로를 사용하여 Excel 작업을 자동화하면 생산성을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Cells .NET을 사용하여 Excel 파일 간에 VBA 매크로와 사용자 양식을 손쉽게 복사하는 방법을 안내합니다.
@@ -201,11 +194,3 @@ Excel 프로젝트를 한 단계 더 발전시킬 준비가 되셨나요? 지금
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

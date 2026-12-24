@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ डायनामिक एक्सेल रिपोर्ट बनाना और PDF बुकमार्क कॉन्फ़िगर करना
 
 ## परिचय
@@ -197,11 +190,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [लाइसेंस खरीदें](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

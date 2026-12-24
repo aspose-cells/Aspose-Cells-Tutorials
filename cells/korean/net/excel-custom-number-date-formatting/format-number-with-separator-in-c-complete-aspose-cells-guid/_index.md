@@ -22,10 +22,6 @@ title: C#에서 구분자를 사용한 숫자 서식 지정 – 완전한 Aspose
 url: /ko/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 구분 기호를 사용한 숫자 서식 지정 – 완전한 Aspose.Cells 가이드
 
 스프레드시트에서 **구분 기호가 있는 숫자 서식**을 적용해야 했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 데이터를 내보낼 때 천 단위 구분 기호, 소수점 자리수, 사용자 정의 패턴을 끊임없이 다루고 있습니다.  
@@ -242,8 +238,3 @@ A: 물론 가능합니다. 각 셀에 서식을 지정한 뒤 `Workbook.Save("ou
 * Aspose.Words와 연계해 포맷된 문자열을 PDF 보고서에 삽입.
 
 시도해 보시고 팀 내 스프레드시트 서식 담당자로 빠르게 자리매김하세요. Happy coding!   (Image: ![Aspose.Cells에서 구분 기호가 포함된 형식화된 숫자 스크린샷](image-placeholder.png){alt="Aspose.Cells 출력에 표시된 구분 기호가 포함된 형식화된 숫자"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

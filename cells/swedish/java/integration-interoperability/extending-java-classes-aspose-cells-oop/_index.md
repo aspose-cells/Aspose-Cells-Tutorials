@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Java-klassutvidgningen med Aspose.Cells
 ## Introduktion
 När man hanterar komplex data är det avgörande att organisera strukturer effektivt. Den här handledningen demonstrerar hur man utökar klasser med hjälp av objektorienterad programmering (OOP) i Java, med fokus på `Person` klass inom applikationer som använder **Aspose.Cells för Java**Genom att kombinera OOP-principer med Aspose.Cells kan du hantera och manipulera data effektivt.
@@ -143,11 +136,3 @@ A5: Du kan börja med en gratis provperiod men måste skaffa en korrekt licens f
 - **Gratis provperiod**: [Kom igång med gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

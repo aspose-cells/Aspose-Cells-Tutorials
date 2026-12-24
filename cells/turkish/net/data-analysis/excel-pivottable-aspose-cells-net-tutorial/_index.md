@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells ile Excel PivotTable'larda Ustalaşma: Yükleme, Sıralama ve Kaydetme
 
 ## giriiş
@@ -186,11 +179,3 @@ PivotTable'ları verimli bir şekilde yönetmek için Aspose.Cells for .NET'i na
 - Ücretsiz Deneme: [Aspose.Cells'i deneyin](https://releases.aspose.com/cells/net/)
 - Geçici Lisans: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - Destek: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

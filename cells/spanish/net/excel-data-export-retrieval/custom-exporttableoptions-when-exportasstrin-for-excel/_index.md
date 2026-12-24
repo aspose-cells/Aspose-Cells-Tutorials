@@ -38,10 +38,6 @@ title: Opciones personalizadas de ExportTable al ExportarComoCadena para Excel
 url: /es/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de ExportTable personalizadas cuando ExportAsStrin – exportar Excel como cadena en C#
 
 Si necesitas **Custom ExportTableOptions when ExportAsStrin** para obtener el valor de cada celda como una cadena simple, esta guía te muestra exactamente cómo hacerlo. Ya sea que estés construyendo una canalización de importación de datos o necesites una exportación lista para CSV, verás por qué configurar las opciones de esta manera evita sorpresas de conversión de tipos.
@@ -140,8 +136,6 @@ Cada celda muestra `String` como su tipo, confirmando que **Custom ExportTableOp
 
 Si tu objetivo final es un archivo de texto plano, puedes serializar fácilmente el `DataTable` a CSV:
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -149,8 +143,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

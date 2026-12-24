@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahieren von Excel-Designs in Java mit Aspose.Cells
 
 ## Einführung
@@ -200,11 +193,3 @@ Extrahierte Designs können als Vorlagen zum Gestalten von Berichten, Dashboards
 - **Kostenlose Testversion**: [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

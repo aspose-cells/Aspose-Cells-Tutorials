@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar hojas de trabajo por nombre usando Aspose.Cells
 
 ## Introducción
@@ -85,11 +79,3 @@ Una vez eliminada y guardada una hoja de cálculo, no se puede recuperar del mis
 ### ¿Cómo obtengo una licencia temporal para Aspose.Cells?
 Puede obtener una licencia temporal en la [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/).
 Con Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

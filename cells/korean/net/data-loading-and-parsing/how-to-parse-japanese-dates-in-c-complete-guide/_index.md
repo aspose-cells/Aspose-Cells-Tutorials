@@ -24,10 +24,6 @@ title: C#에서 일본 날짜를 파싱하는 방법 – 완전 가이드
 url: /ko/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 일본 날짜 파싱하기 – 완전 가이드
 
 .NET 애플리케이션 안에서 **일본 날짜를 파싱하는 방법**을 궁금해 본 적 있나요? 일본 클라이언트로부터 “令和3年5月12日” 같은 날짜 문자열을 받아 `DateTime`으로 변환해야 하는 금융 시스템을 개발하고 있다면, 여러분만 그런 것이 아닙니다—지역화 문제는 언제나 발생합니다.  
@@ -308,8 +304,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

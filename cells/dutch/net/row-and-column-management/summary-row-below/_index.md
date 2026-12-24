@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een samenvattingsrij hieronder met Aspose.Cells voor .NET
 
 ## Invoering
@@ -80,12 +74,3 @@ Absoluut! Je kunt zoveel rijen groeperen als je nodig hebt. Pas gewoon de parame
 Het ondersteunt verschillende formaten, waaronder XLSX, XLS, CSV en meer.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?  
 U kunt de [documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en API-referenties.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

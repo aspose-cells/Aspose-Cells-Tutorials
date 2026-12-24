@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: 結合セルにカスタム オブジェクトをインポートする
 
 ## 導入
@@ -187,11 +180,3 @@ workbook.Save("outputDirectory/sampleMergedTemplate_out.xlsx", SaveFormat.Xlsx);
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 楽しいコーディングを行い、.NET アプリケーションで Aspose.Cells の可能性を最大限に活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : Mise à jour des cellules de texte enrichi et des paramètres de police
 
 ## Introduction
@@ -201,12 +194,3 @@ A5 : Intégrez-le à des applications Web basées sur Java ou à des scripts de
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Essayez d’implémenter cette solution dans votre prochain projet Java et découvrez la puissance d’Aspose.Cells de première main !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

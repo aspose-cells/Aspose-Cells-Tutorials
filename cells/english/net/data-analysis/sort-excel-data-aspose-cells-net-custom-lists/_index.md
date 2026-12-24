@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Title: Master Sorting Excel Data with Custom Lists Using Aspose.Cells .NET
 
 ## Introduction
@@ -200,11 +193,3 @@ Explore further features of Aspose.Cells to enhance your data processing capabil
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Start implementing these solutions today and streamline your Excel data management tasks with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

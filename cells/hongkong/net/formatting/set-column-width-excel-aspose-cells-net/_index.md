@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中設定列寬
 
 ## 介紹
@@ -160,12 +153,3 @@ Aspose.Cells 提供多種場景的多功能性：
 - [社區支持](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份全面的指南，您現在可以充分利用 Aspose.Cells for .NET 的潛力來有效地管理 Excel 文件。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Руководство по созданию и сохранению рабочих книг Excel с использованием Aspose.Cells в Java
 ## Введение
 Программное управление файлами Excel может быть сложной задачей, особенно при работе со сложными манипуляциями данными. Библиотека Aspose.Cells значительно упрощает эти операции для разработчиков Java. Независимо от того, автоматизируете ли вы отчеты или обрабатываете большие наборы данных, освоение Aspose.Cells повысит вашу производительность.
@@ -134,11 +127,3 @@ Aspose.Cells для Java универсален и может применять
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

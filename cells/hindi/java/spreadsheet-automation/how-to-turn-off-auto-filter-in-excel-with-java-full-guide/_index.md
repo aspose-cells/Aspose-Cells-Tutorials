@@ -57,10 +57,6 @@ title: जावा के साथ एक्सेल में ऑटो फ�
 url: /hi/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Auto Filter को Java के साथ कैसे बंद करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to turn off auto filter** को Excel वर्कबुक में बिना फ़ाइल को मैन्युअली खोले? आप अकेले नहीं हैं। कई ऑटोमेशन पाइपलाइनों में हमें *remove auto filter excel* पंक्तियों को हटाना पड़ता है, ड्रॉपडाउन एरो को साफ़ करना पड़ता है, या बस रिपोर्ट की एक साफ़ कॉपी भेजनी होती है। अच्छी खबर? कुछ ही Java लाइनों के साथ आप किसी भी टेबल पर फ़िल्टर को निष्क्रिय कर सकते हैं, और परिणाम एक व्यवस्थित स्प्रेडशीट होता है जो वितरण के लिए तैयार है।
@@ -242,8 +238,3 @@ A: हाँ। Aspose.Cells एक शुद्ध Java लाइब्रे�
 - [Java के लिए Aspose.Cells का उपयोग करके Excel में खाली कोशिकाओं को फ़िल्टर कैसे करें: एक पूर्ण गाइड](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Java में Aspose.Cells का उपयोग करके Excel वर्कबुक लोड करते समय डेटा को प्रभावी ढंग से फ़िल्टर कैसे करें](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Excel में ऑटो फ़िल्टर रीफ़्रेश करने के बाद छिपी हुई पंक्तियों के इंडेक्स प्राप्त करें](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

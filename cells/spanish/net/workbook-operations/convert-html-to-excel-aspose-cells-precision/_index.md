@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir HTML a Excel con Aspose.Cells .NET: una guía completa
 
 ## Introducción
@@ -200,12 +193,3 @@ En este tutorial, aprendió a convertir contenido HTML en un libro de Excel usan
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, ya estás preparado para realizar conversiones de HTML a Excel con precisión y facilidad usando Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta dolda radindex efter att ha uppdaterat autofiltret i Excel
 
 ## Introduktion
@@ -138,11 +132,3 @@ Du kan söka stöd från Aspose-communityn via [Aspose-forumet](https://forum.as
 
 ### Var kan jag hitta dokumentationen för Aspose.Cells?
 Den fullständiga dokumentationen finns tillgänglig [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

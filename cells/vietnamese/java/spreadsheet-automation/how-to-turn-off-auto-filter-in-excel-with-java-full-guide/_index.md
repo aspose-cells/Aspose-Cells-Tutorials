@@ -57,10 +57,6 @@ title: Cách tắt Bộ lọc tự động trong Excel bằng Java – Hướng 
 url: /vi/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tắt Bộ Lọc Tự Động trong Excel bằng Java – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tắt bộ lọc tự động** trong một sổ làm việc Excel mà không cần mở file thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình tự động, chúng ta cần *gỡ bỏ bộ lọc tự động excel* các hàng, làm sạch các mũi tên dropdown, hoặc chỉ đơn giản là cung cấp một bản sao sạch của báo cáo. Tin tốt? Chỉ với vài dòng Java, bạn có thể vô hiệu hoá bộ lọc trên bất kỳ bảng nào, và kết quả là một bảng tính gọn gàng, sẵn sàng để phân phối.
@@ -246,8 +242,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Cách Lọc Các Ô Trống trong Excel Sử Dụng Aspose.Cells for Java&#58; Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Cách Lọc Dữ Liệu Hiệu Quả Khi Tải Workbook Excel Bằng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Lấy Chỉ Số Hàng Ẩn Sau Khi Làm Mới Bộ Lọc Tự Động trong Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

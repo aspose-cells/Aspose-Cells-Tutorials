@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين ذاكرة المصنف الرئيسي باستخدام Aspose.Cells لـ Java
 
 تُعدّ الإدارة الفعّالة لمجموعات البيانات الضخمة في جداول البيانات تحديًا شائعًا يواجهه المطورون. مع Aspose.Cells لجافا، يمكنك ضبط استخدام ذاكرة مصنفك بدقة للتعامل مع عمليات البيانات المكثفة بسلاسة. يرشدك هذا البرنامج التعليمي خلال إنشاء مصنفات وتكوينها باستخدام واجهة برمجة تطبيقات Aspose.Cells Java، مع التركيز على تحسين إعدادات الذاكرة.
@@ -137,11 +130,3 @@ Workbook wb = new Workbook();
 - **نسخة تجريبية مجانية:** تجربة الميزات باستخدام نسخة تجريبية مجانية من [إصدارات Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** احصل على وصول مؤقت إلى الميزات الكاملة في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** التواصل مع المجتمع للحصول على المساعدة [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

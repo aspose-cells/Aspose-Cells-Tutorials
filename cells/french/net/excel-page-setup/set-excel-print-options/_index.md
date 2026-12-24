@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les options d'impression Excel
 
 ## Introduction
@@ -164,11 +158,3 @@ Visitez le forum Aspose pour obtenir de l'aide [ici](https://forum.aspose.com/c/
 
 ### Aspose.Cells est-il adapté aux fichiers Excel volumineux ?  
 Absolument ! Aspose.Cells est conçu pour gérer efficacement les fichiers Excel volumineux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man använder 3D-formformatering i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -170,12 +163,3 @@ Som nästa steg, överväg att utforska ytterligare funktioner som erbjuds av As
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9) 
 
 Utnyttja kraften i Aspose.Cells Java för att förvandla din Excel-datapresentation idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

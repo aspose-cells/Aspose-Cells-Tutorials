@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص الحجم والتباعد
 
 ## مقدمة
@@ -62,11 +56,3 @@
 تعرّف على كيفية ضبط عرض عمود في ملف Excel باستخدام مكتبة Aspose.Cells لـ .NET. اتبع دليلنا خطوة بخطوة لدمج هذه الوظيفة بسهولة في تطبيقاتك.
 ### [تعيين عرض جميع الأعمدة باستخدام Aspose.Cells لـ .NET](./setting-width-of-all-columns/)
 تعرف على كيفية تعيين عرض جميع الأعمدة في ورقة Excel باستخدام Aspose.Cells for .NET من خلال البرنامج التعليمي الخاص بنا خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

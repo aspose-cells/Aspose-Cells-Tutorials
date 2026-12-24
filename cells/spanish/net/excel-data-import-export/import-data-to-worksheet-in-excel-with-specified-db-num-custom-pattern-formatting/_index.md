@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importar datos a Excel con formato de patrón numérico de base de datos personalizado
 
 ## Introducción
@@ -170,11 +164,3 @@ Aspose.Cells admite una variedad de formatos, incluidos XLSX, XLS, CSV, PDF y mu
 
 ### ¿Dónde puedo encontrar más apoyo?  
 Si necesita ayuda, visite su [foro de soporte](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y de los expertos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

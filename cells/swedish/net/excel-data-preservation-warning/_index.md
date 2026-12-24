@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databevaring och varning i Excel
 
 ## Introduktion
@@ -40,11 +34,3 @@ Den här handledningen guidar dig genom processen att ange sorteringsvarningar m
 Lär dig hur du bevarar prefix för enkla citattecken i Excel-celler med hjälp av Aspose.Cells för .NET med den här enkla steg-för-steg-handledningen.
 ### [Ange sorteringsvarning vid sortering av data i Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Sortera Excel-data enkelt med Aspose.Cells för .NET. Lär dig steg-för-steg-strategier för att hantera Excel-data effektivt i den här omfattande handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

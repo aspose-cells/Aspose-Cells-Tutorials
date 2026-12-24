@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में एकाधिक पंक्तियाँ सम्मिलित करें
 
 ## परिचय
@@ -86,11 +80,3 @@ Aspose.Cells एक वाणिज्यिक उत्पाद है, ल�
 आप यहां से लाइसेंस खरीद सकते हैं [खरीदें पेज](https://purchase.aspose.com/buy) या अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मुझे अधिक जानकारी और सहायता कहां मिल सकती है?
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/) और सहायता फ़ोरम में प्रश्न पूछें [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε το FormulaText στο Aspose.Cells για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -186,11 +179,3 @@ public class InitializeAspose {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας το Aspose.Cells με Java, μπορείτε να διαχειρίζεστε και να χειρίζεστε αποτελεσματικά αρχεία Excel στις εφαρμογές σας. Εξερευνήστε περαιτέρω λειτουργίες για να μεγιστοποιήσετε τις δυνατότητές του στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

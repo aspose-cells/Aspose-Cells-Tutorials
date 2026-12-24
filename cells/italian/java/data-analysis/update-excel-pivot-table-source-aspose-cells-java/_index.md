@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -201,11 +194,3 @@ In questa guida hai imparato come modificare i dati di origine di una tabella pi
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con queste risorse e questa guida completa, ora sei pronto a gestire efficacemente le modifiche ai dati sorgente delle tabelle pivot utilizzando Aspose.Cells in Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

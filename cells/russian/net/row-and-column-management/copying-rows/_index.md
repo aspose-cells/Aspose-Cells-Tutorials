@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование строк с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -81,11 +75,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 Да, Aspose.Cells поддерживает .NET Framework, .NET Core и .NET Standard, обеспечивая гибкость в различных средах .NET.
 ### Нужна ли мне лицензия для использования Aspose.Cells для .NET?  
 Хотя доступна бесплатная пробная версия, [временная или полная лицензия](https://purchase.aspose.com/buy) рекомендуется для полной функциональности и устранения любых ограничений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

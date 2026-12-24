@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamic Excel List Data Validation with Aspose.Cells .NET
 
 ## Introduction
@@ -207,12 +200,3 @@ For further assistance, join the [Aspose Community Forum](https://forum.aspose.c
 - **Purchase**: [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

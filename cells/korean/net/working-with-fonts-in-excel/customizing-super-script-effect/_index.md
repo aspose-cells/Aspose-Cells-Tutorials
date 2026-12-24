@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 텍스트에 상위 스크립트 효과 사용자 지정
 
 ## 소개
@@ -112,12 +106,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 도움이 필요하면 커뮤니티 포럼에 참여하세요. [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells는 어디서 다운로드할 수 있나요?
 홈페이지에서 쉽게 다운로드 가능합니다 [여기](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

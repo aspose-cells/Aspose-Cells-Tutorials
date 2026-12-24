@@ -46,10 +46,6 @@ title: Új munkalap létrehozása C#-ban – Teljes útmutató a dinamikus tömb
 url: /hu/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkalap létrehozása C#‑ban – Teljes útmutató a dinamikus tömbképletekhez
 
 Gondolkodtál már azon, hogyan **hozz létre új munkalapot** C#‑ban anélkül, hogy manuálisan megnyitnád az Excelt? Nem vagy egyedül. Sok fejlesztőnek kell jelentéseket generálnia, adatokat helyben rendeznie, és az eredményt .xlsx fájlként elküldeni – mindezt kódból.  
@@ -268,8 +264,3 @@ Boldog kódolást, és legyenek a táblázataid mindig rendezettek!
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hogyan hozzunk létre és formázzunk Excel táblákat az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

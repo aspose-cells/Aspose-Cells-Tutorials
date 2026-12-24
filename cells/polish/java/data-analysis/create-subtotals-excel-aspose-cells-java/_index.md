@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie sum częściowych w programie Excel przy użyciu Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 Tworzenie sum częściowych w skoroszycie programu Excel jest kluczowym zadaniem dla efektywnego podsumowywania dużych zestawów danych. Dzięki potężnej bibliotece Aspose.Cells dla języka Java możesz programowo zautomatyzować ten proces. Ten samouczek przeprowadzi Cię przez proces używania Aspose.Cells do tworzenia sum częściowych w aplikacjach Java.
@@ -154,11 +147,3 @@ O: Tak, obsługuje szeroką gamę formatów Excel, w tym XLS i XLSX.
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz dobrze wyposażony, aby włączyć funkcjonalności subtotal do swoich aplikacji Java przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

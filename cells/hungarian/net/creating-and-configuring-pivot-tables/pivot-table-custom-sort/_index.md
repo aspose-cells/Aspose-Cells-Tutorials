@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla egyéni rendezés programozottan .NET-ben
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Igen! Ingyenesen kipróbálhatod, ha ellátogatsz a következő oldalra: [Ingyen
 Természetesen! Több mezőt is hozzáadhatsz és rendezhetsz az igényeid szerint.
 ### Hol találok támogatást az Aspose.Cells-hez?
 A közösség elég aktív, és kérdéseket is feltehetsz a fórumukon. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

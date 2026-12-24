@@ -23,10 +23,6 @@ title: C#'de ana sayfa oluşturma – Tam Aspose.Cells Rehberi
 url: /tr/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Ana Sayfa Oluşturma – Tam Aspose.Cells Rehberi
 
 Bir Excel dosyasında **master sheet** oluşturmanız gerektiğinde, aynı temel adı paylaşan bir sürü detay sayfasını nasıl yöneteceğinizden emin olmadınız mı? Yalnız değilsiniz. Birçok raporlama senaryosunda onlarca detay sekmesiyle karşılaşırsınız ve çoğu kütüphanenin varsayılan davranışı, iki sayfanın aynı isimle oluşması durumunda bir istisna fırlatmaktır.
@@ -219,8 +215,3 @@ Kesinlikle. `Save` metodu, Excel'in beklediği Open XML paketini yazar. Dosyayı
 | İpucu | Neden önemli |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

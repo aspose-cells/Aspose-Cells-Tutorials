@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So führen Sie Zellen in Excel mit Aspose.Cells für Java zusammen und formatieren sie: Ein umfassender Leitfaden
 
 ## Einführung
@@ -171,12 +164,3 @@ In diesem Leitfaden haben wir erläutert, wie Sie Zellen mit Aspose.Cells für J
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Cells für Java in Ihrem nächsten Excel-Projekt und verändern Sie mühelos die Art und Weise, wie Sie mit Daten umgehen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

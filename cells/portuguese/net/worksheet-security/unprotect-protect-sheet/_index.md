@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger planilha usando Aspose.Cells
 
 ## Introdução
@@ -96,12 +90,3 @@ Com certeza! Aspose.Cells é compatível com VB.NET, F# e outras linguagens .NET
 Se a senha estiver incorreta, uma exceção será lançada, impedindo acesso não autorizado. Certifique-se de que a senha fornecida corresponda à usada para proteger a planilha.
 ### O Aspose.Cells é compatível com diferentes formatos de arquivo do Excel?  
 Sim, o Aspose.Cells suporta vários formatos do Excel, incluindo XLSX, XLS e XLSM, oferecendo flexibilidade para trabalhar com diferentes tipos de arquivo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

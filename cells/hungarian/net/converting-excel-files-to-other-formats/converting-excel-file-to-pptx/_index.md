@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok programozott konvertálása PPTX formátumba .NET-ben
 
 ## Bevezetés
@@ -107,11 +101,3 @@ A kódot licenc nélkül is futtathatod, de a kimenet vízjelet fog tartalmazni.
 
 ### Lehetséges több fájl konvertálását automatizálni?
 Igen, automatizálhatja ezt a folyamatot úgy, hogy végigmegy az Excel-fájlok listáján, és ugyanazokkal a lépésekkel PPTX formátumba konvertálja őket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

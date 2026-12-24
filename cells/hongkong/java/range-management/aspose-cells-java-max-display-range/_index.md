@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 存取 Excel 工作簿中的最大顯示範圍
 ## 介紹
 瀏覽大型 Excel 工作簿可能會很困難，尤其是在需要確定工作表的最大顯示範圍時。本教學利用 Aspose.Cells for Java 來有效地存取和理解這一關鍵面向。
@@ -118,11 +111,3 @@ System.out.println("Maximum Display Range: " + range.getRefersTo());
 - **免費試用：** [Aspose 免費試用版下載](https://releases.aspose.com/cells/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

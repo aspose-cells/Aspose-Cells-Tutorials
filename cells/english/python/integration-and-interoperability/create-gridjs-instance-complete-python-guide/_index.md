@@ -30,10 +30,6 @@ title: Create GridJs Instance – Complete Python Guide
 url: /python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create GridJs Instance – Complete Python Guide
 
 Ever wondered how to **create gridjs instance** from Python without pulling your hair out? You're not the only one. Whether you're building an admin dashboard, a product catalog, or a quick‑look spreadsheet, getting GridJs up and running is the first hurdle.  
@@ -243,17 +239,10 @@ We’ve covered everything you need to **create gridjs instance** in Python, fro
 
 Give it a spin, tweak the modal dimensions, swap the worksheet for a real database query, and you’ll have a production‑ready GridJs integration in no time. Got questions? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

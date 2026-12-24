@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -236,11 +229,3 @@ Aspose.Cells สำหรับ .NET สามารถรวมเข้าก�
 
 1. **ฉันจะจัดการไฟล์ Excel ขนาดใหญ่ได้อย่างไร**
    - ใช้การประมวลผลแบบแบตช์และวิธีการแบบอะซิงโครนัสเพื่อจัดการชุดข้อมูลขนาดใหญ่อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

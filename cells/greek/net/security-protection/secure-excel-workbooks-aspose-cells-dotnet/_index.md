@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ασφαλίσετε βιβλία εργασίας Excel με το Aspose.Cells για .NET: Ένας πλήρης οδηγός
 Ξεκλειδώστε τη δύναμη της ασφάλειας κοινόχρηστων βιβλίων εργασίας του Excel χωρίς κόπο χρησιμοποιώντας το Aspose.Cells για .NET. Σε αυτόν τον οδηγό, θα μάθετε πώς να προστατεύετε και να καταργείτε την προστασία βιβλίων εργασίας, να διαχειρίζεστε ιδιότητες και να βελτιστοποιείτε την απόδοση.
 
@@ -148,11 +141,3 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - **Λήψη:** Αποκτήστε πρόσβαση στις πιο πρόσφατες εκδόσεις του Aspose.Cells για .NET [εδώ](https://releases.aspose.com/cells/net/).
 - **Άδεια Αγοράς:** Αγοράστε μια πλήρη άδεια χρήσης για να ξεκλειδώσετε όλες τις λειτουργίες χωρίς περιορισμούς.
 - **Δωρεάν δοκιμή:** Ξεκινήστε με τη δωρεάν δοκιμαστική περίοδο για να αξιολογήσετε τις δυνατότητες του Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

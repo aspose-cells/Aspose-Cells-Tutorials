@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مصنفات العمل وجداول البيانات المحورية باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -208,12 +201,3 @@ license.setLicense("Path to your Aspose.Cells license file");
    - بالتأكيد! يتكامل بشكل جيد مع مختلف بيئات وأطر عمل جافا.
 
 اكتشف المزيد في [الموارد الرسمية لـ Aspose](https://releases.aspose.com/cells/java/) وإذا كنت بحاجة إلى المساعدة، فلا تتردد في سؤال المجتمع على [منتدى الدعم](https://forum.aspose.com/c/cells/9).برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

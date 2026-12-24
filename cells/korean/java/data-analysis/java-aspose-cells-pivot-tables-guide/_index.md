@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 피벗 테이블 마스터하기
 
 ## 소개
@@ -218,11 +211,3 @@ A: 필요한 워크시트만 로드하거나 스트리밍 API를 사용하여 �
 
 **질문: Aspose.Cells를 사용하여 Java에서 피벗 테이블을 구성할 때 흔히 저지르는 함정은 무엇인가요?
 에이:** 계산 오류를 방지하려면 올바른 인덱스와 위치가 설정되어 있는지 확인하십시오. 프로덕션 통합 문서에 적용하기 전에 항상 샘플 데이터로 구성을 테스트하십시오.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

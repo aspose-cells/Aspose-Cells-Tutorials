@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的に Excel ファイルのドキュメント バージョンを指定する
 
 ## 導入
@@ -81,11 +75,3 @@ Aspose.Cellsを詳しく知るには [無料トライアル](https://releases.as
 はい、Aspose.CellsはデスクトップアプリケーションとWebアプリケーションの両方で使用できます。非常に汎用性が高く、.NET Webフレームワークとの統合性も優れています。
 ### Aspose.Cells のサポートはどこで受けられますか?  
 コミュニティとサポートにアクセスするには、 [Aspose.Cells サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

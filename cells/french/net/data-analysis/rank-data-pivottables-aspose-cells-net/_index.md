@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment classer les données dans les tableaux croisés dynamiques .NET avec Aspose.Cells
 
 ## Introduction
@@ -194,11 +187,3 @@ Oui, Aspose.Cells peut être intégré dans des applications Web écrites en C# 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Mettez en œuvre ces pratiques pour exploiter pleinement Aspose.Cells dans vos applications .NET et améliorer vos capacités de gestion des données Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

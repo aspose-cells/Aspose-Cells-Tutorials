@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Java Aspose.Cells: Menambahkan dan Menata Kotak Teks di Excel
 
 Dalam bidang manajemen data, penyajian informasi yang efektif sangatlah penting. Baik Anda membuat laporan terperinci atau dasbor interaktif, file Excel yang terstruktur dengan baik dapat membuat perbedaan. Panduan ini akan memandu Anda menambahkan dan menata kotak teks menggunakan Aspose.Cells untuk Java—pustaka canggih yang menjembatani aplikasi Anda dengan file Microsoft Excel secara mulus.
@@ -189,11 +182,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda hari ini dan rasakan peningkatan
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

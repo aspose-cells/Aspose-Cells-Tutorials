@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 차트 생성을 위한 Aspose.Cells .NET 마스터하기: C#으로 Excel 차트를 만드는 포괄적인 가이드
 
 ## 소개
@@ -198,12 +191,3 @@ workbook.Save(outputDir + "outputHowToCreateChart.xlsx");
 
 ## 자원
 - **선적 서류 비치:** 더 자세히 알아보세요 [Aspose 공식 문서](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

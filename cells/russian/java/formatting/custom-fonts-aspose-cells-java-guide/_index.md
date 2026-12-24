@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация пользовательских шрифтов в Aspose.Cells для Java: обеспечение единообразного отображения рабочей книги
 
 ## Введение
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **Как обновить Aspose.Cells в Maven?**
    - Измените номер версии в вашем `pom.xml` файл до последней версии и обновите зависимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

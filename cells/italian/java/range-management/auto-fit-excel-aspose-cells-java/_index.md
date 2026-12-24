@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adattamento automatico di righe e colonne in Excel con Aspose.Cells per Java
 
 ## Come implementare le funzionalità di adattamento automatico per i file Excel utilizzando Aspose.Cells per Java
@@ -180,12 +173,3 @@ Per ulteriori informazioni, fare riferimento a:
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/java/)
 
 Per supporto, visita il [Forum Aspose](https://forum.aspose.com/c/cells/9)Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

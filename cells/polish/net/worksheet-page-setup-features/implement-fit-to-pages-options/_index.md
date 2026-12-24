@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie opcji Dopasuj do stron w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -86,12 +80,3 @@ Ten [dokumentacja](https://reference.aspose.com/cells/net/) zawiera kompleksowe 
 Oczywiście! Możesz znaleźć opcje zakupu [Tutaj](https://purchase.aspose.com/buy).
 ### Co powinienem zrobić, jeśli napotkam problemy podczas korzystania z Aspose.Cells?
 Jeśli potrzebujesz pomocy, możesz zamieścić swoje pytania na Aspose [forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

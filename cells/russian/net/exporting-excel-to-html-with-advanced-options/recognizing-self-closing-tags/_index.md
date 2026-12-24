@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное распознавание самозакрывающихся тегов в Excel
 
 ## Введение
@@ -83,11 +77,3 @@ Console.WriteLine("RecognizeSelfClosingTags executed successfully.\r\n");
 Да, Aspose.Cells совместим с несколькими версиями .NET, включая .NET Core.
 ### Как я могу приобрести лицензию на Aspose.Cells?  
 Ты можешь [купить лицензию здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

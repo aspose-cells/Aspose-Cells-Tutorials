@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuste automático de filas y columnas
 
 ## Introducción
@@ -50,11 +44,3 @@ Aprenda a ajustar automáticamente filas y columnas en Excel con Aspose.Cells pa
 Aprenda a ajustar automáticamente filas para celdas combinadas usando Aspose.Cells para .NET de manera efectiva y mejore sus habilidades de automatización de Excel.
 ### [Convertir texto en columnas en Aspose.Cells .NET](./convert-text-to-columns/)
 Aprenda a convertir texto en columnas sin esfuerzo usando Aspose.Cells para .NET en este detallado tutorial paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,12 +14,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động hoá Excel Java: Tạo Sổ làm việc & Biểu đồ bằng Aspose
 
 ## Giới thiệu
@@ -233,11 +227,3 @@ A: Có – bạn có thể tạo hoặc giữ lại macro VBA trong workbook XLS
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel オートメーションの習得: Aspose.Cells for .NET を使用して Excel ブックに VBA モジュールを追加する
 
 ## 導入
@@ -156,11 +149,3 @@ Aspose.Cells for .NET は、Microsoft Office をインストールしなくて�
 - **サポートフォーラム:** [Aspose セルのサポート](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドを読めば、Aspose.Cells for .NET を使用して Excel に VBA モジュールを実装する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,12 +76,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-excel-charts-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java 마스터하기: Excel 차트 만들기 및 사용자 지정
 
 ## 소개
@@ -300,17 +294,8 @@ A: 예, 라이브러리는 Java 8 부터 Java 17까지 완전히 호환되
 **테스트 환경:** Aspose.Cells 24.10 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기: 단계별 가이드](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java로 동적 Excel 차트 만들기: 개발자를 위한 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells for Java를 사용하여 Excel에서 버블 차트 만들기: 단계별 가이드](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

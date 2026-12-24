@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer un classeur Excel avec un graphique à secteurs à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -234,11 +227,3 @@ Créer des classeurs Excel avec des graphiques à secteurs avec Aspose.Cells pou
 - « Aspose.Cells pour .NET »
 - « Créer un classeur Excel »
 - « Graphique à secteurs Excel »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

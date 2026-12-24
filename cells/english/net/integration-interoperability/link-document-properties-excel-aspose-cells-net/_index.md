@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Link Document Properties in Excel
 
 **Introduction**
@@ -204,11 +197,3 @@ To further explore the capabilities of Aspose.Cells, consider experimenting with
 - **Support Forums**: Engage with other users and experts at [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore further, implement creatively, and continue enhancing your Excel-based applications with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

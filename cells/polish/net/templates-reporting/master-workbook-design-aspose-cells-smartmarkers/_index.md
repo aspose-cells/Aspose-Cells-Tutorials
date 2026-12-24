@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie projektowania skoroszytów za pomocą SmartMarkers w Aspose.Cells .NET
 
 ## Wstęp
@@ -205,11 +198,3 @@ Warto rozważyć przetwarzanie skoroszytów w mniejszych partiach i wykorzystać
 
 **P3: Czy mogę używać SmartMarkers w przypadku plików w formatach innych niż Excel?**
 Aspose.Cells jest przeznaczony przede wszystkim do plików Excela. Jednak przed zastosowaniem SmartMarkers można przekonwertować inne formaty plików do formatu Excela.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

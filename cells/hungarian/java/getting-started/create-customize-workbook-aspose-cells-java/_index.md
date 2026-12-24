@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mester munkafüzet létrehozása és testreszabása Java nyelven Aspose.Cells használatával
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cell
 - **Támogatási fórum:** [Aspose.Cells közösség](https://forum.aspose.com/c/cells/9)
 
 Ezzel az átfogó útmutatóval felkészülhetsz Excel-munkafüzetek létrehozására és testreszabására az Aspose.Cells for Java használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

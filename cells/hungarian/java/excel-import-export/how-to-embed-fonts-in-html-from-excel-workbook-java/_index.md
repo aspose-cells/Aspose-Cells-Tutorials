@@ -55,10 +55,6 @@ title: Hogyan ágyazzuk be a betűtípusokat HTML-be Excel munkafüzetből – J
 url: /hu/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML-be Excel munkafüzetből – Java
 
 Ever wondered **how to embed fonts** in HTML when you’re converting an Excel workbook with Java? You’re not alone—many developers hit a snag when the generated HTML falls back to generic fonts, breaking the design they painstakingly crafted in Excel.  
@@ -195,14 +191,8 @@ Now the **load excel workbook java** step also doubles as a way to guarantee **e
 
 ## Mit érdemes még megtanulni?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Hogyan töltsünk be és nyerjünk ki betűtípusokat Excel fájlokból az Aspose.Cells Java‑val: Teljes útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Excel konvertálása HTML‑re az Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Excel adatok exportálása HTML5‑re az Aspose.Cells Java‑val](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

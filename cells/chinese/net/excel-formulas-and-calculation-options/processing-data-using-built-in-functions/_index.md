@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Excel 内置函数处理数据
 
 ## 介绍
@@ -115,11 +109,3 @@ Aspose.Cells for .NET 是一个综合库，允许开发人员在 .NET 应用程�
 不，Aspose.Cells 独立于 Microsoft Excel 运行。
 ### 我如何支持有关 Aspose.Cells 的查询？
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

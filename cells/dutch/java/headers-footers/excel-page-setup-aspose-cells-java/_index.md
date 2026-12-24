@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-pagina-instelling onder de knie krijgen met Aspose.Cells voor Java
 
 ## Invoering
@@ -233,12 +226,3 @@ Klaar om deze oplossing te implementeren? Probeer vandaag nog een Excel-bestand 
 - Tijdelijke licentie: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Ontdek deze bronnen om je kennis te verdiepen en je mogelijkheden met Aspose.Cells voor Java uit te breiden. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

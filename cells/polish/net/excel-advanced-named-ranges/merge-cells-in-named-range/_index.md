@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scalanie komórek w nazwanym zakresie w programie Excel
 
 ## Wstęp
@@ -185,11 +179,3 @@ Nie, scalony zakres działa jak pojedyncza komórka, więc nie można stosować 
 
 ### Jak uzyskać dostęp do połączonej komórki po scaleniu?  
 Po scaleniu nadal można uzyskać dostęp do scalonej komórki, korzystając ze współrzędnych jej lewego górnego rogu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

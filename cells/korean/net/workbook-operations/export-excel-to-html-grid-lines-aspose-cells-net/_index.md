@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 그리드 선이 있는 HTML로 Excel을 내보내는 방법
 
 ## 소개
@@ -181,12 +174,3 @@ Aspose.Cells .NET에 대해 더 자세히 알아보려면 다음 리소스를 �
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 즐거운 코딩을 하고, Aspose.Cells for .NET의 강력한 기능을 경험해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

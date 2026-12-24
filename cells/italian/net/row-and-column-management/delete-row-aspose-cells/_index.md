@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina una riga in Aspose.Cells .NET
 
 ## Introduzione
@@ -87,12 +81,3 @@ Utilizzo `worksheet.Cells.DeleteColumn(columnIndex)` Dove `columnIndex` è l'ind
 Assolutamente sì. Puoi usare istruzioni condizionali per identificare ed eliminare righe in base a dati o valori in celle specifiche.
 ### Come posso ottenere Aspose.Cells gratuitamente?  
 Puoi provare Aspose.Cells gratuitamente ottenendo un [licenza temporanea](https://purchase.aspose.com/temporary-license/) o scaricando il [versione di prova gratuita](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

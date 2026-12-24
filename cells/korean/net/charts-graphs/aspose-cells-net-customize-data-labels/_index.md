@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 데이터 레이블 사용자 지정
 
 Aspose.Cells for .NET을 사용하여 데이터 레이블을 사용자 지정하여 Excel 차트의 잠재력을 최대한 활용하세요. 이 튜토리얼에서는 통합 문서 로드, 워크시트 및 차트 액세스, 그리고 서식 있는 텍스트로 데이터 레이블을 개선하여 데이터 표현을 개선하는 방법을 안내합니다.
@@ -167,11 +160,3 @@ A5: 공식 문서 [Aspose.Cells .NET 설명서](https://reference.aspose.com/cel
 - **무료 체험**: [Aspose.Cells 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sekmeyle Ayrılmış Dosyalar için Aspose.Cells Java'da Ustalaşma
 
 ## giriiş
@@ -134,11 +127,3 @@ Sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini keşfe
 - **Ücretsiz Deneme:** Ücretsiz deneme sürümüyle özellikleri deneyin [yayın sayfası](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans:** Geçici lisans için başvuruda bulunun [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Sorularınız için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

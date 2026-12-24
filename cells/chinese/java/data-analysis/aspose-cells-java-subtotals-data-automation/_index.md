@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中自动执行 Excel 小计
 ## 介绍
 管理大型数据集通常需要高效地汇总数据。以编程方式应用小计是一种有效的方法，尤其是在使用 Java 处理电子表格时。本教程将指导您使用以下工具自动在 Excel 文件中添加小计： **Aspose.Cells for Java**通过利用 Aspose.Cells 强大的 API，直接从 Java 应用程序简化数据分析任务。
@@ -150,11 +143,3 @@ Aspose.Cells 需要 JDK 8 或更高版本。
 - **免费试用**： [Aspose.Cells 免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

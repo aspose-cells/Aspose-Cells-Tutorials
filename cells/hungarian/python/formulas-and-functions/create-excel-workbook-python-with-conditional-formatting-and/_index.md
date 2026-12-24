@@ -56,10 +56,6 @@ title: Excel munkafüzet létrehozása Pythonban feltételes formázással és c
 url: /hu/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban feltételes formázással és cellaháttérszínnel
 
 Ha gyorsan **create Excel workbook python**-t kell készítened, ez az útmutató pontosan megmutatja, hogyan. Egy teljes, futtatható példát láthatsz, amely hozzáadja a **excel conditional formatting python**-t, megváltoztatja a **cell background color python**-t, és **format cells date python**-t egy „Yesterday” kiemeléshez.  
@@ -289,8 +285,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel munkafüzet létrehozása Pythonban – Teljes útmutató Lambda-val](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel munkafüzet létrehozása és mentése ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

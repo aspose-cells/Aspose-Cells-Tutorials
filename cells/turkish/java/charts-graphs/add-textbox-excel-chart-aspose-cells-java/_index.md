@@ -13,12 +13,6 @@ url: /tr/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java Kullanarak Excel Grafiğine Metin Kutusu Ekleme
 
 ## Giriş
@@ -244,10 +238,3 @@ Bu kılavuzu izleyerek, Java projelerinize Aspose.Cells'i verimli bir şekilde e
 **Son Güncelleme:** 2026-04-05  
 **Test Edilen Versiyon:** Aspose.Cells Java 25.3  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

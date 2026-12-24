@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : Implémentation de filtres de chargement personnalisés et exportation de feuilles Excel sous forme d'images
 
 ## Introduction
@@ -187,12 +180,3 @@ Les prochaines étapes incluent l’expérimentation d’autres fonctionnalités
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous êtes prêt à exploiter la puissance d'Aspose.Cells pour Java dans vos projets. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

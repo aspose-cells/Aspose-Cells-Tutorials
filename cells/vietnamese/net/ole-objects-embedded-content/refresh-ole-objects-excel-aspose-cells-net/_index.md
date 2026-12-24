@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách làm mới các đối tượng OLE trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -168,11 +161,3 @@ Sẵn sàng đưa giải pháp này vào thực tế? Hãy thử triển khai n�
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để quản lý và làm mới các đối tượng OLE trong sổ làm việc Excel của mình một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Excel munkafüzet létrehozása Java-ban – Teljes lépésről‑lépés
 url: /hu/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **Excel munkafüzet** létrehozására Java‑ból a semmiből, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő elakad, amikor az első követelmény a „cellák értékének kiírása” egy összetett képlet alkalmazása után. Ebben a tutorialban egy valós példán keresztül mutatjuk be, hogyan **állíts be Excel képletet**, hogyan **alakíts át egy tömböt Excel tartománnyá**, és végül hogyan **írjuk ki a cella értékét** a hatékony `WRAPROWS` függvény segítségével.
@@ -232,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

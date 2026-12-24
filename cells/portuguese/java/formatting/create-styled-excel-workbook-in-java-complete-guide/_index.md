@@ -35,10 +35,6 @@ title: Criar Pasta de Trabalho Excel Estilizada em Java – Guia Completo
 url: /pt/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma Pasta de Trabalho Excel Estilizada em Java – Guia Completo
 
 Já precisou **criar uma pasta de trabalho excel estilizada** a partir de Java, mas se sentiu sobrecarregado pelos detalhes de formatação? Você não está sozinho. Seja extraindo dados de um banco de dados ou exportando um relatório, obter a aparência correta—símbolos de moeda, máscaras de data, cabeçalhos em negrito—pode parecer uma tarefa árdua.  
@@ -257,8 +253,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create excel workbook with Aspose.Cells for Java - Adding a Label Shape](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

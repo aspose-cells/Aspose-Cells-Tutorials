@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านเวลาสร้างความคิดเห็นแบบเธรดในเวิร์กชีต
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 แน่นอน! คุณสามารถแก้ไขการอ้างอิงเซลล์ใน `GetThreadedComments` วิธีการเข้าถึงความคิดเห็นจากเซลล์ใดๆ
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

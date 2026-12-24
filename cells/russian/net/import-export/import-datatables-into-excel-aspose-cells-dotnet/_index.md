@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как импортировать таблицы данных в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -204,11 +197,3 @@ workbook.Save(outputDir + "/DataImport.out.xls"); // Сохраните файл
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда у вас есть все необходимые инструменты и знания, почему бы не попробовать? Внедрите это решение в свои проекты, чтобы повысить эффективность обработки данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

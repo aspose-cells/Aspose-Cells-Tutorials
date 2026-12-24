@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering di pagine sequenziali in Aspose.Cells
 
 ## Introduzione
@@ -105,11 +99,3 @@ Per i file di grandi dimensioni, valuta la possibilità di suddividere il render
 SÌ, `ImageOrPrintOptions` consente di impostare DPI per una risoluzione personalizzata utilizzando `HorizontalResolution` E `VerticalResolution`.
 ### Cosa succede se devo visualizzare solo una parte di una pagina?  
 Puoi usare il `PrintArea` proprietà in `PageSetup` per definire aree specifiche su un foglio di lavoro da sottoporre a rendering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

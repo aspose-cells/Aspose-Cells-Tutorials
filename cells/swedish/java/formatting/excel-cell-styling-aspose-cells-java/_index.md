@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra cellstil och justering i Excel med Aspose.Cells Java
 
 ## Introduktion
@@ -197,11 +190,3 @@ Redo att förbättra dina Excel-arbetsflöden? Testa att implementera dessa tekn
 - **Gratis provperiod**: [Prova Aspose gratis](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

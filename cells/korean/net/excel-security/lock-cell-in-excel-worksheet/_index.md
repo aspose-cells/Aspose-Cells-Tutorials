@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트의 셀 잠금
 
 ## 소개
@@ -121,11 +115,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트의 셀을 잠그는 작
 
 ### Aspose.Cells는 무료로 사용할 수 있나요?
 Aspose.Cells는 사용자에게 무료 체험판을 제공합니다. 하지만 계속 사용하려면 라이선스를 구매해야 합니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

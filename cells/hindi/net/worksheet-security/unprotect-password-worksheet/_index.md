@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके पासवर्ड संरक्षित वर्कशीट को असुरक्षित करें
 
 ## परिचय
@@ -93,11 +87,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 आप संपूर्ण जानकारी प्राप्त कर सकते हैं [दस्तावेज़ीकरण यहाँ](https://reference.aspose.com/cells/net/).
 ### मैं Aspose.Cells कैसे खरीद सकता हूँ?
 आप Aspose.Cells को सीधे यहां से खरीद सकते हैं [यह खरीद लिंक](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

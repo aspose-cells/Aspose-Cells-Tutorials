@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande och hantering av arbetsböcker med Aspose.Cells .NET
 
 Att skapa och hantera Excel-arbetsböcker programmatiskt är ett vanligt behov för många utvecklare som strävar efter att automatisera databehandlingsuppgifter eller bygga dynamiska rapporteringssystem. Med Aspose.Cells för .NET kan du enkelt skapa, modifiera och spara Excel-filer direkt i dina applikationer. Den här handledningen guidar dig genom processen att skapa en ny arbetsbok, lägga till kalkylblad och spara filen med Aspose.Cells.
@@ -174,11 +167,3 @@ A: Ja, den har stöd för en mängd olika Excel-formler.
 - **Supportforum:** [Ställ frågor](https://forum.aspose.com/c/cells/9)
 
 Genom att implementera stegen ovan kommer du att vara väl rustad för att effektivt skapa och hantera Excel-arbetsböcker i dina .NET-applikationer med hjälp av Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

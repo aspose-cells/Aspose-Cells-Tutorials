@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测.NET中加密文件的文件格式
 
 ## 介绍
@@ -84,11 +78,3 @@ Console.WriteLine("File Format: " + fileFormatInfo.FileFormatType);
 是的，您可以下载免费试用版 [这里](https://releases。aspose.com/).
 ### 在哪里可以找到更详细的文档？
 您可以探索 Aspose.Cells 的综合文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

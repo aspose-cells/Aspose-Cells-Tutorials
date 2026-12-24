@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agrupación eficiente de filas y columnas en Excel con Java mediante Aspose.Cells
 
 ## Introducción
@@ -181,12 +174,3 @@ En este tutorial, hemos repasado los pasos para agrupar y ocultar filas y column
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate en tu viaje con Aspose.Cells para Java y transforma la forma en que gestionas los datos de Excel en tus aplicaciones!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cho phép dấu nháy đơn đứng đầu trong sổ làm việc bằng cách sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Chắc chắn rồi! Bạn có thể bắt đầu với bản dùng thử miễn
 MỘT `WorkbookDesigner` là một lớp trong Aspose.Cells được sử dụng để làm việc với các tệp Excel mẫu có chứa các dấu hiệu thông minh để liên kết dữ liệu.
 ### Tôi có thể tìm sự hỗ trợ ở đâu nếu có thắc mắc?  
 Bạn có thể truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9) để được trợ giúp giải đáp mọi thắc mắc hoặc vấn đề.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

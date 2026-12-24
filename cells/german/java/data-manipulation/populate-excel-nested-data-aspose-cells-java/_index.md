@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Füllen Sie Excel mit verschachtelten Daten mithilfe von Aspose.Cells für Java
 
 ## Einführung
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für Java effizient verwalten und mit verschachtelten Daten füllen. Dieser Ansatz vereinfacht nicht nur die Handhabung komplexer Datensätze, sondern erhöht auch die Flexibilität Ihrer Datenverwaltungsprozesse.
 
 Um die Funktionen von Aspose.Cells noch weiter zu erforschen, können Sie sich auch mit den erweiterten Funktionen von Aspose.Cells befassen oder mit unterschiedlichen Arten von Datenstrukturen experimentieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

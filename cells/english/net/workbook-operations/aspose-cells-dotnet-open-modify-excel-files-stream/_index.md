@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Stream-Based Excel File Manipulation
 
 ## Introduction
@@ -171,12 +164,3 @@ As next steps, consider exploring more advanced features of Aspose.Cells or inte
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this tutorial has empowered you to harness the power of Aspose.Cells for your Excel-related projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

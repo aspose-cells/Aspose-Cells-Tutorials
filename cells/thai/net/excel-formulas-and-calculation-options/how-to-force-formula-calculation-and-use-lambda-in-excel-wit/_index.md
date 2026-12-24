@@ -53,10 +53,6 @@ title: วิธีบังคับการคำนวณสูตรแล�
 url: /th/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบังคับการคำนวณสูตรและใช้ lambda ใน Excel ด้วย C#
 
 หากคุณต้องการ **บังคับการคำนวณสูตร** ในไฟล์ Excel จาก C# คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ จากตอนท้ายของบทเรียนคุณจะทราบวิธี **สร้าง spill range Excel**, **ใช้ lambda ใน Excel**, และทำงานกับ **dynamic array functions C#** ด้วยไลบรารี Aspose.Cells
@@ -215,8 +211,3 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET \| Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

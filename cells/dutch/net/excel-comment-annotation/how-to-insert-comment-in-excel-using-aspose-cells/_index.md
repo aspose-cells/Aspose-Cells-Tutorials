@@ -52,10 +52,6 @@ title: Hoe een commentaar in Excel invoegen met Aspose.Cells
 url: /nl/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een opmerking in Excel in te voegen met Aspose.Cells
 
 Heb je je ooit afgevraagd **hoe je een opmerking** in een Excel‑blad kunt invoegen zonder het bestand handmatig te openen? Je bent niet de enige. Veel ontwikkelaars moeten Excel genereren vanuit sjabloonbestanden, annotaties toevoegen en het resultaat naar eindgebruikers verzenden — allemaal in code. In deze tutorial lopen we een praktisch voorbeeld door dat niet alleen laat zien **hoe je een opmerking** kunt invoegen, maar ook demonstreert hoe je Excel uit een sjabloon genereert, een Excel‑werkboek‑sjabloon maakt en Excel‑sjabloongegevens vult met behulp van Aspose.Cells‑smart markers.
@@ -264,7 +260,6 @@ Voel je vrij om te experimenteren, de sjabloonlay‑out aan te passen, of deze l
 
 *Image: ![how to insert comment in Excel using Aspose.Cells
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -272,8 +267,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel vullen met gegevens met Aspose.Cells en Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hoe Excel Smart Markers te automatiseren met Aspose.Cells voor Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Hoe Aspose.Cells Smart Markers te implementeren in C# voor dynamische Excel‑rapportage](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

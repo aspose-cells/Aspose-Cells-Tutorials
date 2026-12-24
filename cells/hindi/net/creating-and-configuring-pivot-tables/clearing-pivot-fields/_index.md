@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से पिवट फ़ील्ड साफ़ करना
 
 ## परिचय
@@ -156,11 +150,3 @@ Aspose.Cells एक सशुल्क लाइब्रेरी है, ल�
 
 ### क्या Aspose.Cells में सहायता के लिए कोई समुदाय है?
 बिलकुल! Aspose समुदाय का समर्थन पाया जा सकता है [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

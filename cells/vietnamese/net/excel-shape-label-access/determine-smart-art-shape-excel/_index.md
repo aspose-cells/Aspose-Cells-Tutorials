@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định xem Shape có phải là Smart Art trong Excel không
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Mặc dù có phiên bản dùng thử, Aspose.Cells là thư viện trả phí.
 Bạn có thể tìm kiếm sự giúp đỡ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Tài liệu toàn diện có sẵn [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

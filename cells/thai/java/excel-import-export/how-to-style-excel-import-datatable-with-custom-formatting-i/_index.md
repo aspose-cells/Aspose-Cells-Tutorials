@@ -32,10 +32,6 @@ title: วิธีจัดรูปแบบ Excel – นำเข้า Data
 url: /th/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดรูปแบบ Excel – นำเข้า DataTable พร้อมการจัดรูปแบบแบบกำหนดเองใน Java
 
 เคยสงสัย **วิธีจัดรูปแบบ Excel** ด้วยโปรแกรมโดยไม่ต้องเปิดไฟล์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาหลายคนต้องสร้างรายงานที่คอลัมน์แรกเป็นตัวหนา, คอลัมน์ที่สองแสดงวันที่, และส่วนที่เหลือมีการจัดวางที่เรียบง่าย ในคู่มือนี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่ง **นำเข้า DataTable ไปยัง Excel**, ใส่หัวข้อเป็นตัวหนา, จัดรูปแบบคอลัมน์วันที่, และสุดท้าย **ส่งออก DataTable เป็น XLSX**  
@@ -216,7 +212,6 @@ System.out.println("Header bold? " + isBold);
 
 *Image alt text: “Styled Excel worksheet created using Java and Aspose.Cells, showing bold header and formatted date column.”*
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -224,8 +219,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

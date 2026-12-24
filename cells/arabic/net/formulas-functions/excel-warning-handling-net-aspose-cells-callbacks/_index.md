@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # معالجة تحذيرات Excel في .NET باستخدام استدعاءات Aspose.Cells
 
 ## مقدمة
@@ -179,12 +172,3 @@ book.Save(OutputDir + "/outputDuplicateDefinedName.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، يمكنك تحسين قدراتك على التعامل مع ملفات Excel بشكل ملحوظ من خلال إدارة فعّالة للتحذيرات. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

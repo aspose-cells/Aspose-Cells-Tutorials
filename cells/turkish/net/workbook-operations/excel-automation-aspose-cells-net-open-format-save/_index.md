@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Otomasyonunda Ustalaşma: Dosyaları Verimli Şekilde Açın, Biçimlendirin, Kaydedin ve Yönetin
 
 ## giriiş
@@ -172,11 +165,3 @@ Veri iş akışlarınızı daha da geliştirmek için Aspose.Cells'i veritabanla
 - **Ücretsiz Deneme:** Ücretsiz denemeyle başlayın [Aspose'un sitesi](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek:** Aspose topluluğuna katılın [destek forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

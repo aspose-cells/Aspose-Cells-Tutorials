@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells で Excel を自動化: ワークブックのスタイル設定と画像の挿入
 
 ## Aspose.Cells .NET をマスターする: ワークブックのスタイル設定と画像の挿入に関する包括的なガイド
@@ -198,11 +191,3 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/cells/9)
 
 さあ、Aspose.Cells for .NET を使用してソリューションを実装してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

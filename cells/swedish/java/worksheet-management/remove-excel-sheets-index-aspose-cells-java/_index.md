@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv borttagning av Excel-ark med index med Aspose.Cells för Java
 ## Introduktion
 Att hantera Excel-arbetsböcker programmatiskt kan vara utmanande, särskilt när du behöver ta bort onödiga ark effektivt. Den här handledningen visar hur man använder **Aspose.Cells för Java** för att snabbt och effektivt ta bort kalkylblad efter deras index.
@@ -135,11 +128,3 @@ För mer omfattande guider och dokumentation:
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 Vi hoppas att den här handledningen ger dig möjlighet att utnyttja Aspose.Cells för Javas fulla potential i dina datahanteringsuppgifter. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

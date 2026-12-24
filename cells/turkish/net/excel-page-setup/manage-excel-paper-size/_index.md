@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Kağıt Boyutunu Yönet
 
 ## giriiş
@@ -128,11 +122,3 @@ Aspose.Cells ticari bir kütüphanedir; ancak ücretsiz deneme sunar. Bir talept
 
 ### Aspose.Cells için ek kaynakları ve desteği nerede bulabilirim?
 Daha fazla bilgiyi şurada bulabilirsiniz: [belgeleme](https://reference.aspose.com/cells/net/) veya ziyaret edin [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

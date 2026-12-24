@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานอัตโนมัติของสเปรดชีต
-
 
 ค้นพบพลังของ Aspose.Cells สำหรับ Java ในบทช่วยสอนเกี่ยวกับการทำงานอัตโนมัติของสเปรดชีต เรียนรู้วิธีปรับกระบวนการจัดการข้อมูล จัดการสเปรดชีต และสร้างรายงานได้อย่างง่ายดาย
 
@@ -78,11 +71,3 @@
 เรียนรู้วิธีเพิ่มคุณสมบัติที่กำหนดเองให้ไฟล์ Excel แล้วบันทึกเป็นรูปแบบ XLSB ด้วย Aspose.Cells สำหรับ Java
 ### [วิธีสร้างแผ่นงานจากรายการใน Java ด้วย Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 เรียนรู้วิธีสร้างแผ่นงานหลายแผ่นจากรายการข้อมูลใน Java โดยใช้ Smart Markers ของ Aspose.Cells
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

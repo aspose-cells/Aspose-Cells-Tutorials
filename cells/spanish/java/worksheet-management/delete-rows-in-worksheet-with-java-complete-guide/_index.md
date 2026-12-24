@@ -51,10 +51,6 @@ title: Eliminar filas en la hoja de cálculo con Java – Guía completa
 url: /es/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar filas en la hoja de cálculo – Tutorial completo de Java
 
 ¿Alguna vez necesitaste **eliminar filas en la hoja de cálculo** pero te topaste con la cabecera de la tabla que se niega a moverse? No eres el único. En muchos escenarios de automatización de Excel la primera fila pertenece a una tabla estructurada, y una llamada ingenua a `deleteRows` lanza una excepción o simplemente deja la cabecera intacta.  
@@ -269,17 +265,10 @@ Hemos cubierto tres formas fiables de **eliminar filas en la hoja de cálculo** 
 
 ¿Próximos pasos? Prueba combinar estas técnicas con lógica condicional—elimina filas solo cuando una columna determinada contenga “Inactive”, o procesa por lotes múltiples
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

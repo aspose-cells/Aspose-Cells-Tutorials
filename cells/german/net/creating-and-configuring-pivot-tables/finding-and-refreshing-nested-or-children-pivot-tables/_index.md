@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen und Aktualisieren verschachtelter oder untergeordneter Pivot-Tabellen in .NET
 
 ## Einführung
@@ -94,11 +88,3 @@ Absolut! Neben Pivot-Tabellen können Sie unter anderem Diagramme, Formeln und F
 Grundkenntnisse in C# oder .NET sind für die effektive Nutzung von Aspose.Cells von Vorteil.
 ### Wie bekomme ich Hilfe, wenn ich auf Probleme stoße?
 Sie können die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Hilfe von der Community oder Support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

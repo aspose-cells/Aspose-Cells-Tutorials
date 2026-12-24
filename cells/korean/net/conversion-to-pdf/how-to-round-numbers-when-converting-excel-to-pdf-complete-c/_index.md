@@ -63,10 +63,6 @@ title: Excel을 PDF로 변환할 때 숫자를 반올림하는 방법 – 완전
 url: /ko/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PDF로 변환할 때 숫자 반올림 방법 – 완전한 C# 가이드
 
 Excel 워크북을 PDF로 변환할 때 **숫자를 어떻게 반올림할지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자는 종종 재무 수치를 깔끔하게 정리하거나 과학 데이터를 읽기 쉽게 만들 필요가 있으며, 기본 변환만으로는 복잡한 소수점이 가득한 결과물을 얻게 됩니다.  
@@ -252,8 +248,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [Aspose.Cells for .NET을 사용해 Excel을 PDF/A로 변환하는 방법 (포괄적인 가이드)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용해 Excel 차트를 PDF로 내보내는 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

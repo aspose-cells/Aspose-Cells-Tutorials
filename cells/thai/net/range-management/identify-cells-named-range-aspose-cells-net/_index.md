@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการระบุเซลล์ในช่วงที่ตั้งชื่อโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -173,12 +166,3 @@ Console.WriteLine("IdentifyCellsInNamedRange executed successfully.");
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะใช้ประโยชน์จากความสามารถของ Aspose.Cells ในแอปพลิเคชัน .NET ของคุณ เขียนโค้ดอย่างมีความสุข!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

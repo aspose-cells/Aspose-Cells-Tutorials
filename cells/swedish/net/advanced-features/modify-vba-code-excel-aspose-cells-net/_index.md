@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ändrar VBA-kod i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -180,12 +173,3 @@ Genom att följa den här guiden kan du kontrollera VBA-signaturer i Excel-filer
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser är du väl rustad att börja utnyttja kraften hos Aspose.Cells i dina .NET-applikationer. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

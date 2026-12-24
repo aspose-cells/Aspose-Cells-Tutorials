@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：檢查版本和載入 XML 映射
 
 ## 介紹
@@ -215,11 +208,3 @@ A2：確保檔案路徑正確且 XML 模式與預期格式相符。調試工具�
 
 **問題3：我可以在生產環境中不使用許可證的情況下使用 Aspose.Cells 嗎？**
 A3：臨時或購買的許可證對於消除生產環境中的評估限制至關重要。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

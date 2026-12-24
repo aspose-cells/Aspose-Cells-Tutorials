@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรายละเอียด OData จากเวิร์กบุ๊กโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -86,11 +80,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 หากคุณต้องการความช่วยเหลือ สถานที่ที่ดีที่สุดที่จะเยี่ยมชมคือ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)ซึ่งคุณสามารถถามคำถามและเชื่อมต่อกับผู้ใช้รายอื่นได้
 ### ฉันสามารถใช้ Aspose.Cells เพื่อวัตถุประสงค์เชิงพาณิชย์ได้หรือไม่  
 ใช่ คุณทำได้ เพียงจำไว้ว่าคุณจะต้องซื้อใบอนุญาต คุณสามารถตรวจสอบตัวเลือกราคาได้ที่ [หน้าซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

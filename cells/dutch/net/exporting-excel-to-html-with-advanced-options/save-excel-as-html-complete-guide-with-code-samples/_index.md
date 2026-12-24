@@ -56,10 +56,6 @@ title: Excel opslaan als HTML – Complete gids met codevoorbeelden
 url: /nl/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als HTML – Complete gids met codevoorbeelden
 
 Heb je je ooit afgevraagd **hoe je Excel als HTML kunt opslaan** zonder opmaak te verliezen? Misschien heb je geprobeerd te kopiëren‑plakken vanuit Excel naar een webpagina en eindigde je met een rommel van kapotte tabellen. Het goede nieuws? Met een paar regels C# kun je een *.xlsx* werkmap rechtstreeks exporteren naar nette HTML, waarbij bevroren rijen, stijlen en formules behouden blijven.
@@ -289,8 +285,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel to HTML Using Aspose.Cells for .NET: Een complete gids](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Hoe Excel naar HTML exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hoe vergelijkbare randstijlen van Excel naar HTML exporteren met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

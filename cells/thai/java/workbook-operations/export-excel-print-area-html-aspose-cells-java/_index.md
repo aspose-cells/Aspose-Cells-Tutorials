@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.Cells ใน Java: การโหลดและการส่งออกพื้นที่การพิมพ์ของ Excel ไปยัง HTML
 
 ## การแนะนำ
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **ทดลองใช้งานฟรี:** เข้าถึงใบอนุญาตทดลองใช้เพื่อทดสอบคุณสมบัติต่างๆ ได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อการประเมินผลขยายเวลาได้ที่ [หน้าใบอนุญาต](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** รับความช่วยเหลือจากชุมชนหรือทีมสนับสนุน Aspose บน [ฟอรั่ม](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

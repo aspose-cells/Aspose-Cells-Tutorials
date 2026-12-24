@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση του Aspose.Cells .NET: Εισαγωγή και διαγραφή γραμμών Excel με αποτελεσματικότητα
 
 ## Εισαγωγή
@@ -167,11 +160,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - **Άδεια Αγοράς:** Για εμπορική χρήση, σκεφτείτε να αγοράσετε μια άδεια χρήσης [εδώ](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Ξεκινήστε με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια [εδώ](https://releases.aspose.com/cells/net/) και [εδώ](https://purchase.aspose.com/temporary-license/), αντίστοιχα.
 - **Υποστήριξη:** Για βοήθεια, επισκεφθείτε το φόρουμ Aspose στη διεύθυνση [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

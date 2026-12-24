@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين منطقة الطباعة في Excel
 
 ## مقدمة
@@ -123,11 +117,3 @@ Aspose.Cells عبارة عن مكتبة .NET لإنشاء جداول بيانا�
 
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 لأي استفسارات أو مشكلات، يمكنك التواصل معنا عبر [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

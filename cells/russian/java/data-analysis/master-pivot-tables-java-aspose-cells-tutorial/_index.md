@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сводных таблиц в Java с помощью Aspose.Cells
 
 ## Введение
@@ -185,12 +178,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы приобретете навыки, необходимые для эффективного использования Aspose.Cells для Java в ваших задачах по обработке данных. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

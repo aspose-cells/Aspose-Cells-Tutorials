@@ -7,10 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات Excel إلى تنسيقات أخرى
 
 ## مقدمة
@@ -160,9 +156,3 @@
 تعلم كيفية حفظ ملف Excel كعرض PowerPoint باستخدام Aspose.Cells في C# خطوة بخطوة.
 
 ### [إنشاء PowerPoint من Excel باستخدام Aspose.Cells – دليل خطوة بخطوة](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

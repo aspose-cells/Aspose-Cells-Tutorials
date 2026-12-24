@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel C# – Guida passo passo
 url: /it/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare Cartella di Lavoro Excel C# – Guida Passo‑Passo
 
 Ti è mai capitato di dover **creare Excel workbook C#** con codice che scrive formule e salva il file, ma non sapevi da dove cominciare? Non sei solo. In questo tutorial percorreremo un esempio completo e eseguibile che mostra **come usare EXPAND**, **come calcolare la cotangente** e esattamente **come scrivere una formula in una cella** usando la popolare libreria Aspose.Cells. Alla fine avrai un .xlsx che potrai aprire in Excel e vedere i risultati immediatamente.
@@ -216,8 +212,3 @@ Successivamente, potresti voler esplorare:
 * Esportare la cartella di lavoro in PDF o CSV per pipeline di reporting.
 
 Prova queste idee, sperimenta con altre funzioni di Excel, e lascia che l'automazione faccia il lavoro pesante. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

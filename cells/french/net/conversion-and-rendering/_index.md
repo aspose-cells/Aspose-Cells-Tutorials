@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion et rendu
 
 ## Introduction
@@ -65,13 +61,6 @@ Apprenez à intégrer des polices dans les fichiers HTML avec Aspose.HTML pour .
 ### [Comment convertir Excel en SVG avec Aspose.Cells – guide étape par étape](./how-to-convert-excel-to-svg-with-aspose-cells-step-by-step-g/)
 Apprenez à convertir des fichiers Excel en SVG avec Aspose.Cells grâce à un guide complet étape par étape.
 
-
-
-
-
-
-
-
 ### [Feuille Excel en PNG – Exporter un tableau croisé dynamique en PNG en C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Apprenez à exporter un tableau croisé dynamique d'Excel au format PNG en C# avec Aspose.Cells, étape par étape.
 
@@ -96,10 +85,3 @@ Apprenez à transformer des données JSON en classeur Excel en C# en utilisant u
 
 ### [Comment créer un fichier Excel à partir de Markdown en C# – guide étape par étape](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Apprenez à créer un classeur Excel à partir de fichiers Markdown en C# grâce à un guide complet pas à pas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

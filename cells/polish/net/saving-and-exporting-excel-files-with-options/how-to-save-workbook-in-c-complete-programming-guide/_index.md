@@ -59,10 +59,6 @@ title: Jak zapisać skoroszyt w C# – Kompletny przewodnik programistyczny
 url: /pl/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak zapisać skoroszyt** po wprowadzeniu zmian programowo? Być może załadowałeś arkusz Excel, zmodyfikowałeś kilka komórek i teraz potrzebujesz pliku z powrotem na dysku — *bez* utraty najnowszych wyników formuł. Dobra wiadomość? To dość proste, szczególnie przy solidnej bibliotece takiej jak Aspose.Cells.
@@ -200,8 +196,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać pliki Excel w wielu formatach przy użyciu Aspose.Cells .NET (przewodnik 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

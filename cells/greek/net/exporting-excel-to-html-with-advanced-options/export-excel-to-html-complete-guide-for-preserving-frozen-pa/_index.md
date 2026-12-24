@@ -72,10 +72,6 @@ title: Εξαγωγή Excel σε HTML – Πλήρης Οδηγός για τη 
 url: /el/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε HTML – Πλήρης Οδηγός για τη Διατήρηση Παγωμένων Περιοχών
 
 Έχετε χρειαστεί ποτέ να **εξάγετε Excel σε HTML** αλλά ανησυχείτε ότι οι παγωμένες γραμμές θα εξαφανιστούν στον περιηγητή; Δεν είστε ο μόνος. Σε πολλά dashboards αναφοράς, οι κορυφαίες γραμμές κεφαλίδας παραμένουν ορατές ενώ κάνετε scroll, και η απώλεια αυτής της συμπεριφοράς κάνει το UI να φαίνεται σπασμένο. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να **μετατρέψετε xlsx σε HTML**, να διατηρήσετε τις παγωμένες περιοχές και να καταλήξετε με ένα καθαρό αρχείο έτοιμο για περιηγητή.
@@ -321,8 +317,3 @@ namespace ExcelToHtmlDemo
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

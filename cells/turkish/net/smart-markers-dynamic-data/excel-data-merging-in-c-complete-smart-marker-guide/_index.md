@@ -68,10 +68,6 @@ title: C#'de Excel veri birleştirme – Tam Smart Marker Kılavuzu
 url: /tr/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel veri birleştirme C# – Tam Smart Marker Rehberi
 
 Hiç **excel veri birleştirme** işlemini C# içinde sıkıcı döngüler yazmadan yapmak zorunda kaldınız mı? Tek başınıza değilsiniz—geliştiriciler sürekli olarak, *“İç içe koleksiyonları tek bir çalışma kitabına nasıl birleştiririm ve aynı zamanda düzenli bir detay sayfası tutarım?”* sorusunu soruyor. İyi haber, Aspose.Cells’in **Smart Marker** motoru bu işi sizin için hallediyor ve bu rehber size adım adım nasıl yapılacağını gösterecek.
@@ -270,17 +266,10 @@ Sorularınız mı var ya da zor bir veri yapısıyla mı mücadele ediyorsunuz? 
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, projelerinizde ek API özelliklerini ustalaşmanız ve alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.Cells for Java ile İç İçe Veri Kullanarak Excel Doldurma: Kapsamlı Rehber](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Veri Entegrasyonu ve Analizi için Excel Çalışma Kitabı Bağlantılarını Ustalıkla Yönetme](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Aspose.Cells Java’da Workbook Kapsamıyla Adlandırılmış Aralık Uygulaması: Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

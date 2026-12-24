@@ -32,10 +32,6 @@ title: स्पेल चेक सक्षम करें और ग्र�
 url: /hi/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्पेल चेक सक्षम करें और GridJs के साथ Excel JSON निर्यात करें
 
 क्या आपको कभी वेब‑आधारित स्प्रेडशीट UI में **स्पेल चेक सक्षम करने** की ज़रूरत पड़ी है और साथ ही डेटा को JSON के रूप में निकालने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स वही समस्या का सामना करते हैं जब वे वर्कबुक से **Excel JSON निर्यात** करने की कोशिश करते हैं जबकि फ़ॉर्मूला वैधता जैसी उन्नत सुविधाएँ सक्रिय रहती हैं।
@@ -263,7 +259,6 @@ GridJs स्वचालित रूप से हर शीट पर इट�
 
 ![स्पेल चेक सक्षम GridJs में](/images/enable-spell-check-gridjs.png "GridJs UI में स्पेल चेक सक्षम दिखाते हुए स्क्रीनशॉट")
 
-
 ## आप अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच की खोज कर सकें।
@@ -271,8 +266,3 @@ GridJs स्वचालित रूप से हर शीट पर इट�
 - [Excel को JSON में निर्यात करें](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Aspose.Cells Java का उपयोग करके JSON डेटा को Excel में इम्पोर्ट करें: एक व्यापक गाइड](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java में Excel वर्कबुक लोड करते समय डेटा को प्रभावी ढंग से फ़िल्टर कैसे करें](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

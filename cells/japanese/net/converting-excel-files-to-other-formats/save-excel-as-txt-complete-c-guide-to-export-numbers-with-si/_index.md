@@ -20,10 +20,6 @@ title: Excelをtxtとして保存 – 有効数字を含む数値エクスポー
 url: /ja/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits
 
 Excel を **txt として保存** したいけど、数値の精度が失われるのが心配…という経験はありませんか？ 同じ悩みを抱える開発者は多いです。Excel を txt にエクスポートすると、小数点以下が多すぎたり、丸められすぎてしまうことがあります。  
@@ -257,8 +253,3 @@ class Program
 
 *Image: A screenshot of the generated `Numbers.txt` file showing rounded values.*  
 *Alt text: “Numbers.txt file displaying 12350, 0.0001235, and -98800 after saving Excel as txt with 4 significant digits.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

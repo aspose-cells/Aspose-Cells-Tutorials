@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de richting van het vinkje
 
 ## Invoering
@@ -148,11 +142,3 @@ U kunt gerust hulp zoeken op de [Aspose-forum](https://forum.aspose.com/c/cells/
 
 ### Kan ik een tijdelijk rijbewijs krijgen?  
 Ja, u kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

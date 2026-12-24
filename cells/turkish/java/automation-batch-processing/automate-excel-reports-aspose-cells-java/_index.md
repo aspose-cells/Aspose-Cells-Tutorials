@@ -12,12 +12,6 @@ url: /tr/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # KPI Gösterge Tablosu Excel Oluşturma – Aspose.Cells Java ile Trafik Işığı Simgeleri  
 
 Excel, KPI gösterge tabloları için hâlâ tercih edilen araçtır, ancak trafik ışığı simgelerini manuel olarak eklemek, sütun genişliklerini ayarlamak ve dosyanın performansını korumak baş ağrısıdır. Bu öğreticide Aspose.Cells for Java ile sıfırdan **KPI dashboard Excel oluşturma** yapacak, sütun genişliklerini dinamik olarak nasıl yapılandıracağınızı, koşullu biçimlendirme simgelerini nasıl uygulayacağınızı ve büyük Excel dosyalarını verimli bir şekilde nasıl yöneteceğinizi öğreneceksiniz. Sonunda, tek bir Java kod satırıyla kaydedilebilen üretime hazır bir çalışma kitabına sahip olacaksınız.  
@@ -224,11 +218,3 @@ Cevap: Her sütunun hücreleri arasında döngü yapın, maksimum karakter uzunl
 **Son Güncelleme:** 2026-04-21  
 **Test Edilen Versiyon:** Aspose.Cells Java 25.3  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

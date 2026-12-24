@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένες λειτουργίες γραφήματος
 
 ## Εισαγωγή
@@ -75,11 +69,3 @@
 Μάθετε πώς να ορίζετε κώδικα μορφοποίησης τιμών για σειρές γραφημάτων στο Aspose.Cells για .NET με αυτό το λεπτομερές βήμα προς βήμα σεμινάριο. Ιδανικό για αρχάριους.
 ### [Χρήση γραμμών σπινθήρων](./using-sparklines/)
 Μάθετε πώς να χρησιμοποιείτε αποτελεσματικά τα sparkline στο Excel με το Aspose.Cells για .NET. Περιλαμβάνεται οδηγός βήμα προς βήμα για μια ομαλή εμπειρία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

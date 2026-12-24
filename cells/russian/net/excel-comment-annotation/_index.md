@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Комментарии и примечания Excel
 
 ## Введение
@@ -43,16 +39,10 @@
 ### [Добавить комментарий в Excel с C# – Полное пошаговое руководство](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Узнайте, как добавить комментарий в Excel с помощью C# и Aspose.Cells для .NET. Полное пошаговое руководство.
 
-
-
-
 ### [Вставить комментарий в Excel с C# – пошаговое руководство](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Узнайте, как добавить комментарий в Excel с помощью C# и Aspose.Cells, следуя пошаговому руководству.
 ### [Как добавить комментарий в Excel с помощью умных маркеров Aspose.Cells](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 Узнайте, как использовать умные маркеры Aspose.Cells для добавления комментариев в Excel на C#.
-
-
-
 
 ### [Создать книгу Excel C# – Добавить комментарий и сохранить как XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Узнайте, как создать книгу Excel на C#, добавить комментарий и сохранить её в формате XLSX с помощью Aspose.Cells для .NET.
@@ -71,10 +61,3 @@
 Узнайте, как добавить комментарий в Excel с помощью Aspose.Cells для .NET. Пошаговое руководство для улучшения ваших таблиц.
 ### [Как вставить комментарий в Excel с помощью умных маркеров Aspose.Cells](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 Узнайте, как с помощью умных маркеров Aspose.Cells добавить комментарий в файл Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

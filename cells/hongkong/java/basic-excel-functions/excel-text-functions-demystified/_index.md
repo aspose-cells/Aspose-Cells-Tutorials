@@ -70,12 +70,6 @@ url: /zh-hant/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Excel 文字函數串接儲存格
 
 在本教學中，您將學習 **如何串接儲存格**，以及使用 Aspose.Cells for Java API 操作其他重要的 Excel 文字函數。無論您需要合併名稱、建立動態 URL，或清理匯入的資料，精通這些函數都能讓您的試算表更強大，且 Java 程式碼更簡潔。
@@ -273,12 +267,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [如何在 Excel 中將文字轉換為數字（使用 Aspose.Cells for Java）](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [精通 Aspose.Cells 在 Java 中的活頁簿儲存格操作：Excel 自動化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [精通 Aspose.Cells for Java 的 Excel 外掛函數](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

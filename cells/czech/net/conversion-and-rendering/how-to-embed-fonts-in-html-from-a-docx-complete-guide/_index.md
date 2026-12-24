@@ -57,10 +57,6 @@ title: Jak vložit písma do HTML z DOCX – Kompletní průvodce
 url: /cs/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do HTML z DOCX – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak vložit písma**, když převádíte soubor DOCX do HTML? Nejste jediní. Mnoho vývojářů narazí na problém, že výsledné HTML vypadá dobře na jejich počítači, ale na jiném selže, protože chybí požadovaná písma. Dobrá zpráva? Několika řádky kódu můžete vložit každé písmo přímo do HTML, takže se vykreslí přesně jako v původním dokumentu Word – bez potřeby externích souborů písem.
@@ -257,17 +253,10 @@ Jste připraveni nasadit do produkce? Vyzkoušejte vložení písem ve své dal�
 *Obrázek ilustrující výstup HTML s vloženými písmy*  
 ![Výstup HTML s vloženými písmy – stránka zobrazuje původní stylování Wordu bez externích zdrojů]
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Jak načíst a extrahovat písma z Excel souborů pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak extrahovat písma z Excel souborů pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

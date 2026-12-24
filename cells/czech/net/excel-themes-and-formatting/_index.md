@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šablony a formátování v Excelu
 
 ## Zavedení
@@ -38,11 +32,3 @@ Naučte se, jak programově přizpůsobit motivy aplikace Excel pomocí Aspose.C
 Naučte se, jak v Excelu pomocí Aspose.Cells pro .NET získat a nastavit barvy motivů v tomto snadno srozumitelném tutoriálu. Součástí je kompletní podrobný návod a příklady kódu.
 ### [Programové využití barev motivů v Excelu](./utilizing-theme-colors/)
 Naučte se, jak programově aplikovat barvy motivů v Excelu pomocí Aspose.Cells pro .NET. Postupujte podle našeho podrobného návodu s příklady kódu a podrobnými pokyny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

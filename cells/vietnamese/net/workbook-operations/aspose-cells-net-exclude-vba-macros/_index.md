@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải tệp Excel không cần macro VBA bằng Aspose.Cells cho .NET | Hướng dẫn thao tác sổ làm việc
 
 ## Giới thiệu
@@ -169,12 +162,3 @@ Hãy cân nhắc khám phá thêm các tài nguyên hoặc áp dụng những g�
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Tham gia cộng đồng và hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để có bất kỳ câu hỏi nào hoặc chia sẻ kinh nghiệm của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

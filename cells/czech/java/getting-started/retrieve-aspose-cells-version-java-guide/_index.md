@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak získat verzi Aspose.Cells v Javě: Podrobný návod
 
 ## Zavedení
@@ -148,12 +141,3 @@ Nyní jste se naučili, jak zkontrolovat verzi knihovny Aspose.Cells v aplikaci 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento průvodce pomohl. Pro více informací a pomoc se neváhejte obrátit na fóra podpory nebo si prohlédnout další dokumentaci dostupnou na webových stránkách Aspose. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Exporter Excel en HTML – Conserver les lignes figées en C#
 url: /fr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – Conserver les lignes figées en C#
 
 Vous avez déjà eu besoin d'**exporter Excel en HTML** et vous vous êtes demandé si les lignes figées que vous avez passées des heures à configurer survivraient à la conversion ? Vous n'êtes pas seul. Dans de nombreux tableaux de bord, les lignes les plus hautes restent épinglées pendant le défilement, et perdre cette mise en page dans la vue HTML est un vrai point de douleur.  
@@ -204,8 +200,3 @@ Rappelez‑vous, les étapes clés sont :
 À partir de là, vous pouvez explorer davantage — peut‑être traiter un dossier entier en lot, injecter votre propre CSS, ou intégrer le HTML dans un portail de reporting plus vaste. Le même schéma fonctionne pour **save workbook as html** dans n’importe quel projet .NET, que vous cibliez un utilitaire de bureau ou un service cloud.
 
 Des questions sur la gestion des graphiques, des images, ou la protection des données sensibles lors de l’exportation ? Laissez un commentaire ou consultez nos tutoriels associés sur **convert xlsx to html** avec style personnalisé et **export excel with freeze** pour les classeurs multi‑feuilles. Bon codage, et profitez de la transition fluide d’Excel vers le web !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

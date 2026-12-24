@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的 Excel 到图像的转换
 
 ## 介绍
@@ -141,12 +134,3 @@ Aspose.Cells提供各种实际应用程序，包括：
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 有了这份全面的指南，您现在就可以使用 Aspose.Cells 在 Java 项目中实现 Excel 到图像的转换了。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

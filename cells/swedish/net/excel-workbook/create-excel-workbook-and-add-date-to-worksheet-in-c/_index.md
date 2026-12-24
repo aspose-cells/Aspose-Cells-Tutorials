@@ -35,10 +35,6 @@ title: Skapa Excel-arbetsbok och lägg till datum i kalkylblad i C#
 url: /sv/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok och lägg till datum i kalkylblad i C#
 
 Om du behöver **create excel workbook** programatiskt, visar den här guiden hur du **write date to excel** och **save excel file** som en *.xlsx* arbetsbok. Du får se ett komplett, körbart exempel som parsar en japansk kejserlig era‑sträng och lagrar det resulterande `DateTime` i cell A1.
@@ -239,8 +235,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Excel-arbetsbok C# – Lägg till kommentar och spara som XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel-fil](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Skapa Excel-arbetsbok – Radbryt kolumner och spara som XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat ovládací prvek Rectangle pomocí Aspose.Cells pro .NET
 
 dnešním uspěchaném světě může automatizace úloh v Excelu ušetřit čas a výrazně snížit počet chyb. Přidání interaktivních prvků, jako jsou obdélníkové ovládací prvky, vylepšuje interakci s uživatelem a funkčnost. Tento tutoriál vás provede integrací obdélníkového ovládacího prvku do vašich .NET aplikací pomocí Aspose.Cells.
@@ -149,11 +142,3 @@ A5: Ujistěte se, že jste v projektu nastavili platný licenční soubor, abyst
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k efektivní integraci funkcí obdélníkového ovládání z Aspose.Cells do vašich .NET aplikací. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

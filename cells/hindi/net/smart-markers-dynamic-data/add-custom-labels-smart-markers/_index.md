@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में स्मार्ट मार्कर के साथ कस्टम लेबल जोड़ें
 
 ## परिचय
@@ -91,11 +85,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 हाँ, Aspose.Cells for .NET एक ऑफर करता है [मुफ्त परीक्षण](https://releases.aspose.com/) यह आपको खरीदारी करने से पहले लाइब्रेरी की विशेषताओं और कार्यक्षमता का मूल्यांकन करने की अनुमति देता है।
 ### मैं Aspose.Cells for .NET के लिए अधिक जानकारी और समर्थन कहां पा सकता हूं?
 आप पा सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) और [मंच समर्थन](https://forum.aspose.com/c/cells/9) Aspose.Cells for .NET के लिए Aspose वेबसाइट पर। इसके अतिरिक्त, आप खरीद सकते हैं [लाइसेंस](https://purchase.aspose.com/buy) या [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/) यदि आपको किसी व्यावसायिक परियोजना में लाइब्रेरी का उपयोग करने की आवश्यकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

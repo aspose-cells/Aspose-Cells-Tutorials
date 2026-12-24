@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sửa đổi chú giải biểu đồ Excel bằng Aspose.Cells cho .NET
 ## Hướng dẫn toàn diện
 Mở khóa sức mạnh sửa đổi chú giải biểu đồ Excel một cách dễ dàng với Aspose.Cells for .NET. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tải sổ làm việc hiện có, truy cập các biểu đồ và bảng tính cụ thể, thay đổi thuộc tính chú giải và lưu các thay đổi của bạn. Tìm hiểu cách nâng cao kỹ năng trực quan hóa dữ liệu của bạn trong Java bằng cách sử dụng thư viện mạnh mẽ này.
@@ -160,11 +153,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thử nghiệm bằng các
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Chúc bạn viết mã vui vẻ và tận hưởng việc cải thiện khả năng thao tác trên tệp Excel của mình với Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

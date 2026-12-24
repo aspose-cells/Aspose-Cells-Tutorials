@@ -40,10 +40,6 @@ title: 使用 Aspose.Cells SmartMarkerProcessor 从 XLSX 创建工作簿
 url: /zh/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells SmartMarkerProcessor 从 XLSX 创建工作簿
 
 是否曾经需要**从 XLSX 创建工作簿**却不确定该使用哪个 API 调用？你并不孤单——大多数开发者在从简单的文件读取转向完整的模板引擎时都会遇到这个难题。
@@ -203,7 +199,6 @@ namespace WorkbookFromXlsxDemo
 
 *祝编码愉快！如果遇到问题或有更高级模板的想法，欢迎在下方留言——让我们一起交流。*
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -211,8 +206,3 @@ namespace WorkbookFromXlsxDemo
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

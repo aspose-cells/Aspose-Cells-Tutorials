@@ -60,10 +60,6 @@ title: Skapa Excel-fil i C# – formatera celler och ställ in valutformat
 url: /sv/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa excel‑fil c# – formatera celler och ange valutaformat
 
 Om du behöver **create excel file c#** som ser professionell ut, visar den här guiden exakt hur du formaterar excel‑celler och formaterar en kolumn som valuta. Du får se ett komplett, end‑to‑end‑exempel som importerar en `DataTable`, applicerar en fet rubrik och sätter ett `$#,##0.00`‑talformat för pris‑kolumnen.
@@ -292,8 +288,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Excel‑automatisering med Aspose.Cells .NET: Skapa, formatera och spara arbetsböcker effektivt](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Skapa och spara arbetsböcker i Excel 97‑2003‑format med Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Skapa och formatera 3D‑diagram i Excel med Aspose.Cells för .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

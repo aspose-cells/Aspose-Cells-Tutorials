@@ -58,10 +58,6 @@ title: C# ile Excel'den CSV Nasıl Dışa Aktarılır – Tam Rehber
 url: /tr/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'den CSV Nasıl Dışa Aktarılır – Tam Kılavuz
 
 Excel çalışma kitabını açmadan **csv nasıl dışa aktarılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok veri‑akışı senaryosunda **workbook as csv kaydet** işlemini hızlıca yapmanız, sayısal hassasiyeti korumanız ve süreci tamamen otomatikleştirmeniz gerekir. Bu öğreticide tam olarak bunu gösteriyoruz—C# kullanarak CSV dışa aktarma, **significant digits ayarlama** ve XLSX'ten CSV'ye dönüştürürken ortaya çıkan tuhaflıkları ele alma.
@@ -290,8 +286,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

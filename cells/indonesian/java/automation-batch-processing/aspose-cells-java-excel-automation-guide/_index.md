@@ -12,12 +12,6 @@ url: /id/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Named Range Excel dengan Aspose Cells Java
 
 ## Pendahuluan
@@ -239,11 +233,3 @@ A: Ya, ia murni Java dan berjalan di Windows, Linux, dan macOS dengan JDK 8+ a
 **Terakhir Diperbarui:** 2026-03-04  
 **Diuji Dengan:** Aspose.Cells 25.3 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

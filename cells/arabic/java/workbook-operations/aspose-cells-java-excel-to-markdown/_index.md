@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل وحفظ Excel بتنسيق Markdown باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -136,11 +129,3 @@ workbook.save(outDir + "/Book1.md", SaveFormat.MARKDOWN); // يحفظ بتنسي
 - **التوثيق:** استكشف الأدلة الشاملة في [توثيق خلايا Aspose](https://reference.aspose.com/cells/java/).
 - **تحميل:** احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/cells/java/).
 - **الشراء والدعم:** للاستفسارات حول الشراء والدعم، قم بزيارة [شراء Aspose](https://purchase.aspose.com/buy) و [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

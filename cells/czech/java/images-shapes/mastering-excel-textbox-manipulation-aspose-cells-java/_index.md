@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s textovými poli v Excelu s Aspose.Cells pro Javu
 
 ## Zavedení
@@ -190,12 +183,3 @@ Zvažte prozkoumání dalších funkcí, jako je manipulace s grafy nebo přizp�
 
 ## Zdroje
 - **Dokumentace**Prozkoumejte podrobné průvodce a 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

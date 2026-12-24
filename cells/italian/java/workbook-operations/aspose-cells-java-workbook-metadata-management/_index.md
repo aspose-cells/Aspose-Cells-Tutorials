@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione dei metadati delle cartelle di lavoro in Java con Aspose.Cells
 
 ## Introduzione
@@ -179,11 +172,3 @@ A5: Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per
 - **Prova gratuita:** Inizia con una prova gratuita per testare le funzionalità di Aspose.Cells.
 - **Licenza temporanea:** Richiedi una licenza temporanea per una valutazione approfondita.
 - **Supporto:** Accedi al supporto della comunità e professionale attraverso [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

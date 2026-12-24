@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy sešitů v Excelu s Aspose.Cells pro .NET
 ## Podrobný průvodce
 ### Zavedení
@@ -153,11 +146,3 @@ Jste připraveni posunout své dovednosti v Excelu na další úroveň? Začnět
 - **Licence k zakoupení:** [Koupit licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Začínáme s Aspose.Cells](https://releases.aspose.com/cells/net/)
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti o Aspose.Cells pro .NET a zlepšili své dovednosti v oblasti správy sešitů v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

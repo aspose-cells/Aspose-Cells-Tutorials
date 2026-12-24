@@ -49,10 +49,6 @@ title: 将工作簿另存为 CSV – 完整的 Java 导出 Excel 为 CSV 指南
 url: /zh/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿保存为 CSV – 完整的 Java 指南：将 Excel 导出为 CSV
 
 是否曾经需要 **save workbook as csv**，却一直被四舍五入问题困扰？你并非唯一。当你将 Excel 导出为 CSV 时，那些恼人的额外小数位会把原本整洁的报告变成数字的乱麻。  
@@ -269,8 +265,3 @@ public class CsvExportDemo {
 - [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：全面指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java 修剪保存 Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [将工作簿保存为文本 Csv 格式](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

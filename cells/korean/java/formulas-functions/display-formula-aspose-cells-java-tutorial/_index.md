@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 워크시트 수식을 표시하는 방법
 
 ## 소개
@@ -141,11 +134,3 @@ A: Aspose.Cells는 높은 호환성을 가지고 있으며 Spring, Hibernate 또
 - **무료 체험판**: [무료로 체험해보세요](https://releases.aspose.com/cells/java/)
 - **임시 면허 신청**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

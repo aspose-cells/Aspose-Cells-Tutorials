@@ -25,10 +25,6 @@ title: Hogyan formázzuk az oszlopokat Excelben C#‑val – DataTable importál
 url: /hu/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan formázzuk az oszlopokat Excelben C#‑vel – DataTable importálása
 
 Gondoltad már valaha, **hogyan formázzuk az oszlopokat** egy Excel munkalapon, miközben közvetlenül egy `DataTable`‑ből húzod az adatokat? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors színpikkre van szükség – mondjuk piros az első oszlopban, kék a másodikban – anélkül, hogy manuálisan minden cellát átböngészne az import után.  
@@ -277,8 +273,3 @@ A megközelítés skálázható: további `Style` objektumok hozzáadásával t�
 - Használj **feltételes formázást**, hogy dinamikusan kiemelj értékeket (kapcsolódik a “color second column excel” kérdéshez).  
 - Exportálj több munkalapot egyetlen `DataTable` halmazból (nagyszerű havi irányítópultokhoz).  
 - Kombináld ezt **CSV → DataTable** konverzióval, hogy egy vég‑végi...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

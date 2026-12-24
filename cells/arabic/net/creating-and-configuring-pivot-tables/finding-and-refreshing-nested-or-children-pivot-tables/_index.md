@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن جداول محورية متداخلة أو فرعية وتحديثها في .NET
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإدارة ملفات Excel، �
 المعرفة الأساسية بلغة C# أو .NET مفيدة لاستخدام Aspose.Cells بشكل فعال.
 ### كيف يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 يمكنك التحقق من [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة أو الدعم من المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

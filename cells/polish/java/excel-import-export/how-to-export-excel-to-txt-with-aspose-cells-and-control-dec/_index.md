@@ -36,10 +36,6 @@ title: Jak wyeksportować Excel do TXT przy użyciu Aspose.Cells i kontrolować 
 url: /pl/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować Excel do TXT przy użyciu Aspose.Cells i kontrolować precyzję dziesiętną
 
 Jeśli potrzebujesz **export Excel to TXT** i zapewnić, że wynik respektuje określoną liczbę miejsc po przecinku, ten przewodnik oferuje pełne rozwiązanie. Zobaczysz, jak ograniczyć miejsca po przecinku, zachować istotne cyfry oraz **save workbook as TXT** przy użyciu biblioteki Aspose.Cells dla Javy.
@@ -185,8 +181,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการระบุชื่องานเมื่อพิมพ์ไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +160,3 @@ A5: พิจารณาการอ่านและการพิมพ์�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การฝึกฝนเทคนิคเหล่านี้จะทำให้คุณมีอุปกรณ์พร้อมสำหรับการจัดการงานพิมพ์ที่ซับซ้อนภายในแอปพลิเคชัน .NET โดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

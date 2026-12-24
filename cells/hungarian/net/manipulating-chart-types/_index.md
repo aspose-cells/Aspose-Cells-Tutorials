@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramtípusok manipulálása
 
 ## Bevezetés
@@ -55,11 +49,3 @@ Tanulja meg, hogyan alkalmazza a Microsoft téma színeit diagramsorozatokban az
 Tanuld meg, hogyan módosíthatod a vonaldiagramokat az Excelben az Aspose.Cells for .NET használatával ebből a részletes, lépésről lépésre haladó útmutatóból.
 ### [Kördiagram módosítása](./modify-pie-chart/)
 Engedd szabadjára az Aspose.Cells for .NET erejét, hogy könnyedén módosíthasd Excel kördiagramjaidat. Kövesd ezt az oktatóanyagot lépésről lépésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

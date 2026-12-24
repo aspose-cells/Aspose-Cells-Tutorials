@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके टैब-डिलीमिटेड फ़ाइलें कैसे खोलें
 
 टैब-डिलीमिटेड फ़ाइलों को कुशलतापूर्वक खोलना चुनौतीपूर्ण हो सकता है, खासकर जब बड़े डेटासेट या विशिष्ट कॉन्फ़िगरेशन से निपटना हो। यह व्यापक गाइड आपको अपने C# अनुप्रयोगों में इन फ़ाइलों को सहजता से खोलने के लिए .NET के लिए Aspose.Cells का उपयोग करने के बारे में बताएगा।
@@ -147,12 +140,3 @@ Aspose.Cells की अन्य विशेषताओं को अधिक
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: [Aspose को निःशुल्क आज़माएँ](https://releases.aspose.com/cells/net/) | [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको .NET के लिए Aspose.Cells के साथ शुरुआत करने में मददगार साबित होगा। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

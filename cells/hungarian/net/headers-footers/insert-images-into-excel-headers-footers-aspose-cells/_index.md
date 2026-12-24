@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek beszúrása fejlécekbe és láblécekbe az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -183,11 +176,3 @@ következő lépések közé tartozik a különböző fejléc/lábléc konfigur�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató felvértezi Önt azzal a tudással, hogy magabiztosan tudja használni az Aspose.Cells for .NET-et a projektjeiben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Crea una cuadrícula de datos interactiva con Grid.js – Guía completa 
 url: /es/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una cuadrícula de datos interactiva con Grid.js – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **crear una cuadrícula de datos interactiva** que permita a los usuarios ordenar, buscar y paginar filas sin escribir un backend? No estás solo. En muchos paneles, el mayor problema es convertir un volcado estático de JSON en una tabla elegante y buscable, algo que se siente tan fluido como una hoja de cálculo pero que se ejecuta completamente en el navegador.
@@ -208,8 +204,6 @@ Abordar estos problemas temprano te ahorra horas de depuración más adelante.
 
 A continuación se muestra el archivo HTML completo que puedes guardar como `index.html`. Ábrelo en un navegador y verás una demostración totalmente funcional de **crear una cuadrícula de datos interactiva** que **muestra una tabla de datos JSON** con ordenamiento, búsqueda y un botón de ayuda.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -217,8 +211,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear una lista de validación de datos de Excel con Aspose.Cells para Java: Guía paso a paso](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Cómo crear casillas de verificación en Excel usando Aspose.Cells para .NET | Tutorial de validación de datos](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Crear e importar datos XML a Excel usando Aspose.Cells para Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

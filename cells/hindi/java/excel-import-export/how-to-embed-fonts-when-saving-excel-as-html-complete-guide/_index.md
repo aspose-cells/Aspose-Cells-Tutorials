@@ -54,10 +54,6 @@ title: Excel को HTML के रूप में सहेजते समय
 url: /hi/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML के रूप में सहेजते समय फ़ॉन्ट एम्बेड कैसे करें – पूर्ण गाइड
 
 यदि आपको Excel वर्कबुक को HTML में निर्यात करते समय **फ़ॉन्ट एम्बेड करने** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। फ़ॉन्ट एम्बेड करने से यह सुनिश्चित होता है कि उत्पन्न HTML फ़ाइल मूल वर्कबुक जैसी ही टाइपोग्राफी प्रदर्शित करे, भले ही सिस्टम में आवश्यक फ़ॉन्ट न हों। आप यह भी सीखेंगे कि Aspose.Cells for Java का उपयोग करके **फ़ॉन्ट एम्बेडिंग सक्षम** कैसे करें, जो **Excel HTML सहेजने** का एक विश्वसनीय तरीका है, जिसमें पूर्ण दृश्य सटीकता रहती है।
@@ -206,8 +202,3 @@ Aspose.Cells केवल उन फ़ॉन्ट्स को एम्बे
 - [Aspose.Cells for C# के साथ Excel को HTML में सहेजते समय फ़ॉन्ट एम्बेड कैसे करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Excel को HTML में सहेजते समय wrapcols का उपयोग और फ़ॉन्ट एम्बेड कैसे करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [वर्कबुक सहेजते समय HTML में फ़ॉन्ट एम्बेड कैसे करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

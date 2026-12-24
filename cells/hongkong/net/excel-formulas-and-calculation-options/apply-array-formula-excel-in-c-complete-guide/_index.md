@@ -49,10 +49,6 @@ title: 在 C# 中套用 Excel 陣列公式 – 完整指南
 url: /zh-hant/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中套用陣列公式 Excel – 完整程式教學
 
 是否曾需要 **apply array formula excel** 但不確定如何在 C# 程式碼中實作？您並不孤單。許多開發者在嘗試產生包含動態陣列公式（如 `EXPAND` 或 `COT`）的試算表時，常會卡關。  
@@ -257,8 +253,3 @@ for (int i = 0; i < values.Length; i++)
 - [建立並儲存 Excel 檔案（Aspose Cells .NET）](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案的特定工作表另存為 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 活頁簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

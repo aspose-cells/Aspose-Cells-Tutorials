@@ -37,10 +37,6 @@ title: Jak ustawić obszar wydruku w Excelu i wyeksportować do PowerPointa
 url: /pl/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić obszar wydruku w Excelu i wyeksportować do PowerPoint
 
 Jeśli potrzebujesz **ustawić obszar wydruku w Excelu** przed udostępnieniem danych w prezentacji, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak skonfigurować obszar wydruku, a następnie **wyeksportować Excel do PPTX**, zachowując edytowalne pola tekstowe, tak aby otrzymany PowerPoint był gotowy do dalszej edycji.
@@ -169,8 +165,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku Excel Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku Excel Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

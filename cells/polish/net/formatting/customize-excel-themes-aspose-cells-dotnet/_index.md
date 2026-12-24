@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosuj motywy programu Excel za pomocą Aspose.Cells .NET: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -156,11 +149,3 @@ Dzięki temu samouczkowi nauczyłeś się dostosowywać motywy programu Excel za
 - **Bezpłatna wersja próbna:** Zacznij od wersji próbnej, aby ocenić funkcje [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/net/)
 
 Implementacja niestandardowych motywów w programie Excel przy użyciu Aspose.Cells dla .NET może przekształcić prezentację danych. Wypróbuj i zobacz różnicę w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

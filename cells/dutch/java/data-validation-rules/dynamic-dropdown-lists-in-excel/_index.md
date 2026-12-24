@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische vervolgkeuzelijsten in Excel
-
 
 ## Inleiding tot dynamische vervolgkeuzelijsten in Excel
 
@@ -113,11 +106,3 @@ Ja, u kunt het werkblad beveiligen en gebruikers toch toegang geven tot dynamisc
 ### Zijn er beperkingen aan het aantal items in de vervolgkeuzelijst?
 
 Het aantal items in de vervolgkeuzelijst wordt beperkt door de maximale werkbladgrootte van Excel. Het is echter een goede gewoonte om de lijst beknopt en contextueel relevant te houden om de gebruikerservaring te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

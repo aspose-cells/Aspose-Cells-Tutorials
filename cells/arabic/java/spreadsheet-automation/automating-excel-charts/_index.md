@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة مخططات Excel
-
 
 تُعد مخططات Excel أدوات فعّالة لعرض البيانات، ويُمكن لأتمتة إنشائها وتخصيصها تحسين الإنتاجية بشكل ملحوظ. في هذا البرنامج التعليمي، سنوضح لك كيفية أتمتة مهام مخططات Excel باستخدام Aspose.Cells for Java، وهي واجهة برمجة تطبيقات Java متعددة الاستخدامات للعمل مع ملفات Excel.
 
@@ -119,11 +112,3 @@ chart.getValueAxis().getTitle().setText("Sales (USD)");
    استكشف وثائق واجهة برمجة التطبيقات على [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) للحصول على معلومات وأمثلة متعمقة.
 
 قم بأتمتة مهام رسم المخططات البيانية في Excel بسهولة باستخدام Aspose.Cells for Java وقم بترقية قدرات تصور البيانات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

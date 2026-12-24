@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spreadsheetautomatisering
-
 
 Ontdek de kracht van Aspose.Cells voor Java in onze tutorials over spreadsheetautomatisering. Leer hoe u datataken kunt stroomlijnen, spreadsheets kunt bewerken en moeiteloos rapporten kunt genereren.
 
@@ -79,11 +72,3 @@ Leer hoe u arrays in Excel kunt uitbreiden met Java, met voorbeeldcode en stapsg
 Leer hoe u met Aspose.Cells een aangepaste eigenschap toevoegt aan een spreadsheet en deze opslaat als XLSB-bestand, inclusief voorbeeldcode.
 ### [Hoe maak je bladen vanuit een lijst in Java met Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Leer hoe u met Aspose.Cells voor Java en Smart Markers automatisch bladen kunt maken vanuit een lijst, inclusief voorbeeldcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

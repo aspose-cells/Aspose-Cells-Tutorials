@@ -24,10 +24,6 @@ title: एक्सेल शीट को PNG में बदलें – C# 
 url: /hi/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – C# में पिवट टेबल को PNG के रूप में निर्यात करें
 
 क्या आपको कभी **excel sheet to png** में बदलने की ज़रूरत पड़ी है लेकिन सिर्फ पिवट टेबल को कैसे कैप्चर करें, यह नहीं पता था? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में पिवट का विज़ुअल ही स्टार होता है, और इसे PNG के रूप में निर्यात करने से आप इसे ईमेल, डैशबोर्ड या डॉक्यूमेंटेशन में पूरी वर्कबुक को लाए बिना एम्बेड कर सकते हैं।
@@ -224,8 +220,3 @@ namespace PivotToPngDemo
 कोई ट्विस्ट साझा करना चाहते हैं? कमेंट करें, या अगले ट्यूटोरियल में हम **export worksheet to image** को पूरे‑शीट स्नैपशॉट्स, चार्ट्स और कंडीशनल फॉर्मेटिंग सहित एक्सप्लोर करेंगे। Happy coding!  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

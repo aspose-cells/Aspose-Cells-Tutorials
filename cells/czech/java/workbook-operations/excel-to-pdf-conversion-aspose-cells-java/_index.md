@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce: Převod Excelu do PDF pomocí Aspose.Cells v Javě
 ## Zavedení
 Převod souborů Excel do formátu PDF je běžným požadavkem, zejména při práci s externími zdroji, jako jsou obrázky nebo vlastní písma. Tato příručka ukazuje, jak je používat **Aspose.Cells pro Javu** efektivně spravovat tyto zdroje během procesu konverze implementací vlastního `IStreamProvider`Ať už zefektivňujete pracovní postup správy dokumentů nebo zajišťujete vysoce kvalitní výstupy ve formátu PDF, tento tutoriál poskytuje podrobné pokyny.
@@ -153,11 +146,3 @@ Jste připraveni začít s implementací? Pro další rady a podporu se podívej
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

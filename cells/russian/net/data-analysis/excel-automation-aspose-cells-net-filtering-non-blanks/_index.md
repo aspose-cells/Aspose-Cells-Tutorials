@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация фильтрации Excel с помощью Aspose.Cells .NET: реализация автофильтрации непустых ячеек
 
 **Автоматизация анализа основных данных**: Эффективная фильтрация непустых записей в Excel с помощью мощной библиотеки Aspose.Cells для .NET.
@@ -133,11 +126,3 @@ workbook.Save(OutputDir + "/outSampleNonBlank.xlsx"); // Сохраните кн
 - [Бесплатная пробная версия Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 高效复制 Excel 列
 
 ## 介绍
@@ -176,12 +169,3 @@ excelWorkbook.save(outDir + "CopyingColumns_out.xls");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您将能够使用 Aspose.Cells for Java 在 Excel 中实现列复制。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

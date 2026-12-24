@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie integracji danych i wykresów w programie Excel z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -209,12 +202,3 @@ Rozważ pogłębienie wiedzy, zapoznając się z bardziej zaawansowanymi funkcja
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Poznaj Aspose.Cells dla .NET i zacznij już dziś przekształcać swoje przepływy pracy w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

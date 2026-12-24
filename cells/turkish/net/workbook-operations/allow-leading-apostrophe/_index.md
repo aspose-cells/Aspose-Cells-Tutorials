@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabında Önde Gelen Kesme İşaretine İzin Verme
 
 ## giriiş
@@ -120,11 +114,3 @@ Kesinlikle! Ücretsiz denemeyle başlayabilirsiniz [Burada](https://releases.asp
 A `WorkbookDesigner` Aspose.Cells'de veri bağlama için akıllı işaretleyiciler içeren şablon Excel dosyalarıyla çalışmak için kullanılan bir sınıftır.
 ### Sorularım olursa nereden destek alabilirim?  
 Aspose destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/cells/9) Herhangi bir soru veya sorununuzda yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

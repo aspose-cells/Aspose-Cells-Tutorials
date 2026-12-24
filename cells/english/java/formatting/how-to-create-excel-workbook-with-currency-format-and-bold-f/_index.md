@@ -59,10 +59,6 @@ title: How to create excel workbook with currency format and bold font in Java
 url: /java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create excel workbook with currency format and bold font in Java
 
 If you need to **create excel workbook** programmatically, this guide shows you exactly how. We'll walk through building a workbook, applying a currency format, adding a bold font, and using the **how to import style** feature of Aspose.Cells so every imported cell looks consistent.
@@ -247,17 +243,10 @@ You now know how to **create excel workbook** in Java, **set currency format**, 
 
 Ready for the next challenge? Try adding conditional formatting, embedding charts, or exporting the workbook to PDF—all while re‑using the same style‑array technique. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

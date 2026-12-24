@@ -25,10 +25,6 @@ title: Excel mentése HTML-ként – Teljes C# útmutató
 url: /hu/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése HTML‑ként – Teljes C# útmutató
 
 Szükséged volt már arra, hogy **Excel‑t HTML‑ként ments**, de nem tudtad, melyik API‑t válaszd? Nem vagy egyedül. Sok fejlesztő néz egy `.xlsx` fájlt, azon tűnődik, hogyan tehetné elérhetővé a weben, majd rájön, hogy a szokásos „mentés másként” párbeszédablak nem használható fej nélküli szolgáltatásban.  
@@ -245,8 +241,3 @@ Most már rendelkezel egy megbízható **save Excel as HTML** recepttel, amely e
 Kísérletezz a beállításokkal – például kapcsold ki a beágyazott képeket és szolgáld ki őket külön, vagy finomítsd a CSS‑t a weboldalad témájához. Ha elakadsz, az Aspose.Cells dokumentációja és közösségi fóruma kiváló források.
 
 Boldog kódolást, és élvezd a táblázatok elegáns weboldalakká alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

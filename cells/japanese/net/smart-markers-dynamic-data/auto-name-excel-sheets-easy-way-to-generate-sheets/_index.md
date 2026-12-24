@@ -20,10 +20,6 @@ title: Excelシートの自動命名 – シートを簡単に生成する方法
 url: /ja/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelシートの自動命名 – 完全C#チュートリアル
 
 ループを書かずに **excelシートを自動的に名前付け** したことがありますか？ あなただけではありません。多くのレポートプロジェクトでは実行時にシート数が増え、名前を整えるのが面倒になります。良いニュースは、Aspose.Cells の **SmartMarkers** を使えば、ライブラリに命名を任せられ、さらに **シートの生成方法** もその場で行えることです。
@@ -252,8 +248,3 @@ class AutoNameExcelSheetsDemo
 これで Aspose.Cells の SmartMarkers を使った **excelシートの自動命名** 方法と、C# で **シートを動的に生成** する確立したパターンが身につきました。核心は `SmartMarkerOptions.DetailSheetNewName` を設定し、コレクションを渡すだけで、残りはライブラリに任せることです。この手法により冗長なループを書かずに済み、一意な名前が保証され、スケーラビリティも確保できます。
 
 次のステップに進む準備はできましたか？ データソースを `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

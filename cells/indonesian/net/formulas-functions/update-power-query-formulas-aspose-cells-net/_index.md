@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memperbarui Rumus Power Query di Excel menggunakan Aspose.Cells .NET
 
 ### Bevezetés
@@ -189,11 +182,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda untuk menyederhanakan tugas-tuga
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda kini siap memanfaatkan kekuatan Aspose.Cells for .NET dalam memperbarui rumus Power Query. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

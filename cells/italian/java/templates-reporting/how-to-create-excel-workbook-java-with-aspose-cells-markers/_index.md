@@ -71,10 +71,6 @@ title: Come creare un workbook Excel in Java con i marker di Aspose.Cells
 url: /it/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel in Java con i marker di Aspose.Cells
 
 Se hai bisogno di **creare una cartella di lavoro Excel in Java** che scriva un array JSON in una singola cella, questo tutorial ti mostra esattamente come fare. Utilizzando i marker intelligenti di Aspose.Cells puoi trattare un intero array come un unico valore, evitando loop manuali e scritture cella‑per‑cella.
@@ -235,8 +231,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare ed esportare Excel in HTML usando Aspose.Cells Java \| Guida alle operazioni del workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Esporta la cartella di lavoro Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

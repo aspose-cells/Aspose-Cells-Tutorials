@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：在 Excel 檔案中建立和管理命名範圍
 
 ## 介紹
@@ -214,12 +207,3 @@ Aspose.Cells for Java 開啟了一個充滿可能性的世界：
 
 5. **我可以在哪裡找到更多資源或社區協助？**
    - 訪問 [Aspose.Cells 文檔](https://docs.aspose.com/cells/java/) 並加入他們的 [社群論壇](https://forum。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

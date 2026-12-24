@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání obrázků pomocí značek obrázků v Aspose.Cells
 
 ## Zavedení
@@ -120,12 +114,3 @@ Můžete se ponořit do [Dokumentace k Aspose.Cells](https://reference.aspose.co
 Ano, pro produkční použití budete potřebovat licenci. Můžete získat dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
 ### Jak získám technickou podporu pro Aspose.Cells?
 S technickými dotazy můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

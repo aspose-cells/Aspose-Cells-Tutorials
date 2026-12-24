@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Çalışma Kitabı Şifreleme ve Koruma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -179,11 +172,3 @@ Daha sonra bu teknikleri projelerinize uygulamaya çalışın veya daha fazla ye
    - Doğru parolaya sahip olduklarından emin olun ve herhangi bir ek izin ayarlanması gerekip gerekmediğini kontrol edin.
 3. **Aspose.Cells'i dosyaların toplu işlenmesi için kullanabilir miyim?**
    - Evet, birden fazla dosyayla çalışırken üretkenliği önemli ölçüde artırabilen toplu işlemleri destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

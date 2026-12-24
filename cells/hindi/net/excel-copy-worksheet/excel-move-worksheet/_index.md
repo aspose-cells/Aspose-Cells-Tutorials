@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल मूव वर्कशीट
 
 ## परिचय
@@ -136,11 +130,3 @@ wb.Save(dataDir + "MoveWorksheet_out.xls");
 
 ### क्या मैं Aspose.Cells के साथ Excel रिपोर्ट तैयार कर सकता हूँ?
 हाँ! Aspose.Cells जटिल Excel रिपोर्ट को सहजता से बनाने और उत्पन्न करने के लिए शक्तिशाली कार्यक्षमता प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

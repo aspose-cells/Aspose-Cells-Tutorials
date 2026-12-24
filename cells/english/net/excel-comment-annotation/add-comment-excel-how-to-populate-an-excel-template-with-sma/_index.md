@@ -25,10 +25,6 @@ title: Add Comment Excel – How to Populate an Excel Template with Smart Marker
 url: /net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Complete Guide to Populate an Excel Template with C#
 
 Ever needed to **add comment Excel** files on the fly but weren’t sure how to inject custom text into a pre‑designed worksheet? You’re not alone. In many reporting or QA workflows the simplest solution is to drop a comment into a cell without opening Excel manually.  
@@ -215,8 +211,3 @@ We just walked through a concrete way to **add comment Excel** files programmati
 What’s next? Try chaining multiple markers—comments, cell values, images—into a single template, or integrate this routine into a background service that produces daily QA reports. The pattern scales, and the same principles apply no matter how complex your workbook becomes.
 
 Got a scenario that’s not covered here? Drop a comment, and we’ll explore it together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

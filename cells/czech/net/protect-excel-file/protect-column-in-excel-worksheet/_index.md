@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana sloupce v listu aplikace Excel
 
 ## Zavedení
@@ -181,11 +175,3 @@ Pokud zapomenete ochranné heslo, pravděpodobně nebudete mít přístup k uzam
 
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Komplexní dokumentaci k Aspose.Cells pro .NET naleznete na webu [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

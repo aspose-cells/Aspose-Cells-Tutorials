@@ -50,10 +50,6 @@ title: Egyedi tulajdonság létrehozása Aspose – Teljes Excel útmutató
 url: /hu/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi tulajdonság létrehozása Aspose – Teljes Excel útmutató
 
 Gondolt már arra, hogyan **hozzon létre egyedi tulajdonságot aspose** egy Excel munkafüzethez anélkül, hogy VBA‑ba merülne? Nem egyedül van ezzel. Sok jelentéskészítési helyzetben szükség van egy lap címkézésére egy *ReportId*-vel vagy más metaadatokkal, amelyek közvetlenül a fájlban élnek. Szerencsére az Aspose.Cells ezt egyszerűvé teszi, és ebben az útmutatóban pontosan megmutatjuk, hogyan adjon hozzá egyedi tulajdonságot Excelhez, hogyan olvassa vissza az egyedi tulajdonság értékét, és még hogyan olvasson Excel‑fájlt aspose‑val néhány C# sorban.
@@ -191,17 +187,10 @@ Megmutattuk, hogyan **create custom property aspose** egy munkafüzet betöltés
 
 Próbálja ki a következő jelentésprojektjében – a jövőbeli önje megköszöni a tiszta, kereshető metaadatot, amelyet közvetlenül a táblázatba ágyazott. Boldog kódolást!
 
-
 ## Mit érdemes még tanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

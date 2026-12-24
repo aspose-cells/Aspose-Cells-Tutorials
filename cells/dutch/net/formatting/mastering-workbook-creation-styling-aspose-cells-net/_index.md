@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekcreatie en -styling onder de knie krijgen met Aspose.Cells .NET
 
 Wilt u het volledige potentieel van spreadsheetmanipulatie in uw .NET-applicaties benutten? Aspose.Cells voor .NET biedt een krachtige oplossing waarmee ontwikkelaars programmatisch Excel-werkmappen kunnen maken, wijzigen en vormgeven. Deze tutorial begeleidt u bij het initialiseren van een nieuwe werkmap, het openen van werkbladen, het maken van benoemde bereiken, het toepassen van stijlen en het opslaan van uw meesterwerk – allemaal met behulp van Aspose.Cells. Aan het einde van deze handleiding bent u bedreven in het benutten van deze functies voor diverse applicaties.
@@ -171,11 +164,3 @@ Klaar om verder te gaan? Duik erin [Aspose's documentatie](https://reference.asp
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, kunt u Aspose.Cells naadloos integreren in uw .NET-projecten en uw mogelijkheden voor Excel-bewerking verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

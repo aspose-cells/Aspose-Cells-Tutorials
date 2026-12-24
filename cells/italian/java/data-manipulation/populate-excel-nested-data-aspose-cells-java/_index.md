@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Popolare Excel con dati annidati utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Seguendo questa guida, hai imparato a gestire e popolare in modo efficiente le cartelle di lavoro di Excel con dati nidificati utilizzando Aspose.Cells per Java. Questo approccio non solo semplifica la gestione di set di dati complessi, ma aumenta anche la flessibilità dei processi di gestione dei dati.
 
 Per approfondire ulteriormente, puoi provare ad approfondire le funzionalità più avanzate di Aspose.Cells o a sperimentare diversi tipi di strutture dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

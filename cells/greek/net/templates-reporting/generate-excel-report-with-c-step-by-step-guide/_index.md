@@ -54,10 +54,6 @@ title: Δημιουργία αναφοράς Excel με C# – Οδηγός βή
 url: /el/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναφοράς Excel – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **generate Excel report** από μια λίστα παραγγελιών αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Σε πολλές επιχειρησιακές εφαρμογές το μεγαλύτερο πρόβλημα είναι η μετατροπή των ακατέργαστων αντικειμένων σε ένα καλαίσθητο φύλλο εργασίας που οι μη‑τεχνικοί χρήστες μπορούν να ανοίξουν με ένα κλικ.
@@ -328,8 +324,3 @@ detail.Cells["A1"].PutValue("Order Summary");
 - [Πώς να Δημιουργήσετε Πλαίσια Ελέγχου (Checkboxes) σε Excel χρησιμοποιώντας Aspose.Cells for .NET | Tutorial Επικύρωσης Δεδομένων](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

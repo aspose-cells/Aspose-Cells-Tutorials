@@ -40,10 +40,6 @@ title: Excel में विशेष अक्षर कैसे डाले
 url: /hi/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में विशेष अक्षर कैसे डालें – पूर्ण C# ट्यूटोरियल
 
 क्या आप कभी सोचते थे **Excel में विशेष अक्षर कैसे डालें** बिना वेब पेज से कॉपी‑पेस्ट किए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको एक संगीत नोट, ट्रेडमार्क चिह्न, या यहाँ तक कि एक वैरिएशन सिलेक्टर सेल के भीतर चाहिए, और फिर आप उस शीट को वेक्टर ग्राफिक के रूप में साझा करना चाह सकते हैं।  
@@ -254,7 +250,6 @@ Open the SVG file and you’ll see the three characters displayed cleanly.
 
 ![Excel में विशेष अक्षर कैसे डालें का उदाहरण](https://example.com/images/unicode-excel.png "Excel में विशेष अक्षर कैसे डालें का उदाहरण")
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -262,8 +257,3 @@ Open the SVG file and you’ll see the three characters displayed cleanly.
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

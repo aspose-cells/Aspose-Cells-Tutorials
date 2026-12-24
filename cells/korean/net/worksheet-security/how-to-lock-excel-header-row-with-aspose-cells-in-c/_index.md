@@ -48,10 +48,6 @@ title: C#에서 Aspose.Cells를 사용하여 Excel 헤더 행을 잠그는 방�
 url: /ko/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 C#에서 Excel 헤더 행 잠그는 방법
 
 사용자가 열 제목을 편집하지 못하도록 **Excel 헤더 행을 잠그어야** 할 경우, 이 가이드는 정확한 단계들을 보여줍니다. 테이블 헤더를 보호하고, 보호를 확인하며, 추가 설정 없이 **보호된 워크북 저장**하는 방법을 확인할 수 있습니다.
@@ -204,8 +200,3 @@ foreach (Table tbl in ws.Tables)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

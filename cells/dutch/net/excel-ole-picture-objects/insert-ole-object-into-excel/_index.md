@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-object in Excel invoegen
 
 ## Invoering
@@ -132,11 +126,3 @@ U kunt verschillende formaten gebruiken, waaronder afbeeldingen (JPEG, PNG), Wor
 Aspose.Cells voor .NET is primair ontworpen voor het .NET-platform. De functionaliteit kan echter variëren per Windows-, Mac- of cloudomgeving.
 ### Hoe kan ik hulp krijgen als ik problemen ondervind?
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/cells/9) waar ontwikkelaars inzichten en oplossingen delen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

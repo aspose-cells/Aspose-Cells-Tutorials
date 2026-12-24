@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Apply Theme Colors in Chart Series Using Aspose.Cells for .NET
 ## Introduction
 Creating visually appealing charts is crucial for effective data presentation, and applying theme colors can significantly enhance your Excel visuals. If you've ever struggled with matching chart aesthetics to a corporate or personal color scheme, this tutorial will help streamline the process using Aspose.Cells for .NET.
@@ -136,11 +129,3 @@ A5: For dynamic updates, consider refreshing the workbook or specific charts pro
 - **Free Trial**: [Start with a Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Community Forum for Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

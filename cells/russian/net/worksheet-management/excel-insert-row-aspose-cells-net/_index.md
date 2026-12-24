@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Вставка строки в Excel с помощью Aspose.Cells .NET: полное руководство для разработчиков C#
 ## Введение
 Хотите автоматизировать управление файлами Excel с помощью C#? Aspose.Cells for .NET — это мощная библиотека, которая упрощает эти задачи, предлагая комплексные функции. Это руководство проведет вас через вставку строк в лист Excel с помощью Aspose.Cells for .NET.
@@ -119,11 +112,3 @@ fstream.Close();
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению работы с Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

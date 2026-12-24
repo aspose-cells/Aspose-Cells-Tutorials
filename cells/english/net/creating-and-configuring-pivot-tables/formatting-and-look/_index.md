@@ -7,12 +7,6 @@ weight: 16
 url: /net/creating-and-configuring-pivot-tables/formatting-and-look/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatting and Look of Pivot Tables Programmatically in .NET
 
 ## Introduction
@@ -109,11 +103,3 @@ Aspose.Cells provides various predefined styles, which can be accessed via `Pivo
 You can create a pivot table in Excel using the "Insert" tab in the toolbar and selecting "PivotTable" from the options.
 ### Where can I get support for Aspose.Cells?
 You can find assistance on the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

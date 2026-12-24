@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 선례 추적
 
 ## 소개
@@ -94,12 +88,3 @@ Aspose.Cells는 Microsoft Excel을 사용하지 않고도 Excel 스프레드시�
 네, Aspose.Cells는 .NET Core를 지원하므로 다양한 .NET 프레임워크에서 사용할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?  
 당신은에 대한 도움을 얻을 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

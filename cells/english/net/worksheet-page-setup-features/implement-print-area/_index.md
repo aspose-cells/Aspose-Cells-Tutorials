@@ -7,12 +7,6 @@ weight: 25
 url: /net/worksheet-page-setup-features/implement-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Print Area of Worksheet
 
 ## Introduction
@@ -82,11 +76,3 @@ Yes, Aspose.Cells for .NET is compatible with both .NET Framework and .NET Core 
 Absolutely. Each worksheet has its own `PageSetup` properties, allowing you to set unique print areas for each.
 ### How do I get a free trial for Aspose.Cells?  
 You can get a free trial [here](https://releases.aspose.com/) or request a [temporary license](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

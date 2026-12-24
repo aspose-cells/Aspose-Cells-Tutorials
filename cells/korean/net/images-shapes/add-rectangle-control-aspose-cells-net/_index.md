@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 사각형 컨트롤을 추가하는 방법
 
 오늘날처럼 빠르게 변화하는 세상에서 Excel에서 작업을 자동화하면 시간을 절약하고 오류를 크게 줄일 수 있습니다. 사각형 컨트롤과 같은 대화형 요소를 추가하면 사용자 상호 작용과 기능이 향상됩니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 .NET 애플리케이션에 사각형 컨트롤을 통합하는 방법을 안내합니다.
@@ -149,11 +142,3 @@ A5: 제한을 피하려면 프로젝트에 유효한 라이선스 파일을 설�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Cells의 사각형 컨트롤 기능을 .NET 애플리케이션에 효과적으로 통합할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

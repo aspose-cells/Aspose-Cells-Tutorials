@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare i grafici Excel in .NET: una guida completa con Aspose.Cells
 
 ## Introduzione
@@ -187,12 +180,3 @@ Per ulteriori letture e strumenti, esplora queste risorse:
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per padroneggiare la manipolazione dei file Excel con Aspose.Cells per .NET e migliora subito le capacità di elaborazione dati della tua applicazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

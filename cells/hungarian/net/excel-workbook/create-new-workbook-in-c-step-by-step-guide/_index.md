@@ -24,10 +24,6 @@ title: Új munkafüzet létrehozása C#‑ban – Lépésről lépésre útmutat
 url: /hu/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **új munkafüzet létrehozására** C#‑ban, de nem tudtad, mely objektumokhoz nyúlj először? Nem vagy egyedül; sok fejlesztő ütközik ebbe a problémába, amikor Excel fájlokat automatizál. Ebben az útmutatóban végigvezetünk egy friss munkafüzet létrehozásán, egy táblázat beszúrásán, az automatikus szűrő átkapcsolásán, és végül **munkafüzet mentése xlsx‑ként** – mindezt tiszta, futtatható kóddal.
@@ -196,8 +192,3 @@ Először **új munkafüzet létrehozásával** kezdtünk, majd megtanultuk **ho
 - **Meglévő munkafüzetek olvasása** – cseréld le a `new Workbook()`-ot `new Workbook("ExistingFile.xlsx")`‑ra, hogy helyben módosítsd a fájlokat.
 
 Nyugodtan kísérletezz ezekkel az ötletekkel, és ne habozz megjegyzést írni, ha valami nem világos. Boldog kódolást, és élvezd az Excel automatizálását C#‑val!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

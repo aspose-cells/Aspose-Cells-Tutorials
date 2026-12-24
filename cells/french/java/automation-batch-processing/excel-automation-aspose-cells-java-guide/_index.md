@@ -54,12 +54,6 @@ url: /fr/java/automation-batch-processing/excel-automation-aspose-cells-java-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatiser Excel avec Java en utilisant Aspose.Cells : Guide complet
 
 Automatiser Excel avec Java peut accélérer considérablement les flux de travail basés sur les données, éliminer les erreurs manuelles et vous permettre d’intégrer le traitement des feuilles de calcul directement dans vos services backend. Dans ce tutoriel complet, vous allez **créer un classeur Excel**, **modifier un graphique Excel**, **enregistrer le classeur**, et apprendre les meilleures pratiques pour gérer efficacement les **grands fichiers Excel** — le tout avec Aspose.Cells pour Java.
@@ -259,17 +253,8 @@ R : Parcourez votre collection de fichiers, instanciez un `Workbook` pour chac
 **Q : Quelle version d’Aspose.Cells devrais‑je utiliser ?**  
 R : Utilisez la dernière version stable pour bénéficier des améliorations de performance, des nouveaux types de graphiques et d’un support de formats élargi.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer et fusionner des classeurs Excel avec Aspose.Cells pour Java | Guide complet](/cells/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Automatisation Excel avec Aspose.Cells Java&#58; Créer et modifier des classeurs sans effort](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Optimiser les classeurs Excel en Java avec Aspose.Cells&#58; Guide de performance](/cells/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

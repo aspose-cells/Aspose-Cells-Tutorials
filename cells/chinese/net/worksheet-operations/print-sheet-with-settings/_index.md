@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打印带有附加设置的工作表
 
 ## 介绍
@@ -97,11 +91,3 @@ Aspose.Cells 提供免费试用，但要访问所有功能，您可能需要购�
 您可以通过 `ImageOrPrintOptions` 和 `PrinterSettings` 根据您的要求上课。
 ### 在哪里可以找到对 Aspose.Cells 的支持？  
 您可以通过访问 Aspose 社区寻求帮助 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

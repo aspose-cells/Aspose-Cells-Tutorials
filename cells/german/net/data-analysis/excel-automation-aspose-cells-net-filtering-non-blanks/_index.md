@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie die Excel-Filterung mit Aspose.Cells .NET: Implementieren des Autofilters für nicht leere Felder
 
 **Automatisierung der Stammdatenanalyse**: Filtern Sie nicht leere Einträge in Excel effizient mithilfe der leistungsstarken Aspose.Cells-Bibliothek für .NET.
@@ -133,11 +126,3 @@ Sie beherrschen die Grundlagen der Verwendung von Aspose.Cells für .NET zur Aut
 - [Kostenlose Testversion von Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

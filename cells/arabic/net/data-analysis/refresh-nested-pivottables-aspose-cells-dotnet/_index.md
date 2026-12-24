@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث جداول البيانات المحورية المتداخلة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -150,12 +143,3 @@ new License().SetLicense("Aspose.Cells.lic");
 - **نسخة تجريبية مجانية**: [البدء](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [انضم إلى المناقشات](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

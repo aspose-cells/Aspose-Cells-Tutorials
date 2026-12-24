@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporter la zone d'impression au format HTML avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -195,11 +188,3 @@ Passez à l’étape suivante : essayez d’implémenter ces solutions dans votr
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide, vous serez prêt à exporter des zones d'impression de fichiers Excel vers HTML avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

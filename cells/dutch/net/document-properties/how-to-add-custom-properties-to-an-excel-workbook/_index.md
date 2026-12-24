@@ -47,10 +47,6 @@ title: Hoe aangepaste eigenschappen aan een Excel-werkmap toe te voegen
 url: /nl/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe aangepaste eigenschappen toe te voegen aan een Excel-werkmap
 
 Als je **aangepaste eigenschappen** aan een Excel-werkmap moet toevoegen, laat deze gids je precies zien hoe je dat doet met Aspose.Cells for .NET. Je leert ook hoe je een project‑ID toevoegt, een beoordelaarnaam instelt, en later **aangepaste eigenschappen** weer uit het bestand **leest**.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

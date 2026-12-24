@@ -47,10 +47,6 @@ title: Japán korszak dátumának feldolgozása C#-ban – Teljes útmutató
 url: /hu/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japán korszak dátum feldolgozása C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **japán korszak dátum** feldolgozására egy .NET alkalmazásban, és azon tűnődtél, miért néz ki a végeredmény hibásan? Nem vagy egyedül. Sok örökölt rendszerben a dátumok a „R3‑04‑01” formátumban érkeznek, és egy tiszta **format datetime yyyy-mm-dd** karakterlánccá kell őket alakítani az API‑k vagy adatbázisok számára.  
@@ -239,8 +235,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan valósítsunk meg dátumvalidálást .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Excel dátumrendszer 1904‑re módosítása Aspose.Cells .NET‑tel](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Hogyan valósítsunk meg és formázzunk Excel megjegyzéseket Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

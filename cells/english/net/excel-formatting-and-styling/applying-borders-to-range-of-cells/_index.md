@@ -7,12 +7,6 @@ weight: 15
 url: /net/excel-formatting-and-styling/applying-borders-to-range-of-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applying Borders to Range of Cells in Excel
 
 ## Introduction
@@ -96,11 +90,3 @@ You can find the documentation [here](https://reference.aspose.com/cells/net/).
 Aspose.Cells can work with various Excel formats, including XLS, XLSX, ODS, and more.
 ### How can I get support for Aspose.Cells issues?
 You can get support by visiting the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

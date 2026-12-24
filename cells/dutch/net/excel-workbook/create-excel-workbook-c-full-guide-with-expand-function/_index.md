@@ -62,10 +62,6 @@ title: Excel-werkboek maken C# – Volledige gids met uitbreidingsfunctie
 url: /nl/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap C# – Volledige gids met de EXPAND-functie
 
 Ever wondered how to **create Excel workbook C#** without wrestling with COM interop or fiddling with XML? You're not the only one. In many .NET projects we need to spit out a spreadsheet, fill it with formulas, and hand it off to non‑technical users. The good news? With a modern library like **Aspose.Cells** the whole process is a piece of cake.
@@ -235,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Hoe maak je werkmap‑gescopeerde benoemde bereiken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Hoe maak en gebruik je unie‑bereiken in Excel met Aspose.Cells .NET (C#‑gids)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Excel-werkmap maken met grafieken met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása távol-keleti és latin betűtípusokkal
 
 Ez a példa bemutatja, hogyan használható az Aspose.Cells for .NET egy Excel-munkafüzet létrehozásához, egy szövegdoboz hozzáadásához egy munkalaphoz, és hogyan állítható be a távol-keleti és a latin betűtípusnevek a szövegdobozban lévő szöveghez. A kód bemutatja a munkaterület inicializálását, a munkalap elemeinek kezelését, valamint a munkafüzet mentését a különböző nyelvi követelményekhez igazított, speciális betűtípus-formázással.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Az Aspose.Cells telepítése .NET-hez: 
    - Használja a NuGet csomagkezelőt a Visual Studio projektjében:
@@ -40,11 +29,3 @@ Ez a példa bemutatja, hogyan használható az Aspose.Cells for .NET egy Excel-m
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

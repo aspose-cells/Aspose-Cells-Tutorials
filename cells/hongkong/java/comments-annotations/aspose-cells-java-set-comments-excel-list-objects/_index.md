@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 清單物件上設定註釋
 
 在資料管理領域，有效地註釋電子表格對於清晰度和協作至關重要。如果您在使用 Java 直接向 Excel 工作簿中的特定物件新增註解時遇到困難，本指南將會為您提供協助。我們將探討如何使用 Aspose.Cells for Java（進階 Excel 作業的綜合解決方案）為 Excel 工作表中的表格或清單物件設定註解。
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/ModifiedWorkbook_out.xlsx", com.aspose.cell
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 在繼續使用 Aspose.Cells for Java 的過程中探索這些資源！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

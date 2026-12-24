@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Sel Aktif Secara Terprogram di Excel
 
 ## Bevezetés
@@ -115,12 +109,3 @@ Tentu saja! Aspose.Cells dirancang untuk menangani file Excel berukuran besar se
 Tidak, Aspose.Cells beroperasi secara independen dari Microsoft Excel, memungkinkan Anda membuat dan memanipulasi file Excel di server atau lingkungan apa pun.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat mengakses dukungan untuk Aspose.Cells melalui [Aspose Fórum](https://forum.aspose.com/c/cells/9), tempat Anda dapat mengajukan pertanyaan dan berbagi pengalaman dengan pengguna lain.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

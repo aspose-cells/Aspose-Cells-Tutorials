@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Excel Çalışma Sayfalarında Başlık Yazdırmayı Otomatikleştirin
 
 ## giriiş
@@ -168,12 +161,3 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma sayfalarında yazdırma
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Artık gerekli bilgiye sahip olduğunuza göre, neden bu özelliği uygulayıp Excel belge yönetiminizi nasıl dönüştürebileceğini görmüyorsunuz? İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

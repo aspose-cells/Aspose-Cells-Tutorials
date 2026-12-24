@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-data-dependency-calculation/tracing-dependent-cells-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracing Dependent Cells in Excel
 
 ## Introduction
@@ -148,11 +142,3 @@ Absolutely! Aspose.Cells is designed to work efficiently with large Excel files,
 
 ### Can I buy Aspose.Cells?
 Yes! You can purchase Aspose.Cells through their [buy page](https://purchase.aspose.com/buy) for flexible licensing options.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

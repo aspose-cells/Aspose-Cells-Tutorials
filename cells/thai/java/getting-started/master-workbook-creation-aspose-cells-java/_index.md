@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างเวิร์กบุ๊กและการห่อข้อความใน Aspose.Cells สำหรับ Java
 
 คุณกำลังมองหาวิธีใช้ประโยชน์จาก Aspose.Cells สำหรับ Java เพื่อสร้างเวิร์กบุ๊ก Excel แบบไดนามิกอยู่หรือไม่ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างเวิร์กบุ๊ก การกำหนดค่าเวิร์กชีต การปรับขนาดเซลล์ การเพิ่มข้อความโดยแบ่งบรรทัดอย่างชัดเจน การกำหนดสไตล์เซลล์สำหรับการห่อข้อความ และการบันทึกงานของคุณ ทั้งหมดนี้โดยใช้ Aspose.Cells เมื่ออ่านคู่มือนี้จบ คุณจะพร้อมที่จะใช้ประโยชน์จากคุณลักษณะเหล่านี้ได้อย่างมีประสิทธิภาพในแอปพลิเคชัน Java ของคุณ
@@ -218,11 +211,3 @@ Aspose.Cells สำหรับ Java มีความหลากหลาย 
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณจะเตรียมพร้อมสำหรับการนำฟังก์ชัน Excel ที่มีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java ไปใช้ในโครงการของคุณได้อย่างดีเยี่ยม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Salvar Pasta de Trabalho como PDF em C# – Exportar Excel para PDF/A‑3
 url: /pt/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como PDF em C# – Exportar Excel para PDF/A‑3b
 
 Precisa **salvar pasta de trabalho como PDF** a partir de uma aplicação C#? Você está no lugar certo. Seja construindo um mecanismo de relatórios, um sistema de faturamento, ou apenas precisando de uma maneira rápida de transformar um arquivo `.xlsx` em um PDF refinado, este tutorial o guiará por todo o processo.
@@ -228,8 +224,3 @@ class PdfAExportDemo
 ## Conclusão
 
 Acabamos de demonstrar como **save workbook as PDF** usando C#, cobrindo tudo desde o fluxo básico de **convert xlsx to pdf** até o cenário mais avançado de **embed XMP metadata pdf** para conformidade PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

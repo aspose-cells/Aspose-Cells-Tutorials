@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中實作圖表標題和軸
 
 在當今數據驅動的世界中，有效地視覺化資訊對於各個行業都至關重要。如果沒有合適的工具，創建傳達重要數據和增強理解的動態圖表可能會很困難。本指南重點介紹如何使用 Aspose.Cells for .NET 透過使用 C# 在 Excel 圖表中新增和自訂圖表標題和軸來簡化此流程。透過學習本教程，您將學習如何建立具有視覺吸引力的圖表，以有效地傳達資料見解。
@@ -172,12 +165,3 @@ Aspose.Cells 支援多種圖表類型，包括長條圖、折線圖、長條圖�
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells for .NET 的功能，您可以提升資料視覺化專案並確保它們既資訊豐富又具有視覺吸引力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

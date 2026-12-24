@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl dokumentumverziójának programozott megadása .NET-ben
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Az Aspose.Cells-t a következővel fedezheted fel: [ingyenes próba](https://rel
 Igen, az Aspose.Cells asztali és webes alkalmazásokban is használható. Rendkívül sokoldalú, és jól integrálható a .NET webes keretrendszerekkel.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Közösségi és támogatási lehetőségekhez férhetsz hozzá a következőn keresztül: [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

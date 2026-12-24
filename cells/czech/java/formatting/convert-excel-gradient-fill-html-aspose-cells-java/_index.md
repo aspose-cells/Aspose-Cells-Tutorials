@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést výplň přechodem v Excelu do HTML pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -143,11 +136,3 @@ A5: Ano, projděte adresář souborů aplikace Excel a iterativním způsobem po
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Udělejte další krok k ovládnutí Aspose.Cells pro Javu a využijte jeho plný potenciál k vylepšení vašich projektů prezentace dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

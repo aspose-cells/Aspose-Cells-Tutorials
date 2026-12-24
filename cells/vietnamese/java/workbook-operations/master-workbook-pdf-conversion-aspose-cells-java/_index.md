@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện về cách chuyển đổi sổ làm việc sang PDF bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Hãy tham gia [T�
 - **Tải xuống:** Truy cập các bản phát hành mới nhất từ [Trang Tải xuống Aspose](https://releases.aspose.com/cells/java)
 - **Mua giấy phép:** Tùy chọn mua trực tiếp có sẵn tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Khám phá các tính năng bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

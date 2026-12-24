@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 눈금선 숨기기
 
 ## 소개
@@ -151,12 +143,3 @@ using Aspose.Cells;
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 Aspose.Cells를 사용해보시고 Excel 파일 조작을 한 단계 업그레이드해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

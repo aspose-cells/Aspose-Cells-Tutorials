@@ -49,10 +49,6 @@ title: Crear libro de Excel con fórmulas – Guía completa paso a paso
 url: /es/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel con Fórmulas – Guía Completa
 
 ¿Alguna vez te has preguntado cómo **crear un libro de Excel** programáticamente y que las fórmulas permanezcan activas al abrir el archivo? No eres el único. Ya sea que estés construyendo un motor de informes, un generador de facturas o simplemente automatizando una exportación diaria, poder establecer una fórmula en una celda, calcular la fórmula de pi y luego **exportar Excel con fórmulas** te ahorra horas de ajustes manuales.
@@ -232,17 +228,10 @@ Siéntete libre de experimentar, romper cosas y luego volver con tus propias mod
 
 ![Create Excel workbook example screenshot](excel-workbook-example.png "Create Excel workbook example showing formulas in A1 and B1")
 
-
 ## ¿Qué Deberías Aprender a Continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
 - [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

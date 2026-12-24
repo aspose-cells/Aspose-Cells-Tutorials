@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells для Java: эффективная загрузка и извлечение текста из книг Excel
 
 ## Введение
@@ -198,11 +191,3 @@ Aspose.Cells для Java можно интегрировать в различн
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells для Java уже сегодня и раскройте весь потенциал обработки файлов Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

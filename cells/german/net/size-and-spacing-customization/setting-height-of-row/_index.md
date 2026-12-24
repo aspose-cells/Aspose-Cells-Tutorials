@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenhöhe in Excel mit Aspose.Cells festlegen
 
 ## Einführung
@@ -95,11 +89,3 @@ Aspose.Cells unterstützt viele Formate wie XLSX, XLS, CSV und mehr.
 Absolut! Aspose.Cells ist für eine Vielzahl von Anwendungen konzipiert, einschließlich der serverseitigen Verarbeitung.
 ### Wo finde ich weitere Dokumentation?
 Sie können die ausführliche Dokumentation für Aspose.Cells einsehen [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

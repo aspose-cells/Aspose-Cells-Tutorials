@@ -59,10 +59,6 @@ title: Java में मुद्रा प्रारूप और बोल�
 url: /hi/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मुद्रा फ़ॉर्मेट और बोल्ड फ़ॉन्ट के साथ एक्सेल वर्कबुक कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **create excel workbook** बनाने की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। हम वर्कबुक बनाने, मुद्रा फ़ॉर्मेट लागू करने, बोल्ड फ़ॉन्ट जोड़ने, और Aspose.Cells की **how to import style** सुविधा का उपयोग करने के चरणों से गुजरेंगे ताकि प्रत्येक आयातित सेल सुसंगत दिखे।
@@ -252,8 +248,3 @@ public class StyleArrayImportTutorial {
 - [जावा में Aspose.Cells का उपयोग करके Excel वर्कबुक बनाना: चरण‑दर‑चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel सेल्स को बनाना और फ़ॉर्मेट करना: चरण‑दर‑चरण गाइड](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java का उपयोग करके Excel सेल्स को स्टाइल करना और हाइपरलिंक जोड़ना](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

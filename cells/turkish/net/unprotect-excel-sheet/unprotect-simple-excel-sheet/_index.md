@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Basit Excel Sayfasını Korumayı Kaldır
 
 ## giriiş
@@ -128,11 +122,3 @@ Evet, Aspose.Cells'in ücretsiz deneme sürümünü indirebilirsiniz [Burada](ht
 
 ### Aspose.Cells kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?
 Şuna başvurabilirsiniz: [belgeleme](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

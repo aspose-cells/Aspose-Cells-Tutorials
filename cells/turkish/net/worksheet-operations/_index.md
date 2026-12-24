@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası İşlemleri
 
 ## giriiş
@@ -80,11 +74,3 @@ Aspose.Cells for .NET ile Excel'in gücünü açığa çıkarın. Adım adım k�
 
 ### [Öğe Başına Çalışma Sayfası Oluştur – C#'ta Çalışma Sayfasını Tekrarlama](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Aspose.Cells for .NET kullanarak her öğe için yeni bir çalışma sayfası oluşturun ve C#'ta çalışma sayfasını nasıl tekrarlayacağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

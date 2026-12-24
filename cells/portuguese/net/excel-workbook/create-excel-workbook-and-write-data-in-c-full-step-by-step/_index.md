@@ -53,10 +53,6 @@ title: Criar Pasta de Trabalho Excel e Escrever Dados em C# – Guia Completo Pa
 url: /pt/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma Pasta de Trabalho Excel e Grave Dados em C# – Guia Completo Passo a Passo
 
 Já se perguntou como **criar uma pasta de trabalho Excel e gravar dados** sem abrir o Excel manualmente? Você não está sozinho—desenvolvedores precisam constantemente despejar JSON, logs ou resultados calculados direto em uma planilha. A boa notícia? Com algumas linhas de C# você pode gerar um arquivo Excel, inserir um array JSON em uma única célula e salvar o arquivo onde quiser.
@@ -265,8 +261,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

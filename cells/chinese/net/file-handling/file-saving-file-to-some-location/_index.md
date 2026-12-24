@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文件保存到某个位置
 
 ## 介绍
@@ -111,12 +105,3 @@ Aspose.Cells 是一个功能强大的库，允许在 .NET 应用程序内创建�
 当然！您可以在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 ### 我可以在哪里购买 Aspose.Cells？
 您可以购买 Aspose.Cells 许可证 [这里](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

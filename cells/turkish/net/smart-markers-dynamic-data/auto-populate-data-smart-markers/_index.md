@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Sayfalar Arasında Verileri Otomatik Olarak Doldur
 
 ## giriiş
@@ -125,11 +119,3 @@ Evet, Aspose.Cells, büyük veri kümeleriyle daha verimli çalışmanıza yard�
 Kesinlikle! Aspose.Cells, veritabanları da dahil olmak üzere çeşitli veri kaynaklarıyla çalışabilir. Şunu kullanabilirsiniz: `DataTableReader` veya `DataReader` Veritabanınıza bağlanmak ve verileri otomatik doldurma için kullanmak üzere sınıf.
 ### Sayfalar arasında verilerin otomatik olarak doldurulması sürecini otomatikleştirmenin bir yolu var mı?
 Evet, bu eğitimde ele aldığımız adımları kapsayan yeniden kullanılabilir bir bileşen veya yöntem oluşturabilirsiniz. Bu şekilde, otomatik doldurma mantığını kolayca uygulamanıza veya betiğinize entegre edebilir, bunu sorunsuz ve otomatik bir süreç haline getirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

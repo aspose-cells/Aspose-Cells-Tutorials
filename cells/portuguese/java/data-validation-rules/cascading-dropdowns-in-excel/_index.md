@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menus suspensos em cascata no Excel
-
 
 ## Introdução aos menus suspensos em cascata no Excel
 
@@ -128,11 +121,3 @@ Embora um conhecimento básico de Java seja útil, o Aspose.Cells para Java ofer
 ### Onde posso encontrar mais recursos e documentação para Aspose.Cells para Java?
 
 Você pode acessar documentação e recursos abrangentes para Aspose.Cells para Java em [aqui](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

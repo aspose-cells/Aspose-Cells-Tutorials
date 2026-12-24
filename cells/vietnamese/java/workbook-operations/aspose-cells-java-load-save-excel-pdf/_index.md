@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải và lưu Excel dưới dạng PDF bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai những tính năng mạnh mẽ này ngay hôm nay và nâng cao khả năng xử lý bảng tính Excel của bạn với Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

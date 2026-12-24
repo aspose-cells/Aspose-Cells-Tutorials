@@ -28,10 +28,6 @@ title: Excel 樞紐分析表圖片：使用 Java 匯出為 PNG
 url: /zh-hant/java/excel-pivot-tables/excel-pivot-table-image-export-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel pivot table image – Export a Pivot Table as PNG in Java
 
 有沒有遇過想把 **excel pivot table image** 轉成可分享的 PNG 卻不知從何下手？你並不孤單。在許多報表流程中，樞紐分析表是核心，但其他同事只需要一張靜態圖。好消息是，只要幾行 Java 程式結合 Aspose.Cells，就能 **set image format png**，得到正是你想要的圖檔。
@@ -239,8 +235,3 @@ public class PivotTableToPng {
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

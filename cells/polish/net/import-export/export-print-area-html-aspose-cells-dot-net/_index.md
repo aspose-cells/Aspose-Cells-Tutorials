@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksport obszaru wydruku do HTML za pomocą Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -195,11 +188,3 @@ Zrób kolejny krok: wypróbuj wdrożenie tych rozwiązań we własnym środowisk
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby rozpocząć eksportowanie obszarów wydruku z plików Excel do HTML przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

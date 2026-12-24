@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan frissítsük az Excel szeletelőelemeit az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -204,12 +197,3 @@ Az Aspose.Cells funkcióinak további felfedezéséhez vagy a képességeinek m�
 - **Ingyenes próbaverzió**Ingyenes próbaverzióval tesztelheti a funkciókat a következő címről: [Aspose letöltések](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Ideiglenes engedély igénylése értékeléshez a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Az Aspose fórumon keresztül vagy az ügyfélszolgálatukkal veheted fel a kapcsolatot az ügyfélszolgálatukkal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

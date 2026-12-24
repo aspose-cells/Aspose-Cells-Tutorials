@@ -69,10 +69,6 @@ title: Cách làm tròn số Excel trong C# – hướng dẫn lập trình đ�
 url: /vi/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách làm tròn số Excel trong C# – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **cách làm tròn số Excel** trong một quy trình tự động, hướng dẫn này sẽ cho bạn các bước chính xác. Sử dụng Aspose.Cells for .NET, bạn có thể **load Excel workbook C#**, xác định số **significant digits Excel** cần giữ lại, và sau đó **export Excel with precision** tới một tệp mới.  
@@ -262,8 +258,3 @@ Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây
 - [Cách Load HTML vào Excel với Aspose.Cells for .NET: Hướng dẫn chính xác](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Cách Load một Excel Workbook & Đặt kích thước máy in bằng Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Cách Load một Excel Workbook mà không có Defined Names bằng Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

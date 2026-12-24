@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geben Sie beim Sortieren von Daten in Excel eine Sortierwarnung an
 
 ## Einführung
@@ -153,11 +147,3 @@ Absolut! Sie können die kostenlose Testversion ausprobieren [Hier](https://rele
 
 ### Wie erhalte ich Support für Aspose.Cells?  
 Hilfe erhalten Sie auf der [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

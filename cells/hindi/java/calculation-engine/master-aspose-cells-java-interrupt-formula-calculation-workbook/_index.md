@@ -49,12 +49,6 @@ url: /hi/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java में महारत: Excel वर्कबुक में फ़ॉर्मूला गणना को कैसे बाधित करें
 
 ## परिचय
@@ -213,11 +207,3 @@ A: व्यापक गाइड्स और API रेफ़रेंसे�
 - [Aspose.Cells Java के साथ Excel वर्कबुक ऑप्टिमाइज़ेशन में महारत: प्रदर्शन और VBA सुधार](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Aspose.Cells के साथ Excel फ़ाइल Java में सहेजें – वर्कबुक ऑटोमेशन में महारत](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells Java के साथ Excel वर्कबुक ऑपरेशन्स में महारत: डेवलपर्स के लिए व्यापक गाइड](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

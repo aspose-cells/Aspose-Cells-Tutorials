@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit vláknové komentáře ze sešitů aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -181,11 +174,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svých projektec
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí manipulace s excelovými soubory s Aspose.Cells pro .NET a zvyšte svou produktivitu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

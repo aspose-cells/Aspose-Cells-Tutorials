@@ -23,10 +23,6 @@ title: 在 Excel 中添加注释 – 如何使用 C# 通过智能标记填充 Ex
 url: /zh/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – 使用 C# 填充 Excel 模板的完整指南
 
 是否曾经需要在运行时 **add comment Excel** 文件，但不确定如何向预先设计的工作表中注入自定义文本？你并不孤单。在许多报告或 QA 工作流中，最简单的解决方案是直接在单元格中添加注释，而无需手动打开 Excel。  
@@ -213,8 +209,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 接下来可以做什么？尝试将多个标记——注释、单元格值、图片——串联到同一个模板中，或将此流程集成到生成每日 QA 报告的后台服务中。该模式具备可扩展性，无论工作簿多么复杂，原理都是相同的。
 
 有本文未覆盖的场景吗？留下评论，我们一起探讨。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

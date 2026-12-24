@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ismétlődő oszlopok kezelése Excelben az Aspose.Cells .NET segítségével
 ## Bevezetés
 táblázatokban található adatok hatékony kezelése elengedhetetlen, különösen az Excel-fájlokban található ismétlődő oszlopok kezelésekor. A munkafüzetek létrehozásának, az oszlopnevek írásának, az adatok beszúrásának és az exportálásnak az automatizálása a ismétlődő adatok kezelése közben kihívást jelenthet. Szerencsére az Aspose.Cells for .NET hatékony megoldást kínál ezeknek a feladatoknak az egyszerűsítésére. Ebben az oktatóanyagban megvizsgáljuk, hogyan használható az Aspose.Cells munkafüzetek létrehozására, az adatok zökkenőmentes kezelésére és a ismétlődő oszlopok hatékony kezelésére.
@@ -137,11 +130,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan egyszerűsítheti le az Asp
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

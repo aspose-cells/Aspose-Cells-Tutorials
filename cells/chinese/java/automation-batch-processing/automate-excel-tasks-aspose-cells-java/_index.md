@@ -64,12 +64,6 @@ url: /zh/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 自动化 Excel
 
 ## 介绍
@@ -236,17 +230,8 @@ A: 可以。添加 Maven/Gradle 依赖，将处理逻辑注入到服务 Bean 中
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Aspose.Cells Java 的 Excel 自动化和批处理教程](/cells/java/automation-batch-processing/)
 - [精通 Aspose.Cells for Java 的 Excel 自动化：轻松创建和保护工作簿](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [在 Java 中使用 Aspose.Cells 高效处理大型 Excel 文件](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

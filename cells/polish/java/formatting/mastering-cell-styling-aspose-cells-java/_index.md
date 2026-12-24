@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj stylizację komórek Excela w Javie za pomocą Aspose.Cells
 
 ## Wstęp
@@ -170,12 +163,3 @@ Aby uzyskać dalsze informacje i zasoby, sprawdź:
 - **Forum wsparcia:** https://forum.aspose.com/c/cells/9
 
 Ten samouczek powinien pomóc Ci rozpocząć stylizację komórek Excela w Javie przy użyciu Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

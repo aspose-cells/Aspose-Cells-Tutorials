@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come formattare le celle di Excel e aggiungere collegamenti ipertestuali utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -192,11 +185,3 @@ R: Sì, Aspose.Cells supporta un'ampia gamma di funzioni di Excel, consentendo d
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ora che hai tutte le informazioni e le risorse, inizia subito a creare file Excel dinamici con Aspose.Cells in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

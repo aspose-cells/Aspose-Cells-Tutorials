@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment styliser des tableaux Excel en HTML avec Aspose.Cells .NET
 
 ## Introduction
@@ -133,11 +126,3 @@ Ce tutoriel vous a montré comment utiliser Aspose.Cells pour .NET pour styliser
 - Essai gratuit : [Essayez les cellules Aspose](https://releases.aspose.com/cells/net/)
 - Permis temporaire : [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

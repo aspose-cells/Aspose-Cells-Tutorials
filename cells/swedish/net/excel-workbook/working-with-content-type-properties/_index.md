@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med egenskaper för innehållstyp
 
 ## Introduktion
@@ -129,11 +123,3 @@ Absolut! Du kan lägga till komplexa objekt i innehållstypegenskaper så länge
 
 ### Var kan jag hitta mer dokumentation?
 För mer detaljerad vägledning, se [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

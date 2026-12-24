@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυναμικές αναπτυσσόμενες λίστες στο Excel
-
 
 ## Εισαγωγή στις δυναμικές αναπτυσσόμενες λίστες στο Excel
 
@@ -113,11 +106,3 @@ workbook.save("DynamicDropdownExample.xlsx");
 ### Υπάρχουν περιορισμοί στον αριθμό των στοιχείων στην αναπτυσσόμενη λίστα;
 
 Ο αριθμός των στοιχείων στην αναπτυσσόμενη λίστα περιορίζεται από το μέγιστο μέγεθος φύλλου εργασίας του Excel. Ωστόσο, είναι καλή πρακτική να διατηρείτε τη λίστα συνοπτική και σχετική με το περιβάλλον, για να βελτιώσετε την εμπειρία χρήστη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

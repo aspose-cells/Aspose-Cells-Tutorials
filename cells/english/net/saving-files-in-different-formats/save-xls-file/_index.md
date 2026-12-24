@@ -7,12 +7,6 @@ weight: 18
 url: /net/saving-files-in-different-formats/save-xls-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save XLS File
 
 ## Introduction
@@ -104,11 +98,3 @@ While you can use Aspose.Cells with a free trial, a license is required for cont
 Yes, Aspose.Cells is optimized for performance and can handle large data sets efficiently.
 ### Where can I find more detailed documentation?
 You can reference the documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

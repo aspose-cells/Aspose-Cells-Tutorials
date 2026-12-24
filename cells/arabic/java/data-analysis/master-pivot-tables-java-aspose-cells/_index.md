@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المحورية في جافا باستخدام Aspose.Cells
 
 ## مقدمة
@@ -247,11 +240,3 @@ public class SaveWorkbook {
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، ستكون على الطريق الصحيح للاستفادة من الميزات القوية لـ Aspose.Cells لـ Java في مشاريعك القائمة على البيانات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

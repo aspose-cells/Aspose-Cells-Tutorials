@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bladen naar afbeeldingen converteren met Aspose.Cells .NET
 
 ## Invoering
@@ -209,11 +202,3 @@ Het EMF-formaat (Enhanced Metafile) behoudt de hoge kwaliteit en ondersteunt vec
 
 ### 3. Kan ik de resolutie van de afbeelding aanpassen tijdens het renderen?
 Ja, u kunt de `Resolution` eigendom in `ImageOrPrintOptions` om de uitvoerresolutie aan te passen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

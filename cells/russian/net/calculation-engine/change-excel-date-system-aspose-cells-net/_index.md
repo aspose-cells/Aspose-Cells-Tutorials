@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Измените систему дат Excel на 1904 год с помощью Aspose.Cells .NET
 
 ## Введение
@@ -152,12 +145,3 @@ A5. Конечно! Он предлагает функции для создан
 - **Бесплатная пробная версия**: [Начните с бесплатных пробных версий](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

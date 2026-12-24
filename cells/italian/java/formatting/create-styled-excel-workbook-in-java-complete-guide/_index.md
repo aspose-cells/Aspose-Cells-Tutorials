@@ -36,10 +36,6 @@ title: Crea un workbook Excel con stile in Java – Guida completa
 url: /it/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel Formattata in Java – Guida Completa
 
 Ti è mai capitato di dover **create styled excel workbook** da Java ma di sentirti sopraffatto dai dettagli di formattazione? Non sei l'unico. Che tu stia estraendo dati da un database o esportando un report, ottenere l'aspetto giusto—simboli di valuta, maschere di data, intestazioni in grassetto—può sembrare un compito gravoso.  
@@ -258,8 +254,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Come creare una cartella di lavoro Excel con Aspose.Cells per Java - Aggiungere una Forma Etichetta](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Crea una Cartella di Lavoro Excel con un Pulsante usando Aspose.Cells per Java: Guida Completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

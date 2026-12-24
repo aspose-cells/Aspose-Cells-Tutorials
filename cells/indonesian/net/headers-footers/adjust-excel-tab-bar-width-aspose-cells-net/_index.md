@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyesuaikan Lebar Tab Bar Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Kami mendorong Anda untuk menerapkan solusi ini dalam proyek Anda sendiri dan me
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap panduan ini bermanfaat dalam menyesuaikan lebar bilah tab Excel menggunakan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

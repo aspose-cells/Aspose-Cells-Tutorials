@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Zwischensummen in Excel
 
 ## Einführung
@@ -90,11 +84,3 @@ Absolut! Mit Aspose.Cells können Sie verschiedene Excel-Operationen durchführe
 Du kannst [Probieren Sie eine kostenlose Testversion aus](https://releases.aspose.com/) von Aspose.Cells, um die Funktionen zu erkunden, bevor Sie sich für einen Kauf entscheiden.
 ### Welche Supportoptionen gibt es?
 Bei Problemen können Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) um Hilfe zu erhalten und Erkenntnisse mit einer Community aus Benutzern und Entwicklern auszutauschen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

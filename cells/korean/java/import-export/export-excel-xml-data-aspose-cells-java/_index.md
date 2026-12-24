@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel에서 XML 데이터를 내보내는 방법
 
 ## 소개
@@ -153,11 +146,3 @@ Aspose.Cells를 사용하여 다양한 형식의 Excel 파일을 읽고, 수정�
 - **구입**: 상업 라이센스를 취득합니다. [Aspose 구매](https://purchase.aspose.com/buy) 모든 제품에 대한 접근 권한을 얻으려면.
 - **무료 체험**: 무료 체험판을 통해 기능을 평가해보세요. [Aspose 무료 체험판](https://releases.aspose.com/cells/java/).
 - **임시 면허**: 임시 면허를 취득하다 [임시 라이센스를 Aspose합니다](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में पृष्ठ विराम साफ़ करें
 
 ## परिचय
@@ -194,11 +187,3 @@ sheet.getVerticalPageBreaks().clear();
 **अगले कदम:**
 - इन तकनीकों का अभ्यास करने के लिए विभिन्न कार्यपत्रकों और कार्यपुस्तिकाओं के साथ प्रयोग करें।
 - अपनी Excel दस्तावेज़ प्रबंधन क्षमताओं को और बढ़ाने के लिए Aspose.Cells for Java की अतिरिक्त सुविधाओं का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

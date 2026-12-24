@@ -86,12 +86,6 @@ url: /hi/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में टेक्स्ट स्ट्रिंग्स को Aspose.Cells for Java के साथ संयोजित करें
 
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे शक्तिशाली **Aspose.Cells for Java** लाइब्रेरी का उपयोग करके **Excel में टेक्स्ट स्ट्रिंग्स को संयोजित** किया जाता है। हम Java में एक Excel वर्कबुक बनाना, `CONCATENATE` फ़ॉर्मूला लिखना, फ़ंक्शन लागू करना, फ़ॉर्मूले पुनः गणना करना, और अंत में फ़ाइल सहेजना दिखाएंगे। अंत तक आपके पास एक पुन: उपयोग योग्य स्निपेट होगा जिसे आप किसी भी Java प्रोजेक्ट में डाल सकते हैं जिसे Excel टेक्स्ट को मैनिपुलेट करने की आवश्यकता है।
@@ -212,11 +206,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Aspose.Cells Java के लिए Excel फ़ॉर्मूला और फ़ंक्शन ट्यूटोरियल्स](/cells/java/formulas-functions/)
 - [Excel फ़ॉर्मूले Java में गणना करें: Aspose.Cells के साथ अनुकूलित करें](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Java में Aspose.Cells का उपयोग करके Excel वर्कबुक बनाएं: चरण-दर-चरण गाइड](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

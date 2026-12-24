@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके दो कार्यपुस्तिकाओं के बीच कार्यपत्रकों की प्रतिलिपि बनाएँ
 
 ## परिचय
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 हाँ, कॉपी करने के बाद, इसका उपयोग करें `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` कार्यपत्रक का नाम बदलने के लिए.
 ### क्या मुझे Aspose.Cells का उपयोग करने के लिए लाइसेंस की आवश्यकता है?  
 आप Aspose.Cells को आज़मा सकते हैं [निःशुल्क अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) या अप्रतिबंधित पहुंच के लिए पूर्ण लाइसेंस खरीदें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

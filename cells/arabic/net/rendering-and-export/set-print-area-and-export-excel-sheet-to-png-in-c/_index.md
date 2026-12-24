@@ -34,10 +34,6 @@ title: تحديد منطقة الطباعة وتصدير ورقة Excel إلى P
 url: /ar/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد منطقة الطباعة وتصدير ورقة Excel إلى PNG باستخدام C#
 
 إذا كنت بحاجة إلى **تحديد منطقة الطباعة** قبل تصدير ورقة Excel إلى PNG، يوضح لك هذا الدليل كيفية القيام بذلك. ستشاهد مثالًا كاملًا بلغة C# يضبط خيارات تصدير الصورة، ويُعدّل منطقة الطباعة في ورقة العمل، ويحفظ النتيجة كصورة.
@@ -200,8 +196,3 @@ if (worksheet.Pictures.Count == 0)
 - [كيفية تصدير Excel إلى PNG – دليل خطوة بخطوة كامل](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [كيفية تصدير نطاق Excel كصورة باستخدام C# و Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [ورقة Excel إلى PNG – تصدير جدول محوري كـ PNG في C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

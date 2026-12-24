@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Remove Whitespace & Render Excel Sheets as Images with Aspose.Cells for Java
 
 ## Introduction
@@ -196,11 +189,3 @@ A2: Each sheet is rendered as an individual image by default. Combine images pos
 
 **Q3: What are the supported image formats in Aspose.Cells for Java?**
 A3: Supported formats include EMF, PNG, JPEG, BMP, and GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

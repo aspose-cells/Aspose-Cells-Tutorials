@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contar el número de celdas en la hoja de cálculo
 
 ## Introducción
@@ -83,12 +77,3 @@ Puedes utilizar el `CountLarge` Propiedad para libros de trabajo con recuentos d
 Puede explorar más en el [Página de documentación de Aspose](https://reference.aspose.com/cells/net/).
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede encontrar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

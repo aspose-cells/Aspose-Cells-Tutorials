@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa skrytých řádků a duplikací dat v Excelu
 
 ## Zavedení
@@ -36,11 +30,3 @@ Dále si povíme o duplicitě dat, což je běžný, ale často přehlížený p
 Zjistěte, jak načíst skryté indexy řádků po obnovení automatického filtru v Excelu pomocí Aspose.Cells pro .NET. Zjednodušte si správu dat.
 ### [Automatické přejmenování duplicitních sloupců při exportu dat z Excelu](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Automaticky přejmenujte duplicitní sloupce v Excelu pomocí Aspose.Cells pro .NET! Postupujte podle našeho podrobného návodu a zefektivníte export dat bez námahy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

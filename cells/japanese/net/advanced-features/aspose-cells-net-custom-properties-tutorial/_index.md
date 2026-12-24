@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells.NET ワークブックのカスタム プロパティをマスターする
 
 今日のデータドリブンな世界では、Excelブックをカスタマイズし、効率的に管理する機能は、企業にとっても開発者にとっても不可欠です。データ整理を強化したい場合でも、スプレッドシートに特定のメタデータを追加したい場合でも、Aspose.Cellsを使用して.NETブックのカスタムプロパティを習得すれば、状況は大きく変わります。このチュートリアルでは、Aspose.Cells for .NETを使用して、ExcelブックにシンプルなカスタムプロパティとDateTimeカスタムプロパティを追加する方法を説明します。
@@ -186,11 +179,3 @@ workbook.Save(outputPath);
 - **サポート**： [Asposeフォーラムに参加する](https://forum.aspose.com/c/cells/9)
 
 より高度なトピックやコミュニティサポートについては、これらのリソースをぜひご活用ください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

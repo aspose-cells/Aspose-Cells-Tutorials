@@ -57,10 +57,6 @@ title: Cambiar la fuente del cuadro de texto en una cuadrícula – Guía comple
 url: /es/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar la Fuente del Cuadro de Texto en una Cuadrícula – Guía Completa Paso a Paso
 
 ¿Alguna vez necesitaste **cambiar la fuente del cuadro de texto** dentro de una cuadrícula de datos pero no estabas seguro de qué propiedad modificar? No estás solo: la mayoría de los desarrolladores se topan con este problema al crear tablas editables o paneles de control. En este tutorial recorreremos paso a paso cómo cambiar la fuente del cuadro de texto, establecer su color programáticamente e incluso ajustar el tamaño de la fuente celda por celda.
@@ -294,8 +290,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

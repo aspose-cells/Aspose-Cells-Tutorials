@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Загрузка и анализ диаграмм Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -169,11 +162,3 @@ for (int i = 0; i < series.Points.Count; i++)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению обработки данных Excel с помощью Aspose.Cells для .NET и откройте новые возможности в анализе данных и составлении отчетов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

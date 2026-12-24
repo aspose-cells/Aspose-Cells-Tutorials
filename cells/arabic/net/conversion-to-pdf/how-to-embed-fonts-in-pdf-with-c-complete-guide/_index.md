@@ -52,10 +52,6 @@ title: كيفية تضمين الخطوط في PDF باستخدام C# – دل�
 url: /ar/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في PDF باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيفية تضمين الخطوط في PDF** عند تصدير دفتر عمل Excel من C#؟ لست وحدك. فقدان الرموز، والبدائل غير المتوقعة، وتحذيرات “الخط غير موجود” المزعجة يمكن أن تحول تقريرًا مصقولًا إلى فوضى.  
@@ -278,8 +274,3 @@ class Program
 - [حفظ دفتر عمل Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [حفظ دفتر عمل Excel PDF خطوط مخصصة Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

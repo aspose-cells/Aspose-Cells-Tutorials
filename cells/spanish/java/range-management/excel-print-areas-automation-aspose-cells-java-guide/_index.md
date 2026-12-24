@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatización de áreas de impresión de Excel con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -186,11 +179,3 @@ Para obtener más información y apoyo, explore estos recursos:
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje para automatizar el procesamiento de Excel con Aspose.Cells y transforme su forma de manejar los datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

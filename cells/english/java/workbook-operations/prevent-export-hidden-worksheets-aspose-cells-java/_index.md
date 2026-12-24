@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Prevent Exporting Hidden Worksheets Using Aspose.Cells Java
 
 In today's data-driven world, efficiently managing Excel files programmatically is crucial for businesses and developers. This tutorial guides you through using Aspose.Cells for Java to prevent exporting hidden worksheets from an Excel file, ensuring clean outputs.
@@ -182,11 +175,3 @@ A5: Absolutely. Aspose.Cells efficiently manages and exports sheets with intrica
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/java/).
 - **Download**: Get the latest version of Aspose.Cells from [Releases](https://releases.aspose.com/cells/java/).
 - **Purchase**: For full access, consider purchasing a license via [Aspose Purchase](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak optimalizovat vlastnosti sliceru v Excelu pomocí Aspose.Cells .NET pro dynamické filtrování dat
 
 ## Zavedení
@@ -205,12 +198,3 @@ tomto tutoriálu jste se naučili, jak optimalizovat vlastnosti sliceru v Excelu
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Neváhejte prozkoumat tyto zdroje a pokud narazíte na nějaké problémy, obraťte se na komunitu Aspose. Přeji vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

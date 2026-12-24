@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và định dạng PivotTable bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -214,12 +207,3 @@ Bạn đã học thành công cách tạo và định dạng PivotTable bằng A
 - "Tạo PivotTable với Aspose.Cells"
 - "Định dạng dữ liệu Excel bằng Aspose.Cells"
 - "Phân tích dữ liệu trong các ứng dụng .NET với Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

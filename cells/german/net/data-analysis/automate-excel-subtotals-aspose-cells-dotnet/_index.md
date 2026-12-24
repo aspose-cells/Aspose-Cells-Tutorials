@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel-Zwischensummen mit Aspose.Cells in .NET
 
 ## Einführung
@@ -172,11 +165,3 @@ Versuchen Sie noch heute, diese Lösung zu implementieren, und sehen Sie, wie vi
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9) 
 
 Durch die Erkundung dieser Ressourcen können Sie Ihr Verständnis vertiefen und die Funktionalität von Aspose.Cells erweitern, um noch komplexere Anforderungen an die Datenverarbeitung zu erfüllen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

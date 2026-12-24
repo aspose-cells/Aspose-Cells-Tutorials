@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Legen Sie die Schriftgröße in Excel mit Aspose.Cells fest
 
 Die Schriftgröße in einer Excel-Datei ist entscheidend für die bessere Lesbarkeit und die Hervorhebung wichtiger Datenpunkte. Mit Aspose.Cells für .NET können Sie die Schriftgröße jeder Zelle ganz einfach programmgesteuert ändern. Dieses Tutorial zeigt, wie Sie eine neue Excel-Arbeitsmappe erstellen, ein Arbeitsblatt hinzufügen, eine Zelle mit Text füllen, die Schriftgröße ändern und die Datei im Excel-Format speichern. Mit dieser Schritt-für-Schritt-Anleitung meistern Sie die Anpassung der Textdarstellung in Excel-Dateien mit C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 
 Um mit Aspose.Cells für .NET zu beginnen, befolgen Sie diese Installationsschritte:  
@@ -47,11 +36,3 @@ Um mit Aspose.Cells für .NET zu beginnen, befolgen Sie diese Installationsschri
 Um eine Lizenz zu erwerben, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).  
 Die vollständige Dokumentation finden Sie unter [Aspose.Cells für .NET-Dokumentation](https://docs.aspose.com/cells/net/).  
 Um die vollständige API-Referenz zu erkunden, schauen Sie sich an [Aspose.Cells für .NET API-Referenz](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

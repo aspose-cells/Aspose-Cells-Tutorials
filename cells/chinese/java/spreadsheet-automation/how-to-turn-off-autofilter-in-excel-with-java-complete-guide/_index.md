@@ -45,10 +45,6 @@ title: 如何使用 Java 关闭 Excel 中的自动筛选 – 完整指南
 url: /zh/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 关闭 AutoFilter – 完整指南
 
 是否曾经想过 **如何在 Excel 中关闭 AutoFilter**，在用 Java 自动化电子表格时遇到这个问题？也许你已经导入了工作簿，却看到每个表格上都有恼人的筛选下拉按钮，而你更希望工作表对最终用户保持简洁。在本教程中，我们将一步步演示——从 Excel 表格中移除筛选按钮，同时展示 **使用 Java 加载 Excel 工作簿** 的最佳方式。没有废话，只有实用且可直接运行的解决方案。
@@ -251,7 +247,6 @@ Workbook largeWb = new Workbook(inputPath, opts);
 
 ![如何关闭 Excel 中的 AutoFilter](/images/turn-off-autofilter.png "没有筛选按钮的 Excel 工作表示意图")
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -259,8 +254,3 @@ Workbook largeWb = new Workbook(inputPath, opts);
 - [如何在 Java 中使用 Aspose.Cells 高效过滤数据并加载 Excel 工作簿](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [如何在 Java 中使用 Aspose.Cells 加载不含图表的 Excel 文件：全面指南](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [如何在 Java 中使用 Aspose.Cells 将 Excel 加载并保存为 CSV：全面指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

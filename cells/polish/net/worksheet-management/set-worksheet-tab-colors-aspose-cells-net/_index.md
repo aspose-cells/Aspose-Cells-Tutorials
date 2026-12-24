@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji programem Excel za pomocą Aspose.Cells .NET: Ustawianie kolorów kart arkusza kalkulacyjnego
 
 ## Wstęp
@@ -165,12 +158,3 @@ Nauczyłeś się otwierać, uzyskiwać dostęp i modyfikować skoroszyty program
 - **Forum wsparcia:** [Dołącz do dyskusji](https://forum.aspose.com/c/cells/9)
 
 Miłej zabawy z kodowaniem i spraw, by Twoje pliki Excela lśniły przejrzystością i organizacją!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

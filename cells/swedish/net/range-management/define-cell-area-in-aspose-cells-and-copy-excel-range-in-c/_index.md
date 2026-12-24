@@ -48,10 +48,6 @@ title: Definiera cellområde i Aspose.Cells och kopiera Excel‑område i C#
 url: /sv/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera cellområde i Aspose.Cells och kopiera Excel‑intervall i C#
 
 Om du behöver **definiera cellområde** för ett intervall och sedan kopiera det intervallet på samma kalkylblad, visar den här guiden exakt hur du gör det med Aspose.Cells för .NET. Oavsett om du flyttar en pivottabell‑driven rapport eller duplicerar ett datablock, lär du dig hela processen på bara några steg.
@@ -214,8 +210,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

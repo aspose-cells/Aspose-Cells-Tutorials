@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet tartalomtípus-tulajdonságainak használata
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Az Aspose.Cells megvásárolható a következő címen: [vásárlási link itt](
 Természetesen! Az ingyenes próbaverziót itt tekintheti meg: [ezt a linket](https://releases.aspose.com/).
 ### Hol találok támogatást az Aspose.Cells-hez?
 Bármilyen támogatási kérdéssel fordulhat a következőhöz: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

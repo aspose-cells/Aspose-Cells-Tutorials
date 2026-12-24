@@ -20,10 +20,6 @@ title: 如何匯出 Excel 資料 – C# 步驟教學
 url: /zh-hant/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 Excel 資料 – 完整 C# 指南
 
 有沒有想過 **如何在不手動開啟試算表的情況下匯出 Excel** 資料？也許你需要把資料表丟到一個簡單的文字檔給舊系統使用，或是想快速產生 CSV 供資料分析管線使用。在本教學中，我們將一步步示範一個實用的端對端解決方案，**將字串寫入檔案**，並說明如何 **將 Excel 表格** 資料轉換成分隔文字格式（使用 C#）。
@@ -241,8 +237,3 @@ Feel free to experiment—swap the delimiter, include headers, or loop over mult
 Got more scenarios you’d like to tackle? Maybe you need to **write string to file** asynchronously, or you want to zip the output on the fly. Check out our next tutorials on *asynchronous file I/O in C#* and *zipping files with .NET* to keep the momentum going.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

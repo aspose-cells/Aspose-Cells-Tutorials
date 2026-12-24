@@ -55,12 +55,6 @@ url: /hu/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl generálása Java-ban – Excel SUM képlet útmutató
 
 ## Bevezetés
@@ -229,11 +223,3 @@ A: Átfogó dokumentációt és további erőforrásokat az Aspose.Cells for Jav
 - [Hogyan automatizáljuk az Excelt az Aspose.Cells for Java-val – Átfogó útmutató](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [Excel cell styling mesterfokon Java-ban az Aspose.Cells&#58; Átfogó útmutató](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [Dinamikus Excel táblázatok mesterfokon Java-ban az Aspose.Cells&#58; Átfogó útmutató](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

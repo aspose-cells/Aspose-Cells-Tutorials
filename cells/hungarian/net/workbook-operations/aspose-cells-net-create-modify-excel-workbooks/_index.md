@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET oktatóanyag: Excel munkafüzetek létrehozása és módosítása
 
 ## Bevezetés
@@ -175,11 +168,3 @@ Az útmutatóban ismertetett funkciók és technikák elsajátításával haték
 - [Ingyenes próbaverzió és ideiglenes licenc opciók](https://releases.aspose.com/cells/net/)
 
 Ezzel az útmutatóval jó úton haladsz az Excel fájlok kezelésének elsajátításához az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

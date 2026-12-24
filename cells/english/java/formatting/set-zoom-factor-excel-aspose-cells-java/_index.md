@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set the Zoom Factor of a Worksheet Using Aspose.Cells for Java
 
 ## Introduction
@@ -151,12 +144,3 @@ Next steps could include exploring more complex Excel manipulations or automatin
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on enhancing your Excel file handling today by leveraging the powerful features of Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

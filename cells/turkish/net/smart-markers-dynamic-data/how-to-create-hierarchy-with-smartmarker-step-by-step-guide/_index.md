@@ -24,10 +24,6 @@ title: SmartMarker ile Hiyerarşi Oluşturma – Adım Adım Rehber
 url: /tr/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker ile Hiyerarşi Oluşturma – Tam Kılavuz
 
 SmartMarker şablonu içinde **hiyerarşi nasıl oluşturulur** diye hiç merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz. Birçok raporlama senaryosunda ebeveyn‑çocuk ilişkisine ihtiyaç duyarsınız—bölümler ve içinde çalışan kişiler gibi. İyi haber şu ki, doğru adımları bildiğinizde SmartMarker bunu çocuk oyuncağı haline getiriyor.
@@ -231,8 +227,3 @@ Bir sonraki meydan okumaya hazır mısınız? Anonim tipleri güçlü tipli POCO
 ![Hiyerarşi oluşturma diyagramı](image.png){alt="Bölüm‑çalışan ilişkisini gösteren hiyerarşi oluşturma diyagramı"}
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—yardımcı olmaktan mutluluk duyarım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

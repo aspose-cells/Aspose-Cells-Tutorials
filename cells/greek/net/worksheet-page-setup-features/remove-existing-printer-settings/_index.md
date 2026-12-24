@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση υπαρχουσών ρυθμίσεων εκτυπωτή από φύλλα εργασίας
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ wb.Save(outputDir + "outputRemoveExistingPrinterSettingsOfWorksheets.xlsx");
 Όχι, η κατάργηση των ρυθμίσεων του εκτυπωτή δεν επηρεάζει τα πραγματικά δεδομένα στα φύλλα εργασίας σας.
 ### Πού μπορώ να βρω βοήθεια σχετικά με το Aspose.Cells;
 Μπορείτε να βρείτε υποστήριξη και πόρους της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

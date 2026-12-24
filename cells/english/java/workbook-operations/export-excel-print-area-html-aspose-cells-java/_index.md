@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Loading and Exporting Excel's Print Area to HTML
 
 ## Introduction
@@ -235,11 +228,3 @@ Ready to implement these solutions? Dive into the documentation provided by [Asp
 - **Free Trial:** Access trial licenses to test features at [Aspose Free Trials](https://releases.aspose.com/cells/java/)
 - **Temporary License:** Request a temporary license for extended evaluation at [License Page](https://purchase.aspose.com/temporary-license/).
 - **Support:** Get assistance from the community or Aspose support team on their [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

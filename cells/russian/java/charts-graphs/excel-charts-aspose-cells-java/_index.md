@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и форматирование диаграмм Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -243,11 +236,3 @@ Aspose.Cells для Java можно использовать в различны
 
 - **Документация**: [Справочник по Aspose.Cells для Java](https://reference.aspose.com/cells/java/)
 - **Скачать**: [Страница загрузки Aspose.Cells для Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

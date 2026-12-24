@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Çalışma Kitaplarını ve Dilimleyicileri Java için Aspose.Cells ile Yönetin
 ## giriiş
 Dilimleyicilerle dolu karmaşık Excel çalışma kitaplarını manuel olarak yönetmekten yoruldunuz mu? İster veri analisti, ister iş profesyoneli veya yazılım geliştiricisi olun, bu görevleri otomatikleştirmek size sayısız saat kazandırabilir. Bu kapsamlı kılavuz, Excel dosyalarınızı programatik olarak yönetmek için güçlü Aspose.Cells for Java kitaplığını nasıl kullanacağınızı gösterecektir.
@@ -185,11 +178,3 @@ Sonraki Adımlar: Anlayışınızı derinleştirmek için bu işlevleri kullanar
    - Dilimleyici, verileri filtrelemek ve pivot tablolarda görselleştirmek için etkileşimli bir yol sağlar.
 3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
    - Evet, ancak sınırlamalarla. Tam özellikler için geçici veya kalıcı bir lisans başvurusunda bulunmayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

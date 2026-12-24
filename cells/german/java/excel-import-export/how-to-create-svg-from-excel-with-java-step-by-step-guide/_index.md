@@ -37,10 +37,6 @@ title: Wie man mit Java SVG aus Excel erstellt – Schritt‑für‑Schritt‑An
 url: /de/java/excel-import-export/how-to-create-svg-from-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SVG aus Excel mit Java erstellt – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **SVG aus Excel erstellen** müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie lernen, wie Sie **Excel nach SVG exportieren**, die Arbeitsmappe als SVG‑Datei speichern und das Ergebnis überprüfen – alles mit einem einzigen, eigenständigen Java‑Programm.
@@ -226,8 +222,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Wie man Excel‑Diagramme als SVG exportiert mit Aspose.Cells Java für skalierbare Vektorgrafiken](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Wie man SVG aus Excel‑Diagrammen konvertiert mit Aspose.Cells Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Növeld az Excel teljesítményét az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -150,12 +143,3 @@ Fedezze fel az Aspose.Cells további lehetőségeit a gazdag funkció- és funkc
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Aspose.Cells felfedezését még ma, és forradalmasítsa az Excel fájlok kezelését .NET-ben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

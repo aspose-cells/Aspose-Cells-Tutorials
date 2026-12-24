@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'altezza della riga in Excel con Aspose.Cells
 
 ## Introduzione
@@ -95,11 +89,3 @@ Aspose.Cells supporta molti formati come XLSX, XLS, CSV e altri.
 Assolutamente! Aspose.Cells è progettato per gestire una varietà di applicazioni, inclusa l'elaborazione lato server.
 ### Dove posso trovare ulteriore documentazione?
 Puoi consultare la documentazione dettagliata per Aspose.Cells [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

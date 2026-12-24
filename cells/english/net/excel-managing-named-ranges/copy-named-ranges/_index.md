@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-managing-named-ranges/copy-named-ranges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Named Ranges in Excel
 
 ## Introduction
@@ -121,11 +115,3 @@ Aspose.Cells offers different versions for various languages, including Java and
 You can visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance or to ask questions.
 ### Where can I find the documentation?
 The [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) provides comprehensive information on all classes and methods available.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

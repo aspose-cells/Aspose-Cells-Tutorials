@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belangrijkste rasterlijnen van de grafiek ophalen
 
 ## Invoering
@@ -173,11 +167,3 @@ Uitgebreide documentatie vindt u op [Referentiepagina van Aspose](https://refere
 
 ### Is er een gratis proefversie beschikbaar voor Aspose.Cells?
 Ja! Je kunt het uitproberen door het te downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

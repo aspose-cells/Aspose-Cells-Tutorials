@@ -49,10 +49,6 @@ title: Créer un classeur Excel avec des formules – Guide complet étape par �
 url: /fr/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec formules – Guide complet
 
 Vous êtes‑vous déjà demandé comment **créer un classeur Excel** de façon programmatique et garder les formules actives à l’ouverture du fichier ? Vous n’êtes pas le seul. Que vous construisiez un moteur de reporting, un générateur de factures ou que vous automatisiez simplement un vidage quotidien, pouvoir **définir une formule de cellule**, **calculer la formule pi** et ensuite **exporter Excel avec formules** vous fait gagner des heures de réglages manuels.
@@ -232,7 +228,6 @@ N’hésitez pas à expérimenter, à casser des choses, puis à revenir avec vo
 
 ![Capture d’écran d’exemple de création de classeur Excel](excel-workbook-example.png "Exemple de création de classeur Excel affichant les formules en A1 et B1")
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches alternatives dans vos propres projets.
@@ -240,8 +235,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Automatisation Excel avec Aspose.Cells .NET&#58; Maîtriser les classeurs et le calcul des formules](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Automatisation Excel avec Aspose.Cells .NET&#58; Créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

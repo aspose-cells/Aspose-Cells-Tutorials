@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-slicers-management/create-slicer-excel-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Slicer for Excel Table in Aspose.Cells .NET
 
 ## Introduction
@@ -106,11 +100,3 @@ Aspose.Cells offers a free trial, but you’ll need to purchase a license for fu
   
 ### How can I seek support for Aspose.Cells?
 You can get help through their dedicated support forum available [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

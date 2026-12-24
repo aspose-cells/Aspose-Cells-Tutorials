@@ -81,10 +81,6 @@ title: Comment appliquer une mise en forme conditionnelle de période de temps d
 url: /fr/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer une mise en forme conditionnelle basée sur une période de temps dans Excel avec Python
 
 Si vous avez besoin d’une **mise en forme conditionnelle basée sur une période de temps** dans un fichier Excel, ce tutoriel vous montre exactement comment le faire avec Python. Vous verrez un exemple complet et exécutable qui crée un classeur, met en surbrillance les dates d’hier, et **enregistre le classeur au format XLSX** en quelques lignes de code seulement.
@@ -252,14 +248,8 @@ Bon codage, et profitez de la clarté visuelle que la mise en forme conditionnel
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

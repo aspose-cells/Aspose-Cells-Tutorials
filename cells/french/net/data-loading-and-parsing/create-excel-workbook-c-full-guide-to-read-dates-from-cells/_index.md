@@ -49,10 +49,6 @@ title: Créer un classeur Excel C# – Guide complet pour lire les dates des cel
 url: /fr/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Guide complet pour lire les dates des cellules
 
 Vous avez déjà eu besoin de **create Excel workbook C#** mais vous n'étiez pas sûr de comment extraire une date d'une cellule ? Vous n'êtes pas le seul. Que vous importiez des données héritées, construisiez un outil de reporting, ou simplement automatisiez une feuille de calcul, gérer correctement les dates peut être un vrai casse‑tête—surtout lorsque la source utilise un calendrier non grégorien.
@@ -276,8 +272,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

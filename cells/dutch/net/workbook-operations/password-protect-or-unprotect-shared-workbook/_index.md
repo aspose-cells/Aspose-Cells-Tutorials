@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gedeelde werkmap met wachtwoord beveiligen of de beveiliging ervan opheffen
 
 ## Invoering
@@ -87,11 +81,3 @@ Hoewel deze tutorial zich richt op .NET, is Aspose.Cells ook beschikbaar voor Ja
 Meer voorbeelden en gedetailleerde documentatie vindt u op de [Aspose.Cells documentatiepagina](https://reference.aspose.com/cells/net/).
 ### Wat moet ik doen als ik problemen ondervind met de ondersteuning?
 Als u uitdagingen tegenkomt, kunt u gerust een bezoek brengen aan de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

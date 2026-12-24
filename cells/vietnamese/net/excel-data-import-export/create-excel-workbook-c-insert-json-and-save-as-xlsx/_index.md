@@ -23,10 +23,6 @@ title: Tạo Workbook Excel bằng C# – Chèn JSON và Lưu dưới dạng XLS
 url: /vi/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook C# – Chèn JSON và Lưu dưới dạng XLSX
 
 Bạn đã bao giờ cần **create Excel workbook C#** và đưa một số JSON trực tiếp vào một ô chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp cùng một vấn đề khi họ có payload API hoặc tệp cấu hình cần đưa vào bảng tính để báo cáo hoặc chia sẻ.  
@@ -225,8 +221,3 @@ Bạn đã biết cách **create excel workbook c#**, nhúng payload JSON, và *
 Sẵn sàng cho bước tiếp theo? Hãy thử chuyển đổi mảng JSON thành một bảng đúng (đặt `ArrayAsSingle = false`) hoặc khám phá việc tạo kiểu cho sheet sau khi chèn. Cùng một cách tiếp cận cũng hoạt động cho CSV, XML, hoặc thậm chí các đối tượng tùy chỉnh—chỉ cần điều chỉnh loại Smart Marker.  
 
 Chúc lập trình vui vẻ, và hãy thoải mái thử nghiệm! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc xem tài liệu chính thức của Aspose để tìm hiểu sâu hơn về Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

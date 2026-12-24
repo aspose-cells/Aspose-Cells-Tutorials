@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何實作 Aspose.Cells .NET 來套用進階 Excel 篩選器
 
 ## 介紹
@@ -173,11 +166,3 @@ Aspose.Cells 針對效能進行了最佳化，但在處理非常大的檔案時�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以增強您對 .NET 專案中 Aspose.Cells 的理解和應用。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

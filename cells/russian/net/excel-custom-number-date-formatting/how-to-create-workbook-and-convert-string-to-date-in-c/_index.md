@@ -23,10 +23,6 @@ title: Как создать рабочую книгу и преобразова
 url: /ru/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу и преобразовать строку в дату в C#
 
 Когда‑нибудь задумывались **как создать рабочую книгу**, которая превращает обычный текст вроде `"R3-04-01"` в реальное значение `DateTime`? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда извлекают данные из устаревших систем или ввода пользователя. Хорошая новость? С несколькими строками C# и Aspose.Cells вы можете сделать это мгновенно, без ручного разбора.
@@ -186,8 +182,3 @@ targetCell.PutValue(cleaned);
 Готовы к следующему уровню? Попробуйте применить пользовательский числовой формат (`Number = 22`), чтобы отображать даты как `yyyy-mm-dd`, или изучите утилиты `DateTimeConversion` из Aspose.Cells для более сложных сценариев.
 
 Удачной разработки! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

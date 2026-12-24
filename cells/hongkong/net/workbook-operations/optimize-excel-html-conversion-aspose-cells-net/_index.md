@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何實作 Aspose.Cells .NET 以最佳化 Excel 到 HTML 的可擴充列
 
 ## 介紹
@@ -178,11 +171,3 @@ Aspose.Cells for .NET 可用於各種場景：
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells for .NET 之旅，解鎖 Excel 檔案管理的強大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

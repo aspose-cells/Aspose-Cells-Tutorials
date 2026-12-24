@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Feltételes formázási színek kinyerése az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -186,12 +179,3 @@ Megtanultad, hogyan lehet feltételes formázási színeket kinyerni az Aspose.C
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel jobban, és kezdd el implementálni az Aspose.Cells-t a projektjeidben még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

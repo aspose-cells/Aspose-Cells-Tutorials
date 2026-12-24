@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'den PDF'e Özel Özellikler Nasıl Aktarılır
 
 ## giriiş
@@ -207,11 +200,3 @@ Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bug
 - **İndirmek**: Aspose.Cells'e şuradan erişin: [Bültenler Sayfası](https://releases.aspose.com/cells/net/)
 - **Satın Alma ve Deneme**: Ücretsiz deneme sürümünü edinin veya lisansları şu şekilde satın alın: [Satın Alma Bağlantısı](https://purchase.aspose.com/buy)
 - **Destek**: Yardıma mı ihtiyacınız var? Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Hogyan ismételjünk elemeket Excelben – Dinamikus sorok generálása C
 url: /hu/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismételjünk meg elemeket Excelben – Dinamikus sorok generálása C#‑vel
 
 Gondolkodtál már azon, **hogyan ismételjünk meg elemeket Excelben** anélkül, hogy kézzel másolnád a sorokat? Lehet, hogy rendelkezel egy megrendelési listával, ahol minden megrendeléshez több tétel tartozik, és egy rendezett munkalapra van szükséged, amely automatikusan kibővül. Ebben az útmutatóban pontosan ezt mutatjuk be: dinamikusan generálunk Excel‑sorokat, és **populate an Excel template C#** segítségével a Aspose.Cells erőteljes Smart Marker funkcióját használjuk.
@@ -231,8 +227,3 @@ Mi a következő lépés? Próbálj meg összegzéseket, feltételes formázást
 Ha hasznosnak találtad ezt az útmutatót, csillagozd a GitHub‑on, oszd meg a csapattársaiddal, vagy írj egy megjegyzést alább. Boldog kódolást, és élvezd az automatizált Excel‑generálás erejét!
 
 ![Screenshot of generated Excel rows showing how to repeat items in Excel](/images/repeat-items-excel.png "hogyan ismételjünk meg elemeket Excelben")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

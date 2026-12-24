@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение или скрытие заголовков строк и столбцов на рабочем листе
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.Cells — платная библиотека, но вы можете п�
 
 ### Что делать, если у меня возникнут проблемы или ошибки?
 Если у вас возникнут какие-либо проблемы при использовании Aspose.Cells, вы можете обратиться за помощью в их специализированный [Форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

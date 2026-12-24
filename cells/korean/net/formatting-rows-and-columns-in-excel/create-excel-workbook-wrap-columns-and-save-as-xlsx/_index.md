@@ -23,10 +23,6 @@ title: Excel 워크북 만들기 – 열 자동 줄바꿈 및 XLSX로 저장
 url: /ko/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 – 열 래핑 및 XLSX 저장
 
 프로그래밍 방식으로 **create Excel workbook**을(를) 만들어야 했던 적이 있나요? 데이터를 다중 열 레이아웃에 깔끔하게 맞추는 방법이 궁금하셨나요? 혼자가 아닙니다. 이 튜토리얼에서는 워크북을 만들고, `WRAPCOLS` 수식을 적용하여 **wrap columns in Excel**을 수행하고, 엔진이 결과를 계산하도록 강제한 다음, **save workbook as XLSX**를 수행하여 모든 스프레드시트 프로그램에서 열 수 있도록 하는 과정을 단계별로 안내합니다.
@@ -206,8 +202,3 @@ class Program
 - 이 로직을 ASP.NET Core 엔드포인트에 통합하여 사용자가 한 번의 클릭으로 맞춤 보고서를 다운로드할 수 있도록 하세요.
 
 열 개수, 소스 범위, 출력 경로 등을 자유롭게 조정하여 프로젝트 요구에 맞추세요. 문제가 발생하면 아래에 댓글을 남겨 주세요—코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

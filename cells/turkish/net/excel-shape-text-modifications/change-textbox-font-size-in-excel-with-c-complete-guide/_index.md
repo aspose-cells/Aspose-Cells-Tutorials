@@ -49,10 +49,6 @@ title: C# ile Excel’de Metin Kutusu Yazı Tipi Boyutunu Değiştirme – Tam K
 url: /tr/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'de Metin Kutusu Yazı Tipi Boyutunu Değiştirme – Tam Kılavuz
 
 C# kullanarak bir Excel çalışma sayfasındaki **metin kutusu yazı tipi boyutunu** değiştirmek mi istiyorsunuz? Doğru yerdesiniz. Raporlar oluşturuyor, bir gösterge paneli inşa ediyor ya da sadece bir şablonu ayarlıyorsanız, bir metin kutusunun görünümünü düzenlemek elektronik tablonuzun çok daha profesyonel görünmesini sağlar.
@@ -251,8 +247,3 @@ Hızlı bir görsel ipucu isterseniz, aşağıdaki diyagramı hayal edin:
 - [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

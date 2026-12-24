@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel témák és formázás
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Ismerje meg, hogyan testreszabhatja az Excel-témákat programozottan az Aspose.
 Tanuld meg, hogyan kérhetsz le és állíthatsz be témaszíneket az Excelben az Aspose.Cells for .NET használatával ebből a könnyen követhető oktatóanyagból. Teljes körű, lépésről lépésre szóló útmutatót és kódpéldákat is tartalmaz.
 ### [Témaszínek programozott használata az Excelben](./utilizing-theme-colors/)
 Ismerje meg, hogyan alkalmazhat témaszíneket programozott módon az Excelben az Aspose.Cells for .NET használatával. Kövesse részletes útmutatónkat kódpéldákkal és lépésről lépésre szóló utasításokkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

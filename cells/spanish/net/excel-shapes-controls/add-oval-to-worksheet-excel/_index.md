@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar óvalo a la hoja de cálculo en Excel
 
 ## Introducción
@@ -118,11 +112,3 @@ Aspose.Cells admite múltiples formatos como XLSX, CSV y PDF, entre otros.
 Sí, puedes cambiar el color de la línea del óvalo usando el `Line.Color` propiedad.
 ### ¿Es necesario tener una licencia para Aspose.Cells?
 Si bien puedes probar Aspose.Cells con una versión de prueba gratuita, necesitarás una [licencia](https://purchase.aspose.com/buy) para uso a largo plazo o para acceder a funciones avanzadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

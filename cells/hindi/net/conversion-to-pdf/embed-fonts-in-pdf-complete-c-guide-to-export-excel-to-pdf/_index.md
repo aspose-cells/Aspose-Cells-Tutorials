@@ -58,10 +58,6 @@ title: PDF में फ़ॉन्ट एम्बेड करें – ए�
 url: /hi/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में फ़ॉन्ट एम्बेड करें – Excel को PDF में निर्यात करने के लिए पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि C# से Excel शीट को PDF में बदलते समय **embed fonts in PDF** कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि उत्पन्न PDF डिफ़ॉल्ट फ़ॉन्ट्स पर वापस आ जाता है, जिससे उन्होंने जो लेआउट बनाया था वह बिगड़ जाता है।  
@@ -243,8 +239,3 @@ Embedded fonts:
 - [Aspose.Cells for .NET का उपयोग करके कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक को PDF में सहेजें](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose Cells Net के साथ कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक PDF सहेजें](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose Cells Net के साथ कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक PDF सहेजें](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

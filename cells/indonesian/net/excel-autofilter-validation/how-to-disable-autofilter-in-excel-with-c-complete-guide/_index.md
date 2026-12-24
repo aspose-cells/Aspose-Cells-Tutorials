@@ -47,10 +47,6 @@ title: Cara menonaktifkan autofilter di Excel dengan C# – panduan lengkap
 url: /id/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menonaktifkan autofilter di Excel dengan C# – panduan lengkap
 
 Jika Anda perlu **menonaktifkan autofilter di Excel**, panduan ini menunjukkan secara tepat cara melakukannya dari C#. Baik Anda sedang membersihkan laporan sebelum dipublikasikan atau mengotomatiskan pipeline ekspor data, menghapus filter memastikan lembar kerja menampilkan setiap baris. Anda juga akan belajar cara **menghapus autofilter dari tabel Excel** dalam satu panggilan yang andal.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menghapus autofilter dari tabel Excel menggunakan C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Cara Menggunakan AutoFilter dalam Otomasi Excel C# – Panduan Langkah‑per‑Langkah Lengkap](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

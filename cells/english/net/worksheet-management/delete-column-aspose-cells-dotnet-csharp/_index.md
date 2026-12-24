@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete a Column Using Aspose.Cells .NET in C#
 
 In data management, updating and manipulating Excel files programmatically is often essential. Deleting columns from worksheets based on changing requirements or erroneous entries is a common task. This guide will help you seamlessly delete columns using Aspose.Cells for .NET in your C# applications.
@@ -178,12 +171,3 @@ Deleting a column from an Excel worksheet using Aspose.Cells in C# is efficient 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for .NET, you can efficiently manage Excel files in your C# applications with ease and precision. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

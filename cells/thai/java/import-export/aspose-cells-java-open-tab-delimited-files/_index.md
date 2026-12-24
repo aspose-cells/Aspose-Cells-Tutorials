@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java สำหรับไฟล์ที่คั่นด้วยแท็บ
 
 ## การแนะนำ
@@ -134,11 +127,3 @@ Aspose.Cells เป็นผลิตภัณฑ์เชิงพาณิช�
 - **ทดลองใช้งานฟรี:** ทดลองใช้ฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [หน้าวางจำหน่าย](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวได้โดย [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** หากมีข้อสงสัย โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

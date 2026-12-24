@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Largeur de la barre d'onglets de contrôle de la feuille de calcul
 
 ## Introduction
@@ -115,11 +109,3 @@ Réinitialiser simplement `workbook.Settings.SheetTabBarWidth` à sa valeur par 
 
 ### Aspose.Cells prend-il en charge d’autres options de personnalisation pour les onglets ?
 Oui, vous pouvez également contrôler la couleur des onglets, la visibilité et d’autres options d’affichage à l’aide d’Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

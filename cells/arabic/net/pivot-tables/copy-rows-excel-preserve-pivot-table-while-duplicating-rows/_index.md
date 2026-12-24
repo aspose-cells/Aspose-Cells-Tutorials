@@ -22,10 +22,6 @@ title: نسخ الصفوف في إكسل – الحفاظ على جدول الم
 url: /ar/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ الصفوف في Excel – الحفاظ على جدول Pivot أثناء تكرار الصفوف
 
 هل احتجت إلى **copy rows excel** مع الحفاظ على جدول Pivot سليمًا؟ في هذا الدرس سنستعرض حلًا كاملًا وقابلًا للتنفيذ يوضح لك **how to copy rows**، ويحافظ على سلوك **preserve pivot table**، وحتى **duplicate rows with pivot** عبر الأوراق باستخدام Aspose.Cells for .NET.
@@ -216,8 +212,3 @@ public class PivotCopyDemo
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

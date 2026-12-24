@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi commenti concatenati nel foglio di lavoro
 
 ## Introduzione
@@ -79,11 +73,3 @@ Sebbene sia possibile provare Aspose.Cells con una versione di prova gratuita, Ã
 Dopo aver aggiunto i commenti, puoi visualizzarli passando il mouse sulla cella in cui Ã¨ inserito il commento o tramite il riquadro dei commenti.
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?  
 Puoi fare riferimento al [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per maggiori informazioni ed esempi dettagliati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

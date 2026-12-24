@@ -22,10 +22,6 @@ title: Tạo Đối tượng Dữ liệu Chủ – Hướng dẫn Từng bước
 url: /vi/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Đối Tượng Dữ Liệu Master – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo đối tượng dữ liệu master** cho một bảng tính Excel nhưng không chắc cách kết nối nó với một sheet chi tiết SmartMarker? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, đối tượng master điều khiển một sheet chi tiết động, và việc thiết lập đúng có thể giống như lắp ráp một câu đố mà không có hình ảnh mẫu.  
@@ -209,8 +205,3 @@ Từ đây, bạn có thể khám phá:
 - Xuất workbook đã tạo ra thành PDF bằng `workbook.SaveAsPdf(...)`
 
 Hãy tự do thử nghiệm, phá vỡ và sau đó ghép lại. Đó là cách nhanh nhất để thành thạo tự động hoá worksheet. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

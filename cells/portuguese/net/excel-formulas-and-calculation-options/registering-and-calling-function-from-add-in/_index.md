@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrando e chamando função de suplemento no Excel
 
 ## Introdução
@@ -113,11 +107,3 @@ Você pode visitar o site deles [página de licença temporária](https://purcha
 Sim! Você pode registrar várias funções do mesmo arquivo de complemento usando o `RegisterAddInFunction` método.
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells?  
 Você pode explorar a documentação abrangente no site [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

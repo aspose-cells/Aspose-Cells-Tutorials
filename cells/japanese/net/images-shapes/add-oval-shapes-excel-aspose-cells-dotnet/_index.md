@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ワークシートに楕円形を追加する方法
 
 ## 導入
@@ -236,12 +229,3 @@ Aspose.Cells を使用すると、Excel ワークシートに楕円形を追加�
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells for .NET をダウンロード](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

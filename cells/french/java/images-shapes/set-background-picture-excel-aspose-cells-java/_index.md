@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Définir une image d'arrière-plan dans Excel à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -163,12 +156,3 @@ Dans ce tutoriel, nous avons découvert comment définir une image d'arrière-pl
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) 
 
 Plongez dans Aspose.Cells Java et débloquez dès aujourd'hui de puissantes capacités de manipulation de feuilles de calcul !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

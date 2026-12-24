@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí kontingenčních tabulek v Excelu s Aspose.Cells v .NET: Načítání, řazení a ukládání
 
 ## Zavedení
@@ -186,11 +179,3 @@ Naučili jste se, jak používat Aspose.Cells pro .NET k efektivní správě kon
 - Bezplatná zkušební verze: [Vyzkoušejte Aspose.Cells](https://releases.aspose.com/cells/net/)
 - Dočasná licence: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

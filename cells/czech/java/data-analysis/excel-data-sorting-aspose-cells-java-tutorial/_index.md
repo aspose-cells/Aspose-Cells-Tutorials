@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí třídění dat v Excelu s Aspose.Cells v Javě
 
 ## Zavedení
@@ -212,11 +205,3 @@ Doporučujeme vám, abyste si vyzkoušeli implementovat zde popsané řešení v
 - **Fórum podpory**: [Podpora Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce můžete s jistotou implementovat a optimalizovat třídění dat v Excelu ve vašich aplikacích Java pomocí Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

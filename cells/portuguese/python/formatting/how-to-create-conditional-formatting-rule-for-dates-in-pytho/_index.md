@@ -37,10 +37,6 @@ title: How to create conditional formatting rule for dates in Python
 url: /pt/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar regra de formatação condicional para datas em Python
 
 Se você precisa **criar regra de formatação condicional** que reage a datas, este guia mostra exatamente como fazer isso com Aspose.Cells for Python. Seja construindo um painel de relatórios ou uma planilha automatizada, você verá como destacar datas de ontem, aplicar uma cor de fundo personalizada e **auto fit column** nas larguras das colunas para que o resultado pareça refinado.
@@ -227,8 +223,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Domine a Formatação Condicional no Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Como Extrair Cores de Formatação Condicional Usando Aspose.Cells para .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Domine a Formatação Condicional com Fontes Personalizadas no Excel usando Aspose.Cells para .NET e C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

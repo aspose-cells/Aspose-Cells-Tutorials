@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tùy chọn định dạng của Pivot Table trong .NET
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Có, Aspose.Cells cho phép bạn tạo, sửa đổi và thao tác Bảng Pivot
 Aspose.Cells là một thư viện trả phí, nhưng có bản dùng thử miễn phí.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Kiểm tra các [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

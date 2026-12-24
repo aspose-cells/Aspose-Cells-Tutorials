@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: Excel에서 문서 속성 연결
 
 **소개**
@@ -197,11 +190,3 @@ Aspose.Cells의 기능을 더 자세히 알아보려면 차트 조작이나 수�
 - **지원 포럼**: 다른 사용자 및 전문가와 교류하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 사용하여 더욱 탐구하고, 창의적으로 구현하고, Excel 기반 애플리케이션을 지속적으로 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

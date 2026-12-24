@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Định dạng ô Excel dễ dàng với Aspose.Cells .NET: Hướng dẫn đầy đủ cho nhà phát triển C#
 
 Khám phá cách đơn giản hóa quy trình định dạng ô Excel bằng Aspose.Cells cho .NET, cải thiện cả giao diện và chức năng trong bảng tính của bạn.
@@ -190,11 +183,3 @@ Bây giờ bạn đã học cách tạo và định dạng một phạm vi ô b�
 - **Ủng hộ**:Tham gia cộng đồng hoặc tìm kiếm sự trợ giúp trên diễn đàn Aspose. 
 
 Hãy bắt đầu chuyển đổi các tệp Excel của bạn ngay hôm nay với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

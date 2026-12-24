@@ -22,10 +22,6 @@ title: Segarkan Tabel Pivot Excel di C# – Ekspor sebagai Gambar PNG
 url: /id/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Refresh Excel Pivot Table in C# – Export as PNG Image
 
 Pernah perlu **menyegarkan tabel pivot Excel** dari aplikasi C# dan kemudian mengubahnya menjadi gambar? Anda bukan satu‑satunya yang kebingungan tentang hal itu. Pada tutorial ini kami akan menjelaskan langkah demi langkah cara **refresh Excel pivot table**, **load Excel workbook C#**, dan akhirnya **export pivot as image**—semua dalam potongan kode yang bersih dan dapat dijalankan.
@@ -226,8 +222,3 @@ Selanjutnya, Anda dapat menjelajahi **export pivot as image** dalam format lain 
 Silakan bereksperimen, coba hal baru, dan ajukan pertanyaan di kolom komentar—selamat coding! 
 
 ![Tangkapan layar refresh tabel pivot Excel](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

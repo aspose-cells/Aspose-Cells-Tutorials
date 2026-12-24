@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 슬라이서 속성 변경
 
 ## 소개
@@ -167,11 +161,3 @@ Aspose.Cells는 다양한 형식의 Excel 파일을 관리하기 위한 강력�
 
 ### Aspose.Cells를 사용해서 차트도 만들 수 있나요?
 네! Aspose.Cells는 슬라이서와 데이터 테이블 외에도 차트를 만들고 조작하는 데 필요한 다양한 기능을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

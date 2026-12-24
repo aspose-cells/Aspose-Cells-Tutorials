@@ -61,10 +61,6 @@ title: Simpan Workbook sebagai CSV – Panduan Lengkap Mengekspor Excel ke CSV d
 url: /id/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook sebagai CSV – Panduan Lengkap untuk Mengekspor Excel ke CSV dalam C#
 
 Pernah bertanya-tanya bagaimana cara **save workbook as CSV** tanpa kehilangan presisi? Mungkin Anda pernah mencoba menyeret file Excel ke editor teks dan berakhir dengan angka yang rusak. Frustrasi itu nyata, terutama ketika Anda membutuhkan notasi ilmiah tetap utuh untuk analitik hilir. Dalam tutorial ini kami akan memandu langkah‑langkah tepat untuk **export Excel to CSV** menggunakan C#, mengonfigurasi output sehingga angka mempertahankan akurasi lima digit signifikan, dan menjawab pertanyaan “how to save Excel as CSV” sekali dan untuk selamanya.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

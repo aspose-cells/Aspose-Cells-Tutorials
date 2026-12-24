@@ -50,10 +50,6 @@ title: Δημιουργία βιβλίου εργασίας Excel σε C# – Π
 url: /el/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **create Excel workbook** σε C# χωρίς να παλεύετε με το COM interop ή ακατάστατες τεχνικές CSV; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν καθαρό, .NET‑native τρόπο για να δημιουργήσουν ένα αρχείο .xlsx, να τοποθετήσουν έναν αριθμό σε ένα κελί και στη συνέχεια να εξάγουν αυτήν την τιμή ως μια ωραία μορφοποιημένη συμβολοσειρά.  
@@ -272,8 +268,3 @@ Formatted cell value: 12345.68
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 VBA 프로젝트 서명을 로드하고 확인하는 방법
 
 ## 소개
@@ -171,12 +164,3 @@ A: Aspose.Cells의 비밀번호 로딩 기능을 사용하려면 비밀번호를
 - **무료 체험**: [Aspose.Cells 무료 체험판을 받아보세요](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

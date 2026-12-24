@@ -7,12 +7,6 @@ weight: 14
 url: /net/size-and-spacing-customization/setting-height-of-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Row Height in Excel with Aspose.Cells
 
 ## Introduction
@@ -95,11 +89,3 @@ Aspose.Cells supports many formats like XLSX, XLS, CSV, and more.
 Absolutely! Aspose.Cells is designed to handle a variety of applications, including server-side processing.
 ### Where can I find more documentation?
 You can check out the detailed documentation for Aspose.Cells [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

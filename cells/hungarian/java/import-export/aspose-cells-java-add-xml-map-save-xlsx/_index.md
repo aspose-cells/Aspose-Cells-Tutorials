@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: XML-térképek hozzáadása és mentés XLSX-ként
 
 A mai adatvezérelt világban az adatok hatékony kezelése és átalakítása kulcsfontosságú minden méretű vállalkozás számára. Akár egy olyan nagyvállalatról van szó, amely egyszerűsíteni szeretné működését, akár egy fejlesztőről, aki kifinomult adatintegrációs projekteken dolgozik, az Excel-fájlok programozott kezelésének elsajátítása jelentősen növelheti a termelékenységet. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells Java használatán, amellyel XML-térképeket adhat hozzá a munkafüzetekhez, és XLSX-fájlként mentheti azokat, így hatékony adatfeldolgozási képességeket szabadíthat fel.
@@ -139,11 +132,3 @@ Most már elsajátítottad az Aspose.Cells Java legfontosabb funkcióit, a munka
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

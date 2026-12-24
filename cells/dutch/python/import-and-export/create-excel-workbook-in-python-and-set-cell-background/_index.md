@@ -70,10 +70,6 @@ title: Maak een Excel-werkboek in Python en stel de celachtergrond in
 url: /nl/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap in Python en stel celachtergrond in
 
 Maak een Excel-werkmap in Python en pas voorwaardelijke opmaak toe met slechts een paar regels code. Deze tutorial laat je zien **hoe je Excel**‑bestanden programmatically maakt, de celachtergrondkleur instelt, Excel‑kolommen automatisch aanpast, en datums in Excel invoegt met behulp van de Aspose.Cells‑bibliotheek.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

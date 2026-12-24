@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-colors-and-background-settings/working-with-excel-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Excel Colors Programmatically
 
 ## Introduction
@@ -158,11 +152,3 @@ Absolutely! You can get support from the Aspose forum, which you can access [her
 
 ### Can I get a temporary license for Aspose.Cells?
 Yes, Aspose allows you to get a temporary license for evaluation purposes. You can find it [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

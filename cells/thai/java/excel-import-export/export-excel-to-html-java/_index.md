@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel เป็น HTML Java
 
 ในบทช่วยสอนของวันนี้ เราจะเจาะลึกกระบวนการส่งออกไฟล์ Excel เป็นรูปแบบ HTML โดยใช้ Aspose.Cells for Java API คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณตลอดกระบวนการทั้งหมด ตั้งแต่การตั้งค่าสภาพแวดล้อมการพัฒนาไปจนถึงการเขียนโค้ดและสร้างไฟล์ HTML จากสเปรดชีต Excel มาเริ่มกันเลย!
@@ -65,7 +59,6 @@ workbook.save("output.html", SaveFormat.HTML);
 
 สำหรับคุณลักษณะขั้นสูงและตัวเลือกการปรับแต่งเพิ่มเติม โปรดดูเอกสาร Aspose.Cells สำหรับ Java
 
-
 ## คำถามที่พบบ่อย
 
 ###	ถาม: ฉันสามารถส่งออกไฟล์ Excel ที่มีการจัดรูปแบบซับซ้อนเป็น HTML ได้หรือไม่
@@ -82,11 +75,3 @@ workbook.save("output.html", SaveFormat.HTML);
 
 ### ถาม: ฉันสามารถหาตัวอย่างและแหล่งข้อมูลเพิ่มเติมสำหรับ Aspose.Cells สำหรับ Java ได้ที่ไหน
    - ตอบ: เยี่ยมชมเอกสารและฟอรัม Aspose.Cells เพื่อดูตัวอย่าง บทช่วยสอน และการสนับสนุนมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

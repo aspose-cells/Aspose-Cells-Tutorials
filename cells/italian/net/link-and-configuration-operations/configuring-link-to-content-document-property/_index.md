@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione del collegamento alla proprietà del documento di contenuto in .NET
 
 ## Introduzione
@@ -152,11 +146,3 @@ Sì, ma la versione gratuita ha delle limitazioni. Puoi ottenere un [licenza tem
 
 ### Posso utilizzare questa funzionalità con altri formati di documenti come CSV?
 No, questa funzionalità è specifica per i file Excel, poiché i file CSV non supportano proprietà di documenti personalizzate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

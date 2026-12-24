@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Worksheet Protection Settings in .NET Using Aspose.Cells
 ## Introduction
 Managing sensitive data in spreadsheets is crucial to prevent unintended modifications or deletions. This comprehensive guide will show you how to use **Aspose.Cells for .NET** to secure your Excel sheets effectively, ensuring only authorized users can make changes while allowing specific actions.
@@ -142,11 +135,3 @@ A5: Implement try-catch blocks around file operations to manage exceptions grace
 - [Free Trial Access](https://releases.aspose.com/cells/net/)
 - [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

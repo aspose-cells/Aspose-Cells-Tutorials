@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ملفات CSV باستخدام المحلل المفضل
 
 ## مقدمة
@@ -134,11 +128,3 @@ oExcelWorkBook.Save(outputDir + "outputsamplePreferredParser.xlsx");
 بإمكانك تحديد تنسيق التاريخ المحدد باستخدام محلل مخصص، مما يضمن التحليل الصحيح لقيم التاريخ.
 ### هل يمكنني حفظ المصنف بتنسيقات أخرى؟
 نعم، يسمح لك Aspose.Cells بحفظ المصنف بتنسيقات مختلفة مثل XLSX وCSV وPDF والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

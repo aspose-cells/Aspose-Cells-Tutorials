@@ -61,12 +61,6 @@ url: /tr/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java ile vlookup nasıl yapılır
 
 ## Giriş
@@ -186,17 +180,8 @@ C: VLOOKUP ilk eşleşmeyi döndürse de, `CellsHelper.findAll` ile özel mantı
 **Test Edilen Versiyon:** Aspose.Cells for Java 23.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Cells Java ile Excel Hücrelerinden Veri Alma: Kapsamlı Rehber](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Aspose.Cells ile Java'da Excel Veri Sıralamayı Otomatikleştirme: Kapsamlı Rehber](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel'den URL Çıkarma – Veri Bağlantılarını Yükleme](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

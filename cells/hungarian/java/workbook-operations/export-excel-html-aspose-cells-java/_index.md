@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel exportálása HTML-be Aspose.Cells Java használatával
 ## Munkafüzet-műveletek
 
@@ -168,12 +161,3 @@ További információkért tekintse meg ezeket a forrásokat:
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Most, hogy minden információ a birtokodban van, itt az ideje, hogy ezeket a készségeket a gyakorlatban is alkalmazd, és megnézd, hogyan alakíthatja át az Aspose.Cells az adatkezelési képességeidet!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

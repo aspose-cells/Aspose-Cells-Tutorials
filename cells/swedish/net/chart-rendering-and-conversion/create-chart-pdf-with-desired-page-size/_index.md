@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa diagram i PDF-format med önskad sidstorlek
 
 ## Introduktion
@@ -147,11 +141,3 @@ Du kan söka hjälp från Aspose-communityn på deras [supportforum](https://for
 
 ### Hur kan jag köpa Aspose.Cells?  
 Du kan köpa Aspose.Cells från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

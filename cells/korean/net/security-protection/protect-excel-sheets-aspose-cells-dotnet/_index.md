@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 워크시트 보호 설정을 구현하는 방법
 ## 소개
 스프레드시트의 민감한 데이터를 관리하는 것은 의도치 않은 수정이나 삭제를 방지하는 데 매우 중요합니다. 이 포괄적인 가이드에서는 다음과 같은 방법을 보여줍니다. **.NET용 Aspose.Cells** Excel 시트를 효과적으로 보호하여 권한이 있는 사용자만 특정 작업을 수행하면서 변경 작업을 수행할 수 있도록 합니다.
@@ -137,11 +130,3 @@ A5: 예외를 우아하게 관리하기 위해 파일 작업 주변에 try-catch
 - [무료 체험판 액세스](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

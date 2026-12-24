@@ -54,10 +54,6 @@ title: C# के साथ PDF में फ़ॉन्ट एम्बेड �
 url: /hi/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts in PDF with C# – Complete Guide
 
 क्या आपने कभी सोचा है **PDF में फ़ॉन्ट एम्बेड करने** के बारे में जब आप C# से Excel वर्कबुक एक्सपोर्ट करते हैं? आप अकेले नहीं हैं। गायब ग्लिफ़, अनपेक्षित फ़ॉलबैक, और वो डरावनी “फ़ॉन्ट नहीं मिला” चेतावनियाँ एक परिपूर्ण रिपोर्ट को बिखराव में बदल सकती हैं।  
@@ -282,8 +278,3 @@ class Program
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

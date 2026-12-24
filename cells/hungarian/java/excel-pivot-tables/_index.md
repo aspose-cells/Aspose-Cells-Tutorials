@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Pivot táblázatok
 
 Az Excel pivot táblái hatékony eszközök az adatelemzéshez és a jelentéskészítéshez. Az Aspose.Cells for Java segítségével kiaknázhatod a bennük rejlő összes lehetőséget, és pivot tábla szakértővé válhatsz. Ebben az oktatóanyagban végigvezetünk a legfontosabb fogalmakon és műveleteken.
@@ -100,11 +94,3 @@ Tanuld meg, hogyan másolhatod a pivot táblákat különböző Excel munkafüze
 ### [Hogyan másoljon pivot táblát Java-ban az Aspose.Cells segítségével](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 
 ### [Hogyan másoljon pivot táblát Java-ban az Aspose.Cells segítségével](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

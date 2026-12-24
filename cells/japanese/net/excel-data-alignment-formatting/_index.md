@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelデータの配置と書式設定
 
 ## 導入
@@ -40,11 +34,3 @@ Aspose.Cells for .NET を使用して、書式を維持したままExcelセル�
 
 ### [Excelでテキストを折り返す方法：セル内でテキストを折り返し、オートフィットと保存](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 セル内でテキストを折り返し、列幅を自動調整し、変更を保存する手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# ile Özel Özellikli XLSB Nasıl Kaydedilir – Adım Adım Rehber
 url: /tr/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta XLSB'yi Özel Özelliklerle Kaydetme – Adım Adım Kılavuz
 
 Bir çalışma sayfasına ek meta veriler ekleyerek **XLSB'yi nasıl kaydedeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal senaryoda, kendi anahtar/değer çiftlerinizi taşıyan ikili bir Excel dosyasına ihtiyacınız olur—örneğin bir sözleşme kimliği, bir işleme bayrağı veya bir sürüm etiketi.  
@@ -230,8 +226,3 @@ Buradan aşağıdaki konuları keşfedebilirsiniz:
 Bu fikirleri deneyin, ve ekibinizde Excel otomasyonu konusunda başvurulacak kişi haline gelin. Sorularınız veya zor bir senaryonuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!  
 
 ![Özel özellik ile XLSB kaydetme](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

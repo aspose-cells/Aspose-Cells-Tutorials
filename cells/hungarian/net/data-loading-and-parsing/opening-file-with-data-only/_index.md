@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájl megnyitása csak adatokkal
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Az Aspose.Cells egy kereskedelmi termék, de kipróbálhatja egy ingyenes próba
 További példákat és oktatóanyagokat az Aspose.Cells dokumentációjában talál.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/cells/9) hogy segítséget kapjon a közösségtől vagy a támogatási csatornákon keresztül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

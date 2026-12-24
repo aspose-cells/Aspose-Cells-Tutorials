@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式指定 Excel 檔案的文件版本
 
 ## 介紹
@@ -81,11 +75,3 @@ Aspose.Cells 支援多種格式，包括 `.xls`， `.xlsx`， `.csv`， `.pdf`�
 是的，Aspose.Cells 可用於桌面和 Web 應用程式。它功能多樣，可與 .NET Web 框架良好整合。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 您可以透過以下方式訪問社區和支持 [Aspose.Cells 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportowanie Excela do XPS za pomocą Aspose.Cells dla Java: Przewodnik krok po kroku
 
 ## Wstęp
@@ -185,12 +178,3 @@ Gotowy, żeby to wypróbować? Zanurz się w [Dokumentacja Aspose.Cells](https:/
 - **Forum wsparcia:** [Wsparcie dla komórek Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby zacząć konwertować pliki Excela za pomocą Aspose.Cells w Javie. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

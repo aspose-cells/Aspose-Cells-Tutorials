@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortowanie i eksportowanie danych w programie Excel
 
 ## Wstęp
@@ -36,11 +30,3 @@ Z [Samouczek eksportu wartości ciągu HTML komórek do tabeli danych w programi
 W tym kompleksowym samouczku dowiesz się, jak sortować dane w programie Excel za pomocą niestandardowej listy sortowania w Aspose.Cells for .NET.
 ### [Eksportuj wartość ciągu HTML komórek do tabeli danych w programie Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Dowiedz się, jak eksportować wartości ciągu HTML z komórek programu Excel do tabeli DataTable przy użyciu Aspose.Cells dla .NET, korzystając z prostego samouczka krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,12 +62,6 @@ url: /ru/java/advanced-features/excel-master-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Excel файл на Java и оформить его с помощью Aspose.Cells
 
 Создание Excel‑файлов программно может показаться сложным, особенно когда нужно **create excel file java** для отчетности, ввода данных или автоматизации документов. В этом руководстве мы пошагово покажем, как создать рабочую книгу, задать значения ячеек, применить богатое форматирование шрифтов и, наконец, **save excel workbook java** — всё с помощью Aspose.Cells для Java. К концу вы получите переиспользуемый шаблон, который можно расширять для любых бизнес‑критичных сценариев отчетности.
@@ -243,17 +237,8 @@ A: Практический предел определяется памятью
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Мастер манипуляций Excel с Aspose.Cells для Java: операции с рабочей книгой и руководство по стилизации ячеек](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Освоение Aspose.Cells для Java: руководство по продвинутому управлению стилями и шрифтами Excel](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [Сохранение Excel файла Java с Aspose.Cells — мастер автоматизации рабочей книги](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

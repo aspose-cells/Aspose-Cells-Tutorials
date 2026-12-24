@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange värden Formatkod för diagramserien
 
 ## Introduktion
@@ -157,11 +151,3 @@ Du kan komma åt [Aspose.Cells-dokumentation](https://reference.aspose.com/cells
 
 ### Vilka format stöds när jag sparar Excel-filer?
 Aspose.Cells stöder ett brett utbud av format, inklusive XLSX, XLS, CSV, PDF och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

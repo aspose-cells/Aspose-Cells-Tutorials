@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικαλυπτόμενα αναπτυσσόμενα μενού στο Excel
-
 
 ## Εισαγωγή στα Cascading Dropdowns στο Excel
 
@@ -128,11 +121,3 @@ countrySheet.getCells().setCellObserver(new ICellObserver() {
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.Cells για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.Cells για Java στη διεύθυνση [εδώ](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

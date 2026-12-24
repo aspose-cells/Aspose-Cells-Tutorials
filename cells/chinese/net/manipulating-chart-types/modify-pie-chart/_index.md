@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改饼图
 
 ## 介绍
@@ -183,11 +177,3 @@ Aspose.Cells for .NET 是一个功能强大的库，旨在以编程方式创建�
 
 ### 我需要安装 Microsoft Excel 才能使用 Aspose.Cells 吗？  
 不，Aspose.Cells 独立于 Microsoft Excel 运行。您无需在系统中安装它。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất các điểm kết nối hình dạng với Aspose.Cells cho .NET
 ## Giới thiệu
 Trong thế giới tự động hóa Excel, việc trích xuất các điểm kết nối hình dạng là một nhiệm vụ quan trọng đối với các nhà phát triển làm việc trên các sơ đồ và sơ đồ luồng phức tạp. Hướng dẫn này tận dụng thư viện Aspose.Cells mạnh mẽ cho .NET để truy xuất hiệu quả các điểm này bằng C#. Cho dù bạn đang tự động hóa báo cáo hay xây dựng các công cụ trực quan hóa dữ liệu, việc hiểu cách truy cập các điểm kết nối hình dạng có thể cải thiện đáng kể chức năng của ứng dụng.
@@ -118,11 +111,3 @@ Bạn đã học cách trích xuất các điểm kết nối hình dạng bằn
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

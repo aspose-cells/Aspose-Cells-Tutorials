@@ -23,10 +23,6 @@ title: Create Excel Workbook C# – Apply Currency Format and Import DataTable
 url: /net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Apply Currency Format and Import DataTable
 
 Ever needed to **create Excel workbook C#** that already looks like a polished report? Maybe you’re pulling sales numbers from a database and you want the price column to show as dollars without fiddling with Excel manually. Sound familiar? You’re not alone—most developers hit this snag when they first automate Excel exports.
@@ -277,8 +273,3 @@ From here you might explore:
 Give those a try, and you’ll quickly become the go‑to person for Excel reporting in your team. Got a twist you’d like to share? Drop a comment below—happy coding!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

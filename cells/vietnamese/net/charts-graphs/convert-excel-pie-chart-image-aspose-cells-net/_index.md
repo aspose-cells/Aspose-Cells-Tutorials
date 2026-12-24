@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi biểu đồ hình tròn Excel sang hình ảnh bằng Aspose.Cells .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -134,12 +127,3 @@ Bây giờ bạn đã biết cách chuyển đổi biểu đồ hình tròn từ
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells và nâng cao cách bạn xử lý hình ảnh dữ liệu trong các ứng dụng .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

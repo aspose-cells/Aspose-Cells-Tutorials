@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的 XML 地图查询
 
 在当今数据驱动的环境中，高效地处理和查询 Excel 电子表格中的 XML 数据对企业和开发人员都至关重要。Aspose.Cells 库提供了一个强大的解决方案，可以使用 C# 在 .NET 应用程序中无缝集成和查询 XML 映射。本指南将指导您使用 Aspose.Cells for .NET 实现 XML 映射查询的过程，帮助您解锁强大的数据管理功能。
@@ -152,11 +145,3 @@ foreach (var item in results)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 有了这份全面的指南，您现在可以在项目中使用 Aspose.Cells for .NET 了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

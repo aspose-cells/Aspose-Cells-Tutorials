@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie wyszukiwania komórek w programie Excel za pomocą Aspose.Cells dla platformy .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -160,11 +153,3 @@ Teraz, gdy nauczyłeś się, jak skutecznie wyszukiwać komórki zawierające li
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony, aby wykorzystać moc Aspose.Cells dla .NET do wyszukiwania i zarządzania danymi w plikach Excel. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

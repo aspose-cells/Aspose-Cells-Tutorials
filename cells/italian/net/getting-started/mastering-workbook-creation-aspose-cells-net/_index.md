@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione e lo stile delle cartelle di lavoro con Aspose.Cells .NET
 
 ## Introduzione
@@ -234,11 +227,3 @@ Pronti a fare il passo successivo? Provate a implementare queste soluzioni oggi 
 - **Scaricamento**: Accedi all'ultima versione da [Rilasci di Aspose](https://releases.aspose.com/cells/net/).
 - **Licenze di acquisto e di prova**: Esplora le opzioni di acquisto e le licenze di prova su [Acquisto Aspose](https://purchase.aspose.com/buy) E [Licenza temporanea](https://purchase.aspose.com/temporary-license/) pagine.
 - **Forum di supporto**: Partecipa alle discussioni o fai domande nel [Comunità di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Asegure proyectos de Excel VBA con Aspose.Cells en Java
 
 ## Introducción
@@ -211,12 +204,3 @@ En este tutorial, explicamos cómo cargar un libro de Excel, acceder y proteger 
 
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Cells](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

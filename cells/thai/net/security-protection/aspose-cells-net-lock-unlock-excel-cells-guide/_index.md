@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปลดล็อกพลังของ Aspose.Cells .NET: คำแนะนำในการล็อกและปลดล็อกเซลล์ในสมุดงาน Excel
 
 ## การแนะนำ
@@ -229,11 +222,3 @@ wb.Save(outputDir + "/output_locked.xls", SaveFormat.Excel97To2003);
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensanalysefuncties Excel
-
 
 ## Inleiding tot gegevensanalysefuncties in Excel met Aspose.Cells voor Java
 
@@ -115,11 +108,3 @@ U kunt het uiterlijk van uw draaitabel aanpassen door verschillende eigenschappe
 ### Waar kan ik meer geavanceerde voorbeelden en bronnen vinden?
 
 Voor meer geavanceerde voorbeelden, tutorials en bronnen over Aspose.Cells voor Java, bezoek de [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)U vindt een schat aan informatie die u helpt de Excel-gegevensanalyse met Aspose.Cells onder de knie te krijgen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

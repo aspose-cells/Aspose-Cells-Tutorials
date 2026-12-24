@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的数据透视表：综合指南
 
 在 Excel 中管理复杂的数据集和动态报表需求可能颇具挑战性，尤其是在使用数据透视表时。然而，Aspose.Cells for .NET 提供了强大的功能来简化这些任务。在本指南中，您将学习如何使用 Aspose.Cells 加载 Excel 文件、访问和配置数据透视表属性、按索引和名称设置报表筛选页面，以及如何高效地保存更改。
@@ -151,11 +144,3 @@ Aspose.Cells可以集成到各种场景中，例如：
 - [免费试用版下载](https://releases.aspose.com/cells/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

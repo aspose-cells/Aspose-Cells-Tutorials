@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте формулы Excel с помощью распространяющихся формул в Aspose.Cells для Java
 
 ## Введение
@@ -208,11 +201,3 @@ public class ExcelCreator {
 ## Раздел часто задаваемых вопросов
 1. **Что такое распространяющаяся формула в Excel?**
    Распространяющаяся формула автоматически обновляется по мере добавления новых строк данных, обеспечивая постоянную точность без ручного вмешательства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

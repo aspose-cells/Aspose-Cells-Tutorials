@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에 데이터 테이블 행을 삽입할 때 첫 번째 행을 아래로 이동
 
 ## 소개
@@ -182,11 +176,3 @@ XLSX, XLS, CSV 등 다양한 Excel 파일 형식을 만들 수 있습니다.
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 질문을 하거나 도움을 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

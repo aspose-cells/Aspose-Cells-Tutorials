@@ -51,10 +51,6 @@ title: Set currency format while importing data into Excel using C#
 url: /net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set currency format while importing data into Excel using C#
 
 If you need to **set currency format** in an Excel worksheet, this guide shows you how to **set number format** and style the columns while performing an **excel worksheet import**. You’ll see a complete, runnable example that assigns the correct number format to each column of a `DataTable` and imports the data with the desired styling.
@@ -255,17 +251,10 @@ class ExcelExport
         ws.Cells.ImportDataTable
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

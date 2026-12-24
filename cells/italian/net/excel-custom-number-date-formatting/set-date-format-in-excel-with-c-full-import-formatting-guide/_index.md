@@ -65,10 +65,6 @@ title: Imposta il formato data in Excel con C# – Guida completa alla formattaz
 url: /it/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il formato data in Excel con C# – Guida completa al formattazione di importazione
 
 Hai mai dovuto **impostare il formato data** in un foglio Excel generato da codice C#, ma volevi anche che la colonna avesse uno sfondo o un colore del testo personalizzato? Non sei l’unico. In molti scenari di reporting estrai un `DataTable` da un database, lo inserisci in un foglio di lavoro e poi ti affretti a far apparire correttamente le date e a far risaltare le colonne con i colori giusti.  
@@ -270,14 +266,8 @@ Quindi regola lo stile per visualizzare un formato personalizzato che mostri “
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de datos con F1C1 en Excel
 
 ## Introducción 
@@ -79,11 +73,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para un uso prolongado, se debe co
 Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para ejemplos completos y tutoriales.
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede hacer preguntas y buscar apoyo en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

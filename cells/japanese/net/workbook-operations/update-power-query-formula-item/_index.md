@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブック内の Power Query 数式項目を更新する
 
 ## 導入
@@ -90,12 +84,3 @@ Aspose.Cellsは無料トライアルを提供していますが、継続して�
 包括的なガイダンスと例については、ドキュメントをご覧ください。 [ドキュメント](https://reference。aspose.com/cells/net/).
 ### Aspose.Cells のバグや問題を報告するにはどうすればよいですか?
 発生した問題に関してサポートが必要な場合は、サポートされているフォーラムにお問い合わせください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

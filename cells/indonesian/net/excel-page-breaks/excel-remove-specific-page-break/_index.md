@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Hapus Hentian Halaman Tertentu
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Tentu saja! Ubah saja nomor indeks di `workbook.Worksheets[index]` untuk menarge
 
 ### Apakah Aspose.Cells alat gratis?  
 Aspose.Cells menawarkan uji coba gratis, tetapi untuk fungsionalitas penuh, Anda perlu membeli lisensi. Anda dapat memeriksanya [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

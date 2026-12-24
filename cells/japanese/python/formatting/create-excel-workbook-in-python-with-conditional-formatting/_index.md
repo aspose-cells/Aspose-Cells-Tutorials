@@ -33,10 +33,6 @@ title: Pythonで条件付き書式付きのExcelブックを作成する
 url: /ja/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで条件付き書式付きExcelブックを作成する
 
 If you need to **create Excel workbook python** for a reporting task, this guide shows you how to generate a workbook and apply a conditional formatting rule that highlights yesterday’s dates. You’ll see the exact code, why each line exists, and how to adapt the solution for other date ranges.
@@ -223,8 +219,6 @@ print(f"Workbook saved to {output_path}")
 
 Excel を開かずに書式設定を確認したい場合は、保存後にセルのスタイルを検査できます。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -232,8 +226,3 @@ Excel を開かずに書式設定を確認したい場合は、保存後にセ�
 - [Excel Automation&#58; Aspose.Cells for .NET を使用してワークブックを作成し、リストボックスを追加](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells for Java で Excel ワークブックを作成し、ラベルを追加](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation：ワークブック作成とリストボックス追加（Aspose Cells）](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

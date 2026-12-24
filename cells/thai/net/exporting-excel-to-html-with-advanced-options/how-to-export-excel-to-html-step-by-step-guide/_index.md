@@ -22,10 +22,6 @@ title: วิธีส่งออก Excel ไปเป็น HTML – คู�
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก Excel เป็น HTML – คำแนะนำ C# ฉบับเต็ม
 
 เคยสงสัยไหมว่า **how to export Excel** อย่างไรให้ไฟล์สามารถดูได้ในเบราว์เซอร์โดยไม่ต้องติดตั้ง Excel? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องแชร์สเปรดชีตให้ผู้ที่ไม่ใช่เทคนิค และตัวเลือก “save as HTML” ปกติใน Excel ก็ไม่เพียงพอสำหรับเวิร์กบุ๊กขนาดใหญ่หรือแผ่นที่มีการตรึงแถว/คอลัมน์
@@ -233,8 +229,3 @@ new Workbook(@"C:\input.xlsx")
 ลองทำดู, ทำให้บางอย่างพัง, แล้วกลับมาปรับแต่งตัวเลือกอีกครั้ง ยิ่งคุณทดลองมากเท่าไหร่ คุณก็จะยิ่งชื่นชมความยืดหยุ่นของ Aspose.Cells API มากขึ้น
 
 ขอให้เขียนโค้ดสนุก! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: สร้างวัตถุข้อมูลหลัก – คู�
 url: /th/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Master Data Object – การสอนแบบครบถ้วน
 
 เคยต้อง **สร้าง master data object** สำหรับแผ่นงาน Excel แต่ไม่แน่ใจว่าจะเชื่อมต่อกับแผ่นรายละเอียด SmartMarker อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายสถานการณ์การรายงาน master object จะเป็นตัวขับเคลื่อนแผ่นรายละเอียดแบบไดนามิก และการต่อสายให้ถูกต้องอาจรู้สึกเหมือนประกอบปริศนาโดยไม่มีรูปภาพ  
@@ -209,8 +205,3 @@ SmartMarker สตรีมข้อมูลอย่างมีประส�
 - ส่งออกไฟล์ที่สร้างเป็น PDF ด้วย `workbook.SaveAsPdf(...)`
 
 ลองทดลอง, ทำให้เกิดข้อผิดพลาด, แล้วแก้ไขกลับมา นั่นคือวิธีที่เร็วที่สุดในการเชี่ยวชาญการอัตโนมัติแผ่นงาน. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

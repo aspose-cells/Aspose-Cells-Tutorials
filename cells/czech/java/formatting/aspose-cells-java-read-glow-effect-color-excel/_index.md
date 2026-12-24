@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak číst barvu efektu záře v Excelu s Aspose.Cells pro Javu
 
 ## Zavedení
@@ -158,11 +151,3 @@ Pro další zkoumání zvažte integraci této funkce do větších systémů ne
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu k zvládnutí automatizace Excelu s Aspose.Cells Java ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

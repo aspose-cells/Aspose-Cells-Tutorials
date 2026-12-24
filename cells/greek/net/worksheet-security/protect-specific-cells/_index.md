@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία συγκεκριμένων κελιών στο φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -106,11 +100,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Για να καταργήσετε την προστασία ενός φύλλου εργασίας, χρησιμοποιήστε το `Unprotect()` μέθοδος, παρέχοντας προαιρετικά τον κωδικό πρόσβασης εάν είχε οριστεί κατά την προστασία.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells για άλλους χειρισμούς στο Excel, όπως η προσθήκη τύπων ή γραφημάτων;
 Απολύτως! Το Aspose.Cells είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να εκτελείτε ένα ευρύ φάσμα λειτουργιών του Excel, όπως προσθήκη τύπων, δημιουργία γραφημάτων και πολλά άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

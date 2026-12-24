@@ -24,10 +24,6 @@ title: Crea PPT da Excel – Guida completa all’automazione C#
 url: /it/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PPT da Excel – Guida completa all'automazione C#
 
 Ti sei mai chiesto come **creare PPT da Excel** senza aprire manualmente PowerPoint? Non sei l'unico. Molti sviluppatori hanno bisogno di trasformare i fogli di calcolo in presentazioni al volo, sia per report settimanali, dashboard di vendita o newsletter email automatizzate. La buona notizia? Con poche righe di C# puoi **convertire Excel in PPT**, e persino **automatizzare Excel in PPT** come parte di un flusso di lavoro più ampio.
@@ -267,8 +263,3 @@ R: Aspose.Cells legge i dati e i grafici visibili ma ignora le macro VBA. Se hai
 
 **D: Posso puntare a PowerPoint 97‑2003 (`.ppt`) invece di `.pptx`?**  
 R: Sì—basta cambiare l'enumerazione `SaveFormat`: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Группировка и структурирование строк и столбцов Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -195,11 +188,3 @@ license.setLicense("path_to_license_file");
 
 ## Ресурсы
 - **Документация**: [Документация Java Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

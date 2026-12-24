@@ -71,10 +71,6 @@ url: /el/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτώντας την προσαρμογή διαγραμμάτων σε Java με Aspose.Cells: τροποποίηση σχήματος ετικετών δεδομένων
 
 ## Εισαγωγή
@@ -231,8 +227,6 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 **Δοκιμασμένο με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -253,11 +247,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Τροποποίηση ετικετών δεδομένων διαγράμματος Excel χρησιμοποιώντας Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Πώς να αλλάξετε το μέγεθος των ετικετών σε διαγράμματα Excel με Aspose.Cells για Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Προσθήκη ετικετών σε διαγράμματα Excel με Aspose Cells για Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

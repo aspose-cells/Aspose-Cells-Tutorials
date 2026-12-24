@@ -32,10 +32,6 @@ title: 在 C# 中设置打印区域并将 Excel 工作表导出为 PNG
 url: /zh/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中设置打印区域并将 Excel 工作表导出为 PNG
 
 如果您需要在将 Excel 工作表导出为 PNG 之前**设置打印区域**，本指南将向您展示具体做法。您将看到一个完整的 C# 示例，演示如何配置图像导出选项、调整工作表的打印区域，并将结果保存为图像。
@@ -198,8 +194,3 @@ if (worksheet.Pictures.Count == 0)
 - [如何导出 Excel 为 PNG – 完整分步指南](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [如何使用 C# 和 Aspose.Cells 将 Excel 区域导出为图像](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sheet to png – 在 C# 中将数据透视表导出为 PNG](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

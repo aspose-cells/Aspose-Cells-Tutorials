@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將陣列匯入 Excel：逐步指南
 
 您是否厭倦了手動將資料輸入 Excel 電子表格？自動執行此任務可以節省您的時間並減少錯誤。本指南將向您展示如何使用 Aspose.Cells for .NET 將陣列直接匯入 Excel 檔案。
@@ -180,12 +173,3 @@ workbook.Save(dataDir + "DataImport.out.xls");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過這份全面的指南，您現在可以在專案中利用 Aspose.Cells for .NET。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

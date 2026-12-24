@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition des données du graphique
 
 ## Introduction
@@ -166,11 +160,3 @@ Absolument ! Vous pouvez bénéficier d'un essai gratuit. [ici](https://release
 
 ### Comment obtenir une assistance technique pour Aspose.Cells ?  
 Pour obtenir de l'aide, vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

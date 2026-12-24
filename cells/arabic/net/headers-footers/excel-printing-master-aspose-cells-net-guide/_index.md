@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الطباعة في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -171,11 +164,3 @@ using Aspose.Cells;
 - **شراء**:الحصول على الترخيص من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال إصدار تجريبي مجاني متاح على [صفحة التحميل](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على واحدة عبر [صفحة التراخيص المؤقتة](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

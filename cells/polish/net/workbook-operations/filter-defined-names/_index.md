@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtruj zdefiniowane nazwy podczas ładowania skoroszytu
 
 ## Wstęp
@@ -89,12 +83,3 @@ Oczywiście! Aspose.Cells jest doskonały do tworzenia, modyfikowania, konwertow
 Tak! Możesz wypróbować Aspose.Cells za darmo, korzystając z dostępnej wersji próbnej [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?  
 Wsparcie i zaangażowanie społeczności znajdziesz na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

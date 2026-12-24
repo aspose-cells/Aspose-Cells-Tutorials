@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan File Excel
 
 ## Bevezetés
@@ -40,11 +34,3 @@ Pelajari cara menggunakan pemisah untuk baris kosong di Excel menggunakan Aspose
 Pelajari cara memuat hanya lembar yang terlihat dari file Excel menggunakan Aspose.Cells untuk .NET dalam panduan langkah demi langkah ini.
 ### [Buat file Excel secara programatis di C# – tutorial](./create-excel-file-programmatically-in-c-tutorial/)
 Pelajari cara membuat file Excel secara programatis menggunakan C# dengan Aspose.Cells untuk .NET dalam panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Crear nuevo libro de trabajo – Exportar Excel a TXT con precisión tota
 url: /es/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro – Exportar Excel a TXT con Precisión Completa
 
 ¿Alguna vez necesitaste **crear nuevo libro** en C# solo para volcar algunos datos a un archivo de texto plano? Tal vez estés extrayendo un informe de un sistema heredado y la herramienta downstream solo acepte un feed `.txt`. ¿La buena noticia? No tienes que sacrificar la precisión numérica, y ciertamente no necesitas crear manualmente cadenas CSV.
@@ -203,8 +199,3 @@ Cada uno de estos se basa en el mismo patrón `Workbook` → `Worksheet` → `Tx
 Si has seguido los pasos, ahora sabes exactamente cómo **create new workbook**, poblarlo y **save worksheet as txt** manteniendo cada dígito decimal que te importa. Es un pequeño fragmento de código, pero resuelve un dolor de cabeza sorprendentemente común cuando los pipelines heredados exigen entradas de texto plano.
 
 Pruébalo, ajusta las opciones y deja que los datos fluyan exactamente como necesitas. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

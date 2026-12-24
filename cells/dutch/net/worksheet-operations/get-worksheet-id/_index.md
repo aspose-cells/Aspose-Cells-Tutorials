@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unieke ID van werkblad ophalen
 
 ## Invoering
@@ -85,11 +79,3 @@ Absoluut! Aspose.Cells werkt onafhankelijk en vereist geen installatie van Excel
 U kunt met verschillende Excel-indelingen werken, waaronder XLSX, XLS, CSV en meer.
 ### Is er een gratis proefversie beschikbaar voor Aspose.Cells?
 Ja! Je kunt het gratis uitproberen voordat je een licentie koopt. Bekijk de gratis proefperiode [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

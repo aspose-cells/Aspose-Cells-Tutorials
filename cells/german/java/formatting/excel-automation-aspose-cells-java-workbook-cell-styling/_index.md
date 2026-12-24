@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern mit Aspose.Cells für Java
 
 ## Einführung
@@ -228,11 +221,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsmappen erstellen und
    - Ja, Sie können Stile auf Bereiche anwenden, indem Sie `StyleFlag` Klasse.
 3. **Welche Dateiformate unterstützt Aspose.Cells für Java?**
    - Es unterstützt verschiedene Excel-Formate, einschließlich XLSX und CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

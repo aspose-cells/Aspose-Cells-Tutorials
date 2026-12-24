@@ -31,10 +31,6 @@ title: XLSB-Arbeitsmappe programmgesteuert erstellen – Vollständiger Java-Lei
 url: /de/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB-Arbeitsmappe programmgesteuert erstellen – Vollständiger Java-Leitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **XLSB-Arbeitsmappen programmgesteuert erstellt**, ohne Excel zu öffnen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie eine binäre Excel‑Datei benötigen, die zusätzliche Metadaten enthält – zum Beispiel Projekt‑IDs, Besitzer oder beliebige benutzerdefinierte Flags – und das komplett code‑first bleibt.  
@@ -186,17 +182,10 @@ Bereit für die nächste Herausforderung? Versuchen Sie, ein zweites Arbeitsblat
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

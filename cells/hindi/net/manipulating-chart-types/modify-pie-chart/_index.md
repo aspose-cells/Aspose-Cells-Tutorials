@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पाई चार्ट संशोधित करें
 
 ## परिचय
@@ -183,11 +177,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### क्या मुझे Aspose.Cells का उपयोग करने के लिए Microsoft Excel स्थापित करने की आवश्यकता है?  
 नहीं, Aspose.Cells Microsoft Excel से स्वतंत्र रूप से काम करता है। आपको इसे अपने सिस्टम पर इंस्टॉल करने की आवश्यकता नहीं है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit a uložit sešit aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -172,11 +165,3 @@ A5: Navštivte jejich oficiální dokumentaci na adrese [Dokumentace k Aspose.Ce
 - **Podpora**Zapojte se do diskusí na téma [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro podporu komunity. 
 
 Vydejte se na cestu k vytváření dynamických řešení pro Excel s využitím Aspose.Cells pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

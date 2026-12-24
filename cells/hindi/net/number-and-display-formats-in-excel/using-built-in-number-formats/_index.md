@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में अंतर्निहित संख्या प्रारूपों का प्रोग्रामेटिक रूप से उपयोग करना
 
 ## परिचय
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 आप इसका उपयोग कर सकते हैं `Range` ऑब्जेक्ट का उपयोग करके एकाधिक कक्षों का चयन करें और उन सभी पर एक साथ शैलियाँ लागू करें।
 ### क्या मुझे Aspose.Cells का उपयोग करने के लिए Microsoft Excel स्थापित करने की आवश्यकता है?
 नहीं, Aspose.Cells Microsoft Excel से स्वतंत्र रूप से काम करता है, इसलिए आपको अपनी मशीन पर Excel स्थापित करने की आवश्यकता नहीं है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

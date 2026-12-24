@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى تنسيق XPS باستخدام Aspose.Cells لـ Java: دليل خطوة بخطوة
 
 هل ترغب في أتمتة تحويل مستندات Excel إلى تنسيق XPS؟ سواءً لأغراض الأرشفة أو لضمان التوافق بين الأنظمة الأساسية، فإن استخدام Aspose.Cells لـ Java يُسهّل هذه العملية. سيشرح لك هذا البرنامج التعليمي خطوات تحويل ملفات Excel إلى تنسيق XPS بسهولة. باتباع الخطوات التالية، ستتعلم كيفية:
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY" + "/ConvertingToXPS_out.xps", SaveFormat.X
 - **منتدى الدعم:** [مساعدة المجتمع](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعزيز فهمك وقدراتك مع Aspose.Cells لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

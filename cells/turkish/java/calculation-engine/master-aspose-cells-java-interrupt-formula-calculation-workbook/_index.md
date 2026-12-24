@@ -49,12 +49,6 @@ url: /tr/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java'da Ustalık: Excel Çalışma Kitaplarında Formül Hesaplamasını Nasıl Kesintiye Uğratılır
 
 ## Giriş
@@ -215,11 +209,3 @@ Bu öğreticide **interrupt excel calculation java** özelliğini özel bir `Abs
 - [Aspose.Cells Java ile Excel Çalışma Kitabı Optimizasyonu: Performans ve VBA Geliştirmeleri](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Aspose.Cells ile Java’da Excel Dosyası Kaydetme – Çalışma Kitabı Otomasyonunu Ustalıkla Kullanma](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells Java ile Excel Çalışma Kitabı İşlemlerinde Ustalık: Geliştiriciler İçin Kapsamlı Rehber](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

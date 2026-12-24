@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védje az adott oszlopot az Excel munkalapban
 
 ## Bevezetés
@@ -163,11 +157,3 @@ Az Aspose.Cells számos formátumot támogat, beleértve az XLSX, XLS, CSV és e
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Segítséget és közösségi támogatást találhatsz a következő helyen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

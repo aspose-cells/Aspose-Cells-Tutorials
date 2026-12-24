@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska Excel-filoperationer i Java med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -188,11 +181,3 @@ Försök att implementera dessa lösningar i dina projekt och se hur de effektiv
 - **Dokumentation:** Utforska detaljerade API-referenser på [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/).
 - **Ladda ner:** Hämta den senaste versionen av Aspose.Cells för Java från [Sida med utgåvor](https://releases.aspose.com/cells/java/).
 - **Köp och licensiering:** För frågor om köp eller licenser, besök [köpsida](https://purchase.aspose.com/buy) och [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Извлечение даты из Excel и вывод даты в фор
 url: /ru/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение даты из Excel – Как вывести дату yyyy‑mm‑dd в формате ISO
 
 Когда‑нибудь вам нужно было **извлечь дату из Excel**, но вы не знали, как работать с датами в японской эре или получить чистую строку `yyyy‑mm‑dd`? Вы не одиноки. Во многих проектах миграции данных исходная рабочая книга хранит даты, используя календарь японского императора, а система получателя ожидает дату в формате ISO, например `2024-04-01`.  
@@ -222,8 +218,3 @@ loadOptions.Calendar = new HebrewCalendar();         // for Hebrew dates
 Мы рассмотрели всё, что нужно, чтобы **извлечь дату из Excel**, обработать значения японской эры и **вывести дату yyyy‑mm‑dd**, чтобы она соответствовала **display date iso format**, который любят современные API. Решение автономно, работает с любой версией .NET, поддерживающей Aspose.Cells, и может быть расширено на другие календари одной заменой строки.
 
 Есть другой календарь в виду? Или вы извлекаете даты из нескольких столбцов? Не стесняйтесь изменить вспомогательный метод `ExtractIsoDate` или оставить комментарий ниже. Приятного кодинга, и пусть ваши даты всегда находятся в идеальном синхроне с ISO!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

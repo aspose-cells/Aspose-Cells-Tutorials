@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor ve formátu SpreadsheetML
 
 ## Zavedení
@@ -75,11 +69,3 @@ Ano, Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro dlouhodobé pou�
 Aspose.Cells primárně podporuje jazyky .NET, včetně C# a VB.NET.
 ### Kde mohu najít další zdroje a podporu?
 Můžete získat přístup k plnému [dokumentace](https://reference.aspose.com/cells/net/)nebo vyhledejte pomoc v [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

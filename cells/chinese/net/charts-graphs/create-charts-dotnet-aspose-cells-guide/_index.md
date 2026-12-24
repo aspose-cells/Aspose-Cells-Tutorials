@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中创建图表：分步指南
 
 在当今数据驱动的世界中，有效的信息可视化是做出明智决策的关键。无论您是希望增强应用程序的开发人员，还是希望以引人注目的方式呈现数据洞察的业务分析师，以编程方式创建图表都能带来变革。本教程将指导您使用 Aspose.Cells for .NET 在 Excel 工作簿中高效地创建和自定义图表。
@@ -226,11 +219,3 @@ A2：您可以通过 NuGet 包管理器或 .NET CLI 安装它，如前所示。
 
 **问题3：我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
 A3：是的，但有限制。您可以先免费试用，评估一下它的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les versions de documents Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -174,11 +167,3 @@ R : Il n’y a pas de limites explicites, mais soyez attentif aux impacts sur l
 - **Forum d'assistance**: Obtenez de l'aide et partagez vos idées dans le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 
 Grâce à ce guide complet, vous êtes désormais équipé pour gérer efficacement les versions de documents Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

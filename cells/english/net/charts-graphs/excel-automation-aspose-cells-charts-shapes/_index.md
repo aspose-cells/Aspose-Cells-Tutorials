@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Create Charts & Shapes in Excel Workbooks using Aspose.Cells for .NET
 
 ## Introduction
@@ -176,12 +169,3 @@ In this tutorial, you learned how to automate Excel workbook creation and integr
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're now equipped to create sophisticated Excel workbooks using Aspose.Cells for .NET. Start exploring and expanding your automation capabilities today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

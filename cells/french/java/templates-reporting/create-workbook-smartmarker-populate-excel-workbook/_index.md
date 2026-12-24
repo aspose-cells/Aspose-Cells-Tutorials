@@ -38,10 +38,6 @@ title: Créer un SmartMarker de classeur – Remplir le classeur Excel
 url: /fr/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un Workbook SmartMarker – Remplir le classeur Excel
 
 Vous avez déjà eu besoin de **create workbook smartmarker** logique mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul — de nombreux développeurs rencontrent cet obstacle lorsqu'ils essaient de générer des fichiers Excel à la volée. La bonne nouvelle ? C’est en fait assez simple une fois que vous avez compris les deux idées principales : initialiser un classeur compatible SmartMarker puis lui fournir des données afin de *populate Excel workbook* les cellules automatiquement.
@@ -174,8 +170,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

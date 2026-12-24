@@ -23,10 +23,6 @@ title: Buat Workbook Excel C# – Tambahkan dan Isi Komentar dengan Penanda Pint
 url: /id/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel C# – Tambah dan Isi Komentar dengan Smart Markers
 
 Pernahkah Anda perlu **membuat workbook Excel C#** dan bertanya-tanya bagaimana cara menyisipkan komentar yang memperbarui dirinya secara otomatis? Anda bukan satu-satunya. Dalam banyak skenario pelaporan Anda menginginkan komentar sel yang mengatakan *“Created by Alice on 2024‑07‑15”* tanpa harus menuliskan nama atau tanggal secara manual setiap kali.  
@@ -235,8 +231,3 @@ Bereksperimenlah dengan potongan kode, ganti sumber data, dan Anda akan cepat me
 Kami baru saja melewati seluruh proses **create excel workbook c#**, **add comment to excel**, dan **fill excel comment** menggunakan Smart Markers. Solusinya ringkas, dapat digunakan kembali, dan siap untuk produksi.  
 
 Cobalah, ubah placeholder, dan biarkan pustaka menangani pekerjaan berat. Jika Anda menemukan kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

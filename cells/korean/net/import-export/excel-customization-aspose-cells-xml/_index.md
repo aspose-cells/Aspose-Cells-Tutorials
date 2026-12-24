@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 사용 경험 향상 방법: Aspose.Cells .NET을 사용한 XML 읽기 및 리본 사용자 지정
 
 오늘날 데이터 중심 환경에서 생산성을 극대화하려면 도구를 특정 워크플로에 맞게 사용자 정의하는 것이 중요합니다. 바로 이 부분에서 XML 파일을 사용하여 Excel 리본 사용자 정의를 자동화하는 기능이 빛을 발합니다. Aspose.Cells for .NET을 사용하면 XML 구성을 손쉽게 읽고 Excel 통합 문서에 적용하여 스프레드시트와의 상호 작용 방식을 혁신할 수 있습니다.
@@ -178,11 +171,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 위해 다음 팁을 염두에
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼을 따라 하면 이제 Aspose.Cells for .NET을 사용하여 Excel 애플리케이션을 더욱 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

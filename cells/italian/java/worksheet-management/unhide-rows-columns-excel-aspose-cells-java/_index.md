@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come visualizzare righe e colonne nascoste in Excel utilizzando Aspose.Cells Java: una guida passo passo
 
 ## Introduzione
@@ -230,12 +223,3 @@ I prossimi passi prevedono l'esplorazione di ulteriori funzionalità di Aspose.C
 
 **D5: Come posso risolvere i problemi più comuni quando lavoro con Aspose.Cells?**
 - Fare riferimento a loro [documentazione](https://reference.aspose.com/cells/java) e forum della comunità per il supporto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,12 +53,6 @@ url: /id/java/basic-excel-functions/average-function-in-excel/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitung rata‑rata di Excel dengan Aspose.Cells untuk Java
 
 ## Pengantar Fungsi AVERAGE di Excel
@@ -210,11 +204,3 @@ A: Untuk daftar lengkap fitur dan fungsionalitas lanjutan, lihat dokumentasi Asp
 - [Tutorial Otomatisasi Excel dan Pemrosesan Batch untuk Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [Menguasai Manipulasi Sel Workbook dengan Aspose.Cells di Java: Panduan Lengkap Otomatisasi Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Data Dual-Sort Efisien di Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

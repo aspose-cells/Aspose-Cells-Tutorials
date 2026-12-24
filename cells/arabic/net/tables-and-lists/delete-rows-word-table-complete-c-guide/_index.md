@@ -56,10 +56,6 @@ title: حذف صفوف جدول Word – دليل C# الكامل
 url: /ar/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صفوف جدول Word – دليل C# كامل
 
 هل احتجت يومًا إلى **delete rows word table** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عند تنظيف التقارير المولدة أو تقليص الجداول المستندة إلى البيانات. الخبر السار؟ ببضع أسطر من C# و Aspose.Words يمكنك بسهولة إزالة الصفوف غير المرغوب فيها، سواء كانت سطرًا واحدًا أو مجموعة منها. في هذا الدليل سنستعرض *how to delete rows* وحتى نتناول الحالة الأكثر تعقيدًا وهي **delete multiple rows word** في خطوة واحدة.
@@ -233,8 +229,3 @@ class TableCleaner
 - [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells للغة Java | دليل وتعليم](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells للـ .NET&#58; دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

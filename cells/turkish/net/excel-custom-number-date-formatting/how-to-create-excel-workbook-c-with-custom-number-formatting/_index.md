@@ -53,10 +53,6 @@ title: C# ile Özel Sayı Biçimlendirmeli Excel Çalışma Kitabı Nasıl Oluş
 url: /tr/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel çalışma kitabı C# ile özel sayı biçimlendirme nasıl oluşturulur
 
 Eğer **create excel workbook c#** ihtiyacınız varsa ve sayıları tam istediğiniz gibi göstermek istiyorsanız, bu rehber birkaç net adımda nasıl yapacağınızı gösterir. Özel bir sayı biçimi uygulamayı, hücre ondalık basamaklarını ayarlamayı ve sonunda **save workbook as xlsx** işlemini öğrenerek veriyi sonraki aşamalara hazır hâle getireceksiniz.
@@ -277,7 +273,6 @@ Bundan sonra şunları yapabilirsiniz:
 
 Farklı format dizeleri, ondalık sayıları veya dışa aktarım seçenekleriyle deneyler yaparak kendi raporlama ihtiyaçlarınıza en uygun çözümü bulun. İyi kodlamalar!
 
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her biri, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -285,8 +280,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

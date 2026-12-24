@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bình luận bằng hình ảnh trong Excel
 
 ## Giới thiệu
@@ -118,11 +112,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để có đầy �
 Có, bạn có thể tùy chỉnh phông chữ, kích thước và màu sắc của văn bản bình luận và bạn cũng có thể thay đổi hình dạng và kích thước của chính bình luận đó.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

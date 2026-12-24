@@ -64,10 +64,6 @@ title: Jak přidat graf do Wordu pomocí Aspose – vložit graf z Excelu
 url: /cs/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat graf do Wordu pomocí Aspose – vložit graf z Excelu
 
 Pokud potřebujete rychle **přidat graf do Wordu**, tento tutoriál vám poskytne kompletní, připravené řešení. Uvidíte, jak vložit graf z Excelu do souboru Word, exportovat graf z Excelu do Wordu a nakonec **uložit dokument Word s grafem** pomocí několika řádků C#.
@@ -261,8 +257,3 @@ Další kroky, které můžete prozkoumat:
 - [Jak uložit DOCX z Excelu – Kompletní průvodce exportem grafů do Wordu](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Vytvořit Excel sešit s koláčovým grafem pomocí Aspose.Cells .NET – komplexní průvodce](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Vytvořit bublinový graf v Excelu pomocí Aspose.Cells .NET&#58; krok za krokem průvodce](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

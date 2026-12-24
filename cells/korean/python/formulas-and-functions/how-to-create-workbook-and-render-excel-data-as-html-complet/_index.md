@@ -70,10 +70,6 @@ title: 워크북 만들기 및 엑셀 데이터를 HTML로 렌더링하는 방�
 url: /ko/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북 생성 및 Excel 데이터를 HTML로 렌더링하는 방법 – 완전 가이드
 
 프로그래밍 방식으로 **워크북을 생성**하고 무거운 Excel 애드인 없이 브라우저에 스프레드시트를 표시하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 대시보드나 보고 포털을 구축할 때 실시간으로 *Excel을 HTML로 변환*해야 합니다. 이 튜토리얼에서는 워크북을 만들고, **워크시트에 데이터를 채우며**, 마지막으로 lazy‑loading GridJs 렌더러를 사용해 **Excel 데이터를 웹 친화적으로 표시**하는 과정을 단계별로 안내합니다.
@@ -258,8 +254,3 @@ A: 렌더러는 수식 자체가 아니라 *계산된* 값을 표시합니다. �
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

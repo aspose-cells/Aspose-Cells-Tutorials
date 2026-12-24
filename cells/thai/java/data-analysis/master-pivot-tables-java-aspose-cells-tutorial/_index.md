@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างตารางสรุปข้อมูลใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -185,12 +178,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณจะได้รับทักษะที่จำเป็นในการใช้ Aspose.Cells สำหรับ Java ในงานประมวลผลข้อมูลของคุณอย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

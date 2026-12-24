@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して暗号化された Excel ファイルを開く方法: 安全なガイド
 
 機密データを扱う開発者にとって、暗号化されたExcelファイルを開くことは非常に重要です。Aspose.Cells for .NETを使えば、この作業を安全かつ効率的に管理できます。このガイドでは、Aspose.Cellsを使って暗号化されたExcelファイルを開く方法を解説します。
@@ -126,11 +119,3 @@ Aspose.Cells は、特に大規模なデータセットでのパフォーマン�
 - **無料トライアル**無料トライアルで機能をテストしてみましょう [ここ](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**一時ライセンスを申請する [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加してコミュニティから助けを得るには [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

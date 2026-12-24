@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filter Otomatis Dimulai Dengan di Excel
 
 ## Bevezetés
@@ -155,11 +149,3 @@ Anda dapat memfilter data berdasarkan nilai, kondisi (seperti dimulai dengan ata
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk .NET?  
 Ellenőrizheti a dokumentációt [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

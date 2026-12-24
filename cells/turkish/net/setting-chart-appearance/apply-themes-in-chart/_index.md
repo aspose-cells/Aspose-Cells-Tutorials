@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloda Temaları Uygula
 
 ## giriiş
@@ -170,11 +164,3 @@ Kesinlikle! Döngüye girebilirsin `worksheet.Charts` ve ihtiyaç duyulduğu tak
 
 ### Aspose.Cells için desteği nereden alabilirim?
 Destek alabilir ve kullanıcı topluluğuyla etkileşim kurabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

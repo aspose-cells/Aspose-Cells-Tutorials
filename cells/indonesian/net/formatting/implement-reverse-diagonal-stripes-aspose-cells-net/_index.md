@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Garis Diagonal Terbalik di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -164,11 +157,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Ce
 - **Ingyenes próbaverzió**: [Dapatkan Versi Uji Coba Gratis](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a [Aspose Fórumok](https://forum.aspose.com/c/cells/9) untuk bantuan dan diskusi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

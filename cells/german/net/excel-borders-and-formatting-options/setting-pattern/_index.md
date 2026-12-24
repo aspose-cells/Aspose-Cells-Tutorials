@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muster programmgesteuert in Excel festlegen
 
 ## Einführung
@@ -102,11 +96,3 @@ Mit Aspose.Cells können Sie verschiedene Excel-Formate erstellen und bearbeiten
 Absolut! Wenn Sie auf Probleme stoßen, können Sie sich an die Aspose-Community wenden. [Hier](https://forum.aspose.com/c/cells/9).
 ### Wie kann ich unterschiedliche Muster auf unterschiedliche Zellbereiche anwenden?
 Sie können mehrere `CellArea` Objekte und wenden Sie nach Bedarf unterschiedliche Regeln und Stile für die bedingte Formatierung auf jeden Bereich an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

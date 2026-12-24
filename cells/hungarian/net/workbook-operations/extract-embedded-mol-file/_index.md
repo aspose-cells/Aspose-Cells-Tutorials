@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott Mol fájl kibontása munkafüzetből
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Igen, amennyiben az Aspose.Cells támogatja a fájlformátumot.
 Természetesen! Automatizálhatod ezt a folyamatot, ha a kódot egy ütemezett feladatba vagy egy szkriptbe helyezed.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Megnézheted a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) további részletekért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

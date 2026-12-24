@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Validazione dei dati con Aspose.Cells per .NET
 
 ## Introduzione
@@ -136,11 +129,3 @@ Per un'implementazione efficiente della convalida:
 4. **Regole di convalida dei documenti**: Mantenere una documentazione chiara delle convalide implementate
 
 Padroneggiando queste tecniche di convalida dei dati con Aspose.Cells per .NET, puoi creare fogli di calcolo Excel che guidano gli utenti verso un'immissione dati accurata, prevengono errori e mantengono un'elevata qualità dei dati, il tutto a livello di programmazione, senza richiedere l'installazione di Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

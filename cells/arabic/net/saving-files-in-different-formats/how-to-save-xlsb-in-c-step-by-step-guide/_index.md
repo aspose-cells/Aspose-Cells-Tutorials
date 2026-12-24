@@ -22,10 +22,6 @@ title: كيفية حفظ ملف XLSB في C# – دليل خطوة بخطوة
 url: /ar/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ XLSB في C# – دليل برمجة كامل
 
 هل تساءلت يومًا **كيفية حفظ XLSB في C#** دون التعقّب مع تدفقات الملفات منخفضة المستوى؟ لست وحدك. في العديد من التطبيقات المؤسسية نحتاج إلى دفتر عمل ثنائي مضغوط، وأسرع طريقة هي السماح لمكتبة بالتعامل مع الأعمال الشاقة.
@@ -158,8 +154,3 @@ namespace XlsbDemo
 ما الخطوة التالية؟ جرّب إضافة أوراق عمل إضافية، ملء الخلايا بالبيانات، أو تجربة أنواع خصائص أخرى (تاريخ، رقم، Boolean). يمكنك أيضًا استكشاف تقنيات **كتابة Excel C#** للرسوم البيانية، الصيغ، أو حماية كلمة المرور—كلها مبنية على نفس كائن `Workbook` الذي استخدمناه هنا.
 
 هل لديك المزيد من الأسئلة حول أتمتة Excel، أو تريد معرفة كيفية تضمين صور في XLSB؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

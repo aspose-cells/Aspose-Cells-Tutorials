@@ -33,10 +33,6 @@ title: Jak smazat tabulku z Excelu pomocí C# – krok za krokem
 url: /cs/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak smazat tabulku z Excelu pomocí C# – krok za krokem průvodce
 
 Pokud potřebujete **delete table from Excel** programově, tento průvodce vám přesně ukáže, jak to provést v C#. Uvidíte kompletní, spustitelný příklad, který načte Excel sešit, odstraní první tabulku a uloží výsledek. Stejný vzor také pokrývá **read excel file c#** a **load excel workbook c#**, takže jej můžete přizpůsobit jakémukoli automatizačnímu scénáři.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Číst Excel soubor C# – Jak efektivně načíst Excel sešit C#](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [Jak smazat řádky z Excel tabulky a změnit její název v C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem průvodce](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

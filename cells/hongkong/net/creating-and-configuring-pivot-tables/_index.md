@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立和配置資料透視表
 
 ## 介紹
@@ -92,11 +86,3 @@ Aspose.Cells 還支援自動執行複雜的資料透視表功能，例如刷新�
 ### [.NET 中的資料透視表資料顯示格式排名](./pivot-table-data-display-format-ranking/)
 透過本逐步指南了解如何使用 Aspose.Cells 在 .NET 中建立和管理資料透視表資料顯示格式排名。
 ### [在 .NET 中以程式設計方式建立資料透視表 – 完整指南](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

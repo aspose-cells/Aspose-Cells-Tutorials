@@ -65,10 +65,6 @@ title: วิธีส่งออกรูปร่างด้วย ShapeExpo
 url: /th/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออกรูปทรงด้วย ShapeExportOptions ใน Java
 
 หากคุณต้องการ **ส่งออกรูปทรงด้วย ShapeExportOptions** จากไฟล์ Excel คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีทำให้รูปทรงยังคงแก้ไขได้เมื่อแปลงเป็นไฟล์ PPTX ซึ่งสำคัญสำหรับการแก้ไขต่อใน PowerPoint
@@ -255,8 +251,3 @@ public class ExportShapeExample {
 - [How to Adjust Shape Margins in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [How to Apply 3D Shape Formatting in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java Workbook Shape Copying Guide](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel to PNG Using Aspose.Cells for Java
 ## How to Convert Excel Worksheets to PNG Using Aspose.Cells Java
 ### Introduction
@@ -147,11 +140,3 @@ A5: Aspose.Cells supports various formats like JPEG, BMP, or TIFF. Adjust `setIm
 - **Free Trial**: [Get a Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

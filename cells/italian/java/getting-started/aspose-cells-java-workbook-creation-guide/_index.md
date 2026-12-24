@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida completa alla creazione e formattazione di cartelle di lavoro con Aspose.Cells per Java
 
 ## Introduzione
@@ -188,11 +181,3 @@ Per approfondire la tua comprensione di Aspose.Cells, esplora il [documentazione
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/) 
 
 Intraprendi il tuo viaggio con Aspose.Cells per Java e sfrutta appieno il potenziale dell'automazione di Excel nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

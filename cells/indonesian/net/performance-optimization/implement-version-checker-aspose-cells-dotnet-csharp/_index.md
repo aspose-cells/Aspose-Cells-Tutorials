@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Pemeriksa Versi untuk Aspose.Cells di C#: Panduan Lengkap
 
 ## Bevezetés
@@ -147,11 +140,3 @@ Tutorial ini membahas tentang pengaturan dan penggunaan pemeriksa versi untuk As
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan lengkap ini, Anda dapat mengintegrasikan Aspose.Cells for .NET ke dalam proyek Anda dengan lancar dan mempertahankan sistem yang tangguh. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

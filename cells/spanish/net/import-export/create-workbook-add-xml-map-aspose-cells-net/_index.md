@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear un libro de trabajo y agregar un mapa XML dentro de él usando Aspose.Cells .NET
 
 ## Introducción
@@ -185,11 +178,3 @@ Al seguir este tutorial, aprendió a crear un nuevo libro de Excel con Aspose.Ce
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al utilizar estos recursos, puede explorar más a fondo las funcionalidades de Aspose.Cells y mejorar sus capacidades de gestión de datos en aplicaciones .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

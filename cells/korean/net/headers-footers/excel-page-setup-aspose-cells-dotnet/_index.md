@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 페이지 설정 마스터하기
 
 오늘날 데이터 중심 사회에서는 정보를 효과적으로 표현하는 것이 매우 중요합니다. 보고서를 작성하든 인쇄용 문서를 준비하든, 적절한 페이지 설정 옵션을 설정하면 가독성과 전문성을 크게 향상시킬 수 있습니다. Aspose.Cells for .NET을 사용하면 워크시트의 페이지 방향을 조정하고, 여러 페이지에 콘텐츠를 맞추고, 사용자 지정 용지 크기를 설정하는 등 강력한 기능을 활용할 수 있습니다. 이 튜토리얼에서는 .NET 환경에서 Aspose.Cells를 사용하여 이러한 기능을 활용하여 Excel 문서를 최적화하는 방법을 살펴보겠습니다.
@@ -175,11 +168,3 @@ A: 조정하다 `PrintQuality` 아래의 재산 `PageSetup`.
 - [무료 평가판 및 임시 라이센스 정보](https://releases.aspose.com/cells/net/)
 
 이 가이드를 따라 Aspose.Cells for .NET의 강력한 페이지 설정 기능을 활용하여 Excel 문서를 더욱 풍성하게 만들 수 있습니다. 문서 준비 과정을 간소화하는 다양한 옵션을 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

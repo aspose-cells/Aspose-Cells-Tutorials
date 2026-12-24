@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar la dirección de la etiqueta de marca de un gráfico en Excel usando Aspose.Cells 
 
 Este ejemplo muestra cómo modificar la dirección de las etiquetas de marca de un gráfico en una hoja de cálculo de Excel con Aspose.Cells para .NET. Al ajustar la dirección del texto de las etiquetas de marca del eje de categorías, se mejora la legibilidad de los datos del gráfico. El código carga un libro de Excel existente, accede a la primera hoja, recupera el gráfico, establece la dirección de la etiqueta de marca en horizontal y, a continuación, guarda el libro modificado. Este enfoque garantiza un control preciso de la orientación de las etiquetas del gráfico en las aplicaciones .NET. 
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-tick-label-direction" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 Para ejecutar este ejemplo, siga estos pasos:  
 
@@ -45,11 +34,3 @@ Para una prueba gratuita, visite [Prueba gratuita de Aspose](https://releases.as
 Para comprar una licencia, vaya a [Página de compra de Aspose](https://purchase.aspose.com/buy).  
 Para obtener la documentación completa, visite [Documentación de Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar la referencia completa de la API, consulte [Referencia de la API de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

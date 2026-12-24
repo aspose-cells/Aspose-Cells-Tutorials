@@ -52,10 +52,6 @@ title: Como criar uma pasta de trabalho Excel em Java com dados JSON
 url: /pt/java/excel-import-export/how-to-create-excel-workbook-in-java-with-json-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel em Java com dados JSON
 
 Se você precisa **criar uma pasta de trabalho Excel em Java**, os desenvolvedores frequentemente enfrentam o desafio de carregar dados JSON em uma planilha. Este guia mostra como **preencher Excel a partir de JSON**, incluindo como **convert JSON array excel** e **populate workbook from json** de forma limpa e repetível.
@@ -270,8 +266,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar Excel a partir de JSON – Guia Java completo com Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
 - [Como usar smart markers da Aspose para converter JSON em Excel em Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
 - [Carregar arquivo JSON Java – Guia completo para converter JSON em Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

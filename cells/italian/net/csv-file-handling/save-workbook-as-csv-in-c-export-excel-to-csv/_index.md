@@ -25,10 +25,6 @@ title: Salva cartella di lavoro come CSV in C# – Esporta Excel in CSV
 url: /it/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva una cartella di lavoro come CSV in C# – Esporta Excel in CSV
 
 Ti è mai capitato di dover **salvare una cartella di lavoro come CSV** ma non eri sicuro di come mantenere i numeri ordinati? Non sei il solo. In molti scenari di pipeline di dati dobbiamo **esportare Excel in CSV** mantenendo un numero specifico di cifre significative, e la libreria Aspose.Cells lo rende un gioco da ragazzi.
@@ -250,8 +246,3 @@ Ora disponi di una ricetta solida e pronta per la produzione per **salvare una c
 - Esplora `CsvLoadOptions` di Aspose.Cells se mai dovessi leggere CSV all'interno di una cartella di lavoro.
 
 Sentiti libero di modificare la precisione, aggiungere intestazioni personalizzate o collegare l'esportatore
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

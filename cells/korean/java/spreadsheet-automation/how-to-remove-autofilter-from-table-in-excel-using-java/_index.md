@@ -33,10 +33,6 @@ title: Java를 사용해 Excel 테이블에서 자동 필터를 제거하는 방
 url: /ko/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to remove autofilter from table in Excel using Java
 
 Excel 통합 문서에서 **remove autofilter from table** 해야 할 경우, 이 가이드에서 정확한 방법을 알려드립니다. **disable autofilter in Excel** 하는 방법을 배우고, Java 로 워크북을 로드한 뒤 필요에 따라 필터 화살표를 숨겨 깔끔한 화면을 만들 수 있습니다.
@@ -143,17 +139,10 @@ Excel 테이블은 각 워크시트에 연결된 컬렉션에 저장됩니다. �
 
 다음 단계로는 **how to hide autofilter in excel** 과 같이 특정 행에 필터를 숨기는 방법, Aspose.Cells 로 조건부 서식 적용, 동일 워크북에서 차트 자동 생성 등을 탐색해 보세요. 다양한 테이블 선택을 실험하고 이 기술을 다른 Excel 자동화 작업과 결합하여 견고한 데이터 처리 파이프라인을 구축해 보시기 바랍니다.
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Remove Autofilter from Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

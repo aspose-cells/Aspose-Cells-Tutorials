@@ -37,10 +37,6 @@ title: Sao chép phạm vi giữa các sổ làm việc trong Java – hướng 
 url: /vi/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép phạm vi giữa các workbook trong Java – hướng dẫn chi tiết
 
 Nếu bạn cần **sao chép phạm vi giữa các workbook** trong Java, Aspose.Cells cung cấp một API sạch sẽ để xử lý các đối tượng phức tạp như pivot table và hình ảnh. Bài hướng dẫn này cho thấy cách **sao chép workbook chứa pivot table**, **xuất hình ảnh ra PowerPoint**, và **xóa AutoFilter khỏi bảng Excel** đồng thời giữ cho mã dễ đọc và bảo trì.
@@ -219,14 +215,8 @@ Hãy thoải mái thử nghiệm với các địa chỉ phạm vi khác nhau, n
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

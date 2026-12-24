@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 資料驗證與篩選
 
 ## 介紹
@@ -32,11 +26,3 @@
 了解如何使用 C# 和 Aspose.Cells 在 Excel 中套用進階篩選器。包含逐步指南，以便於實施。
 ### [在 Excel 中為儲存格新增驗證區域](./add-validation-area-to-cells-in-excel/)
 透過我們的逐步指南學習使用 Aspose.Cells for .NET 在 Excel 中新增驗證區域。增強資料完整性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

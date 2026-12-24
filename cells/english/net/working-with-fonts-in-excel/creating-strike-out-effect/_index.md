@@ -7,12 +7,6 @@ weight: 15
 url: /net/working-with-fonts-in-excel/creating-strike-out-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating Strike Out Effect on Text in Excel
 
 ## Introduction
@@ -125,11 +119,3 @@ You can purchase a license for Aspose.Cells through their website [Buy Aspose.Ce
 Yes, you can find plenty of examples and code snippets in the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
 ### Where can I get support for Aspose.Cells?
 You can get community support and help from the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

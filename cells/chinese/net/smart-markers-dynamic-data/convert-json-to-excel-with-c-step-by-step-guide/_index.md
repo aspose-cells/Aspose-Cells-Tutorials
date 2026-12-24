@@ -48,10 +48,6 @@ title: 使用 C# 将 JSON 转换为 Excel – 逐步指南
 url: /zh/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 JSON 转换为 Excel（C#） – 完整编程指南
 
 是否曾需要 **将 JSON 转换为 Excel**，但不确定哪个库能够在不写上百万行样板代码的情况下完成此工作？你并不孤单。在许多以数据为中心的应用中，我们收到的负载是 JSON，接下来合乎逻辑的步骤是将数据交给业务用户使用熟悉的电子表格。好消息是？使用 Aspose.Cells 的 SmartMarker，你只需几行 C# 代码就能 **从 JSON 生成 Excel**。
@@ -269,8 +265,3 @@ processor.Options.MemoryManagementOptions = MemoryManagementOptions.Auto;
 - [高效使用 Aspose.Cells for Java 将 JSON 导入 Excel：完整指南](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [轻松使用 Aspose.Cells for .NET 将 JSON 导入 Excel](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

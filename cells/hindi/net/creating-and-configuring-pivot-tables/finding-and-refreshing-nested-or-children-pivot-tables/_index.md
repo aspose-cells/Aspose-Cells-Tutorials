@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में नेस्टेड या चिल्ड्रन पिवट टेबल्स को ढूँढना और रिफ्रेश करना
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Cells for .NET एक्सेल फाइलों के प्रब�
 Aspose.Cells का प्रभावी ढंग से उपयोग करने के लिए C# या .NET का बुनियादी ज्ञान फायदेमंद है।
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 आप जाँच कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) समुदाय से सहायता या समर्थन के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

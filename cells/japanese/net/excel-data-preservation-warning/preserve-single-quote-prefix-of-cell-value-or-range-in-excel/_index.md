@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でセル値または範囲の単一引用符のプレフィックスを保持する
 
 ## 導入
@@ -205,11 +199,3 @@ Console.WriteLine("Quote Prefix of Cell A1: " + st.QuotePrefix);
 
 ### 購入せずに Aspose.Cells を試すことはできますか?  
 もちろんです！無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

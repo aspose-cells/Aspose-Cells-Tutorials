@@ -22,10 +22,6 @@ title: Crear libro de Excel en C# – Guía paso a paso con formato condicional
 url: /es/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel C# – Tutorial de Programación Completo
 
 ¿Alguna vez necesitaste **crear excel workbook c#** sobre la marcha pero no sabías por dónde empezar? No eres el único: muchos desarrolladores se topan con ese obstáculo al automatizar sus primeros informes. En esta guía te mostraremos exactamente cómo **crear excel workbook c#** con Aspose.Cells, aplicar formato condicional, importar datatable a excel y, finalmente, guardar el libro como xlsx.
@@ -216,8 +212,3 @@ Siéntete libre de experimentar con diferentes reglas condicionales, colores, o 
 ---
 
 *¿Listo para probarlo tú mismo? Obtén el código, ejecútalo y abre el `SmartMarkersConditional.xlsx` generado. Si encuentras algún problema, deja un comentario abajo—¡feliz codificación!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

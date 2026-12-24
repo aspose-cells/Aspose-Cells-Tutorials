@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Groeperen en schetsen van Excel-rijen en -kolommen met Aspose.Cells voor Java
 
 ## Invoering
@@ -195,11 +188,3 @@ U beschikt nu over de vaardigheden om rijen en kolommen te groeperen en instelli
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren in XPS in .NET
 
 ## Einführung
@@ -91,11 +85,3 @@ Ja, Sie können den Code so anpassen, dass er mehrere Dateien im Verzeichnis dur
 Sie können den Index des gewünschten Blattes im `SheetRender` Objekt, wie in unseren Schritten gezeigt.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?
 Sie können die [Dokumentation](https://reference.aspose.com/cells/net/) für erweiterte Funktionen und Optionen, die mit der Bibliothek verfügbar sind.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

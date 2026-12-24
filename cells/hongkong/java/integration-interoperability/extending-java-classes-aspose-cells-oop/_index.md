@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 類別擴展
 ## 介紹
 處理複雜資料時，有效地組織結構至關重要。本教學課程示範如何使用 Java 中的物件導向程式設計 (OOP) 來擴展類別，重點介紹 `Person` 應用程式內的類別利用 **Aspose.Cells for Java**。透過將 OOP 原理與 Aspose.Cells 結合，您可以有效地管理和操作資料。
@@ -143,11 +136,3 @@ A5：您可以先免費試用，但必須獲得適當的商業使用許可。
 - **免費試用**： [開始免費試用](https://releases.aspose.com/cells/java/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

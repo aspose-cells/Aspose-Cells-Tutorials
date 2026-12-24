@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالجة الأشكال في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -177,11 +170,3 @@ workbook.Save("outputToFrontOrBack.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان التعامل مع مستندات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

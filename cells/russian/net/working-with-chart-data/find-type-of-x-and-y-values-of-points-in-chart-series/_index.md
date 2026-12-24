@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Найти тип значений X и Y точек в серии диаграмм
 
 ## Введение
@@ -143,11 +137,3 @@ Aspose.Cells поддерживает различные типы диаграм
 
 ### Существует ли временная лицензия для Aspose.Cells?
 Да, вы можете запросить [временная лицензия](https://purchase.aspose.com/temporary-license/) свободно оценить продукт.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

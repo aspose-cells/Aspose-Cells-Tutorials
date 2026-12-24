@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memuat File Excel Secara Efisien Tanpa Grafik Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -155,12 +148,3 @@ Siap untuk memulai? Coba terapkan solusi ini di proyek Java Anda berikutnya!
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Manfaatkan kekuatan Aspose.Cells untuk Java untuk menyederhanakan tugas pemrosesan file Excel Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

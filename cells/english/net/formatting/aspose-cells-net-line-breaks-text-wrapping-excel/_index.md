@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implement Line Breaks & Text Wrapping in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -168,11 +161,3 @@ For further exploration, experiment with different styles and formats available 
 - **Purchase License:** Explore licensing options on their [purchase page](https://purchase.aspose.com/buy).
 - **Free Trial and Temporary License:** Try out features without commitment at [Aspose's temporary license section](https://purchase.aspose.com/temporary-license/).
 - **Support:** Join the community forum for support and discussions related to Aspose.Cells at their [forum page](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

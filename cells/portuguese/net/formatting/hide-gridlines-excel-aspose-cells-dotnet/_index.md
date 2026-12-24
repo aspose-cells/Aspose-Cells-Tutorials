@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Ocultar linhas de grade no Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -151,12 +143,3 @@ Seguindo este tutorial, você aprendeu a usar o Aspose.Cells para .NET para ocul
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a experimentar o Aspose.Cells hoje mesmo e leve sua manipulação de arquivos do Excel para o próximo nível!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

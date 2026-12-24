@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel वर्कशीट में वर्डआर्ट वॉटरमार्क कैसे जोड़ें
 
 ## परिचय
@@ -187,11 +180,3 @@ A: वर्कशीट के आकार संग्रह तक पहु
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET के साथ अपने Excel स्वचालन यात्रा में अगला कदम उठाएँ और इसकी व्यापक क्षमताओं का पता लगाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

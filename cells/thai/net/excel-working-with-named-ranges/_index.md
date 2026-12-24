@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับช่วงที่มีชื่อใน Excel
 
 ## การแนะนำ
@@ -38,11 +32,3 @@
 เรียนรู้วิธีการเข้าถึงช่วงที่มีชื่อเฉพาะใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนแบบทีละขั้นตอนและโค้ดตัวอย่างที่ครอบคลุมนี้
 ### [กำหนดช่วงที่มีชื่อใน Excel ด้วย C# – สร้างเวิร์กบุ๊ก](./define-named-range-in-excel-with-c-create-workbook/)
 เรียนรู้วิธีกำหนดช่วงที่มีชื่อใน Excel ด้วย C# และสร้างเวิร์กบุ๊กใหม่โดยใช้ Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

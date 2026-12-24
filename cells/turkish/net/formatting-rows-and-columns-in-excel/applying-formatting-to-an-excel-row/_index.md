@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Satırına Programlı Biçimlendirme Uygulama
 
 ## giriiş
@@ -123,12 +117,3 @@ Bir döngü kullanarak birden fazla satır arasında geçiş yapabilirsiniz `for
 Evet, satırlara benzer şekilde, sütunlara erişmek için şunu kullanabilirsiniz: `Columns` toplayın ve bunlara stiller uygulayın.
 ### Aspose.Cells'i .NET Core uygulamalarıyla kullanabilir miyim?  
 Evet, Aspose.Cells .NET Core ile tam uyumludur ve onu farklı platformlarda kullanmanıza olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

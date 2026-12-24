@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Konulu Yorumları Nasıl Düzenlenir
 
 Günümüzün hızlı tempolu iş ortamında, etkili iş birliği anahtardır. Genellikle, ekip üyeleri veri noktalarını açıklamak veya değişiklikler önermek için paylaşılan Excel dosyalarına yorumlar bırakırlar; bu da önemli hücrelerde iş parçacıklı yorumların karmaşasına yol açar. Bu iş parçacıklı yorumları programatik olarak yönetmenin ve düzenlemenin etkili bir yolunu arıyorsanız, Aspose.Cells .NET güçlü bir çözüm sunar. Bu eğitim, Aspose.Cells for .NET kullanarak Excel'de iş parçacıklı yorumları düzenleme konusunda size rehberlik edecektir.
@@ -192,11 +185,3 @@ Excel'de Aspose.Cells ile iş parçacıklı yorumları düzenlemek iş birliğin
 - **Destek:** Diğer geliştiricilerle etkileşime geçin ve destek alın [Aspose forumu](https://forum.aspose.com/c/cells/9).
 
 Bu kılavuzu takip ederek, Excel tabanlı uygulamalarınızı geliştirmek için Aspose.Cells .NET'i kullanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

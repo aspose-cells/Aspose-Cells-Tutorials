@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Çalışma Kitabı Otomatik Kurtarma Ayarlarını Optimize Edin
 
 ## giriiş
@@ -139,11 +132,3 @@ A5: Ziyaret [Aspose'un destek forumu](https://forum.aspose.com/c/cells/9) Toplul
 - **Aspose.Cells'i indirin:** En son sürümü şu adresten edinin: [Aspose'un yayın sayfası](https://releases.aspose.com/cells/net/).
 - **Satın Alma ve Lisanslama:** Tam erişim için ziyaret edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans:** Ücretsiz denemeyle başlayın veya geçici bir lisans edinin [Aspose'un lisanslama sayfası](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

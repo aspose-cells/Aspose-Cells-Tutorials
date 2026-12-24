@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือครอบคลุมในการสร้างและจัดรูปแบบเวิร์กบุ๊กด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ Aspose.Cells สำหรับ Java เปิดโอกาสให้มา�
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
 
 ร่วมออกเดินทางกับ Aspose.Cells สำหรับ Java และปลดล็อกศักยภาพของระบบอัตโนมัติ Excel ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

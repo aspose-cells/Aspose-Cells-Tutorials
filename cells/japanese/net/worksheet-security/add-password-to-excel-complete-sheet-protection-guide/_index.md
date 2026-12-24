@@ -20,10 +20,6 @@ title: Excelにパスワードを設定 – 完全シート保護ガイド
 url: /ja/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel にパスワードを追加 – 完全シート保護ガイド
 
 エクセルファイルに **パスワードを追加** したいのに、どうすればいいか悩んだことはありませんか？ あなただけではありません。多くの開発者が、スプレッドシート内の機密データをロックしようとして壁にぶつかります。朗報です！ C# と Aspose.Cells の数行のコードでシート保護を有効にし、必要な excel sheet protection オプションを正確に選択でき、さらに選択可能なロック解除セルを許可してユーザー体験を向上させることができます。
@@ -210,8 +206,3 @@ class ProtectSheetDemo
 ---
 
 *Happy coding! このガイドが Excel にパスワードを追加するのに役立ったら、コメントで教えてください。また、独自のカスタマイズ例をシェアしていただけると嬉しいです。みんなで学び合い、スプレッドシートのセキュリティを高めましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

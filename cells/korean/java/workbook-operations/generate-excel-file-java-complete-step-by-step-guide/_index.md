@@ -65,10 +65,6 @@ title: Java로 엑셀 파일 생성 – 완전 단계별 가이드
 url: /ko/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일 생성 Java – 완전 단계별 가이드
 
 Excel 파일을 **generate Excel file Java** 하면서 저수준 POI API와 씨름하고 싶지 않으신가요? 혼자가 아닙니다. 많은 개발자들이 Excel 워크북을 만들고, 새로운 함수를 적용하고, 단일 흐름으로 *.xlsx* 로 내보내야 할 때 벽에 부딪히곤 합니다.  
@@ -251,14 +247,8 @@ public class NewFunctionsDemo {
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java를 이용한 Excel을 HTML로 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells로 Excel 파일 Java 저장 – 워크북 자동화 마스터](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

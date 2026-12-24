@@ -78,10 +78,6 @@ title: Wie man Arbeitsblätter wiederholt – Komplettleitfaden für Excel‑Aut
 url: /de/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsblätter wiederholt – Vollständiger Leitfaden für Excel-Automatisierung
 
 Schon einmal überlegt, **wie man Arbeitsblätter** in einer Excel-Datei wiederholt, ohne sie manuell einzeln zu kopieren? Sie sind nicht allein. In vielen Reporting‑Szenarien haben Sie ein Vorlagenblatt, das Sie für jeden Monat, jede Abteilung oder jede andere Datenscheibe duplizieren müssen. Die gute Nachricht? Mit ein paar Zeilen C# können Sie **dynamische Excel‑Sheets** automatisch **generieren**, sodass die Arbeitsmappe mit Ihren Daten wächst.
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

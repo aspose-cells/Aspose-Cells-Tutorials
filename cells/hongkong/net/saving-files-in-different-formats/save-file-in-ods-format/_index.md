@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 ODS 格式儲存文件
 
 ## 介紹
@@ -77,11 +71,3 @@ ODS 代表開放式文件電子表格。它是各種應用程式使用的文件�
 是的，您可以從 [地點](https://releases。aspose.com/).
 ### 如何取得 Aspose.Cells 的臨時授權？  
 您可以從 [Aspose購買頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Kağıt Boyutları Nasıl Ayarlanır ve Özelleştirilir
 
 Günümüzün dijital ortamında, raporlar, faturalar veya veri ağırlıklı sunumlar gibi profesyonel belgeler için baskı düzenlerini uyarlamak önemlidir. Bu eğitim, elektronik tablo yönetimi için güçlü bir kütüphane olan Aspose.Cells for .NET kullanarak Excel'de kağıt boyutlarını nasıl ayarlayacağınızı ve özelleştireceğinizi gösterecektir.
@@ -202,11 +195,3 @@ Bu eğitimde, Aspose.Cells for .NET kütüphanesini kullanarak Excel'de çeşitl
 - **Ücretsiz Deneme**: [Aspose.Cells'i deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

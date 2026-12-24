@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beveilig het hele werkblad met een wachtwoord met Aspose.Cells
 
 ## Invoering
@@ -112,11 +106,3 @@ kunt acties beperken, zoals het wijzigen van de structuur, het opmaken van celle
 Absoluut! Je kunt de `Unprotect` methode op het werkblad wanneer u de beveiliging wilt opheffen.
 ### Kan ik Aspose.Cells testen voordat ik het koop?
 Ja! Aspose.Cells biedt een [gratis proefperiode](https://releases.aspose.com/) zodat u de mogelijkheden ervan kunt ontdekken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

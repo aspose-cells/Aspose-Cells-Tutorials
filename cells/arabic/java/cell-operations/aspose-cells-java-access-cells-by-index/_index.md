@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى خلايا Excel عن طريق الفهرس باستخدام Aspose.Cells لـ Java
 
 في مجال معالجة البيانات، يُعدّ الوصول إلى خلايا محددة في ملف Excel برمجيًا أمرًا ضروريًا لمهام مثل أتمتة التقارير أو دمج البيانات من مصادر متنوعة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells في Java للوصول إلى الخلايا حسب مؤشرات الصفوف والأعمدة بكفاءة. في النهاية، ستتقن استخدام Aspose.Cells في تطبيقات Java.
@@ -176,12 +169,3 @@ public class UsingRowAndColumnIndexOfCell {
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، ستكون على الطريق الصحيح لإتقان Aspose.Cells في Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

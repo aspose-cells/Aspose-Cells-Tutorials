@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren von Dokument-Arbeitsmappen- und Arbeitsblatteigenschaften in HTML
 
 ## Einführung
@@ -144,11 +138,3 @@ Aspose.Cells unterstützt verschiedene Formate, darunter PDF, CSV, XML und ander
 
 ### Gibt es eine Testversion?  
 Ja, Sie können eine kostenlose Testversion von Aspose.Cells erhalten von der [Webseite](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

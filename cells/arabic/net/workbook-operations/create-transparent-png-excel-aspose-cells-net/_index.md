@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء صور PNG شفافة من Excel باستخدام Aspose.Cells .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ عرض المعلومات بصريًا أمرًا بالغ الأهمية للتواصل الفعال. قد تحتاج في كثير من الأحيان إلى تحويل جداول بيانات Excel إلى صور تتكامل بسلاسة مع صفحات الويب أو العروض التقديمية. يرشدك هذا البرنامج التعليمي إلى كيفية تحويل جدول بيانات Excel إلى صورة PNG شفافة باستخدام Aspose.Cells لـ .NET.
@@ -144,11 +137,3 @@ sr.ToImage(0, outputDir + "outputCreateTransparentImage.png");
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

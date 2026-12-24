@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Drucktitel in Excel-Arbeitsblättern automatisieren
 
 ## Einführung
@@ -168,12 +161,3 @@ Sie beherrschen nun das Festlegen von Drucktiteln in Excel-Arbeitsblättern mit 
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Jetzt, da Sie mit dem nötigen Wissen ausgestattet sind, können Sie diese Funktion implementieren und sehen, wie sie Ihr Excel-Dokumentenmanagement transformieren kann. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

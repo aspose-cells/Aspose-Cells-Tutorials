@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa các ô trong sổ làm việc Excel trong Java bằng cách sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -201,11 +194,3 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo sổ làm việc,
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

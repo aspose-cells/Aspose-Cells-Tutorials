@@ -28,10 +28,6 @@ title: 在 Python 中設定多執行緒 Excel 計算的執行緒數量
 url: /zh-hant/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中設定多執行緒 Excel 計算的執行緒數量
 
 有沒有想過 **設定執行緒數量** 讓 Excel 公式跑得更快？你不是唯一遇到這個問題的人——許多資料工程師在大型活頁簿讓 CPU 卡住時都會卡關。好消息是，只要幾行 Python 程式碼，就能 **啟用多執行緒計算**，並 **大幅提升 Excel 計算速度**。
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 如何使用 Aspose.Cells 智能標記插入 Excel 註解
 url: /zh-hant/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 智能標記插入 Excel 註解
 
 如果您需要以程式方式 **插入 Excel 註解**，Aspose.Cells 智能標記提供了一種簡潔、以資料為導向的方式來完成。於本教學中，您將會看到如何 **在工作表中加入註解**，方法是放置智能標記佔位符、建立模型，並處理標記。完整且可執行的範例適用於 .NET 6+ 以及最新的 Aspose.Cells for .NET 函式庫。
@@ -244,8 +240,3 @@ namespace InsertExcelCommentDemo
 - [在 Excel 中使用 Aspose.Cells 智能標記新增註解儲存格](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [使用 Aspose.Cells C# 為 Excel 儲存格新增註解](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [如何使用 Aspose.Cells 在 Excel 中插入註解](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: إنشاء وإدارة النطاقات المسماة في ملفات Excel
 
 ## مقدمة
@@ -214,12 +207,3 @@ workbook.save("RANRange_out.xls");
 
 5. **أين يمكنني العثور على المزيد من الموارد أو مساعدة المجتمع؟**
    - قم بزيارة [توثيق Aspose.Cells](https://docs.aspose.com/cells/java/) وانضم إليهم [المنتديات المجتمعية](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Jak wypełnić szablon Excela danymi przy użyciu Aspose.Cells
 url: /pl/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wypełnić szablon Excel danymi przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **populate Excel template with data**, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz także, jak **generate Excel report from template** po rozwiązaniu markerów, abyś mógł dostarczyć gotowy skoroszyt użytkownikom lub systemom downstream.
@@ -264,8 +260,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Powiązanie danych szablonu w Excel: Wypełnianie szablonów w C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Eksport danych do Excel: Wypełnianie szablonu z tablicy w C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [powtarzanie danych w Excel – Wypełnianie szablonu SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

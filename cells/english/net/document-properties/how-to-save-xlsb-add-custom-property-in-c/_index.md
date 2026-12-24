@@ -23,10 +23,6 @@ title: How to Save XLSB – Add Custom Property in C#
 url: /net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save XLSB – Add Custom Property in C#
 
 Ever wondered **how to save xlsb** files while also tucking a piece of metadata inside? Maybe you’re building a reporting engine that needs a hidden ProjectId, or you simply want to tag worksheets for downstream processing. **How to save xlsb** isn’t rocket science, but mixing it with a custom property adds a tiny twist that many developers overlook.
@@ -268,8 +264,3 @@ Next, you might explore:
 Feel free to experiment, tweak the property names, or swap the binary format for XLSX if you need broader compatibility. Got a tricky scenario? Drop a comment, and we’ll troubleshoot together. Happy coding!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

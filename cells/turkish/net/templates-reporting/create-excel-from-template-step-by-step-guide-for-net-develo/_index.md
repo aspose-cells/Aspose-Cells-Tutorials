@@ -25,10 +25,6 @@ title: Şablondan Excel Oluşturma – .NET Geliştiricileri için Adım Adım K
 url: /tr/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şablondan Excel Oluştur – Tam .NET Öğreticisi
 
 Hiç **şablondan Excel oluştur**manız gerektiğinde JSON verileri ve çalışma sayfası adlarıyla uğraşırken takıldıysanız? Tek başınıza değilsiniz. Birçok raporlama projesinde şablon düzeni tutar, JSON yükü ise gerçek değerleri sağlar ve bunların birbirine bağlanması baş ağrısı olabilir.  
@@ -270,8 +266,3 @@ Farklı JSON yapıları, yeniden adlandırma kalıpları deneyebilir ya da bir �
 **Şablondan Excel oluştur**, **JSON’u Excel’e eşle**, **JSON’dan Excel doldur**, **dinamik çalışma sayfası adlandırma excel** ve **JSON kullanarak Excel oluştur** konularının hepsini ele aldık. Kod tamam, açıklamalar her satırın *neden* önemli olduğunu gösteriyor ve artık daha büyük raporlama hatları inşa etmek için sağlam bir temele sahipsiniz.
 
 Uygulamaya koymak istediğiniz bir varyasyon mu var? Aşağıya yorum bırakın, birlikte sorunları çözelim. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

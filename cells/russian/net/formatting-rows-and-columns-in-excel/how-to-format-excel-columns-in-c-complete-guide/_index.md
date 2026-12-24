@@ -31,10 +31,6 @@ title: Как форматировать столбцы Excel в C# – пол�
 url: /ru/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как форматировать столбцы Excel в C# – Полное руководство
 
 Когда‑то задумывались **как форматировать столбцы Excel** в C# без потери волос? Вы не одиноки. Будь то отчёт о продажах или выгрузка базы данных в таблицу, аккуратный вид столбцов может превратить «нормально» в «впечатляюще».
@@ -223,8 +219,3 @@ Console.WriteLine($"Workbook saved to: {outputPath}");
 - [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Как создавать и настраивать книги Excel с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Как создавать и стилизовать таблицы Excel с помощью Aspose.Cells для .NET | пошаговое руководство](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestisci le formule degli intervalli denominati in locale tedesco con Aspose.Cells Java
 
 ## Introduzione
@@ -163,11 +156,3 @@ Per ampliare ulteriormente le tue competenze, esplora le funzionalità più avan
 - **Acquistare**: Considerare l'acquisizione di una licenza completa per un utilizzo esteso a [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Testare le funzionalità con un [prova gratuita](https://releases.aspose.com/cells/java/) o ottenere un [licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla community e ricevi supporto su [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

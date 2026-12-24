@@ -26,10 +26,6 @@ title: Nastavte tiskovou oblast v Excelu a exportujte do PowerPointu – průvod
 url: /cs/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení oblasti tisku v Excelu a export do PowerPoint – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **set print area** v listu Excel a pak převést ten výřez na snímek PowerPoint? Nejste v tom sami. V mnoha reportovacích řetězcích je potřeba, aby se data, která se pěkně tisknou, objevila také v prezentaci, často s první řádkou opakovanou jako nadpis. Dobrá zpráva? Několika řádky C# můžete **convert excel to powerpoint**, zachovat všechny textová pole editovatelná a dokonce **repeat title row** automaticky.
@@ -178,8 +174,3 @@ Probrali jsme, jak **set print area** v listu Excel, opakovat první řádek jak
 Jste připraveni na další krok? Zkuste automatizovat hromadnou konverzi desítek reportů nebo přidat vlastní rozvržení snímků pomocí PowerPoint SDK po exportu. Možnosti jsou neomezené – experimentujte, zkoušejte nové věci a užívejte si sílu programového generování dokumentů.
 
 Pokud se vám tento tutoriál hodil, sdílejte ho, zanechte komentář s vlastními úpravami nebo prozkoumejte naše další návody o **export excel to pptx** a souvisejících automatizačních tématech. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

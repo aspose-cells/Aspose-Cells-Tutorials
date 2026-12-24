@@ -23,10 +23,6 @@ title: Převod řetězce na DateTime v C# – zápis a čtení dat v Excelu
 url: /cs/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod řetězce na DateTime – Zápis a čtení dat v Excelu s C#
 
 Už jste někdy potřebovali **convert string to DateTime** při práci se soubory Excel v C#? Možná jste dostali datum ve formátu `"R3/04/01"` z externího systému a nejste si jisti, jak jej převést na správný objekt `DateTime`. Dobrou zprávou je, že řešení je poměrně jednoduché – jen několik řádků kódu a malý trik „force formula calculation“.
@@ -182,8 +178,3 @@ Nyní máte robustní, kompletní postup pro **convert string to datetime** při
 Neváhejte experimentovat: změňte vstupní řetězec, vyzkoušejte různé locale nebo rozšiřte logiku na celý sloupec. Když zvládnete tyto základy, práce s daty v Excelu bude hračka.
 
 **Další kroky** – prozkoumejte související témata jako **formátování buněk jako datum**, **používání vlastních číselných formátů** nebo **export sešitu zpět do streamu pro webová API**. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

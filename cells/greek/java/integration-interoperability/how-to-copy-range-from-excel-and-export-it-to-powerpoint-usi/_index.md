@@ -38,10 +38,6 @@ title: Πώς να αντιγράψετε περιοχή από το Excel κα�
 url: /el/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε περιοχή από το Excel και να την εξάγετε στο PowerPoint χρησιμοποιώντας Java
 
 Αν χρειάζεστε **how to copy range** από ένα βιβλίο εργασίας Excel και στη συνέχεια **export excel to PowerPoint**, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε ακριβώς πώς να αντιγράψετε μια περιοχή που περιέχει pivot‑table, να δημιουργήσετε ένα νέο φύλλο εργασίας για το αντίγραφο και τελικά **convert Excel to PPTX** με μία κλήση μεθόδου.
@@ -228,8 +224,3 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 - [Πώς να εξάγετε το Excel σε PowerPoint – Οδηγός βήμα-βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Πώς να αντιγράψετε πολλαπλές στήλες στο Excel χρησιμοποιώντας Aspose.Cells Java: Πλήρης Οδηγός](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

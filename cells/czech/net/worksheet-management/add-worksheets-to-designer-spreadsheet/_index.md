@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání pracovních listů do tabulky návrháře pomocí Aspose.Cells
 
 ## Zavedení
@@ -103,12 +97,3 @@ Ano, pozici můžete určit pomocí `Insert` metoda spíše než `Add()`.
 Rozhodně! Stačí nastavit `Name` majetek `Worksheet` námitky proti novému názvu.
 ### 5. Vyžaduje Aspose.Cells instalaci aplikace Microsoft Excel?
 Ne, Aspose.Cells je samostatná knihovna, takže není nutné mít na počítači nainstalovaný Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat webové rozšíření
 
 ## Zavedení
@@ -152,11 +146,3 @@ Aspose.Cells je primárně určen pro .NET aplikace, ale má také verze pro Jav
 
 ### Kde najdu podporu pro Aspose.Cells?
 Pokud narazíte na nějaké problémy nebo máte dotazy, navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Как сохранить рабочую книгу в CSV в C# – п
 url: /ru/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу в формате CSV в C# – пошаговое руководство
 
 Если вам нужно **быстро сохранить книгу в CSV**, этот учебник покажет, как это сделать. Вы увидите полностью готовый, исполняемый пример, который преобразует файл Excel в CSV, ограничивая числовую точность.  
@@ -231,17 +227,10 @@ public IActionResult ConvertToCsv()
 
 Экспериментируйте с показанными параметрами и адаптируйте код под конкретные требования вашего проекта. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Πώς να εξάγετε σχήμα από το Excel στο PowerPoint
 url: /el/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε σ shape από το Excel στο PowerPoint χρησιμοποιώντας Java
 
 Αν χρειάζεστε **how to export shape** από ένα βιβλίο εργασίας Excel σε μια διαφάνεια PowerPoint, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να **convert Excel chart** αντικείμενα, να τα μετατρέψετε σε **shape to PowerPoint**, και τελικά **save shape PPTX** με τις σωστές επιλογές εξαγωγής.
@@ -226,8 +222,3 @@ Export completed. File saved as shape.pptx
 - [Πώς να εξάγετε σ shape με ShapeExportOptions σε Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [Πώς να εξάγετε φύλλο Excel σε PowerPoint με Aspose.Cells σε Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [Πώς να Εξάγετε Διαγράμματα από το Excel σε PowerPoint – Πλήρης Οδηγός Java](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

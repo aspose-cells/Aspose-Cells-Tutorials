@@ -28,10 +28,6 @@ title: 使用 Aspose.Cells 建立 Excel 活頁簿 – 完整指南
 url: /zh-hant/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 活頁簿 – 完整 Aspose.Cells 教學
 
 有沒有試過以程式方式 **create excel workbook**，結果輸出看起來很平淡或 PDF 失去字型？你並非唯一遇到這種情況的人。在許多實務專案中——例如每月銷售報表或自動化財務儀表板——你需要一份精緻的試算表 **and** 一個符合企業品牌的 PDF。  
@@ -231,8 +227,3 @@ PDF/A‑1b 規範要求所有字型皆需嵌入。將 `EmbedStandardWindowsFonts
 - [使用 Aspose.Cells 在 ASP.NET 中建立並儲存 Excel 活頁簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [在 ASP.NET 中使用 Aspose Cells 建立並儲存 Excel 活頁簿為 PDF](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [在 ASP.NET 中使用 Aspose Cells 建立並儲存 Excel 活頁簿為 PDF](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 셀을 XML 데이터에 연결
 ## 소개
 XML 소스의 동적 데이터를 Excel 스프레드시트에 통합하는 것은 특히 실시간 업데이트가 필요한 경우 어려울 수 있습니다. Aspose.Cells for .NET을 사용하면 Excel 셀을 XML 맵 요소에 쉽게 연결하여 데이터 워크플로 자동화를 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 Excel 셀을 XML 데이터에 효과적으로 연결하는 방법을 안내합니다.
@@ -127,11 +120,3 @@ A: 효율적인 메모리 관리 관행을 활용하고 데이터 처리 루틴�
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼 - 셀 지원](https://forum.aspose.com/c/cells/9)
 이 포괄적인 가이드를 따라 하면 Aspose.Cells를 .NET 애플리케이션에 통합하여 Excel 자동화를 강화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

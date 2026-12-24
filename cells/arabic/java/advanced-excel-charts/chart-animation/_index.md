@@ -67,12 +67,6 @@ url: /ar/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحريك المخطط في Java
 
 ## إجابات سريعة
@@ -182,17 +176,8 @@ workbook.save("output.xlsx");
 **تم الاختبار مع:** Aspose.Cells for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إضافة تسميات البيانات إلى مخطط Excel باستخدام Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [إنشاء مخططات ديناميكية مع علامات ذكية في Aspose.Cells for Java | دليل خطوة بخطوة](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

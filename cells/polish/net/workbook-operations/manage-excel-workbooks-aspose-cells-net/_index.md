@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania skoroszytami programu Excel za pomocą Aspose.Cells dla platformy .NET
 ## Przewodnik krok po kroku
 ### Wstęp
@@ -153,11 +146,3 @@ Gotowy, aby przenieść swoje umiejętności zarządzania Excelem na wyższy poz
 - **Kup licencję:** [Kup licencję](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Rozpoczęcie pracy z Aspose.Cells](https://releases.aspose.com/cells/net/)
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę na temat Aspose.Cells dla platformy .NET i udoskonalić swoje umiejętności zarządzania skoroszytami programu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

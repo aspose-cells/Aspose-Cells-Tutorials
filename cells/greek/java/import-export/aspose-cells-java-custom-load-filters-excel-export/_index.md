@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Υλοποίηση προσαρμοσμένων φίλτρων φόρτωσης και εξαγωγή φύλλων Excel ως εικόνων
 
 ## Εισαγωγή
@@ -187,12 +180,3 @@ class ExportWorksheetsToImages {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον έτοιμοι να αξιοποιήσετε τη δύναμη του Aspose.Cells για Java στα έργα σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

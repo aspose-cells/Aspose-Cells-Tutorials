@@ -62,10 +62,6 @@ title: C#로 Excel 워크북 만들기 – 확장 기능을 포함한 전체 가
 url: /ko/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 C# 만들기 – 확장 함수 포함 전체 가이드
 
 Excel 워크북을 **C#으로 만들** 때 COM 인터롭이나 XML을 직접 다루는 것이 번거롭다고 생각한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 .NET 프로젝트에서 스프레드시트를 생성하고, 수식을 채워 넣은 뒤 비전문가에게 전달해야 할 때가 있습니다. 좋은 소식은? **Aspose.Cells** 같은 최신 라이브러리를 사용하면 전체 과정이 식은 죽 먹기라는 겁니다.
@@ -239,8 +235,3 @@ A: 네. 웹 API에서 파일을 다운로드 형태로 반환할 때 `workbook.S
 - [Aspose.Cells .NET를 사용하여 Excel에서 워크북 범위 지정된 명명된 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET (C# 가이드)로 Excel에서 유니온 범위 만들고 사용하기](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Aspose.Cells .NET를 사용해 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

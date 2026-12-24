@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中實現整數資料驗證
 
 ## 介紹
@@ -187,11 +180,3 @@ tWorkbook.save(dataDir + "WNDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - **免費試用：** https://releases.aspose.com/cells/java/
 - **臨時執照：** https://purchase.aspose.com/temporary-license/
 - **支持：** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

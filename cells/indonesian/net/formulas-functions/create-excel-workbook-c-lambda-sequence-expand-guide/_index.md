@@ -24,10 +24,6 @@ title: Buat Workbook Excel C# – Panduan Lambda, SEQUENCE & EXPAND
 url: /id/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel C# – Panduan LAMBDA, SEQUENCE & EXPAND
 
 Pernah perlu **membuat workbook Excel C#** untuk laporan otomatis, tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat pertama kali menyelami pembuatan Excel secara programatik. Dalam panduan ini Anda akan melihat contoh lengkap yang dapat dijalankan yang mencakup semuanya mulai dari **fungsi SEQUENCE Excel** baru hingga **fungsi LAMBDA Excel** yang kuat, dan bahkan cara **memperluas array Excel**.  
@@ -206,8 +202,3 @@ Dan ketika Anda membuka *NewFunctions.xlsx* Anda akan melihat angka yang sama te
 
 - **Menyimpan ke stream alih‑alih file?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

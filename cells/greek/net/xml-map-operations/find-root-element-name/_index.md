@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βρείτε το όνομα του ριζικού στοιχείου του χάρτη Xml χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ Root Element Name Of XML Map: [Root Element Name]
 Όχι, το όνομα του ριζικού στοιχείου καθορίζεται από το σχήμα XML και δεν μπορεί να τροποποιηθεί απευθείας μέσω του Aspose.Cells.
 ### Υπάρχει κάποια δωρεάν έκδοση του Aspose.Cells για δοκιμή;
 Ναι, η Aspose προσφέρει ένα [δωρεάν δοκιμή](https://releases.aspose.com/) για να δοκιμάσετε το Aspose.Cells πριν αγοράσετε μια άδεια χρήσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

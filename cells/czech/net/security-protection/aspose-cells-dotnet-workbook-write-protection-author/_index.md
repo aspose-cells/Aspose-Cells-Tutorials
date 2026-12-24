@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpečení sešitů aplikace Excel v .NET pomocí Aspose.Cells: Implementace ochrany proti zápisu a přiřazení autora
 
 ## Zavedení
@@ -164,11 +157,3 @@ A5: Ano, bezproblémově se integruje s různými komponentami .NET pro robustn�
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k efektivnímu zabezpečení a správě sešitů aplikace Excel s Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

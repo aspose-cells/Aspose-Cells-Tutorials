@@ -35,10 +35,6 @@ title: إنشاء مصنف إكسل وحفظه كملف PDF مع المصفوف�
 url: /ar/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel وحفظه كملف PDF باستخدام المصفوفات الديناميكية
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel** برمجياً ثم **حفظ المصنف كملف PDF**، فإن هذا الدليل يوضح لك حلاً كاملاً من البداية إلى النهاية بلغة C#. ستتعرف أيضاً على كيفية **توسيع نتائج المصفوفة الديناميكية** باستخدام **دالة EXPAND**، وهي الطريقة الحديثة لإنشاء المصفوفات دون الحاجة إلى VBA.  
@@ -214,8 +210,3 @@ class Program
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

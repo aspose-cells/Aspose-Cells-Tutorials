@@ -24,10 +24,6 @@ title: Créer un classeur Excel avec un tableau stylisé – Guide étape par é
 url: /fr/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin de **create excel workbook** qui ait l'air soigné directement depuis le code ? Peut‑être que vous extrayez des données d’une base de données, et vous voulez que les dates s’affichent au bon format sans devoir les ajuster dans Excel plus tard. C’est un problème fréquent—surtout lorsque le résultat atterrit dans la boîte de réception d’un client qui s’attend à ce que tout soit prêt à l’emploi.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Vous disposez maintenant d’une recette complète, de bout en bout, pour **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, et **format excel cells date**—le tout en moins d’une douzaine de lignes de code C#. Cette approche est rapide, fiable, et garde les préoccupations de formatage dans le code, de sorte que le classeur final est prêt pour les utilisateurs métier dès son ouverture.
 
 Prêt pour le prochain défi ? Essayez d’ajouter une mise en forme conditionnelle, d’insérer des graphiques, ou de convertir le
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

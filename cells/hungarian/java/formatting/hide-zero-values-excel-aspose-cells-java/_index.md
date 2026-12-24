@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató: Nulla értékek elrejtése Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -171,11 +164,3 @@ Készen állsz kipróbálni? Hajtsd végre ezeket a lépéseket, és nézd meg, 
 - **Letöltés**: A legújabb kiadások a következő címen érhetők el: [Aspose letöltések](https://releases.aspose.com/cells/java/)
 - **Vásárlás és licenc**Elérhető opciók: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Segítségért forduljon az Aspose közösségi fórumaihoz a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

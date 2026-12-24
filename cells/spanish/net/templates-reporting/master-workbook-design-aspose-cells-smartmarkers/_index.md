@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar el diseño de libros de trabajo con SmartMarkers en Aspose.Cells .NET
 
 ## Introducción
@@ -205,11 +198,3 @@ Considere procesar libros de trabajo en lotes más pequeños y utilizar estructu
 
 **P3: ¿Puedo usar SmartMarkers para formatos de archivos que no sean Excel?**
 Aspose.Cells está diseñado principalmente para archivos Excel; sin embargo, puede convertir otros formatos de archivos a Excel antes de aplicar SmartMarkers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

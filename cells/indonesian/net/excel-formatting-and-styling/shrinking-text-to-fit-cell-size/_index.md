@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengecilkan Teks agar Sesuai dengan Ukuran Sel di Excel
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Terutama, Aspose.Cells mendukung bahasa .NET seperti C# dan VB.NET.
 A támogatást a következőn keresztül veheti igénybe: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Cells?  
 Ya, Anda bisa mendapatkannya [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) jika Anda ingin menggunakannya di luar masa uji coba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

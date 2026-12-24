@@ -55,10 +55,6 @@ title: Enregistrer le classeur au format CSV – Guide complet Java pour exporte
 url: /fr/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur au format CSV – Guide complet Java pour exporter Excel en CSV
 
 Vous avez déjà eu besoin de **save workbook as csv** mais vous êtes tombé sur des problèmes d’arrondi ? Vous n’êtes pas seul. Lors de l’exportation d’Excel vers CSV, ces décimales indésirables peuvent transformer un rapport propre en un fouillis de nombres.  
@@ -275,8 +271,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

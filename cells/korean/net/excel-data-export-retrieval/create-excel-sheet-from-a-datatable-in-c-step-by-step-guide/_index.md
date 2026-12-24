@@ -35,10 +35,6 @@ title: C#에서 DataTable을 사용해 엑셀 시트 만들기 – 단계별 가
 url: /ko/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 DataTable을 사용해 Excel 시트 만들기 – 단계별 가이드
 
 If you need to **create excel sheet** from a `DataTable` in C#, this guide shows you exactly how to do it. You’ll see how to **export datatable to excel**, add rows, handle duplicate sheet names, and finally **save workbook as xlsx**.
@@ -321,8 +317,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

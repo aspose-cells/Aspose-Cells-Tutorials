@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 複製 VBA 巨集和使用者表單
 
 在當今數據驅動的世界中，使用 VBA 巨集自動執行 Excel 中的任務可以顯著提高工作效率。本教學將指導您使用 Aspose.Cells .NET 在 Excel 檔案之間輕鬆複製 VBA 巨集和使用者表單。
@@ -201,11 +194,3 @@ Console.WriteLine("Workbook saved successfully.");
 - [免費試用版下載](https://releases.aspose.com/cells/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

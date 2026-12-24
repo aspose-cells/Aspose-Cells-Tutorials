@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のページ順序を設定する
 
 ## 導入
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## ステップ2: 新しいワークブックを作成する
 
-
 次に、新しいワークブックオブジェクトを作成します。このオブジェクトは、作業用のキャンバスとして機能します。
 
 ワークブックを作成する方法は次のとおりです。
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 この行は、 `Workbook` クラスは、Aspose.Cells で Excel ファイルを処理するための中核要素です。
 
 ## ステップ3: ページ設定にアクセスする
-
 
 さて、アクセスする必要があるのは `PageSetup` ワークシートのプロパティ。これにより、ページの印刷方法を調整できます。
 
@@ -85,7 +77,6 @@ PageSetup pageSetup = workbook.Worksheets[0].PageSetup;
 
 ## ステップ4: 印刷順序を設定する
 
-
 と `PageSetup` オブジェクトを印刷したら、Excelにページの印刷方法を指定します。「上→下」または「下→上」のいずれかの順序を設定できます。
 
 印刷順序を設定するコードは次のとおりです。
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 この例では、 `PrintOrderType.OverThenDown` Excelは各列の上から下へページを印刷し、次の列へ移動します。また、 `PrintOrderType.DownThenOver` 別の配置をご希望の場合。
 
 ## ステップ5: ワークブックを保存する
-
 
 最後に、作業内容を保存します。この手順により、すべてのカスタマイズ内容が保存され、将来使用できるようになります。
 
@@ -129,11 +119,3 @@ Aspose.Cells は、Microsoft Excel スプレッドシートを操作する機能
 
 ### Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?
 さらに多くの例と機能については、 [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

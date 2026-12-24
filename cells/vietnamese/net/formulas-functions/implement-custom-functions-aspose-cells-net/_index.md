@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai các hàm tùy chỉnh trong Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ A: Các hàm tùy chỉnh được tạo bằng Aspose.Cells dành riêng cho c�
 
 **H: Tôi phải làm sao nếu chức năng tùy chỉnh của tôi cần truy cập vào các nguồn dữ liệu bên ngoài?**
 A: Đảm bảo logic của bạn tính đến độ trễ tiềm ẩn và khả năng xử lý lỗi khi truy cập các nguồn này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

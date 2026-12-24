@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Excel'de Satırları ve Sütunları Otomatik Olarak Sığdırma
 
 ## Java için Aspose.Cells Kullanılarak Excel Dosyaları İçin Otomatik Sığdırma Özellikleri Nasıl Uygulanır
@@ -180,12 +173,3 @@ Daha fazla bilgi için şuraya bakın:
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/java/)
 
 Destek için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9). Keyifli kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

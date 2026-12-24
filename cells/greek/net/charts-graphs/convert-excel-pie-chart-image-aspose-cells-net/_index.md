@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή γραφήματος πίτας Excel σε εικόνα χρησιμοποιώντας το Aspose.Cells .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -134,12 +127,3 @@
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells και βελτιώστε τον τρόπο που χειρίζεστε την οπτικοποίηση δεδομένων σε εφαρμογές .NET σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

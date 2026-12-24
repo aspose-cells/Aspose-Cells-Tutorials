@@ -29,10 +29,6 @@ title: 워크북을 파일에 저장 – Excel 범위 복사를 위한 완전한
 url: /ko/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook to File – Excel 범위 복사를 위한 완전한 Java 가이드
 
 Ever wondered how to **save workbook to file** after moving data around in Excel with Java? You're not the only one—developers constantly need to duplicate sheets, shift pivot tables, or just yank a block of cells from one file to another.  
@@ -234,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for Java를 사용한 Excel 파일 조작 마스터 | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Java에서 Workbook 범위 명명된 범위 구현하기 – 향상된 Excel 데이터 관리](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells를 사용해 한 워크북에서 다른 워크북으로 워크시트 복사](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 21
 url: /net/workbook-operations/use-icells-datatable-data-source/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use ICellsDataTableDataSource for Workbook Designer
 
 ## Introduction
@@ -141,11 +135,3 @@ Aspose.Cells offers a free trial, but full access requires a paid license. Check
 Absolutely! Simply populate the `CustomerList` with additional entries before running the program.
 ### Where can I get help if I’m stuck?  
 Aspose has a [support forum](https://forum.aspose.com/c/cells/9) where users can ask questions and get assistance from the community and Aspose team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

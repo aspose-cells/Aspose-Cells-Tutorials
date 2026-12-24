@@ -46,10 +46,6 @@ title: Hur man skapar duplicerade detaljblad i Aspose.Cells för Java
 url: /sv/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar duplicerade detaljblad i Aspose.Cells för Java
 
 Om du behöver **skapa duplicerade detaljblad** i en Excel-arbetsbok, gör Aspose.Cells för Java det enkelt. Denna handledning visar exakt hur du tillåter duplicerade bladnamn när du genererar detaljblad med SmartMarkerProcessor, så att du kan skapa en arbetsbok som innehåller flera blad som delar samma namn.
@@ -207,8 +203,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa och komma åt Excel‑blad, lägg till PDF‑bokmärken med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Skapa åtkomst till Excel‑blad, lägg till PDF‑bokmärken Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Skapa åtkomst till Excel‑blad, lägg till PDF‑bokmärken Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

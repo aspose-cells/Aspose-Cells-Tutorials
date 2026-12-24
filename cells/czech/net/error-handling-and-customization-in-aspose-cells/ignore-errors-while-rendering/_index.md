@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorování chyb při vykreslování Excelu do PDF pomocí Aspose.Cells
 
 ## Zavedení
@@ -84,11 +78,3 @@ Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-l
 Pokud se objeví neočekávané chování, obraťte se na [Fóra podpory Aspose](https://forum.aspose.com/c/cells/9) o radu nebo pomoc.
 ### Je k dispozici bezplatná zkušební verze Aspose.Cells?
 Ano! Aspose.Cells si můžete zdarma vyzkoušet stažením. [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

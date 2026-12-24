@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-arbetsböcker effektivt med Aspose.Cells för .NET
 
 ## Introduktion
@@ -200,11 +193,3 @@ A5: Utforska [Asposes dokumentation](https://reference.aspose.com/cells/net/) el
 - **Supportforum**: [Gå med i Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 Börja din resa med Aspose.Cells för .NET och förbättra dina automatiseringsmöjligheter i Excel idag.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

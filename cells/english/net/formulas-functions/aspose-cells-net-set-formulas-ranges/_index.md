@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automating Excel with Aspose.Cells .NET: Setting Formulas in Ranges
 
 ## Introduction
@@ -186,12 +179,3 @@ A5: Yes, visit [Aspose Forum](https://forum.aspose.com/c/cells/9) for support fr
 - **Support**: Get help at the Aspose forum
 
 Implement this solution and discover how Aspose.Cells can transform your data manipulation tasks!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megosztott munkafüzet létrehozása az Aspose.Cells használatával
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál. A további használathoz azonba
 Abszolút! Az Aspose.Cells-t úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

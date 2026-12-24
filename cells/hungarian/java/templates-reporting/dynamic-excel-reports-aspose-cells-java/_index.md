@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus Excel-jelentések elsajátítása Aspose.Cells Java-val
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Készen állsz a tanultak alkalmazására? Kezdj el dinamikus jelentéseket kés
 - **Támogatási fórum:** [Kérdéseket feltenni](https://forum.aspose.com/c/cells/9)
 
 Merülj el a dinamikus Excel-jelentések világában az Aspose.Cells for Java segítségével, és tárd fel az adatkezelés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

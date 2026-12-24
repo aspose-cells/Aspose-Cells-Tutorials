@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till kommentarer till Excel-tabeller med Aspose.Cells .NET: En steg-för-steg-guide
 
 Att förbättra tydligheten i Excel-kalkylblad är avgörande för effektiv datahantering och rapportering. Den här handledningen guidar dig genom att lägga till kommentarer i tabeller eller listobjekt i Excel-filer med hjälp av Aspose.Cells .NET, vilket säkerställer att din datapresentation är både tydlig och informativ.
@@ -135,11 +128,3 @@ Experimentera med dessa koncept för att se hur de passar in i dina projekt.
 - [Gratis provversion](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

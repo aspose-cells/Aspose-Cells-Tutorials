@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-megjegyzések megvalósítása és formázása az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 Az Excel-fájlok programozott kezelése kihívást jelenthet, különösen, ha olyan megjegyzések hozzáadására van szükség, amelyek egyszerre funkcionálisak és vizuálisan vonzóak. Az Aspose.Cells for .NET segítségével könnyedén létrehozhat munkafüzeteket, hozzáadhat munkalapokat és precízen kezelheti a megjegyzéseket. Ez az oktatóanyag végigvezeti Önt az Excel-megjegyzések Aspose.Cells for .NET használatával történő megvalósításának és formázásának folyamatán.
@@ -165,11 +158,3 @@ További információkért lásd:
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/cells/net/)
 - **Vásárlás és próba**: Fedezze fel a lehetőségeket itt: [Vásárlási oldal](https://purchase.aspose.com/buy) és [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/).
 - **Licenckezelés**Szerezzen be egy ideiglenes jogosítványt a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

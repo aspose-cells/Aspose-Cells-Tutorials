@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wymiary strony arkusza kalkulacyjnego
 
 ## Wstęp
@@ -85,11 +79,3 @@ Domyślny rozmiar papieru to zazwyczaj A4. Może to jednak zależeć od ustawie�
 Chociaż Aspose.Cells nie oferuje podglądu graficznego, można programowo skonfigurować układy i używać podglądów wydruku w programie Excel.
 ### Jak zainstalować Aspose.Cells dla .NET?  
 Możesz zainstalować Aspose.Cells za pomocą Menedżera pakietów NuGet w programie Visual Studio lub pobrać bibliotekę DLL z [Strona pobierania Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

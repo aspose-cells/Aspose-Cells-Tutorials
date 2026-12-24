@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout jednoduchý excelový list
 
 ## Zavedení
@@ -128,11 +122,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Cells. [zde](https
 
 ### Kde najdu více informací o používání Aspose.Cells?
 Můžete se odvolat na [dokumentace](https://reference.aspose.com/cells/net/) pro podrobné návody a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

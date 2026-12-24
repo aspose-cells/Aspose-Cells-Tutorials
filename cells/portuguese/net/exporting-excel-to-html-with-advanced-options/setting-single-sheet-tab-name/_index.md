@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir nome de guia de folha única na exportação HTML
 
 ## Introdução
@@ -115,11 +109,3 @@ Para documentação completa, visite o [Documentação do Aspose.Cells](https://
 O [Fóruns Aspose](https://forum.aspose.com/c/cells/9) fornecer suporte à comunidade onde você pode fazer perguntas e encontrar soluções.
 ### É possível gerenciar planilhas ocultas na exportação de HTML?  
 Com certeza! Ao definir `options.ExportHiddenWorksheet = true;`, folhas ocultas são incluídas na exportação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

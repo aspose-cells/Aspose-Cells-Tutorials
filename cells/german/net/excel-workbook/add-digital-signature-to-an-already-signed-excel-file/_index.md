@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie einer bereits signierten Excel-Datei eine digitale Signatur hinzu
 
 ## Einführung
@@ -158,11 +152,3 @@ Aspose.Cells unterstützt verschiedene Formate, darunter `.pfx` für Zertifikate
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?
 Sie können eine temporäre Lizenz anfordern bei [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

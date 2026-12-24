@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-ole-picture-objects/insert-ole-object-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert OLE Object into Excel
 
 ## Introduction
@@ -132,11 +126,3 @@ You can use various formats including images (JPEG, PNG), Word documents, PDFs, 
 Aspose.Cells for .NET is primarily designed for the .NET platform. However, functionality might vary across different Windows, Mac, or cloud environments.
 ### How can I get help if I encounter issues?
 You can access support through the [Aspose forum](https://forum.aspose.com/c/cells/9) where developers share insights and solutions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

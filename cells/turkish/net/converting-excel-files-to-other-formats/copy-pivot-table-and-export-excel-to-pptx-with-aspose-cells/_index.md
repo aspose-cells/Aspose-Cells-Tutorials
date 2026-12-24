@@ -37,10 +37,6 @@ title: Pivot tabloyu kopyala ve Aspose.Cells ile Excel'i PPTX'e dışa aktar
 url: /tr/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tabloyu kopyala ve Excel'i PPTX olarak Aspose.Cells ile dışa aktar
 
 Eğer bir pivot tabloyu bir çalışma sayfasından diğerine kopyalamanız ve ardından Excel dosyasını bir PowerPoint sunumuna dışa aktarmanız gerekiyorsa, bu kılavuz size nasıl yapılacağını gösterir. Aspose.Cells kullanarak birkaç satır C# kodu ile düzenlenebilir bir PPTX oluşturabilir ve çalışma kitabını PPTX olarak kaydedebilirsiniz.
@@ -189,7 +185,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -197,8 +192,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Pivot Tabloyu Nasıl Kopyalarsınız – Excel'i PPTX'e Dönüştür, Aralığı Kopyala ve Metin Kutusu Oluştur](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tabloyu Kopyala ve Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Aspose.Cells for .NET Kullanarak Excel'de Pivot Tablo Oluştur](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

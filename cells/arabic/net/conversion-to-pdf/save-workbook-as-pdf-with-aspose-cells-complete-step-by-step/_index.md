@@ -22,10 +22,6 @@ title: حفظ المصنف بصيغة PDF باستخدام Aspose.Cells – دل
 url: /ar/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف PDF – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **save workbook as pdf** لكن لم تكن متأكدًا أي مكتبة ستحافظ على أرقامك دون تغيير؟ لست وحدك. في العديد من المشاريع نحتاج إلى تحويل بيانات Excel إلى ملف PDF مصقول، وإنجاز ذلك بالطريقة الصحيحة يوفر ساعات من تصحيح الأخطاء.  
@@ -239,8 +235,3 @@ class Program
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="مثال على حفظ دفتر العمل كملف pdf يُظهر ملف PDF المُولد"}
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه وسنساعدك في حلها.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

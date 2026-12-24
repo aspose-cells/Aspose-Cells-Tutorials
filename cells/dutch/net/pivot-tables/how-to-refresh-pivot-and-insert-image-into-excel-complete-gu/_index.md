@@ -26,10 +26,6 @@ title: Hoe je een draaitabel vernieuwt en een afbeelding in Excel invoegt – Co
 url: /nl/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe pivot te vernieuwen en afbeelding in Excel in te voegen – Complete gids
 
 Heb je je ooit afgevraagd **hoe je een pivot moet vernieuwen** wanneer de brongegevens veranderen, en vervolgens een frisse grafiek‑ of tabelafbeelding direct in hetzelfde blad wilt plaatsen? Je bent niet de enige. In veel rapportage‑pijplijnen staan de gegevens in een database, de pivot‑tabel haalt ze op, en het uiteindelijke Excel‑bestand moet de nieuwste cijfers als een afbeelding tonen — zodat downstream‑gebruikers de bron niet per ongeluk kunnen bewerken.  
@@ -238,8 +234,3 @@ Vervolgens kun je verkennen:
 Voel je vrij om te experimenteren — vervang de PNG door een JPEG, wijzig de DPI, of voeg meerdere afbeeldingen toe. Het kernidee blijft hetzelfde: houd de data actueel, leg het vast als afbeelding, en embed het waar je het nodig hebt.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

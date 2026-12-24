@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukový program: Zvládnutí Aspose.Cells v Javě pro identifikaci buněk v pojmenovaném rozsahu
 
 ## Zavedení
@@ -198,11 +191,3 @@ Pro další zkoumání zvažte ponoření se do pokročilejších funkcí Aspose
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells a pozvedněte své Java aplikace na novou úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

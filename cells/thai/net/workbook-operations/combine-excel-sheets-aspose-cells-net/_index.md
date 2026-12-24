@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรวมแผ่นงาน Excel เข้าเป็นไฟล์ข้อความเดียวโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -188,12 +181,3 @@ A5: แน่นอน คุณสามารถตั้งค่าได้
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ทดลองใช้เครื่องมือและเทคนิคเหล่านี้เพื่อเชี่ยวชาญการจัดการข้อมูล Excel ในแอปพลิเคชัน .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

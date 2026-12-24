@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace tiskových oblastí Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -186,11 +179,3 @@ Pro další informace a podporu si prohlédněte tyto zdroje:
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k automatizaci zpracování v Excelu s Aspose.Cells a transformujte způsob, jakým nakládáte s daty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

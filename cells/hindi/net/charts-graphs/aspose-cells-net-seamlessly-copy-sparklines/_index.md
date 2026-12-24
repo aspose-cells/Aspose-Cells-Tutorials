@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में स्पार्कलाइन की प्रतिलिपि कैसे बनाएँ: C# डेवलपर्स के लिए एक व्यापक गाइड
 ### चार्ट और ग्राफ़
 
@@ -160,11 +153,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells .NET के साथ अपनी यात्रा शुरू करें और अपनी एक्सेल फ़ाइल हेरफेर क्षमताओं को अगले स्तर तक बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

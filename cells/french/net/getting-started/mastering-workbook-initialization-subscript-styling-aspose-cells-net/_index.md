@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'initialisation des classeurs et le style des indices avec Aspose.Cells .NET
 
 Dans le domaine de la manipulation de données, la création et le style de fichiers Excel par programmation peuvent optimiser les flux de travail et améliorer la productivité. Aspose.Cells offre aux développeurs travaillant dans l'écosystème .NET une solution puissante pour automatiser ces tâches. Ce tutoriel vous guidera dans l'initialisation d'un classeur et l'application d'un style d'indice avec Aspose.Cells pour .NET.
@@ -173,11 +166,3 @@ Vous avez appris à initialiser un classeur et à appliquer un style d'indice à
 - **Forum d'assistance**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez à implémenter ces techniques dans vos applications .NET et améliorez vos capacités de gestion de fichiers Excel dès aujourd’hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

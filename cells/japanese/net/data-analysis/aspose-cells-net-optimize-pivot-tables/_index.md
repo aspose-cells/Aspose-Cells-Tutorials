@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET によるピボットテーブルの最適化の習得
 
 ## 導入
@@ -158,11 +151,3 @@ Aspose.Cells for .NET を効果的に活用してC#でピボットテーブル�
 - **購入**ライセンスを取得する [Aspose 購入ポータル](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**無料トライアルから始めるか、それぞれのリンクで一時ライセンスをリクエストしてください。
 - **サポート**ご質問は、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

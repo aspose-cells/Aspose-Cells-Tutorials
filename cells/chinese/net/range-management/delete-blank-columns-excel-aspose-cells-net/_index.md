@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 删除 Excel 中的空白列
 
 ## 介绍
@@ -168,12 +161,3 @@ Aspose.Cells 可以与数据库和 Web 服务等其他系统集成，以有效�
 - **免费试用和临时许可证**： [获取免费试用或临时许可证](https://releases.aspose.com/cells/net/)
 
 探索这些资源，加深您对 Aspose.Cells for .NET 的理解，并充分利用其功能。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

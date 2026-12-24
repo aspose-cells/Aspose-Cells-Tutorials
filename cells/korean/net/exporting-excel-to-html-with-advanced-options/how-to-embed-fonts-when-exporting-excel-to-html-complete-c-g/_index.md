@@ -49,10 +49,6 @@ title: Excel를 HTML로 내보낼 때 폰트 포함 방법 – 완전한 C# 가�
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보낼 때 폰트 임베드하기 – 완전한 C# 가이드
 
 Excel 워크북에서 생성한 HTML에 **폰트를 임베드하는 방법**이 궁금하셨나요? 보고서 포털을 구축하면서 내보낸 테이블이 원본 스프레드시트와 똑같이 보이길 원한다면—맞춤형 서체까지—이 튜토리얼에서 `.xlsx` 파일을 로드하고 모든 폰트가 포함된 HTML 페이지로 저장하는 전체 과정을 단계별로 안내합니다. 외부 CSS 트릭 없이, 글리프가 누락되지 않는 방식입니다.
@@ -221,8 +217,3 @@ Excel 기능이나 다른 배포 시나리오에 대해 궁금한 점이 있으�
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

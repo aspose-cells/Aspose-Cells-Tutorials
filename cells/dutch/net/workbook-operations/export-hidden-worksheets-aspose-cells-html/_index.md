@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verborgen werkbladen exporteren naar HTML met Aspose.Cells voor .NET
 
 ## Invoering
@@ -164,11 +157,3 @@ A5: Zorg ervoor dat uw licentie-instellingen correct zijn en dat u een geldige l
 - **Gratis proefperiode:** [Probeer Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

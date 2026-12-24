@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Passen Sie Excel-Formeln mit GlobalizationSettings unter Verwendung von Aspose.Cells für Java an
 ## Einführung
 In der heutigen globalisierten Welt muss sich Software nahtlos an verschiedene Sprachen und Regionen anpassen. Bei der Arbeit mit Tabellenkalkulationen in Java mit Aspose.Cells müssen Sie möglicherweise Formelnamen an die Lokalisierungsanforderungen anpassen. Dieses Tutorial führt Sie durch die Anpassung von Excel-Formeln durch die Implementierung von `GlobalizationSettings` in Aspose.Cells für Java.
@@ -147,11 +140,3 @@ Mittlerweile sollten Sie ein solides Verständnis davon haben, wie Sie Excel-For
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 Nutzen Sie diese Ressourcen, um Ihr Verständnis und Ihre Implementierungsfähigkeiten mit Aspose.Cells für Java weiter zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

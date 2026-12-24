@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何实施和验证 Aspose.Cells Java 许可证：综合指南
 
 ## 介绍
@@ -196,11 +189,3 @@ Aspose.Cells for Java可以集成到各种实际场景中：
 - **购买**：探索购买选项和升级路径 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：从免费试用开始或通过提供的链接申请临时许可证。
 - **支持**：需要帮助吗？ [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 是您的首选资源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

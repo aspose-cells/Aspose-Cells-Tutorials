@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de İletişim Sayfalarını Tanımlama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -162,11 +155,3 @@ Sonraki adımlar arasında veri işleme tekniklerini keşfetmek veya Aspose.Cell
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemeye başlayın veya verilen ilgili bağlantılardan geçici lisans talebinde bulunun.
 
 Bu kapsamlı rehberle, Aspose.Cells .NET'i projelerinizde etkili bir şekilde entegre etmek ve kullanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

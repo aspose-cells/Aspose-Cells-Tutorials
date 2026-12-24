@@ -7,12 +7,6 @@ weight: 14
 url: /net/setting-chart-appearance/set-chart-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Chart Lines
 
 ## Introduction
@@ -203,11 +197,3 @@ Yes, Aspose supports various types of charts including line, pie, and area chart
 
 ### How do I get a temporary license for Aspose.Cells?  
 You can apply for a [temporary license](https://purchase.aspose.com/temporary-license/) through the Aspose website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

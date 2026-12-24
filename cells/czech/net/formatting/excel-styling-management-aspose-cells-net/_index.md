@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí stylingu a správy Excelu s Aspose.Cells pro .NET: Komplexní průvodce
 
 **Zavedení**
@@ -166,11 +159,3 @@ Prozkoumejte pokročilejší funkce Aspose.Cells ponořením se do [dokumentace]
 - **Stáhnout knihovnu:** Získejte přístup k nejnovější verzi Aspose.Cells [zde](https://releases.aspose.com/cells/net/).
 - **Licence k zakoupení:** Získejte plnou licenci pro další používání [zde](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Vyzkoušejte funkce zdarma stažením zkušební verze [zde](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

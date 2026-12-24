@@ -78,10 +78,6 @@ title: Créer PowerPoint à partir d’Excel – Guide complet Java
 url: /fr/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer PowerPoint à partir d'Excel – Guide complet Java
 
 Vous vous êtes déjà demandé comment **créer PowerPoint à partir d'Excel** sans ouvrir les applications manuellement ? Vous n'êtes pas le seul. Beaucoup d'entre nous doivent transformer des feuilles de calcul riches en données en présentations prêtes à l'emploi, que ce soit pour des revues de ventes hebdomadaires ou des mises à jour rapides aux parties prenantes. Bonne nouvelle ? Avec quelques lignes de code Java, vous pouvez automatiser tout le processus—pas de copier‑coller, pas de mise en forme manuelle.
@@ -290,8 +286,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment convertir Excel en PDF en Java avec Aspose.Cells : guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Comment convertir des feuilles Excel au format XPS avec Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : guide complet](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

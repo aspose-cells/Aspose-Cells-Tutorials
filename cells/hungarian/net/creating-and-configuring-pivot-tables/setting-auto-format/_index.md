@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla automatikus formátumának beállítása programozottan .NET-ben
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Természetesen! Ingyenes próbaverzióval kezdheted [itt](https://releases.aspos
 Győződjön meg arról, hogy a pivot táblára helyesen van hivatkozva, és az automatikus formázási típus létezik – ellenkező esetben előfordulhat, hogy a rendszer visszaáll az alapértelmezett beállításokra.
 ### Automatizálhatom ezt a folyamatot ütemezett feladatokkal?
 Igen! Ha ezt a kódot beépíti egy ütemezett feladatba, akkor rendszeresen automatizálhatja a jelentések generálását és formázását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

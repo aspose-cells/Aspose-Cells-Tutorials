@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificando o Máximo de Linhas da Fórmula Compartilhada no Excel
 
 ## Introdução
@@ -105,11 +99,3 @@ O Aspose.Cells oferece um teste gratuito, mas para uso contínuo, você precisar
 Aspose.Cells permite a manipulação perfeita de arquivos do Excel, incluindo a criação, modificação e conversão de arquivos sem a necessidade de instalar o Microsoft Excel.
 ### Onde posso encontrar mais documentação para Aspose.Cells?
 Você pode explorar documentação abrangente [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

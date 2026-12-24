@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматическая подгонка строк в Excel с помощью Aspose.Cells для Java
 
 В сфере управления данными, аккуратное представление информации имеет решающее значение. Это руководство демонстрирует, как автоматически подгонять строки в файлах Excel с помощью **Aspose.Cells для Java**, что делает ваши наборы данных более читаемыми.
@@ -162,12 +155,3 @@ A5: Посетите [Страница покупки Aspose](https://purchase.a
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 С помощью этих ресурсов вы сможете глубже погрузиться в возможности Aspose.Cells для Java и применить их к вашим конкретным потребностям. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

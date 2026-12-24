@@ -59,10 +59,6 @@ title: ส่งออกตารางเป็น CSV ใน C# – คู่
 url: /th/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกตารางเป็น CSV ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้อง **ส่งออกตารางเป็น CSV** แต่ผลลัพธ์เริ่มต้นไม่ตรงตามที่ต้องการหรือไม่? บางครั้งคุณอาจต้องการใส่สัญลักษณ์สกุลเงิน เปลี่ยนตัวคั่น หรือข้ามคอลัมน์บางคอลัมน์ ในบทเรียนนี้เราจะแสดงวิธี **ส่งออกตารางเป็น CSV** อย่างแม่นยำด้วยคลาส `TableExportOptions` ที่ทรงพลังและ *cell export handler* ที่กำหนดเอง—โดยไม่ต้องใช้สคริปต์ภายนอก
@@ -305,8 +301,3 @@ class Program
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

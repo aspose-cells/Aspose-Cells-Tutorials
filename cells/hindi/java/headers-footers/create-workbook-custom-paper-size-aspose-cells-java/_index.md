@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके वर्कबुक कैसे बनाएं और कस्टम पेपर आकार कैसे सेट करें
 
 ## परिचय
@@ -173,12 +166,3 @@ Aspose.Cells की विशेषताओं को और अधिक ज�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Java के लिए Aspose.Cells में गोता लगाएँ और आज अपने Excel स्वचालन प्रोजेक्ट्स को उन्नत करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

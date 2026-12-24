@@ -61,10 +61,6 @@ title: Táblázat exportálása CSV-be C#-ban – Teljes programozási útmutat�
 url: /hu/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export table to CSV in C# – Complete Programming Guide
 
 Valaha szükséged volt **export table to CSV**-re, de az alapértelmezett kimenet nem felelt meg? Lehet, hogy egy pénznem szimbólumot akartál előtagként hozzáadni, megváltoztatni a határolókat, vagy bizonyos oszlopokat kihagyni. Ebben az útmutatóban pontosan megmutatjuk, hogyan **export table to CSV**-t hajts végre a hatékony `TableExportOptions` osztály és egy egyedi *cell export handler* segítségével – külső szkriptek nélkül.
@@ -295,8 +291,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [CSV betöltése és JSON exportálása Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Excel CSV üres sorok exportálása Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Excel CSV üres sorok exportálása Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

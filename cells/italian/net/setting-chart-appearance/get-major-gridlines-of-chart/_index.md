@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni le principali linee della griglia del grafico
 
 ## Introduzione
@@ -173,11 +167,3 @@ Puoi trovare una documentazione completa su [Pagina di riferimento di Aspose](ht
 
 ### È disponibile una prova gratuita per Aspose.Cells?
 Sì! Puoi provarlo scaricandolo da [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

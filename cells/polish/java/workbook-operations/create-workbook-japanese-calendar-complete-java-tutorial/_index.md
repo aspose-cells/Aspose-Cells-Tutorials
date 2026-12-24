@@ -30,10 +30,6 @@ title: Utwórz skoroszyt japońskiego kalendarza – Kompletny samouczek Java
 url: /pl/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt kalendarz japoński – Kompletny samouczek Java
 
 Zastanawiałeś się kiedyś, jak **create workbook japanese calendar** wpisy bez potknięć o problemy związane z lokalizacją? Nie jesteś jedyny. Kiedy musisz przechowywać daty takie jak *Reiwa 3/05/01* w pliku Excel, zwykłe parsowanie gregoriańskie po prostu nie wystarczy.  
@@ -186,8 +182,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Wyświetl wersję – Utwórz współdzielony skoroszyt](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

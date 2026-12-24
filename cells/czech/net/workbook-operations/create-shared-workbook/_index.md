@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte sdílený sešit pomocí Aspose.Cells
 
 ## Zavedení
@@ -89,11 +83,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi. Pro další používání vš
 Rozhodně! Aspose.Cells je navržen pro efektivní zpracování velkých datových sad.
 ### Kde mohu získat podporu pro Aspose.Cells?  
 Můžete se připojit k fóru podpory [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

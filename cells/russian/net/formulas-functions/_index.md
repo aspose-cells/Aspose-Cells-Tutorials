@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Формулы и функции Excel с Aspose.Cells для .NET
 
 ## Введение
@@ -178,11 +171,3 @@
 
 ### [Как записать формулу массива в C# – полное руководство по программированию](./write-array-formula-in-c-complete-programming-guide/)
 Узнайте, как создавать и применять формулы массива в Excel с помощью Aspose.Cells для .NET на C#, включая синтаксис и практические примеры.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja podpisów cyfrowych XAdES w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 W dzisiejszej erze cyfrowej zapewnienie autentyczności i integralności dokumentów jest kluczowe. Niezależnie od tego, czy jesteś deweloperem, czy organizacją przetwarzającą poufne dane, dodanie podpisu cyfrowego może zapewnić dodatkową warstwę bezpieczeństwa. Ten kompleksowy przewodnik przeprowadzi Cię przez proces wdrażania podpisów cyfrowych XAdES (XML Advanced Electronic Signatures) w plikach Excel przy użyciu Aspose.Cells dla Java.
@@ -179,12 +172,3 @@ Gotowy na zwiększenie bezpieczeństwa dokumentów? Zacznij wdrażać już dziś
 - Licencja tymczasowa: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Dzięki temu kompleksowemu przewodnikowi zyskasz wiedzę, która pozwoli Ci zwiększyć bezpieczeństwo i niezawodność aplikacji Java, korzystając z podpisów cyfrowych w plikach Excel. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare gli avvisi di sostituzione dei font utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -159,12 +152,3 @@ Pronti a iniziare? Provate a implementare questa soluzione nel vostro prossimo p
 - **Prova gratuita:** Esplora le funzionalità con un [prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** Ottieni un [licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** Ottieni assistenza su [Forum di Aspose](https://forum.aspose.com/c/cells/) per ulteriore assistenza e discussioni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

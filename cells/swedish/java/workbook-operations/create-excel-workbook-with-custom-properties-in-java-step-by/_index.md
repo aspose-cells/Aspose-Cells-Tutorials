@@ -38,10 +38,6 @@ title: Skapa Excel-arbetsbok med anpassade egenskaper i Java – steg‑för‑s
 url: /sv/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok med anpassade egenskaper i Java – steg‑för‑steg‑guide
 
 Om du behöver **create Excel workbook** programatiskt visar den här handledningen exakt hur du gör. Du kommer att se hur du lägger till en anpassad egenskap som en författare, sparar filen som en XLSB-arbetsbok och verifierar att egenskapen kvarstår.  
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

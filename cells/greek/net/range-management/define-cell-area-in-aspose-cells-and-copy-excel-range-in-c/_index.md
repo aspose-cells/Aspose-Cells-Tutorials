@@ -49,10 +49,6 @@ title: Ορισμός περιοχής κελιών στο Aspose.Cells και �
 url: /el/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιοχής κελιών στο Aspose.Cells και αντιγραφή περιοχής Excel σε C#
 
 Αν χρειάζεστε να **ορίσετε περιοχή κελιών** για μια περιοχή και στη συνέχεια να αντιγράψετε αυτήν την περιοχή στο ίδιο φύλλο εργασίας, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells για .NET. Είτε μετακινείτε μια αναφορά που βασίζεται σε pivot είτε διπλασιάζετε ένα μπλοκ δεδομένων, θα μάθετε τη διαδικασία σε λίγα μόνο βήματα.
@@ -215,8 +211,3 @@ class Program
 - [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Αντιγραφή Περιοχής Δεδομένων](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

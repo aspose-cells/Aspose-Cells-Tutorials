@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание динамических отчетов Excel и настройка закладок PDF с помощью Aspose.Cells Java
 
 ## Введение
@@ -197,11 +190,3 @@ workbook.save(outDir + "WorkbookWithBookmarks.pdf", options);
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Скачать Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Купить лицензию](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

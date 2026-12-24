@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическая подгонка столбцов и строк при загрузке HTML в книгу
 
 ## Введение
@@ -88,11 +82,3 @@ wb.Save(dataDir + "outputWith_AutoFitColsAndRows.xlsx");
 Да, Aspose.Cells для .NET поддерживает .NET Framework 4.0 и более поздние версии.
 ### Могу ли я загружать в Excel другие типы контента, помимо HTML, с помощью Aspose.Cells?
 Да, Aspose.Cells поддерживает загрузку различных форматов, таких как CSV, JSON и XML, в Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

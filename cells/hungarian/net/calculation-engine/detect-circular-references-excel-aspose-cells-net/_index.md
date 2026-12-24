@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Körhivatkozások észlelése Excelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -196,11 +189,3 @@ A `CircularMonitor` Az osztály nyomon követheti a körkörös hivatkozásokat 
 
 **4. kérdés: Mik az iteratív számítások az Aspose.Cells-ben?**
 Az iteratív számítások lehetővé teszik, hogy a más számított celláktól függő képleteket ismételten kiértékeljük, amíg az eredmény stabil nem lesz, vagy el nem érjük az iterációk maximális számát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

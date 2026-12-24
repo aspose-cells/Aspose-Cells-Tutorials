@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menonaktifkan Pembungkusan Teks dalam Label Data Bagan Excel menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -141,11 +134,3 @@ Jelajahi lebih jauh dengan [Aspose.Cells dokumentáció](https://reference.aspos
 - **Ingyenes próbaverzió:** [Unduhan Gratis Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

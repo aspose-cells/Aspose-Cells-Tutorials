@@ -50,10 +50,6 @@ title: Skapa Excel-fil i Java – Fullständig guide med radformatering och XLSX
 url: /sv/java/excel-import-export/create-excel-file-java-full-guide-with-row-styling-and-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-fil Java – Fullständig guide med radformatering och XLSX‑export
 
 Har du någonsin funderat på hur man **create excel file java** som ser polerad ut direkt ur lådan? Du är inte ensam—utvecklare behöver ofta ett snabbt sätt att omvandla tabulär data till ett snyggt formaterat kalkylblad utan att öppna Excel manuellt. I den här handledningen går vi igenom en komplett lösning: hämta data från en `DataTable`, applicera **alternating row shading excel**, och slutligen **save workbook as xlsx**. I slutet har du ett återanvändbart kodsnutt som du kan klistra in i vilket Java‑projekt som helst.
@@ -250,8 +246,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hur man ställer in Excel‑radhöjder med Aspose.Cells för Java – En komplett guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
 - [Hur man skapar Excel‑fil Java och formaterar den med Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

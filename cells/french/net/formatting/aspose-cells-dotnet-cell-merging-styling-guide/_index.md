@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la fusion et le style des cellules dans Aspose.Cells pour .NET : Guide du développeur
 
 ## Introduction
@@ -224,11 +217,3 @@ A4 : Bien que les aperçus directs ne soient pas disponibles, vous pouvez enreg
 
 **Q5 : Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
 A5 : Pour des performances optimales avec de grands ensembles de données, pensez à utiliser des techniques économes en mémoire, comme le traitement des données en continu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET का उपयोग करके स्लाइसर को PDF में निर्यात करें
 
 ## परिचय
@@ -73,11 +67,3 @@ Aspose.Cells विभिन्न प्रारूपों का समर�
 Aspose.Cells .NET मानक के साथ संगत है, जिसका अर्थ है कि यह विभिन्न .NET कार्यान्वयनों पर काम करता है।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप उपलब्ध Aspose मंचों के माध्यम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

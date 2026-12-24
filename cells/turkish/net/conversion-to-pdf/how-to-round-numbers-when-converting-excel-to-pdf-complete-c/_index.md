@@ -65,10 +65,6 @@ title: Excel'i PDF'ye Dönüştürürken Sayıları Nasıl Yuvarlarsınız – T
 url: /tr/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PDF'ye Dönüştürürken Sayıları Yuvarlama – Tam C# Kılavuzu
 
 Excel çalışma kitabını PDF'ye dönüştürürken **sayıları nasıl yuvarlayacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler genellikle finansal rakamları düzenli tutmak veya bilimsel verileri okunabilir kılmak zorundadır ve varsayılan dönüşüm sizi kontrol edilemeyen ondalıklarla dolu bir duvarla bırakabilir.  
@@ -252,8 +248,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for .NET Kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

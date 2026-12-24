@@ -47,10 +47,6 @@ title: 在 C# 中创建新工作簿 – 快速将 Markdown 转换为 Excel
 url: /zh/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作簿 – 快速将 Markdown 转换为 Excel
 
 有没有想过如何 **从 Markdown 源创建新工作簿** 而不抓狂？你并不是唯一的。将一个简单的 `.md` 文件转换为功能完整的 Excel 表格是一个出乎意料常见的需求——比如每周报告、数据驱动的简报，甚至是快速的预算跟踪器。
@@ -291,15 +287,8 @@ class MarkdownToExcel
 
 **预期输出**（控制台）：
 
-
-
 ## 相关教程
 
 - [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：一步步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 将 Excel 转换为 Markdown：完整指南](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 将数组导入 Excel：一步步指南](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

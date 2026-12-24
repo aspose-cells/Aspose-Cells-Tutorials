@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式在 Excel 中直接计算公式
 
 ## 介绍
@@ -93,11 +87,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于以编程方式管理 
 您可以找到全面的文档 [这里](https://reference。aspose.com/cells/net/).
 ### 我如何获得 Aspose.Cells 的支持？
 如需支持，请随时联系他们的 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

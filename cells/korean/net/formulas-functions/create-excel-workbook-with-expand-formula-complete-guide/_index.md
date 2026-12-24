@@ -33,10 +33,6 @@ title: EXPAND 수식을 사용한 Excel 워크북 만들기 – 완전 가이드
 url: /ko/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXPAND 함수로 Excel 워크북 만들기 – 완전 가이드
 
 프로그래밍으로 **Excel 워크북을 생성**하고 단일 수식이 전체 테이블을 채우게 하고 싶으셨나요? 여러분만 그런 것이 아닙니다. 많은 보고서나 데이터‑내보내기 시나리오에서 워크북을 사용자의 Downloads 폴더에 넣고, 셀에 수식을 뿌린 뒤 자동으로 계산되게 해야 합니다.  
@@ -229,8 +225,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

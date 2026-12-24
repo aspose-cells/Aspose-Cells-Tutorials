@@ -48,10 +48,6 @@ title: 使用 C# 将数据导入 Excel 时设置货币格式
 url: /zh/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中导入数据到 Excel 时设置货币格式
 
 如果您需要在 Excel 工作表中 **设置货币格式**，本指南将向您展示如何 **设置数字格式** 并在执行 **Excel 工作表导入** 时为列应用样式。您将看到一个完整、可运行的示例，该示例为 `DataTable` 的每一列分配正确的数字格式，并使用所需的样式导入数据。
@@ -212,8 +208,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## 完整、可运行的示例
 
-
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在实际项目中进一步掌握 API 功能并探索替代实现方式。
@@ -221,8 +215,3 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 - [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में Excel मैनिपुलेशन में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -180,11 +173,3 @@ workbook.Save(Path.Combine(OutputDir, "output.xlsx"));
 आगे की खोज और सहायता के लिए:
 - [Aspose.Cells .NET दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)
 - [.NET के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

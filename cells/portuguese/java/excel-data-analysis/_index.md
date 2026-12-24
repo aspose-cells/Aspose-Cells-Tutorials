@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Análise de dados do Excel
-
 
 ## Introdução à Análise de Dados do Excel com Aspose.Cells para Java
 
@@ -39,11 +32,3 @@ Aprenda análise de dados no Excel com o Aspose.Cells para Java: guia passo a pa
 Desbloqueie a excelência em análise de dados com o Aspose.Cells para Java. Crie gráficos e relatórios impressionantes em Excel.
 ### [Fórmulas do Excel para Análise de Dados](./data-analysis-excel-formulas/)
 Libere o poder da análise de dados no Excel com o Aspose.Cells para Java. Aprenda fórmulas e técnicas essenciais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

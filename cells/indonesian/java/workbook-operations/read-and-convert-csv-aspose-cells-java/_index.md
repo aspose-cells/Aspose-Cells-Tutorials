@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membaca & Mengonversi File CSV Secara Efisien dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -157,11 +150,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cel
 - **Ingyenes próbaverzió:** Mulailah dengan uji coba gratis dari [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Dapatkan lisensi sementara untuk pengujian lanjutan melalui [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Dapatkan bantuan dan dukungan komunitas di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

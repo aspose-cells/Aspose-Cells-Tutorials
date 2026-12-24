@@ -47,10 +47,6 @@ title: Δημιουργία Νέου Φύλλου Εργασίας σε C# – �
 url: /el/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Φύλλου Εργασίας σε C# – Πλήρης Οδηγός για Δυναμικές Συναρτήσεις Πίνακα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε νέο φύλλο εργασίας** σε C# χωρίς να ανοίξετε το Excel χειροκίνητα; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν αναφορές, να ταξινομούν δεδομένα επί τόπου και να αποστέλλουν το αποτέλεσμα ως αρχείο .xlsx—όλα από τον κώδικα.  
@@ -271,8 +267,3 @@ namespace WorksheetDemo
 - [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Δημιουργία και Αποθήκευση Excel Workbook ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Πώς να Δημιουργήσετε και Στυλιζάρετε Πίνακες Excel Χρησιμοποιώντας Aspose.Cells for .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

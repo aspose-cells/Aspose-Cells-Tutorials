@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS-bestanden versleutelen en ontsleutelen met Aspose.Cells voor Java
 
 In de huidige datagedreven wereld is het beveiligen van gevoelige informatie van het grootste belang. Of u nu werkt met financiële rapporten of persoonlijke gegevens, het is cruciaal dat uw bestanden beschermd zijn. Deze uitgebreide handleiding begeleidt u bij het versleutelen en ontsleutelen van ODS-bestanden met Aspose.Cells voor Java, een robuuste bibliotheek die deze taken vereenvoudigt.
@@ -172,11 +165,3 @@ Je hebt nu geleerd hoe je ODS-bestanden kunt versleutelen en ontsleutelen met As
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om bestandsversleuteling en -ontsleuteling te implementeren in uw Java-applicaties met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

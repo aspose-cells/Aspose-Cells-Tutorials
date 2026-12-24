@@ -49,10 +49,6 @@ title: WRAPCOLS の使い方 – C# Excel 自動化 完全ガイド
 url: /ja/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS の使い方 – C# Excel 自動化 完全ガイド
 
 C# で生成した Excel ファイル内で、フラットなリストをきれいなテーブルに変換する際に **WRAPCOLS の使い方** を疑問に思ったことはありませんか？ あなただけではありません。レポートエンジンを構築したり、アンケート結果をエクスポートしたり、データで遊んだりする場合でも、WRAPCOLS 関数は配列を指定した列数に瞬時に再配置できます。  
@@ -318,8 +314,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET: プログラムで Excel ワークブックを作成・スタイル設定する方法](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

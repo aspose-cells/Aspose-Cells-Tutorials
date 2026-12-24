@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere e posizionare immagini in Excel utilizzando Aspose.Cells .NET: una guida completa
 
 **Introduzione**
@@ -148,11 +141,3 @@ Seguendo questa guida, hai imparato a sfruttare Aspose.Cells per aggiungere e po
    - Verificare che il percorso della directory di output sia corretto e disponga dei permessi di scrittura.
 5. **Posso modificare le dimensioni di un'immagine tramite programmazione?**
    - Sì, usa proprietà come `picture.WidthScale` E `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

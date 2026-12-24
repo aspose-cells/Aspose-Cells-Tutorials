@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Etiket Ekleme
 
 ## giriiş
@@ -104,11 +98,3 @@ Evet, Aspose.Cells'i sınırlamalarla ücretsiz deneyebilirsiniz ancak tam işle
 Evet, etiketin metninin yazı tipini, boyutunu ve rengini, ayrıca arka planını ve kenarlık stillerini özelleştirebilirsiniz.
 ### Çalışma kitabını kaydederken oluşan hataları nasıl düzeltebilirim?
 Kaydettiğiniz dizinin var olduğundan ve yazma izinlerinizin olduğundan emin olun. Ayrıca, herhangi bir sorunu yakalamak için kodunuzda istisnaları da işleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

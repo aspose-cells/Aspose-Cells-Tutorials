@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 인쇄 기능 마스터하기
 
 ## 소개
@@ -236,11 +229,3 @@ workbook.Save(OutputDir + "/PrintCellErrorsAsNA_out.xls");
 4. **교육 자료**: 교육용으로 사용하기 위한 선명한 인쇄물을 제작합니다.
 
 이러한 기능을 익히면 Excel 문서 프레젠테이션의 품질과 효과를 크게 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

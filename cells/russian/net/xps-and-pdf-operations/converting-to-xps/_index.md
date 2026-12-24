@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация в XPS в .NET
 
 ## Введение
@@ -91,11 +85,3 @@ XPS (XML Paper Specification) — это фиксированный формат
 Вы можете указать индекс нужного вам листа в `SheetRender` объект, как показано в наших шагах.
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 Вы можете исследовать [документация](https://reference.aspose.com/cells/net/) для получения более расширенных функций и опций, доступных в библиотеке.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

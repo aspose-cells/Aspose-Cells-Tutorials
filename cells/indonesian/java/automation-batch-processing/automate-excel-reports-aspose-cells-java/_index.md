@@ -13,12 +13,6 @@ url: /id/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Membangun Dashboard KPI Excel – Ikon Lampu Lalu Lintas dengan Aspose.Cells Java  
 
 Excel tetap menjadi alat utama untuk dashboard KPI, tetapi menambahkan ikon lampu lalu lintas secara manual, menyesuaikan lebar kolom, dan menjaga kinerja file menjadi sakit kepala. Dalam tutorial ini Anda akan **membangun dashboard KPI Excel** dari nol dengan Aspose.Cells untuk Java, mempelajari cara mengonfigurasi lebar kolom secara dinamis, menerapkan ikon pemformatan bersyarat, dan menangani file Excel besar secara efisien. Pada akhir tutorial, Anda akan memiliki workbook siap produksi yang dapat disimpan dengan satu baris kode Java.  
@@ -225,11 +219,3 @@ A5: Iterasi melalui setiap sel kolom, hitung panjang karakter maksimum, dan pang
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

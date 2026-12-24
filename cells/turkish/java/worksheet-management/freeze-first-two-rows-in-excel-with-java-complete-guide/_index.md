@@ -36,10 +36,6 @@ title: Java ile Excel’de İlk İki Satırı Dondurun – Tam Kılavuz
 url: /tr/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de İlk İki Satırı Dondurun Java ile – Tam Kılavuz
 
 Programlı olarak raporlar oluştururken bir Excel sayfasında **ilk iki satırı dondurmanız** gerektiğini hiç düşündünüz mü? Yalnız değilsiniz—başlık satırının üzerinden kaydırıp bağlamı kaybetmekten daha sinir bozucu bir şey yok. İyi haber, Aspose.Cells for Java ile bu üst satırları sabitleyebilir ve hatta **çalışma kitabını HTML olarak kaydedebilir**siniz, böylece dondurulmuş durum web görünümünde de korunur.
@@ -223,8 +219,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

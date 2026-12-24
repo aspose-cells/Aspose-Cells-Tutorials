@@ -48,10 +48,6 @@ title: C# के साथ Excel में टेक्स्टबॉक्स 
 url: /hi/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ टेक्स्टबॉक्स फ़ॉन्ट आकार बदलें – पूर्ण गाइड
 
 Need to **textbox फ़ॉन्ट आकार बदलें** in an Excel worksheet from C#? You're in the right place. Whether you're generating reports, building a dashboard, or just tweaking a template, adjusting the appearance of a textbox can make your spreadsheet look far more professional.
@@ -250,8 +246,3 @@ If you prefer a quick visual cue, imagine the following diagram:
 - [Excel में फ़ॉन्ट आकार बदलना](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Aspose.Cells .NET का उपयोग करके Excel सेल्स में फ़ॉन्ट आकार को कस्टमाइज़ करने का तरीका | पूर्ण गाइड](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET (स्टेप‑बाय‑स्टेप गाइड) के साथ Excel में फ़ॉन्ट स्टाइल सेट करने का तरीका](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

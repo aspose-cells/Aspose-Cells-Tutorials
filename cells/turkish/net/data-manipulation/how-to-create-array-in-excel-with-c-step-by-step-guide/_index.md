@@ -22,10 +22,6 @@ title: C# ile Excel'de Dizi Oluşturma – Adım Adım Rehber
 url: /tr/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de C# ile dizi oluşturma – Adım Adım Kılavuz
 
 Ever wondered **how to create array** in Excel using C# without spending hours digging through docs? You're not alone. Many developers hit a wall when they need a dynamic spill range, a quick trigonometric value, or simply a clean XLSX file saved to disk. In this tutorial we’ll solve that problem right away—by building a tiny workbook that writes an expanding array formula, plugs in a cotangent calculation, and saves everything as an XLSX file.  
@@ -208,8 +204,3 @@ Aspose.Cells, çalışma kitabının yerel ayarına saygı gösterir. Belirli bi
 4. Sonucu `SaveFormat.Xlsx` ile kalıcı hale getirerek evrensel olarak okunabilir bir dosya elde edin.
 
 Bir sonraki adıma hazır mısınız? `COT(PI()/4)` ifadesini değiştirin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

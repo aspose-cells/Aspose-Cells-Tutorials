@@ -55,10 +55,6 @@ title: 在 Java 中将 excel 列转换为字符串 – 导出指南
 url: /zh/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 列转换为字符串（Java） – 导出指南
 
 在使用 Java 处理 Excel 文件时，是否曾需要**convert excel column to string**？这是一种常见的困扰——尤其是当源数据包含需要原样保留的数字，如 ID 或科学计数值时。在本教程中，我们将手把手演示一种解决方案，不仅强制将单元格的值保存为字符串，还展示**how to export excel cell as text**，并使用科学计数法等自定义设置。
@@ -282,11 +278,3 @@ A: 完全可以。先在工作簿中应用条件格式，导出时格式会被�
 - [Convert Excel Cell Row Column Indices with Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Convert Excel to Text Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [How to Convert Index to Cell Names with Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

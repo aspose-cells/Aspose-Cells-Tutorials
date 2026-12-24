@@ -80,10 +80,6 @@ url: /ar/java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قوالب المخططات المخصصة
 
 في التطبيقات المعتمدة على البيانات اليوم، يُعد **إنشاء المخططات الديناميكية** هو المفتاح لتحويل الأرقام الخام إلى قصص بصرية جذابة. يُظهر **aspose.cells bar chart example** بالضبط كيف يمكنك أتمتة هذه العملية في Java. توفر Aspose.Cells for Java واجهة برمجة تطبيقات كاملة لإنشاء، وتنسيق، وإعادة استخدام قوالب المخططات المخصصة مباشرة من الشيفرة الخاصة بك، مما يتيح لك **إنشاء مخطط Excel من البيانات** في الوقت الفعلي لأي سيناريو تقارير.
@@ -223,10 +219,3 @@ workbook.save("CustomChartTemplate.xlsx");
 - [إتقان Excel مع Aspose.Cells Java: إنشاء المصنف وتخصيص المخططات](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [إنشاء مخططات Excel ديناميكية مع Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – إنشاء مخطط Excel مع التعليقات التوضيحية](/cells/java/advanced-excel-charts/chart-annotations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

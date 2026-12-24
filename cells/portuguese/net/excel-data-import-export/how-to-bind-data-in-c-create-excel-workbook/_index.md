@@ -23,10 +23,6 @@ title: Como Vincular Dados em C# – Criar Pasta de Trabalho do Excel
 url: /pt/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Vincular Dados em C# – Criar Pasta de Trabalho Excel
 
 Já se perguntou **como vincular dados** a um gráfico em C# sem perder a cabeça? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo quando precisam gerar arquivos Excel programaticamente que realmente *pareçam* com os que criariam manualmente.  
@@ -189,8 +185,3 @@ Agora você tem um exemplo completo, de ponta a ponta, que demonstra **como vinc
 Pronto para o próximo passo? Experimente adicionar múltiplas séries, teste gráficos empilhados ou automatize a geração de relatórios mensais que são enviados por e‑mail aos interessados. O céu é o limite depois que você domina o básico da automação Excel com Aspose.Cells.
 
 Bom código, e que suas planilhas sempre sejam renderizadas perfeitamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

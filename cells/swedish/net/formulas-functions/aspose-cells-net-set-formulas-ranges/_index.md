@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel med Aspose.Cells .NET: Ställa in formler i intervall
 
 ## Introduktion
@@ -181,12 +174,3 @@ A5: Ja, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd f
 - **Stöd**Få hjälp på Aspose-forumet
 
 Implementera den här lösningen och upptäck hur Aspose.Cells kan omvandla dina datahanteringsuppgifter!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

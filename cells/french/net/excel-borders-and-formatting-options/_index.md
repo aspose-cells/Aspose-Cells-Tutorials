@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Options de bordures et de formatage Excel
 
 ## Introduction
@@ -38,11 +32,3 @@ Apprenez à définir des bordures par programmation dans Excel avec Aspose.Cells
 Apprenez à définir des polices par programmation dans Excel avec Aspose.Cells pour .NET. Améliorez vos feuilles de calcul avec des polices élégantes.
 ### [Définition d'un modèle par programmation dans Excel](./setting-pattern/)
 Apprenez à définir des modèles par programmation dans Excel à l'aide d'Aspose.Cells pour .NET avec ce didacticiel étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

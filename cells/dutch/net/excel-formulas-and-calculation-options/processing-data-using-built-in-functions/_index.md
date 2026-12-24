@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens verwerken met ingebouwde functies in Excel
 
 ## Invoering
@@ -115,11 +109,3 @@ De volledige documentatie is te vinden [hier](https://reference.aspose.com/cells
 Nee, Aspose.Cells werkt onafhankelijk van Microsoft Excel.
 ### Hoe kan ik een vraag over Aspose.Cells ondersteunen?
 U kunt uw vragen stellen in de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

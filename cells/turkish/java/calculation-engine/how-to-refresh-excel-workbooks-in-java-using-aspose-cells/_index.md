@@ -58,10 +58,6 @@ title: Java'da Aspose.Cells kullanarak Excel çalışma kitaplarını nasıl yen
 url: /tr/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Aspose.Cells Kullanarak Excel Çalışma Kitaplarını Nasıl Yenileyebilirsiniz
 
 Programlı olarak **Excel dosyalarını nasıl yenileyebileceğinizi** öğrenmek istiyorsanız, bu rehber Java ve Aspose.Cells kullanarak tam olarak bunu gösteriyor. Eğitim sonunda bir Excel çalışma kitabını nasıl yükleyeceğinizi, tüm formüllerin yeniden hesaplanmasını nasıl tetikleyeceğinizi ve yenilenmiş sonucu nasıl kaydedeceğinizi birkaç özlü adımda öğreneceksiniz.
@@ -215,17 +211,10 @@ Artık Java’da Aspose.Cells kullanarak **Excel çalışma kitaplarını nasıl
 
 Bundan sonra, birden fazla dosyayı toplu işleme, bir web servisiyle entegrasyon veya yüksek performanslı ortamlar için hesaplama seçeneklerini özelleştirme gibi daha ileri senaryoları keşfedebilirsiniz. Yukarıdaki ipuçlarını deneyin; böylece herhangi bir Java uygulamasında Excel verilerini güncel tutmak için sağlam bir çözüm elde etmiş olursunuz.
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

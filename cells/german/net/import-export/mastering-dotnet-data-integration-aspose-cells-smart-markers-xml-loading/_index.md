@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET-Datenintegration mit Aspose.Cells meistern: Smart Markers und XML-Ladetechniken
 
 ## Einführung
@@ -209,11 +202,3 @@ Um die Effizienz aufrechtzuerhalten, sollten Sie die Datenverarbeitung in Stapel
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)
 - [Kauflizenzoptionen](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Копирование диапазона между рабочими к�
 url: /ru/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование диапазона между книгами в Java – пошаговое руководство
 
 Если вам нужно **скопировать диапазон между книгами** в Java, Aspose.Cells предоставляет чистый API, который работает с сложными объектами, такими как сводные таблицы и изображения. В этом руководстве показано, как **скопировать книгу со сводной таблицей**, **экспортировать изображение в PowerPoint** и **удалить AutoFilter из таблицы Excel**, при этом код остаётся простым для чтения и поддержки.
@@ -223,8 +219,3 @@ Aspose.Cells может пометить изображение для эксп�
 - [Копирование изображений между листами в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Копирование настроек разметки страницы между листами в Excel с помощью Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Копирование листов Excel между книгами](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

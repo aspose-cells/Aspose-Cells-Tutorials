@@ -52,10 +52,6 @@ title: C#でExcelテーブルから行を削除する方法
 url: /ja/net/row-and-column-management/how-to-delete-rows-from-excel-table-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelテーブルから行を削除する方法
 
 C# を使用して Excel テーブルから行を削除する必要がある場合、このガイドではその手順を正確に示します。また、他のデータに影響を与えずに Excel シートから複数行を削除する方法も確認できます。
@@ -225,8 +221,3 @@ Microsoft.Office.Interop.Excel の COM インタープロを使用すること�
 - [C#でExcelの行を削除する方法 – テーブルヘッダーを保護](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Aspose.Cells を使用して Excel テーブルの行を削除しながら保持する方法](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [C#で Excel ファイルをロード – 行を削除し特定の行を除去する方法](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

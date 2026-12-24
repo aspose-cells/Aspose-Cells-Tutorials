@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دالة SUM مخصصة في Excel باستخدام Aspose.Cells Java: حسّن حساباتك
 
 ## مقدمة
@@ -139,11 +132,3 @@ license.setLicense("path/to/your/license/file");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتجربة Aspose.Cells for Java اليوم واكتشف إمكانات جديدة في مهام معالجة البيانات الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

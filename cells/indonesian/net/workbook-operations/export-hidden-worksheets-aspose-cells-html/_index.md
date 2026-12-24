@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rejtett munkalapok exportálása HTML-be az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -164,11 +157,3 @@ V4: Igen, `HtmlSaveOptions` számos tulajdonságot kínál az exportálási igé
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Cells-t](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

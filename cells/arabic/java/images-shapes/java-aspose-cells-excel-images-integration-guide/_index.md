@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مصنف Excel باستخدام Aspose.Cells والصور في Java
 
 ## مقدمة
@@ -207,12 +200,3 @@ class Person {
 ## خاتمة
 
 باتباع هذا الدليل، ستتعلم كيفية دمج الصور في مصنفات Excel باستخدام Java وAspose.Cells. هذه التقنية قيّمة للغاية لتحسين التقارير والعروض التقديمية بمحتوى مرئي.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

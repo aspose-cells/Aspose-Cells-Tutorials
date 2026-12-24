@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 슬라이서를 PDF로 내보내기
 
 ### 소개
@@ -136,12 +129,3 @@ public class ExportSlicerToPDF {
 - **지원하다**: 추가 지원이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 지침을 따르고 Aspose.Cells for Java를 활용하면 Excel 슬라이서를 효율적으로 PDF로 변환할 수 있습니다. 지금 바로 프로젝트에 이 솔루션을 구현해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

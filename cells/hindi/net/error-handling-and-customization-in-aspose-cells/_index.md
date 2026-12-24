@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में त्रुटि प्रबंधन और अनुकूलन
 
 ## परिचय
@@ -36,11 +30,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके Excel में Office ऐड-इन को PDF में रेंडर करना सीखें। कुशल दस्तावेज़ रूपांतरण के लिए हमारे चरण-दर-चरण ट्यूटोरियल का पालन करें।
 ### [Aspose.Cells के साथ Excel से PDF रेंडरिंग में त्रुटियों को अनदेखा करें](./ignore-errors-while-rendering/)
 रूपांतरण त्रुटियों को अनदेखा करते हुए, Aspose.Cells का उपयोग करके आसानी से C# में Excel को PDF में रूपांतरित करें और अपने वर्कफ़्लो को सुव्यवस्थित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

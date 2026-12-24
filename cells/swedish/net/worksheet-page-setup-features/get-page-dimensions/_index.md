@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta siddimensioner för arbetsblad
 
 ## Introduktion
@@ -85,11 +79,3 @@ Standardpappersstorleken är vanligtvis A4. Detta kan dock bero på regionala in
 Även om Aspose.Cells inte erbjuder en grafisk förhandsgranskning, kan du programmatiskt konfigurera layouter och använda förhandsgranskningar i Excel.
 ### Hur installerar jag Aspose.Cells för .NET?  
 Du kan installera Aspose.Cells med hjälp av NuGet Package Manager i Visual Studio eller ladda ner DLL-filen från [Aspose.Cells nedladdningssida](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

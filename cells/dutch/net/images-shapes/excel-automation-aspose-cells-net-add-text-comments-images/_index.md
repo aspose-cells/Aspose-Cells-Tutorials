@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells .NET: tekst, opmerkingen en afbeeldingen toevoegen aan Excel-cellen
 
 In de huidige datagedreven wereld kan het automatiseren van taken in Microsoft Excel kostbare tijd besparen en de productiviteit verhogen. Of u nu een ontwikkelaar bent die de gegevensverwerking wil stroomlijnen of een kantoormedewerker die streeft naar efficiëntie, het beheersen van Excel-automatisering is cruciaal. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor .NET om moeiteloos tekst, opmerkingen en afbeeldingen toe te voegen aan Excel-cellen.
@@ -199,11 +192,3 @@ Door Aspose.Cells voor .NET in uw workflow te integreren, kunt u Excel-taken eff
 - **Steun**: Sluit u aan bij het communityforum voor ondersteuning en discussies. [Bezoek het ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze handleiding bent u goed toegerust om uw Excel-automatiseringstaken te verbeteren met Aspose.Cells voor .NET. Begin vandaag nog met de implementatie van deze functies en zie een aanzienlijke productiviteitsboost!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#'ta İndirim Şablonu Oluşturma – Adım Adım Rehber
 url: /tr/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İndirim Şablonu Oluştur – Tam C# Kılavuzu
 
 Satış raporu için **indirim şablonu oluştur**manız gerektiğinde, sayıları otomatik olarak bir tabloya nasıl aktaracağınızdan emin olmadınız mı? Yalnız değilsiniz. Bu öğreticide tam olarak **indirim şablonu oluştur**, ardından **tablodaki hücrelerde indirimi uygula**, **verileri şablona enjekte et** ve hatta akıllı işaretçileriniz için **değişken önekini tanımla** nasıl yapacağınızı temiz C# kodu ile göstereceğiz.
@@ -231,8 +227,3 @@ Bir sonraki seviyeye hazır mısınız? Şunları deneyin:
 Bu eklemeler temel fikri korurken indirim şablonunuzun faydasını genişletir.
 
 Sorularınız veya ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

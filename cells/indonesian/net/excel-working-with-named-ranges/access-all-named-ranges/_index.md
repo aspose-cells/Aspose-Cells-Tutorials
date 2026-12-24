@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Semua Rentang Bernama di Excel
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi untuk penggunaan penuh, diperluk
 Meglátogathatod a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk informasi lebih rinci.
 ### Mit tegyek, ha problémákba ütközöm?
 Jika Anda mengalami masalah, Anda dapat mencari dukungan di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

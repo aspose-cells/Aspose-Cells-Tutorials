@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: эффективная загрузка и доступ к сводным таблицам в Excel
 
 ## Введение
@@ -199,11 +192,3 @@ A1: Для больших файлов рассмотрите возможнос
 
 **В2: Могу ли я использовать Aspose.Cells для Java с облачными сервисами?**
 A2: Да, Aspose.Cells можно интегрировать в приложения, размещенные на различных облачных платформах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

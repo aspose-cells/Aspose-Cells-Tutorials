@@ -35,10 +35,6 @@ title: Πώς να εξάγετε το Excel σε PNG – πλήρης οδηγ�
 url: /el/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε το Excel σε PNG – πλήρης οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να εξάγετε το Excel σε PNG**, αυτός ο οδηγός σας καθοδηγεί μέσα από όλη τη διαδικασία χρησιμοποιώντας το Aspose.Cells για .NET. Είτε θέλετε να **αποθηκεύσετε ένα εύρος Excel ως εικόνα**, να ενσωματώσετε μια εικόνα φύλλου εργασίας σε μια αναφορά, ή να **εξάγετε εικόνα πίνακα Pivot** για έναν πίνακα ελέγχου, τα παρακάτω βήματα σας παρέχουν μια έτοιμη λύση.
@@ -226,8 +222,3 @@ Pivot table image saved to: YOUR_DIRECTORY\PivotImage.png
 - [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Πώς να εξάγετε κελιά Excel ως εικόνες χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

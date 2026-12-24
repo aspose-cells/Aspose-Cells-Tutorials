@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel diagramjelmagyarázatok módosítása az Aspose.Cells for .NET használatával
 ## Átfogó útmutató
 Az Aspose.Cells for .NET segítségével könnyedén módosíthatja az Excel-diagramok jelmagyarázatait. Ez az átfogó útmutató végigvezeti Önt egy meglévő munkafüzet betöltésén, adott diagramok és munkalapok elérésén, a jelmagyarázat tulajdonságainak módosításán és a módosítások mentésén. Tanulja meg, hogyan fejlesztheti adatvizualizációs készségeit Java nyelven ezzel a robusztus könyvtárral.
@@ -160,11 +153,3 @@ További információkért és forrásokért látogasson el ide:
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Jó programozást, és élvezd az Excel fájljaid manipulációjának javítását az Aspose.Cells segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

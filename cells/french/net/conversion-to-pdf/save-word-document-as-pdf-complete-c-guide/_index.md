@@ -58,10 +58,6 @@ title: Enregistrer le document Word au format PDF – Guide complet C#
 url: /fr/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un document Word au format PDF – Guide complet C#
 
 Vous vous êtes déjà demandé comment **enregistrer un document Word au format PDF** sans ouvrir Microsoft Word ? Vous n'êtes pas le seul. Dans de nombreux pipelines d'automatisation, vous avez besoin d'une méthode fiable et sans interface graphique pour convertir un fichier `.docx` en PDF, et le faire en C# est étonnamment simple une fois que vous avez la bonne bibliothèque.
@@ -323,8 +319,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment enregistrer des pages spécifiques d'un fichier Excel au format PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Enregistrer un classeur Excel au format PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

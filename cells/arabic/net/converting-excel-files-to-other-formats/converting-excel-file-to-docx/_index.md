@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملف Excel إلى DOCX برمجيًا في .NET
 
 ## مقدمة
@@ -125,11 +119,3 @@ Console.WriteLine("ConvertExcelFileToDocx executed successfully.");
 
 ### هل يؤثر تخطيط ملف Excel على تحويل DOCX؟
 سيتم الاحتفاظ بتنسيق ملف Excel قدر الإمكان أثناء التحويل. مع ذلك، قد يتطلب التنسيق المعقد بعض التعديلات اليدوية بعد التحويل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق النطاقات في Excel
 
 ## مقدمة
@@ -200,11 +194,3 @@ Aspose.Cells متوافق مع .NET Framework 4.0 والإصدارات الأح�
 
 ### ماذا يجب أن أفعل إذا واجهت مشاكل أثناء استخدام Aspose.Cells؟
 إذا واجهت أي تحديات، فلا تتردد في زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من المجتمع وخبراء Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

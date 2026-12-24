@@ -52,10 +52,6 @@ title: Sematkan font dalam SVG saat mengekspor Excel ke SVG
 url: /id/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyematkan font dalam SVG saat mengekspor Excel ke SVG
 
 Jika Anda perlu **menyematkan font dalam SVG saat mengekspor Excel ke SVG**, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Cells for Java. Kami juga akan membahas cara **menetapkan area cetak**, **mengatur opsi cetak**, dan **menggunakan fungsi WRAPCOLS** untuk memformat data tanpa kehilangan tata letak.
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel कार्यपुस्तिका को लेखन सुरक्षा प्रदान करते समय लेखक निर्दिष्ट करें
 
 ## परिचय
@@ -119,11 +113,3 @@ Aspose.Cells एक सशुल्क लाइब्रेरी है, ल�
 
 ### यदि मुझे सहायता की आवश्यकता हो तो मुझे क्या करना चाहिए?  
 प्रश्नों और समस्या निवारण के लिए, Aspose समुदाय बहुत मददगार है। आप उनके यहाँ जा सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

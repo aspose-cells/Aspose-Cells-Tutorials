@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set a Single Sheet Tab Name in HTML Using Aspose.Cells Java
 
 ## Introduction
@@ -183,11 +176,3 @@ Consider trying out this solution to see how it can streamline your Excel-to-HTM
 - **Purchase License:** Obtain a full license from [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License:** Start with a free trial or request a temporary license at [Aspose Licenses](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** Join discussions and get help on the [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

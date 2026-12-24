@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurowanie opcji tabeli przestawnej za pomocą Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -167,11 +160,3 @@ Następne kroki mogą obejmować eksplorację innych funkcji, takich jak integra
 - **Bezpłatna wersja próbna**:Testuj funkcje za pomocą [bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 
 Ten przewodnik powinien pomóc Ci wykorzystać pełen potencjał Aspose.Cells for Java w efektywnej konfiguracji tabel przestawnych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

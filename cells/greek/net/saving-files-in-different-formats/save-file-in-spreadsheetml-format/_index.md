@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου σε μορφή SpreadsheetML
 
 ## Εισαγωγή
@@ -75,11 +69,3 @@ workbook.Save(dataDir + "output.xml", SaveFormat.SpreadsheetML);
 Το Aspose.Cells υποστηρίζει κυρίως γλώσσες προγραμματισμού .NET, συμπεριλαμβανομένων των C# και VB.NET.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη;
 Μπορείτε να έχετε πρόσβαση στο πλήρες [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/)ή ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

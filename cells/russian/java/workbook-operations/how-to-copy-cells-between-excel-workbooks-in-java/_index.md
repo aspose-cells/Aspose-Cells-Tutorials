@@ -60,10 +60,6 @@ title: Как копировать ячейки между рабочими кн
 url: /ru/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как копировать ячейки между рабочими книгами Excel в Java
 
 Если вам нужно **скопировать ячейки** из одной рабочей книги Excel в другую с помощью Java, это руководство покажет надёжный способ сделать это. Вы узнаете, как **загрузить Excel workbook Java**, скопировать диапазон, который может содержать сводную таблицу, и в конце **сохранить файл рабочей книги** с скопированными данными.
@@ -278,8 +274,3 @@ destWb.save("dest.pdf");
 - [Сохранить новую рабочую книгу в Java – руководство по копированию диапазона между рабочими книгами](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [Как копировать сводные таблицы между рабочими книгами Excel в Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Как копировать диапазон в Java – копировать сводную таблицу с Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

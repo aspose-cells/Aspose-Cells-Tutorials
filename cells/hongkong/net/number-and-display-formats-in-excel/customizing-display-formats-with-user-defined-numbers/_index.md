@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用使用者定義數字自訂顯示格式
 
 ## 介紹
@@ -126,12 +120,3 @@ Aspose.Cells 支援多種格式，包括 XLSX、CSV 和 PDF。只需改變 `Save
 絕對地！您可以使用自訂數字格式以不同的顏色或符號顯示負數。
 ### Aspose.Cells for .NET 免費嗎？
 Aspose.Cells 提供免費試用，但要使用全部功能，您需要有效的許可證。您可以獲得 [此處為臨時駕照](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

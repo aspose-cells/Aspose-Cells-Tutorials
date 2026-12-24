@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Tiefstellungseffekten in Excel
 
 ## Einführung
@@ -108,11 +102,3 @@ Aspose.Cells bietet eine kostenlose Testversion an, für die erweiterte Nutzung 
 Hilfe und Fragen finden Sie auf der [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?
 Sie können eine vorläufige Lizenz beantragen über die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

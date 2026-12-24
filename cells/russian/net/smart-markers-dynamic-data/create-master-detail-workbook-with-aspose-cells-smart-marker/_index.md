@@ -28,10 +28,6 @@ title: Создать мастер‑детальный рабочий лист 
 url: /ru/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание книги Excel Master‑Detail с помощью Aspose.Cells Smart Marker
 
 Когда‑нибудь вам нужно было **создать книгу Excel master‑detail**, но вы застряли на этапе дублирования листов для каждой строки данных? Вы не одиноки. Во многих сценариях отчётности вы в итоге пишете повторяющийся VBA или вручную копируете‑вставляете, что приводит к ошибкам и отнимает много времени.  
@@ -261,7 +257,6 @@ namespace MasterDetailDemo
 
 ## Wrapping Up
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -269,8 +264,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Мастер‑управление Excel‑файлами с Aspose.Cells для Java \| Руководство по операциям с книгами](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Автоматизация Excel с Aspose.Cells Java: создание мастер‑книги и управление видимостью столбцов/строк](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

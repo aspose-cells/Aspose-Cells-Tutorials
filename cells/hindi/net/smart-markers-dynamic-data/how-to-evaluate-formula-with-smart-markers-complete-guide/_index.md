@@ -45,10 +45,6 @@ title: स्मार्ट मार्कर्स के साथ फ़ॉ
 url: /hi/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्कर्स के साथ फ़ॉर्मूला कैसे मूल्यांकित करें – पूर्ण गाइड
 
 क्या आपने कभी **फ़ॉर्मूला कैसे मूल्यांकित करें** के बारे में सोचा है, बिना Excel टेम्पलेट को मैन्युअल रूप से खोले? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में हमें स्प्रेडशीट को तुरंत संख्याएँ गणना करने की आवश्यकता होती है, और सबसे आसान तरीका है Aspose.Cells को स्मार्ट मार्कर्स के माध्यम से गणना संभालने देना।  
@@ -205,8 +201,3 @@ namespace SmartMarkerFormulaDemo
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

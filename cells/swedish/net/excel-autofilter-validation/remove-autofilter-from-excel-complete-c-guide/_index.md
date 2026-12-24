@@ -24,10 +24,6 @@ title: Ta bort AutoFilter från Excel – Komplett C#‑guide
 url: /sv/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort AutoFilter från Excel – Komplett C#-guide
 
 Har du någonsin behövt **remove AutoFilter from Excel** men var osäker på vilket API‑anrop som faktiskt inaktiverar det? Du är inte ensam. I många rapporteringspipelineer blir filter‑UI:t i vägen för efterföljande bearbetning, så att rensa det är ett vanligt krav. I den här handledningen går vi igenom en kortfattad, produktionsklar lösning som inte bara visar **how to delete AutoFilter**, utan också förklarar **turn off AutoFilter Excel**‑stilsfilter, och hur man **clear Excel table filter** helt.
@@ -224,8 +220,3 @@ Har du frågor, eller har du upptäckt ett scenario vi inte täckte? Lämna en k
 ---
 
 ![Screenshot showing an Excel sheet without any filter dropdowns – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

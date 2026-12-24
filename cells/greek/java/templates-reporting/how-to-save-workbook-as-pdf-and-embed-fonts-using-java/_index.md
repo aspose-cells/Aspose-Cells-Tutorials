@@ -41,10 +41,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα βιβλίο εργασίας ως PDF και να ενσωματώσετε γραμματοσειρές χρησιμοποιώντας Java
 
 Αν χρειάζεστε **αποθήκευση βιβλίου εργασίας ως PDF** και θέλετε να εγγυηθείτε ότι το παραγόμενο αρχείο εμφανίζει τις ίδιες γραμματοσειρές σε οποιαδήποτε συσκευή, αυτό το tutorial σας δείχνει ακριβώς πώς. Η ενσωμάτωση γραμματοσειρών αποτρέπει προβλήματα ελλιπών γλυφών όταν το PDF ανοίγει σε σύστημα που δεν έχει εγκατεστημένες τις αρχικές γραμματοσειρές. Στον οδηγό αυτό θα μάθετε επίσης **πώς να ενσωματώσετε γραμματοσειρές σε PDF** ενώ **μετατρέπετε ένα Excel workbook σε PDF** με μόλις τρεις γραμμές κώδικα.
@@ -248,8 +244,3 @@ public class SaveWorkbookAsPdf {
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

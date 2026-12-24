@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání digitálního podpisu do podepsaného souboru Excelu
 
 ## Zavedení
@@ -111,12 +105,3 @@ Rozhodně! Pro účely vývoje a testování si můžete vytvořit certifikát s
 Pokud se pokusíte přidat digitální podpis k dokumentu, který ještě není podepsaný, bude to fungovat bez problémů, ale původní podpis nebude přítomen.
 ### Kde najdu více informací o Aspose.Cells?
 Můžete zkontrolovat [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro podrobné návody a reference API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

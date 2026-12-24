@@ -55,10 +55,6 @@ title: Warna Baris Bergantian di Lembar Kerja C# – Panduan Lengkap
 url: /id/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warna Baris Bergantian di Worksheet C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana membuat ekspor Excel Anda terlihat rapi dengan menggunakan **alternating row colors**? Anda tidak sendirian—para pengembang terus-menerus menanyakan cara *add background color* ke baris tanpa menulis jutaan baris kode.  
@@ -226,8 +222,3 @@ Cobalah dalam rutinitas ekspor berikutnya—pengguna Anda akan berterima kasih a
 - [Atur Tinggi Baris di Worksheet dengan Aspose.Cells untuk .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Konversi Nama Sel Excel ke Indeks Baris dan Kolom Menggunakan Aspose.Cells untuk .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Atur Warna Tab Worksheet di Excel Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

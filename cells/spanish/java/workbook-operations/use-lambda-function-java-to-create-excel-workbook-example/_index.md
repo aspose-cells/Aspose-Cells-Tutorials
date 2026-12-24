@@ -36,10 +36,6 @@ title: Ejemplo de uso de función Lambda en Java para crear un libro de Excel
 url: /es/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar Lambda Function Java para Crear un Ejemplo de Libro de Excel
 
 ¿Quieres **usar lambda function java** para crear un libro de Excel? En este tutorial recorreremos un ejemplo completo usando Aspose.Cells que no solo genera el archivo, sino que también muestra cómo **usar expand function excel**, **usar reduce function excel** y **calcular array functions excel** en un único script fácil de seguir.
@@ -174,17 +170,10 @@ Después del cálculo, `A2` contiene **10**. Si quisieras un producto en lugar d
 
 Aunque no son estrictamente basadas en arreglos, las funciones COT
 
-
 ## ¿Qué Deberías Aprender Después?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

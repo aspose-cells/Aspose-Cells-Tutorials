@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر التحكم المستطيل إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 نعم، يمكنك وضع المستطيل داخل صفوف وأعمدة محددة، أو استخدام `PlacementType` للتحكم في كيفية تثبيته.
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Cells؟  
 نعم يمكنك الحصول على [نسخة تجريبية مجانية](https://releases.aspose.com/) من الموقع الإلكتروني لاختبار ميزات المكتبة قبل الشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

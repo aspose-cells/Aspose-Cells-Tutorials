@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập thông tin tiện ích mở rộng web Excel bằng Aspose.Cells
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Chắc chắn rồi! Aspose.Cells có thể xử lý nhiều kiểu dữ liệu 
 Bạn có thể khám phá [tài liệu](https://reference.aspose.com/cells/net/) để biết hướng dẫn và tài nguyên chi tiết.
 ### Có bản dùng thử miễn phí cho Aspose.Cells không?
 Có! Bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

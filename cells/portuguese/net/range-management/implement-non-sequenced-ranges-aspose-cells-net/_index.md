@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie intervalos não sequenciados usando Aspose.Cells .NET
 
 ## Introdução
@@ -195,11 +188,3 @@ Para leitura adicional e recursos:
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este tutorial, você estará no caminho certo para gerenciar e aproveitar com eficiência intervalos não sequenciados no Excel usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

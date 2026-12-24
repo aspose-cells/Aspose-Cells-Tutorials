@@ -68,10 +68,6 @@ title: Hogyan összegezzük a sort az Aspose.Cells GridJs használatával Python
 url: /hu/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan összegezzük a sort az Aspose.Cells GridJs segítségével Pythonban
 
 Gondoltad már valaha, **hogyan lehet összegezni egy sort** egy hatalmas Excel táblázatban anélkül, hogy lelassítaná a böngészőt? Nem vagy egyedül – a nagy adatgridek egy szempillantás alatt lassúvá válhatnak. A jó hír? Az Aspose.Cells GridJs segítségével lusta betöltéssel töltheted be a sorokat, hozzáadhatsz egy egyedi GridJs helyi menüt, és azonnal kiszámíthatod a sor összegét közvetlenül a böngészőben.  
@@ -284,8 +280,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

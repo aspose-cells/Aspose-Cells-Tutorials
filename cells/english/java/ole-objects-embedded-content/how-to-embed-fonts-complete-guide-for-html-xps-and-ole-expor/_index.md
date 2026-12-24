@@ -23,10 +23,6 @@ title: How to Embed Fonts – Complete Guide for HTML, XPS, and OLE Export
 url: /java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts – Complete Guide for HTML, XPS, and OLE Export
 
 Ever wondered **how to embed fonts** when you turn an Excel workbook into a web page or a printable document? You’re not alone. Many developers hit a wall when the output looks fine on their machine but breaks on another because the required fonts are missing.  
@@ -226,8 +222,3 @@ A new workbook (`smartMarkerResult.xlsx`) where the template placeholders are re
 1. Open `embeddedFonts.html` in Chrome/Firefox. The table should display using the embedded font (e.g., Arial) even if that font isn’t installed on the machine.  
 2. Open `withVariations.xps` in the Windows XPS Viewer. Emoji such as 👍 should render correctly.  
 3. Open `oleEditable.pptx` in PowerPoint. Double‑click the OLE shape;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

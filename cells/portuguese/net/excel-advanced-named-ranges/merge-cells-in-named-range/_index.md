@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar células em um intervalo nomeado no Excel
 
 ## Introdução
@@ -185,11 +179,3 @@ Não, um intervalo mesclado atua como uma única célula, então você não pode
 
 ### Como posso acessar uma célula mesclada após a mesclagem?  
 Após a mesclagem, você ainda pode acessar a célula mesclada usando as coordenadas do canto superior esquerdo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

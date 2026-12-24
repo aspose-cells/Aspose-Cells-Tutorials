@@ -35,10 +35,6 @@ title: Jak exportovat Excel do PNG – kompletní průvodce krok za krokem
 url: /cs/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel do PNG – kompletní průvodce krok za krokem
 
 Pokud potřebujete **jak exportovat Excel do PNG**, tento průvodce vás provede celým procesem pomocí Aspose.Cells pro .NET. Ať už chcete **uložit oblast Excelu jako obrázek**, vložit obrázek listu do zprávy, nebo **exportovat obrázek kontingenční tabulky** pro dashboard, níže uvedené kroky vám poskytnou připravené řešení.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java: průvodce krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Jak exportovat buňky Excelu jako obrázky pomocí Aspose.Cells pro Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

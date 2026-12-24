@@ -22,10 +22,6 @@ title: วิธีสร้างสมุดงานด้วยมาร์�
 url: /th/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Workbook ด้วย Smart Markers – Output High Low
 
 เคยสงสัยไหมว่า **how to create workbook** ที่จะตัดสินค่าอัตโนมัติว่าเป็น “High” หรือ “Low” อย่างไร? บางทีคุณอาจกำลังสร้างแดชบอร์ดการเงินและต้องการให้ตรรกะนั้นฝังอยู่ในไฟล์ Excel โดยตรง ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนนั้น—โดยใช้ Aspose.Cells smart markers เพื่อ **output high low** ค่า, **create Excel programmatically**, และสุดท้าย **save workbook xlsx** เพื่อแจกจ่าย.
@@ -177,8 +173,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **Add styling** – ใช้วัตถุ `Style` เพื่อทำให้เซลล์ “High” เป็นสีแดง, เซลล์ “Low” เป็นสีเขียว.  
 
 อย่ากลัวที่จะทดลอง, ทำให้เกิดข้อผิดพลาด, แล้วกลับมาถามคำถามได้เลย. ขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

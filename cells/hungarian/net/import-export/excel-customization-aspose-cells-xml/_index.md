@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan javíthatod az Excel-élményedet: XML olvasása és a menüszalagok testreszabása az Aspose.Cells .NET segítségével
 
 A mai adatvezérelt világban a termelékenység maximalizálása gyakran azt jelenti, hogy az eszközöket az adott munkafolyamatokhoz kell igazítani. Itt jön képbe az Excel menüszalagjának XML-fájlok segítségével történő automatizált testreszabásának ereje. Az Aspose.Cells for .NET segítségével könnyedén elolvashatja az XML-konfigurációkat, és alkalmazhatja azokat Excel-munkafüzeteire, átalakítva a táblázatokkal való interakciót.
@@ -178,11 +171,3 @@ Az útmutató követésével megtanultad, hogyan olvashatsz XML fájlokat és sz
 - [Támogatási fórumok](https://forum.aspose.com/c/cells/9)
 
 Ezzel az oktatóanyaggal most már felkészülhetsz arra, hogy az Aspose.Cells for .NET segítségével fejlesszd Excel-alkalmazásaidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

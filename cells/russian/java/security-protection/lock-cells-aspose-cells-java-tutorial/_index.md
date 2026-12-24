@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Блокировка ячеек в Excel с помощью Aspose.Cells для Java
 Раскройте потенциал безопасного управления данными, научившись блокировать ячейки в книге Excel с помощью Aspose.Cells для Java. Это всеобъемлющее руководство охватывает все: от настройки среды до внедрения защиты ячеек.
 
@@ -161,12 +154,3 @@ A5: Используйте функции потоковой передачи и
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Сделайте следующий шаг в управлении данными с Aspose.Cells для Java и начните внедрять эти мощные функции уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

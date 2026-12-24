@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم بياني
 
 ## مقدمة
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 ستوفر لك هذه المساحات الاسمية إمكانية الوصول إلى الوظائف التي توفرها مكتبة Aspose.Cells، مما يسمح لك بإنشاء مخططاتك ومعالجتها بسلاسة.
-
 
 بعد أن تناولنا المتطلبات الأساسية والواردات، لننتقل إلى جوهر عملية عرض المخطط! سنُقسّمها إلى خطوات واضحة وسهلة التنفيذ.
 
@@ -187,11 +180,3 @@ chart.ToPdf(outputDir + "outputChartRendering.pdf");
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Cells؟
 نعم، يلزم الحصول على ترخيص للاستخدام المستمر بعد انتهاء الفترة التجريبية، ولكن يمكنك التقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

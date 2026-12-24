@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie Pivot-Tabellen in ODS-Dateien mit Aspose.Cells .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -175,12 +168,3 @@ Nächste Schritte? Versuchen Sie, Aspose.Cells in andere Systeme zu integrieren 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Jetzt, da Sie über die Tools und das Wissen verfügen, können Sie noch heute mit Aspose.Cells für .NET mit der Erstellung dynamischer Pivot-Tabellen in ODS-Dateien beginnen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

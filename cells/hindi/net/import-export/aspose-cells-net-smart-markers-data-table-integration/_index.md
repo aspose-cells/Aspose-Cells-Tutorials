@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # मास्टर Aspose.Cells .NET: स्मार्ट मार्कर और डेटाटेबल एकीकरण
 
 ## परिचय
@@ -211,11 +204,3 @@ class SmartMarkerCallBack : ISmartMarkerCallBack
 - **डाउनलोड करना**: Aspose.Cells का नवीनतम संस्करण यहाँ से प्राप्त करें [इस लिंक](https://releases.aspose.com/cells/net/).
 - **खरीदना**: लाइसेंसिंग विकल्पों का अन्वेषण करें [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: क्षमताओं का पता लगाने के लिए एक निःशुल्क परीक्षण के साथ शुरुआत करें [यहाँ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

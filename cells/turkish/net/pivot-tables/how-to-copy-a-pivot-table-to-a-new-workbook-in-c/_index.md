@@ -76,10 +76,6 @@ title: C#'ta bir pivot tabloyu yeni bir çalışma kitabına nasıl kopyalarım
 url: /tr/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta bir pivot tabloyu yeni bir çalışma kitabına nasıl kopyalarsınız
 
 Bir Excel dosyasından yeni bir çalışma kitabına **how to copy pivot table** kopyalamanız gerekiyorsa, bu rehber size tam adımları gösterir. **load excel workbook c#**, kaynak aralığını tanımlamayı ve **copy range to new workbook** işlemini pivot tabloyu bozmadan nasıl yapacağınızı öğreneceksiniz.
@@ -285,8 +281,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Yeni Çalışma Kitabı Oluştur – Pivot Tabloyu Kopyala](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [Excel'de C# ve Aspose.Cells ile pivot tabloyu nasıl kopyalarım](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Pivot tabloyu yeni çalışma kitabına kopyala, şekli PowerPoint'e aktar](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

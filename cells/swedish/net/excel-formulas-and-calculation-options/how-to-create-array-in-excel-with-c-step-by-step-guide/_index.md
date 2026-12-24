@@ -48,10 +48,6 @@ title: Hur man skapar en array i Excel med C# – Steg‑för‑steg‑guide
 url: /sv/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en array i Excel med C# – Komplett guide
 
 Har du någonsin funderat **hur man skapar en array** i ett Excel‑ark utan att öppna UI‑gränssnittet? Du är inte ensam—utvecklare frågar ständigt *hur man skapar en array* programatiskt när de behöver massdata, mallade rapporter eller dynamiska instrumentpaneler. Den goda nyheten? Med några rader C# kan du starta en arbetsbok, lägga in en formel som expanderar till en array, beräkna om och spara filen—allt utan att någonsin röra Excel manuellt.
@@ -225,14 +221,8 @@ Varje ämne knyter tillbaka till våra sekundära nyckelord—**create Excel wor
 
 Känn dig fri att experimentera, justera formeln eller integrera detta kodsnutt i en större rapporteringsmotor. Om du stöter på problem eller har förbättringsidéer, lämna en kommentar nedan. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
 
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

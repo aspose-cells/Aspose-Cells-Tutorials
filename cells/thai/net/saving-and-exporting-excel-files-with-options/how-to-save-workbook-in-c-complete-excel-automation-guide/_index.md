@@ -23,10 +23,6 @@ title: วิธีบันทึกเวิร์กบุ๊กใน C# –
 url: /th/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Workbook ใน C# – คู่มือการทำงานอัตโนมัติ Excel อย่างครบถ้วน
 
 เคยสงสัย **วิธีบันทึก workbook** ใน C# หลังจากที่คุณทำการประมวลผลข้อมูลหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อรายงานดูดีบนหน้าจอแต่กลับไม่สามารถบันทึกลงดิสก์ได้ ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างเต็มรูปแบบที่ไม่เพียงแสดง **วิธีบันทึก workbook** เท่านั้น แต่ยังครอบคลุม **วิธีโหลด Excel**, **วิธีสร้าง sheet**, **วิธีใช้ sheet ที่มีอยู่ซ้ำ**, และ **วิธีสร้างรายงาน** — ทั้งหมดด้วย Aspose.Cells
@@ -189,8 +185,3 @@ namespace ExcelReportDemo
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองเพิ่มแผนภูมิที่แสดงปริมาณการสั่งซื้อ, หรือเปลี่ยนรูปแบบผลลัพธ์เป็น CSV เพื่อการประมวลผลต่อไป หลักการเดียวกัน — โหลด, ประมวลผล, และบันทึก — ยังคงใช้ได้ คุณจะพบว่าตัวแบบนี้เป็นประโยชน์ในงานรายงานหลายประเภท
 
 หากคุณเจอปัญหาหรือมีไอเดียสำหรับการขยายฟีเจอร์ อย่าลังเลที่จะแสดงความคิดเห็น ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับประสบการณ์การ **บันทึก workbook** อย่างราบรื่นตามที่ต้องการ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

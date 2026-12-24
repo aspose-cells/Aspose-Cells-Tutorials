@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File XLS
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Meskipun Anda dapat menggunakan Aspose.Cells dengan uji coba gratis, lisensi dip
 Ya, Aspose.Cells dioptimalkan untuk kinerja dan dapat menangani kumpulan data besar secara efisien.
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Anda dapat merujuk ke dokumentasi [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cải thiện hình ảnh Excel: Áp dụng hiệu ứng phản chiếu cho hình dạng bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -189,12 +182,3 @@ A5: Truy cập diễn đàn Aspose và các liên kết tài liệu được cun
 - **Dùng thử miễn phí:** [Dùng thử Aspose miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

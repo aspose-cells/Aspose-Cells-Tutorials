@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar Aspose.Cells en Java: comprobar la protección del proyecto VBA
 
 ## Introducción
@@ -175,11 +168,3 @@ Ha aprendido a revisar y proteger proyectos de VBA en archivos de Excel con Aspo
 - **Apoyo:** [Soporte del foro](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate en tu viaje con Aspose.Cells y desbloquea todo el potencial del procesamiento de Excel en Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

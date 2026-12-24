@@ -21,10 +21,6 @@ title: Excel を HTML に保存 – 完全な C# ガイド
 url: /ja/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML に保存 – 完全 C# ガイド
 
 Ever needed to **save Excel as HTML** but weren’t sure which API to pick? You’re not alone. Many developers stare at an `.xlsx` file, wonder how to expose it on the web, and then discover that the usual “save as” dialog isn’t an option in a headless service.
@@ -241,8 +237,3 @@ namespace ExcelToHtmlDemo
 オプションを自由に試してみてください—埋め込み画像をオフにして別途配信したり、CSS を調整してサイトのテーマに合わせたりできます。問題が発生した場合は、Aspose.Cells のドキュメントやコミュニティフォーラムが優れたリソースです。
 
 コーディングを楽しんで、スプレッドシートを洗練されたウェブページに変換してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

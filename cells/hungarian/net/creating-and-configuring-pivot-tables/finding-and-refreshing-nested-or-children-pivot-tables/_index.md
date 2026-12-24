@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott vagy gyermek pivottáblák keresése és frissítése .NET-ben
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Abszolút! A pivot táblázatokon túl diagramokat, képleteket és formázást 
 A C# vagy a .NET alapismeretei előnyösek az Aspose.Cells hatékony használatához.
 ### Hogyan kaphatok segítséget, ha problémákba ütközöm?
 Ellenőrizheti a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösség segítségéért vagy támogatásáért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

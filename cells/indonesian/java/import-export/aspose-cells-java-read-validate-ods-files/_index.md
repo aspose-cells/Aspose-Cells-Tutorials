@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Java Aspose.Cells: Cara Membaca dan Memvalidasi File ODS Secara Efektif
 
 Dalam lingkungan bisnis yang serba cepat saat ini, penanganan data spreadsheet secara efisien sangat penting untuk pengambilan keputusan dan pelaporan. File OpenDocument Spreadsheet (ODS) dapat menjadi rumit untuk dikelola tanpa alat yang tepat. Tutorial ini akan memandu Anda menggunakan Aspose.Cells untuk Java guna membaca dan memvalidasi file ODS dengan lancar.
@@ -192,11 +185,3 @@ Jelajahi fitur Aspose.Cells yang lebih canggih dengan menyelami fitur-fiturnya y
 - **Ingyenes próbaverzió:** [Aspose Cells ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

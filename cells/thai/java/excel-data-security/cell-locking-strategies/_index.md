@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กลยุทธ์การล็อคเซลล์
-
 
 ## การแนะนำ
 
@@ -140,11 +133,3 @@ worksheet.protect(ProtectionType.ALL);
 ### ฉันจะทดสอบกลยุทธ์การล็อคเซลล์ของฉันได้อย่างไร
 
 เพื่อให้แน่ใจว่ากลยุทธ์การล็อกเซลล์ของคุณมีประสิทธิภาพ ควรทดสอบกลยุทธ์เหล่านี้อย่างละเอียดกับสถานการณ์ต่างๆ และบทบาทของผู้ใช้ ตรวจสอบว่ากฎการล็อกของคุณสอดคล้องกับเป้าหมายด้านความปลอดภัยของข้อมูลของคุณหรือไม่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

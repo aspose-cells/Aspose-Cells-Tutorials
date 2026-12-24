@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη εύρους με εξωτερικούς συνδέσμους στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -103,12 +97,3 @@ Console.WriteLine("GetRangeWithExternalLinks executed successfully.\r\n");
 Ναι, μπορείτε να χρησιμοποιήσετε το `GetReferredAreas` μέθοδος για την πρόσβαση σε εξωτερικές αναφορές που συνδέονται με ένα καθορισμένο εύρος.
 ### Υπάρχει δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;
 Ναι, μπορείτε να ξεκινήσετε με ένα [δωρεάν δοκιμή εδώ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

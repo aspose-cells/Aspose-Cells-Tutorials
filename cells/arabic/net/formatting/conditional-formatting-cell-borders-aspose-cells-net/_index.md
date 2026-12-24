@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعيين حدود الخلايا الشرطية في .NET باستخدام Aspose.Cells
 
 في مجال إدارة البيانات، يُعد عرض المعلومات بوضوح أمرًا بالغ الأهمية. يتيح لك التنسيق الشرطي التمييز بصريًا بين البيانات المحددة بسهولة باستخدام Aspose.Cells لـ .NET. سواءً كنت تُعِدّ التقارير أو تُحلّل جداول البيانات، فإن تحديد حدود الخلايا بشكل شرطي يُحسّن الكفاءة والجاذبية البصرية.
@@ -152,11 +145,3 @@ workbook.Save("output.xlsx");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 من خلال اتباع هذا الدليل، يمكنك استخدام Aspose.Cells بشكل فعال لتحسين ملفات Excel الخاصة بك باستخدام التنسيق الشرطي، مما يؤدي إلى تحسين كل من رؤية البيانات وعمليات اتخاذ القرار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

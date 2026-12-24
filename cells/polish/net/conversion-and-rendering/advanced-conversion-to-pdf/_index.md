@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowana konwersja do formatu PDF w .NET
 
 ## Wstęp
@@ -138,11 +132,3 @@ Oprócz plików PDF Aspose.Cells obsługuje również formaty XLSX, CSV, HTML i 
 
 ### Czy istnieje darmowa wersja Aspose.Cells?
 Tak, możesz zacząć od bezpłatnej wersji próbnej, aby poznać funkcje [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

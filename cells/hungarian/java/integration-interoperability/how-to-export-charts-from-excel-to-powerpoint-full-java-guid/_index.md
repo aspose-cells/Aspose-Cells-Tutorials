@@ -47,10 +47,6 @@ title: Hogyan exportáljunk diagramokat az Excelből a PowerPointba – Teljes J
 url: /hu/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk diagramokat Excelből PowerPointba – Teljes Java útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan exportáljunk diagramokat** egy Excel munkafüzetből közvetlenül egy PowerPoint diára? Nem vagy egyedül – a fejlesztők gyakran szükségük van arra, hogy az adat‑vezérelt táblázatokat prezentáció‑kész prezentációkká alakítsák anélkül, hogy a manuális másolás‑beillesztés rémálmával kellene szembenézniük. Ebben az útmutatóban egy tiszta, programozott megoldáson keresztül vezetünk végig, amely lehetővé teszi, hogy **convert spreadsheet to PowerPoint**, elmentsd az eredményt PPTX formátumban, és még a diagramkezelést is finomhangold menet közben.
@@ -259,8 +255,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre és exportáljunk diagramokat Java‑ban az Aspose.Cells használatával: Teljes útmutató](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Hogyan exportáljunk Excel diagramokat SVG‑ként az Aspose.Cells Java‑val a skálázható vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel diagramok exportálása PDF‑be az Aspose.Cells for Java használatával: Egyedi oldalméretek útmutató](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

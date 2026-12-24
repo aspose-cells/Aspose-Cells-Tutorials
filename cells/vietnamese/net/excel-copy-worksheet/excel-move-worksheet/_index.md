@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng tính di chuyển Excel
 
 ## Giới thiệu
@@ -136,11 +130,3 @@ Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose
 
 ### Tôi có thể tạo báo cáo Excel bằng Aspose.Cells không?
 Có! Aspose.Cells cung cấp các chức năng mạnh mẽ để tạo và tổng hợp các báo cáo Excel phức tạp một cách liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

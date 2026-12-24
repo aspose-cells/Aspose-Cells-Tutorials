@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize a manipulação de gráficos do Excel com Aspose.Cells para .NET
 
 Na área da análise de dados, visualizar conjuntos de dados complexos com eficácia é crucial. Copiar ou modificar gráficos manualmente no Excel pode ser tedioso e demorado. Este tutorial guiará você pelo uso do Aspose.Cells para .NET para automatizar essas tarefas sem esforço, economizando tempo valioso e aumentando a produtividade.
@@ -159,11 +152,3 @@ R: Otimize acessando apenas os dados necessários e considere o processamento em
 - **Teste grátis**: Testar capacidades usando seus [teste gratuito](https://releases.aspose.com/cells/net/).
 - **Licença Temporária**:Obter uma licença temporária do [página de licença temporária](https://purchase.aspose.com/temporary-license/).
 - **Fórum de Suporte**: Obtenha assistência para quaisquer problemas no [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

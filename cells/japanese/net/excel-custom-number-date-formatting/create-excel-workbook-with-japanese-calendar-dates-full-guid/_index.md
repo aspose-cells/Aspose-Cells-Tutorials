@@ -46,10 +46,6 @@ title: 日本暦の日付でExcelブックを作成する – 完全ガイド
 url: /ja/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 日本の元号日付でExcelブックを作成する – 完全ガイド
 
 日本の元号カレンダーに対応した **Excelブックを作成** したことがありますか？ あなた一人ではありません—多くの開発者が「令和3年5月1日」のような日付を解析してスプレッドシートに入れようとして壁にぶつかります。 良いニュースは？ 正しい手順さえ分かれば簡単です。
@@ -246,8 +242,3 @@ class JapaneseDateExcelDemo
 - [Aspose.Cells .NET を使用した Excel 自動化：ブック作成と外部リンク設定](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel ブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel ブックを読み込み、印刷サイズを設定する方法](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

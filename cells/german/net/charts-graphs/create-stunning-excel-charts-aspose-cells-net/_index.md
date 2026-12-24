@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen von Excel-Diagrammen mit Aspose.Cells für .NET meistern
 
 ## Einführung
@@ -219,11 +212,3 @@ Klasse WorkbookSaving {
 3. **Akademische Forschung**: Präsentieren Sie Forschungsergebnisse effektiv mithilfe benutzerdefinierter Diagramme in akademischen Arbeiten oder Präsentationen.
 
 4. **Finanzprognosen**: Entwickeln Sie Finanzmodelle mit dynamischen Diagrammen, um zukünftige Trends und Ergebnisse vorherzusagen und so eine bessere strategische Planung zu ermöglichen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

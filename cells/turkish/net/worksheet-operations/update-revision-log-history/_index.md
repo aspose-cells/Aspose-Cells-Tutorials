@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paylaşılan Çalışma Kitabında Revizyon Günlüğü Geçmişini Güncelle
 
 ## giriiş
@@ -95,12 +89,3 @@ Evet! Özelliklerini test etmek için ücretsiz deneme sürümünü edinebilirsi
 Yardıma ihtiyacınız varsa, şu adresi ziyaret edin: [Aspose.Cells forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nasıl satın alabilirim?
 Güvenli bir şekilde satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

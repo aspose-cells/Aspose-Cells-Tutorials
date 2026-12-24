@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar células e formatar no Excel
 
 ## Introdução
@@ -95,11 +89,3 @@ Sim! Você pode obter um teste gratuito em [aqui](https://releases.aspose.com/).
 Você pode encontrar suporte no Aspose [fórum de suporte](https://forum.aspose.com/c/cells/9).
 ### Existe uma licença temporária para o Aspose.Cells?
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

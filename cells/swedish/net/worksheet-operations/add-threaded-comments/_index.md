@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till trådade kommentarer i kalkylbladet
 
 ## Introduktion
@@ -79,11 +73,3 @@ Ja, du kan lägga till flera trådade kommentarer i en enda cell, vilket möjlig
 När du har lagt till kommentarer kan du visa dem genom att hålla muspekaren över cellen där kommentaren är placerad eller via kommentarsfältet.
 ### Var kan jag hitta mer information om Aspose.Cells?  
 Du kan hänvisa till [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för mer information och detaljerade exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

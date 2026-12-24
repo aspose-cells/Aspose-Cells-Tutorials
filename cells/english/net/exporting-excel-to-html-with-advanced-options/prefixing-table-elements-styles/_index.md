@@ -7,12 +7,6 @@ weight: 17
 url: /net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prefixing Table Elements Styles with Html Save Options
 
 ## Introduction
@@ -105,11 +99,3 @@ Yes! You can loop through a range of cells and apply styles similarly as we did 
 Absolutely! You can grab a [free trial here](https://releases.aspose.com/) to test out the library.
 ### Can I post questions about Aspose.Cells?  
 Yes, you can get community support by posting your questions on the [Aspose forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ตัวเลือกการพิมพ์ของ Excel ด้วย Aspose.Cells .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -215,11 +208,3 @@ A: ใช่ เพียงเข้าถึงเวิร์กชีตท�
 
 **ถาม: ฉันจะจัดการไฟล์ Excel ขนาดใหญ่ด้วย Aspose.Cells ได้อย่างไร**
 A: แบ่งงานการประมวลผลออกเป็นส่วนๆ หรือเพิ่มทรัพยากรระบบเพื่อจัดการไฟล์ขนาดใหญ่ได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

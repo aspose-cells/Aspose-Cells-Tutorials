@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्ट बॉक्स जोड़ें और लाइन स्पेसिंग सेट करें
 
 ## परिचय
@@ -280,12 +273,3 @@ public class ExcelDemo {
 - "एक्सेल में लाइन स्पेसिंग सेट करें"
 - "स्टाइल्ड टेक्स्ट के साथ एक्सेल वर्कबुक"
 - "जावा और Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

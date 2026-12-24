@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將儲存格新增至 Microsoft Excel 公式監視窗口
 
 ## 介紹
@@ -156,12 +150,3 @@ Aspose.Cells 擁有適用於各種平台的函式庫，包括 Java、Android 和
 
 ### 我該如何回報問題或尋求 Aspose.Cells 的支援？  
 您可以從 Aspose 社群獲得協助 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

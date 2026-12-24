@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับช่วงด้วยลิงก์ภายนอกในเวิร์กชีต
 
 ## การแนะนำ
@@ -103,12 +97,3 @@ Aspose.Cells เป็นไลบรารีที่แข็งแกร่�
 ใช่คุณสามารถใช้ `GetReferredAreas` วิธีการเข้าถึงการอ้างอิงภายนอกที่เชื่อมโยงกับช่วงที่ตั้งชื่อ
 ### มีการทดลองใช้ Aspose.Cells ฟรีหรือไม่
 ใช่ คุณสามารถเริ่มต้นด้วย [ทดลองใช้ฟรีที่นี่](https://releases-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

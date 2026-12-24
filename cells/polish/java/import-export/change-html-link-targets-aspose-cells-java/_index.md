@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zmiana celów łącza HTML za pomocą Aspose.Cells w Javie: kompleksowy przewodnik
 
 ## Wstęp
@@ -198,12 +191,3 @@ Wypróbuj to rozwiązanie już dziś w swoich projektach i zobacz, jak usprawnia
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Cells za darmo](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเส้นด้วยแผนภูมิตัวระบุข้อมูล
 
 ## การแนะนำ
@@ -204,11 +198,3 @@ workbook.Save(outputDir + @"LineWithDataMarkerChart.xlsx", Aspose.Cells.SaveForm
 
 ### Aspose.Cells รองรับแผนภูมิ 3D หรือไม่?  
 ใช่ Aspose.Cells รองรับแผนภูมิประเภทต่างๆ มากมาย รวมถึงแผนภูมิ 3 มิติด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

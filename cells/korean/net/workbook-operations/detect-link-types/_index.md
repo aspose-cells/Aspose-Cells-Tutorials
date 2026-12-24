@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서에서 링크 유형 감지
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose.Cells는 컴퓨터에 Excel이 설치되어 있지 않아도 Excel 파일
 Excel 파일에 하이퍼링크가 있는지, 그리고 워크시트에서 올바른 범위를 가리키고 있는지 확인하세요.
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 그만큼 [선적 서류 비치](https://reference.aspose.com/cells/net/) 는 해당 기능에 대해 자세히 알아볼 수 있는 훌륭한 자료입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

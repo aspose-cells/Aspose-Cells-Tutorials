@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importować dane XML do programu Excel za pomocą Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -171,12 +164,3 @@ A5: Rozważ przetwarzanie pliku w częściach i optymalizację wykorzystania pam
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells za darmo](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

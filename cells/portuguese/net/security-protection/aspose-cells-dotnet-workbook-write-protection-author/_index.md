@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pastas de trabalho seguras do Excel no .NET com Aspose.Cells: implementando proteção contra gravação e atribuição de autor
 
 ## Introdução
@@ -164,11 +157,3 @@ R5: Sim, ele se integra perfeitamente com vários componentes .NET para uma conf
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada para proteger e gerenciar pastas de trabalho do Excel de forma eficaz com o Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

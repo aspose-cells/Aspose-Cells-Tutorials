@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte validaci dat v Excelu v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -195,11 +188,3 @@ A5: Použijte odlišné `Validation` objekty s vlastními zprávami přizpůsobe
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Neváhejte a prozkoumejte tyto zdroje a začněte s Aspose.Cells pro Javu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

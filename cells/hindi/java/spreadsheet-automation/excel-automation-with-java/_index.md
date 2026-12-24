@@ -7,17 +7,9 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ एक्सेल स्वचालन
 
-
 जावा में एक्सेल ऑटोमेशन Aspose.Cells के साथ आसान हो जाता है, एक बहुमुखी लाइब्रेरी जो आपको एक्सेल फ़ाइलों को प्रोग्रामेटिक रूप से हेरफेर करने की अनुमति देती है। इस गाइड में, हम स्रोत कोड उदाहरणों के साथ विभिन्न एक्सेल ऑटोमेशन कार्यों को कवर करेंगे।
-
 
 ## 1 परिचय
 
@@ -126,11 +118,3 @@ Aspose.Cells for Java आपको एक्सेल कार्यों क�
 ---
 
 स्रोत कोड उदाहरणों के साथ यह चरण-दर-चरण मार्गदर्शिका आपको Aspose.Cells का उपयोग करके जावा में एक्सेल स्वचालन के लिए एक ठोस आधार प्रदान करेगी। अपने एक्सेल कार्यों को कोडिंग और स्वचालित करने में खुशी हो!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

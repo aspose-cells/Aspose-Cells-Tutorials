@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zpracování varování v Excelu v .NET pomocí zpětných volání Aspose.Cells
 
 ## Zavedení
@@ -179,12 +172,3 @@ Jste připraveni vylepšit svou aplikaci? Ponořte se hlouběji do dokumentace k
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete výrazně vylepšit své schopnosti práce s Excelovými soubory díky efektivní správě varování. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

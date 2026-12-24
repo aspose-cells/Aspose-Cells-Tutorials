@@ -62,10 +62,6 @@ title: Wie man eine Arbeitsmappe als CSV speichert und Zellen formatiert
 url: /de/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsmappe als CSV speichert und Zellen formatiert
 
 Wenn Sie **Arbeitsmappe als CSV speichern** müssen, während Sie die numerische Präzision beibehalten, zeigt Ihnen diese Anleitung genau, wie das geht. Wir demonstrieren außerdem, wie Sie **einem Zellwert ein Apostroph voranstellen** und **CultureInfo ja-JP** für japanische Ära‑Daten setzen, alles mit Aspose.Cells .NET.
@@ -268,8 +264,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man Arbeitsmappe als CSV mit präziser Formatierung speichert mit Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Wie man Excel‑Arbeitsmappe mit Aspose.Cells in C# nach CSV exportiert](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

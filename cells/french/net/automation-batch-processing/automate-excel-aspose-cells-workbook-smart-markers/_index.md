@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez les classeurs Excel avec Aspose.Cells .NET : utilisez des marqueurs intelligents pour un traitement efficace des données
 ## Introduction
 Fatigué des tâches manuelles et répétitives dans Excel ? Simplifiez votre flux de travail avec Aspose.Cells pour .NET. Ce guide vous guidera dans la configuration et l'automatisation de classeurs à l'aide de marqueurs intelligents pour gagner du temps et réduire les erreurs.
@@ -142,11 +135,3 @@ A5 : Bien que polyvalent, il peut présenter des contraintes liées à la compa
 - **Essai gratuit**: [Commencez avec la version gratuite](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

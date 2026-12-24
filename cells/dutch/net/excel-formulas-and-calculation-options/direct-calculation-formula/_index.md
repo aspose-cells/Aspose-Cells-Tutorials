@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formule voor directe berekening in Excel programmatisch
 
 ## Invoering
@@ -93,11 +87,3 @@ Hoewel het nuttig is, is het niet strikt noodzakelijk. Met Aspose.Cells kunt u E
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/cells/net/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 Voor ondersteuning kunt u gerust contact opnemen met hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

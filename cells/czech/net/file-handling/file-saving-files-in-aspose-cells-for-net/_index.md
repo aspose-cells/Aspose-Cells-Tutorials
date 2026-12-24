@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání souborů v Aspose.Cells pro .NET
 
 ## Zavedení
@@ -144,11 +138,3 @@ Podporuje různé formáty jako XLS, XLSX, XLSB, ODS, PDF a další.
 
 ### Kde najdu podporu pro Aspose.Cells?  
 Pomoc můžete získat na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

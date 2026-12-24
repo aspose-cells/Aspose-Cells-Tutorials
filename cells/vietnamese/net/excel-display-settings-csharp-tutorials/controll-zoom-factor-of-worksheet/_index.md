@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát hệ số thu phóng của bảng tính
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Bạn có thể tải xuống từ [liên kết này](https://releases.aspose.co
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Có thể nhận được hỗ trợ từ diễn đàn cộng đồng [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

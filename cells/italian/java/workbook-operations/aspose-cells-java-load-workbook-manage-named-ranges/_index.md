@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le operazioni della cartella di lavoro con Aspose.Cells in Java
 
 ## Introduzione
@@ -161,12 +154,3 @@ Pronti a fare il passo successivo? Andate su [Documentazione di Aspose](https://
 - [Informazioni sulla prova gratuita e sulla licenza temporanea](https://releases.aspose.com/cells/java/)
 
 Questa guida completa si propone di fornirti gli strumenti e le conoscenze necessarie per migliorare le tue applicazioni Java utilizzando Aspose.Cells. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

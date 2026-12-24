@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση της παλέτας διαθέσιμων χρωμάτων στο Excel
 
 ## Εισαγωγή
@@ -148,11 +142,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Auto);
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Επισκεφθείτε το Aspose.Cells για την τεκμηρίωση του .NET ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) για εκτενείς πληροφορίες και παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

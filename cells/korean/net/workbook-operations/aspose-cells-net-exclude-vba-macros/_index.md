@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 VBA 매크로 없이 Excel 파일 로드 | 통합 문서 작업 가이드
 
 ## 소개
@@ -169,12 +162,3 @@ Aspose.Cells for .NET의 힘을 최대한 활용하려면 추가 리소스를 �
 - **무료 체험판 및 임시 라이센스:** [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)
 
 커뮤니티에 참여하고 다음을 통해 지원하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 궁금한 점이 있거나 경험을 공유하고 싶으시면 언제든지 문의하세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में नामित श्रेणियों के साथ मानों का योग: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -179,11 +172,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह ट्यूटोरियल आपको जावा के लिए Aspose.Cells का उपयोग करके नामित श्रेणियों और योग फ़ंक्शन को लागू करने की व्यापक समझ प्रदान करता है। अपने अनुप्रयोगों में एक्सेल ऑटोमेशन की पूरी क्षमता का दोहन करने के लिए इसे आज़माएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

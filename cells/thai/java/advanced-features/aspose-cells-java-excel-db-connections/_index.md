@@ -15,12 +15,6 @@ url: /th/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการการเชื่อมต่อ Excel DB สำหรับแดชบอร์ด Excel แบบไดนามิกด้วย Aspose.Cells for Java
 
 ในแอปพลิเคชันที่ขับเคลื่อนด้วยข้อมูลในยุคปัจจุบัน **การจัดการการเชื่อมต่อ Excel DB** เป็นทักษะสำคัญ โดยเฉพาะเมื่อคุณต้องการสร้าง **แดชบอร์ด Excel แบบไดนามิก** ที่รีเฟรชโดยอัตโนมัติจากฐานข้อมูลสด บทเรียนนี้จะพาคุณผ่านการใช้ Aspose.Cells for Java เพื่อ **แสดงรายการการเชื่อมต่อข้อมูล Excel**, ดึง **รายละเอียดการเชื่อมต่อ DB**, และ **แก้ไขพารามิเตอร์การเชื่อมต่อ Excel DB** เพื่อให้แดชบอร์ดของคุณอัปเดตอยู่เสมอโดยไม่ต้องทำด้วยตนเอง
@@ -205,11 +199,3 @@ A: ใช้ `dbConn.setCommand("NEW SQL QUERY")` แล้วบันทึก
 **Last Updated:** 2026-03-17  
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

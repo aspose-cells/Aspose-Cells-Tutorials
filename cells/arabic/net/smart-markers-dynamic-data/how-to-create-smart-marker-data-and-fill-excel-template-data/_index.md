@@ -69,10 +69,6 @@ title: كيفية إنشاء بيانات العلامة الذكية وتعبئ
 url: /ar/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء بيانات العلامة الذكية وتعبئة بيانات قالب Excel
 
 إذا كنت بحاجة إلى **إنشاء بيانات العلامة الذكية** لدفتر عمل Excel، فإن علامات Aspose.Cells الذكية تجعل ذلك سهلًا. يوضح هذا البرنامج التعليمي كيفية **تعبئة بيانات قالب Excel** باستخدام العلامات الذكية في بضع أسطر من كود C#.
@@ -267,8 +263,3 @@ namespace SmartMarkerDemo
 - [أتمتة دفاتر عمل Excel باستخدام Aspose.Cells .NET: استخدام العلامات الذكية لمعالجة البيانات بكفاءة](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [إتقان علامات Aspose.Cells .NET الذكية وتكامل DataTable لإدارة البيانات بكفاءة في Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [دمج بيانات Excel في C# – دليل كامل للعلامات الذكية](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

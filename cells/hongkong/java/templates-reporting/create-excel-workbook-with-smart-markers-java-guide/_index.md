@@ -62,10 +62,6 @@ title: 使用智慧標記建立 Excel 活頁簿 – Java 指南
 url: /zh-hant/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Smart Markers 建立 Excel 活頁簿 – Java 教學
 
 曾經需要 **建立 Excel 活頁簿** 卻不知該如何在不寫大量逐格程式碼的情況下注入動態資料嗎？你並不孤單。在許多企業專案中，常會重複以下模式：模板放在共享磁碟、服務傳回物件清單，最後的 Excel 檔案必須在數秒內可供下載。
@@ -268,8 +264,3 @@ Smart Markers 是處理器會辨識並替換成真實資料的佔位符。此處
 - [使用 Aspose.Cells for Java 建立 Excel 活頁簿：步驟教學](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 將 Excel 活頁簿另存為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [使用 Aspose.Cells Java 將 Excel 匯出為 HTML：工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

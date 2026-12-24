@@ -86,10 +86,6 @@ title: Como usar WRAPCOLS no Aspose.Cells – Exemplo completo em Java
 url: /pt/java/formatting/how-to-use-wrapcols-in-aspose-cells-complete-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar WRAPCOLS no Aspose.Cells – Exemplo Completo em Java
 
 Já se perguntou **como usar WRAPCOLS** quando precisa reorganizar uma lista plana em um layout de colunas organizado no Excel? Você não está sozinho. Muitos desenvolvedores Java encontram esse mesmo obstáculo ao gerar relatórios com Aspose.Cells. A boa notícia? A solução são algumas linhas de código, e você verá um **exemplo completo de Excel WRAPCOLS** aqui, além da técnica complementar **WRAPROWS**, cálculo de fórmula e como **salvar a pasta de trabalho como XLSX**.
@@ -286,8 +282,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como Usar Aspose Cells – Tutoriais do Motor Excel para Java](/cells/english/java/calculation-engine/)
 - [Como Salvar Pasta de Trabalho Excel em Java Usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Como Carregar e Salvar Excel como CSV Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

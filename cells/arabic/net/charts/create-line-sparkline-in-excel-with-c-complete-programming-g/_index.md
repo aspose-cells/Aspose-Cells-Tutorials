@@ -29,10 +29,6 @@ title: إنشاء مخطط سباركل خطي في إكسل باستخدام C#
 url: /ar/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط خطي صغير في Excel باستخدام C# – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **تنشئ مخططًا خطيًا صغيرًا** في ملف Excel باستخدام C#؟ لست وحدك—المطورون يسألون باستمرار: “كيف أضيف مخططًا صغيرًا إلى تقرير دون فتح Excel يدويًا؟” الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك توليد مخطط خطي أنيق داخل المصنف، دون الحاجة إلى واجهة مستخدم.
@@ -242,8 +238,3 @@ namespace SparklineDemo
 - [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

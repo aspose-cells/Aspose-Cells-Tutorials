@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Şifrelenmiş Dosyaların Dosya Biçimi Nasıl Algılanır
 
 ## giriiş
@@ -201,11 +194,3 @@ Sonraki adımlar arasında farklı dosya türleriyle denemeler yapmak, bu işlev
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek, artık Java'da Aspose.Cells kullanarak şifrelenmiş dosyalar için dosya biçimi algılamayı uygulamak üzere donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

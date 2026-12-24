@@ -68,10 +68,6 @@ title: Hur man använder AutoFilter i C# Excel‑automatisering – Fullständig
 url: /sv/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder AutoFilter i C# Excel‑automatisering – Komplett guide
 
 Har du någonsin undrat **hur man använder AutoFilter** när du genererar Excel‑filer från C#‑kod? Du är inte ensam—många utvecklare stöter på detta problem när de behöver dölja rader som inte matchar ett visst kriterium.  
@@ -295,8 +291,3 @@ Klar för nästa utmaning? Prova:
 - [Hur man implementerar AutoFilter i Excel med Aspose.Cells för .NET (Dataanalysguide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Hur man använder Autofilter Not Contains i Aspose.Cells .NET för Excel‑dataanalys](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Hur man implementerar Excel‑Autofilter 'EndsWith' med Aspose.Cells för .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

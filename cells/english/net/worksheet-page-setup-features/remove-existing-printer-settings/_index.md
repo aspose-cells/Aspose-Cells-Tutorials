@@ -7,12 +7,6 @@ weight: 19
 url: /net/worksheet-page-setup-features/remove-existing-printer-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Existing Printer Settings from Worksheets
 
 ## Introduction
@@ -114,11 +108,3 @@ Yes! As we demonstrated in the tutorial, you can loop through each worksheet to 
 No, removing printer settings does not affect the actual data in your worksheets.
 ### Where can I find help regarding Aspose.Cells?
 You can find community support and resources at the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

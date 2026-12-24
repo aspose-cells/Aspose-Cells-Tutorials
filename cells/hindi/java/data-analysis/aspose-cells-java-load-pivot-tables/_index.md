@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel में पिवट टेबल को कुशलतापूर्वक लोड और एक्सेस करना
 
 ## परिचय
@@ -199,11 +192,3 @@ A1: बड़ी फ़ाइलों के लिए, कार्यपु�
 
 **प्रश्न 2: क्या मैं क्लाउड सेवाओं के साथ Java के लिए Aspose.Cells का उपयोग कर सकता हूं?**
 A2: हाँ, Aspose.Cells को विभिन्न क्लाउड प्लेटफ़ॉर्म पर होस्ट किए गए अनुप्रयोगों में एकीकृत किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 自動執行 Excel 資料和公式搜尋
 
 ## 介紹
@@ -168,11 +161,3 @@ else
 - **免費試用：** 試試 Aspose.Cells，可從以下網址免費試用 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **臨時執照：** 透過以下方式取得臨時評估存取權限 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入常見問題和解決方案的討論 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

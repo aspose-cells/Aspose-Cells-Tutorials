@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opcje obramowania i formatowania w programie Excel
 
 ## Wstęp
@@ -38,11 +32,3 @@ Dowiedz się, jak programowo ustawić obramowania w programie Excel przy użyciu
 Dowiedz się, jak programowo ustawić czcionkę w programie Excel za pomocą Aspose.Cells dla platformy .NET. Ulepsz swoje arkusze kalkulacyjne za pomocą stylowych czcionek.
 ### [Ustawianie wzorca programowo w programie Excel](./setting-pattern/)
 Dowiedz się, jak programowo ustawiać wzorce w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego samouczka krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

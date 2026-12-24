@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belirli Aralığa Satırı Otomatik Olarak Sığdır Aspose.Cells .NET
 
 ## giriiş
@@ -95,12 +89,3 @@ Evet, Aspose.Cells satın almaya karar vermeden önce özelliklerini test etmeni
 Kesinlikle! Bir tane edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Kütüphanenin olanaklarını sınırlama olmaksızın tam olarak keşfetmek.
 ### Aspose.Cells için nasıl destek alabilirim?  
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose forumları](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz ve diğer kullanıcılarla fikirlerinizi paylaşabileceğiniz bir yer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

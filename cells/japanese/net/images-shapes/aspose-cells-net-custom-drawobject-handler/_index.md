@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET のカスタム DrawObject イベント ハンドラーの習得
 
 Aspose.Cells for .NET にカスタム DrawObject イベント ハンドラーを実装することで、Excel ドキュメントのレンダリングを強化できます。このチュートリアルでは、セルと画像に焦点を当て、描画操作を処理およびカスタマイズするためのカスタム ハンドラーの作成方法について説明します。
@@ -170,11 +163,3 @@ A: 変更する `Draw` 代わりにファイルまたは他のログ機構に情
 - [無料トライアルを受ける](https://releases.aspose.com/cells/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,12 +54,6 @@ url: /ko/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 차트를 PDF로 내보내고 축 단위를 자동화하기
 
 ## 소개
@@ -212,9 +206,3 @@ A: `chart.getCategoryAxis().setMajorUnit(10.0)`(또는 `setMinorUnit`)를 호출
 - [Aspose.Cells for Java를 사용하여 Excel 차트를 PDF로 내보내기: 사용자 정의 페이지 크기 가이드](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Aspose.Cells를 사용하여 Java에서 차트를 만들고 내보내는 방법: 완전 가이드](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Aspose.Cells Java를 사용하여 Excel 차트 축 레이블 추출하기: 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering File Format Detection with Aspose.Cells .NET
 
 ## Introduction
@@ -194,11 +187,3 @@ Ready to elevate your .NET applications? Try implementing these techniques today
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - [Purchase License](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

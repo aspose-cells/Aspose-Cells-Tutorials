@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εντοπισμός τύπων συνδέσμων στο βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ Console.WriteLine("DetectLinkTypes executed successfully.");
 Βεβαιωθείτε ότι το αρχείο Excel σας έχει υπερσυνδέσμους και ότι κατευθύνετε προς τη σωστή περιοχή στο φύλλο εργασίας.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells;
 Ο [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) είναι ένας εξαιρετικός πόρος για να μάθετε περισσότερα σχετικά με τα χαρακτηριστικά του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Infoga en rad i Excel med Aspose.Cells .NET: En omfattande guide för C#-utvecklare
 ## Introduktion
 Vill du automatisera hanteringen av Excel-filer med C#? Aspose.Cells för .NET är det kraftfulla biblioteket som förenklar dessa uppgifter genom att erbjuda omfattande funktioner. Den här guiden guidar dig genom hur du infogar rader i ett Excel-kalkylblad med Aspose.Cells för .NET.
@@ -119,11 +112,3 @@ Du har nu lärt dig hur du effektivt infogar rader i ett Excel-ark med hjälp av
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa för att bemästra Excel-hantering med Aspose.Cells för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: नया वर्कबुक बनाएं – C# में मा�
 url: /hi/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कबुक बनाएं – C# में मार्कडाउन को एक्सेल में बदलें
 
 क्या आपको कभी **नया वर्कबुक बनाएं** प्लेन‑टेक्स्ट स्रोत से बनाना पड़ा है और यह सोचते रहे हैं कि बिना कॉपी‑पेस्ट के वह डेटा Excel में कैसे लाया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—रिपोर्ट जेनरेटर, डेटा‑माइग्रेशन स्क्रिप्ट्स, या साधारण नोट‑टेकिंग टूल्स—में हमारे पास एक Markdown फ़ाइल होती है और हम एक साफ़ `.xlsx` फ़ाइल को अंतिम डिलीवरी के रूप में चाहते हैं।  
@@ -200,8 +196,3 @@ A: हाँ, कई लाइब्रेरी `ExportToMarkdown` विकल
 क्या आपके पास कोई नया विचार है साझा करने के लिए, या कोई समस्या आई? नीचे टिप्पणी छोड़ें, और चलिए बातचीत जारी रखते हैं। कोडिंग का आनंद लें!  
 
 ![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

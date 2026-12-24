@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter les options d'ajustement aux pages dans la feuille de calcul
 
 ## Introduction
@@ -86,12 +80,3 @@ Le [documentation](https://reference.aspose.com/cells/net/) fournit des conseils
 Absolument ! Vous trouverez les options d'achat. [ici](https://purchase.aspose.com/buy).
 ### Que dois-je faire si je rencontre des problèmes lors de l’utilisation d’Aspose.Cells ?
 Si vous avez besoin d'aide, vous pouvez poster vos questions sur Aspose [forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

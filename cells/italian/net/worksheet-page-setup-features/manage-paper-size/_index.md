@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestisci il formato carta del foglio di lavoro
 
 ## Introduzione
@@ -82,12 +76,3 @@ Basta sostituire `.Save(dataDir + "ManagePaperSize_out.xls")` con `.Save(dataDir
 Sì, Aspose.Cells consente di regolare molte impostazioni come orientamento, ridimensionamento, margini e intestazioni/piè di pagina tramite `worksheet.PageSetup`.
 ### Come posso ottenere una prova gratuita di Aspose.Cells?
 Puoi scaricare una versione di prova gratuita da [Pagina di download di Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

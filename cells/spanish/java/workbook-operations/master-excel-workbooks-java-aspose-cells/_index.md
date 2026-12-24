@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine Aspose.Cells Java: Cargue y guarde libros de Excel y acceda a formas de hojas de cálculo
 
 ## Introducción
@@ -196,11 +189,3 @@ Como próximos pasos, considere profundizar en funcionalidades más avanzadas o 
 - **Apoyo**Únase a la comunidad y haga preguntas sobre el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 
 ¿Listo para implementar tu solución? Sigue estos pasos, explora los recursos disponibles y empieza a mejorar tus aplicaciones Java con Aspose.Cells hoy mismo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

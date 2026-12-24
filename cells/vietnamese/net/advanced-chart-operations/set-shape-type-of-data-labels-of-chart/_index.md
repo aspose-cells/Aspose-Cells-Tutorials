@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Kiểu Hình dạng của Nhãn Dữ liệu của Biểu đồ
 
 ## Giới thiệu
@@ -162,11 +156,3 @@ Aspose.Cells là một sản phẩm thương mại, nhưng họ cung cấp bản
 
 ### Tôi có thể nhận trợ giúp ở đâu nếu gặp sự cố với Aspose.Cells?  
 Nếu bạn gặp bất kỳ vấn đề nào, họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) là nguồn thông tin tuyệt vời để nhận được sự hỗ trợ từ các chuyên gia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

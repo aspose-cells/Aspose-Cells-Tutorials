@@ -36,12 +36,6 @@ url: /zh-hant/java/advanced-features/excel-slicer-modifications-java-aspose-cell
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 在 Excel 中為樞紐分析表新增切片器
 
 ## 介紹
@@ -212,17 +206,8 @@ A: Aspose.Cells 官方文件與 GitHub 倉庫中提供大量關於切片器、�
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Master Aspose.Cells for Java: Efficiently Load and Access Pivot Tables in Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Save Excel File Java & Update Slicers with Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Refresh Excel Slicer and Customize with Aspose.Cells for Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

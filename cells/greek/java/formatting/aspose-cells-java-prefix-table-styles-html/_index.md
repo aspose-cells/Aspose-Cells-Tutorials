@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε πρόθεμα σε στυλ πίνακα σε HTML με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -180,12 +173,3 @@ wb.save(outDir + "outputTableCssId.html", opts);
 - **Δωρεάν δοκιμή:** [Ξεκινήστε με μια δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αίτημα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Γίνετε μέλος του φόρουμ Aspose για βοήθεια](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 내장된 Mol 파일 추출
 
 ## 소개
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 이렇게 하면 내장된 MOL 파일이 들어 있는 Excel 파일을 사용하여 통합 문서가 초기화됩니다.
-
 
 추출 과정을 쉽게 따라할 수 있는 단계로 나누어 보겠습니다.
 
@@ -147,11 +140,3 @@ Visual Studio를 사용하여 시연했지만, C# 호환 IDE를 사용하여 프
 
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?  
 접근할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 지침과 문제 해결을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

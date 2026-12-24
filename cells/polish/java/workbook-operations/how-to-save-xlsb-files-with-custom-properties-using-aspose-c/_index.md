@@ -58,10 +58,6 @@ title: Jak zapisać pliki xlsb z niestandardowymi właściwościami przy użyciu
 url: /pl/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać pliki xlsb z własnymi właściwościami przy użyciu Aspose.Cells dla Javy
 
 Jeśli potrzebujesz wiedzieć **jak zapisać xlsb** zachowując dodatkowe metadane, ten tutorial dostarcza kompletną, gotową do uruchomienia rozwiązanie. Nauczysz się tworzyć skoroszyt, dodać własną właściwość i zapisać tę właściwość tak, aby przetrwała konwersję do XLSB.  
@@ -266,7 +262,6 @@ Następnie możesz zbadać:
 
 * **jak dodać właściwość** do wykresów lub nazwanych zakresów
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -274,8 +269,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisywać pliki Excel w różnych formatach przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Jak zapisać XLSB z własną właściwością – przewodnik krok po kroku w C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

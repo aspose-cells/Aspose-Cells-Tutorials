@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ डेटा प्रस्तुति में महारत हासिल करना: C# में Excel सेल्स को फ़ॉर्मेट करने के लिए चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -194,11 +187,3 @@ sheet.ConditionalFormattings[index].AddArea(range);
 - **मुफ्त परीक्षण:** [Aspose.Cells को निःशुल्क आज़माएँ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

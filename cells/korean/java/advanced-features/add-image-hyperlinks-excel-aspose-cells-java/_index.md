@@ -59,10 +59,6 @@ url: /ko/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 클릭 가능한 이미지 Excel 만들기
 
 ## 소개
@@ -249,12 +245,3 @@ workbook.save("AIHyperlinks_out.xls");
 - [Aspose.Cells for Java를 사용하여 Excel에서 하이퍼링크 만들기 - 단계별 가이드](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 셀 스타일링 및 하이퍼링크 추가](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 주석에 이미지 추가: 완전 가이드](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

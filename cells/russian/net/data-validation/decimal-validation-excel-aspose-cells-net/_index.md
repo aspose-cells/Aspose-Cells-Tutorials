@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать проверку десятичных знаков в ячейках Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -172,11 +165,3 @@ bool isValidForThirty = cell.GetValidationValue(); // Ожидается: лож
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти методы уже сегодня, чтобы оптимизировать процессы управления данными Excel с помощью Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

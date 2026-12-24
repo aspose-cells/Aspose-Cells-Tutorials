@@ -32,10 +32,6 @@ title: สร้าง Excel Workbook ด้วย C# – ใช้รูปแ�
 url: /th/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย C# – ใช้รูปแบบตัวเลขแบบกำหนดเอง
 
 การสร้าง excel workbook ด้วย C# นั้นง่ายกว่าที่คุณคิด ในคู่มือนี้เราจะพาคุณผ่านการใช้รูปแบบตัวเลขแบบกำหนดเอง การจัดรูปแบบเซลล์เป็น scientific notation การตั้งค่า style ของเซลล์โดยโปรแกรม และสุดท้ายการบันทึก workbook เป็นไฟล์ xlsx
@@ -231,8 +227,3 @@ class Program
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

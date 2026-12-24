@@ -54,10 +54,6 @@ title: 如何使用 C# 從 Excel 匯出 CSV – 完整指南
 url: /zh-hant/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 從 Excel 匯出 CSV – 完整指南
 
 有沒有想過 **how to export csv** 直接從 Excel 工作簿匯出，而不必開啟 Excel 本身？你並不孤單。在許多資料管線情境下，你需要快速 **save workbook as csv**、保留數值精度，並讓整個流程全自動化。本教學正好說明——如何使用 C# 匯出 CSV、設定匯出以 **set significant digits**，以及處理將 XLSX 轉換為 CSV 的各種細節。
@@ -286,8 +282,3 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 - [使用 Aspose.Cells for .NET 匯出 Excel 為 CSV（含空白列）](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 開啟與清理 CSV 檔案（資料操作教學）](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [使用 Aspose.Cells for .NET 載入 CSV 並匯出為 JSON：完整指南](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

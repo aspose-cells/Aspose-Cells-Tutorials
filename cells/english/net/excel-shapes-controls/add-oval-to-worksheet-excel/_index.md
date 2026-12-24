@@ -7,12 +7,6 @@ weight: 17
 url: /net/excel-shapes-controls/add-oval-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Oval to Worksheet in Excel
 
 ## Introduction
@@ -118,11 +112,3 @@ Aspose.Cells supports multiple formats like XLSX, CSV, and PDF, among others.
 Yes, you can change the oval's line color using the `Line.Color` property.
 ### Is it necessary to have a license for Aspose.Cells?
 While you can try Aspose.Cells with a free trial, you'll need a [license](https://purchase.aspose.com/buy) for long-term use or for accessing advanced features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

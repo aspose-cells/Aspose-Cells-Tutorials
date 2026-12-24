@@ -57,10 +57,6 @@ title: تحليل التاريخ والوقت باستخدام عهد الإمب
 url: /ar/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل DateTime مع عهد الإمبراطور الياباني باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **تحليل DateTime مع عهد الإمبراطور الياباني** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells. من خلال تمكين تقويم العصور اليابانية، كتابة سلسلة تعتمد على العصر، وقراءة قيمة `DateTime` الناتجة، ستحصل على تواريخ موثوقة ومراعية للثقافة دون الحاجة إلى معالجة السلاسل يدوياً.
@@ -258,8 +254,3 @@ Parsed Gregorian date: 2021-05-10
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Java에서 XLSB 워크북을 만드는 방법 – 단계별 가이드
 url: /ko/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 XLSB 워크북 만들기 – 단계별 가이드
 
 Java에서 **XLSB 워크북을 만들** 필요가 있다면, 이 튜토리얼에서는 Aspose.Cells를 사용하여 정확한 단계들을 보여줍니다. 또한 **워크북을 XLSB로 저장**하면서 사용자 정의 워크시트 속성을 추가하는 방법도 배울 수 있어, 파일을 후속 처리나 보고에 바로 사용할 수 있습니다.
@@ -188,8 +184,3 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 - [Aspose.Cells for Java를 사용해 사용자 정의 속성이 포함된 xlsb 파일 저장 방법](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [새 워크북 만들기 – 사용자 정의 속성 추가 후 XLSB로 저장](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Aspose.Cells를 이용한 Java Excel 워크북 만들기 – 완전 가이드](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

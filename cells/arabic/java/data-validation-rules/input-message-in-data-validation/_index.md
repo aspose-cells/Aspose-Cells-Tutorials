@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسالة الإدخال في التحقق من صحة البيانات
-
 
 ## مقدمة حول التحقق من صحة البيانات
 
@@ -151,11 +144,3 @@ validation.setType(DataValidationType.DATE);
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells لـ Java؟
 
 لمزيد من المعلومات حول Aspose.Cells for Java وميزاته، يمكنك زيارة الوثائق على [هنا](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

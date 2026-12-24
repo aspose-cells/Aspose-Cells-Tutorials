@@ -37,10 +37,6 @@ title: Hur man skapar en Excel‑arbetsbok i C# med EXPAND‑funktionen
 url: /sv/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en Excel-arbetsbok i C# med EXPAND‑funktionen
 
 Om du behöver **skapa en Excel‑arbetsbok** programatiskt visar den här guiden en komplett, färdig‑att‑köra lösning. Du får se hur du **fyller en kolumn med tal**, använder **EXPAND**‑funktionen för att spilla data horisontellt, **tvingar formelberäkning**, och slutligen **sparar arbetsboken som XLSX**.  
@@ -203,17 +199,10 @@ Du vet nu hur du **creates Excel workbook** i C#, **populate column with numbers
 
 Känn dig fri att experimentera med olika intervall, bladnamn och utdataformat. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

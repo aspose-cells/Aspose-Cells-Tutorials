@@ -69,10 +69,6 @@ title: Tạo workbook Excel bằng Python và đặt nền cho ô
 url: /vi/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel trong Python và đặt nền cho ô
 
 Tạo workbook Excel trong Python và áp dụng định dạng có điều kiện chỉ với vài dòng mã. Hướng dẫn này cho bạn thấy **cách tạo file excel** một cách lập trình, đặt màu nền cho ô, tự động điều chỉnh độ rộng cột Excel, và điền ngày vào Excel bằng thư viện Aspose.Cells.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Excel Workbook Python – Hướng dẫn đầy đủ](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Tạo Excel Workbook Python – Hướng dẫn chi tiết từng bước](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

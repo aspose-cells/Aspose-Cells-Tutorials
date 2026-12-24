@@ -76,10 +76,6 @@ title: 如何透過合併 Excel 範本與 Smart Markers 產生 Excel 報表
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何透過合併 Excel 範本與智慧標記產生 Excel 報表
 
 如果您需要從可重複使用的活頁簿**產生 Excel 報表**，Smart Markers 可讓您快速且可靠地合併資料。透過**合併 Excel 範本**的方式，您可以將版面配置與業務邏輯分離，同一個範本即可服務數十份報表。
@@ -248,7 +244,6 @@ namespace ExcelReportDemo
 
 ![Generated Excel report after merging template with Smart Markers](generated-report.png "Generated Excel report after merging template
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本篇內容密切相關，能進一步深化您對 API 功能的掌握，並探索在實務專案中使用的其他實作方式。
@@ -256,8 +251,3 @@ namespace ExcelReportDemo
 - [Aspose Cells 智慧標記：載入 Excel 範本並從範本產生 Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [使用 Aspose.Cells .NET 智慧標記產生動態 Excel 報表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells 智慧標記：在 C# 中從模型產生 Excel](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

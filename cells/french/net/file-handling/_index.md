@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des fichiers
 
 ## Introduction
@@ -36,11 +30,3 @@ Exploitez la puissance de l'enregistrement de fichiers dans .NET grâce à Aspos
 Découvrez comment enregistrer un fichier Excel dans un flux à l'aide d'Aspose.Cells pour .NET avec ce guide étape par étape rempli d'exemples.
 ### [Enregistrement d'un fichier texte avec un séparateur personnalisé](./file-saving-text-file-with-custom-separator/)
 Apprenez à enregistrer un fichier texte avec un séparateur personnalisé avec Aspose.Cells pour .NET. Guide étape par étape et conseils inclus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

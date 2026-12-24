@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk meg egy feladatnevet Excel fájlok nyomtatásakor az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -167,11 +160,3 @@ A3: Hozzáférés adott munkalapokhoz a következő használatával: `Workbook.W
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen technikák elsajátításával felkészült leszel az összetett nyomtatási feladatok kezelésére .NET alkalmazásaidban az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

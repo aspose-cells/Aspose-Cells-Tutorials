@@ -23,10 +23,6 @@ title: Cách tạo workbook và chuyển đổi chuỗi thành ngày trong C#
 url: /vi/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook và chuyển chuỗi thành ngày trong C#
 
 Bạn đã bao giờ tự hỏi **cách tạo workbook** có thể biến một đoạn văn bản đơn giản như `"R3-04-01"` thành một giá trị `DateTime` thực tế chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi lấy dữ liệu từ hệ thống legacy hoặc đầu vào của người dùng. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.Cells, bạn có thể thực hiện nhanh chóng, không cần phân tích thủ công.
@@ -186,8 +182,3 @@ Từ đây bạn có thể mở rộng logic cho toàn bộ cột, nhập dữ l
 Sẵn sàng nâng cấp? Hãy thử áp dụng định dạng số tùy chỉnh (`Number = 22`) để hiển thị ngày dưới dạng `yyyy-mm-dd`, hoặc khám phá các tiện ích `DateTimeConversion` của Aspose.Cells cho các kịch bản phức tạp hơn.
 
 Chúc lập trình vui vẻ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

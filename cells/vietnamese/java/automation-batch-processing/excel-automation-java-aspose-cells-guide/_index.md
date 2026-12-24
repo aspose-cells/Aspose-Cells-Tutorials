@@ -36,12 +36,6 @@ url: /vi/java/automation-batch-processing/excel-automation-java-aspose-cells-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Viết tệp Excel Java bằng Aspose.Cells
 
 Nếu bạn cần **write Excel file Java** từ một ứng dụng Java mà không cần cài đặt Microsoft Office, Aspose.Cells for Java cung cấp một API sạch sẽ, hoàn toàn được quản lý. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách thêm phụ thuộc Maven, tải workbook, áp dụng AutoFilter để **filter Excel data**, và cuối cùng **saving the Excel workbook** trở lại đĩa. Bạn cũng sẽ thấy các mẹo cho **handling large Excel** và một ghi chú nhanh về yêu cầu **Aspose.Cells license**.
@@ -218,16 +212,8 @@ workbook.save(outDir + "/AFData_out.xls");
 // Explanation: The save method writes the modified workbook to a specified directory.
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Lưu tệp Excel Java với Aspose.Cells – Thành thạo tự động hoá Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Tải và Lưu Excel dưới dạng PDF bằng Aspose.Cells Java – Hướng dẫn toàn diện](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/)
 - [Thành thạo tự động hoá Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

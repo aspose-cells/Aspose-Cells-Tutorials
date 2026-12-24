@@ -36,10 +36,6 @@ title: Cara mengekspor Excel ke TXT dengan Aspose.Cells dan mengontrol presisi d
 url: /id/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor Excel ke TXT dengan Aspose.Cells dan mengontrol presisi desimal
 
 Jika Anda perlu **mengekspor Excel ke TXT** dan memastikan output menghormati jumlah tempat desimal tertentu, panduan ini menyediakan solusi lengkap. Anda akan melihat cara membatasi tempat desimal, mempertahankan digit signifikan, dan **menyimpan workbook sebagai TXT** menggunakan pustaka Aspose.Cells untuk Java.
@@ -185,8 +181,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Simpan Excel sebagai Teks – Panduan Lengkap C# untuk Mengekspor Excel ke TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

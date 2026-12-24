@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства документа
 
 ## Введение
@@ -40,22 +36,8 @@
 ### [Как добавить пользовательские свойства в книгу Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Узнайте, как добавить пользовательские свойства в книгу Excel с помощью Aspose.Cells для .NET.
 
-
-
-
-
-
-
-
 ### [Как сохранить XLSB – добавить пользовательское свойство в C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Узнайте, как сохранить файл XLSB и добавить пользовательское свойство с помощью Aspose.Cells для .NET в C#.
-
-
-
-
-
-
-
 
 ### [Как сохранить XLSB с пользовательским свойством – пошаговое руководство C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Узнайте, как сохранить файл XLSB с пользовательским свойством, используя Aspose.Cells для .NET в C#.
@@ -71,10 +53,3 @@
 Узнайте, как сохранять файлы XLSB и добавлять пользовательские свойства документа в C# с помощью Aspose.Cells для .NET.
 ### [Как управлять пользовательскими свойствами Excel в C# – пошаговое руководство](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Узнайте, как управлять пользовательскими свойствами Excel в C# с помощью Aspose.Cells для .NET, следуя пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

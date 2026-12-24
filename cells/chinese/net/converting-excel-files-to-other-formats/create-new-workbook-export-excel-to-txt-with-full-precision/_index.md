@@ -20,10 +20,6 @@ title: 创建新工作簿 – 将 Excel 导出为 TXT（全精度）
 url: /zh/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新工作簿 – 将 Excel 导出为 TXT 并保留完整精度
 
 是否曾经需要在 C# 中 **create new workbook** 只为将一些数据转储到纯文本文件中？也许你正在从旧系统提取报告，而下游工具只接受 `.txt` 输入。好消息是？你无需牺牲数值精度，也完全不必手动编写 CSV 字符串。
@@ -178,8 +174,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 如果你已经跟随完成，你现在清楚地知道如何 **create new workbook**、填充数据，并在 **save worksheet as txt** 时保留所有关心的小数位。这段代码虽小，却解决了在旧系统管道要求纯文本输入时常见的头疼问题。
 
 试一试，微调选项，让数据以你需要的方式流动。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีบันทึกไฟล์ DOCX จาก Excel – ค�
 url: /th/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก DOCX จาก Excel – คู่มือเต็มสำหรับการส่งออกแผนภูมิไปยัง Word
 
 เคยสงสัยไหมว่า **วิธีบันทึก DOCX** โดยตรงจากไฟล์ Excel workbook โดยไม่ต้องคัดลอก‑วางด้วยมือ? บางทีคุณอาจกำลังสร้างระบบรายงานและต้องการให้แผนภูมิปรากฏในเอกสาร Word โดยอัตโนมัติ ข่าวดีคือ? ง่ายมากเมื่อใช้ไลบรารีที่เหมาะสม ในบทแนะนำนี้เราจะอธิบายการแปลงไฟล์ `.xlsx` เป็น `.docx` การส่งออก workbook ทั้งหมด **และ** แผนภูมิไปยัง Word—ทั้งหมดในไม่กี่บรรทัดของ C#.
@@ -238,8 +234,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 ตอนนี้คุณรู้แล้วว่า **วิธีบันทึก DOCX** จาก Excel workbook, วิธี **convert Excel to DOCX**, และวิธี **export chart to Word** ด้วย Aspose.Cells for .NET ขั้นตอนหลัก — โหลด, ตั้งค่า, บันทึก — ง่ายแต่ยืดหยุ่นพอสำหรับสถานการณ์จริง เช่น การสร้างรายงานที่พร้อมส่งให้ลูกค้าหรือการทำอัตโนมัติของ pipeline เอกสาร
 
 มีคำถามเพิ่มเติมไหม? บางทีคุณอาจต้องการ **export Excel workbook word** พร้อมหัวข้อกำหนดเอง หรืออยากรู้วิธีรวมไฟล์ DOCX หลายไฟล์หลังการส่งออก ลองสำรวจเอกสารของ Aspose หรือแสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการแปลงสเปรดชีตเป็นเอกสาร Word ที่แก้ไขได้โดยไม่ต้องทำด้วยมือ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

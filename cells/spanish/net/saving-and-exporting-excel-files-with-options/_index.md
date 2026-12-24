@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar y exportar archivos de Excel con opciones
 
 ## Introducción
@@ -52,13 +48,6 @@ Aprenda a generar archivos xlsb y establecer propiedades personalizadas de hoja 
 ### [Crear libro de Excel en C# y guardarlo como XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 Aprenda a crear y guardar libros de Excel en formato XLSB usando Aspose.Cells para .NET con C#.
 
-
-
-
-
-
-
-
 ### [Cómo guardar un libro de trabajo en C# – Guía completa para borrar filtros y exportar Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 ### [Guardar libro de Excel desde JSON – Guía completa en C#](./save-excel-workbook-from-json-complete-c-guide/)
 Aprenda a crear y guardar libros de Excel a partir de datos JSON usando Aspose.Cells para .NET con C#.
@@ -66,10 +55,3 @@ Aprenda a crear y guardar libros de Excel a partir de datos JSON usando Aspose.C
 ### [Guardar libro de trabajo como XLSX – Guía completa para generar Excel con datos](./save-workbook-as-xlsx-complete-guide-to-generate-excel-with/)
 ### [Cómo guardar un libro de trabajo en C# – Guía completa de programación](./how-to-save-workbook-in-c-complete-programming-guide/)
 Aprenda paso a paso a guardar un libro de Excel en C# usando Aspose.Cells, con ejemplos completos y mejores prácticas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja XLSB do XLSM przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -160,11 +153,3 @@ Aby uzyskać bardziej szczegółowe wskazówki, odwiedź naszą stronę [Dokumen
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

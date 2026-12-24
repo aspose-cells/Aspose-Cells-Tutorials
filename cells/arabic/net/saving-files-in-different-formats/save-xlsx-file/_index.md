@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف XLSX
 
 ## مقدمة
@@ -89,11 +83,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع ملفات Excel في 
 إذا لم تكن في بيئة ويب، فيمكنك ببساطة حفظ المصنف في مسار ملف دون استخدام `HttpResponse`.
 ### أين يمكنني العثور على الدعم الإضافي؟
 يمكنك الوصول إلى [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) لأي أسئلة أو مشاكل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

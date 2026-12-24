@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 통합 문서 인스턴스화 및 하이퍼링크 관리 마스터링
 
 오늘날 데이터 중심 세상에서 Excel 파일을 프로그래밍 방식으로 효율적으로 관리하고 조작하는 것은 기업과 개발자 모두에게 획기적인 변화입니다. Aspose.Cells for .NET의 강력한 기능을 사용하면 이러한 작업을 손쉽게 간소화할 수 있습니다. 이 포괄적인 가이드는 Aspose.Cells를 사용하여 통합 문서 생성, 워크시트 참조 가져오기, 하이퍼링크 추가, 작업 저장 방법을 안내합니다. 이 튜토리얼을 마치면 Excel 파일 처리 능력을 향상시키는 필수 기능을 완벽하게 익힐 수 있습니다.
@@ -167,11 +160,3 @@ Aspose.Cells for .NET은 다재다능하여 다양한 시나리오에 사용될 
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 지금 Aspose.Cells for .NET을 사용하여 여정을 시작하고 Excel 파일 자동화의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

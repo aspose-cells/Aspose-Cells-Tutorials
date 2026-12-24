@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inspringingsinstellingen configureren in Excel
 
 ## Invoering
@@ -109,11 +103,3 @@ U kunt de gratis proefversie downloaden van de [Aspose-site](https://releases.as
 Aspose.Cells ondersteunt diverse Excel-indelingen, waaronder oudere versies zoals Excel 97-2003.
 ### Waar kan ik meer documentatie vinden?
 Uitgebreide documentatie vindt u op [Referentiepagina van Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

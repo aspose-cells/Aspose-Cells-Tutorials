@@ -7,12 +7,6 @@ weight: 21
 url: /net/worksheet-page-setup-features/set-first-page-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set First Page Number of Worksheet
 
 ## Introduction
@@ -79,12 +73,3 @@ Yes, for full functionality in a production environment, you need a license. You
 Yes, Aspose.Cells allows you to control various worksheet properties like headers, footers, and margins.
 ### Where can I find more documentation on Aspose.Cells?  
 For detailed guides and API references, visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Como criar hierarquia com SmartMarker – Guia passo a passo
 url: /pt/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Hierarquia com SmartMarker – Guia Completo
 
 Já se perguntou **como criar hierarquia** dentro de um template SmartMarker sem perder a cabeça? Você não está sozinho. Em muitos cenários de relatórios você precisa de um relacionamento pai‑filho — pense em departamentos e nas pessoas que trabalham neles. A boa notícia é que o SmartMarker torna isso muito fácil, basta seguir os passos corretos.
@@ -229,8 +225,3 @@ Pronto para o próximo desafio? Experimente substituir os tipos anônimos por cl
 ![How to create hierarchy diagram](image.png){alt="Diagrama de como criar hierarquia mostrando relacionamento departamento‑funcionário"}
 
 *Feliz codificação! Se encontrar algum obstáculo, deixe um comentário abaixo — ficarei feliz em ajudar.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

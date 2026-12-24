@@ -73,10 +73,6 @@ title: Hoe een bereik te kopiëren en een draaitabel te behouden in Java
 url: /nl/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bereik te kopiëren en een draaitabel te behouden in Java
 
 Als je **how to copy range** nodig hebt die een draaitabel bevat, laat deze gids je een betrouwbare manier zien om de draaitabel intact te houden. Veel ontwikkelaars hebben moeite met het verliezen van de draaitabel bij het exporteren van gegevens, maar de onderstaande aanpak stelt je in staat om **copy pivot table**-gegevens te kopiëren zonder de functionaliteit te breken. Aan het einde van deze tutorial kun je de **preserve pivot table**-structuur, **export pivot table**-bestanden behouden, en begrijpen **how to preserve pivot** in verschillende scenario's.
@@ -265,8 +261,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

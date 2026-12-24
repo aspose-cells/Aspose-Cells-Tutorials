@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中將 Smart Art 轉換為群組形狀
 
 ## 介紹
@@ -103,11 +97,3 @@ Aspose.Cells 提供免費試用，但如需繼續使用，則需要購買許可�
 是的，您可以找到有用的資源和支持 [這裡](https://forum。aspose.com/c/cells/9).
 ### 我可以將 Aspose.Cells 作為 NuGet 套件下載嗎？
 是的，您可以透過 NuGet 套件管理器輕鬆地將其新增至您的專案中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

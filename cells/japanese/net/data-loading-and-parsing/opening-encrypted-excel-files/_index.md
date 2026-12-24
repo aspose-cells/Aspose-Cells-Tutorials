@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 暗号化されたExcelファイルを開く
 
 ## 導入
@@ -87,11 +81,3 @@ Aspose.Cells は、.xls、.xlsx、.xlsm など、さまざまな形式をサポ�
 はい、Aspose.Cells は .NET Core および .NET Framework と互換性があります。
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 ヘルプが必要な場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)ユーザーと開発者の両方が問題について話し合う場所です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

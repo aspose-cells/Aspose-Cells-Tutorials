@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de OLE Nesnesini Yenile
 
 ## giriiş
@@ -76,11 +70,3 @@ Evet, C# ve .NET framework'lerini destekleyen herhangi bir IDE sorunsuz çalış
 Aspose.Cells ücretsiz değildir, ancak ücretsiz bir deneme sürümü mevcuttur. İndirebilirsiniz [Burada](https://releases.aspose.com/).
 ### Aspose.Cells için desteği nereden alabilirim?
 Aspose destek forumu, yardıma ihtiyaç duyabileceğiniz herhangi bir soru veya sorun giderme için mükemmel bir kaynaktır ([Destek Forumu](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

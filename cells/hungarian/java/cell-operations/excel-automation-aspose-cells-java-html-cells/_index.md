@@ -12,12 +12,6 @@ url: /hu/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet az Aspose.Cells for Java segítségével: HTML beágyazása cellákba
 
 ## Introduction
@@ -212,14 +206,6 @@ A: Teljesen. A könyvtár tiszta Java, és bármilyen környezetben működik, a
 - [Ingyenes próba letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes licenc beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Közösségi támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

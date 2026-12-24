@@ -51,10 +51,6 @@ title: Buat lembar kerja baru dan salin rentang Excel dengan Aspose.Cells
 url: /id/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat lembar kerja baru dan salin rentang Excel dengan Aspose.Cells
 
 Jika Anda perlu **create new worksheet** dan memindahkan data dalam file Excel, Aspose.Cells membuatnya mudah. Panduan ini menunjukkan secara tepat cara menyalin rentang Excel dari satu lembar ke lembar lain sambil mempertahankan semua tabel pivot di dalam rentang.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Salin Bentuk Antara Lembar Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Salin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Salin Data Rentang](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

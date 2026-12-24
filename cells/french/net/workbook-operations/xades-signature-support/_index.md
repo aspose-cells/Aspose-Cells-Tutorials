@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge de XAdESSignature dans le classeur à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -106,11 +100,3 @@ Oui, Aspose.Cells fonctionne principalement avec les fichiers Excel, mais il pre
 Absolument ! Vous pouvez bénéficier d'un essai gratuit. [ici](https://releases.aspose.com/).
 ### Où puis-je trouver plus d’exemples et de tutoriels ?
 Vous pouvez explorer plus d'exemples et une documentation détaillée sur le [Site Web Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

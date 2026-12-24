@@ -49,10 +49,6 @@ title: Jak powtarzać arkusz w Excelu za pomocą SmartMarkerProcessor
 url: /pl/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak powielać arkusz w Excelu przy użyciu SmartMarkerProcessor
 
 Jeśli potrzebujesz **jak powielać arkusz** podczas generowania raportów Excel, ten przewodnik pokaże Ci kompletną, działającą rozwiązanie. Po zakończeniu tutorialu będziesz w stanie **wypełnić Excel danymi z tablicy**, **generować wiele arkuszy**, oraz **wypełnić arkusz z listy** przy użyciu biblioteki SmartMarkerProcessor.
@@ -266,8 +262,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak powielać arkusze – Kompletny przewodnik po automatyzacji Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Utwórz arkusz na element – Jak powielać arkusz w C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Jak rozwinąć tablicę w Excelu i wypełnić szablon](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

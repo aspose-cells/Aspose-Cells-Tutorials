@@ -30,10 +30,6 @@ title: 将 XLSX 导出为 CSV – 完整的 Java 指南
 url: /zh/java/excel-import-export/export-xlsx-as-csv-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 XLSX 导出为 CSV – 完整 Java 指南
 
 有没有想过如何 **export XLSX as CSV** 而不需要手动复制粘贴？你并不是唯一的困惑者。无论是需要将数据导入旧系统、喂入数据仓库管道，还是仅仅想给非技术同事一个简单的文本文件，将 Excel 转换为 CSV 都是许多开发者的日常任务。
@@ -249,8 +245,3 @@ java -cp ".:path/to/aspose-cells-24.10.jar" ExcelToCsvDemo
 - [如何使用 Aspose.Cells for Java 将 Excel 加载并保存为 CSV：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 为 CSV](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [使用 Aspose.Cells .NET 将 Excel 转换为 CSV：完整指南](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

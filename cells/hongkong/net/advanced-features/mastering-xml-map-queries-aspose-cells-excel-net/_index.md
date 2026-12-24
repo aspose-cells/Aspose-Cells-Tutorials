@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的 XML 地圖查詢
 
 在當今資料驅動的環境中，在 Excel 電子表格中高效處理和查詢 XML 資料對於企業和開發人員來說都至關重要。 Aspose.Cells 函式庫提供了一個強大的解決方案，可以使用 C# 在 .NET 應用程式中無縫整合和查詢 XML 地圖。本綜合指南將引導您完成使用 Aspose.Cells for .NET 實作 XML 地圖查詢的過程，讓您能夠解鎖資料管理中的強大功能。
@@ -152,11 +145,3 @@ foreach (var item in results)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 有了這個全面的指南，您現在就可以在專案中利用 Aspose.Cells for .NET。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

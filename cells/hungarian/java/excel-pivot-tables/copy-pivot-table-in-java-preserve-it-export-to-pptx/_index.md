@@ -24,10 +24,6 @@ title: Pivot tábla másolása Java-ban – megőrizze, exportálja PPTX-be
 url: /hu/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása Java‑ban – Megőrzés, Exportálás PPTX‑be
 
 Valaha is szükséged volt **pivot tábla másolása** egy munkafüzetből a másikba anélkül, hogy elveszítenéd az alatta lévő pivot definíciót? Nem vagy egyedül, aki ezen agyazik. Sok valós projektben adatot kell áthelyezned, és az utolsó dolog, amit akarsz, egy hibás pivot, amely futásidőben hibákat dob.  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

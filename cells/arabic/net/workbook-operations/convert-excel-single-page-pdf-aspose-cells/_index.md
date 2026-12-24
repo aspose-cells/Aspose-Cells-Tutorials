@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ملفات Excel إلى PDF بصفحة واحدة باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -160,11 +153,3 @@ workbook.Save(outputDir + pdfFileName, pdfSaveOptions);
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال نسخة تجريبية مجانية على [تنزيلات Aspose](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:احصل على واحدة للوصول الكامل إلى [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-eindevoorbeeld in werkblad implementeren
 
 ## Invoering
@@ -97,11 +91,3 @@ Ja, dat kan! Wijzig gewoon de index van het werkblad of gebruik de naam van het 
 Ja, Aspose.Cells is compatibel met .NET Framework en .NET Core, waardoor het veelzijdig is voor diverse .NET-toepassingen.
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?  
 Aspose biedt [ondersteuningsforums](https://forum.aspose.com/c/cells/9) waar u hulp kunt krijgen bij eventuele problemen of vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक SEO-समृद्ध ट्यूटोरियल बनाएं: Aspose.Cells Java के साथ कार्यपुस्तिका के रंगों को अनुकूलित करना
 
 ## परिचय
@@ -226,11 +219,3 @@ Aspose.Cells के साथ काम करते समय, प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9) 
 
 आज ही Aspose.Cells के साथ अपनी यात्रा शुरू करें और स्प्रेडशीट डेटा को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

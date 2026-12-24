@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Quản lý chú thích Excel hiệu quả
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Hướng dẫn này khám phá cách sử dụng Aspose.Cells for Java để qu�
    - Có, sử dụng các phương pháp như `addThreadedComment(String cellName, String text)` trên `CommentCollection`.
 5. **Làm thế nào để xử lý hiệu quả các bảng tính lớn?**
    - Chỉ tải những trang tính cần thiết và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

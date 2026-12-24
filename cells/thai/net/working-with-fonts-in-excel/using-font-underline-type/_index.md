@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้แบบอักษรขีดเส้นใต้ใน Excel
 
 ## การแนะนำ
@@ -124,11 +118,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ อีกมากมาย
 ### ฉันสามารถค้นหาความช่วยเหลือหรือการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถเข้าถึงการสนับสนุนชุมชนและฟอรัมได้บนเว็บไซต์ Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

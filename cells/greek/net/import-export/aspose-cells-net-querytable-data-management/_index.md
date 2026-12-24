@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Ανάγνωση και εγγραφή δεδομένων πίνακα με το QueryTable DataSource
 
 ## Εισαγωγή
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "SampleTableWithQueryTable_out.xls");
 - [Υποστήριξη Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε σε καλό δρόμο για να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Cells για .NET στη διαχείριση αρχείων Excel με προελεύσεις δεδομένων ερωτημάτων. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

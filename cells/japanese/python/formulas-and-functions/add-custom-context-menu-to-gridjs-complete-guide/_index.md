@@ -28,10 +28,6 @@ title: GridJsにカスタムコンテキストメニューを追加する – �
 url: /ja/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs にカスタムコンテキストメニューを追加 – 完全ガイド
 
 GridJs コンポーネントに **カスタムコンテキストメニュー** を追加したいですか？このチュートリアルでは、その手順を詳しく解説し、**download CSV file blob** を使用して **grid を CSV にエクスポート** する方法を示します。簡易的な管理パネルを作る場合でも、本格的なレポートダッシュボードを構築する場合でも、ユーザーが CSV としてデータを取得できる右クリックメニューは、生産性を大幅に向上させます。
@@ -277,7 +273,6 @@ def index():
     <head>
 ```
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -285,8 +280,3 @@ def index():
 - [Aspose Cells Java のカスタムパーサーで CSV ファイルをロード](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Java コードで CSV エクスポート](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Aspose Cells .NET で Excel CSV の空白行をエクスポート](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /de/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel-Dateien stapelweise mit Aspose.Cells und Java verarbeitet
 
 In modernen Datenpipelines ist **Excel-Dateien stapelweise verarbeiten** ein gängiges Anforderungsprofil – egal, ob Sie monatliche Berichte erstellen, Legacy‑Arbeitsmappen migrieren oder dieselbe VBA‑Makro auf Tausende von Tabellen anwenden müssen. Aspose.Cells for Java ermöglicht es Ihnen, jeden Schritt zu automatisieren, ohne Microsoft Office zu installieren, und gibt Ihnen die volle Kontrolle – von einer einfachen Konsolenanwendung bis hin zu einem cloud‑nativen Microservice. In diesem Tutorial sehen Sie, wie Sie die Bibliotheksversion anzeigen, Arbeitsmappen von Grund auf neu erstellen, Dateien laden, die VBA‑Makros und Benutzerformulare enthalten, Arbeitsblätter kopieren, VBA‑Projektelemente kopieren, VBA‑Module übertragen und schließlich die aktualisierten Dateien speichern. All dies läuft auf jedem Betriebssystem, das Java 8+ unterstützt.
@@ -325,11 +321,3 @@ A: Eine einzige Lizenz deckt alle Umgebungen ab, in denen die Bibliothek verwend
 - [Mehrere Excel-Dateien verarbeiten – Hyperlinks mit Aspose.Cells Java bearbeiten](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Excel-Automatisierung mit Aspose.Cells für Java meistern: Ein vollständiger Leitfaden](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Excel-Arbeitsmappen-Optimierung mit Aspose.Cells Java: Leistung und VBA‑Verbesserungen](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

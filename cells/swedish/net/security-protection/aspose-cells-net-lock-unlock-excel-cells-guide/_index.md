@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lås upp kraften i Aspose.Cells .NET: En guide till att låsa och upplåsa celler i Excel-arbetsböcker
 
 ## Introduktion
@@ -229,11 +222,3 @@ Redo att implementera dessa lösningar? Testa det och se hur Aspose.Cells för .
 - [Gratis provversion](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /tr/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java ile Excel Çalışma Kitabı Oluşturma: Etiket Şekli Ekleme
 
 ## Giriş
@@ -277,12 +271,3 @@ Bu kılavuzu izleyerek artık **excel çalışma kitabı** dosyaları oluşturma
 - [Aspose.Cells Java: Excel Çalışma Kitapları Oluşturma ve Kaydetme - Adım Adım Kılavuz](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Aspose.Cells for Java ile Düğmeli Excel Çalışma Kitabı Oluşturma: Kapsamlı Kılavuz](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel Çalışma Kitabı Oluşturma - Tam Kılavuz](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

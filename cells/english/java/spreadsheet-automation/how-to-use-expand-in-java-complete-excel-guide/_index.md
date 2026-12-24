@@ -46,10 +46,6 @@ title: How to Use Expand in Java – Complete Excel Guide
 url: /java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Expand in Java – Complete Excel Guide
 
 Ever wondered **how to use expand** when you’re automating Excel with Java? You’re not the only one—developers constantly ask how to expand array to rows without writing endless loops. The good news is you can do it with a single formula, and the Java code to push that formula into a workbook is surprisingly short.
@@ -260,17 +256,10 @@ When you open `output.xlsx`:
 
 If you changed `rowsDesired` to `3`, the column would stop after the third row. The `#N/A` placeholders are Excel’s way of saying “no data here”—you can replace them by passing a fourth argument to `EXPAND`, e.g., `=EXPAND({1,
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

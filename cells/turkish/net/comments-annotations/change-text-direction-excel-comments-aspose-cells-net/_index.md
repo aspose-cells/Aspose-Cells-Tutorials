@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Açıklamalarındaki Metin Yönünü Değiştirme
 
 ## giriiş
@@ -170,12 +163,3 @@ Excel özelleştirme becerilerinizi daha da ileri götürmeye hazır mısınız?
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'e dalın ve Excel dosyalarıyla çalışma şeklinizi bugün değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

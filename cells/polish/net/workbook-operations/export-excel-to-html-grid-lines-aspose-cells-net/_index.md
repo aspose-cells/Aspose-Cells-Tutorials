@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować pliki Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -181,12 +174,3 @@ Aby dowiedzieć się więcej na temat Aspose.Cells .NET, zapoznaj się z poniżs
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Miłego kodowania i korzystania z możliwości Aspose.Cells dla .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

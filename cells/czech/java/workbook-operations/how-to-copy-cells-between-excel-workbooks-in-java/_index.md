@@ -59,10 +59,6 @@ title: Jak kopírovat buňky mezi sešity Excelu v Javě
 url: /cs/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kopírovat buňky mezi sešity Excel v Javě
 
 Pokud potřebujete **kopírovat buňky** z jednoho sešitu Excel do druhého pomocí Javy, tento průvodce vám ukáže spolehlivý způsob, jak to provést. Naučíte se, jak **načíst Excel workbook Java**, zkopírovat oblast, která může obsahovat kontingenční tabulku, a nakonec **uložit soubor sešitu** s zkopírovanými daty.
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit nový sešit v Javě – tutoriál Kopírování oblasti mezi sešity](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [Jak kopírovat kontingenční tabulky mezi sešity Excel v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Jak kopírovat oblast v Javě – Kopírování kontingenční tabulky s Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

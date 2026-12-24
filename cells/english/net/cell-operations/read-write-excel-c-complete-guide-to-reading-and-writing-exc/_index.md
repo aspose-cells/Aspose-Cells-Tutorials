@@ -22,10 +22,6 @@ title: Read Write Excel C# – Complete Guide to Reading and Writing Excel Cells
 url: /net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Complete Guide to Reading and Writing Excel Cells
 
 Ever tried to **read write Excel C#** and ended up with a cryptic exception or a mismatched date? You're not alone. Many developers stumble when they need to pull a Japanese era date out of a worksheet and then store a proper `DateTime` back into the same cell.  
@@ -237,8 +233,3 @@ You’ve just mastered **read write Excel C#** by learning how to **read excel c
 What’s next? Try extending the script to process an entire column of era dates, or explore Aspose.Cells’ rich formatting options to style the output cells. You might also experiment with other libraries like EPPlus or ClosedXML—most of the logic stays the same, only the API calls differ.
 
 Got questions or a tricky Excel scenario? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งชื่อฟอนต์ใน Excel
 
 ## การแนะนำ
@@ -124,11 +118,3 @@ Aspose.Cells เป็นผลิตภัณฑ์เชิงพาณิช�
 แน่นอน! คุณสามารถทำซ้ำได้ `workbook.Worksheets` เพื่อเข้าถึงและแก้ไขเวิร์กชีตหลายแผ่นภายในเวิร์กบุ๊กเดียวกัน
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากประสบปัญหา?  
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือเกี่ยวกับคำถามหรือปัญหาใดๆ ที่คุณพบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

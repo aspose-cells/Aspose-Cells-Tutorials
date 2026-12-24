@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Másolási módszer programozott használata Excelben
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a folyamatos használathoz l
 Segítséget kérhetsz az Aspose támogatási fórumán keresztül, amely megtalálható [itt](https://forum.aspose.com/c/cells/9).
 ### Hol tudom letölteni az Aspose.Cells könyvtárat?
 A könyvtárat letöltheted a kiadások oldaláról [itt](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

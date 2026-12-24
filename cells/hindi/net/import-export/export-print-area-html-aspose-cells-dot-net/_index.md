@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ प्रिंट क्षेत्र को HTML में निर्यात करें: एक व्यापक गाइड
 
 ## परिचय
@@ -195,11 +188,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों से HTML में प्रिंट क्षेत्रों को निर्यात करना शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेल फॉर्मूला लोकल को रेंज फॉर्मूला लोकल के समान लागू करें
 
 ## परिचय
@@ -89,12 +83,3 @@ The `GlobalizationSettings` Aspose.Cells में क्लास आपको 
 नहीं, `GlobalizationSettings` क्लास को बिल्ट-इन एक्सेल फ़ंक्शन के व्यवहार को ओवरराइड करने के लिए डिज़ाइन किया गया है, न कि कस्टम फ़ंक्शन बनाने के लिए। यदि आपको कस्टम फ़ंक्शन बनाने की आवश्यकता है, तो आप इसका उपयोग कर सकते हैं `UserDefinedFunction` Aspose.Cells में वर्ग.
 ### क्या यह सुविधा .NET के लिए Aspose.Cells के सभी संस्करणों में उपलब्ध है?
 हां `GlobalizationSettings` क्लास और फ़ंक्शन नामों को अनुकूलित करने की क्षमता .NET के लिए Aspose.Cells के सभी संस्करणों में उपलब्ध है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

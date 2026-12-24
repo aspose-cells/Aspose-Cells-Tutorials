@@ -36,10 +36,6 @@ title: Lưu sổ làm việc dưới dạng CSV bằng Aspose.Cells cho Java –
 url: /vi/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu workbook dưới dạng CSV bằng Aspose.Cells cho Java – hướng dẫn từng bước
 
 Nếu bạn cần **lưu workbook dưới dạng CSV** một cách nhanh chóng và đáng tin cậy, hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình với Aspose.Cells cho Java. Dù bạn đang xây dựng một pipeline dữ liệu, tạo báo cáo cho các hệ thống downstream, hay chỉ cần một biểu diễn văn bản di động của tệp Excel, bạn sẽ học cách **xuất Excel sang CSV**, buộc mọi ô được xử lý như chuỗi, và thậm chí áp dụng các biến đổi tùy chỉnh như chuyển giá trị thành chữ hoa.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Cắt và lưu tệp Excel dưới dạng CSV bằng Aspose.Cells trong Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Cách lưu Workbook Excel trong Java bằng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

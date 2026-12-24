@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일을 도구 설명이 포함된 대화형 HTML로 변환
 
 ## 소개
@@ -149,11 +142,3 @@ Aspose.Cells for .NET을 사용하여 Excel 파일을 도구 설명이 포함된
 - **무료 체험**: 제한된 기능을 테스트합니다. [Aspose 시험](https://releases.aspose.com/cells/net/).
 - **임시 면허 신청**: 모든 기능에 대한 임시 액세스를 신청합니다.
 - **지원 포럼**: 토론에 참여하고 커뮤니티에서 도움을 받으세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

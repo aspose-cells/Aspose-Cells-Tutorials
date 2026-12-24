@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel の空白列を削除する方法
 
 ## 導入
@@ -168,12 +161,3 @@ Aspose.Cells for .NET を使って、C# で Excel ブックから空白列を削
 - **無料トライアルと一時ライセンス**： [無料トライアルまたは一時ライセンスを取得する](https://releases.aspose.com/cells/net/)
 
 これらのリソースを活用して、Aspose.Cells for .NET の理解を深め、その機能を最大限に活用しましょう。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

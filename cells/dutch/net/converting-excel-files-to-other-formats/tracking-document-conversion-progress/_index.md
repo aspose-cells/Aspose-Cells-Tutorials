@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De voortgang van documentconversie programmatisch volgen in .NET
 
 ## Invoering
@@ -112,11 +106,3 @@ Ja, met behulp van callbacks kunt u aanpassen hoe pagina's tijdens de conversie 
 Absoluut! U kunt een willekeurige naam opgeven voor uw uitvoerbestand wanneer u de werkmap opslaat.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen door de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

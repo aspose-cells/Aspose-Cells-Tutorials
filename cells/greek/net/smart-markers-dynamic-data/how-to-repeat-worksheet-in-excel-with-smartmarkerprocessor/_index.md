@@ -50,10 +50,6 @@ title: Πώς να επαναλάβετε το φύλλο εργασίας στ�
 url: /el/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επαναλάβετε φύλλο εργασίας στο Excel με SmartMarkerProcessor
 
 Αν χρειάζεστε **how to repeat worksheet** κατά τη δημιουργία αναφορών Excel, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Στο τέλος του tutorial θα μπορείτε να **populate Excel with array** δεδομένα, **generate multiple worksheets**, και **populate worksheet from list** χρησιμοποιώντας τη βιβλιοθήκη SmartMarkerProcessor.
@@ -269,8 +265,3 @@ class Program
 - [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

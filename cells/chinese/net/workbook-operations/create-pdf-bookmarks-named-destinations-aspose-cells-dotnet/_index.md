@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 创建带有命名目标的 PDF 书签：分步指南
 
 ## 介绍
@@ -183,11 +176,3 @@ A5：当然可以！您可以循环遍历目录，并使用与此处概述的类
 - **购买和免费试用：** 开始免费试用或购买许可证 [Aspose 购买](https://purchase.aspose.com/buy) 和 [免费试用](https://releases。aspose.com/cells/net/).
 - **临时执照申请：** 申请许可证即可获得完整功能的临时访问权限 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持论坛：** 参与社区活动或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak použít barvy motivu v sérii grafů pomocí Aspose.Cells pro .NET
 ## Zavedení
 Vytváření vizuálně poutavých grafů je klíčové pro efektivní prezentaci dat a použití barev motivů může výrazně vylepšit vizuální podobu vaší aplikace Excel. Pokud jste někdy měli potíže s přizpůsobením estetiky grafů firemnímu nebo osobnímu barevnému schématu, tento tutoriál vám pomůže tento proces zefektivnit pomocí Aspose.Cells pro .NET.
@@ -131,11 +124,3 @@ A5: U dynamických aktualizací zvažte programovou aktualizaci sešitu nebo kon
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum komunity Aspose pro podporu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

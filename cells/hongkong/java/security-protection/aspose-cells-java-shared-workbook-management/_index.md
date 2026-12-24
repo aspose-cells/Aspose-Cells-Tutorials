@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的共享工作簿
 
 ## 介紹
@@ -148,11 +141,3 @@ A5：是的，它與 Spring 和 Hibernate 等流行框架很好地整合。
 - **免費試用**： [Aspose Cells 免費試用](https://releases.aspose.com/cells/java/)
 - **臨時執照**： [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

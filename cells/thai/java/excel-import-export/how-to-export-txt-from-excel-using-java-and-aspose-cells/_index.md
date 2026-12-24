@@ -54,10 +54,6 @@ title: วิธีส่งออกไฟล์ txt จาก Excel ด้ว�
 url: /th/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก txt จาก Excel ด้วย Java และ Aspose.Cells
 
 หากคุณต้องการ **how to export txt** จากเวิร์กบุ๊ก Excel คู่มือนี้จะให้วิธีแก้ไขที่ครบถ้วน คุณจะได้เห็นวิธีตั้งค่า significant digits, keep significant digits, และสุดท้ายบันทึกเวิร์กบุ๊กเป็น txt ด้วยเพียงไม่กี่บรรทัดของโค้ด Java
@@ -239,8 +235,3 @@ txtOptions.setEnableMemoryOptimization(true);
 - [บันทึก Excel เป็น txt – คู่มือ C# ฉบับสมบูรณ์เพื่อส่งออกตัวเลขด้วย Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [วิธีส่งออก Excel เป็น TXT ด้วย significant digits จำกัดโดยใช้ Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [ตั้งค่าตัวคั่นเซลล์แบบกำหนดเอง – ส่งออกตาราง Excel ไปยัง TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

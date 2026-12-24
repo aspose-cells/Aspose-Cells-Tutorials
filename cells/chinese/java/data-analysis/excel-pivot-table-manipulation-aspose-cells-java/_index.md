@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握工作簿和数据透视表操作
 
 ## 介绍
@@ -208,12 +201,3 @@ license.setLicense("Path to your Aspose.Cells license file");
    - 当然！它可以很好地与各种 Java 环境和框架集成。
 
 探索更多 [Aspose 的官方资源](https://releases.aspose.com/cells/java/) 如果你需要帮助，请随时向社区询问 [支持论坛](https://forum.aspose.com/c/cells/9).祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

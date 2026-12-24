@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vybrat oblasti buněk v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -148,11 +141,3 @@ Pro další zkoumání zkuste manipulovat s různými datovými typy nebo integr
 - **Fórum podpory:** [Podpora Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ovládněte práci s Excelem s Aspose.Cells pro Javu a odemkněte plný potenciál svých datově řízených aplikací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

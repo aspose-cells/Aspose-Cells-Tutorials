@@ -54,10 +54,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε PD
 url: /el/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές σε PDF με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές σε PDF** όταν εξάγετε ένα βιβλίο εργασίας Excel από C#; Δεν είστε οι μόνοι. Η έλλειψη χαρακτήρων, οι απρόσμενες εναλλακτικές και οι ανεπιθύμητες προειδοποιήσεις “font not found” μπορούν να μετατρέψουν μια καλοσχεδιασμένη αναφορά σε ακαταστασία.  
@@ -282,8 +278,3 @@ class Program
 - [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Πώς να Εξάγετε Διαγράμματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Αποθήκευση βιβλίου εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Cell Merging and Styling in Aspose.Cells for .NET: A Developer’s Guide
 
 ## Introduction
@@ -229,11 +222,3 @@ A4: While direct previews aren’t available, you can save and open intermediate
 
 **Q5: How do I handle large datasets efficiently with Aspose.Cells?**
 A5: For optimal performance with large datasets, consider using memory-efficient techniques like streaming data processing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

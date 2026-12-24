@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να υλοποιήσετε ένα Custom MemoryStream Factory σε .NET με το Aspose.Cells
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ public class UseCustomFactoryExample
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε σε καλό δρόμο για να τελειοποιήσετε την προσαρμοσμένη σχεδίαση. `MemoryStream` Υλοποιήσεις σε εφαρμογές .NET με Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

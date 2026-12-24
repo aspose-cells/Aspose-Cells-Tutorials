@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelentésszűrő oldalak megjelenítése opció .NET-ben
 
 ## Bevezetés
@@ -110,11 +104,3 @@ Igen, kipróbálhatod az Aspose.Cells-t ingyenes próbaverzióval. Keresd meg [i
 Támogatást kaphatsz a következőn keresztül: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Hol vásárolhatok Aspose.Cells-t?
 Licenc vásárlása közvetlenül náluk lehetséges. [weboldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

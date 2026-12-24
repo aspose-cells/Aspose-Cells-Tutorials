@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar un encabezado de imagen en Excel con Aspose.Cells para Java (Encabezados y pies de página)
 
 ## Introducción
@@ -163,11 +156,3 @@ Para obtener más información y ayuda, visite [Documentación de Aspose](https:
 - Prueba gratuita: [Descargas gratuitas](https://releases.aspose.com/cells/java/)
 - Licencia temporal: [Adquisición de Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - Foro de soporte: [Comunidad de células Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

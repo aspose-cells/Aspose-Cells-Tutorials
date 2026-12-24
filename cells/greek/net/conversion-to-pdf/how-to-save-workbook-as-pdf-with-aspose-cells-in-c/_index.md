@@ -39,10 +39,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το βιβλίο εργασίας ως PDF με Aspose.Cells σε C#
 
 Αν χρειάζεστε να **αποθηκεύσετε το βιβλίο εργασίας ως PDF** γρήγορα, αυτό το tutorial σας δείχνει τον ακριβή κώδικα και τη λογική πίσω από κάθε βήμα. Είτε δημιουργείτε μια υπηρεσία αναφορών, μια λειτουργία εξαγωγής για μια web εφαρμογή, είτε μια αυτοματοποιημένη εργασία batch, θα μάθετε πώς να μετατρέπετε το Excel σε PDF αξιόπιστα με το Aspose.Cells.
@@ -238,8 +234,3 @@ namespace ExcelToPdfDemo
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Αποθήκευση βιβλίου εργασίας ως PDF σε C# – Εξαγωγή Excel σε PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

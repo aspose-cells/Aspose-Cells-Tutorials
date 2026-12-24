@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Учебник по Java Aspose.Cells: добавление и стилизация текстовых полей в Excel
 
 В сфере управления данными эффективное представление информации имеет решающее значение. Независимо от того, создаете ли вы подробные отчеты или интерактивные панели мониторинга, хорошо структурированный файл Excel может иметь решающее значение. Это руководство проведет вас через добавление и стилизацию текстовых полей с помощью Aspose.Cells для Java — мощной библиотеки, которая легко связывает ваши приложения с файлами Microsoft Excel.
@@ -189,11 +182,3 @@ Aspose.Cells for Java предоставляет универсальную пл
 ## Ресурсы
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Загрузить Aspose.Cells для Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

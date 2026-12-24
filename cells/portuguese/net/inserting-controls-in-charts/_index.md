@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserindo controles em gráficos
 
 ## Introdução
@@ -48,11 +42,3 @@ Aprenda a adicionar imagens facilmente a gráficos do Excel usando o Aspose.Cell
 Aprenda a adicionar uma caixa de texto a gráficos no Excel usando o Aspose.Cells para .NET. Aprimore sua visualização de dados sem esforço.
 ### [Inserir caixa de seleção na planilha de gráfico](./insert-checkbox-in-chart-sheet/)
 Aprenda como inserir facilmente uma caixa de seleção em uma planilha de gráfico do Excel usando o Aspose.Cells para .NET com este tutorial passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

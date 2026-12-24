@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 특정 시트를 로드하는 방법
 
 ## 소개
@@ -175,12 +168,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET을 마스터하는 여정을 시작하고, 애플리케이션에서 Excel 데이터 조작의 모든 잠재력을 활용하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

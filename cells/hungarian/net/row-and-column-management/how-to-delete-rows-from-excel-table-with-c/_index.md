@@ -54,10 +54,6 @@ title: Hogyan töröljünk sorokat egy Excel táblából C#‑al
 url: /hu/net/row-and-column-management/how-to-delete-rows-from-excel-table-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljünk sorokat egy Excel táblázatból C#‑al
 
 Ha C#‑al szeretnél sorokat törölni egy Excel táblázatból, ez az útmutató pontosan megmutatja, hogyan teheted meg. Emellett láthatod, hogyan törölhetsz több sort egy Excel munkalapról anélkül, hogy a többi adatot érintenéd.
@@ -227,8 +223,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to use Aspose.Cells to delete rows in an Excel table while keeping the](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Load Excel File C# – How to Delete Rows and Remove Specific Rows](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

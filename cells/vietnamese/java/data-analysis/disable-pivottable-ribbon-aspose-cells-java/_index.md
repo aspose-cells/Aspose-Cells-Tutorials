@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách vô hiệu hóa Ribbon PivotTable trong Excel bằng Aspose.Cells cho Java
 
 Trong môi trường dữ liệu ngày nay, việc quản lý và phân tích các tập dữ liệu lớn là điều cần thiết. Thông thường, điều này liên quan đến việc làm việc với các tệp Excel có PivotTable—một công cụ mạnh mẽ để tóm tắt thông tin phức tạp. Tuy nhiên, có những lúc bạn có thể muốn sắp xếp hợp lý giao diện Excel của mình bằng cách vô hiệu hóa Ribbon PivotTable bằng Aspose.Cells for Java. Hướng dẫn này sẽ hướng dẫn bạn thực hiện quy trình để đạt được điều đó.
@@ -163,12 +156,3 @@ A5: Ghé thăm [Tài liệu chính thức của Aspose](https://reference.aspose
 - **Dùng thử miễn phí:** [Dùng thử miễn phí Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi trên Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

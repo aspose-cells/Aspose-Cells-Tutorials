@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekstrak Titik Koneksi Bentuk dengan Aspose.Cells untuk .NET
 ## Bevezetés
 Dalam dunia otomatisasi Excel, mengekstrak titik koneksi bentuk merupakan tugas penting bagi pengembang yang mengerjakan diagram dan diagram alur yang rumit. Tutorial ini memanfaatkan pustaka Aspose.Cells for .NET yang canggih untuk mengambil titik-titik ini secara efisien menggunakan C#. Baik Anda mengotomatiskan laporan atau membuat alat visualisasi data, memahami cara mengakses titik koneksi bentuk dapat meningkatkan fungsionalitas aplikasi Anda secara signifikan.
@@ -118,11 +111,3 @@ Anda telah mempelajari cara mengekstrak titik koneksi bentuk menggunakan Aspose.
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

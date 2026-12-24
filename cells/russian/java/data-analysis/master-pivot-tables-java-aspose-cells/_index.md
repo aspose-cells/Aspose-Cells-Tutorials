@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сводных таблиц в Java с помощью Aspose.Cells
 
 ## Введение
@@ -247,11 +240,3 @@ public class SaveWorkbook {
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы будете на пути к использованию мощных функций Aspose.Cells для Java в ваших проектах, управляемых данными. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

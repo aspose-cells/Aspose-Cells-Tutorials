@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดการไฟล์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells .NET: การจัดกลุ่มแถวและคอลัมน์
 
 ## การแนะนำ
@@ -194,11 +187,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - **สนับสนุน**:เข้าร่วมฟอรัมชุมชน Aspose เพื่อรับความช่วยเหลือ
 
 พร้อมที่จะพัฒนาทักษะการจัดการไฟล์ Excel ของคุณไปสู่อีกระดับหรือยัง เริ่มใช้ฟีเจอร์อันทรงพลังเหล่านี้กับ Aspose.Cells วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

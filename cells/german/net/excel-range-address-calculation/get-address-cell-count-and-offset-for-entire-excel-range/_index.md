@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich Adresse, Zellenanzahl und Offset für den gesamten Excel-Bereich
 
 ## Einführung
@@ -130,11 +124,3 @@ Ja, es gibt alternative Bibliotheken wie EPPlus und ClosedXML, aber Aspose.Cells
 Sie können die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
 ### Wie erhalte ich Support für Aspose.Cells?  
 Für Support und Fragen besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) wo Sie Hilfe von der Community und dem Support-Team erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

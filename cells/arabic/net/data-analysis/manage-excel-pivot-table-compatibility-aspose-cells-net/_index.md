@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدارة توافق جدول Pivot في Excel مع Aspose.Cells لـ .NET
 ## مقدمة
 غالبًا ما ينطوي العمل مع ملفات Excel على مواجهة مشكلات التوافق عند التعامل مع جداول البيانات المحورية عبر إصدارات أو منصات Excel المختلفة. قد تُسبب الاختلافات في معالجة البيانات بين الإصدارات القديمة، مثل Excel 2003، والإصدارات الأحدث، بعض التعقيدات. سيوضح لك هذا الدليل كيفية إدارة هذه التحديات باستخدام Aspose.Cells لـ .NET.
@@ -163,12 +156,3 @@ wb.Save("SpecifyCompatibility_out.xlsx", SaveFormat.Xlsx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ في إتقان إدارة ملفات Excel باستخدام Aspose.Cells لـ .NET اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

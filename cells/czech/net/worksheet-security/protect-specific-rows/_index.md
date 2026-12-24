@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana konkrétních řádků v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -119,11 +113,3 @@ Konkrétní buňky můžete odemknout přístupem k jejich stylu a nastavením `
 Ano, celý list můžete chránit tak, že ochranu použijete na všechny buňky a žádné buňky neponecháte odemčené.
 ### Jak mohu odemknout pracovní list?  
 Ochranu můžete odstranit voláním `Unprotect` metodu na listu a zadání ochranného hesla (pokud bylo nastaveno).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

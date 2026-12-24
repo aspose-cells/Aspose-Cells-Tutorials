@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel シートを TIFF 画像に変換する方法
 
 ## 導入
@@ -187,11 +180,3 @@ sr.ToImage(pageIndex, outputFile);
 
 ## リソース
 - **ドキュメント**包括的なガイドをご覧ください [Aspose.Cells ドキュメント](https://docs。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

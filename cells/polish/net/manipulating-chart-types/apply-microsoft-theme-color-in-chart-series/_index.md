@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj kolor motywu Microsoft w serii wykresów
 
 ## Wstęp
@@ -176,11 +170,3 @@ Możesz zapoznać się z dokumentacją Aspose.Cells [Tutaj](https://reference.as
 
 ### Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?
 Tak! Możesz odwiedzić forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9) aby uzyskać wsparcie społeczności i pomoc w rozwiązaniu swoich pytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

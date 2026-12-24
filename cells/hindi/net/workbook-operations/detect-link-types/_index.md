@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका में लिंक प्रकार का पता लगाना
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 सुनिश्चित करें कि आपकी एक्सेल फ़ाइल में हाइपरलिंक हैं और आप वर्कशीट में सही रेंज की ओर इशारा कर रहे हैं।
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?
 The [प्रलेखन](https://reference.aspose.com/cells/net/) इसकी विशेषताओं के बारे में अधिक जानने के लिए यह एक शानदार संसाधन है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

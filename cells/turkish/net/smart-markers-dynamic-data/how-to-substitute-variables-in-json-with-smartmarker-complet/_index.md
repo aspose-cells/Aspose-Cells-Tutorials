@@ -24,10 +24,6 @@ title: SmartMarker ile JSON'da Değişkenleri Nasıl Değiştirirsiniz – Tam K
 url: /tr/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON'da Değişkenleri SmartMarker ile Değiştirme – Tam Kılavuz
 
 Hiç **değişkenleri nasıl değiştireceğinizi** bir JSON yükünde, özel bir ayrıştırıcı yazmadan merak ettiniz mi? Yalnız değilsiniz. Birçok entegrasyon senaryosunda—faturalar, fiyatlandırma motorları veya dinamik yapılandırma dosyaları gibi—çalışma zamanı değerlerini enjekte etmeniz, basit koşullar uygulamanız ve hatta hızlı bir çarpma yapmanız gerekir. Bu öğretici, SmartMarker kütüphanesini kullanarak **değişkenleri nasıl değiştireceğinizi** tam olarak gösterir, tüm bunları JSON'u temiz ve okunabilir tutarak yapar.
@@ -251,8 +247,3 @@ Deneyin—değişkenleri ayarlayın, daha fazla koşul ekleyin veya tüm süreci
 - Diğer şablon kütüphanelerini (ör. Handlebars.NET) karşılaştırma amaçlı inceleyin, özellikle daha zengin sözdizimi gerekiyorsa.
 
 Sorularınız veya üzerinde çalıştığınız belirli bir kullanım senaryonuz mu var? Aşağıya yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

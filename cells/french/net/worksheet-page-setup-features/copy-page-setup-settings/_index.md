@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier les paramètres de mise en page de la feuille de calcul source vers la feuille de destination
 
 ## Introduction
@@ -92,11 +86,3 @@ Vous pouvez accéder au support technique via le [Forum d'assistance Aspose](htt
 Oui, si vous souhaitez tester toutes les fonctionnalités d'Aspose.Cells, vous pouvez demander un [permis temporaire](https://purchase.aspose.com/temporary-license/) d'utiliser la bibliothèque pendant une durée limitée.
 ### Puis-je personnaliser les options de configuration de ma page ?
 Absolument ! Aspose.Cells offre un large éventail d'options pour personnaliser les mises en page, notamment les marges, les en-têtes, les pieds de page, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

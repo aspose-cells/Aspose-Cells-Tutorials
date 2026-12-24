@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie i eksportowanie
 
 ## Wstęp
@@ -72,11 +66,3 @@ Dowiedz się, jak wyeksportować tabelę przestawną z Excela do pliku PNG w C# 
 Dowiedz się, jak ustawić obszar wydruku w Excelu i wyeksportować go jako PNG przy użyciu Aspose.Cells dla .NET.
 ### [Ustaw obszar wydruku i wyeksportuj arkusz Excela do PNG w C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 Dowiedz się, jak ustawić obszar wydruku i wyeksportować arkusz Excela jako plik PNG przy użyciu Aspose.Cells w C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Jak číst data Excelu z buněk v Javě pomocí Aspose.Cells
 url: /cs/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst data Excel z buněk v Javě pomocí Aspose.Cells
 
 Pokud potřebujete **jak číst Excel** hodnoty uložené jako řetězce japonské éry, jste na správném místě. Mnoho starých sešitů obsahuje data jako „Reiwa 3/04/01“ a získání správného `java.time.LocalDateTime` může připomínat luštění kódu. Aspose.Cells pro Java rozumí těmto notacím éry a také vám umožní **zapsat hodnotu do excel** buněk bez ztráty formátování. V tomto průvodci získáte kompletní, krok‑za‑krokem návod, který můžete dnes vložit do libovolného Maven projektu.
@@ -266,11 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [aspose cells performance: Retrieve Excel Cell Data with Java](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Change Excel 1904 date system with Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Master Java File Handling with Aspose.Cells: Read, Write & Process Data Efficiently](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

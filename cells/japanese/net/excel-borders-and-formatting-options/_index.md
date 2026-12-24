@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの罫線と書式設定オプション
 
 ## 導入
@@ -38,11 +32,3 @@ Aspose.Cells for .NET を使用して、Excel でプログラム的に罫線を�
 Aspose.Cells for .NET を使用して、Excel でプログラム的にフォントを設定する方法を学びます。スタイリッシュなフォントでスプレッドシートを魅力的に演出しましょう。
 ### [Excel でプログラム的にパターンを設定する](./setting-pattern/)
 このステップバイステップのチュートリアルでは、Aspose.Cells for .NET を使用して Excel でプログラムによってパターンを設定する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

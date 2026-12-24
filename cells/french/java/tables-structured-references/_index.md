@@ -5,13 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels sur les tableaux Excel et les références structurées pour Aspose.Cells Java
 
 Maîtrisez les tableaux Excel et les données structurées grâce à nos tutoriels détaillés Aspose.Cells pour développeurs Java. Ces guides pas à pas expliquent comment créer et personnaliser des tableaux Excel, implémenter des plages nommées, utiliser des références structurées et gérer efficacement les données tabulaires. Chaque tutoriel propose des exemples concrets de code Java qui illustrent comment exploiter les fonctionnalités de tableau d'Excel pour des tableurs plus faciles à maintenir et plus puissants, avec des structures de données clairement organisées.
@@ -22,7 +15,6 @@ Maîtrisez les tableaux Excel et les données structurées grâce à nos tutorie
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants dans les tableaux et les références structurées
-
 
 ## Tutoriels disponibles
 
@@ -77,12 +69,3 @@ Apprenez à créer des plages nommées avec Aspose.Cells et à gérer les tables
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

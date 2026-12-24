@@ -31,10 +31,6 @@ title: 如何在 Excel 中展开数组并填充模板
 url: /zh/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中展开数组并填充模板
 
 如果您需要在填充预先设计好的模板时 **how to expand array**，本指南将为您展示一个完整的端到端解决方案。通过将 `EXPAND` 函数与 Aspose.Cells 的 Smart Markers 结合使用，您可以将单个单元格引用转换为 5 × 5 的范围，并自动将 `{IsActive}` 等标记替换为实时数据。
@@ -185,7 +181,6 @@ Workbook saved successfully.
 
 欢迎尝试不同的源数组、标记名称和工作簿布局。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
@@ -193,8 +188,3 @@ Workbook saved successfully.
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

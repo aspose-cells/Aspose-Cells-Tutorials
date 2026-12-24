@@ -52,10 +52,6 @@ title: วิธีสร้าง Gridjs – คู่มือกริด Jav
 url: /th/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Gridjs – คู่มือ JavaScript Grid ฉบับสมบูรณ์
 
 เคยสงสัย **how to create gridjs** แล้วอยากเห็นตารางข้อมูลสวยงามปรากฏบนหน้าเว็บของคุณทันทีหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจออุปสรรคเมื่อลองตั้งค่า Gridjs ครั้งแรก โดยเฉพาะเรื่องอ็อบเจกต์การกำหนดค่าและการเรียก render ข่าวดีคือ หลังจากรู้ขั้นตอนที่ถูกต้องแล้ว มันก็ง่ายเหมือนเค้ก
@@ -269,8 +265,6 @@ Gridjs จะแสดงสปินเนอร์จนกว่า Promise �
 
 ด้านล่างเป็นไฟล์ HTML สมบูรณ์ที่คุณสามารถบันทึกเป็น `gridjs-demo.html` แล้วเปิดในเบราว์เซอร์ได้ทันที
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
@@ -278,8 +272,3 @@ Gridjs จะแสดงสปินเนอร์จนกว่า Promise �
 - [Aspose.Cells for Java: วิธีสร้างและจัดรูปแบบ Excel Workbook อย่างมีประสิทธิภาพ](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [วิธีสร้างและรวม Excel Workbook ด้วย Aspose.Cells for Java | คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Set date format in Excel with C# – Full Import Formatting Guide
 url: /net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set date format in Excel with C# – Full Import Formatting Guide
 
 Ever needed to **set date format** in an Excel sheet generated from C# code, but also wanted the column to have a custom background or text color? You're not the only one. In many reporting scenarios you pull a `DataTable` from a database, drop it into a worksheet, and then scramble to make the dates look right and the columns pop with the right colors.  
@@ -267,14 +263,8 @@ Then adjust the style to display a custom format that shows “N/A” for the se
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

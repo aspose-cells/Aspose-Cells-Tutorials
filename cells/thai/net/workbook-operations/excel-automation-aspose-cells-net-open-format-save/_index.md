@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET: เปิด จัดรูปแบบ บันทึก และจัดการไฟล์อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ using Aspose.Cells;
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีบน [เว็บไซต์ของ Aspose](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวจาก [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** เข้าร่วมชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

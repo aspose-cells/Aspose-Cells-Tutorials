@@ -53,10 +53,6 @@ title: Vytvořte listy ze seznamu pomocí Aspose.Cells Java – Kompletní prův
 url: /cs/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření listů ze seznamu pomocí Aspose.Cells Java – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **create worksheets from list** bez psaní stovek řádků boilerplate kódu? Nejste v tom sami. Když potřebujete nový list pro každou objednávku, fakturu nebo řádek dat, ruční práce je noční můra. Dobrá zpráva? Aspose.Cells pro Java to dělá hračkou a můžete nechat engine **allow duplicate sheet names**, pokud to vašemu scénáři vyhovuje.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java에서 사용자 정의 정적 값 함수를 만드는 방법
 
 ## 소개
@@ -179,12 +172,3 @@ public class Main {
 ## FAQ 섹션
 1. **Java용 Aspose.Cells란 무엇인가요?**
    - 개발자가 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

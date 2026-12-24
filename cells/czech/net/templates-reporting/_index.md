@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šablony a generování sestav v Excelu
 
 ## Zavedení
@@ -99,11 +93,3 @@ Naučte se, jak pomocí Aspose.Cells vytvořit Excel ze šablony a generovat opa
 
 ### [Jak naplnit šablonu Excel a vygenerovat více listů pomocí Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Naučte se, jak naplnit Excel šablonu a automaticky vytvořit více listů pomocí Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

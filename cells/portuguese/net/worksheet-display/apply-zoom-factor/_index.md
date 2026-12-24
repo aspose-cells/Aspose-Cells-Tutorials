@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar fator de zoom à planilha
 
 ## Introdução
@@ -137,13 +131,3 @@ Embora você possa usar uma versão de teste gratuita, uma licença é necessár
 
 ### Onde posso encontrar suporte adicional?  
 Você pode encontrar suporte no fórum Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

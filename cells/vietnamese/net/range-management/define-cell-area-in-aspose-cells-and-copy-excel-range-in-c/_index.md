@@ -49,10 +49,6 @@ title: Xác định vùng ô trong Aspose.Cells và sao chép phạm vi Excel tr
 url: /vi/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định nghĩa vùng ô trong Aspose.Cells và sao chép phạm vi Excel trong C#
 
 Nếu bạn cần **định nghĩa vùng ô** cho một phạm vi và sau đó sao chép phạm vi đó trên cùng một worksheet, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác với Aspose.Cells cho .NET. Dù bạn đang di chuyển một báo cáo dựa trên pivot hay sao chép một khối dữ liệu, bạn sẽ học toàn bộ quy trình chỉ trong vài bước.
@@ -215,8 +211,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Sao chép Dữ liệu Phạm vi](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

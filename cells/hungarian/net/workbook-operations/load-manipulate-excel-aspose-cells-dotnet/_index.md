@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlkezelés elsajátítása az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -236,11 +229,3 @@ Fedezze fel az Aspose.Cells további képességeit a következő linken kereszt�
 
 1. **Hogyan kezeljem a nagy Excel fájlokat?**
    - Használja a kötegelt feldolgozást és az aszinkron módszereket a nagy adathalmazok hatékony kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

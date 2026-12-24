@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar las tablas dinámicas de Excel con Aspose.Cells en Java: una guía completa para el análisis de datos
 
 ## Introducción
@@ -188,11 +181,3 @@ A5: Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener 
 - **Compra**: Obtenga una licencia completa para desbloquear todas las funciones del [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita**:Pruebe Aspose.Cells con sus [Prueba gratuita](https://releases.aspose.com/cells/java/).
 - **Licencia temporal**:Acceso temporal seguro para realizar pruebas exhaustivas en [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

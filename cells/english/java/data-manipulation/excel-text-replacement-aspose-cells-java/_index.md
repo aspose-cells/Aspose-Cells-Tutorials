@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Text Replacement with Aspose.Cells Java
 ## Introduction
 Tired of manually searching and replacing text across large spreadsheets? Automating this task can save you time and reduce errors, especially when focusing on specific cell ranges. This tutorial guides you through using the powerful `Aspose.Cells for Java` library to efficiently search and replace text within defined areas in an Excel worksheet.
@@ -129,11 +122,3 @@ For further exploration:
 - [Purchase Options](https://purchase.aspose.com/buy)
 - [Free Trial and Licensing](https://purchase.aspose.com/temporary-license/)
 For any queries, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9). Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

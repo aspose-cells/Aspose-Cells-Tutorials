@@ -47,10 +47,6 @@ title: Как вычислять формулы в C# – полное рук�
 url: /ru/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислять формулы в C# – Полное руководство по Aspose.Cells
 
 Когда‑нибудь задумывались **как вычислять формулы** в таблице без открытия Excel? Возможно, вам нужно генерировать отчёт на сервере, или вы создаёте конвейер данных, который «на лету» выдаёт файлы Excel. Короче, вам нужен надёжный способ программно рассчитывать ячейки.  
@@ -312,8 +308,3 @@ Row 5: 2
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

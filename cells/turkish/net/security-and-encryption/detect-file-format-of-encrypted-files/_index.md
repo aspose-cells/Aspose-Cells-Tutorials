@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Şifrelenmiş Dosyaların Dosya Biçimini Algılama
 
 ## giriiş
@@ -84,11 +78,3 @@ Maalesef şifre olmadan dosya formatına erişim sağlamanız mümkün olmayacak
 Evet, ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
 ### Daha detaylı dokümanları nerede bulabilirim?
 Aspose.Cells hakkında kapsamlı belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Začínáme s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -65,12 +58,3 @@ Objevte specializované techniky pro inicializaci sešitů aplikace Excel a styl
 
 ### [Nastavení adresářů a vytváření sešitů pomocí Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Naučte se, jak správně strukturovat adresáře projektů a programově vytvářet sešity aplikace Excel pomocí Aspose.Cells pro .NET. Tento tutoriál ukazuje osvědčené postupy pro organizaci souborů a správu sešitů v aplikacích .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

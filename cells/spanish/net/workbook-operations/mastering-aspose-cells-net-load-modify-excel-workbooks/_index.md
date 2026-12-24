@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Tutorial sobre cómo cargar y modificar libros de Excel
 
 ## Introducción
@@ -173,12 +166,3 @@ R: Sí, puede acceder y modificar varias hojas de trabajo dentro de un libro sim
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a automatizar sus tareas de Excel hoy mismo con Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: إنشاء قالب خصم في C# – دليل خطوة بخطوة
 url: /ar/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قالب خصم – دليل كامل بلغة C#
 
 هل احتجت يومًا إلى **إنشاء قالب خصم** لتقرير مبيعات لكنك لم تكن متأكدًا من كيفية إدخال الأرقام إلى جدول البيانات تلقائيًا؟ لست وحدك. في هذا الدرس سنوضح لك بالضبط كيف **تنشئ قالب خصم**، ثم **تطبق الخصم في خلايا جدول البيانات**، **تُدخل البيانات في القالب**، وحتى **تحدد بادئة المتغير** للعلامات الذكية—كل ذلك باستخدام كود C# نظيف.
@@ -230,8 +226,3 @@ class Program
 هذه الإضافات تحافظ على الفكرة الأساسية مع توسيع فائدة قالب الخصم الخاص بك.
 
 لديك أسئلة أو حالة استخدام مميزة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

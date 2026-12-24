@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отключить скрипты фрейма и свойства документа во время экспорта HTML с помощью Aspose.Cells для Java
 
 ## Введение
@@ -156,11 +149,3 @@ w.save(dataDir + "ModifiedSample_out.xlsx");
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells сегодня и улучшите свои приложения Java за счет бесперебойной обработки данных Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

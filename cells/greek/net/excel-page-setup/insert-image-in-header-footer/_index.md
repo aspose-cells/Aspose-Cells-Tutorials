@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή εικόνας σε κεφαλίδα/υποσέλιδο
 
 ## Εισαγωγή
@@ -157,11 +151,3 @@ inFile.Close();
 
 ### Πού μπορώ να βρω επιπλέον τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un graphique linéaire
 
 ## Introduction
@@ -164,11 +158,3 @@ Absolument ! Vous pouvez trouver des réponses et poser des questions sur [Forum
 
 ### Comment acheter une licence ?  
 Les licences peuvent être achetées facilement via le [page d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

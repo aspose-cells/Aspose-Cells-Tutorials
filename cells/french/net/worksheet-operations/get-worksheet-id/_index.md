@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir l'identifiant unique de la feuille de calcul
 
 ## Introduction
@@ -85,11 +79,3 @@ Absolument ! Aspose.Cells fonctionne de manière autonome et ne nécessite pas 
 Vous pouvez travailler avec différents formats Excel, notamment XLSX, XLS, CSV, etc.
 ### Existe-t-il un essai gratuit disponible pour Aspose.Cells ?
 Oui ! Vous pouvez l'essayer gratuitement avant d'acheter une licence. Découvrez l'essai gratuit. [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

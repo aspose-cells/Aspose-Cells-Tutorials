@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi Thuộc tính Slicer trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -167,11 +161,3 @@ Chắc chắn rồi! Bạn có thể liên hệ trên [diễn đàn hỗ trợ](
 
 ### Tôi có thể sử dụng Aspose.Cells để tạo biểu đồ không?
 Có! Aspose.Cells có nhiều tính năng mở rộng để tạo và thao tác biểu đồ, ngoài các tính năng cắt lát và bảng dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

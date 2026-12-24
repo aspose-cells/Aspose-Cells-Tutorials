@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق خلايا Excel باستخدام Aspose.Cells لـ Java
 ## مقدمة
 هل تواجه صعوبة في تنسيق خلايا Excel باستخدام Java؟ يُعدّ تنسيق الخلايا الدقيق أمرًا بالغ الأهمية عند إنشاء التقارير أو معالجة البيانات برمجيًا. سيرشدك هذا البرنامج التعليمي خلال تنسيق الخلايا في ملفات Excel باستخدام Aspose.Cells for Java، وهي مكتبة فعّالة مُصممة لمثل هذه المهام.
@@ -142,11 +135,3 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 - [شراء الترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/java/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

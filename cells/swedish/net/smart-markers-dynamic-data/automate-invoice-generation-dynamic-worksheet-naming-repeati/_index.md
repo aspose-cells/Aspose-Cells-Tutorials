@@ -25,10 +25,6 @@ title: Automatisera fakturagenerering – Dynamisk namngeivning av kalkylblad oc
 url: /sv/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisera fakturagenerering – Dynamisk bladnamngivning & upprepning i C#
 
 Har du någonsin undrat hur man **automatiserar fakturagenerering** utan att manuellt kopiera blad för varje beställning? Du är inte ensam. Många utvecklare stöter på problem när de behöver ett separat arbetsblad per faktura men också vill att bladnamnet ska spegla beställningsnumret. I den här handledningen löser vi problemet med SmartMarker’s `SmartMarkerProcessor` och visar dig **hur man namnger arbetsblad** dynamiskt samtidigt som vi täcker **hur man upprepar ett arbetsblad** för varje post. I slutet har du ett färdigt C#‑exempel som producerar en arbetsbok där varje faktura finns på sitt eget, snyggt namngivna flik.
@@ -295,8 +291,3 @@ Vi har just **automatiserat fakturagenerering** genom att utnyttja SmartMarker�
 Från att hämta data, skapa en mall, konfigurera `SmartMarkerOptions`, till att hantera kantfall, har du nu en komplett, körbar lösning. Nästa steg kan vara att lägga till radposttabeller, applicera villkorlig formatering eller exportera samma data till PDF för en fullt automatiserad faktureringspipeline.
 
 Redo att ta nästa steg? Utforska relaterade ämnen som “massexport till Excel med Aspose.Cells”, “PDF‑konvertering av arbetsblad” eller “skicka genererade fakturor via e‑post direkt från C#”. Himlen är gränsen—lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

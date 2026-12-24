@@ -23,10 +23,6 @@ title: Jak odświeżyć Pivot w C# – eksport i wstawienie jako obraz
 url: /pl/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odświeżyć tabelę przestawną w C# – eksport i wstawienie jako obrazu
 
 Odświeżanie tabeli przestawnej w C# to częsta przeszkoda przy automatyzacji raportów Excel. W tym przewodniku zobaczysz dokładnie **jak odświeżyć tabelę przestawną**, wyeksportować ją jako PNG i umieścić ten obraz w miejscu przeznaczonym w arkuszu – wszystko w jednym, gotowym do uruchomienia programie.
@@ -257,8 +253,3 @@ Teraz wiesz **jak odświeżyć tabelę przestawną** w C#, wyeksportować odświ
 Gotowy na kolejny krok? Spróbuj połączyć **how to export pivot** z przetwarzaniem wsadowym wielu plików lub zbadaj **refresh pivot table code** dla dynamicznych źródeł danych, takich jak bazy danych czy pliki CSV. Ten sam wzorzec się sprawdza: ładowanie, odświeżanie, eksport, wstawianie, zapisywanie.
 
 Miłego kodowania i niech Twoje automatyzacje Excel pozostaną świeże i idealnie przedstawione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

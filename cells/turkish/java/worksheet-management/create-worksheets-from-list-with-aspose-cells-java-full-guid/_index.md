@@ -55,10 +55,6 @@ title: Aspose.Cells Java ile listeden çalışma sayfaları oluşturma – Tam K
 url: /tr/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java ile Listeden Çalışma Sayfaları Oluşturma – Tam Kılavuz
 
 Hiç **listeden çalışma sayfaları oluşturmanın** yüzlerce satır kod yazmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Her sipariş, fatura veya veri satırı için yeni bir sayfa gerektiğinde, bunu manuel olarak yapmak bir kabus olur. İyi haber? Aspose.Cells for Java bu işi çocuk oyuncağı hâline getiriyor ve senaryonuza uygun olduğunda motorun **duplicate sheet names** (yinelenen sayfa adlarına) izin vermesini bile sağlayabilirsiniz.
@@ -294,8 +290,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des segments dans des tableaux croisés dynamiques avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -210,11 +203,3 @@ L'accès au slicer permet une personnalisation ou des vérifications supplément
 **Explication:**
 - **Paramètres et valeurs de retour :** Prend un `Worksheet` et `PivotTable` comme entrées et ne renvoie aucune valeur mais modifie la feuille de calcul en ajoutant un segment.
 - **But:** Ajoute un segment pour améliorer l'interactivité des données dans le tableau croisé dynamique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

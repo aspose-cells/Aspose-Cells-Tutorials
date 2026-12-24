@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservazione dei dati di Excel e avviso
 
 ## Introduzione
@@ -40,11 +34,3 @@ Questo tutorial illustra il processo di definizione degli avvisi di ordinamento 
 Scopri come conservare i prefissi degli apici singoli nelle celle di Excel utilizzando Aspose.Cells per .NET con questo semplice tutorial passo dopo passo.
 ### [Specificare l'avviso di ordinamento durante l'ordinamento dei dati in Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Ordina senza sforzo i dati di Excel utilizzando Aspose.Cells per .NET. Scopri strategie passo passo per gestire efficacemente i dati di Excel in questo tutorial completo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

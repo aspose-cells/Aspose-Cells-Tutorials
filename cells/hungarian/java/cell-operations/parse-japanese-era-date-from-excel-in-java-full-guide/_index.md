@@ -57,10 +57,6 @@ title: Olvassa be a dátumot az Excelből Java-val az Aspose.Cells segítségév
 url: /hu/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum beolvasása Excelből Java-val az Aspose.Cells segítségével – teljes útmutató
 
 Ha **read date from Excel** munkalapokat kell olvasnod, amelyek japán korszak karakterláncokat tartalmaznak, jó helyen jársz. Sok régi könyvelési vagy kormányzati táblázatban a dátum a „令和3年5月10日” formában van tárolva, és ennek átalakítása egy szabványos gregorián `LocalDateTime`-ra hibára hajlamos lehet. Ez a bemutató lépésről lépésre megmutatja, hogyan lehet engedélyezni a korszak‑érzékeny elemzést, beolvasni a cella értékét, és **extract datetime from Excel** az Aspose.Cells for Java használatával.
@@ -281,11 +277,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Japán korszak dátum elemzése Excelből Java-ban – teljes útmutató](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Excel fájl olvasása Java-val az Aspose.Cells segítségével – teljes útmutató](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Excel munkafüzet mentése Aspose.Cells for Java‑val – teljes útmutató](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

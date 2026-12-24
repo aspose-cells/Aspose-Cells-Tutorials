@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Verplaats Werkblad
 
 ## Invoering
@@ -136,11 +130,3 @@ U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) om vr
 
 ### Kan ik Excel-rapporten genereren met Aspose.Cells?
 Jazeker! Aspose.Cells biedt krachtige functionaliteiten om naadloos complexe Excel-rapporten te maken en genereren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

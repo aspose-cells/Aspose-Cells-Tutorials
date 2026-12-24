@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrieren und Aufrufen der Funktion vom Add-In in Excel
 
 ## Einführung
@@ -113,11 +107,3 @@ Sie können ihre [Seite mit temporärer Lizenz](https://purchase.aspose.com/temp
 Ja! Sie können mehrere Funktionen aus derselben Add-In-Datei registrieren, indem Sie `RegisterAddInFunction` Verfahren.
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?  
 Sie können die umfassende Dokumentation auf der Website erkunden [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

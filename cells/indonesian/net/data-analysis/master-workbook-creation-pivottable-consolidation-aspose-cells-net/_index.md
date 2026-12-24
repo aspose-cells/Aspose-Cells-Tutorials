@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Buku Kerja dan Konsolidasi Tabel Pivot dengan Aspose.Cells .NET untuk Analisis Data
 
 Manfaatkan potensi Aspose.Cells .NET dengan membuat buku kerja dari file Excel yang ada dan menerapkan fungsi konsolidasi yang canggih seperti Average dan DistinctCount. Panduan komprehensif ini akan memandu Anda melalui setiap langkah, meningkatkan keterampilan manipulasi data Anda dalam lingkungan .NET.
@@ -196,11 +189,3 @@ Siap membawa otomatisasi Excel Anda ke tingkat berikutnya? Cobalah menerapkan so
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)
 - **Licenc vásárlása:** [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/), [Ideiglenes engedély](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

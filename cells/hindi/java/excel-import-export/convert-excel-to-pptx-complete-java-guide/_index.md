@@ -45,10 +45,6 @@ title: 'एक्सेल को PPTX में बदलें: पूर्�
 url: /hi/java/excel-import-export/convert-excel-to-pptx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PPTX में बदलें: पूर्ण Java गाइड
 
 क्या आपको कभी **Excel को PPTX में बदलने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपके टेक्स्ट बॉक्स और शेप्स को एडिटेबल रखेगी? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम **Aspose.Cells for Java** का उपयोग करके एक व्यावहारिक समाधान दिखाएंगे जो न केवल वर्कबुक को PowerPoint प्रेजेंटेशन में बदलता है बल्कि एडिटेबल ऑब्जेक्ट्स को भी संरक्षित रखता है ताकि आप बाद में उन्हें संशोधित कर सकें।
@@ -217,8 +213,3 @@ for (int i = 0; i < sheetCount; i++) {
 - [Java में Aspose.Cells का उपयोग करके Excel को PDF में कैसे बदलें: चरण-दर-चरण गाइड](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में बदलें: चरण-दर-चरण गाइड](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells का उपयोग करके Java में Excel वर्कशीट को JPEG में बदलें: चरण-दर-चरण गाइड](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

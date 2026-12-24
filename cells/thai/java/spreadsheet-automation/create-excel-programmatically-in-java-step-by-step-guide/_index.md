@@ -43,10 +43,6 @@ title: สร้างไฟล์ Excel ด้วยโปรแกรมใน
 url: /th/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel อย่างเป็นโปรแกรมใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง Excel อย่างเป็นโปรแกรม** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? จากประสบการณ์ของผม, อุปสรรคใหญ่ที่สุดคือการหาวิธี *เขียนค่าตัวเลข* ด้วยความแม่นยำที่ต้องการในขณะที่ยังสามารถ **บันทึกไฟล์ workbook Excel** ได้โดยไม่มีปัญหา  
@@ -224,8 +220,3 @@ Excel file created: significant-digits.xlsx
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

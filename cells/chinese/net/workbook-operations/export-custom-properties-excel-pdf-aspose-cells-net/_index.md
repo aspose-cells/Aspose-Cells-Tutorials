@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将自定义属性从 Excel 导出为 PDF
 
 ## 介绍
@@ -207,11 +200,3 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 - **下载**：从访问 Aspose.Cells [发布页面](https://releases.aspose.com/cells/net/)
 - **购买和试用**：获取免费试用版或通过以下方式购买许可证 [购买链接](https://purchase.aspose.com/buy)
 - **支持**：需要帮助？请访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

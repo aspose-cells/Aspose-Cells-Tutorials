@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Импорт данных с формулами в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -206,12 +199,3 @@ class FeatureImportDataWithFormulas
 - **Поддерживать**: Посетите [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Это руководство поможет вам эффективно реализовать импорт данных с помощью формул с использованием Aspose.Cells .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

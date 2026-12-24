@@ -55,10 +55,6 @@ title: Crear libro de Excel con Python – Guía completa paso a paso
 url: /es/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel con Python – Guía Completa Paso a Paso
 
 ¿Necesitas **create Excel workbook python**? En este tutorial recorreremos la creación de un libro desde cero, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, y finalmente **read cell value python**.  
@@ -248,8 +244,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Automatización de Excel: Crear un Libro y Añadir un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de Operaciones de Libros](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Automatización de Excel: Crear Libro Añadir Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

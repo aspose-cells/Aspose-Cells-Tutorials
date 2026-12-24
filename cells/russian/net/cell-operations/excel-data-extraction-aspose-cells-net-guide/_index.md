@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение извлечения данных Excel: подробное руководство с использованием Aspose.Cells для .NET
 
 ## Введение
@@ -189,11 +182,3 @@ Aspose.Cells для .NET можно использовать в различны
 
 **2. Можно ли экспортировать нечисловые данные с помощью Aspose.Cells?**
 Да, используйте соответствующие типы данных или преобразуйте их в строки для совместимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

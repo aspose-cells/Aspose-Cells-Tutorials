@@ -7,12 +7,6 @@ weight: 10
 url: /net/creating-and-configuring-pivot-tables/changing-source-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Source Data of Pivot Table Programmatically in .NET
 
 ## Introduction
@@ -113,11 +107,3 @@ Nope! Aspose.Cells is a standalone library, meaning you don’t need Microsoft O
 Aspose.Cells offers a free trial version, but for full functionality, you will have to purchase a license. You can find the details [here](https://purchase.aspose.com/buy).
 ### Where can I find more examples and support?
 For more examples and support, check out the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) and their community forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

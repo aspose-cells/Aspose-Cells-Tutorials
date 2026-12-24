@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi l'effetto bagliore della forma in Excel
 
 ## Introduzione
@@ -91,11 +85,3 @@ Una documentazione più dettagliata può essere trovata su [Pagina di riferiment
 Puoi cercare aiuto sul forum di supporto di Aspose [Qui](https://forum.aspose.com/c/cells/9).
 ### Esiste un modo per ottenere una licenza temporanea per Aspose.Cells?  
 Sì! Puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

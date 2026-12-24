@@ -55,10 +55,6 @@ title: Excel을 PowerPoint로 내보내는 방법 – 단계별 가이드
 url: /ko/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 내보내는 방법 – 단계별 가이드
 
 If you need to **how to export Excel** into an editable PowerPoint presentation, this guide provides the complete solution. You’ll see how to convert Excel to PPTX, set the print area, and generate a slide deck that you can edit directly in PowerPoint.
@@ -221,8 +217,3 @@ You now know **how to export Excel** into a fully editable PowerPoint deck using
 - [Aspose.Cells for .NET를 사용하여 Excel에서 인쇄 영역 설정하는 방법](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [C#에서 피벗 테이블 복사하기 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

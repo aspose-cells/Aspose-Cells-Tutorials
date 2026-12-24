@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lås upp skyddat Excel-ark
 
 ## Introduktion
@@ -134,11 +128,3 @@ Absolut! Efter upplåsning kan du spara arbetsboken i olika format genom att än
 
 ### Var kan jag hitta fler Aspose.Cells-handledningar?
 Du kan kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

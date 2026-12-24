@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как указать имя задания при печати файлов Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -167,11 +160,3 @@ A5: Рассмотрите возможность чтения и печати �
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Освоив эти методы, вы будете хорошо подготовлены к решению сложных задач печати в ваших приложениях .NET с использованием Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

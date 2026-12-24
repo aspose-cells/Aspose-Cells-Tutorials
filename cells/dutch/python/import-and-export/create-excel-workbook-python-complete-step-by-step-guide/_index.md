@@ -55,10 +55,6 @@ title: Maak een Excel‑werkboek met Python – Complete stap‑voor‑stap gids
 url: /nl/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap Python – Complete Stapsgewijze Gids
 
 Wil je **een Excel-werkmap python** maken? In deze tutorial lopen we stap voor stap door het bouwen van een werkmap vanaf nul, **een formule aan een cel toevoegen**, **een bereik samenvoegen met komma's**, **werkmapformules berekenen**, en uiteindelijk **celwaarde lezen python**.  
@@ -243,17 +239,10 @@ Klaar voor de volgende uitdaging? Probeer een CSV‑export te genereren, voorwaa
 
 Happy coding, en laat gerust een reactie achter als iets niet helemaal duidelijk is!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

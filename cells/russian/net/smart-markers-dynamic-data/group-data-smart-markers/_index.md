@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группировка данных с помощью смарт-маркеров в Aspose.Cells .NET
 
 ## Введение
@@ -132,11 +126,3 @@ wd.Workbook.Save(dataDir + "output.xlsx");
 Конечно! Вы можете скачать бесплатную пробную версию [здесь](https://releases.aspose.com/).
 ### Как я могу получить поддержку по Aspose.Cells?
 Если у вас есть вопросы или проблемы, вы можете посетить форум поддержки. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

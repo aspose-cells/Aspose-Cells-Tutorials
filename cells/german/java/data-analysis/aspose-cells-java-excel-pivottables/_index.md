@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen von Arbeitsmappen und PivotTable-Implementierungen mit Aspose.Cells für Java
 
 ## Einführung
@@ -176,11 +169,3 @@ Entdecken Sie im nächsten Schritt weitere Funktionen von Aspose.Cells, wie die 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)
 - **Downloads:** Holen Sie sich die neueste Version von Aspose.Cells für Java von der offiziellen Site.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

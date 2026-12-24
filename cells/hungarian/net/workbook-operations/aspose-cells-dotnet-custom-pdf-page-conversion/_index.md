@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni PDF-oldalak konvertálásának elsajátítása az Aspose.Cells for .NET segítségével
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja az Aspose.Cells for .NET használatát egyéni PDF oldalkonvertálási visszahívások végrehajtásához. Tökéletes azok számára, akik precíz Excel dokumentumok PDF-be konvertálásához szükségesek – különösen oldalak szelektív beillesztésekor vagy kizárásakor –, ez az oktatóanyag lehetővé teszi, hogy az Aspose.Cells robusztus funkcióinak használatával egy Excel munkafüzetből adott oldalakat PDF-fájlba konvertáljon.
@@ -157,12 +150,3 @@ Kísérletezzen más funkciókkal, például diagramexportálással vagy képlet
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Készen állsz új készségeid alkalmazására? Kezdd azzal, hogy megvalósítod ezt az útmutatót a következő projektedben, és felfedezed az Aspose.Cells for .NET teljes potenciálját. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

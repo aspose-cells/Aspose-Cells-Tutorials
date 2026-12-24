@@ -13,12 +13,6 @@ url: /id/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan File Excel Java & Memperbarui Slicer Menggunakan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -250,11 +244,3 @@ A: Aktifkan `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)`
 **Terakhir Diperbarui:** 2026-02-27  
 **Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

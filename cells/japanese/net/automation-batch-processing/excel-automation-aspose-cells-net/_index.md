@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用した Excel オートメーション: ワークブックの作成と外部リンクの設定
 
 ## 導入
@@ -232,12 +225,3 @@ Aspose.Cells for .NET を使って、ワークブックの作成、データの�
 Aspose.Cellsの機能について理解を深めるために、これらのリソースをご覧ください。さらにサポートが必要な場合は、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 他のユーザーや専門家とつながることができます。
 
 この包括的なガイドを使用すると、Excel 自動化プロジェクトで Aspose.Cells for .NET を活用するための準備が整います。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

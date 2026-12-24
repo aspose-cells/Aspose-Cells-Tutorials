@@ -35,10 +35,6 @@ title: Thiết lập dấu phân cách ô tùy chỉnh – Xuất bảng Excel s
 url: /vi/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Dấu Tách Ô Tùy Chỉnh – Xuất Bảng Excel sang TXT
 
 Đặt dấu tách ô tùy chỉnh là công thức bí mật bạn cần khi muốn một bản xuất văn bản gọn gàng từ một bảng Excel. Bạn đã bao giờ tự hỏi cách **export excel table to txt** mà không bị rơi vào đống hỗn loạn của các dấu phẩy và ngắt dòng? Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quá trình sử dụng Aspose.Cells cho Java, từ việc tải một workbook đến **save worksheet as txt file** với dấu phân cách bạn chọn.
@@ -173,8 +169,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Excel dưới Dạng Tệp Văn Bản với Dấu Tách Tùy Chỉnh bằng Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Lưu Văn Bản Excel với Dấu Tách Tùy Chỉnh Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Lưu Văn Bản Excel với Dấu Tách Tùy Chỉnh Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: C#で配列数式を書く – 完全プログラミングガイド
 url: /ja/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で配列数式を書く – 完全プログラミングガイド
 
 Excel にきれいに整形されたリストを出力させる方法が分からずに、**配列数式を書きたい**と悩んだことはありませんか？同じ壁にぶつかる開発者は多いです。UI を開かずに *Excel 配列* の結果を生成しようとすると壁に当たります。このチュートリアルでは、**配列数式を書き込む**、**Excel セルを計算する**、そして **リストを列にラップして** **2 列の配列を作成** する、簡潔でエンドツーエンドの例を順を追って解説します。
@@ -220,8 +216,3 @@ range.Calculate();
 - [Aspose.Cells Java で Excel 配列数式をマスター：計算と書式設定の最適化](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Aspose.Cells .NET で Excel リストオブジェクトを作成するステップバイステップガイド](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Aspose.Cells Java で多次元配列を Excel にインポート](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

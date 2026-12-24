@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e configurare una cartella di lavoro di Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -158,12 +151,3 @@ Hai imparato a creare e configurare una cartella di lavoro di Excel utilizzando 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia a implementare queste soluzioni nei tuoi progetti e sfrutta Aspose.Cells per .NET per semplificare le attività di gestione dei file Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

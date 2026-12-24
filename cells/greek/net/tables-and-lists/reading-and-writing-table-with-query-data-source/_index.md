@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση και εγγραφή πίνακα με πηγή δεδομένων ερωτήματος
 
 ## Εισαγωγή
@@ -97,11 +91,3 @@ Console.WriteLine("ReadAndWriteTableWithQueryTableDataSource executed successful
 Μπορείτε να βρείτε την πλήρη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
 ### Πώς μπορώ να αναζητήσω υποστήριξη για το Aspose.Cells;  
 Για οποιεσδήποτε ερωτήσεις ή προβλήματα, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

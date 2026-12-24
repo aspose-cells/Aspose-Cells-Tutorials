@@ -56,10 +56,6 @@ title: Πώς να δημιουργήσετε αναφορά με τα Smart Mar
 url: /el/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε αναφορά με Excel Smart Markers – Πλήρης οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε αναφορά** από ένα πρότυπο Excel χωρίς να γράψετε εκατομμύρια γραμμές κώδικα βρόχου; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να αντλήσουν δεδομένα από μια βάση δεδομένων, να τα τοποθετήσουν σε ένα βιβλίο εργασίας master‑detail, και να διατηρήσουν το στυλ αψεγάδιαστο.  
@@ -298,8 +294,3 @@ We’ve just demonstrated **how to generate report** by **populating an Excel te
 - [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Συμπλήρωση Excel με δεδομένα χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Πώς να δημιουργήσετε Pivot Tables σε Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

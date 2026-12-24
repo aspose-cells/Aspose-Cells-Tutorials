@@ -35,10 +35,6 @@ title: Tạo file Excel bằng lập trình trong C# – hướng dẫn
 url: /vi/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo file excel bằng chương trình trong C# – hướng dẫn
 
 Nếu bạn cần **tạo file excel bằng chương trình**, bạn có thể thực hiện chỉ trong vài dòng mã C#. Hướng dẫn này chỉ cho bạn cách tạo một workbook Excel với Aspose.Cells, phân tích ngày theo niên hiệu Nhật Bản bằng **DateTime.ParseExact với định dạng tùy chỉnh**, ghi ngày đó vào một ô worksheet, và cuối cùng **lưu file Excel kiểu C#**. Khi hoàn thành, bạn sẽ có một file *.xlsx* sẵn sàng sử dụng chứa ngày Gregorian đã được chuyển đổi chính xác.
@@ -197,17 +193,10 @@ Hãy tự do thử nghiệm với các ký hiệu niên hiệu khác, định d�
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

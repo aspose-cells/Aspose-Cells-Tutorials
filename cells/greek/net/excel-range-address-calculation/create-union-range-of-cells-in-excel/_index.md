@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία περιοχής ένωσης κελιών στο Excel
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ Console.WriteLine("CreateUnionRange executed successfully.");
 Ναι! Το Aspose.Cells είναι διαθέσιμο για πολλές γλώσσες, όπως Java, Python και άλλες. Μπορείτε να βρείτε υποστήριξη για τη γλώσσα της επιλογής σας στην τεκμηρίωση του Aspose.
 ### Υπάρχει τρόπος να αποκτήσω προσωρινή άδεια χρήσης για το Aspose.Cells;
 Ναι, μπορείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για σκοπούς αξιολόγησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

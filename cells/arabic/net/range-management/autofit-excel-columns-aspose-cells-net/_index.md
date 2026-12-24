@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ضبط أعمدة Excel تلقائيًا باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 هل سئمت من تعديل عرض الأعمدة يدويًا في ملفات Excel؟ اكتشف حلاً فعالاً باستخدام Aspose.Cells لـ .NET لملاءمة الأعمدة تلقائيًا ضمن نطاق محدد. يُبسط هذا البرنامج التعليمي سير عملك، سواءً كنت تتعامل مع مجموعات بيانات كبيرة أو تحتاج إلى تعديلات دقيقة.
@@ -121,11 +114,3 @@ A3: على الرغم من عدم وجود حد أقصى، إلا أن الأد�
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
 استمتع بقوة الأتمتة مع Aspose.Cells لـ .NET وخذ إدارة ملفات Excel الخاصة بك إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

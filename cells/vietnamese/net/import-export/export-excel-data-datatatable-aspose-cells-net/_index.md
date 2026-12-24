@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất dữ liệu Excel sang DataTable bằng Aspose.Cells cho .NET
 
 Quản lý dữ liệu Excel hiệu quả bằng cách xuất dữ liệu sang định dạng DataTable linh hoạt hơn bằng Aspose.Cells for .NET. Cho dù bạn đang làm việc trên báo cáo tài chính, danh sách hàng tồn kho hay bất kỳ tập dữ liệu nào được lưu trữ trong tệp Excel, hướng dẫn này sẽ chỉ cho bạn cách chuyển đổi dữ liệu Excel của mình một cách liền mạch để phân tích và tích hợp thêm.
@@ -169,11 +162,3 @@ Có, Aspose.Cells hỗ trợ nhiều định dạng bảng tính bao gồm nhưn
 - **Dùng thử miễn phí**: [Dùng thử Aspose Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi trên Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

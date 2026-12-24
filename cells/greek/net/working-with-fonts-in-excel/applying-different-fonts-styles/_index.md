@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή διαφορετικών στυλ γραμματοσειρών στο Excel
 
 ## Εισαγωγή
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLSX, XLS, CSV και άλλες.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για οποιαδήποτε απορία σχετικά με τη βιβλιοθήκη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka File Melalui Jalur
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Tentu saja! Anda dapat membuat beberapa `Workbook` objek untuk file yang berbeda
 Aspose.Cells dapat membuka .xls, .xlsx, .csv, dan format Excel lainnya.
 ### Hol találom az Aspose.Cells dokumentációját?
 Anda dapat menemukan dokumentasi yang lengkap [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

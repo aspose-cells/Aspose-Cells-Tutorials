@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng tính từ sổ làm việc này sang sổ làm việc khác bằng Aspose.Cells
 
 ## Giới thiệu
@@ -120,12 +114,3 @@ Bạn có thể sử dụng `Cells` thuộc tính để truy cập và thao tác
 Bạn có thể sử dụng mã tùy chỉnh để sao chép giá trị theo từng ô nếu bạn muốn loại trừ định dạng.
 ### Tôi có thể thử nghiệm tính năng này mà không cần giấy phép không?  
 Có, Aspose cung cấp một [dùng thử miễn phí](https://releases.aspose.com/) để khám phá các tính năng của nó mà không có giới hạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

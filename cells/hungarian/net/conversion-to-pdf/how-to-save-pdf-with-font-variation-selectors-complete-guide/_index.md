@@ -45,10 +45,6 @@ title: Hogyan mentsünk PDF-et betűtípus‑változási szelektorokkal – telj
 url: /hu/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to save pdf with font variation selectors – complete guide
 
 Gondolkodott már azon, **hogyan mentse el a pdf-et**, miközben megőrzi minden apró tipográfiai részletet? Ebben az útmutatóban lépésről lépésre végigvezetjük, hogyan **mentse el a pdf-et** az Aspose.Words segítségével, *font variation selectors* bekapcsolva, hogy a pdf‑re exportált dokumentum pixel‑tökéletes legyen.  
@@ -231,8 +227,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

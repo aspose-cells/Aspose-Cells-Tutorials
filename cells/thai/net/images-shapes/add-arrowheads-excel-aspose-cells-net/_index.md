@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มหัวลูกศรใน Excel ด้วย Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 - **ซื้อใบอนุญาต**:รับสิทธิ์ใช้งานเชิงพาณิชย์เต็มรูปแบบ [ที่นี่](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:ดาวน์โหลดเวอร์ชันชั่วคราวเพื่อทดสอบคุณสมบัติได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/net/).
 - **สนับสนุน**:หากมีคำถาม เข้าร่วมฟอรัมชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

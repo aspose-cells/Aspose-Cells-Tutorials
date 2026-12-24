@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 解锁和保护 Excel 工作表
 掌握如何使用 Aspose.Cells for .NET 解锁列、锁定行以及保护工作表，充分释放 Excel 电子表格的潜力。本指南将指导您有效地实现这些功能，确保您的数据管理任务兼具灵活性和安全性。
 
@@ -191,11 +184,3 @@ wb.Save(outputDir + "output.out.xls", SaveFormat.Excel97To2003);
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始使用 Aspose.Cells for .NET 掌握 Excel 自动化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

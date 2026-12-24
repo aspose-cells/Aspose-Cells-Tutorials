@@ -77,10 +77,6 @@ title: วิธีทำซ้ำแผ่นงาน – คู่มือ�
 url: /th/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำซ้ำแผ่นงาน – คู่มือฉบับสมบูรณ์สำหรับการทำงานอัตโนมัติใน Excel
 
 เคยสงสัย **วิธีทำซ้ำแผ่นงาน** ในไฟล์ Excel โดยไม่ต้องคัดลอกด้วยตนเองทีละแผ่นหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณอาจมีแผ่นเทมเพลตที่ต้องทำซ้ำสำหรับแต่ละเดือน แผนก หรือส่วนข้อมูลอื่น ๆ ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **สร้างแผ่น Excel แบบไดนามิก** ได้โดยอัตโนมัติ ทำให้เวิร์กบุ๊กขยายตามข้อมูลของคุณ
@@ -246,8 +242,3 @@ namespace ExcelWorksheetRepeater
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

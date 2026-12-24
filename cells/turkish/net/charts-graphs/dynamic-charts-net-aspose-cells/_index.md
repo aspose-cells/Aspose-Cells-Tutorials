@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET'te Dinamik Grafikler Oluşturma
 
 ## giriiş
@@ -183,11 +176,3 @@ Aspose.Cells, alan ve çubuk grafikler dahil olmak üzere çeşitli 3B grafik t�
 - [.NET için Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

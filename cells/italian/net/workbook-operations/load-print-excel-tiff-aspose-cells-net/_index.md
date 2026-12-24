@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare e stampare cartelle di lavoro Excel in formato TIFF utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -180,12 +173,3 @@ Prova a implementare queste soluzioni oggi stesso e scopri come possono rivoluzi
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Non esitate a contattarci sul forum per ulteriori domande o se avete bisogno di assistenza con Aspose.Cells per .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

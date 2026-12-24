@@ -50,10 +50,6 @@ title: Aspose Cells GridJs‑Tutorial – Excel‑Daten in JSON exportieren mit 
 url: /de/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs Tutorial – Excel‑Daten als JSON exportieren mit Lazy Loading
 
 Haben Sie sich jemals gefragt, wie man **Excel‑Daten als JSON** aus einer riesigen Tabelle exportiert, ohne den Browser zu überlasten? In diesem Aspose Cells GridJs Tutorial führen wir Sie durch eine komplette, sofort einsatzbereite Lösung, die es Ihnen ermöglicht, **ein Arbeitsblatt als JSON zu exportieren** mittels Lazy Loading, sodass nur die benötigten Zeilen bei Bedarf abgerufen werden.
@@ -256,17 +252,10 @@ Probieren Sie es aus – passen Sie die Chunk‑Größe an, verweisen Sie auf ve
 
 Bereit für den nächsten Schritt? Versuchen Sie, Spaltensortierung, benutzerdefinierte Zell‑Renderer oder sogar serverseitige Filter hinzuzufügen, um Ihr GridJs‑Grid wirklich interaktiv zu machen. Wenn Sie auf ein Problem stoßen, hinterlassen Sie einen Kommentar unten; happy coding!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

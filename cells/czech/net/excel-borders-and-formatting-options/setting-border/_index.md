@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení ohraničení programově v Excelu
 
 ## Zavedení
@@ -157,11 +151,3 @@ Rozhodně! Můžete si prohlédnout komplexní dokumentaci [zde](https://referen
 
 ### Kde mohu získat podporu, pokud narazím na problémy?  
 V případě jakýchkoli dotazů nebo problémů můžete navštívit fórum podpory Aspose: [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

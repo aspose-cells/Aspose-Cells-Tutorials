@@ -22,10 +22,6 @@ title: C#에서 워크북 계산 방법 – 정렬 및 수식 가이드
 url: /ko/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북 계산하기 – 정렬 및 수식 가이드
 
 엑셀을 열지 않고 **워크북을 계산**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 자동화 시나리오에서 Excel 파일을 생성하고, 몇 개의 숫자를 넣은 뒤 정렬하고, 결과를 .NET 애플리케이션으로 다시 가져와야 합니다—모두 프로그래밍 방식으로 말이죠.  
@@ -212,8 +208,3 @@ public class WorkbookSorter
 숫자를 바꾸거나, 범위를 조정하거나, 여러 수식을 체인처럼 연결해 보세요. 자동화는 빠른 반복이 핵심이며, 이제 탄탄한 기반을 갖추셨으니 마음껏 실험해 보시기 바랍니다.
 
 행복한 코딩 되세요, 그리고 워크북이 언제나 기대한 대로 정확히 계산되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

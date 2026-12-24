@@ -44,10 +44,6 @@ title: حذف الصفوف من جدول إكسل – دليل C# الكامل
 url: /ar/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف الصفوف من جدول Excel – دليل كامل C# 
 
 إذا كنت بحاجة إلى **delete rows from Excel table** في مشروع .NET، فإن هذا الدرس يوضح لك طريقة موثوقة للقيام بذلك. سواءً كنت تقوم بتنظيف البيانات المستوردة أو تقليص تقرير، سترى كيف تُزيل **remove data rows excel** بينما يقوم الـ API تلقائيًا **protect header row excel** من الحذف العرضي.
@@ -211,8 +207,3 @@ Deletion prevented: Cannot delete the header row of a table.
 - [حذف عدة صفوف في Excel باستخدام Aspose.Cells .NET: دليل شامل لتعامل البيانات](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

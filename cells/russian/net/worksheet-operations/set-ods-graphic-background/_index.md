@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить графический фон в файле ODS
 
 ## Введение
@@ -162,12 +156,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Есть ли какая-либо поддержка для Aspose.Cells?
 Да, вы можете найти поддержку на [Форум Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo và định dạng sổ làm việc với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -234,11 +227,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các gi�
 - **Tải về**: Truy cập phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/net/).
 - **Giấy phép mua và dùng thử**: Khám phá các tùy chọn mua và giấy phép dùng thử trên [Mua Aspose](https://purchase.aspose.com/buy) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang.
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận hoặc đặt câu hỏi trong [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

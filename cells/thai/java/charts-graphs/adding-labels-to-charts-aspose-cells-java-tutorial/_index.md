@@ -11,12 +11,6 @@ url: /th/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทเรียนเชิงลึก: การเพิ่มป้ายกำกับให้แผนภูมิ Excel ด้วย Aspose Cells สำหรับ Java
 
 ## บทนำ
@@ -181,11 +175,3 @@ A: มี, เยี่ยมชม [Aspose Forum](https://forum.aspose.com/c/ce
 **อัปเดตล่าสุด:** 2026-03-31  
 **ทดสอบด้วย:** Aspose Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

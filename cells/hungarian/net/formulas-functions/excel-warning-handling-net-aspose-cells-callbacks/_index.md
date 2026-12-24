@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel figyelmeztetéskezelés .NET-ben Aspose.Cells visszahívásokkal
 
 ## Bevezetés
@@ -179,12 +172,3 @@ Készen állsz az alkalmazásad fejlesztésére? Merülj el mélyebben az Aspose
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET használatával jelentősen javíthatod az Excel fájlkezelési képességeidet a hatékony figyelmeztetéskezelésnek köszönhetően. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

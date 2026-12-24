@@ -58,10 +58,6 @@ title: Удаление строк таблицы Word – Полное рук�
 url: /ru/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление строк в таблице Word – Полное руководство по C#
 
 Когда‑нибудь вам нужно было **delete rows word table**, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой при очистке сгенерированных отчетов или обрезке таблиц, основанных на данных. Хорошая новость? С несколькими строками C# и Aspose.Words вы можете легко удалить ненужные строки, будь то одна строка или их пакет. В этом руководстве мы пройдемся по *how to delete rows* и даже рассмотрим более сложный случай **delete multiple rows word** за один раз.
@@ -237,8 +233,3 @@ class TableCleaner
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

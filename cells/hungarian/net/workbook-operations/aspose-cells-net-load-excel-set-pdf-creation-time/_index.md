@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells elsajátítása: Excel betöltése és PDF létrehozási idejének beállítása
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Fedezze fel az Aspose.Cells további funkcióit a diagramkészítési lehetősé
 - **Vásárlás:** Szerezzen be egy engedélyt a következőn keresztül: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** Próbáld ki az Aspose.Cells-t ingyenesen a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/) és kérjen ideiglenes engedélyt [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** Csatlakozz a közösséghez a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

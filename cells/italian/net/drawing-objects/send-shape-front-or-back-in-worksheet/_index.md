@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dell'ordine Z delle forme in Excel utilizzando Aspose.Cells
  
 Questo esempio illustra come utilizzare Aspose.Cells per .NET per caricare una cartella di lavoro di Excel, manipolare le posizioni Z-order delle forme all'interno di un foglio di lavoro e salvare la cartella di lavoro aggiornata. Seguendo questa guida, gli sviluppatori possono acquisire conoscenze su come accedere alle forme, modificarne l'ordine di impilamento visivo e garantire la corretta rappresentazione degli elementi nei file Excel. I frammenti di codice forniti offrono un approccio chiaro e passo passo per eseguire queste operazioni in modo efficiente.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/send-shape-front-or-back-in-worksheet" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 1. Assicurati di aver configurato un ambiente di sviluppo .NET, come Visual Studio.  
 2. Installa Aspose.Cells per .NET tramite NuGet Package Manager. Utilizza il seguente comando nella console di Package Manager:  
@@ -41,11 +30,3 @@ Questo esempio illustra come utilizzare Aspose.Cells per .NET per caricare una c
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

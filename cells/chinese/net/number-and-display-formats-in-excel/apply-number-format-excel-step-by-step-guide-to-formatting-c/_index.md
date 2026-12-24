@@ -22,10 +22,6 @@ title: 在Excel中应用数字格式 – 列格式化的逐步指南
 url: /zh/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – 如何在 C# 中设置 Excel 列的样式
 
 Ever wondered how to **apply number format excel** while you’re already looping through a `DataTable`? You’re not the only one. Most developers hit a wall when they need a blue‑font header *and* a currency‑styled column in the same import operation. The good news? With a few lines of C# and the right style objects, you can do it without post‑processing the sheet.
@@ -266,8 +262,3 @@ class ExcelStyler
 - 尝试为日期、百分比或自定义科学计数法 **setting column number format**。
 
 有尝试过的创新方法吗？在评论中分享——让我们保持交流。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

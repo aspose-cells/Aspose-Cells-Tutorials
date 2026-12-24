@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất CSV Mã Java
-
-
 
 Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách xuất dữ liệu sang định dạng CSV bằng thư viện Aspose.Cells for Java mạnh mẽ. Cho dù bạn đang làm việc trên một dự án dựa trên dữ liệu hay cần tạo tệp CSV từ ứng dụng Java của mình, Aspose.Cells đều cung cấp giải pháp đơn giản và hiệu quả. Hãy cùng tìm hiểu sâu hơn về quy trình này.
 
@@ -96,11 +88,3 @@ Xin chúc mừng! Bạn đã học cách xuất dữ liệu sang định dạng 
    Truy cập tài liệu Aspose.Cells [đây](https://reference.aspose.com/cells/java/) để có tài nguyên và ví dụ đầy đủ.
 
 Hãy thoải mái khám phá thêm và điều chỉnh mã này cho phù hợp với nhu cầu cụ thể của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

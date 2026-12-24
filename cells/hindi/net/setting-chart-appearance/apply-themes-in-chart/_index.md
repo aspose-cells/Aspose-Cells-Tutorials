@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में थीम लागू करें
 
 ## परिचय
@@ -170,11 +164,3 @@ Aspose.Cells एक्सेंट शैलियों और अन्य स
 
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप सहायता प्राप्त कर सकते हैं और उपयोगकर्ताओं के समुदाय के साथ जुड़ सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

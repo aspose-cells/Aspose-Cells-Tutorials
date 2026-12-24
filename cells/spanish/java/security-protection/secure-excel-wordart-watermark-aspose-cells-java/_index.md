@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo proteger sus documentos de Excel con una marca de agua de WordArt usando Aspose.Cells para Java
 
 ## Introducción
@@ -186,11 +179,3 @@ Los próximos pasos podrían incluir explorar funcionalidades más avanzadas ofr
 - [Licencia de prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET でピボットテーブル用のスライサーを作成する
 
 ## 導入
@@ -107,11 +101,3 @@ Aspose.Cells は有料のライブラリですが、試用期間中は無料で�
 確認するには [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 詳細についてはこちらをご覧ください。
 ### Aspose.Cells のサポートを受ける方法はありますか?
 もちろんです！サポートが必要な場合は、 [Asposeのフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

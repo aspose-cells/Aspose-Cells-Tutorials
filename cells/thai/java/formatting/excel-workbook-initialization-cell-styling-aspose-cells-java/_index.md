@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเริ่มต้นเวิร์กบุ๊กและการปรับเปลี่ยนเซลล์ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -187,12 +180,3 @@ Aspose.Cells Java มีความสามารถมากมายนอ�
 
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

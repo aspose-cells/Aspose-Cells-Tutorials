@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίου κειμένου σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Απολύτως! Αν χρειάζεστε βοήθεια, απευθυνθείτε στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells χωρίς άδεια χρήσης;
 Ενώ μπορείτε να χρησιμοποιήσετε μια δωρεάν δοκιμαστική έκδοση, για να αποκτήσετε πρόσβαση σε όλες τις λειτουργίες, θα χρειαστεί να αγοράσετε μια άδεια χρήσης. Δείτε την τιμολόγηση [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

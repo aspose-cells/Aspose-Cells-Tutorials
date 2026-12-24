@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazání řádku v Aspose.Cells .NET
 
 ## Zavedení
@@ -87,12 +81,3 @@ Použití `worksheet.Cells.DeleteColumn(columnIndex)` kde `columnIndex` je index
 Rozhodně. Podmíněné příkazy můžete použít k identifikaci a odstranění řádků na základě dat nebo hodnot v konkrétních buňkách.
 ### Jak mohu získat Aspose.Cells zdarma?  
 Aspose.Cells si můžete vyzkoušet zdarma pořízením [dočasná licence](https://purchase.aspose.com/temporary-license/) nebo stažení [bezplatná zkušební verze](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

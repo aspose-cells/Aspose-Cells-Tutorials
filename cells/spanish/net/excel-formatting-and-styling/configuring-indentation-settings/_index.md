@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de sangría en Excel
 
 ## Introducción
@@ -109,11 +103,3 @@ Puede descargar la versión de prueba gratuita desde [Sitio de Aspose](https://r
 Aspose.Cells admite una variedad de formatos de Excel, incluidas versiones anteriores como Excel 97-2003.
 ### ¿Dónde puedo encontrar más documentación?
 Puede encontrar documentación completa en [Página de referencia de Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

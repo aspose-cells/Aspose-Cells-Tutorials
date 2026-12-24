@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové určení kompatibility souboru Excel v .NET
 
 ## Zavedení
@@ -248,11 +242,3 @@ Můžete použít `StringValue` majetek `Cell` objekt pro získání obsahu buň
 
 ### Mohu přizpůsobit formátování buněk nad rámec výšky a šířky řádku?  
 Rozhodně! Aspose.Cells umožňuje rozsáhlé formátování buněk. Můžete změnit styly písma, barvy, ohraničení, formáty čísel a mnoho dalšího prostřednictvím `Style` třída.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

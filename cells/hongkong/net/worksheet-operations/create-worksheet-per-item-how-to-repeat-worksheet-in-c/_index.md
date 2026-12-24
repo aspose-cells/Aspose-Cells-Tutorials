@@ -54,10 +54,6 @@ title: 為每個項目建立工作表 – 如何在 C# 中重複工作表
 url: /zh-hant/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 為每個項目建立工作表 – 在 C# 中如何重複工作表
 
 有沒有想過在將月份清單匯出到 Excel 時，如何 **create worksheet per item**？您並不孤單。大多數開發人員在嘗試為集合中的每個條目複製模板工作表時會卡住，而常見的複製‑貼上迴圈很快就會變成維護噩夢。
@@ -240,8 +236,3 @@ foreach (var sheetInfo in data.Sheets)
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

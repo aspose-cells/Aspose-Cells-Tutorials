@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление слайсерами Excel
 
 ## Введение
@@ -51,11 +45,3 @@
 Освойте рендеринг слайсеров с Aspose.Cells для .NET. Следуйте нашему подробному руководству и создавайте визуально привлекательные презентации Excel без усилий.
 ### [Обновление срезов в Aspose.Cells .NET](./update-slicers/)
 Узнайте, как обновить срезы в Excel с помощью Aspose.Cells для .NET, с помощью этого пошагового руководства и улучшите свои навыки анализа данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

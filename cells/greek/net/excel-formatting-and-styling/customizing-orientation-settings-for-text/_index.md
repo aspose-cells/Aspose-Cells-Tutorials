@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή ρυθμίσεων προσανατολισμού για κείμενο στο Excel
 
 ## Εισαγωγή
@@ -159,11 +153,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια για το Aspose.Cells;
 Μπορείτε να ζητήσετε μια προσωρινή άδεια χρήσης στη σελίδα αγοράς του Aspose. [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

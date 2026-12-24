@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge des formules de plage nommée dans les paramètres régionaux allemands
 
 ## Introduction
@@ -81,11 +75,3 @@ Oui, Aspose.Cells pour .NET propose des méthodes pour convertir des formules en
 Oui, Aspose.Cells pour .NET est une bibliothèque puissante qui vous permet de créer, lire et modifier des fichiers Excel par programmation. Vous pouvez effectuer un large éventail d'opérations, comme créer des feuilles de calcul, mettre en forme des cellules et appliquer des formules et des fonctions.
 ### Où puis-je trouver plus de ressources et d’assistance pour Aspose.Cells pour .NET ?
 Vous pouvez trouver la documentation d'Aspose.Cells pour .NET sur le [Site de documentation Aspose](https://reference.aspose.com/cells/net/). De plus, vous pouvez télécharger la dernière version de la bibliothèque à partir du [Page de téléchargement d'Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)Si vous avez besoin d'aide supplémentaire ou si vous avez des questions, vous pouvez contacter l'équipe d'assistance Aspose via le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

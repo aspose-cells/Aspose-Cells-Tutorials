@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Να επιτρέπεται η εισαγωγή απόστροφου σε βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -120,11 +114,3 @@ Console.WriteLine("AllowLeadingApostrophe executed successfully.");
 ΕΝΑ `WorkbookDesigner` είναι μια κλάση στο Aspose.Cells που χρησιμοποιείται για την εργασία με αρχεία προτύπων Excel που περιέχουν έξυπνους δείκτες για σύνδεση δεδομένων.
 ### Πού μπορώ να βρω υποστήριξη αν έχω ερωτήσεις;  
 Μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/cells/9) για βοήθεια με τυχόν ερωτήσεις ή προβλήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

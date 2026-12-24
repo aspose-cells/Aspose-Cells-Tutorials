@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java beherrschen: Rich-Text-Zellen und Schriftarteinstellungen aktualisieren
 
 ## Einführung
@@ -201,12 +194,3 @@ A5: Integrieren Sie es in Java-basierte Webanwendungen oder Datenverarbeitungssk
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Versuchen Sie, diese Lösung in Ihrem nächsten Java-Projekt zu implementieren und erleben Sie die Leistungsfähigkeit von Aspose.Cells aus erster Hand!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

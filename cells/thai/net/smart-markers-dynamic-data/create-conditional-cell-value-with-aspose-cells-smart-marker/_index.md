@@ -54,10 +54,6 @@ title: สร้างค่าเซลล์ตามเงื่อนไข�
 url: /th/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างค่าตัวเซลล์ตามเงื่อนไขด้วย Aspose.Cells Smart Marker
 
 เคยสงสัยไหมว่าจะแบบใดที่จะ **สร้างค่าตัวเซลล์ตามเงื่อนไข** ในไฟล์ Excel โดยไม่ต้องเขียนโค้ด VBA เป็นล้านบรรทัด? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนต้องการเติมข้อมูลในเทมเพลตตามกฎธุรกิจ—เช่นการกำหนดราคา “Premium” กับ “Standard”—พร้อมกับรักษาไฟล์ Excel ให้สะอาดและดูแลได้ง่าย
@@ -249,14 +245,8 @@ namespace ConditionalCellDemo
 
 Run
 
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells for .NET&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

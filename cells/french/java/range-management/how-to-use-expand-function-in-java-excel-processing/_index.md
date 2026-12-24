@@ -36,10 +36,6 @@ title: Comment utiliser la fonction expand dans le traitement Excel en Java
 url: /fr/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser la fonction EXPAND dans le traitement Excel avec Java
 
 Si vous avez besoin de **comment utiliser la fonction EXPAND** lors de la manipulation de fichiers Excel en Java, ce guide vous montre exactement comment faire. À la fin du tutoriel, vous serez capable de lire et d'écrire des projets Java de fichiers Excel qui étendent dynamiquement les plages de cellules avec la formule `EXPAND`.
@@ -221,7 +217,6 @@ N’hésitez pas à adapter l’exemple à vos propres projets, et laissez la fo
 
 *Bon codage !*
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -229,8 +224,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment utiliser SEQUENCE dans un classeur Excel Java – Guide étape par étape](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [Comment utiliser WRAPCOLS en Java – Exemple complet d’Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Comment utiliser Reduce dans Excel avec Java – Guide de formule Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

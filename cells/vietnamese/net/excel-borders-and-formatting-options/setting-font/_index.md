@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập phông chữ theo chương trình trong Excel
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Aspose.Cells là một sản phẩm thương mại, nhưng bạn có thể dùng
 Có! Bạn có thể thiết lập định dạng cho toàn bộ một hàng hoặc cột dựa trên giá trị của một ô cụ thể bằng cách sử dụng định dạng có điều kiện.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?  
 Bạn có thể tìm thấy tài liệu và nguồn tài nguyên mở rộng trên [Trang tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

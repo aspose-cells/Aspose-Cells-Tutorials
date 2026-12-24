@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí externích odkazů v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -168,12 +161,3 @@ Jste připraveni ponořit se hlouběji? Začněte implementovat tyto techniky ve
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato komplexní příručka by vám měla pomoci zvládnout umění správy sešitů aplikace Excel pomocí Aspose.Cells pro .NET. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Création et personnalisation de classeurs Excel en Java avec Aspose.Cells
 
 ## Introduction
@@ -254,12 +247,3 @@ Pour une exploration plus approfondie, envisagez d'explorer des fonctionnalités
 - Mot-clé principal : « Aspose.Cells Java »
 - Mot-clé secondaire 1 : « Création d'un classeur Excel »
 - Mot-clé secondaire 2 : « Styler des cellules Excel avec Java »
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

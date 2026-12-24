@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جداول محورية وتكوينها
 
 ## مقدمة
@@ -92,11 +86,3 @@
 ### [تنسيق عرض بيانات جدول المحور والترتيب في .NET](./pivot-table-data-display-format-ranking/)
 تعرف على كيفية إنشاء تنسيق عرض بيانات Pivot Table وإدارته في .NET باستخدام Aspose.Cells من خلال هذا الدليل خطوة بخطوة.
 ### [كيفية إنشاء Pivot في C# – دليل كامل مع Aspose.Cells](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

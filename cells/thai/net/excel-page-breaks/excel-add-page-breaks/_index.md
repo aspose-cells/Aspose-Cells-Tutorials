@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel เพิ่มตัวแบ่งหน้า
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 ### มีชุมชนสำหรับการสนับสนุน Aspose หรือไม่
 
 แน่นอน! คุณสามารถเข้าถึงฟอรัมชุมชน Aspose เพื่อรับการสนับสนุนและการสนทนา [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

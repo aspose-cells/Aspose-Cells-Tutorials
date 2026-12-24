@@ -43,10 +43,6 @@ title: บันทึกเวิร์กบุ๊กเป็น XLSX ใน 
 url: /th/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น XLSX ใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **บันทึก workbook เป็น XLSX** จากแอปพลิเคชัน Java แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องการอัตโนมัติรายงาน Excel ครั้งแรก  
@@ -255,8 +251,3 @@ public class ExcelSmartMarkerDemo {
 - [วิธีบันทึก Excel Workbook ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

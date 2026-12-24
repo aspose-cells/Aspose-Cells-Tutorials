@@ -51,10 +51,6 @@ title: คัดลอกแถวจากแผ่นงานหนึ่ง�
 url: /th/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกแถวจากแผ่นงานหนึ่งไปยังอีกแผ่นงาน – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **copy rows from one worksheet to another** แต่ไม่แน่ใจว่าจะรักษาสูตรและ pivot tables ไว้ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของการรายงาน เราต้องดึงส่วนหนึ่งของข้อมูลจากแผ่นงานหลักและวางลงใน workbook ใหม่สำหรับการประมวลผลต่อไป ข่าวดีคือ? ด้วย Aspose.Cells คุณทำได้โดยโปรแกรมและทั้งหมดใช้เพียงไม่กี่บรรทัด
@@ -225,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

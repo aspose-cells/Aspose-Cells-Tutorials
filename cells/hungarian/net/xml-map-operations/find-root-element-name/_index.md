@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML Map gyökérelem nevének megkeresése az Aspose.Cells használatával
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Bár az Aspose.Cells nem ellenőrzi az XML-t sémák alapján, támogatja az XML
 Nem, a gyökérelem nevét az XML séma határozza meg, és nem módosítható közvetlenül az Aspose.Cells-en keresztül.
 ### Van az Aspose.Cells ingyenes verziója tesztelésre?
 Igen, az Aspose kínál egy [ingyenes próba](https://releases.aspose.com/) hogy kipróbálhassa az Aspose.Cells-t a licenc megvásárlása előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

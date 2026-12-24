@@ -23,10 +23,6 @@ title: Como salvar XLSB com propriedades personalizadas em C# – Guia passo a p
 url: /pt/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar XLSB com propriedades personalizadas em C# – Guia passo a passo
 
 Já se perguntou **como salvar XLSB** mantendo metadados extras anexados a uma planilha? Você não está sozinho. Em muitos cenários corporativos você precisa de um arquivo Excel binário que ainda carregue seus próprios pares chave/valor — pense em um ID de contrato, uma bandeira de processamento ou uma etiqueta de versão.  
@@ -225,8 +221,3 @@ A partir daqui você pode explorar:
 Experimente essas ideias e você rapidamente se tornará a pessoa de referência para automação Excel em sua equipe. Tem dúvidas ou um cenário complicado? Deixe um comentário abaixo e feliz codificação!  
 
 ![Como salvar XLSB com propriedade personalizada](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

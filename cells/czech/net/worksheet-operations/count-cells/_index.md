@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Počet buněk v pracovním listu
 
 ## Zavedení
@@ -83,12 +77,3 @@ Můžete využít `CountLarge` vlastnost pro sešity s počtem buněk přesahuj�
 Více si můžete prohlédnout na [Stránka s dokumentací k Aspose](https://reference.aspose.com/cells/net/).
 ### Jak získám podporu pro Aspose.Cells?
 Pomoc můžete najít na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

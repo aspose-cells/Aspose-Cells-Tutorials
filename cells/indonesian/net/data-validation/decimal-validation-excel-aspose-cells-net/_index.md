@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Validasi Desimal di Sel Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Cells yang lebih ca
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan teknik ini hari ini untuk menyederhanakan proses manajemen data Excel Anda dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 'Δυναμικοί τύποι πινάκων σε Java: Δημιουργ
 url: /el/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυναμικοί Πίνακες Συναρτήσεων σε Java: Δημιουργία Βιβλίου Εργασίας Excel και Υπολογισμός Όλων των Συναρτήσεων
 
 Έχετε αναρωτηθεί ποτέ πώς λειτουργούν οι **dynamic array formulas** όταν αυτοματοποιείτε το Excel από τη Java; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να εισάγουν σύνθετες συναρτήσεις όπως `EXPAND` ή `REDUCE` σε ένα βιβλίο εργασίας χωρίς να ανοίξουν το Excel.
@@ -235,8 +231,3 @@ public class DynamicArrayDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

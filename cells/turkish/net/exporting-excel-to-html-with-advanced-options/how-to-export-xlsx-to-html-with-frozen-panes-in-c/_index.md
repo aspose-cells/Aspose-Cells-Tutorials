@@ -54,10 +54,6 @@ title: C#'ta dondurulmuş bölmelerle xlsx dosyasını HTML'ye nasıl dışa akt
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta dondurulmuş bölmelerle xlsx'yi html'ye nasıl dışa aktarılır
 
 Orijinal dondurulmuş bölmeleri koruyarak **xlsx'yi html'ye dışa aktarmanız** gerekiyorsa, bu kılavuz size tam, çalıştırmaya hazır bir çözüm gösterir. Dondurulmuş bölmelerin korunmasının neden önemli olduğunu, kaydetme seçeneklerini nasıl yapılandıracağınızı ve ortaya çıkan HTML'nin nasıl göründüğünü göreceksiniz.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#'ta Dondurulmuş Bölmelerle Excel'i HTML'ye Nasıl Dışa Aktarılır](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Aspose.Cells for .NET Kullanarak Izgara Çizgileriyle Excel'i HTML'ye Nasıl Dışa Aktarılır](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'i HTML'ye Dışa Aktarma: Tam Kılavuz](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

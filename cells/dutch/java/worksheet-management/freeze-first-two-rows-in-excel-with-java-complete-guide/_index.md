@@ -36,10 +36,6 @@ title: Bevries de eerste twee rijen in Excel met Java – Complete gids
 url: /nl/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eerste twee rijen bevriezen in Excel met Java – Complete gids
 
 Heb je ooit **de eerste twee rijen** in een Excel‑blad moeten **bevriezen** terwijl je rapporten programmatically genereert? Je bent niet de enige—niets is frustrerender dan voorbij een koprij scrollen en de context verliezen. Het goede nieuws is dat je met Aspose.Cells for Java die bovenste rijen op hun plaats kunt vergrendelen en zelfs **workbook als HTML opslaan** zodat de bevroren status behouden blijft in een webweergave.
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe bevriezingsvensters in Excel gebruiken met Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel naar HTML converteren met Aspose.Cells Java&#58; Een stapsgewijze gids](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

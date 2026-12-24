@@ -14,12 +14,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-create-export-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 차트를 만들고 이미지를 내보내는 방법 – 완전 가이드
 
 ## 소개
@@ -201,11 +195,3 @@ A: 물론입니다. `Chart` 클래스는 `setTitle()`, `setLegend()`, `setSeries
 - [무료 체험 다운로드](https://releases.aspose.com/cells/java/)
 - [임시 라이선스 받기](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Как использовать AutoFilter в автоматизации 
 url: /ru/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать AutoFilter в автоматизации Excel на C# – Полное руководство
 
 Когда‑то задавались вопросом **как использовать AutoFilter**, создавая Excel‑файлы из кода C#? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда нужно скрыть строки, не соответствующие определённому критерию.  
@@ -297,8 +293,3 @@ class Program
 - [Как реализовать AutoFilter в Excel с помощью Aspose.Cells для .NET (Руководство по анализу данных)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Как использовать Autofilter Not Contains в Aspose.Cells .NET для анализа данных Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Как реализовать Excel Autofilter 'EndsWith' с использованием Aspose.Cells для .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invoerbericht bij gegevensvalidatie
-
 
 ## Inleiding tot gegevensvalidatie
 
@@ -151,11 +144,3 @@ Ja, u kunt verschillende foutmeldingen instellen voor verschillende validatiereg
 ### Waar kan ik meer informatie vinden over Aspose.Cells voor Java?
 
 Voor meer informatie over Aspose.Cells voor Java en de functies ervan kunt u de documentatie raadplegen op [hier](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

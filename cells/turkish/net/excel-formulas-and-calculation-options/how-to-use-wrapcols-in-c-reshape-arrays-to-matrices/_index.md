@@ -46,10 +46,6 @@ title: C#'de WRAPCOLS Nasıl Kullanılır – Dizileri Matrislere Dönüştürme
 url: /tr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta WRAPCOLS Nasıl Kullanılır – Dizileri Matrislere Dönüştürme
 
 Düz bir sayı listesine düzenli bir tablo oluşturmanız gerektiğinde **WRAPCOLS nasıl kullanılır** diye hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, çok fazla döngü kodu yazmadan 1‑boyutlu bir listeyi 2‑boyutlu bir ızgaraya dönüştürmeye çalışırken bir duvara çarpıyor. İyi haber? WRAPCOLS işlevi (bazen wrap columns function olarak adlandırılır) tek bir satırda ağır işi yapar ve C#'tan doğrudan bir Excel çalışma kitabına ekleyebilirsiniz.
@@ -204,15 +200,8 @@ Artık herhangi bir uzunluk için **convert 1d to 2d** yaptınız ve aynı temiz
 
 ## Tam Çalışan Örnek (Kopyala‑Yapıştır Hazır)
 
-
-
 ## İlgili Öğreticiler
 
 - [Aspose.Cells for .NET'i Kullanarak Hücre Aralıklarını Grafiklerde Veri Etiketleri Olarak Gösterme](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Aspose.Cells for .NET'i Kullanarak Excel'de Satır ve Sütunları Gruplama](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Excel IF Fonksiyonunu Kullanma](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

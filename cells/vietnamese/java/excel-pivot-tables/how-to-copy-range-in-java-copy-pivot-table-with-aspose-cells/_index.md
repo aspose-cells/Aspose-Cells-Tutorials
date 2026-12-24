@@ -53,10 +53,6 @@ title: Cách sao chép phạm vi trong Java – Sao chép Pivot Table với Aspo
 url: /vi/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép phạm vi trong Java – Copy Pivot Table với Aspose.Cells
 
 Bạn có bao giờ tự hỏi **how to copy range** từ một Excel workbook sang một workbook khác mà không làm mất tính toàn vẹn của pivot table không? Bạn không phải là người duy nhất. Trong nhiều pipeline báo cáo, nhu cầu *duplicate Excel range* trong khi giữ nguyên logic của pivot là một vấn đề hàng ngày. May mắn là Aspose.Cells for Java làm cho việc này trở nên dễ dàng, và trong tutorial này chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy được, đồng thời cho bạn thấy cách **load Excel workbook**, sao chép một pivot table và lưu kết quả.
@@ -257,8 +253,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách triển khai Named Range với phạm vi Workbook trong Aspose.Cells Java để quản lý dữ liệu Excel nâng cao](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Cách sao chép nhiều cột trong Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET sao chép dữ liệu phạm vi](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

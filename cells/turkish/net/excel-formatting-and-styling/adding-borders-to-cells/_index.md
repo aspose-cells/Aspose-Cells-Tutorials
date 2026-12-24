@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücrelere Kenarlık Ekleme
 
 ## giriiş
@@ -118,11 +112,3 @@ Destek için Aspose.Cells'i ziyaret edebilirsiniz [destek forumu](https://forum.
 Evet, geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells'i kullanarak sadece kenarlıkları değil, daha fazlasını özelleştirebilir miyim?
 Kesinlikle! Hücre renklerini, yazı tiplerini, formülleri ve çok daha fazlasını değiştirebilirsiniz. Olasılıklar sonsuzdur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

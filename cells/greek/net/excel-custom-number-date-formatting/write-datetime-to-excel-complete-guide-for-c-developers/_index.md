@@ -24,10 +24,6 @@ title: Γράψτε ημερομηνία/ώρα στο Excel – Πλήρης ο
 url: /el/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εγγραφή datetime σε Excel – Πλήρης Οδηγός για Προγραμματιστές C#
 
 Έχετε ποτέ χρειαστεί να **γράψετε datetime σε Excel** αλλά δεν ήσασταν σίγουροι ποια κλήση API αποθηκεύει πραγματικά μια σωστή ημερομηνία Excel; Δεν είστε ο μόνος. Σε πολλά εταιρικά εργαλεία πρέπει να τοποθετήσουμε ένα C# `DateTime` σε ένα φύλλο εργασίας, και το αποτέλεσμα πρέπει να συμπεριφέρεται ως μια πραγματική ημερομηνία Excel—να μπορεί να ταξινομηθεί, να φιλτραριστεί και να είναι έτοιμη για πίνακες Pivot.  
@@ -181,8 +177,3 @@ targetCell.Style.Custom = "yyyy\"年\"mm\"月\"dd\"日\"";
 Μη διστάσετε να πειραματιστείτε—αντικαταστήστε την ιαπωνική εποχή με το Γρηγοριανό ημερολόγιο, αλλάξτε το κελί-στόχο, ή εξάγετε σε διαφορετική μορφή αρχείου (CSV, ODS). Η βασική ιδέα παραμένει η ίδια: ανάλυση, μετατροπή και **εγγραφή datetime σε Excel** με σιγουριά.
 
 Καλό προγραμματισμό, και εύχομαι τα φύλλα εργασίας σας να ταξινομούνται πάντα σωστά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

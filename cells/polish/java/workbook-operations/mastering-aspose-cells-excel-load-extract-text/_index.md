@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells dla Java: efektywne ładowanie i wyodrębnianie tekstu z skoroszytów programu Excel
 
 ## Wstęp
@@ -198,11 +191,3 @@ Następne kroki obejmują eksplorację dodatkowych funkcji Aspose.Cells, takich 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for Java już dziś i odkryj pełen potencjał przetwarzania plików Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

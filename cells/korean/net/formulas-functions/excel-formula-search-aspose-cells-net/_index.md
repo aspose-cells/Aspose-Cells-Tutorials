@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일에서 수식 검색 구현: 종합 가이드
 
 ## 소개
@@ -152,11 +145,3 @@ Cell cell = worksheet.Cells.Find("=SUM(A5:A10)", null, findOptions);
 - **지원 포럼**: [Aspose.Cells 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 활용하면 Aspose.Cells for .NET을 사용하여 Excel 처리 능력을 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

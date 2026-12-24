@@ -45,10 +45,6 @@ title: تعيين اسم الجدول في إكسل باستخدام جافا �
 url: /ar/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين اسم الجدول في Excel باستخدام Java – دليل كامل
 
 هل تريد **تعيين اسم جدول** في مصنف Excel باستخدام Java؟ أنت في المكان الصحيح. سواءً كنت تبني محرك تقارير أو تحتاج فقط إلى جدول بيانات منظم، فإن معرفة *كيفية إنشاء جدول* والهياكل و*إضافة نطاق مسمى* يجعل كودك أكثر قابلية للصيانة.
@@ -213,8 +209,3 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 - [كيفية تنفيذ نطاق مسمى بنطاق مصنف في Aspose.Cells Java لإدارة بيانات Excel محسّنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [كيفية تعيين تعليقات على كائنات قائمة Excel باستخدام Aspose.Cells for Java | دليل خطوة بخطوة](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

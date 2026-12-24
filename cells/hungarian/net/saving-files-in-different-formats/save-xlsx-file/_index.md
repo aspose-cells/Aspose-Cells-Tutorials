@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX fájl mentése
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Természetesen! Betölthetsz meglévő XLSX fájlokat a fájl elérési útjána
 Ha nem webes környezetben vagy, egyszerűen mentheted a munkafüzetet egy fájlelérési útba a `HttpResponse`.
 ### Hol találok további támogatást?
 Hozzáférhet a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) bármilyen kérdés vagy probléma esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

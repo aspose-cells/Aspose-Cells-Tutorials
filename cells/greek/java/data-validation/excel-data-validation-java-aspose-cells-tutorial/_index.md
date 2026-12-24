@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Επικύρωση δεδομένων Master Excel σε Java χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -195,11 +188,3 @@ A5: Χρησιμοποιήστε διακριτά `Validation` αντικείμ�
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους και να ξεκινήσετε με το Aspose.Cells για Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

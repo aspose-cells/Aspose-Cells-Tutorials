@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invia forma anteriore o posteriore in Excel
 
 ## Introduzione
@@ -117,11 +111,3 @@ Sì, puoi iniziare con una prova gratuita di Aspose.Cells [Qui](https://releases
 Puoi visitare il forum della loro comunità per qualsiasi supporto o domanda [Qui](https://forum.aspose.com/c/cells/9).
 ### È disponibile una licenza temporanea per Aspose.Cells?  
 Sì, puoi richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

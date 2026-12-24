@@ -35,10 +35,6 @@ title: Save New Workbook in Java – Copy Range Between Workbooks Tutorial
 url: /java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save New Workbook in Java – Copy Range Between Workbooks Tutorial
 
 Ever needed to **save new workbook** after moving data from one Excel file to another, but weren't sure how to keep the original styling? You're not alone. In many enterprise apps we have to **transfer Excel range** from a template to a user‑generated file, and the trick is making sure the formatting survives the trip.
@@ -203,17 +199,10 @@ We started by **load excel workbook java**, defined a **transfer excel range**, 
 
 Give it a try, tweak the range address, and watch how quickly you can automate Excel reporting tasks in Java. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

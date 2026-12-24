@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vérifier si une valeur de cellule est dans un format numérique personnalisé spécifique
 
 ## Introduction
@@ -147,11 +141,3 @@ Aspose.Cells prend principalement en charge les langages .NET tels que C# et VB.
 
 ### Comment puis-je signaler un problème ou obtenir de l'aide ?
 Vous pouvez poser des questions ou signaler des problèmes sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

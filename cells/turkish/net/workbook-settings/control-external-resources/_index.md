@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Ayarını Kullanarak Harici Kaynakları Kontrol Etme
 
 ## giriiş
@@ -118,12 +112,3 @@ Evet! Aspose.Cells'in ücretsiz deneme sürümüne şu adresten erişebilirsiniz
 Aspose.Cells, XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını destekler.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Aspose destek forumunu şu adresten ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9) yardım için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

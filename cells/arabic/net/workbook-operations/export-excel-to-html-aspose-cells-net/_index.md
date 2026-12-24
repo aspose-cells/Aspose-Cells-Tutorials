@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير Excel إلى HTML بدون نصوص إطارية باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -160,12 +153,3 @@ Console.WriteLine("HtmlExportFrameScripts executed successfully.");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بفضل هذه الموارد، ستكون جاهزًا لمواجهة أي تحديات وتحقيق أقصى استفادة من Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

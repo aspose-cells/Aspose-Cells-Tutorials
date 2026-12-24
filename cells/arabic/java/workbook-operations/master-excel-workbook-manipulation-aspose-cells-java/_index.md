@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مصنفات Excel في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -237,11 +230,3 @@ public class SaveWorkbook {
 
 1. **كيف أقوم بتثبيت Aspose.Cells لـ Java؟**
    - استخدم Maven أو Gradle لتضمينه في مشروعك مباشرةً من المستودع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

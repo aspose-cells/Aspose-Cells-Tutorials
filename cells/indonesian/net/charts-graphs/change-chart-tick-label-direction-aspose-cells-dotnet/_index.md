@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengubah Arah Label Tanda Centang Bagan di Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -181,11 +174,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fitur pe
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda kini siap untuk menyempurnakan grafik Anda dengan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

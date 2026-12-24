@@ -32,10 +32,6 @@ title: Crear varias hojas en Excel con Java – Guía completa basada en plantil
 url: /es/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear múltiples hojas en Excel con Java – Guía completa basada en plantillas
 
 ¿Alguna vez necesitaste **crear múltiples hojas** en un libro de Excel desde una aplicación Java pero no sabías por dónde empezar? No estás solo. Ya sea que estés construyendo un motor de informes, una utilidad de exportación de datos o simplemente intentando automatizar una tarea tediosa de hojas de cálculo, dominar cómo *exportar datos a hojas* puede ahorrarte horas de trabajo manual.
@@ -280,8 +276,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

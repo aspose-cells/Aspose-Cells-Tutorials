@@ -45,10 +45,6 @@ title: SmartMarker auf ein Arbeitsblatt in C# anwenden – Vollständiger Leitfa
 url: /de/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker auf Arbeitsblatt in C# anwenden – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **SmartMarker auf ein Arbeitsblatt** anwendet, ohne sich mit Low‑Level‑Zellreferenzen herumzuschlagen? Sie sind nicht allein. In vielen Reporting‑Szenarien haben Sie ein Master‑Detail‑Datenmodell und benötigen, dass sich die Tabelle automatisch erweitert – genau das, worin SmartMarker glänzt.
@@ -240,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Automatisierung in .NET: Verwendung von Aspose.Cells für FileStream‑Erstellung und Arbeitsblatt‑Schutz](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Wie man Arbeitsblatt‑Bereiche in Excel mit Aspose.Cells .NET für erweiterte Datenanalyse teilt](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Excel‑Arbeitsblatt‑Thumbnails mit Aspose.Cells für .NET erzeugen | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

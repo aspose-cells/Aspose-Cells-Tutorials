@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير النص مع الشكل في Excel
 
 ## مقدمة
@@ -116,11 +110,3 @@ Console.WriteLine("RotateTextWithShapeInsideWorksheet executed successfully.");
 يمكنك استكشاف الشامل [التوثيق](https://reference.aspose.com/cells/net/) لمزيد من الأفكار.
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك طلب الدعم من خلال زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

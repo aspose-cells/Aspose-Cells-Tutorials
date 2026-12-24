@@ -36,10 +36,6 @@ title: Aspose.Cells के साथ Excel में नंबर फ़ॉर�
 url: /hi/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel में नंबर फ़ॉर्मेट कैसे लागू करें
 
 यदि आपको `DataTable` से डेटा लोड करते समय **Excel में नंबर फ़ॉर्मेट लागू** करना है, तो यह गाइड आपको ठीक‑ठीक दिखाएगा। आप यह भी सीखेंगे कि **Excel में तिथि फ़ॉर्मेट सेट** कैसे करें, **Excel में मुद्रा फ़ॉर्मेट सेट** कैसे करें, और आयात के दौरान **हेडर पंक्ति को संरक्षित** कैसे रखें, ताकि परिणामी वर्कशीट पेशेवर दिखे बिना अतिरिक्त पोस्ट‑प्रोसेसिंग के।
@@ -225,8 +221,3 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 - [apply number format excel – Step‑by‑Step Guide to Formatting Columns](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Set date format in Excel with C# – Full Import Formatting Guide](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

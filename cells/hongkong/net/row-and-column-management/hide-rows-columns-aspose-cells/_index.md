@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中隱藏行和列
 
 ## 介紹
@@ -102,11 +96,3 @@ fstream.Close();
 是的，透過循環 `Worksheets` 工作簿中的集合，您可以對多個工作表套用隱藏和取消隱藏操作。
 ### 我需要許可證才能使用 Aspose.Cells for .NET 嗎？  
 Aspose 提供臨時許可證選項 [這裡](https://purchase.aspose.com/temporary-license/) 如果你想嘗試一下。如需完整許可證，請查看 [定價詳情](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

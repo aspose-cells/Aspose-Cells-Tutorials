@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผ่นงานคัดลอก Excel
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ Aspose.Cells รองรับรูปแบบ Excel หลากหลาย
 
 ### ฉันสามารถเรียกใช้ Aspose.Cells บน .NET Core ได้หรือไม่
 ใช่ Aspose.Cells เข้ากันได้ดีกับทั้ง .NET Framework และ .NET Core จึงทำให้มีความยืดหยุ่นสำหรับแอพพลิเคชันข้ามแพลตฟอร์ม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

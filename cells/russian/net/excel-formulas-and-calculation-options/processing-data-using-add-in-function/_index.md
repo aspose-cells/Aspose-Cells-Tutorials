@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка данных с использованием функции надстройки в Excel
 
 ## Введение
@@ -115,11 +109,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Поддержку Aspose.Cells можно получить через их [форум поддержки](https://forum.aspose.com/c/cells/9).
 ### Где я могу купить Aspose.Cells?
 Вы можете приобрести Aspose.Cells прямо на сайте [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

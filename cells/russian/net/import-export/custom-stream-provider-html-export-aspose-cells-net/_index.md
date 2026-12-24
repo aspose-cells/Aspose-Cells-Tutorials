@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать пользовательский поставщик потока для экспорта HTML с помощью Aspose.Cells .NET
 
 ## Введение
@@ -197,12 +190,3 @@ public class HtmlExportWithCustomStreamProvider
 - **Бесплатная пробная версия:** [Начните работу с бесплатной пробной версией Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

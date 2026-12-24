@@ -25,10 +25,6 @@ title: C#'ta Pivot Tablosunu Görüntü Olarak Dışa Aktarma – Adım Adım Re
 url: /tr/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Pivot Tablosunu Görüntü Olarak Dışa Aktarma – Tam Kılavuz
 
 Hiç **C#'ta pivot tabloyu görüntü olarak nasıl dışa aktarılır** diye düşündünüz mü, üçüncü‑taraf ekran görüntüsü araçlarıyla uğraşmadan? Tek başınıza değilsiniz—geliştiriciler genellikle bir pivot grafiğinin temiz bir resmini PDF'lere, web sayfalarına veya e‑posta raporlarına eklemek ister. İyi haber? Birkaç satır kodla pivot'u doğrudan bir Excel dosyasından alıp PNG olarak yazdırabilirsiniz.
@@ -279,8 +275,3 @@ Tüm bu uzantılar burada ele aldığımız temel kavramlar üzerine kuruludur; 
 **C#'ta pivot tabloyu görüntü olarak nasıl dışa aktarılır** konusundaki tüm adımları ele aldık: çalışma kitabını yükleme, pivot aralığını çıkarma ve resmi kaydetme. Yukarıdaki tam, çalıştırılabilir örnek adımları gösteriyor, her çağrının “neden”ini açıklıyor ve yaygın hataları işaret ediyor.
 
 Kendi Excel dosyalarınızla deneyin, çözünürlüğü ayarlayın veya birden fazla pivot üzerinde döngü kurun—deneyebileceğiniz çok şey var.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phát hiện trục biểu đồ với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -152,11 +145,3 @@ A: Hãy cân nhắc việc nộp đơn xin cấp giấy phép tạm thời hoặ
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúc bạn viết mã và quản lý biểu đồ vui vẻ với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

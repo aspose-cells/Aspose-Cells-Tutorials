@@ -26,10 +26,6 @@ title: एक्सेल में प्रिंट एरिया सेट
 url: /hi/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में प्रिंट एरिया सेट करें और PowerPoint में एक्सपोर्ट करें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **प्रिंट एरिया सेट** करना पड़ा है Excel वर्कशीट में और फिर उस हिस्से को PowerPoint स्लाइड में बदलना पड़ा है? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में वही डेटा जो प्रिंट में अच्छा दिखता है, उसे प्रेजेंटेशन में भी दिखाना पड़ता है, अक्सर पहली पंक्ति को शीर्षक के रूप में दोहराया जाता है। अच्छी खबर? कुछ ही C# लाइनों से आप **excel को powerpoint में बदल** सकते हैं, सभी टेक्स्ट बॉक्स को एडिटेबल रख सकते हैं, और यहाँ तक कि **शीर्षक पंक्ति दोहराएँ** स्वचालित रूप से।
@@ -180,8 +176,3 @@ namespace ExcelToPowerPointDemo
 अगला कदम तैयार है? दर्जनों रिपोर्टों की बैच कन्वर्ज़न को ऑटोमेट करें, या एक्सपोर्ट के बाद PowerPoint SDK का उपयोग करके कस्टम स्लाइड लेआउट जोड़ें। संभावनाएँ अनंत हैं—प्रयोग करें, नई चीज़ें आज़माएँ, और प्रोग्रामेटिक डॉक्यूमेंट जेनरेशन की शक्ति का आनंद लें।
 
 यदि यह ट्यूटोरियल आपके काम आया, तो इसे शेयर करें, अपने खुद के ट्वीक के साथ कमेंट डालें, या हमारे अन्य गाइड्स पर नज़र डालें **excel को pptx में एक्सपोर्ट** और संबंधित ऑटोमेशन टॉपिक्स पर। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

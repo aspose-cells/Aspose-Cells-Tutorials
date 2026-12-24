@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการคัดลอกหลายคอลัมน์ในเวิร์กชีต Excel โดยใช้ Aspose.Cells Java
 ## การแนะนำ
 จัดเรียงข้อมูลใน Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ Java คำแนะนำที่ครอบคลุมนี้จะแสดงวิธีการคัดลอกคอลัมน์หลายคอลัมน์ภายในเวิร์กชีตโดยอัตโนมัติ ช่วยประหยัดเวลาและลดข้อผิดพลาด
@@ -126,11 +119,3 @@ workbook.save(outDir + "CMultipleColumns_out.xlsx");
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

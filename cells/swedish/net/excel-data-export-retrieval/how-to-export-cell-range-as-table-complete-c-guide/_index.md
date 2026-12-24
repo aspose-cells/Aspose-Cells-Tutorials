@@ -36,10 +36,6 @@ title: Hur man exporterar cellområde som tabell – Komplett C#-guide
 url: /sv/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar cellområde som tabell – Komplett C#‑guide
 
 Har du någonsin undrat **hur man exporterar cellområde som tabell** utan att dra i håret över formateringsknep? Du är inte ensam. Oavsett om du matar data till en rapporteringspipeline eller bara behöver en snabb CSV‑liknande dump, kan behärskning av exportprocessen spara dig timmar av manuellt kopier‑och‑klistra.
@@ -210,8 +206,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

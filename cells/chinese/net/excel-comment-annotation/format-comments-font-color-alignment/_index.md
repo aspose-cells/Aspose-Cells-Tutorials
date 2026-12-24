@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 格式化注释 - 字体、颜色、对齐方式
 
 ## 介绍
@@ -137,11 +131,3 @@ Aspose.Cells 是一个强大的 .NET 库，允许开发人员无缝地处理 Exc
 是的，您可以循环遍历单元格范围并使用本教程中概述的类似方法以编程方式添加注释。
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 如需支持，您可以访问 Aspose 论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

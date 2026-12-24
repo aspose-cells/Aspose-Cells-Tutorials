@@ -61,10 +61,6 @@ url: /hi/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel चार्ट को इमेज के रूप में सहेजना और Java में 3D पाई चार्ट बनाना
 
 ## 3D चार्ट्स का परिचय
@@ -228,10 +224,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

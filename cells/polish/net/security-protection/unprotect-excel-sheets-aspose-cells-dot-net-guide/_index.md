@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odblokować arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -172,11 +165,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie usuwać ochronę ark
 - **Kup licencję:** [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Rozpocznij](https://releases.aspose.com/cells/net/) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** W przypadku pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง Excel เป็น PDF อย่างมีประสิทธิภาพด้วยรูปแบบวันที่ที่กำหนดเองโดยใช้ Aspose.Cells สำหรับ Java
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการแปลงไฟล์ Excel ด้วยตนเองเป็น PDF ที่เก็บรักษารูปแบบวันที่แบบกำหนดเองอยู่หรือไม่? ปรับกระบวนการนี้ให้ราบรื่นโดยไม่ต้องออกแรงด้วย **Aspose.Cells สำหรับ Java**คู่มือนี้สาธิตวิธีการดำเนินการแปลงข้อมูลอัตโนมัติอย่างมีประสิทธิภาพ เพื่อให้แน่ใจว่าการนำเสนอข้อมูลของคุณยังคงอยู่เหมือนเดิม
@@ -139,11 +132,3 @@ A5: เยี่ยมชมฟอรัม Aspose เพื่อรับค�
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 เมื่อทำตามคู่มือนี้ คุณก็พร้อมที่จะปรับกระบวนการแปลงเอกสารของคุณให้มีประสิทธิภาพมากขึ้นโดยใช้ Aspose.Cells สำหรับ Java แล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

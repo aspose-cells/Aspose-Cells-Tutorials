@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel: Membuat Bagan & Bentuk di Buku Kerja Excel menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Dalam tutorial ini, Anda mempelajari cara mengotomatiskan pembuatan buku kerja E
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda kini siap membuat buku kerja Excel yang canggih menggunakan Aspose.Cells for .NET. Mulailah menjelajahi dan mengembangkan kemampuan otomatisasi Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

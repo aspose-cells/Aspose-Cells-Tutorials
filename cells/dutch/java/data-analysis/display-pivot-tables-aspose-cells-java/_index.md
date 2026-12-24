@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen weergeven met Aspose.Cells Java: compacte, overzichts- en tabelvormen
 
 ## Invoering
@@ -185,12 +178,3 @@ Ontdek meer geavanceerde functies van Aspose.Cells door in de uitgebreide [docum
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/) 
 
 Probeer deze oplossingen in uw projecten te implementeren en ontdek de krachtige mogelijkheden van Aspose.Cells Java. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

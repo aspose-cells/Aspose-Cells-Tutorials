@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 實現 Excel 自動化：在範圍內設定公式
 
 ## 介紹
@@ -181,12 +174,3 @@ A5：是的，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 感�
 - **支援**：在 Aspose 論壇上取得幫助
 
 實施此解決方案並了解 Aspose.Cells 如何轉變您的資料處理任務！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

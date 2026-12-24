@@ -70,10 +70,6 @@ title: Pivot‑Tabelle in neue Arbeitsmappe kopieren, Form in PowerPoint exporti
 url: /de/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot‑Tabelle in neue Arbeitsmappe kopieren, Shape nach PowerPoint exportieren
 
 Wenn Sie **copy pivot table to new workbook** benötigen und dabei die Funktionalität erhalten wollen, zeigt Ihnen dieser Leitfaden genau, wie Sie das mit Aspose.Cells erledigen. Sie sehen außerdem den schnellsten Weg, **export an editable shape to PowerPoint** zu exportieren, sodass das Textfeld nach der Konvertierung editierbar bleibt.
@@ -231,14 +227,8 @@ Als Nächstes könnten Sie Folgendes erkunden:
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

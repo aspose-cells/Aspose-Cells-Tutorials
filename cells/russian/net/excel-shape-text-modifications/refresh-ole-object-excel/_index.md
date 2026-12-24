@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновить объект OLE в Excel
 
 ## Введение
@@ -76,11 +70,3 @@ wb.Save(dataDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 Aspose.Cells не бесплатен, но есть бесплатная пробная версия. Вы можете скачать ее [здесь](https://releases.aspose.com/).
 ### Где я могу получить поддержку по Aspose.Cells?
 Форум поддержки Aspose — это отличный ресурс для решения любых вопросов или устранения неполадок, в которых вам может потребоваться помощь ([Форум поддержки](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

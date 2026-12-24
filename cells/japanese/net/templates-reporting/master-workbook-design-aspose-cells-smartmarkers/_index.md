@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET の SmartMarkers を使用したワークブックのデザインをマスターする
 
 ## 導入
@@ -205,11 +198,3 @@ SmartMarkers を使用すると、Excel テンプレートのセルをデータ 
 
 **Q3: Excel 以外のファイル形式でも SmartMarkers を使用できますか?**
 Aspose.Cells は主に Excel ファイル用に設計されていますが、SmartMarkers を適用する前に他のファイル形式を Excel に変換できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

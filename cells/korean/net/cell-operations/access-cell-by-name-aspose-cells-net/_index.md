@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 이름으로 Excel 셀에 액세스하는 방법: 단계별 가이드
 
 ## 소개
@@ -167,12 +160,3 @@ Aspose.Cells의 더욱 고급 기능을 살펴보거나 라이브러리를 대�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따르면 프로젝트에서 Aspose.Cells for .NET을 구현하는 데 필요한 역량을 갖추게 되며, 프로그래밍 방식으로 Excel 파일과 상호 작용하는 방식을 개선할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

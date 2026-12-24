@@ -46,10 +46,6 @@ title: كيفية إنشاء أوراق تفاصيل مكررة في Aspose.Cell
 url: /ar/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أوراق تفاصيل مكررة في Aspose.Cells for Java
 
 إذا كنت بحاجة إلى **إنشاء أوراق تفاصيل مكررة** في مصنف Excel، فإن Aspose.Cells for Java يجعل ذلك بسيطًا. يوضح هذا الدرس بالضبط كيفية السماح بأسماء أوراق مكررة أثناء إنشاء أوراق التفاصيل باستخدام SmartMarkerProcessor، بحيث يمكنك إنتاج مصنف يحتوي على عدة أوراق تشترك في نفس الاسم.
@@ -209,8 +205,3 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 - [إنشاء والوصول إلى أوراق Excel، إضافة إشارات PDF باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [إنشاء والوصول إلى أوراق Excel وإضافة إشارات PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [إنشاء والوصول إلى أوراق Excel وإضافة إشارات PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

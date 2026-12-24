@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εντοπίσετε διεθνή φύλλα μακροεντολών χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -184,12 +177,3 @@ Console.WriteLine("Sheet Type: " + sheetType);
 - [Φόρουμ Υποστήριξης και Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε άρτια εξοπλισμένοι για να εφαρμόσετε την ανίχνευση διεθνών φύλλων μακροεντολών στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Cells. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

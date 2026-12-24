@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische eenheden van grafiekassen verwerken zoals in Microsoft Excel
 
 ## Invoering
@@ -160,11 +154,3 @@ Absoluut! Aspose.Cells ondersteunt verschillende formaten, zoals XLSX, HTML en a
 
 ### Waar kan ik ondersteuning vinden als ik problemen ondervind?
 U kunt hulp zoeken bij de Aspose-community [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

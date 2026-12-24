@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αναγνωρίσετε φύλλα διαλόγου στο Excel χρησιμοποιώντας το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -162,11 +155,3 @@ Console.WriteLine("FindIfWorksheetIsDialogSheet executed successfully.");
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια χρήσης στους αντίστοιχους συνδέσμους που παρέχονται.
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε άρτια εξοπλισμένοι για να ενσωματώσετε και να αξιοποιήσετε αποτελεσματικά το Aspose.Cells .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

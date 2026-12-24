@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Excel 자동화: Aspose.Cells를 사용하여 통합 문서 로드 및 공유 수식 적용
 
 ## 소개
@@ -171,12 +164,3 @@ workbook.save(outDir + "/SSharedFormula_out.xlsx", SaveFormat.XLSX);
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java를 사용하여 Excel 자동화를 마스터하는 여정을 시작하고 데이터 처리 방식을 혁신해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

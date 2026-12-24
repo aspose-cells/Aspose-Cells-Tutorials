@@ -21,10 +21,6 @@ title: Excel에서 DOCX 저장 방법 – 차트를 Word로 내보내는 완전 
 url: /ko/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 DOCX 저장 방법 – 차트를 Word로 내보내는 완전 가이드
 
 수동 복사‑붙여넣기 없이 Excel 워크북에서 직접 **DOCX를 저장하는 방법**을 궁금해 본 적 있나요? 보고서 엔진을 구축 중이며 차트를 Word 문서에 자동으로 표시해야 할 수도 있습니다. 좋은 소식은? 적절한 라이브러리만 있으면 식은 죽 먹기입니다. 이 튜토리얼에서는 `.xlsx` 파일을 `.docx`로 변환하고 전체 워크북 **및** 차트를 Word로 내보내는 과정을 C# 몇 줄로 설명합니다.
@@ -245,8 +241,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 이제 Excel 워크북에서 **DOCX를 저장하는 방법**, **Excel을 DOCX로 변환하는 방법**, 그리고 Aspose.Cells for .NET을 사용해 **차트를 Word로 내보내는 방법**을 알게 되었습니다. 핵심 단계인 로드, 구성, 저장은 간단하면서도 클라이언트용 보고서를 생성하거나 문서 파이프라인을 자동화하는 실제 시나리오에 충분히 유연합니다.
 
 추가 질문이 있나요? 사용자 정의 헤더와 함께 **Excel 워크북을 Word로 내보내기**가 필요하거나, 내보낸 후 여러 DOCX 파일을 병합하는 방법이 궁금하다면 언제든지 Aspose 문서를 살펴보거나 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 수동 작업 없이 스프레드시트를 편집 가능한 Word 문서로 변환하는 즐거움을 누리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

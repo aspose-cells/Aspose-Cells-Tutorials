@@ -24,10 +24,6 @@ title: Yazı Tiplerini Gömme – HTML, XPS ve OLE Dışa Aktarım İçin Tam K�
 url: /tr/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tiplerini Gömme – HTML, XPS ve OLE Dışa Aktarma İçin Tam Kılavuz
 
 Hiç Excel çalışma kitabını bir web sayfasına ya da yazdırılabilir bir belgeye dönüştürürken **yazı tiplerini nasıl gömeceğinizi** merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, çıktının kendi makinesinde güzel görünürken başka birinde eksik yazı tipleri nedeniyle bozulmasıyla karşılaşır.  
@@ -225,8 +221,3 @@ Smart Marker'lar, bir veri kaynağını (Map, JSON, DataTable) doğrudan bir Exc
 1. `embeddedFonts.html` dosyasını Chrome/Firefox'ta açın. Tablo, o font makinede yüklü olmasa bile gömülü font (ör. Arial) kullanılarak görüntülenmelidir.  
 2. `withVariations.xps` dosyasını Windows XPS Viewer'da açın. 👍 gibi emoji'ler doğru şekilde render edilmelidir.  
 3. `oleEditable.pptx` dosyasını PowerPoint'te açın. OLE şekline çift tıklayın;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

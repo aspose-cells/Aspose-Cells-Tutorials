@@ -26,10 +26,6 @@ title: 'Come impostare il testo a capo in Excel: testo a capo nella cella, adatt
 url: /it/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come avvolgere il testo in Excel: avvolgere il testo nella cella, adattamento automatico e salvataggio
 
 Ti sei mai chiesto **come avvolgere il testo** in un foglio di lavoro Excel senza dover regolare manualmente la larghezza delle colonne? Non sei il solo. In molti scenari di reporting una descrizione lunga deve rimanere in un'unica cella, ma vuoi comunque che la colonna si espanda giusto il necessario per mostrare ogni riga in modo ordinato. La buona notizia? Con Aspose.Cells puoi avvolgere il testo in una cella in modo programmatico, adattare automaticamente la colonna rispettando quelle linee avvolte e poi **salvare il file Excel** in un unico flusso fluido.
@@ -194,8 +190,3 @@ Ora che hai padroneggiato **how to wrap text** e **how to auto fit** le colonne,
 Tutti questi argomenti estendono naturalmente i concetti trattati qui e ti aiuteranno a costruire pipeline di automazione Excel robuste.
 
 *Buon coding! Se incontri problemi, lascia un commento qui sotto o contattami su Twitter @YourHandle. Manteniamo i fogli di calcolo ordinati e il tuo codice ancora più pulito.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

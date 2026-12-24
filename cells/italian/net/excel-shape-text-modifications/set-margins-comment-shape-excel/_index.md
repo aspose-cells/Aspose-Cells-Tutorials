@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostare i margini per un commento o una forma in Excel
 
 ## Introduzione
@@ -114,11 +108,3 @@ Puoi acquistare una licenza Aspose.Cells visitando questo [link di acquisto](htt
 Assolutamente! Aspose.Cells si integra facilmente nei progetti .NET e la sua API è intuitiva.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi ottenere supporto tramite Aspose [foro](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

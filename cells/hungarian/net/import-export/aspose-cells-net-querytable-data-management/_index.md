@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Táblázatos adatok olvasása és írása a QueryTable DataSource segítségével
 
 ## Bevezetés
@@ -173,11 +166,3 @@ További vizsgálathoz és hibaelhárításhoz:
 - [Közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével jó úton haladsz afelé, hogy kihasználd az Aspose.Cells for .NET teljes erejét az Excel-fájlok lekérdezési adatforrásokkal történő kezelésében. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

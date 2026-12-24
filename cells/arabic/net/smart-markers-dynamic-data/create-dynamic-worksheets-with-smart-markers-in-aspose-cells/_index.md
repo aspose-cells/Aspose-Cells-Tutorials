@@ -19,10 +19,6 @@ title: إنشاء أوراق عمل ديناميكية باستخدام العل
 url: /ar/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أوراق عمل ديناميكية باستخدام العلامات الذكية في Aspose.Cells
 
 هل تساءلت يومًا كيف يمكنك **إنشاء أوراق عمل ديناميكية** تتوسع تلقائيًا بناءً على بياناتك؟ ربما نظرت إلى قالب Excel ثابت وفكرت، “يجب أن يكون هناك طريقة أذكى.” الخبر السار هو أنك تستطيع **إنشاء أوراق عمل ديناميكية** بسرعة فائقة باستخدام **smart markers aspose.cells**.  
@@ -240,8 +236,3 @@ namespace ExcelDynamicDemo
 أصبح لديك الآن وصفة شاملة من البداية إلى النهاية **لإنشاء أوراق عمل ديناميكية** باستخدام العلامات الذكية في Aspose.Cells. عبر إعداد مصدر البيانات، تحميل قالب غني بالعلامات، تعديل `SmartMarkerOptions`، واستدعاء المعالج، تدع المكتبة تتولى كل الأعمال الشاقة.  
 
 من هنا
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

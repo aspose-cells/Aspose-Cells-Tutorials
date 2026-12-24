@@ -55,10 +55,6 @@ title: Crea immagine pivot PNG in C# – Guida completa passo‑a‑passo
 url: /it/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea immagine PNG Pivot in C# – Guida completa passo‑passo
 
 Vuoi **creare un'immagine PNG pivot** direttamente da una cartella di lavoro Excel usando C#? In questo tutorial ti mostreremo come **esportare l'immagine della tabella pivot**, renderizzare una **tabella pivot in PNG**, e **salvare l'immagine pivot** in sole tre righe di codice.  
@@ -254,8 +250,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea una tabella pivot in Excel usando Aspose.Cells per .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Crea uno slicer per tabella pivot in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Crea una nuova tabella pivot programmaticamente in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

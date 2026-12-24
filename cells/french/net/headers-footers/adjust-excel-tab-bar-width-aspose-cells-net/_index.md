@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajuster la largeur de la barre d'onglets Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -186,11 +179,3 @@ Nous vous encourageons à mettre en œuvre ces solutions dans vos propres projet
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce guide vous a été utile pour ajuster la largeur de la barre d'onglets Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να εξάγετε το Excel σε HTML – Οδηγός βήμα
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε το Excel σε HTML – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε αρχεία Excel** ώστε να μπορούν να προβληθούν σε έναν περιηγητή χωρίς εγκατεστημένο το Excel; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να μοιραστούν ένα υπολογιστικό φύλλο με μη‑τεχνικούς ενδιαφερόμενους, και η συνήθης επιλογή “αποθήκευση ως HTML” στο Excel δεν αρκεί για μεγάλα βιβλία εργασίας ή παγωμένες στήλες/γραμμές.
@@ -235,8 +231,3 @@ new Workbook(@"C:\input.xlsx")
 Δοκιμάστε το, σπάστε μερικά πράγματα, και μετά επιστρέψτε για να ρυθμίσετε τις επιλογές. Όσο περισσότερο πειραματιστείτε, τόσο περισσότερο θα εκτιμήσετε την ευελιξία του Aspose.Cells API.
 
 Καλή προγραμματιστική! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

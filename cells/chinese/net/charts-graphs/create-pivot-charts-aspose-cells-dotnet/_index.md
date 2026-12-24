@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中创建和配置数据透视图
 
 ## 介绍
@@ -188,11 +181,3 @@ workbook.Save(outputDir + "outputCreatePivotChart.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 欢迎随意探索这些资源，获取有关使用 Aspose.Cells for .NET 的更多详细信息和支持！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

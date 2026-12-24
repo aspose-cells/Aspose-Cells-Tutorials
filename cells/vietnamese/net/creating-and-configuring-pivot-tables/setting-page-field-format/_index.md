@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Định dạng Trường Trang theo Chương trình trong .NET
 
 ## Giới thiệu
@@ -116,11 +110,3 @@ Có, Aspose.Cells là một thư viện độc lập không yêu cầu phải c�
 Bạn có thể truy cập hỗ trợ chi tiết và diễn đàn tại [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể xin giấy phép tạm thời bằng cách nào?
 Bạn có thể có được giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

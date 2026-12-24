@@ -20,10 +20,6 @@ title: 在 C# 中复制透视表 – 步骤指南
 url: /zh/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中复制数据透视表 – 完整编程指南
 
 是否曾经需要 **复制数据透视表** 从工作簿的一个位置到另一个位置，却不确定如何在不丢失底层数据连接的情况下完成？你并不孤单。许多开发者在自动化 Excel 报表时都会遇到这个难题，尤其是当数据透视表位于更大的数据块内部时。好消息是：使用 Aspose.Cells，你可以 **完全按原样复制数据透视表**，并且还能学习如何 **复制 Excel 区域**、**复制 Excel 数据透视表**，甚至 **将数据透视表复制到工作表**，只需几行 C# 代码。
@@ -232,8 +228,3 @@ worksheet.Cells.CopyRange(
 尽情实验：更改目标坐标、复制到全新工作簿，或遍历多个工作表生成合并报告。可能性无限，而有了现在的基础，你几乎可以适配任何 Excel 自动化任务。
 
 祝编码愉快，愿你的数据透视表始终保持完美同步！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

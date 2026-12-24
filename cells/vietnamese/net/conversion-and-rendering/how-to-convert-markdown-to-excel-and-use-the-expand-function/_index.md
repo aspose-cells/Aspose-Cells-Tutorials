@@ -34,10 +34,6 @@ title: Cách chuyển đổi markdown sang Excel và sử dụng hàm expand
 url: /vi/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi markdown sang Excel và sử dụng hàm expand
 
 Nếu bạn cần **convert markdown to Excel**, hướng dẫn này cho bạn một giải pháp hoàn chỉnh, có thể chạy được bằng cách sử dụng Aspose.Cells cho .NET. Đồng thời, bạn sẽ thấy cách **use the expand function in Excel** để tạo các mảng động mà không cần VBA. Cả hai nhiệm vụ này đều phổ biến khi xây dựng các pipeline báo cáo bắt đầu từ tài liệu markdown nhẹ và kết thúc bằng các workbook Excel phong phú.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [How to use Aspose.Cells ImportFromMarkdown to create Excel from Markdown in C# – step‑by‑step guide](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [Convert Markdown to Excel – Complete Guide Using Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [How to Load Markdown and Convert It to Excel – Step‑by‑Step Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

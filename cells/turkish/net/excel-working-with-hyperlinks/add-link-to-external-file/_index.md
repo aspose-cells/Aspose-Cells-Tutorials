@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Harici Dosyaya Bağlantı Ekle
 
 ## giriiş
@@ -94,11 +88,3 @@ Geçici lisans başvurusunda bulunabilirsiniz [Burada](https://purchase.aspose.c
 Kapsamlı kılavuzlar ve örnekler için belgelere başvurabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells kullanıcıları için teknik destek mevcut mu?
 Evet, Aspose destek forumunda yardım isteyebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

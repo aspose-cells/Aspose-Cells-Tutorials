@@ -30,10 +30,6 @@ title: Привязка листа к GridJS в Python — Полное пош�
 url: /ru/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Привязка листа к GridJS в Python – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **bind worksheet to GridJS** без борьбы с JavaScript‑трюками? Вы не одиноки. Многие разработчики на Python нуждаются в быстром способе превратить Excel‑лист в стильную таблицу на клиенте, и комбинация рабочей книги `cells` и Python‑обёртки `gridjs` делает это проще простого.
@@ -207,8 +203,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [Как загрузить рабочую книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Как загрузить рабочую книгу Excel и установить размеры печати, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Экспорт свойств рабочей книги и листа Excel в HTML, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

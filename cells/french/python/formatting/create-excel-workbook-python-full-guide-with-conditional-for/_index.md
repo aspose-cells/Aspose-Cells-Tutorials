@@ -38,10 +38,6 @@ title: Créer un classeur Excel en Python – Guide complet avec mise en forme c
 url: /fr/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec Python – Guide complet avec mise en forme conditionnelle
 
 Vous vous êtes déjà demandé comment **create excel workbook python** des scripts qui ont l'air soignés sans ouvrir Excel manuellement ? Vous n'êtes pas seul. Dans de nombreux projets axés sur les données, nous devons générer des feuilles de calcul, colorier les cellules et même signaler les dates qui se situent dans une plage spécifique — le tout depuis du code Python pur.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

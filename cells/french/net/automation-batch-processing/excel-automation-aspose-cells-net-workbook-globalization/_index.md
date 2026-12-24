@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisation Excel avec Aspose.Cells .NET : maîtrise des opérations et de la globalisation des classeurs
 
 ## Introduction
@@ -186,12 +179,3 @@ Les prochaines étapes pourraient inclure l’intégration de ces tâches d’au
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à explorer ces ressources et à demander de l'aide si besoin. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

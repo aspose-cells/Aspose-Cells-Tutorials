@@ -50,10 +50,6 @@ title: نسخ جدول محوري في C# باستخدام Aspose.Cells – دل
 url: /ar/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري في C# باستخدام Aspose.Cells – دليل كامل
 
 إذا كنت بحاجة إلى **copy pivot table** من موقع إلى آخر في مصنف Excel باستخدام C#، فإن هذا الدرس يوضح لك كيفية ذلك. سترى حلاً مختصرًا وشاملًا يقوم بتحميل المصنف، نسخ الجدول المحوري، والحفاظ على كل تفاصيل التنسيق.
@@ -202,8 +198,3 @@ Happy coding, and feel free to experiment with the code to fit your specific Exc
 - [إنشاء مصنف Excel جديد – نسخ وتكرار جدول محوري](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [إنشاء جدول محوري في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [تغيير تخطيطات جدول محوري في Excel بكفاءة باستخدام Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

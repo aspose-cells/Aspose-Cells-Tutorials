@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger columnas específicas en una hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -109,12 +103,3 @@ Sí, puede aplicar protección a celdas individuales modificando el estilo de ce
 Sí, puede recorrer un rango de celdas o columnas y desbloquearlas de manera similar a cómo desbloqueamos todas las columnas en la hoja de cálculo.
 ### ¿Puedo aplicar diferentes configuraciones de protección a diferentes columnas?
 Sí, puede aplicar diferentes configuraciones de protección a diferentes columnas o celdas mediante una combinación de estilos e indicadores de protección.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

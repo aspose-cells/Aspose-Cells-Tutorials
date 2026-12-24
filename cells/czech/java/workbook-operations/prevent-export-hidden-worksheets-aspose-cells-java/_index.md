@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zabránit exportu skrytých pracovních listů pomocí Aspose.Cells v Javě
 
 V dnešním světě založeném na datech je efektivní programová správa souborů Excelu klíčová pro firmy i vývojáře. Tento tutoriál vás provede používáním nástroje Aspose.Cells pro Javu, který vám pomůže zabránit exportu skrytých listů ze souboru Excelu a zajistit tak čisté výstupy.
@@ -177,11 +170,3 @@ A5: Rozhodně. Aspose.Cells efektivně spravuje a exportuje listy se složitými
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Dokumentace Aspose](https://reference.aspose.com/cells/java/).
 - **Stáhnout**Získejte nejnovější verzi Aspose.Cells z [Vydání](https://releases.aspose.com/cells/java/).
 - **Nákup**Pro plný přístup zvažte zakoupení licence prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

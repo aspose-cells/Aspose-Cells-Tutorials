@@ -5,13 +5,6 @@ weight: 21
 url: "/java/ole-objects-embedded-content/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel OLE Objects and Embedded Content Tutorials for Aspose.Cells Java
 
 Master complex document components with our Aspose.Cells tutorials for OLE objects and embedded content in Java. These detailed guides demonstrate how to insert, extract, and manipulate embedded objects, manage linked files, and work with compound documents programmatically. Each tutorial includes working Java code examples that show how to implement rich Excel documents containing embedded content from various sources, enhancing your spreadsheets with multimedia and interactive elements.
@@ -22,7 +15,6 @@ Master complex document components with our Aspose.Cells tutorials for OLE objec
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in ole objects & embedded content
-
 
 ## Available Tutorials
 
@@ -57,12 +49,3 @@ Learn how to embed fonts when exporting Excel to HTML, XPS, and OLE formats usin
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

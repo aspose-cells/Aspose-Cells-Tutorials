@@ -50,10 +50,6 @@ url: /nl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-bestanden samenvoegen met Aspose.Cells voor Java
 
 Aspose.Cells for Java stelt je in staat om **hoe Excel samen te voegen** werkboeken snel en betrouwbaar, zonder dat Microsoft Excel geïnstalleerd hoeft te zijn. In deze gids leer je hoe je de bibliotheek instelt, nieuwe werkboeken maakt, gegevens toevoegt, opmaak toepast en de ingebouwde `Workbook.merge` API gebruikt om meerdere bestanden te combineren tot een enkele, publicatieklare spreadsheet.
@@ -212,10 +208,3 @@ A: Maak een `Validation`‑object, stel zijn `Type`, `Operator` en foutmeldingen
 - [Excel‑bladen maken & openen, PDF‑bladwijzers toevoegen met Aspose.Cells voor Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Beheers werkboekcelmanipulatie met Aspose.Cells in Java: Een complete gids voor Excel‑automatisering](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Beheers Aspose.Cells Java: Werkboeken instantieren & slimme markers gebruiken voor gegevensmanipulatie](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使って Java で Excel から画像への変換をマスターする
 
 ## 導入
@@ -141,12 +134,3 @@ Aspose.Cells for Javaを使えば、Excelワークシートを画像に変換す
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドを読めば、Aspose.Cells を使って Java プロジェクトに Excel から画像への変換機能を実装できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

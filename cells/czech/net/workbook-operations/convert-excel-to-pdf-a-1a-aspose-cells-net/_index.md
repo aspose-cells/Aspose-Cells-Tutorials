@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do PDF/A-1a pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -168,11 +161,3 @@ A5: Ano, Aspose.Cells nabízí rozsáhlé možnosti pro přizpůsobení vzhledu 
 - **Bezplatná zkušební verze**Začněte s [bezplatná zkušební licence](https://releases.aspose.com/cells/net/) otestovat funkce.
 - **Dočasná licence**Požádejte o delší dobu u [dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě a ptejte se na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine el pegado de filas y columnas en .NET con Aspose.Cells para la gestión de datos de Excel
 
 ¿Tiene dificultades para gestionar eficientemente los datos de Excel en sus aplicaciones .NET? Descubra cómo pegar filas y columnas sin problemas con Aspose.Cells para .NET. Este tutorial cubre opciones avanzadas como `PasteOptions` para un manejo óptimo de los datos.
@@ -169,11 +162,3 @@ Ahora entiendes cómo utilizar `CopyOptions` y `PasteOptions` Con Aspose.Cells p
 - **Compra**:Comprar una licencia a través de [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: Descargue y pruebe funciones en [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**:Obtener para pruebas extendidas de [Página de licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος εξωτερικών πόρων χρησιμοποιώντας τη ρύθμιση βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -118,12 +112,3 @@ public static void Run()
 Το Aspose.Cells υποστηρίζει διάφορες μορφές Excel, όπως XLS, XLSX, CSV και άλλες.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης της Aspose στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

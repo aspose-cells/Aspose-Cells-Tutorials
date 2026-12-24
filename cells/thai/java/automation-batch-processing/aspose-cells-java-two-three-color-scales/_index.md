@@ -13,12 +13,6 @@ url: /th/java/automation-batch-processing/aspose-cells-java-two-three-color-scal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัตโนมัติรายงาน Excel ด้วย Aspose.Cells Java
 
 ## Introduction
@@ -228,11 +222,3 @@ A: เรียก `License license = new License(); license.setLicense("Aspose.
 **Last Updated:** 2026-03-09  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

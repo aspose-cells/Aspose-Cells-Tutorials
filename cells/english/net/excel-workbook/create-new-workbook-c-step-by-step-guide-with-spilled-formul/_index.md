@@ -22,10 +22,6 @@ title: Create new workbook C# – Step‑by‑Step Guide with Spilled Formulas
 url: /net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create new workbook C# – Complete Programming Walkthrough
 
 Ever wondered how to **create new workbook C#** without wrestling with COM interop? You're not alone. In many projects you need to spin up an Excel file on the fly, drop a dynamic array formula in, and have everything refresh automatically.  
@@ -188,8 +184,3 @@ Ready for the next step? Try swapping the static `5` with a cell reference, expe
 ---  
 
 *If you found this tutorial helpful, consider starring the repository, sharing with teammates, or leaving a comment below. Your feedback fuels future guides!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce XML cest z objektů ListObject v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -157,12 +150,3 @@ Jste připraveni uvést své nové dovednosti do praxe? Zkuste toto řešení im
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells a efektivně zefektivnite své úkoly správy dat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,12 @@ keywords: [Aspose.Cells for .NET, merge cells in Excel, Excel cell merging, C# E
 url: /net/formatting/merging-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merging Cells in Excel using Aspose.Cells for .NET
   
 Aspose.Cells for .NET is a powerful library for working with Excel files programmatically. In this tutorial, you'll learn how to merge cells in an Excel worksheet using C#. We start by creating a new workbook, accessing a worksheet, and merging specific cells to format the document efficiently. This step-by-step guide will help you streamline your spreadsheet manipulation using Aspose.Cells for .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 To use Aspose.Cells for .NET in your project, follow these steps:  
 
@@ -51,11 +40,3 @@ To use Aspose.Cells for .NET in your project, follow these steps:
 To purchase a license, go to [Aspose Purchase Page](https://purchase.aspose.com/buy).  
 For complete documentation, visit [Aspose.Cells for .NET Documentation](https://docs.aspose.com/cells/net/).  
 To explore the full API reference, check out [Aspose.Cells for .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

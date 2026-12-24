@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acompanhamento do progresso da conversão de documentos programaticamente no .NET
 
 ## Introdução
@@ -112,11 +106,3 @@ Sim, usando retornos de chamada, você pode personalizar como as páginas são p
 Com certeza! Você pode especificar qualquer nome para o arquivo de saída ao salvar a pasta de trabalho.
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode obter suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la gestión de propiedades personalizadas de libros de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -174,11 +167,3 @@ A5: Aspose.Cells admite sin problemas los formatos de Excel tradicionales (.xls)
 - **Prueba gratuita**Pruebe Aspose.Cells con una prueba gratuita a través de [este enlace](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Obtenga una licencia temporal para acceso completo desde [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**Únase a la comunidad y busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

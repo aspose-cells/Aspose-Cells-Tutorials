@@ -43,10 +43,6 @@ title: como salvar PDF com seletores de variação de fonte – guia completo
 url: /pt/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como salvar pdf com seletores de variação de fonte – guia completo
 
 Já se perguntou **como salvar pdf** preservando cada pequeno detalhe tipográfico? Neste tutorial, vamos guiá‑lo pelos passos exatos para **como salvar pdf** usando Aspose.Words, com *font variation selectors* ativados para que o documento exportado para pdf fique pixel‑perfect.  
@@ -229,8 +225,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como salvar páginas específicas de um arquivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Salvar pasta de trabalho Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Criar e salvar pasta de trabalho Excel como PDF em ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

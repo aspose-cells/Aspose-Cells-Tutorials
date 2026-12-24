@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí úprav validace sešitu v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -164,12 +157,3 @@ Prozkoumejte dále s těmito cennými zdroji:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete dosáhnout bezproblémové manipulace s Excelovými soubory a správy ověřování ve vašich aplikacích. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

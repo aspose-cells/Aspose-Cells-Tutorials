@@ -62,10 +62,6 @@ url: /pt/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar dados para Excel em Java com Aspose.Cells
 
 ## Introdução
@@ -273,11 +269,3 @@ A: Aspose.Cells não impõe um limite rígido; limites práticos dependem da mem
 - [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Como Criar e Exportar Gráficos em Java Usando Aspose.Cells: Um Guia Completo](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Automação Excel com Aspose.Cells Java: Gerenciando Propriedades da Pasta de Trabalho e Salvando Arquivos com Eficiência](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

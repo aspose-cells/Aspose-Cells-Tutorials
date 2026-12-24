@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiare intervalli denominati in C# utilizzando Aspose.Cells: una guida passo passo
 
 ## Introduzione
@@ -167,12 +160,3 @@ A5: Implementa blocchi try-catch nel tuo codice per gestire le eccezioni in modo
 - **Forum di supporto**: [Supporto della comunità Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells e trasforma il modo in cui gestisci i dati Excel nelle applicazioni .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

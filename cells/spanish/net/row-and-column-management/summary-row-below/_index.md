@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una fila de resumen a continuación con Aspose.Cells para .NET
 
 ## Introducción
@@ -80,12 +74,3 @@ Sí, necesitarás una licencia para uso comercial, pero puedes probarlo con una 
 Admite varios formatos, incluidos XLSX, XLS, CSV y más.
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?  
 Puedes visitar el [documentación](https://reference.aspose.com/cells/net/) para guías detalladas y referencias API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

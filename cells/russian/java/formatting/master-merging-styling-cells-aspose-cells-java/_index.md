@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить и стилизовать ячейки в Excel с помощью Aspose.Cells для Java: подробное руководство
 
 ## Введение
@@ -171,12 +164,3 @@ _worksheet.autoFitRows(options);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Воспользуйтесь возможностями Aspose.Cells для Java в своем следующем проекте Excel и с легкостью измените свой подход к обработке данных!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

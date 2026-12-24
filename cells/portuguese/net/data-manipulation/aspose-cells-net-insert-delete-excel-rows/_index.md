@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Inserir e Excluir Linhas do Excel com Eficiência
 
 ## Introdução
@@ -167,11 +160,3 @@ Para uma exploração mais aprofundada, considere explorar outros recursos ofere
 - **Licença de compra:** Para uso comercial, considere adquirir uma licença [aqui](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária:** Comece com um teste gratuito ou solicite uma licença temporária [aqui](https://releases.aspose.com/cells/net/) e [aqui](https://purchase.aspose.com/temporary-license/), respectivamente.
 - **Apoiar:** Para obter assistência, visite o fórum Aspose em [Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

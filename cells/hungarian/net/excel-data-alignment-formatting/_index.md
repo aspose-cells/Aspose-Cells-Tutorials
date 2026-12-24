@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatigazítás és formázás
 
 ## Bevezetés
@@ -40,11 +34,3 @@ Tanuld meg, hogyan módosíthatod az Excel cellák igazítását a formázás el
 
 ### [Szöveg tördelése Excelben: Szöveg cellában, automatikus méretezés és mentés](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Ismerd meg, hogyan lehet szöveget tördelni Excel cellákban, automatikusan méretezni a sorokat és menteni a változtatásokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

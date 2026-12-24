@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση και εγγραφή εξωτερικής σύνδεσης αρχείου XLSB
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("ReadAndWriteExternalConnectionOfXLSBFile executed successfull
 
 ### Μπορώ να λάβω προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Ναι, η Aspose παρέχει ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για χρήστες που επιθυμούν να αξιολογήσουν το λογισμικό πριν από την αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

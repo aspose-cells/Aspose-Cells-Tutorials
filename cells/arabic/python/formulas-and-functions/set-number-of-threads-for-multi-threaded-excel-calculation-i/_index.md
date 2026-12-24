@@ -30,10 +30,6 @@ title: تعيين عدد الخيوط لحساب إكسل متعدد الخيو�
 url: /ar/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عدد الخيوط لحساب Excel متعدد الخيوط في بايثون
 
 هل تساءلت يومًا كيف **set number of threads** لتسريع صيغ Excel؟ لست وحدك — العديد من مهندسي البيانات يواجهون مشكلة عندما تتوقف دفاتر العمل الكبيرة عن استهلاك المعالج. الخبر السار؟ ببضع أسطر من بايثون يمكنك **enable multi‑threaded calculation** و **increase Excel calculation speed** بشكل كبير.
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

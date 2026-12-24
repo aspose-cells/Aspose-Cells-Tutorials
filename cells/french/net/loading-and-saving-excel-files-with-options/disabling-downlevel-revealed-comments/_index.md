@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Désactivation des commentaires révélés lors de l'enregistrement au format HTML
 
 ## Introduction
@@ -87,11 +81,3 @@ Vous pouvez facilement demander un permis temporaire en visitant le [Site Web d'
 Non, la désactivation des commentaires révélés de niveau inférieur n'affecte pas l'apparence visuelle de la sortie HTML. Elle empêche uniquement l'exposition d'informations supplémentaires destinées aux navigateurs plus anciens.
 ### Puis-je enregistrer le classeur dans d’autres formats que HTML ?
 Oui, Aspose.Cells prend en charge divers formats de sortie, tels que PDF, CSV et TXT. Vous pouvez explorer davantage d'options dans la section [documentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

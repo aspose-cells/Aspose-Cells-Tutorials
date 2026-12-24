@@ -22,10 +22,6 @@ title: การคำนวณสูตรแรงใน C# – คู่ม�
 url: /th/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การคำนวณสูตรบังคับใน C# – คู่มือฉบับสมบูรณ์สำหรับการทำงานอัตโนมัติของ Excel
 
 เคยต้องการ **force formula calculation** ในไฟล์ Excel ที่สร้างจาก C# แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องการ *calculate Excel formulas* อย่างรวดเร็ว โดยเฉพาะกับฟังก์ชัน Office‑365 ใหม่ ๆ อย่าง `REDUCE` หรือเมื่อแปลงเอกสาร Markdown เป็นสเปรดชีต  
@@ -228,8 +224,3 @@ dotnet run
 ลองใช้งาน ปรับสูตร เปลี่ยนแหล่ง Markdown แล้วคุณจะได้เครื่องมืออัตโนมัติที่หลากหลายพร้อมใช้งานในสภาพแวดล้อมการผลิต Happy coding!
 
 ![แผนภาพการคำนวณสูตรบังคับ](force-formula-calculation.png "แผนภาพแสดงกระบวนการคำนวณสูตรบังคับ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

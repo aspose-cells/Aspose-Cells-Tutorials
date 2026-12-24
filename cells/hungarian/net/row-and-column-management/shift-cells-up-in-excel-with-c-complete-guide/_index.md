@@ -51,10 +51,6 @@ title: Cellák felfelé tolása Excelben C#-val – Teljes útmutató
 url: /hu/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák felfelé mozgatása Excelben C#‑vel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **mozgathatók fel a cellák** egy Excel‑fájl sorainak törlése után? Nem vagy egyedül. Akár importált adatokat tisztítasz, akár egy hatalmas jelentést szűkítesz, az első sorok eltávolításának képessége táblázat megszakítása nélkül elengedhetetlen készség minden C# fejlesztő számára.
@@ -244,8 +240,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

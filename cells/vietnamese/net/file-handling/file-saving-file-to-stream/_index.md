@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp vào luồng
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Có, bạn có thể sử dụng nó với những hạn chế bằng cách đă
 Bạn có thể tìm kiếm sự giúp đỡ từ [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể nộp đơn xin một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) nếu bạn cần nó cho mục đích đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arkusz bezpieczeństwa
 
 ## Wstęp
@@ -78,11 +72,3 @@ Dowiedz się, jak blokować komórki w programie Excel za pomocą Aspose.Cells d
 Dowiedz się, jak przy pomocy Aspose.Cells w C# zablokować wiersz nagłówka w arkuszu Excel, aby chronić go przed edycją.
 ### [Określ autora podczas ochrony skoroszytu przed zapisem za pomocą Aspose.Cells](./specify-author-write-protect-workbook/)
 W tym samouczku krok po kroku dowiesz się, jak określić autora podczas ochrony skoroszytu programu Excel przed zapisem przy użyciu Aspose.Cells dla platformy .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

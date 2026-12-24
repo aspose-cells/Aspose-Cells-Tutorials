@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Subtotal 应用程序和 Outline 控制
 
 ## 介绍
@@ -171,12 +164,3 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 立即在您的.NET项目中实施Aspose.Cells，体验自动化Excel数据管理的优势。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

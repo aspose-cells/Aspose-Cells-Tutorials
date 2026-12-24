@@ -20,10 +20,6 @@ title: C#で新しいワークブックを作成 – 数式を追加してExcel�
 url: /ja/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいブックを作成 – 数式を追加して Excel ファイルを保存
 
 Excel を開かずにコードから **新しいブック** オブジェクトを作成したいと思ったことはありませんか？ あなただけではありません。レポートやエクスポート、クイックデータダンプなど、オンザフライでスプレッドシートを生成する必要がある開発者は多いです。  
@@ -226,8 +222,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 次は何をしますか？ 定数配列を範囲参照に置き換えてみたり、`EXPAND` の次元を変えて実験したり、シート間で複数の数式を連鎖させてみましょう。同じパターンはチャート、スタイリング、ピボットテーブルにも応用できるので、ぜひ探求を続けてください。
 
 問題があればコメントで教えてください。コーディングを楽しみながら、プログラム的な Excel の力を活用しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

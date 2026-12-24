@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar una fila en Aspose.Cells .NET
 
 ## Introducción
@@ -94,11 +88,3 @@ Aspose.Cells admite varios formatos de archivos de Excel, incluidos XLS, XLSX, C
 Aspose.Cells ofrece una prueba gratuita, pero para su uso en producción se requiere una licencia. Puede obtenerla. [aquí](https://purchase.aspose.com/buy).
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede obtener ayuda y hacer preguntas en el [Foro de Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

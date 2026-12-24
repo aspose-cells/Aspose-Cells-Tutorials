@@ -76,10 +76,6 @@ title: Hoe een Excel-werkblad opslaan als afbeelding – Complete C#-gids
 url: /nl/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkblad op te slaan als afbeelding – Complete C# gids
 
 Als je je ooit hebt afgevraagd **hoe je een excel sheet als afbeelding kunt opslaan**, ben je hier op de juiste plek. Of je nu een snelle snapshot voor een rapport nodig hebt of een grafiek in een webpagina wilt embedden, een Excel-werkblad omzetten naar een PNG is verrassend eenvoudig met de juiste bibliotheek. In deze tutorial behandelen we ook hoe je **een draaitabel als afbeelding kunt exporteren**, hoe je **een werkmap als png kunt opslaan**, en zelfs hoe je **een excel‑bereik naar afbeelding kunt converteren** voor die rand‑case scenario’s.
@@ -293,8 +289,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een Excel‑grafiek met trendlijn en exporteer je deze naar afbeelding met Aspose.Cells voor Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap‑gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel-werkmap als afbeelding met Aspose Cells voor Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

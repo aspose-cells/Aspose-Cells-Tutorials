@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение операций с файлами Excel на Java с использованием Aspose.Cells
 
 ## Введение
@@ -188,11 +181,3 @@ Aspose.Cells для Java универсален и может применять
 - **Документация:** Подробные справочные материалы по API можно найти на сайте [Документация Java Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Скачать:** Получите последнюю версию Aspose.Cells для Java с сайта [Страница релизов](https://releases.aspose.com/cells/java/).
 - **Покупка и лицензирование:** По вопросам приобретения или лицензирования посетите [страница покупки](https://purchase.aspose.com/buy) и [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

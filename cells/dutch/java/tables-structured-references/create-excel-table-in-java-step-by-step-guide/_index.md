@@ -52,10 +52,6 @@ title: Maak een Excel‑tabel in Java – stapsgewijze handleiding
 url: /nl/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-tabel maken in Java – stap‑voor‑stap gids
 
 Als je een **excel-tabel** in Java moet maken, laat deze tutorial je precies zien hoe je dat doet. Je leert hoe je **celbereik definieert**, **autofilter uitschakelt**, en **werkmap opslaat als xlsx** met één enkel uitvoerbaar programma.
@@ -218,8 +214,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel-werkmap maken en opslaan Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel-werkmap maken en opslaan Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

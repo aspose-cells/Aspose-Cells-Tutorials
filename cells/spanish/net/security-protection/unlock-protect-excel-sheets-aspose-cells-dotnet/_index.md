@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Desbloquear y proteger hojas de Excel con Aspose.Cells en C#: una guía completa
 
 ## Introducción
@@ -200,11 +193,3 @@ Como próximos pasos, explore funciones más avanzadas de Aspose.Cells o integre
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Oferta de prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

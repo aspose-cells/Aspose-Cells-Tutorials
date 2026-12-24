@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการขนาดกระดาษของแผ่นงาน
 
 ## การแนะนำ
@@ -82,12 +76,3 @@ workbook.Save(dataDir + "ManagePaperSize_out.xls");
 ใช่ Aspose.Cells ช่วยให้คุณปรับการตั้งค่าต่างๆ มากมาย เช่น การวางแนว การปรับขนาด ระยะขอบ และส่วนหัว/ส่วนท้ายได้ `worksheet-PageSetup`.
 ### ฉันจะได้รับทดลองใช้ Aspose.Cells ฟรีได้อย่างไร?
 คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [หน้าดาวน์โหลด Aspose.Cells](https://releases-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe een werkmap te maken en een string naar datum te converteren in C#
 url: /nl/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkmap te maken en een tekenreeks naar datum te converteren in C#
 
 Heb je je ooit afgevraagd **hoe je een werkmap maakt** die een platte tekst zoals `"R3-04-01"` omzet in een echte `DateTime` waarde? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan bij het ophalen van gegevens uit legacy‑systemen of gebruikersinvoer. Het goede nieuws? Met een paar regels C# en Aspose.Cells kun je het in een handomdraai doen, zonder handmatige parsing.
@@ -187,8 +183,3 @@ Vanaf hier kun je de logica uitbreiden naar volledige kolommen, CSV‑gegevens i
 Klaar om een stap hoger te gaan? Probeer een aangepast nummerformaat toe te passen (`Number = 22`) om datums weer te geven als `yyyy-mm-dd`, of verken Aspose.Cells’ `DateTimeConversion`‑hulpmiddelen voor complexere scenario’s.
 
 Veel programmeerplezier! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

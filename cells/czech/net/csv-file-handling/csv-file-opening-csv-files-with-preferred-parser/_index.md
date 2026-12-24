@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevírání souborů CSV pomocí preferovaného analyzátoru
 
 ## Zavedení
@@ -134,11 +128,3 @@ Můžete nastavit `Encoding` majetek `TxtLoadOptions` do jakéhokoli kódovacíh
 Konkrétní formát data můžete definovat pomocí vlastního analyzátoru, čímž zajistíte správnou analýzu hodnot data.
 ### Mohu sešit uložit v jiných formátech?
 Ano, Aspose.Cells umožňuje ukládat sešity v různých formátech, jako je XLSX, CSV, PDF a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

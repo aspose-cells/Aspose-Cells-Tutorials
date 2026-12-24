@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка элементов управления в диаграммы
 
 ## Введение
@@ -48,11 +42,3 @@ Aspose.Cells for .NET — это мощная библиотека, котора
 Узнайте, как добавить TextBox в диаграммы в Excel с помощью Aspose.Cells для .NET. Улучшите визуализацию данных без усилий.
 ### [Вставить флажок на листе диаграммы](./insert-checkbox-in-chart-sheet/)
 Узнайте, как легко вставить флажок в лист диаграммы Excel с помощью Aspose.Cells для .NET, следуя этому пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

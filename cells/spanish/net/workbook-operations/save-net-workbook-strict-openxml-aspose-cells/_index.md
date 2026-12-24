@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo guardar un libro .NET en formato XML abierto estricto mediante Aspose.Cells
 
 ## Introducción
@@ -174,11 +167,3 @@ Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener sopo
 - **Prueba gratuita**: [Pruebe la versión gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Adquirir Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

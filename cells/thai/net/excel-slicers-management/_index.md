@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการตัวแบ่งส่วนข้อมูล Excel
 
 ## การแนะนำ
@@ -51,11 +45,3 @@
 เรียนรู้การแบ่งส่วนการแสดงผลอย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ .NET ปฏิบัติตามคำแนะนำโดยละเอียดของเรา และสร้างงานนำเสนอ Excel ที่น่าสนใจได้อย่างง่ายดาย
 ### [อัปเดต Slicers ใน Aspose.Cells .NET](./update-slicers/)
 เรียนรู้วิธีอัปเดตตัวแบ่งส่วนใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอนนี้ และปรับปรุงทักษะการวิเคราะห์ข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء التحقق من صحة البيانات المخصصة
-
 
 ## مقدمة
 
@@ -114,11 +107,3 @@ workbook.save("CustomDataValidation.xlsx");
 ### هل يعمل Aspose.Cells for Java مع ملفات Excel بتنسيقات مختلفة؟
 
 نعم، يدعم Aspose.Cells for Java مجموعة واسعة من تنسيقات ملفات Excel، بما في ذلك XLS، وXLSX، وXLSM، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

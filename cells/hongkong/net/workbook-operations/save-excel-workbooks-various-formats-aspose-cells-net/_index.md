@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 工作簿儲存為多種格式：綜合指南
 ## 介紹
 難以將 Excel 工作簿轉換為 PDF、HTML 或舊版 Excel 等格式？在當今互聯的系統中，無縫文件轉換對於高效的工作流程至關重要。本綜合指南將向您展示如何使用 Aspose.Cells for .NET——一個旨在輕鬆處理這些任務的強大函式庫。
@@ -180,11 +173,3 @@ Workbook workbook = new Workbook();
 - **下載：** [Aspose.Cells 發布](https://releases.aspose.com/cells/net/)
 - **購買：** [購買 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免費試用：** [免費試用 Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

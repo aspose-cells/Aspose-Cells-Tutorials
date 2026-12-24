@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक्सेल में Aspose.Cells Java के साथ टेक्स्ट इफ़ेक्ट शैडोज़ में महारत हासिल करें
 
 ## एक्सेल प्रस्तुतियों को प्रारूपित करना: आकृतियों और टेक्स्टबॉक्स में गतिशील छायाएँ जोड़ें
@@ -201,11 +194,3 @@ A4: अनुपलब्ध निर्भरताएँ और गलत ल
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

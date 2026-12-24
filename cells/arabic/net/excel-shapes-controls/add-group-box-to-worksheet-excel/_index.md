@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربع المجموعة إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -151,11 +145,3 @@ Aspose.Cells عبارة عن مكتبة .NET لإدارة ملفات Excel، و�
 نعم! يمكنك تجربته مجانًا بزيارة [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/).
 ### أين يمكنني العثور على المزيد من الموارد أو الدعم لـ Aspose.Cells؟
 ال [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) يعد مكانًا رائعًا لطلب المساعدة ومشاركة المعرفة مع المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

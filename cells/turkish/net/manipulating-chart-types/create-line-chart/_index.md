@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çizgi Grafiği Oluştur
 
 ## giriiş
@@ -164,11 +158,3 @@ Kesinlikle! Cevapları bulabilir ve sorular sorabilirsiniz [Aspose.Cells forumu]
 
 ### Lisans nasıl satın alabilirim?  
 Lisanslar şu adresten kolayca satın alınabilir: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

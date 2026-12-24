@@ -62,10 +62,6 @@ title: Crear hojas de detalle en Java con marcadores inteligentes de Aspose.Cell
 url: /es/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear hojas de detalle en Java con marcadores inteligentes de Aspose.Cells
 
 Si necesitas **crear hojas de detalle** en una aplicación Java, este tutorial te muestra cómo hacerlo con los marcadores inteligentes de Aspose.Cells. Verás un ejemplo completo y ejecutable que **java create worksheets**, deriva el **sheet name from field**, y **process data source** en solo unas pocas líneas de código.
@@ -255,17 +251,10 @@ public class DuplicateDetailSheets {
             "A
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Crear gráficos dinámicos con marcadores inteligentes en Aspose.Cells para Java | Guía paso a paso](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Crear y acceder a hojas de Excel, añadir marcadores PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Cómo crear y combinar libros de Excel usando Aspose.Cells para Java | Guía completa](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

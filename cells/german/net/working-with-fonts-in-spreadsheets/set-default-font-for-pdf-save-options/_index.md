@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standardschriftart für PDF-Speicheroptionen festlegen
 
 ## Einführung
@@ -110,11 +104,3 @@ Absolut! Mit Aspose.Cells können Sie Excel-Dateien in verschiedene Formate konv
 Aspose.Cells ist ein kommerzielles Produkt, Sie können es jedoch mit einer eingeschränkten Testversion kostenlos testen. Für den vollen Funktionsumfang ist eine Lizenz erforderlich.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie finden Unterstützung für Aspose.Cells, indem Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9), wo Sie Fragen stellen und Erkenntnisse mit anderen Benutzern und Entwicklern austauschen können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

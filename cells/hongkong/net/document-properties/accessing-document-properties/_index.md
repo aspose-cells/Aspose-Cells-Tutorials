@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中存取文件屬性
 
 ## 介紹
@@ -78,11 +72,3 @@ Aspose.Cells for .NET 是一個用於在 .NET 應用程式中建立、操作和�
 是的，您可以存取廣泛的支援資源，包括論壇和文檔， [這裡](https://forum。aspose.com/c/cells/9).
 ### 如何取得 Aspose.Cells 的臨時授權？
 您可以透過造訪申請臨時許可證來評估產品 [此連結](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

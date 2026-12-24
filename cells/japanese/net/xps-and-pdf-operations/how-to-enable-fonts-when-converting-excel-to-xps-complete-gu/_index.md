@@ -49,10 +49,6 @@ title: ExcelをXPSに変換する際にフォントを有効にする方法 – 
 url: /ja/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を XPS に変換する際のフォント有効化方法 – 完全ガイド
 
 Excel‑to‑XPS 変換で、**フォントを有効化する方法**を知りたくありませんか？元のワークブックと全く同じ見た目にしたいですよね。実は多くの開発者が、生成された XPS ファイルでカスタムフォントのバリエーションが失われ、文書が味気なくなるという問題に直面しています。  
@@ -186,8 +182,3 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 - [Aspose.Cells for .NET を使用した Excel のフォントスタイル設定方法（ステップバイステップガイド）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Aspose.Cells for .NET を使用した Excel ファイルからのフォント抽出方法](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Aspose.Cells .NET を使用した Excel シートの画像変換方法（ステップバイステップガイド）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

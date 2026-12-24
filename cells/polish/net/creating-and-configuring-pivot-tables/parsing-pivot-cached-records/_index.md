@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analiza buforowanych rekordów Pivot podczas ładowania pliku Excel w .NET
 
 ## Wstęp
@@ -131,11 +125,3 @@ Tak! Aspose oferuje [bezpłatny okres próbny](https://releases.aspose.com/) dzi
 Szczegółową dokumentację można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Jeśli potrzebujesz wsparcia, możesz odwiedzić forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odemknout a chránit pracovní listy aplikace Excel pomocí Aspose.Cells pro .NET
 Odemkněte plný potenciál svých excelových tabulek tím, že se naučíte, jak odemknout sloupce, zamknout řádky a chránit pracovní listy pomocí Aspose.Cells pro .NET. Tato komplexní příručka vás provede efektivní implementací těchto funkcí a zajistí vám flexibilitu i zabezpečení při správě dat.
 
@@ -191,11 +184,3 @@ Pro další čtení a zdroje:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí automatizace Excelu s Aspose.Cells pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

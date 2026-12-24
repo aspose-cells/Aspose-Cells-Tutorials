@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การขัดจังหวะหรือยกเลิกการคำนวณสูตรของสมุดงาน
 
 ## การแนะนำ
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 ใช่! คุณสามารถใช้ตรรกะและการคำนวณต่างๆ ตามความต้องการของแอปพลิเคชันของคุณ รวมถึงเงื่อนไขในการหยุดการคำนวณตามที่แสดงในบทช่วยสอนนี้
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถรับการสนับสนุนผ่านฟอรั่ม Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

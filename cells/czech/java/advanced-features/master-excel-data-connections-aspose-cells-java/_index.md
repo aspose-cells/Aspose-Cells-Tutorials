@@ -68,10 +68,6 @@ url: /cs/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizujte obnovu dat v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -279,11 +275,3 @@ A: The evaluation version adds watermarks to generated files and may limit proce
 - [Aspose.Cells Java: Ovládání Excel sešitových připojení pro integraci a analýzu dat](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Automatizace Excel kontingenčních tabulek pomocí Aspose.Cells Java pro analýzu dat](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

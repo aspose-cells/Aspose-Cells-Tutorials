@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementering av Aspose.Cells för Java: Arbetsbok och stilhantering
 
 ## Introduktion
@@ -270,11 +263,3 @@ A5: HtmlSaveOptions-objektet konfigurerar hur Excel-filer sparas som HTML, inklu
 - **Stöd:** [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen är du väl rustad att utnyttja Aspose.Cells för Java i dina projekt, vilket förbättrar produktivitet och effektivitet. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

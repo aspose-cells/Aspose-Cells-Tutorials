@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى PDF بكفاءة مع تنسيقات التاريخ المخصصة باستخدام Aspose.Cells لـ Java
 ## مقدمة
 هل تواجه صعوبة في التحويل اليدوي لملفات Excel إلى ملفات PDF مع الحفاظ على تنسيقات التاريخ المخصصة؟ سهّل هذه العملية بسهولة باستخدام **Aspose.Cells لـ Java**يوضح هذا الدليل كيفية أتمتة عملية التحويل بكفاءة، مما يضمن بقاء عرض البيانات لديك سليمًا.
@@ -139,11 +132,3 @@ A5: قم بزيارة منتديات Aspose للحصول على مساعدة ا�
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 من خلال اتباع هذا الدليل، ستكون الآن مجهزًا لتبسيط عمليات تحويل المستندات باستخدام Aspose.Cells for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

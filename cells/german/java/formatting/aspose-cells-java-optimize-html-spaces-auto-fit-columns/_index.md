@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie HTML-Bereiche und passen Sie Spalten in Excel automatisch an, indem Sie Aspose.Cells für Java verwenden
 
 ## Einführung
@@ -203,11 +196,3 @@ Bereit, Ihre Java-Projekte auf die nächste Stufe zu heben? Probieren Sie diese 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells für Java herunter](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

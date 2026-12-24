@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับคอลัมน์ให้พอดีในช่วงที่ระบุ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -105,12 +99,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 แนวทางปฏิบัติที่ดีที่สุดคือการห่อโค้ดของคุณในบล็อก try-catch เพื่อจัดการข้อยกเว้นใดๆ ที่อาจเกิดขึ้นเมื่อทำงานกับสตรีมไฟล์หรือการดำเนินการของ Excel
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 Aspose มีฟอรัมสนับสนุนมากมาย คุณสามารถเข้าไปเยี่ยมชมเพื่อแก้ไขปัญหาและสอบถามข้อสงสัยต่างๆ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

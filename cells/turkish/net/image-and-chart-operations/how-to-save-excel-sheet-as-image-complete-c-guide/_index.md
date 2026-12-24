@@ -76,10 +76,6 @@ title: Excel Sayfasını Görüntü Olarak Kaydetme – Tam C# Rehberi
 url: /tr/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfasını Resim Olarak Kaydetme – Tam C# Rehberi
 
 Eğer **how to save excel sheet as image** konusunda hiç merak ettiyseniz, doğru yerdesiniz. Bir rapor için hızlı bir anlık görüntüye mi ihtiyacınız var yoksa bir web sayfasına bir grafiği mi eklemek istiyorsunuz, doğru kütüphane ile bir Excel sayfasını PNG’ye dönüştürmek şaşırtıcı derecede kolay. Bu öğreticide ayrıca **export pivot table as image**, **save workbook as png** ve hatta **convert excel range to image** konularını da ele alacağız.
@@ -293,8 +289,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java kullanarak Trendline ile Excel Grafik Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose Cells For Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

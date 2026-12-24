@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка диаграмм Excel в Java с использованием Aspose.Cells
 Диаграммы Excel необходимы для эффективной визуализации данных. Это руководство проведет вас через настройку диаграмм Excel с помощью **Aspose.Cells для Java**, уделяя особое внимание отключению переноса текста для повышения ясности меток данных.
 
@@ -152,11 +145,3 @@ for (int i = 0; i < chart.getNSeries().getCount(); i++) {
 - **Форумы поддержки**: [Поддержка Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к мастерству настройки диаграмм Excel с помощью Aspose.Cells для Java и улучшите способ представления данных. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

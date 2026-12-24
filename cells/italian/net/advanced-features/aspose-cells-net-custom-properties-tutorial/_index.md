@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le proprietà personalizzate nelle cartelle di lavoro di Aspose.Cells.NET
 
 Nell'attuale mondo basato sui dati, la possibilità di personalizzare e gestire in modo efficiente le cartelle di lavoro di Excel è fondamentale sia per le aziende che per gli sviluppatori. Che si desideri migliorare l'organizzazione dei dati o aggiungere metadati specifici ai fogli di calcolo, padroneggiare le proprietà personalizzate nelle cartelle di lavoro .NET utilizzando Aspose.Cells può fare davvero la differenza. In questo tutorial, ti guideremo nell'aggiunta di proprietà personalizzate semplici e di tipo DateTime a una cartella di lavoro di Excel con Aspose.Cells per .NET.
@@ -186,11 +179,3 @@ Prova a implementare queste soluzioni oggi stesso per semplificare i tuoi flussi
 - **Supporto**: [Unisciti al forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Sentiti libero di esplorare queste risorse per argomenti più avanzati e per il supporto della community. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

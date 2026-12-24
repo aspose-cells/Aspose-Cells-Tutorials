@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：存取 Excel 檔案中的資料透視表數據
 
 ## 介紹
@@ -180,11 +173,3 @@ String type = pivotTable.getExternalConnectionDataSource().getType();
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/java/)
 
 深入了解 Aspose.Cells，擴展您的 Java 技能，並徹底改變您與 Excel 資料的互動方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

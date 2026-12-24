@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके वर्कबुक स्कोप के साथ नामित रेंज को कैसे कार्यान्वित करें
 
 ## परिचय
@@ -149,11 +142,3 @@ A4: ऊपर दिखाए अनुसार Maven या Gradle जैस�
 A5: टकराव से बचने के लिए सुनिश्चित करें कि श्रेणी नाम अद्वितीय हों और संपूर्ण कार्यपुस्तिका में मान्य हों।
 
 अधिक जानकारी के लिए, उपलब्ध संसाधनों का पता लगाएं [Aspose डाउनलोड](https://releases.aspose.com/cells/java/) और पूर्ण-विशेषताओं वाली पहुंच के लिए अस्थायी लाइसेंस प्राप्त करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

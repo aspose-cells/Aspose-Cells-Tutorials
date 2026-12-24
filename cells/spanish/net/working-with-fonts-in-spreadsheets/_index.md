@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con fuentes en hojas de cálculo
 
 ## Introducción
@@ -40,11 +34,3 @@ Aprenda a configurar fuentes predeterminadas para las opciones de guardado de PD
 Aprenda a especificar fuentes personalizadas para la representación de libros de trabajo con Aspose.Cells para .NET. Una guía paso a paso para garantizar una salida PDF perfecta.
 ### [Cambiar la fuente del cuadro de texto en una cuadrícula – Guía completa paso a paso](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Aprenda a modificar la fuente de los cuadros de texto dentro de una cuadrícula usando Aspose.Cells para .NET, con instrucciones detalladas paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

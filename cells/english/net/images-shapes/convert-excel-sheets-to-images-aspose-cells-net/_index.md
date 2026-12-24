@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Sheets to Images Using Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -197,11 +190,3 @@ Experiment with different `ImageOrPrintOptions` settings or integrate this featu
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9) 
 
 This guide provides a comprehensive walkthrough on converting Excel worksheets into images using Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

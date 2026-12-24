@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java チュートリアル: Excel でのテキスト ボックスの追加とスタイル設定
 
 データ管理において、情報を効果的に提示することは非常に重要です。詳細なレポートを作成する場合でも、インタラクティブなダッシュボードを作成する場合でも、適切に構造化されたExcelファイルは大きな違いを生み出します。このガイドでは、アプリケーションとMicrosoft Excelファイルをシームレスに連携させる強力なライブラリであるAspose.Cells for Javaを使用して、テキストボックスを追加し、スタイルを設定する方法を解説します。
@@ -189,11 +182,3 @@ Aspose.Cells for Javaを使ってExcelにテキストボックスを追加し、
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells for Javaをダウンロード](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET でテキストを列に変換する
 
 ## 導入
@@ -100,12 +94,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても、開発
 そうです！わかりやすい例と充実したドキュメントがあるので、初心者でもすぐに習得できます。
 ### Aspose.Cells には他にどのような機能がありますか?
 Aspose.Cells は、テキスト操作以外にも、グラフの作成、データの検証、数式の計算など、さまざまな機能をサポートしています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

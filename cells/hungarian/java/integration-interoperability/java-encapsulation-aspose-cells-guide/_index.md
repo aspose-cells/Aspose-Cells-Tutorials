@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kapszulázott adatobjektumok implementálása Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -219,11 +212,3 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre beágyazott ada
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 További információkért és támogatásért nyugodtan böngészd át ezeket a forrásokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

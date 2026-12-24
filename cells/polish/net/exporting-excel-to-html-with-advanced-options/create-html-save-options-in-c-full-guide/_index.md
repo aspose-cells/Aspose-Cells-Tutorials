@@ -56,10 +56,6 @@ title: Tworzenie opcji zapisu HTML w C# – pełny przewodnik
 url: /pl/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz opcje zapisu HTML w C# – Kompletny samouczek
 
 Zastanawiałeś się kiedyś, jak **utworzyć opcje zapisu HTML**, które zachowają każdy font dokładnie tak, jak w Excelu? Nie jesteś sam. Wielu programistów napotyka problem, gdy eksportowany HTML traci niestandardowe czcionki, pozostawiając stronę nijaką. Dobra wiadomość? Kilkoma liniami C# możesz **osadzić wszystkie czcionki w HTML** i **zapisać skoroszyt jako HTML** bez problemu.
@@ -232,8 +228,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Prefiksowanie stylów elementów tabeli przy użyciu Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Ustaw domyślną czcionkę w konwersji Excel‑to‑HTML przy użyciu Aspose.Cells dla .NET \| Przewodnik po operacjach skoroszytu](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Eksportuj właściwości skoroszytu i arkusza Excel do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

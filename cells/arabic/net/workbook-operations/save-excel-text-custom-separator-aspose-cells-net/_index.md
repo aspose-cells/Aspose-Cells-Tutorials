@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حفظ ملف Excel كملف نصي باستخدام فاصل مخصص باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -181,11 +174,3 @@ wb.Save(outputFilePath, options);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، يمكنك إدارة بيانات Excel بكفاءة ودمجها بسلاسة في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση κυκλικού γραφήματος
 
 ## Εισαγωγή
@@ -183,11 +177,3 @@ Console.WriteLine("ModifyPieChart executed successfully.");
 
 ### Χρειάζεται να έχω εγκατεστημένο το Microsoft Excel για να χρησιμοποιήσω το Aspose.Cells;  
 Όχι, το Aspose.Cells λειτουργεί ανεξάρτητα από το Microsoft Excel. Δεν χρειάζεται να είναι εγκατεστημένο στο σύστημά σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

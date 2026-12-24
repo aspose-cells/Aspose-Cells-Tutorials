@@ -24,10 +24,6 @@ title: Δημιουργία εικόνας από το Excel – Εξαγωγή 
 url: /el/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εικόνας από Excel – Εξαγωγή Pivot σε PNG με C#
 
 Έχετε ποτέ χρειαστεί να **create image from Excel** αλλά δεν ήξερτε ποιο API να χρησιμοποιήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν να μετατρέψουν έναν ζωντανό πίνακα pivot σε ένα διαμοιραζόμενο PNG.  
@@ -249,8 +245,3 @@ imageOptions.PrintArea = "A1:D20";
 Επόμενα βήματα; Δοκιμάστε να συνδέσετε αυτόν τον εξαγωγέα με μια υπηρεσία email για να στέλνετε το PNG αυτόματα, ή πειραματιστείτε με το `ImageOrPrintOptions` για να δημιουργήσετε PDFs αντί για PNGs. Το ίδιο pattern λειτουργεί για εργασίες **convert excel to image** σε πολλές μορφές.  
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

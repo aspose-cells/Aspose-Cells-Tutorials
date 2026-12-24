@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren Sie Zellbereiche mit Aspose.Cells in ein Bild
 
 ## Einführung
@@ -114,11 +108,3 @@ Obwohl Aspose.Cells recht robust ist, können extrem große Bereiche die Leistun
 Absolut! Sie können diesen Code in größere Anwendungen oder Skripte integrieren, um Ihre Excel-Aufgaben zu automatisieren.
 ### Wo bekomme ich zusätzliche Unterstützung?
 Weitere Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

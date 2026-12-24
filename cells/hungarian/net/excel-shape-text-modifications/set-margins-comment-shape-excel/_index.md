@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Margók beállítása megjegyzéshez vagy alakzathoz Excelben
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Az Aspose.Cells licencet a következő címen vásárolhatja meg: [vásárlási 
 Abszolút! Az Aspose.Cells könnyen integrálható .NET projektekbe, és az API-ja is egyszerű.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz az Aspose-on keresztül [fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schutz für einfaches Excel-Tabellenblatt aufheben
 
 ## Einführung
@@ -128,11 +122,3 @@ Ja, Sie können eine kostenlose Testversion von Aspose.Cells herunterladen [Hier
 
 ### Wo finde ich weitere Informationen zur Verwendung von Aspose.Cells?
 Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

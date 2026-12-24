@@ -36,10 +36,6 @@ title: Como criar Excel a partir de dados JSON com Aspose.Cells e Smart Marker
 url: /pt/net/smart-markers-dynamic-data/how-to-create-excel-from-json-data-with-aspose-cells-and-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar Excel a partir de dados JSON com Aspose.Cells e Smart Marker
 
 Se você precisa **criar Excel a partir de dados JSON** em uma aplicação .NET, este tutorial mostra uma solução completa, pronta para produção. Você verá como incorporar um array JSON em uma única célula, usar o recurso **Smart Marker** do **Aspose.Cells**, e gerar uma planilha final sem codificação manual célula por célula.
@@ -213,8 +209,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Importar Dados JSON para Excel usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Tutorial Aspose Cells GridJs – Exportar dados Excel para JSON com carregamento preguiçoso](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
 - [Criar Excel a partir de JSON com Smart Marker do Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

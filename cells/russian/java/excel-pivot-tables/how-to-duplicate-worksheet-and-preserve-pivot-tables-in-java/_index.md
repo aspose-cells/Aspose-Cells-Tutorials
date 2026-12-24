@@ -50,10 +50,6 @@ title: Как дублировать лист и сохранять сводны
 url: /ru/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как дублировать лист и сохранять сводные таблицы в Java
 
 Дублирование листа с сохранением его сводной таблицы — частая необходимость при автоматизации отчетности Excel. В этом руководстве показано, как скопировать сводную таблицу в новую книгу с помощью Aspose.Cells for Java, а также как сохранить сводную таблицу при создании книги из листа.
@@ -180,8 +176,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 Ниже приведена полная программа, включающая все обсуждаемые шаги. Сохраните её как `CopyPivotTable.java`, скорректируйте пути к файлам и запустите в предпочитаемой IDE или через `javac`/`java`.
 
-
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -189,8 +183,3 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 - [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Как обновлять источник данных сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Как реализовать срезы в сводных таблицах с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

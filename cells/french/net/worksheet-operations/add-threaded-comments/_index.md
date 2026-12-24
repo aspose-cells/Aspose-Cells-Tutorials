@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des commentaires en fil de discussion dans la feuille de calcul
 
 ## Introduction
@@ -79,11 +73,3 @@ Vous pouvez essayer Aspose.Cells gratuitement, mais une licence est requise pour
 Après avoir ajouté des commentaires, vous pouvez les afficher en survolant la cellule où le commentaire est placé ou via le volet des commentaires.
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?  
 Vous pouvez vous référer à la [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour plus d'informations et des exemples détaillés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

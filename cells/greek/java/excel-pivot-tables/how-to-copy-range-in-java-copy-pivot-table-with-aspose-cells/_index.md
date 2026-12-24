@@ -54,10 +54,6 @@ title: Πώς να αντιγράψετε περιοχή σε Java – Αντι�
 url: /el/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε περιοχή σε Java – Αντιγραφή Πίνακα Pivot με Aspose.Cells
 
 Έχετε αναρωτηθεί ποτέ **πώς να αντιγράψετε περιοχή** από ένα βιβλίο εργασίας Excel σε άλλο χωρίς να χάσετε την ακεραιότητα του πίνακα pivot; Δεν είστε ο μόνος. Σε πολλές αλυσίδες αναφορών η ανάγκη για *αντιγραφή περιοχής Excel* διατηρώντας τη λογική του pivot είναι καθημερινό πρόβλημα. Ευτυχώς, το Aspose.Cells for Java το κάνει εύκολο, και σε αυτό το tutorial θα περάσουμε από ένα πλήρες, εκτελέσιμο παράδειγμα που δείχνει επίσης πώς να **φορτώσετε βιβλίο εργασίας Excel**, να αντιγράψετε έναν πίνακα pivot και να αποθηκεύσετε το αποτέλεσμα.
@@ -258,8 +254,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Πώς να Εφαρμόσετε μια Ονομασμένη Περιοχή με Εμβέλεια Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Πώς να Αντιγράψετε Πολλαπλές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Αντιγραφή Δεδομένων Περιοχής](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

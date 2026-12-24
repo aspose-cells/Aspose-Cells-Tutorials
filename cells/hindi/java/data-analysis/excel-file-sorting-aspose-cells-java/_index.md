@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel फ़ाइलों को सेल रंग के आधार पर कैसे सॉर्ट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -180,11 +173,3 @@ Aspose.Cells जावा अनुप्रयोगों के साथ ए
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells के साथ अपनी यात्रा शुरू करें और जावा में एक्सेल फाइलों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

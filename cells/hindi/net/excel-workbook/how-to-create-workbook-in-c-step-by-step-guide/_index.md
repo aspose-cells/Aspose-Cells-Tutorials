@@ -24,10 +24,6 @@ title: C# में वर्कबुक कैसे बनाएं – च�
 url: /hi/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक कैसे बनाएं – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपने कभी **how to create workbook** C# में बिना घंटों उदाहरण खोजने में बिताए सोचा है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—चाहे आप रिपोर्टिंग इंजन, इनवॉइस जेनरेटर, या डेटा‑एक्सपोर्ट टूल बना रहे हों—रियल‑टाइम में Excel फ़ाइल बनाना एक वास्तविक उत्पादकता बूस्टर है।
@@ -237,8 +233,3 @@ foreach (Worksheet sheet in wb.Worksheets)
 * **Pro tip:** नेविगेशन को आसान बनाने के लिए अर्थपूर्ण शीट नाम (`Detail_${MasterId}`) उपयोग करें।  
 * **Watch out for:** जब दो master पंक्तियों का ID समान हो तो डुप्लिकेट शीट नामों से बचें। सुनिश्चित करें कि आपका master कुंजी वास्तव में अद्वितीय है।  
 * **Performance tip:** यदि आप हजारों पंक्तियों का निर्माण कर रहे हैं, तो प्रोसेसिंग से पहले `Workbook.BeginUpdate()` और `Workbook.EndUpdate` को कॉल करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

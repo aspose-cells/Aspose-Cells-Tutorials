@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中访问 OLE 对象标签
 
 ## 介绍
@@ -131,11 +125,3 @@ OLE 对象是嵌入式文件，允许您将来自其他 Microsoft Office 应用�
 当然！你可以循环 `ws.OleObjects` 访问工作表中的所有嵌入 OLE 对象。
 ### 如何购买 Aspose.Cells 的许可证？  
 您可以直接从 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

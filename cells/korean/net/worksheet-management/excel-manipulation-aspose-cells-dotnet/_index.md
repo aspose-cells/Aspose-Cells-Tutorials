@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 Excel 시트 조작 마스터링: 통합 문서 내부 및 통합 문서 간 워크시트 복사 및 이동
 
 ## 소개
@@ -196,12 +189,3 @@ excelWorkbook6.Save(outputDir + "outputCopyMoveWorksheets_MoveWorksheetsBetweenW
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/net/)
 - [다운로드](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 숫자로 표시 형식 사용자 지정
 
 ## 소개
@@ -126,12 +120,3 @@ Aspose.Cells는 XLSX, CSV, PDF 등 다양한 형식을 지원합니다. `SaveFor
 물론입니다! 사용자 지정 숫자 서식을 사용하면 음수를 다양한 색상이나 기호로 표시할 수 있습니다.
 ### Aspose.Cells for .NET은 무료인가요?
 Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하려면 유효한 라이선스가 필요합니다. [여기 임시 면허증](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

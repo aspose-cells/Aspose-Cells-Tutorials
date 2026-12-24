@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy Excel Columns Efficiently Using Aspose.Cells for Java
 
 ## Introduction
@@ -181,12 +174,3 @@ This tutorial has guided you through automating column copying in Excel using As
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you should be well-equipped to implement column copying in Excel using Aspose.Cells for Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

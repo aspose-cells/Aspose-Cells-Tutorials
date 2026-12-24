@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de propiedades personalizadas en libros de trabajo de Aspose.Cells.NET
 
 En el mundo actual, impulsado por los datos, la capacidad de personalizar y administrar eficientemente los libros de Excel es crucial tanto para empresas como para desarrolladores. Ya sea que busque mejorar la organización de datos o agregar metadatos específicos a sus hojas de cálculo, dominar las propiedades personalizadas en libros .NET con Aspose.Cells puede ser revolucionario. En este tutorial, le guiaremos para agregar propiedades personalizadas simples y de fecha y hora a un libro de Excel con Aspose.Cells para .NET.
@@ -186,11 +179,3 @@ Experimente con otras funcionalidades de Aspose.Cells, como formatear celdas o a
 - **Apoyo**: [Únase al foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para temas más avanzados y obtener apoyo de la comunidad. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

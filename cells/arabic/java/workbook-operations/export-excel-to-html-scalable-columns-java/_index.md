@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير Excel إلى HTML مع أعمدة قابلة للتطوير باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -209,11 +202,3 @@ public class ExcelToHtmlConverter {
 - **يدعم**: https://forum.aspose.com/c/cells/9
 
 ابدأ رحلتك لإتقان التعامل مع ملفات Excel باستخدام Aspose.Cells for Java وقم بتحسين عرض البيانات الخاص بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

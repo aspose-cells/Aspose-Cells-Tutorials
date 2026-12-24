@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Grafikleri SVG'ye Nasıl Aktarılır
 
 Günümüzün veri odaklı dünyasında, bilgileri görsel olarak sunmak anlayışı ve karar alma süreçlerini önemli ölçüde iyileştirebilir. Ancak, bu görselleri Excel'den SVG (Ölçeklenebilir Vektör Grafikleri) gibi daha web dostu formatlara aktarmak, uyumluluk sorunları ve farklı ölçeklerde kaliteyi koruma ihtiyacı nedeniyle sıklıkla bir zorluk teşkil eder. Bu eğitim, Excel grafiklerini sorunsuz bir şekilde SVG dosyaları olarak dışa aktarmak için Aspose.Cells for .NET'i kullanma konusunda size rehberlik edecektir.
@@ -125,11 +118,3 @@ Aspose.Cells'in neler sunabileceğini daha fazla keşfetmek için belgelerini in
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

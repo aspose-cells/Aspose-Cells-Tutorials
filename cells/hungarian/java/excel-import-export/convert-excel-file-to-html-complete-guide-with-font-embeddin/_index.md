@@ -58,10 +58,6 @@ title: Excel-fájl konvertálása HTML-re – Teljes útmutató betűtípus beá
 url: /hu/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl konvertálása HTML-re – Teljes útmutató betűtípus beágyazással
 
 Valaha is szükséged volt **convert Excel file to HTML**-ra, de aggódtál, hogy a betűtípusok a böngészőben rosszul fognak megjelenni? Nem vagy egyedül. Sok jelentési helyzetben az elrendezés tökéletes az Excelben, de a HTML kimenet általános betűtípusokkal jelenik meg, ami tönkreteszi a dizájnt.  
@@ -265,17 +261,10 @@ Van egy nehéz Excel fájlod, amivel küzdesz? Írj egy megjegyzést alább, és
 
 ![Convert Excel file to HTML example output](https://example.com/images/convert-excel-to-html.png "convert excel file to html")
 
-
 ## What Should You Learn Next?
-
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Exporting Comments while Saving Excel File to HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

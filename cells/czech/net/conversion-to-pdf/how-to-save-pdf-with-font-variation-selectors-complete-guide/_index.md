@@ -42,10 +42,6 @@ title: jak uložit PDF s výběry variant písma – kompletní průvodce
 url: /cs/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak uložit pdf s výběry variant písma – kompletní průvodce
 
 Už jste se někdy zamýšleli **jak uložit pdf** při zachování každého drobného typografického detailu? V tomto tutoriálu vás provedeme přesnými kroky k **uložení pdf** pomocí Aspose.Words, s *font variation selectors* zapnutými, aby exportovaný dokument do pdf vypadal pixel‑perfektně.  
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Uložit Excel sešit jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पिवट तालिकाओं में डेटा समूहीकरण
-
 
 पिवट टेबल स्प्रेडशीट में डेटा का विश्लेषण और सारांश बनाने के लिए एक शक्तिशाली उपकरण है। वे आपको मूल्यवान जानकारी प्राप्त करने के लिए डेटा को समूहीकृत और वर्गीकृत करने की अनुमति देते हैं। इस लेख में, हम स्रोत कोड उदाहरणों के साथ-साथ जावा के लिए Aspose.Cells का उपयोग करके पिवट टेबल में डेटा को प्रभावी ढंग से समूहीकृत करने का तरीका जानेंगे।
 
@@ -110,11 +103,3 @@ workbook.save("output_custom_grouping.xlsx");
 ### 3. क्या मैं Java के लिए Aspose.Cells का उपयोग करके पिवट टेबल के निर्माण को स्वचालित कर सकता हूँ?
 
 हां, आप जावा के लिए Aspose.Cells का उपयोग करके एक्सेल में पिवट टेबल के निर्माण को स्वचालित कर सकते हैं, जैसा कि प्रदान किए गए स्रोत कोड उदाहरणों में प्रदर्शित किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

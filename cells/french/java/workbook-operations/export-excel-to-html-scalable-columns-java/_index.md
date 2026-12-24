@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment exporter Excel au format HTML avec des colonnes évolutives à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -209,11 +202,3 @@ Pour une exploration et une documentation plus approfondies, visitez le [Documen
 - **Soutien**: https://forum.aspose.com/c/cells/9
 
 Lancez-vous dans votre voyage vers la maîtrise des manipulations de fichiers Excel avec Aspose.Cells pour Java et améliorez la présentation de vos données dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

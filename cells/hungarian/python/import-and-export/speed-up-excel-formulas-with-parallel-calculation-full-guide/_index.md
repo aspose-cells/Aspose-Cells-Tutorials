@@ -56,10 +56,6 @@ title: Excel képletek felgyorsítása párhuzamos számítással – Teljes út
 url: /hu/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel képletek felgyorsítása párhuzamos számítással – Teljes útmutató
 
 **Excel képletek felgyorsítása** az Aspose.Cells párhuzamos számításának bekapcsolásával. Ebben az útmutatóban pontosan megmutatjuk, **hogyan engedélyezzük a párhuzamos** feldolgozást, **újraszámoljuk az összes képletet**, és végül **javítjuk az Excel számítási sebességét** hatalmas munkafüzetek esetén.  
@@ -249,8 +245,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

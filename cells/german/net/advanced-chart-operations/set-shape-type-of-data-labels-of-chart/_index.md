@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formtyp der Datenbeschriftungen des Diagramms festlegen
 
 ## Einführung
@@ -162,11 +156,3 @@ Aspose.Cells ist ein kommerzielles Produkt, aber sie bieten eine kostenlose Test
 
 ### Wo bekomme ich Hilfe, wenn ich Probleme mit Aspose.Cells habe?  
 Wenn Sie auf Probleme stoßen, [Support-Forum](https://forum.aspose.com/c/cells/9) ist eine großartige Ressource, um Hilfe von Experten zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

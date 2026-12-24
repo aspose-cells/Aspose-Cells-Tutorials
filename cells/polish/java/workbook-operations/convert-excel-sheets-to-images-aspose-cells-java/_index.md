@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja arkuszy Excela na obrazy za pomocą Aspose.Cells w Javie: kompleksowy przewodnik
 
 ## Wstęp
@@ -219,12 +212,3 @@ Gotowy, aby spróbować samemu? Zacznij wdrażać to rozwiązanie w swoich proje
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś korzystać z Aspose.Cells for Java, aby usprawnić swoje procesy konwersji plików Excel na obrazy!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

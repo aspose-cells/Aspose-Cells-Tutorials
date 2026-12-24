@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn hình ảnh và thêm dòng chữ ký vào Excel bằng Aspose.Cells cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc tự động hóa quy trình làm việc của tài liệu là rất quan trọng đối với các nhà phát triển muốn tăng năng suất. Cho dù bạn đang tạo hóa đơn, báo cáo hay hợp đồng, việc nhúng hình ảnh và dòng chữ ký vào sổ làm việc Excel có thể hợp lý hóa đáng kể quy trình của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells for .NET—một thư viện mạnh mẽ—để chèn hình ảnh vào sổ làm việc và thêm dòng chữ ký số một cách hiệu quả.
@@ -153,11 +146,3 @@ A: Có phiên bản dùng thử, nhưng để có đầy đủ chức năng, b�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn đã thực hiện bước đầu tiên để thành thạo tự động hóa tài liệu với Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

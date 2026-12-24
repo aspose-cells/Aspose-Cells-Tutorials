@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Grafik Oluşturmada Ustalaşma
 
 ## giriiş
@@ -219,11 +212,3 @@ sınıf WorkbookSaving {
 3. **Akademik Araştırma**: Akademik makalelerinizde veya sunumlarınızda özelleştirilmiş grafikler kullanarak araştırma bulgularını etkili bir şekilde sunun.
 
 4. **Finansal Tahmin**: Gelecekteki eğilimleri ve sonuçları tahmin etmek için dinamik grafiklere sahip finansal modeller geliştirin ve böylece daha iyi stratejik planlama yapın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

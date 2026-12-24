@@ -70,10 +70,6 @@ title: วิธีสร้าง Workbook และแปลงข้อมู
 url: /th/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Workbook และแปลงข้อมูล Excel เป็น HTML – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to create workbook** อย่างโปรแกรมเมติกและจากนั้นแสดงสเปรดชีตนั้นในเบราว์เซอร์โดยไม่ต้องใช้ Excel add‑in ที่หนัก? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการ *convert Excel to HTML* อย่างรวดเร็ว, โดยเฉพาะเมื่อสร้างแดชบอร์ดหรือพอร์ทัลรายงาน. ในบทแนะนำนี้เราจะพาคุณผ่านการสร้าง workbook, **populate worksheet with data**, และสุดท้าย **display Excel data web**‑friendly ด้วยตัวเรนเดอร์ GridJs แบบ lazy‑loading.
@@ -260,8 +256,3 @@ A: The renderer displays the *calculated* values, not the formulas themselves. I
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

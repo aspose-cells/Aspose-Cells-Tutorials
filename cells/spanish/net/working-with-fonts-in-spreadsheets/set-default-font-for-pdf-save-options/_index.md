@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la fuente predeterminada para las opciones de guardado de PDF
 
 ## Introducción
@@ -110,11 +104,3 @@ Puede establecer una fuente predeterminada utilizando el `PdfSaveOptions` Clase 
 Aspose.Cells es un producto comercial, pero puedes probarlo gratis con una versión de prueba limitada. Para disfrutar de todas sus funciones, necesitas adquirir una licencia.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede encontrar soporte para Aspose.Cells visitando el sitio web [Foro de Aspose](https://forum.aspose.com/c/cells/9), donde podrás hacer preguntas y compartir ideas con otros usuarios y desarrolladores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby grafů v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -219,11 +212,3 @@ třída WorkbookSaving {
 3. **Akademický výzkum**Efektivně prezentovat výsledky výzkumu s využitím přizpůsobených grafů v akademických pracích nebo prezentacích.
 
 4. **Finanční prognózy**Vyvíjet finanční modely s dynamickými grafy pro předpovídání budoucích trendů a výsledků pro lepší strategické plánování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

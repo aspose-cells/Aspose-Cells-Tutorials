@@ -44,10 +44,6 @@ title: Enregistrer Excel au format TSV – Guide complet pour exporter les feuil
 url: /fr/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Excel en TSV – Guide complet pour exporter les feuilles de calcul en texte
 
 Vous avez déjà eu besoin de **save Excel as TSV** sans savoir quel appel d’API utiliser ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils essaient de transformer une feuille de calcul en fichier à délimitation par tabulations pour un traitement en aval. La bonne nouvelle ? En quelques lignes de Java et Aspose.Cells, vous pouvez exporter une feuille de calcul en texte, exporter la feuille en texte brut, et même exporter la chaîne de données Excel sans transpirer.
@@ -263,14 +259,8 @@ Des questions ou un cas particulier qui vous pose problème ? Laissez un comme
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

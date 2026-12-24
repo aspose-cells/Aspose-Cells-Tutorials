@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Judul Cetak Excel
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Mendukung berbagai format, termasuk XLS, XLSX, CSV, dan banyak lagi.
 
 ### Di mana saya dapat menemukan informasi lebih lanjut?
 Anda dapat menjelajahi dokumentasinya [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

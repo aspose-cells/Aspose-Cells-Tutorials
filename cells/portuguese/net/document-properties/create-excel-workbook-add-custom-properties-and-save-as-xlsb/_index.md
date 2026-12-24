@@ -24,10 +24,6 @@ title: Criar Pasta de Trabalho do Excel – Adicionar Propriedades Personalizada
 url: /pt/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel – Adicionar Propriedades Personalizadas e Salvar como XLSB
 
 Já precisou **criar uma pasta de trabalho Excel** programaticamente, mas também manter alguns metadados anexados? Talvez você esteja construindo um mecanismo de relatórios que marca cada arquivo com um ID de relatório, nome do autor ou número da versão. Nesse caso, aprender a **adicionar propriedades personalizadas** enquanto **define o nome da planilha** e, finalmente, **salva como XLSB** economizará muito trabalho manual de pós‑processamento.
@@ -240,8 +236,3 @@ Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo, 
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Criar pasta de trabalho Excel com propriedades personalizadas"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Lettertypen insluiten in HTML – Excel naar HTML converteren & werkmap o
 url: /nl/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in HTML – Excel naar HTML converteren & Werkmap opslaan
 
 Heb je ooit **lettertypen in HTML moeten insluiten** wanneer je *Excel naar HTML converteert*? Misschien bouw je een rapportageportaal en voldoen de standaard weblettertypen niet. Het goede nieuws is dat je niet hoeft te voldoen aan de saaie, generieke uitstraling—Aspose.Cells laat je de exacte lettertypen die je in de spreadsheet hebt gebruikt, direct in het gegenereerde HTML‑bestand opnemen.
@@ -237,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel naar HTML converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Excel exporteren naar HTML met Aspose.Cells voor Java: Een complete gids](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Excel exporteren naar HTML met IStreamProvider & Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

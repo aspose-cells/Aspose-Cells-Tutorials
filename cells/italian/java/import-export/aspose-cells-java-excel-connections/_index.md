@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: gestione delle connessioni alle cartelle di lavoro di Excel
 
 ## Introduzione
@@ -205,11 +198,3 @@ Quando si lavora con cartelle di lavoro di grandi dimensioni o con numerose conn
 - Ottimizza l'utilizzo della memoria chiudendo tempestivamente gli oggetti non utilizzati.
 - Se si gestiscono set di dati di grandi dimensioni, elaborare i dati in blocchi.
 - Aggiornare regolarmente Aspose.Cells per Java per beneficiare di miglioramenti delle prestazioni e correzioni di bug.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

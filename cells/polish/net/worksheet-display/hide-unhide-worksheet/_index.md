@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj, pokaż arkusz roboczy za pomocą Aspose.Cells
 
 ## Wstęp
@@ -93,11 +87,3 @@ Oczywiście! Możesz zaimplementować logikę C#, aby określić, czy arkusz kal
 Możesz po prostu sprawdzić `IsVisible` właściwość arkusza kalkulacyjnego. Jeśli zwraca `false`, arkusz jest ukryty.
 ### Gdzie mogę uzyskać pomoc w kwestiach związanych z Aspose.Cells?
 W przypadku jakichkolwiek problemów lub pytań możesz odwiedzić stronę [Forum wsparcia Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

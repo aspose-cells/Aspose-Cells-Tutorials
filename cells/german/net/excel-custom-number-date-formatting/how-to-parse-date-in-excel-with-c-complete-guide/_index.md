@@ -53,10 +53,6 @@ title: Wie man ein Datum in Excel mit C# parst – Komplettanleitung
 url: /de/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Datum in Excel mit C# parst – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man ein Datum** in einem Excel-Arbeitsblatt parst, ohne manuell mit String‑Umwandlungen zu hantieren? Sie sind nicht allein. Egal, ob Sie japanische Geschäftsjahresdaten, europäische Monat‑Tag‑Kombinationen oder irgendeinen lokalspezifischen String ziehen, ein zuverlässiges `DateTime` in C# zu erhalten kann sich anfühlen, als würde man einem sich bewegenden Ziel hinterherjagen.  
@@ -255,14 +251,8 @@ Ab hier können Sie **Excel‑Zellendatum formatieren** für Berichte, das `Date
 
 Haben Sie ein eigenartiges Datumsformat, das Sie nicht knacken können? Hinterlassen Sie einen Kommentar, und wir lösen das gemeinsam. Viel Spaß beim Coden!
 
-
 ## Verwandte Tutorials
 
 - [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

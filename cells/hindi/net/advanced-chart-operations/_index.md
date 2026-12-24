@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उन्नत चार्ट संचालन
 
 ## परिचय
@@ -75,11 +69,3 @@ Aspose.Cells for .NET कोड में Excel चार्ट को प्र
 इस विस्तृत चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells में चार्ट श्रृंखला के मान प्रारूप कोड को सेट करना सीखें। शुरुआती लोगों के लिए बिल्कुल सही।
 ### [स्पार्कलाइन का उपयोग करना](./using-sparklines/)
 .NET के लिए Aspose.Cells के साथ Excel में स्पार्कलाइन का प्रभावी ढंग से उपयोग करना सीखें। सहज अनुभव के लिए चरण-दर-चरण मार्गदर्शिका शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

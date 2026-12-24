@@ -55,10 +55,6 @@ title: Cara mengekspor rentang Excel sebagai gambar di Java dengan Aspose.Cells
 url: /id/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor rentang Excel sebagai gambar di Java dengan Aspose.Cells
 
 Jika Anda perlu **mengekspor rentang Excel sebagai gambar**, tutorial ini akan memandu Anda melalui solusi Java lengkap menggunakan pustaka Aspose.Cells. Anda juga akan belajar cara **mengekspor sel yang dipilih sebagai gambar** dan cara **menyimpan lembar kerja Excel sebagai gambar** untuk keperluan pelaporan atau dokumentasi.
@@ -256,8 +252,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

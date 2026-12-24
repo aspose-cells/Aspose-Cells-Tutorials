@@ -48,10 +48,6 @@ title: C# ile Excel şablonları için çalışma sayfası akıllı işaretçile
 url: /tr/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# için Excel şablonlarında çalışma sayfası akıllı işaretçilerini genişletme
 
 Eğer bir C# uygulamasında **çalışma sayfası akıllı işaretçilerini genişletmeniz** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **Excel sayfalarını döngüye almayı** ve **C# Excel şablonunu doldurmayı** manuel döngüler veya hücre‑hücre kodu yazmadan öğreneceksiniz.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

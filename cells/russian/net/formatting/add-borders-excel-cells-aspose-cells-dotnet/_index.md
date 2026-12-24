@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить границы к ячейкам Excel с помощью Aspose.Cells для .NET
 В современном мире, где все основано на данных, четкое и эффективное представление информации имеет решающее значение. Независимо от того, создаете ли вы панели мониторинга, финансовые отчеты или планы проектов, добавление границ может значительно улучшить визуальную привлекательность ваших документов. В этом руководстве вы узнаете, как использовать Aspose.Cells для .NET для добавления стильных границ к ячейкам Excel с помощью C#.
 
@@ -148,11 +141,3 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - **Бесплатная пробная версия**: Протестируйте библиотеку с помощью бесплатной пробной версии [здесь](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: Запросите временную лицензию для полного доступа ко всем функциям [здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**Присоединяйтесь к обсуждениям или задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

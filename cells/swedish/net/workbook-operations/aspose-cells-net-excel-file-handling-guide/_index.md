@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-filhantering i .NET med Aspose.Cells: En steg-för-steg-guide
 
 ## Introduktion
@@ -175,11 +168,3 @@ A5: Ja, Aspose.Cells är helt kompatibelt med både .NET Framework- och .NET Cor
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här guiden bör ge dig kunskapen för att effektivt använda Aspose.Cells för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

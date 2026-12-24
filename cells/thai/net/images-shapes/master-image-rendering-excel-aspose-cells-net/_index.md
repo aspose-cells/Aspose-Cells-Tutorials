@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรนเดอร์ภาพหลักใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## วิธีตั้งค่ารูปแบบพิกเซลและเรนเดอร์รูปภาพโดยใช้ Aspose.Cells สำหรับ .NET
@@ -161,12 +154,3 @@ sr.ToImage(0, RunExamples.Get_OutputDirectory() + "outputSetPixelFormatRenderedI
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 อย่าลังเลที่จะทดลองใช้โค้ดและการกำหนดค่าต่างๆ เพื่อให้เหมาะกับความต้องการของคุณ และอย่าลังเลที่จะติดต่อฟอรัม Aspose หากคุณพบปัญหาใดๆ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

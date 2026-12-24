@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Säkra Excel-arbetsböcker i .NET med Aspose.Cells: Implementera skrivskydd och författarattribution
 
 ## Introduktion
@@ -164,11 +157,3 @@ A5: Ja, den integreras sömlöst med olika .NET-komponenter för en robust appli
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa för att säkra och hantera Excel-arbetsböcker effektivt med Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

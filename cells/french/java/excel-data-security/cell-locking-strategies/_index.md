@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stratégies de verrouillage cellulaire
-
 
 ## Introduction
 
@@ -140,11 +133,3 @@ Oui, vous pouvez verrouiller des cellules de manière conditionnelle selon des c
 ### Comment puis-je tester mes stratégies de verrouillage cellulaire ?
 
 Pour garantir l'efficacité de vos stratégies de verrouillage cellulaire, testez-les minutieusement avec différents scénarios et rôles utilisateur. Vérifiez que vos règles de verrouillage sont conformes à vos objectifs de sécurité des données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

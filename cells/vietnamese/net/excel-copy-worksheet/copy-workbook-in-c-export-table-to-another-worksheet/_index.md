@@ -51,10 +51,6 @@ title: Sao chép sổ làm việc trong C# – Xuất bảng sang trang tính kh
 url: /vi/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Workbook trong C# – Xuất bảng sang Worksheet khác
 
 Bạn đã bao giờ tự hỏi cách **copy workbook in C#** đồng thời di chuyển một phạm vi dữ liệu cụ thể sang một sheet mới chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi tự động hoá báo cáo, hoá đơn hoặc di chuyển dữ liệu. Tin tốt là gì? Chỉ với vài dòng mã Aspose.Cells, bạn có thể vừa sao chép workbook vừa **export table to another worksheet** trong một quy trình gọn gàng.
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

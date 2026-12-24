@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru
 
 ## giriiş
@@ -205,11 +199,3 @@ Ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9) Toplul
 
 ### Aspose.Cells'i satın almadan deneyebilir miyim?  
 Kesinlikle! Ücretsiz denemeye erişebilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

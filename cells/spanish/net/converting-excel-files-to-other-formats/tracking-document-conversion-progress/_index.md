@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seguimiento del progreso de conversión de documentos mediante programación en .NET
 
 ## Introducción
@@ -112,11 +106,3 @@ Sí, al utilizar devoluciones de llamadas, puedes personalizar cómo se procesan
 ¡Por supuesto! Puedes especificar cualquier nombre para el archivo de salida al guardar el libro.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede obtener ayuda visitando el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso del método de copia mediante programación en Excel
 
 ## Introducción
@@ -114,11 +108,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para continuar usándola, se requi
 Puede buscar ayuda a través del foro de soporte de Aspose que se encuentra [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo descargar la biblioteca Aspose.Cells?
 Puede descargar la biblioteca desde la página de lanzamientos. [aquí](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

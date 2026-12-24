@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo importar una tabla de datos a una hoja de cálculo de Excel mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -184,12 +177,3 @@ Para obtener más información y funciones avanzadas, consulte:
 - [Prueba gratuita y licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Si tiene alguna pregunta, comuníquese con nosotros en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)¡Feliz codificación!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

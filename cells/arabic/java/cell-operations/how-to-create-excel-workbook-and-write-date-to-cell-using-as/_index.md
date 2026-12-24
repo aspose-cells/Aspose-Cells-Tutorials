@@ -33,10 +33,6 @@ title: كيفية إنشاء مصنف إكسل وكتابة التاريخ في 
 url: /ar/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel وكتابة التاريخ في خلية باستخدام Aspose.Cells في Java
 
 إذا كنت بحاجة إلى **create excel workbook** برمجيًا، يوضح لك هذا الدليل بالضبط كيف. سترى مثالًا كاملاً بلغة Java يقوم بتحليل تاريخ ياباني وفق العصر ويكتب قيمة `DateTime` الناتجة في خلية من ورقة العمل. في نهاية الدليل ستتمكن من تكرار الحل في أي مشروع Java يستخدم Aspose.Cells.
@@ -211,8 +207,3 @@ public class JapaneseEraParse {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

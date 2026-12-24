@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить именованный диапазон в Excel
 
 ## Введение
@@ -222,11 +216,3 @@ Aspose.Cells — это библиотека .NET, предназначенна�
 
 ### Куда я могу обратиться за поддержкой, если у меня возникнут проблемы?
 Вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь по любым вопросам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

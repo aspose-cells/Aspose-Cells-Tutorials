@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση του Aspose.Cells για Java: Εξοικείωση με την αναζήτηση κελιών βάσει στυλ στο Excel
 
 ## Εισαγωγή
@@ -191,12 +184,3 @@ A4: Βεβαιωθείτε ότι τα στυλ κελιών ταιριάζου�
 A5: Χρησιμοποιήστε το `save()` μέθοδος σε ένα `Workbook` αντικείμενο, καθορίζοντας τη διαδρομή εξόδου.
 
 Για περισσότερους πόρους, μπορείτε να επισκεφθείτε [Επίσημη τεκμηρίωση του Aspose](https://reference.aspose.com/cells/java/)ή, εάν έχετε συγκεκριμένες ερωτήσεις, επικοινωνήστε με τον/την [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9)Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

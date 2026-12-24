@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter strings em números no Excel usando Aspose.Cells .NET: um guia completo
 
 ## Introdução
@@ -147,11 +140,3 @@ R5: O Aspose.Cells suporta vários idiomas; garanta configurações adequadas pa
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará preparado para lidar com conversões de strings para números com eficiência usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

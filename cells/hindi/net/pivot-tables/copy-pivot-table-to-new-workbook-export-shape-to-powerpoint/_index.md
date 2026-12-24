@@ -70,10 +70,6 @@ title: पिवट टेबल को नई वर्कबुक में �
 url: /hi/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पिवट टेबल को नई वर्कबुक में कॉपी करें, आकार को PowerPoint में निर्यात करें
 
 यदि आपको **copy pivot table to new workbook** को उसकी कार्यक्षमता बनाए रखते हुए कॉपी करना है, तो यह गाइड आपको Aspose.Cells के साथ इसे कैसे करना है दिखाता है। आप **export an editable shape to PowerPoint** का सबसे तेज़ तरीका भी देखेंगे, जिससे टेक्स्टबॉक्स रूपांतरण के बाद भी संपादन योग्य रहता है।
@@ -235,8 +231,3 @@ Microsoft PowerPoint में `Presentation.pptx` खोलें। टेक�
 - [नया वर्कबुक बनाएं – पिवट टेबल के साथ वर्कशीट कॉपी करने का तरीका](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [पिवट टेबल कॉपी करें और Aspose.Cells के साथ Excel को PPTX में निर्यात करें](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [C# में नया वर्कबुक बनाएं – पिवट टेबल कॉपी करें](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

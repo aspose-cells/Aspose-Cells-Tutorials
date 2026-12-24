@@ -44,10 +44,6 @@ title: كيفية استخدام SEQUENCE في مصنف Excel بلغة Java – 
 url: /ar/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام SEQUENCE في دفتر عمل Excel باستخدام Java – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تستخدم sequence** لملء نطاق من الخلايا دون كتابة حلقة؟ لست وحدك. في Excel الحديث، تُنشئ الدالة `SEQUENCE` نطاقًا متسربًا من الأرقام، ومع Java يمكنك نقل هذه القوة مباشرةً إلى دفتر العمل.  
@@ -219,8 +215,3 @@ public class SequenceDemo {
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

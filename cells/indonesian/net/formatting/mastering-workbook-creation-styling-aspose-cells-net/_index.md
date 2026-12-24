@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan dan Penataan Buku Kerja dengan Aspose.Cells .NET
 
 Apakah Anda ingin memanfaatkan sepenuhnya potensi manipulasi spreadsheet dalam aplikasi .NET Anda? Aspose.Cells untuk .NET menawarkan solusi yang hebat, yang memungkinkan pengembang untuk membuat, memodifikasi, dan menata buku kerja Excel secara terprogram. Tutorial ini akan memandu Anda melalui inisialisasi buku kerja baru, mengakses lembar kerja, membuat rentang bernama, menerapkan gaya, dan menyimpan karya agung Anda—semuanya menggunakan Aspose.Cells. Di akhir panduan ini, Anda akan mahir memanfaatkan fitur-fitur ini untuk berbagai aplikasi.
@@ -171,11 +164,3 @@ Siap untuk melangkah lebih jauh? Menyelami [Az Aspose dokumentációja](https://
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda dapat mengintegrasikan Aspose.Cells ke dalam proyek .NET Anda dengan lancar dan meningkatkan kemampuan manipulasi Excel Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握目錄和 Excel 管理
 
 ## 介紹
@@ -180,11 +173,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - **下載：** [取得 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - **購買和試用：** 探索購買選項或下載免費試用版 [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **臨時執照：** 申請臨時駕照 [Aspose 的網站](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

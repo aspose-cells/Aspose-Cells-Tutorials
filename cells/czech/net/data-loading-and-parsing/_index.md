@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načítání a parsování souborů
 
 ## Zavedení
@@ -75,11 +69,3 @@ Naučte se, jak pomocí Aspose.Cells pro .NET převést JSON data do souboru Exc
 Naučte se, jak vytvořit sešit Excel v C# a číst data z buněk pomocí Aspose.Cells pro .NET.
 ### [Rozbor japonského data éry v C# – Kompletní průvodce](./parse-japanese-era-date-in-c-complete-guide/)
 Naučte se, jak v C# zpracovat japonské datum ve formátu éry pomocí Aspose.Cells pro .NET s podrobným návodem a příklady kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

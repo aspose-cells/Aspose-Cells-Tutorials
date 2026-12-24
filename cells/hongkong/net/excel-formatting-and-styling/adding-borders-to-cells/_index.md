@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中為儲存格新增邊框
 
 ## 介紹
@@ -118,11 +112,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，可讓開發人員管理和操�
 是的，您可以申請臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 我可以使用 Aspose.Cells 自訂邊框以外的內容嗎？
 絕對地！您可以更改單元格顏色、字體、公式等等。可能性是無窮無盡的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

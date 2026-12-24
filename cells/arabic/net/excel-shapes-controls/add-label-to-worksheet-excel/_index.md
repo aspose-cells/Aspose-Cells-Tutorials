@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تسمية إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -104,11 +98,3 @@ Aspose.Cells for .NET هي مكتبة تتيح للمطورين إنشاء مل�
 نعم، يمكنك تخصيص الخط وحجم ولون نص الملصق، بالإضافة إلى أنماط الخلفية والحدود.
 ### كيف أتعامل مع الأخطاء عند حفظ المصنف؟
 تأكد من وجود المجلد الذي تحفظ فيه، وأن لديك أذونات الكتابة. يمكنك أيضًا معالجة الاستثناءات في الكود لاكتشاف أي مشاكل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 페이지 순서를 구성하는 방법
 
 Excel 문서의 페이지 순서를 구성하는 것은 원하는 레이아웃을 만드는 데 필수적이며, 특히 보고서나 프레젠테이션을 작성할 때 더욱 그렇습니다. Aspose.Cells for .NET은 애플리케이션 내에서 이 과정을 원활하게 수행할 수 있는 강력한 도구를 제공합니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 페이지 순서를 구성하고 통합 문서의 인쇄 레이아웃을 정밀하게 제어하는 방법을 안내합니다.
@@ -164,11 +157,3 @@ Aspose.Cells for .NET을 사용하여 페이지 순서 설정을 구성하는 �
 - **무료 체험판 및 임시 라이센스**: [여기에서 요청하세요](https://releases.aspose.com/cells/net/)
 
 지원이 필요하시면 언제든지 연락주세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlok mentése az Aspose.Cells for .NET fájlban
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Különböző formátumokat támogat, mint például az XLS, XLSX, XLSB, ODS, PD
 
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Segítséget kaphatsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

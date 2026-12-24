@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni grafiche avanzate
 
 ## Introduzione
@@ -75,11 +69,3 @@ Scopri come impostare i dati dei grafici utilizzando Aspose.Cells per .NET trami
 Scopri come impostare il codice di formattazione dei valori di una serie di grafici in Aspose.Cells per .NET con questo tutorial dettagliato passo dopo passo. Perfetto per i principianti.
 ### [Utilizzo di Sparkline](./using-sparklines/)
 Scopri come utilizzare efficacemente i grafici sparkline in Excel con Aspose.Cells per .NET. Guida dettagliata inclusa per un'esperienza fluida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

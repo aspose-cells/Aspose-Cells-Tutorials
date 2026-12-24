@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके एक्सेल वर्कशीट को कैसे सुरक्षित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -198,11 +191,3 @@ Aspose.Cells के साथ काम करते समय, इन सर्
 ## संसाधन
 - **प्रलेखन**: [Aspose.Cells जावा दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

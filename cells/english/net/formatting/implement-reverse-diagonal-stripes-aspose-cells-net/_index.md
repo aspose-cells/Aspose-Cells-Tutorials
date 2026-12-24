@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Apply Reverse Diagonal Stripes in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -169,11 +162,3 @@ By following this guide, you've learned how to leverage Aspose.Cells to apply re
 - **Free Trial**: [Get a Free Trial Version](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join the [Aspose Forums](https://forum.aspose.com/c/cells/9) for assistance and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

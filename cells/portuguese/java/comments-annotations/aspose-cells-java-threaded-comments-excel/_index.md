@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerenciando comentários encadeados com eficiência no Excel com a API Java Aspose.Cells
 
 ## Introdução
@@ -165,11 +158,3 @@ R1: É uma biblioteca que permite aos desenvolvedores criar, modificar e gerenci
 R2: Use dependências do Maven ou Gradle, conforme mostrado anteriormente, e certifique-se de ter a configuração apropriada do JDK.
 **Q3: Posso adicionar vários autores para comentários?**
 R3: Sim, você pode adicionar vários autores para lidar com vários comentaristas na sua pasta de trabalho do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

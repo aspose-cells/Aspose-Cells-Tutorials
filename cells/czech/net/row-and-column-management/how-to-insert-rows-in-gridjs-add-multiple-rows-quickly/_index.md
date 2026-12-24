@@ -23,10 +23,6 @@ title: Jak vložit řádky v GridJs – rychle přidat více řádků
 url: /cs/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit řádky v GridJs – Rychle přidat více řádků
 
 Už jste se někdy zamýšleli **jak vložit řádky** do datové mřížky GridJs, aniž byste museli psát smyčku, která táhne věčnost? Nejste v tom sami. V mnoha podnikových aplikacích narazíte na situaci, kdy potřebujete uvolnit místo pro hromadný import, šablonu nebo jen zástupný prvek pro budoucí data. Dobrá zpráva? GridJs vám poskytuje jedinou metodu, která za vás udělá těžkou práci.
@@ -202,8 +198,3 @@ Prošli jsme jasným, kompletním řešením **jak vložit řádky** v GridJs, z
 Další kroky? Zkuste kombinovat tuto techniku s hromadnými importy dat z CSV souborů nebo experimentujte s podmíněným vytvářením řádků na základě vstupu uživatele. Pokud vás zajímá mazání řádků, řazení nebo aplikace podmíněného formátování, jsou to přirozené rozšíření stejného rozhraní API.
 
 Šťastné programování a ať jsou vaše mřížky vždy dokonale veliké!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

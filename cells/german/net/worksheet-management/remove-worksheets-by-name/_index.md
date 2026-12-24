@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie Arbeitsblätter nach Namen mit Aspose.Cells
 
 ## Einführung
@@ -85,11 +79,3 @@ Sobald ein Arbeitsblatt gelöscht und gespeichert wurde, können Sie es nicht me
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?
 Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/).
 Mit Aspose.Cells für .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

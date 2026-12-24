@@ -75,10 +75,6 @@ url: /hu/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vízárapály diagramok
 
 ## Bevezetés a vízárapály diagramokhoz az Aspose.Cells for Java használatával
@@ -171,14 +167,6 @@ A: Igen. A cellaértékek módosítása után egyszerűen mentse újra a munkaf�
 **Tested with:** Aspose.Cells for Java (latest)  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -223,11 +211,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Excel diagram adatcímkék testreszabása Aspose.Cells for Java használatával: lépésről‑lépésre útmutató](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Adatcímkék hozzáadása Excel diagramhoz Aspose.Cells Java‑val](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Hogyan hozzunk létre és exportáljunk diagramokat Java‑ban az Aspose.Cells segítségével: teljes útmutató](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 保护 Excel 工作簿：密码保护和加密
 
 ## 介绍
@@ -157,11 +150,3 @@ Aspose.Cells for Java 的安全功能可应用于众多实际场景：
    - 确保所有路径都正确指定并且您对输出目录具有写入权限。
 5. **Aspose.Cells 是否与不同版本的 Excel 文件兼容？**
    - 是的，Aspose.Cells 支持多种 Excel 文件格式，包括旧版本，例如 `.xls` 以及较新的 `。xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

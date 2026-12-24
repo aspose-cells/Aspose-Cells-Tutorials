@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Onay Kutusu Ekleme
 
 ## giriiş
@@ -109,11 +103,3 @@ Deneme sürümünü ücretsiz olarak kullanabilmenize rağmen, sürekli kullanı
 Tam dokümantasyon mevcuttur [Burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells için nasıl destek alabilirim?
 Herhangi bir sorunuz varsa veya yardıma ihtiyacınız varsa Aspose destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

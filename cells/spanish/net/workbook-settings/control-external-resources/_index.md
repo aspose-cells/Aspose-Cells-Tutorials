@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlar recursos externos mediante la configuración del libro de trabajo
 
 ## Introducción
@@ -118,12 +112,3 @@ Puedes descargarlo desde [Sitio web de Aspose](https://releases.aspose.com/cells
 Aspose.Cells admite varios formatos de Excel, incluidos XLS, XLSX, CSV y más.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede visitar el foro de soporte de Aspose en [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

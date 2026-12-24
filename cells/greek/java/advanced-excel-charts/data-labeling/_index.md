@@ -66,12 +66,6 @@ url: /el/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από βιβλίο εργασίας Excel και προσθήκη ετικετών με Aspose.Cells for Java
 
 Σε αυτό το tutorial θα μάθετε **πώς να δημιουργήσετε PDF από αρχεία Excel** προγραμματιστικά χρησιμοποιώντας το Aspose.Cells for Java. Θα περάσουμε από τη δημιουργία ενός νέου βιβλίου εργασίας Excel, την προσθήκη μιας γραμμής κεφαλίδας, την ετικετοποίηση των στηλών, την εισαγωγή εικόνων, και τελικά την εξαγωγή του φύλλου σε έγγραφο PDF. Η σωστή ετικετοποίηση μετατρέπει τους ακατέργαστους αριθμούς σε ουσιαστικές πληροφορίες, καθιστώντας τα λογιστικά φύλλα σας πιο εύκολα στην ανάγνωση, ανάλυση και κοινή χρήση με τα ενδιαφερόμενα μέρη.
@@ -251,11 +245,3 @@ workbook.save("labeled_data.pdf");
 - [Δημιουργία & Πρόσβαση σε Φύλλα Excel, Προσθήκη Σελιδοδεικτών PDF Χρησιμοποιώντας Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Αποθήκευση Αρχείου Excel Java με Aspose.Cells – Κατάκτηση Αυτοματοποίησης Βιβλίου Εργασίας](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

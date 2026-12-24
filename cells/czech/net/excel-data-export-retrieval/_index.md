@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export a načítání dat z Excelu
 
 ## Zavedení
@@ -37,13 +33,6 @@ Naučte se, jak exportovat data z Excelu pomocí Aspose.Cells pro .NET v tomto p
 ### [Export rozsahu listu v C# – Kompletní programovací průvodce](./export-worksheet-range-in-c-complete-programming-guide/)
 Naučte se, jak exportovat rozsah listu v C# pomocí Aspose.Cells pro .NET v tomto podrobném průvodci, vhodném pro vývojáře všech úrovní.
 
-
-
-
-
-
-
-
 ### [Vytvořit sešit C# – Export DataTable do Excelu s formátováním](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 Naučte se, jak pomocí Aspose.Cells vytvořit sešit v C#, exportovat DataTable do Excelu a aplikovat formátování.
 
@@ -58,10 +47,3 @@ Naučte se exportovat tabulky Excel pomocí Aspose.Cells pro .NET v podrobném p
 
 ### [Vlastní ExportTableOptions při ExportAsString pro Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Naučte se, jak použít vlastní ExportTableOptions při exportu jako řetězec v Excelu pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

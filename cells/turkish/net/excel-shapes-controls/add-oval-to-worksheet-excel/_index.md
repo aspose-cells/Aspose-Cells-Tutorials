@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Oval Ekleme
 
 ## giriiş
@@ -118,11 +112,3 @@ Aspose.Cells, XLSX, CSV ve PDF gibi birden fazla formatı destekler.
 Evet, ovalin çizgi rengini şu şekilde değiştirebilirsiniz: `Line.Color` mülk.
 ### Aspose.Cells için lisansa sahip olmak gerekli mi?
 Aspose.Cells'i ücretsiz deneme sürümüyle deneyebilirsiniz ancak bir [lisans](https://purchase.aspose.com/buy) uzun süreli kullanım veya gelişmiş özelliklere erişim için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

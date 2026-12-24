@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać podpis cyfrowy do już podpisanego pliku Excela za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -164,12 +157,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Mając do dyspozycji te zasoby, jesteś dobrze wyposażony, aby rozpocząć integrację podpisów cyfrowych z plikami Excela przy użyciu Aspose.Cells dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

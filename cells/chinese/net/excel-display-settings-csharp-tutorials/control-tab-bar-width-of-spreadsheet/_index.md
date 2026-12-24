@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 控制电子表格的标签栏宽度
 
 ## 介绍
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells 是否支持选项卡的其他自定义选项？
 是的，您还可以使用 Aspose.Cells for .NET 控制选项卡颜色、可见性和其他显示选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

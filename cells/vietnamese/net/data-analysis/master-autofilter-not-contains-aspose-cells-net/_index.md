@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sử dụng Autofilter Not Contains với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ A: Có, Aspose.Cells hỗ trợ định dạng có điều kiện có thể đư
 - **Ủng hộ**: Tham gia thảo luận và tìm kiếm sự trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể nâng cao tác vụ xử lý dữ liệu Excel của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

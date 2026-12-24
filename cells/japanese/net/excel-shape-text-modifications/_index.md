@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの図形とテキストの変更
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Cells for .NET を使用して、Excel の非プリミティブ図形に�
 Aspose.Cells for .NET を使用して Excel の OLE オブジェクトを更新する方法をステップバイステップ ガイドで学習し、Excel 自動化スキルをシームレスに強化します。
 ### [Excelでテキストボックスのテキストを太字にする（C#） – ステップバイステップ ガイド](./make-textbox-text-bold-in-excel-with-c-step-by-step-guide/)
 Aspose.Cells for .NET を使用して、Excel のテキストボックス内のテキストを C# で太字に設定する方法をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

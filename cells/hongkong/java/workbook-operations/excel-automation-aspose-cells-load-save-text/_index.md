@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 自動化：載入、儲存和取代文字
 
 Excel 是跨產業資料管理的主要工具，但手動工作可能很繁瑣且容易出錯。自動化這些過程不僅可以節省時間，還可以提高準確性—輸入 Aspose.Cells for Java。本教學將指導您載入 Excel 工作簿、將其儲存為 PDF 以及使用 Aspose.Cells 用文字取代特定標籤。閱讀本文後，您將掌握這些基本技能，從而提高以程式設計方式處理 Excel 檔案的效率。
@@ -250,11 +243,3 @@ public class ReplaceTagsWithText {
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您將能夠在專案中充分利用 Aspose.Cells for Java，從而提高處理 Excel 檔案時的生產力和準確性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

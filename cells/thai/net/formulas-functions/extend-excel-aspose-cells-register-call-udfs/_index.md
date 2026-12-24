@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ขยาย Excel ด้วย Aspose.Cells: ลงทะเบียนและเรียกใช้ฟังก์ชันที่ผู้ใช้กำหนด (UDF) ใน .NET
 
 ## การแนะนำ
@@ -148,12 +141,3 @@ workbook.Save("outputPath\\test_udf.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็พร้อมที่จะใช้ประโยชน์จาก UDF ในเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

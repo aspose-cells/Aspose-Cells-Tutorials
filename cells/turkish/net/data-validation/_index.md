@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Veri Doğrulaması
 
 ## giriiş
@@ -136,11 +129,3 @@ Verimli doğrulama uygulaması için:
 4. **Belge Doğrulama Kuralları**: Uygulanan doğrulamaların açık bir şekilde belgelenmesini sağlayın
 
 Aspose.Cells for .NET ile bu veri doğrulama tekniklerinde ustalaşarak, kullanıcıları doğru veri girişine yönlendiren, hataları önleyen ve yüksek veri kalitesini koruyan Excel elektronik tabloları oluşturabilirsiniz; tüm bunları Excel kurulumu gerektirmeden programlı bir şekilde yapabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

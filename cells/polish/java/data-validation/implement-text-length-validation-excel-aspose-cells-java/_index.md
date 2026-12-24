@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć walidację długości tekstu w programie Excel przy użyciu Aspose.Cells dla języka Java: przewodnik krok po kroku
 
 Witamy w tym kompleksowym samouczku dotyczącym wykorzystania biblioteki Aspose.Cells w Javie do implementacji walidacji długości tekstu w skoroszycie programu Excel. Ten przewodnik pomoże Ci skutecznie zarządzać wprowadzaniem danych, zapewniając, że dane wejściowe użytkownika są zgodne z określonymi ograniczeniami długości tekstu, zwiększając w ten sposób integralność danych i redukując błędy.
@@ -193,11 +186,3 @@ Możesz swobodnie odkrywać więcej funkcji Aspose.Cells, takich jak wykresy, ta
 
 **P4: Czy mogę zastosować wiele typów walidacji w jednym arkuszu kalkulacyjnym?**
 - Tak, Aspose.Cells obsługuje różne typy walidacji danych, co pozwala na egzekwowanie różnych reguł w całym skoroszycie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

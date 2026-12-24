@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างตารางสรุปข้อมูลในไฟล์ ODS โดยใช้ Aspose.Cells .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ Console.WriteLine("PivotTableSaveInODS executed successfully.");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณมีเครื่องมือและความรู้แล้ว เริ่มสร้างตารางสรุปแบบไดนามิกในไฟล์ ODS ด้วย Aspose.Cells สำหรับ .NET วันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

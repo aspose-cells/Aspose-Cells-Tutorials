@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení šířky sloupců v Excelu v pixelech pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -185,12 +178,3 @@ Jste připraveni ponořit se hlouběji do automatizace Excelu? Zkuste tyto kroky
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že byl tento tutoriál informativní a pomohl vám využít sílu Aspose.Cells pro .NET ve vašich projektech. Přejeme vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

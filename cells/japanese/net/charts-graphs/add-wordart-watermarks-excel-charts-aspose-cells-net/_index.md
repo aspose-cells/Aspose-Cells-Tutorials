@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel グラフに WordArt の透かしを追加する: ステップバイステップ ガイド
 
 ## 導入
@@ -191,11 +184,3 @@ Aspose.Cells を使用する場合は、次のパフォーマンスのヒント�
 - [無料トライアルと一時ライセンスの情報](https://releases.aspose.com/cells/net/)
 
 このガイドに従うことで、.NET を使って Excel のグラフに WordArt の透かしを追加するために Aspose.Cells を活用する方法をしっかりと理解できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

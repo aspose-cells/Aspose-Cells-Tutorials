@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ موفر تدفق مخصص لتصدير HTML باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -197,12 +190,3 @@ public class HtmlExportWithCustomStreamProvider
 - **نسخة تجريبية مجانية:** [ابدأ باستخدام النسخة التجريبية المجانية من Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

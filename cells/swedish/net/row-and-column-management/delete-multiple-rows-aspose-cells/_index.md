@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort flera rader i Aspose.Cells .NET
 
 ## Introduktion
@@ -98,11 +92,3 @@ Ja, men du måste ta bort dem individuellt eller i flera samtal för att `Delete
 Ja, du behöver en giltig licens för kommersiellt bruk. Du kan köpa en eller prova en [tillfällig licens](https://purchase.aspose.com/temporary-license/) om du utvärderar biblioteket.
 ### Hur kan jag ångra en borttagning om jag av misstag tar bort fel rader?  
 Det finns ingen inbyggd ångra-funktion i Aspose.Cells. Det är bäst att säkerhetskopiera originalfilen innan du gör några ändringar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: إنشاء مصنف إكسل C# – دليل كامل لإدراج الم
 url: /ar/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام C# – دليل كامل لإدراج المصفوفات في الخلايا
 
 هل احتجت يوماً إلى **create excel workbook c#** لكنك لم تكن متأكدًا من كيفية وضع مصفوفة كاملة داخل خلية Excel واحدة؟ لست وحدك. في العديد من سيناريوهات التقارير لديك قائمة من القيم — مثل رموز المنتجات أو العلامات — وتريد أن تظهر كـ `A, B, C` داخل خلية واحدة بدلاً من الانتشار عبر الصفوف. الخبر السار هو أن محرك SmartMarker في Aspose.Cells يجعل هذا الأمر سهلًا للغاية.
@@ -257,8 +253,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

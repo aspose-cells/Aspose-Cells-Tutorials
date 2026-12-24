@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra åtkomst och manipulering av icke-primitiva former i Excel med C# med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -167,11 +160,3 @@ Redo att dyka djupare? Försök att implementera dessa lösningar i dina projekt
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從工作表中刪除主題評論
 
 ## 介紹
@@ -92,12 +86,3 @@ Aspose.Cells 支援 Excel 中的執行緒註解和常規註解。
 是的，Aspose.Cells 與所有版本的 Excel 相容，包括 XLS 等舊格式和較新的 XLSX。
 ### 該庫是否支援多執行緒？
 Aspose.Cells 主要設計用於單執行緒使用；但是，如果需要，您可以在應用程式邏輯中實作執行緒。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

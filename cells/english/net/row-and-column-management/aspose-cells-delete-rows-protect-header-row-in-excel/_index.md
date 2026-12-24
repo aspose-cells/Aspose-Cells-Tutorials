@@ -21,10 +21,6 @@ title: Aspose Cells Delete Rows – Protect Header Row in Excel
 url: /net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Protect Header Row in Excel
 
 Ever tried to **aspose cells delete rows** from a table only to discover that the header vanished? That’s a common pitfall when manipulating Excel sheets programmatically. In this guide we’ll walk through a complete, runnable solution that **protects the header row**, shows you how to **retrieve first table**, and safely **delete Excel table rows** without breaking the structure.
@@ -272,8 +268,3 @@ If you found this tutorial helpful, give it a thumbs‑up, share it with teammat
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

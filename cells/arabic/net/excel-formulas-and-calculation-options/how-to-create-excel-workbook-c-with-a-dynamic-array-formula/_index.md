@@ -49,10 +49,6 @@ title: كيفية إنشاء مصنف إكسل باستخدام C# مع صيغة
 url: /ar/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel باستخدام C# مع صيغة مصفوفة ديناميكية
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel C#** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells. ستحصل أيضًا على **مثال على صيغة مصفوفة ديناميكية** يوضح أفضل طريقة لـ **كتابة صيغة Excel C#** للوظائف الحديثة في Excel مثل `SORT`.
@@ -278,8 +274,3 @@ workbook.Calculate(); // call once when ready
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

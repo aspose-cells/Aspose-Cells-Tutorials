@@ -39,10 +39,6 @@ title: Comment intégrer des polices lors de l'exportation d'Excel vers HTML ave
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices lors de l'exportation d'Excel vers HTML avec C#
 
 Si vous devez **intégrer des polices** dans un fichier HTML généré à partir d'un classeur Excel, ce tutoriel montre les étapes exactes. L'exportation d'Excel vers HTML supprime souvent les polices personnalisées, ce qui compromet la fidélité visuelle du tableau original. En configurant les bonnes options, vous pouvez préserver chaque police directement dans la sortie HTML.
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [How to Export Excel to HTML – Complete Programming Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Отображение формул в Excel с помощью Aspose.Cells .NET
 ## Введение
 Испытываете трудности с ручной проверкой формул в Excel? Независимо от того, являетесь ли вы аналитиком данных, финансовым менеджером или разработчиком, точные расчеты в электронных таблицах имеют решающее значение. Переключение между просмотром значений ячеек и их базовых формул имеет важное значение для точности и прозрачности.
@@ -175,12 +168,3 @@ Aspose.Cells .NET можно использовать в различных ре
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить навыки работы с файлами Excel с помощью Aspose.Cells .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

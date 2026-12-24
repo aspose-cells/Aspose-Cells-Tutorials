@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ حجم ورق مخصص في ورقة العمل للعرض
 
 ## مقدمة
@@ -95,11 +89,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بال�
 يقدم Aspose.Cells نسخة تجريبية مجانية؛ ومع ذلك، يلزم شراء ترخيص لمواصلة الاستخدام بعد انتهاء الفترة التجريبية. يمكنك استكشاف المزيد [هنا](https://purchase.aspose.com/buy).
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك الحصول على الدعم والتفاعل مع المجتمع على [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

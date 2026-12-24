@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Säkra Excel-arbetsböcker med Aspose.Cells för Java: Lösenordsskydd och kryptering
 
 ## Introduktion
@@ -157,11 +150,3 @@ den här handledningen har du lärt dig hur du säkrar dina Excel-arbetsböcker 
    - Se till att alla sökvägar är korrekt angivna och att du har skrivbehörighet för din utdatakatalog.
 5. **Är Aspose.Cells kompatibelt med olika versioner av Excel-filer?**
    - Ja, Aspose.Cells stöder ett brett utbud av Excel-filformat, inklusive äldre versioner som `.xls` och nyare sådana som `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

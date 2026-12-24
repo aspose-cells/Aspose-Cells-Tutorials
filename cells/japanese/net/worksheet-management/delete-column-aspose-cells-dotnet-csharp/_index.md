@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# で Aspose.Cells .NET を使用して列を削除する方法
 
 データ管理において、Excelファイルのプログラムによる更新や操作はしばしば不可欠です。要件の変更や入力ミスに基づいてワークシートから列を削除することは、よくあるタスクです。このガイドは、C#アプリケーションでAspose.Cells for .NETを使用してシームレスに列を削除する方法を説明します。
@@ -173,12 +166,3 @@ C#でAspose.Cellsを使用してExcelワークシートから列を削除する�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を活用することで、C# アプリケーションで Excel ファイルを簡単かつ正確に効率的に管理できます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

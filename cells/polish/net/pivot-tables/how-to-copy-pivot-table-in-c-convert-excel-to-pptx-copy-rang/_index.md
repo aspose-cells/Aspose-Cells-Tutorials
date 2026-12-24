@@ -27,10 +27,6 @@ title: Jak skopiować tabelę przestawną w C# – konwertować Excel na PPTX, k
 url: /pl/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną w C# – Kompletny przewodnik Excel do PPTX
 
 Kopiowanie tabeli przestawnej z jednego skoroszytu do drugiego jest częstym pytaniem, gdy automatyzujesz raporty oparte na Excelu. W tym samouczku przeprowadzimy trzy scenariusze z życia wzięte przy użyciu **Aspose.Cells for .NET**: kopiowanie zakresu tabeli przestawnej, eksportowanie arkusza do pliku PPTX z edytowalnym polem tekstowym oraz wypełnianie pojedynczej komórki tablicą JSON za pomocą Smart Markers.  
@@ -232,8 +228,3 @@ A: Tak. Przejdź pętlą po każdym arkuszu, wywołaj `Save` z tymi samymi `Imag
 
 **Q: Co jeśli moja tablica JSON zawiera zagnieżdżone obiekty?**  
 A: Ustaw `ArrayAsSingle = false` i użyj niestandardowego szablonu, który iteruje po
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

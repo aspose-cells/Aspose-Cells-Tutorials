@@ -74,10 +74,6 @@ url: /vi/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xử lý hàng loạt các tệp Excel bằng Aspose.Cells và Java
 
 Trong các pipeline dữ liệu hiện đại, **xử lý hàng loạt các tệp Excel** là một yêu cầu phổ biến—bất kể bạn cần tạo báo cáo hàng tháng, di chuyển các workbook legacy, hay áp dụng cùng một macro VBA trên hàng ngàn bảng tính. Aspose.Cells cho Java cho phép bạn tự động hoá mọi bước mà không cần cài đặt Microsoft Office, cung cấp kiểm soát đầy đủ từ một ứng dụng console đơn giản tới một microservice đám mây. Trong hướng dẫn này, bạn sẽ thấy cách hiển thị phiên bản thư viện, tạo workbook từ đầu, tải các tệp chứa macro VBA và form người dùng, sao chép worksheet, sao chép các thành phần dự án VBA, chuyển mô-đun VBA, và cuối cùng lưu các tệp đã cập nhật. Tất cả đều chạy trên bất kỳ hệ điều hành nào hỗ trợ Java 8+.
@@ -300,12 +296,6 @@ public class SaveWorkbook {
 **Kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
 ```java
    // Load the Aspose.Cells for Java library
    import com.aspose.cells.*;
@@ -328,11 +318,3 @@ public class SaveWorkbook {
 - [Xử lý nhiều tệp Excel – Chỉnh sửa Hyperlink với Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Làm chủ tự động hóa Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Làm chủ tối ưu hoá workbook Excel với Aspose.Cells Java: Hiệu năng và cải tiến VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

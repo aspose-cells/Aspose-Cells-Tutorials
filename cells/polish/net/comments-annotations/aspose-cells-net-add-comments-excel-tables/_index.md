@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie komentarzy do tabel programu Excel za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 Zwiększenie przejrzystości arkuszy kalkulacyjnych programu Excel jest kluczowe dla efektywnego zarządzania danymi i raportowania. Ten samouczek przeprowadzi Cię przez proces dodawania komentarzy do tabel lub obiektów listy w plikach programu Excel przy użyciu Aspose.Cells .NET, zapewniając, że prezentacja danych jest zarówno przejrzysta, jak i informacyjna.
@@ -135,11 +128,3 @@ Eksperymentuj z tymi koncepcjami, aby sprawdzić, jak pasują do Twoich projekt�
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

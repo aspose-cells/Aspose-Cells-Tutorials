@@ -30,10 +30,6 @@ title: كيفية استخدام Excel للدمج البريدي – دليل C#
 url: /ar/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تستخدم Excel للدمج البريدي – دليل C# كامل
 
 هل تساءلت يومًا **كيف تستخدم Excel للدمج البريدي** دون فتح Excel يدويًا في كل مرة؟ لست وحدك. في العديد من لوحات التحكم المؤسسية نحتاج إلى رش البيانات في جدول مُنسق مسبقًا، ثم إرسال النتيجة إلى عميل أو نظام تقارير. الخبر السار؟ ببضع أسطر من C# يمكنك تحويل مصنف فارغ إلى قالب دمج بريدي كامل المميزات وتترك المحرك يقوم بالعمل الشاق.
@@ -251,7 +247,6 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 
 ها أنت ذا—مثال كامل قابل للتنفيذ يوضح **كيف تستخدم Excel للدمج البريدي** من البداية إلى النهاية، ويظهر لك بالضبط كيف **تضيف وسم الفتح إلى الخلية** لـ
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -259,8 +254,3 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

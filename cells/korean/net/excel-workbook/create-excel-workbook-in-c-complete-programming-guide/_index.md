@@ -48,10 +48,6 @@ title: C#로 Excel 워크북 만들기 – 완전 프로그래밍 가이드
 url: /ko/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북 만들기 – 완전 프로그래밍 가이드
 
 COM 인터옵이나 복잡한 CSV 트릭 없이 C#에서 **create Excel workbook** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 .xlsx 파일을 깔끔하게 .NET‑native 방식으로 생성하고, 셀에 숫자를 입력한 뒤, 그 값을 깔끔하게 포맷된 문자열로 내보내는 방법을 필요로 합니다.  
@@ -272,8 +268,3 @@ C#에서 Excel 자동화에 대해 더 궁금한 점이 있나요? 댓글을 남
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

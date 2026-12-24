@@ -51,10 +51,6 @@ title: Vytvořte nový list a zkopírujte oblast v Excelu pomocí Aspose.Cells
 url: /cs/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte nový list a zkopírujte oblast Excelu pomocí Aspose.Cells
 
 Pokud potřebujete **vytvořit nový list** a přesouvat data v souboru Excel, Aspose.Cells to usnadňuje. Tento průvodce ukazuje přesně, jak zkopírovat oblast Excelu z jednoho listu do druhého při zachování všech kontingenčních tabulek v oblasti.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

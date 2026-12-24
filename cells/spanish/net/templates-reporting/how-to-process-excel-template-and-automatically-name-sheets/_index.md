@@ -57,10 +57,6 @@ title: Cómo procesar una plantilla de Excel y nombrar automáticamente las hoja
 url: /es/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo procesar una plantilla de Excel y nombrar automáticamente las hojas en C#
 
 Si necesita **procesar una plantilla de Excel** en una aplicación .NET, esta guía le muestra una forma fiable de generar libros de trabajo y **nombrar automáticamente las hojas**. Usando `SmartMarkerProcessor` de GroupDocs.Parser puede enlazar datos a una plantilla, crear hojas de detalle sobre la marcha y mantener el libro ordenado sin renombrar manualmente.
@@ -300,8 +296,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear Excel a partir de una plantilla – Guía paso a paso para desarrolladores .NET](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [Cómo combinar y renombrar hojas de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Cómo enlazar hojas en Excel con SmartMarker – Guía paso a paso](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

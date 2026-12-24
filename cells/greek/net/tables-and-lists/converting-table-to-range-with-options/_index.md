@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή πίνακα σε εύρος με επιλογές
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ Console.WriteLine("ConvertTableToRangeWithOptions executed successfully.\r\n");
 Απολύτως! Με πλούσια τεκμηρίωση και πολλά παραδείγματα, οι αρχάριοι μπορούν γρήγορα να εξοικειωθούν με τη χρήση της βιβλιοθήκης.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε έναν πλούτο γνώσεων, να κάνετε ερωτήσεις και να αλληλεπιδράσετε με την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

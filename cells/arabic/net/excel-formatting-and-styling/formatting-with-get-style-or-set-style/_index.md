@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التنسيق باستخدام Get Style أو Set Style في Excel
 
 ## مقدمة
@@ -136,11 +130,3 @@ Aspose.Cells عبارة عن مكتبة قوية تسمح لك بإنشاء مل
 يمكنك التنقل عبر مجموعات الخلايا لتطبيق الأنماط على خلايا متعددة في نفس الوقت.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 يمكن العثور على موارد ووثائق إضافية [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

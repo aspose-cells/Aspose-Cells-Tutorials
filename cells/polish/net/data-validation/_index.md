@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Walidacja danych za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -136,11 +129,3 @@ Aby zapewnić skuteczną implementację walidacji:
 4. **Zasady walidacji dokumentów**:Prowadź jasną dokumentację wdrożonych walidacji
 
 Poznając techniki sprawdzania poprawności danych za pomocą Aspose.Cells for .NET, możesz tworzyć arkusze kalkulacyjne programu Excel, które pomogą użytkownikom wprowadzać dane poprawnie, zapobiegać błędom i utrzymywać wysoką jakość danych — wszystko to w sposób programistyczny, bez konieczności instalowania programu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

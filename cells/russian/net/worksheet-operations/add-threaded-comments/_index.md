@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить цепочку комментариев на рабочем листе
 
 ## Введение
@@ -79,11 +73,3 @@ Console.WriteLine("AddThreadedComments executed successfully."); // Подтве
 После добавления комментариев вы можете просмотреть их, наведя курсор на ячейку, в которой размещен комментарий, или через панель комментариев.
 ### Где я могу найти более подробную информацию об Aspose.Cells?  
 Вы можете обратиться к [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения дополнительной информации и подробных примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

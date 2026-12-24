@@ -47,10 +47,6 @@ title: Apri file XLSX in Java – Guida completa per caricare la cartella di lav
 url: /it/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aprire un file XLSX in Java – Guida completa per caricare la cartella di lavoro e ricalcolare le formule
 
 Ti è mai capitato di dover **aprire un file XLSX** in Java ma non eri sicuro quale libreria scegliere o come far aggiornare automaticamente le formule? Non sei solo. Molti sviluppatori si imbattono in questo ostacolo quando cercano di *leggere un file Excel in Java* per attività di reporting o migrazione dei dati.
@@ -244,8 +240,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Gestire i file Excel con Aspose.Cells per Java \| Guida alle operazioni su cartelle di lavoro](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Operazioni sui file Excel in Java con Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [Gestione dei file Excel XLSB in Java con Aspose.Cells: Caricare e modificare le connessioni DB](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

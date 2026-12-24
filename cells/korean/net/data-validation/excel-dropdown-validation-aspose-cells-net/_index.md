@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 드롭다운 유효성 검사 마스터하기
 
 데이터 기반 의사 결정 환경에서는 데이터 무결성을 보장하는 것이 매우 중요합니다. 개발자들이 흔히 직면하는 과제 중 하나는 Excel 스프레드시트에서 사용자 입력을 관리하고 검증하는 것입니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 드롭다운에서 유효성 검사를 효율적으로 확인하고 애플리케이션의 안정성을 향상시키는 방법을 안내합니다.
@@ -182,11 +175,3 @@ foreach (var name in cellNames)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 활용하면 Excel 드롭다운의 강력한 검증을 보장하고 높은 데이터 품질과 애플리케이션 성능을 유지할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingebettete Mol-Datei extrahieren
 
 ## Einführung
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Dadurch wird die Arbeitsmappe mithilfe der Excel-Datei initialisiert, die Ihre eingebetteten MOL-Dateien enthält.
-
 
 Lassen Sie uns den Extraktionsprozess in leicht verständliche Schritte unterteilen.
 
@@ -147,11 +140,3 @@ Obwohl wir die Verwendung von Visual Studio demonstriert haben, können Sie zum 
 
 ### Wo finde ich Unterstützung für Aspose.Cells?  
 Sie können darauf zugreifen [Aspose-Supportforen](https://forum.aspose.com/c/cells/9) zur Anleitung und Fehlerbehebung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

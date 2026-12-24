@@ -47,10 +47,6 @@ title: Jak osadzić czcionki w HTML z Excela – kompletny przewodnik
 url: /pl/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML z Excela – Pełny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki**, gdy musisz udostępnić arkusz kalkulacyjny jako stronę internetową? Nie jesteś sam. Podczas eksportu skoroszytu Excel do HTML domyślne zachowanie często pomija oryginalne czcionki, pozostawiając Cię z ogólnymi czcionkami systemowymi, które nie przypominają źródła.  
@@ -218,8 +214,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

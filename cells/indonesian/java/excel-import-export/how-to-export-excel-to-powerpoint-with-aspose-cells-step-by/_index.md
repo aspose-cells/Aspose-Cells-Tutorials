@@ -61,10 +61,6 @@ title: Cara mengekspor Excel ke PowerPoint dengan Aspose.Cells – panduan langk
 url: /id/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor Excel ke PowerPoint dengan Aspose.Cells – panduan langkah demi langkah
 
 Jika Anda perlu **cara mengekspor Excel** ke dalam presentasi PowerPoint, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Pada akhir dua kalimat pertama Anda akan mengetahui secara tepat panggilan API mana yang mengubah file `.xlsx` menjadi `.pptx` yang dapat diedit. Pendekatan ini bekerja untuk workbook apa pun yang berisi diagram, gambar, atau bentuk lainnya, dan hanya memerlukan beberapa baris kode Java.
@@ -293,8 +289,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik y
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Mengekspor Excel ke PowerPoint – Panduan Langkah demi Langkah](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Cara Mengekspor Excel ke PowerPoint dengan C# – Panduan Lengkap](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

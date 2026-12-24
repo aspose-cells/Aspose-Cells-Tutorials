@@ -51,10 +51,6 @@ url: /cs/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit hodnoty pomocí možností kopírování a vkládání v Aspose.Cells
 
 Automatizace reportování v Excelu v Javě vám umožní generovat, konsolidovat a formátovat sešity, aniž byste museli ručně otevírat Excel. S **Aspose.Cells** získáte plnou kontrolu nad vzorci, skrytými řádky a hodnotami buněk, takže vaše reporty zůstávají přesné a lehké. V tomto tutoriálu se naučíte, jak použít **CopyOptions.ReferToDestinationSheet**, aby vzorce zůstaly správné, a **PasteOptions**, aby se vložily jen viditelné hodnoty, které potřebujete.
@@ -223,11 +219,3 @@ A: Ano, můžete je řetězit tak, že nejprve kopírujete s `CopyOptions` a pot
 - [Read Excel File Java – Master Workbook Cell Manipulation with Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Add Data to Cell in Excel Using Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Convert Excel Cell Row Column Indices with Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

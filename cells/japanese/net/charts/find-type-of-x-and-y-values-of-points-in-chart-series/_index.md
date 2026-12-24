@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してチャート ポイントの X 値と Y 値の型を調べる  
 
 このチュートリアルでは、Aspose.Cells for .NET を使用して、Excel ファイル内のグラフポイントの X 値と Y 値の型を判別する方法を学習します。これは、.NET アプリケーション内でグラフデータを動的に分析する場合に便利です。まず、グラフを含む Excel ファイルを読み込み、ワークシートとグラフにアクセスし、グラフデータを計算し、特定のデータポイントから値の型を抽出します。最後に、これらの値をコンソールに出力して確認します。  
@@ -19,11 +13,6 @@ Aspose.Cells for .NET を使用すると、Excel グラフをプログラムで�
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 
 プロジェクトで Aspose.Cells for .NET を使用するには、次の手順に従います。  
@@ -58,11 +47,3 @@ using Aspose.Cells.Charts;
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

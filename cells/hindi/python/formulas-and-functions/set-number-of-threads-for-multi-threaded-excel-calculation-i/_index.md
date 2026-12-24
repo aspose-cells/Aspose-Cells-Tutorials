@@ -30,10 +30,6 @@ title: Python में मल्टी‑थ्रेडेड Excel गणन�
 url: /hi/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में मल्टी‑थ्रेडेड Excel कैलकुलेशन के लिए थ्रेड्स की संख्या सेट करें
 
 क्या आपने कभी सोचा है कि **थ्रेड्स की संख्या सेट** करके अपने Excel फ़ॉर्मूले को तेज़ कैसे बनाएं? आप अकेले नहीं हैं—कई डेटा‑इंजीनियर्स बड़े वर्कबुक्स के कारण CPU रुकने पर अटक जाते हैं। अच्छी खबर? कुछ ही पंक्तियों के Python कोड से आप **मल्टी‑थ्रेडेड कैलकुलेशन** को सक्षम कर सकते हैं और **Excel कैलकुलेशन स्पीड** को नाटकीय रूप से बढ़ा सकते हैं।
@@ -236,7 +232,6 @@ if __name__ == "__main__":
 
 हमने **थ्रेड्स की संख्या सेट** करके Python‑ड्रिवेन Excel वर्कफ़्लो के लिए **मल्टी‑थ्रेडेड कैलकुलेशन** को सक्षम किया, और दिखाया कि यह **Excel कैलकुलेशन स्पीड** को कैसे बढ़ा सकता है। लोडिंग
 
-
 ## अब आप क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -244,8 +239,3 @@ if __name__ == "__main__":
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

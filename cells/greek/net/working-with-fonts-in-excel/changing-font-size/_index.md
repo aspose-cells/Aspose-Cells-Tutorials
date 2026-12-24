@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή μεγέθους γραμματοσειράς στο Excel
 
 ## Εισαγωγή
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Μπορείτε να αποθηκεύσετε σε διάφορες μορφές, όπως XLS, XLSX, CSV και άλλες.
 ### Πού μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να αγοράσετε την άδεια χρήσης από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

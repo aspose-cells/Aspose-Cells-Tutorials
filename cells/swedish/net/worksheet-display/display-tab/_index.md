@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa flik i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -80,11 +74,3 @@ Du kan köpa en licens direkt från [Asposes köpsida](https://purchase.aspose.c
 Nej, Aspose.Cells är utformat för att fungera oberoende av Microsoft Excel.
 ### Var kan jag hitta ytterligare stöd för Aspose.Cells?
 Du kan få stöd eller ställa frågor i [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

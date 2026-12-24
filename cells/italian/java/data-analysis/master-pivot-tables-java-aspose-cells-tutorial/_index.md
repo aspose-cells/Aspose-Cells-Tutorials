@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le tabelle pivot in Java con Aspose.Cells
 
 ## Introduzione
@@ -185,12 +178,3 @@ Padroneggiando Aspose.Cells per Java, è possibile automatizzare attività compl
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, acquisirai le competenze necessarie per utilizzare efficacemente Aspose.Cells per Java nelle tue attività di elaborazione dati. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

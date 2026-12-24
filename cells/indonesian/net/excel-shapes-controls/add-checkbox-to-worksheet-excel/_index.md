@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kotak Centang ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Meskipun Anda dapat menggunakan versi uji coba secara gratis, lisensi berbayar d
 Dokumentasi lengkap tersedia [itt](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Jika Anda memiliki pertanyaan atau memerlukan bantuan, Anda dapat mengunjungi forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

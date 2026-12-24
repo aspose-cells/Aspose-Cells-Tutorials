@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nyomtatási cím beállítása
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Számos formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket.
 
 ### Hol találok további információt?
 Böngészheted a dokumentációt [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

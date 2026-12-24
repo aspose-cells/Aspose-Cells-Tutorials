@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер пользовательских разделителей чисел в Excel с Aspose.Cells для Java
 ## Введение
 При работе с большими наборами данных в файлах Excel важно сохранять ясность, особенно при форматировании чисел. В настройках по умолчанию часто используются запятые в качестве десятичных разделителей и точки для тысяч, что может сбивать с толку международных пользователей, привыкших к разным форматам. Освоив пользовательские разделители чисел с помощью Aspose.Cells для Java, вы сможете легко адаптировать свои файлы Excel для соответствия различным региональным стандартам.
@@ -125,12 +118,3 @@ workbook.save("SpecifyingCustomSeparators_out.pdf");
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 Это руководство позволяет вам улучшить ваши приложения на основе Excel с помощью пользовательского форматирования чисел, гарантируя, что данные будут представлены в наиболее понятной и релевантной форме для любой аудитории. Начните экспериментировать сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

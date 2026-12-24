@@ -68,10 +68,6 @@ title: Πώς να αθροίσετε μια γραμμή με το Aspose.Cells
 url: /el/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αθροίσετε μια σειρά με Aspose.Cells GridJs σε Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να αθροίσετε μια σειρά** σε ένα τεράστιο φύλλο Excel χωρίς να καταπνίγετε το πρόγραμμα περιήγησης; Δεν είστε μόνοι—τα πλέγματα μεγάλων δεδομένων μπορούν να γίνουν αργά σε μια στιγμή. Τα καλά νέα; Με το Aspose.Cells GridJs μπορείτε να φορτώνετε σειρές αργά, να προσθέτετε ένα προσαρμοσμένο μενού περιβάλλοντος GridJs και να υπολογίζετε άμεσα το σύνολο μιας σειράς απευθείας στο πρόγραμμα περιήγησης.  
@@ -284,8 +280,3 @@ print(grid_config_json)   # export GridJs JSON
 - [Πώς να διαγράψετε μια σειρά Excel χρησιμοποιώντας Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Πώς να κρύψετε τις κεφαλίδες σειρών και στηλών σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [Πώς να απομακρύνετε την ομαδοποίηση σειρών & στηλών σε Excel χρησιμοποιώντας Aspose.Cells Java: Ένας βήμα‑βήμα οδηγός](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

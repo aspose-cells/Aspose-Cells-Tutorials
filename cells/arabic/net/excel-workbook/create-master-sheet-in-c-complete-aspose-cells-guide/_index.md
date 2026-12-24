@@ -22,10 +22,6 @@ title: إنشاء ورقة رئيسية في C# – دليل Aspose.Cells الك
 url: /ar/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ورقة رئيسية في C# – دليل كامل لـ Aspose.Cells
 
 هل احتجت يومًا إلى **create master sheet** في ملف Excel لكنك لم تكن متأكدًا من كيفية التعامل مع مجموعة من أوراق التفاصيل التي تشترك في نفس الاسم الأساسي؟ لست وحدك. في العديد من سيناريوهات التقارير تنتهي بك الأمور إلى وجود عشرات من علامات تبويب التفاصيل، والسلوك الافتراضي لمعظم المكتبات هو إلقاء استثناء عندما ينتهي الأمر بورقتين بنفس الاسم.  
@@ -220,8 +216,3 @@ namespace MasterSheetDemo
 | نصيحة | لماذا يهم |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

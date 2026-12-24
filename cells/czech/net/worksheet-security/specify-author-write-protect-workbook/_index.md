@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadejte autora při ochraně sešitu proti zápisu pomocí Aspose.Cells
 
 ## Zavedení
@@ -85,12 +79,3 @@ O dočasnou licenci můžete požádat prostřednictvím [Webové stránky Aspos
 Ano, Aspose.Cells je kompatibilní s různými .NET aplikacemi, včetně desktopových, webových a servisně orientovaných projektů.
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Komplexní dokumentace je k dispozici na [Referenční příručka k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

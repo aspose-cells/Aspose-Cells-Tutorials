@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีโหลดเฉพาะแผ่นงานที่มองเห็นได้ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 การจัดการเวิร์กบุ๊ก Excel ขนาดใหญ่สามารถเป็นเรื่องยุ่งยากได้หากคุณไม่ต้องการข้อมูลทั้งหมด การโหลดเฉพาะแผ่นงานที่มองเห็นได้จะช่วยเพิ่มประสิทธิภาพและประสิทธิผลได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Cells สำหรับ .NET** เพื่อให้บรรลุสิ่งนี้ จำเป็นต้องมีไลบรารีอันทรงพลังซึ่งช่วยให้โต้ตอบกับไฟล์ Excel ในสภาพแวดล้อม .NET ได้อย่างราบรื่น
@@ -130,11 +123,3 @@ Aspose.Cells เข้ากันได้กับแพลตฟอร์ม�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

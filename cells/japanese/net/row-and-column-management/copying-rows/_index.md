@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET を使用して行をコピーする
 
 ## 導入
@@ -81,11 +75,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 はい、Aspose.Cells は .NET Framework、.NET Core、.NET Standard をサポートしており、さまざまな .NET 環境にわたって柔軟性を提供します。
 ### Aspose.Cells for .NET を使用するにはライセンスが必要ですか?  
 無料トライアルはありますが、 [一時ライセンスまたは完全ライセンス](https://purchase.aspose.com/buy) 完全な機能を利用し、制限を解除するには、 をお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

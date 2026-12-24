@@ -62,10 +62,6 @@ title: Imposta il formato numerico della cella e converti le date giapponesi in 
 url: /it/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il formato numerico delle celle e converti le date giapponesi in C#
 
 Se devi **impostare il formato numerico delle celle** in un progetto di automazione Excel con C#, questa guida ti mostra come **applicare il formato data di Excel** e eseguire la **conversione data Excel in C#** per le date dell’era giapponese. Otterrai un esempio completo e funzionante che converte una stringa dell’era Reiwa (ad es., `R3/04/01`) nella data gregoriana `2021‑04‑01`.
@@ -237,17 +233,10 @@ Ora sai come **impostare il formato numerico delle celle** in C# usando Aspose.C
 
 * Esplora altri ID di formato predefiniti
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [set excel date format in C# – Complete Step‑by‑Step Guide](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [How to apply a custom number format excel in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

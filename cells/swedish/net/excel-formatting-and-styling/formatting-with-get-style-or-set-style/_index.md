@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatering med Hämta stil eller Ange stil i Excel
 
 ## Introduktion
@@ -136,11 +130,3 @@ Aspose.Cells stöder främst .NET, Java och flera andra programmeringsspråk fö
 Du kan loopa igenom cellsamlingar för att tillämpa stilar på flera celler samtidigt.
 ### Var kan jag hitta ytterligare dokumentation om Aspose.Cells?
 Ytterligare resurser och dokumentation finns [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

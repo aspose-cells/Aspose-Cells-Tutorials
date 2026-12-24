@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Руководство по управлению объектами OLE в Excel с помощью Aspose.Cells для .NET
 
 ## Как получить и задать идентификатор класса встроенных объектов OLE с помощью Aspose.Cells для .NET
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **Бесплатная пробная версия**: Загрузите пробные версии для тестирования функций Aspose.Cells [здесь](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Запросить временную лицензию для целей оценки [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Для получения дополнительной помощи посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

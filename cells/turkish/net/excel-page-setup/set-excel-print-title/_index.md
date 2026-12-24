@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Yazdırma Başlığını Ayarla
 
 ## giriiş
@@ -141,11 +135,3 @@ XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekl
 
 ### Daha fazla bilgiyi nerede bulabilirim?
 Belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

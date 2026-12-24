@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να βελτιώσετε τα βιβλία εργασίας του Excel με το Aspose.Cells Java: Προσθήκη επέκτασης ιστού και παραθύρου εργασιών
 
 ## Εισαγωγή
@@ -206,12 +199,3 @@ workbook.save(outDir + "AddWebExtension_Out.xlsx");
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Αξιολόγηση και δοκιμή με άδειες χρήσης που είναι διαθέσιμες στο [Λήψεις Aspose](https://releases.aspose.com/cells/java/) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 
 Αυτός ο οδηγός σάς δίνει τη δυνατότητα να ενσωματώσετε ισχυρές επεκτάσεις ιστού και παράθυρα εργασιών στα βιβλία εργασίας του Excel, βελτιώνοντας τη λειτουργικότητα και την αποτελεσματικότητα της ροής εργασίας χρησιμοποιώντας το Aspose.Cells για Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

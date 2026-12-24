@@ -12,12 +12,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-excel-charts-enum-handling-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells verzió megjelenítése és diagram enum kezelése Java-ban
 
 ## Bevezetés
@@ -248,11 +242,3 @@ V: Igen — a sorozat értékeket a `chart.getNSeries().get(i).getValues()`�
 **Utoljára frissítve:** 2026-04-11  
 **Tesztelve:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

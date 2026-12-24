@@ -55,10 +55,6 @@ title: Feltételes cellaérték létrehozása az Aspose.Cells Smart Marker segí
 url: /hu/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feltételes cellaérték létrehozása az Aspose.Cells Smart Marker segítségével
 
 Gondolkodtál már azon, hogyan **hozhatsz létre feltételes cellaértéket** egy Excel fájlban anélkül, hogy millió sor VBA‑t kellene írnod? Nem vagy egyedül. Sok fejlesztőnek kell kitöltenie sablonokat üzleti szabályok alapján – például a „Premium” és a „Standard” árazás – miközben az Excel munkafüzetet tisztán és karbantarthatóan tartja.
@@ -255,8 +251,3 @@ Run
 - [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markers segítségével](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hogyan érjünk el egy Excel cellát név alapján Aspose.Cells for .NET&#58; Lépésről‑lépésre útmutató](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

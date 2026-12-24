@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi fogli di lavoro al foglio di calcolo del progettista utilizzando Aspose.Cells
 
 ## Introduzione
@@ -103,12 +97,3 @@ Sì, puoi specificare la posizione utilizzando il `Insert` metodo piuttosto che 
 Assolutamente! Basta impostare il `Name` proprietà del `Worksheet` opporsi al nuovo nome.
 ### 5. Aspose.Cells richiede l'installazione di Microsoft Excel?
 No, Aspose.Cells è una libreria autonoma, quindi non è necessario che Excel sia installato sul computer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

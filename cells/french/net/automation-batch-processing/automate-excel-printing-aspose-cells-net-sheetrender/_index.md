@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impression de feuilles Excel avec Aspose.Cells.NET et SheetRender
 
 ## Introduction
@@ -202,11 +195,3 @@ A5 : Pendant que `SheetRender` est conçu pour les feuilles Excel, vous pouvez e
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce guide vous sera utile lors de votre découverte d'Aspose.Cells pour .NET. Bon codage et bonnes impressions !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

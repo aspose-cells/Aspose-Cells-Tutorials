@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανανέωση αντικειμένου OLE στο Excel
 
 ## Εισαγωγή
@@ -76,11 +70,3 @@ wb.Save(dataDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 Το Aspose.Cells δεν είναι δωρεάν, αλλά υπάρχει διαθέσιμη μια δωρεάν δοκιμαστική έκδοση. Μπορείτε να το κατεβάσετε. [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Το φόρουμ υποστήριξης του Aspose είναι ένας εξαιρετικός πόρος για τυχόν ερωτήσεις ή αντιμετώπιση προβλημάτων που μπορεί να χρειαστείτε βοήθεια ([Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

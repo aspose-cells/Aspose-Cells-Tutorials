@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez le filtrage des cellules vides d'Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -141,11 +134,3 @@ A : Fournissez le mot de passe lors du chargement du classeur à l’aide de `
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage avec Aspose.Cells pour .NET et améliorez vos capacités de gestion de données dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

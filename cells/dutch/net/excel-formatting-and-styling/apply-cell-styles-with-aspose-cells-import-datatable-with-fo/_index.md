@@ -56,10 +56,6 @@ title: Celstijlen toepassen met Aspose.Cells – DataTable importeren met opmaak
 url: /nl/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celstijlen toepassen met Aspose.Cells – DataTable importeren met opmaak
 
 Heb je je ooit afgevraagd hoe je **celstijlen** kunt **toepassen** wanneer je een `DataTable` in een Excel‑blad laadt? Je bent niet de enige. In veel rapportagescenario's moet de data er direct goed uitzien—geen handmatige opmaak later. Het goede nieuws is dat Aspose.Cells het moeiteloos maakt om **met opmaak te importeren**, zodat je rijen rood of blauw, vetgedrukt, of wat je maar wilt, kunnen zijn.
@@ -273,8 +269,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een DataTable te importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Hoe lettertype‑stijlen in te stellen in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Hoe tekstschaduw toe te passen in Excel met Aspose.Cells .NET: Een stap‑voor‑stap gids](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

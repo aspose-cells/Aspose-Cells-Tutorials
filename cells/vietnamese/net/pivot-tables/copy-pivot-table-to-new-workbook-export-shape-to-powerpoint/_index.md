@@ -69,10 +69,6 @@ title: Sao chép bảng pivot sang sổ làm việc mới, xuất hình dạng s
 url: /vi/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng tổng hợp vào sổ làm việc mới, xuất hình dạng sang PowerPoint
 
 Nếu bạn cần **copy pivot table to new workbook** trong khi giữ nguyên chức năng của nó, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác với Aspose.Cells. Bạn cũng sẽ thấy cách nhanh nhất để **export an editable shape to PowerPoint**, để textbox vẫn có thể chỉnh sửa sau khi chuyển đổi.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

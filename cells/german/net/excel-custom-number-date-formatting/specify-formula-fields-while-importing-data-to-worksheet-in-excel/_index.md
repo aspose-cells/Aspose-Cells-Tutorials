@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geben Sie beim Importieren von Daten in ein Excel-Tabellenblatt Formelfelder an
 
 ## Einführung
@@ -186,12 +180,3 @@ Weitere Beispiele und Dokumentation finden Sie unter [Aspose-Dokumentationsseite
 
 ### Was ist, wenn bei der Verwendung von Aspose Probleme auftreten?
 Sie können im Aspose-Supportforum Hilfe suchen [Hier](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

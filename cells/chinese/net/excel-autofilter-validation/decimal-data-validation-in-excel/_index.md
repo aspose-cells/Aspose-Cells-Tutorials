@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的小数数据验证
 
 ## 介绍
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 可以将工作簿想象成数据的空白画布。此时，它没有任何内容，但可以进行绘制。
 
 ## 步骤 4：创建并访问工作表
-
 
 现在，让我们创建一个工作表并访问工作簿中的第一个工作表：
 
@@ -218,11 +211,3 @@ Aspose.Cells 提供免费试用，但长期使用需要许可证。您可以了�
 
 ### 在哪里可以找到更多 Aspose.Cells 文档？
 您可以探索丰富的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

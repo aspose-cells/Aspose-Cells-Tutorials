@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Excel Rendering with Aspose.Cells for Java
 
 ## Introduction
@@ -225,12 +218,3 @@ Ready to take your skills further? Try implementing these techniques in a real-w
 - Free Trial: [Free Trial Link](https://releases.aspose.com/cells/java/)
 - Temporary License: [Temporary License Page](https://purchase.aspose.com/temporary-license/)
 - Support: [Aspose.Cells Forum](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

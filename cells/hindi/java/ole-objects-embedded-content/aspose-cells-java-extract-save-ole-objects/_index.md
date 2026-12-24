@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel से OLE ऑब्जेक्ट्स निकालें और सहेजें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -196,11 +189,3 @@ oleBook.save("YOUR_OUTPUT_DIRECTORY/object.xlsx");
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

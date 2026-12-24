@@ -54,10 +54,6 @@ title: Hur man bäddar in teckensnitt i PDF med C# – Komplett guide
 url: /sv/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in teckensnitt i PDF med C# – Komplett guide
 
 Har du någonsin undrat **hur man bäddar in teckensnitt i PDF** när du exporterar en Excel-arbetsbok från C#? Du är inte ensam. Saknade glyfer, oväntade reservteckensnitt och de fruktade “font not found”-varningarna kan förvandla en polerad rapport till ett kaos.  
@@ -282,8 +278,3 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.Cells-do
 - [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Spara Excel-arbetsbok PDF med anpassade teckensnitt Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí grafů v Excelu s Aspose.Cells pro .NET
 
 V dnešním prostředí založeném na datech je efektivní vizualizace informací klíčem k informovanému rozhodování. Tato komplexní příručka vás provede vytvářením a úpravou grafů v Excelu pomocí Aspose.Cells pro .NET. Ať už jste vývojář nebo obchodní analytik, zvládnutí těchto technik může výrazně zlepšit vaše schopnosti prezentace dat.
@@ -206,11 +199,3 @@ Pro více informací si prohlédněte následující zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Udělejte další krok a začněte experimentovat s Aspose.Cells, abyste odemkli výkonné funkce vizualizace dat ve vašich .NET aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

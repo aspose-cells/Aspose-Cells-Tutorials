@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص إعدادات الاتجاه للنص في Excel
 
 ## مقدمة
@@ -159,11 +153,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية تسمح للمطور�
 
 ### كيفية الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك طلب ترخيص مؤقت على صفحة شراء Aspose [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

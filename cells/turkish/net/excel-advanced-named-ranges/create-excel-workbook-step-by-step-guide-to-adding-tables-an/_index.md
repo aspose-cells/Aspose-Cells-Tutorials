@@ -26,10 +26,6 @@ title: Excel Çalışma Kitabı Oluştur – Tablo Ekleme ve Adlandırma Kuralla
 url: /tr/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma – Tablolar ve Adlandırma İçin Tam C# Rehberi
 
 Programlı olarak **excel çalışma kitabı oluşturma** ihtiyacı duydunuz ve tablo adınızın bir anda adlandırılmış aralıkla çakıştığını gördünüz mü? Yalnız değilsiniz. Birçok otomasyon projesinde tabloya dostça bir tanımlayıcı vermeye çalıştığınızda, Excel tüm süreci durduran bir *adlandırılmış aralık hatası* fırlatır.
@@ -189,8 +185,3 @@ Denemeler yapın—aralığı değiştirin, daha fazla tablo ekleyin ya da farkl
 ---
 
 *İyi kodlamalar, ve çalışma kitaplarınız bir daha çakışmasın!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

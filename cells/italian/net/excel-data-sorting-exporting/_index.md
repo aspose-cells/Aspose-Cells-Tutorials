@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordinamento ed esportazione dei dati di Excel
 
 ## Introduzione
@@ -36,11 +30,3 @@ Con il [Tutorial su come esportare il valore stringa HTML delle celle in DataTab
 Scopri come ordinare i dati in Excel utilizzando un elenco di ordinamento personalizzato con Aspose.Cells per .NET in questo tutorial completo.
 ### [Esportare il valore stringa HTML delle celle in DataTable in Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Scopri come esportare valori stringa HTML dalle celle di Excel in una tabella dati utilizzando Aspose.Cells per .NET in un semplice tutorial passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

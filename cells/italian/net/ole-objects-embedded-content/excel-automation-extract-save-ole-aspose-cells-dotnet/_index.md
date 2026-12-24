@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizza l'estrazione e il salvataggio degli oggetti OLE di Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -222,12 +215,3 @@ Pronti a provarci? Iniziate a implementare queste tecniche nei vostri progetti o
 - **Prova gratuita:** [Per iniziare](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

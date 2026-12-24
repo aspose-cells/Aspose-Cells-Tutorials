@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener la lista de fuentes utilizadas en la hoja de cálculo
 
 ## Introducción
@@ -75,12 +69,3 @@ Sí, puedes obtener una prueba gratuita desde [enlace de descarga](https://relea
 Si necesita ayuda, el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Es un gran recurso.
 ### ¿Es Aspose.Cells compatible con .NET Core?
 Sí, Aspose.Cells también es compatible con proyectos .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

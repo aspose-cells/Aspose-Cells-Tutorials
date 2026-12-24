@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer voorwaardelijke opmaak in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -182,11 +175,3 @@ De volgende stappen zijn het experimenteren met verschillende soorten omstandigh
 - Gratis proefperiode: [Probeer Aspose gratis](https://releases.aspose.com/cells/java/)
 - Tijdelijke licentie: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

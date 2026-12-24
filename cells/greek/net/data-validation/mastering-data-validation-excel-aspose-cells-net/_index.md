@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Επικύρωση Δεδομένων στο Excel χρησιμοποιώντας Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -204,11 +197,3 @@ workbook.Save(outputDir + "/output.out.xls");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να εφαρμόσετε προηγμένες λειτουργίες επικύρωσης δεδομένων στα βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

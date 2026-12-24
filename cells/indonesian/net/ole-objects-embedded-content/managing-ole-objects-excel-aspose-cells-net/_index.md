@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Panduan untuk Mengelola Objek OLE di Excel dengan Aspose.Cells untuk .NET
 
 ## Cara Mendapatkan dan Mengatur Pengidentifikasi Kelas Objek OLE Tertanam Menggunakan Aspose.Cells untuk .NET
@@ -158,11 +151,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola objek OLE te
 - **Ingyenes próbaverzió**: Unduh versi uji coba untuk menguji fitur Aspose.Cells [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Minta lisensi sementara untuk tujuan evaluasi [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**:Untuk bantuan lebih lanjut, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

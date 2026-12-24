@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية الوصول إلى خصائص الخلايا والتحقق منها في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -168,11 +161,3 @@ Console.WriteLine("Ignore blank: " + ignoreBlank);
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في الاطلاع على الوثائق أو منتديات المجتمع إذا كنت بحاجة إلى مزيد من المساعدة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do kompatibilního PDF pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -197,11 +190,3 @@ Jste připraveni uvést do praxe to, co jste se naučili? Zkuste toto řešení 
 
 5. **Kde najdu více informací o různých standardech PDF/A?**
    - Můžete prozkoumat [Mezinárodní organizace pro normalizaci (ISO)](https://www.iso.org/standards.html) webové stránky s podrobnou dokumentací o různých úrovních shody s PDF/A.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

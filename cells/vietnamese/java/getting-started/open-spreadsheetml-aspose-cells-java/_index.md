@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở tệp SpreadsheetML bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -146,12 +139,3 @@ A5: Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) v�
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí ngay hôm nay](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Nhận Giấy phép tạm thời của bạn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi và chia sẻ kiến thức](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

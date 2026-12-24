@@ -31,10 +31,6 @@ title: Aspose.Cells (Java) ile ana detay çalışma kitabı oluştur
 url: /tr/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells (Java) ile master‑detail çalışma kitabı oluşturma
 
 Java’da **master‑detail çalışma kitabı oluşturma** ihtiyacınız varsa doğru yerdesiniz. Satış panosu, fatura oluşturucu veya master‑detail görünümü gerektiren herhangi bir raporlama aracı oluşturuyorsanız, bu kılavuz size tüm süreci adım adım gösterecek—süsleme yok, sadece çalıştırılabilir kod.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ek A
 - [Java'da Aspose.Cells ile Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java ile Master Excel Dosyası Manipülasyonu | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel'i HTML Olarak Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

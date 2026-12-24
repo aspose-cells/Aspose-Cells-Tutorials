@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ xác thực dữ liệu Excel trong Java với Aspose.Cells
 ## Giới thiệu
 Đảm bảo tính toàn vẹn của dữ liệu là rất quan trọng khi quản lý các tập dữ liệu phức tạp trong Excel. Các mục nhập không hợp lệ hoặc không nhất quán có thể dẫn đến lỗi trong quá trình phân tích và ra quyết định. Aspose.Cells for Java là một thư viện mạnh mẽ cho phép bạn tự động hóa các tác vụ Excel trực tiếp từ các ứng dụng Java của mình. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells để tải sổ làm việc, truy cập bảng tính, quản lý các quy tắc xác thực, xác định các vùng ô để xác thực và lưu các thay đổi—tất cả đều dễ dàng.
@@ -147,12 +140,3 @@ Bạn đã học cách tải sổ làm việc Excel, truy cập bảng tính, qu
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 Hướng dẫn này giúp bạn triển khai xác thực Excel bằng Aspose.Cells trong các ứng dụng Java. Nếu có thêm câu hỏi, hãy khám phá Câu hỏi thường gặp hoặc liên hệ với cộng đồng hỗ trợ của Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

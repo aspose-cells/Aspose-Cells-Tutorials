@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasındaki Konulu Yorumların Oluşturulma Zamanını Oku
 
 ## giriiş
@@ -92,11 +86,3 @@ Evet, Aspose.Cells'i ücretsiz olarak denemek için şu adresi ziyaret edebilirs
 Kesinlikle! Hücre referansını değiştirebilirsiniz `GetThreadedComments` Herhangi bir hücreden yorumlara erişim yöntemi.
 ### Aspose.Cells için desteği nereden alabilirim?
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取嵌入的 Mol 文件
 
 ## 介紹
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 這將使用包含嵌入的 MOL 檔案的 Excel 檔案初始化工作簿。
-
 
 讓我們將提取過程分解為易於遵循的步驟。
 
@@ -147,11 +140,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，旨在在 .NET 應用�
 
 ### 在哪裡可以找到對 Aspose.Cells 的支援？  
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 以獲得指導和故障排除。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

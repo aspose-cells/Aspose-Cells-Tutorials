@@ -25,10 +25,6 @@ title: Cách xuất Excel sang DataTable trong C# – Hướng dẫn từng bư�
 url: /vi/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang DataTable trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** dữ liệu vào một `DataTable` mà không mất định dạng chưa? Bạn không phải là người duy nhất—các nhà phát triển thường xuyên cần lấy một phần của bảng tính vào bộ nhớ để báo cáo, kiểm tra, hoặc thực hiện các thao tác chèn hàng loạt. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể xuất một phạm vi chính xác (ví dụ *A1:F11*), buộc mọi ô được xử lý như chuỗi, và thậm chí áp dụng định dạng số tùy chỉnh.
@@ -291,8 +287,3 @@ Hãy thử nghiệm: thay đổi phạm vi, bật/tắt `ExportAsString`, hoặc
 - **Formatting cells on export** – khám phá thêm `ExportTableOptions` cho định dạng ngày, thiết lập văn hoá tùy chỉnh, và nhiều hơn nữa.
 
 Có câu hỏi hoặc trường hợp sử dụng khác? Hãy để lại bình luận, và chúng ta sẽ tiếp tục trao đổi. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

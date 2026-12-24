@@ -54,10 +54,6 @@ title: Αποθήκευση βιβλίου εργασίας ως CSV – Πλή�
 url: /el/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Βιβλίου Εργασίας ως CSV – Πλήρης Οδηγός Java για Εξαγωγή Excel σε CSV
 
 Έχετε ποτέ χρειαστεί να **save workbook as csv** αλλά αντιμετωπίζετε προβλήματα στρογγυλοποίησης; Δεν είστε μόνοι σας. Όταν εξάγετε Excel σε CSV, αυτά τα ενοχλητικά επιπλέον δεκαδικά μπορούν να μετατρέψουν μια καθαρή αναφορά σε ένα χάος αριθμών.  
@@ -274,8 +270,3 @@ public class CsvExportDemo {
 - [Πώς να Φορτώσετε και Αποθηκεύσετε Excel ως CSV Χρησιμοποιώντας Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Αποθήκευση Workbook σε Μορφή Text Csv](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

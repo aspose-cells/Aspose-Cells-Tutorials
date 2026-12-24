@@ -19,10 +19,6 @@ title: C# を使用して書式付きデータを Excel にインポートする
 url: /ja/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で書式付きデータを Excel にインポートする
 
 **書式付きデータ**を Excel ブックにインポートしたいのに、平坦で退屈なシートになってしまうことはありませんか？ あなたは一人ではありません。多くの開発者が、デフォルトのインポートがソースデータで設定した色やスタイルをすべて削除してしまう壁にぶつかります。
@@ -287,8 +283,3 @@ class Program
 ## 結論
 
 これで、書式付きデータを Excel にインポートするための堅牢な手法を習得しました。  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

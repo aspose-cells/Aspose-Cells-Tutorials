@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ตัวตัดใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 ใช่ คุณสามารถตั้งค่าพื้นที่การพิมพ์เป็นช่วงที่รวมเครื่องตัดหลายตัวและเรนเดอร์ร่วมกันได้
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถรับการสนับสนุนจากชุมชนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come avvolgere il testo nelle celle di Excel utilizzando Aspose.Cells 
 
 L'avvolgimento del testo nelle celle di Excel garantisce che le voci di testo lunghe siano completamente visibili senza espandere la larghezza della colonna. Utilizzando Aspose.Cells per .NET, è possibile applicare l'avvolgimento del testo a qualsiasi cella di un foglio di lavoro di Excel tramite codice. Questo tutorial illustra la creazione di una nuova cartella di lavoro di Excel, l'aggiunta di un foglio di lavoro, l'inserimento di testo in una cella e l'abilitazione dell'avvolgimento del testo. Seguendo questi passaggi, è possibile formattare in modo efficiente i documenti Excel nelle applicazioni C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione:  
 Per utilizzare Aspose.Cells per .NET, seguire questi passaggi:  
 
@@ -44,11 +33,3 @@ Per utilizzare Aspose.Cells per .NET, seguire questi passaggi:
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

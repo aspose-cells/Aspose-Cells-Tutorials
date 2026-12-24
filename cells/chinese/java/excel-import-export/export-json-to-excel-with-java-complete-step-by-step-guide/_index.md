@@ -52,10 +52,6 @@ title: 使用 Java 将 JSON 导出为 Excel——完整的逐步指南
 url: /zh/java/excel-import-export/export-json-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将 JSON 导出为 Excel – 完整分步指南
 
 有没有想过如何在不手动编写 CSV 解析器的情况下 **export JSON to Excel**？你并不是唯一有此需求的人。在许多企业应用中，我们从 Web 服务获取 JSON 负载，并需要一个格式良好的电子表格用于报表。好消息是，只需几行 Java 代码和 Aspose.Cells 的 Smart Marker 功能，就能在几秒钟内将 JSON 数组转换为完整的 Excel 工作簿。
@@ -227,8 +223,3 @@ Aspose.Cells 将自动为每个对象创建行，并填充与属性名称匹配�
 - [高效使用 Aspose.Cells for Java 将 JSON 导入 Excel：完整指南](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

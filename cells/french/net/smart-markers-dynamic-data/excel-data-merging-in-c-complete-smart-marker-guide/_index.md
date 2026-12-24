@@ -68,10 +68,6 @@ title: Fusion de données Excel en C# – Guide complet des Smart Markers
 url: /fr/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusion de données Excel en C# – Guide complet des Smart Markers
 
 Vous avez déjà eu besoin d'effectuer **excel data merging** en C# sans écrire de boucles fastidieuses ? Vous n'êtes pas le seul – les développeurs demandent constamment, *« Comment fusionner des collections imbriquées dans un seul classeur tout en conservant une feuille de détail bien ordonnée ? »* La bonne nouvelle, c’est que le moteur **Smart Marker** d’Aspose.Cells gère tout cela pour vous, et ce guide vous accompagnera pas à pas.
@@ -264,7 +260,6 @@ Des questions ou une structure de données compliquée qui vous pose problème�
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -272,8 +267,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Remplir Excel avec des données imbriquées en utilisant Aspose.Cells pour Java : Guide complet](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java : Maîtriser les connexions de classeur Excel pour l’intégration et l’analyse de données](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Comment implémenter une plage nommée avec portée de classeur dans Aspose.Cells Java pour une meilleure gestion des données Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

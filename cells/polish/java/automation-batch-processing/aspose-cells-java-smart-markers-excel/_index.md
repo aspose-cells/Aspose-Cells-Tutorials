@@ -70,12 +70,6 @@ url: /pl/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak automatyzować inteligentne znaczniki Excel przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -230,17 +224,8 @@ A: Choć Aspose.Cells efektywnie obsługuje duże pliki, powinieneś przetwarza�
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Opanowanie Aspose.Cells dla Javy: Ładowanie i zapisywanie plików Excel efektywnie](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Opanowanie Aspose.Cells Java: Implementacja smart markerów i formuł dla automatyzacji Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Tworzenie dynamicznych raportów Excel przy użyciu Aspose.Cells Java i smart markerów](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

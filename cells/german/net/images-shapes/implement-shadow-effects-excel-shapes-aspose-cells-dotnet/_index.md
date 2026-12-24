@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie mit Aspose.Cells .NET Schatteneffekte auf Formen in Excel an
 
 ## Einführung
@@ -146,11 +139,3 @@ Verwenden Sie Try-Catch-Blöcke um Ihren Code herum, um ein reibungsloses Fehler
 - **Kostenlose Testversion**: [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

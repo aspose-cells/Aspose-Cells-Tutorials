@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel に HTML リッチ テキストを追加する
 
 ## 導入
@@ -204,11 +197,3 @@ Aspose.Cells の機能をさらに詳しく知りたい方は、グラフ操作�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドを読めば、Aspose.Cells for .NET を使って Excel ファイルを強化する準備が整いました。その可能性を探求し、よりダイナミックで視覚的に魅力的なドキュメントを今すぐ作成しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare il numero massimo di righe di formule condivise in Excel
 
 ## Introduzione
@@ -105,11 +99,3 @@ Aspose.Cells offre una prova gratuita, ma per continuare a utilizzarlo è necess
 Aspose.Cells consente la manipolazione fluida dei file Excel, inclusa la creazione, la modifica e la conversione di file, senza richiedere l'installazione di Microsoft Excel.
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Puoi esplorare la documentazione completa [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

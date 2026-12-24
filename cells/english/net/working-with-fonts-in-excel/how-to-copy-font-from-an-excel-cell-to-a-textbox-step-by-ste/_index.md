@@ -24,10 +24,6 @@ title: how to copy font from an Excel cell to a TextBox – Step‑by‑Step Gui
 url: /net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to copy font from an Excel cell to a TextBox – Complete C# Tutorial
 
 Ever needed to **copy font** from a spreadsheet cell and make a UI text box look exactly the same? You're not the only one. In many reporting tools or custom dashboards you’ll find yourself pulling data from Excel and then trying to keep the visual fidelity—font family, size, and colour—intact.  
@@ -277,8 +273,3 @@ Got more questions? Drop a comment or explore related topics such as “dynamic 
 ---
 
 ![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

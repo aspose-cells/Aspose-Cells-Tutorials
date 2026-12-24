@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式设置数据透视表的格式和外观
 
 ## 介绍
@@ -109,11 +103,3 @@ Aspose.Cells 提供各种预定义样式，可通过以下方式访问 `PivotTab
 您可以使用工具栏中的“插入”选项卡并从选项中选择“数据透视表”在 Excel 中创建数据透视表。
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以在 Aspose 论坛上寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

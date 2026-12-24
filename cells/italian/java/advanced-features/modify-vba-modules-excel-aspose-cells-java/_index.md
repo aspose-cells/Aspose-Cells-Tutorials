@@ -12,12 +12,6 @@ url: /it/java/advanced-features/modify-vba-modules-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare e modificare i moduli VBA in una cartella di lavoro Excel usando Aspose.Cells per Java
 
 ## Introduzione
@@ -212,14 +206,6 @@ Abbiamo dimostrato come **aspose cells vba** consenta di caricare una cartella d
 - [Free Trial Version](https://releases.aspose.com/cells/java/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

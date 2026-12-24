@@ -43,10 +43,6 @@ title: 在 C# 中從 Excel 樞紐分析表儲存 PNG 圖像 – 完整指南
 url: /zh-hant/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 樞紐分析表在 C# 中儲存 PNG 圖片 – 完整指南
 
 有沒有想過要 **直接從 Excel 樞紐分析表儲存 PNG 圖片**？你不是唯一的提問者——開發者常常問 *如何將樞紐資料匯出成可攜式影像格式*。在本教學中，我們將一步步說明如何讀取 XLSX 檔案、定位第一個樞紐、將其渲染，最後 **儲存 PNG 圖片** 到磁碟。內容精簡、可直接執行。
@@ -238,7 +234,6 @@ namespace PivotToPngDemo
 
 **恭喜！** 你現在已經掌握了
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例，並以步驟說明協助你在專案中探索其他 API 功能或替代實作方式。
@@ -246,8 +241,3 @@ namespace PivotToPngDemo
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

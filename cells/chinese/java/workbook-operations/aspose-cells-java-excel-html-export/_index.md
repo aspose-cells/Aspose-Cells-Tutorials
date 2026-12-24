@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 创建 Excel 文件并将其导出为 HTML
 
 ## 介绍
@@ -172,11 +165,3 @@ wb.save(outDir + "/ExcelToHTML_out.html", opts);
 - **文档：** 了解更多信息，请访问 [Aspose.Cells文档网站](https://reference。aspose.com/cells/java/).
 - **下载库：** 获取最新版本 [Aspose 的下载页面](https://releases。aspose.com/cells/java/).
 - **购买许可证：** 探索许可选项 [Aspose的购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

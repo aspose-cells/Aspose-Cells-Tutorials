@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar intervalos nomeados com escopo de pasta de trabalho no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -161,11 +154,3 @@ Para uma exploração mais aprofundada, considere integrar o Aspose.Cells com ou
 - **Teste grátis**: [Licença Temporária](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Inscreva-se aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

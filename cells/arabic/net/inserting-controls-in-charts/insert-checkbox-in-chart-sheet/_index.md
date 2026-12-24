@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج مربع الاختيار في ورقة الرسم البياني
 
 ## مقدمة
@@ -149,11 +143,3 @@ Aspose.Cells هي مكتبة قوية لإنشاء ملفات Excel ومعالج
 
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟  
 يوفر Aspose منتدى دعم حيث يمكنك طرح الأسئلة وإيجاد الحلول. تفقّد [صفحة الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

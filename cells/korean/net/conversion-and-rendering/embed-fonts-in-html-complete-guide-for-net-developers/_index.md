@@ -54,10 +54,6 @@ title: HTML에 폰트 삽입 – .NET 개발자를 위한 완전 가이드
 url: /ko/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts in html – .NET 개발자를 위한 완전 가이드
 
 웹 페이지가 원본 Word 문서와 정확히 동일하게 보이도록 **embed fonts in html** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 클라이언트 포털이나 e‑learning 플랫폼을 위해 **convert docx to html** 해야 할 때, 누락된 폰트는 디자인 정확성을 해치는 조용한 살인자입니다.
@@ -235,8 +231,3 @@ Aspose.Words는 폰트 파일 내부의 라이선스 플래그를 존중합니�
 - [Aspose.Cells for Java를 사용하여 Excel을 HTML로 효율적으로 변환하기: 종합 가이드](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Aspose.Cells를 사용하여 .NET에서 향상된 프레젠테이션으로 Excel을 HTML로 변환](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 변환하기: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

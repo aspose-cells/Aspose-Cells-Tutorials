@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση παραμέτρου τύπου στο πεδίο έξυπνου δείκτη Aspose.Cells
 
 ## Εισαγωγή
@@ -114,12 +108,3 @@ wb.Save(outputDir + "outputUsingFormulaParameterInSmartMarkerField.xlsx");
 Μπορείτε να δημιουργήσετε, να χειριστείτε και να αποθηκεύσετε διάφορες μορφές αρχείων Excel, όπως XLSX, XLS, CSV και άλλες.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Για υποστήριξη, επισκεφθείτε την [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

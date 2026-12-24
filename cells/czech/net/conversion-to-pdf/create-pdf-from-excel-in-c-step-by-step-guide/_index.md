@@ -25,10 +25,6 @@ title: Vytvořte PDF z Excelu v C# – krok za krokem průvodce
 url: /cs/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z Excelu v C# – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **vytvořit PDF z Excelu**, ale nebyli jste si jisti, kterou knihovnu nebo nastavení zvolit? Nejste v tom sami. V mnoha projektech automatizace kanceláře šéf požaduje jedním kliknutím export a vývojář tak končí prohledáváním dokumentace, aby našel spolehlivé řešení.  
@@ -216,8 +212,3 @@ Pokud chcete jít dál, zvažte:
 * **Spojování PDF** – Po převodu sloučit více PDF pomocí **Aspose.Pdf** do jedné zprávy.
 
 Neváhejte experimentovat s pokročilými `PdfSaveOptions`, které jsme zmínili, nebo zanechte komentář, pokud narazíte na problém. Šťastné programování a užijte si jednoduchost převodu tabulek na elegantní PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti ohraničení a formátování v Excelu
 
 ## Zavedení
@@ -38,11 +32,3 @@ Naučte se, jak programově nastavit ohraničení v Excelu pomocí Aspose.Cells 
 Naučte se, jak programově nastavit písmo v Excelu pomocí Aspose.Cells pro .NET. Vylepšete si tabulky stylovými písmy.
 ### [Nastavení vzoru programově v Excelu](./setting-pattern/)
 Naučte se, jak programově nastavovat vzory v Excelu pomocí Aspose.Cells pro .NET v tomto podrobném tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

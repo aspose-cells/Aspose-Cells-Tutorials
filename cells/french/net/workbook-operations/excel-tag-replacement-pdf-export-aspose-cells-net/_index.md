@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des classeurs avec Aspose.Cells pour .NET : remplacement des balises Excel et exportation PDF
 
 ## Introduction
@@ -203,12 +196,3 @@ Pour une exploration plus approfondie d'Aspose.Cells :
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/cells/9) 
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells pour .NET et débloquez de puissantes capacités de manipulation Excel dans vos applications !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

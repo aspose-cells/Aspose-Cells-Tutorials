@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET'te Özel Desen Biçimlendirmesini Ustalaştırın: Excel Raporlarını Geliştirin
 
 ## giriiş
@@ -172,12 +165,3 @@ Diğer formatları denemeyi, farklı sistemlerle entegrasyon seçeneklerini keş
 - [Ücretsiz Deneme ve Geçici Lisanslar](https://releases.aspose.com/cells/net/)
 
 Bu kılavuzun Aspose.Cells for .NET'i etkili bir şekilde kullanma yeteneğinizi geliştirmesini umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment désactiver le ruban du tableau croisé dynamique avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -182,11 +175,3 @@ R : La désactivation des éléments de l’interface utilisateur peut légère
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce tutoriel vous a été utile. Essayez d'implémenter ces solutions dans vos projets et explorez Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

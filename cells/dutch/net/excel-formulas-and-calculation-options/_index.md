@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-formules en berekeningsopties
 
 ## Invoering
@@ -114,11 +108,3 @@ Leer hoe je met Aspose.Cells voor .NET een Excel-werkmap maakt in C# met de EXPA
 Leer hoe u met Aspose.Cells voor .NET een Excel-werkmap maakt in C# met een dynamische array‑formule.
 ### [Hoe een Excel-werkmap te maken in C# en formules in te stellen](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 Leer hoe u met Aspose.Cells voor .NET een Excel-werkmap maakt in C# en formules instelt via een stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

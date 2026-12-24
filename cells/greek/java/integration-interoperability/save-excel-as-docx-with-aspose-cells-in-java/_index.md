@@ -47,10 +47,6 @@ title: Αποθήκευση Excel ως DOCX με το Aspose.Cells σε Java
 url: /el/java/integration-interoperability/save-excel-as-docx-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως DOCX με Aspose.Cells σε Java
 
 Αν χρειάζεστε να **αποθηκεύσετε Excel ως DOCX** γρήγορα, το Aspose.Cells κάνει τη μετατροπή απλή. Αυτό το tutorial σας δείχνει ακριβώς πώς να **μετατρέψετε Excel σε Word** (DOCX) σε Java, ώστε να μπορείτε να ενσωματώσετε τα υπολογιστικά φύλλα σε αναφορές Word ή να τα μοιραστείτε με χρήστες που έχουν μόνο το Word εγκατεστημένο.
@@ -195,8 +191,3 @@ Conversion successful: YOUR_DIRECTORY/charts.docx
 - [Πώς να Μετατρέψετε Αρχεία Excel σε DOCX Χρησιμοποιώντας Aspose.Cells για .NET σε C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Πώς να εξάγετε γράφημα σε docx από excel χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestanden opslaan en exporteren met opties
 
 ## Invoering
@@ -47,13 +43,6 @@ Leer hoe u een werkmap opslaat in C# met een volledige gids voor Excel-automatis
 ### [Hoe FlatOpcSaveOptions in C# te gebruiken – Complete gids](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 Leer stap voor stap hoe u FlatOpcSaveOptions kunt toepassen in C# om Excel-bestanden efficiënt op te slaan met Aspose.Cells.
 
-
-
-
-
-
-
-
 ### [Hoe een werkmap op te slaan in C# – Complete gids voor het wissen van filters en het exporteren van Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 Leer hoe u filters kunt wissen, een werkmap opslaat en exporteert naar Excel met Aspose.Cells voor .NET.
 ### [Excel-werkmap opslaan vanuit JSON – Complete C#-gids](./save-excel-workbook-from-json-complete-c-guide/)
@@ -68,10 +57,3 @@ Leer stap voor stap hoe u een werkmap opslaat in C# met Aspose.Cells, inclusief 
 Leer hoe u een xlsb-bestand maakt en werkblad-eigenschappen instelt via C# met Aspose.Cells voor .NET.
 ### [Maak Excel-werkmap C# en sla op als XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 Leer stap voor stap hoe u een Excel-werkmap maakt en opslaat als XLSB-bestand met C# en Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

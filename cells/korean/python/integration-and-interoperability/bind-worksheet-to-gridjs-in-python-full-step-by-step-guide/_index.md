@@ -30,10 +30,6 @@ title: Python에서 워크시트를 GridJS에 바인딩하기 – 전체 단계�
 url: /ko/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Worksheet를 GridJS에 바인딩하기 – 전체 단계별 가이드
 
 JavaScript 복잡한 작업 없이 **bind worksheet to GridJS**가 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 Python 개발자들이 Excel 시트를 깔끔한 클라이언트‑사이드 테이블로 빠르게 변환할 방법을 필요로 합니다. `cells` 워크북과 `gridjs` Python 래퍼의 조합을 사용하면 이 작업이 아주 쉬워집니다.
@@ -207,8 +203,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [Aspose.Cells for .NET를 사용하여 정의된 이름 없이 Excel 워크북 로드하는 방법](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용하여 Excel 워크북 로드 및 프린터 크기 설정하는 방법](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET를 사용하여 Excel 워크북 및 워크시트 속성을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

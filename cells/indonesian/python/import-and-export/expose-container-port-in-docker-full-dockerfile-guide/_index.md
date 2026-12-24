@@ -59,10 +59,6 @@ title: Mengekspos Port Kontainer di Docker – Panduan Lengkap Dockerfile
 url: /id/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspos Port Kontainer di Docker – Panduan Lengkap Dockerfile
 
 Pernah bertanya-tanya bagaimana cara **expose container port** saat Anda mengkontainerkan sebuah Python API? Anda tidak sendirian. Kebanyakan pengembang mengalami masalah yang sama: aplikasi berjalan secara lokal, tetapi begitu berada di dalam Docker, dunia luar tidak dapat mengaksesnya. Dalam tutorial ini kami akan membahas Dockerfile lengkap yang tidak hanya **expose container port** tetapi juga **set working directory docker**, **dockerfile copy app**, dan **copy source into container**—semua komponen yang Anda perlukan untuk **dockerize python api** tanpa kesulitan.
@@ -293,8 +289,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Salin Sheet dalam Workbook Menggunakan Aspose.Cells untuk .NET - Panduan Langkah demi Langkah](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Salin Data di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

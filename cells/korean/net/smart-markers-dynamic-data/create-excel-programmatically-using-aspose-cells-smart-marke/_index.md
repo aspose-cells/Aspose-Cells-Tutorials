@@ -30,10 +30,6 @@ title: Aspose.Cells 스마트 마커를 사용하여 프로그래밍 방식으�
 url: /ko/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 스마트 마커를 사용하여 프로그래밍 방식으로 Excel 만들기
 
 셀을 일일이 작성하는 번거로운 코드에 빠지지 않고 **프로그램matically Excel을 생성**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 변화하는 데이터 세트에 맞게 *Excel 파일을 작성*하려다 벽에 부딪힙니다. 좋은 소식은? Aspose.Cells의 **스마트 마커**를 사용하면 수식을 한 번 정의하고 라이브러리가 숫자를 채워줍니다.  
@@ -219,8 +215,3 @@ Aspose.Cells 스마트 마커를 사용해 **프로그램matically Excel을 생�
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

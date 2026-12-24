@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση Δυναμικών Τύπων και Συνδυαστικών Πλαισίων Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -173,12 +166,3 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αυτός ο οδηγός σάς δίνει τη δυνατότητα να δημιουργείτε δυναμικές και διαδραστικές αναφορές Excel με ευκολία. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generieke lijst gebruiken in slimme markers Aspose.Cells
 
 ## Invoering
@@ -170,12 +164,3 @@ U kunt beginnen met een gratis proefperiode vanaf [hier](https://releases.aspose
 Slimme markeringen zijn tijdelijke aanduidingen in Excel-sjablonen die worden vervangen door daadwerkelijke gegevens wanneer ze door Aspose.Cells worden verwerkt.
 ### Is Aspose.Cells geschikt voor grote datasets?
 Absoluut! Aspose.Cells is geoptimaliseerd voor prestaties en kan daardoor grote datasets efficiënt verwerken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

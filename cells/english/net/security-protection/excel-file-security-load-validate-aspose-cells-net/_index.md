@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel File Security: Load and Validate Passwords with Aspose.Cells for .NET
 ## Introduction
 In today's data-driven environment, securing sensitive information is crucial. Whether managing financial reports or confidential project documents, protecting your Excel files from unauthorized access is paramount. This tutorial guides you through loading encrypted Excel workbooks and validating passwords using Aspose.Cells for .NET to bolster security seamlessly.
@@ -127,11 +120,3 @@ Ready to implement? Try out these techniques and elevate the security of your Ex
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

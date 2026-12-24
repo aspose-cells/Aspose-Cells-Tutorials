@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ المجاميع الفرعية والمجاميع الكلية في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -203,11 +196,3 @@ wb.save(dataDir + "ImplementTotallabels_out.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9) 
 
 استمتع بقوة Aspose.Cells لـ Java وخذ أتمتة Excel الخاصة بك إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Criar pasta de trabalho do Excel em C# e transpor coluna para linha
 url: /pt/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar workbook Excel C# e transpor coluna para linha
 
 Se você precisa **criar workbook excel c#** e transformar instantaneamente uma lista vertical em uma linha horizontal, este tutorial mostra exatamente como fazer. Você verá um exemplo completo, pronto‑para‑executar que usa Aspose.Cells, força o cálculo da fórmula e deixa o workbook configurado para auto‑cálculo de alterações futuras.
@@ -233,8 +229,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Criar novo workbook em C# – Adicionar fórmula e salvar arquivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Dominar estilo de linhas e colunas no Excel com Aspose.Cells .NET&#58; Guia abrangente para desenvolvedores](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Criar workbook Excel com gráfico de pizza usando Aspose.Cells .NET - Guia completo](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

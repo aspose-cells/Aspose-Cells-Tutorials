@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất Excel sang HTML bằng Aspose.Cells Java
 ## Hoạt động của sổ làm việc
 
@@ -168,12 +161,3 @@ Bây giờ, bạn đã hiểu rõ cách tải các tệp Excel vào `Workbook` �
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bây giờ bạn đã có đầy đủ thông tin, đã đến lúc áp dụng những kỹ năng này vào thực tế và xem Aspose.Cells có thể biến đổi khả năng xử lý dữ liệu của bạn như thế nào!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

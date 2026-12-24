@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обновить вложенные сводные таблицы с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -150,12 +143,3 @@ Aspose.Cells предлагает обширные возможности обр
 - **Бесплатная пробная версия**: [Начать](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Присоединяйтесь к обсуждениям](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

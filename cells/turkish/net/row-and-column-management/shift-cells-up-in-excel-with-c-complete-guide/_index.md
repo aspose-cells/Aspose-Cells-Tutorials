@@ -51,10 +51,6 @@ title: C# ile Excel'de Hücreleri Yukarı Kaydırma – Tam Kılavuz
 url: /tr/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücreleri Yukarı Kaydırma C# ile – Tam Kılavuz
 
 Hiç Excel dosyasında satırları sildikten sonra **hücreleri yukarı kaydırma** nasıl yapılır merak ettiniz mi? Tek başınıza değilsiniz. İçe aktarılan verileri temizliyor ya da devasa bir raporu kısaltıyor olun, bir tablonun kırılmadan ilk satırları kaldırma yeteneği, herhangi bir C# geliştiricisi için olmazsa olmaz bir beceridir.
@@ -244,8 +240,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET ile Excel'de Birden Çok Satırı Silme: Veri Manipülasyonu için Kapsamlı Kılavuz](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'de Satır Ekleme ve Silme: Kapsamlı Kılavuz](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET ile Excel'de Boş Satırları Silme: Veri Temizliği için](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

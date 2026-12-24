@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestaande printerinstellingen van werkbladen verwijderen
 
 ## Invoering
@@ -167,11 +161,3 @@ U kunt de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor ondersteuning 
 
 ### Is er een tijdelijke licentie beschikbaar?  
 Absoluut! Je kunt een aanvraag indienen voor een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om gedurende een beperkte tijd onbeperkt toegang te krijgen tot alle functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

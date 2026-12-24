@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade skyddsinställningar för Excel-kalkylblad
 
 ## Introduktion
@@ -166,11 +160,3 @@ Du måste använda lämplig metod för att ta bort eller ändra skyddsinställni
 
 ### Finns det ett supportforum för Aspose.Cells?
 Absolut! Du kan hitta stöd och resurser från samhället på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

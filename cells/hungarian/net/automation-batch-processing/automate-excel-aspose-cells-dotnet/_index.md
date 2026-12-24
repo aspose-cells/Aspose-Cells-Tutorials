@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálása az Aspose.Cells segítségével .NET-ben
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Az Aspose.Cells zökkenőmentesen integrálható a vállalati rendszerekbe olyan
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezze fel ezeket az erőforrásokat, hogy tovább bővítse ismereteit és képességeit az Aspose.Cells for .NET-tel kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

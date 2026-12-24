@@ -43,10 +43,6 @@ title: 'Set numeric export precision in Java: set significant digits'
 url: /java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set numeric export precision in Java: set significant digits
 
 Ever wondered how to set numeric export precision when you’re generating spreadsheets from Java? You’re not the only one—developers constantly hit the wall when numbers get rounded in ways they didn’t expect. The good news? Adjusting that precision is a piece of cake once you know which setting to tweak.
@@ -200,17 +196,10 @@ All of this fits into a compact, runnable Java program. Feel free to adjust the 
 
 Got a tricky case where precision still misbehaves? Drop a comment below, and we’ll troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

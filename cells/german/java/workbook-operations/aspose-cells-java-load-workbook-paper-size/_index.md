@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Arbeitsmappenverwaltung in Java meistern: Papierformateinstellungen mit Aspose.Cells laden und prüfen
 
 ## Einführung
@@ -165,11 +158,3 @@ Weitere Informationen finden Sie in diesen Ressourcen:
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/categories/cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

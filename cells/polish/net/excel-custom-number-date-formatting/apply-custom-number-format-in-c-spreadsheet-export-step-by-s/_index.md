@@ -24,10 +24,6 @@ title: Zastosuj niestandardowy format liczbowy w eksporcie arkusza kalkulacyjneg
 url: /pl/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj własny format liczbowy w eksporcie arkusza C# – Kompletny tutorial
 
 Czy kiedykolwiek musiałeś **zastosować własny format liczbowy** do komórki, a potem wyciągnąć sformatowany ciąg znaków z arkusza? Nie jesteś sam. Wielu programistów napotyka problem, gdy zamiast ładnego, zależnego od lokalizacji ciągu otrzymuje surową wartość. W tym przewodniku pokażemy dokładnie, jak formatować liczby w komórkach arkusza oraz jak wyeksportować wartość komórki jako sformatowany ciąg znaków przy użyciu popularnej biblioteki arkuszy w C#.
@@ -208,8 +204,3 @@ Teraz wiesz, jak **zastosować własny format liczbowy** do komórki arkusza, **
 Gotowy na kolejny wyzwanie? Spróbuj połączyć tę technikę z **formatowaniem komórek liczbowych** dla dat, symboli walut lub formatowania warunkowego. Albo zbadaj eksport wielu komórek jako CSV przy zachowaniu ich własnych formatów. Nie ma granic, a dzięki tym podstawom masz solidne fundamenty.
 
 Miłego kodowania i nie zapominaj eksperymentować — czasem najlepsze odpowiedzi pojawiają się, gdy nieco zmodyfikujesz ciąg formatu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

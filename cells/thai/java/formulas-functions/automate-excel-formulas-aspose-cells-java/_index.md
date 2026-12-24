@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างสูตร Excel อัตโนมัติด้วยการเผยแพร่สูตรใน Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -208,11 +201,3 @@ public class ExcelCreator {
 ## ส่วนคำถามที่พบบ่อย
 1. **สูตรเผยแพร่ใน Excel คืออะไร?**
    สูตรการแพร่กระจายจะอัปเดตโดยอัตโนมัติเมื่อมีการเพิ่มแถวข้อมูลใหม่ ช่วยให้มั่นใจถึงความแม่นยำอย่างต่อเนื่องโดยไม่ต้องมีการแทรกแซงด้วยตนเอง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

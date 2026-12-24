@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة ضبط ارتفاعات الصفوف في Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -172,12 +165,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.HeightAndWidth
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان التعامل مع Excel باستخدام Aspose.Cells .NET اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

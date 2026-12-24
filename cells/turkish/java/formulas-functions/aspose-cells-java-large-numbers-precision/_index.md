@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak Büyük Sayılar İçin Hassasiyeti Koruyun
 
 ## giriiş
@@ -151,11 +144,3 @@ Aspose.Cells'in sunduklarını keşfetmeye devam etmek için farklı özellikler
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve tüm projelerinizde sayısal kesinliği garantileyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

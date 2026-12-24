@@ -35,10 +35,6 @@ title: Создать книгу Excel с условным форматиров�
 url: /ru/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook Python date conditional formatting
 
 Если вам нужно **create Excel workbook Python** и автоматически подсвечивать ячейки, соответствующие определённой дате, этот учебник покажет, как это сделать. Вы узнаете, как применить **conditional formatting based on date**, чтобы даты вчерашнего дня подсвечивались розовым цветом, используя библиотеку Aspose.Cells.
@@ -245,7 +241,6 @@ print(f"Workbook saved to: {output_path}")
 
 Теперь вы знаете, как **create Excel workbook Python** объекты, определить **date‑based conditional formatting**
 
-
 ## Что изучать дальше?
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -253,8 +248,3 @@ print(f"Workbook saved to: {output_path}")
 - [Создать Excel Workbook с использованием Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Создать Excel Workbook с диаграммами, используя Aspose.Cells .NET | пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Автоматизация Excel: создать Workbook и добавить ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

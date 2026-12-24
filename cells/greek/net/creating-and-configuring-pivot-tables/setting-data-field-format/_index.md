@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφής πεδίου δεδομένων μέσω προγραμματισμού στο .NET
 
 ## Εισαγωγή
@@ -119,11 +113,3 @@ workbook.Save(dataDir + "output.xls");
 Έχετε μερικές επιλογές! Μπορείτε να αγοράσετε μια άδεια χρήσης από το [Σελίδα αγοράς](https://purchase.aspose.com/buy)Εναλλακτικά, ένα [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/) είναι επίσης διαθέσιμο.
 ### Πού μπορώ να βρω υποστήριξη αν έχω κάποιο πρόβλημα;
 Μπορείτε να βρείτε υποστήριξη σε αυτούς [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odblokować i zabezpieczyć arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells dla platformy .NET
 Odkryj pełny potencjał swoich arkuszy kalkulacyjnych Excel, opanowując odblokowywanie kolumn, blokowanie wierszy i ochronę arkuszy kalkulacyjnych za pomocą Aspose.Cells dla .NET. Ten kompleksowy przewodnik przeprowadzi Cię przez efektywne wdrażanie tych funkcji, zapewniając elastyczność i bezpieczeństwo w zadaniach zarządzania danymi.
 
@@ -191,11 +184,3 @@ Dalsze informacje i zasoby:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę z automatyzacją programu Excel dzięki Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

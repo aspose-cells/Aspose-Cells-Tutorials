@@ -55,10 +55,6 @@ title: Crea una cartella di lavoro Excel con Python – Guida completa passo pas
 url: /it/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Excel Workbook Python – Guida Completa Passo‑per‑Passo
 
 Hai bisogno di **create Excel workbook python**? In questo tutorial vedremo come costruire una cartella di lavoro da zero, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, e infine **read cell value python**.  
@@ -248,8 +244,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Automazione Excel: Crea una Cartella di Lavoro e Aggiungi una ListBox Usando Aspose.Cells per .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java \| Guida Operazioni Cartella di Lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Automazione Excel Crea Cartella di Lavoro Aggiungi Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

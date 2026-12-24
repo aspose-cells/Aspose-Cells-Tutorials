@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 워크시트 보호: 포괄적인 가이드
 
 ## 소개
@@ -196,11 +189,3 @@ Aspose.Cells에 대한 추가 탐색 및 자세한 문서는 다음과 같습니
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드가 Aspose.Cells를 사용하여 Excel 파일에 강력한 보안 조치를 구현하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

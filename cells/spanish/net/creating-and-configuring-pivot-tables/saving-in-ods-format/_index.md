@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar una tabla dinámica en formato ODS mediante programación en .NET
 
 ## Introducción
@@ -133,11 +127,3 @@ Admite numerosos formatos, incluidos XLSX, XLS, ODS, PDF y muchos otros.
 Puede encontrar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Existe una licencia temporal disponible?
 Sí, puede solicitar una licencia temporal a través del sitio de Aspose [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

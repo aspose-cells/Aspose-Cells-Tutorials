@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelセル内のテキストを垂直方向に揃える
 
 ## 導入
@@ -120,11 +114,3 @@ Aspose.Cells は、.NET で Excel ファイルを操作するための強力な�
 もちろんです! Aspose.Cells は、Web アプリケーション、デスクトップ アプリケーション、サービスなど、さまざまな .NET アプリケーションで使用できます。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?  
 ご質問やサポートが必要な場合は、Aspose サポートフォーラムにお問い合わせください。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

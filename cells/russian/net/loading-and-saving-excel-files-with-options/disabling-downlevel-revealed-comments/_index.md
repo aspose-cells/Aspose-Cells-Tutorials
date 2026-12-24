@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отключение открытых комментариев нижнего уровня при сохранении в HTML
 
 ## Введение
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 Нет, отключение показанных комментариев нижнего уровня не влияет на внешний вид вывода HTML. Оно только предотвращает отображение дополнительной информации, предназначенной для старых браузеров.
 ### Могу ли я сохранить рабочую книгу в других форматах, помимо HTML?
 Да, Aspose.Cells поддерживает множество форматов вывода, таких как PDF, CSV и TXT. Вы можете изучить больше вариантов в [документация](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

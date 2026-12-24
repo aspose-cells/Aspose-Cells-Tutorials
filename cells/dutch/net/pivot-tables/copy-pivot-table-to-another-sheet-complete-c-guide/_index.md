@@ -30,10 +30,6 @@ title: Kopieer draaitabel naar een ander blad – Complete C#-gids
 url: /nl/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer draaitabel naar een ander blad – Complete C# gids
 
 Heb je ooit **copy pivot table to another sheet** moeten doen, maar was je bang dat je de slicers, berekende velden of opmaak zou verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan bij het automatiseren van Excel‑rapporten, en de frustratie is echt. In deze gids lopen we stap voor stap door een schone, end‑to‑end oplossing die **preserves the pivot table** precies behoudt zoals deze verschijnt.
@@ -197,8 +193,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

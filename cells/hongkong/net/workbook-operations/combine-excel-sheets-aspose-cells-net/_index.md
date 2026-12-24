@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將 Excel 工作表合併為單一文字文件
 
 ## 介紹
@@ -188,12 +181,3 @@ A5：當然。您可以設定 `opts.Separator` 根據您的使用情況，選擇
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 嘗試使用這些工具和技術來掌握 .NET 應用程式中的 Excel 資料管理！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

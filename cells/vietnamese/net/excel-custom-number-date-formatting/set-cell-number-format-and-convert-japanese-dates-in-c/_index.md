@@ -62,10 +62,6 @@ title: Đặt định dạng số cho ô và chuyển đổi ngày Nhật trong 
 url: /vi/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt định dạng số ô và chuyển đổi ngày Nhật trong C#
 
 Nếu bạn cần **set cell number format** trong dự án tự động hoá Excel bằng C#, hướng dẫn này sẽ cho bạn cách **apply Excel date format** và thực hiện **C# Excel date conversion** cho các ngày theo niên hiệu Nhật Bản. Bạn sẽ nhận được một ví dụ đầy đủ, có thể chạy được chuyển đổi chuỗi niên hiệu Reiwa (ví dụ, `R3/04/01`) thành ngày dương lịch `2021‑04‑01`.
@@ -237,7 +233,6 @@ Bạn đã biết cách **set cell number format** trong C# bằng Aspose.Cells,
 
 * Khám phá các ID định dạng có sẵn khác
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -245,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [đặt định dạng ngày excel trong C# – Hướng dẫn chi tiết từng bước](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Cách áp dụng định dạng số excel với Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Cách áp dụng định dạng số tùy chỉnh excel trong C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

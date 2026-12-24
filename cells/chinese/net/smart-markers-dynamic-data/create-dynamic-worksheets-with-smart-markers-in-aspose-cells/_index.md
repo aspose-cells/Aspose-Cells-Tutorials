@@ -17,10 +17,6 @@ title: 在 Aspose.Cells 中使用智能标记创建动态工作表
 url: /zh/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 中的智能标记创建动态工作表
 
 是否曾想过 **创建动态工作表**，让它们能够根据数据自动扩展？也许你曾盯着一个静态的 Excel 模板，心想：“一定有更聪明的办法”。好消息是，你可以通过利用 **smart markers aspose.cells**，快速 **创建动态工作表**。  
@@ -238,8 +234,3 @@ namespace ExcelDynamicDemo
 现在，你已经掌握了使用 Aspose.Cells 智能标记 **创建动态工作表** 的完整端到端方案。通过准备数据源、加载富含标记的模板、微调 `SmartMarkerOptions`，并调用处理器，你可以让库自动完成所有繁重工作。  
 
 从这里
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

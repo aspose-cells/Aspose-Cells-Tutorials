@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавьте элемент управления Spinner в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -157,12 +150,3 @@ A5: Обеспечьте правильную обработку ошибок в
 - **Форум поддержки**: [Сообщество Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы уже на пути к созданию динамических и интерактивных приложений Excel с использованием Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

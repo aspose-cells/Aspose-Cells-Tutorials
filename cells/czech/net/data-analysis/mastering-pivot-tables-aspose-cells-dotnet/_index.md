@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí pivotních tabulek v .NET s Aspose.Cells: Komplexní průvodce
 
 Správa složitých datových sad a dynamických reportů v Excelu může být náročná, zejména při práci s kontingenčními tabulkami. Aspose.Cells pro .NET však nabízí robustní funkce pro zjednodušení těchto úkolů. V této komplexní příručce se naučíte, jak načíst soubor Excelu, přistupovat k vlastnostem kontingenční tabulky a konfigurovat je, nastavit filtry stránek reportů podle indexu a názvu a efektivně ukládat změny pomocí Aspose.Cells.
@@ -151,11 +144,3 @@ A: Ano, Aspose.Cells podporuje více formátů, jako je CSV, ODS a další.
 - [Bezplatné zkušební verze ke stažení](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में दस्तावेज़ गुण जोड़ना
 
 ## परिचय
@@ -79,11 +73,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
 ### यदि मुझे Aspose.Cells का उपयोग करते समय सहायता की आवश्यकता हो तो क्या होगा?
 आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) अपने समुदाय और सहायता टीम से सहायता के लिए संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

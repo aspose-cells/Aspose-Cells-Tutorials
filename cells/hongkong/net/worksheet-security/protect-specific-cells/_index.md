@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 保護工作表中的特定儲存格
 
 ## 介紹
@@ -106,11 +100,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 若要取消保護工作表，請使用 `Unprotect()` 方法，如果在保護期間設定了密碼，則可以選擇提供密碼。
 ### 我可以使用 Aspose.Cells 進行其他 Excel 操作嗎，例如新增公式或圖表？
 絕對地！ Aspose.Cells 是一個強大的函式庫，可讓您執行各種 Excel 操作，包括新增公式、建立圖表等等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Create Interactive Data Grid with Grid.js – Full Step‑by‑Step Guide
 url: /python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Interactive Data Grid with Grid.js – Full Step‑by‑Step Guide
 
 Ever wondered how to **create interactive data grid** that lets users sort, search, and page through rows without writing a backend? You're not alone. In many dashboards the biggest pain point is turning a static JSON dump into a slick, searchable table—something that feels as smooth as a spreadsheet but runs entirely in the browser.
@@ -271,17 +267,10 @@ Below is the complete HTML file that you can save as `index.html`. Open it in a 
 </html
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

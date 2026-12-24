@@ -70,10 +70,6 @@ title: Cách nhúng phông chữ khi lưu Excel sang HTML bằng C#
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi lưu Excel sang HTML bằng C#
 
 Cách nhúng phông chữ khi lưu một workbook Excel sang HTML là yêu cầu phổ biến để giữ nguyên giao diện của bảng tính trên các trình duyệt. Nếu bạn cần xuất Excel sang HTML đồng thời giữ nguyên các kiểu chữ gốc, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy.
@@ -277,8 +273,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to embed fonts when exporting Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [How to embed fonts when exporting Excel to HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [How to use wrapcols and embed fonts saving Excel to HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

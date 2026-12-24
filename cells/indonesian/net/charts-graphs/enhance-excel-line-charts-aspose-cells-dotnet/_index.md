@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meningkatkan Grafik Garis Excel Menggunakan Aspose.Cells untuk .NET
 
 Excel terkenal dengan kemampuan visualisasi datanya yang tangguh, khususnya melalui alat pembuatan bagan yang digunakan para profesional setiap hari. Bagi mereka yang ingin mengelola dan menyesuaikan bagan ini secara terprogram dalam aplikasi .NET, Aspose.Cells for .NET menawarkan fleksibilitas dan kontrol yang tak tertandingi. Panduan komprehensif ini membahas cara menyempurnakan bagan garis dalam file Excel menggunakan Aspose.Cells for .NET.
@@ -141,11 +134,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menamb
 - **Aspose.Cells letöltése**: Szerezd meg a legújabb verziót innen: [Kiadások oldala](https://releases.aspose.com/cells/net/).
 - **Licenc vásárlása**:Untuk akses fitur lengkap, beli lisensi melalui [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Uji fitur dengan uji coba gratis atau dapatkan lisensi sementara dari [Aspose próbák](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

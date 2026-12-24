@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicer-Eigenschaften in Aspose.Cells .NET ändern
 
 ## Einführung
@@ -167,11 +161,3 @@ Absolut! Sie erreichen uns über [Support-Forum](https://forum.aspose.com/c/cell
 
 ### Kann ich Aspose.Cells auch zum Erstellen von Diagrammen verwenden?
 Ja! Aspose.Cells verfügt über umfangreiche Funktionen zum Erstellen und Bearbeiten von Diagrammen sowie Slicern und Datentabellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

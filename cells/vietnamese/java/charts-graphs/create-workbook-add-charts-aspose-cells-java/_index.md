@@ -80,10 +80,6 @@ url: /vi/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh biểu đồ Excel nhanh chóng với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -280,12 +276,3 @@ Bắt đầu sử dụng Aspose.Cells cho Java ngay hôm nay để **customize E
 - [Tùy chỉnh nhãn dữ liệu biểu đồ Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Làm chủ Excel với Aspose.Cells Java: Tạo Workbook và Tùy chỉnh Biểu đồ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Tạo biểu đồ Excel động với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

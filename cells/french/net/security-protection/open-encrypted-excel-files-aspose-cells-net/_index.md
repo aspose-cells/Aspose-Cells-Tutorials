@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ouvrir des fichiers Excel chiffrés avec Aspose.Cells pour .NET : guide sécurisé
 
 L'ouverture de fichiers Excel chiffrés est cruciale pour les développeurs manipulant des données sensibles. Avec Aspose.Cells pour .NET, vous pouvez gérer cette tâche efficacement et en toute sécurité. Ce guide vous explique comment utiliser Aspose.Cells pour ouvrir des fichiers Excel chiffrés.
@@ -126,11 +119,3 @@ Explorez davantage sur [Documentation Aspose](https://reference.aspose.com/cells
 - **Essai gratuit**: Commencez par un essai gratuit pour tester ses fonctionnalités [ici](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**: Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez la discussion et obtenez de l'aide de la communauté à [Forums d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

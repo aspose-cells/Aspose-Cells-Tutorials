@@ -48,10 +48,6 @@ title: C#でExcelをテキストファイルにエクスポートする – 完�
 url: /ja/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel を txt にエクスポート – 完全プログラミングガイド
 
 **Excel を txt にエクスポート** したい場合、数行の C# コードで実現できます。このガイドでは、`.xlsx` ワークブックをプレーンテキストファイルに変換し、任意のデータ形式を保持する方法を示します。
@@ -241,8 +237,3 @@ class Program
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

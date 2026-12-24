@@ -21,10 +21,6 @@ title: 使用 C# 清除 Excel 中的筛选界面 – 移除自动筛选按钮
 url: /zh/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 清除过滤器 UI – 移除 AutoFilter 按钮
 
 是否曾经需要在 Excel 工作表中 **clear filter UI**，但不确定哪行代码实际上会隐藏那个小下拉箭头？你并不是唯一遇到这种情况的人。当你向从不需要更改视图的终端用户发送报告时，过滤按钮可能会显得碍眼。
@@ -224,8 +220,3 @@ namespace ExcelFilterCleaner
 ## 结论
 
 我们已经向你展示了如何使用 C# 在 Excel 工作簿中 **how to remove AutoFilter** 和 **clear filter UI**。三行核心代码（`AutoFilter = null;`、`ShowHeader = true;`）完成了主要工作，而周围的样板代码则使解决方案
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

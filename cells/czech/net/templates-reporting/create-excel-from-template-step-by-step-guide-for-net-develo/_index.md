@@ -25,10 +25,6 @@ title: Vytvořte Excel ze šablony – krok za krokem průvodce pro vývojáře 
 url: /cs/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excelu ze šablony – Kompletní .NET tutoriál
 
 Už jste někdy potřebovali **create Excel from template**, ale uvázli jste při manipulaci s JSON daty a názvy listů? Nejste v tom sami. V mnoha projektech reportování šablona určuje rozvržení, zatímco JSON payload poskytuje skutečné hodnoty, a přimět je spolu komunikovat může být bolest hlavy.  
@@ -270,8 +266,3 @@ Klidně experimentujte s různými strukturami JSON, vzory přejmenování nebo 
 Probrali jsme vše, co potřebujete k **create Excel from template**, **map JSON to Excel**, **populate Excel from JSON**, použití **dynamic worksheet naming excel** a nakonec **generate Excel using JSON**. Kód je kompletní, vysvětlení vám říká *proč* každá řádka má smysl, a nyní máte solidní základ pro budování rozsáhlejších reportingových pipeline.
 
 Máte nápad, který se snažíte implementovat? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

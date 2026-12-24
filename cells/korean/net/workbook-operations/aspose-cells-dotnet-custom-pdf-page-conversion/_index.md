@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 활용한 사용자 정의 PDF 페이지 변환 마스터링
 
 Aspose.Cells for .NET을 활용하여 사용자 지정 PDF 페이지 변환 콜백을 실행하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. Excel 문서를 PDF로 변환할 때, 특히 페이지를 선택적으로 포함하거나 제외해야 하는 경우 정밀성이 필요한 사용자에게 안성맞춤인 이 튜토리얼은 Aspose.Cells의 강력한 기능을 사용하여 Excel 통합 문서의 특정 페이지를 PDF 파일로 변환하는 방법을 알려드립니다.
@@ -157,12 +150,3 @@ Aspose.Cells for .NET을 활용하여 Excel 문서에서 PDF 페이지를 사용
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 새로운 기술을 적용할 준비가 되셨나요? 다음 프로젝트에 이 가이드를 구현하여 Aspose.Cells를 활용하여 .NET의 잠재력을 최대한 활용해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Java Class Extension with Aspose.Cells
 ## Introduction
 When dealing with complex data, organizing structures efficiently is crucial. This tutorial demonstrates extending classes using Object-Oriented Programming (OOP) in Java, focusing on the `Person` class within applications utilizing **Aspose.Cells for Java**. By combining OOP principles with Aspose.Cells, you can manage and manipulate data effectively.
@@ -148,11 +141,3 @@ A5: You can start with a free trial but must acquire a proper license for commer
 - **Free Trial**: [Get Started with Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ keywords: [Aspose.Cells for .NET, Excel chart, chart points, X value type, Y val
 url: /net/charts/find-type-of-x-and-y-values-of-points-in-chart-series/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find Type of X and Y Values in Chart Points Using Aspose.Cells  
 
 In this tutorial, you’ll learn how to determine the types of X and Y values for chart points in an Excel file using Aspose.Cells for .NET. This is useful when analyzing chart data dynamically within a .NET application. We’ll start by loading an Excel file containing a chart, access the worksheet and chart, calculate the chart data, and extract value types from a specific data point. Finally, we’ll print these values to the console for verification.  
@@ -21,11 +15,6 @@ Aspose.Cells for .NET makes it easy to work with Excel charts programmatically, 
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 
 To use Aspose.Cells for .NET in your project, follow these steps:  
@@ -60,11 +49,3 @@ For a free trial, visit [Aspose Free Trial](https://releases.aspose.com/).
 To purchase a license, go to [Aspose Purchase Page](https://purchase.aspose.com/buy).  
 For complete documentation, visit [Aspose.Cells for .NET Documentation](https://docs.aspose.com/cells/net/).  
 To explore the full API reference, check out [Aspose.Cells for .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggere o rimuovere la protezione tramite password della cartella di lavoro condivisa
 
 ## Introduzione
@@ -126,11 +120,3 @@ Aspose.Cells supporta principalmente .NET, ma offre anche librerie per Java e al
 
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi chiedere aiuto tramite il loro forum di supporto: [Supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

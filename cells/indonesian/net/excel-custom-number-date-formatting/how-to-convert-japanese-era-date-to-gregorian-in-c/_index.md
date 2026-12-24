@@ -52,10 +52,6 @@ title: Cara mengonversi tanggal era Jepang ke Gregorian di C#
 url: /id/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi tanggal era Jepang ke Gregorian dalam C#
 
 Jika Anda perlu **mengonversi tanggal era Jepang** menjadi tanggal Gregorian dalam C#, panduan ini menunjukkan cara tepatnya. Baik Anda memproses data warisan, membaca input pengguna, atau menghasilkan laporan, perpustakaan Aspose.Cells membuat konversi menjadi sederhana. Selain itu, Anda akan menemukan cara terbaik untuk **cara mengonversi kalender Jepang** saat bekerja dengan spreadsheet.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Mengurai Tanggal Era Jepang dalam C# dengan Aspose.Cells – Panduan Lengkap](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Mengaktifkan Parsing Era Jepang dalam C# dengan Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [Cara membuat workbook dan mengonversi string ke tanggal dalam C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

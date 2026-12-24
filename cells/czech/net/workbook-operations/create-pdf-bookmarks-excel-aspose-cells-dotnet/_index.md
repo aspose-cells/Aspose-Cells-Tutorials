@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit záložky PDF v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -215,11 +208,3 @@ Zvažte další krok integrací s jinými systémy nebo automatizací generován
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje a ponořte se hlouběji do možností Aspose.Cells pro .NET a vylepšete svá řešení pro správu dokumentů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

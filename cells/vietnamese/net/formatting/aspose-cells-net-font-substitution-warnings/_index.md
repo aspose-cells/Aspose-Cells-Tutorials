@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai cảnh báo thay thế phông chữ bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -159,12 +152,3 @@ Bạn đã sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp 
 - **Dùng thử miễn phí:** Khám phá các tính năng với một [dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** Có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** Nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/) để được trợ giúp và thảo luận thêm.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

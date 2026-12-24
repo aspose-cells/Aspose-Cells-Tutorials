@@ -35,10 +35,6 @@ title: Hoe formuleberekening te forceren in Java met Aspose.Cells
 url: /nl/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe formuleberekening forceren in Java met Aspose.Cells
 
 Als je **formuleberekening moet forceren** in een Java-werkmap, laat deze gids je precies zien hoe. Je leert **celformule instellen**, de **EXPAND**‑functie aanroepen, en **Excel‑bestand schrijven Java** met Aspose.Cells in slechts een paar stappen.
@@ -178,8 +174,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Beheers Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Formuleberekening forceren in C# – Complete gids voor Excel‑automatisering](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implementeer een aangepaste berekeningsengine met Aspose.Cells voor .NET | Excel‑formuleverbetering](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

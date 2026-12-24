@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda Excel-arbetsblad
 
 ## Introduktion
@@ -133,11 +127,3 @@ Du kan skydda olika element, inklusive alla ändringar, formatering och struktur
 
 ### Var kan jag hitta fler exempel?
 Du kan utforska detaljerad dokumentation och exempel [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

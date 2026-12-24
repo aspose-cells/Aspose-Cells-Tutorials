@@ -46,10 +46,6 @@ title: Buat file OPC datar dengan C# – Panduan Lengkap
 url: /id/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat file flat OPC dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create flat OPC file** tanpa harus berurusan dengan XML secara manual? Anda tidak sendirian. Baik Anda membutuhkan representasi ringan dari workbook Excel untuk kontrol versi, pengujian otomatis, atau sekadar rasa ingin tahu, format Flat OPC adalah alat yang berguna.  
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Simpan File Excel Aspose Cells Dotnet](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Buat Simpan File Excel Aspose Cells Dotnet](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Buat Simpan File Excel Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

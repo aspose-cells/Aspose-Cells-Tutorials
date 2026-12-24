@@ -49,10 +49,6 @@ title: C#에서 XLSX를 PDF로 저장하기 – PDF/A‑1b와 함께하는 완�
 url: /ko/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 XLSX를 PDF로 저장하기 – PDF/A‑1b 완전 가이드
 
 Excel 파일을 **PDF로 저장**해야 하는데 어떤 API를 선택해야 할지 고민되셨나요? 혼자가 아닙니다. 보고서 엔진을 만들든 SaaS 앱에 내보내기 기능을 추가하든, **Excel을 PDF로 변환**하는 능력은 모든 C# 개발자에게 필수적인 스킬입니다.
@@ -266,8 +262,3 @@ PDF를 생성한 뒤 PDF/A‑1b 준수를 증명해야 할 경우 다음 체크�
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

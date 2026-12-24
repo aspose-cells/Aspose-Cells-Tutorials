@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 教學：在 Excel 中新增和設定文字方塊的樣式
 
 在資料管理領域，有效地呈現資訊至關重要。無論您要製作詳細的報告還是互動式儀表板，結構良好的 Excel 檔案都可以發揮重要作用。本指南將引導您使用 Aspose.Cells for Java（可無縫連接您的應用程式和 Microsoft Excel 檔案的強大程式庫）來新增和設定文字方塊的樣式。
@@ -189,11 +182,3 @@ Aspose.Cells for Java 提供了一個用於建立動態和互動式 Excel 檔案
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)
 - [下載 Aspose.Cells for Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

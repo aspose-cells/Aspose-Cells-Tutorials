@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Open TSV Files in .NET with Aspose.Cells: A Comprehensive Guide
 
 ## Introduction
@@ -147,12 +140,3 @@ Ready to elevate your data management skills? Try implementing this solution tod
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/) 
 
 Dive into the world of efficient data management with Aspose.Cells for .NET and unlock new possibilities in your projects!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

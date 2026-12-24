@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีกำหนดรูปแบบตาราง Excel ใน HTML โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -133,11 +126,3 @@ wb.Save("outputTableCssId.html", opts);
 - ทดลองใช้งานฟรี: [ลองใช้ Aspose Cells](https://releases.aspose.com/cells/net/)
 - ใบอนุญาตชั่วคราว: [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

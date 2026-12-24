@@ -29,10 +29,6 @@ title: Excel 워크북 저장 및 명명된 범위 추가 – 전체 C# 가이�
 url: /ko/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 저장 및 이름 범위 추가 – 전체 C# 가이드
 
 시트에 몇 개의 사용자 정의 이름을 추가한 후 **Excel 워크북을 저장**해야 할 때가 있나요? 혼자가 아닙니다. 많은 보고 도구나 데이터 기반 앱에서 우리는 이름 범위를 만들고, 수식에서 이를 참조한 다음, 변경 사항을 디스크에 저장합니다.  
@@ -208,8 +204,3 @@ class Program
 - [Excel 워크북 저장 만들기 Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel 워크북을 PDF로 저장하기 Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

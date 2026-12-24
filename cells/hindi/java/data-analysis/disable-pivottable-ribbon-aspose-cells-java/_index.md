@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel में PivotTable रिबन को अक्षम कैसे करें
 
 आज के डेटा-संचालित वातावरण में, बड़े डेटासेट का प्रबंधन और विश्लेषण करना आवश्यक है। अक्सर, इसमें एक्सेल फ़ाइलों के साथ काम करना शामिल होता है जिसमें पिवटटेबल्स शामिल होते हैं - जटिल जानकारी को सारांशित करने के लिए एक शक्तिशाली उपकरण। हालाँकि, ऐसे समय होते हैं जब आप जावा के लिए Aspose.Cells का उपयोग करके पिवटटेबल रिबन को अक्षम करके अपने एक्सेल इंटरफ़ेस को सुव्यवस्थित करना चाह सकते हैं। यह ट्यूटोरियल आपको बस यही हासिल करने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
@@ -163,12 +156,3 @@ A5: विजिट करें [Aspose का आधिकारिक दस�
 - **मुफ्त परीक्षण:** [एस्पोज सेल्स निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता फ़ोरम:** [Aspose फ़ोरम पर प्रश्न पूछें](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

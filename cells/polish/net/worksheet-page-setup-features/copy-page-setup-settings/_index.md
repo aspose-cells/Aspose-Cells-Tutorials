@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiuj ustawienia ustawień strony ze źródła do arkusza docelowego
 
 ## Wstęp
@@ -92,11 +86,3 @@ Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum wsparcia 
 Tak, jeśli chcesz przetestować pełne możliwości Aspose.Cells, możesz złożyć wniosek [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) korzystać z biblioteki przez ograniczony czas.
 ### Czy mogę dostosować opcje ustawień strony?
 Oczywiście! Aspose.Cells oferuje szeroki zakres opcji dostosowywania ustawień strony — w tym marginesów, nagłówków, stopek i innych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

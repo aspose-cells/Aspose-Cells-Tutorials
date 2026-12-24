@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak změnit ID listů aplikace Excel v .NET pomocí Aspose.Cells
 
 Programová správa souborů Excelu je v dnešních datově orientovaných prostředích klíčová. Změna ID listů Excelu může zvýšit konzistenci napříč systémy, takže je tento tutoriál nezbytný pro vývojáře, kteří integrují funkce Excelu do aplikací nebo automatizují sestavy. Zde se podíváme na to, jak efektivně měnit ID listů Excelu pomocí Aspose.Cells pro .NET.
@@ -138,12 +131,3 @@ Jste připraveni udělat další krok? Implementujte tyto techniky ve svých apl
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/net/)
 
 tímto komplexním průvodcem jste nyní vybaveni pro správu ID listů aplikace Excel s jistotou pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

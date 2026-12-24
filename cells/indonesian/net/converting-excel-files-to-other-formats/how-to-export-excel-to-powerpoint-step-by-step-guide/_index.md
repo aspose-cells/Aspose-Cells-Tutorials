@@ -24,10 +24,6 @@ title: Cara Mengekspor Excel ke PowerPoint – Panduan Langkah demi Langkah
 url: /id/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel ke PowerPoint – Tutorial Lengkap
 
 Pernah bertanya-tanya **bagaimana mengekspor Excel** ke PowerPoint tanpa mengubah grafik cantik Anda menjadi gambar statis? Anda bukan satu‑satunya. Dalam banyak alur pelaporan, kebutuhan untuk **mengonversi Excel ke PowerPoint** muncul setiap hari, dan trik salin‑tempel biasanya merusak tata letak atau mengunci data grafik.  
@@ -186,8 +182,3 @@ Jangan ragu untuk menyesuaikan jalur, mengubah opsi ekspor, atau menyematkan log
 ---
 
 *Selamat coding! Jika Anda menemui kendala saat mencoba **menyimpan Excel sebagai PowerPoint**, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.Cells untuk pembaruan terbaru.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

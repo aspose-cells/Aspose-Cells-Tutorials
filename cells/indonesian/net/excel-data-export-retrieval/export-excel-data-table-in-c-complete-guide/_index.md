@@ -23,10 +23,6 @@ title: Mengekspor Tabel Data Excel di C# – Panduan Lengkap
 url: /id/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Tabel Data Excel – Panduan Lengkap C#
 
 Perlu **mengekspor tabel data excel** dari sebuah workbook ke dalam .NET `DataTable`? Anda berada di tempat yang tepat—panduan ini menunjukkan secara tepat cara melakukannya, mempertahankan header kolom, membatasi angka desimal, dan mengambil hanya 100 baris pertama.  
@@ -206,8 +202,3 @@ Jalankan program, dan Anda akan melihat 100 baris pertama dari lembar Anda, dibu
 |------------|---------|
 | **Bagaimana jika lembar saya memiliki sel yang digabung?** | `ExportDataTable` meratakan sel yang digabung dengan mengambil nilai sel paling kiri‑atas. Jika Anda memerlukan penanganan khusus, lepaskan penggabungan terlebih dahulu atau baca objek `Cell` mentah. |
 | **Bisakah saya mengekspor ke `DataSet` instead?** | Ya—gunakan `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

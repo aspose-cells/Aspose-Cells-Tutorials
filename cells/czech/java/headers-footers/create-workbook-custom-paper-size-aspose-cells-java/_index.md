@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit sešit a nastavit vlastní velikost papíru pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -173,12 +166,3 @@ Chcete-li se dále ponořit do funkcí Aspose.Cells, podívejte se na [dokumenta
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Ponořte se do Aspose.Cells pro Javu a pozvedněte své projekty automatizace Excelu ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hogyan állítsuk be a nyomtatási területet Excelben, és exportáljuk 
 url: /hu/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a nyomtatási területet Excelben, és exportáljuk PNG‑ként
 
 Ha **set print area excel**‑t kell beállítanod, mielőtt képet hoznál létre, ez az útmutató pontosan megmutatja, hogyan teheted meg. Emellett megtanulod, hogyan **exportálj png** fájlokat egy adott tartományból, **save range as image**, és **add picture to worksheet** egyetlen, ismételhető munkafolyamatban.
@@ -196,8 +192,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

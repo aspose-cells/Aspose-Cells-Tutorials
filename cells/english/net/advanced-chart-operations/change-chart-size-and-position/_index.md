@@ -7,12 +7,6 @@ weight: 11
 url: /net/advanced-chart-operations/change-chart-size-and-position/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Chart Size and Position
 
 ## Introduction
@@ -139,11 +133,3 @@ You can find support in their dedicated [Support Forum](https://forum.aspose.com
 
 ### Is there a temporary license available?  
 Yes, you can acquire a temporary license to evaluate Aspose.Cells for a short period, which is available [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

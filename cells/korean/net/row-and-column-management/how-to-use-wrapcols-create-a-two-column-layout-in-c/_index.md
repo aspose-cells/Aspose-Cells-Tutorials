@@ -21,10 +21,6 @@ title: 'WRAPCOLS 사용 방법: C#에서 두 열 레이아웃 만들기'
 url: /ko/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS 사용 방법: C#에서 두 열 레이아웃 만들기
 
 Excel 스타일 워크시트 안에서 빠른 두 열 보기가 필요할 때 **WRAPCOLS 사용 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 각 셀마다 루프를 작성하지 않고 생성된 목록을 깔끔한 열로 나누려 할 때 벽에 부딪칩니다. 좋은 소식은? `WRAPCOLS` 함수를 사용하면 `A1`에 단일 수식을 넣고 Excel(또는 호환 엔진)이 무거운 작업을 처리합니다.
@@ -214,8 +210,3 @@ namespace WrapColsDemo
 - 레이아웃 구축 후 **CSV로 내보내기**를 통해 후속 처리.
 
 한 번 시도해 보고, 열 개수를 조정해 보세요. 복잡한 스프레드시트를 얼마나 빠르게 프로토타이핑할 수 있는지 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

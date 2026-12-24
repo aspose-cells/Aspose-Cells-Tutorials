@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells Java: إنشاء مصنف فوري
 
 ## مقدمة
@@ -194,12 +187,3 @@ workbook.save(outDir + "SettingWidthOfAllColumns_out.xls");
 - **يدعم:** هل لديك أسئلة؟ تفضل بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك في أتمتة Excel اليوم وافتح عالمًا من الكفاءة مع Aspose.Cells لـ Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

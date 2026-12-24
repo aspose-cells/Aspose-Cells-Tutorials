@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ασφαλίστε τα βιβλία εργασίας του Excel σας με το Aspose.Cells σε Java
 
 ## Πώς να δημιουργήσετε και να προστατεύσετε ένα βιβλίο εργασίας με έναν συγγραφέα χρησιμοποιώντας το Aspose.Cells Java
@@ -134,11 +127,3 @@ wb.save(outDir + "/outputSpecifyAuthorWhileWriteProtectingWorkbook.xlsx");
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

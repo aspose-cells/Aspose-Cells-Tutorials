@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering ContentType Properties in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -173,11 +166,3 @@ Ready to enhance your Excel solutions? Implement this solution in your next proj
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implementing Aspose.Cells for .NET to manage ContentType Properties not only enhances your Excel workbooks but also adds a layer of flexibility and power to your applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

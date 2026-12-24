@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel シートの空白を削除し、画像としてレンダリングする
 
 ## 導入
@@ -191,11 +184,3 @@ A2: 各シートはデフォルトで個別の画像としてレンダリング�
 
 **Q3: Aspose.Cells for Java でサポートされている画像形式は何ですか?**
 A3: サポートされている形式には、EMF、PNG、JPEG、BMP、GIF などがあります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń określone komórki w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -106,11 +100,3 @@ Tak, Aspose.Cells pozwala na blokowanie całych wierszy lub kolumn poprzez modyf
 Aby usunąć ochronę arkusza kalkulacyjnego, użyj `Unprotect()` metoda opcjonalnie podająca hasło, jeśli zostało ustawione podczas ochrony.
 ### Czy mogę używać Aspose.Cells do innych operacji w programie Excel, na przykład dodawania formuł lub wykresów?
 Oczywiście! Aspose.Cells to solidna biblioteka, która umożliwia wykonywanie szerokiego zakresu operacji w programie Excel, w tym dodawanie formuł, tworzenie wykresów i wiele więcej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

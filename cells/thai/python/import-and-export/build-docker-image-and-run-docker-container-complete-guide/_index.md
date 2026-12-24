@@ -48,10 +48,6 @@ title: สร้างภาพ Docker และรันคอนเทนเ�
 url: /th/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Docker Image และรัน Docker Container – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะ **สร้าง docker image** สำหรับเว็บแอปง่าย ๆ แล้วทำให้มันทำงานได้โดยไม่มีปัญหา? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อลองใช้ containerization ครั้งแรก ในบทเรียนนี้เราจะเดินผ่านกระบวนการทั้งหมด ตั้งแต่การเขียน Dockerfile ไปจนถึงการเปิดพอร์ตที่ถูกต้องและสุดท้ายใช้ `docker run` เพื่อแมปพอร์ตนั้นไปยังโฮสต์ของคุณ เมื่อจบคุณจะรู้วิธี **run docker container** พร้อมการแมปพอร์ตที่เหมาะสม และจะเข้าใจว่าการเปิดพอร์ตใน Docker มีความสำคัญอย่างไร
@@ -279,7 +275,6 @@ docker rmi myflaskapp
 
 Happy container
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณเอง
@@ -287,8 +282,3 @@ Happy container
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

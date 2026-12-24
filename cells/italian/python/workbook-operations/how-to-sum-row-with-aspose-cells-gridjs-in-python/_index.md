@@ -68,10 +68,6 @@ title: Come sommare una riga con Aspose.Cells GridJs in Python
 url: /it/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come sommare una riga con Aspose.Cells GridJs in Python
 
 Ti sei mai chiesto **come sommare una riga** in un enorme foglio Excel senza bloccare il browser? Non sei solo—le griglie di grandi dati possono diventare lente in un attimo. La buona notizia? Con Aspose.Cells GridJs puoi caricare le righe in modo lazy, aggiungere un menu contestuale personalizzato di GridJs e calcolare istantaneamente il totale di una riga direttamente nel browser.  
@@ -284,8 +280,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come eliminare una riga Excel usando Aspose.Cells .NET: Guida completa](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Come nascondere le intestazioni di righe e colonne in Excel usando Aspose.Cells per .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [Come separare raggruppamenti di righe e colonne in Excel usando Aspose.Cells Java: Guida passo‑passo](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

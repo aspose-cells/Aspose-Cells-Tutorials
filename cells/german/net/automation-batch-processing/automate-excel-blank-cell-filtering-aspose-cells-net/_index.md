@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie die Filterung leerer Excel-Zellen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -141,11 +134,3 @@ A: Geben Sie das Kennwort beim Laden der Arbeitsmappe ein. `Workbook` Konstrukto
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und verbessern Sie Ihre Datenverwaltungsfunktionen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

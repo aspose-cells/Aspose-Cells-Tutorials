@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서의 수식 계산 중단 또는 취소
 
 ## 소개
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 네! 이 튜토리얼에서 보여드리는 것처럼 계산 중단 조건을 포함하여 애플리케이션의 필요에 따라 다양한 논리와 계산을 적용할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose 포럼을 통해 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

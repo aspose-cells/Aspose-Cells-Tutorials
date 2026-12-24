@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit úvodní apostrof
 
 ## Zavedení
@@ -162,11 +156,3 @@ Aspose.Cells podporuje různé formáty, jako například XLS, XLSX, CSV a mnoho
 
 ### Jak si mohu zakoupit licenci pro Aspose.Cells?
 Licenci pro Aspose.Cells si můžete zakoupit přímo na jejich nákupní stránce. [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

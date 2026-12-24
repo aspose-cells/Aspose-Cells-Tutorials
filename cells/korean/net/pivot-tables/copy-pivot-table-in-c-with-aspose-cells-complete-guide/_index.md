@@ -50,10 +50,6 @@ title: C#에서 Aspose.Cells를 사용한 피벗 테이블 복사 – 완전 가
 url: /ko/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Cells를 사용한 피벗 테이블 복사 – 완전 가이드
 
 C#를 사용하여 Excel 워크북에서 피벗 테이블을 한 위치에서 다른 위치로 **copy pivot table** 해야 한다면, 이 튜토리얼이 방법을 보여줍니다. 워크북을 로드하고, 피벗 테이블을 복제하며, 모든 서식 세부 정보를 보존하는 간결하고 엔드‑투‑엔드 솔루션을 확인할 수 있습니다.
@@ -202,8 +198,3 @@ Excel에서 `CopyPivot.xlsx`를 엽니다. 원본 피벗 테이블은 그대로 
 - [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Aspose.Cells for .NET을 사용하여 Excel 피벗 테이블 레이아웃 효율적으로 변경하기](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

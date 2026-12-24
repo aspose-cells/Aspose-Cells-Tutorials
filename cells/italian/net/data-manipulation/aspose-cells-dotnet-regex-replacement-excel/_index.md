@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la sostituzione delle espressioni regolari in Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -162,12 +155,3 @@ Implementa blocchi try-catch nel tuo codice per catturare e gestire le eccezioni
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a sfruttare al meglio la potenza di Aspose.Cells per .NET nei tuoi progetti di automazione Excel. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

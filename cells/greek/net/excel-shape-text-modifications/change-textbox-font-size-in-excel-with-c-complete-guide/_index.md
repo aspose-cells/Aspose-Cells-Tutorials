@@ -50,10 +50,6 @@ title: Αλλαγή Μεγέθους Γραμματοσειράς Πλαισίο
 url: /el/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Μεγέθους Γραμματοσειράς Πλαισίου Κειμένου στο Excel με C# – Πλήρης Οδηγός
 
 Χρειάζεστε **αλλαγή μεγέθους γραμματοσειράς πλαισίου κειμένου** σε ένα φύλλο εργασίας του Excel από C#; Βρίσκεστε στο σωστό μέρος. Είτε δημιουργείτε αναφορές, χτίζετε έναν πίνακα ελέγχου, είτε απλώς τροποποιείτε ένα πρότυπο, η προσαρμογή της εμφάνισης ενός πλαισίου κειμένου μπορεί να κάνει το φύλλο σας να φαίνεται πολύ πιο επαγγελματικό.
@@ -252,8 +248,3 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 - [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

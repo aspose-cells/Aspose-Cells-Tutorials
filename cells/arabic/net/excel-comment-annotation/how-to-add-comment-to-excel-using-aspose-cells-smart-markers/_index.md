@@ -50,10 +50,6 @@ title: كيفية إضافة تعليق إلى Excel باستخدام العلا
 url: /ar/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تعليق إلى Excel باستخدام علامات Aspose.Cells الذكية
 
 إذا كنت بحاجة إلى **إضافة تعليق إلى Excel** برمجياً، يوضح لك هذا الدليل طريقة مختصرة وجاهزة للإنتاج باستخدام علامات Aspose.Cells الذكية. سواءً كنت تُنشئ تقارير، أو تُضيف ملاحظات إلى البيانات، أو تبني سجل تدقيق، ستتعرف على كيفية إدراج تعليق في خلية دون تعديل يدوي.
@@ -222,8 +218,3 @@ Comment in A1: Reviewed on 9/27/2026
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo encontrar y actualizar tablas dinámicas anidadas o secundarias en .NET
 
 ## Introducción
@@ -94,11 +88,3 @@ Puede comenzar con una prueba gratuita desde su sitio web antes de decidir compr
 Un conocimiento básico de C# o .NET es beneficioso para utilizar Aspose.Cells de manera efectiva.
 ### ¿Cómo puedo obtener ayuda si tengo problemas?
 Puedes comprobarlo [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para solicitar ayuda o apoyo de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

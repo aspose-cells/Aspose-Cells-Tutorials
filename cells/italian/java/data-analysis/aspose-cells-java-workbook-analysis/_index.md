@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'analisi di cartelle di lavoro e fogli di lavoro in Java con Aspose.Cells
 
 ## Introduzione
@@ -207,11 +200,3 @@ Sì, puoi integrarlo con servizi cloud come AWS S3 o Azure Blob Storage adattand
 
 **D2: Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**
 Si consiglia di utilizzare API in streaming e di suddividere l'elaborazione in attività più piccole per gestire in modo efficace l'utilizzo della memoria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

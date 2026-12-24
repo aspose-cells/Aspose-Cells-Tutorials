@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить флажок на листе диаграммы
 
 ## Введение
@@ -149,11 +143,3 @@ Aspose.Cells — мощная библиотека для создания и о
 
 ### Как я могу получить поддержку, если у меня возникнут проблемы?  
 Aspose предоставляет форум поддержки, где вы можете задавать вопросы и находить решения. Ознакомьтесь с их [страница поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

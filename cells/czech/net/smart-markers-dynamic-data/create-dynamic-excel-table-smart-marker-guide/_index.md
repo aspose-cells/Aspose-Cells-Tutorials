@@ -32,10 +32,6 @@ title: Vytvořte dynamickou tabulku v Excelu – průvodce Smart Marker
 url: /cs/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření dynamické tabulky Excel – Průvodce Smart Marker
 
 Už jste někdy potřebovali **create dynamic excel table**, která se automaticky rozšiřuje pro každý záznam ve vašem datovém souboru? Nejste v tom sami. Ať už vytváříte měsíční prodejní dashboard nebo balíček faktur po zákaznících, schopnost **populate excel from json** bez psaní nekonečných smyček vám může ušetřit hodiny.
@@ -226,8 +222,3 @@ Další kroky? Zkuste přidat grafy, které odkazují na dynamické tabulky, neb
 - [Vytvořte kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Vytvořte dynamické čárové grafy v Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET \| Tutoriál o validaci dat](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

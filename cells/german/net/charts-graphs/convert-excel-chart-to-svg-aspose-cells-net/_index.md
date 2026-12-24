@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Excel-Diagramme mit Aspose.Cells für .NET in SVG
 
 ## Einführung
@@ -167,12 +160,3 @@ Sie haben gelernt, wie Sie ein Excel-Diagramm mit Aspose.Cells für .NET in SVG 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Konvertierung Ihrer Excel-Diagramme in SVG und bringen Sie Ihre Fähigkeiten zur Datenvisualisierung auf die nächste Stufe!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

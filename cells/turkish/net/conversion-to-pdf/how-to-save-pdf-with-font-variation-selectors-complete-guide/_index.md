@@ -43,10 +43,6 @@ title: Yazı tipi varyasyon seçicileriyle PDF nasıl kaydedilir – tam rehber
 url: /tr/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font Varyasyon Seçicileriyle PDF Kaydetme – Tam Kılavuz
 
 Her zaman **pdf nasıl kaydedilir** sorusunu aklınızda bulundunuz mu ve her tipografik detayı korumak istediniz mi? Bu öğreticide, Aspose.Words kullanarak **pdf nasıl kaydedilir** adımlarını size göstereceğiz, *font variation selectors* etkinleştirildiğinde dışa aktarılan pdf belgesi piksellik mükemmel görünecek.  
@@ -229,8 +225,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET kullanarak bir Excel dosyasının belirli sayfalarını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET kullanarak özel fontlarla Excel çalışma kitabını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells kullanarak ASP.NET içinde Excel çalışma kitabını PDF olarak oluşturma ve kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

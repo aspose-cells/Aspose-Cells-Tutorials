@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование строк в числа в Excel с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -147,11 +140,3 @@ A5: Aspose.Cells поддерживает различные локали; уб�
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь готовы эффективно обрабатывать преобразования строк в числа с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

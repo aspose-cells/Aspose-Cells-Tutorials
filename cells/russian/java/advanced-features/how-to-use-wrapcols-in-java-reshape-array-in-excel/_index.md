@@ -35,10 +35,6 @@ title: Как использовать wrapcols в Java — преобразов
 url: /ru/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как использовать wrapcols в Java – преобразование массива в Excel
 
 Если вам нужно **how to use wrapcols** превратить плоский список значений в диапазон с несколькими строками, это руководство покажет точные шаги. Вы увидите **excel wrapcols example**, который преобразует 1‑мерный массив в блок 3‑строки × 2‑столбца, и вы узнаете, как **save workbook to file** с помощью Aspose.Cells.
@@ -242,8 +238,3 @@ public class WrapColsDemo {
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

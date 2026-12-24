@@ -14,12 +14,6 @@ url: /hi/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java के साथ कॉलम चार्ट बनाएं
 
 आज के डेटा‑चालित अनुप्रयोगों में, **कॉलम चार्ट बनाना** तेज़ी से और प्रोग्रामेटिक रूप से कच्चे नंबरों को स्पष्ट दृश्य अंतर्दृष्टियों में बदल सकता है। चाहे आप रिपोर्टिंग डैशबोर्ड, एनालिटिक्स टूल, या एक साधारण एक्सपोर्ट फीचर बना रहे हों, Aspose.Cells for Java आपको एक सहज API प्रदान करता है जिससे आप **create chart java** प्रोजेक्ट्स को Excel UI के बिना बना सकते हैं। इस ट्यूटोरियल में आप सीखेंगे कि लाइब्रेरी कैसे सेट अप करें, **Excel सेल्स भरें**, एक **चार्ट शीट** जोड़ें, **चार्ट शीर्षक** को कस्टमाइज़ करें, और अंत में **वर्कबुक एक्सेल निर्यात** को फ़ाइल में करें।
@@ -242,11 +236,3 @@ A: `cells.importArray()` का उपयोग करके सेल्स भ
 - [फ़्री ट्रायल](https://releases.aspose.com/cells/java/)  
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)  
 - [सपोर्ट फ़ोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

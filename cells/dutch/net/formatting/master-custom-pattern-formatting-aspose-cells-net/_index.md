@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers aangepaste patroonopmaak in Aspose.Cells voor .NET: verbeter Excel-rapporten
 
 ## Invoering
@@ -172,12 +165,3 @@ Overweeg om te experimenteren met andere formaten, integratieopties met verschil
 - [Gratis proefversie en tijdelijke licenties](https://releases.aspose.com/cells/net/)
 
 We hopen dat deze handleiding je vaardigheden in het effectief gebruiken van Aspose.Cells voor .NET vergroot. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

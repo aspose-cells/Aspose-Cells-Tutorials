@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie obsługi zdarzeń obiektów rysunkowych w programie Excel z Aspose.Cells Java
 
 ## Wstęp
@@ -190,12 +183,3 @@ A: Tymczasowa licencja umożliwia pełny dostęp do funkcji Aspose.Cells bez ogr
 - **Forum wsparcia:** [Zadaj pytania](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te funkcje już dziś i zobacz, jak zmienią się Twoje możliwości obsługi programu Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

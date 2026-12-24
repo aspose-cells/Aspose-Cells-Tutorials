@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan testreszabhatjuk a konszolidációs neveket az Aspose.Cells Java-ban
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Próbáld ki, és nézd meg, hogyan javíthatják az adatfeldolgozási munkafoly
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 További útmutatásért és támogatásért az Aspose.Cells Java használatához tekintsd át ezeket a forrásokat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells의 내장 숫자 형식 마스터하기
 
 오늘날 데이터 중심 환경에서 Excel 파일을 프로그래밍 방식으로 생성하고 관리하는 것은 개발자에게 매우 중요한 기술입니다. C#을 사용하여 Excel 파일의 숫자 서식을 지정해야 하는 경우, Aspose.Cells for .NET을 사용하여 기본 제공 숫자 서식을 구현하는 방법에 대한 이 포괄적인 가이드가 완벽한 해결책입니다. 이 튜토리얼에서는 Aspose.Cells를 설정하고 활용하여 숫자 표시를 사용자 지정하고, 정확하고 시각적으로 매력적인 데이터 표현을 보장하는 방법을 안내합니다.
@@ -175,11 +168,3 @@ A: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) �
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 다운로드](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 전체 기능 평가를 위한 임시 라이센스를 얻으세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움을 받으세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตั้งค่าขอบเขตเซลล์ตามเงื่อนไขใน .NET โดยใช้ Aspose.Cells
 
 ในแวดวงการจัดการข้อมูล การนำเสนอข้อมูลอย่างชัดเจนถือเป็นสิ่งสำคัญ การจัดรูปแบบตามเงื่อนไขช่วยให้คุณแยกแยะข้อมูลเฉพาะต่างๆ ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ไม่ว่าจะกำลังเตรียมรายงานหรือวิเคราะห์สเปรดชีต การกำหนดขอบเขตเซลล์ตามเงื่อนไขจะช่วยเพิ่มประสิทธิภาพและดึงดูดสายตา
@@ -152,11 +145,3 @@ workbook.Save("output.xlsx");
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามแนวทางนี้ คุณจะสามารถใช้ Aspose.Cells ได้อย่างมีประสิทธิภาพเพื่อปรับปรุงไฟล์ Excel ของคุณด้วยการจัดรูปแบบตามเงื่อนไข ซึ่งช่วยปรับปรุงทั้งการมองเห็นข้อมูลและกระบวนการตัดสินใจ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

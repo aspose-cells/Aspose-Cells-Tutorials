@@ -51,10 +51,6 @@ title: Cara membuat nama lembar dinamis di Excel dengan Java
 url: /id/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan nama lembar dinamis di Excel dengan Java
 
 Jika Anda membutuhkan **dynamic sheet names** saat mengisi template Excel di Java, panduan ini akan memandu Anda melalui proses lengkap. Anda akan melihat cara *menghasilkan beberapa lembar* dari kumpulan data, dan bagaimana setiap lembar secara otomatis menerima nama unik. Pada akhir panduan Anda akan memiliki contoh yang dapat dijalankan yang membuat lembar dari data dan menyimpan hasilnya dengan konvensi penamaan yang diinginkan.
@@ -216,8 +212,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Menguasai Lembar Excel Dinamis di Java dengan Aspose.Cells: Panduan Komprehensif](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Panduan Lembar Excel Dinamis Aspose Cells Java](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Panduan Lembar Excel Dinamis Aspose Cells Java](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

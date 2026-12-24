@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells voor .NET: bestanden efficiënt openen, formatteren, opslaan en beheren
 
 ## Invoering
@@ -172,11 +165,3 @@ We hebben het openen, wijzigen en opslaan van Excel-bestanden met Aspose.Cells i
 - **Gratis proefperiode:** Begin met een gratis proefperiode op [Aspose's site](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan bij [hier](https://purchase.aspose.com/temporary-license/)
 - **Steun:** Sluit je aan bij de Aspose-community op hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить каталоги и создать рабочие книги с помощью Aspose.Cells .NET
 
 В современной разработке программного обеспечения эффективное управление каталогами файлов и автоматическое создание рабочих книг Excel являются необходимыми навыками для задач обработки данных. Это руководство проведет вас через создание каталогов программным способом и использование Aspose.Cells для .NET для создания и управления рабочими книгами Excel без необходимости установки Microsoft Office.
@@ -244,11 +237,3 @@ license.SetLicense("path_to_your_license_file");
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

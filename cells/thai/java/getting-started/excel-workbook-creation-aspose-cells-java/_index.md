@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างและจัดรูปแบบสมุดงาน Excel ด้วย Aspose.Cells สำหรับ Java
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการจัดการสเปรดชีตอย่างมีประสิทธิภาพ หากคุณต้องการใช้ Java เพื่อเพิ่มประสิทธิภาพหรือทำให้งาน Excel ของคุณเป็นอัตโนมัติ "Aspose.Cells for Java" เป็นเครื่องมืออันทรงพลังที่จะช่วยคุณสร้างและจัดรูปแบบเวิร์กบุ๊ก Excel โดยการเพิ่มและกำหนดค่ากล่องข้อความด้วยรูปแบบ WordArt ที่กำหนดไว้ล่วงหน้า
 
@@ -168,11 +161,3 @@ tb.getFont().setSize(44);
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

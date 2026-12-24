@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení řádků a sloupců v Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -102,11 +96,3 @@ Po uložení souboru aplikace Excel nelze předchozí stav obnovit, pokud nemát
 Podporu můžete najít na adrese [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9), kde můžete klást otázky a hledat řešení.
 ### Mohu používat Aspose.Cells bez licence?
 Ano, Aspose.Cells můžete používat zdarma s určitými omezeními a můžete začít s [dočasná licence](https://purchase.aspose.com/temporary-license/) pro plnou funkčnost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

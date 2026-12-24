@@ -23,10 +23,6 @@ title: 'A WRAPCOLS használata: Kétoszlopos elrendezés létrehozása C#‑ban'
 url: /hu/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS‑t: Kétoszlopos elrendezés létrehozása C#‑ban
 
 Valaha is elgondolkodtál **hogyan használjuk a WRAPCOLS‑t**, amikor gyors kétoszlopos nézetre van szükséged egy Excel‑stílusú munkalapon? Nem vagy egyedül. Sok fejlesztő elakad, amikor megpróbálja egy generált listát szép oszlopokra bontani anélkül, hogy minden cellához ciklust írna. A jó hír? A `WRAPCOLS` függvénnyel egyetlen képletet helyezhetsz el az `A1`‑ben, és hagyhatod, hogy az Excel (vagy egy kompatibilis motor) elvégezze a nehéz munkát.
@@ -230,8 +226,3 @@ A következő lépések lehetnek:
 - **CSV‑be exportálás** az elrendezés felépítése után, további feldolgozáshoz.
 
 Próbáld ki, változtasd meg az oszlopszámot, és nézd meg, milyen gyorsan tudsz összetett táblázatokat prototípusolni. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

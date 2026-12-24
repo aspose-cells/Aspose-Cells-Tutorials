@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में नामित श्रेणी हटाएँ
 
 ## परिचय
@@ -222,11 +216,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे प्�
 
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कहां से प्राप्त कर सकता हूं?
 आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न में सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

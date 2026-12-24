@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 XML 맵 쿼리 마스터하기
 
 오늘날의 데이터 중심 환경에서 Excel 스프레드시트 내에서 XML 데이터를 효율적으로 처리하고 쿼리하는 것은 기업과 개발자 모두에게 매우 중요합니다. Aspose.Cells 라이브러리는 C#을 사용하여 .NET 애플리케이션에서 XML 맵을 원활하게 통합하고 쿼리할 수 있는 강력한 솔루션을 제공합니다. 이 포괄적인 가이드는 Aspose.Cells for .NET을 사용하여 XML 맵 쿼리를 구현하는 과정을 안내하며, 이를 통해 데이터 관리의 강력한 기능을 활용할 수 있도록 지원합니다.
@@ -152,11 +145,3 @@ Aspose.Cells 및 대규모 데이터 세트 작업 시 최적의 성능을 보�
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이 포괄적인 가이드를 통해 이제 프로젝트에서 Aspose.Cells for .NET을 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

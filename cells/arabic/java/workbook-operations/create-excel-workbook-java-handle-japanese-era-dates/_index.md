@@ -36,10 +36,6 @@ title: 'إنشاء دفتر عمل إكسل باستخدام جافا: معال�
 url: /ar/java/workbook-operations/create-excel-workbook-java-handle-japanese-era-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء excel workbook java: التعامل مع تواريخ العصور اليابانية
 
 إذا كنت بحاجة إلى **create excel workbook java** والعمل مع تواريخ العصور اليابانية، فإن هذا الدرس يوضح لك بالضبط كيف. ستتعلم إدخال تاريخ مثل “R3/05/01”، وجعل Aspose.Cells يفسره كتاريخ ميلادي، ثم **save workbook as xlsx**.
@@ -180,8 +176,3 @@ java -cp ".:path/to/aspose-cells-23.10.jar" JapaneseEraExample
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء وحفظ مصنف Excel باستخدام Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [إنشاء وحفظ مصنف Excel باستخدام Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

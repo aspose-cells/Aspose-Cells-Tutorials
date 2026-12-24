@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man effektivt laddar Excel-filer utan diagram med Aspose.Cells för Java
 
 ## Introduktion
@@ -155,12 +148,3 @@ Redo att komma igång? Försök att implementera den här lösningen i ditt näs
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Omfamna kraften i Aspose.Cells för Java för att effektivisera dina Excel-filbehandlingsuppgifter idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

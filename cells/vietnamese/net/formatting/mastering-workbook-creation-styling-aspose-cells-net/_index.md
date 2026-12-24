@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo và định dạng sổ làm việc với Aspose.Cells .NET
 
 Bạn có muốn khai thác toàn bộ tiềm năng của thao tác bảng tính trong các ứng dụng .NET của mình không? Aspose.Cells for .NET cung cấp một giải pháp mạnh mẽ, cho phép các nhà phát triển tạo, sửa đổi và định dạng sổ làm việc Excel theo chương trình. Hướng dẫn này sẽ hướng dẫn bạn cách khởi tạo sổ làm việc mới, truy cập bảng tính, tạo phạm vi được đặt tên, áp dụng kiểu và lưu kiệt tác của bạn—tất cả đều sử dụng Aspose.Cells. Đến cuối hướng dẫn này, bạn sẽ thành thạo trong việc tận dụng các tính năng này cho nhiều ứng dụng khác nhau.
@@ -171,11 +164,3 @@ Sẵn sàng để đưa điều này đi xa hơn? Hãy lặn vào [Tài liệu c
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tích hợp Aspose.Cells vào các dự án .NET của mình một cách liền mạch và nâng cao khả năng thao tác Excel của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

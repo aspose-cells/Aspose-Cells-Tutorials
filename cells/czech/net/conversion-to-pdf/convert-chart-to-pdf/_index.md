@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod grafu do PDF v .NET
 
 ## Zavedení
@@ -104,11 +98,3 @@ Pokud narazíte na nějaké problémy, můžete navštívit [Fórum podpory Aspo
 Ano, kromě XLS/XLSX podporuje Aspose.Cells řadu formátů, včetně CSV, PDF, HTML a dalších.
 ### Mohu si zakoupit licenci pro Aspose.Cells?
 Rozhodně! Můžeš. [koupit licenci](https://purchase.aspose.com/buy) na webových stránkách Aspose, kde najdete výhody plné verze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

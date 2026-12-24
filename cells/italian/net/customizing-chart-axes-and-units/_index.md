@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizzazione degli assi e delle unità del grafico
 
 ## Introduzione
@@ -33,11 +27,3 @@ Ora che hai imparato a gestire le unità automatiche, è il momento di affrontar
 Impara a gestire le unità automatiche degli assi dei grafici in Excel come un professionista usando Aspose.Cells per .NET! Tutorial passo passo incluso.
 ### [Leggere le etichette degli assi dopo aver calcolato il grafico](./read-axis-labels-after-calculating-chart/)
 Sfrutta il tuo potenziale con Aspose.Cells per .NET. Scopri come leggere facilmente le etichette degli assi dei grafici con la nostra guida dettagliata passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizzare le etichette dei grafici Excel con Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -152,12 +145,3 @@ Prossimi passi? Scopri di più su Aspose.Cells, consultando la sua documentazion
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/net/)
 
 Immergiti nel mondo delle soluzioni Excel automatizzate con Aspose.Cells e migliora subito le tue capacità di presentazione dei dati!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

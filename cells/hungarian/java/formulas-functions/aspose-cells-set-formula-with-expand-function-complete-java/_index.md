@@ -36,10 +36,6 @@ title: Aspose.Cells képlet beállítása EXPAND függvénnyel – teljes Java �
 url: /hu/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells képlet beállítása az EXPAND függvénnyel – teljes Java útmutató
 
 Ha programozott módon szeretnél **aspose cells set formula**-t alkalmazni, ez a tutorial pontosan megmutatja, hogyan. Megtanulod, hogyan használhatod az EXPAND függvényt egy dinamikus tartomány létrehozásához, amely kiinduló cellától öt sorra és öt oszlopra bővül, mindezt Java kódból.
@@ -232,8 +228,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Az Aspose.Cells Java mesterfogása: Hogyan szakítsuk meg a képletszámítást Excelben](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Excel táblázatok konvertálása tartományokká Aspose.Cells Java-val: lépésről‑lépésre útmutató](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [Excel dokumentum verzió beállítása Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

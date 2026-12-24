@@ -45,10 +45,6 @@ title: วิธีส่งออกแผนภูมิจาก Excel ไป
 url: /th/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกแผนภูมิจาก Excel ไปยัง PowerPoint – คู่มือ Java ฉบับเต็ม
 
 เคยสงสัย **วิธีส่งออกแผนภูมิ** จากเวิร์กบุ๊ก Excel ไปยังสไลด์ PowerPoint โดยตรงหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องแปลงสเปรดชีตที่ขับเคลื่อนด้วยข้อมูลให้เป็นชุดสไลด์พร้อมนำเสนอโดยไม่ต้องคัดลอก‑วางด้วยตนเองในแบบอันน่าหนักใจ ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันเชิงโปรแกรมที่สะอาดตา ซึ่งทำให้คุณ **แปลงสเปรดชีตเป็น PowerPoint**, บันทึกผลลัพธ์เป็นไฟล์ PPTX, และแม้แต่ปรับแต่งการจัดการแผนภูมิได้แบบเรียลไทม์
@@ -257,8 +253,3 @@ public class FullExample {
 - [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

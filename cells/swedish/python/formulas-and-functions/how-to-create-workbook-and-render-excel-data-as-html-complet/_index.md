@@ -70,10 +70,6 @@ title: Hur man skapar en arbetsbok och renderar Excel-data som HTML – Komplett
 url: /sv/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en arbetsbok och renderar Excel‑data som HTML – Komplett guide
 
 Har du någonsin undrat **hur man skapar en arbetsbok** programatiskt och sedan visar det kalkylbladet i en webbläsare utan ett tungt Excel‑tillägg? Du är inte ensam. Många utvecklare behöver *konvertera Excel till HTML* i realtid, särskilt när de bygger instrumentpaneler eller rapportportaler. I den här handledningen går vi igenom hur man bygger en arbetsbok, **fyller ett kalkylblad med data**, och slutligen **visar Excel‑data webb**‑vänligt med en lazy‑loading GridJs‑renderare.
@@ -253,17 +249,10 @@ Prova, bryt och förbättra. Det är det bästa sättet att bemästra Excel‑ti
 
 ![how to create workbook HTML grid example](excel_grid_example.png "Screenshot showing the rendered HTML grid after how to create workbook steps")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

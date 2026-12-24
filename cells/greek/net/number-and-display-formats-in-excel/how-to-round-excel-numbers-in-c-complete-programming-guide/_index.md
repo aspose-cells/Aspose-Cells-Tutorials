@@ -69,10 +69,6 @@ title: Πώς να στρογγυλοποιήσετε αριθμούς Excel σ�
 url: /el/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να στρογγυλοποιήσετε αριθμούς Excel σε C# – πλήρης προγραμματιστικός οδηγός
 
 Αν χρειάζεστε **πώς να στρογγυλοποιήσετε αριθμούς Excel** σε μια αυτοματοποιημένη ροή εργασίας, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Χρησιμοποιώντας το Aspose.Cells for .NET μπορείτε να **φορτώσετε ένα Excel workbook C#**, να ορίσετε τον αριθμό των **σημαντικών ψηφίων Excel** που πρέπει να διατηρηθούν, και στη συνέχεια να **εξάγετε το Excel με ακρίβεια** σε ένα νέο αρχείο.  
@@ -260,8 +256,3 @@ namespace ExcelRoundingDemo
 - [Πώς να φορτώσετε HTML σε Excel με Aspose.Cells for .NET: Ένας Οδηγός Ακρίβειας](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Πώς να φορτώσετε ένα Excel Workbook & Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Πώς να φορτώσετε ένα Excel Workbook Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

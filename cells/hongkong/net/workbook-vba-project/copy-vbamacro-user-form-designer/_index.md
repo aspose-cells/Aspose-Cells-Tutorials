@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 將 VBAMacro 使用者表單設計器儲存複製到工作簿
 
 ## 介紹
@@ -136,11 +130,3 @@ Aspose.Cells 支援多種 Excel 格式，包括 XLSX、XLSM、CSV 等。
 您可以探索 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 獲得更多範例和深入解釋。
 ### 如何解決使用 Aspose.Cells 時出現的問題？
 你應該訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和 Aspose 支援人員的協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

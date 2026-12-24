@@ -72,10 +72,6 @@ title: Como criar uma pasta de trabalho e renderizar dados do Excel como HTML �
 url: /pt/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar uma Pasta de Trabalho e Renderizar Dados do Excel como HTML – Guia Completo
 
 Já se perguntou **como criar uma pasta de trabalho** programaticamente e depois exibir essa planilha em um navegador sem um add‑in pesado do Excel? Você não está sozinho. Muitos desenvolvedores precisam *converter Excel para HTML* em tempo real, especialmente ao construir dashboards ou portais de relatórios. Neste tutorial vamos percorrer a criação de uma pasta de trabalho, **popular a planilha com dados**, e finalmente **exibir os dados do Excel de forma amigável para a web** usando um renderizador GridJs com carregamento preguiçoso.
@@ -255,7 +251,6 @@ Experimente, quebre, e depois melhore. Essa é a melhor forma de dominar pipelin
 
 ![how to create workbook HTML grid example](excel_grid_example.png "Screenshot showing the rendered HTML grid after how to create workbook steps")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -263,8 +258,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Como Exportar Dados do Excel para HTML5 Usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Como Filtrar Dados de Forma Eficiente ao Carregar Workbooks Excel Usando Aspose.Cells em Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: บันทึกเอกสาร Word เป็น PDF – คู่�
 url: /th/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสาร Word เป็น PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า จะ **บันทึกเอกสาร Word เป็น PDF** โดยไม่ต้องเปิด Microsoft Word? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของการอัตโนมัติ คุณต้องการวิธีที่เชื่อถือได้และทำงานแบบ head‑less เพื่อแปลงไฟล์ `.docx` ให้เป็น PDF และการทำใน C# นั้นง่ายกว่าที่คิดเมื่อคุณมีไลบรารีที่เหมาะสม
@@ -319,8 +315,3 @@ The following tutorials cover closely related topics that build on the technique
 - [วิธีบันทึกหน้าที่ระบุของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

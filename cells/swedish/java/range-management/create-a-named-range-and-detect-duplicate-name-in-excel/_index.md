@@ -35,10 +35,6 @@ title: Skapa ett namngivet område och upptäck dubblettnamn i Excel
 url: /sv/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett namngivet område och upptäck duplicerat namn i Excel
 
 Om du behöver **skapa ett namngivet område** i en Excel-arbetsbok och vill undvika namnkonflikter, visar den här guiden exakt hur du gör det med Aspose.Cells för Java. Du kommer att lära dig att **lägga till namngivet område**, **skapa Excel‑tabell**, **ange tabellnamn** och **upptäcka duplicerat namn**‑fel i ett enda, självständigt exempel.
@@ -213,17 +209,10 @@ Du vet nu hur du **skapar ett namngivet område**, **lägger till namngivet omr�
 
 Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

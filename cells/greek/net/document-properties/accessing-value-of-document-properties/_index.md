@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση στην τιμή των ιδιοτήτων εγγράφου στο .NET
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ if (customProperty2.Type == PropertyType.String)
 Οι ιδιότητες εγγράφου μπορούν να είναι διαφόρων τύπων, όπως συμβολοσειρά, αριθμός, ημερομηνία και λογικές τιμές.
 ### Υπάρχει δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;
 Απολύτως! Μπορείτε να βρείτε την επιλογή δωρεάν δοκιμής στο [αυτός ο σύνδεσμος](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

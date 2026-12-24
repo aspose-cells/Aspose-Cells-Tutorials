@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Modify Excel Chart Data Labels Using Aspose.Cells Java
 
 ## Introduction
@@ -209,11 +202,3 @@ Explore additional features provided by Aspose.Cells, such as creating charts fr
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for Java, you can automate and enhance your Excel-related workflows with precision and ease. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Munkafüzet mentése PDF‑ként az Aspose.Cells‑szel – Teljes lépé
 url: /hu/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentsd a munkafüzetet pdf‑ként – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **save workbook as pdf** funkcióra, de nem tudtad, melyik könyvtár tartja meg a számok pontosságát? Nem vagy egyedül. Sok projektben Excel‑adatokat kell átalakítanunk egy kifinomult PDF‑be, és a helyes megközelítés órákat spórol a hibakeresésben.  
@@ -242,8 +238,3 @@ Van valami saját ötleted? Talán jelszóval szeretnéd védeni a PDF‑et, vag
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="save workbook as pdf example showing the generated PDF file"}
 
 *Boldog kódolást! Ha elakadtál, írj egy megjegyzést alul, és együtt megoldjuk a problémát.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

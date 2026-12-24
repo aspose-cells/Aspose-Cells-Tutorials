@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html'ye Kaydederken Sağa Çapraz Gizle ile Üst Üste Yerleştirilen İçeriği Gizleme
 
 ## giriiş
@@ -88,11 +82,3 @@ Kesinlikle! Aspose.Cells, XLS, XLSX ve CSV dahil olmak üzere bir dizi Excel for
 Destek için buraya tıklayabilirsiniz. [Aspose Forum](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz ve deneyimlerinizi paylaşabileceğiniz bir yer.
 ### Aspose.Cells'i nasıl satın alabilirim?
 Aspose.Cells'i şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

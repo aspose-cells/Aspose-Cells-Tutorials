@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití efektů přechodové výplně v Excelu
 
 ## Zavedení
@@ -137,11 +131,3 @@ Můžete se připojit k fóru podpory [zde](https://forum.aspose.com/c/cells/9) 
 Bezplatná zkušební verze má určitá omezení, včetně vodoznaku na výstupních souborech. Pro plnou funkčnost zvažte zakoupení licence.
 ### Kde najdu dokumentaci k Aspose.Cells?
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

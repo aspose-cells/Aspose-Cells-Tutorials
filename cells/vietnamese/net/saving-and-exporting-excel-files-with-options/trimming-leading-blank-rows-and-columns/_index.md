@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt bớt các hàng và cột trống đầu tiên khi xuất
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Bạn có thể xuất sang nhiều định dạng khác nhau, bao gồm CSV, XL
 Bạn có thể khám phá nhiều hướng dẫn và tài liệu khác nhau trên [Trang web tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Tôi phải làm gì nếu gặp sự cố với Aspose.Cells?
 Bạn có thể tìm kiếm sự hỗ trợ và lời khuyên từ [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để nhận được sự giúp đỡ từ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

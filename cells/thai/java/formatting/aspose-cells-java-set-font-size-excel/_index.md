@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตั้งค่าขนาดฟอนต์ใน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -189,12 +182,3 @@ public class SetFontSize {
 - **ดาวน์โหลด:** เข้าถึงเวอร์ชันล่าสุดของ Aspose.Cells สำหรับ Java จาก [หน้าวางจำหน่าย](https://releases-aspose.com/cells/java/).
 - **ซื้อ:** ซื้อใบอนุญาตโดยตรงจาก [หน้าการซื้อ](https://purchase.aspose.com/buy) หากคุณต้องการการเข้าถึงแบบเต็มรูปแบบ
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีโดยดาวน์โหลด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

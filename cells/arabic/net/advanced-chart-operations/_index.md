@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات الرسم البياني المتقدمة
 
 ## مقدمة
@@ -75,11 +69,3 @@ Aspose.Cells for .NET هي أداتك الأمثل لإدارة مخططات Exc
 تعلّم كيفية ضبط قيم تنسيق شيفرة سلسلة الرسوم البيانية في Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي المفصل خطوة بخطوة. مثالي للمبتدئين.
 ### [استخدام الرسوم البيانية الشريطية](./using-sparklines/)
 تعلّم كيفية استخدام الرسوم البيانية الشريطية بفعالية في Excel باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة لتجربة سلسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

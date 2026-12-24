@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells में FormulaText को कैसे लागू करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -186,11 +179,3 @@ The `FormulaText` फ़ंक्शन आपको एक्सेल से�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 जावा के साथ Aspose.Cells का लाभ उठाकर, आप अपने अनुप्रयोगों में एक्सेल फ़ाइलों को कुशलतापूर्वक प्रबंधित और हेरफेर कर सकते हैं। अपनी परियोजनाओं में इसकी क्षमता को अधिकतम करने के लिए आगे की कार्यक्षमताओं का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: كيفية حفظ ورقة إكسل كصورة – دليل C# الكام
 url: /ar/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ورقة Excel كصورة – دليل C# كامل
 
 إذا تساءلت يومًا **كيفية حفظ ورقة Excel كصورة**، فأنت في المكان الصحيح. سواء كنت تحتاج إلى لقطة سريعة لتقرير أو تريد تضمين مخطط في صفحة ويب، فإن تحويل ورقة Excel إلى PNG سهل بشكل مفاجئ باستخدام المكتبة المناسبة. في هذا الدرس سنغطي أيضًا كيفية **تصدير جدول محوري كصورة**، وكيفية **حفظ المصنف كملف png**، وحتى كيفية **تحويل نطاق Excel إلى صورة** لتلك الحالات الخاصة.
@@ -289,8 +285,3 @@ class Program
 - [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells للغة Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose Cells للغة Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

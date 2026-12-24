@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # عرض صفحات Excel كصور باستخدام Aspose.Cells لـ .NET
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ عرض المعلومات بطريقة جذابة بصريًا أمرًا بالغ الأهمية. يُحسّن تحويل جداول بيانات Excel إلى صور سهولة القراءة والوصول، مما يجعلها مثالية لمشاركة التقارير أو العروض التقديمية. سيوضح لك هذا الدليل الشامل كيفية عرض صفحات محددة من ملف Excel كصور باستخدام مكتبة Aspose.Cells القوية لـ .NET.
 
@@ -168,11 +161,3 @@ for (int i = opts.PageIndex; i < opts.PageIndex + opts.PageCount; i++)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

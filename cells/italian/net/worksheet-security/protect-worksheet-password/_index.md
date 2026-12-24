@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi l'intero foglio di lavoro con password utilizzando Aspose.Cells
 
 ## Introduzione
@@ -112,11 +106,3 @@ No, Aspose.Cells consente di creare un numero elevato di fogli di lavoro. È suf
 Assolutamente! Puoi chiamare facilmente il `Unprotect` metodo sul foglio di lavoro quando si desidera rimuovere la protezione.
 ### Posso provare Aspose.Cells prima di acquistarlo?
 Sì! Aspose.Cells offre un [prova gratuita](https://releases.aspose.com/) così potrai esplorarne le capacità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

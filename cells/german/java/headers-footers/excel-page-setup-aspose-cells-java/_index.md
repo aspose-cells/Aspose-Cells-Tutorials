@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-Seiteneinrichtung mit Aspose.Cells für Java
 
 ## Einführung
@@ -233,12 +226,3 @@ Bereit für die Implementierung dieser Lösung? Versuchen Sie noch heute, eine E
 - Temporäre Lizenz: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten mit Aspose.Cells für Java zu erweitern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

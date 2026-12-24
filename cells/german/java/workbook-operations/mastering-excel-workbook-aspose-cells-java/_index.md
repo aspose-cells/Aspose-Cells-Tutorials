@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Gestalten von Excel-Arbeitsmappen in Java mit Aspose.Cells
 
 ## Einführung
@@ -254,12 +247,3 @@ Für weitere Informationen können Sie erweiterte Funktionen wie Diagrammbearbei
 - Primäres Schlüsselwort: "Aspose.Cells Java"
 - Sekundärschlüsselwort 1: „Excel-Arbeitsmappe erstellen“
 - Sekundärschlüsselwort 2: „Excel-Zellen mit Java stylen“
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

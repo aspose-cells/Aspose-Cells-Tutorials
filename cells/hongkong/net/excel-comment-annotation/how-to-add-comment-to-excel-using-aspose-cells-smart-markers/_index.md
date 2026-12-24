@@ -48,10 +48,6 @@ title: 如何使用 Aspose.Cells 智能標記在 Excel 中添加註解
 url: /zh-hant/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 智慧標記在 Excel 中加入註解
 
 如果您需要以程式方式 **add comment to Excel**，本指南示範使用 Aspose.Cells 智慧標記的簡潔且可投入生產的做法。無論是產生報表、為資料加註或建立稽核追蹤，您都能看到如何在不手動編輯的情況下將註解插入儲存格。
@@ -218,8 +214,3 @@ Comment in A1: Reviewed on 9/27/2026
 - [在 Excel 中加入註解 – 如何使用智慧標記填充 Excel 範本](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [在 Excel 註解中加入圖片 – Aspose.Cells for Java 完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自動化 Excel 智慧標記註解](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

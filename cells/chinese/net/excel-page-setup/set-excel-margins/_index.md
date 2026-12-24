@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Excel 页边距
 
 ## 介绍
@@ -147,11 +141,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员以编程方式创建、修�
 
 ### 我可以将 Excel 文件保存为哪些格式？
 Aspose.Cells 支持各种格式，包括 XLS、XLSX、CSV 和 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

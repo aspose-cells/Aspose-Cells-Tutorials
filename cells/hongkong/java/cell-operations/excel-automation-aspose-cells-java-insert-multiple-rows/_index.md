@@ -11,13 +11,6 @@ url: /zh-hant/java/cell-operations/excel-automation-aspose-cells-java-insert-mul
 weight: 1
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 在 Excel 中插入多列
 
 Excel 是一個廣泛使用的資料處理與分析工具，但手動執行像是 **insert multiple rows Excel** 這類工作會耗時且易出錯。本教學示範如何使用 **Aspose.Cells for Java** 高效自動化此流程，為您提供處理 **excel automation java** 情境的可靠方法。
@@ -170,11 +163,3 @@ A: 加入 Maven/Gradle 相依性，將授權設定為 Bean，並在服務層中�
 - [免費試用下載](https://releases.aspose.com/cells/java/)
 - [臨時授權申請](https://purchase.aspose.com/temporary-license/)
 - [社群支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

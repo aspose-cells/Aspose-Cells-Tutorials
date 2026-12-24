@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Renderizar planilhas com fontes personalizadas usando Aspose.Cells .NET: um guia completo
 
 ## Introdução
@@ -157,11 +150,3 @@ Este guia permite que você renderize planilhas com fontes padrão personalizada
 - **Teste grátis**: [Downloads gratuitos do Aspose](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

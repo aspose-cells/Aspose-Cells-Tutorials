@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers Excel-bestandsmanipulatie met Aspose.Cells voor .NET
 
 ## Invoering
@@ -133,11 +126,3 @@ A: Optimaliseer het geheugengebruik door werkmapobjecten zorgvuldig te beheren e
 - **Aankoop en licenties**: [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: Ontdek de functies voordat u een tijdelijke licentie aanschaft.
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

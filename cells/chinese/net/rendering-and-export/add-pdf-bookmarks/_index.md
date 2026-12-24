@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中添加带有命名目标的 PDF 书签
 
 ## 介绍
@@ -117,11 +111,3 @@ Aspose.Cells 是一个功能强大的处理 Excel 文件的库，允许您以编
 它可以处理各种格式，包括 XLSX、XLS、CSV、PDF 等。
 ### 如果我遇到问题，我可以在哪里获得帮助？
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

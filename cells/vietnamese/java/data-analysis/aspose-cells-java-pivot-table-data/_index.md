@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells cho Java: Truy cập dữ liệu bảng Pivot trong tệp Excel
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ Khám phá thêm bằng cách tìm hiểu các tính năng và khả năng bổ 
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/java/)
 
 Khám phá sâu hơn về Aspose.Cells, mở rộng kỹ năng Java của bạn và cách mạng hóa cách bạn tương tác với dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

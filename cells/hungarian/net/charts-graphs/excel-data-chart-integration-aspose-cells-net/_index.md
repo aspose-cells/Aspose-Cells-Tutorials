@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatok és diagramok integrációjának elsajátítása Excelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -209,12 +202,3 @@ Fontold meg a további felfedezést a fejlettebb funkciók megismerésével vagy
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Merülj el az Aspose.Cells for .NET világában, és kezdd el átalakítani Excel munkafolyamataidat még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

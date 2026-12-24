@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でのコンテンツ ドキュメント プロパティへのリンクの構成
 
 ## 導入
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### この機能を CSV などの他のドキュメント形式でも使用できますか?
 いいえ、CSV ファイルはカスタム ドキュメント プロパティをサポートしていないため、この機能は Excel ファイル専用です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

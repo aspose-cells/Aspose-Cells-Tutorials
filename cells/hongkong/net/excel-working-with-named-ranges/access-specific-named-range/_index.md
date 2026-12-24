@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中存取特定的命名範圍
 
 ## 介紹
@@ -67,11 +61,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員以�
 是的，Aspose.Cells 支援不同的格式，包括 .xls、.xlsx 等。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 您可以在以下位置找到對 Aspose.Cells 的支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

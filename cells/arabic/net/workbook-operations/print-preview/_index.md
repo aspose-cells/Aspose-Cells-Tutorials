@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معاينة الطباعة للمصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -93,11 +87,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع ملفات Excel في 
 لا، يعمل Aspose.Cells بشكل مستقل ولا يتطلب Excel.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 الدعم متاح لهم [المنتدى](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

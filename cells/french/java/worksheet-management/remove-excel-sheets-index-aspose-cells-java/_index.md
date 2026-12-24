@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Suppression efficace des feuilles Excel par index avec Aspose.Cells pour Java
 ## Introduction
 Gérer des classeurs Excel par programmation peut s'avérer complexe, notamment lorsqu'il s'agit de supprimer efficacement les feuilles inutiles. Ce tutoriel explique comment utiliser **Aspose.Cells pour Java** pour supprimer les feuilles de calcul par leur index rapidement et efficacement.
@@ -135,11 +128,3 @@ Pour des guides et une documentation plus complets :
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
 Nous espérons que ce tutoriel vous permettra d'exploiter pleinement le potentiel d'Aspose.Cells pour Java dans vos tâches de gestion de données. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

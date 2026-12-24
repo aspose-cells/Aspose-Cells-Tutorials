@@ -13,12 +13,6 @@ url: /el/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Μυστικό Υδατογράφημα σε Διάγραμμα Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -189,11 +183,3 @@ A: Εντοπίστε το σχήμα με το όνομά του ή το δεί
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

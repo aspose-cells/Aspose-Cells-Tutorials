@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie ein Pyramidendiagramm in Excel mit Aspose.Cells für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -181,11 +174,3 @@ Ja, Aspose.Cells unterstützt den Export von Daten in verschiedene Formate wie P
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und verändern Sie Ihre Art der Datenvisualisierung in Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

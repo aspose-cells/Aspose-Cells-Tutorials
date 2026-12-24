@@ -69,10 +69,6 @@ title: Excel-Vorlage mit Daten füllen – Excel-Bericht aus Vorlage erstellen
 url: /de/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Vorlage mit Daten füllen – Excel-Bericht aus Vorlage erstellen
 
 Haben Sie jemals **Excel-Vorlage mit Daten füllen** müssen, waren sich aber nicht sicher, welche Bibliothek die schwere Arbeit übernehmen kann? Sie sind nicht allein. Wenn Sie monatliche Dashboards, Rechnungen oder irgendeine datengetriebene Tabelle erstellen, wird das manuelle Vorgehen schnell zum Albtraum.  
@@ -305,8 +301,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel mit verschachtelten Daten füllen mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [XML‑Daten aus Excel exportieren mit Aspose.Cells in Java: Schritt‑für‑Schritt‑Leitfaden](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Excel‑Zellen erstellen & formatieren mit Aspose.Cells für Java: Ein Schritt‑für‑Schritt‑Leitfaden](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

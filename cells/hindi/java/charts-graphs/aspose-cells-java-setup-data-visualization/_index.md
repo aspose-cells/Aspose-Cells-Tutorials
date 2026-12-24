@@ -63,10 +63,6 @@ url: /hi/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Cells के साथ Excel में डेटा निर्यात कैसे करें
 
 ## परिचय
@@ -271,10 +267,3 @@ A: Aspose.Cells कोई कठोर सीमा नहीं लगाता
 - [Aspose.Cells Java में Excel वर्कबुक बनाएं: चरण‑दर‑चरण गाइड](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)  
 - [Aspose.Cells Java का उपयोग करके चार्ट बनाना और निर्यात करना: पूर्ण गाइड](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)  
 - [Aspose.Cells Java के साथ Excel ऑटोमेशन: वर्कबुक प्रॉपर्टीज़ प्रबंधन और फ़ाइलें कुशलता से सहेजना](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

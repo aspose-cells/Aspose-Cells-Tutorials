@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kategori Verilerini Ayarlama
 
 ## giriiş
@@ -190,11 +184,3 @@ Bu eğitimde gösterildiği gibi, yeni bir grafik nesnesi oluşturup bunu verile
 
 ### Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?
 Daha fazla örneği ve ayrıntılı belgeleri şu adreste inceleyebilirsiniz: [Aspose.Cells Belgeler sayfası](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

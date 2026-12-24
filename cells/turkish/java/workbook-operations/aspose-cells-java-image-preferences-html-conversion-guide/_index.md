@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: HTML Dönüşümü için Görüntü Tercihlerini Ayarlama
 
 ## giriiş
@@ -162,12 +155,3 @@ Daha detaylı araştırma için Aspose.Cells tarafından sağlanan diğer dönü
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java ile yolculuğunuza bugün başlayın ve dijital çağda Excel verilerini işleme biçiminizi değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الخط الافتراضي لخيارات حفظ ملف PDF
 
 ## مقدمة
@@ -110,11 +104,3 @@ Aspose.Cells مكتبة .NET فعّالة تُمكّن المطورين من ا�
 Aspose.Cells منتج تجاري، ولكن يمكنك تجربته مجانًا بإصدار تجريبي محدود. للاستفادة من جميع وظائفه، ستحتاج إلى شراء ترخيص.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك العثور على الدعم لـ Aspose.Cells من خلال زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9)، حيث يمكنك طرح الأسئلة ومشاركة الأفكار مع المستخدمين والمطورين الآخرين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

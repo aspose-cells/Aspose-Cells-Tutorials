@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be háttérképet egy Excel táblázatban az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -196,11 +189,3 @@ További információkért és forrásokért az Aspose.Cells for .NET-tel kapcso
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató segít sikeresen megvalósítani a háttérkép beállításának funkcióját egy Excel-táblázatban az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

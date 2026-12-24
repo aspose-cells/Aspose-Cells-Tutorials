@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποθηκεύσετε αρχεία Excel σε διάφορες μορφές χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -174,11 +167,3 @@ workbook.save("output.html", SaveFormat.HTML);
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells Java και μεταμορφώστε τον τρόπο που διαχειρίζεστε αρχεία Excel σε διαφορετικές μορφές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

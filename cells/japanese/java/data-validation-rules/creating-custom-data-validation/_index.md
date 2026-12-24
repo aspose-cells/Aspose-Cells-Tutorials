@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムデータ検証の作成
-
 
 ## 導入
 
@@ -114,11 +107,3 @@ Aspose.Cells for Javaは次のウェブサイトからダウンロードでき�
 ### Aspose.Cells for Java は、さまざまな形式の Excel ファイルでも動作しますか?
 
 はい、Aspose.Cells for Java は、XLS、XLSX、XLSM など、幅広い Excel ファイル形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

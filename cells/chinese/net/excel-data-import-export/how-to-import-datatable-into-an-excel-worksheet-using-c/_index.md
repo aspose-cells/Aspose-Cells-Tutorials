@@ -34,10 +34,6 @@ title: 如何使用 C# 将 DataTable 导入 Excel 工作表
 url: /zh/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 将 DataTable 导入 Excel 工作表
 
 If you need to **how to import datatable** into an Excel worksheet, this guide shows the exact steps in C#. Whether you are building a reporting engine or exporting grid data, you’ll see how to keep column headers and cell styles intact with Aspose.Cells. The solution works with .NET 6+ and requires only a few lines of code.
@@ -259,8 +255,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何使用 Aspose.Cells for .NET 将数组导入 Excel：分步指南](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 将 XML 数据导入 Excel：分步指南](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [如何使用 Aspose.Cells for .NET 将 HTML 格式的 DataTables 导入 Excel](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

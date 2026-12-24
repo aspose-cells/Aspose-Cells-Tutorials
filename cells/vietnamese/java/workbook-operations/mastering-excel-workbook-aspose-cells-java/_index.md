@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo và định dạng sổ làm việc Excel trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -254,12 +247,3 @@ Bây giờ bạn đã thành thạo cách khởi tạo sổ làm việc, truy c�
 - Từ khóa chính: "Aspose.Cells Java"
 - Từ khóa phụ 1: "Tạo bảng tính Excel"
 - Từ khóa phụ 2: "tạo kiểu cho ô Excel bằng Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

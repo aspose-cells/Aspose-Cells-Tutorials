@@ -60,12 +60,6 @@ url: /el/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel Java – Πώς να αυτοματοποιήσετε το Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -288,16 +282,8 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/FormattedRow_out.xls");
 **Δοκιμή Με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε & Διαμορφώσετε Κελιά Excel Χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Πώς να Δημιουργήσετε και Εξάγετε Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να Διαγράψετε Γραμμές στο Excel Χρησιμοποιώντας το Aspose.Cells για Java | Οδηγός & Tutorial](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Bookmark cho Chart Sheet trong Aspose.Cells
 
 ## Giới thiệu
@@ -126,11 +120,3 @@ Mặc dù Aspose.Cells cung cấp bản dùng thử miễn phí nhưng bạn v�
 Chắc chắn rồi! Bạn có thể tạo dấu trang cho nhiều trang tính tùy ý bằng cách làm theo cấu trúc tương tự trong mã.
 ### Tôi có thể tìm thêm trợ giúp ở đâu?
 Bạn có thể kiểm tra [Diễn đàn hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9) cho bất kỳ vấn đề hoặc thắc mắc nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

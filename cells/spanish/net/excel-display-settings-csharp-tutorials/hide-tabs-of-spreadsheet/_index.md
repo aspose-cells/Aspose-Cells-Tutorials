@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar pestañas de la hoja de cálculo
 
 ## Introducción
@@ -123,11 +117,3 @@ No, ocultar pestañas es específico de los formatos de archivo de Excel como `.
 
 ### ¿Es Aspose.Cells la mejor herramienta para manipular archivos de Excel mediante programación?  
 Aspose.Cells es una de las bibliotecas más potentes para manipular archivos de Excel en .NET. Ofrece una amplia gama de funciones y funciona sin necesidad de tener instalado Microsoft Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

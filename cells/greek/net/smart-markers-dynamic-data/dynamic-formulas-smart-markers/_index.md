@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση Δυναμικών Τύπων σε Έξυπνους Μαρκαδόρους Aspose.Cells
 
 ## Εισαγωγή 
@@ -82,11 +76,3 @@ designer.Process();
 Ναι! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Σελίδα λήψης του Aspose.Cells](https://releases.aspose.com/).
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.Cells;  
 Μπορείτε να αναζητήσετε υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια σε τυχόν προβλήματα ή απορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

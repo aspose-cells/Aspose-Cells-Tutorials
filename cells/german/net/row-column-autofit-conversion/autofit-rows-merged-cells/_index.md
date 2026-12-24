@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen für verbundene Zellen automatisch anpassen Aspose.Cells .NET
 
 ## Einführung
@@ -146,11 +140,3 @@ Sie können es einfach mit NuGet in Visual Studio mit dem folgenden Befehl insta
 Aspose.Cells wurde hauptsächlich für .NET entwickelt, kann aber auch mit anderen .NET-kompatiblen Sprachen wie C# und VB.NET verwendet werden.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Hilfe und Ressourcen finden Sie im Aspose-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

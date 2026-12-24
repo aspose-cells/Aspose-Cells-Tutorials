@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Tabel Pivot di .NET Menggunakan Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -173,12 +166,3 @@ További információkért és támogatásért:
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9) 
 
 Manfaatkan sumber daya ini untuk memperdalam pemahaman dan menyempurnakan aplikasi Anda menggunakan Aspose.Cells. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

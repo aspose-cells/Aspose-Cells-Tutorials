@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して名前でワークシートにアクセスする
 
 ## 導入
@@ -82,12 +76,3 @@ Aspose.Cells for .NETを使えば、ワークシート名で簡単にアクセ�
 もちろんです! Aspose.Cells は .NET Core、.NET Framework、.NET Standard をサポートしています。
 ### Aspose.Cells でセルの書式を編集できますか?
 はい、Aspose.Cells には、フォント スタイル、色、境界線など、セルの書式設定に関する広範なオプションが用意されています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

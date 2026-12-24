@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Tablolarına Dilimleyiciler Nasıl Eklenir
 ## giriiş
 Dilimleyicileri kullanarak dinamik veri filtreleri ekleyerek Excel raporlarınızı geliştirin. Bu kapsamlı kılavuz, Excel tablolarına programatik olarak dilimleyicilerin nasıl ekleneceğini gösterecektir. **.NET için Aspose.Cells**statik sayfaları etkileşimli panolara dönüştürüyoruz.
@@ -140,11 +133,3 @@ Bu kılavuzu takip ederek, bir Excel dosyasını nasıl yükleyeceğinizi, için
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

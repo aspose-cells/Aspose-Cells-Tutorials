@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.Cells Java สำหรับไฟล์ ODS: คู่มือที่ครอบคลุมสำหรับการดำเนินการเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -234,11 +227,3 @@ ImageIO.write(image, "png", new File(outDir + "/background.png"));
 ## บทสรุป
 
 ตอนนี้คุณได้เชี่ยวชาญการโหลดและจัดการไฟล์ ODS ด้วย Aspose.Cells สำหรับ Java แล้ว ตั้งแต่การเข้าถึงเวิร์กชีตไปจนถึงการแยกรายละเอียดพื้นหลัง คุณก็พร้อมที่จะปรับปรุงแอปพลิเคชันของคุณด้วยความสามารถในการประมวลผลสเปรดชีตที่ซับซ้อน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

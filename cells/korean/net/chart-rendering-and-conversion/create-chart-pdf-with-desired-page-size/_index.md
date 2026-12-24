@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 원하는 페이지 크기로 차트 PDF 만들기
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose 커뮤니티에서 도움을 요청할 수 있습니다. [지원 포럼](
 
 ### Aspose.Cells를 어떻게 구매할 수 있나요?  
 Aspose.Cells를 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

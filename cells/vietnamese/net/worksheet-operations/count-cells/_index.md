@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đếm số ô trong trang tính
 
 ## Giới thiệu
@@ -83,12 +77,3 @@ Bạn có thể sử dụng `CountLarge` thuộc tính dành cho các sổ làm 
 Bạn có thể khám phá thêm trên [Trang tài liệu Aspose](https://reference.aspose.com/cells/net/).
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

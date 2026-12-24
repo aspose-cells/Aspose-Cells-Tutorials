@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel ListObjects'ten XML Yollarını Çıkarma
 
 ## giriiş
@@ -157,12 +150,3 @@ Yeni becerilerinizi uygulamaya koymaya hazır mısınız? Bu çözümü bir sonr
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza başlayın ve veri yönetimi görevlerinizi verimli bir şekilde kolaylaştırın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

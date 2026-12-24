@@ -24,10 +24,6 @@ title: excel sayfasını png'ye – Pivot Tablosunu C#'ta PNG olarak dışa akta
 url: /tr/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sayfasını png’ye – Pivot Tablosunu C# ile PNG Olarak Dışa Aktarma
 
 Ever needed to turn an **excel sheet to png** but weren’t sure how to capture just the pivot table? You’re not alone. In many reporting pipelines the visual of a pivot is the star, and exporting it as a PNG lets you embed it in emails, dashboards, or documentation without pulling the whole workbook along.
@@ -224,8 +220,3 @@ Sırada ne var? PNG yerine yüksek çözünürlüklü bir PDF (`ImageFormat.Pdf`
 Paylaşmak istediğiniz bir püf noktası mı var? Yorum bırakın ya da bir sonraki öğreticide **export worksheet to image**'ı tüm sayfa anlık görüntüleri, grafikler ve koşullu biçimlendirme dahil olmak üzere keşfedeceğiz. İyi kodlamalar!  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

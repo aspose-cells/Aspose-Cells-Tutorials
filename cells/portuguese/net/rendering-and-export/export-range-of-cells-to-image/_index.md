@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar intervalo de células para imagem com Aspose.Cells
 
 ## Introdução
@@ -114,11 +108,3 @@ Embora o Aspose.Cells seja bastante robusto, intervalos extremamente grandes pod
 Com certeza! Você pode integrar esse código em aplicativos ou scripts maiores para automatizar suas tarefas do Excel.
 ### Onde posso obter suporte adicional?
 Para obter mais assistência, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Spara Excel som Docx med C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel som Docx med C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **save Excel as Docx** men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på samma hinder när de vill *convert Excel to Word* samtidigt som diagrammen behålls intakta. I den här handledningen går vi igenom den exakta koden du behöver, förklarar varför varje rad är viktig och visar hur du kan bädda in Excel‑diagram utan att förlora kvalitet.
@@ -243,8 +239,3 @@ Redo för nästa utmaning? Prova att automatisera en batch‑konvertering, integ
 Har du frågor eller en knepig arbetsbok som vägrar konverteras? Lämna en kommentar så felsöker vi tillsammans. Lycka till med kodandet!  
 
 ![Diagram som visar flödet från Excel‑arbetsbok till Word DOCX‑fil – save excel as docx‑processillustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx arbetsflöde")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

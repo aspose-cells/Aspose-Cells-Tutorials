@@ -51,10 +51,6 @@ title: วิธีฝังฟอนต์ใน HTML จากเวิร์�
 url: /th/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML จากไฟล์ Excel Workbook – Java
 
 เคยสงสัย **วิธีฝังฟอนต์** ใน HTML เมื่อคุณกำลังแปลงไฟล์ Excel workbook ด้วย Java ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจอปัญหาเมื่อ HTML ที่สร้างขึ้นกลับไปใช้ฟอนต์ทั่วไป ทำให้การออกแบบที่คุณสร้างอย่างละเอียดใน Excel พังลง  
@@ -191,8 +187,6 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 
 ด้านล่างเป็นคลาส Java ที่สมบูรณ์และเป็นอิสระที่คุณสามารถคอมไพล์และรันได้ มันแสดง **วิธีฝังฟอนต์**, **เปิดใช้งานการฝังฟอนต์**, **ฝังฟอนต์ใน html**, **แปลง workbook เป็น html**, และ **load excel workbook java** — ทั้งหมดในที่เดียว
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
@@ -200,8 +194,3 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 - [วิธีโหลดและดึงฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells Java: คู่มือเต็ม](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [วิธีส่งออกข้อมูล Excel ไปยัง HTML5 ด้วย Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

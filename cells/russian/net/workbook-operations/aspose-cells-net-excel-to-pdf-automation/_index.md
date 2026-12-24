@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте преобразование Excel в PDF с помощью Aspose.Cells .NET
 
 ## Введение
@@ -176,12 +169,3 @@ workbook.Save(outputDir + "/outputMINIFSAndMAXIFS.pdf", options);
 - **Поддерживать:** Присоединяйтесь к сообществу и обращайтесь за помощью [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Воспользуйтесь возможностями Aspose.Cells для .NET и измените свой подход к обработке данных Excel уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

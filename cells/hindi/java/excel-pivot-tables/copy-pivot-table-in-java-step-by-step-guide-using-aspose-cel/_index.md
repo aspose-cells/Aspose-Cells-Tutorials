@@ -52,10 +52,6 @@ title: जावा में पिवट टेबल कॉपी करे�
 url: /hi/java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में पिवट टेबल कॉपी करें – Aspose.Cells के साथ चरण‑दर‑चरण गाइड
 
 यदि आपको जावा में एक वर्कशीट से दूसरी वर्कशीट में **पिवट टेबल कॉपी** करनी है, तो यह गाइड Aspose.Cells के साथ इसे कैसे करना है, दिखाता है। चाहे आप प्रोग्रामेटिकली रिपोर्ट बना रहे हों या डेटा‑माइग्रेशन टूल बना रहे हों, आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो पिवट टेबल की परिभाषा और डेटा को संरक्षित रखता है।
@@ -202,8 +198,3 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table Manipulation Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

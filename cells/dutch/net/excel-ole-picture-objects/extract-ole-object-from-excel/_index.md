@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-object uit Excel extraheren
 
 ## Invoering
@@ -120,11 +114,3 @@ Ja, Aspose.Cells kan verschillende OLE-objecten beheren, waaronder Word-document
 kunt Aspose.Cells installeren door het te downloaden van hun [releasepagina](https://releases.aspose.com/cells/net/).
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning voor Aspose.Cells krijgen op hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

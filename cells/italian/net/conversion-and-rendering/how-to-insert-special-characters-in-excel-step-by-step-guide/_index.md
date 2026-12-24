@@ -40,10 +40,6 @@ title: Come inserire caratteri speciali in Excel – Guida passo passo
 url: /it/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inserire caratteri speciali in Excel – Tutorial completo in C#
 
 Ti sei mai chiesto **come inserire caratteri speciali in Excel** senza copiare‑incollare da una pagina web? Non sei l’unico. In molti scenari di reporting ti serve una nota musicale, il simbolo di marchio registrato o persino un selettore di variante direttamente in una cella, e poi potresti voler condividere quel foglio come grafica vettoriale.  
@@ -254,17 +250,10 @@ Hai altre domande su **uso di caratteri Unicode nelle celle di Excel** o ti serv
 
 ![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

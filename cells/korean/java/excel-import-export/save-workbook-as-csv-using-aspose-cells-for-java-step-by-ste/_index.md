@@ -33,10 +33,6 @@ title: Aspose.Cells for Java를 사용하여 워크북을 CSV로 저장하는 �
 url: /ko/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 워크북을 CSV로 저장하기 – 단계별 가이드
 
 빠르고 안정적으로 **워크북을 CSV로 저장**해야 한다면, 이 튜토리얼은 Aspose.Cells for Java를 사용한 전체 과정을 안내합니다. 데이터 파이프라인을 구축하거나, 하위 시스템을 위한 보고서를 생성하거나, 단순히 Excel 파일의 휴대용 텍스트 표현이 필요할 때, **Excel을 CSV로 내보내기**, 모든 셀을 문자열로 처리하도록 강제하고, 값을 대문자로 변환하는 등 사용자 정의 변환을 적용하는 방법을 배울 수 있습니다.
@@ -232,8 +228,3 @@ ID,NAME,DATE,AMOUNT
 - [Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells in Java를 사용하여 Excel 파일을 트림하고 CSV로 저장하기](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장하기](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

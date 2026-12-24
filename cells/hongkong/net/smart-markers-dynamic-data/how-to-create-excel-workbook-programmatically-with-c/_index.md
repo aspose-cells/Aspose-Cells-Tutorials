@@ -31,10 +31,6 @@ title: 如何使用 C# 程式化建立 Excel 工作簿
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 程式化建立 Excel 活頁簿
 
 如果您需要**程式化建立 Excel 活頁簿**，本教學將示範使用 Aspose.Cells 智慧標記與 JSON 風格資料物件的完整解決方案。您將看到如何插入標記、繫結 JSON 陣列、處理標記，並儲存結果——全部在一個可執行的 C# 主控台應用程式中。
@@ -232,8 +228,3 @@ namespace ExcelSmartMarkerDemo
 - [使用智慧標記程式化建立 Excel 活頁簿](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [從 JSON 建立 Excel 活頁簿 – 完整 Aspose.Cells 指南](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [如何使用智慧標記建立活頁簿 – Aspose.Cells 指南](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

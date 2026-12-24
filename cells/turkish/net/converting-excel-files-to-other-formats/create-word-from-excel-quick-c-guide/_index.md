@@ -23,10 +23,6 @@ title: Excel'den Word Oluştur – Hızlı C# Rehberi
 url: /tr/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Word Oluşturma – Tam Programlama Öğreticisi
 
 Hiç **excel'den word oluşturma** ihtiyacı duydunuz mu ama hangi API'yi kullanacağınızdan emin değildiniz? Yalnız değilsiniz—birçok geliştirici, bir elektronik tabloyu şık bir Word raporuna dönüştürmeye çalışırken aynı duvara çarpıyor.  
@@ -174,8 +170,3 @@ Sırada ne var? Aşağıdaki takip fikirlerini değerlendirin:
 - **DOCX adımından sonra PDF'ye dışa aktarın** sadece okunabilir bir sürüm için (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Denemekten çekinmeyin ve ele almadığımız bir senaryoyla karşılaşırsanız yorum bırakmaktan çekinmeyin. Kodlamaktan keyif alın ve o elektronik tabloları şık Word raporlarına dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ρυθμίσετε τη σειρά σελίδων στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 Η ρύθμιση της σειράς σελίδων ενός εγγράφου Excel είναι απαραίτητη για την επίτευξη των επιθυμητών διατάξεων, ειδικά κατά την προετοιμασία αναφορών ή παρουσιάσεων. Το Aspose.Cells για .NET προσφέρει ισχυρά εργαλεία που κάνουν αυτή τη διαδικασία απρόσκοπτη στις εφαρμογές σας. Αυτός ο οδηγός θα σας καθοδηγήσει στη ρύθμιση των ρυθμίσεων σειράς σελίδων χρησιμοποιώντας το Aspose.Cells για .NET για να διασφαλίσετε τον ακριβή έλεγχο της διάταξης εκτύπωσης του βιβλίου εργασίας σας.
@@ -164,11 +157,3 @@ namespace PageOrderExample
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: [Αίτημα εδώ](https://releases.aspose.com/cells/net/)
 
 Για υποστήριξη, μη διστάσετε να επικοινωνήσετε μέσω του [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

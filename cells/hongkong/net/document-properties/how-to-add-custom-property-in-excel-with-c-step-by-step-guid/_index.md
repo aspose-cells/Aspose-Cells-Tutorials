@@ -22,10 +22,6 @@ title: 如何使用 C# 在 Excel 中新增自訂屬性 – 步驟教學
 url: /zh-hant/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 添加自訂屬性 – 步驟指南
 
 有沒有想過 **如何使用 C# 為 Excel 檔案添加自訂屬性**？在本教學中，我們將逐步說明如何載入 Excel 活頁簿、存取自訂屬性，並將結果輸出到主控台。這是一個相當常見的情境，當你需要在工作表上加上「部門」或「預算」等中繼資料，而不改變可見的資料時。
@@ -245,8 +241,3 @@ worksheet.CustomProperties.Remove("Department");
 接下來，你可以探索 **access custom properties c#** 在活頁簿層級的應用，或嘗試更複雜的資料型別（如日期與布林值）。若想自動化報表產出，可參考我們的 **write console output c#** 教學，或深入 **load excel workbook c#** 系列，學習進階的工作表操作技巧。
 
 隨意調整屬性名稱、加入自己的中繼資料，並將此模式整合到更大的資料處理流程中。祝開發順利，讓你的試算表充滿豐富的註解！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

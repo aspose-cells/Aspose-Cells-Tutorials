@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyczne dopasowywanie wierszy w programie Excel za pomocą Aspose.Cells dla języka Java
 
 W dziedzinie zarządzania danymi, schludne prezentowanie informacji jest kluczowe. Ten przewodnik pokazuje, jak automatycznie dopasowywać wiersze w plikach Excela za pomocą **Aspose.Cells dla Javy**, dzięki czemu Twoje zbiory danych będą bardziej czytelne.
@@ -162,12 +155,3 @@ Aby dowiedzieć się więcej o Aspose.Cells:
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki tym zasobom możesz zagłębić się w możliwości Aspose.Cells dla Java i zastosować je do swoich konkretnych potrzeb. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

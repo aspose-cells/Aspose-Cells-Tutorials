@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pratinjau Jeda Halaman Lembar Kerja
 
 ## Bevezetés
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Új C# fájl létrehozása
 
 Buka Visual Studio atau IDE Anda dan buat file C# baru jika Anda belum melakukannya. Di sinilah kita akan menulis kode implementasi kita.
-
 
 Sekarang, mari kita uraikan kode untuk mengaktifkan pratinjau hentian halaman di file Excel selangkah demi selangkah.
 
@@ -135,11 +128,3 @@ Tentu saja! Anda bisa mendapatkan bantuan melalui [Aspose támogatói fórum](ht
 
 ### Bisakah saya menerapkan pratinjau hentian halaman pada beberapa lembar kerja?
 Ya, Anda dapat melakukan pengulangan pada lembar kerja di buku kerja Anda dan menerapkan properti yang sama untuk setiap lembar kerja secara individual.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

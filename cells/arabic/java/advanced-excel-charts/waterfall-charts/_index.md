@@ -73,10 +73,6 @@ url: /ar/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخططات الشلال
 
 ## مقدمة في مخططات الشلال باستخدام Aspose.Cells for Java
@@ -169,14 +165,6 @@ weight: 18
 **تم الاختبار مع:** Aspose.Cells for Java (latest)  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -221,11 +209,3 @@ workbook.save("WaterfallChart.xlsx");
 - [تخصيص تسميات بيانات مخطط Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [إضافة تسميات بيانات إلى مخطط Excel باستخدام Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [كيفية إنشاء وتصدير المخططات في Java باستخدام Aspose.Cells: دليل شامل](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

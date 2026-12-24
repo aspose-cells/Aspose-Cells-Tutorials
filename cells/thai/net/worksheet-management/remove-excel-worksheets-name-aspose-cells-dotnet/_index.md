@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบเวิร์กชีต Excel ตามชื่อโดยใช้ Aspose.Cells ใน .NET
 
 ## การแนะนำ
@@ -160,11 +153,3 @@ A5: ปัญหาทั่วไป ได้แก่ เส้นทาง�
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การใช้ Aspose.Cells สำหรับ .NET ช่วยให้คุณจัดการไฟล์ Excel ได้อย่างมีประสิทธิภาพและเพิ่มประสิทธิภาพการดำเนินการข้อมูลของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

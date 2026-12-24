@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie kolumny w Aspose.Cells .NET
 
 ## Wstęp
@@ -99,11 +93,3 @@ Tak, możesz formatować kolumny, stosując style do komórek w danej kolumnie p
 Dane w kolumnach po prawej stronie zostaną przesunięte o jedną kolumnę, zachowując wszystkie istniejące dane.
 ### Czy Aspose.Cells jest kompatybilny z .NET Core?  
 Tak, Aspose.Cells obsługuje .NET Core, co czyni go wszechstronnym narzędziem do różnych aplikacji .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

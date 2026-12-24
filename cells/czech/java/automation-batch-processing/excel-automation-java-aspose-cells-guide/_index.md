@@ -36,12 +36,6 @@ url: /cs/java/automation-batch-processing/excel-automation-java-aspose-cells-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapsání souboru Excel Java pomocí Aspose.Cells
 
 Pokud potřebujete **write Excel file Java** z Java aplikace bez instalace Microsoft Office, Aspose.Cells pro Java poskytuje čisté, plně řízené API. V tomto průvodci vás provedeme přidáním Maven závislosti, načtením sešitu, použitím AutoFilter k **filter Excel data**, a nakonec **saving the Excel workbook** zpět na disk. Také uvidíte tipy pro **handling large Excel** soubory a stručnou poznámku o požadavcích na **Aspose.Cells license**.
@@ -218,16 +212,8 @@ workbook.save(outDir + "/AFData_out.xls");
 // Explanation: The save method writes the modified workbook to a specified directory.
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Uložení Excel souboru Java s Aspose.Cells – Ovládání automatizace sešitu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Načtení a uložení Excelu jako PDF pomocí Aspose.Cells Java – Kompletní průvodce](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/)
 - [Ovládání automatizace Excelu s Aspose.Cells pro Java: Kompletní průvodce](/cells/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

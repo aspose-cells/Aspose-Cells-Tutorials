@@ -73,10 +73,6 @@ url: /fr/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser la personnalisation des graphiques en Java avec Aspose.Cells : modifier les formes des étiquettes de données
 
 ## Introduction
@@ -236,8 +232,6 @@ R : Parcourez `ws.getCharts()` et appliquez la même logique `setShapeType` à
 **Testé avec :** Aspose.Cells 25.3 for Java  
 **Auteur :** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -258,11 +252,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Modifier les étiquettes de données des graphiques Excel avec Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Comment redimensionner les étiquettes dans les graphiques Excel avec Aspose.Cells pour Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Ajouter des étiquettes aux graphiques Excel avec Aspose Cells pour Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

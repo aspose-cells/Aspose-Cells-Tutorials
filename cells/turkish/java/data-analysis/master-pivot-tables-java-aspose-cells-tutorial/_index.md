@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Pivot Tablolarda Ustalaşma
 
 ## giriiş
@@ -185,12 +178,3 @@ Java için Aspose.Cells'e hakim olarak, pivot tabloları içeren karmaşık gör
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, veri işleme görevlerinizde Aspose.Cells for Java'yı etkili bir şekilde kullanmak için gereken becerileri kazanacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

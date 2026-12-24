@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى HTML باستخدام تلميحات الأدوات باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -159,12 +152,3 @@ A5: تحسين إعدادات ذاكرة Java ومعالجة الملفات بش
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**: قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

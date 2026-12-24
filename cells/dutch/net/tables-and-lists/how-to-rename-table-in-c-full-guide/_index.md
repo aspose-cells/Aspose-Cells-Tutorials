@@ -48,10 +48,6 @@ title: Hoe een tabel te hernoemen in C# – Volledige gids
 url: /nl/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een tabel te hernoemen in C# – Volledige gids
 
 Heb je je ooit afgevraagd **hoe je een tabel kunt hernoemen** in een Word‑document terwijl je C#‑automatiseringscode schrijft? Je bent niet de enige—ontwikkelaars lopen voortdurend tegen het probleem aan dat een tabel al een naam heeft en de API een uitzondering gooit. In deze tutorial lopen we een schone, defensieve manier door om die tabel te hernoemen, **set table name c#** veilig, en zelfs **assign unique name to table** wanneer er conflicten ontstaan.
@@ -299,8 +295,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hoe Excel‑werkbladen op naam verwijderen met Aspose.Cells in .NET voor efficiënt bestandsbeheer](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [Hoe een enkele blad‑tabnaam in HTML aanpassen met Aspose.Cells voor .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

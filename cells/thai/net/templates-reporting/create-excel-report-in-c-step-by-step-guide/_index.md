@@ -23,10 +23,6 @@ title: สร้างรายงาน Excel ด้วย C# – คู่ม�
 url: /th/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรายงาน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 ต้องการ **สร้างรายงาน excel** จากข้อมูลสดหรือไม่? คุณไม่ได้เป็นคนเดียวที่ต้องคิดถึงวิธีนี้ ในบทแนะนำนี้เราจะอธิบาย **วิธีเติมข้อมูลลงใน excel** ด้วยเทมเพลตที่เปิดใช้งาน SmartMarker แล้ว **ส่งออกข้อมูลไปยัง excel** เป็นไฟล์เวิร์กบุ๊กที่พร้อมมอบให้ผู้มีส่วนได้ส่วนเสีย  
@@ -234,8 +230,3 @@ namespace ExcelReportDemo
 ลองใช้งาน ปรับแหล่งข้อมูลตามต้องการ แล้วดูรายงานสร้างใหม่ในไม่กี่วินาที ถัดไปคุณอาจลองเพิ่มแผนภูมิ, การจัดรูปแบบตามเงื่อนไข, หรือแม้แต่สร้าง PDF โดยตรงจากเวิร์กบุ๊ก – ทั้งหมดเป็นการต่อยอดจากแนวคิดที่คุณเพิ่งเชี่ยวชาญ  
 
 มีคำถามหรือกรณีที่ท้าทาย? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

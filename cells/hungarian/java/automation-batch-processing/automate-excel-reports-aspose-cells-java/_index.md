@@ -13,12 +13,6 @@ url: /hu/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # KPI Dashboard Excel felépítése – Jelzőlámpa ikonok az Aspose.Cells Java-val  
 
 Az Excel továbbra is az elsődleges eszköz a KPI dashboardokhoz, de a jelzőlámpa ikonok kézi hozzáadása, az oszlopszélességek beállítása és a fájl teljesítményének fenntartása fejfájást okoz. Ebben az útmutatóban **építs KPI dashboard Excel**-t az alapoktól az Aspose.Cells for Java segítségével, megtanulva, hogyan konfiguráljuk dinamikusan az oszlopszélességeket, alkalmazzuk a feltételes formázás ikonokat, és hatékonyan kezeljük a nagy Excel fájlokat. A végére egy termelésre kész munkafüzeted lesz, amely egyetlen Java sorral menthető.  
@@ -225,11 +219,3 @@ A5: Iteráljon az egyes oszlopok cellái között, számolja ki a maximális kar
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

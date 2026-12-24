@@ -58,10 +58,6 @@ title: 如何在 C# 中使用 wrapcols – 完整指南：結合 Excel WRAPROWS 
 url: /zh-hant/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 wrapcols – 完整指南，涵蓋 Excel WRAPROWS 與 重新計算公式
 
 有沒有想過 **如何使用 wrapcols**，在需要把長長的清單重新排列成整齊的格子時？也許你曾嘗試過手動複製‑貼上的方式，但那既慢又容易出錯，說實在的，真的很麻煩。好消息是？Excel 的 `WRAPCOLS`（以及它的兄弟函數 `WRAPROWS`）可以幫你完成繁重的工作——*而且*你還可以從 C# 程式碼中驅動它們。
@@ -277,7 +273,6 @@ class Program
 
 ![Diagram showing how wrapcols and wraprows transform a single column into a grid – how to use wrapcols example](wrapcols-wraprows-diagram.png "how to use wrapcols example")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技術緊密相關，能進一步深化你的技巧。每篇資源皆附完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中實作的其他方式。
@@ -285,8 +280,3 @@ class Program
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

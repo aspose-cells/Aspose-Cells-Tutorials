@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حدود إلى نطاق في Excel باستخدام Aspose.Cells
   
 Aspose.Cells for .NET هي مكتبة فعّالة تُمكّن المطورين من إنشاء ملفات Excel وتعديلها وتنسيقها برمجيًا. في هذا المثال، نوضح كيفية إضافة حدود إلى نطاق خلايا مُحدد داخل مُصنف Excel باستخدام لغة C#. ستتعلم كيفية إنشاء مُصنف، والوصول إلى ورقة عمل، وتحديد نطاق، وتطبيق حدود سميكة في اتجاهات مُختلفة. يُقدم هذا البرنامج التعليمي نهجًا عمليًا لتنسيق Excel، مما يُسهّل تحسين البنية المرئية لجداول البيانات.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 لاستخدام Aspose.Cells لـ .NET، اتبع خطوات التثبيت التالية:  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NET هي مكتبة فعّالة تُمكّن المطورين
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

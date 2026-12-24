@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar efectos de relleno degradado en Excel
 
 ## Introducción
@@ -137,11 +131,3 @@ Puedes acceder al foro de soporte [aquí](https://forum.aspose.com/c/cells/9) Si
 La prueba gratuita tiene ciertas limitaciones, como una marca de agua en los archivos de salida. Considere comprar una licencia para disfrutar de todas las funciones.
 ### ¿Dónde puedo encontrar la documentación de Aspose.Cells?
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

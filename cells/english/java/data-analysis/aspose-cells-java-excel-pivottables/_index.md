@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Creation and PivotTable Implementation Using Aspose.Cells for Java
 
 ## Introduction
@@ -181,11 +174,3 @@ As next steps, explore further functionalities of Aspose.Cells such as chart cre
 ## Resources
 - **Documentation:** [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
 - **Downloads:** Get the latest version of Aspose.Cells for Java from their official site.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

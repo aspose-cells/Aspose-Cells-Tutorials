@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Çalışma Kitabı Nasıl Oluşturulur ve Özel Sayfa Boyutu Nasıl Ayarlanır
 
 ## giriiş
@@ -173,12 +166,3 @@ Aspose.Cells'in özelliklerini daha fazla keşfetmek için, [belgeleme](https://
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java'ya dalın ve Excel otomasyon projelerinizi bugün bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

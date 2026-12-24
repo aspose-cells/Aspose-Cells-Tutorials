@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wachtwoordbeveiligde Excel-bestanden laden en valideren met Aspose.Cells in Java
 
 ## Invoering
@@ -138,11 +131,3 @@ A5: Zorg ervoor dat het pad naar uw licentiebestand correct is en dat het toegan
 - **Gratis proefperiode**: [Probeer Aspose.Cells gratis](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

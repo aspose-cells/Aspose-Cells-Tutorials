@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel with Aspose.Cells for .NET
 ## Advanced Features in Excel Workbook and Cell Management
 In today's data-driven world, efficiently managing Excel files is crucial for businesses and developers alike. Whether you're generating reports, automating workflows, or organizing data, mastering Excel file manipulation saves time and reduces errors. This tutorial will guide you through creating an Excel workbook and managing cells using Aspose.Cells for .NET—a powerful library that simplifies working with Excel files programmatically.
@@ -145,12 +138,3 @@ For more information on Aspose.Cells for .NET:
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 Take the next step and explore how Aspose.Cells can revolutionize your Excel handling tasks!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

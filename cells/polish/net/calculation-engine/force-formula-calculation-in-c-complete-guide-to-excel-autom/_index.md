@@ -24,10 +24,6 @@ title: Obliczanie formuły siły w C# – Kompletny przewodnik po automatyzacji 
 url: /pl/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wymuszenie obliczania formuł w C# – Kompletny przewodnik po automatyzacji Excel
 
 Czy kiedykolwiek potrzebowałeś **wymusić obliczanie formuł** w pliku Excel generowanym z C#, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka trudności, gdy chcą *obliczyć formuły Excel* w locie, szczególnie przy użyciu nowszych funkcji Office‑365 takich jak `REDUCE` lub przy konwertowaniu dokumentu Markdown na arkusz kalkulacyjny.  
@@ -236,8 +232,3 @@ Wypróbuj go, zmodyfikuj formuły, podmieniaj źródło Markdown i będziesz mie
 ![force formula calculation diagram](force-formula-calculation.png "Diagram illustrating force formula calculation process")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

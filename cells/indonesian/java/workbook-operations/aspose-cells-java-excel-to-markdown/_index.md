@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memuat dan Menyimpan Excel sebagai Markdown dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -136,11 +129,3 @@ A: Ya, mendukung berbagai format seperti PDF, CSV, dan HTML. Periksa [Aspose dok
 - **Dokumentáció:** Fedezze fel az átfogó útmutatókat a következő címen: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés:** Dapatkan versi terbaru dari [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Pembelian dan Dukungan:** Untuk pertanyaan pembelian dan dukungan, kunjungi [Aspose vásárlás](https://purchase.aspose.com/buy) és [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

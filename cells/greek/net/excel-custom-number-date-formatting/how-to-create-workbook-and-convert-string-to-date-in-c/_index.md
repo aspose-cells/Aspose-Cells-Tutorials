@@ -27,10 +27,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας κα
 url: /el/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας και να μετατρέψετε συμβολοσειρά σε ημερομηνία σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε βιβλίο εργασίας** που μετατρέπει ένα απλό κείμενο όπως `"R3-04-01"` σε μια πραγματική τιμή `DateTime`; Δεν είστε ο μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν εξάγουν δεδομένα από παλαιά συστήματα ή εισροές χρηστών. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.Cells μπορείτε να το κάνετε αμέσως, χωρίς χειροκίνητη ανάλυση.
@@ -190,8 +186,3 @@ targetCell.PutValue(cleaned);
 Έτοιμοι να προχωρήσετε στο επόμενο επίπεδο; Δοκιμάστε να εφαρμόσετε μια προσαρμοσμένη μορφή αριθμού (`Number = 22`) για να εμφανίσετε ημερομηνίες ως `yyyy-mm-dd`, ή εξερευνήστε τα εργαλεία `DateTimeConversion` του Aspose.Cells για πιο σύνθετα σενάρια.
 
 Καλός κώδικας! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

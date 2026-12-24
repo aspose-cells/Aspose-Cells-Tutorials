@@ -32,10 +32,6 @@ title: How to Style Excel – Import DataTable with Custom Formatting in Java
 url: /java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Style Excel – Import DataTable with Custom Formatting in Java
 
 Ever wondered **how to style Excel** sheets programmatically without opening the file manually? You’re not alone. Many developers need to generate reports where the first column is bold, the second shows dates, and the rest follow a clean layout. In this guide we’ll walk through a complete, runnable example that **imports a DataTable into Excel**, applies a bold header, formats a date column, and finally **exports DataTable to XLSX**.  
@@ -216,17 +212,10 @@ Give it a spin: adjust the style array, add more columns, or plug in a real data
 
 *Image alt text: “Styled Excel worksheet created using Java and Aspose.Cells, showing bold header and formatted date column.”*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

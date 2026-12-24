@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET voor Excel-celgegevensvalidatie
 
 ## Invoering
@@ -196,12 +189,3 @@ Aarzel niet om deze oplossingen in uw projecten te implementeren en ontdek de vo
 - [Gratis proefversie downloaden](https://releases.aspose.com/cells/net/)
 - [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

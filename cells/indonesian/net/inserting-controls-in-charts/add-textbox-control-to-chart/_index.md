@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kontrol Kotak Teks ke Bagan
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Anda dapat mengakses dokumentasi yang komprehensif [itt](https://reference.aspos
 
 ### Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?
 Anda dapat mencari bantuan melalui forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Excel‑Arbeitsmappe in Python erstellen und Zellenhintergrund festlegen
 url: /de/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in Python erstellen und Zellhintergrund festlegen
 
 Erstellen Sie eine Excel-Arbeitsmappe in Python und wenden Sie bedingte Formatierung mit nur wenigen Codezeilen an. Dieses Tutorial zeigt Ihnen **wie man Excel**-Dateien programmgesteuert erstellt, den Zellhintergrund färbt, Excel‑Spalten automatisch anpasst und Daten in Excel mit der Aspose.Cells‑Bibliothek einfügt.
@@ -237,8 +233,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe in Python erstellen – Vollständige Anleitung](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Excel‑Arbeitsmappe in Python erstellen – Komplett‑Schritt‑für‑Schritt‑Anleitung](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Excel‑Arbeitsmappe in Python erstellen – Komplett‑Anleitung mit Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

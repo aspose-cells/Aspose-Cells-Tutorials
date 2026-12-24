@@ -33,10 +33,6 @@ title: 在 C# 中以编程方式创建 Excel 文件 – 教程
 url: /zh/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中以编程方式创建 Excel 文件 – 教程
 
 如果您需要**以编程方式创建 Excel 文件**，只需几行 C# 代码即可实现。本指南展示如何使用 Aspose.Cells 生成 Excel 工作簿，使用 **DateTime.ParseExact 自定义格式** 解析日本纪元日期，将该日期写入工作表单元格，最后**以 C# 方式保存 Excel 文件**。完成后，您将拥有一个可直接使用的 *.xlsx* 文件，其中包含已正确转换的公历日期。
@@ -202,8 +198,3 @@ When you run the program:
 - [如何使用 Aspose.Cells for .NET 将 Excel 工作簿创建并保存为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية حذف الصفوف من جدول Excel وتغيير اسمه 
 url: /ar/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حذف الصفوف من جدول Excel وتغيير اسمه في C#
 
 إذا كنت بحاجة إلى **حذف الصفوف من جدول Excel** أثناء العمل باستخدام C#، فإن هذا الدليل يوضح الخطوات الدقيقة المطلوبة. ستتعرف على كيفية **تحميل مصنف Excel في C#**، وإزالة صفوف محددة من جدول، ثم **تحديث اسم جدول Excel** بحيث يبقى الملف متسقًا.
@@ -248,8 +244,3 @@ using (Workbook wb = new Workbook(inputPath))
 - [كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [إنشاء جدول Excel في C# – دليل خطوة بخطوة](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [الحصول على أول جدول من مصنف Excel في C# – دليل كامل](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

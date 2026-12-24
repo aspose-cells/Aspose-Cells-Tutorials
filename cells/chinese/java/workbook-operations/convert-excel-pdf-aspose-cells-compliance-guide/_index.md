@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 将 Excel 转换为 PDF：PDFA-1a 合规指南
 
 ## 介绍
@@ -146,11 +139,3 @@ A5：是的，只需购买或试用相应的许可证即可。请确保遵守商
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南为您提供有效利用 Aspose.Cells for Java 的工具和知识，增强您的文档处理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

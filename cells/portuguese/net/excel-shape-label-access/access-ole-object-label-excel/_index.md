@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acessar rótulo de objeto OLE no Excel
 
 ## Introdução
@@ -131,11 +125,3 @@ Sim! Você pode experimentar [aqui](https://releases.aspose.com/).
 Com certeza! Você pode fazer um loop `ws.OleObjects` para acessar todos os objetos OLE incorporados em uma planilha.
 ### Como faço para comprar uma licença para o Aspose.Cells?  
 Você pode comprar uma licença diretamente de [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracting XML Paths from Excel ListObjects with Aspose.Cells .NET
 
 ## Introduction
@@ -162,12 +155,3 @@ Ready to put your new skills into action? Try implementing this solution in your
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells, and streamline your data management tasks efficiently!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

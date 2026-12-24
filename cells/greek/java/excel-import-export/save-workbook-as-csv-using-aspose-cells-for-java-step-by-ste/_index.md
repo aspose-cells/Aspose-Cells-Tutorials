@@ -36,10 +36,6 @@ title: Αποθήκευση βιβλίου εργασίας ως CSV χρησι�
 url: /el/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως CSV χρησιμοποιώντας Aspose.Cells για Java – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε να **αποθηκεύσετε βιβλίο εργασίας ως CSV** γρήγορα και αξιόπιστα, αυτό το σεμινάριο σας καθοδηγεί μέσα από τη διαδικασία με το Aspose.Cells για Java. Είτε δημιουργείτε μια γραμμή δεδομένων, παράγετε αναφορές για συστήματα downstream, είτε απλώς χρειάζεστε μια φορητή κειμενική αναπαράσταση ενός αρχείου Excel, θα μάθετε πώς να **εξάγετε το Excel σε CSV**, να αναγκάσετε κάθε κελί να αντιμετωπίζεται ως συμβολοσειρά, και ακόμη να εφαρμόσετε προσαρμοσμένες μετατροπές όπως η μετατροπή τιμών σε κεφαλαία.
@@ -235,8 +231,3 @@ ID,NAME,DATE,AMOUNT
 - [Πώς να φορτώσετε και να αποθηκεύσετε το Excel ως CSV χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Κοπή & Αποθήκευση αρχείων Excel ως CSV χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Πώς να αποθηκεύσετε βιβλίο εργασίας Excel σε Java χρησιμοποιώντας Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

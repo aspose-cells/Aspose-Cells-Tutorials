@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Styling Cells & Adding ComboBox Controls
 ## Introduction
 Struggling to automate Excel tasks or enhance spreadsheet functionalities with Java? **Aspose.Cells for Java** lets you create, style, and manage Excel worksheets programmatically. This tutorial guides you through essential features like styling cells and adding combo box controls in an Excel worksheet using Aspose.Cells for Java.
@@ -141,11 +134,3 @@ Try implementing these solutions in your projects to see how they can transform 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for Java and unlock the full potential of Excel automation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

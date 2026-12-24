@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szyfrowanie i ochrona skoroszytu programu Excel przy użyciu Aspose.Cells Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -179,11 +172,3 @@ Następnie spróbuj zastosować te techniki w swoich projektach lub zapoznaj si�
    - Upewnij się, że mają prawidłowe hasło i sprawdź, czy trzeba ustawić dodatkowe uprawnienia.
 3. **Czy mogę używać Aspose.Cells do przetwarzania wsadowego plików?**
    - Tak, obsługuje operacje wsadowe, co może znacznie zwiększyć wydajność podczas przetwarzania wielu plików.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

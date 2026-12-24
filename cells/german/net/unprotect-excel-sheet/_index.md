@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schutz der Excel-Tabelle aufheben
 
 ## Einführung
@@ -33,18 +27,9 @@ Manchmal kann eine einfache Aufhebung des Schutzes zu erheblichen Produktivität
 
 Mit diesen Tutorials lernen Sie nicht nur, wie Sie Excel-Tabellen entsperren und den Schutz aufheben, sondern erhalten auch Einblicke in die vielseitigen Funktionen von Aspose.Cells für .NET. Ob privat oder beruflich – diese Fähigkeiten bereichern Ihre Excel-Erfahrung. Sind Sie bereit, tiefer einzutauchen? Schauen Sie sich die oben verlinkten Tutorials an und verändern Sie noch heute Ihren Umgang mit Excel-Dateien!
 
-
 ## Anleitungen 
 | Titel | Beschreibung |
 | --- | --- |
 | [Entsperren Sie das passwortgeschützte Excel-Arbeitsblatt](./unlock-password-protected-excel-worksheet/) | Erfahren Sie, wie Sie eine passwortgeschützte Excel-Tabelle mit Aspose.Cells für .NET entsperren. Schritt-für-Schritt-Anleitung in C#. |  
 | [Geschütztes Excel-Blatt entsperren](./unlock-protected-excel-sheet/) | Erfahren Sie in diesem anfängerfreundlichen Schritt-für-Schritt-Tutorial, wie Sie geschützte Excel-Tabellen mit Aspose.Cells für .NET entsperren. |  
 | [Schutz für einfaches Excel-Tabellenblatt aufheben](./unprotect-simple-excel-sheet/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie den Schutz von Excel-Tabellen mit Aspose.Cells für .NET ganz einfach aufheben. Erhalten Sie im Handumdrehen wieder Zugriff auf Ihre Daten. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

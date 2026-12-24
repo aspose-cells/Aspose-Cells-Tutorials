@@ -38,10 +38,6 @@ title: Hur man sparar arbetsbok som CSV och exporterar Excel till TXT med anpass
 url: /sv/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar arbetsbok som CSV och exporterar Excel till TXT med anpassad formatering i C#
 
 Om du behöver **spara arbetsbok som CSV** samtidigt som du exporterar ett kalkylblad som ren text och använder ett eget talformat, visar den här guiden en komplett, färdigkörbar lösning. Du får se hur du behåller numerisk precision, konverterar varje cellvärde till versaler och hanterar datum i japansk era – allt med Aspose.Cells för .NET.
@@ -253,17 +249,10 @@ Känn dig fri att anpassa koden till dina egna datapipelines, och låt Aspose.Ce
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
-
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

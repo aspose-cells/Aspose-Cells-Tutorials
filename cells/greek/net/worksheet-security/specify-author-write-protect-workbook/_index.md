@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός Συγγραφέα κατά την Εγγραφή Προστασίας Βιβλίου Εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -85,12 +79,3 @@ Console.WriteLine("SpecifyAuthorWhileWriteProtectingWorkbook executed successful
 Ναι, το Aspose.Cells είναι συμβατό με διάφορες εφαρμογές .NET, συμπεριλαμβανομένων έργων για υπολογιστές, web και υπηρεσιών.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Πλήρης τεκμηρίωση είναι διαθέσιμη στη διεύθυνση [Οδηγός αναφοράς Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

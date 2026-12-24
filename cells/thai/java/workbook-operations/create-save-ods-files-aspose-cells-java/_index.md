@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและบันทึกไฟล์ ODS โดยใช้ Aspose.Cells สำหรับ Java
 
 ## วิธีการสร้างและบันทึกไฟล์ ODS โดยใช้ Aspose.Cells สำหรับ Java: คู่มือสำหรับนักพัฒนา
@@ -210,11 +203,3 @@ A5: ใช่ Aspose.Cells สามารถรวมเข้ากับเ�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells สำหรับ Java วันนี้ และลดความซับซ้อนของงานการจัดการสเปรดชีตของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

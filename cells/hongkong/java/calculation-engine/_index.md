@@ -6,12 +6,6 @@ url: /zh-hant/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Cells – Excel 引擎教學（Java）
 
 如果您正在開發需要讀取、寫入或處理 Excel 活頁簿的 Java 應用程式，**如何使用 Aspose Cells** 是您很早就會遇到的問題。Aspose.Cells for Java 提供強大的計算引擎，能評估複雜公式、處理自訂函式，並讓您對重新計算行為擁有精細的控制。在本指南中，我們將逐一說明最常見的情境，告訴您在哪裡可以找到現成範例，並解釋為何計算引擎是可靠 Excel 自動化的基石。
@@ -107,11 +101,3 @@ A: 預設使用活頁簿的語系；您可使用 `WorkbookSettings.setCultureInf
 **最後更新：** 2026-01-27  
 **測試環境：** Aspose.Cells for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

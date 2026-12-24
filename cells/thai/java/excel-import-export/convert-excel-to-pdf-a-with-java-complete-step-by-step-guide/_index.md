@@ -30,10 +30,6 @@ title: แปลง Excel เป็น PDF/A ด้วย Java – คู่ม�
 url: /th/java/excel-import-export/convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel เป็น PDF/A ด้วย Java – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **แปลง Excel เป็น PDF/A** แล้วสงสัยว่าทำไมผลลัพธ์บางครั้งถึงไม่ผ่านการตรวจสอบหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการระดับองค์กร ความต้องการไม่ได้เป็นแค่ “PDF” เท่านั้น แต่เป็นรูปแบบ PDF/A ระดับการเก็บถาวร และการทำให้ถูกต้องใน Java อาจรู้สึกเหมือนตามล่าหากเป้าหมายที่เคลื่อนที่
@@ -209,8 +205,3 @@ Happy coding!
 - [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนเต็ม](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [แปลง Excel เป็น PDF ที่สอดคล้องด้วย Aspose.Cells ใน Java: คู่มือครบวงจร](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Aspose.Cells Java: คู่มือครบวงจรสำหรับการแปลงเวิร์กบุ๊ก Excel เป็น PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,12 +62,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何更改图表数据标签并使用 Aspose.Cells for Java 修改 Excel 图表
 
 ## 介绍
@@ -271,17 +265,8 @@ A: 能，只需添加 Maven/Gradle 依赖，并将工作簿处理代码注入到
 **测试环境：** Aspose.Cells 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Cells for Java 自动调整 Excel 图表数据标签大小](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [如何使用 Aspose.Cells for Java 为 Excel 图表添加标签](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [精通 Aspose.Cells Java：Excel 图表自定义完整指南](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

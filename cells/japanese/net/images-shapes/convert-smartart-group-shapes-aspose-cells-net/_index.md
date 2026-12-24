@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel で SmartArt をグループ図形に変換する
 
 ## 導入
@@ -154,11 +147,3 @@ Aspose.Cells for .NET を使用して SmartArt 図形を識別し、グループ
 - 購入： [Aspose.Cellsを購入する](https://purchase.aspose.com/buy)
 - 無料トライアル: [試用版をダウンロード](https://releases.aspose.com/cells/net/)
 - 一時ライセンス: [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

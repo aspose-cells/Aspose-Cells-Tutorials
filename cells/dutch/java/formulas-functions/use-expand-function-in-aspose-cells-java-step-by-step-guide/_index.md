@@ -36,10 +36,6 @@ title: Gebruik de expand‑functie in Aspose.Cells Java – stapsgewijze handlei
 url: /nl/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik de expand‑functie in Aspose.Cells Java – stapsgewijze handleiding
 
 Als je de **expand‑functie** wilt **gebruiken** in een Excel‑werkmap die met Java is gegenereerd, laat deze tutorial je zien hoe je dat doet met Aspose.Cells. Je leert hoe je **excel workbook java** maakt, de `EXPAND`‑functie toepast, **retrieve first array value**, **read cell value java**, en uiteindelijk **write excel file aspose** naar schijf schrijft.
@@ -212,7 +208,6 @@ Je weet nu hoe je de **expand‑functie** in Aspose.Cells voor Java **gebruikt**
 
 Vervolgens kun je gerelateerde onderwerpen verkennen zoals **dynamic named ranges**, **conditional formatting with spilled arrays**, en **exporting to CSV with Aspose.Cells**. Experimenteer met verschillende bronwaarden en array‑dimensies om te zien hoe de `EXPAND`‑functie complexe spreadsheet‑berekeningen in je Java‑applicaties kan vereenvoudigen.
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -220,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel Workbook Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook Button Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή και Απόδοση
 
 ## Εισαγωγή
@@ -100,10 +94,3 @@
 
 ### [Πώς να δημιουργήσετε Excel από Markdown σε C# – οδηγός βήμα‑βήμα](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Μάθετε πώς να δημιουργήσετε ένα αρχείο Excel από Markdown χρησιμοποιώντας C# με οδηγίες βήμα‑βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

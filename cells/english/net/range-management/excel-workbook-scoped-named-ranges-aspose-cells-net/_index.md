@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -166,11 +159,3 @@ For further exploration, consider integrating Aspose.Cells with other .NET libra
 - **Free Trial**: [Temporary License](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Apply Here](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

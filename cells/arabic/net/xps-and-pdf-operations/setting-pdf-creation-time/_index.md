@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط وقت إنشاء ملف PDF في .NET
 
 ## مقدمة
@@ -82,11 +76,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بإن
 نعم، يمكنك المرور عبر قائمة الملفات وتطبيق نفس عملية التحويل على كل ملف.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من مجتمع Aspose على [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

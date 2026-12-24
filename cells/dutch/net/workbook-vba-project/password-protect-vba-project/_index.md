@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beveilig het VBA-project van een Excel-werkmap met een wachtwoord met Aspose.Cells
 
 ## Invoering
@@ -76,12 +70,3 @@ Als u het wachtwoord vergeet, kunt u het VBA-project niet meer openen zonder sof
 Ja, u kunt de beveiliging van het VBA-project opheffen met behulp van de `Unprotect` methode door het juiste wachtwoord op te geven.
 ### Werkt wachtwoordbeveiliging voor alle Excel-versies?
 Ja, zolang het Excel-bestand een geschikt formaat heeft (.xlsm), zou de wachtwoordbeveiliging in alle Excel-versies moeten werken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

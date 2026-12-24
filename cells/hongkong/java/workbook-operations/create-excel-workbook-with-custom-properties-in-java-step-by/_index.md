@@ -34,10 +34,6 @@ title: 在 Java 中建立具有自訂屬性的 Excel 活頁簿 – 逐步指南
 url: /zh-hant/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立具有自訂屬性的 Excel 活頁簿 – 步驟指南
 
 如果您需要以程式方式 **create Excel workbook**，本教學將完整示範。您將看到如何加入如作者等自訂屬性、將檔案儲存為 XLSB 活頁簿，並驗證該屬性是否持續存在。  
@@ -238,8 +234,3 @@ Loaded Author: Alice
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

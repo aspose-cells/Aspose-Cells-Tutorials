@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ منطقة الطباعة في ورقة العمل
 
 ## مقدمة
@@ -82,11 +76,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 بالتأكيد. كل ورقة عمل لها خاصتها `PageSetup` الخصائص، التي تسمح لك بتعيين مناطق طباعة فريدة لكل منها.
 ### كيف يمكنني الحصول على نسخة تجريبية مجانية من Aspose.Cells؟  
 يمكنك الحصول على نسخة تجريبية مجانية [هنا](https://releases.aspose.com/) أو اطلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

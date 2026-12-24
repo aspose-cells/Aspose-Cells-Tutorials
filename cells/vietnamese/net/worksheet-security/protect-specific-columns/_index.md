@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các cột cụ thể trong bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -109,12 +103,3 @@ Có, bạn có thể áp dụng bảo vệ cho từng ô bằng cách sửa đ�
 Có, bạn có thể lặp qua một loạt ô hoặc cột và mở khóa chúng tương tự như cách chúng ta mở khóa tất cả các cột trong bảng tính.
 ### Tôi có thể áp dụng các thiết lập bảo vệ khác nhau cho các cột khác nhau không?
 Có, bạn có thể áp dụng các thiết lập bảo vệ khác nhau cho các cột hoặc ô khác nhau bằng cách sử dụng kết hợp các kiểu và cờ bảo vệ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Wie man Diagramme beibehält – Diagrammformatierung in PowerPoint C# er
 url: /de/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme erhalten – Diagrammformatierung in PowerPoint C#
 
 Haben Sie sich jemals gefragt, **wie man Diagramme erhält**, wenn Sie eine PowerPoint‑Datei programmgesteuert exportieren oder bearbeiten müssen? Vielleicht haben Sie einen Schnell‑Speicher‑Vorgang versucht und das Diagramm wurde zu einem statischen Bild, wodurch die Bearbeitbarkeit, die Sie erwarteten, verloren ging.  
@@ -198,8 +194,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET in PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET in SVG konvertiert (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Wie man Diagramme in Excel mit Aspose.Cells für .NET erstellt: Ein Entwickler‑Leitfaden](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

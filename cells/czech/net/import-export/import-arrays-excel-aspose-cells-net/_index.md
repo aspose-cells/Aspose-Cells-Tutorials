@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 Už vás nebaví ruční zadávání dat do excelových tabulek? Automatizace tohoto úkolu vám může ušetřit čas a snížit počet chyb. Tato příručka vám ukáže, jak pomocí Aspose.Cells pro .NET importovat pole přímo do excelových souborů.
@@ -180,12 +173,3 @@ Naučili jste se, jak automatizovat zadávání dat do Excelu pomocí Aspose.Cel
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 tímto komplexním průvodcem jste nyní vybaveni k využití Aspose.Cells pro .NET ve svých projektech. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

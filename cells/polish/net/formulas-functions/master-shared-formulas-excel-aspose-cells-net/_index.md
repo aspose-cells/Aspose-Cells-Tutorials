@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie współdzielonych formuł w programie Excel z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -174,11 +167,3 @@ Gotowy na rozwinięcie swoich umiejętności? Wdrażaj te techniki w swoich proj
 - **Bezpłatna wersja próbna:** [Pobieranie Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

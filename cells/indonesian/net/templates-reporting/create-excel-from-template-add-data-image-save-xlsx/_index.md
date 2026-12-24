@@ -31,10 +31,6 @@ title: Buat Excel dari Template – Tambahkan Data, Gambar, Simpan XLSX
 url: /id/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Excel dari Template – Panduan Lengkap C#
 
 Perlu **membuat Excel dari template** di C#? Anda tidak sendirian—banyak pengembang mengalami kendala yang sama saat mengotomatisasi laporan, faktur, atau dasbor. Dalam tutorial ini kami akan membimbing Anda melalui solusi praktis, end‑to‑end yang menunjukkan cara memuat template, **menambahkan data ke Excel**, menyisipkan **gambar ke Excel**, dan akhirnya **menyimpan workbook sebagai XLSX** sehingga Anda dapat mengirim file tersebut ke pengguna atau sistem hilir.
@@ -100,15 +96,8 @@ Template memungkinkan desainer bekerja di UI Excel, menerapkan gaya, melindungi 
 
 Dengan workbook di memori, langkah logis berikutnya adalah **menambahkan data ke Excel**. Bayangkan Anda memiliki daftar angka penjualan yang ingin dimasukkan ke dalam tabel yang dimulai dari sel `A2`. Berikut cara singkat untuk melakukannya:
 
-
-
 ## Tutorial Terkait
 
 - [Cara Menyisipkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑ demi‑Langkah](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Buat Workbook Excel dengan Diagram Menggunakan Aspose.Cells .NET | Panduan Langkah‑ demi‑Langkah](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-oriëntatie instellen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -184,11 +177,3 @@ Voor meer informatie over het gebruik van Aspose.Cells voor .NET:
 - [Aankoopopties](https://purchase.aspose.com/buy)
 - [Gratis proeftoegang](https://releases.aspose.com/cells/net/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

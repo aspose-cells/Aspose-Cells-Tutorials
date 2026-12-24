@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tytuł: Opanowanie usuwania arkuszy za pomocą Aspose.Cells Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -195,11 +188,3 @@ Teraz wiesz, jak usunąć arkusz kalkulacyjny według jego nazwy, używając Asp
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony do efektywnego zarządzania arkuszami Excela za pomocą Aspose.Cells w Javie. Zacznij wdrażać już dziś i zobacz, jak może to ulepszyć Twoje projekty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

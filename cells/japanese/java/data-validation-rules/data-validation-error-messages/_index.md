@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データ検証エラーメッセージ
-
 
 ## データ検証エラーメッセージ入門：包括的なガイド
 
@@ -109,11 +102,3 @@ HTML タグを使用してエラー メッセージをフォーマットした�
 ### アプリケーションで検証エラーを適切に処理するにはどうすればよいですか?
 
 検証エラーを検出し、カスタマイズされたエラー メッセージをユーザーに表示して、入力内容を修正するように誘導できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

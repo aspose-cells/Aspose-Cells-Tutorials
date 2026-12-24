@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les plages nommées dans Excel avec Aspose.Cells pour Java
 
 Libérez la puissance des plages nommées dans Excel à l’aide d’Aspose.Cells pour Java pour rationaliser vos tâches de gestion de données.
@@ -192,11 +185,3 @@ Vous maîtrisez désormais la création et l'utilisation de plages nommées avec
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez bien équipé pour exploiter la puissance des plages nommées avec Aspose.Cells pour Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

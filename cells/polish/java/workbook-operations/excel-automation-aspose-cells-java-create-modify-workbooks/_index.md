@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel z Aspose.Cells Java: Efektywne tworzenie i modyfikowanie skoroszytów
 
 ## Wstęp
@@ -195,11 +188,3 @@ Masz teraz solidne podstawy do automatyzacji zadań programu Excel za pomocą As
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś na dobrej drodze do opanowania automatyzacji Excela z Aspose.Cells dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

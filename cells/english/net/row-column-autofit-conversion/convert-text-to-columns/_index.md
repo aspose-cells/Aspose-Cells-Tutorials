@@ -7,12 +7,6 @@ weight: 15
 url: /net/row-column-autofit-conversion/convert-text-to-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Text to Columns in Aspose.Cells .NET
 
 ## Introduction
@@ -100,12 +94,3 @@ For any inquiries or issues, you can visit the [Aspose support forum](https://fo
 Absolutely! With straightforward examples and extensive documentation, even beginners can pick it up quickly.
 ### What other features does Aspose.Cells offer?
 Beyond text manipulation, Aspose.Cells supports chart creation, data validation, formula calculations, and much more!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

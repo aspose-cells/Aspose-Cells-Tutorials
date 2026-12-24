@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания экземпляров рабочих книг и стилизации ячеек с помощью Aspose.Cells для Java
 
 ## Введение
@@ -183,11 +176,3 @@ A: Конечно! Вы можете загрузить существующие
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии от [Загрузки Aspose](https://releases.aspose.com/cells/java/).
 - **Временная лицензия**: Получите временную лицензию на [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу или получите помощь через [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

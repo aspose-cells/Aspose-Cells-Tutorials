@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells: تحميل Excel وتعيين وقت إنشاء PDF
 
 ## مقدمة
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.pdf", options);
 - **شراء:** الحصول على الترخيص من خلال [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** جرب Aspose.Cells مجانًا على [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/net/) وطلب ترخيص مؤقت من [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** انضم إلى المجتمع على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

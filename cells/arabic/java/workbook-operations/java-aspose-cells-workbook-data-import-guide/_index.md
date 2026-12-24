@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل استيراد بيانات المصنف في Java باستخدام Aspose.Cells: أفضل الممارسات والتقنيات
 أطلق العنان لقوة معالجة البيانات بتعلم كيفية تنفيذ استيراد بيانات مصنفات العمل بكفاءة باستخدام Aspose.Cells لـ Java. يغطي هذا الدليل الشامل كل شيء، بدءًا من إعداد بيئتك وصولًا إلى تحسين الأداء، مما يضمن لك التعامل مع جداول البيانات ومصنفات العمل باحترافية.
 
@@ -194,11 +187,3 @@ public class WorkbookDataImport {
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 بتزويدك بالمعرفة والأدوات الموضحة في هذا الدليل، ستكون على الطريق الصحيح لإتقان مهام استيراد البيانات وإدارتها باستخدام Aspose.Cells لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń komentarze wątkowe z arkusza kalkulacyjnego
 
 ## Wstęp
@@ -92,12 +86,3 @@ Aspose.Cells obsługuje komentarze wątkowe i zwykłe w programie Excel.
 Tak, Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel, w tym ze starszymi formatami, takimi jak XLS i nowszym XLSX.
 ### Czy biblioteka obsługuje wielowątkowość?
 Aspose.Cells jest w dużej mierze zaprojektowany do użytku jednowątkowego, jednak w razie potrzeby można zaimplementować wątki w logice aplikacji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

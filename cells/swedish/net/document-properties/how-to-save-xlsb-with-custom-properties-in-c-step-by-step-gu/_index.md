@@ -24,10 +24,6 @@ title: Hur man sparar XLSB med anpassade egenskaper i C# – Steg‑för‑steg�
 url: /sv/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar XLSB med anpassade egenskaper i C# – Steg‑för‑steg‑guide
 
 Har du någonsin funderat på **hur man sparar XLSB** samtidigt som du behåller extra metadata kopplad till ett kalkylblad? Du är inte ensam. I många företagsmiljöer behöver du en binär Excel‑fil som fortfarande bär dina egna nyckel/värde‑par—tänk på ett kontrakts‑ID, en bearbetningsflagga eller en versionsetikett.  
@@ -226,8 +222,3 @@ Härifrån kan du utforska:
 Prova dessa idéer, så blir du snabbt go‑to‑personen för Excel‑automatisering i ditt team. Har du frågor eller ett knepigt scenario? Lämna en kommentar nedan, och lycka till med kodandet!  
 
 ![Hur man sparar XLSB med anpassad egenskap](/images/how-to-save-xlsb.png)   <!-- Bildens alt‑text innehåller primärt nyckelord -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उन्नत विकल्पों के साथ Excel को HTML में निर्यात करना
 
 ## परिचय
@@ -61,7 +55,6 @@ HTML एक्सपोर्ट का एक अक्सर अनदेख�
 ## एकल शीट टैब नाम सेट करना
 
 अंत में, आइए उन छोटी-छोटी बातों के बारे में बात करें जो बहुत बड़ा अंतर पैदा करती हैं। HTML एक्सपोर्ट के दौरान सिंगल शीट टैब नाम सेट करने में सक्षम होने से आपके HTML रिपोर्ट के साथ इंटरैक्ट करने वाले उपयोगकर्ताओं को स्पष्टता मिल सकती है। यह छोटा सा बदलाव बेहतर नेविगेशन की अनुमति देता है, खासकर जब कई शीट वाली जटिल रिपोर्ट से निपटना हो। आखिरकार, कौन थोड़ा सा संगठन पसंद नहीं करता? [यहां जानें कि अपने टैब को कैसे सुव्यवस्थित करें](./setting-single-sheet-tab-name/).
-
 
 ## उन्नत विकल्प ट्यूटोरियल के साथ Excel को HTML में निर्यात करना
 ### [HTML में फ़ॉन्ट एम्बेड करना – C# के साथ Excel को HTML में निर्यात करना](./embed-fonts-in-html-export-excel-to-html-with-c/)
@@ -133,11 +126,3 @@ WrapCols सेटिंग और फ़ॉन्ट एम्बेड कर�
 C# में Excel को HTML में सहेजते समय फ़ॉन्ट एम्बेड करने की विस्तृत गाइड।
 
 ### [C# में पूर्ण फ़ॉर्मेटिंग के साथ Excel को HTML में परिवर्तित करने का तरीका](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터 유효성 검사 및 필터
 
 ## 소개
@@ -32,11 +26,3 @@ Excel은 데이터 관리에 있어서 강력한 도구이지만, 때로는 더�
 C#과 Aspose.Cells를 사용하여 Excel에서 고급 필터를 적용하는 방법을 알아보세요. 쉽게 구현할 수 있도록 단계별 가이드가 포함되어 있습니다.
 ### [Excel에서 셀에 유효성 검사 영역 추가](./add-validation-area-to-cells-in-excel/)
 Aspose.Cells for .NET을 사용하여 Excel에서 유효성 검사 영역을 추가하는 방법을 단계별 가이드를 통해 알아보세요. 데이터 무결성을 강화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

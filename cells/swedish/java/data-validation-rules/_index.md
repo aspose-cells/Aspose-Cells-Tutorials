@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regler för datavalidering
-
 
 ## Förstå datavalideringsregler
 Datavalideringsregler är en viktig aspekt av skapande och hantering av Excel-ark. Med Aspose.Cells för Java kan du förbättra dina Excel-kunskaper och säkerställa datanoggrannhet utan ansträngning. I den här handledningsserien fördjupar vi oss i datavalideringsreglernas värld och guidar dig genom varje steg i processen.
@@ -44,11 +37,3 @@ Lär dig datavalidering i Excel med Aspose.Cells för Java. Implementera regler,
 Lär dig hur du implementerar villkorlig datavalidering med Aspose.Cells för Java. Steg-för-steg-guide med källkod för korrekt datahantering i Excel-kalkylblad.
 ### [Inmatningsmeddelande i datavalidering](./input-message-in-data-validation/)
 Lär dig hur du förbättrar datavalidering i Excel med Aspose.Cells för Java. Steg-för-steg-guide med kodexempel för att förbättra datanoggrannheten och användarvägledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

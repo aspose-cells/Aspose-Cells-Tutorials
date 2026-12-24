@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Naplnění Excelu vnořenými daty pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Dodržováním tohoto průvodce jste se naučili, jak efektivně spravovat a naplňovat sešity aplikace Excel vnořenými daty pomocí Aspose.Cells pro Javu. Tento přístup nejen zjednodušuje práci se složitými datovými sadami, ale také zvyšuje flexibilitu vašich procesů správy dat.
 
 Pro další zkoumání zvažte ponoření se do pokročilejších funkcí Aspose.Cells nebo experimentování s různými typy datových struktur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

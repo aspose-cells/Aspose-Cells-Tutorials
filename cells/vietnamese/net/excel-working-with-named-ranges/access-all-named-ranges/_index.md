@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập tất cả các phạm vi được đặt tên trong Excel
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để sử dụng 
 Bạn có thể ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết thêm thông tin chi tiết.
 ### Tôi phải làm gì nếu gặp vấn đề?
 Nếu bạn gặp bất kỳ rắc rối nào, bạn có thể tìm kiếm sự hỗ trợ trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

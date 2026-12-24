@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Penyortiran Berdasarkan Warna Sel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 - **Ideiglenes engedély:** Dapatkan lisensi sementara untuk pengujian dan pengembangan yang diperluas.
 
 Dengan memanfaatkan sumber daya ini, Anda akan memiliki semua yang Anda butuhkan untuk memulai dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

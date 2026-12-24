@@ -55,10 +55,6 @@ title: Werkbladen maken vanuit lijst met Aspose.Cells Java – Volledige gids
 url: /nl/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladen maken vanuit lijst met Aspose.Cells Java – Volledige gids
 
 Heb je je ooit afgevraagd hoe je **werkbladen vanuit lijst** kunt maken zonder een honderd regels boilerplate te schrijven? Je bent niet de enige. Wanneer je een nieuw blad nodig hebt voor elke bestelling, factuur of gegevensrij, is handmatig doen een nachtmerrie. Het goede nieuws? Aspose.Cells for Java maakt het een fluitje van een cent, en je kunt de engine zelfs **duplicate sheet names toestaan** laten wanneer dat bij je scenario past.
@@ -294,8 +290,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een Excel‑werkmap met Aspose.Cells in Java&#58; een stapsgewijze handleiding](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Maak en pas Excel‑werkboeken aan met Aspose.Cells Java&#58; een stapsgewijze handleiding](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Verberg Excel‑werkbladen met Aspose.Cells Java&#58; een stapsgewijze handleiding](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

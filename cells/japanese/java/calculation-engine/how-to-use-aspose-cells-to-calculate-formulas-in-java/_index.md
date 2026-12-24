@@ -45,10 +45,6 @@ title: JavaでAspose.Cellsを使用して数式を計算する方法
 url: /ja/java/calculation-engine/how-to-use-aspose-cells-to-calculate-formulas-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Java で数式を計算する方法
 
 If you need to **aspose cells calculate formulas** while building a Java application, this guide shows you a complete, runnable solution. You’ll see how to create a workbook, apply the `EXPAND` and `COT` functions, recalculate the sheet, and **save workbook as xlsx** without leaving your IDE.
@@ -218,8 +214,3 @@ A: 必要はありません。Aspose.Cells は `.xls`, `.xlsb`, さらには `.c
 - [Aspose Cells Java で Excel ワークブックを作成して保存](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java で Excel ワークブックを作成して保存](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java で Excel ワークブックを作成して保存](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: كشف منفذ الحاوية في Docker – دليل كامل لملف
 url: /ar/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح منفذ الحاوية في Docker – دليل كامل لملف Dockerfile
 
 هل تساءلت يومًا كيف **expose container port** عندما تقوم بحاوية (containerizing) واجهة برمجة تطبيقات Python؟ لست وحدك. يواجه معظم المطورين نفس المشكلة: التطبيق يعمل محليًا، ولكن بمجرد وضعه داخل Docker، لا يمكن للعالم الخارجي الوصول إليه. في هذا الدرس سنستعرض ملف Dockerfile كامل لا يقتصر فقط على **expose container port** بل يشمل أيضًا **set working directory docker**، **dockerfile copy app**، و **copy source into container** — جميع العناصر التي تحتاجها لت **dockerize python api** دون عناء.
@@ -292,8 +288,3 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

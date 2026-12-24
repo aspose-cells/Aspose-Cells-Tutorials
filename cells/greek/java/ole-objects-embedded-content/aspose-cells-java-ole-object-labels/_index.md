@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Τροποποίηση και επαλήθευση ετικετών αντικειμένων OLE στο Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -239,11 +232,3 @@ try (FileInputStream fis = new FileInputStream(dataDir + "/sampleAccessAndModify
 ## Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μάθατε πώς να τροποποιείτε και να επαληθεύετε ετικέτες αντικειμένων OLE χρησιμοποιώντας το Aspose.Cells για Java. Αυτές οι δεξιότητες θα σας βοηθήσουν να διαχειρίζεστε αρχεία Excel πιο αποτελεσματικά σε διάφορα επαγγελματικά σενάρια. Για περαιτέρω εξερεύνηση, σκεφτείτε να εμβαθύνετε σε άλλες δυνατότητες του Aspose.Cells για να ξεκλειδώσετε ακόμη μεγαλύτερες δυνατότητες στις εργασίες διαχείρισης δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importare in modo efficiente JSON in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -171,12 +164,3 @@ R: Assolutamente! Aspose.Cells offre funzionalità di conversione bidirezionale 
 
 **D: Dove posso trovare altri esempi e il supporto della community?**
 A: Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per discussioni e supporto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

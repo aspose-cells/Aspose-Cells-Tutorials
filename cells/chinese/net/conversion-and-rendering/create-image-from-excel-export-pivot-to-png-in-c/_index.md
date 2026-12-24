@@ -21,10 +21,6 @@ title: 从 Excel 创建图像 – 使用 C# 将数据透视表导出为 PNG
 url: /zh/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 创建图像 – 在 C# 中导出透视表为 PNG
 
 是否曾经需要**从 Excel 创建图像**但不确定该使用哪个 API？你并不孤单——许多开发者在尝试将实时透视表转换为可共享的 PNG 时都会遇到这个难题。  
@@ -246,8 +242,3 @@ imageOptions.PrintArea = "A1:D20";
 接下来可以尝试将此导出器与邮件服务链式调用，实现自动发送 PNG，或实验 `ImageOrPrintOptions` 生成 PDF 而非 PNG。相同的模式同样适用于**convert excel to image**的各种格式需求。  
 
 还有其他问题吗？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

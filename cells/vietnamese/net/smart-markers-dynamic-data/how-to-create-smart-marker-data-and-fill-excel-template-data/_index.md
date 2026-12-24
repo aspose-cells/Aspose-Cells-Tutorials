@@ -71,10 +71,6 @@ title: Cách tạo dữ liệu smart marker và điền dữ liệu mẫu Excel
 url: /vi/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo dữ liệu smart marker và điền dữ liệu mẫu Excel
 
 Nếu bạn cần **tạo dữ liệu smart marker** cho một workbook Excel, smart markers của Aspose.Cells giúp việc này trở nên dễ dàng. Hướng dẫn này cho thấy cách **điền dữ liệu mẫu Excel** bằng smart markers chỉ trong vài dòng mã C#.
@@ -271,8 +267,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tự động hoá workbook Excel với Aspose.Cells .NET: Sử dụng Smart Markers để xử lý dữ liệu hiệu quả](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Thành thạo Smart Markers & tích hợp DataTable của Aspose.Cells .NET để quản lý dữ liệu hiệu quả trong Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Kết hợp dữ liệu Excel trong C# – Hướng dẫn Smart Marker toàn diện](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

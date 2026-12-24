@@ -53,10 +53,6 @@ title: كيفية استخدام العلامات في Aspose.Cells لتسمية
 url: /ar/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام العلامات في Aspose.Cells لتسمية الأوراق ديناميكياً في Excel
 
 هل تساءلت يوماً **كيف تستخدم العلامات** لتحويل قالب Excel ثابت إلى دفتر عمل شامل بنظام رئيس‑تفصيل؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إمكانيات *تسمية الأوراق ديناميكياً في Excel*، خاصة عندما يجب أن تعكس أسماء الأوراق قيم البيانات القادمة من JSON أو قاعدة بيانات.  
@@ -281,8 +277,3 @@ namespace DynamicSheetNamingDemo
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Mastering Aspose.Cells .NET: Implement Smart Markers and Custom Labels for Dynamic Excel Reports](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

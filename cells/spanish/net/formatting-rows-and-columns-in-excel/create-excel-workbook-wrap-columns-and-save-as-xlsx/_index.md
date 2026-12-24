@@ -24,10 +24,6 @@ title: Crear libro de Excel – Ajustar columnas y guardar como XLSX
 url: /es/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel – Envolver columnas y guardar como XLSX
 
 ¿Alguna vez necesitaste **crear libro de Excel** programáticamente y te preguntaste cómo hacer que los datos encajen bien en un diseño de varias columnas? No estás solo. En este tutorial recorreremos la creación del libro, aplicando la fórmula `WRAPCOLS` para **envolver columnas en Excel**, forzando al motor a calcular el resultado, y finalmente **guardar el libro como XLSX** para que puedas abrirlo en cualquier programa de hojas de cálculo.
@@ -207,8 +203,3 @@ Ahora sabes **cómo crear objetos de libro de Excel** en C#, aplicar la poderosa
 - Integra esta lógica en un endpoint de ASP.NET Core para que los usuarios puedan descargar un informe personalizado con un solo clic.
 
 Siéntete libre de ajustar el número de columnas, el rango de origen o la ruta de salida para que coincidan con las necesidades de tu proyecto. Si encuentras algún problema, deja un comentario abajo—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

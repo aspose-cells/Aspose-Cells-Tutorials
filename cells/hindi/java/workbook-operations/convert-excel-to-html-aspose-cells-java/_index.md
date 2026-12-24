@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel को HTML में कुशलतापूर्वक रूपान्तरित करना
 
 ## परिचय
@@ -176,12 +169,3 @@ The `save` यह विधि आपकी कार्यपुस्तिक
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 जावा के लिए Aspose.Cells का लाभ उठाकर डेटा प्रस्तुति को सुव्यवस्थित करने की अपनी यात्रा शुरू करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

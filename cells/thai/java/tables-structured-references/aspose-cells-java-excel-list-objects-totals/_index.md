@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: สร้างรายการวัตถุใน Excel โดยอัตโนมัติและจัดการผลรวมอย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -177,12 +170,3 @@ workbook.save(outDir + dataDir);
 - **ทดลองใช้งานฟรี:** [รับทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

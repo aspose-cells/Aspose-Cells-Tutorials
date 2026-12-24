@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja niestandardowego sortowania tabeli przestawnej w Aspose.Cells z Java
 
 ## Wstęp
@@ -184,11 +177,3 @@ Dalsze informacje i wsparcie znajdziesz w następujących zasobach:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś poznawać Aspose.Cells i zwiększ swoje możliwości manipulowania danymi dzięki Javie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

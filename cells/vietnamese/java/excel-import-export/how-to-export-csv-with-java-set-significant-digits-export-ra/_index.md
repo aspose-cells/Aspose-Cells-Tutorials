@@ -23,10 +23,6 @@ title: Cách xuất CSV bằng Java – Đặt số chữ số có nghĩa & Xu�
 url: /vi/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất CSV bằng Java – Đặt chữ số có nghĩa & Xuất phạm vi sang CSV
 
 Bạn đã bao giờ tự hỏi **cách xuất csv** từ một workbook Java mà không mất độ chính xác số học chưa? Có thể bạn đã thử nhanh `toString()` và gặp rắc rối với lỗi làm tròn. Đó là một vấn đề phổ biến, đặc biệt khi bạn cần **đặt chữ số có nghĩa** cho dữ liệu tài chính hoặc kết quả khoa học.  
@@ -260,8 +256,3 @@ Bạn cũng sẽ tìm thấy `output/pivot.png` (nếu có pivot) và `output/co
 
 - **Nếu sheet của tôi sử dụng một locale khác cho các số thì sao?**  
   Đặt `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` trước khi xuất; điều này sẽ hoán đổi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

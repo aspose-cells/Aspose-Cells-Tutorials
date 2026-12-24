@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Yorum ve Açıklama
 
 ## giriiş
@@ -43,15 +39,9 @@ Aspose.Cells for .NET kullanarak Excel hücresine yorum eklemeyi adım adım ke�
 ### [C# ile Excel'e Yorum Ekle – Tam Adım Adım Kılavuz](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak C# ile Excel'e yorum eklemeyi öğrenin. Detaylı adım adım kılavuz.
 
-
-
-
 ### [C# ile Excel'e Yorum Ekle – Adım Adım Kılavuz](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak C# ile Excel dosyasına yorum eklemeyi adım adım öğrenin.
 ### [Aspose.Cells akıllı işaretçileriyle Excel'e yorum ekleme](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
-
-
-
 
 ### [Excel Çalışma Kitabı Oluştur C# – Yorum Ekle ve XLSX Olarak Kaydet](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Aspose.Cells for .NET kullanarak C# ile Excel çalışma kitabı oluşturun, yorum ekleyin ve XLSX olarak kaydedin.
@@ -70,10 +60,3 @@ Aspose.Cells for .NET ile C# kullanarak veri kaynağından Excel oluşturup hüc
 Aspose.Cells for .NET kullanarak SmartMarker ile C# üzerinden Excel yorumları eklemeyi öğrenin.
 ### [Aspose.Cells ile Excel'e Yorum Ekleme](./how-to-insert-comment-in-excel-using-aspose-cells/)
 Aspose.Cells for .NET kullanarak Excel'e yorum eklemeyi adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

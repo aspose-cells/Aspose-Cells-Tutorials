@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 지정된 대상을 포함하는 PDF 북마크를 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -183,11 +176,3 @@ A5: 물론입니다! 여기에 설명된 것과 유사한 논리를 사용하여
 - **구매 및 무료 체험:** 무료 평가판으로 시작하거나 라이선스를 구매하세요. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [무료 체험판](https://releases.aspose.com/cells/net/).
 - **임시 면허 신청:** 라이선스를 신청하여 모든 기능에 일시적으로 액세스하세요. [여기](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼:** 커뮤니티에 참여하거나 도움을 요청하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

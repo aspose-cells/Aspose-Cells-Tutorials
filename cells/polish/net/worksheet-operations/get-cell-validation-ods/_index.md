@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz walidację komórki w pliku ODS
 
 ## Wstęp
@@ -85,12 +79,3 @@ Aspose.Cells obsługuje przede wszystkim języki .NET, w tym C# i VB.NET.
 Pomoc możesz znaleźć na forum społeczności [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Jak zastosować walidację komórek w pliku ODS?
 Walidację można zastosować za pomocą `Validation` własność `Cell` Klasa w bibliotece Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

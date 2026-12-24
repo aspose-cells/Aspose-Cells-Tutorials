@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة وتسمية مربعات النص في Excel باستخدام Aspose.Cells لـ Java
 
 إن إدارة مربعات النصوص بفعالية ضمن مصنفات Excel تُسهّل عرض البيانات وتُحسّن تفاعل المستخدم. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells for Java لإدارة مربعات النصوص وتسميتها، وهي أداة فعّالة لأتمتة معالجة ملفات Excel.
@@ -193,11 +186,3 @@ public class InitializeAsposeCells {
 
 **5. كيف يمكنني حل أخطاء وقت التشغيل المتعلقة بالتبعيات المفقودة؟**
    - تأكد من تكوين بناء مشروعك (Maven/Gradle) للتأكد من تضمين جميع تبعيات Aspose.Cells الضرورية بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

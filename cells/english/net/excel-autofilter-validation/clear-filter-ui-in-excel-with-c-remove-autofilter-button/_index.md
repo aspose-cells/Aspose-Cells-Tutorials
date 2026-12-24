@@ -23,10 +23,6 @@ title: Clear filter UI in Excel with C# – Remove AutoFilter Button
 url: /net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clear filter UI in Excel with C# – Remove AutoFilter Button
 
 Ever needed to **clear filter UI** in an Excel sheet but weren’t sure which line of code actually hides that little drop‑down arrow? You’re not the only one. The filter button can be an eyesore when you ship a report to end‑users who never need to change the view.  
@@ -226,8 +222,3 @@ Run `dotnet add package EPPlus --version 6.0.8` (or the latest) before building,
 ## Conclusion
 
 We’ve just shown you **how to remove AutoFilter** and **clear filter UI** in an Excel workbook using C#. The three‑line core (`AutoFilter = null;`, `ShowHeader = true;`) does the heavy lifting, while the surrounding boilerplate makes the solution
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

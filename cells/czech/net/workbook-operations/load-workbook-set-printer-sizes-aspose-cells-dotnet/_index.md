@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst sešit aplikace Excel a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET
 ## Zavedení
 Chcete generovat reporty z dat z Excelu a upravovat je pro specifické požadavky na tisk přímo ve vaší .NET aplikaci? Tato komplexní příručka vás provede používáním výkonného **Aspose.Cells pro .NET** knihovna. Naučíte se, jak načítat sešity z paměťových streamů, nastavovat vlastní velikosti tiskárny, například A3 nebo A5, a exportovat je do formátu PDF – to vše bez nutnosti opustit vývojové prostředí.
@@ -141,11 +134,3 @@ A: Aspose.Cells efektivně zpracovává velké sešity, ale ujistěte se, že v�
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu můžete využít sílu Aspose.Cells k efektivní správě a tisku dat aplikace Excel s přizpůsobeným nastavením ve vašich .NET aplikacích. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

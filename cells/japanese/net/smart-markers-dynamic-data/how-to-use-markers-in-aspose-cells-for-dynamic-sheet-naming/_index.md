@@ -51,10 +51,6 @@ title: Aspose.Cellsでマーカーを使用してExcelのシート名を動的�
 url: /ja/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells のマーカーを使用して Excel でシート名を動的に付ける方法
 
 静的な Excel テンプレートをフル機能のマスタ‑デティール ブックに変える **マーカーの使い方** を知りたくありませんか？同じ悩みを抱える開発者は多いです。特にシート名を JSON やデータベースから取得した値に合わせて **dynamic sheet naming excel** したい場合、壁にぶつかりがちです。  
@@ -281,8 +277,3 @@ namespace DynamicSheetNamingDemo
 - [Aspose.Cells スマートマーカーを C# で実装し、動的 Excel レポートを作成する方法](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Aspose.Cells .NET スマートマーカーで動的 Excel レポートを生成する](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells .NET のマスタリング: スマートマーカーとカスタムラベルで動的 Excel レポートを実装する](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Témák alkalmazása a diagramban
 
 ## Bevezetés
@@ -170,11 +164,3 @@ Abszolút! Át lehet ugrani `worksheet.Charts` és alkalmazzon témákat szüks�
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz, és kapcsolatba léphetsz a felhasználói közösséggel [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

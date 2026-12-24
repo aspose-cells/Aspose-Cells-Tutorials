@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى أوراق العمل حسب الاسم باستخدام Aspose.Cells
 
 ## مقدمة
@@ -82,12 +76,3 @@ Console.WriteLine(cell.Value);
 بالتأكيد! يدعم Aspose.Cells .NET Core و.NET Framework و.NET Standard.
 ### هل يمكنني تحرير تنسيق الخلايا باستخدام Aspose.Cells؟
 نعم، يوفر Aspose.Cells خيارات واسعة لتنسيق الخلايا، بما في ذلك نمط الخط واللون والحدود والمزيد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

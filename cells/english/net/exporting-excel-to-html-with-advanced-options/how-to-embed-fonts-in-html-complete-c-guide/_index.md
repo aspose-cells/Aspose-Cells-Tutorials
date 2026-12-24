@@ -22,10 +22,6 @@ title: How to Embed Fonts in HTML – Complete C# Guide
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts in HTML – Complete C# Guide
 
 Ever wondered **how to embed fonts in HTML** when exporting an Excel workbook? You're not the only one. Many developers hit a wall when the generated HTML looks fine on their machine but loses its typography on another device. The good news? With Aspose.Cells for .NET you can embed the exact font files right into the HTML output—no more missing glyphs.
@@ -212,8 +208,3 @@ We’ve covered **how to embed fonts in HTML** using Aspose.Cells, shown the imp
 Ready for the next step? Try swapping the embedded font for a custom brand‑specific typeface, or experiment with the `Subset` embedding mode to keep your HTML lightweight. The same pattern works for PDFs, images, and even CSV exports—just change the `SaveOptions` class.
 
 Got more questions about embedding fonts, formula handling, or print area tricks? Drop a comment below or ping me on the Aspose community forums. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

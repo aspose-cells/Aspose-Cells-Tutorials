@@ -47,12 +47,6 @@ url: /ar/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وظائف Excel الأساسية
 
 ## مقدمة إلى وظائف Excel الأساسية
@@ -107,8 +101,6 @@ weight: 10
 ### [دروس وظائف التاريخ في Excel](./excel-date-functions-tutorial/)
 تعلم وظائف التاريخ في Excel باستخدام Aspose.Cells for Java. استكشف دروسًا خطوة بخطوة مع كود المصدر.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الأسئلة المتكررة
 
 **س: أي وظيفة Excel أساسية يجب أن أستخدمها لجمع عمود من الأرقام؟**  
@@ -137,10 +129,3 @@ weight: 10
 - [معالجة دفاتر عمل Excel بكفاءة في Java باستخدام Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [دروس معالجة بيانات Excel لـ Aspose.Cells Java](/cells/java/data-manipulation/)
 - [دروس أتمتة Excel ومعالجة الدفعات لـ Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

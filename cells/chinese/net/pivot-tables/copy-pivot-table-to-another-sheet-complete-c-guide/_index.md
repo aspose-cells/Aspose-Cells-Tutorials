@@ -27,10 +27,6 @@ title: 将数据透视表复制到另一个工作表 – 完整 C# 指南
 url: /zh/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将数据透视表复制到另一工作表 – 完整 C# 指南
 
 是否曾经需要 **将数据透视表复制到另一工作表**，却担心会丢失切片器、计算字段或格式？你并不孤单。许多开发者在自动化 Excel 报表时都会遇到这个难题，确实令人沮丧。在本指南中，我们将一步步演示一个简洁、端到端的解决方案，**完整保留数据透视表**的所有内容。
@@ -191,7 +187,6 @@ class Program
 
 ![截图显示在新工作表中复制的数据透视表](copy-pivot-screenshot.png "将数据透视表复制到另一工作表示例")
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -199,8 +194,3 @@ class Program
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

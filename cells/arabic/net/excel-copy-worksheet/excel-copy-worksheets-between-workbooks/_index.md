@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ أوراق العمل بين المصنفات في Excel
 
 ## مقدمة
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 يقوم هذا السطر البسيط من التعليمات البرمجية باستيراد مكتبة Aspose.Cells، وهي البوابة الخاصة بك إلى كل سحر Excel الذي سنعمل عليه الآن.
-
 
 بعد أن انتهيت من إعداد كل شيء، لنبدأ بشرح عملية نسخ أوراق العمل بين مصنفات Excel. كل خطوة مُفصّلة لتسهيل الفهم. لذا، حتى لو كنت جديدًا على Aspose.Cells، ستتمكن من متابعتها.
 
@@ -127,11 +120,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 ### كيف يمكنني نسخ ورقة عمل إلى موضع محدد في المصنف الجديد؟
 
 يمكنك تحديد الفهرس الذي يجب وضع ورقة العمل المنسوخة فيه باستخدام `Worksheets.AddCopy` الطريقة، تسمح بمزيد من التحكم في المكان الذي تذهب إليه الورقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

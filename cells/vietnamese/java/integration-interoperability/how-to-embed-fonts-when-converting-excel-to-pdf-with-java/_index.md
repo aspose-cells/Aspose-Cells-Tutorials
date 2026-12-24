@@ -31,10 +31,6 @@ title: cách nhúng phông chữ khi chuyển đổi Excel sang PDF bằng Java
 url: /vi/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi chuyển Excel sang PDF bằng Java
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** để PDF của bạn trông giống hệt bản Excel gốc trên bất kỳ máy tính nào chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề khi PDF được tạo ra lại dùng phông chữ mặc định, làm hỏng bố cục. Tin tốt là chỉ với vài dòng mã Aspose.Cells Java, bạn có thể **chuyển đổi Excel sang PDF** và giữ nguyên mọi kiểu chữ.
@@ -222,17 +218,10 @@ Hãy để lại bình luận nếu có câu hỏi, hoặc chia sẻ cách bạn
 
 ![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

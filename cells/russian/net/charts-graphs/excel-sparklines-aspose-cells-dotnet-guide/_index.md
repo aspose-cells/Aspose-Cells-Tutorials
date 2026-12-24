@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Excel Sparklines с Aspose.Cells в .NET: чтение и добавление
 
 Спарклайны Excel — это краткие графические представления тенденций данных в ячейках, которые обеспечивают быструю аналитику, не занимая много места на рабочем листе. Но программно управлять ими может быть непросто. Это руководство проведет вас через чтение и добавление спарклайнов в рабочий лист Excel с помощью Aspose.Cells для .NET, упрощая рабочий процесс и повышая производительность.
@@ -183,11 +176,3 @@ A5: Существуют и другие библиотеки, но Aspose.Cells
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя эти ресурсы, вы сможете углубить свои знания и усовершенствовать свои приложения с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

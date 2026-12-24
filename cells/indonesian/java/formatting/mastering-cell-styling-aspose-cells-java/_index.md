@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Gaya Sel Excel di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Untuk bacaan dan sumber daya lebih lanjut, lihat:
 - **Támogatási fórum:** https://forum.aspose.com/c/cells/9
 
 Tutorial ini akan membantu Anda memulai penataan sel Excel di Java menggunakan Aspose.Cells. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

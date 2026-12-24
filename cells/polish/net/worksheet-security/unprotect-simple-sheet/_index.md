@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj prosty arkusz za pomocą Aspose.Cells
 
 ## Wstęp
@@ -75,12 +69,3 @@ Aspose.Cells oferuje bezpłatny okres próbny, jednak aby móc dalej korzystać 
 Tak, Aspose.Cells obsługuje szeroką gamę formatów Excela, w tym XLS, XLSX i wiele innych. 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Wsparcie można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

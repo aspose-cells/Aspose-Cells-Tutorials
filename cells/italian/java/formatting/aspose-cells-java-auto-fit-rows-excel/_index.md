@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adattamento automatico delle righe in Excel con Aspose.Cells per Java
 
 Nell'ambito della gestione dei dati, presentare le informazioni in modo ordinato è fondamentale. Questa guida illustra come adattare automaticamente le righe nei file Excel utilizzando **Aspose.Cells per Java**, rendendo i tuoi set di dati più leggibili.
@@ -162,12 +155,3 @@ Per ulteriori approfondimenti su Aspose.Cells:
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 Con queste risorse, puoi approfondire le funzionalità di Aspose.Cells per Java e applicarle alle tue esigenze specifiche. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

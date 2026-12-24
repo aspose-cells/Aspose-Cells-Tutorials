@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में बटन नियंत्रण कैसे जोड़ें
 
 आज की डेटा-संचालित दुनिया में, एक्सेल स्प्रेडशीट के भीतर कार्यों को स्वचालित करने से उत्पादकता में उल्लेखनीय वृद्धि हो सकती है। यह ट्यूटोरियल आपको C# के साथ .NET के लिए Aspose.Cells का उपयोग करके अपने एक्सेल शीट में डायनामिक बटन नियंत्रण एकीकृत करने के बारे में मार्गदर्शन करेगा। इन चरणों का पालन करके, आप सीधे अपनी एक्सेल फ़ाइलों के भीतर वर्कफ़्लो को सुव्यवस्थित करने में सक्षम होंगे।
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

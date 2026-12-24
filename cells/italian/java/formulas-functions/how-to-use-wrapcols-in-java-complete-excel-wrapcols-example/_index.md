@@ -52,10 +52,6 @@ title: Come usare WRAPCOLS in Java – Esempio completo di WRAPCOLS in Excel
 url: /it/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare WRAPCOLS in Java – Esempio completo di Excel WRAPCOLS
 
 Ti sei mai chiesto **come utilizzare WRAPCOLS** quando devi trasformare un semplice array in una tabella ordinata in Excel? Non sei il solo. Molti sviluppatori si bloccano al primo sguardo alla funzione `WRAPCOLS` e pensano: “Come scrivo effettivamente questa formula in una cella da Java?” La buona notizia? È piuttosto semplice una volta conosciuti i passaggi giusti.
@@ -239,17 +235,10 @@ Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazio
 
 ![how to use wrapcols example](/images/wrapcols-demo.png "how to use wrapcols in Java – screenshot of spilled data")
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

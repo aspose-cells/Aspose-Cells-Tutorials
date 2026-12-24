@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren benutzerdefinierter Berechnungen in Aspose.Cells für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,11 +163,3 @@ Durch die Implementierung einer benutzerdefinierten Berechnungs-Engine mit Aspos
 - **Herunterladen:** Holen Sie sich Ihr Exemplar von [dieser Link](https://releases.aspose.com/cells/net/).
 - **Kaufen:** Vollständige Lizenzen finden Sie unter [Asposes Einkaufsseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz:** Greifen Sie auf Test- und temporäre Lizenzoptionen zu unter [Download-Seite](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

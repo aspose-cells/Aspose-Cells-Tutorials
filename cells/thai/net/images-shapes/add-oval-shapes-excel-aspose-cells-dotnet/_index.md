@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มรูปทรงวงรีลงในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -236,12 +229,3 @@ Aspose.Cells ช่วยให้สามารถใช้งานจริ�
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [ดาวน์โหลด Aspose.Cells สำหรับ .NET](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#で新しいワークブックを作成 – ピボットテーブルを
 url: /ja/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で新しいワークブックを作成 – ピボットテーブルを保持する
 
 他のファイルからピボットテーブルを完全にコピーした **create new workbook** を C# で作成する必要があったことはありませんか？ あなただけではありません。多くのレポートパイプラインではピボットテーブルが分析の中心であり、データを移動すると定義が失われるのは悪夢です。
@@ -186,8 +182,3 @@ namespace PivotCopyDemo
 次のステップは？ コピーした範囲に同じピボットを参照するチャートを含めてみる、あるいは `PasteOptions` を試して書式を完全に保持するなどです。同じパターンはテーブルや名前付き範囲など他の Aspose.Cells オブジェクトにも適用できるので、自由に拡張してください。
 
 外部データベースから取得するピボットや、クラウド上にあるワークブックなど、悩んでいるケースがあればコメントで教えてください。一緒に解決しましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

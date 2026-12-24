@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt sešitu VBA
 
 ## Zavedení
@@ -44,11 +38,3 @@ Naučte se, jak efektivně kopírovat návrhář uživatelských formulářů VB
 Naučte se, jak v Excelu pomocí Aspose.Cells pro .NET zkontrolovat stav ochrany projektu VBA, od vytvoření až po ověření. Snadný návod s příklady kódu.
 ### [Ochrana heslem projektu VBA v sešitu aplikace Excel pomocí Aspose.Cells](./password-protect-vba-project/)
 Snadno chraňte svůj projekt VBA v Excelu heslem pomocí Aspose.Cells pro .NET. Pro zvýšení zabezpečení postupujte podle tohoto podrobného návodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

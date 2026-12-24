@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här får du åtkomst till en Excel-cell med namn med hjälp av Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -167,12 +160,3 @@ Utforska mer avancerade funktioner i Aspose.Cells eller integrera biblioteket i 
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att implementera Aspose.Cells för .NET i dina projekt, vilket förbättrar hur du interagerar med Excel-filer programmatiskt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

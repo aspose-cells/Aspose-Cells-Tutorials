@@ -17,10 +17,6 @@ title: 在 Aspose.Cells 中使用智慧標記建立動態工作表
 url: /zh-hant/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 的智慧標記建立動態工作表
 
 有沒有想過如何 **create dynamic worksheets** 能根據您的資料自動展開？亦或您曾盯著靜態的 Excel 範本，心想「一定有更聰明的做法」。好消息是，您只需利用 **smart markers aspose.cells** 即可快速 **create dynamic worksheets**。  
@@ -238,8 +234,3 @@ namespace ExcelDynamicDemo
 您現在已掌握使用 Aspose.Cells 智慧標記 **create dynamic worksheets** 的完整端對端作法。只要準備資料來源、載入含標記的範本、調整 `SmartMarkerOptions`，再呼叫處理器，即可讓函式庫負責所有繁重工作。
 
 從此
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

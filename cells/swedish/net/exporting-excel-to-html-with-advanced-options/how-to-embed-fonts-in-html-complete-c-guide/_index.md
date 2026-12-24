@@ -22,10 +22,6 @@ title: Hur man bäddar in teckensnitt i HTML – Komplett C#‑guide
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in typsnitt i HTML – Komplett C#‑guide
 
 Har du någonsin funderat **hur man bäddar in typsnitt i HTML** när du exporterar en Excel‑arbetsbok? Du är inte ensam. Många utvecklare stöter på problem när den genererade HTML‑filen ser bra ut på deras maskin men förlorar sin typografi på en annan enhet. Den goda nyheten? Med Aspose.Cells för .NET kan du bädda in de exakta typsnittsfilerna direkt i HTML‑utdata—inga saknade tecken längre.
@@ -212,8 +208,3 @@ Vi har gått igenom **hur man bäddar in typsnitt i HTML** med Aspose.Cells, vis
 Redo för nästa steg? Prova att byta ut det inbäddade typsnittet mot ett eget varumärkes‑typsnitt, eller experimentera med `Subset`‑läget för att hålla HTML‑filen lätt. Samma mönster fungerar för PDF, bilder och till och med CSV‑export—byt bara ut `SaveOptions`‑klassen.
 
 Har du fler frågor om inbäddning av typsnitt, formelhantering eller utskriftsområden? Kommentera nedan eller hör av dig i Aspose‑community‑forumen. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

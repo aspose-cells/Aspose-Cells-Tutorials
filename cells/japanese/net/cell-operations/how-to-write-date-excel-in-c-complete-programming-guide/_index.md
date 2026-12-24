@@ -27,10 +27,6 @@ title: C#でExcelに日付を書き込む方法 – 完全プログラミング�
 url: /ja/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel に日付を書き込む方法 – 完全プログラミングガイド
 
 C# から **Excel の日付セルに書き込む** 方法で、文字列フォーマットに悩まされたことはありませんか？ あなたは一人ではありません。日本の元号カレンダーやその他ロケール固有の日付がスプレッドシートに混入すると、多くの開発者が壁にぶつかります。朗報です！数行のコードで **セルの値に日付を設定** でき、ワークブック全体を .NET プロジェクト内で作成、読み込み、保存できます。
@@ -268,8 +264,3 @@ C# から **Excel に日付を書き込む** 方法をエンドツーエンド�
 - [Aspose.Cells for .NET で Excel ワークブックを読み込み、印刷サイズを設定する方法](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET で Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET でワークブック操作をマスターする: Excel ファイルの読み込みとセル参照元の追跡](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

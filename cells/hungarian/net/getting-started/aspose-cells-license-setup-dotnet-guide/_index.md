@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells licenc beállítása és ellenőrzése .NET-ben
 
 ## Bevezetés
@@ -180,11 +173,3 @@ V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közöss
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Nyugodtan fedezd fel ezeket az erőforrásokat, és kezdd el az Aspose.Cells implementálását a projektjeidben még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

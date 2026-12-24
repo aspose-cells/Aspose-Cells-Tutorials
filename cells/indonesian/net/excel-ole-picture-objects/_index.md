@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE dan Objek Gambar
 
 ## Bevezetés
@@ -46,11 +40,3 @@ Pelajari cara memposisikan gambar secara absolut di Excel menggunakan Aspose.Cel
 Pelajari cara memosisikan gambar secara proporsional di Excel menggunakan Aspose.Cells untuk .NET. Jadikan lembar kerja Anda lebih menarik secara visual.
 ### [Referensi Gambar Sel di Excel](./reference-picture-cell-excel/)
 Pelajari cara mereferensikan sel gambar di Excel menggunakan Aspose.Cells for .NET dengan tutorial langkah demi langkah ini. Sempurnakan spreadsheet Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

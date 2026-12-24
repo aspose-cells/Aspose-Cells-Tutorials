@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Apply Text Shadow in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -147,11 +140,3 @@ A: Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for com
 - **Free Trial**: Start with a free trial to evaluate Aspose.Cells.
 - **Temporary License**: Request one if you need extended access.
 - **Support**: Reach out on [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

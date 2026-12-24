@@ -25,10 +25,6 @@ title: Αποθήκευση Excel ως HTML – Πλήρης Οδηγός C#
 url: /el/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως HTML – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε το Excel ως HTML** αλλά δεν ήσασταν σίγουροι ποιο API να επιλέξετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές κοιτάζουν ένα αρχείο `.xlsx`, αναρωτιούνται πώς να το εκθέσουν στο web, και στη συνέχεια ανακαλύπτουν ότι το συνηθισμένο παράθυρο διαλόγου “αποθήκευση ως” δεν είναι διαθέσιμο σε μια υπηρεσία χωρίς διεπαφή.  
@@ -245,8 +241,3 @@ namespace ExcelToHtmlDemo
 Νιώστε ελεύθεροι να πειραματιστείτε με τις επιλογές—ίσως να απενεργοποιήσετε τις ενσωματωμένες εικόνες και να τις σερβίρετε ξεχωριστά, ή να προσαρμόσετε το CSS ώστε να ταιριάζει με το θέμα του ιστότοπού σας. Αν αντιμετωπίσετε προβλήματα, η τεκμηρίωση του Aspose.Cells και τα φόρουμ της κοινότητας είναι εξαιρετικές πηγές.
 
 Καλό προγραμματισμό, και απολαύστε τη μετατροπή των λογιστικών φύλλων σε κομψές ιστοσελίδες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

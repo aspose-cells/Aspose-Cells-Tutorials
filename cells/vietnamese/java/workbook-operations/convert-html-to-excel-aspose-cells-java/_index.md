@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi HTML sang Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện
 
 Trong thế giới dữ liệu ngày nay, việc chuyển đổi dữ liệu dựa trên web sang các định dạng có cấu trúc như Excel là một nhu cầu phổ biến. Cho dù bạn đang trích xuất báo cáo tài chính từ các trang web hay chuyển đổi nội dung HTML thành bảng tính để phân tích, quy trình này có thể được sắp xếp hợp lý bằng các công cụ mạnh mẽ. Trong hướng dẫn này, chúng ta sẽ khám phá cách chuyển đổi chuỗi HTML thành sổ làm việc Excel bằng Aspose.Cells Java, giúp thao tác và phân tích dữ liệu dễ dàng hơn ở định dạng quen thuộc.
@@ -184,11 +177,3 @@ A: Có, Aspose.Cells hỗ trợ nhiều định dạng đầu ra bao gồm CSV v
 - **Dùng thử miễn phí**: [Tải xuống miễn phí Aspose](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

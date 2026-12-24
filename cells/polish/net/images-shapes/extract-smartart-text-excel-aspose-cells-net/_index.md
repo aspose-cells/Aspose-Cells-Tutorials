@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić tekst z grafiki SmartArt w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 dziedzinie zarządzania danymi i prezentacji wyodrębnianie tekstu ze złożonych kształtów, takich jak SmartArt w programie Microsoft Excel, może być trudne. Ten samouczek przeprowadzi Cię przez proces przy użyciu Aspose.Cells dla .NET, upraszczając dostęp i manipulację tekstem kształtów SmartArt w plikach programu Excel.
@@ -167,11 +160,3 @@ W tym samouczku nauczyłeś się, jak ładować plik Excela, uzyskiwać dostęp 
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Teraz, gdy posiadasz już tę wiedzę, możesz rozpocząć wdrażanie Aspose.Cells for .NET w swoich projektach, aby usprawnić zarządzanie danymi w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

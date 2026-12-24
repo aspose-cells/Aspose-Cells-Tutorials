@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將 DataTables 匯入 Excel
 
 ## 介紹
@@ -204,11 +197,3 @@ workbook.Save(outputDir + "/DataImport.out.xls"); // 將 Excel 檔案儲存到�
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 現在您已經擁有了所有必要的工具和知識，為什麼不嘗試呢？在您的專案中實施此解決方案以提高資料處理效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

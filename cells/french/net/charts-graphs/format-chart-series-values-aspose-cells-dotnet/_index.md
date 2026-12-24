@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment formater les valeurs d'une série de graphiques dans Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -183,11 +176,3 @@ A5 : Explorez des guides détaillés et des exemples de code sur [Documentation
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ces ressources, vous êtes prêt à exploiter pleinement Aspose.Cells pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

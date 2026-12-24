@@ -22,10 +22,6 @@ title: 使用 C# 为 Excel 列设置样式 – 导入 DataTable
 url: /zh/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 在 Excel 中设置列样式 – 导入 DataTable
 
 是否曾想过 **如何为 Excel 工作表中的列设置样式**，同时直接从 `DataTable` 中提取数据？你并不是唯一有此困惑的人。许多开发者在需要快速添加颜色时会卡住——比如第一列红色，第二列蓝色——而不想在导入后手动逐个单元格操作。  
@@ -260,8 +256,3 @@ class Program
 - 使用 **conditional formatting** 动态突出显示数值（与 “color second column excel” 相关）。  
 - 从单个 `DataTable` 集合导出多个工作表（适用于月度仪表盘）。  
 - 将其与 **CSV → DataTable** 转换结合，构建端到端的……
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

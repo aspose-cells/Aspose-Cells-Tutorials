@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi XLS sang PDF bằng Aspose.Cells cho .NET
 Trong thế giới dữ liệu ngày nay, việc chuyển đổi và chia sẻ tài liệu hiệu quả là điều cần thiết. Cho dù bạn là một chuyên gia kinh doanh cần phân phối báo cáo hay một nhà phát triển tự động hóa quy trình làm việc của tài liệu, việc chuyển đổi các tệp Excel thành PDF chất lượng cao có thể hợp lý hóa quy trình của bạn. Hướng dẫn này sẽ giúp bạn sử dụng **Aspose.Cells cho .NET** để chuyển đổi tệp XLS sang PDF một cách dễ dàng.
 
@@ -141,11 +134,3 @@ Aspose.Cells hỗ trợ nhiều định dạng, bao gồm XLSX, CSV và HTML, c�
 - **Dùng thử miễn phí**: [Tải xuống bản dùng thử](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

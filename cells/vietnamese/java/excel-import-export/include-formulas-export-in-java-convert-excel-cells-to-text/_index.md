@@ -63,10 +63,6 @@ title: Bao gồm xuất công thức trong Java – Chuyển các ô Excel thàn
 url: /vi/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bao gồm xuất công thức trong Java – Chuyển đổi ô Excel thành Văn bản
 
 Bạn đã bao giờ cần **include formulas export** khi trích xuất dữ liệu từ một workbook Excel chưa? Có thể bạn đang xây dựng một dịch vụ báo cáo phải giữ nguyên các công thức gốc trong khi vẫn cung cấp một khối văn bản gọn gàng. Trong trường hợp đó, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách chuyển đổi các ô Excel thành văn bản thuần—*bao gồm* bất kỳ công thức nào được nhúng—sử dụng Aspose.Cells for Java.
@@ -273,8 +269,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo và Xuất Excel ra HTML bằng Aspose.Cells Java | Hướng Dẫn Thao Tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách Chuyển Đổi Excel sang PDF trong Java Sử Dụng Aspose.Cells&#58; Hướng Dẫn Từng Bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Xuất Workbook Excel dưới dạng Hình Ảnh bằng Aspose.Cells for Java&#58; Hướng Dẫn Từng Bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

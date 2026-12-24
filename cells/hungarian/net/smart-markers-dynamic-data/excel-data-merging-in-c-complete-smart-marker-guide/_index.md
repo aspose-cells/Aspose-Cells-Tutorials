@@ -68,10 +68,6 @@ title: Excel adatösszevonás C#‑ban – Teljes Smart Marker útmutató
 url: /hu/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatösszevonás C#‑ban – Teljes Smart Marker útmutató
 
 Volt már szükséged **excel adatösszevonás** végrehajtására C#‑ban anélkül, hogy fáradságos ciklusokat írnál? Nem vagy egyedül – a fejlesztők állandóan kérdezik: *„Hogyan tudok beágyazott gyűjteményeket egyetlen munkafüzetbe összevonni, és mégis rendezett részletlapot megtartani?”* A jó hír, hogy az Aspose.Cells **Smart Marker** motorja mindezt megoldja, és ez az útmutató végigvezet a pontos lépéseken.
@@ -277,8 +273,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel kitöltése beágyazott adatokkal Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Excel munkafüzet kapcsolatok elsajátítása adatintegrációhoz és elemzéshez](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Hogyan valósíts meg egy névvel ellátott tartományt munkafüzet szinttel az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Couleurs de lignes alternées dans les feuilles de calcul C# – Guide co
 url: /fr/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Couleurs de ligne alternées dans les feuilles de calcul C# – Guide complet
 
 Vous êtes‑vous déjà demandé comment rendre votre export Excel plus élégant en utilisant des **couleurs de ligne alternées** ? Vous n'êtes pas seul — les développeurs demandent constamment comment *ajouter une couleur d'arrière‑plan* aux lignes sans écrire des millions de lignes de code.  
@@ -226,8 +222,3 @@ Give it a try in your next export routine—your users will thank you for the cl
 - [Définir la hauteur des lignes dans une feuille de calcul avec Aspose.Cells pour .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convertir les noms de cellules Excel en indices de ligne et de colonne avec Aspose.Cells pour .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Définir les couleurs des onglets de feuille de calcul dans Excel avec Aspose.Cells .NET – Guide complet](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

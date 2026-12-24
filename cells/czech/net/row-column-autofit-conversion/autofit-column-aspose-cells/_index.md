@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přizpůsobení sloupce v Aspose.Cells .NET
 
 ## Zavedení
@@ -100,11 +94,3 @@ Aspose.Cells je placená knihovna, ale nabízí bezplatnou zkušební verzi, kte
 Podrobnou dokumentaci a příklady naleznete na [Stránka s dokumentací k Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Jak mohu získat podporu pro Aspose.Cells?  
 Pokud máte dotazy nebo potřebujete pomoc, můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

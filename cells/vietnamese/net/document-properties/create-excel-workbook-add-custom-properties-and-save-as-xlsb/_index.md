@@ -22,10 +22,6 @@ title: Tạo Sổ làm việc Excel – Thêm Thuộc tính tùy chỉnh và Lư
 url: /vi/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel – Thêm Thuộc Tính Tùy Chỉnh và Lưu dưới dạng XLSB
 
 Bạn đã bao giờ cần **tạo workbook Excel** một cách lập trình nhưng cũng muốn giữ một số siêu dữ liệu gắn liền? Có thể bạn đang xây dựng một engine báo cáo gắn thẻ mỗi tệp với ID báo cáo, tên tác giả, hoặc số phiên bản. Trong trường hợp đó, việc học cách **thêm thuộc tính tùy chỉnh** trong khi **đặt tên worksheet** và cuối cùng **lưu dưới dạng XLSB** sẽ giúp bạn tiết kiệm rất nhiều công việc xử lý thủ công.
@@ -222,8 +218,3 @@ Bạn cứ thoải mái để lại bình luận nếu gặp bất kỳ khó kh�
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Tạo workbook Excel với các thuộc tính tùy chỉnh"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

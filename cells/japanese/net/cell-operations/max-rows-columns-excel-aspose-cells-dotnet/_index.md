@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel の最大行数と最大列数を調べる
 
 ## 導入
@@ -172,11 +165,3 @@ Aspose.Cells は非常に効率的ですが、非常に大きなデータセッ�
 ## リソース
 - **ドキュメント:** [Aspose.Cells for .NET ドキュメント](https://reference.aspose.com/cells/net/)
 - **ダウンロード：** [最新リリースを入手](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

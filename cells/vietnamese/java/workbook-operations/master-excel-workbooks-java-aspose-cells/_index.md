@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Tải, Lưu sổ làm việc Excel và Truy cập Hình dạng trang tính
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Bước tiếp theo, hãy cân nhắc tìm hiểu sâu hơn về các chức nă
 - **Ủng hộ**:Tham gia cộng đồng và đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 Sẵn sàng triển khai giải pháp của bạn? Hãy làm theo các bước sau, khám phá các tài nguyên được cung cấp và bắt đầu cải thiện các ứng dụng Java của bạn với Aspose.Cells ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

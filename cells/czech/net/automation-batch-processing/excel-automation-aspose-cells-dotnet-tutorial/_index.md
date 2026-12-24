@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells .NET: Komplexní tutoriál
 
 ## Zavedení
@@ -242,12 +235,3 @@ Nyní jste se naučili, jak automatizovat opakující se úkoly v Excelu pomocí
 - "Automatizace v Excelu s Aspose.Cells"
 - „Aspose.Cells .NET“
 - "Inteligentní zpracování značek v Excelu"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des références dans les projets VBA à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -142,11 +135,3 @@ Dans ce tutoriel, vous avez appris à ajouter des références enregistrées à 
 - Essai gratuit : [Commencez un essai gratuit](https://releases.aspose.com/cells/net/)
 - Licence temporaire : [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - Forum d'assistance : [Communauté Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

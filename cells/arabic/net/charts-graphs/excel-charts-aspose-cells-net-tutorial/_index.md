@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان مخططات Excel باستخدام Aspose.Cells لـ .NET
 
 في بيئة اليوم المعتمدة على البيانات، يُعدّ التصور الفعّال للمعلومات أساسيًا لاتخاذ قرارات مدروسة. سيرشدك هذا الدليل الشامل إلى كيفية إنشاء مخططات Excel وتخصيصها باستخدام Aspose.Cells لـ .NET. سواء كنت مطورًا أو محلل أعمال، فإن إتقان هذه التقنيات يُحسّن بشكل كبير من قدراتك في عرض البيانات.
@@ -206,11 +199,3 @@ workbook.Save(outputDir + "outputSettingChartLines.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 اتخذ الخطوة التالية وابدأ في تجربة Aspose.Cells لفتح إمكانيات تصور البيانات القوية في تطبيقات .NET الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

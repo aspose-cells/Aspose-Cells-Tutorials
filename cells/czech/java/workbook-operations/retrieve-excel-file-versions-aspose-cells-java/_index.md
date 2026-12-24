@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst verze souborů Excelu pomocí Aspose.Cells pro Javu: Průvodce pro vývojáře
 
 ## Zavedení
@@ -225,11 +218,3 @@ Jste připraveni začít implementovat toto řešení ve svých projektech? Vyzk
    - Ano, můžete použít `Workbook` s `LoadOptions` objekt pro zadání hesel.
 3. **Jaká jsou běžná úskalí při práci s různými verzemi Excelu?**
    - Mějte na paměti rozdíly ve specifikacích formátu souborů mezi verzemi, například při práci s projekty VBA nebo makry.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

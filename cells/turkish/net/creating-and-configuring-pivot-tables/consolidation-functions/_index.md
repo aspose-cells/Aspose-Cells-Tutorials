@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Programlı Olarak Konsolidasyon Fonksiyonları
 
 ## giriiş
@@ -99,11 +93,3 @@ Kapsamlı belgelere erişebilirsiniz [Burada](https://reference.aspose.com/cells
 Kesinlikle! Onların yardımına başvurabilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için lisansı nereden satın alabilirim?
 Lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

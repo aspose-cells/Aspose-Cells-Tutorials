@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 開啟 Excel 文件
 
 您是否希望在 Java 應用程式中無縫操作 Excel 檔案？無論是讀取、修改或分析電子表格中的數據，Java 的 Aspose.Cells 函式庫都能提供強大的解決方案。本綜合指南將指導您使用 Java 中的 Aspose.Cells 開啟 Excel 文件，從而提高效率和功能。
@@ -146,11 +139,3 @@ System.out.println("Cell A1 Value: " + cellValue);
    - Aspose.Cells 可以使用適當的方法呼叫來解鎖檔案。
 
 有關詳細信息，請參閱 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索其他資源來擴展您對這個強大圖書館的理解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

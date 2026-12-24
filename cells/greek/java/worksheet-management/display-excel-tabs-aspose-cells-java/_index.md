@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση ορατότητας καρτελών Excel με Aspose.Cells σε Java
 
 ## Εισαγωγή
@@ -145,12 +138,3 @@ System.out.println("Tabs are now displayed, please check the output file.");
 - [Υποστήριξη](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον χειρισμό καρτελών του Excel με το Aspose.Cells για Java και αποκτήστε τον πλήρη έλεγχο του τρόπου με τον οποίο διαχειρίζεστε και παρουσιάζετε τα δεδομένα σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

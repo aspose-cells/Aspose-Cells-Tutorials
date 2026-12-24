@@ -23,10 +23,6 @@ title: मास्टर डेटा ऑब्जेक्ट बनाएं 
 url: /hi/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मास्टर डेटा ऑब्जेक्ट बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी Excel वर्कशीट के लिए **create master data object** बनाने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि इसे SmartMarker डिटेल शीट से कैसे जोड़ें? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में मास्टर ऑब्जेक्ट एक डायनामिक डिटेल शीट को नियंत्रित करता है, और सही कनेक्शन बनाना बिना चित्र के पहेली जोड़ने जैसा महसूस हो सकता है।  
@@ -210,8 +206,3 @@ SmartMarker डेटा को कुशलता से स्ट्रीम 
 - `workbook.SaveAsPdf(...)` के साथ जेनरेटेड वर्कबुक को PDF में एक्सपोर्ट करना
 
 बिना झिझक प्रयोग करें, चीज़ें तोड़ें, और फिर उन्हें फिर से जोड़ें। यही वर्कशीट ऑटोमेशन में महारत हासिल करने का सबसे तेज़ तरीका है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

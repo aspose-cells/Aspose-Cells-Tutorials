@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekspor File Excel sebagai HTML Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -215,12 +208,3 @@ A5: Ya, ini mendukung pembukaan berkas terenkripsi jika Anda memberikan kata san
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Manfaatkan sumber daya ini untuk memperdalam pemahaman Anda dan meningkatkan penggunaan Aspose.Cells untuk Java. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

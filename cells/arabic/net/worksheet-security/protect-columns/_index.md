@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية الأعمدة في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 نعم، يمكنك تمرير كلمة المرور كمعلمة إلى `sheet.Protect("yourPassword")` للتأكد من أن المستخدمين المصرح لهم فقط هم من يمكنهم إلغاء حماية الورقة.
 ### هل من الممكن حماية الخلايا الفردية بدلاً من الأعمدة بأكملها؟  
 نعم، يمكنك قفل الخلايا الفردية عن طريق الوصول إلى نمط كل خلية وتطبيق خاصية القفل عليها.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

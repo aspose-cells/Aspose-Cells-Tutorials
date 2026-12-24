@@ -34,10 +34,6 @@ title: Javaを使用してブックをPDFとして保存し、フォントを埋
 url: /ja/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用してブックブックを PDF として保存し、フォントを埋め込む方法
 
 もし **save workbook as PDF** が必要で、生成されたファイルがどのデバイスでも同じフォントで表示されることを保証したい場合、このチュートリアルで正確な手順を示します。フォントを埋め込むことで、元のフォントがインストールされていないシステムで PDF を開いたときに発生する missing‑glyph の問題を防げます。このガイドでは、**how to embed fonts in PDF** と **convert Excel workbook to PDF** をたった 3 行のコードで行う方法も学べます。
@@ -241,8 +237,3 @@ public class SaveWorkbookAsPdf {
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

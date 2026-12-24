@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين هوامش Excel
 
 ## مقدمة
@@ -147,11 +141,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 
 ### ما هي التنسيقات التي يمكنني حفظ ملف Excel بها؟
 يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLS، وXLSX، وCSV، وPDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

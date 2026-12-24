@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen von Kommentaren zu Excel-Tabellen mit Aspose.Cells .NET: Eine Schritt-für-Schritt-Anleitung
 
 Die Übersichtlichkeit von Excel-Tabellen ist entscheidend für effektives Datenmanagement und Reporting. Dieses Tutorial führt Sie durch das Hinzufügen von Kommentaren zu Tabellen oder Listenobjekten in Excel-Dateien mit Aspose.Cells .NET und sorgt so für eine klare und informative Datenpräsentation.
@@ -135,11 +128,3 @@ Experimentieren Sie mit diesen Konzepten, um zu sehen, wie sie in Ihre Projekte 
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

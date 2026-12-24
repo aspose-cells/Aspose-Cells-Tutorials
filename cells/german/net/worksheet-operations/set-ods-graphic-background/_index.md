@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafischen Hintergrund in ODS-Datei festlegen
 
 ## Einführung
@@ -162,12 +156,3 @@ Absolut! Sie können die Schritte für jedes Arbeitsblatt in Ihrer Arbeitsmappe 
 
 ### Gibt es Support für Aspose.Cells?
 Ja, Sie finden Unterstützung auf der [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

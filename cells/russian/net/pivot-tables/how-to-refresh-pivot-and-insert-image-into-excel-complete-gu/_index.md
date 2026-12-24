@@ -23,10 +23,6 @@ title: Как обновить сводную таблицу и вставить
 url: /ru/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обновить сводную таблицу и вставить изображение в Excel – Полное руководство
 
 Задумывались когда‑нибудь **how to refresh pivot** когда исходные данные меняются, а затем вставить свежий график или изображение таблицы прямо в тот же лист? Вы не одиноки. Во многих конвейерах отчетности данные находятся в базе данных, сводная таблица извлекает их, а конечный файл Excel должен показывать последние цифры в виде картинки — чтобы downstream‑пользователи не могли случайно изменить источник.  
@@ -219,8 +215,3 @@ A: Конечно. Используйте `sheet.Pictures.Add(row, column, pivot
 Не стесняйтесь экспериментировать — заменять PNG на JPEG, менять DPI или добавлять несколько изображений. Основная идея остаётся той же: поддерживать данные актуальными, захватывать их как изображение и встраивать туда, где нужно.
 
 Удачной разработки! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

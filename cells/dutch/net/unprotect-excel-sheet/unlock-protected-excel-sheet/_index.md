@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontgrendel een beveiligd Excel-bestand
 
 ## Invoering
@@ -134,11 +128,3 @@ Absoluut! Na het ontgrendelen kunt u de werkmap in verschillende formaten opslaa
 
 ### Waar kan ik meer Aspose.Cells-tutorials vinden?
 Je kunt de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo desbloquear y proteger filas de una hoja de cálculo en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -180,11 +173,3 @@ A5: La prueba gratuita permite el acceso completo, pero añade una marca de agua
 - **Descargar**:Última versión de [Página de descarga de Aspose](https://releases.aspose.com/cells/java/).
 - **Compra**:Compra una licencia directamente a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy) para acceso ininterrumpido.
 - **Apoyo**:Visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Para cualquier duda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

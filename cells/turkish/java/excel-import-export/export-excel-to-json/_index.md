@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i JSON'a aktar
-
 
 Bu eğitimde, Aspose.Cells for Java kütüphanesini kullanarak Excel verilerini JSON formatına aktarma sürecinde size yol göstereceğiz. Bu adım adım kılavuz, Excel dosyalarınızı zahmetsizce JSON verilerine dönüştürmenize yardımcı olacak kaynak kodu örnekleri sağlayacaktır.
 
@@ -78,11 +71,3 @@ Tebrikler! Aspose.Cells for Java kullanarak Excel verilerini başarıyla JSON'a 
    Evet, Aspose.Cells for Java'nın deneme sürümünü web sitesinden indirip özelliklerini değerlendirebilirsiniz.
 
 Veri işleme yeteneklerinizi geliştirmek için Aspose.Cells for Java ile daha fazla olasılığı keşfetmekten çekinmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir a largura de uma coluna no Excel com Aspose.Cells
 
 ## Introdução
@@ -77,12 +71,3 @@ Você pode definir a largura da coluna para qualquer valor, e a unidade é em ca
 Para definir a largura de uma linha, você pode usar o `SetRowHeight` método em vez do `SetColumnWidth` método.
 ### Existe uma maneira de ocultar uma coluna em um arquivo Excel usando Aspose.Cells?
 Sim, você pode ocultar uma coluna definindo sua largura como 0 usando o `SetColumnWidth` método.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

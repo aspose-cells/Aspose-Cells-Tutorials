@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportmező hozzáadása a munkalaphoz Excelben
 
 ## Bevezetés
@@ -151,11 +145,3 @@ Abszolút! Az Aspose.Cells széleskörű lehetőségeket kínál az alakzatok fo
 Igen! Ingyenesen kipróbálhatod, ha ellátogatsz ide: [Aspose ingyenes próbaverzió](https://releases.aspose.com/).
 ### Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?
 A [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) kiváló hely a segítségkérésre és a tudás megosztására a közösséggel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

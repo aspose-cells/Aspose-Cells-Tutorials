@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Excel Workbook Quản lý thuộc tính tùy chỉnh với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ A5: Aspose.Cells hỗ trợ cả định dạng Excel cũ (.xls) và định d�
 - **Dùng thử miễn phí**: Hãy thử Aspose.Cells với bản dùng thử miễn phí qua [liên kết này](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**Xin giấy phép tạm thời để truy cập đầy đủ từ [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng và tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

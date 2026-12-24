@@ -60,10 +60,6 @@ title: Hogyan másoljunk cellákat Excel munkafüzetek között Java‑ban
 url: /hu/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljunk cellákat Excel munkafüzetek között Java-ban
 
 Ha **cellákat** kell másolnod egy Excel munkafüzetből egy másikba Java használatával, ez az útmutató megbízható módszert mutat be. Megtanulod, hogyan **tölts be Excel munkafüzetet Java-val**, hogyan másolj egy tartományt, amely pivot táblát is tartalmazhat, és végül hogyan **mentsd el a munkafüzet fájlt** a másolt adatokkal.
@@ -272,8 +268,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Új munkafüzet mentése Java-ban – Tartomány másolása munkafüzetek között útmutató](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [Hogyan másoljunk pivot táblákat Excel munkafüzetek között Java-ban](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Hogyan másoljunk tartományt Java-ban – Pivot tábla másolása Aspose.Cells segítségével](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

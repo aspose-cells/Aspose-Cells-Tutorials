@@ -49,10 +49,6 @@ title: Tambahkan Tabel ke Excel dengan C# – Hapus Autofilter dan Simpan File
 url: /id/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tabel ke Excel dengan C# – Hapus Autofilter dan Simpan File
 
 Pernah bertanya‑tanya **how to add table to Excel** menggunakan C# tanpa membuat frustasi? Anda bukan satu‑satunya. Kebanyakan pengembang mengalami kendala ketika mencoba membuat tabel terstruktur, menambahkan AutoFilter, lalu menyadari bahwa mereka harus menghapus filter itu sebelum menyimpan. Dalam tutorial ini kita akan membahas seluruh proses—menambahkan tabel ke Excel, menerapkan **excel autofilter example c#**, menghapus filter tersebut, dan akhirnya **save excel file c#** tanpa sisa apa pun.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Cara Menerapkan AutoFilter di Excel menggunakan Aspose.Cells untuk .NET (Panduan Analisis Data)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Cara Menambahkan Slicer ke Tabel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Cara Menambahkan Garis Batas ke Sel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

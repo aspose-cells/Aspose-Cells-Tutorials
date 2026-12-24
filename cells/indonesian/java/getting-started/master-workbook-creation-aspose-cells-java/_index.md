@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Buku Kerja dan Pembungkusan Teks di Aspose.Cells untuk Java
 
 Apakah Anda ingin memanfaatkan kekuatan Aspose.Cells untuk Java guna membuat buku kerja Excel yang dinamis? Tutorial ini akan memandu Anda membuat buku kerja, mengonfigurasi lembar kerja, menyesuaikan dimensi sel, menambahkan teks dengan jeda baris yang jelas, menata sel untuk pembungkusan teks, dan menyimpan pekerjaan Anda—semuanya menggunakan Aspose.Cells. Di akhir panduan ini, Anda akan diperlengkapi untuk memanfaatkan fitur-fitur ini secara efektif dalam aplikasi Java Anda.
@@ -218,11 +211,3 @@ További kutatáshoz:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan siap untuk mengimplementasikan fungsionalitas Excel yang hebat menggunakan Aspose.Cells untuk Java dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

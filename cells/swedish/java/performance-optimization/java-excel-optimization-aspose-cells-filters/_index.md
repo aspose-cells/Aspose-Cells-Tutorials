@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera Java Excel-inläsning med Aspose.Cells: Implementera anpassade kalkylbladsfilter för förbättrad prestanda
 
 ## Introduktion
@@ -190,11 +183,3 @@ Redo att ta dina Java- och Excel-bearbetningskunskaper till nästa nivå? Testa 
 - **Gratis provperiod:** Börja med en gratis provperiod från [Asposes lanseringssida](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens:** Skaffa en tillfällig licens för testning på [Asposes portal för tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Få hjälp och diskutera problem på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中对数据进行排序时指定排序警告
 
 ## 介绍
@@ -153,11 +147,3 @@ Aspose.Cells 是一个 .NET 库，使开发人员能够以编程方式创建、�
 
 ### 我如何获得 Aspose.Cells 的支持？  
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

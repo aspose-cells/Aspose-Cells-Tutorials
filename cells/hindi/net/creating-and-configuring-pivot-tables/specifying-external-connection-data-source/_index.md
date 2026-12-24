@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में बाह्य कनेक्शन डेटा स्रोत निर्दिष्ट करना
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 हाँ! Aspose.Cells पिवट टेबल को पढ़ने, संशोधित करने और बनाने के साथ-साथ बाहरी डेटा स्रोतों के साथ बातचीत करने की कार्यक्षमता प्रदान करता है।
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?  
 आप इसके लिए आवेदन कर सकते हैं [अस्थायी लाइसेंस यहाँ](https://purchase.aspose.com/temporary-license/) मूल्यांकन प्रयोजनों के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

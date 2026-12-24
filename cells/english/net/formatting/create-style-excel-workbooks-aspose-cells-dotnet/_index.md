@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)
 
 ## Introduction
@@ -220,11 +213,3 @@ A5: The [Aspose.Cells GitHub repository](https://github.com/aspose-cells) provid
 - **Download**: Get the latest version from [Aspose Releases](https://releases.aspose.com/cells/net/)
 - **Purchase**: Buy a license or obtain a trial at [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial**: Start with a free trial on [Aspose Downloads](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

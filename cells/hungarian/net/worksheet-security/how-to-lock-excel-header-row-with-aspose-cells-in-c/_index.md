@@ -50,10 +50,6 @@ title: Hogyan zároljuk az Excel fejlécsorát az Aspose.Cells segítségével C
 url: /hu/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zároljuk az Excel fejléc sorát az Aspose.Cells használatával C#-ban
 
 Ha **zárolni szeretné az Excel fejléc sorát**, hogy a felhasználók ne tudják szerkeszteni az oszlopcímeket, ez az útmutató pontos lépéseket mutat be. Megmutatjuk, hogyan védheti meg egy táblázat fejlécét, ellenőrizheti a védelmet, és **menthet védett munkafüzetet** további konfiguráció nélkül.
@@ -206,8 +202,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Aspose Cells sorok törlése – Fejléc sor védelme Excelben](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Hogyan töröljünk sorokat Excelben C#‑al – táblázat fejléc védelme](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Hogyan zároljunk cellákat és védjünk lapokat Excelben az Aspose.Cells for .NET használatával](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

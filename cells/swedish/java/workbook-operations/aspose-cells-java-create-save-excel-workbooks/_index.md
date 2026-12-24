@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Skapa och spara Excel-arbetsböcker - En steg-för-steg-guide
 
 ## Introduktion
@@ -202,11 +195,3 @@ För att fördjupa dig i Aspose.Cells funktioner, överväg att utforska mer ava
 
 2. **Kan jag använda Aspose.Cells med andra byggverktyg förutom Maven/Gradle?**
    - Ja, du kan manuellt ladda ner och lägga till JAR-filer i ditt projekts klassväg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

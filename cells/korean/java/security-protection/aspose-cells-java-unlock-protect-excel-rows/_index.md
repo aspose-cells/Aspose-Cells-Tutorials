@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 워크시트 행 잠금 해제 및 보호 방법
 
 ## 소개
@@ -180,11 +173,3 @@ A5: 무료 체험판은 전체 이용을 허용하지만 워터마크가 추가�
 - **다운로드**: 최신 버전 [Aspose 다운로드 페이지](https://releases.aspose.com/cells/java/).
 - **구입**: 라이선스를 직접 구매하세요 [Aspose의 구매 포털](https://purchase.aspose.com/buy) 중단 없는 접근을 위해.
 - **지원하다**: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 문의사항이 있으시면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

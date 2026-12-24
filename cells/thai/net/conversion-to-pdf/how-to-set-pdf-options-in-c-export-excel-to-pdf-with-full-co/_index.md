@@ -23,10 +23,6 @@ title: วิธีตั้งค่าตัวเลือก PDF ใน C# �
 url: /th/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าตัวเลือก PDF ใน C# – ส่งออก Excel เป็น PDF
 
 เคยสงสัยไหมว่า **วิธีตั้งค่า PDF** อย่างไรเมื่อคุณต้องการส่งออกเวิร์กบุ๊ค Excel จาก C#? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อผลลัพธ์ PDF เริ่มต้นดูดีแต่ไม่ผ่านการตรวจสอบความสอดคล้องหรือขาดรายละเอียดการจัดรูปแบบ  
@@ -276,8 +272,3 @@ A: ใช้ `PdfSaveOptions` พร้อม `EnableMemoryOptimization = true` 
 - ทำการแปลงเป็นชุดสำหรับโฟลเดอร์ Excel ทั้งหมดโดยอัตโนมัติ  
 
 ลองปรับใช้ตัวเลือกต่าง ๆ แล้วบอกเราว่าเวอร์ชันไหนช่วยคุณประหยัดเวลามากที่สุดในคอมเมนต์นะครับ Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

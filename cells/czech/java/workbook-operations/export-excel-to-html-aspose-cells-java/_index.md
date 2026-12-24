@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export souborů Excelu jako HTML pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -215,12 +208,3 @@ A5: Ano, podporuje otevírání šifrovaných souborů, pokud zadáte správné 
 - **Fórum podpory:** [Podpora Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Využijte tyto zdroje k prohloubení svých znalostí a vylepšení používání Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

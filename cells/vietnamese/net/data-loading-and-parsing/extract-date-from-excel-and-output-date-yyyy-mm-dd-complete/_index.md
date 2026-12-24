@@ -23,10 +23,6 @@ title: Trích xuất ngày từ Excel và xuất ngày theo định dạng yyyy�
 url: /vi/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất ngày từ Excel – Cách xuất ngày yyyy‑mm‑dd theo định dạng ISO
 
 Bạn đã bao giờ cần **trích xuất ngày từ Excel** nhưng không chắc cách xử lý ngày theo niên hiệu Nhật Bản hoặc lấy chuỗi `yyyy‑mm‑dd` sạch sẽ? Bạn không đơn độc. Trong nhiều dự án di chuyển dữ liệu, sổ làm việc nguồn lưu trữ ngày theo lịch Hoàng đế Nhật Bản, trong khi hệ thống phía dưới yêu cầu ngày tuân thủ ISO như `2024-04-01`.  
@@ -225,8 +221,3 @@ Dưới đây là một sơ đồ nhanh minh họa luồng dữ liệu — từ 
 Chúng ta đã bao quát mọi thứ cần thiết để **trích xuất ngày từ Excel**, xử lý giá trị niên hiệu Nhật Bản, và **xuất ngày yyyy‑mm‑dd** sao cho phù hợp với **display date iso format** mà các API hiện đại ưa chuộng. Giải pháp tự chứa, hoạt động với bất kỳ phiên bản .NET nào hỗ trợ Aspose.Cells, và có thể mở rộng sang các lịch khác chỉ bằng một dòng thay đổi.
 
 Bạn có lịch khác trong đầu không? Hoặc có thể bạn đang lấy ngày từ nhiều cột? Hãy tùy chỉnh hàm `ExtractIsoDate` hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ, và hy vọng ngày của bạn luôn đồng bộ với chuẩn ISO!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

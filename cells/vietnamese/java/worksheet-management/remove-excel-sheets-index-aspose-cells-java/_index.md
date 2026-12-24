@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa hiệu quả các trang tính Excel theo chỉ mục với Aspose.Cells cho Java
 ## Giới thiệu
 Quản lý sổ làm việc Excel theo chương trình có thể là một thách thức, đặc biệt là khi bạn cần xóa các trang tính không cần thiết một cách hiệu quả. Hướng dẫn này trình bày cách sử dụng **Aspose.Cells cho Java** để xóa các bài tập theo mục lục một cách nhanh chóng và hiệu quả.
@@ -135,11 +128,3 @@ A: Không, nhưng hãy lưu ý đến tác động về hiệu suất khi xử l
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 Chúng tôi hy vọng hướng dẫn này giúp bạn khai thác hết tiềm năng của Aspose.Cells for Java trong các tác vụ quản lý dữ liệu của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

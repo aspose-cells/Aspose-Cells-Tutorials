@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение условного форматирования в Aspose.Cells Java: полное руководство
 Откройте для себя мощь представления данных, освоив условное форматирование в Excel с помощью Aspose.Cells для Java. Это руководство проведет вас через основы, позволяя вам улучшить ваши электронные таблицы с помощью динамических и визуально привлекательных форматов.
 
@@ -216,11 +209,3 @@ public class SetBorderStyle {
 - **Панели производительности**: Выделение ключевых показателей эффективности в режиме реального времени.
 
 Интеграция Aspose.Cells с другими системами, такими как базы данных или облачные сервисы, может еще больше расширить его функциональность, позволяя создавать более комплексные и автоматизированные решения для работы с данными.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

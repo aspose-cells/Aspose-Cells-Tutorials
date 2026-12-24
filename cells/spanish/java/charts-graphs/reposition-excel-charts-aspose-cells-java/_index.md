@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Reposicionamiento de gráficos de Excel con Aspose.Cells Java
 
 ## Introducción
@@ -174,11 +167,3 @@ En este tutorial, explicamos cómo reposicionar gráficos en un libro de Excel c
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/cells/java/).
 - **Descargar**:Acceda a las últimas versiones desde [Lanzamientos de Aspose](https://releases.aspose.com/cells/java/).
 - **Compra y prueba gratuita**:Comienza con una prueba o compra a través de [El sitio web de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

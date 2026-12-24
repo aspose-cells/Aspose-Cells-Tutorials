@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Comment Text Direction Using Aspose.Cells for Java
 
 In data management, presentation is key. Changing the text direction within Excel comments can enhance readability and ensure clarity across different linguistic backgrounds. This tutorial guides you through using Aspose.Cells for Java to adjust comment text direction, supporting right-to-left languages like Arabic or Hebrew.
@@ -159,12 +152,3 @@ For more detailed information, visit the official Aspose documentation and explo
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start experimenting with Aspose.Cells for Java today and transform the way you handle Excel documents in your applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

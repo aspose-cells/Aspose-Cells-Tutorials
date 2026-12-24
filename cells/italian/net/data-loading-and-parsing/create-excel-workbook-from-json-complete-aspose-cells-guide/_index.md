@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel da JSON – Guida completa ad Aspose.Cells
 url: /it/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una cartella di lavoro Excel da JSON – Guida completa ad Aspose.Cells
 
 Hai mai dovuto **creare una cartella di lavoro Excel** a partire da un frammento di JSON ma non sapevi da dove cominciare? Non sei il solo. Molti sviluppatori si trovano nella stessa situazione quando hanno un payload JSON e hanno bisogno di un foglio di calcolo ordinato per report o scambio dati.  
@@ -252,8 +248,3 @@ Pronto per il passo successivo? Prova a fornire un array JSON nidificato di ogge
 Se hai domande o incontri difficoltà, lascia un commento qui sotto. Buona programmazione e divertiti a trasformare JSON in splendide cartelle di calcolo! 
 
 ![Crea una cartella di lavoro Excel con dati JSON](/images/create-excel-workbook-json.png "Illustrazione di un array JSON trasformato in un foglio Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

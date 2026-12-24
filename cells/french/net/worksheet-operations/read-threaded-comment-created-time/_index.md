@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire l'heure de création des commentaires en fil de discussion dans la feuille de calcul
 
 ## Introduction
@@ -92,11 +86,3 @@ Oui, vous pouvez essayer Aspose.Cells gratuitement en visitant le [page d'essai 
 Absolument ! Vous pouvez modifier la référence de la cellule dans le `GetThreadedComments` méthode pour accéder aux commentaires depuis n'importe quelle cellule.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Pour obtenir de l'aide, vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

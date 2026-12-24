@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Markera skärningspunkter i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -166,11 +159,3 @@ Du har nu bemästrat hur man identifierar och markerar skärande områden med hj
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Nu är det din tur att implementera den här lösningen och förbättra din Excel-kalkylbladshantering med Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

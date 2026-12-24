@@ -49,10 +49,6 @@ title: JavaでExcelの数値書式を設定する – 完全ガイド
 url: /ja/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcelの数値書式を設定する – 完全ガイド
 
 Ever wondered how to **set number format Excel** from a Java program without pulling your hair out? You’re not the only one. Whether you’re cranking out financial reports or dumping sensor logs, getting those huge numbers to display nicely in an *.xlsx* file is a must‑have skill.
@@ -271,8 +267,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java向けAspose.CellsでExcelのアクティブセルを設定する方法：完全ガイド](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Javaでアクティブセルを設定](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Javaでアクティブセルを設定](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

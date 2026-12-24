@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells per .NET: aprire, formattare, salvare e gestire i file in modo efficiente
 
 ## Introduzione
@@ -172,11 +165,3 @@ Abbiamo illustrato come aprire, modificare e salvare file Excel utilizzando Aspo
 - **Prova gratuita:** Inizia con una prova gratuita su [Il sito di Aspose](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** Ottieni una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** Unisciti alla comunità Aspose presso [forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

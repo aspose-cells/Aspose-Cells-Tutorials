@@ -36,10 +36,6 @@ title: Tạo workbook Excel trong Python với định dạng có điều kiện
 url: /vi/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo sổ làm việc Excel trong Python với định dạng có điều kiện
 
 Nếu bạn cần **create Excel workbook python** cho một nhiệm vụ báo cáo, hướng dẫn này sẽ chỉ cho bạn cách tạo một sổ làm việc và áp dụng quy tắc định dạng có điều kiện để làm nổi bật các ngày hôm qua. Bạn sẽ thấy mã chính xác, lý do mỗi dòng tồn tại, và cách điều chỉnh giải pháp cho các khoảng thời gian ngày khác.
@@ -226,8 +222,6 @@ Khi bạn mở `TimePeriodExample.xlsx`:
 
 Nếu bạn muốn xác nhận định dạng mà không mở Excel, bạn có thể kiểm tra style của một ô sau khi lưu:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -235,8 +229,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Excel Automation: Tạo Workbook và Thêm ListBox Sử dụng Aspose.Cells cho .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Tạo Excel Workbook và Thêm Nhãn với Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Tạo Workbook Thêm Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

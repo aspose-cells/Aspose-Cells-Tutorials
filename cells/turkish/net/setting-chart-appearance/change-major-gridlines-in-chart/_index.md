@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafikteki Ana Kılavuz Çizgilerini Değiştir
 
 ## giriiş
@@ -199,11 +193,3 @@ Aspose.Cells, XLSX, XLS, CSV ve diğerleri de dahil olmak üzere birden fazla do
 
 ### Aspose.Cells için dokümanları nerede bulabilirim?  
 Ayrıntılı belgelere şu adresten ulaşabilirsiniz: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

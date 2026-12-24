@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 PDF 中打印 Excel 注释：综合指南
 
 ## 介绍
@@ -145,12 +138,3 @@ Console.WriteLine("PrintCommentWhileSavingToPdf executed successfully.");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过将 Aspose.Cells 集成到您的 .NET 项目中，您可以解锁强大的 Excel 处理和 PDF 生成功能。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างระบบอัตโนมัติสำหรับผลรวมย่อยของ Excel โดยใช้ Aspose.Cells ใน .NET
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) 
 
 การสำรวจทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจลึกซึ้งยิ่งขึ้นและขยายฟังก์ชันการทำงานของ Aspose.Cells เพื่อตอบสนองความต้องการการประมวลผลข้อมูลที่ซับซ้อนมากยิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

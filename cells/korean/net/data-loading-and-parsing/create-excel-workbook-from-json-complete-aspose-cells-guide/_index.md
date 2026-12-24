@@ -23,10 +23,6 @@ title: JSON에서 Excel 워크북 만들기 – 완전한 Aspose.Cells 가이드
 url: /ko/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON에서 Excel 워크북 만들기 – 완전한 Aspose.Cells 가이드
 
 JSON 조각에서 **Excel 워크북 만들기**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 JSON 페이로드를 가지고 보고서나 데이터 교환을 위한 깔끔한 스프레드시트가 필요할 때 같은 벽에 부딪힙니다.  
@@ -251,8 +247,3 @@ workbook.Worksheets[0].Cells["A1"].SetStyle(style);
 질문이 있거나 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, JSON을 아름다운 스프레드시트로 변환하는 재미를 만끽하세요! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

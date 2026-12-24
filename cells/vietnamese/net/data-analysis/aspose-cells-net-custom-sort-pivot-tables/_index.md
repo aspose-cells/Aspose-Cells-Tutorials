@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sắp xếp tùy chỉnh trong PivotTable với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -165,11 +158,3 @@ Khám phá thêm bằng cách tích hợp các kỹ thuật này vào ứng dụ
 - **Giấy phép tạm thời**: Nhận giấy phép tạm thời để mở khóa đầy đủ các tính năng để đánh giá từ [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 
 Hãy khám phá Aspose.Cells .NET và cải thiện kỹ năng xử lý dữ liệu Excel của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

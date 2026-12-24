@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Subtotaal en Berekening
 
 ## Invoering
@@ -34,11 +28,3 @@ Heb je je ooit afgevraagd waar die lastige formule zijn gegevens vandaan haalt? 
 Leer hoe u subtotalen in Excel kunt maken met Aspose.Cells voor .NET met deze eenvoudige stapsgewijze zelfstudie.
 ### [Precedenten traceren in Excel](./tracing-precedents-in-excel/)
 Leer hoe je precedenten in Excel kunt traceren met Aspose.Cells voor .NET! Ontdek stapsgewijze codetutorials die je spreadsheetvaardigheden verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

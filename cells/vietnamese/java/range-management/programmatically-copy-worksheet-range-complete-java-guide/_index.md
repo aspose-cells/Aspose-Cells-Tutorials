@@ -52,10 +52,6 @@ title: Sao chép phạm vi bảng tính bằng lập trình – Hướng dẫn J
 url: /vi/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép phạm vi worksheet một cách lập trình – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi làm sao **sao chép phạm vi worksheet một cách lập trình** mà không cần mở Excel thủ công chưa? Bạn không phải là người duy nhất. Dù bạn cần sao chép một báo cáo, nhân bản một bảng điều khiển dựa trên pivot, hay chỉ đơn giản là di chuyển dữ liệu giữa các tệp, việc thực hiện bằng mã sẽ tiết kiệm thời gian và loại bỏ lỗi con người.
@@ -280,17 +276,10 @@ Tiếp theo bạn có thể thử mở rộng mẫu này để:
 
 Hãy thoải mái thử nghiệm, và nếu gặp khó khăn, hãy để lại bình luận. Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copy Excel Columns Efficiently Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

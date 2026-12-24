@@ -20,10 +20,6 @@ title: 在 C# 中建立智慧標記集合 – 完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立智慧標記集合 – 完整 C# 教學
 
 是否曾需要在試算表中 **create smart marker collection**，卻不知從何開始？您並非唯一遇到此問題的人——許多開發者在嘗試以程式方式向 Excel 工作表注入變數和公式時，都會碰到相同的障礙。  
@@ -247,8 +243,3 @@ A: 套用標記的時間複雜度為 O(N)，N 為標記數量。若有上千筆�
 準備好進一步了嗎？試著根據折扣後價格加入條件格式，或從 JSON 設定檔取得折扣率。探索這些變化將深化您對 Aspose.Cells 智慧標記的掌握，讓 Excel 自動化更具彈性。  
 
 祝程式開發愉快，盡情嘗試吧——使用智慧標記的自動化沒有任何限制！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

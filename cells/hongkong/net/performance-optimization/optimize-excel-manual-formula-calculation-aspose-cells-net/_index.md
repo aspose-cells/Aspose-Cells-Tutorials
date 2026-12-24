@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 手動公式計算最佳化 Excel
 
 ## 介紹
@@ -155,11 +148,3 @@ workbook.Save(outputDir + "new_workbook.xlsx", SaveFormat.Xlsx);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 本教學課程旨在為使用 Aspose.Cells 優化 Excel 工作簿提供堅實的基礎，使您能夠增強應用程式的效能和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

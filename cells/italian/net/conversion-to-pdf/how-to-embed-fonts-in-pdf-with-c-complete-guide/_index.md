@@ -54,10 +54,6 @@ title: Come incorporare i font in PDF con C# – Guida completa
 url: /it/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in PDF con C# – Guida completa
 
 Ti sei mai chiesto **come incorporare i font in PDF** quando esporti una cartella di lavoro Excel da C#? Non sei il solo. Glifi mancanti, fallback inaspettati e quegli odiosi avvisi “font non trovato” possono trasformare un report curato in un caos.  
@@ -282,8 +278,3 @@ Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazio
 - [Salva cartella di lavoro Excel come PDF con font personalizzati usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Come esportare grafici Excel in PDF usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Salva cartella di lavoro Excel PDF Font personalizzati Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

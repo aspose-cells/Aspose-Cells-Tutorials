@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 표시 범위 마스터하기
 
 ## 소개
@@ -198,11 +191,3 @@ public class UsingDisplayRange {
 
 **질문 4: 데이터 세트가 JVM 메모리에 비해 너무 큰 경우는 어떻게 되나요?**
 - 스트리밍 데이터나 코드 최적화와 같은 기술을 사용하는 것을 고려해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

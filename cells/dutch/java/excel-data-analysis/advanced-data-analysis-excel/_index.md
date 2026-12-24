@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde gegevensanalyse Excel
-
 
 ## Invoering
 
@@ -208,11 +201,3 @@ Ja, u kunt Excel-taken, waaronder het uitvoeren van macro's, automatiseren met A
 ### Naar welke formaten kan ik mijn analyseresultaten exporteren?
 
 Aspose.Cells voor Java ondersteunt het exporteren van analyseresultaten naar verschillende formaten, waaronder PDF en CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

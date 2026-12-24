@@ -36,10 +36,6 @@ title: Excel'i HTML'ye kaydederken wrapcols ve gömülü fontları nasıl kullan
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wrapcols Kullanımı ve Excel'i HTML Olarak Kaydetme ve Yazı Tiplerini Gömme
 
 Aspose.Cells formülünde **wrapcols nasıl kullanılır** ihtiyacınız varsa, bu kılavuz size tam adımları gösterir. Ayrıca **HTML'de yazı tiplerini gömmeyi** ve **Excel'i HTML olarak kaydetmeyi** öğrenecek ve çıktının tarayıcılar arasında aynı görünmesini sağlayacaksınız.  
@@ -144,8 +140,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C#'ta WRAPCOLS Kullanımı – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [HTML'de Yazı Tiplerini Gömme – C# ile Excel'i HTML'e Dönüştürme](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Aspose.Cells for .NET Kullanarak Excel Dosyalarını HTML'e Dönüştürme: Üst Üste Gelen İçeriği Gizleme](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

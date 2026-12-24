@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تأمين أعمدة محددة في ورقة عمل Excel باستخدام Aspose.Cells .NET
 
 استغلّ قوة إدارة البيانات الآمنة في ملفات Excel لديك بتعلّم كيفية حماية أعمدة أوراق عمل محدّدة باستخدام Aspose.Cells لـ .NET. هذه المكتبة المتينة مثالية للتعامل مع جداول البيانات.
@@ -156,11 +149,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 - **نسخة تجريبية مجانية**: [جرب مجانًا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

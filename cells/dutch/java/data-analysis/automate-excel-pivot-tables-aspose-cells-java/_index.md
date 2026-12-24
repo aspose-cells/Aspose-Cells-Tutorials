@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-draaitabellen met Aspose.Cells Java voor gegevensanalyse
 
 ## Invoering
@@ -176,12 +169,3 @@ Klaar om het uit te proberen? Duik in de [Aspose.Cells-documentatie](https://ref
 - **Aankoop:** Koop een licentie bij [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** Testfuncties met een [Gratis proeflicentie](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** Vraag tijdelijke toegang aan via de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

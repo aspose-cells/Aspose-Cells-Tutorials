@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση της ανίχνευσης μορφής αρχείου με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -189,11 +182,3 @@ Console.WriteLine(finfo.FileFormatType);
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Λήψη Aspose.Cells για .NET](https://releases.aspose.com/cells/net/)
 - [Αγορά Άδειας Χρήσης](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

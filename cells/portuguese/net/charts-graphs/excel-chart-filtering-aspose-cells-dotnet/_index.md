@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como filtrar gráficos de pastas de trabalho do Excel usando Aspose.Cells .NET para processamento avançado de dados
 
 ## Introdução
@@ -165,11 +158,3 @@ Visite regularmente o [Documentação Aspose](https://reference.aspose.com/cells
 - **Documentação:** Explore guias em [Documentação Aspose](https://reference.aspose.com/cells/net/).
 - **Download:** Obtenha a versão mais recente do Aspose.Cells em [Lançamentos Aspose](https://releases.aspose.com/cells/net/).
 - **Compra e teste:** Considere uma compra ou teste gratuito via [Aspose Compra](https://purchase.aspose.com/buy) e [Teste grátis](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

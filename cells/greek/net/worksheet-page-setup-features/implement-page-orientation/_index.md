@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή προσανατολισμού σελίδας σε φύλλο εργασίας
 
 ## Εισαγωγή
@@ -83,12 +77,3 @@ workbook.Save(dataDir + "PageOrientation_out.xls");
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) όπου η κοινότητα και η ομάδα μπορούν να σας βοηθήσουν.
 ### Πού μπορώ να βρω την πλήρη τεκμηρίωση;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση για το Aspose.Cells [εδώ](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

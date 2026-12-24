@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copier des formes entre des feuilles Excel avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -146,11 +139,3 @@ Prêt à appliquer ce que vous avez appris ? Essayez d'appliquer ces techniques
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Explorez ces ressources pour des fonctionnalités et un support plus avancés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

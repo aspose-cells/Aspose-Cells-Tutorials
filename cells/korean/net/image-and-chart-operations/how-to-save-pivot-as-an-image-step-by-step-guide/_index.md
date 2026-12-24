@@ -21,10 +21,6 @@ title: 피벗을 이미지로 저장하는 방법 – 단계별 가이드
 url: /ko/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗을 이미지로 저장하는 방법 – 완전한 C# 튜토리얼
 
 Excel 워크시트를 수동으로 열지 않고도 **피벗을 저장하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 피벗 테이블은 최종 시각화이며, 다음 단계—PDF에 삽입하거나, 이메일로 보내거나, 대시보드에 배치하는—에는 정적 이미지가 필요합니다. 좋은 소식은? 몇 번의 API 호출만으로 UI 상호작용 없이 **피벗을 저장하는 방법**을 구현할 수 있다는 것입니다.
@@ -249,8 +245,3 @@ namespace PivotExportDemo
 경우에 따른 예외, 라이선스, 성능 등에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![피벗 저장 방법](/images/pivot-save-example.png "피벗 저장 방법")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

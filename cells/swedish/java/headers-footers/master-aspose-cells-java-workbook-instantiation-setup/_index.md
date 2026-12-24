@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Instansiera och konfigurera Excel-arbetsböcker för sidformat
 
 ## Introduktion
@@ -203,11 +196,3 @@ För att ytterligare förbättra dina färdigheter kan du överväga att utforsk
 - **Ladda ner:** Hämta den senaste versionen från [Asposes nedladdningssida](https://releases.aspose.com/cells/java/).
 - **Köpa:** Skaffa licenser direkt via [Asposes köpportal](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Testa funktioner med en gratis provperiod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

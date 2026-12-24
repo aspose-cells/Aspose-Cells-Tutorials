@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 그림 위치(비례)
 
 ## 소개
@@ -111,11 +105,3 @@ Aspose.Cells는 사용자가 Microsoft Excel을 설치하지 않고도 Excel 파
 Aspose.Cells는 JPEG, PNG, BMP, GIF, TIFF 등 다양한 형식을 지원합니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 문의사항이 있으시면 언제든지 방문해 주세요. [지원 포럼](https://forum.aspose.com/c/cells/9) 질문을 할 수 있는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

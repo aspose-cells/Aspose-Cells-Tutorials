@@ -21,10 +21,6 @@ title: Jak načíst Markdown do tabulky – dekódovat Base64 obrázky
 url: /cs/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst Markdown do tabulky – dekódovat Base64 obrázky
 
 **How to load markdown into a spreadsheet** je běžná překážka, když potřebujete převést dokumentaci na data, která lze analyzovat, filtrovat nebo sdílet s netechnickými zúčastněnými stranami. Pokud váš markdown obsahuje vložené obrázky uložené jako Base64 řetězce, budete chtít během importu dekódovat base64 obrázky, aby se v sešitu zobrazily skutečné obrázky místo nesrozumitelného textu.
@@ -181,8 +177,3 @@ Nyní víte **jak načíst markdown** do tabulky, **dekódovat base64 obrázky**
 Jste připraveni na další krok? Zkuste přidat vlastní stylování generovaným listům, experimentujte s různými úrovněmi nadpisů nebo prozkoumejte export sešitu do CSV pro následné datové pipeline. Koncepty, které jste právě zvládli — načítání markdownu, zpracování Base64 obrázků a počítání listů — jsou stavebními kameny mnoha automatizačních scénářů.
 
 Šťastné programování a klidně zanechte komentář, pokud narazíte na nějaké potíže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

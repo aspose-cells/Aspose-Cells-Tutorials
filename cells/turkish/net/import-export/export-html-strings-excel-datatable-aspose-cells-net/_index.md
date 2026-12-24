@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Kullanarak HTML Dizelerini Excel'den DataTable'a Aktarma
 ## giriiş
 Excel elektronik tablosundaki verileri sorunsuz bir şekilde web dostu biçimlere dönüştürmek mi istiyorsunuz? `Aspose.Cells` .NET için kütüphane bu süreci basitleştirir. Bu adım adım kılavuz, bir Excel dosyasındaki hücrelerin HTML dize değerlerini Aspose.Cells for .NET kullanarak bir DataTable'a aktarma konusunda size yol gösterecektir. Sonunda, Excel ve web uyumlu formatlar arasında veri dönüştürme konusunda uzmanlaşacaksınız.
@@ -130,11 +123,3 @@ Ek keşfedin `ExportTableOptions` Çıktıyı hücre stili veya biçim koruması
 - **Ücretsiz Deneme**: [Deneme Sürümü](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

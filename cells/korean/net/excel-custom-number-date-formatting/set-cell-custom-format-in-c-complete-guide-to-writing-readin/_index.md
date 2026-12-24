@@ -22,10 +22,6 @@ title: C#에서 셀 사용자 지정 형식 설정 – Excel에서 날짜 쓰기
 url: /ko/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 사용자 지정 형식 설정 – C#을 사용하여 Excel에 날짜 쓰기 및 읽기
 
 C#에서 Excel 파일에 **셀 사용자 지정 형식**을 설정해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 도구나 데이터‑내보내기 유틸리티에서 날짜는 특정 로케일에 맞게 표시되어야 합니다—예를 들어 일본 연호 날짜, 회계 연도, 또는 ISO‑8601 문자열을 생각해 보세요.
@@ -198,8 +194,3 @@ foreach (var culture in cultures)
 - **대용량 CSV 파일을 읽고** 동일한 날짜 처리 로직으로 Excel로 변환해 보세요.  
 
 다양한 로케일, 사용자 지정 패턴, 혹은 시간대까지 자유롭게 실험해 보세요. 문제가 발생하면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

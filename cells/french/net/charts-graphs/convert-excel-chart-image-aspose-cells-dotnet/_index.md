@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment convertir un graphique Excel en image avec Aspose.Cells .NET
 
 ## Introduction
@@ -155,11 +148,3 @@ Prêt à convertir vos graphiques ? Essayez-le et découvrez la flexibilité of
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce tutoriel, vous serez désormais en mesure de convertir facilement des graphiques Excel en images avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

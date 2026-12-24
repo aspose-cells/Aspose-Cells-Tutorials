@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Aspose.Cells .NET untuk Penyortiran Data Numerik di Excel
 
 Mengurutkan data numerik secara efisien sangat penting untuk meningkatkan wawasan dan produktivitas. Panduan ini akan menunjukkan kepada Anda cara menggunakan Aspose.Cells for .NET untuk mengurutkan data secara numerik dalam file Excel menggunakan C#. Baik saat menangani data keuangan atau kumpulan data lainnya, menguasai keterampilan ini dapat menghemat waktu dan meningkatkan akurasi.
@@ -170,12 +163,3 @@ Siap menerapkan solusi ini? Cobalah hari ini!
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

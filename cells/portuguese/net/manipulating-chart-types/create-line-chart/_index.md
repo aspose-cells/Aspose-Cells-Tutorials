@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gráfico de linhas
 
 ## Introdução
@@ -164,11 +158,3 @@ Com certeza! Você pode encontrar respostas e fazer perguntas no [Fórum Aspose.
 
 ### Como faço para comprar uma licença?  
 As licenças podem ser adquiridas facilmente através do [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

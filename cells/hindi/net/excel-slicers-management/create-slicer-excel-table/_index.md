@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में Excel तालिका के लिए स्लाइसर बनाएँ
 
 ## परिचय
@@ -106,11 +100,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
   
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूँ?
 आप उनके समर्पित सहायता मंच के माध्यम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: วิธีใช้ Aspose.Cells เพื่อลบแถวใน�
 url: /th/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose.Cells เพื่อลบแถวในตาราง Excel พร้อมคงส่วนหัวไว้
 
 หากคุณต้องการ **aspose cells delete rows** จากตารางแต่ต้องการคงแถวส่วนหัวไว้ คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นว่าทำไมการเรียก `ListObject.DeleteRows` โดยตรงจึงล้มเหลวเมื่อ ตารางถูกป้องกัน และวิธีแก้ปัญหานั้นโดยไม่ทำลายความสมบูรณ์ของข้อมูล
@@ -270,8 +266,3 @@ Modified workbook saved to: YOUR_DIRECTORY/TableProtection_Modified.xlsx
 - [Aspose Cells Delete Rows – ปกป้องแถวหัวใน Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับการทำความสะอาดข้อมูล](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

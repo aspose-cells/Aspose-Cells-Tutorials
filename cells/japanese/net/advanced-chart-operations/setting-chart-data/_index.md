@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートデータの設定
 
 ## 導入
@@ -166,11 +160,3 @@ Aspose.Cells は、ユーザーが Excel ファイルを作成、操作、変換
 
 ### Aspose.Cells のテクニカル サポートを受けるにはどうすればよいですか?  
 サポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

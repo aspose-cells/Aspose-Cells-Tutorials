@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel với Aspose.Cells cho .NET: Mở, Định dạng, Lưu và Quản lý Tệp Hiệu quả
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Chúng tôi đã hướng dẫn cách mở, sửa đổi và lưu tệp Excel b�
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí trên [Trang web của Aspose](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** Tham gia cộng đồng Aspose tại [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

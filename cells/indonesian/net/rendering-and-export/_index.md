@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering dan Ekspor
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Pelajari cara membuat rentang referensi pivot dan mengekspor gambar tabel pivot 
 Pelajari cara mengekspor tabel pivot ke format PNG menggunakan Aspose.Cells for .NET dengan panduan langkah demi langkah yang mudah diikuti.
 ### [Atur area cetak dan ekspor lembar Excel ke PNG dalam C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 Pelajari cara mengatur area cetak dan mengekspor lembar kerja Excel menjadi gambar PNG menggunakan Aspose.Cells for .NET dalam C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การหาผลรวมของค่าโดยใช้ช่วงที่มีชื่อใน Aspose.Cells Java: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ book.save(dataDir + "NamedRangeToSumValues_out.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 บทช่วยสอนนี้จะช่วยให้คุณเข้าใจการใช้งานช่วงที่มีชื่อและฟังก์ชันผลรวมอย่างครอบคลุมโดยใช้ Aspose.Cells สำหรับ Java ลองใช้เพื่อใช้ประโยชน์จากระบบอัตโนมัติของ Excel ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Lưu Sổ Làm Việc Mới trong Java – Hướng Dẫn Sao Chép Dải
 url: /vi/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Sổ Làm Việc Mới trong Java – Hướng Dẫn Copy Range Between Workbooks
 
 Bạn đã bao giờ cần **save new workbook** sau khi di chuyển dữ liệu từ một tệp Excel sang tệp khác, nhưng không chắc làm sao giữ nguyên định dạng gốc? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, chúng ta phải **transfer Excel range** từ một mẫu sang tệp do người dùng tạo, và bí quyết là đảm bảo định dạng vẫn được giữ nguyên trong quá trình chuyển.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Thực Hiện Named Range với Phạm Vi Workbook trong Aspose.Cells Java để Quản Lý Dữ Liệu Excel Nâng Cao](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Lưu Excel Workbook với Aspose.Cells cho Java – Hướng Dẫn Toàn Diện](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Lưu Tệp Excel Java với Aspose.Cells – Thành Thạo Tự Động Hóa Workbook](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

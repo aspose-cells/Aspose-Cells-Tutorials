@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ bằng mật khẩu cho Dự án VBA của Sổ làm việc Excel bằng Aspose.Cells
 
 ## Giới thiệu
@@ -76,12 +70,3 @@ Nếu bạn quên mật khẩu, bạn sẽ không thể truy cập vào dự án
 Có, bạn có thể bỏ bảo vệ dự án VBA bằng cách sử dụng `Unprotect` phương pháp bằng cách cung cấp mật khẩu chính xác.
 ### Bảo vệ bằng mật khẩu có hiệu quả với mọi phiên bản Excel không?
 Có, miễn là tệp Excel có định dạng phù hợp (.xlsm), tính năng bảo vệ bằng mật khẩu sẽ hoạt động trên nhiều phiên bản Excel khác nhau.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

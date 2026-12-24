@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition de bordures par programmation dans Excel
 
 ## Introduction
@@ -157,11 +151,3 @@ Absolument ! Vous pouvez accéder à la documentation complète. [ici](https://
 
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?  
 Vous pouvez visiter le forum d'assistance Aspose pour toute question ou problème que vous rencontrez : [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

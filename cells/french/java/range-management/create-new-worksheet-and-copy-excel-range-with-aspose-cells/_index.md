@@ -52,10 +52,6 @@ title: Créer une nouvelle feuille de calcul et copier une plage Excel avec Aspo
 url: /fr/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une nouvelle feuille de calcul et copier une plage Excel avec Aspose.Cells
 
 Si vous devez **créer une nouvelle feuille de calcul** et déplacer des données dans un fichier Excel, Aspose.Cells rend cela simple. Ce guide montre exactement comment copier une plage Excel d’une feuille à une autre tout en préservant les tableaux croisés dynamiques présents dans la plage.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Copier des formes entre feuilles Excel avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copier des images entre feuilles dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Copier des données de plage](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

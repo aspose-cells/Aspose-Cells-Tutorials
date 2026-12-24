@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar el filtrado de datos de Excel con "Contains" usando Aspose.Cells Java
 
 ## Introducción
@@ -197,11 +190,3 @@ A5: Visita el [Página de licencia temporal de Aspose](https://purchase.aspose.c
 - **Apoyo**: Obtenga ayuda sobre el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 
 Con esta guía completa, estarás preparado para implementar Aspose.Cells para Java en tus proyectos de forma eficaz. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

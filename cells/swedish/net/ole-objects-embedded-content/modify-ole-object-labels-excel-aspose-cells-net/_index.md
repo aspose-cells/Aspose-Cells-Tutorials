@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kommer åt och ändrar etiketten för ett OLE-objekt med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -142,12 +135,3 @@ Du har nu lärt dig hur du kommer åt och ändrar etiketterna för OLE-objekt me
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Börja implementera dessa tekniker idag för att frigöra den fulla potentialen hos Excel-automation med Aspose.Cells för .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

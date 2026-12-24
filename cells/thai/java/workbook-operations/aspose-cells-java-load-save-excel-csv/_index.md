@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการโหลดและบันทึก Excel เป็น CSV โดยใช้ Aspose.Cells สำหรับ Java
 ## การแนะนำ
 การแปลงชุดข้อมูล Excel เป็นรูปแบบข้อความ เช่น CSV โดยยังคงรายละเอียดเฉพาะ เช่น ตัวคั่น อาจเป็นเรื่องท้าทาย คู่มือที่ครอบคลุมนี้สาธิตวิธีใช้ Aspose.Cells สำหรับ Java เพื่อการโหลด การกำหนดค่า และการบันทึกเวิร์กบุ๊ก Excel เป็นไฟล์ CSV อย่างมีประสิทธิภาพ เมื่ออ่านบทช่วยสอนนี้จบ คุณจะเชี่ยวชาญกระบวนการเหล่านี้ในแอปพลิเคชัน Java ของคุณ
@@ -124,11 +117,3 @@ Aspose.Cells สำหรับ Java มีทั้งใบอนุญาต�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

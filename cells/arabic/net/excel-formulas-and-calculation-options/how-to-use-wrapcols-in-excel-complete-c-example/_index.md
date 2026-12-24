@@ -50,10 +50,6 @@ title: كيفية استخدام WRAPCOLS في إكسل – مثال كامل ب
 url: /ar/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS في Excel – مثال كامل بلغة C#
 
 هل تساءلت يومًا **كيفية استخدام WRAPCOLS** لنشر مصفوفة أحادية البُعد عبر شبكة من الخلايا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى **إنشاء صفوف من مصفوفة** دون كتابة حلقة لكل خلية.  
@@ -184,8 +180,3 @@ C2 = 6
 - [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في مصنفات Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [كيفية إنشاء واستخدام نطاقات الاتحاد في Excel مع Aspose.Cells .NET (دليل C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

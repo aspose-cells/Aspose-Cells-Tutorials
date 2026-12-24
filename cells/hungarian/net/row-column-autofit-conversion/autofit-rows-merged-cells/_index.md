@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok automatikus illesztése egyesített cellákhoz Aspose.Cells .NET
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Könnyen telepíthető a NuGet segítségével a Visual Studio-ban a következő
 Az Aspose.Cells-t főként .NET-hez tervezték, de más .NET-kompatibilis nyelvekkel, például a C#-val és a VB.NET-tel is használható.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Segítséget és forrásokat találsz az Aspose fórumon [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Excel को HTML में निर्यात कैसे करे�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में निर्यात कैसे करें – C# में फ्रीज़्ड पेन को संरक्षित रखें
 
 क्या आपने कभी सोचा है **Excel को कैसे निर्यात करें** वेब‑फ्रेंडली फॉर्मेट में, बिना उन उपयोगी फ्रीज़्ड पंक्तियों या कॉलम्स को खोए? आप अकेले नहीं हैं। जब आपको किसी वेबसाइट पर स्प्रेडशीट साझा करनी होती है, तो सबसे बुरी बात यह है कि हेडर स्क्रॉल करने पर गायब हो जाए।  
@@ -255,8 +251,3 @@ namespace ExcelToHtmlExporter
 **अगले कदम:** कस्टम CSS के साथ प्रयोग करें, केवल विशिष्ट वर्कशीट्स निर्यात करने की कोशिश करें, या इस लॉजिक को ASP.NET Core API में इंटीग्रेट करें ताकि उपयोगकर्ता XLSX अपलोड कर सकें और तुरंत एक पॉलिश्ड HTML प्रीव्यू प्राप्त कर सकें।  
 
 *freeze panes export* या अन्य Excel‑to‑HTML क्विर्क्स के बारे में प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,12 +60,6 @@ url: /cs/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést vlookup pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -190,17 +184,8 @@ A: Zatímco VLOOKUP vrací první shodu, můžete kombinovat `CellsHelper.findAl
 **Tested With:** Aspose.Cells for Java 23.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak získat data z buněk Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Automatizovat řazení dat v Excelu v Javě pomocí Aspose.Cells: Kompletní průvodce](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Extrahovat URL z Excelu pomocí Aspose.Cells pro Java – Načíst datové připojení](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

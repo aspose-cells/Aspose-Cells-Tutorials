@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering ed esportazione
 
 ## Introduzione
@@ -72,11 +66,3 @@ Scopri come generare un'immagine PNG da una tabella pivot in C# con Aspose.Cells
 Scopri come definire l'area di stampa in Excel e salvarla come immagine PNG con Aspose.Cells per .NET.
 ### [Imposta area di stampa ed esporta foglio Excel in PNG con C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 Scopri come definire l'area di stampa e salvare un foglio Excel come immagine PNG usando Aspose.Cells per .NET in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

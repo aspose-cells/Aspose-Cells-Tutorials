@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminare un foglio di lavoro Excel in base all'indice - Tutorial C#
 
 ## Introduzione
@@ -135,11 +129,3 @@ Se non hai salvato la cartella di lavoro dopo averla eliminata, puoi semplicemen
 
 ### Dove posso trovare una documentazione più dettagliata su Aspose.Cells?
 Puoi controllare la documentazione [Qui](https://reference.aspose.com/cells/net/) per guide complete e funzionalità aggiuntive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

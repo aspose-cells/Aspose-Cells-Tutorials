@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la gestión de datos de Excel con Aspose.Cells .NET: una guía completa para desarrolladores y analistas
 
 ## Introducción
@@ -156,11 +149,3 @@ A5: Explore su API para una integración perfecta con bases de datos, servicios 
 - **Apoyo**:Visite el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para el apoyo de la comunidad.
 
 ¡Comience hoy su viaje con Aspose.Cells y transforme la forma en que maneja los datos de Excel en aplicaciones .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

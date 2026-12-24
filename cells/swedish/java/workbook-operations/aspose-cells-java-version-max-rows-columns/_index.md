@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells för Java: Kontrollera version och Excel-gränser
 
 ## Introduktion
@@ -185,12 +178,3 @@ Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/cells/
 ## Resurser
 - **Dokumentation**: [Aspose-celler för Java-referens](https://reference.aspose.com/cells/java/)
 - **Ladda ner**: [Aspose Cells-utsläpp](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

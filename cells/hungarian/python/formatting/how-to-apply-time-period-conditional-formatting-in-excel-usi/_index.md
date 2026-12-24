@@ -79,10 +79,6 @@ title: Hogyan alkalmazz időszak feltételes formázást az Excelben Python seg�
 url: /hu/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzunk időszak‑feltételes formázást Excelben Python segítségével
 
 Ha **időszak‑feltételes formázásra** van szükséged egy Excel‑fájlban, ez a tutorial pontosan megmutatja, hogyan csináld Python‑nal. Látni fogsz egy teljes, futtatható példát, amely létrehozza a munkafüzetet, kiemeli a tegnapi dátumokat, és **elmenti a munkafüzetet XLSX‑ként** néhány sor kóddal.
@@ -255,8 +251,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

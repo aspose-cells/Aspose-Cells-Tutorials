@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนแปลงคุณสมบัติของ Slicer ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -167,11 +161,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 
 ### ฉันสามารถใช้ Aspose.Cells เพื่อสร้างแผนภูมิได้หรือไม่
 ใช่! Aspose.Cells มีฟีเจอร์มากมายสำหรับการสร้างและจัดการแผนภูมิ นอกจากนี้ยังมีตัวแบ่งส่วนและตารางข้อมูลอีกด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

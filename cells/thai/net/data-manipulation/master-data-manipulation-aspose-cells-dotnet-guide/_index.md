@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือครอบคลุม: การจัดการข้อมูลด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -226,11 +219,3 @@ PM> Install-Package Aspose.Cells
 
 4. **ฉันสามารถปรับแต่งรูปแบบผลลัพธ์ของรายงานของฉันได้หรือไม่**
    - แน่นอน! Aspose.Cells มีตัวเลือกการจัดรูปแบบมากมายเพื่อปรับแต่งรายงานของคุณตามความต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

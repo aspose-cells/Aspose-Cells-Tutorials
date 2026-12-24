@@ -52,10 +52,6 @@ title: Загрузка шаблона Excel в C# – быстрое созд
 url: /ru/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка шаблона Excel в C# – Быстрое создание нескольких листов
 
 Ever wondered how to **load excel template** in C# and instantly produce a workbook with a sheet for every employee, customer, or transaction? You're not the only one. In many reporting scenarios you start with a nicely formatted template, then you need to **fill excel with data** and **generate multiple sheets** without writing a loop that clones worksheets manually.  
@@ -226,8 +222,6 @@ If any sheet appears blank, double‑check that the Smart Marker tags in the tem
 
 ## Full Working Example (Copy‑Paste Ready)
 
-
-
 ## Что следует изучить дальше?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -235,8 +229,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ C# का उपयोग करके Excel में एकल कॉलम की प्रतिलिपि कैसे बनाएँ
 
 ## परिचय
@@ -152,12 +145,3 @@ workbook.Save(outputDir + "outputCopyingSingleColumn.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET के साथ अपने कौशल का विस्तार करते हुए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

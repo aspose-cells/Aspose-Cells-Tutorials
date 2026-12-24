@@ -25,10 +25,6 @@ title: Zapisz Excel jako HTML – Kompletny przewodnik C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Excel jako HTML – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **zapisz Excel jako HTML**, ale nie wiedziałeś, które API wybrać? Nie jesteś sam. Wielu programistów patrzy na plik `.xlsx`, zastanawia się, jak udostępnić go w sieci, a potem odkrywa, że standardowe okno dialogowe „zapisz jako” nie jest dostępne w usłudze bez interfejsu graficznego.  
@@ -245,8 +241,3 @@ Masz teraz niezawodny przepis **save Excel as HTML**, który działa zarówno dl
 Eksperymentuj z opcjami — możesz wyłączyć osadzanie obrazów i serwować je osobno, albo dostosować CSS do motywu swojej strony. Jeśli napotkasz problemy, dokumentacja Aspose.Cells oraz fora społeczności są doskonałymi źródłami pomocy.
 
 Miłego kodowania i przyjemności z przekształcania arkuszy kalkulacyjnych w eleganckie strony internetowe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

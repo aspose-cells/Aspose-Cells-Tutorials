@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nakonfigurovat a uložit sešit .NET pro tisk pomocí Aspose.Cells: Průvodce FitToPages
 
 ## Zavedení
@@ -179,11 +172,3 @@ A5: Fórum podpory Aspose je k dispozici na adrese [Fórum Aspose](https://forum
 - **Nákup**Pro plný přístup navštivte [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Začněte se zkušební verzí nebo požádejte o dočasnou licenci na [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Potřebujete pomoc? Zapojte se do diskuse komunity na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

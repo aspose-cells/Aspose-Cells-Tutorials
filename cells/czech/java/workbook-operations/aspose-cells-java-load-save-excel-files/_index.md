@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells pro Javu: Efektivní načítání a ukládání souborů Excelu
 
 ## Zavedení
@@ -224,13 +217,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Cells, zvažte ponoření se do jeho
    - Doporučuje se JDK 8 nebo novější.
 2. **Mohu uložit soubor aplikace Excel v různých formátech pomocí Aspose.Cells?**
    - Ano, Aspose.Cells podporuje více výstupních formátů včetně XLSX, PDF, CSV a dalších.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelben az összes oldaltörés törlése
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Az Aspose.Cells összes funkciójának eléréséhez ideiglenes licencet igénye
 
 ### Milyen formátumokat támogat az Aspose.Cells?
 Az Aspose.Cells különféle táblázatkezelő formátumokat támogat, beleértve az XLS, XLSX, CSV és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

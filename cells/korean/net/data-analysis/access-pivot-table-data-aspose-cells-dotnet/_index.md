@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 피벗 테이블 외부 데이터 소스에 액세스
 
 ## 소개
@@ -142,12 +135,3 @@ A5: 파일 경로와 네트워크 권한을 확인하세요. 구체적인 문제
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET을 사용하여 데이터 조작을 마스터하는 여정을 시작하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

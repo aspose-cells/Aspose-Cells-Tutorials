@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mesin Perhitungan Excel untuk Aplikasi .NET
 
 ## Áttekintés
@@ -76,13 +71,3 @@ Pelajari cara mengevaluasi rumus Excel di C# menggunakan Aspose.Cells dengan con
 - Solusi intelijen bisnis yang memerlukan implementasi formula khusus
 
 Jelajahi tutorial kami untuk menguasai kemampuan mesin kalkulasi di Aspose.Cells untuk .NET dan tingkatkan otomatisasi Excel Anda ke tingkat berikutnya.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

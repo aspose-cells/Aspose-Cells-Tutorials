@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ अपनी Excel कार्यपुस्तिकाओं को कैसे बेहतर बनाएँ Java: वेब एक्सटेंशन और टास्क पेन जोड़ना
 
 ## परिचय
@@ -206,12 +199,3 @@ Aspose की जाँच करें [सहयता मंच](https://foru
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: उपलब्ध लाइसेंस के साथ मूल्यांकन और परीक्षण करें [Aspose डाउनलोड](https://releases.aspose.com/cells/java/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 
 यह मार्गदर्शिका आपको अपनी Excel कार्यपुस्तिकाओं में शक्तिशाली वेब एक्सटेंशन और टास्क पैन को एकीकृत करने, Java के लिए Aspose.Cells का उपयोग करके कार्यक्षमता और वर्कफ़्लो दक्षता बढ़ाने की शक्ति प्रदान करती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

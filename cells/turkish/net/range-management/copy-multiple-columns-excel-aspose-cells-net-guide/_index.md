@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Birden Fazla Sütunu Kopyalama
 
 ## giriiş
@@ -166,12 +159,3 @@ Aspose.Cells tarafından sunulan hücreleri biçimlendirme veya karmaşık rapor
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Anlayışınızı derinleştirmek ve Aspose.Cells for .NET ile uygulamalarınızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

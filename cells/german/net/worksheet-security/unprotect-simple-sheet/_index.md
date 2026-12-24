@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Heben Sie den Schutz eines einfachen Blatts mit Aspose.Cells auf
 
 ## Einführung
@@ -75,12 +69,3 @@ Aspose.Cells bietet eine kostenlose Testversion an, für die weitere Nutzung nac
 Ja, Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten, darunter XLS, XLSX und viele mehr. 
 ### Wo erhalte ich Support für Aspose.Cells?
 Unterstützung finden Sie auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

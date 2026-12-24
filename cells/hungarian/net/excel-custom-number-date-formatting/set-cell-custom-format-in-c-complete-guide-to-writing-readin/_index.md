@@ -26,10 +26,6 @@ title: Cellák egyéni formátumának beállítása C#-ban – Teljes útmutató
 url: /hu/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák egyéni formátumának beállítása – Dátumok írása és olvasása Excelben C#-al
 
 Valaha is szükséged volt **cellák egyéni formátumának beállítására** egy Excel fájlban C#-ból, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok jelentéskészítő eszközben vagy adat‑exportáló segédprogramban a dátumnak egy adott helyi beállítás szerint kell megjelenni – gondolj japán era dátumokra, pénzügyi naptárakra vagy ISO‑8601 karakterláncokra.
@@ -202,8 +198,3 @@ Bemutattuk, hogyan **állíts be cella egyéni formátumot** C#‑ban a japán e
 - Próbáld ki **nagy CSV fájlok olvasását** és azok Excelbe konvertálását ugyanazzal a dátumkezelési logikával.  
 
 Nyugodtan kísérletezz különböző helyi beállításokkal, egyéni mintákkal vagy akár időzónákkal. Ha bármilyen problémába ütközöl, hagyj megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

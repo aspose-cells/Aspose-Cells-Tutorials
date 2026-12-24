@@ -24,10 +24,6 @@ title: Jak exportovat pivot do PNG v C# – krok za krokem
 url: /cs/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak exportovat pivot do PNG v C# – kompletní tutoriál
 
 Už jste se někdy zamýšleli **how to export pivot** z listu Excel jako ostrý PNG soubor? Nejste jediní — vývojáři často potřebují rychlou vizuální podobu kontingenční tabulky pro reporty, dashboardy nebo e‑mailové přílohy. Dobrá zpráva? S Aspose.Cells můžete načíst Excel sešit, získat první kontingenční tabulku, převést ji na obrázek a **save pivot image** během několika řádků C#.
@@ -240,8 +236,3 @@ Vyzkoušejte to a nechte obrázky mluvit ve vašem dalším dashboardu.
 ---
 
 ![příklad výstupu exportu pivot](assets/pivot-export-example.png "příklad výstupu exportu pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

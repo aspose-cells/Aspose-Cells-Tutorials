@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te PDF Oluşturma Süresini Ayarlama
 
 ## giriiş
@@ -82,11 +76,3 @@ Evet, ücretsiz deneme sürümüyle başlayabilirsiniz. [Aspose web sitesi](http
 Evet, bir dosya listesi arasında geçiş yapabilir ve her birine aynı dönüştürme işlemini uygulayabilirsiniz.
 ### Aspose.Cells için desteği nereden alabilirim?
 Aspose topluluğundan destek alabilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Tabellen in Bereiche mit Aspose.Cells für .NET: Ein umfassender Leitfaden
 
 **Entfesseln Sie die Macht der Datenmanipulation: Meistern Sie die Excel-Tabellenkonvertierung mit Aspose.Cells für .NET**
@@ -192,12 +185,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells, indem Sie in die Dokumen
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Dieser umfassende Leitfaden vermittelt Ihnen das Wissen, um Excel-Tabellenkonvertierungen effektiv umzusetzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

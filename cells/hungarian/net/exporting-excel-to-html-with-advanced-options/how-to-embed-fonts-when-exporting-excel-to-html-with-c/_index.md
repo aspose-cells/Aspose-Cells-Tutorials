@@ -39,10 +39,6 @@ title: Hogyan ágyazzuk be a betűtípusokat Excel HTML exportálásakor C#-ban
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat az Excel HTML-be exportálásakor C#-al
 
 Ha **how to embed fonts**-ra van szükséged egy Excel munkafüzetből generált HTML fájlban, ez a bemutató pontos lépéseket mutat. Az Excel HTML-be exportálása gyakran eltávolítja az egyedi betűtípusokat, ami rontja az eredeti táblázat vizuális hűségét. A megfelelő beállítások konfigurálásával minden betűtípust közvetlenül a HTML kimenetben megőrizhetsz.
@@ -226,8 +222,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Hogyan exportáljunk Excel-t HTML-be – Teljes programozási útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Hogyan exportáljunk Excel-t HTML-be – Lépésről‑lépésre útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Hogyan ágyazzunk be betűtípusokat Excel PDF‑re konvertálásakor – Teljes útmutató](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

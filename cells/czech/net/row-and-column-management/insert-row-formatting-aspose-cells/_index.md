@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení řádku s formátováním v Aspose.Cells .NET
 
 ## Zavedení
@@ -105,12 +99,3 @@ Ano, je důležité zavřít souborový stream, aby se uvolnily všechny prostř
 Aspose.Cells podporuje různé formáty, včetně XLSX, CSV a PDF, mimo jiné.
 ### Jak se mohu dozvědět více o funkcích Aspose.Cells?
 Další funkce a možnosti si můžete prohlédnout na [dokumentace](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

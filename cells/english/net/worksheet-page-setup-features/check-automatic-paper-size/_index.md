@@ -7,12 +7,6 @@ weight: 11
 url: /net/worksheet-page-setup-features/check-automatic-paper-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check if Paper Size of Worksheet is Automatic
 
 ## Introduction
@@ -94,11 +88,3 @@ You can buy a license through their purchase page found [here](https://purchase.
 You can work with various Excel formats, including XLS, XLSX, CSV, and many others.
 ### Where can I find support for Aspose.Cells?
 You can find support forums and resources [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

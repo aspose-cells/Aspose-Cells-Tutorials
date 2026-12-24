@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir o tipo de forma dos rótulos de dados em gráficos usando Aspose.Cells .NET
 
 ## Introdução
@@ -151,11 +144,3 @@ Experimente implementar esta solução hoje mesmo para transformar suas apresent
 - **Teste grátis**: Comece hoje mesmo com um teste gratuito em [Testes gratuitos do Aspose](https://releases.aspose.com/cells/net/).
 - **Licença Temporária**: Avalie o Aspose.Cells completamente adquirindo uma licença temporária de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe de discussões ou procure ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

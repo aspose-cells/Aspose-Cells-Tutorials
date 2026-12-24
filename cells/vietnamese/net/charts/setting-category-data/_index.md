@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ Excel với Aspose.Cells cho .NET
 Ví dụ này trình bày cách tạo sổ làm việc Excel, điền dữ liệu mẫu vào đó và tạo biểu đồ cột bằng Aspose.Cells cho .NET. Hướng dẫn từng bước bao gồm cách tạo sổ làm việc, thêm dữ liệu, đặt nhãn danh mục và cấu hình biểu đồ. Aspose.Cells cung cấp API mạnh mẽ để tự động hóa việc tạo và thao tác tệp Excel trong các ứng dụng .NET, giúp bạn dễ dàng tạo biểu đồ động theo chương trình.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 Để sử dụng Aspose.Cells cho .NET, hãy làm theo các bước sau:  
@@ -46,11 +35,3 @@ Ví dụ này trình bày cách tạo sổ làm việc Excel, điền dữ liệ
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

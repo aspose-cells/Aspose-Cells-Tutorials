@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как читать подписи осей диаграммы с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -164,11 +157,3 @@ Aspose.Cells предлагает разнообразные функциона�
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells сегодня и раскройте потенциал обработки файлов Excel в .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

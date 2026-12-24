@@ -26,10 +26,6 @@ title: Criar Nova Pasta de Trabalho e Exportar para CSV – Guia C# Passo a Pass
 url: /pt/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho e Exportar para CSV – Tutorial Completo em C#
 
 Já precisou **criar nova pasta de trabalho** em C# e se perguntou *como exportar CSV* sem perder precisão? Você não está sozinho. Em muitos projetos de pipeline de dados, a etapa final é um arquivo CSV limpo, e acertar a formatação pode ser um pesadelo.  
@@ -214,8 +210,3 @@ Cobremos tudo o que você precisa para **criar nova pasta de trabalho**, preench
 Sinta‑se à vontade para experimentar essas ideias e deixe um comentário se encontrar algum problema. Boa codificação, e que suas exportações CSV sempre mantenham o número correto de dígitos significativos! 
 
 ![Ilustração de uma pasta de trabalho C# sendo salva como um arquivo CSV – criar nova pasta de trabalho](/images/create-new-workbook-csv.png "ilustração de criar nova pasta de trabalho")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

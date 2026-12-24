@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une plage de cellules d'union dans Excel
 
 ## Introduction
@@ -88,11 +82,3 @@ Pour obtenir de l'aide, vous pouvez visiter le [Forum Aspose](https://forum.aspo
 Oui ! Aspose.Cells est disponible pour plusieurs langages, dont Java, Python, etc. Vous trouverez de l'aide pour le langage de votre choix dans la documentation Aspose.
 ### Existe-t-il un moyen d’obtenir une licence temporaire pour Aspose.Cells ?
 Oui, vous pouvez obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/) à des fins d'évaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

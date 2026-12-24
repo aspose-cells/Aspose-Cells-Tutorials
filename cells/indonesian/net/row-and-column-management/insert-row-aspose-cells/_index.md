@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan Baris di Aspose.Cells .NET
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Aspose.Cells mendukung berbagai format file Excel, termasuk XLS, XLSX, CSV, dan 
 Aspose.Cells menawarkan uji coba gratis, tetapi untuk penggunaan produksi, diperlukan lisensi. Anda dapat memperolehnya [itt](https://purchase.aspose.com/buy).
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan dan mengajukan pertanyaan di [Aspose.Cells fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

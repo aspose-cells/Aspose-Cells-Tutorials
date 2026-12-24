@@ -27,10 +27,6 @@ title: Hur man bäddar in teckensnitt när man konverterar Excel till PDF – Ko
 url: /sv/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bäddar du in typsnitt när du konverterar Excel till PDF – Komplett guide
 
 Har du någonsin funderat **hur man bäddar in typsnitt** så att din Excel‑till‑PDF‑konvertering ser exakt likadan ut på varje maskin? Du är inte ensam. Saknade typsnitt är de tysta bovarna som förvandlar ett perfekt formaterat kalkylblad till ett rörigt kaos när det öppnas i en PDF‑visare.  
@@ -225,8 +221,3 @@ Ge det ett försök: testa att bädda in ett anpassat företags­typsnitt, exper
 - Titta på **PDF/A‑kompatibilitet** om du behöver arkiveringsklassade PDF‑filer.  
 
 Har du fler frågor eller ett knepigt kantfall? Lämna en kommentar nedan, och lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

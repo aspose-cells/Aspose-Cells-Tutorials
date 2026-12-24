@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel-filer till andra format
 
 ## Introduktion
@@ -140,10 +134,3 @@ Lär dig hur du bäddar in typsnitt i SVG vid konvertering av Excel-filer till S
 Lär dig hur du exporterar en Excel-arbetsbok till PowerPoint med diagram som kan redigeras, med C# och Aspose.Cells.
 ### [Bädda in typsnitt i SVG och exportera Excel till PowerPoint med C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
 Lär dig hur du bäddar in typsnitt i SVG och exporterar Excel till PowerPoint med C# med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

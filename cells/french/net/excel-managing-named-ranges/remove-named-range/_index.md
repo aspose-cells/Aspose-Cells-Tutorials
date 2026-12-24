@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la plage nommée dans Excel
 
 ## Introduction
@@ -222,11 +216,3 @@ Il prend principalement en charge les langages .NET comme C# et VB.NET, entre au
 
 ### Où puis-je chercher de l’aide si je rencontre des problèmes ?
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide pour toute question.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

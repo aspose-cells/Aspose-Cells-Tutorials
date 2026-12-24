@@ -24,10 +24,6 @@ title: Salva docx come txt – Converti Word in txt facilmente con Aspose.Words
 url: /it/net/conversion-and-rendering/save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # salva docx come txt – Guida completa per convertire Word in txt con C#
 
 Hai mai dovuto **save docx as txt** ma non eri sicuro quale chiamata API usare? Non sei solo. In molti progetti dobbiamo trasformare un documento Word ricco in un file di testo semplice per indicizzazione, logging o semplice visualizzazione, e farlo nel modo giusto fa risparmiare tempo e mal di testa.  
@@ -226,8 +222,3 @@ Ora hai una soluzione solida, end‑to‑end, su come **save docx as txt** usand
 Che tu abbia bisogno di formattazione numerica scientifica, supporto Unicode o elaborazione batch, i pattern sopra coprono gli scenari più comuni. Successivamente, potresti esplorare la conversione in altri formati di testo semplice (come CSV) o integrare questa logica in un'API web che fornisce versioni testuali dei file DOCX caricati.
 
 Hai un trucco da condividere? Forse ti sei imbattuto in una funzionalità strana di Word che non si traduce bene in txt—lascia un commento qui sotto e risolviamo insieme. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

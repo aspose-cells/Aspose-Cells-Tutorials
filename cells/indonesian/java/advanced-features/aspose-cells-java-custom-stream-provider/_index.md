@@ -73,10 +73,6 @@ url: /id/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Excel ke PNG di Java dengan penyedia aliran khusus
 
 Dalam aplikasi modern berbasis data, konversi **excel to png java** adalah kebutuhan umum untuk menghasilkan snapshot spreadsheet yang ramah web. Apakah Anda perlu menyematkan gambar lembar kerja dalam dasbor, mengirim laporan statis via email, atau mengarsipkan rekaman visual, Aspose.Cells for Java membuat prosesnya sederhana. Tutorial ini menunjukkan cara mengimplementasikan penyedia aliran khusus sehingga gambar yang ditautkan dapat diambil dari sumber apa pun—sistem file, basis data, atau penyimpanan cloud—saat Anda mengekspor workbook menjadi PNG berkualitas tinggi.
@@ -208,14 +204,6 @@ Jika Anda memerlukan bantuan lebih lanjut, kunjungi [Aspose support forum](https
 **Diuji Dengan:** Aspose.Cells 25.3 (Java)  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -279,11 +267,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Cara Menginisialisasi Penyedia Aliran Khusus untuk Manajemen File Efisien](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Mengimplementasikan Filter Muat Khusus dan Mengekspor Lembar Excel sebagai Gambar](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Optimalkan Pemuatan Excel Java dengan Aspose.Cells: Implementasikan Filter Lembar Kerja Khusus untuk Kinerja yang Ditingkatkan](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

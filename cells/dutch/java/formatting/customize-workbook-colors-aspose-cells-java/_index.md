@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak een SEO-rijke tutorial: Werkboekkleuren aanpassen met Aspose.Cells Java
 
 ## Invoering
@@ -226,11 +219,3 @@ Probeer deze aanpassingen in uw projecten uit en zie hoe ze uw gegevenspresentat
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9) 
 
 Begin vandaag nog met Aspose.Cells en transformeer de manier waarop u met spreadsheetgegevens omgaat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

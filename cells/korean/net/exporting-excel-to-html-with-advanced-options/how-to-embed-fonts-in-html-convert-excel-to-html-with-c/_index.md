@@ -22,10 +22,6 @@ title: HTML에 폰트를 삽입하는 방법 – C#로 Excel을 HTML로 변환
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에 폰트 삽입 방법 – C#로 Excel을 HTML로 변환
 
 Ever wondered **HTML에 폰트를 삽입하는 방법** so that your Excel‑to‑HTML conversion looks pixel‑perfect? You're not the only one. When you export a workbook to HTML, the default behavior is to reference the system fonts, which can break the layout on machines that don’t have those fonts installed.  
@@ -186,8 +182,3 @@ Running this program produces an `Sample.html` file that **embed fonts in html**
 시도해 보고 옵션을 조정하면서 삽입된 폰트가 무거운 작업을 대신하도록 하세요. 문제가 발생하면 댓글을 남겨 주세요—즐거운 코딩 되세요!  
 
 ![HTML에 폰트를 삽입하는 예시](https://example.com/images/embed-fonts.png "HTML에 폰트를 삽입하는 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

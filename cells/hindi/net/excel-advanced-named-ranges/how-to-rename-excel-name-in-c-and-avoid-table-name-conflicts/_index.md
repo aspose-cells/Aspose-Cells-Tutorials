@@ -52,10 +52,6 @@ title: C# में Excel नाम को कैसे पुनःनामि
 url: /hi/net/excel-advanced-named-ranges/how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel नाम को कैसे पुनःनामित करें और तालिका नाम टकराव से बचें
 
 यदि आपको **how to rename excel name** बिना किसी त्रुटि के चाहिए, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि कैसे एक तालिका नाम वर्कबुक‑स्तर के नाम से टकरा सकता है और जब आप **create excel workbook c#** प्रोग्राम बनाते हैं तो सुरक्षित रूप से कैसे पुनःनामित करें।
@@ -301,8 +297,3 @@ namespace ExcelRenameDemo
 - [Excel तालिका को नाम असाइन करें और नाम टकराव से बचें](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
 - [C# के साथ Excel में तालिका को पुनःनामित कैसे करें – चरण‑दर‑चरण गाइड](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [C# में Excel वर्कबुक बनाएं – नामित रेंज जोड़ें और तालिका का नाम सेट करें](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

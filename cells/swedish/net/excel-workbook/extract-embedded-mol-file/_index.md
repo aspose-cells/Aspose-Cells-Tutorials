@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera inbäddad Mol-fil
 
 ## Introduktion
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Detta initierar arbetsboken med hjälp av Excel-filen som innehåller dina inbäddade MOL-filer.
-
 
 Låt oss dela upp extraktionsprocessen i enkla steg.
 
@@ -147,11 +140,3 @@ Medan vi demonstrerade hur man använder Visual Studio, kan du använda vilken C
 
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan komma åt [Aspose supportforum](https://forum.aspose.com/c/cells/9) för vägledning och felsökning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

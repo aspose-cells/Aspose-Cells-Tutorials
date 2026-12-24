@@ -40,10 +40,6 @@ title: Excel에서 특수 문자 삽입 방법 – 단계별 가이드
 url: /ko/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 특수 문자 삽입 방법 – 완전한 C# 튜토리얼
 
 웹 페이지에서 복사‑붙여넣기 없이 **Excel에 특수 문자를 삽입하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고서 상황에서 셀 안에 음표, 상표 기호, 혹은 변형 선택자를 넣어야 할 때가 있으며, 그런 시트를 벡터 그래픽으로 공유하고 싶을 수도 있습니다.  
@@ -254,7 +250,6 @@ SVG 파일을 열면 세 문자가 깔끔하게 표시됩니다.
 
 ![Excel에서 특수 문자를 삽입한 예시](https://example.com/images/unicode-excel.png "Excel에서 특수 문자를 삽입한 예시")
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -262,8 +257,3 @@ SVG 파일을 열면 세 문자가 깔끔하게 표시됩니다.
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 차트를 SVG로 내보내는 방법](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Java에서 Aspose.Cells를 이용해 Excel 차트를 SVG로 변환하는 방법](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

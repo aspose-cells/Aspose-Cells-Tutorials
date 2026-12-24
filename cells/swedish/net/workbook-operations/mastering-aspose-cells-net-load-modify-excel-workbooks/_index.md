@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Handledning för att läsa in och ändra Excel-arbetsböcker
 
 ## Introduktion
@@ -173,12 +166,3 @@ A: Ja, du kan komma åt och ändra flera kalkylblad i en arbetsbok samtidigt.
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Börja automatisera dina Excel-uppgifter idag med Aspose.Cells för .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

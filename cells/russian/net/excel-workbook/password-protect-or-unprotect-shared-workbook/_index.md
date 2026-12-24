@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитить или снять пароль с общей рабочей книги
 
 ## Введение
@@ -126,11 +120,3 @@ Aspose.Cells в первую очередь поддерживает .NET, но 
 
 ### Как получить поддержку по Aspose.Cells?
 Вы можете обратиться за помощью через форум поддержки: [Поддержка Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

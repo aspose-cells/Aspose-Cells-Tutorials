@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 合併 Excel 儲存格：開發人員指南
 
 Excel是資料管理和分析中不可或缺的工具。合併單元格可以增強資料呈現，使其更具可讀性和條理性。本指南將引導您使用 Aspose.Cells for .NET 合併 Excel 工作表中的儲存格，Aspose.Cells for .NET 是一個功能強大的程式庫，可以簡化以程式設計方式使用電子表格的操作。
@@ -163,11 +156,3 @@ if (!isExists)
 - **支援論壇**：參與討論並獲得協助 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 準備好嘗試了嗎？立即下載 Aspose.Cells 並開始以程式設計方式增強您的 Excel 檔案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất sổ làm việc Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -134,11 +127,3 @@ Sẵn sàng để thử nó? Truy cập [Tài liệu Aspose](https://reference.a
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera CSS för arbetsblad separat i HTML-utdata
 
 ## Introduktion
@@ -101,11 +95,3 @@ Ja, Aspose.Cells erbjuder olika alternativ för att anpassa HTML-utdata efter di
 Absolut! Aspose.Cells låter dig manipulera diagram, bilder och många andra element i ett kalkylblad.
 ### Var kan jag hitta ytterligare resurser?
 Kolla in [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

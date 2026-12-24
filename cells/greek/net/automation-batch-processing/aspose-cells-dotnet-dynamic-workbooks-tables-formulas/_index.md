@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δυναμικά βιβλία εργασίας Excel με Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ book.Save(outputDir + "outputFormulaPropagation.xlsx");
    - Μια ισχυρή βιβλιοθήκη που επιτρέπει στους προγραμματιστές να εργάζονται με υπολογιστικά φύλλα Excel σε περιβάλλον .NET, προσφέροντας δυνατότητες όπως δημιουργία βιβλίων εργασίας, χειρισμό δεδομένων και υπολογισμούς τύπων.
 2. **Πώς μπορώ να εγκαταστήσω το Aspose.Cells για .NET;**
    - Χρησιμοποιήστε τις εντολές .NET CLI ή Package Manager Console που παρέχονται παραπάνω.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

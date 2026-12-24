@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Load and Print Excel Workbooks as TIFF Using Aspose.Cells for .NET
 
 ## Introduction
@@ -185,12 +178,3 @@ Try implementing these solutions today and see how they can revolutionize your d
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to reach out on the forum if you have further questions or need assistance with Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

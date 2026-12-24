@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ubah Sistem Tanggal Excel ke 1904 menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -152,12 +145,3 @@ A5. Tentu saja! Program ini menawarkan fitur untuk membuat, mengedit, mengonvers
 - **Ingyenes próbaverzió**: [Ingyenes próbaverziók kipróbálása](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

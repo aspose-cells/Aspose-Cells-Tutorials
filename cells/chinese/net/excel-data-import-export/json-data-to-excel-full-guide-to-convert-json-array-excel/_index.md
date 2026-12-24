@@ -65,10 +65,6 @@ title: JSON 数据转 Excel – 完整指南：将 JSON 数组转换为 Excel
 url: /zh/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json data to excel – 完整分步指南
 
 有没有想过如何在不复制粘贴大量字符串的情况下 **json data to excel**？你并不是唯一的。大多数开发者在需要直接将 JSON 数组导入工作表并期望其整齐时，都会遇到同样的难题。  
@@ -273,8 +269,3 @@ using (Workbook wb = new Workbook())
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

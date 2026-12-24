@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tiêu đề và chân trang Excel trong Aspose.Cells cho .NET
 
 Tài liệu Excel chuyên nghiệp đòi hỏi sự chú ý tỉ mỉ đến bố cục trang và cài đặt in. Aspose.Cells for .NET cung cấp các khả năng mạnh mẽ để lập trình cấu hình tiêu đề, chân trang, lề và các tùy chọn thiết lập trang khác giúp nâng cao khả năng trình bày tài liệu. Các hướng dẫn này hướng dẫn bạn triển khai các giải pháp bố cục trang toàn diện đảm bảo bảng tính của bạn trông đẹp mắt dù xem trên màn hình hay in.
@@ -19,7 +12,6 @@ Tài liệu Excel chuyên nghiệp đòi hỏi sự chú ý tỉ mỉ đến b�
 Bạn sẽ học các kỹ thuật để tạo tiêu đề và chân trang tùy chỉnh với văn bản, hình ảnh và trường động, điều chỉnh lề trang để hiển thị nội dung tối ưu, thiết lập vùng in để tập trung vào dữ liệu có liên quan, cấu hình kích thước giấy cho nhiều yêu cầu đầu ra khác nhau và kiểm soát ngắt trang để phân tách nội dung hợp lý. Các tính năng thiết lập trang này rất cần thiết để tạo báo cáo chuyên nghiệp, tài liệu chính thức và bảng tính có thể in được, duy trì giao diện nhất quán trên nhiều môi trường xem khác nhau.
 
 Cho dù bạn cần tạo báo cáo doanh nghiệp với tiêu đề có thương hiệu, chuẩn bị báo cáo tài chính với bố cục trang nhất quán hay tạo dữ liệu xuất với cài đặt in phù hợp, các hướng dẫn này cung cấp hướng dẫn thực tế cần thiết để thành thạo khả năng thiết lập trang của Excel theo chương trình với Aspose.Cells cho .NET.
-
 
 ## Hướng dẫn về Header & Footer
 
@@ -109,13 +101,3 @@ Tìm hiểu cách chỉ định tên công việc khi in tệp Excel bằng Aspo
 
 ### [Cách thiết lập kích thước giấy trong .NET Excel bằng Aspose.Cells để in chính xác](./tutorial-set-paper-size-net-excel-aspose-cells)
 Tìm hiểu cách điều chỉnh cài đặt kích thước giấy trong tài liệu Excel .NET bằng Aspose.Cells, đảm bảo định dạng in chính xác như A4 hoặc Letter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

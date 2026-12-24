@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výchozího písma pro možnosti ukládání PDF
 
 ## Zavedení
@@ -110,11 +104,3 @@ Rozhodně! Aspose.Cells umožňuje převádět soubory aplikace Excel do různý
 Aspose.Cells je komerční produkt, ale můžete si ho vyzkoušet zdarma s omezenou zkušební verzí. Pro plnou funkčnost si budete muset zakoupit licenci.
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu pro Aspose.Cells naleznete na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9), kde můžete klást otázky a sdílet své poznatky s ostatními uživateli a vývojáři.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

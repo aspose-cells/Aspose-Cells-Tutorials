@@ -24,10 +24,6 @@ title: Hoe CSV exporteren met Java – Stel significante cijfers in & Exporteer 
 url: /nl/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe CSV exporteren met Java – Significante cijfers instellen & bereik exporteren naar CSV
 
 Heb je je ooit afgevraagd **hoe je csv kunt exporteren** vanuit een Java-werkmap zonder numerieke precisie te verliezen? Misschien heb je een snelle `toString()` geprobeerd en eindigde je met een puinhoop van afrondingsfouten. Dat is een veelvoorkomend probleem, vooral wanneer je **significante cijfers moet instellen** voor financiële gegevens of wetenschappelijke resultaten.  
@@ -261,8 +257,3 @@ Je vindt ook `output/pivot.png` (als er een draaitabel bestond) en `output/comme
 
 - **Wat als mijn blad een andere locale voor getallen gebruikt?**  
   Stel `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` in vóór het exporteren; dit zal 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

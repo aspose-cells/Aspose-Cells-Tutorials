@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में चेक बॉक्स जोड़ें
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 सम्पूर्ण दस्तावेज उपलब्ध है [यहाँ](https://reference.aspose.com/cells/net/).
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 यदि आपके कोई प्रश्न हों या आपको सहायता की आवश्यकता हो, तो आप Aspose सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

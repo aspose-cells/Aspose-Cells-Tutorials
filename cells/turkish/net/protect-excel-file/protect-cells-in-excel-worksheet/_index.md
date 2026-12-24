@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasındaki Hücreleri Koru
 
 ## giriiş
@@ -165,11 +159,3 @@ Belgeler bulunabilir [Burada](https://reference.aspose.com/cells/net/).
 
 ### Excel dosyalarını hangi dosya biçimlerinde kaydedebilirim?
 Aspose.Cells, XLSX, XLS, CSV ve daha fazlası dahil olmak üzere birden fazla formatı destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

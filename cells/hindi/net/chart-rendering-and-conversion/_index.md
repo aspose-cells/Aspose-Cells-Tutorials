@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट रेंडरिंग और रूपांतरण
 
 ## परिचय
@@ -53,11 +47,3 @@ Aspose का उपयोग करके .NET में Excel चार्ट 
 ### [C# का उपयोग करके Excel चार्ट को PowerPoint में निर्यात करें](./how-to-export-excel-charts-to-powerpoint-using-c/)
 ### [C# के साथ Excel चार्ट को PNG इमेज के रूप में निर्यात करें](./how-to-export-excel-chart-as-a-png-image-with-c/)
 C# के साथ Excel चार्ट को PNG इमेज के रूप में निर्यात करने के चरण‑दर‑चरण गाइड।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

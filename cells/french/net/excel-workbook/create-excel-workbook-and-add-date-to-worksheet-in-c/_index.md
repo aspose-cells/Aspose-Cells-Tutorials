@@ -36,10 +36,6 @@ title: Créer un classeur Excel et ajouter une date à la feuille de calcul en C
 url: /fr/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel et ajouter une date à la feuille de calcul en C#
 
 Si vous devez **créer un classeur Excel** de manière programmatique, ce guide vous montre comment **écrire une date dans Excel** et **enregistrer le fichier Excel** en tant que classeur *.xlsx*. Vous verrez un exemple complet et exécutable qui analyse une chaîne d'ère impériale japonaise et stocke le `DateTime` résultant dans la cellule A1.
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un classeur Excel C# – Ajouter un commentaire & enregistrer en XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Créer un classeur Excel – Envelopper les colonnes et enregistrer en XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

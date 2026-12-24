@@ -35,10 +35,6 @@ title: วิธีส่งออกช่วงเซลล์เป็นต�
 url: /th/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกช่วงเซลล์เป็นตาราง – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีส่งออกช่วงเซลล์เป็นตาราง** โดยไม่ต้องเสียศีรษะกับปัญหาการจัดรูปแบบหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะนำข้อมูลไปใช้ใน pipeline รายงานหรือแค่ต้องการดึงข้อมูลแบบ CSV‑style อย่างรวดเร็ว การเชี่ยวชาญกระบวนการส่งออกสามารถประหยัดเวลาหลายชั่วโมงจากการคัดลอก‑วางด้วยตนเองได้
@@ -209,8 +205,3 @@ class ExportCellRangeDemo
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

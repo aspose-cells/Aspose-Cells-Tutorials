@@ -45,10 +45,6 @@ title: Criar Pasta de Trabalho Excel C# – Guia Completo com Aspose.Cells
 url: /pt/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Guia Completo com Aspose.Cells
 
 Já precisou **criar pasta de trabalho Excel C#** do zero e se perguntou como inserir fórmulas ao vivo sem abrir o Excel você mesmo? Você não está sozinho. Seja construindo um mecanismo de relatórios, um gerador de faturas ou apenas automatizando o processamento de dados, dominar como **escrever fórmulas Excel** programaticamente economiza horas de trabalho manual.
@@ -254,8 +250,3 @@ Sinta‑se à vontade para experimentar e não hesite em deixar um comentário s
 - [Exibir Fórmulas no Excel Usando Aspose.Cells .NET: Um Guia Abrangente para Gerenciamento Eficiente de Pastas de Trabalho](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automação de Excel com Aspose.Cells .NET: Criar Pasta de Trabalho e Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

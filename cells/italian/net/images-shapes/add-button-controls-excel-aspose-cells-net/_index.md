@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere controlli pulsante in Excel utilizzando Aspose.Cells per .NET
 
 Nell'attuale mondo basato sui dati, l'automazione delle attività all'interno dei fogli di calcolo Excel può aumentare significativamente la produttività. Questo tutorial ti guiderà nell'integrazione di controlli dinamici a pulsante nei tuoi fogli Excel utilizzando Aspose.Cells per .NET con C#. Seguendo questi passaggi, sarai in grado di semplificare i flussi di lavoro direttamente nei tuoi file Excel.
@@ -165,11 +158,3 @@ Pronti a provarlo? Implementate queste tecniche nei vostri progetti e scoprite l
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

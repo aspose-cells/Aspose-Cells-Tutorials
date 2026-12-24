@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia la direzione dell'etichetta di spunta
 
 ## Introduzione
@@ -148,11 +142,3 @@ Sentiti libero di chiedere aiuto su [Forum di Aspose](https://forum.aspose.com/c
 
 ### Posso ottenere una licenza temporanea?  
 Sì, puoi richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

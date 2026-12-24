@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό του Excel με το Aspose.Cells .NET: Ορισμός χρωμάτων καρτελών φύλλου εργασίας
 
 ## Εισαγωγή
@@ -165,12 +158,3 @@ workbook.Save(outputDir + "outputSetWorksheetTabColor.xlsx");
 - **Φόρουμ υποστήριξης:** [Συμμετέχετε στη συζήτηση](https://forum.aspose.com/c/cells/9)
 
 Καλή κωδικοποίηση και αφήστε τα αρχεία Excel σας να λάμπουν από σαφήνεια και οργάνωση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

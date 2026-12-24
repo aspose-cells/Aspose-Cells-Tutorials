@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε ένα ασφαλές έγγραφο PDF με το Aspose.Cells για .NET
 ## Εισαγωγή
 Στην ψηφιακή εποχή, η προστασία των ευαίσθητων πληροφοριών είναι ύψιστης σημασίας. Πολλές επιχειρήσεις πρέπει να διανέμουν με ασφάλεια έγγραφα για να αποτρέψουν μη εξουσιοδοτημένη πρόσβαση και παραβιάσεις δεδομένων. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Cells για .NET για να δημιουργήσετε ασφαλή έγγραφα PDF με προστασία με κωδικό πρόσβασης, επιτρέποντας τον έλεγχο του ποιος μπορεί να δει, να τροποποιήσει ή να εκτυπώσει τα έγγραφά σας.
@@ -144,11 +137,3 @@ Console.WriteLine("SecurePDFDocuments executed successfully.");
 - **Αγορά:** [Αγοράστε Συνδρομή Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Δωρεάν Δοκιμές Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

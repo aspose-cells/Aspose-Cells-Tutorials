@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till digital signatur till en redan signerad Excel-fil
 
 ## Introduktion
@@ -158,11 +152,3 @@ Kontrollera [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/
 
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?
 Du kan ansöka om en tillfällig licens från [Asposes köpsida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

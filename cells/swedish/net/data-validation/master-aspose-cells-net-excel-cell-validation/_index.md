@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska Aspose.Cells .NET för Excel Cell Data Validation
 
 ## Introduktion
@@ -196,12 +189,3 @@ Tveka inte att implementera dessa lösningar i dina projekt och upptäck fördel
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/)
 - [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

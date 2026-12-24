@@ -23,10 +23,6 @@ title: Add Comment Excel – C#でスマートマーカーを使用してExcel�
 url: /ja/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Complete Guide to Populate an Excel Template with C#
 
 いつでも **add comment Excel** ファイルをその場で追加したいが、事前にデザインされたワークシートにカスタムテキストを埋め込む方法が分からないことはありませんか？ あなたは一人ではありません。多くのレポート作成や QA ワークフローでは、Excel を手動で開かずにセルにコメントをドロップするのが最もシンプルな解決策です。
@@ -213,8 +209,3 @@ We just walked through a concrete way to **add comment Excel** files programmati
 What’s next? Try chaining multiple markers—comments, cell values, images—into a single template, or integrate this routine into a background service that produces daily QA reports. The pattern scales, and the same principles apply no matter how complex your workbook becomes.
 
 Got a scenario that’s not covered here? Drop a comment, and we’ll explore it together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

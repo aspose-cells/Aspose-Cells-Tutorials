@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar um IStreamProvider personalizado no Aspose.Cells .NET para conversão de Excel para PDF
 
 ## Introdução
@@ -212,11 +205,3 @@ Agora que você tem uma base sólida, por que não tentar implementar esta solu�
 - **Apoiar**:Envolva-se com a comunidade e a equipe de suporte em [Fórum Aspose](https://forum.aspose.com/c/cells/9). 
 
 Seguindo este guia, você estará preparado para implementar provedores de fluxo personalizados para gerenciamento eficiente de recursos em conversões de Excel para PDF usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

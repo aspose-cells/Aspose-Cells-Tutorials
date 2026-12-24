@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Meningkatkan Buku Kerja Excel Anda dengan Aspose.Cells Java: Menambahkan Ekstensi Web dan Panel Tugas
 
 ## Bevezetés
@@ -206,12 +199,3 @@ Periksa Aspose [támogató fórum](https://forum.aspose.com/c/cells/9) untuk sol
 - **Ingyenes próbaverzió és ideiglenes licenc**: Evaluasi dan uji dengan lisensi yang tersedia di [Aspose letöltések](https://releases.aspose.com/cells/java/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 
 Panduan ini memberdayakan Anda untuk mengintegrasikan ekstensi web dan panel tugas yang canggih ke dalam buku kerja Excel Anda, meningkatkan fungsionalitas dan efisiensi alur kerja menggunakan Aspose.Cells untuk Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

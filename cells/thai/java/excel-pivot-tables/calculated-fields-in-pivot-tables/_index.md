@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฟิลด์ที่คำนวณในตารางสรุปข้อมูล
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ pivotTable.calculateData();
 
 ### ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ Java ได้ที่ไหน
    คุณสามารถสำรวจเอกสาร API ได้ที่ [เอกสารประกอบ Aspose.Cells สำหรับ Java](https://reference-aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

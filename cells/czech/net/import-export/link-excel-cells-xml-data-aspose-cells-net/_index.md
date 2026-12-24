@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Propojení buněk aplikace Excel s daty XML pomocí Aspose.Cells .NET
 ## Zavedení
 Integrace dynamických dat ze zdroje XML do tabulek aplikace Excel může být náročná, zejména pokud jsou potřeba aktualizace v reálném čase. S Aspose.Cells pro .NET můžete snadno propojit buňky aplikace Excel s prvky mapy XML, což zvyšuje automatizaci vašich pracovních postupů s daty. Tento tutoriál vás provede používáním Aspose.Cells k efektivnímu propojení buněk aplikace Excel s daty XML.
@@ -127,11 +120,3 @@ A: Využívejte efektivní postupy správy paměti a zefektivněte postupy zprac
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose - Podpora buněk](https://forum.aspose.com/c/cells/9)
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k integraci Aspose.Cells do vašich .NET aplikací pro vylepšenou automatizaci Excelu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

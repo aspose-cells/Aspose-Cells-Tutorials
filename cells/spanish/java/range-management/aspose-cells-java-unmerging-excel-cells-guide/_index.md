@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo separar celdas en Excel con Aspose.Cells para Java: guía paso a paso
 
 ## Introducción
@@ -151,11 +144,3 @@ Ya domina los conceptos básicos de la separación de celdas de Excel con Aspose
 - **Licencia temporal**:Obtener una licencia temporal para realizar pruebas extendidas de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 
 Con esta guía, estarás bien preparado para manejar operaciones de Excel en Java usando Aspose.Cells. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

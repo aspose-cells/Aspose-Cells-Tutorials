@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 创建和设置 Excel 工作簿的样式（2023 指南）
 
 ## 介绍
@@ -215,11 +208,3 @@ A5： [Aspose.Cells GitHub 存储库](https://github.com/aspose-cells) 提供全
 - **下载**：从获取最新版本 [Aspose 版本](https://releases.aspose.com/cells/net/)
 - **购买**：购买许可证或获取试用版 [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用**：开始免费试用 [Aspose 下载](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

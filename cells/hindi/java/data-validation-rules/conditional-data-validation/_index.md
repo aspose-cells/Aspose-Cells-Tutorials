@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सशर्त डेटा सत्यापन
-
 
 ## Java के लिए Aspose.Cells का परिचय
 
@@ -114,11 +107,3 @@ workbook.save("ConditionalValidationExample.xlsx");
 ### क्या Java के लिए Aspose.Cells में सशर्त डेटा सत्यापन की कोई सीमाएँ हैं?
 
 जबकि Java के लिए Aspose.Cells मजबूत डेटा सत्यापन सुविधाएँ प्रदान करता है, जटिल सत्यापन नियमों को लागू करते समय किसी भी विशिष्ट सीमाओं या विचारों के लिए दस्तावेज़ की समीक्षा करना आवश्यक है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

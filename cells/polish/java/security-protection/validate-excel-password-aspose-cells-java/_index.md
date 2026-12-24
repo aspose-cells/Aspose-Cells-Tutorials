@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak walidować hasła w programie Excel za pomocą Aspose.Cells w Javie
 
 **Odblokuj moc zabezpieczeń programu Excel: opanuj Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5: Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java
 - **Wsparcie**: https://forum.aspose.com/c/cells/9
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć implementację Aspose.Cells w projektach Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

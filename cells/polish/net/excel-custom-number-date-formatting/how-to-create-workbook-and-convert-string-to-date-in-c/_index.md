@@ -24,10 +24,6 @@ title: Jak utworzyć skoroszyt i przekonwertować ciąg znaków na datę w C#
 url: /pl/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt i konwertować ciąg znaków na datę w C#
 
 Zastanawiałeś się kiedyś **jak utworzyć skoroszyt**, który zamienia zwykły tekst taki jak `"R3-04-01"` na prawdziwą wartość `DateTime`? Nie jesteś jedyny — wielu programistów napotyka ten problem przy pobieraniu danych ze starszych systemów lub danych wprowadzanych przez użytkownika. Dobra wiadomość? Kilka linii C# i Aspose.Cells pozwoli Ci to zrobić w mig, bez ręcznego parsowania.
@@ -187,8 +183,3 @@ Od tego momentu możesz rozszerzyć logikę na całe kolumny, importować dane C
 Gotowy, aby podnieść poziom? Spróbuj zastosować własny format liczbowy (`Number = 22`), aby wyświetlać daty jako `yyyy-mm-dd`, lub zapoznaj się z narzędziami `DateTimeConversion` w Aspose.Cells dla bardziej złożonych scenariuszy.
 
 Szczęśliwego kodowania! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

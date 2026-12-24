@@ -65,10 +65,6 @@ title: كيفية حساب قاطع الظل في C# باستخدام دالة E
 url: /ar/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب الظل المقلوب في C# باستخدام دالة EXPAND
 
 إذا كنت بحاجة إلى **كيفية حساب الظل المقلوب** في ملف .xlsx من C#، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على **إضافة صيغة إلى الخلية**، واستخدام دالة **EXPAND** لإنشاء مصفوفات ديناميكية، وأخيرًا **تقييم جميع الصيغ** بحيث يحتوي دفتر العمل على النتائج المحسوبة.
@@ -241,8 +237,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [كيفية حساب الظل المقلوب في Excel باستخدام C# – دليل خطوة‑بخطوة](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [كيفية تقييم الصيغ في C# – دليل Aspose.Cells الكامل](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [كيفية توسيع المصفوفة في C# باستخدام Aspose.Cells – دليل خطوة‑بخطوة](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-kopteksten en -voetteksten: handleidingen voor Aspose.Cells Java
 
 Beheers pagina-indeling en afdrukinstellingen met onze gedetailleerde Aspose.Cells-tutorials voor kop- en voetteksten in Java. Deze praktische handleidingen laten zien hoe u professionele, drukklare Excel-documenten maakt door de pagina-oriëntatie, marges, schaalopties en aangepaste kop- en voetteksten te configureren. Elke tutorial bevat werkende Java-codevoorbeelden die laten zien hoe u consistente paginering en indeling implementeert over meerdere werkbladen, zodat uw spreadsheets er zowel op het scherm als in de afdruk perfect uitzien.
@@ -22,7 +15,6 @@ Beheers pagina-indeling en afdrukinstellingen met onze gedetailleerde Aspose.Cel
 - Stapsgewijze implementatie met volledige codevoorbeelden
 - Best practices en optimalisatietechnieken
 - Oplossingen voor veelvoorkomende problemen met kop- en voetteksten
-
 
 ## Beschikbare tutorials
 
@@ -92,8 +84,6 @@ Leer hoe u uw Excel-bestand configureert voor A4-formaat met Aspose.Cells Java. 
 ### [Hoofdpapierformaat instellen in Aspose.Cells Java: kop- en voetteksten eenvoudig configureren](./set-paper-size-aspose-cells-java-guide/)
 Leer hoe u papierformaten zoals A4, A3, A2 en Letter kunt instellen en ophalen met Aspose.Cells voor Java. Deze handleiding behandelt alles van installatie tot geavanceerde configuraties.
 
-
-
 ## Aanvullende bronnen
 
 - [Aspose.Cells voor Java-documentatie](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Leer hoe u papierformaten zoals A4, A3, A2 en Letter kunt instellen en ophalen m
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

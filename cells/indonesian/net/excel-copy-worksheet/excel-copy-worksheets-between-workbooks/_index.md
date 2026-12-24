@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Lembar Kerja Excel Antar Buku Kerja
 
 ## Bevezetés
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Baris kode sederhana ini mengimpor pustaka Aspose.Cells, yang merupakan gerbang Anda ke semua keajaiban Excel yang akan kita kerjakan.
-
 
 Setelah semuanya siap, mari kita bahas proses menyalin lembar kerja antar-buku kerja Excel. Setiap langkah dijabarkan agar mudah dipahami. Jadi, meskipun Anda baru mengenal Aspose.Cells, Anda akan dapat mengikutinya.
 
@@ -127,11 +120,3 @@ Ya! Aspose.Cells sepenuhnya mendukung penyalinan lembar kerja yang berisi bagan,
 ### Bagaimana cara menyalin lembar kerja ke posisi tertentu di buku kerja baru?
 
 Anda dapat menentukan indeks tempat lembar kerja yang disalin harus ditempatkan menggunakan `Worksheets.AddCopy` metode yang memungkinkan kontrol lebih besar terhadap di mana lembaran itu ditempatkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

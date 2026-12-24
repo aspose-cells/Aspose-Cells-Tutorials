@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tableaux croisés dynamiques Excel avec Aspose.Cells en Java : un guide complet pour l'analyse des données
 
 ## Introduction
@@ -188,11 +181,3 @@ A5 : Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir 
 - **Achat**: Obtenez une licence complète pour déverrouiller toutes les fonctionnalités du [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Testez Aspose.Cells avec leurs [Essai gratuit](https://releases.aspose.com/cells/java/).
 - **Permis temporaire**: Accès temporaire sécurisé pour des tests complets à [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

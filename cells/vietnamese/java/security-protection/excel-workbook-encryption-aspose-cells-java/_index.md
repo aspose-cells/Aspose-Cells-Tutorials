@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mã hóa và bảo vệ sổ làm việc Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Tiếp theo, hãy thử triển khai các kỹ thuật này vào dự án của 
    - Đảm bảo họ có mật khẩu đúng và kiểm tra xem có cần thiết lập thêm quyền nào không.
 3. **Tôi có thể sử dụng Aspose.Cells để xử lý hàng loạt tệp không?**
    - Có, nó hỗ trợ các hoạt động hàng loạt có thể tăng cường đáng kể năng suất khi xử lý nhiều tệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

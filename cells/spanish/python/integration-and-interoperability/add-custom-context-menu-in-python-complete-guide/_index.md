@@ -34,10 +34,6 @@ title: Agregar menú contextual personalizado en Python – Guía completa
 url: /es/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir Menú Contextual Personalizado en Python – Guía Completa
 
 ¿Alguna vez te has preguntado cómo **añadir elementos de menú contextual personalizados** a una cuadrícula de hoja de cálculo que sirves desde Python? Tal vez necesites un rápido botón “Marcar como Revisado” que aparezca cuando un usuario haga clic derecho en una celda, escriba un valor en la celda de Excel y luego guarde el libro actualizado, todo sin salir de la interfaz web.  
@@ -274,8 +270,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

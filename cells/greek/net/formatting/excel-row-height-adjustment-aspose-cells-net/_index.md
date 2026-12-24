@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ρύθμιση ύψους γραμμών Excel με Aspose.Cells για .NET
 
 Η σαφής παρουσίαση πληροφοριών στο Excel είναι απαραίτητη για την αποτελεσματική διαχείριση δεδομένων. Για τους προγραμματιστές που εργάζονται με .NET, η προγραμματιστική προσαρμογή των υψών των γραμμών του Excel μπορεί να βελτιώσει τόσο την αναγνωσιμότητα όσο και τη συνέπεια της μορφοποίησης. Αυτός ο οδηγός παρέχει ένα βήμα προς βήμα σεμινάριο σχετικά με τη χρήση του Aspose.Cells για .NET για τον αποτελεσματικό ορισμό του ύψους των γραμμών του Excel.
@@ -162,12 +155,3 @@ A5: Ναι, είναι πλήρως συμβατό με εφαρμογές ASP.N
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με το Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

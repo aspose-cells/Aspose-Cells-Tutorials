@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.Cells .NET para la gestión de libros y directorios de Excel
 
 ## Introducción
@@ -194,12 +187,3 @@ A5: Obtenga su licencia a través de una prueba gratuita o compra, luego inicial
 Para obtener más información, consulte la [Recursos de Aspose.Cells](https://reference.aspose.com/cells/net/). 
 
 ¡Feliz codificación!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

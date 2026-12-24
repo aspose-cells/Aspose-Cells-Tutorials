@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här öppnar du tabbavgränsade filer med Aspose.Cells för .NET
 
 Att effektivt öppna tabbavgränsade filer kan vara utmanande, särskilt när man hanterar stora datamängder eller specifika konfigurationer. Den här omfattande guiden guidar dig genom hur du använder Aspose.Cells för .NET för att sömlöst öppna dessa filer i dina C#-applikationer.
@@ -147,12 +140,3 @@ För mer ingående information, kolla in följande resurser:
 - **Gratis provperiod och tillfällig licens**: [Prova Aspose gratis](https://releases.aspose.com/cells/net/) | [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Vi hoppas att den här handledningen var till hjälp för att komma igång med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

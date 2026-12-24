@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση καρτέλας σε φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ workbook.Save(dataDir + "output.xls");
 Όχι, το Aspose.Cells έχει σχεδιαστεί για να λειτουργεί ανεξάρτητα από το Microsoft Excel.
 ### Πού μπορώ να βρω επιπλέον υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη ή να κάνετε ερωτήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

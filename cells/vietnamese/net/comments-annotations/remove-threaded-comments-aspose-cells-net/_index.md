@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa chú thích có luồng khỏi sổ làm việc Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -181,11 +174,3 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ khả năng thao tác với tệp Excel bằng Aspose.Cells dành cho .NET và nâng cao năng suất của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

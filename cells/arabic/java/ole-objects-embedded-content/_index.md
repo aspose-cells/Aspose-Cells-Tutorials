@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس تعليمية حول كائنات OLE في Excel والمحتوى المضمن في Aspose.Cells Java
 
 أتقن مكونات المستندات المعقدة مع دروسنا التعليمية Aspose.Cells لكائنات OLE والمحتوى المضمّن في Java. توضح هذه الأدلة التفصيلية كيفية إدراج الكائنات المضمّنة واستخراجها ومعالجتها، وإدارة الملفات المرتبطة، والعمل مع المستندات المركبة برمجيًا. يتضمن كل درس أمثلة عملية على أكواد Java توضح كيفية إنشاء مستندات Excel غنية بالمحتوى المضمّن من مصادر متنوعة، مما يُحسّن جداول بياناتك بعناصر الوسائط المتعددة والتفاعلية.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في الكائنات القديمة والمحتوى المضمن
-
 
 ## البرامج التعليمية المتاحة
 
@@ -57,12 +49,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

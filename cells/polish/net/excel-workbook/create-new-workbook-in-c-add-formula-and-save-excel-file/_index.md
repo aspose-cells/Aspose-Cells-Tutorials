@@ -22,10 +22,6 @@ title: Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel
 url: /pl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel
 
 Zastanawiałeś się kiedyś, jak **create new workbook** obiekty z kodu bez otwierania Excela? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy muszą w locie wygenerować arkusz kalkulacyjny — być może do raportu, eksportu lub szybkiego zrzutu danych.  
@@ -228,8 +224,3 @@ Teraz wiesz, jak **create new workbook**, **add formula to cell** i **save excel
 Co dalej? Spróbuj zamienić stałą tablicę na odwołanie do zakresu, eksperymentuj z różnymi wymiarami `EXPAND` lub łańcuchuj wiele formuł między arkuszami. Ten sam wzorzec działa dla wykresów, formatowania i nawet tabel przestawnych — więc kontynuuj eksplorację.
 
 Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się mocą programowego Excela!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: how to use wrapcols in Java – reshape array in Excel
 url: /java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use wrapcols in Java – reshape array in Excel
 
 If you need to **how to use wrapcols** to turn a flat list of values into a multi‑row range, this guide shows you the exact steps. You’ll see an **excel wrapcols example** that reshapes a 1‑D array into a 3‑row × 2‑column block, and you’ll learn how to **save workbook to file** with Aspose.Cells.
@@ -235,17 +231,10 @@ This tutorial demonstrated **how to use wrapcols** in Java to **reshape array in
 
 Next, explore related topics such as **using other array functions** (`TRANSPOSE`, `SEQUENCE`) or **writing large data sets** with Aspose.Cells' streaming API. Experiment with different source arrays, column counts, and start positions to adapt the pattern to your own reporting or data‑processing workflows. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

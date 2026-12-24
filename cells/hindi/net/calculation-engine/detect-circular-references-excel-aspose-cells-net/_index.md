@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में वृत्ताकार संदर्भों का पता लगाना
 
 ## परिचय
@@ -196,11 +189,3 @@ The `CircularMonitor` क्लास एक ही कार्यपुस्�
 
 **प्रश्न 4: Aspose.Cells में पुनरावृत्तीय गणनाएँ क्या हैं?**
 पुनरावृत्तीय गणनाओं के माध्यम से अन्य परिकलित कक्षों पर निर्भर सूत्रों का तब तक बार-बार मूल्यांकन किया जा सकता है, जब तक कि परिणाम स्थिर न हो जाए या पुनरावृत्तियों की अधिकतम संख्या प्राप्त न हो जाए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

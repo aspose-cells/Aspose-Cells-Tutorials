@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter un tableau de variables avec des marqueurs intelligents Aspose.Cells
 
 ## Introduction
@@ -94,12 +88,3 @@ Absolument ! Les marqueurs intelligents peuvent être utilisés pour tout type 
 Vous pouvez trouver du soutien sur le [Forum Aspose](https://forum.aspose.com/c/cells/9), où la communauté et le personnel peuvent vous aider avec votre requête.
 ### Existe-t-il un essai gratuit disponible pour Aspose.Cells ?  
 Oui, vous pouvez essayer Aspose.Cells gratuitement en téléchargeant leur version d'essai ! [Téléchargez-le ici](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

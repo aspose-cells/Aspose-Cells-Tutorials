@@ -24,10 +24,6 @@ title: تنسيق الرقم باستخدام الفاصل في C# – دليل 
 url: /ar/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الرقم بفاصل في C# – دليل Aspose.Cells الكامل
 
 هل احتجت يوماً إلى **تنسيق رقم بفاصل** في جدول بيانات لكن لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك—المطورون يواجهون باستمرار فواصل الآلاف، المنازل العشرية، والأنماط المخصصة عند تصدير البيانات.  
@@ -244,8 +240,3 @@ class Program
 * دمج السلاسل المنسقة في تقارير PDF باستخدام Aspose.Words.
 
 جرّب ذلك وستصبح الشخص المرجعي لتنسيق الجداول في فريقك. برمجة سعيدة! (صورة: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="رقم منسق بفاصل معروض في مخرجات Aspose.Cells"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

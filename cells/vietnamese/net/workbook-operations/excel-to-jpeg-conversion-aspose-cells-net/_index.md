@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel sang hình ảnh JPEG bằng Aspose.Cells cho .NET
 
 Trong thế giới phát triển nhanh như ngày nay, việc chuyển đổi hiệu quả các bảng tính Excel thành hình ảnh có thể hợp lý hóa quy trình làm việc và cải thiện các bài thuyết trình. Hướng dẫn này sẽ hướng dẫn bạn cách chuyển đổi các bảng tính Excel thành hình ảnh JPEG bằng Aspose.Cells for .NET—một thư viện mạnh mẽ giúp đơn giản hóa các tác vụ thao tác tệp.
@@ -148,11 +141,3 @@ Các bước tiếp theo bao gồm thử nghiệm với các tùy chọn kết x
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

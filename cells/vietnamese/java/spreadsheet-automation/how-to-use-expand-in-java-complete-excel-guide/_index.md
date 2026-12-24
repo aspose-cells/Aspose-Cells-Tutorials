@@ -47,10 +47,6 @@ title: Cách sử dụng Expand trong Java – Hướng dẫn Excel toàn diện
 url: /vi/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Expand trong Java – Hướng Dẫn Toàn Diện về Excel
 
 Bạn đã bao giờ tự hỏi **cách sử dụng expand** khi tự động hoá Excel bằng Java chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi cách mở rộng mảng thành các hàng mà không phải viết vòng lặp vô tận. Tin tốt là bạn có thể làm điều đó chỉ với một công thức duy nhất, và đoạn mã Java để đưa công thức đó vào workbook lại ngắn gọn hơn bạn nghĩ.
@@ -266,8 +262,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Cách Chèn Dòng vào Sổ Làm Việc Excel Sử Dụng Aspose.Cells cho Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Cách Xóa Dòng trong Excel Sử Dụng Aspose.Cells cho Java | Hướng Dẫn & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Cách Lưu Tệp Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

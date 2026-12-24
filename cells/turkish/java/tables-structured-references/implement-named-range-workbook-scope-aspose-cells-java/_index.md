@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Çalışma Kitabı Kapsamıyla Adlandırılmış Bir Aralık Nasıl Uygulanır
 
 ## giriiş
@@ -149,11 +142,3 @@ C4: Yukarıda gösterildiği gibi Maven veya Gradle gibi bağımlılık yönetim
 C5: Çakışmaları önlemek için aralık adlarının tüm çalışma kitabında benzersiz ve geçerli olduğundan emin olun.
 
 Daha fazla bilgi için şu adreste bulunan kaynakları inceleyin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/) ve tüm özelliklere erişim için geçici bir lisans almayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

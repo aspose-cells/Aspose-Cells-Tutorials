@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Arbeitsmappengestaltung in Excel mit Aspose.Cells Java
 
 ## Einführung
@@ -180,11 +173,3 @@ In diesem Tutorial haben wir untersucht, wie Sie Aspose.Cells Java für die effe
 - **Kostenlose Testversion**: [Versuchen Sie Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

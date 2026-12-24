@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 更新 Excel 資料透視表來源：綜合指南
 
 ## 介紹
@@ -201,11 +194,3 @@ public class ChangeSourceData {
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 有了這些資源和綜合指南，您現在就可以使用 Java 中的 Aspose.Cells 有效地處理資料透視表來源資料的變更。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

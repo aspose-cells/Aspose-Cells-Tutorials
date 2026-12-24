@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET でチャートの軸検出をマスターする
 
 ## 導入
@@ -152,11 +145,3 @@ A: Aspose Web サイトから一時ライセンスを申請するか、既存の
 - **サポート：** [Aspose フォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET でコーディングとチャート管理を楽しんでください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

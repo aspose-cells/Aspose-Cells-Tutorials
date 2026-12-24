@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एम्बेडेड Mol फ़ाइल निकालें
 
 ## परिचय
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 यह Excel फ़ाइल का उपयोग करके कार्यपुस्तिका को आरंभ करता है जिसमें आपकी एम्बेडेड MOL फ़ाइलें होती हैं।
-
 
 आइये निष्कर्षण प्रक्रिया को आसान चरणों में विभाजित करें।
 
@@ -147,11 +140,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?  
 आप पहुँच सकते हैं [Aspose समर्थन फ़ोरम](https://forum.aspose.com/c/cells/9) मार्गदर्शन और समस्या निवारण के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

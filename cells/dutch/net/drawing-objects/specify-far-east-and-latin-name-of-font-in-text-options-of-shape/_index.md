@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Excel-werkmap met Verre Oosten- en Latijnse lettertypen
 
 Dit voorbeeld laat zien hoe u Aspose.Cells voor .NET kunt gebruiken om een Excel-werkmap te maken, een tekstvak aan een werkblad toe te voegen en zowel Verre Oosten- als Latijnse lettertypen in te stellen voor de tekst in dat tekstvak. De code laat zien hoe u de werkruimte initialiseert, werkbladelementen bewerkt en de werkmap opslaat met een specifieke lettertypeopmaak die is afgestemd op diverse taalvereisten.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 1. Installeer Aspose.Cells voor .NET: 
    - Gebruik NuGet Package Manager in uw Visual Studio-project:
@@ -40,11 +29,3 @@ Dit voorbeeld laat zien hoe u Aspose.Cells voor .NET kunt gebruiken om een Excel
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

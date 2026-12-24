@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации рабочих книг Excel с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -181,11 +174,3 @@ A2: Да, вы можете применять пользовательские 
 А3: Использование `FindOptions` с `LookInType = LookInType.OriginalValues` возможность находить значения на основе их исходного содержания.
 **В4: Каковы наилучшие методы оптимизации производительности при работе с большими файлами Excel?**
 A4: Используйте эффективные методы управления памятью, минимизируйте ненужные перерасчеты и используйте методы Aspose.Cells для обработки больших данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

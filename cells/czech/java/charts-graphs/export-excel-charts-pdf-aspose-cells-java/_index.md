@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export grafů z Excelu do PDF pomocí Aspose.Cells pro Javu: Průvodce vlastními velikostmi stránek
 
 Zvládněte umění exportu excelovských grafů do vysoce kvalitních PDF souborů se zachováním vlastních velikostí stránek s Aspose.Cells pro Javu. Tento tutoriál vás provede celým procesem a zajistí, že vaše dokumenty budou vizuálně přitažlivé a profesionálně formátované.
@@ -176,12 +169,3 @@ A: Pro dosažení optimálních výsledků si upravte možnosti vykreslování, 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na svou cestu s Aspose.Cells pro Javu ještě dnes a transformujte způsob, jakým pracujete s daty z Excelu ve svých profesních nebo akademických projektech!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

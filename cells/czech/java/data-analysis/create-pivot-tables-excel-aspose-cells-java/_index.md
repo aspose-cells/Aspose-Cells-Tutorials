@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -211,11 +204,3 @@ Další kroky zahrnují experimentování s různými datovými sadami a prozkou
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license)
 - [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operace s hlavním sešitem v Aspose.Cells .NET: Komplexní průvodce načítáním sešitů a trasováním precedentů buněk
 
 ## Zavedení
@@ -148,11 +141,3 @@ V této příručce jsme prozkoumali, jak Aspose.Cells pro .NET zjednodušuje op
 - [Bezplatná zkušební licence](https://releases.aspose.com/cells/net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

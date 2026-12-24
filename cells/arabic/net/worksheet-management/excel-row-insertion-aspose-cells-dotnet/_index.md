@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدراج الصفوف وملؤها في Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -175,12 +168,3 @@ TimeSpan time = end - start;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 انغمس في Aspose.Cells لـ .NET واكتشف الإمكانات الكاملة لمعالجة ملفات Excel في مشاريعك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

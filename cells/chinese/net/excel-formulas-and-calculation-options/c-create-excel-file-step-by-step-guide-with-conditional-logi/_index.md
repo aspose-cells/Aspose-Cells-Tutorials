@@ -20,10 +20,6 @@ title: c# 创建 Excel 文件 – 带条件逻辑的逐步指南
 url: /zh/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – 完整教程（含条件逻辑）
 
 是否曾需要 **c# create excel file**，在不编写宏的情况下自动将价格标记为“高”或“低”？你并非唯一遇到这种需求的人。在许多报表场景中，你拥有一列数字，但业务规则——price > 100 → “High”，否则为“Low”——必须直接嵌入到电子表格中。
@@ -193,8 +189,3 @@ Aspose 提供带水印的免费评估版。生产环境需要购买许可证，�
 - 将 Smart Markers 与图表结合，打造更丰富的仪表盘。
 
 动手试一试，调整条件，感受如何快速将原始数字转化为精美的 Excel 报表。如有疑问，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

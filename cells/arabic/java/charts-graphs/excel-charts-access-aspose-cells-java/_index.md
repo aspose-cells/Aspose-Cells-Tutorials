@@ -61,10 +61,6 @@ url: /ar/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملف Excel workbook java وتلقائيًا معالجة المخططات
 
 ## المقدمة
@@ -230,11 +226,3 @@ Chart chart = worksheet.getCharts().get(0);
 - [إنشاء ملف Excel Workbook باستخدام Aspose.Cells في Java&#58; دليل خطوة بخطوة](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java&#58; دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [تخصيص تسميات بيانات مخطط Excel باستخدام Aspose.Cells for Java&#58; دليل خطوة بخطوة](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

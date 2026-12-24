@@ -49,10 +49,6 @@ title: Hogyan nevezhetünk át egy táblát C#‑ban – Teljes útmutató
 url: /hu/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nevezzen át egy táblázatot C#‑ban – Teljes útmutató
 
 Valaha is elgondolkodtál **hogyan nevezzen át egy táblázat** egy Word dokumentumban C# automatizálási kód írása közben? Nem vagy egyedül – a fejlesztők gyakran ütköznek abba a helyzetbe, amikor egy táblázat már rendelkezik névvel, és az API kivételt dob. Ebben a tutorialban egy tiszta, védelmi megközelítést mutatunk be a táblázat átnevezésére, **táblanév beállítása C#‑ban** biztonságosan, és még **egyedi név hozzárendelése a táblához**, ha ütközés lép fel.
@@ -300,8 +296,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek tovább
 - [Hogyan egyesíts és nevezzen át Excel munkalapokat az Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hogyan távolítsunk el Excel munkalapokat név alapján az Aspose.Cells használatával .NET‑ben a hatékony fájlkezelésért](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [Hogyan testreszabjuk egyetlen munkalap fül nevét HTML‑ben az Aspose.Cells for .NET használatával](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

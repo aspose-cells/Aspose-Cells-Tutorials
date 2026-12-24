@@ -70,10 +70,6 @@ title: C# ile JSON'dan XLSX'e Dönüştürme – tam adım adım rehber
 url: /tr/net/excel-data-import-export/convert-json-to-xlsx-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta JSON'ı XLSX'e Dönüştürme – tam adım adım kılavuz
 
 Eğer bir .NET uygulamasında **JSON'ı XLSX'e dönüştürmeniz** gerekiyorsa, bu kılavuz size tam adımları gösterir. Aspose.Cells kullanarak **JSON'ı Excel'e aktarmayı**, bir JSON veri kaynağını yapılandırmayı ve sadece birkaç satır kodla **JSON'dan bir çalışma kitabı oluşturmayı** göreceksiniz.
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Çalışma Kitabı Oluşturma ve JSON'ı Excel'e Ekleme](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
 - [Aspose.Cells Java Kullanarak JSON Verisini Excel'e Aktarma: Kapsamlı Kılavuz](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Json Verisini Excel'e Aktarma Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

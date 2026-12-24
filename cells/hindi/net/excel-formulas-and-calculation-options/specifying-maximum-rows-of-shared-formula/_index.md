@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में साझा सूत्र की अधिकतम पंक्तियाँ निर्दिष्ट करना
 
 ## परिचय
@@ -105,11 +99,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 Aspose.Cells, Excel फ़ाइलों के साथ निर्बाध संचालन की अनुमति देता है, जिसमें Microsoft Excel को स्थापित किए बिना फ़ाइलों को बनाना, संशोधित करना और परिवर्तित करना शामिल है।
 ### मैं Aspose.Cells के लिए और अधिक दस्तावेज़ कहां पा सकता हूं?
 आप व्यापक दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Mengekspor CSV dengan Java – Atur Digit Signifikan & Rentang Ekspo
 url: /id/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor CSV dengan Java – Atur Digit Signifikan & Ekspor Rentang ke CSV
 
 Pernah bertanya-tanya **cara mengekspor csv** dari workbook Java tanpa kehilangan presisi numerik? Mungkin Anda pernah mencoba `toString()` cepat dan berakhir dengan kekacauan kesalahan pembulatan. Itu adalah masalah umum, terutama ketika Anda perlu **mengatur digit signifikan** untuk data keuangan atau hasil ilmiah.  
@@ -261,8 +257,3 @@ Anda juga akan menemukan `output/pivot.png` (jika pivot ada) dan `output/comment
 
 - **Bagaimana jika lembar saya menggunakan locale berbeda untuk angka?**  
   Atur `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` sebelum mengekspor; ini akan menukar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

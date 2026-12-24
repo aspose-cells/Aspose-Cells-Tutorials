@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-afdrukkwaliteit instellen
 
 ## Invoering
@@ -117,11 +111,3 @@ Ja, een hogere afdrukkwaliteit resulteert meestal in grotere bestanden, maar bie
 
 ### Waar kan ik meer informatie over Aspose.Cells vinden?  
 U kunt de documentatie bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

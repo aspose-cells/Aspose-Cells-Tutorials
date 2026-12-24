@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dépendance et calcul des données Excel
-
 
 ## Introduction
 L'un des aspects les plus importants de l'automatisation d'Excel est la compréhension des dépendances entre les données : comment la valeur d'une cellule peut être influencée par d'autres. Aspose.Cells pour .NET offre d'excellentes fonctionnalités pour gérer ces scénarios. Que vous travailliez sur des calculs simples ou des dépendances complexes basées sur les données, ces tutoriels peuvent vous aider.
@@ -26,11 +19,3 @@ Vous êtes-vous déjà demandé comment identifier les cellules dépendantes de 
 ## Tutoriels sur la dépendance et le calcul des données Excel
 ### [Suivi des cellules dépendantes dans Excel](./tracing-dependent-cells-in-excel/)
 Apprenez à tracer des cellules dépendantes dans Excel à l’aide d’Aspose.Cells pour .NET avec ce didacticiel facile à suivre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

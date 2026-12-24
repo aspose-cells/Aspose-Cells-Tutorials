@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stylovat tabulky Excelu v HTML pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -133,11 +126,3 @@ Tento tutoriál vám ukázal, jak používat Aspose.Cells pro .NET k úpravě st
 - Bezplatná zkušební verze: [Vyzkoušejte Aspose Cells](https://releases.aspose.com/cells/net/)
 - Dočasná licence: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

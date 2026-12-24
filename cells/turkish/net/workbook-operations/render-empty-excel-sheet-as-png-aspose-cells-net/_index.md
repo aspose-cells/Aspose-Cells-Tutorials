@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Boş Bir Çalışma Sayfasının PNG Görüntüsü Olarak Nasıl Oluşturulacağı
 
 ## giriiş
@@ -160,12 +153,3 @@ Aspose.Cells for .NET kullanarak boş bir çalışma sayfasını PNG görüntüs
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET anlayışınızı ve uygulamanızı derinleştirmek için bu kaynaklardan yararlanın. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

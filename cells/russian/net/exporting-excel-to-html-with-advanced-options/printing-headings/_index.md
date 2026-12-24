@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная печать заголовков в Excel
 
 ## Введение
@@ -79,11 +73,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Вы можете получить доступ к форуму поддержки [здесь](https://forum.aspose.com/c/cells/9) для всех ваших запросов и потребностей в устранении неполадок.
 ### Можно ли использовать Aspose.Cells с другими языками программирования?  
 Да, Aspose.Cells предлагает версии для Java, Python и других языков, что обеспечивает универсальную разработку на разных платформах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

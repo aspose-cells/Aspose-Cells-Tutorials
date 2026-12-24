@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 테두리 및 서식 옵션
 
 ## 소개
@@ -38,11 +32,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 프로그래밍 방식으로 �
 Aspose.Cells for .NET을 사용하여 Excel에서 프로그래밍 방식으로 글꼴을 설정하는 방법을 알아보세요. 세련된 글꼴로 스프레드시트를 더욱 돋보이게 하세요.
 ### [Excel에서 프로그래밍 방식으로 패턴 설정](./setting-pattern/)
 이 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel에서 프로그래밍 방식으로 패턴을 설정하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

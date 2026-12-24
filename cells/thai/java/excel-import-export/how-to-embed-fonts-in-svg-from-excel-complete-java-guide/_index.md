@@ -60,10 +60,6 @@ title: วิธีฝังฟอนต์ใน SVG จาก Excel – คู
 url: /th/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน SVG จาก Excel – คู่มือ Java ฉบับสมบูรณ์
 
 การฝังฟอนต์ใน SVG จากเวิร์กบุ๊ก Excel เป็นคำถามที่พบบ่อยในหมู่นักพัฒนาที่ต้องการกราฟิกที่คมชัดและปรับขนาดได้สำหรับเว็บ ไม่ว่าคุณจะเปลี่ยนแดชบอร์ดการขายให้เป็นภาพเวกเตอร์หรือเพียงต้องการให้แผนภูมิที่สร้างจาก Excel มีลักษณะเหมือนกันในเบราว์เซอร์ การทำให้ฟอนต์ถูกต้องเป็นสิ่งสำคัญ ในบทแนะนำนี้เราจะอธิบายขั้นตอน **export Excel to SVG** พร้อมตรวจสอบให้ทุก glyph ถูกฝังไว้ ดังนั้นไฟล์สุดท้ายจะเป็นไฟล์ที่มีความสมบูรณ์แบบโดยอิสระ
@@ -232,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [แปลง Excel เป็น SVG ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [แปลงแผ่นงาน Excel เป็น SVG ด้วย Aspose.Cells Java: คู่มือเชิงลึก](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [วิธีแปลงแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอนต่อขั้นตอน)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

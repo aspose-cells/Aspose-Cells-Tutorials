@@ -44,10 +44,6 @@ title: 如何使用 Aspose.Cells 在 C# 中將 Excel 工作簿匯出為 CSV
 url: /zh-hant/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 工作簿為 CSV（使用 Aspose.Cells 於 C#）
 
 如果您需要 **匯出 Excel 工作簿為 CSV**，本指南將示範如何使用 Aspose.Cells 於 C# 完成。您亦會看到如何 **將 xlsx 檔案轉換為 CSV**，同時控制小數分隔符與有效位數。
@@ -316,8 +312,3 @@ Sample Numbers
 - [使用 Aspose.Cells for .NET 匯出 Excel 為 CSV（含空白列）](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 將 Excel 轉換為 CSV：完整指南](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [在 C# 中將工作簿儲存為 CSV – 匯出 Excel 為 CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

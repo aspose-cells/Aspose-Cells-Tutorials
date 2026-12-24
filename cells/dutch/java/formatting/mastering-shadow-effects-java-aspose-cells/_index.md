@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Schaduweffecten toepassen in Java met Aspose.Cells
 
 Verfraai uw Excel-grafieken en -vormen door professionele schaduweffecten toe te passen met Aspose.Cells voor Java. Deze uitgebreide handleiding begeleidt u door de stappen die nodig zijn om uw gegevens om te zetten in boeiende visuele verhalen.
@@ -163,12 +156,3 @@ Je weet nu hoe je schaduweffecten kunt toepassen met Aspose.Cells voor Java, waa
 - **Ondersteuningsforum**: Betrek de gemeenschap bij de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze handleiding helpt je om je Excel-documenten creatief en effectief te verbeteren met Aspose.Cells voor Java. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

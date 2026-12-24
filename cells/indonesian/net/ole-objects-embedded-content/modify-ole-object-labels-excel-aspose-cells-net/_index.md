@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengakses dan Memodifikasi Label Objek OLE Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -142,12 +135,3 @@ Anda kini telah mempelajari cara mengakses dan mengubah label objek OLE mengguna
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan teknik ini hari ini untuk membuka potensi penuh otomatisasi Excel dengan Aspose.Cells untuk .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

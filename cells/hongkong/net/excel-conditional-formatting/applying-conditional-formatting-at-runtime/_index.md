@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中執行階段套用條件格式
 
 ## 介紹
@@ -159,12 +153,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員以程式設計方式�
 
 ### 我需要許可證才能使用 Aspose.Cells 嗎？
 是的，商業使用需要許可證，但您可以申請臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

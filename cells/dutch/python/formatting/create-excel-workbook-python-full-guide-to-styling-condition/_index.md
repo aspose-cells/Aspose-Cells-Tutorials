@@ -55,10 +55,6 @@ title: Excel-werkmap maken met Python – Volledige gids voor styling en voorwaa
 url: /nl/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkboek maken met Python – Volledige gids voor styling & voorwaardelijke opmaak
 
 Heb je je ooit afgevraagd hoe je **Excel-werkboek met Python** vanaf nul kunt maken zonder Excel zelf te openen? Je bent niet de enige. Veel ontwikkelaars moeten rapporten, dashboards of zelfs eenvoudige gegevenslogboeken on‑the‑fly genereren, en dit programmatisch doen bespaart uren handmatig werk.
@@ -343,7 +339,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Wat je hierna moet leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -351,8 +346,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel‑automatisering met Aspose.Cells .NET: Werkboek maken & externe koppelingen instellen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Beheers Excel‑celopmaak en werkboekbeheer met Aspose.Cells voor .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel‑automatisering: Maak een werkboek en voeg een ListBox toe met Aspose.Cells voor .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

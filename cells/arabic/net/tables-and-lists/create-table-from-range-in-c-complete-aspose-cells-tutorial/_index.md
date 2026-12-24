@@ -22,10 +22,6 @@ title: إنشاء جدول من نطاق في C# – دليل Aspose.Cells ال�
 url: /ar/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول من نطاق في C# – دليل Aspose.Cells الكامل
 
 هل احتجت يومًا إلى **إنشاء جدول من نطاق** في C# لكن لم تكن متأكدًا من كيفية تحويل كتلة بيانات عادية إلى جدول Excel متكامل؟ لست وحدك. سواءً كنت تقوم بأتمتة التقارير، أو إنشاء بطاقات النتائج، أو مجرد تنظيف البيانات للتحليل اللاحق، فإن إتقان هذه الحيلة الصغيرة يمكن أن يوفر لك الكثير من العمل اليدوي.
@@ -223,8 +219,3 @@ Next, you might want to explore:
 لا تتردد في تجربة مجموعات بيانات مختلفة، أنماط جدول، أو حتى عدة أوراق عمل. الـ API مرن بما يكفي للتعامل مع أي شيء من لوحة نتائج صغيرة إلى دفتر حسابات مالي ضخم.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا أدناه أو راسلني على GitHub. برمجة سعيدة، واستمتع بتحويل النطاقات الخام إلى جداول Excel مصقولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /nl/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een trendlijn toe aan grafiek en exporteer deze als afbeelding
 
 In deze tutorial leer je hoe je **een trendlijn aan een grafiek kunt toevoegen**, de R‑kwadraatwaarde kunt weergeven, en de visualisatie kunt exporteren naar een PNG- of JPEG‑bestand met Aspose.Cells for Java. Je ziet waarom trendlijnen belangrijk zijn, hoe je de werkmap voorbereidt, en de exacte stappen om een hoge‑resolutie‑afbeelding te genereren die kan worden ingebed in rapporten, e‑mails of webpagina's.
@@ -202,11 +198,3 @@ A: Ja. Je kunt de DPI specificeren bij het aanroepen van `chart.toImage()` en ve
 - [Gegevenslabels toevoegen aan Excel‑grafiek met Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Hoe Excel‑grafieken exporteren als SVG met Aspose.Cells Java voor schaalbare vectorafbeeldingen](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel‑grafieken exporteren naar PDF met Aspose.Cells for Java&#58; Gids voor aangepaste paginagroottes](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: फ़्रोजन पेन को बनाए रखते हु�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में निर्यात करें और फ्रीज़्ड पेन को बनाए रखें
 
 यदि आपको Excel को HTML में निर्यात करने की आवश्यकता है और फ्रीज़्ड पेन को दृश्यमान रखना है, तो यह गाइड आपको ठीक‑ठीक बताता है कि यह कैसे करें। आप Excel को HTML में बदलना, वर्कबुक को HTML के रूप में सहेजना, और अतिरिक्त पोस्ट‑प्रोसेसिंग के बिना फ्रीज़ पेन को बनाए रखना सीखेंगे।
@@ -187,8 +183,3 @@ class Program
 - [फ़्रोज़ पेन के साथ Excel को HTML में सहेजें – पूर्ण C# गाइड](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Excel को HTML में निर्यात कैसे करें – C# में फ़्रोज़ पेन को संरक्षित करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel को HTML में निर्यात – C# में फ़्रोज़ पंक्तियों को संरक्षित करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

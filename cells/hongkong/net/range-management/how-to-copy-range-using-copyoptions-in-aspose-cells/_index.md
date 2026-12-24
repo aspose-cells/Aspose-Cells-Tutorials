@@ -54,10 +54,6 @@ title: 如何在 Aspose.Cells 中使用 CopyOptions 複製範圍
 url: /zh-hant/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Cells 中使用 CopyOptions 複製範圍
 
 如果您需要 **使用 CopyOptions 複製範圍**，本指南將示範如何在保留所有格式與內嵌樞紐分析表的情況下，完整複製一段儲存格。許多開發者在將資料在工作表之間搬移時，常會遇到樣式遺失的問題，而 `CopyOptions` 類別正是為此而設，無需額外手動處理。
@@ -263,8 +259,3 @@ target.Save("target.xlsx");
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

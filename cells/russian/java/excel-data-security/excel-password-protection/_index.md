@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защита паролем Excel
-
 
 ## Введение в защиту паролем Excel
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### Существуют ли какие-либо ограничения по защите паролем файлов Excel?
 
 Защита паролем файлов Excel — надежная мера безопасности, но для максимальной безопасности важно выбирать надежные пароли и хранить их в тайне.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

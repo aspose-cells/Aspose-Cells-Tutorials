@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh nhãn dữ liệu Excel bằng Aspose.Cells .NET
 
 Mở khóa toàn bộ tiềm năng của biểu đồ Excel bằng cách làm chủ tùy chỉnh nhãn dữ liệu với Aspose.Cells cho .NET. Hướng dẫn này hướng dẫn bạn cách tải sổ làm việc, truy cập bảng tính và biểu đồ, và cải thiện nhãn dữ liệu bằng văn bản phong phú để cải thiện trình bày dữ liệu.
@@ -167,11 +160,3 @@ A5: Tài liệu chính thức tại [Tài liệu Aspose.Cells .NET](https://refe
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

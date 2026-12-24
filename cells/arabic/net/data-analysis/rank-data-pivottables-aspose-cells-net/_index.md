@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصنيف البيانات في جداول .NET PivotTables باستخدام Aspose.Cells
 
 ## مقدمة
@@ -194,11 +187,3 @@ workbook.Save(outputDir + "PivotTableDataDisplayFormatRanking_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 قم بتنفيذ هذه الممارسات للاستفادة الكاملة من Aspose.Cells في تطبيقات .NET لديك وتعزيز قدرات إدارة بيانات Excel لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabı Nasıl Yüklenir ve Yazıcı Boyutları Nasıl Ayarlanır
 ## giriiş
 Excel verilerinden raporlar oluşturmak ve bunları doğrudan .NET uygulamanızın içinden belirli yazdırma gereksinimlerine göre özelleştirmek mi istiyorsunuz? Bu kapsamlı kılavuz, güçlü **.NET için Aspose.Cells** Kütüphane. Çalışma kitaplarını bellek akışlarından nasıl yükleyeceğinizi, A3 veya A5 gibi özel yazıcı boyutlarını nasıl ayarlayacağınızı ve bunları PDF formatına nasıl aktaracağınızı öğreneceksiniz; tüm bunları geliştirme ortamınızdan çıkmadan yapacaksınız.
@@ -141,11 +134,3 @@ A: Aspose.Cells büyük çalışma kitaplarını verimli bir şekilde yönetir, 
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, .NET uygulamalarınızda özelleştirilmiş ayarlarla Excel verilerini verimli bir şekilde yönetmek ve yazdırmak için Aspose.Cells'in gücünden yararlanabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

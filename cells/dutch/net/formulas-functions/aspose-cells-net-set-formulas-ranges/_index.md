@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatiseren met Aspose.Cells .NET: formules instellen in bereiken
 
 ## Invoering
@@ -181,12 +174,3 @@ A5: Ja, bezoek [Aspose Forum](https://forum.aspose.com/c/cells/9) voor steun van
 - **Steun**: Krijg hulp op het Aspose forum
 
 Implementeer deze oplossing en ontdek hoe Aspose.Cells uw datamanipulatietaken kan transformeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

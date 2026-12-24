@@ -21,10 +21,6 @@ title: Vytvořte japonský sešit v C# – kompletní průvodce krok za krokem
 url: /cs/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření japonského sešitu v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **vytvořit japonský sešit** v C#, ale nebyli jste si jisti, jaké nastavení upravit? Nejste v tom sami; práce s daty založenými na érách může připomínat bludiště, zejména když výchozí gregoriánský kalendář prostě nevyhovuje.  
@@ -231,8 +227,3 @@ Pokud nemůžete použít komerční knihovnu, můžete stále **vytvořit japon
 - **Pro tip:** Nastavte `workbook.Settings.CultureInfo` **před** tím, než zapíšete jakékoli řetězce s daty. Změna později neprovádí retroaktivní reinterpretaci existujících buněk.  
 - **Pozor:** Výchozí formát `DateTime` v `Console.WriteLine` respektuje aktuální kulturu vlákna. Pokud potřebujete stabilní ISO formát, použijte `date:yyyy-MM-dd`.  
 - **Poznámka o výkonu:** Pokud zpracováváte tisíce řádků, nastavte kulturu a kalendář jednou na úrovni sešitu – nepřepínejte je opakovaně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

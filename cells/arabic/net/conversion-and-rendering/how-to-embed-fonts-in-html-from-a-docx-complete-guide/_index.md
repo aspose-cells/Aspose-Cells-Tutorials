@@ -57,10 +57,6 @@ title: كيفية تضمين الخطوط في HTML من ملف DOCX – دلي�
 url: /ar/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في HTML من ملف DOCX – دليل شامل
 
 هل تساءلت يومًا **كيف تُضمّن الخطوط** أثناء تحويل ملف DOCX إلى HTML؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يبدو HTML الناتج جيدًا على جهازهم ولكنه يتعطل على جهاز آخر بسبب نقص الخطوط المطلوبة. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك تضمين كل خط مباشرةً في HTML بحيث يُظهر بالضبط كما هو في مستند Word الأصلي—دون الحاجة إلى ملفات خطوط خارجية.
@@ -264,8 +260,3 @@ foreach (var file in docxFiles)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

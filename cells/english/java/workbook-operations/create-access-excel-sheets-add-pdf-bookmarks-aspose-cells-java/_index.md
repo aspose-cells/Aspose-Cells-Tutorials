@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Access Excel Sheets & Add PDF Bookmarks Using Aspose.Cells for Java
 
 ## Introduction
@@ -203,11 +196,3 @@ This tutorial has shown how to use Aspose.Cells for Java to load Excel files, ac
 - Temporary license: [Request a Temporary License](https://purchase.aspose.com/temporary-license/) 
 
 Start your journey with Aspose.Cells today and transform how you interact with Excel data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

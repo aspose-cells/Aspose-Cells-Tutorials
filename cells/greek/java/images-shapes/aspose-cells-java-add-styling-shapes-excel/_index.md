@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε και να διαμορφώσετε σχήματα στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -176,11 +169,3 @@ excelBook.save(outDir + "/StyledRectangle_out.xls");
 - **Λήψη:** Η Access Aspose.Cells κυκλοφορεί από [εδώ](https://releases.aspose.com/cells/java/).
 - **Αγορά:** Για πλήρεις δυνατότητες, σκεφτείτε να αγοράσετε μια άδεια χρήσης [εδώ](https://purchase.aspose.com/buy).
 - **Υποστήριξη:** Ζητήστε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

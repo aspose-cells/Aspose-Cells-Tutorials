@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 优化 Excel 切片器属性以实现动态数据过滤
 
 ## 介绍
@@ -205,12 +198,3 @@ workbook.Save("outputChangeSlicerProperties.xlsx", SaveFormat.Xlsx);
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 欢迎随意探索这些资源，如果遇到任何挑战，请联系 Aspose 社区。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

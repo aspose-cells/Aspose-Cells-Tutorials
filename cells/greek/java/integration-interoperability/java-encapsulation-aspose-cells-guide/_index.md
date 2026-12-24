@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση Ενθυλακωμένων Αντικειμένων Δεδομένων σε Java με το Aspose.Cells
 
 ## Εισαγωγή
@@ -219,11 +212,3 @@ class DataObject {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους για περισσότερες πληροφορίες και υποστήριξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

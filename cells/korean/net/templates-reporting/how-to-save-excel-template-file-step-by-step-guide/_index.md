@@ -50,10 +50,6 @@ title: Excel 템플릿 파일 저장 방법 – 단계별 가이드
 url: /ko/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 템플릿 파일 저장 방법 – 완전 C# 튜토리얼
 
 Excel 템플릿 파일을 **어떻게 저장**해서 동일한 레이아웃을 반복해서 사용할 수 있는지 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 나중에 실제 데이터로 채워질 스프레드시트를 깔끔하게 제공할 방법을 찾고 있으며, 핵심은 워크북 안에 바로 플레이스홀더를 삽입하는 것입니다.
@@ -266,8 +262,3 @@ class ExcelTemplateDemo
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

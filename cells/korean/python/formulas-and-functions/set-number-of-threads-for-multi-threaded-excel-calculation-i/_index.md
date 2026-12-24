@@ -29,10 +29,6 @@ title: Python에서 다중 스레드 Excel 계산을 위한 스레드 수 설정
 url: /ko/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 다중 스레드 Excel 계산을 위한 스레드 수 설정
 
 Excel 수식이 더 빨리 계산되도록 **set number of threads**를 설정하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 데이터 엔지니어가 대용량 워크북이 CPU를 멈추게 할 때 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 Python 코드만으로 **enable multi‑threaded calculation**을 활성화하고 **increase Excel calculation speed**를 크게 향상시킬 수 있다는 것입니다.
@@ -262,8 +258,3 @@ if __name__ == "__main__":
 - [Aspose.Cells Java를 사용한 Excel 계산 최적화: 효율적인 워크북 처리를 위한 계산 체인 마스터링](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북 로드 및 프린터 크기 설정](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Excel 첫 페이지 번호 설정](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

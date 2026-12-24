@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مصنف وتعيين حجم ورق مخصص باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -173,12 +166,3 @@ import com.aspose.cells.Workbook;
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 انغمس في Aspose.Cells for Java وقم بترقية مشاريع أتمتة Excel الخاصة بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

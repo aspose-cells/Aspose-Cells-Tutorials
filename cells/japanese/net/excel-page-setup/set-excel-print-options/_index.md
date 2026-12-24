@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの印刷オプションを設定する
 
 ## 導入
@@ -164,11 +158,3 @@ Aspose.Cells は、Excel ファイルの操作と管理を可能にする強力�
 
 ### Aspose.Cells は大きな Excel ファイルに適していますか?  
 もちろんです! Aspose.Cells は、大規模な Excel ファイルを効率的に処理できるように設計されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

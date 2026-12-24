@@ -7,12 +7,6 @@ weight: 11
 url: /net/csv-file-handling/csv-file-opening-csv-files-with-preferred-parser/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opening CSV Files with Preferred Parser
 
 ## Introduction
@@ -134,11 +128,3 @@ You can set the `Encoding` property of `TxtLoadOptions` to any encoding scheme l
 You can define the specific date format using a custom parser, ensuring the correct parsing of date values.
 ### Can I save the workbook in other formats?
 Yes, Aspose.Cells allows you to save the workbook in various formats like XLSX, CSV, PDF, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

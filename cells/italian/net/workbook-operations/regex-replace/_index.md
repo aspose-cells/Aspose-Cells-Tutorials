@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituzione di espressioni regolari nella cartella di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -136,11 +130,3 @@ Aspose.Cells è sviluppato per .NET; tuttavia, è possibile eseguire applicazion
 
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi ottenere supporto visitando il [Forum Aspose](https://forum.aspose.com/c/cells/9) per assistenza e domande.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

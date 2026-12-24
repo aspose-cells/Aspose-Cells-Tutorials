@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-working-with-named-ranges/access-all-named-ranges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access All Named Ranges in Excel
 
 ## Introduction
@@ -81,11 +75,3 @@ Aspose.Cells offers a free trial, but for full usage, a license is required. You
 You can visit the [Aspose documentation](https://reference.aspose.com/cells/net/) for more detailed information.
 ### What should I do if I encounter issues?
 If you run into any trouble, you can seek support in the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bagan Excel dengan Aspose.Cells untuk .NET
 Contoh ini menunjukkan cara membuat buku kerja Excel, mengisinya dengan data contoh, dan membuat bagan kolom menggunakan Aspose.Cells untuk .NET. Panduan langkah demi langkah mencakup pembuatan buku kerja, penambahan data, pengaturan label kategori, dan konfigurasi bagan. Aspose.Cells menyediakan API yang canggih untuk mengotomatiskan pembuatan dan manipulasi file Excel dalam aplikasi .NET, sehingga memudahkan pembuatan bagan dinamis secara terprogram.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 Untuk menggunakan Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:  
@@ -46,11 +35,3 @@ Untuk menggunakan Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

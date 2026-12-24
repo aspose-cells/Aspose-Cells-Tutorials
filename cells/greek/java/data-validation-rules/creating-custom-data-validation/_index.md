@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσαρμοσμένης επικύρωσης δεδομένων
-
 
 ## Εισαγωγή
 
@@ -114,11 +107,3 @@ workbook.save("CustomDataValidation.xlsx");
 ### Λειτουργεί το Aspose.Cells για Java με αρχεία Excel σε διαφορετικές μορφές;
 
 Ναι, το Aspose.Cells για Java υποστηρίζει ένα ευρύ φάσμα μορφών αρχείων Excel, συμπεριλαμβανομένων των XLS, XLSX, XLSM και άλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

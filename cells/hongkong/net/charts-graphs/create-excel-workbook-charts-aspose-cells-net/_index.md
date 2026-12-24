@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：建立包含圖表和資料的 Excel 工作簿
 
 ## 介紹
@@ -214,11 +207,3 @@ A5：使用 `PlotArea.Area.FillFormat.ImageData` 屬性，確保您提供有效�
 ## 資源
 - **文件**： [Aspose.Cells .NET參考](https://reference.aspose.com/cells/net/)
 - **下載**： [取得最新版本](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

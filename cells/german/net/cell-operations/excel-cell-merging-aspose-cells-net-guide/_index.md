@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So führen Sie Excel-Zellen mit Aspose.Cells .NET zusammen: Ein Entwicklerhandbuch
 
 Excel ist ein unverzichtbares Werkzeug für Datenverwaltung und -analyse. Das Zusammenführen von Zellen verbessert die Datendarstellung und macht sie lesbarer und übersichtlicher. Diese Anleitung führt Sie durch das Zusammenführen von Zellen in einem Excel-Arbeitsblatt mit Aspose.Cells für .NET, einer leistungsstarken Bibliothek, die die programmgesteuerte Arbeit mit Tabellenkalkulationen vereinfacht.
@@ -163,11 +156,3 @@ A: Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, CSV, HTML, PDF
 - **Support-Forum**: Nehmen Sie an Diskussionen teil und erhalten Sie Hilfe auf der [Aspose-Foren](https://forum.aspose.com/c/cells/9)
 
 Bereit zum Ausprobieren? Laden Sie Aspose.Cells noch heute herunter und beginnen Sie mit der programmgesteuerten Verbesserung Ihrer Excel-Dateien!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

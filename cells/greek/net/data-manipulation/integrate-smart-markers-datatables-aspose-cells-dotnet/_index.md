@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ενσωμάτωση Έξυπνων Δεικτών με DataTables Χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -166,12 +159,3 @@ wb.Save(outputDir + "outputUsingFormulaParameterInSmartMarkerField.xlsx");
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

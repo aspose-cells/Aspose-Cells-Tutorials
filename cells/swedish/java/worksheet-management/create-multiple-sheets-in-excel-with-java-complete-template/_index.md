@@ -31,10 +31,6 @@ title: Skapa flera blad i Excel med Java – komplett mallbaserad guide
 url: /sv/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa flera blad i Excel med Java – Komplett mallbaserad guide
 
 Har du någonsin behövt **skapa flera blad** i en Excel-arbetsbok från en Java-applikation men varit osäker på var du ska börja? Du är inte ensam. Oavsett om du bygger en rapporteringsmotor, ett data‑exportverktyg, eller bara försöker automatisera en tråkig kalkylbladsuppgift, så kan behärskning av hur man *exporterar data till blad* spara dig timmar av manuellt arbete.
@@ -279,8 +275,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

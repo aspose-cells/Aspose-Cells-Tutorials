@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel में सभी पंक्तियों की ऊंचाई सेट करें
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 हां, Aspose.Cells का उपयोग किसी भी .NET फ्रेमवर्क में किया जा सकता है, जिससे यह विभिन्न अनुप्रयोग परिदृश्यों के लिए बहुमुखी बन जाता है।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप सहायता मांग सकते हैं या प्रश्न पूछ सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सेल्स उपयोगकर्ताओं के लिए समर्पित।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

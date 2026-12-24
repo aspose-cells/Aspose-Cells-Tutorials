@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap CSS külön exportálása a kimeneti HTML-be
 
 ## Bevezetés
@@ -101,11 +95,3 @@ Igen, az Aspose.Cells számos lehetőséget kínál a HTML-kimenet testreszabás
 Abszolút! Az Aspose.Cells lehetővé teszi diagramok, képek és sok más elem manipulálását egy táblázatban.
 ### Hol találok további forrásokat?
 Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

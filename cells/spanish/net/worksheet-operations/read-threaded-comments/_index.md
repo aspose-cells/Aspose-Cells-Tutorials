@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer comentarios enhebrados en la hoja de trabajo
 
 ## Introducción
@@ -92,12 +86,3 @@ Puedes descargar Aspose.Cells desde su [página de lanzamiento aquí](https://re
 ¡Por supuesto! Puedes hacer preguntas y encontrar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo comprar Aspose.Cells?
 Si decide comprar Aspose.Cells, puede hacerlo [aquí](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

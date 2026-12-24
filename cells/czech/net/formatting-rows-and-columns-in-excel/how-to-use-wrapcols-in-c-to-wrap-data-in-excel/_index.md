@@ -35,10 +35,6 @@ title: Jak použít wrapcols v C# k zalamování dat v Excelu
 url: /cs/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít wrapcols v C# k zalomení dat v Excelu
 
 Pokud potřebujete **how to use wrapcols** přeuspořádat vertikální seznam do více sloupců, tento průvodce vám ukáže přesné kroky. Také se naučíte, jak **calculate Excel formulas**, aby byl výsledek uložen v souboru, který uložíte.
@@ -200,8 +196,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak použít WRAPCOLS v C# pro Excel pole a ukládání sešitu](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Jak vytvořit Excel sešit a rozdělit data pomocí WRAPCOLS v C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

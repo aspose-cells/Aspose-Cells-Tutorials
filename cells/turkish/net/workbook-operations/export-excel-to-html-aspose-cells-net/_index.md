@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'i Çerçeve Komut Dosyaları Olmadan HTML'ye Aktarma
 
 ## giriiş
@@ -160,12 +153,3 @@ Denemeye hazır mısınız? Bu adımları projenize uygulayın ve farkı görün
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklarla, her türlü zorluğun üstesinden gelmek ve Aspose.Cells for .NET'ten en iyi şekilde yararlanmak için donanımlısınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

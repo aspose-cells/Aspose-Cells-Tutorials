@@ -31,10 +31,6 @@ title: Jak přejmenovat list v C# – kompletní průvodce
 url: /cs/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přejmenovat list v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak přejmenovat list** programově bez otevření Excelu? Nejste v tom sami. Mnoho vývojářů potřebuje generovat reporty za běhu a první otázkou je, jak přejmenovat list na něco smysluplného, například „Report“. V tomto průvodci projdeme kompletním, spustitelným příkladem, který vám ukáže, jak přejmenovat list, a také několik dalších triků, jako je vytvoření Excel sešitu, nastavení názvu listu a dokonce vytvoření reportového listu, který lze později znovu použít.
@@ -214,8 +210,3 @@ Pokud narazíte na nějaké problémy—například chybu „neplatný název li
 - [Jak rozdělit panely listu v Excelu pomocí Aspose.Cells .NET pro pokročilou analýzu dat](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Nastavení barev karet listu v Excelu pomocí Aspose.Cells .NET – Kompletní průvodce](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Jak zkontrolovat ochranu heslem listu v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

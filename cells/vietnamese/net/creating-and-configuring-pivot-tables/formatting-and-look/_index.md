@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng và Giao diện của Bảng Pivot theo Chương trình trong .NET
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Aspose.Cells cung cấp nhiều kiểu được xác định trước, có thể
 Bạn có thể tạo bảng trục trong Excel bằng cách sử dụng tab "Chèn" trên thanh công cụ và chọn "PivotTable" từ các tùy chọn.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy sự trợ giúp trên diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

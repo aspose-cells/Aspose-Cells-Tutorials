@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odczytać efekt koloru świecenia w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -158,11 +151,3 @@ W celu dalszego zgłębiania tej funkcjonalności, rozważ integrację tej funkc
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij już dziś przygodę z automatyzacją programu Excel dzięki Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

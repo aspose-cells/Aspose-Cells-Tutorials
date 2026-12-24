@@ -65,10 +65,6 @@ title: 生成 Excel 檔案 Java – 完整逐步指南
 url: /zh-hant/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 Excel 檔案 Java – 完整逐步指南
 
 有沒有想過在不與低階 POI API 纏鬥的情況下 **generate Excel file Java**？你並不孤單。許多開發者在需要建立 Excel 活頁簿、套用新功能，並以 *.xlsx* 格式一次性匯出時，常會卡住。
@@ -254,8 +250,3 @@ public class NewFunctionsDemo {
 - [如何使用 Aspose.Cells for Java 產生並儲存 Excel 活頁簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 將 Excel 匯出為 HTML | 活頁簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [使用 Aspose.Cells 於 Java 儲存 Excel 檔案 – 工作簿自動化精要](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

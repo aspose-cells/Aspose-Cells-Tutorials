@@ -51,10 +51,6 @@ title: Cómo generar nombres de hoja dinámicos en Excel con Java
 url: /es/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar nombres de hoja dinámicos en Excel con Java
 
 Si necesita **nombres de hoja dinámicos** al poblar una plantilla de Excel en Java, esta guía lo lleva a través del proceso completo. Verá cómo *generar múltiples hojas* a partir de una colección de datos, y cómo cada hoja recibe un nombre único automáticamente. Al final tendrá un ejemplo ejecutable que crea hojas a partir de datos y guarda el resultado con la convención de nombres deseada.
@@ -216,8 +212,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

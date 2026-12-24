@@ -12,12 +12,6 @@ url: /de/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch mit Aspose.Cells für Java erstellt: HTML in Zellen einbetten
 
 ## Einleitung
@@ -213,14 +207,6 @@ A: Absolut. Die Bibliothek ist reines Java und funktioniert in jeder Umgebung, i
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

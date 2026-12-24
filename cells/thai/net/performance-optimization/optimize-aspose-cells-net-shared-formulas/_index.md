@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการทำงานของ Excel ใน .NET ด้วย Aspose.Cells: เรียนรู้การใช้สูตรร่วมกัน
 
 ## การแนะนำ
@@ -169,12 +162,3 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 - ฟอรั่มการสนับสนุน: [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มนำเทคนิคเหล่านี้ไปใช้ในโครงการถัดไปของคุณเพื่อดูว่า Aspose.Cells สามารถปรับปรุงความสามารถในการประมวลผลข้อมูลของคุณได้อย่างไร!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

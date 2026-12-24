@@ -66,10 +66,6 @@ title: HTMLへのフォント埋め込み – フルフォントサポートでD
 url: /ja/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLにフォントを埋め込む – フルフォントサポートでDOCXをHTMLに変換する完全ガイド
 
 Word 文書を変換するときに HTML にフォントを埋め込す方法を考えたことはありますか？ あなただけではありません。多くの開発者が、エクスポートされた HTML が自分の環境では問題なく表示されても、別の環境ではフォントが欠けて崩れてしまう壁にぶつかります。良いニュースは、正しいオプションさえ分かれば、HTML にフォントを埋め込むのはとても簡単だということです。
@@ -302,8 +298,3 @@ Happy coding, and may your HTML always render with the perfect typography!
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

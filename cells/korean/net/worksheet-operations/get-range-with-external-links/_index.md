@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 외부 링크를 사용하여 범위 가져오기
 
 ## 소개
@@ -103,12 +97,3 @@ XLS, XLSX, CSV 등 다양한 파일 형식을 지원합니다.
 네, 사용할 수 있습니다 `GetReferredAreas` 명명된 범위에 연결된 외부 참조에 액세스하는 방법입니다.
 ### Aspose.Cells 무료 체험판이 있나요?
 네, 다음으로 시작할 수 있습니다. [무료 체험은 여기를 클릭하세요](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

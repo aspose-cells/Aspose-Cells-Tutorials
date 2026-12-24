@@ -35,10 +35,6 @@ title: Πώς να μετατρέψετε το Excel σε HTML με πλήρη �
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε το Excel σε HTML με πλήρη μορφοποίηση σε C#
 
 Αν χρειάζεστε **μετατροπή Excel σε HTML** διατηρώντας τα στυλ των κελιών, τις παγωμένες περιοχές και τους τύπους ανέπαφα, αυτός ο οδηγός σας παρουσιάζει μια ολοκληρωμένη λύση. Θα μάθετε πώς να **αποθηκεύσετε το βιβλίο εργασίας ως HTML** χρησιμοποιώντας το Aspose.Cells, μια αξιόπιστη βιβλιοθήκη για αυτοματοποίηση Excel.
@@ -201,8 +197,3 @@ namespace ExcelToHtmlDemo
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

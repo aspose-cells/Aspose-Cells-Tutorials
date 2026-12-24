@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby sešitů a implementace kontingenčních tabulek pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -176,11 +169,3 @@ Jako další kroky prozkoumejte další funkce Aspose.Cells, jako je vytvářen�
 ## Zdroje
 - **Dokumentace:** [Dokumentace k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/)
 - **Ke stažení:** Stáhněte si nejnovější verzi Aspose.Cells pro Javu z jejich oficiálních stránek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

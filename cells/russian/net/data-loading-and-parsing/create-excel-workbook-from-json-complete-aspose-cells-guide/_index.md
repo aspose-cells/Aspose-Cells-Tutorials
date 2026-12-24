@@ -24,10 +24,6 @@ title: Создание Excel‑книги из JSON — Полное руков
 url: /ru/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook из JSON – Полное руководство по Aspose.Cells
 
 Когда‑нибудь вам нужно было **create Excel workbook** из куска JSON, но вы не знали, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с тем же, когда у них есть JSON‑payload и нужен аккуратный spreadsheet для отчётности или обмена данными.  
@@ -252,8 +248,3 @@ workbook.Worksheets[0].Cells["A1"].SetStyle(style);
 Если у вас есть вопросы или возникли проблемы, оставьте комментарий ниже. Приятного кодинга и наслаждайтесь превращением JSON в красивые таблицы! 
 
 ![Создание Excel workbook с данными JSON](/images/create-excel-workbook-json.png "Иллюстрация преобразования массива JSON в лист Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Specifieke pagina's van een Excel-bestand opslaan als PDF met Aspose.Cells voor .NET
 
 ## Invoering
@@ -183,11 +176,3 @@ Klaar om deze vaardigheden in de praktijk te brengen? Probeer de oplossing eens 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze uitgebreide handleiding heeft je door het proces geleid van het converteren van specifieke pagina's van een Excel-document naar een PDF met Aspose.Cells voor .NET. Ga nu aan de slag en implementeer deze vaardigheden in je projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

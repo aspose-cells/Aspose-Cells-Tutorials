@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงแผ่นงาน Excel เป็นรูปภาพโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -209,11 +202,3 @@ lic.SetLicense("path_to_license_file");
 
 ### 3. ฉันสามารถปรับความละเอียดของภาพขณะเรนเดอร์ได้หรือไม่
 ใช่ คุณสามารถตั้งค่าได้ `Resolution` ทรัพย์สินใน `ImageOrPrintOptions` เพื่อปรับแต่งความละเอียดเอาต์พุต
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

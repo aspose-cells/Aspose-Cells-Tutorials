@@ -24,10 +24,6 @@ title: Como Calcular Pasta de Trabalho em C# – Guia de Ordenação e Fórmulas
 url: /pt/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Calcular Workbook em C# – Guia de Ordenação e Fórmula
 
 Já se perguntou **como calcular valores de workbook** em tempo real sem abrir o Excel? Você não está sozinho. Em muitos cenários de automação é preciso gerar um arquivo Excel, inserir alguns números, ordená‑los e trazer os resultados de volta para sua aplicação .NET — tudo programaticamente.  
@@ -214,8 +210,3 @@ Qual o próximo passo? Experimente combinar isso com outras funções como `FILT
 Sinta‑se à vontade para experimentar — troque os números, altere o intervalo ou encadeie múltiplas fórmulas. Automação é sobre iterar rapidamente, e agora você tem uma base sólida para construir.
 
 Boa codificação, e que seus workbooks sempre calculem exatamente como você espera!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

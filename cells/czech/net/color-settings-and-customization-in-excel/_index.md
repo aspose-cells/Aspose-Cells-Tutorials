@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení a přizpůsobení barev v Excelu
 
 ## Zavedení
@@ -28,11 +22,3 @@ Jednou fascinující funkcí Excelu je podmíněné formátování. Excel automa
 ## Nastavení a přizpůsobení barev v tutoriálech pro Excel
 ### [Výpočet barvy vybrané programem v MS Excel](./compute-color-chosen-by-ms-excel/)
 Naučte se, jak vypočítat barvu vybranou aplikací MS Excel pomocí Aspose.Cells pro .NET. Postupujte podle tohoto podrobného návodu, jak programově přistupovat k barvám podmíněného formátování v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

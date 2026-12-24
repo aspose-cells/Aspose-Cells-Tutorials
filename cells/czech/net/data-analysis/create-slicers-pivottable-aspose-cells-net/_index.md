@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření slicerů v kontingenčních tabulkách pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -195,12 +188,3 @@ Pro podrobnější informace a další zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Využitím těchto zdrojů si můžete dále zlepšit své dovednosti v používání Aspose.Cells pro dynamickou manipulaci s daty v Excelu. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรึงแผ่นงาน
 
 ## การแนะนำ
@@ -146,11 +140,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 
 ### ฉันสามารถใช้ Aspose.Cells บนแพลตฟอร์มที่แตกต่างกันได้หรือไม่
 Aspose.Cells สำหรับ .NET ได้รับการออกแบบมาให้ทำงานร่วมกับ .NET Framework, .NET Core และ .NET Standard จึงทำให้มีความยืดหยุ่นสำหรับแอปพลิเคชันต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

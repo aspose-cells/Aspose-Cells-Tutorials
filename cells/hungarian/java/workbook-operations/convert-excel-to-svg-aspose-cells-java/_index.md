@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok konvertálása SVG-be Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Próbáld meg megvalósítani ezeket a lépéseket egy saját projektjeidből sz
    - Az SVG mellett számos más képformátumot is támogat, például a PNG-t, a JPEG-et és a PDF-et.
 5. **Hogyan kezeljem a nagy Excel fájlokat Java környezetben?**
    - Optimalizálja a memóriakezelést, és fontolja meg a kötegelt feldolgozást a nagy fájlok hatékony kezelése érdekében.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

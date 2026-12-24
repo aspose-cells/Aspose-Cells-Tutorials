@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पेपर आकार प्रबंधित करें
 
 ## परिचय
@@ -128,11 +122,3 @@ Aspose.Cells एक वाणिज्यिक लाइब्रेरी ह�
 
 ### मैं Aspose.Cells के लिए अतिरिक्त संसाधन और समर्थन कहां पा सकता हूं?
 आप अधिक जानकारी यहां पा सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) या जाएँ [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

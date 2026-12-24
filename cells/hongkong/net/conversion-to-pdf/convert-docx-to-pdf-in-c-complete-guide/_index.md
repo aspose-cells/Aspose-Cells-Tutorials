@@ -21,10 +21,6 @@ title: 在 C# 中將 docx 轉換為 PDF – 完整指南
 url: /zh-hant/net/conversion-to-pdf/convert-docx-to-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 將 docx 轉換為 pdf – 步驟教學指南
 
 需要在 C# 應用程式中快速 **convert docx to pdf** 嗎？將 Word 文件轉換為 PDF 是常見需求，使用 Aspose.Words 您只需幾行程式碼即可 *save word as pdf*。在本教學中，我們將一步步說明您需要的所有內容——從專案設定到最終的 PDF 檔案——讓您能夠 generate pdf from word，而不必四處搜尋零散的文件。
@@ -190,8 +186,3 @@ foreach (var file in docxFiles)
 * **直接將 PDF 串流至 Web 回應**，以下載而不必寫入檔案系統。  
 
 歡迎自行嘗試這些變化——每項皆建立在我們剛才的基礎上。若遇到問題，請參考 Aspose.Words 文件或在下方留言。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

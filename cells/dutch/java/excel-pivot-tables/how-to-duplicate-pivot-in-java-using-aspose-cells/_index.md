@@ -55,10 +55,6 @@ title: Hoe een draaitabel te dupliceren in Java met Aspose.Cells
 url: /nl/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een pivot te dupliceren in Java met Aspose.Cells
 
 Als je **hoe een pivot te dupliceren** in een Java‑applicatie nodig hebt, laat deze gids je de exacte stappen zien. Door een Excel‑werkmap te laden, het celgebied van de pivot te definiëren en dat bereik naar een nieuwe werkmap te kopiëren, kun je een pivot‑tabel verplaatsen zonder de definitie of gegevens te verliezen.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hoe de bron van een Excel‑pivot‑tabel bij te werken met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Pivot‑velden groeperen in Excel‑werkboeken met Aspose.Cells voor Java - Uitgebreide gids](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

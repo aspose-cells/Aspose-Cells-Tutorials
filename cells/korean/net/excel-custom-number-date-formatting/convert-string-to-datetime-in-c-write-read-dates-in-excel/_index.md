@@ -22,10 +22,6 @@ title: C#에서 문자열을 DateTime으로 변환 – Excel에서 날짜 쓰기
 url: /ko/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문자열을 DateTime으로 변환 – C#로 Excel에서 날짜 쓰기 및 읽기
 
 Excel 파일을 C#에서 다루면서 **문자열을 DateTime으로 변환**해야 할 때가 있나요? 외부 시스템에서 `"R3/04/01"` 형식의 날짜를 받았는데 이를 올바른 `DateTime` 객체로 바꾸는 방법을 모를 수도 있습니다. 좋은 소식은 해결 방법이 매우 간단하다는 것입니다—몇 줄의 코드와 작은 “수식 강제 계산” 트릭만 있으면 됩니다.
@@ -181,8 +177,3 @@ class ExcelDateDemo
 입력 문자열을 바꾸거나, 다른 로케일을 시도하거나, 로직을 전체 열에 적용해 보세요. 이 기본을 마스터하면 Excel에서 날짜를 다루는 것이 식은 죽 먹기입니다.
 
 **다음 단계** – **셀을 날짜 형식으로 포맷팅**, **사용자 정의 숫자 형식 사용**, **워크북을 스트림으로 내보내 웹 API와 연동** 등 관련 주제를 탐색해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Använda anpassade teckensnitt i Excel-textrutor med Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -183,12 +176,3 @@ För vidare utforskning och felsökning:
 - **Supportforum**Engagera dig i samhället på [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här handledningen har varit informativ och ger dig möjlighet att effektivt använda Aspose.Cells i dina projekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

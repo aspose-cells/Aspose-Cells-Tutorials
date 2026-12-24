@@ -23,10 +23,6 @@ title: Új munkafüzet létrehozása és Excel TXT-be exportálása pontosságga
 url: /hu/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása – Excel exportálása TXT-be pontos numerikus formázással
 
 Gondolkodtál már azon, hogyan **create new workbook** objektumokat hozhatsz létre C#‑ban, és azonnal egy egyszerű szövegfájlba mentheted őket? Nem vagy egyedül. Sok adatcsővezeték‑szituációban **export Excel to TXT**‑t kell végrehajtanunk, miközben a számok olvashatóak maradnak, ami azt jelenti, hogy korlátozni kell a tizedespont után megjelenő számjegyek számát.  
@@ -217,8 +213,3 @@ Nyugodtan kísérletezz—változtasd meg a `SignificantDigits` értékét, adj 
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

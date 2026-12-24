@@ -53,10 +53,6 @@ title: Egyéni számformátum beállítása Excelben Java-val – Teljes útmuta
 url: /hu/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni számformátum beállítása Excelben Java-val – Teljes útmutató
 
 Ever needed to **set custom number format** in an Excel sheet while working in Java? You’re not the only one. Whether you’re building a reporting engine or just trying to display Japanese era dates correctly, mastering this trick saves you countless hours of post‑processing. In this tutorial we’ll walk through a real‑world example that **creates Excel workbook Java**, applies a locale‑specific format, recalculates formulas, and finally **gets DateTime from cell** to **output datetime value**.
@@ -230,8 +226,6 @@ If you open the workbook with a spreadsheet program, you’ll see the formatted 
 
 If you prefer a single file without extra comments, here’s the minimal version:
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -239,8 +233,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Adatok bemutatásának mesteri kezelése Excelben: szám- és egyéni dátumformázás Aspose.Cells for Java-val](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel cellák létrehozása és formázása Aspose.Cells for Java használatával: lépésről lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

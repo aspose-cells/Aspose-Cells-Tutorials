@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi dan Filter Data Excel
 
 ## Bevezetés
@@ -32,11 +26,3 @@ Sekarang, mari kita bahas validasi data. Jika Anda pernah menghadapi masalah kar
 Pelajari cara menerapkan filter tingkat lanjut di Excel menggunakan C# dan Aspose.Cells. Panduan langkah demi langkah disertakan untuk penerapan yang mudah.
 ### [Menambahkan Area Validasi ke Sel di Excel](./add-validation-area-to-cells-in-excel/)
 Pelajari cara menambahkan area validasi di Excel menggunakan Aspose.Cells for .NET dengan panduan langkah demi langkah kami. Tingkatkan integritas data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

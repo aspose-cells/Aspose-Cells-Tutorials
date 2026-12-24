@@ -29,10 +29,6 @@ title: 使用 C# 建立帶有智慧標記的 Excel 範本 – 完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 智慧標記建立 Excel 範本 – 完整指南
 
 有沒有想過如何 **create excel template** 能即時回應資料變化？你並不孤單——許多開發者在需要一個可重複使用、根據輸入值變更內容的試算表時，常會卡住。
@@ -237,8 +233,3 @@ Open the file and you’ll see "High" in cell A1.
 - [Excel Automation：使用 Aspose.Cells for .NET 建立活頁簿並加入 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 活頁簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [使用 Aspose.Cells 與 Smart Markers 填充 Excel 資料](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

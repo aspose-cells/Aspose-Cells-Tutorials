@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmenšení textu na velikost buňky v Excelu
 
 ## Zavedení
@@ -112,11 +106,3 @@ Aspose.Cells primárně podporuje jazyky .NET, jako jsou C# a VB.NET.
 Podporu můžete získat prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Mohu si zakoupit dočasnou licenci pro Aspose.Cells?  
 Ano, můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) pokud jej chcete používat i po uplynutí zkušební doby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

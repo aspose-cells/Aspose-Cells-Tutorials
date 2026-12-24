@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट का पेज ब्रेक पूर्वावलोकन
 
 ## परिचय
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### एक नई C# फ़ाइल बनाएँ
 
 यदि आपने पहले से ऐसा नहीं किया है, तो अपना Visual Studio या IDE खोलें और एक नई C# फ़ाइल बनाएँ। यहीं पर हम अपना कार्यान्वयन कोड लिखेंगे।
-
 
 अब, आइए एक्सेल फाइलों में पेज ब्रेक पूर्वावलोकन को सक्षम करने के लिए कोड को चरण दर चरण समझें।
 
@@ -135,11 +128,3 @@ Aspose.Cells एक .NET API है जो डेवलपर्स को Micro
 
 ### क्या मैं एकाधिक कार्यपत्रकों पर पृष्ठ विराम पूर्वावलोकन लागू कर सकता हूँ?
 हां, आप अपनी कार्यपुस्तिका की कार्यपत्रिकाओं में लूप कर सकते हैं और प्रत्येक के लिए समान गुण को अलग-अलग लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

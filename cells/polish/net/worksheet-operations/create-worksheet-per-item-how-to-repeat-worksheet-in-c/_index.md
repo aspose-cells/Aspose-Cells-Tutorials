@@ -57,10 +57,6 @@ title: Utwórz arkusz dla każdego elementu – Jak powtórzyć arkusz w C#
 url: /pl/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz arkusz dla każdego elementu – Jak powielać arkusz w C#
 
 Ever wondered how to **create worksheet per item** when you’re exporting a list of months to Excel? You’re not alone. Most developers hit a wall trying to duplicate a template sheet for each entry in a collection, and the usual copy‑paste loops quickly become a maintenance nightmare.
@@ -295,8 +291,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak podzielić panele arkusza w Excelu przy użyciu Aspose.Cells .NET dla lepszej analizy danych](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Jak tworzyć i stylować skoroszyty Excel przy użyciu Aspose.Cells dla .NET (przewodnik 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generowanie miniatur arkuszy Excel przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

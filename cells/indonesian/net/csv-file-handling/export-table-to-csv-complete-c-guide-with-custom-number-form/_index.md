@@ -24,10 +24,6 @@ title: Ekspor Tabel ke CSV – Panduan Lengkap C# dengan Format Angka Kustom
 url: /id/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Tabel ke CSV – Panduan Lengkap C# dengan Format Angka Kustom
 
 Pernah perlu **export table to CSV** tetapi tidak yakin bagaimana menjaga angka tetap rapi? Anda tidak sendirian. Dalam banyak skenario ekspor data, Anda menginginkan angka diformat dengan baik, CSV ditulis ke disk, dan workbook tetap sinkron dengan semua formula. Tutorial ini menunjukkan secara tepat **cara export table to CSV**, cara **menetapkan format angka kustom**, cara **menulis CSV ke file**, dan cara **mengaktifkan perhitungan otomatis** sehingga semuanya tetap segar.
@@ -269,8 +265,3 @@ J: Tidak. Aspose.Cells 23.9+ menargetkan .NET Standard 2.0+, sehingga berfun
 ## Ringkasan
 
 Kami telah membahas cara **export table to csv** sambil mempertahankan **format angka kustom**, cara **menulis csv ke file**, dan cara **mengaktifkan perhitungan otomatis** sehingga workbook Anda tetap sinkron. Kami juga menambahkan demo singkat mengurai tanggal era Jepang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

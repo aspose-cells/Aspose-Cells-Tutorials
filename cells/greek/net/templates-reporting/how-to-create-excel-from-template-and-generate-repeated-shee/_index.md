@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε Excel από πρότυπο και
 url: /el/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Excel από πρότυπο και να δημιουργήσετε επαναλαμβανόμενα φύλλα
 
 Αν χρειάζεστε να **δημιουργήσετε Excel από πρότυπο** και να αντιγράψετε αυτόματα ένα φύλλο εργασίας για κάθε γραμμή σε ένα `DataSet`, αυτό το tutorial σας δείχνει ακριβώς πώς. Χρησιμοποιώντας τα smart markers του Aspose.Cells μπορείτε να **εξάγετε σύνολο δεδομένων σε φύλλα**, να επαναλάβετε το φύλλο εργασίας και να καταλήξετε με ένα βιβλίο εργασίας που περιέχει **πολλαπλά φύλλα εργασίας** χωρίς να γράψετε κώδικα βρόχου μόνοι σας.
@@ -230,8 +226,3 @@ namespace ExcelTemplateRepeater
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

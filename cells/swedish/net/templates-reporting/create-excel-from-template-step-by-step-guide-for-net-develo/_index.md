@@ -24,10 +24,6 @@ title: Skapa Excel från mall – Steg‑för‑steg‑guide för .NET‑utveckl
 url: /sv/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel från mall – Komplett .NET‑handledning
 
 Har du någonsin behövt **create Excel from template** men känt dig fast med JSON‑data och bladnamn? Du är inte ensam. I många rapporteringsprojekt innehåller mallen layouten medan JSON‑payloaden styr de faktiska värdena, och att få dem att samarbeta kan vara en huvudvärk.  
@@ -269,8 +265,3 @@ Känn dig fri att experimentera med olika JSON‑strukturer, namnbytesmönster, 
 Vi har gått igenom allt du behöver för att **create Excel from template**, **map JSON to Excel**, **populate Excel from JSON**, använda **dynamic worksheet naming excel**, och slutligen **generate Excel using JSON**. Koden är komplett, förklaringarna visar *varför* varje rad är viktig, och du har nu en solid grund för att bygga större rapporterings‑pipelines.
 
 Har du en variant du försöker implementera? Lämna en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

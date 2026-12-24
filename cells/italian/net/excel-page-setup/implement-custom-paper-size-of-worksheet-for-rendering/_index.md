@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementa il formato carta personalizzato del foglio di lavoro per il rendering
 
 ## Introduzione
@@ -145,11 +139,3 @@ Puoi contattarci tramite il forum di supporto di Aspose [Qui](https://forum.aspo
 
 ### Posso personalizzare altri aspetti del foglio di lavoro con Aspose.Cells?
 Assolutamente sì! Aspose.Cells offre un solido set di funzionalità per la personalizzazione dei fogli di lavoro, inclusi stili, formule e molto altro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

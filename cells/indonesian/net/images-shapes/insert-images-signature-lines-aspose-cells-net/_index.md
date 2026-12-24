@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memasukkan Gambar & Menambahkan Baris Tanda Tangan di Excel Menggunakan Aspose.Cells untuk .NET
 
 Di era digital saat ini, mengotomatiskan alur kerja dokumen sangat penting bagi pengembang yang ingin meningkatkan produktivitas. Baik Anda membuat faktur, laporan, atau kontrak, menyematkan gambar dan baris tanda tangan ke dalam buku kerja Excel dapat menyederhanakan proses secara signifikan. Tutorial ini akan memandu Anda menggunakan Aspose.Cells for .NET—pustaka yang canggih—untuk menyisipkan gambar ke dalam buku kerja dan menambahkan baris tanda tangan digital secara efisien.
@@ -153,11 +146,3 @@ A: Versi uji coba tersedia, tetapi untuk fungsionalitas penuh, lisensi harus dib
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda telah mengambil langkah pertama untuk menguasai otomatisasi dokumen dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

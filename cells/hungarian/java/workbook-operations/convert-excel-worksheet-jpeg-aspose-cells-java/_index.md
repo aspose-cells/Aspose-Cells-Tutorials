@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkalap konvertálása JPEG formátumba Java-ban az Aspose.Cells használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -171,12 +164,3 @@ V4: Igen, a JPEG tömörítési szint beállítása a következővel: `imgOption
 A5: Megtalálható a következő helyen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java/)Győződjön meg arról, hogy érvényes licenccel vagy próbaverzióval rendelkezik.
 
 Ezzel az útmutatóval most már zökkenőmentesen konvertálhatod Excel-adataidat képekké az Aspose.Cells for Java használatával. Kezdd el felfedezni és integrálni ezeket a technikákat a projektjeidbe!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

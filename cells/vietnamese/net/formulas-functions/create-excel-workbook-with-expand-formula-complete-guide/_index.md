@@ -34,10 +34,6 @@ title: Tạo sổ làm việc Excel với công thức EXPAND – Hướng dẫn
 url: /vi/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel với Công Thức EXPAND – Hướng Dẫn Toàn Diện
 
 Bạn có bao giờ tự hỏi làm thế nào để **tạo workbook excel** một cách lập trình và để một công thức duy nhất tự động lấp đầy toàn bộ bảng cho bạn không? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo hoặc xuất dữ liệu, bạn cần đưa một workbook vào thư mục Tải xuống của người dùng, rải một công thức vào các ô, và để nó tự động tính toán.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Tạo Phạm Vi Đặt Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Tự Động Hóa Excel với Aspose.Cells .NET: Tạo Workbook & Đặt Liên Kết Ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Cách Tải Workbook Excel & Đặt Kích Thước Máy In Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

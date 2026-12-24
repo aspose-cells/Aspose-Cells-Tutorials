@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtendo string HTML5 de uma célula no Excel programaticamente
 
 ## Introdução
@@ -92,11 +86,3 @@ O Aspose.Cells oferece suporte a diversas linguagens de programação, incluindo
 O Aspose.Cells é otimizado para desempenho e pode lidar com planilhas grandes de forma eficiente, tornando-o adequado para aplicativos de nível empresarial.
 ### Onde posso encontrar mais exemplos de uso do Aspose.Cells?  
 Você pode consultar o completo [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para mais exemplos e tutoriais detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

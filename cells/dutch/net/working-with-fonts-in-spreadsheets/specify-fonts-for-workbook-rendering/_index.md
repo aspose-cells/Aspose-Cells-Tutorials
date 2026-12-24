@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen opgeven voor werkmapweergave
 
 ## Invoering
@@ -99,11 +93,3 @@ Over het algemeen wel! U kunt elk lettertype gebruiken dat op uw systeem is geï
 Als u de map voor lettertypen niet opgeeft of als de map onjuist is, worden de gewenste lettertypen mogelijk niet goed weergegeven in de PDF-uitvoer.
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?  
 U kunt op de volgende manieren ondersteuning krijgen of vragen stellen: [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

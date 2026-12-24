@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment charger et imprimer des classeurs Excel au format TIFF avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -180,12 +173,3 @@ Essayez de mettre en œuvre ces solutions dès aujourd’hui et voyez comment el
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à nous contacter sur le forum si vous avez d'autres questions ou si vous avez besoin d'aide avec Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

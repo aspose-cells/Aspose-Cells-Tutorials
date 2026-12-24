@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopnézet szélességének beállítása pixelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Igen! Az Aspose.Cells úgy lett kialakítva, hogy hatékonyan kezelje a nagymér
 Természetesen! Ingyenes próbaverziót szerezhetsz az Aspose.Cells-ből. [itt](https://releases.aspose.com/).
 ### Hol találok segítséget vagy támogatást?
 Támogatásért látogassa meg az Aspose fórumot [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

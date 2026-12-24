@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके VBA प्रोजेक्ट्स में संदर्भ जोड़ें
 
 ## परिचय
@@ -142,11 +135,3 @@ using Aspose.Cells;
 - मुफ्त परीक्षण: [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/cells/net/)
 - अस्थायी लाइसेंस: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - सहयता मंच: [Aspose.Cells समुदाय](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

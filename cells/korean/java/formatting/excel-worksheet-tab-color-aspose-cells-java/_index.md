@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel 워크시트 탭 색상 설정: 완전한 가이드
 
 ## 소개
@@ -164,12 +157,3 @@ Java에서 Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 다
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/java/)
 
 Aspose.Cells for Java를 사용하여 Excel 파일을 조작하는 방법을 더 깊이 이해하고 기능을 확장해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

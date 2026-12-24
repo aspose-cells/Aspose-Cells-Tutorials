@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide to Adding a ComboBox Control in .NET using Aspose.Cells
 
 ### Introduction
@@ -190,11 +183,3 @@ Ready to implement these solutions in your own projects? Dive into the resources
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 This comprehensive guide should equip you with the knowledge and tools to effectively implement ComboBox controls in your .NET applications using Aspose.Cells. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

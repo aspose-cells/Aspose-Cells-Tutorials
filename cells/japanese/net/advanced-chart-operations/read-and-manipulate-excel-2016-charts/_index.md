@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 2016 のグラフの読み取りと操作
 
 ## 導入
@@ -150,11 +144,3 @@ Aspose.Cellsはウェブサイトからダウンロードできます。 [ここ
 
 ### Aspose.Cells のサポートはどこで受けられますか?
 Asposeフォーラムでサポートとコミュニティのディスカッションを見つけることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

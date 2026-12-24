@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számítsa ki az MS Excel által kiválasztott színt programozottan
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Igen, az Aspose.Cells számos platformon elérhető, beleértve a Java, C++ és 
 Az Aspose.Cells for .NET ingyenes próbaverzióját letöltheti innen: [itt](https://releases.aspose.com/).
 ### Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?
 Az Aspose.Cells teljesítményre van optimalizálva, még nagy fájlok kezelése esetén is. A streaming API-k segítségével hatékonyan kezelheti a nagy adatmennyiségeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

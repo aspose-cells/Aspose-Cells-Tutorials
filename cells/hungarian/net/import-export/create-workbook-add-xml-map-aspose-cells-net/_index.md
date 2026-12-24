@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozzunk létre egy munkafüzetet és adjunk hozzá egy XML-térképet az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -185,11 +178,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre új Excel-munkafüz
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen erőforrások felhasználásával jobban megismerheti az Aspose.Cells funkcióit, és fejlesztheti adatkezelési képességeit .NET alkalmazásokban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tạo hình ảnh từ Excel – Xuất Pivot sang PNG trong C#
 url: /vi/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh từ Excel – Xuất Pivot sang PNG trong C#
 
 Bạn đã bao giờ cần **create image from Excel** nhưng không chắc API nào nên dùng? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi họ cố gắng chuyển một bảng pivot đang hoạt động thành PNG có thể chia sẻ.  
@@ -249,8 +245,3 @@ Bây giờ bạn đã có một công thức toàn diện, đầu‑cuối để
 Bước tiếp theo? Hãy thử kết hợp exporter này với dịch vụ email để tự động gửi PNG, hoặc thử nghiệm với `ImageOrPrintOptions` để tạo PDF thay vì PNG. Mẫu tương tự hoạt động cho các nhiệm vụ **convert excel to image** trên nhiều định dạng.
 
 Có thêm câu hỏi? Để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

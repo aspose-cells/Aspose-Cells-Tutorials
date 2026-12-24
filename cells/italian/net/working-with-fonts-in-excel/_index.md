@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con i caratteri in Excel
 
 ## Introduzione
@@ -74,11 +68,3 @@ Scopri come incorporare i font nei file Excel esportati da C# usando Aspose.Cell
 Scopri come copiare il formato del carattere da una cella Excel a una TextBox usando Aspose.Cells per .NET in pochi semplici passaggi.
 ### [Applicare il grassetto a una casella di testo – Guida passo‑passo C#](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Scopri come applicare il grassetto a una casella di testo in Excel usando Aspose.Cells per .NET con una guida dettagliata passo passo in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

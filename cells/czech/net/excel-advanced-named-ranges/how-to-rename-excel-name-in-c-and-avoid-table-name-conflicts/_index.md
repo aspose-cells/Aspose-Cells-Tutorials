@@ -52,10 +52,6 @@ title: Jak přejmenovat název v Excelu v C# a vyhnout se konfliktům názvů ta
 url: /cs/net/excel-advanced-named-ranges/how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přejmenovat název v Excelu v C# a vyhnout se konfliktům názvů tabulek
 
 Pokud potřebujete **how to rename excel name** bez vyvolání chyby, tento průvodce vám ukáže přesné kroky. Uvidíte, proč může název tabulky kolidovat s názvem na úrovni sešitu a jak bezpečně přejmenovat, když **create excel workbook c#** programy.
@@ -300,8 +296,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Assign name to Excel table and avoid naming conflicts](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Workbook in C# – Add Named Range & Set Table Name](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

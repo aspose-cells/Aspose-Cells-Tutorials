@@ -62,10 +62,6 @@ url: /ja/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java を使用した Excel へのハイパーリンク追加 – ステップバイステップ ガイド
 
 ## はじめに
@@ -236,10 +232,3 @@ A5: セル参照と URL が正しいか確認してください。問題が続�
 - [Aspose.Cells を使用した Java での Excel ワークブック作成：ステップバイステップ ガイド](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel セルの作成と書式設定：ステップバイステップ ガイド](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java を使用した Excel の画像にハイパーリンクを追加する方法](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

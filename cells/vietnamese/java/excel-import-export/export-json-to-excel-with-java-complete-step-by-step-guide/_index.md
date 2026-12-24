@@ -54,10 +54,6 @@ title: Xuất JSON sang Excel bằng Java – Hướng dẫn chi tiết từng b
 url: /vi/java/excel-import-export/export-json-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất JSON sang Excel bằng Java – Hướng Dẫn Toàn Diện Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **export JSON to Excel** mà không phải tự viết trình phân tích CSV? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, chúng ta nhận được payload JSON từ một dịch vụ web và cần một bảng tính được định dạng đẹp mắt để báo cáo. Tin tốt là gì? Chỉ với vài dòng Java và tính năng Smart Marker của Aspose.Cells, bạn có thể biến một mảng JSON thành một workbook Excel đầy đủ chỉ trong vài giây.
@@ -229,8 +225,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

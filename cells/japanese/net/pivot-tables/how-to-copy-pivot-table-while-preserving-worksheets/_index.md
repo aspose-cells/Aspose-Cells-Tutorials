@@ -69,10 +69,6 @@ title: ワークシートを保持しながらピボットテーブルをコピ�
 url: /ja/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルをコピーしながらワークシートを保持する方法
 
 ワークブック間で **ピボットテーブルをコピーする方法** を、基になるピボットキャッシュを失わずに実行したい場合は、このガイドのソリューションをご利用ください。また、 **ピボット付きワークシートをコピーする方法** や、 **編集可能なテキストボックスを保持したままワークブックを pptx として保存する方法** も紹介します。すべての例は最新の Aspose.Cells for .NET を使用しているので、コードを任意の C# プロジェクトに貼り付けるだけで即座に結果を確認できます。
@@ -325,8 +321,3 @@ class Program
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

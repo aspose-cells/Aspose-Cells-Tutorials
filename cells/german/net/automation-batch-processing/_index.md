@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Automatisierung und Stapelverarbeitung
 
 ## Einführung
@@ -199,11 +193,3 @@ Ein Code-Tutorial für Aspose.Cells Net
 
 ### [Richten Sie Verzeichnisse ein und erstellen Sie Arbeitsmappen mit Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Ein Code-Tutorial für Aspose.Cells Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

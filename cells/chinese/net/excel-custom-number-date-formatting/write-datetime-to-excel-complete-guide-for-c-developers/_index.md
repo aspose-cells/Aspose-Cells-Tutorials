@@ -19,10 +19,6 @@ title: 将日期时间写入 Excel – C# 开发者完整指南
 url: /zh/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将日期时间写入 Excel – C# 开发者完整指南
 
 是否曾经需要**将日期时间写入 Excel**，但不确定哪个 API 调用才能真正存储为 Excel 日期？你并不是唯一遇到这种情况的人。在许多企业工具中，我们必须将 C# `DateTime` 放入电子表格，而结果应表现为真正的 Excel 日期——可排序、可筛选，并且可用于数据透视表。
@@ -176,8 +172,3 @@ targetCell.Style.Custom = "yyyy\"年\"mm\"月\"dd\"日\"";
 欢迎自行实验——将日本时代换成公历、修改目标单元格，或输出为其他文件格式（CSV、ODS）。核心思路保持不变：解析、转换，并自信地**将日期时间写入 Excel**。
 
 祝编码愉快，愿你的电子表格始终能够正确排序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

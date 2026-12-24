@@ -29,10 +29,6 @@ title: Tạo Sổ làm việc mới trong Java – Hướng dẫn từng bước
 url: /vi/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Mới trong Java – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create new workbook** trong Java mà không phải vật lộn với các luồng tệp mức thấp? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo hay cần phát hành một tệp Excel đặc thù cho dự án, khả năng tạo ra một workbook Excel một cách lập trình là một kỹ năng không thể thiếu.  
@@ -205,8 +201,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng Dẫn Workbook Operations](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Tạo và Lưu Workbook Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

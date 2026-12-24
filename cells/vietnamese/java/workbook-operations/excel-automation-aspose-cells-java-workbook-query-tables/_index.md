@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel với Aspose.Cells Java: Tải sổ làm việc và truy xuất kết quả bảng truy vấn
 
 ## Giới thiệu
@@ -186,12 +179,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các gi�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Tận dụng sức mạnh của tự động hóa với Aspose.Cells Java và chuyển đổi cách bạn tương tác với các tệp Excel trong ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

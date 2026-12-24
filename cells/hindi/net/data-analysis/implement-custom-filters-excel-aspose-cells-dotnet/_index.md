@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में कस्टम फ़िल्टर लागू करें
 
 ## परिचय
@@ -165,11 +158,3 @@ A5: बड़े डेटासेट को फ़िल्टर करना
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for .NET के साथ Excel स्वचालन में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

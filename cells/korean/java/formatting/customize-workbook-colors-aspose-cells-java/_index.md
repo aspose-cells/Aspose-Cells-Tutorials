@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO가 풍부한 튜토리얼 만들기: Aspose.Cells Java를 사용하여 통합 문서 색상 사용자 지정
 
 ## 소개
@@ -226,11 +219,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 - [지원 포럼](https://forum.aspose.com/c/cells/9) 
 
 지금 Aspose.Cells로 여정을 시작하고 스프레드시트 데이터를 처리하는 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

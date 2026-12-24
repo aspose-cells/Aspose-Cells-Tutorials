@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE 與圖片對象
 
 ## 介紹
@@ -46,11 +40,3 @@
 了解如何使用 Aspose.Cells for .NET 在 Excel 中按比例定位影像。讓您的電子表格更具視覺吸引力。
 ### [Excel 中的參考圖片儲存格](./reference-picture-cell-excel/)
 透過本逐步教學學習如何使用 Aspose.Cells for .NET 在 Excel 中引用圖片儲存格。增強您的電子表格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

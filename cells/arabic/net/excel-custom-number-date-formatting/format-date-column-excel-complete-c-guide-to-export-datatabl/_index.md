@@ -52,10 +52,6 @@ title: تنسيق عمود التاريخ في إكسل – دليل C# الكا
 url: /ar/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق عمود التاريخ في Excel – دليل C# كامل لتصدير DataTable
 
 هل احتجت يومًا إلى **format date column Excel** عند سحب البيانات من قاعدة بيانات، لكن الخلايا كانت تُظهر الطوابع الزمنية الخام؟ لست وحدك. في العديد من تطبيقات الأعمال، التصدير الافتراضي يُخرج قيمة `DateTime` مثل `2024‑03‑15 00:00:00` ولا أحد يريد هذا الفوضى.  
@@ -309,8 +305,3 @@ public class ExcelExporter
 - [كيفية استيراد DataTable إلى Excel باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [تصدير بيانات Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [تصدير سلاسل HTML من Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

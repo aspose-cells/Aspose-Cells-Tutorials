@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで結合されたセルの結合を解除する
 
 ## 導入
@@ -151,11 +145,3 @@ Aspose.Cellsは無料トライアルを提供していますが、フル機能�
 
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?  
 完全なドキュメントは、 [Aspose.Cells リファレンス ページ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

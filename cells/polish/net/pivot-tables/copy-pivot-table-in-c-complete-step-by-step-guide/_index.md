@@ -25,10 +25,6 @@ title: Kopiowanie tabeli przestawnej w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie tabeli przestawnej w C# – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **skopiować tabelę przestawną** z jednego skoroszytu do drugiego i zastanawiałeś się, czy logika przestawna przetrwa przeniesienie? Nie jesteś sam. W wielu przepływach raportowania generujemy główny skoroszyt, a następnie wysyłamy lekką kopię, która nadal pozwala użytkownikom końcowym na cięcie danych. Dobra wiadomość? Kilka linijek C# i Aspose.Cells wystarczy, aby zrobić to dokładnie – bez ręcznego majsterkowania.
@@ -232,8 +228,3 @@ Omówiliśmy wszystko, co potrzebne, aby **skopiować tabelę przestawną** przy
 Teraz, gdy wiesz, *jak programowo skopiować tabelę przestawną*, możesz automatyzować dystrybucję raportów, budować generatory szablonów lub integrować analizę Excel z większymi usługami .NET. Następnym krokiem może być **eksport tabeli przestawnej** do innych formatów (PDF, CSV) lub osadzenie skoroszytu w API webowym dla analizy w locie.
 
 Masz własny pomysł, którym chciałbyś się podzielić – może kopiowanie tabel przestawnych między różnymi wersjami Excela lub obsługa modeli PowerPivot? Dodaj komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

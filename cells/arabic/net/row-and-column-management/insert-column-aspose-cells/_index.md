@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج عمود في Aspose.Cells .NET
 
 ## مقدمة
@@ -99,11 +93,3 @@ fstream.Close();
 ستنتقل البيانات الموجودة في الأعمدة الموجودة على اليمين عمودًا واحدًا، مع الحفاظ على جميع البيانات الموجودة.
 ### هل Aspose.Cells متوافق مع .NET Core؟  
 نعم، يدعم Aspose.Cells .NET Core، مما يجعله متعدد الاستخدامات لتطبيقات .NET المختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

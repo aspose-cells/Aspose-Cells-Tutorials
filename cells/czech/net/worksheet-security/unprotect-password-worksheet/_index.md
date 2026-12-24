@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout pracovní list chráněný heslem pomocí Aspose.Cells
 
 ## Zavedení
@@ -93,11 +87,3 @@ Odemčení pracovního listu pomocí vlastního hesla je samozřejmě bezpečné
 Můžete si prohlédnout kompletní [Dokumentace zde](https://reference.aspose.com/cells/net/).
 ### Jak si mohu zakoupit Aspose.Cells?
 Aspose.Cells si můžete koupit přímo na [tento odkaz na nákup](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسائل خطأ التحقق من صحة البيانات
-
 
 ## مقدمة إلى رسائل خطأ التحقق من صحة البيانات: دليل شامل
 
@@ -109,11 +102,3 @@ validation.setErrorMessage("Please enter a number between 1 and 100.");
 ### كيف يمكنني التعامل مع أخطاء التحقق بسلاسة في تطبيقي؟
 
 يمكنك اكتشاف أخطاء التحقق وعرض رسائل الخطأ المخصصة للمستخدمين، وتوجيههم لتصحيح إدخالاتهم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

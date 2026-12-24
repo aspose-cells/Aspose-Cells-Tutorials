@@ -56,10 +56,6 @@ title: Převod souboru Excel do HTML – Kompletní průvodce s vložením font�
 url: /cs/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod souboru Excel do HTML – Kompletní průvodce s vkládáním fontů
 
 Už jste někdy potřebovali **convert Excel file to HTML**, ale obávali jste se, že fonty v prohlížeči budou vypadat špatně? Nejste v tom sami. V mnoha scénářích reportování je rozvržení v Excelu dokonalé, ale výstupní HTML má generické fonty, což narušuje design.  
@@ -263,7 +259,6 @@ Máte problematický Excel soubor, se kterým bojujete? Zanechte komentář ní�
 
 ![Příklad výstupu převodu souboru Excel do HTML](https://example.com/images/convert-excel-to-html.png "převod souboru excel do html")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -271,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod Excelu do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Exportování komentářů při ukládání Excel souboru do HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

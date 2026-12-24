@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рабочая книга Excel
 
 ## Введение
@@ -63,7 +59,6 @@ Power Query может стать настоящим прорывом в обр�
 
 Так почему бы не воспользоваться этим шансом улучшить свои навыки работы с Excel? Каждое руководство не только дает инструкции, но и вовлекает вас в процесс обучения. Имея эти инструменты под рукой, вы будете хорошо подготовлены к решению любых задач, которые встанут на вашем пути. 
 
-
 ## Учебники 
 | Название | Описание |
 | --- | --- |
@@ -92,22 +87,8 @@ Power Query может стать настоящим прорывом в обр�
 | [Создать книгу Excel C# – Полное руководство с функцией Expand](./create-excel-workbook-c-full-guide-with-expand-function/) | Узнайте, как создать книгу Excel на C# с полной инструкцией и использовать функцию Expand. |  
 | [Создать книгу Excel и сохранить её в файл на C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Узнайте, как программно создать книгу Excel и сохранить её в файл, используя Aspose.Cells для .NET и C#. |
 
-
-
-
-
-
-
-
 | [Создать новую рабочую книгу в C# – Добавить формулу и сохранить файл Excel](./create-new-workbook-in-c-add-formula-and-save-excel-file/) | Узнайте, как создать новую книгу Excel в C#, добавить формулу и сохранить файл с помощью Aspose.Cells для .NET. |  
 | [Создать новую рабочую книгу в C# – пошаговое руководство](./create-new-workbook-in-c-step-by-step-guide/) | Узнайте, как создать новую рабочую книгу Excel в C# с помощью Aspose.Cells, следуя подробному пошаговому руководству. |  
-
-
-
-
-
-
-
 
 | [Создать книгу Excel и добавить дату в лист в C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | Узнайте, как создать книгу Excel и добавить текущую дату в лист с помощью Aspose.Cells для .NET на C#. |
 | [Создать новую рабочую книгу Excel в C# – пошаговое руководство](./create-new-excel-workbook-in-c-step-by-step-guide/) | Узнайте, как создать новую рабочую книгу Excel в C# с помощью Aspose.Cells для .NET, следуя пошаговому руководству. |  
@@ -122,11 +103,3 @@ Power Query может стать настоящим прорывом в обр�
 | [Создать книгу Excel с Aspose.Cells – Полное руководство](./create-excel-workbook-with-aspose-cells-full-guide/) | Полное пошаговое руководство по созданию книги Excel с помощью Aspose.Cells для .NET. |  
 | [Создать книгу Excel и записать данные в C# – Полное пошаговое руководство](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Узнайте, как создать книгу Excel и записать данные с помощью Aspose.Cells для .NET в C#, следуя полному пошаговому руководству. |  
 | [Создать книгу Excel со стилизованной таблицей – пошаговое руководство](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Создайте книгу Excel со стилизованной таблицей, следуя пошаговому руководству по использованию Aspose.Cells для .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

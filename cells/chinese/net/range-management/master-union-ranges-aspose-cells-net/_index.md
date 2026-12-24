@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中合并范围
 
 ## 介绍
@@ -159,11 +152,3 @@ workbook.Save("outputUnionOfRanges.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells for .NET 之旅，改变您在应用程序中处理 Excel 文件的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

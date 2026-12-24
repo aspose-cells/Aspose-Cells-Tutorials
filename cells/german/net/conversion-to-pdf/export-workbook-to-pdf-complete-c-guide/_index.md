@@ -25,10 +25,6 @@ title: Arbeitsmappe nach PDF exportieren – Vollständiger C#‑Leitfaden
 url: /de/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe nach PDF exportieren – Vollständiger C# Leitfaden
 
 Das Exportieren einer Arbeitsmappe nach PDF ist ein häufiges Anliegen, wenn Sie Berichte mit Stakeholdern teilen müssen, die möglicherweise kein Excel installiert haben. In diesem Tutorial zeigen wir Ihnen außerdem, wie Sie **Diagramme nach PowerPoint exportieren**, ein **Pivot‑Tabellen‑Arbeitsblatt kopieren** und Schriftarten einbetten, sodass das PDF genau wie Ihr Bildschirm‑Design aussieht.  
@@ -223,8 +219,3 @@ Der Kopiervorgang beinhaltet den Cache, nicht die externe Verbindung. Die Pivot�
 
 - **Dynamische Datenquellen** – Erfahren Sie, wie Sie JSON oder eine DataTable in Smart Markers für Echtzeit‑Berichte einspeisen.  
 - **Erweiterte PDF‑Gestaltung** – Erkunden Sie `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

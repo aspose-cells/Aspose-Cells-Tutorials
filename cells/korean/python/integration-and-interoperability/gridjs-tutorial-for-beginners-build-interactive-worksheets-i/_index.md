@@ -31,10 +31,6 @@ title: 초보자를 위한 gridjs 튜토리얼 – 파이썬으로 인터랙티�
 url: /ko/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial for beginners – Build Interactive Worksheets in Python
 
 평범한 Excel‑style 워크시트를 한 줄도 JavaScript를 쓰지 않고 멋진 웹‑준비 그리드로 바꾸고 싶으신가요? **gridjs tutorial for beginners**가 정답입니다. 이번 가이드에서는 `GridJs` 인스턴스를 생성하고, 워크시트를 연결하고, 편리한 formula‑explanation 기능을 켜고, 툴팁 지연 시간을 미세 조정한 뒤, 디버깅이나 임베딩을 위해 클라이언트‑사이드 설정 JSON을 추출하는 과정을 단계별로 보여드립니다.
@@ -244,8 +240,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

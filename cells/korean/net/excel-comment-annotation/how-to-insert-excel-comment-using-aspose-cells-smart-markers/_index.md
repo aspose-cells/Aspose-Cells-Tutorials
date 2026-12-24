@@ -54,10 +54,6 @@ title: Aspose.Cells 스마트 마커를 사용하여 Excel 주석 삽입하는 �
 url: /ko/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 스마트 마커를 사용하여 Excel 주석 삽입하기
 
 프로그램matically **Excel 주석을 삽입**해야 할 경우, Aspose.Cells 스마트 마커를 사용하면 깔끔하고 데이터 기반으로 처리할 수 있습니다. 이 튜토리얼에서는 스마트‑마커 플레이스홀더를 배치하고, 모델을 구성한 뒤, 마커를 처리하여 워크시트에 **주석을 추가하는 방법**을 정확히 보여줍니다. 전체 실행 가능한 예제는 .NET 6+ 및 최신 Aspose.Cells for .NET 라이브러리와 함께 동작합니다.
@@ -248,8 +244,3 @@ namespace InsertExcelCommentDemo
 - [Add Comment Cell in Excel with Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Add Comment to Excel Cell using Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [How to Insert Comment in Excel using Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

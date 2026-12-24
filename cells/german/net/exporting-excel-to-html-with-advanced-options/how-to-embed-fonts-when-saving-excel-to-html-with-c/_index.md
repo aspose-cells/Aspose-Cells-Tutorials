@@ -72,10 +72,6 @@ title: Wie man Schriftarten beim Speichern von Excel nach HTML mit C# einbettet
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man beim Speichern von Excel nach HTML mit C# Schriftarten einbettet
 
 Wie man beim Speichern einer Excel‑Arbeitsmappe nach HTML Schriftarten einbettet, ist eine häufige Anforderung, um das genaue Aussehen Ihrer Tabellenkalkulationen in verschiedenen Browsern zu erhalten. Wenn Sie Excel nach HTML exportieren und dabei die ursprünglichen Schriftarten beibehalten möchten, zeigt Ihnen dieser Leitfaden eine vollständige, sofort einsatzbereite Lösung.
@@ -279,8 +275,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to embed fonts when exporting Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [How to embed fonts when exporting Excel to HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [How to use wrapcols and embed fonts saving Excel to HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

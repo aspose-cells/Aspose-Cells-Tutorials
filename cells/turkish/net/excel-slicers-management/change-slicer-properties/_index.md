@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Dilimleyici Özelliklerini Değiştirme
 
 ## giriiş
@@ -167,11 +161,3 @@ Kesinlikle! Bize şu adresten ulaşabilirsiniz: [destek forumu](https://forum.as
 
 ### Aspose.Cells'i grafik oluşturmak için de kullanabilir miyim?
 Evet! Aspose.Cells, dilimleyiciler ve veri tablolarının yanı sıra grafikler oluşturmak ve düzenlemek için kapsamlı özelliklere sahiptir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με δυνα�
 url: /el/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel με δυναμική μορφοποίηση σε Java – Πλήρης Οδηγός
 
 Σας έχει σκεφτεί ποτέ πώς να **create excel workbook** προγραμματιστικά ενώ εφαρμόζετε *conditional* μορφοποιήσεις αριθμών; Ίσως να χτίζετε μια μηχανή αναφορών που πρέπει να επισημαίνει τιμές πάνω από ένα συγκεκριμένο όριο, ή απλώς χρειάζεστε να δημιουργήσετε τιμολόγια χωρίς χειροκίνητη παρέμβαση. Τα καλά νέα; Με λίγες γραμμές Java και Aspose.Cells μπορείτε να το κάνετε ακριβώς αυτό—χωρίς να χρειάζεται το UI του Excel.
@@ -224,8 +220,3 @@ public class Main {
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

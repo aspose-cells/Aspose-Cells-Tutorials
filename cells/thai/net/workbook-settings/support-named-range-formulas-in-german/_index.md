@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับสูตรช่วงชื่อในภาษาเยอรมัน
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 ใช่ Aspose.Cells สำหรับ .NET เป็นไลบรารีอันทรงพลังที่ช่วยให้คุณสร้าง อ่าน และแก้ไขไฟล์ Excel ได้ด้วยโปรแกรม คุณสามารถดำเนินการต่างๆ ได้มากมาย เช่น การสร้างเวิร์กชีต การจัดรูปแบบเซลล์ และการใช้สูตรและฟังก์ชัน
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Cells สำหรับ .NET ได้จากที่ใด
 คุณสามารถค้นหาเอกสารสำหรับ Aspose.Cells สำหรับ .NET ได้ที่ [เว็บไซต์เอกสารประกอบ Aspose](https://reference.aspose.com/cells/net/)นอกจากนี้คุณสามารถดาวน์โหลดไลบรารีเวอร์ชันล่าสุดได้จาก [หน้าดาวน์โหลด Aspose.Cells สำหรับ .NET](https://releases.aspose.com/cells/net/)หากคุณต้องการความช่วยเหลือเพิ่มเติมหรือมีคำถามใดๆ คุณสามารถติดต่อทีมสนับสนุน Aspose ได้ผ่าน [ฟอรั่ม Aspose.Cells](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

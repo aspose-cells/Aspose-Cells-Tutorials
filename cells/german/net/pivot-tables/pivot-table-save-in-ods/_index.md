@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot-Tabelle als ODS in Aspose.Cells für .NET speichern 
 
 Aspose.Cells für .NET bietet leistungsstarke Funktionen zur Tabellenkalkulationsautomatisierung, einschließlich PivotTables. Dieses Tutorial führt Sie durch die Erstellung einer PivotTable in einer Arbeitsmappe, das Hinzufügen von Daten, die Konfiguration der PivotTable-Einstellungen und das Speichern als ODS-Datei. Mit einer einfachen C#-Implementierung erstellen Sie mühelos dynamische Berichte. Ob Sie Finanzdaten, Verkaufsberichte oder tabellarische Informationen verarbeiten – diese Anleitung gewährleistet die nahtlose Erstellung und den Export von PivotTables im ODS-Format.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/pivot-table-save-in-ods" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 Um mit Aspose.Cells für .NET zu beginnen, führen Sie die folgenden Schritte aus:  
 
@@ -42,11 +31,3 @@ Um mit Aspose.Cells für .NET zu beginnen, führen Sie die folgenden Schritte au
 Um eine Lizenz zu erwerben, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).  
 Die vollständige Dokumentation finden Sie unter [Aspose.Cells für .NET-Dokumentation](https://docs.aspose.com/cells/net/).  
 Um die vollständige API-Referenz zu erkunden, schauen Sie sich an [Aspose.Cells für .NET API-Referenz](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

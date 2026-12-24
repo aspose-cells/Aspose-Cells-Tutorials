@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel शीट को छवियों में बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -192,11 +185,3 @@ bitmap.Save(outputDir + "outputConvertWorksheettoImageFile.jpg");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) 
 
 यह मार्गदर्शिका Aspose.Cells का उपयोग करके Excel वर्कशीट को छवियों में परिवर्तित करने के बारे में विस्तृत जानकारी प्रदान करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

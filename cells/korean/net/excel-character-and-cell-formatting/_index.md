@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 문자 및 셀 서식
 
 ## 소개
@@ -36,11 +30,3 @@ Excel 셀 내 텍스트의 일부만 스타일이나 모양을 변경하고 싶�
 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel에서 선택한 문자를 서식 지정하는 방법을 알아보세요.
 ### [Excel에서 프로그래밍 방식으로 셀 활성화하기](./making-a-cell-active/)
 이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel에서 프로그래밍 방식으로 활성 셀을 설정하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

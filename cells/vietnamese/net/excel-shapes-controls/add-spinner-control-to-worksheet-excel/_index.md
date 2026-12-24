@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm điều khiển Spinner vào trang tính trong Excel
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng cần phải có g
 Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi và tìm câu trả lời.
 ### Có thể thêm nhiều Spinner vào cùng một bảng tính không?
 Chắc chắn rồi! Bạn có thể thêm bao nhiêu Spinner tùy thích bằng cách làm theo các bước tương tự cho mỗi điều khiển.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

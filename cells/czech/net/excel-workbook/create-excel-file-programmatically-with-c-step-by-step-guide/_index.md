@@ -20,10 +20,6 @@ title: Vytvořte Excel soubor programově pomocí C# – krok za krokem průvodc
 url: /cs/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel souboru programově v C# – kompletní tutoriál
 
 Už jste někdy potřebovali **vytvořit Excel soubor programově**, ale nevedeli ste, kde začít? Nejste sami. Ať už budujete reporting engine, exportujete data z webového API, nebo jen automatizujete denní tabulku, zvládnutí tohoto úkolu vám může ušetřit hodiny ruční práce.
@@ -209,8 +205,3 @@ Nyní víte, jak **vytvořit Excel soubor programově** v C#, jak **přidat text
 Nebojte se experimentovat — měňte řetězec, měňte adresu buňky nebo vyzkoušejte jiný formát ukládání (CSV, PDF, atd.). Základní vzor zůstává stejný a s Aspose.Cells máte výkonnou sadu nástrojů na dosah ruky.
 
 Šťastné kódování a ať jsou vaše tabulky vždy přehledné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

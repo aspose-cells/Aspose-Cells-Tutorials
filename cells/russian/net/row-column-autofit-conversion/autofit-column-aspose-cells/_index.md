@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматический подбор столбцов в Aspose.Cells .NET
 
 ## Введение
@@ -100,11 +94,3 @@ Aspose.Cells — платная библиотека, но она предлаг
 Подробную документацию и примеры вы можете найти на сайте [Страница документации Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Как я могу получить поддержку по Aspose.Cells?  
 Если у вас есть вопросы или вам нужна помощь, вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

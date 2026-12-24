@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells .NET: Uppdatera Excel-diagram, länkade former effektivt med C#
 
 ## Introduktion
@@ -183,11 +176,3 @@ Redo att ta dina Excel-kunskaper till nästa nivå? Implementera dessa tekniker 
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)
 - [Köp Aspose.Cells-licens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

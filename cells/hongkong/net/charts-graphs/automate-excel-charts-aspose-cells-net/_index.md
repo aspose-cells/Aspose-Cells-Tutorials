@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自動化 Excel 圖表
 
 ## 使用 Aspose.Cells for .NET 掌握 Excel 中的圖表操作
@@ -173,11 +166,3 @@ A5：限制資料加載，只處理必要的元素，並有效管理記憶體。
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您對使用 Aspose.Cells 進行 Excel 操作的理解。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

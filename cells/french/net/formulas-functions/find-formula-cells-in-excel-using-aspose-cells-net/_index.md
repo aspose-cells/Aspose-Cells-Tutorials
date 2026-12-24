@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rechercher et gérer des cellules de formule dans Excel à l'aide d'Aspose.Cells pour .NET
 
 Bienvenue dans notre guide complet sur l'utilisation d'Aspose.Cells pour .NET. Découvrez comment cette puissante bibliothèque peut vous aider à manipuler des fichiers Excel par programmation, notamment pour gérer de grands ensembles de données et des formules complexes.
@@ -119,11 +112,3 @@ Pour une exploration plus approfondie :
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/) 
 
 Commencez dès aujourd'hui à rationaliser vos manipulations de fichiers Excel avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

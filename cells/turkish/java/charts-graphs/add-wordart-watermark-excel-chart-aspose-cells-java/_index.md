@@ -11,12 +11,6 @@ url: /tr/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java Kullanarak Gizli Filigranlı Excel Grafiği Nasıl Eklenir
 
 ## Giriş
@@ -187,11 +181,3 @@ Artış minimaldir, çünkü sadece tek bir şekil nesnesi eklenir.
 **Son Güncelleme:** 2026-03-28  
 **Test Edilen Sürüm:** Aspose.Cells 25.3 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

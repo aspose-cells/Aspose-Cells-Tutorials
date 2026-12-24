@@ -63,10 +63,6 @@ url: /th/java/charts-graphs/excel-chart-manipulation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัตโนมัติการจัดการแผนภูมิ Excel ใน Java ด้วย Aspose.Cells
 
 ## บทนำ
@@ -265,10 +261,3 @@ A: เยี่ยมชม [เอกสารอย่างเป็นทา
 - [อัตโนมัติการเข้าถึงแผนภูมิ Excel ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [วิธีสร้างแผนภูมิ Excel พร้อมเส้นแนวโน้มและส่งออกเป็นภาพโดยใช้ Aspose.Cells สำหรับ Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [สร้างแผนภูมิ Excel แบบไดนามิกด้วย Aspose.Cells Java: คู่มือครบถ้วนสำหรับนักพัฒนา](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

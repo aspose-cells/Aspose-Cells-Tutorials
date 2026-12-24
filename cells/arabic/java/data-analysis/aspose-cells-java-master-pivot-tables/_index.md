@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المحورية في جافا باستخدام Aspose.Cells
 **إنشاء جداول محورية وتعديلها باستخدام Aspose.Cells لـ Java**
 
@@ -172,11 +165,3 @@ workbook.save(outDir + "ConsolidationFunctions_out.xlsx");
 - **تحميل:** [إصدارات خلايا أسبوزي](https://releases.aspose.com/cells/java/)
 - **الشراء والتجربة:** [شراء Aspose وتجربة مجانية](https://purchase.aspose.com/buy)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

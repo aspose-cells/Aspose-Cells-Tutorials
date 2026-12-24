@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Beherrschen der Blattentfernung mit Aspose.Cells Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -195,11 +188,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für Java ein Arbeitsblatt anhan
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Excel-Tabellen mit Aspose.Cells in Java effizient zu verwalten. Beginnen Sie noch heute mit der Implementierung und überzeugen Sie sich selbst, wie Ihre Projekte davon profitieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

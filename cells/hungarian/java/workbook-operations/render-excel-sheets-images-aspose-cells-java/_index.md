@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet Excel-táblázatokat képként megjeleníteni az Aspose.Cells for Java használatával?
 ## Bevezetés
 Nehezen tudod megjeleníteni az Excel-adatokat Java-alkalmazásaidban? Ez az útmutató megtanítja, hogyan renderelhetsz Excel-táblázatokat képekké a hatékony Aspose.Cells for Java könyvtár segítségével. Akár fejlesztő vagy, aki a jelentéskészítési funkciókat szeretnéd fejleszteni, akár az Excel-vizualizációkat szeretnéd zökkenőmentesen integrálni, ez az útmutató végigvezet a lépéseken.
@@ -145,11 +138,3 @@ Megtanultad, hogyan jeleníthetsz meg Excel-táblázatokat képként az Aspose.C
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 Ezekkel az eszközökkel és tippekkel jó úton haladsz afelé, hogy elsajátítsd az Excel-táblázatok renderelését Java-ban az Aspose.Cells segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předpona stylů prvků tabulky s možnostmi uložení HTML
 
 ## Zavedení
@@ -105,11 +99,3 @@ Ano! Můžete procházet rozsah buněk a aplikovat styly podobně jako u buňky 
 Rozhodně! Můžete si vzít [bezplatná zkušební verze zde](https://releases.aspose.com/) otestovat knihovnu.
 ### Mohu psát otázky ohledně Aspose.Cells?  
 Ano, podporu komunity můžete získat zveřejněním svých otázek na [Fóra Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

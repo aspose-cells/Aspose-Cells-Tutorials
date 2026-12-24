@@ -34,10 +34,6 @@ title: Jak používat Aspose v Javě – vytvořit Excel sešit s novými funkce
 url: /cs/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose v Javě – vytvořit Excel sešit s novými funkcemi
 
 Pokud potřebujete **how to use Aspose** pro Javu k vytváření Excel souborů, tento průvodce ukazuje kompletní workflow. Naučíte se, jak **create Excel workbook Java** kód, který vloží nejnovější Excel funkce, včetně **use lambda function java** uvnitř `REDUCE` vzorce a **calculate cot function**.
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat Aspose Cells – tutoriály Excel Engine pro Javu](/cells/english/java/calculation-engine/)
 - [Jak vytvořit vlastní statickou funkci hodnoty v Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells pro Java&#58; Jak efektivně vytvářet a formátovat Excel sešity](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

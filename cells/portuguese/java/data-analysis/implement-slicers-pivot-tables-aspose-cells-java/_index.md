@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar segmentadores em tabelas dinâmicas usando Aspose.Cells para Java: um guia completo
 
 ## Introdução
@@ -210,11 +203,3 @@ O acesso ao fatiador permite mais personalização ou verificações.
 **Explicação:**
 - **Parâmetros e valores de retorno:** Leva um `Worksheet` e `PivotTable` como entradas e não retorna nenhum valor, mas modifica a planilha adicionando um segmentador.
 - **Propósito:** Adiciona um segmentador para melhorar a interatividade dos dados na tabela dinâmica.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak efektivně kopírovat sloupce Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -176,12 +169,3 @@ Tento tutoriál vás provedl automatizací kopírování sloupců v Excelu pomoc
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni k implementaci kopírování sloupců v Excelu pomocí Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

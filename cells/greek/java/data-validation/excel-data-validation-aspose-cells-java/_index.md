@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε μια λίστα επικύρωσης δεδομένων Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -203,11 +196,3 @@ System.out.println("Process completed successfully.");
 - **Αγορά:** Αποκτήστε άδεια μέσω [Πύλη αγορών Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή:** Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμή στον ιστότοπο της Aspose.
 - **Προσωρινή Άδεια:** Αίτημα προσωρινής άδειας για εκτεταμένη αξιολόγηση στο [Σελίδα άδειας χρήσης](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

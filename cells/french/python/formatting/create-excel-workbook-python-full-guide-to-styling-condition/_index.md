@@ -58,10 +58,6 @@ title: Créer un classeur Excel en Python – Guide complet du style et du forma
 url: /fr/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec Python – Guide complet sur le style et le formatage conditionnel
 
 Vous vous êtes déjà demandé comment **create Excel workbook Python** à partir de zéro sans ouvrir Excel vous-même ? Vous n'êtes pas seul. De nombreux développeurs doivent générer des rapports, des tableaux de bord, ou même de simples journaux de données à la volée, et le faire de manière programmatique permet d'économiser des heures de travail manuel.
@@ -346,7 +342,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -354,8 +349,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Maîtriser le formatage des cellules Excel et la gestion des classeurs avec Aspose.Cells pour .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Automatisation Excel : créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

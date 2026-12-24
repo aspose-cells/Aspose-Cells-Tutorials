@@ -21,10 +21,6 @@ title: Java로 CSV 내보내기 – 유효숫자 설정 및 내보내기 범위 
 url: /ko/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 CSV 내보내는 방법 – 유효 숫자 설정 및 범위 내 CSV 내보내기
 
 Java 워크북에서 숫자 정밀도를 잃지 않고 **CSV를 내보내는 방법**을 궁금해 본 적 있나요? 간단히 `toString()`을 사용했더니 반올림 오류가 난무했을 수도 있습니다. 특히 재무 데이터나 과학 결과에 대해 **유효 숫자를 설정**해야 할 때 흔히 겪는 문제입니다.  
@@ -258,8 +254,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **시트가 숫자에 대해 다른 로케일을 사용한다면?**  
   내보내기 전에 `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))`를 설정하면
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

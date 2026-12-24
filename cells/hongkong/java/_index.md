@@ -48,10 +48,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 合併 Excel 檔案
 
 Aspose.Cells for Java 讓您能快速且可靠地 **how to merge excel** 合併活頁簿，無需安裝 Microsoft Excel。於本指南中，您將學習如何設定函式庫、建立新活頁簿、加入資料、套用格式，並使用內建的 `Workbook.merge` API 將多個檔案合併為單一可發佈的試算表。
@@ -244,10 +240,3 @@ Aspose.Cells for Java 讓您能快速且可靠地 **how to merge excel** 合併�
 - [建立與存取 Excel 工作表、使用 Aspose.Cells for Java 新增 PDF 書籤](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [精通 Aspose.Cells 在 Java 中的活頁簿儲存格操作：Excel 自動化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [精通 Aspose.Cells Java：實例化活頁簿與運用智慧標記進行資料操作](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

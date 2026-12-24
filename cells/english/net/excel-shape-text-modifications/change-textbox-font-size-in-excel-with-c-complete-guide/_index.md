@@ -47,10 +47,6 @@ title: Change Textbox Font Size in Excel with C# – Complete Guide
 url: /net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Textbox Font Size in Excel with C# – Complete Guide
 
 Need to **change textbox font size** in an Excel worksheet from C#? You're in the right place. Whether you're generating reports, building a dashboard, or just tweaking a template, adjusting the appearance of a textbox can make your spreadsheet look far more professional.
@@ -249,8 +245,3 @@ If you prefer a quick visual cue, imagine the following diagram:
 - [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

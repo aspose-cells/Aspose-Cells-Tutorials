@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在資料透視表中實作切片器：綜合指南
 
 ## 介紹
@@ -210,11 +203,3 @@ class FeatureAddSlicerToPivotTable {
 **解釋：**
 - **參數和傳回值：** 採取 `Worksheet` 和 `PivotTable` 作為輸入並且不傳回任何值，但透過新增切片器來修改工作表。
 - **目的：** 新增切片器以增強資料透視表內的資料互動性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

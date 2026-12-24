@@ -48,10 +48,6 @@ title: Πώς να χρησιμοποιήσετε τη SEQUENCE σε βιβλί�
 url: /el/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε τη SEQUENCE σε Java Excel Workbook – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε τη sequence** για να γεμίσετε μια περιοχή κελιών χωρίς να γράψετε βρόχο; Δεν είστε ο μόνος. Στο σύγχρονο Excel, η συνάρτηση `SEQUENCE` δημιουργεί μια περιοχή διαρροής (spill‑range) αριθμών, και με τη Java μπορείτε να μεταφέρετε αυτή τη δύναμη απευθείας σε ένα βιβλίο εργασίας.  
@@ -223,8 +219,3 @@ public class SequenceDemo {
 - [Αποθήκευση Excel Workbook με Aspose.Cells for Java – Πλήρης Οδηγός](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Πώς να Φορτώσετε και Αποθηκεύσετε Excel ως CSV Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; Πώς να Προσθέσετε XML Maps και να Αποθηκεύσετε ως XLSX (Οδηγός 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

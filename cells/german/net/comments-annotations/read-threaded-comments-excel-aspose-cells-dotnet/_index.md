@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lesen Sie Threaded-Kommentare in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -141,12 +134,3 @@ Sie sollten nun wissen, wie Sie Thread-Kommentare in Excel mit Aspose.Cells für
 - **Unterstützung:** Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung der Gemeinschaft.
 
 Mit diesem umfassenden Leitfaden sind Sie nun in der Lage, Ihre Excel-Kenntnisse mit Aspose.Cells für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

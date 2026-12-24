@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo biểu đồ hình tròn trong .NET bằng Aspose.Cells: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -264,11 +257,3 @@ Sẵn sàng đưa kỹ năng trực quan hóa dữ liệu của bạn lên một
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tạo biểu đồ hình tròn hấp dẫn về mặt thị giác trong các ứng dụng .NET bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

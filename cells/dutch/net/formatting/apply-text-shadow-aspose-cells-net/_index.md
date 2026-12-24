@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekstschaduw toepassen in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -142,11 +135,3 @@ A: Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor ui
 - **Gratis proefperiode**: Start met een gratis proefperiode om Aspose.Cells te evalueren.
 - **Tijdelijke licentie**: Vraag er een aan als u uitgebreidere toegang nodig hebt.
 - **Steun**: Neem contact op [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 텍스트 방향 회전 및 변경
 
 ## 소개
@@ -127,11 +121,3 @@ Aspose.Cells는 XLSX, CSV, PDF 등 다양한 형식을 지원합니다.
 프로젝트에 Aspose.Cells 라이브러리만 추가하면 됩니다.
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?  
 확인할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 API 참조를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

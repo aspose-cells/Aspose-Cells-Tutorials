@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير ورقة عمل CSS بشكل منفصل في HTML الناتج
 
 ## مقدمة
@@ -101,11 +95,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح لك بإنشاء جداول
 بالتأكيد! يتيح لك Aspose.Cells التعامل مع المخططات والصور والعديد من العناصر الأخرى في جدول بيانات.
 ### أين يمكنني العثور على موارد إضافية؟
 تحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) للحصول على إرشادات مفصلة ومراجع API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

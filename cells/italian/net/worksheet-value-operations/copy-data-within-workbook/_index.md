@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia i dati all'interno della cartella di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -80,11 +74,3 @@ Assolutamente sì! Aspose.Cells supporta sia gli ambienti .NET Framework che .NE
 IL `AddCopy` metodo conserva tutto il contenuto e la formattazione, quindi il foglio copiato apparirà esattamente come l'originale.
 ### Cosa succede se voglio copiare un foglio in una cartella di lavoro diversa?
 Puoi usare il `Copy` metodo con un riferimento a un'altra cartella di lavoro, come `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

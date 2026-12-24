@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके मर्ज किए गए सेल्स के साथ एक्सेल शीट ऑप्टिमाइज़ेशन में महारत हासिल करना
 
 ## परिचय
@@ -210,12 +203,3 @@ Aspose.Cells के विस्तृत दस्तावेज़ीकर�
 - **मुफ्त परीक्षण**: Aspose.Cells का निःशुल्क परीक्षण यहाँ उपलब्ध है [इस लिंक](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**उन्नत सुविधाओं का पता लगाने के लिए अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**किसी भी प्रश्न के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

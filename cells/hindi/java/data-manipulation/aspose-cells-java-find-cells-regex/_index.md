@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: रेगुलर एक्सप्रेशन का उपयोग करके सेल्स ढूँढना
 
 ### परिचय
@@ -159,11 +152,3 @@ cells.find("abc[\\s]*$", null, opt); // किसी सेल सामग्�
 - **मुफ्त परीक्षण:** अपना निःशुल्क परीक्षण यहां से डाउनलोड करके शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** Aspose समुदाय फोरम में शामिल हों [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

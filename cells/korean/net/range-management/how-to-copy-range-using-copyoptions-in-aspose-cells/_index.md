@@ -56,10 +56,6 @@ title: Aspose.Cells에서 CopyOptions를 사용하여 범위 복사하는 방법
 url: /ko/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 CopyOptions를 사용하여 범위 복사하는 방법
 
 Aspose.Cells에서 **CopyOptions를 사용하여 범위 복사**가 필요할 때, 이 가이드는 서식과 포함된 피벗 테이블을 그대로 유지하면서 셀 블록을 복제하는 방법을 정확히 보여줍니다. 워크시트 간에 데이터를 이동할 때 스타일을 보존하는 데 어려움을 겪는 개발자들이 많으며, `CopyOptions` 클래스가 추가적인 수동 작업 없이 이 문제를 해결합니다.
@@ -265,8 +261,3 @@ target.Save("target.xlsx");
 - [Excel Aspose Cells .NET 복사 범위 데이터](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET 복사 범위 데이터](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET 복사 범위 데이터](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

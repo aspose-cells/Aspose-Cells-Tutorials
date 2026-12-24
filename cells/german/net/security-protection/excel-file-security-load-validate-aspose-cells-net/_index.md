@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Dateisicherheit: Laden und Validieren von Passwörtern mit Aspose.Cells für .NET
 ## Einführung
 In der heutigen datengetriebenen Umgebung ist der Schutz sensibler Informationen entscheidend. Ob bei der Verwaltung von Finanzberichten oder vertraulichen Projektdokumenten – der Schutz Ihrer Excel-Dateien vor unbefugtem Zugriff ist unerlässlich. Dieses Tutorial führt Sie durch das Laden verschlüsselter Excel-Arbeitsmappen und die Validierung von Passwörtern mit Aspose.Cells für .NET, um die Sicherheit nahtlos zu erhöhen.
@@ -122,11 +115,3 @@ Bereit zur Umsetzung? Probieren Sie diese Techniken aus und erhöhen Sie noch he
 - **Kostenlose Testversion**: [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

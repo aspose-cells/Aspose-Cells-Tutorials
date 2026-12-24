@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # In các trang tính Excel bằng Aspose.Cells.NET và SheetRender
 
 ## Giới thiệu
@@ -202,11 +195,3 @@ A5: Trong khi `SheetRender` được thiết kế cho các trang tính Excel, b�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích trong hành trình sử dụng Aspose.Cells cho .NET. Chúc bạn viết mã và in ấn vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

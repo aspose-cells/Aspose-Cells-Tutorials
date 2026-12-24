@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man identifierar celler i ett namngivet område med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -173,12 +166,3 @@ Du har lärt dig hur man identifierar celler i ett namngivet område med hjälp 
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Med den här guiden är du väl rustad för att utnyttja kraften hos Aspose.Cells i dina .NET-applikationer. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

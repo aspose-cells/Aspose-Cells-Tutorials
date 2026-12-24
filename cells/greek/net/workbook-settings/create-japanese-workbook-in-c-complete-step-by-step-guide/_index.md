@@ -21,10 +21,6 @@ title: Δημιουργία Ιαπωνικού Βιβλίου Εργασίας �
 url: /el/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Ιαπωνικού Workbook σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Ever needed to **create Japanese workbook** in C# but weren’t sure which settings to tweak? You’re not alone; handling era‑based dates can feel like navigating a maze, especially when the default Gregorian calendar just won’t cut it.  
@@ -238,8 +234,3 @@ else
 - **Pro tip:** Ορίστε `workbook.Settings.CultureInfo` **πριν** γράψετε οποιαδήποτε αλφαριθμητικά ημερομηνίας. Η αλλαγή του αργότερα δεν θα επανερμηνεύσει τα υπάρχοντα κελιά.  
 - **Watch out:** Η προεπιλεγμένη μορφή `DateTime` στο `Console.WriteLine` σέβεται τον τρέχοντα πολιτισμό του νήματος. Αν χρειάζεστε μια σταθερή μορφή ISO, χρησιμοποιήστε `date:yyyy-MM-dd`.  
 - **Performance note:** Αν επεξεργάζεστε χιλιάδες γραμμές, ομαδοποιήστε τις ρυθμίσεις πολιτισμού και ημερολογίου μία φορά στο επίπεδο του workbook—μην τις εναλλάσσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

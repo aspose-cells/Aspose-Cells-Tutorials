@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خصائص المستند في .NET
 
 ## مقدمة
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/cells/net/).
 ### ماذا لو كنت بحاجة إلى المساعدة أثناء استخدام Aspose.Cells؟
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من مجتمعهم وفريق الدعم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel Biçimlendirme
 
 ## giriiş
@@ -38,23 +31,6 @@ Bu eğitimlerle şunları öğreneceksiniz:
 - Daha iyi performans için biçimlendirmeyi optimize edin
 
 ## Popüler Biçimlendirme Eğitimleri
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Aspose.Cells kullanarak Excel'de Bir Aralığa Kenarlık Ekleme" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Aspose.Cells kullanarak Excel'de Renkleri ve Arkaplanları Uygulayın" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Aspose.Cells for .NET kullanarak Excel'de Hücreleri Birleştirme" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Aspose.Cells kullanarak Excel Hücrelerinde Yazı Tipi Rengini Ayarlama" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Aspose.Cells kullanarak Excel'de Yazı Tipi Adını Ayarlama" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Aspose.Cells Kullanarak Excel'de Yazı Tipi Boyutunu Ayarlama" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Aspose.Cells ile Excel'de Yatay Metin Hizalaması" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Aspose.Cells Kullanarak Excel Hücrelerindeki Metni Sarma" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Tüm Biçimlendirme Eğitimleri
 
@@ -273,11 +249,3 @@ Aspose.Cells for .NET kullanarak özel sayı biçimlerini nasıl uygulayacağın
 
 ### [.NET için Aspose.Cells Kullanarak Excel'de Metin Nasıl Sarılır | Biçimlendirme Eğitimi](./wrap-text-excel-aspose-cells-net)
 Aspose.Cells for .NET kullanarak Excel dosyalarındaki metni nasıl saracağınızı öğrenin, sütun genişliklerini genişletmeden hücre içeriğini görünür tutarak profesyonel biçimlendirme ve gelişmiş okunabilirlik sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Activer la vérification orthographique dans GridJs – Guide complet de 
 url: /fr/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer la vérification orthographique dans GridJs – Guide complet de programmation
 
 Vous vous êtes déjà demandé **comment activer la vérification orthographique** pour une feuille de calcul GridJs sans fouiller dans d'innombrables documents ? Vous n'êtes pas seul. Dans ce tutoriel, nous parcourrons les étapes exactes pour activer la vérification orthographique, activer la vérification de syntaxe, définir la langue de la vérification orthographique, puis extraire le JSON de configuration du client afin que vous puissiez l’inspecter ou le persister.
@@ -292,8 +288,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la langue dans les fichiers Excel en utilisant Aspose.Cells .NET pour le support multilingue](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Comment vérifier la protection par mot de passe d’une feuille de calcul Excel avec Aspose.Cells pour .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Comment vérifier les verrous de projet VBA dans les fichiers Excel en utilisant Aspose.Cells pour .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

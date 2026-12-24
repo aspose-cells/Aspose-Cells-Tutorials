@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-tablonun Kontrol Sekmesi Çubuğu Genişliği
 
 ## giriiş
@@ -115,11 +109,3 @@ Basitçe sıfırla `workbook.Settings.SheetTabBarWidth` varsayılan değerine (g
 
 ### Aspose.Cells sekmeler için başka özelleştirme seçeneklerini destekliyor mu?
 Evet, Aspose.Cells for .NET'i kullanarak sekme rengini, görünürlüğünü ve diğer görüntüleme seçeneklerini de kontrol edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

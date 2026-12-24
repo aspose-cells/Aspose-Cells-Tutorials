@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное преобразование Excel в TIFF с помощью Aspose.Cells для .NET
 В современном цифровом ландшафте преобразование листов Excel в изображения может значительно улучшить обмен данными и согласованность представления. Это руководство проведет вас через процесс преобразования листов Excel в высококачественные изображения TIFF с использованием **Aspose.Cells для .NET**.
 
@@ -136,11 +129,3 @@ for (int j = 0; j < sr.PageCount; j++)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Теперь, когда вы освоили основы, почему бы не внедрить это преобразование в свои проекты? Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

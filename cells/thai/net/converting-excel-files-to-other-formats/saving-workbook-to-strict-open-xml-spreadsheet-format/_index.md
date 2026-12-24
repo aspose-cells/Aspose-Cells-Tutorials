@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกสมุดงานเป็นรูปแบบสเปรดชีต Open XML ที่เข้มงวดใน .NET
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Console.WriteLine("SaveWorkbookToStrictOpenXMLSpreadsheetFormat executed success
 หากคุณมีคำถามหรือต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัมสนับสนุนได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถบันทึกสมุดงานในรูปแบบที่แตกต่างกันได้หรือไม่
 แน่นอน! Aspose.Cells ช่วยให้คุณบันทึกสมุดงานของคุณในรูปแบบต่างๆ เช่น PDF, CSV และอื่นๆ ขึ้นอยู่กับความต้องการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

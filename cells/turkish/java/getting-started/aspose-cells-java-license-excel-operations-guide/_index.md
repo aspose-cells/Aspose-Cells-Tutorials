@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells'i Uygulama: Lisans Kurulumu ve Excel İşlemleri Kılavuzu
 
 ## giriiş
@@ -217,11 +210,3 @@ Artık Java'da Aspose.Cells'i nasıl kuracağınızı, Excel dosyalarını nası
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Java uygulamalarınızda güçlü Excel otomasyonu için Aspose.Cells'i kullanmak için gereken donanıma sahip olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

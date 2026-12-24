@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-formulas-and-calculation-options/adding-cells-to-microsoft-excel-formula-watch-window/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Cells to Microsoft Excel Formula Watch Window
 
 ## Introduction
@@ -156,12 +150,3 @@ You can find detailed documentation on Aspose.Cells [here](https://reference.asp
 
 ### How can I report issues or seek support for Aspose.Cells?  
 You can get help from the Aspose community in their [Support forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

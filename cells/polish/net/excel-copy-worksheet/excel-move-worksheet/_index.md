@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arkusz kalkulacyjny programu Excel Move
 
 ## Wstęp
@@ -136,11 +130,3 @@ Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) z
 
 ### Czy mogę generować raporty Excela za pomocą Aspose.Cells?
 Tak! Aspose.Cells zapewnia potężne funkcjonalności do bezproblemowego tworzenia i generowania złożonych raportów Excela.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

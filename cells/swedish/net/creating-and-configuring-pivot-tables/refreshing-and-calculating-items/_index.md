@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera och beräkna objekt i pivottabell i .NET
 
 ## Introduktion
@@ -86,11 +80,3 @@ Du kan hitta omfattande dokumentation om [Aspose referensplats](https://referenc
 Aspose.Cells stöder olika format, inklusive XLSX, XLS, CSV, PDF och mer.
 ### Hur får jag support för Aspose.Cells?
 Du kan söka hjälp i communityforumen som finns tillgängliga för Aspose.Cells. [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

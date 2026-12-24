@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में स्लाइसर रेंडर करें
 
 ## परिचय
@@ -104,11 +98,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 हां, आप प्रिंट क्षेत्र को एक सीमा तक सेट कर सकते हैं जिसमें एकाधिक स्लाइसर शामिल हों और उन्हें एक साथ रेंडर कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?  
 आप सामुदायिक सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

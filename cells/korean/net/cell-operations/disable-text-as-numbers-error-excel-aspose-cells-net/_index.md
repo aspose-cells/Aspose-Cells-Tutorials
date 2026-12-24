@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 '텍스트를 숫자로' 오류 검사 비활성화
 
 ## 소개
@@ -175,12 +168,3 @@ A5: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) �
 - **무료 체험**: 이것을 시도해보세요 [무료 체험판 라이센스](https://releases.aspose.com/cells/net/)
 
 오늘부터 Aspose.Cells for .NET을 구현하여 Excel 자동화 작업을 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

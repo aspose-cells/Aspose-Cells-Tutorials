@@ -36,10 +36,6 @@ title: कस्टम सेल सेपरेटर सेट करें �
 url: /hi/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम सेल सेपरेटर सेट करें – एक्सेल टेबल को TXT में एक्सपोर्ट करें
 
 कस्टम सेल सेपरेटर सेट करना वह गुप्त मसाला है जिसकी आपको आवश्यकता होती है जब आप एक्सेल शीट से एक साफ़ टेक्स्ट डम्प चाहते हैं। क्या आपने कभी सोचा है कि **export excel table to txt** कैसे किया जाए बिना कॉमा और लाइन‑ब्रेक के गड़बड़ में फँसे? इस ट्यूटोरियल में हम Aspose.Cells for Java का उपयोग करके पूरी प्रक्रिया को समझेंगे, वर्कबुक लोड करने से लेकर **save worksheet as txt file** तक, जिसमें आप अपनी पसंद का डिलिमिटर चुन सकते हैं।
@@ -174,8 +170,3 @@ Banana|5|0.30|1.50
 - [Aspose.Cells का उपयोग करके कस्टम सेपरेटर के साथ एक्सेल को टेक्स्ट फ़ाइल में सेव करें](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Aspose Cells Net के साथ एक्सेल टेक्स्ट कस्टम सेपरेटर सेव करें](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Aspose Cells Net के साथ एक्सेल टेक्स्ट कस्टम सेपरेटर सेव करें](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

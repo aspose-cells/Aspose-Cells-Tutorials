@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Внедрение Aspose.Cells для Java: освоение поиска ячеек на основе стилей в Excel
 
 ## Введение
@@ -191,12 +184,3 @@ A4: Убедитесь, что стили ячеек точно совпадаю
 A5: Используйте `save()` метод на `Workbook` объект, указывающий выходной путь.
 
 Для получения дополнительных ресурсов вы можете посетить [Официальная документация Aspose](https://reference.aspose.com/cells/java/)или если у вас есть конкретные вопросы, обратитесь к их [форум поддержки](https://forum.aspose.com/c/cells/9). Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Excluir linhas na planilha com Java – Guia Completo
 url: /pt/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir linhas na planilha – Tutorial Completo em Java
 
 Já precisou **excluir linhas na planilha** mas encontrou um obstáculo porque o cabeçalho da tabela se recusa a sair do lugar? Você não está sozinho. Em muitos cenários de automação do Excel, a primeira linha pertence a uma tabela estruturada, e uma chamada ingênua a `deleteRows` lança uma exceção ou simplesmente deixa o cabeçalho intocado.  
@@ -275,8 +271,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Gerenciamento Eficiente de Linhas no Excel usando Aspose.Cells for Java: Inserir e Excluir Linhas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Como Remover Linhas em Branco de Arquivos Excel usando Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Como Excluir Linhas no Excel Usando Aspose.Cells for Java | Guia & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

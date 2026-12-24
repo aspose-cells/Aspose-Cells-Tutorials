@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนแท็บของสเปรดชีต
 
 ## การแนะนำ
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells เป็นเครื่องมือที่ดีที่สุดในการจัดการไฟล์ Excel โดยโปรแกรมหรือไม่  
 Aspose.Cells เป็นหนึ่งในไลบรารีที่มีประสิทธิภาพมากที่สุดสำหรับการจัดการไฟล์ Excel ใน .NET โดยมีคุณสมบัติมากมายและทำงานได้โดยไม่จำเป็นต้องติดตั้ง Microsoft Excel บนเครื่อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Как установить область печати в Excel и эк�
 url: /ru/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить область печати в Excel и экспортировать в PowerPoint
 
 Если вам необходимо **set print area excel** перед тем как делиться данными в презентации, этот учебник покажет вам точный процесс. Вы увидите, как настроить область печати, а затем **export excel to pptx**, сохраняя текстовые поля редактируемыми, так что полученный PowerPoint готов к дальнейшему редактированию.
@@ -169,8 +165,3 @@ public class ExportEditableShapesToPptx {
 - [Как установить область печати в Excel с помощью Aspose.Cells для .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Установить область печати Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Установить область печати Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

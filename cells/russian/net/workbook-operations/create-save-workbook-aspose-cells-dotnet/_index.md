@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и сохранение книги Excel с помощью Aspose.Cells для .NET
 
 Программное создание и управление книгами Excel имеет решающее значение для разработчиков, решающих задачи управления данными. **Aspose.Cells для .NET** оптимизирует этот процесс, позволяя вам автоматизировать создание и обработку рабочих книг с легкостью. Это руководство проведет вас через использование Aspose.Cells для создания новой рабочей книги, добавления элементов управления метками, настройки свойств и эффективного сохранения документа.
@@ -161,11 +154,3 @@ workbook.Save(System.IO.Path.Combine(SourceDir, "book1.xlsx"));
 - [Получите бесплатную пробную версию](https://releases.aspose.com/cells/net/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

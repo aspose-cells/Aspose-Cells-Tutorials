@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel ブックを保護する: パスワード保護と暗号化
 
 ## 導入
@@ -157,11 +150,3 @@ Aspose.Cells for Java を使用する場合:
    - すべてのパスが正しく指定されていること、および出力ディレクトリに対する書き込み権限があることを確認してください。
 5. **Aspose.Cells はさまざまなバージョンの Excel ファイルと互換性がありますか?**
    - はい、Aspose.Cellsは、次のような古いバージョンを含む幅広いExcelファイル形式をサポートしています。 `.xls` そして新しいもの `。xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

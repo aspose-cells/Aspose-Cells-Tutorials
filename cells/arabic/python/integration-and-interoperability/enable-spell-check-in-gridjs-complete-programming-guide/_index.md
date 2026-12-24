@@ -60,10 +60,6 @@ title: تمكين التدقيق الإملائي في GridJs – دليل بر�
 url: /ar/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين التدقيق الإملائي في GridJs – دليل برمجة كامل
 
 هل تساءلت يومًا **كيف يتم تمكين التدقيق الإملائي** لورقة عمل GridJs دون الغوص في وثائق لا نهائية؟ لست وحدك. في هذا الدرس سنستعرض الخطوات الدقيقة لتفعيل التدقيق الإملائي، وتمكين فحص الصياغة، وتعيين لغة التدقيق الإملائي، وأخيرًا سحب تكوين العميل بصيغة JSON لتتمكن من فحصه أو حفظ الإعدادات.
@@ -290,8 +286,3 @@ python gridjs_helpers.py
 - [كيفية تعيين اللغة في ملفات Excel باستخدام Aspose.Cells .NET لدعم متعدد اللغات](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [كيفية فحص حماية كلمة مرور ورقة العمل في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [كيفية فحص أقفال مشروع VBA في ملفات Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

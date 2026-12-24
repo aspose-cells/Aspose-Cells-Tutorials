@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como verificar a senha de um arquivo criptografado do Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -201,11 +194,3 @@ Pronto para se aprofundar? Experimente implementar a solução e explore os vast
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para lidar com arquivos criptografados do Excel em seus aplicativos .NET usando Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

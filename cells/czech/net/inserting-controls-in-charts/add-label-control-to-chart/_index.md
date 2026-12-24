@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat ovládací prvek Popisek do grafu
 
 ## Zavedení
@@ -167,11 +161,3 @@ Pokud nastavíte typ umístění na pevný, bude se pohybovat s daty grafu. Poku
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Cells?
 Podívejte se na [dokumentace](https://reference.aspose.com/cells/net/) pro komplexní průvodce a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

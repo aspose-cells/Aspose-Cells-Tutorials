@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ελέγχου τόξου με σημεία σύνδεσης
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Μπορείτε να δημιουργήσετε και να χειριστείτε διάφορες μορφές Excel, όπως XLS, XLSX, CSV και άλλες.
 ### Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.Cells;
 Απολύτως! Μπορείτε να έχετε πρόσβαση στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

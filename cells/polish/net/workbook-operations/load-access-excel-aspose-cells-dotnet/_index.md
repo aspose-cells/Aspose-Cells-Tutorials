@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ładować i uzyskiwać dostęp do skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET: kompletny przewodnik
 
 W dzisiejszym świecie opartym na danych zarządzanie plikami Excel i ich wydajne przetwarzanie ma kluczowe znaczenie zarówno dla firm, jak i deweloperów. Jeśli chcesz zautomatyzować ładowanie i uzyskiwanie dostępu do skoroszytów Excel w swoich aplikacjach .NET, ten przewodnik przeprowadzi Cię przez proces korzystania z **Aspose.Cells dla .NET** aby to osiągnąć. Dowiesz się, jak załadować skoroszyt programu Excel z katalogu, uzyskać dostęp do jego arkuszy i pobrać unikalne identyfikatory.
@@ -161,11 +154,3 @@ Rozważ zapoznanie się z dodatkowymi funkcjami, takimi jak manipulowanie danymi
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania Aspose.Cells dla .NET w swoich projektach przetwarzania danych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

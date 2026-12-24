@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции с изображениями и диаграммами
 
 ## Введение
@@ -48,11 +42,3 @@
 Узнайте, как экспортировать диапазон ячеек Excel в изображение с помощью C# и библиотеки Aspose.Cells.
 ### [Как экспортировать сводные таблицы в виде изображений с помощью Aspose.Cells в C#](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 Узнайте, как экспортировать сводные таблицы Excel в изображения в C# с помощью Aspose.Cells, следуя пошаговым инструкциям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells InterruptMonitor を使用した Java での長時間操作の管理
 
 ## 導入
@@ -169,12 +162,3 @@ A5: API を介してシームレスに統合され、一般的な Java ライブ
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 
 このガイドを読めば、Aspose.Cells を使って Java で長時間の操作を効率的に管理できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

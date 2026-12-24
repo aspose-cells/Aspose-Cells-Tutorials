@@ -26,10 +26,6 @@ title: Δημιουργία βιβλίου εργασίας Excel – Οδηγό
 url: /el/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook – Πλήρης Οδηγός C# για Πίνακες και Ονοματοδοσία
 
 Έχετε χρειαστεί ποτέ να **create excel workbook** προγραμματιστικά και να αναρωτηθείτε γιατί το όνομα του πίνακά σας συγκρούεται ξαφνικά με ένα named range; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης, τη στιγμή που προσπαθείτε να δώσετε σε έναν πίνακα ένα φιλικό αναγνωριστικό, το Excel ρίχνει ένα *named range error* που σταματά όλη τη διαδικασία.
@@ -189,8 +185,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *Happy coding, and may your workbooks never clash again!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

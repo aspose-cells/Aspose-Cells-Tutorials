@@ -33,10 +33,6 @@ title: إضافة قائمة سياق مخصصة في بايثون – دليل 
 url: /ar/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة قائمة سياق مخصصة في Python – دليل كامل
 
 هل تساءلت يومًا كيف **add custom context menu** عناصر إلى شبكة جدول بيانات تقوم بخدمتها من Python؟ ربما تحتاج إلى زر سريع “Mark as Reviewed” يظهر عندما ينقر المستخدم بزر الفأرة الأيمن على خلية، يكتب قيمة في خلية Excel، ثم يحفظ المصنف المحدث — كل ذلك دون مغادرة واجهة الويب.  
@@ -259,8 +255,3 @@ if __name__ == "__main__":
 - [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [الحفاظ على بادئة الاقتباس المفرد لقيمة الخلية أو النطاق في Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

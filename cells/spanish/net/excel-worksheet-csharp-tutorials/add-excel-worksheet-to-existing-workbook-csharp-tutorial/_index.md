@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de C#: Cómo agregar una hoja de cálculo de Excel a un libro existente
 
 ## Introducción
@@ -152,11 +146,3 @@ Puede encontrar ayuda y hacer preguntas en su [foro de soporte](https://forum.as
 
 ### ¿Cómo obtengo una licencia temporal para Aspose.Cells?
 Puede solicitar una licencia temporal desde el sitio web de Aspose [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

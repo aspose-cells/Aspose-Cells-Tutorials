@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에 OLE 개체 삽입
 
 ## 소개
@@ -132,11 +126,3 @@ Aspose.Cells의 평가판을 다운로드하여 무료로 사용해 볼 수 있�
 Aspose.Cells for .NET은 기본적으로 .NET 플랫폼용으로 설계되었습니다. 하지만 Windows, Mac 또는 클라우드 환경에 따라 기능이 다를 수 있습니다.
 ### 문제가 발생하면 어떻게 도움을 받을 수 있나요?
 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 개발자들이 통찰력과 솔루션을 공유하는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

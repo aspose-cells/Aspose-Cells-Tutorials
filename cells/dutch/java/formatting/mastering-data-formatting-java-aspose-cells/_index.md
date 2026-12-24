@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevensopmaak in Java onder de knie krijgen met Aspose.Cells
 
 Welkom bij een uitgebreide handleiding die is ontworpen om u te helpen de kracht van Aspose.Cells voor Java te benutten, met de nadruk op mogelijkheden voor gegevensopmaak. Of u nu financiële rapporten opstelt, facturen genereert of datasets analyseert, het beheersen van deze technieken zal uw workflow stroomlijnen en uw productiviteit verhogen.
@@ -211,11 +204,3 @@ Met Aspose.Cells transformeert u de manier waarop u met Excel-gegevens in Java o
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog aan uw reis naar Excel-meesterschap met Aspose.Cells voor Java en verander de manier waarop u gegevens beheert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

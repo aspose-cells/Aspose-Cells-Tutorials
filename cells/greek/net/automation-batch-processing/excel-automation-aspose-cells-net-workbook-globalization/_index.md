@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση Excel με Aspose.Cells .NET: Λειτουργίες Κύριου Βιβλίου Εργασίας & Παγκοσμιοποίηση
 
 ## Εισαγωγή
@@ -186,12 +179,3 @@ ws.Cells.SetColumnWidth(0, 40);
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους και να επικοινωνήσετε για υποστήριξη εάν χρειαστεί. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

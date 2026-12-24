@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera stilisering och sparande av pivottabeller i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -207,11 +200,3 @@ Genom den här handledningen har du lärt dig hur du effektivt skapar, laddar oc
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

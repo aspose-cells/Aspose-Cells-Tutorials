@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit vlastní funkci statické hodnoty v Aspose.Cells v Javě
 
 ## Zavedení
@@ -179,12 +172,3 @@ tomto tutoriálu jsme prozkoumali, jak rozšířit `AbstractCalculationEngine` v
 ## Sekce Často kladených otázek
 1. **Co je Aspose.Cells pro Javu?**
    - Knihovna, která umožňuje vývojářům programově vytvářet, upravovat a převádět soubory aplikace Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

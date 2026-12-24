@@ -24,10 +24,6 @@ title: C# में वर्कबुक कैसे गणना करें
 url: /hi/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक कैसे कैलकुलेट करें – सॉर्ट और फ़ॉर्मूला गाइड
 
 क्या आपने कभी **how to calculate workbook** मानों को बिना Excel खोले तुरंत गणना करने के बारे में सोचा है? आप अकेले नहीं हैं। कई ऑटोमेशन परिदृश्यों में आपको एक Excel फ़ाइल बनानी होती है, उसमें कुछ संख्याएँ डालनी होती हैं, उन्हें सॉर्ट करना होता है, और परिणाम को अपने .NET ऐप में वापस लाना होता है—सब प्रोग्रामेटिकली।  
@@ -214,8 +210,3 @@ public class WorkbookSorter
 बिना झिझक प्रयोग करें—संख्याओं को बदलें, रेंज बदलें, या कई फ़ॉर्मूले एक साथ चेन करें। ऑटोमेशन तेज़ी से इटरेट करने के बारे में है, और अब आपके पास एक ठोस आधार है जिस पर आप निर्माण कर सकते हैं।
 
 हैप्पी कोडिंग, और आपकी वर्कबुक हमेशा ठीक उसी तरह कैलकुलेट हो जैसा आप उम्मीद करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 為 Excel 區域新增邊框
 
 ## 介紹
@@ -164,12 +157,3 @@ A5：是的，您可以在購買前使用試用版來探索功能。
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您的理解並充分利用 Aspose.Cells for .NET 的全部功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus képletek használata az intelligens jelölőkben (Aspose.Cells)
 
 ## Bevezetés 
@@ -82,11 +76,3 @@ Megtekintheti a részletes dokumentációt [itt](https://reference.aspose.com/ce
 Igen! Letölthet egy ingyenes próbaverziót innen: [Aspose.Cells letöltési oldal](https://releases.aspose.com/).
 ### Mit tegyek, ha problémákba ütközöm az Aspose.Cells használata során?  
 Támogatást kérhetsz a következőn keresztül: [Aspose fórum](https://forum.aspose.com/c/cells/9) segítségért bármilyen problémával vagy kérdéssel kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

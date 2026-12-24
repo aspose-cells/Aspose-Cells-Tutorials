@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # سمات وتنسيقات Excel
 
 ## مقدمة
@@ -38,11 +32,3 @@
 تعلّم كيفية الحصول على ألوان السمات وتعيينها في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي السهل. يتضمن دليلاً كاملاً خطوة بخطوة وأمثلة برمجية.
 ### [استخدام ألوان السمات في Excel برمجيًا](./utilizing-theme-colors/)
 تعلّم كيفية تطبيق ألوان السمات في Excel برمجيًا باستخدام Aspose.Cells لـ .NET. اتبع دليلنا المفصل مع أمثلة برمجية وتعليمات خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

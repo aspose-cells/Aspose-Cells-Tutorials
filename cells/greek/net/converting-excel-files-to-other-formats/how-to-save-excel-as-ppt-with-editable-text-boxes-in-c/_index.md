@@ -56,10 +56,6 @@ title: Πώς να αποθηκεύσετε το Excel ως PPT με επεξε�
 url: /el/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Excel ως PPT με επεξεργάσιμα πλαίσια κειμένου σε C#
 
 Αν χρειάζεστε να **αποθηκεύσετε το Excel ως PPT** και να διατηρήσετε κάθε πλαίσιο κειμένου και σχήμα επεξεργάσιμο, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Χρησιμοποιώντας το Aspose.Cells for .NET μπορείτε να **μετατρέψετε το Excel σε PowerPoint** με λίγες γραμμές κώδικα, διατηρώντας την αρχική διάταξη ώστε η προκύπτουσα παρουσίαση να μπορεί να επεξεργαστεί στο PowerPoint χωρίς να χάνονται αντικείμενα.
@@ -212,8 +208,3 @@ catch (Exception ex)
 - [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας το Aspose.Cells for .NET: Ένας πλήρης οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Πώς να προσθέσετε και να προσπελάσετε πλαίσια κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells .NET | Οδηγός βήμα προς βήμα](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Πώς να μετατρέψετε φύλλα Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells .NET (Οδηγός βήμα προς βήμα)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

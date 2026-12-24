@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Mengotomatiskan Buku Kerja Excel
 
 ## Bevezetés
@@ -214,11 +207,3 @@ Anda kini telah menguasai pembuatan dan pengelolaan buku kerja Excel menggunakan
 
 3. **Apakah ada dukungan untuk format file Excel lain selain XLSX?**
    - Tentu saja! Aspose.Cells mendukung berbagai format termasuk XLS dan CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

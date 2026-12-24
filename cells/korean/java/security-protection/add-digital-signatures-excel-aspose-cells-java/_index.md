@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 파일에 디지털 서명을 추가하는 방법
 
 ## 소개
@@ -189,11 +182,3 @@ workbook.dispose();
 **다음 단계:**
 - 다양한 유형의 인증서를 실험해보세요
 - 더욱 고급 스프레드시트 조작을 위해 Aspose.Cells가 제공하는 추가 기능을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

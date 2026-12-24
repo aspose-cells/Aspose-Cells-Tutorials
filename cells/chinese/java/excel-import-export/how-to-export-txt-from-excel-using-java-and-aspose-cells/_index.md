@@ -53,10 +53,6 @@ title: 如何使用 Java 和 Aspose.Cells 从 Excel 导出 txt 文件
 url: /zh/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 和 Aspose.Cells 将 Excel 导出为 txt
 
 如果您需要 **如何导出 txt** 从 Excel 工作簿，本指南提供完整的解决方案。您将看到如何设置有效数字、保留有效数字，最后只需几行 Java 代码即可将工作簿保存为 txt。
@@ -240,8 +236,3 @@ txtOptions.setEnableMemoryOptimization(true);
 - [将 Excel 保存为 txt – 完整的 C# 指南：使用有效数字导出数字](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [如何使用 Java 将 Excel 导出为 TXT 并限制有效数字](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [设置自定义单元格分隔符 – 将 Excel 表导出为 TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

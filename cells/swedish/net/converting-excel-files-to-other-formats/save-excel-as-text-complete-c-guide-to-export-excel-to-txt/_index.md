@@ -23,10 +23,6 @@ title: Spara Excel som text – Komplett C#-guide för att exportera Excel till 
 url: /sv/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel som text – Komplett C#‑guide
 
 Har du någonsin behövt **spara Excel som text** men var osäker på vilket API‑anrop du ska använda? Du är inte ensam. Många utvecklare stöter på problem när de försöker **exportera Excel till txt** eftersom standard‑interop‑biblioteken är klumpiga och långsamma.  
@@ -210,8 +206,3 @@ Du vet nu hur man **export Excel to txt**, **convert spreadsheet to txt**, och h
 Känn dig fri att experimentera—byta avgränsare, justera siffruprecision eller till och med strömma utdata direkt till en nätverkssocket. API:et är flexibelt, och när du har bemästrat grunderna är det enkelt att utöka det.  
 
 *Lycklig kodning! Om du stöter på problem, lämna en kommentar nedan eller kontakta Aspose‑community‑forumet. Vi är alla i detta tillsammans.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cambiar los destinos de los enlaces HTML con Aspose.Cells en Java: una guía completa
 
 ## Introducción
@@ -198,12 +191,3 @@ Considere explorar otras características de Aspose.Cells o integrarlo en sistem
 - **Prueba gratuita:** [Pruebe Aspose.Cells gratis](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

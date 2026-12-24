@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संपीड़न स्तर समायोजित करें
 
 ## परिचय
@@ -155,11 +149,3 @@ Aspose.Cells स्तर 1 (न्यूनतम संपीड़न) से
 
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप सहायता प्राप्त कर सकते हैं और प्रश्न पूछ सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

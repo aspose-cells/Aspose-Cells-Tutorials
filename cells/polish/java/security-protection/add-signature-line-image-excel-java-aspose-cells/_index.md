@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać linię podpisu do obrazu w programie Excel za pomocą języka Java i Aspose.Cells
 
 ## Wstęp
@@ -175,12 +168,3 @@ Zachęcamy do wypróbowania tych rozwiązań i sprawdzenia, jak mogą usprawnić
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Odniesienie Aspose](https://reference.aspose.com/cells/java/).
 - **Pobierz bibliotekę:** Uzyskaj dostęp do najnowszych wersji z [Strona wydań](https://releases.aspose.com/cells/java/).
 - **Kup licencję:** Odwiedzać [Kup Aspose Cells](https://purchase.aspose.com/buy) aby uzyskać stałe prawo jazdy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Создать именованный диапазон и обнаруж�
 url: /ru/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать named range и обнаружить duplicate name в Excel
 
 Если вам нужно **создать named range** в рабочей книге Excel и избежать конфликтов имён, это руководство покажет, как сделать это с помощью Aspose.Cells for Java. Вы научитесь **add named range**, **create Excel table**, **set table name** и **detect duplicate name** ошибок в одном самостоятельном примере.
@@ -220,8 +216,3 @@ Happy coding!
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

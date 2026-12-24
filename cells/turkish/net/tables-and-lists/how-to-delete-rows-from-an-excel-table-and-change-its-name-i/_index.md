@@ -35,10 +35,6 @@ title: C#'ta bir Excel tablosundan satırları nasıl siler ve adını nasıl de
 url: /tr/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel tablosundan satırları silme ve adını C#'ta değiştirme
 
 Eğer C# ile çalışırken **Excel tablosundan satırları silmeniz** gerekiyorsa, bu kılavuz gerekli adımları tam olarak gösterir. **C#'ta bir Excel çalışma kitabını nasıl yükleyeceğinizi**, bir tablodan belirli satırları nasıl kaldıracağınızı ve ardından **Excel tablo adını güncelleyerek** dosyanın tutarlı kalmasını göreceksiniz.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Kılavuz](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [C# ile Excel Tablosu Oluşturma – Adım Adım Kılavuz](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [C# ile Excel Çalışma Kitabından İlk Tabloyu Almak – Tam Kılavuz](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

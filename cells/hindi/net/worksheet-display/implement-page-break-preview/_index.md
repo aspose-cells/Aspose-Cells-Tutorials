@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में पेज ब्रेक पूर्वावलोकन लागू करें
 
 ## परिचय
@@ -97,11 +91,3 @@ fstream.Close();
 हां, Aspose.Cells .NET फ्रेमवर्क और .NET कोर के साथ संगत है, जो इसे विभिन्न .NET अनुप्रयोगों के लिए बहुमुखी बनाता है।
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?  
 Aspose प्रदान करता है [समर्थन मंच](https://forum.aspose.com/c/cells/9) जहां आप किसी भी समस्या या प्रश्न पर सहायता प्राप्त कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

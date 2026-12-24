@@ -53,10 +53,6 @@ title: Javaで範囲をコピーする方法 – Aspose.Cellsでピボットテ�
 url: /ja/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで範囲をコピーする方法 – Aspose.Cellsでピボットテーブルをコピー
 
 Excelブック間でピボットテーブルの整合性を失わずに **範囲をコピーする方法** を考えたことはありますか？ 多くのレポートパイプラインでは、ピボットロジックを保持したまま *Excel範囲を複製* する必要が日常的な頭痛の種です。幸い、Aspose.Cells for Java を使えばこの作業はとても簡単です。このチュートリアルでは、**Excelブックをロード**し、ピボットテーブルをコピーし、結果を保存する完全な実行可能サンプルを順を追って解説します。
@@ -250,7 +246,6 @@ public class CopyPivotDemo {
 
 ![ピボットテーブルを含む範囲が1つのブックから別のブックへコピーされる様子を示す図](https://example.com/images/how-to-copy-range-diagram.png "範囲コピー図")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
@@ -258,8 +253,3 @@ public class CopyPivotDemo {
 - [Aspose.Cells Java でブックスコープの名前付き範囲を実装して Excel データ管理を強化する方法](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells Java を使って Excel で複数列をコピーする完全ガイド](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

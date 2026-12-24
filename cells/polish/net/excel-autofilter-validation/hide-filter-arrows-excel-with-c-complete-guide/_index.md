@@ -24,10 +24,6 @@ title: Ukryj strzałki filtrów w Excelu przy użyciu C# – Kompletny przewodni
 url: /pl/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukrywanie strzałek filtrów w Excelu – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **ukryć strzałki filtrów w Excelu** bez ręcznego klikania w każdej kolumnie? Nie jesteś jedyny — te małe strzałki rozwijane mogą być uciążliwe, gdy osadzasz arkusz w raporcie lub udostępniasz plik użytkownikom nietechnicznym. Dobrą wiadomością jest to, że możesz je wyłączyć programowo w zaledwie kilku linijkach C#.
@@ -243,8 +239,3 @@ Stąd możesz zgłębiać powiązane tematy, takie jak **załadować plik Excel 
 Miłego kodowania i niech Twoje arkusze pozostaną uporządkowane! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

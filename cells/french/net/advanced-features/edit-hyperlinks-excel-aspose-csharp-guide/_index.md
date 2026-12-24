@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modifier les hyperliens du classeur avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -184,12 +177,3 @@ Pour plus de lecture et d’assistance :
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells et révolutionnez la façon dont vous gérez les fichiers Excel dans les applications .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

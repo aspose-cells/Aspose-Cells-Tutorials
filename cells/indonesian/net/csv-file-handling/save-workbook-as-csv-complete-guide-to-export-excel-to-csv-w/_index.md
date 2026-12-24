@@ -39,10 +39,6 @@ title: Simpan Buku Kerja sebagai CSV – Panduan Lengkap Mengekspor Excel ke CSV
 url: /id/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook sebagai CSV – Panduan Lengkap Mengekspor Excel ke CSV dengan Digit Terkontrol
 
 Pernah bertanya-tanya **bagaimana cara membatasi output CSV** saat mengekspor workbook Excel? Mungkin Anda pernah **menulis angka ke sel** dan CSV yang dihasilkan terlihat berantakan, dengan deretan angka desimal yang tidak Anda perlukan. Kabar baiknya, dengan Aspose.Cells Anda dapat **menyimpan workbook sebagai CSV** sambil mengontrol secara tepat jumlah digit signifikan. Dalam tutorial ini kami akan membahas setiap langkah, mulai dari membuat workbook hingga mengonfigurasi `CsvSaveOptions` sehingga file berisi data persis yang Anda inginkan.
@@ -201,14 +197,8 @@ Masih ada pertanyaan tentang Aspose.Cells, format CSV, atau strategi ekspor data
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Muat Simpan Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Muat Simpan Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Muat Simpan Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

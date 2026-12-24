@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása PDF/A-1a formátumba az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -168,11 +161,3 @@ V5: Igen, az Aspose.Cells széleskörű lehetőségeket kínál a PDF dokumentum
 - **Ingyenes próbaverzió**Kezdje egy [ingyenes próbalicenc](https://releases.aspose.com/cells/net/) funkciók teszteléséhez.
 - **Ideiglenes engedély**: Jelentkezzen több időre egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez, és tegyél fel kérdéseket a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

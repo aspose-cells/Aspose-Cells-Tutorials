@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # श्रेणी डेटा सेट करना
 
 ## परिचय
@@ -190,11 +184,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो Microsoft Exc
 
 ### मैं Aspose.Cells के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?
 आप अधिक उदाहरण और विस्तृत दस्तावेज़ यहां देख सकते हैं [Aspose.Cells दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

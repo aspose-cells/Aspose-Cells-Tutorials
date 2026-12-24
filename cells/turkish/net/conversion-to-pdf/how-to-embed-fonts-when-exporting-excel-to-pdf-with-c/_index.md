@@ -62,10 +62,6 @@ title: C# ile Excel'i PDF'ye dışa aktarırken yazı tiplerini nasıl gömeriz?
 url: /tr/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PDF'ye dışa aktarırken C# ile yazı tiplerini nasıl gömmek gerekir
 
 Eğer bir Excel çalışma kitabını PDF'ye dışa aktarırken **yazı tiplerini nasıl gömeceğinizi** öğrenmeniz gerekiyorsa, bu kılavuz tam süreci gösterir. **Excel'i PDF'ye dışa aktarmayı** yazı tipleri gömülü şekilde öğrenecek ve ortaya çıkan dosyanın herhangi bir cihazda doğru görüntülenmesini sağlayacaksınız.
@@ -190,8 +186,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Tam Kılavuz](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Adım Adım Kılavuz](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Excel'den PDF Dışa Aktarma – Çalışma Kitabını PDF Olarak Kaydetme Tam Kılavuzu](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

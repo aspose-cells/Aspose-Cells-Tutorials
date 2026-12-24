@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione delle forme in Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -177,11 +170,3 @@ Pronti a prendere il controllo degli elementi visivi del vostro documento Excel?
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare la manipolazione dei documenti Excel con Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import danych z programu Excel
-
 
 tym kompleksowym przewodniku przeprowadzimy Cię przez proces importowania danych z plików Excela przy użyciu potężnej biblioteki Aspose.Cells for Java. Niezależnie od tego, czy pracujesz nad analizą danych, raportowaniem, czy jakąkolwiek aplikacją Java, która wymaga integracji danych Excela, Aspose.Cells upraszcza to zadanie. Zaczynajmy.
 
@@ -79,7 +72,6 @@ Skompiluj i uruchom kod Java w swoim IDE. Upewnij się, że masz plik Excel o na
 
 Teraz wiesz, jak importować dane z Excela za pomocą Aspose.Cells dla Java. Ta biblioteka oferuje szerokie możliwości pracy z plikami Excela w aplikacjach Java, dzięki czemu integracja danych staje się dziecinnie prosta.
 
-
 ## Często zadawane pytania
 
 ### 1. Czy mogę importować dane z określonych arkuszy Excela?
@@ -98,11 +90,3 @@ Teraz wiesz, jak importować dane z Excela za pomocą Aspose.Cells dla Java. Ta 
    Odwiedź dokumentację Aspose.Cells [Tutaj](https://reference.aspose.com/cells/java/) aby uzyskać szczegółowe informacje i przykłady.
 
 Możesz swobodnie eksplorować dalej i dostosować ten kod do swoich konkretnych wymagań importu danych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

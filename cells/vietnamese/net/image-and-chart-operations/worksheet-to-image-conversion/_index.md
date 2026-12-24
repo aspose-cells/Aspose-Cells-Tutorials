@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Worksheet sang Image trong .NET
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Aspose.Cells hỗ trợ nhiều định dạng hình ảnh, bao gồm JPEG, PNG,
 Bạn có thể truy cập diễn đàn hỗ trợ cho Aspose.Cells [đây](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?
 Có thể xin giấy phép tạm thời bằng cách đến thăm họ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

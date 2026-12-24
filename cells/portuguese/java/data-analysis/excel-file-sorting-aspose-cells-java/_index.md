@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como classificar arquivos do Excel por cor de célula usando Aspose.Cells Java: um guia completo
 
 ## Introdução
@@ -180,11 +173,3 @@ Explore recursos adicionais do Aspose.Cells, como filtragem de dados e geração
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells hoje mesmo e transforme a maneira como você lida com arquivos do Excel em Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

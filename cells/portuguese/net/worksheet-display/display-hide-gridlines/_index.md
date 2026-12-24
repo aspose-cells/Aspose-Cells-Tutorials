@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir ou ocultar linhas de grade na planilha
 
 ## Introdução
@@ -86,12 +80,3 @@ Aspose.Cells oferece um teste gratuito, mas para uso extensivo ou recursos avan�
 Com certeza! O Aspose.Cells é altamente versátil e oferece uma ampla gama de propriedades para manipular planilhas, como formatar células, adicionar fórmulas e muito mais.
 ### Onde posso obter suporte para usar o Aspose.Cells?
 Para obter suporte e perguntas sobre Aspose.Cells, você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

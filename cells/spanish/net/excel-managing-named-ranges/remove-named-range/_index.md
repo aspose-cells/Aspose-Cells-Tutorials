@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar rango con nombre en Excel
 
 ## Introducción
@@ -222,11 +216,3 @@ Admite principalmente lenguajes .NET como C# y VB.NET, entre otros.
 
 ### ¿Dónde puedo buscar apoyo si tengo problemas?
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para ayudar con cualquier consulta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

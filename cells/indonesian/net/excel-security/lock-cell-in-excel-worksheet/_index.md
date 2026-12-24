@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kunci Sel Di Lembar Kerja Excel
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Tentu saja! Anda dapat membuka sel dengan mengatur `IsLocked` ingatlan `false` d
 
 ### Ingyenesen használható az Aspose.Cells?
 Aspose.Cells menawarkan uji coba gratis bagi pengguna. Namun, untuk penggunaan berkelanjutan, Anda perlu membeli lisensi. Kunjungi [Aspose vásárlási oldal](https://purchase.aspose.com/buy) további részletekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

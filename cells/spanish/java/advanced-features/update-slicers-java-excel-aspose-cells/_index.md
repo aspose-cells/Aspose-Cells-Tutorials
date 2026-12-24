@@ -14,12 +14,6 @@ url: /es/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar archivo Excel Java y actualizar segmentadores usando Aspose.Cells para Java
 
 ## Introducción
@@ -251,11 +245,3 @@ Optimizar el rendimiento es crítico al trabajar con archivos grandes o operacio
 **Última actualización:** 2026-02-27  
 **Probado con:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

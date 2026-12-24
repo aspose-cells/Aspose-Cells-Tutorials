@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hyperlinktypen detecteren en beheren in .NET Excel-werkmappen met Aspose.Cells
 
 ## Invoering
@@ -164,12 +157,3 @@ A5: Gebruik de `LinkType` eigenschap om elke hyperlink te differentiëren en die
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells en transformeer de manier waarop u Excel-bestanden in .NET verwerkt!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

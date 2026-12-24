@@ -48,10 +48,6 @@ title: Tạo HTML từ bảng trong C# – Hướng dẫn đầy đủ
 url: /vi/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML từ bảng trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo HTML từ dữ liệu bảng** nằm trong một workbook Excel chưa? Có thể bạn muốn nhúng một bảng kiểu bảng tính vào một trang web, hoặc bạn chỉ cần một cách nhanh chóng để chia sẻ chế độ xem chỉ‑đọc mà không cần tệp Excel nặng. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế, từ đầu tới cuối, **xuất excel table html**, **chuyển đổi excel table html**, và cuối cùng **lưu excel table html** dưới dạng tệp trên đĩa — tất cả chỉ với vài dòng C#.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

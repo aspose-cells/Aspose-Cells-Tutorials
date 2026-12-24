@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw wysokość wiersza w arkuszu kalkulacyjnym za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -85,11 +79,3 @@ Tak, Aspose.Cells wymaga licencji do użytku komercyjnego. Możesz eksplorować 
 Oczywiście! Możesz obliczyć wysokość na podstawie zawartości komórek, a następnie ustawić ją za pomocą pętli, aby dostosować każdy wiersz w razie potrzeby.
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Można znaleźć obszerną dokumentację [Tutaj](https://reference.aspose.com/cells/net/) aby pomóc Ci w dalszych pracach w programie Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

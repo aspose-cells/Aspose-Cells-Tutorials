@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k informacím o webovém rozšíření
 
 ## Zavedení
@@ -131,11 +125,3 @@ Aspose.Cells podporuje více programovacích jazyků, včetně C#, VB.NET a ASP.
 
 ### Mohu si Aspose.Cells vyzkoušet zdarma?
 Rozhodně! Bezplatnou zkušební verzi můžete získat na [tento odkaz](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

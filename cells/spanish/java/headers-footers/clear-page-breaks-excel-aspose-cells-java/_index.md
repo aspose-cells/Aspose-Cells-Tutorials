@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Borrar saltos de página en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -194,11 +187,3 @@ En esta guía, hemos explorado cómo borrar saltos de página horizontales y ver
 **Próximos pasos:**
 - Experimente con diferentes hojas de trabajo y libros de trabajo para practicar estas técnicas.
 - Explore características adicionales de Aspose.Cells para Java para mejorar aún más sus capacidades de manejo de documentos de Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

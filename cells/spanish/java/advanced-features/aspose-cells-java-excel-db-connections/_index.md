@@ -16,19 +16,6 @@ url: /es/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestionar conexiones de base de datos de Excel para un panel dinámico de Excel con Aspose.Cells para Java
 
 En las aplicaciones actuales impulsadas por datos, **gestionar conexiones de base de datos de Excel** es una habilidad crítica, especialmente cuando deseas crear un **panel dinámico de Excel** que se actualice automáticamente a partir de bases de datos en tiempo real. Este tutorial te guía a través del uso de Aspose.Cells para Java para **enumerar conexiones de datos de Excel**, obtener **detalles de la conexión a la base de datos**, y **modificar los parámetros de la conexión de base de datos de Excel** para que tus paneles se mantengan actualizados sin intervención manual.
@@ -211,11 +198,3 @@ R: Usa `dbConn.setCommand("NEW SQL QUERY")` y luego guarda el libro para aplicar
 **Última actualización:** 2026-03-17  
 **Probado con:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

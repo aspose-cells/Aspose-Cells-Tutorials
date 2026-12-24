@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में फ़ॉन्ट अंडरलाइन प्रकार का उपयोग करना
 
 ## परिचय
@@ -124,11 +118,3 @@ Aspose.Cells for .NET, .NET अनुप्रयोगों में Excel �
 Aspose.Cells XLS, XLSX, CSV, और कई अन्य सहित विभिन्न प्रारूपों का समर्थन करता है।
 ### मैं Aspose.Cells के लिए सहायता या समर्थन कहां पा सकता हूं?
 आप Aspose वेबसाइट पर सामुदायिक सहायता और फ़ोरम तक पहुँच सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

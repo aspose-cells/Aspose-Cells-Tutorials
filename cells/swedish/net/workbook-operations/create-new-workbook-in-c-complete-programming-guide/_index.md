@@ -22,10 +22,6 @@ title: Skapa ny arbetsbok i C# – Komplett programmeringsguide
 url: /sv/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **skapa ny arbetsbok** i C# men varit osäker på var du ska börja? Du är inte ensam. Oavsett om du automatiserar en rapporteringspipeline eller bara leker med Excel‑formler i kod, är förmågan att skapa en arbetsbok, lägga in formler som `EXPAND` eller `COT`, och sedan **spara arbetsbok till fil** en grundläggande färdighet för alla .NET‑utvecklare.
@@ -175,8 +171,3 @@ Du vet nu **hur du skapar nya arbetsboks‑objekt** i C#, utnyttjar kraften i `E
 Känn dig fri att experimentera: ändra arrayvärdena, justera vinkeln eller skriv resultatet till ett annat blad. Himlen är gränsen när du kombinerar C# med Excels moderna formelmotor.
 
 Lycka till med kodningen, och må dina kalkylblad alltid beräkna korrekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /cs/java/cell-operations/set-column-width-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit šířku sloupce v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -199,14 +193,6 @@ Nyní máte kompletní, end‑to‑end průvodce, jak **nastavit šířku sloupc
 - **Bezplatná zkušební verze**: [Aspose Free Trials](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

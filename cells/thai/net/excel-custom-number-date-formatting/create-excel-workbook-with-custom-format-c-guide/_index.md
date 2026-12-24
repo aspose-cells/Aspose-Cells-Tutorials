@@ -77,10 +77,6 @@ title: สร้าง Workbook Excel ด้วยรูปแบบกำหน
 url: /th/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วยรูปแบบกำหนดเอง – คู่มือ C#
 
 เคยต้อง **create excel workbook** ตั้งแต่เริ่มต้น ใส่ตัวเลขลงในเซลล์ แล้วส่งไฟล์นั้นเป็น CSV หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ ในหลาย ๆ pipeline การสร้างไฟล์ Excel มีจุดมุ่งหมายเพื่อส่งต่อให้ระบบอื่นที่รับแค่ CSV เท่านั้น และการจัดรูปแบบให้ถูกต้องมักเป็นเรื่องยุ่งยาก  
@@ -224,8 +220,3 @@ A: Aspose.Cells รองรับ .NET Standard 2.0 ขึ้นไป ด�
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 시트를 손쉽게 이동: 포괄적인 가이드
 ## 소개
 오늘날 데이터 중심 환경에서 보고서를 자동화하거나 Excel 파일을 애플리케이션에 통합하는 개발자에게는 Excel 통합 문서를 효율적으로 관리하는 것이 필수적입니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel 워크시트를 효과적으로 로드, 액세스, 이동 및 저장하는 방법을 보여줍니다.
@@ -129,11 +122,3 @@ A5: 예, 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포�
 - **구입:** 라이센스를 구매하세요 [지금](https://purchase.aspose.com/buy)
 - **무료 체험:** 무료 체험판을 통해 기능을 탐색해보세요 [여기](https://releases.aspose.com/cells/java/)
 - **임시 면허:** 모든 기능을 사용하려면 임시 라이센스를 받으세요 [여기](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod souborů aplikace Excel do jiných formátů
 
 ## Zavedení
@@ -99,13 +95,6 @@ Naučte se, jak pomocí Aspose.Cells v C# převést soubory XLSX do CSV s podrob
 ### [Vytvoření PowerPointu z Excelu s Aspose.Cells – krok‑za‑krokem průvodce](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
 Naučte se, jak pomocí Aspose.Cells v .NET vytvořit prezentaci PowerPoint z dat Excelu v podrobném krok‑za‑krokem průvodci.
 
-
-
-
-
-
-
-
 ### [Uložení Excelu jako DOCX v C# – Kompletní průvodce krok za krokem](./save-excel-as-docx-with-c-complete-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.Cells v C# uložit soubor Excel jako DOCX v podrobném průvodci krok za krokem.
 ### [Vytvoření nového sešitu – Export Excel do TXT s plnou přesností v .NET](./create-new-workbook-export-excel-to-txt-with-full-precision/)
@@ -154,10 +143,3 @@ Naučte se, jak programově převést soubor Excel do prezentace PowerPoint pomo
 Naučte se uložit sešit jako CSV a exportovat data do TXT s vlastním formátováním pomocí Aspose.Cells v C#.
 ### [Export Excel do PowerPointu s editovatelnými grafy v C#](./export-excel-to-powerpoint-with-editable-charts-in-c/)
 Naučte se exportovat Excel do PowerPointu a zachovat editovatelné grafy pomocí Aspose.Cells v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

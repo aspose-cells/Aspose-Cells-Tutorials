@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác tệp Excel .NET với Aspose.Cells: Luồng & Ngắt trang
 
 Trong lĩnh vực phát triển phần mềm năng động, việc thành thạo thao tác tệp Excel theo chương trình là điều cần thiết. Cho dù bạn đang tạo báo cáo, tự động hóa xử lý dữ liệu hay tích hợp các hệ thống phức tạp, việc xử lý hiệu quả các tệp Excel có thể tiết kiệm vô số giờ. Hướng dẫn toàn diện này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để mở tệp Excel qua FileStream và thao tác ngắt trang bảng tính—biến đổi cách tiếp cận của bạn đối với tự động hóa Excel.
@@ -149,11 +142,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở và thao
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn tự tin xử lý các thao tác trên tệp Excel. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

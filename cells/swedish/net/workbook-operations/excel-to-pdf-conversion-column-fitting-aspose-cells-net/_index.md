@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel till PDF-konvertering: Aspose.Cells .NET för perfekt kolumnpassning
 
 ## Introduktion
@@ -143,11 +136,3 @@ Försök att experimentera med olika konfigurationer inom `PdfSaveOptions` för 
 - **Gratis provperiod**Börja med en provperiod för att utforska funktioner [här](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i Aspose community forum för hjälp och diskussioner på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

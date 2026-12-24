@@ -23,10 +23,6 @@ title: Jak osadzić czcionki w HTML – konwertuj Excel do HTML w C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML – Konwertuj Excel do HTML przy użyciu C#
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki w HTML**, aby konwersja z Excela do HTML wyglądała idealnie? Nie jesteś jedyny. Podczas eksportu skoroszytu do HTML domyślnie odwołuje się do czcionek systemowych, co może zepsuć układ na maszynach, które nie mają tych czcionek zainstalowanych.  
@@ -201,8 +197,3 @@ Następnie możesz zbadać **create HTML from Excel** dla wielu arkuszy lub zag�
 Wypróbuj, dostosuj opcje i pozwól, by osadzone czcionki wykonały ciężką pracę. Jeśli napotkasz problemy, zostaw komentarz — powodzenia w kodowaniu!  
 
 ![Jak osadzić czcionki w HTML – przykład](https://example.com/images/embed-fonts.png "Jak osadzić czcionki w HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

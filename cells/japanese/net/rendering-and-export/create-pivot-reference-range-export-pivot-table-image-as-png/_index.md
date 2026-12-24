@@ -22,10 +22,6 @@ title: ピボット参照範囲の作成 – ピボットテーブル画像をPN
 url: /ja/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボット参照範囲の作成 – ピボットテーブル画像を PNG としてエクスポート
 
 C# で Excel ワークブックの **ピボット参照範囲を作成** したいですか？数行のコードだけで **ピボットテーブル画像をエクスポート** し、**Excel の範囲を PNG として保存** できます。実務では、ライブのピボットを静的画像に変換することで、レポートやメール、ダッシュボードに分析結果を埋め込む際に、ワークブック全体を持ち込む必要がなくなります。
@@ -228,8 +224,3 @@ Aspose.Cells を使って C# で **ピボット参照範囲を作成**、**ピ�
 ここからはバッチエクスポート、別画像形式（SVG、JPEG）への変換、あるいは PNG を PDF や Word に埋め込むといった応用が可能です。ピボットを静的グラフィックとしてキャプチャすれば、可能性は無限に広がります。
 
 質問や難しいシナリオがあれば下のコメント欄にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على حدود رسم الكائنات باستخدام Aspose.Cells
-
 
 ## مقدمة
 
@@ -162,11 +155,3 @@ Aspose.Cells هي مكتبة قوية مصممة للعمل مع ملفات Exce
 
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) حيث يمكنك طرح الأسئلة والحصول على المساعدة من المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

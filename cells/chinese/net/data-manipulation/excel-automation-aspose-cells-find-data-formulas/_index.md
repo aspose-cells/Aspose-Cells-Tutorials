@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 自动执行 Excel 数据和公式搜索
 
 ## 介绍
@@ -168,11 +161,3 @@ else
 - **免费试用：** 试用 Aspose.Cells，可从以下网址免费试用 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **临时执照：** 通过以下方式获取临时评估访问权限 [临时执照](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入常见问题和解决方案的讨论 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

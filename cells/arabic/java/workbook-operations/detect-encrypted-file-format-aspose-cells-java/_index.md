@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية اكتشاف تنسيق الملفات المشفرة باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -201,11 +194,3 @@ public class Main {
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لتطبيق كشف تنسيقات الملفات المشفرة باستخدام Aspose.Cells في Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

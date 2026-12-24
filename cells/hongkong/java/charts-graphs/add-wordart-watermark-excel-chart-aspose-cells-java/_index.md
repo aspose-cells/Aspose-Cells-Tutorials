@@ -11,12 +11,6 @@ url: /zh-hant/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 為 Excel 圖表新增機密浮水印
 
 ## 介紹
@@ -187,11 +181,3 @@ A: 依名稱或索引在 `chart.getShapes()` 中找到該形狀，呼叫 `shape.
 **最後更新：** 2026-03-28  
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

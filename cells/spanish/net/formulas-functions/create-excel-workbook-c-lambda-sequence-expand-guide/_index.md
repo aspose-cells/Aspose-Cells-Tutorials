@@ -24,10 +24,6 @@ title: Crear libro de Excel en C# – Guía de Lambda, SEQUENCE y EXPAND
 url: /es/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel C# – Guía de LAMBDA, SEQUENCE y EXPAND
 
 ¿Alguna vez necesitaste **crear libro de Excel C#** para un informe automatizado, pero no estabas seguro de qué llamadas a la API usar? No estás solo: muchos desarrolladores se topan con el mismo obstáculo al adentrarse por primera vez en la generación programática de Excel. En esta guía verás un ejemplo completo y ejecutable que cubre todo, desde la nueva **función SEQUENCE de Excel** hasta la poderosa **función LAMBDA de Excel**, e incluso cómo **expandir matrices en Excel**.  
@@ -206,8 +202,3 @@ Y cuando abras *NewFunctions.xlsx* verás los mismos números distribuidos en la
 
 - **¿Guardar en un stream en lugar de un archivo?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

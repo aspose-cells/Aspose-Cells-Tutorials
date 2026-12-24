@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で自己終了タグをプログラム的に認識する
 
 ## 導入
@@ -83,11 +77,3 @@ Aspose.Cells for .NET を使って、Excel で自己終了タグをプログラ�
 はい、Aspose.Cells は .NET Core を含む複数の .NET バージョンと互換性があります。
 ### Aspose.Cells のライセンスを購入するにはどうすればよいですか?  
 あなたはできる [ここでライセンスを購入](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

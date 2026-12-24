@@ -70,12 +70,6 @@ url: /ko/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 텍스트 함수를 사용하여 Java에서 셀을 연결하는 방법
 
 이 튜토리얼에서는 Aspose.Cells for Java API를 사용하여 **셀을 연결하는 방법**과 기타 필수 Excel 텍스트 함수를 다루는 방법을 배웁니다. 이름을 병합하거나 동적 URL을 만들거나 가져온 데이터를 정리해야 할 때, 이러한 함수를 마스터하면 스프레드시트가 훨씬 강력해지고 Java 코드도 더 깔끔해집니다.
@@ -265,11 +259,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Aspose.Cells for Java를 사용하여 Excel에서 텍스트를 숫자로 변환하는 방법](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Aspose.Cells for Java로 워크북 셀 조작 마스터: Excel 자동화 완전 가이드](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells for Java로 Excel 추가 기능 함수 마스터](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

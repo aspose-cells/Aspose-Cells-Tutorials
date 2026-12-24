@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pemuatan Bentuk yang Efisien dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -135,11 +128,3 @@ A: Manfaatkan forum Aspose atau hubungi layanan pelanggan mereka untuk mendapatk
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan menguasai teknik ini, Anda dapat meningkatkan kemampuan penanganan file Excel secara signifikan dalam aplikasi .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cómo duplicar Pivot en C# – Guía completa paso a paso
 url: /es/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo duplicar una tabla dinámica en C# – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado **cómo duplicar una tabla dinámica** de forma programática sin arrastrarla manualmente en Excel? No eres el único. En muchos flujos de informes se necesita el mismo diseño de tabla dinámica en un nuevo conjunto de filas, y hacerlo a mano es una pérdida de tiempo.  
@@ -182,8 +178,3 @@ Ahora sabes **how to duplicate pivot** tablas en C# usando Aspose.Cells, y has v
 - Integrar el código en una API ASP.NET Core para que los usuarios puedan subir un archivo y recibir instantáneamente una versión con la tabla dinámica duplicada.
 
 ¡Feliz codificación, y que tu automatización de Excel sea siempre fluida!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

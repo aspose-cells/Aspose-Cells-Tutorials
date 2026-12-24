@@ -63,10 +63,6 @@ url: /ar/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير نظام تاريخ Excel إلى 1904 باستخدام Aspose.Cells Java
 
 في هذا الدرس ستتعلم كيفية **تغيير نظام تاريخ Excel** إلى تنسيق 1904 باستخدام Aspose.Cells للـ Java. نظام 1904 ضروري عندما تحتاج إلى الحفاظ على تواريخ ماك القديمة أو التوافق مع نماذج مالية تتوقع تلك الحقبة. سنستعرض تثبيت المكتبة، تحميل دفتر العمل، تبديل نظام التاريخ، وحفظ النتيجة — كل ذلك دون الحاجة إلى Microsoft Excel على الخادم.
@@ -220,10 +216,3 @@ workbook.getSettings().setDate1904(false);
 - [تحويل Excel إلى PDF بكفاءة مع تنسيقات تاريخ مخصصة باستخدام Aspose.Cells للـ Java](/cells/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Aspose.Cells للـ Java: كيفية إنشاء وتنسيق دفاتر عمل Excel بكفاءة](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [إتقان معالجة Excel باستخدام Aspose.Cells للـ Java: عمليات دفتر العمل وتنسيق الخلايا](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

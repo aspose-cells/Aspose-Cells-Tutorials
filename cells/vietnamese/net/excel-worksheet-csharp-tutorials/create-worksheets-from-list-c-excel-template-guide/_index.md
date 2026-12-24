@@ -43,10 +43,6 @@ title: Tạo các trang tính từ danh sách – Hướng dẫn mẫu Excel b�
 url: /vi/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các trang tính từ danh sách – Hướng dẫn mẫu Excel C#
 
 Bạn đã bao giờ cần **tạo các trang tính từ danh sách** nhưng không chắc làm sao biến một bộ sưu tập đơn giản thành một tệp Excel đầy đủ? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo hoặc nhân sự, bạn bắt đầu với một mẫu duy nhất, cung cấp cho nó danh sách các phòng ban, và mong muốn một trang tính mới cho mỗi mục—tất cả mà không cần sao chép trang tính thủ công.
@@ -278,8 +274,3 @@ Các hướng dẫn sau đây đề cập tới các chủ đề liên quan ch�
 - [Tạo Đối Tượng Danh Sách Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Từng Bước](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Cách Gộp Các Trang Tính Trong Excel Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [Cách Mở Khóa và Bảo Vệ Các Trang Tính Excel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

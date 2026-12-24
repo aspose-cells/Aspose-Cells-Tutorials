@@ -48,10 +48,6 @@ url: /it/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come unire file Excel con Aspose.Cells per Java
 
 Aspose.Cells for Java ti consente di **come unire excel** cartelle di lavoro rapidamente e in modo affidabile, senza la necessità di avere Microsoft Excel installato. In questa guida imparerai come configurare la libreria, creare nuove cartelle di lavoro, aggiungere dati, applicare formattazione e utilizzare l'API integrata `Workbook.merge` per combinare più file in un unico foglio di calcolo pronto per la pubblicazione.
@@ -211,10 +207,3 @@ R: Crea un oggetto `Validation`, imposta il suo `Type`, `Operator` e i messaggi 
 - [Creare e accedere ai fogli Excel, aggiungere segnalibri PDF usando Aspose.Cells per Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Padroneggiare la manipolazione delle celle del workbook con Aspose.Cells in Java: Guida completa all'automazione di Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Padroneggiare Aspose.Cells Java: istanziare workbook e sfruttare i Smart Markers per la manipolazione dei dati](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

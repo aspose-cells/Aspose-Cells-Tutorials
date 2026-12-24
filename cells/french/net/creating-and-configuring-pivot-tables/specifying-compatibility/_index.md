@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier la compatibilité du fichier Excel par programmation dans .NET
 
 ## Introduction
@@ -248,11 +242,3 @@ Vous pouvez utiliser le `StringValue` propriété d'un `Cell` objet pour obtenir
 
 ### Puis-je personnaliser la mise en forme des cellules au-delà de la hauteur et de la largeur des lignes ?  
 Absolument ! Aspose.Cells permet un formatage complet des cellules. Vous pouvez modifier les styles de police, les couleurs, les bordures, le format des nombres et bien plus encore grâce à l'outil `Style` classe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

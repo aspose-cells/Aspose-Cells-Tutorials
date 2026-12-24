@@ -60,12 +60,6 @@ url: /hu/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Java – Hogyan automatizáljuk az Excelt az Aspose.Cells for Java segítségével
 
 **Bevezetés**
@@ -289,17 +283,8 @@ A következő lépések közé tartozik a fejlett funkciók, például pivot tá
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be az Aspose.Cells Java segítségével | Munkafüzet műveletek útmutató](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan töröljünk sorokat Excel-ben az Aspose.Cells for Java segítségével | Útmutató & Tutorial](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

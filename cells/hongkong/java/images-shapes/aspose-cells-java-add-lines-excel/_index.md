@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 在 Excel 中加入線條
 
 ## 介紹
@@ -190,11 +183,3 @@ System.out.println("Excel file with lines saved successfully!");
 - **支持：** [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南旨在為您提供有效使用 Aspose.Cells Java 增強 Excel 文件所需的知識和工具。今天就開始實施這些技術吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

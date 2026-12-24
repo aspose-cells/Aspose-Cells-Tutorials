@@ -23,10 +23,6 @@ title: Tạo Workbook Excel bằng C# – Thêm bình luận và lưu dưới d�
 url: /vi/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook C# – Thêm Ghi chú & Lưu dưới dạng XLSX
 
 Bạn đã bao giờ cần **tạo Excel workbook C#** và dán một ghi chú vào trong một ô, nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi *cách thêm comment* mà không cần mở Excel thủ công.  
@@ -194,8 +190,3 @@ Nếu bạn muốn tìm hiểu về **add excel comment** một cách lập trì
 Việc thêm comment vào file Excel từ C# không cần phải là một công việc vất vả. Bằng cách tận dụng engine Smart Marker của Aspose.Cells, bạn có được một cách ngắn gọn, dựa trên dữ liệu để **add excel comment**, **generate excel comment**, và **save workbook as xlsx** với tối thiểu mã lặp.  
 
 Hãy thử nghiệm, điều chỉnh JSON, và xem bạn nhanh chóng biến dữ liệu thô thành một bảng tính tinh tế, đầy comment. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 使用密码保护整个工作表
 
 ## 介绍
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 当然！您可以轻松致电 `Unprotect` 当您想要解除保护时，请在工作表上执行方法。
 ### 我可以在购买之前测试 Aspose.Cells 吗？
 是的！Aspose.Cells 提供 [免费试用](https://releases.aspose.com/) 这样您就可以探索它的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

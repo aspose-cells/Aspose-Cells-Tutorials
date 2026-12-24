@@ -23,10 +23,6 @@ title: Vytvořte Word z Excelu – Rychlý C# průvodce
 url: /cs/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Wordu z Excelu – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **create word from excel**, ale nebyli jste si jisti, kterou API použít? Nejste sami – mnoho vývojářů narazí na stejnou překážku, když se snaží převést tabulku na upravenou Word zprávu.  
@@ -172,8 +168,3 @@ Co dál? Zvažte následující nápady:
 - **Exportovat do PDF** po kroku DOCX pro verzi jen ke čtení (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Neváhejte experimentovat a neostýchejte se zanechat komentář, pokud narazíte na scénář, který jsme neprobírali. Šťastné programování a užívejte si převod těchto tabulek na upravené Word zprávy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

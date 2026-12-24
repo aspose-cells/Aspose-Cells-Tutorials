@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desbloquear hoja de Excel protegida
 
 ## Introducción
@@ -134,11 +128,3 @@ Si una hoja está protegida con contraseña y usted no la tiene, la biblioteca n
 
 ### ¿Dónde puedo encontrar más tutoriales de Aspose.Cells?
 Puedes comprobarlo [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías detalladas y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

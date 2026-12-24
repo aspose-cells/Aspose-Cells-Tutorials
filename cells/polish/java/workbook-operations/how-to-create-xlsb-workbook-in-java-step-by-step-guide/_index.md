@@ -35,10 +35,6 @@ title: Jak stworzyć skoroszyt XLSB w Javie – przewodnik krok po kroku
 url: /pl/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt XLSB w Javie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć skoroszyt XLSB w Javie**, ten tutorial pokaże Ci dokładne kroki, jak zrobić to przy użyciu Aspose.Cells. Dowiesz się także, jak **zapisać skoroszyt jako XLSB** dodając własne właściwości arkusza, aby plik był gotowy do dalszego przetwarzania lub raportowania.
@@ -189,8 +185,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak zapisać pliki xlsb z własnymi właściwościami przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Utwórz nowy skoroszyt Aspose – dodaj własną właściwość Excel i zapisz jako XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Utwórz skoroszyt Excel w Javie przy użyciu Aspose.Cells – Kompletny przewodnik](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 스마트 마커를 사용한 수식 평가 방법 – 완전 가이드
 url: /ko/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커를 사용한 수식 평가 방법 – 완전 가이드
 
 Excel 템플릿을 수동으로 열지 않고 **수식을 평가하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 스프레드시트가 실시간으로 숫자를 계산해야 하는데, 가장 쉬운 방법은 Aspose.Cells가 스마트 마커를 통해 계산을 처리하도록 하는 것입니다.  
@@ -201,8 +197,3 @@ namespace SmartMarkerFormulaDemo
 - [동적 Excel 보고를 위한 C# Aspose.Cells 스마트 마커 구현 방법](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [스마트 마커에서 동적 수식 사용하기 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Aspose.Cells 스마트 마커로 IsBlank 평가하기](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

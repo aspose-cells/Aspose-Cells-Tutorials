@@ -60,10 +60,6 @@ url: /es/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar la automatización de Excel: crear libros de trabajo y gráficos con Aspose.Cells Java
 
 ## Introducción
@@ -331,10 +327,3 @@ R: Visite el [Aspose forum](https://forum.aspose.com/c/cells/9) para soluciones 
 - [Aspose.Cells Java: Crear y Guardar Libros de Excel - Guía Paso a Paso](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Cómo Cambiar Etiquetas de Datos de Gráficos y Modificar Gráficos de Excel Usando Aspose.Cells para Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Automatización de Excel con Aspose.Cells Java: Cargar y Encontrar Datos en Libros de Trabajo](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

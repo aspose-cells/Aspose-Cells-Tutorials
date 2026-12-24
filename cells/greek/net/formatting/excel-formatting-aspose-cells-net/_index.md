@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη μορφοποίηση κελιών Excel και τη διαχείριση βιβλίων εργασίας με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -199,12 +192,3 @@ A5: Μπορείτε να αποκτήσετε πρόσβαση σε μια ολ
 - **Υποστήριξη**Για ερωτήσεις και υποστήριξη από την κοινότητα, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να χειρίζεστε δεδομένα Excel πιο αποτελεσματικά χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

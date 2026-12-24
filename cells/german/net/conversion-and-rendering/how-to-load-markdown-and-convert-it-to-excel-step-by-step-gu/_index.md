@@ -24,10 +24,6 @@ title: Wie man Markdown lädt und in Excel konvertiert – Schritt‑für‑Schr
 url: /de/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Markdown lädt und in Excel konvertiert – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Markdown lädt** und sofort eine Excel‑Datei daraus erhält? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie Dokumentation, Berichte oder sogar einfache Notizen, die in Markdown geschrieben wurden, in eine Tabelle umwandeln müssen, die Geschäfts‑User bearbeiten können.  
@@ -240,8 +236,3 @@ Was kommt als Nächstes? Versuchen Sie, das Skript zu erweitern, um:
 Experimentieren Sie, teilen Sie Ihre Erkenntnisse oder stellen Sie Fragen in den Kommentaren. Viel Spaß beim Coden und beim Transformieren Ihrer Markdown‑Dateien in leistungsstarke Tabellen!  
 
 ![Diagramm, das zeigt, wie eine Markdown‑Datei durch MarkdownLoadOptions in ein Workbook und schließlich in eine Excel‑Datei fließt – veranschaulicht, wie man Markdown lädt und in Excel konvertiert]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

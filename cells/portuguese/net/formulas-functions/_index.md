@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fórmulas e funções do Excel com Aspose.Cells para .NET
 
 ## Introdução
@@ -180,11 +173,3 @@ Para implementação robusta da fórmula:
 Ao dominar esses recursos de fórmula com o Aspose.Cells para .NET, você pode criar mecanismos de cálculo sofisticados em suas planilhas que fornecem resultados precisos e dinâmicos sem exigir instalação do Excel.
 ### [Como usar WRAPCOLS em C# – Redimensionar um array para uma matriz no Excel](./how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 Aprenda a usar a função WRAPCOLS em C# com Aspose.Cells para transformar um array unidimensional em uma matriz no Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

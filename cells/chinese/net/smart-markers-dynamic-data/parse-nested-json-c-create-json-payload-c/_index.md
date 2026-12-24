@@ -17,10 +17,6 @@ title: 解析嵌套 JSON C# – 创建 JSON 负载 C#
 url: /zh/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Nested JSON C# – Create JSON Payload C#  
 
 是否曾经需要 **parse nested JSON C#**，却不知从何入手？你并不孤单——很多开发者在面对对象内部包含数组的数据时都会卡住。好消息是，只需几行代码，你既可以 **create JSON payload C#**，又可以让 SmartMarkers 为你遍历嵌套结构。
@@ -178,8 +174,3 @@ Order Id: 2
 尽情实验吧——把 `Orders` 数组换成客户、发票或任何层级化数据，都可以 **parse nested json c#**。模式保持不变。
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

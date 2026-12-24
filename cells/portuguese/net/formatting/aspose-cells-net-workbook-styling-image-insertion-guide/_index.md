@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize o Excel com Aspose.Cells: Estilo de pasta de trabalho e inserção de imagens
 
 ## Dominando o Aspose.Cells .NET: Um guia completo para estilização de pastas de trabalho e inserção de imagens
@@ -198,11 +191,3 @@ Agora, você já deve estar bem equipado para inicializar pastas de trabalho, es
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Agora, vá em frente e implemente sua solução usando o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

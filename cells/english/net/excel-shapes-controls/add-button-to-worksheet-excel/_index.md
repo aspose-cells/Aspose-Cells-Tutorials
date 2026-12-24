@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-shapes-controls/add-button-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add a Button to Worksheet in Excel
 
 ## Introduction
@@ -123,11 +117,3 @@ Use the `PlacementType.Move` property to allow the button to resize with the cel
 Absolutely! You can add as many buttons as you need by calling the `AddButton` method multiple times.
 ### Can I customize the button appearance further?
 Yes, you can modify many properties, including the background color, border style, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

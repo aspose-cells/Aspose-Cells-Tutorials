@@ -35,10 +35,6 @@ title: Ubah Excel ke PowerPoint dan atur area cetak
 url: /id/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Excel ke PowerPoint dan mengatur area cetak
 
 Jika Anda perlu **convert Excel to PowerPoint**, panduan ini menunjukkan secara tepat cara melakukannya di C#. Dengan mendefinisikan area cetak terlebih dahulu, Anda mengontrol sel mana yang muncul di setiap slide, dan file PPTX akhir sesuai dengan harapan tata letak Anda. Solusi ini juga menjawab “how to export Excel” dan “how to set print area” menggunakan basis kode yang sama.
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Atur Area Cetak di Excel dan Ekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Atur Area Cetak Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

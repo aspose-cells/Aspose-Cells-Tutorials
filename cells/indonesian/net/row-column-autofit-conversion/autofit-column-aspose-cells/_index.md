@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyesuaian Otomatis Kolom di Aspose.Cells .NET
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Aspose.Cells adalah pustaka berbayar, tetapi menawarkan versi uji coba gratis ya
 Anda dapat menemukan dokumentasi dan contoh terperinci di [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Jika Anda memiliki pertanyaan atau memerlukan bantuan, Anda dapat mengunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet metaadat-kezelésének elsajátítása Java nyelven az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -179,11 +172,3 @@ A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9)
 - **Ingyenes próbaverzió:** Kezdj egy ingyenes próbaverzióval, hogy kipróbálhasd az Aspose.Cells képességeit.
 - **Ideiglenes engedély:** Kérjen ideiglenes engedélyt részletes kivizsgálás céljából.
 - **Támogatás:** Hozzáférés a közösségi és szakmai támogatáshoz a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

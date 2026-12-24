@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βρείτε τον μέγιστο αριθμό γραμμών και στηλών που υποστηρίζονται από τις μορφές XLS και XLSX
 
 ## Εισαγωγή
@@ -86,12 +80,3 @@ Console.WriteLine("FindMaximumRowsAndColumnsSupportedByXLSAndXLSXFormats execute
 Ο μέγιστος αριθμός στηλών που υποστηρίζονται από τη μορφή XLSX (Excel 2007 και νεότερες εκδόσεις) είναι 16.384.
 ### Μπορώ να χρησιμοποιήσω τη βιβλιοθήκη Aspose.Cells for .NET για να εργαστώ με άλλες μορφές αρχείων Excel;
 Ναι, η βιβλιοθήκη Aspose.Cells για .NET υποστηρίζει ένα ευρύ φάσμα μορφών αρχείων Excel, συμπεριλαμβανομένων των XLS, XLSX, ODS και άλλων. Μπορείτε να εξερευνήσετε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για να μάθετε για τις διαθέσιμες λειτουργίες και δυνατότητες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

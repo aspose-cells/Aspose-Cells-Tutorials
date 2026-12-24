@@ -23,10 +23,6 @@ title: Zapisz Excel jako Docx w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Excel jako Docx w C# – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **save Excel as Docx**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy chcą *convert Excel to Word* zachowując wykresy w nienaruszonym stanie. W tym samouczku przeprowadzimy Cię przez dokładny kod, wyjaśnimy, dlaczego każda linia ma znaczenie, i pokażemy, jak osadzić wykresy Excel bez utraty jakości.
@@ -243,8 +239,3 @@ Gotowy na kolejne wyzwanie? Spróbuj zautomatyzować konwersję wsadową, zinteg
 Masz pytania lub trudny skoroszyt, który odmawia konwersji? Napisz komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

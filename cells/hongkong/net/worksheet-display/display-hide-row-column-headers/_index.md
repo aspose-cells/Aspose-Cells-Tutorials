@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中顯示或隱藏行標題和列標題
 
 ## 介紹
@@ -140,11 +134,3 @@ Aspose.Cells 是一個付費庫，但您可以在有限的時間內免費試用�
 
 ### 如果我遇到問題或錯誤怎麼辦？
 如果您在使用 Aspose.Cells 時遇到任何問題，您可以向其專門的 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

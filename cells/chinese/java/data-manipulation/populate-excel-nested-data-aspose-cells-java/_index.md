@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 向 Excel 填充嵌套数据
 
 ## 介绍
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 通过本指南，您学习了如何使用 Aspose.Cells for Java 高效地管理和填充包含嵌套数据的 Excel 工作簿。这种方法不仅简化了复杂数据集的处理，还增强了数据管理流程的灵活性。
 
 为了进一步探索，请考虑深入研究 Aspose.Cells 的更多高级功能或尝试不同类型的数据结构。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

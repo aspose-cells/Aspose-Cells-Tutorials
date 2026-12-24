@@ -24,10 +24,6 @@ title: C# में Excel वर्कबुक बनाएं – टिप्
 url: /hi/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel वर्कबुक बनाएं – टिप्पणी जोड़ें और XLSX के रूप में सहेजें
 
 क्या आपको कभी **create Excel workbook C#** की ज़रूरत पड़ी और किसी सेल में नोट जोड़ना था, लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं—डेवलपर्स लगातार *how to add comment* पूछते रहते हैं बिना Excel को मैन्युअली खोले।  
@@ -197,8 +193,3 @@ comment.Note = "Directly added comment";
 C# से Excel फ़ाइल में टिप्पणी जोड़ना अब झंझट नहीं है। Aspose.Cells के Smart Marker इंजन का उपयोग करके आप एक संक्षिप्त, डेटा‑ड्रिवन तरीका प्राप्त करते हैं जिससे **add excel comment**, **generate excel comment**, और **save workbook as xlsx** न्यूनतम बायलरप्लेट के साथ संभव हो जाता है।  
 
 इसे आज़माएँ, JSON को बदलें, और देखें कि कैसे जल्दी से आप कच्चे डेटा को एक पॉलिश्ड, टिप्पणी‑समृद्ध स्प्रेडशीट में बदल सकते हैं। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء عدة صفوف وأعمدة في Aspose.Cells .NET
 
 ## مقدمة
@@ -109,11 +103,3 @@ fstream.Close();
 يدعم Aspose.Cells تنسيقات ملفات متنوعة، بما في ذلك XLS وXLSX وCSV وغيرها. تحقق من [التوثيق](https://reference.aspose.com/cells/net/) للحصول على القائمة الكاملة.
 ### كيف يمكنني تجربة Aspose.Cells مجانًا؟  
 يمكنك تنزيل [نسخة تجريبية مجانية](https://releases.aspose.com/) أو التقدم بطلب للحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لـ Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

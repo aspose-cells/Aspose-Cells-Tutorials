@@ -49,12 +49,6 @@ url: /id/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Aspose.Cells Java: Cara Menghentikan Perhitungan Rumus di Buku Kerja Excel
 
 ## Pendahuluan
@@ -215,12 +209,3 @@ Dalam tutorial ini Anda belajar cara **interrupt excel calculation java** menggu
 - [Mengoptimalkan Buku Kerja Excel dengan Aspose.Cells Java: Kinerja dan Peningkatan VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Simpan File Excel Java dengan Aspose.Cells – Menguasai Otomasi Buku Kerja](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Menguasai Operasi Buku Kerja Excel dengan Aspose.Cells Java: Panduan Komprehensif untuk Pengembang](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zintegrować obrazy z programem Excel za pomocą Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -204,12 +197,3 @@ A5: Aspose.Cells umożliwia przetwarzanie popularnych formatów obrazów, takich
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Eksplorując te zasoby, możesz pogłębić swoje zrozumienie i udoskonalić swoje implementacje przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

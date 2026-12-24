@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام خاصية Sheet_SheetId في OpenXml في ورقة العمل
 
 ## مقدمة
@@ -97,12 +91,3 @@ Aspose.Cells هو أحد مكونات .NET للتعامل مع ملفات Excel 
 يمكنك الحصول على الدعم على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني إنشاء ملفات Excel من الصفر باستخدام Aspose.Cells؟
 بالتأكيد! يتيح لك Aspose.Cells إنشاء ملفات Excel وتعديلها وتحويلها برمجيًا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekbeheer in Aspose.Cells voor Java onder de knie krijgen
 ## Invoering
 Wilt u Excel-werkmapversies en -indelingen efficiënt beheren in uw Java-applicaties? Deze handleiding helpt u versie-informatie op te halen, strikte Open XML-naleving te configureren en naadloos gegevens toe te voegen met behulp van de krachtige Aspose.Cells-bibliotheek. Of u nu een ervaren ontwikkelaar bent of net begint met Java-gebaseerde Excel-bewerkingen, deze tutorial leert u essentiële vaardigheden voor effectief documentbeheer.
@@ -172,12 +165,3 @@ A5: Bezoek de officiële documentatie op [Aspose-documentatie](https://reference
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 - **Download**: Krijg toegang tot de nieuwste versie van Aspose.Cells voor Java vanaf [Downloadpagina](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

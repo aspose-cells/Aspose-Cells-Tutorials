@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Satırları Kopyalama: Kapsamlı Bir C# Kılavuzu
 
 ## giriiş
@@ -184,12 +177,3 @@ Bu çözümü denemenizi ve uygulamalarınıza nasıl uyum sağlayabileceğini g
 - [Lisans Satın Al](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/net/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

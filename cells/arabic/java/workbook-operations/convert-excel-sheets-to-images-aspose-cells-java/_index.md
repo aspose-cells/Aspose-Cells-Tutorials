@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول بيانات Excel إلى صور باستخدام Aspose.Cells في Java: دليل شامل
 
 ## مقدمة
@@ -219,12 +212,3 @@ sr.toImage(0, outDir + "/CTransparentImage_out.png");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ في الاستفادة من Aspose.Cells for Java اليوم لتبسيط سير عمل تحويل Excel إلى صورة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi riquadri del foglio di lavoro
 
 ## Introduzione
@@ -128,11 +122,3 @@ Puoi accedere alla documentazione [Qui](https://reference.aspose.com/cells/net/)
 
 ### Come posso ottenere supporto per Aspose.Cells?
 Per supporto, puoi visitare il forum Aspose a questo indirizzo [collegamento](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

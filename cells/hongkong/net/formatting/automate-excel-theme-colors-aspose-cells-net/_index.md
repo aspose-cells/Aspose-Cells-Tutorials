@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自動設定 Excel 主題顏色
 ## 掌握 Aspose.Cells 的 Excel 主題顏色自動化
 ### 介紹
@@ -132,11 +125,3 @@ Aspose.Cells for .NET 是一個函式庫，可讓開發人員以程式設計方�
 - **免費試用**： [開始](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [在此申請](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [參與討論](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

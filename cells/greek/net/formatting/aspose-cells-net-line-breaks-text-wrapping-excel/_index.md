@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση αλλαγών γραμμής και αναδίπλωσης κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -163,11 +156,3 @@ Console.WriteLine("Workbook saved successfully.");
 - **Άδεια Αγοράς:** Εξερευνήστε τις επιλογές αδειοδότησης για τους [σελίδα αγοράς](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** Δοκιμάστε τις λειτουργίες χωρίς καμία δέσμευση στο [Τμήμα προσωρινής άδειας χρήσης της Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Γίνετε μέλος του φόρουμ της κοινότητας για υποστήριξη και συζητήσεις σχετικά με το Aspose.Cells στη θέση τους [σελίδα φόρουμ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

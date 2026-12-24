@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 開啟製表符分隔文件
 
 有效地開啟製表符分隔的檔案可能具有挑戰性，尤其是在處理大型資料集或特定配置時。本綜合指南將指導您使用 Aspose.Cells for .NET 在 C# 應用程式中無縫開啟這些檔案。
@@ -147,12 +140,3 @@ Aspose.Cells for .NET 不僅提供開啟檔案的功能，還提供多種解決�
 - **免費試用和臨時許可證**： [免費試用 Aspose](https://releases.aspose.com/cells/net/) | [臨時執照](https://purchase.aspose.com/temporary-license/)
 
 我們希望本教學能幫助您開始使用 Aspose.Cells for .NET。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

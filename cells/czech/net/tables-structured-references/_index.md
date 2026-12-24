@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulky a strukturované odkazy v Excelu
 
 Tabulky a strukturované odkazy jsou výkonné funkce Excelu, které transformují nezpracovaná data na organizované, dynamické a snadno spravovatelné informace. Aspose.Cells pro .NET umožňuje vývojářům automatizovat složité operace s tabulkami, vytvářet dynamické pojmenované rozsahy a implementovat sofistikované strategie správy dat. Tyto tutoriály vás provedou využitím strukturovaných odkazů pro vylepšení pracovních postupů analýzy dat, reportingu a business intelligence. Naučte se, jak programově vytvářet, upravovat a manipulovat s tabulkami Excelu, implementovat vlastní rozsahy dat a odemknout plný potenciál možností organizace dat v Excelu s minimálním úsilím při kódování.    
@@ -40,13 +34,3 @@ Naučte se, jak implementovat a optimalizovat vlastní datové tabulky v Excelu 
 
 ### [Jak načíst výsledky tabulky dotazů pomocí Aspose.Cells pro .NET: Komplexní průvodce](./retrieve-query-table-results-aspose-cells-net)
 Naučte se, jak efektivně načítat výsledky tabulky dotazů ze souborů aplikace Excel pomocí Aspose.Cells pro .NET v tomto komplexním průvodci.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

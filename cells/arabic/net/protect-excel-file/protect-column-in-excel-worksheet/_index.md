@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية العمود في ورقة عمل Excel
 
 ## مقدمة
@@ -181,11 +175,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 يمكنك العثور على وثائق شاملة حول Aspose.Cells لـ .NET [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

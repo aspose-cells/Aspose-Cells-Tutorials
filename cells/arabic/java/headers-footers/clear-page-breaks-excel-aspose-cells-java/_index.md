@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إزالة فواصل الصفحات في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -194,11 +187,3 @@ sheet.getVerticalPageBreaks().clear();
 **الخطوات التالية:**
 - جرّب أوراق العمل ودفاتر العمل المختلفة للتدرب على هذه التقنيات.
 - استكشف الميزات الإضافية لـ Aspose.Cells for Java لتحسين قدراتك في التعامل مع مستندات Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

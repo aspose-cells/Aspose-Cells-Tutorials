@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 제목: Aspose.Cells Java 마스터링: 버전 인쇄 및 빈 시트를 PNG로 렌더링
 
 ## 소개
@@ -176,11 +169,3 @@ Aspose.Cells의 잠재력을 최대한 활용해 볼 준비가 되셨나요? 지
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

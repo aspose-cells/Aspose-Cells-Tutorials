@@ -51,10 +51,6 @@ title: Копирование сводной таблицы в C# с помощ�
 url: /ru/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование сводной таблицы в C# с Aspose.Cells – полное руководство
 
 Если вам нужно **скопировать сводную таблицу** из одного места в другое в книге Excel с помощью C#, это руководство покажет, как это сделать. Вы увидите лаконичное решение от начала до конца, которое загружает книгу, дублирует сводную таблицу и сохраняет все детали форматирования.
@@ -205,8 +201,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Создать новую книгу Excel – копировать и дублировать сводную таблицу](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Создать сводную таблицу в Excel с помощью Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Эффективно менять макеты сводных таблиц Excel с помощью Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

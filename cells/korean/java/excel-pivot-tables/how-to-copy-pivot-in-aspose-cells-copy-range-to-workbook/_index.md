@@ -56,10 +56,6 @@ title: Aspose.Cells에서 피벗 복사 방법 – 범위를 워크북에 복사
 url: /ko/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 피벗 복사 – 워크북에 범위 복사
 
 Aspose.Cells를 사용하여 Excel 파일에서 **피벗 복사 방법**이 필요하다면, 이 가이드는 정확한 절차를 보여줍니다. 튜토리얼이 끝날 때쯤에는 피벗 테이블 정의를 보존하면서 **범위를 워크북에 복사**할 수 있게 됩니다.
@@ -203,8 +199,3 @@ Aspose.Cells는 대상 셀을 덮어씁니다. 데이터 손실을 방지하려�
 - [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 만들기: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스 업데이트: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 피벗 테이블에 슬라이서 구현: 종합 가이드](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

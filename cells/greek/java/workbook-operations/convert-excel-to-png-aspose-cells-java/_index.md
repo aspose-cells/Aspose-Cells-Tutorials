@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή Excel σε PNG χρησιμοποιώντας Aspose.Cells για Java
 ## Πώς να μετατρέψετε φύλλα εργασίας Excel σε PNG χρησιμοποιώντας το Aspose.Cells Java
 ### Εισαγωγή
@@ -142,11 +135,3 @@ A5: Το Aspose.Cells υποστηρίζει διάφορες μορφές όπ�
 - **Δωρεάν δοκιμή**: [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

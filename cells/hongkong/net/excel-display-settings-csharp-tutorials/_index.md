@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 顯示設定
 
 ## 介紹
@@ -69,11 +63,3 @@
 | [工作表的分頁預覽](./page-break-preview-of-worksheet/) |透過簡單的逐步教學學習使用 Aspose.Cells for .NET 在 Excel 工作表中啟用分頁預覽。 |  
 | [刪除工作表窗格](./remove-panes-of-worksheet/) |透過我們的逐步指南了解如何使用 Aspose.Cells for .NET 輕鬆地從 Excel 工作表中刪除窗格。 |  
 | [分割工作表窗格](./split-panes-of-worksheet/) |透過我們的逐步指南了解如何在 Aspose.Cells for .NET 中分割工作表窗格。透過這個簡單的教學來改進 Excel 檔案導航。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

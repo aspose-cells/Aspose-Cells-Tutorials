@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Durchstreicheffekts für Text in Excel
 
 ## Einführung
@@ -125,11 +119,3 @@ Sie können eine Lizenz für Aspose.Cells über deren Website erwerben [Aspose.C
 Ja, Sie finden zahlreiche Beispiele und Codeausschnitte im [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
 ### Wo erhalte ich Support für Aspose.Cells?
 Sie erhalten Community-Support und Hilfe von der [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

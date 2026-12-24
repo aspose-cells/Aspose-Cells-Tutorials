@@ -7,12 +7,6 @@ weight: 10
 url: /net/tables-and-lists/creating-list-object/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create List Object in Excel using Aspose.Cells
 
 ## Introduction
@@ -140,11 +134,3 @@ No, Aspose.Cells does not require Excel to be installed on the machine to create
 
 ### Where can I find more documentation?  
 For more information and in-depth documentation, visit the site [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

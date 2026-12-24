@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện định dạng tệp của tệp được mã hóa trong .NET
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Thật không may, bạn sẽ không thể truy cập định dạng tệp nếu
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Bạn có thể khám phá tài liệu toàn diện về Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

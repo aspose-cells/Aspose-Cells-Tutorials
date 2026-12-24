@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้งานพื้นที่พิมพ์ของเวิร์คชีท
 
 ## การแนะนำ
@@ -82,11 +76,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 แน่นอน แต่ละแผ่นงานมีของตัวเอง `PageSetup` คุณสมบัติซึ่งช่วยให้คุณกำหนดพื้นที่การพิมพ์เฉพาะสำหรับแต่ละพื้นที่ได้
 ### ฉันจะได้รับทดลองใช้งาน Aspose.Cells ฟรีได้อย่างไร  
 คุณสามารถรับการทดลองใช้ฟรีได้ [ที่นี่](https://releases.aspose.com/) หรือร้องขอ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

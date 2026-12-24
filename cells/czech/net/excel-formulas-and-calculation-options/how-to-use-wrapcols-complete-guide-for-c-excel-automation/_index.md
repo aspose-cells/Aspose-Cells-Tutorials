@@ -51,10 +51,6 @@ title: Jak používat WRAPCOLS – Kompletní průvodce pro automatizaci Excelu 
 url: /cs/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS – Kompletní průvodce pro automatizaci Excelu v C#
 
 Už jste se někdy zamysleli **jak používat WRAPCOLS**, když potřebujete převést plochý seznam na úhlednou tabulku v souboru Excel generovaném z C#? Nejste v tom sami. Ať už vytváříte reportingový engine, exportujete výsledky průzkumu, nebo si jen hrajete s daty, funkce WRAPCOLS může okamžitě přetvořit pole na požadovaný počet sloupců.  
@@ -318,8 +314,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ukládat soubory Excelu v různých formátech pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -174,11 +167,3 @@ Jste připraveni začít ukládat své sešity v různých formátech? Vyzkouše
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells Java a transformujte způsob, jakým spravujete soubory Excelu v různých formátech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

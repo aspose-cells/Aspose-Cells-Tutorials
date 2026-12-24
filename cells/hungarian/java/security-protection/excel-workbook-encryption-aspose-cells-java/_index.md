@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet titkosítása és védelme Aspose.Cells Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Ezután próbáld meg alkalmazni ezeket a technikákat a projektjeidben, vagy me
    - Győződjön meg róla, hogy a jelszó helyes, és ellenőrizze, hogy szükség van-e további engedélyek beállítására.
 3. **Használhatom az Aspose.Cells-t fájlok kötegelt feldolgozására?**
    - Igen, támogatja a kötegelt műveleteket, amelyek jelentősen növelhetik a termelékenységet több fájl kezelésekor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

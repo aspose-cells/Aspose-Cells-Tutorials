@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuração de página do Excel
 
 ## Introdução
@@ -60,7 +54,6 @@ Formatar seus documentos do Excel corretamente pode muitas vezes ser a diferenç
 
 Com tantos tutoriais à sua disposição, dominar o Aspose.Cells para .NET não precisa ser uma tarefa assustadora. Cada guia foi elaborado para fornecer clareza e soluções práticas que aprimoram suas habilidades de gerenciamento de planilhas. Das configurações de impressão às dimensões das páginas, cada tutorial aproxima você de se tornar um profissional do Excel. Então, pronto para dar às suas planilhas o upgrade que elas merecem? Comece a explorar nossos tutoriais hoje mesmo e libere o potencial do seu gerenciamento de dados! 
 
-
 ## Tutoriais 
 | Título | Descrição |
 | --- | --- |
@@ -82,11 +75,3 @@ Com tantos tutoriais à sua disposição, dominar o Aspose.Cells para .NET não 
 | [Definir qualidade de impressão do Excel](./set-excel-print-quality/) Aprenda a definir a qualidade de impressão do Excel usando o Aspose.Cells para .NET com nosso guia passo a passo. Técnicas simples de codificação para melhores resultados de impressão. |  
 | [Definir título de impressão do Excel](./set-excel-print-title/) | Aprenda a definir títulos de impressão no Excel com eficiência usando o Aspose.Cells para .NET. Simplifique seu processo de impressão com nosso guia passo a passo. |  
 | [Definir fator de escala do Excel](./set-excel-scaling-factor/) | Aprenda a manipular facilmente arquivos do Excel e personalizar o fator de escala usando o Aspose.Cells para .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

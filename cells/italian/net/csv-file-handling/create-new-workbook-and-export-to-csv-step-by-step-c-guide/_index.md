@@ -25,10 +25,6 @@ title: Crea una nuova cartella di lavoro ed esporta in CSV – Guida passo‑pas
 url: /it/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo workbook e esporta in CSV – Tutorial completo C#
 
 Ti è mai capitato di dover **creare un nuovo workbook** in C# e chiederti *come esportare CSV* senza perdere precisione? Non sei l'unico. In molti progetti di data‑pipeline l'ultimo passo è un file CSV pulito, e ottenere la formattazione corretta può essere un vero grattacapo.  
@@ -213,8 +209,3 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **create new workbook**, popol
 Sentiti libero di sperimentare con queste idee e lascia un commento se incontri problemi. Buon coding, e che le tue esportazioni CSV mantengano sempre il giusto numero di cifre significative! 
 
 ![Illustration of a C# workbook being saved as a CSV file – create new workbook](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

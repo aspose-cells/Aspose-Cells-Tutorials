@@ -62,10 +62,6 @@ title: Maak detailbladen in Java met Aspose.Cells smart markers
 url: /nl/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detailbladen maken in Java met Aspose.Cells smart markers
 
 Als je **detailbladen** moet maken in een Java‑applicatie, laat deze tutorial je zien hoe je dat doet met Aspose.Cells smart markers. Je ziet een compleet, uitvoerbaar voorbeeld dat **java create worksheets**, de **sheet name from field** afleidt, en **process data source** in slechts een paar regels code.
@@ -255,7 +251,6 @@ public class DuplicateDetailSheets {
             "A
 ```
 
-
 ## Wat je hierna zou moeten leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -263,8 +258,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak dynamische grafieken met Smart Markers in Aspose.Cells voor Java | Stapsgewijze gids](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Maak & toegang tot Excel‑bladen, voeg PDF‑bladwijzers toe met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Hoe Excel‑werkboeken te maken en samen te voegen met Aspose.Cells voor Java | Complete gids](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

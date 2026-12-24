@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelからOLEオブジェクトを抽出する
 
 ## 導入
@@ -120,11 +114,3 @@ OLE オブジェクトを抽出すると、元の Excel ファイルとは独立
 Aspose.Cellsは、以下のサイトからダウンロードしてインストールできます。 [リリースページ](https://releases。aspose.com/cells/net/).
 ### Aspose.Cells のサポートはどこで見つかりますか?
 Aspose.Cellsのサポートは以下から受けられます。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

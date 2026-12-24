@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Boogvormen toevoegen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -193,12 +186,3 @@ Voor verdere verkenning kunt u overwegen deze functionaliteit te integreren in g
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Breng uw Excel-automatisering naar een hoger niveau door te experimenteren met deze krachtige functies in `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

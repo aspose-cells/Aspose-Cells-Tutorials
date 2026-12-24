@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera Excel-pappersstorlek
 
 ## Introduktion
@@ -128,11 +122,3 @@ Du kan linda in din kod i ett try-catch-block för att hantera eventuella undant
 
 ### Var kan jag hitta ytterligare resurser och support för Aspose.Cells?
 Du hittar mer information i [dokumentation](https://reference.aspose.com/cells/net/) eller besök [supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

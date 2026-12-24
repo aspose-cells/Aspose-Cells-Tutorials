@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียงลำดับตารางสรุปข้อมูลแบบกำหนดเองด้วยโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -136,11 +130,3 @@ Pivot Table เป็นเครื่องมือประมวลผล�
 แน่นอน! คุณสามารถเพิ่มและเรียงลำดับฟิลด์ต่างๆ ได้ตามความต้องการของคุณ
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 ชุมชนมีความกระตือรือร้นมาก และคุณสามารถถามคำถามในฟอรัมของพวกเขาได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

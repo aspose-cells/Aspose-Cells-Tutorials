@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Atualize gráficos do Excel com formas vinculadas de forma eficiente com C#
 
 ## Introdução
@@ -183,11 +176,3 @@ Pronto para levar suas habilidades em Excel para o próximo nível? Implemente e
 - [Baixe Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)
 - [Adquirir licença Aspose.Cells](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

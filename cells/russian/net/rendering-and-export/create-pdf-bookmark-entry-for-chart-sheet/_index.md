@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать закладку PDF для листа диаграммы в Aspose.Cells
 
 ## Введение
@@ -126,11 +120,3 @@ Aspose.Cells — мощная библиотека .NET, предназначе�
 Конечно! Вы можете создать закладки для любого количества листов, следуя аналогичной структуре в коде.
 ### Где я могу найти дополнительную помощь?
 Вы можете проверить [Форум поддержки сообщества Aspose](https://forum.aspose.com/c/cells/9) по любым вопросам и вопросам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

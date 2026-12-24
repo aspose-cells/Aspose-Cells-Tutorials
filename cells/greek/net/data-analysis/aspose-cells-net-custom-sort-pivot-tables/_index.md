@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσαρμοσμένη ταξινόμηση σε Συγκεντρωτικούς Πίνακες με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ pivotTable.CalculateData();
 - **Προσωρινή Άδεια**Αποκτήστε μια προσωρινή άδεια χρήσης για να ξεκλειδώσετε πλήρεις λειτουργίες για αξιολόγηση από [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/)
 
 Βουτήξτε στο Aspose.Cells .NET και φέρτε επανάσταση στις δεξιότητές σας στον χειρισμό δεδομένων του Excel σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدراج عمود في Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 في عالم الأعمال سريع الخطى، تُوفّر أتمتة المهام الوقت وتُقلّل الأخطاء. تُعدُّ معالجة ملفات Excel برمجيًا مهارةً بالغة الأهمية، خاصةً لإنشاء التقارير أو تحديث البيانات المالية. سيُوضّح لك هذا الدليل الشامل كيفية استخدام Aspose.Cells for .NET لإدراج أعمدة في ملف Excel بفعالية.
@@ -159,12 +152,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.InsertingAndDeleting
 - **يدعم**:انضم إلى [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) لدعم المجتمع. 
 
 ابدأ رحلتك مع Aspose.Cells اليوم واكتشف إمكانيات أتمتة Excel القوية!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

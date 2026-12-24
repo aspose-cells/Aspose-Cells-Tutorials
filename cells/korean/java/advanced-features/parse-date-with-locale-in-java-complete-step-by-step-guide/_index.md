@@ -58,10 +58,6 @@ title: Java에서 로케일을 사용한 날짜 파싱 – 완전 단계별 가�
 url: /ko/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 로케일을 사용한 날짜 파싱 – 완전 단계별 가이드
 
 Java에서 **로케일을 사용한 날짜 파싱**이 필요했지만 어떤 클래스를 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—그레고리 달이 아닌 캘린더나 지역별 형식을 다루는 것은 마치 비밀 언어를 해독하는 것과 같습니다. 이 튜토리얼에서는 실제 예제로 `R5/04/01`과 같은 일본 연호 문자열을 표준 그레고리 날짜인 `2023‑04‑01` `Date` 객체로 변환하는 과정을 살펴봅니다. 마지막까지 진행하면 모든 로케일‑특정 날짜 형식에 재사용 가능한 패턴을 얻게 됩니다.
@@ -249,8 +245,3 @@ DateTimeFormatter thaiFormatter = new DateTimeFormatterBuilder()
 - [Aspose.Cells for Java를 활용한 Excel 데이터 프레젠테이션 마스터: 숫자 및 사용자 정의 날짜 형식](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Aspose.Cells for Java로 사용자 정의 날짜 형식을 적용해 Excel을 PDF로 효율적으로 변환](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 1904 날짜 시스템 마스터하기: 셀 작업 효율화](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

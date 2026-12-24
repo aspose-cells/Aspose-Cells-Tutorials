@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de planilhas do Excel com Aspose.Cells para .NET
 
 ## Introdução
@@ -157,11 +151,3 @@ Aprenda a definir as cores das guias de planilhas no Excel com o Aspose.Cells pa
 
 ### [Como dividir painéis de planilha no Excel usando Aspose.Cells .NET para análise de dados aprimorada](./split-worksheet-panes-excel-aspose-cells-dotnet)
 Aprenda a usar o Aspose.Cells for .NET para dividir painéis de planilhas no Excel, melhorando a navegação de dados e a eficiência da análise para melhor visualização de grandes conjuntos de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

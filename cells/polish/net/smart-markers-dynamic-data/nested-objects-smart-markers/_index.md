@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa zagnieżdżonych obiektów za pomocą inteligentnych znaczników Aspose.Cells
 
 ## Wstęp
@@ -103,11 +97,3 @@ Możesz spróbować [bezpłatna wersja próbna tutaj](https://releases.aspose.co
 Możesz swobodnie korzystać z dostępu [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w razie pytań.
 ### Czy potrafię obsługiwać złożone, zagnieżdżone struktury danych?  
 Oczywiście! Aspose.Cells jest zaprojektowany do wydajnego obsługiwania złożonych zagnieżdżonych obiektów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

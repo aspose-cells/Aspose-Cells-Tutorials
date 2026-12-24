@@ -23,10 +23,6 @@ title: वर्कबुक से PDF कैसे बनाएं – पू�
 url: /hi/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक से PDF कैसे बनाएं – पूर्ण जावा गाइड
 
 क्या आपने कभी सोचा है **कि Excel वर्कबुक से सीधे PDF कैसे बनाएं** बिना थर्ड‑पार्टी कन्वर्टर के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को तेज़ PDF एक्सपोर्ट, HTML प्रीव्यू, या फैंसी एरे फ़ॉर्मूले की ज़रूरत पड़ने पर रुकावट आती है—सब एक साथ।  
@@ -294,8 +290,3 @@ GridJs एक हल्का JavaScript ग्रिड है जिसे Asp
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

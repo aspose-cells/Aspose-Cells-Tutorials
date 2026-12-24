@@ -36,10 +36,6 @@ title: Как удалить автофильтр из таблицы и вып�
 url: /ru/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить автофильтр из таблицы и выполнять продвинутые задачи с книгой в C#
 
 Если вам нужно **удалить автофильтр из таблицы** в файле Excel, это руководство показывает точные шаги с использованием Aspose.Cells for .NET. Вы также увидите, как **скопировать диапазон в книгу**, **экспортировать диаграммы в PowerPoint** и **сохранить книгу как pptx**, при этом оставив фигуры редактируемыми. Полный, исполняемый код включён, так что вы можете вставить его в свой проект и сразу увидеть результаты.
@@ -243,8 +239,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [Как удалить автофильтр из таблицы в Excel с помощью Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Как скопировать диапазон из Excel и экспортировать его в PowerPoint с помощью Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Как сохранить PPTX из Excel – Полное руководство по экспорту листа Excel в PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

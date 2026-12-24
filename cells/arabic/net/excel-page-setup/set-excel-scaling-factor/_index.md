@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عامل مقياس Excel
 
 ## مقدمة
@@ -134,11 +128,3 @@ Aspose.Cells for .NET هي مكتبة قوية تستخدم لإنشاء ملف�
 
 ### كيف يمكنني الحصول على الدعم الفني لـ Aspose.Cells؟  
 يمكنك التواصل للحصول على المساعدة عبر [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

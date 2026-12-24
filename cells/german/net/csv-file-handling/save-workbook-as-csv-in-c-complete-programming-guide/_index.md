@@ -31,10 +31,6 @@ title: Arbeitsmappe als CSV in C# speichern – Vollständiger Programmierleitfa
 url: /de/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als CSV in C# speichern – Vollständiger Programmierleitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **Arbeitsmappe als CSV** speichert, ohne wertvolle numerische Präzision zu verlieren? Sie sind nicht allein. In vielen Reporting‑Pipelines taucht täglich das Bedürfnis auf, **Arbeitsblatt in CSV zu exportieren**, und Entwickler kämpfen oft damit, Dezimalstellen intakt zu halten.  
@@ -304,17 +300,10 @@ Total,9876.54
 
 ## Fazit
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: How to Embed Fonts in HTML from Excel – Complete Guide
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts in HTML from Excel – Complete Guide
 
 Ever wondered **how to embed fonts** in an HTML file generated from an Excel workbook? You're not the only one. Many developers hit a snag when the exported HTML looks fine on their machine but loses the original typography on another device. The good news? The solution is pretty straightforward with Aspose.Cells, and you can have your fonts baked right into the HTML output.
@@ -194,8 +190,3 @@ In this guide we covered **how to embed fonts** in HTML when you **export Excel 
 - **Dynamic HTML generation in ASP.NET Core** – stream the HTML directly to the browser without touching the file system.
 
 Feel free to experiment with the options, drop a comment if you hit a snag, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

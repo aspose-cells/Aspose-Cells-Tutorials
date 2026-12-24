@@ -58,10 +58,6 @@ title: Cómo usar WRAPCOLS en C# y guardar el libro de trabajo como XLSX
 url: /es/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar WRAPCOLS en C# y guardar el libro de trabajo como XLSX
 
 Si necesitas **cómo usar WRAPCOLS** para reorganizar datos en un archivo Excel, esta guía te muestra una solución completa y ejecutable. Verás un **ejemplo de excel wrapcols**, aprenderás a **dividir un rango en filas** con WRAPROWS y terminarás **guardando el libro de trabajo como XLSX**, todo hecho **programáticamente**.
@@ -222,17 +218,10 @@ Ahora sabes **cómo usar WRAPCOLS** para dividir un rango vertical en múltiples
 
 ¡Feliz codificación y que disfrutes automatizando tus flujos de trabajo en Excel!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте операции Excel в .NET с помощью Aspose.Cells: освоение общих формул
 
 ## Введение
@@ -169,12 +162,3 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 - Форум поддержки: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти методы в свой следующий проект, чтобы увидеть, как Aspose.Cells может расширить ваши возможности обработки данных!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

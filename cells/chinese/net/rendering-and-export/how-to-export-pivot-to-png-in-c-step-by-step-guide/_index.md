@@ -20,10 +20,6 @@ title: 如何在 C# 中将 Pivot 导出为 PNG – 步骤指南
 url: /zh/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将数据透视表导出为 PNG – 完整教程
 
 是否曾想过 **如何导出数据透视表** 为清晰的 PNG 文件？你并不孤单——开发者经常需要快速获取数据透视表的可视化，用于报告、仪表盘或电子邮件附件。好消息是，使用 Aspose.Cells，你可以加载 Excel 工作簿，获取第一个数据透视表，将其转换为图像，并 **保存数据透视表图像**，只需几行 C# 代码。
@@ -236,8 +232,3 @@ Pivot exported successfully → YOUR_DIRECTORY\pivot.png
 ---
 
 ![how to export pivot example output](assets/pivot-export-example.png "how to export pivot example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

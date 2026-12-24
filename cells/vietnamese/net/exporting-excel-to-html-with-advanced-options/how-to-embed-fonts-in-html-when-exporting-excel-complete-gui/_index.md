@@ -24,10 +24,6 @@ title: Cách nhúng phông chữ vào HTML khi xuất Excel – Hướng dẫn �
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ vào HTML Khi Xuất Excel – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ vào HTML** khi chuyển một workbook Excel thành một trang web sẵn sàng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi HTML được tạo ra trông ổn trên máy của họ nhưng lại hiển thị bằng các phông chữ dự phòng chung trong trình duyệt. Tin tốt là gì? Chỉ với vài dòng C# và các tùy chọn lưu phù hợp, bạn có thể chuyển giao đúng kiểu chữ mà bạn đã thiết kế trong Excel.
@@ -190,8 +186,3 @@ A: Có. Đặt `htmlOptions.ExportToSingleFile = false` và Aspose.Cells sẽ t�
 
 **Q: Nếu tôi cần nhúng**  
 A: 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

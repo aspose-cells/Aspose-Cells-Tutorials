@@ -67,10 +67,6 @@ title: Cara Mengekspor Excel ke PowerPoint – Panduan Lengkap C#
 url: /id/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel ke PowerPoint – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana mengekspor data Excel** langsung ke dalam deck PowerPoint tanpa kehilangan format? Anda bukan satu‑satunya. Dalam banyak alur pelaporan, kendala utama adalah memindahkan grafik dan tabel dari workbook Excel ke slide yang rapi. Kabar baik? Dengan hanya beberapa baris C# Anda dapat **mengonversi Excel ke PowerPoint**, menghasilkan file PPTX yang dapat diedit sepenuhnya, bahkan mempertahankan kesetiaan grafik.
@@ -278,8 +274,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

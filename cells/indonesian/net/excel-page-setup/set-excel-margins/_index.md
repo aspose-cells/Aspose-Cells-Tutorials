@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Margin Excel
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Sayangnya, pengaturan margin umumnya berlaku untuk seluruh lembar kerja, bukan p
 
 ### Dalam format apa saya dapat menyimpan file Excel saya?
 Aspose.Cells mendukung berbagai format, termasuk XLS, XLSX, CSV, dan PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام القائمة العامة في العلامات الذكية Aspose.Cells
 
 ## مقدمة
@@ -170,12 +164,3 @@ Aspose.Cells عبارة عن مكتبة .NET لإنشاء وإدارة ملفا�
 العلامات الذكية عبارة عن عناصر نائبة في قوالب Excel يتم استبدالها ببيانات فعلية عند معالجتها بواسطة Aspose.Cells.
 ### هل Aspose.Cells مناسب لمجموعات البيانات الكبيرة؟
 بالتأكيد! تم تحسين أداء Aspose.Cells، مما يجعله قادرًا على التعامل مع مجموعات البيانات الكبيرة بكفاءة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη δημιουργία βιβλίων εργασίας και τη διαχείριση υπερσυνδέσμων με το Aspose.Cells .NET
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η αποτελεσματική διαχείριση και ο χειρισμός αρχείων Excel μέσω προγραμματισμού αποτελεί ριζική αλλαγή για τις επιχειρήσεις και τους προγραμματιστές. Με τη δύναμη του Aspose.Cells για .NET, μπορείτε να βελτιστοποιήσετε αυτές τις εργασίες χωρίς κόπο. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη δημιουργία βιβλίων εργασίας, στην απόκτηση αναφορών σε φύλλα εργασίας, στην προσθήκη υπερσυνδέσμων και στην αποθήκευση της εργασίας σας χρησιμοποιώντας το Aspose.Cells. Μέχρι το τέλος αυτού του σεμιναρίου, θα έχετε κατακτήσει βασικές λειτουργίες που βελτιώνουν τις δυνατότητες χειρισμού αρχείων Excel.
@@ -167,11 +160,3 @@ workbook.Save(outputDir + "/outputAddingLinkToURL.xlsx");
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για .NET σήμερα και ξεκλειδώστε όλες τις δυνατότητες του αυτοματισμού αρχείων Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

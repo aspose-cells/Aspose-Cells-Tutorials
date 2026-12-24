@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में आकृति का चमक प्रभाव पढ़ें
 
 ## परिचय
@@ -91,11 +85,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 आप Aspose सहायता फ़ोरम पर सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### क्या Aspose.Cells के लिए अस्थायी लाइसेंस प्राप्त करने का कोई तरीका है?  
 हाँ! आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

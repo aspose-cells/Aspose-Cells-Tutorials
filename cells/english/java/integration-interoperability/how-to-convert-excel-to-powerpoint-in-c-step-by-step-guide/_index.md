@@ -45,10 +45,6 @@ title: How to convert Excel to PowerPoint in C# – step‑by‑step guide
 url: /java/integration-interoperability/how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert Excel to PowerPoint in C# – step‑by‑step guide
 
 If you need to **convert Excel to PowerPoint in C#**, this guide shows you exactly how to do it. We'll start by **loading an Excel file in C#** and then **export the spreadsheet to a PowerPoint presentation** using the Aspose.Cells library. By the end of the tutorial you’ll have a ready‑to‑use `.pptx` file that mirrors the content of your workbook.
@@ -208,17 +204,10 @@ From here you can explore additional features such as adding speaker notes, embe
 
 If you found this tutorial helpful, consider starring the Aspose.Cells GitHub repository or sharing the guide with teammates who also need to automate Excel‑to‑PowerPoint workflows. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to wrap cells and convert Excel to PowerPoint in C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 - [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

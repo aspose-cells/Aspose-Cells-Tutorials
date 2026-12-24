@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte pyramidový graf v Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -181,11 +174,3 @@ Ano, Aspose.Cells podporuje export dat do různých formátů, jako jsou PDF, HT
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a transformujte způsob, jakým zpracováváte vizualizaci dat v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como converter enumerações em strings no Excel usando Aspose.Cells para Java
 ## Introdução
 Gerenciar arquivos do Excel programaticamente pode ser complexo, especialmente quando você precisa de controle preciso sobre a representação de dados. Este tutorial orienta você no uso do Aspose.Cells para Java para exibir a versão da biblioteca e converter valores de enumeração de tipo cruzado HTML em strings. Essas funcionalidades aumentam a precisão e a flexibilidade no gerenciamento de arquivos do Excel.
@@ -151,11 +144,3 @@ Agora você aprendeu a exibir a versão do Aspose.Cells para Java e converter va
 - [Download de teste gratuito](https://releases.aspose.com/cells/java/)
 - [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

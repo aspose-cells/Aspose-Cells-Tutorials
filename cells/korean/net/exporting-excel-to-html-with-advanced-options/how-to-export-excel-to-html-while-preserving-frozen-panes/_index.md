@@ -34,10 +34,6 @@ title: Excel을 HTML로 내보낼 때 고정된 창을 유지하는 방법
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내면서 고정 창 유지하기
 
 Excel을 HTML로 내보내고 고정 창을 그대로 표시해야 할 경우, 이 가이드는 정확한 방법을 보여줍니다. Excel을 HTML로 변환하고, 워크북을 HTML로 저장하며, 추가 후처리 없이 고정 창을 유지하는 방법을 배울 수 있습니다.
@@ -185,8 +181,3 @@ class Program
 - [고정 창이 있는 Excel을 HTML로 저장 – 완전한 C# 가이드](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Excel을 HTML로 내보내는 방법 – C#에서 고정 창 유지](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel을 HTML로 내보내기 – C#에서 고정 행 유지](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

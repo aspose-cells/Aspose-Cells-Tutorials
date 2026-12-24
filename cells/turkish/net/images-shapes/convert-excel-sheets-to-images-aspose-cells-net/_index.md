@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Sayfalarını Görüntülere Dönüştürme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -192,11 +185,3 @@ Farklı şeyler deneyin `ImageOrPrintOptions` ayarlar veya bu özelliği daha b�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) 
 
 Bu kılavuz, Aspose.Cells kullanarak Excel çalışma sayfalarını resimlere dönüştürme konusunda kapsamlı bir açıklama sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

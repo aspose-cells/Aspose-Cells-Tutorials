@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไฟล์ Excel ด้วย Aspose.Cells ใน Java
 ## การแนะนำ
 การทำงานกับไฟล์ Excel ด้วยโปรแกรมอาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อต้องทำภารกิจต่างๆ เช่น การโหลดหรือบันทึกเอกสารและการจัดการรูปร่างภายในเวิร์กชีต ด้วยไลบรารี Aspose.Cells อันทรงพลังใน Java ความท้าทายเหล่านี้จึงกลายเป็นเรื่องที่จัดการได้ง่ายและมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อโหลดและบันทึกไฟล์ Excel ตลอดจนจัดการตำแหน่งลำดับ Z ของรูปร่างภายในสเปรดชีตของคุณ
@@ -161,11 +154,3 @@ sh4.toFrontOrBack(-2); // เลื่อนไปด้านหลังโด
 - **ทดลองใช้งานฟรี:** [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนเซลล์ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

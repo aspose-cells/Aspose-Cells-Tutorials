@@ -35,10 +35,6 @@ title: How to use expand function in Excel with Java and Aspose.Cells
 url: /java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use expand function in Excel with Java and Aspose.Cells
 
 If you need to **use expand function in Excel** while generating spreadsheets from Java, this guide shows you the exact steps. You’ll see how to create a workbook, insert an `EXPAND` dynamic‑array formula, force calculation, and read the result—all with Aspose.Cells for Java.
@@ -193,17 +189,10 @@ You now know how to **use expand function in Excel** from Java using Aspose.Cell
 
 Next, explore related topics such as **Excel dynamic array** techniques (`SEQUENCE`, `FILTER`, `SORT`) and deeper **Java Excel automation** patterns like streaming large datasets or integrating with Apache POI for legacy formats. Experiment with different source ranges, variable dimensions, and error handling to master Excel formula automation in Java.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Expand Array in Excel with Java – Step‑by‑Step Guide](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

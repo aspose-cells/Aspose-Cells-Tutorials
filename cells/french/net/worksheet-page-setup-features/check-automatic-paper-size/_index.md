@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vérifiez si le format de papier de la feuille de calcul est automatique
 
 ## Introduction
@@ -94,11 +88,3 @@ Vous pouvez acheter une licence via leur page d'achat trouvée [ici](https://pur
 Vous pouvez travailler avec différents formats Excel, notamment XLS, XLSX, CSV et bien d’autres.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez trouver des forums d'assistance et des ressources [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

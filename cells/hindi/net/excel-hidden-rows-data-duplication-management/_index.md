@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल छिपी पंक्तियाँ और डेटा दोहराव प्रबंधन
 
 ## परिचय
@@ -36,11 +30,3 @@
 जानें कि .NET के लिए Aspose.Cells का उपयोग करके Excel में ऑटो फ़िल्टर को रिफ़्रेश करने के बाद छिपी हुई पंक्ति अनुक्रमणिका को कैसे पुनर्प्राप्त करें। अपने डेटा प्रबंधन को सरल बनाएँ।
 ### [एक्सेल डेटा निर्यात करते समय डुप्लिकेट कॉलम का नाम स्वचालित रूप से बदलें](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 .NET के लिए Aspose.Cells के साथ Excel में डुप्लिकेट कॉलम का नाम स्वचालित रूप से बदलें! अपने डेटा निर्यात को सरल बनाने के लिए हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

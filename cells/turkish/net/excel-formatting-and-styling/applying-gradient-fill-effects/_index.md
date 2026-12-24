@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Gradyan Dolgu Efektlerinin Uygulanması
 
 ## giriiş
@@ -137,11 +131,3 @@ Destek forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/cells/9) So
 Ücretsiz denemenin çıktı dosyalarında filigran gibi belirli sınırlamaları vardır. Tam işlevsellik için bir lisans satın almayı düşünün.
 ### Aspose.Cells dokümanlarını nerede bulabilirim?
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

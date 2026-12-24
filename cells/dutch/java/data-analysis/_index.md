@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-gegevensanalysehandleidingen voor Aspose.Cells Java
 
 Onze tutorials over data-analyse laten zien hoe u de krachtige analytische functies van Excel kunt implementeren met Aspose.Cells in Java. Deze uitgebreide handleidingen behandelen het maken van draaitabellen, het toepassen van geavanceerde filters, het implementeren van sorteer- en groeperingsbewerkingen en het programmatisch gebruiken van de ingebouwde analysetools van Excel. Elke tutorial bevat werkende Java-codevoorbeelden voor veelvoorkomende analytische taken, waarmee u applicaties kunt bouwen die ruwe spreadsheetgegevens kunnen omzetten in zinvolle inzichten via Excel-compatibele analysetechnieken.
@@ -22,7 +15,6 @@ Onze tutorials over data-analyse laten zien hoe u de krachtige analytische funct
 - Stapsgewijze implementatie met volledige codevoorbeelden
 - Best practices en optimalisatietechnieken
 - Oplossingen voor veelvoorkomende uitdagingen bij data-analyse
-
 
 ## Beschikbare tutorials
 
@@ -173,8 +165,6 @@ Leer hoe u rijen en kolommen in Excel-bestanden efficiënt kunt degroeperen met 
 ### [Bron van Excel-draaitabel bijwerken met Aspose.Cells voor Java: een uitgebreide handleiding](./update-excel-pivot-table-source-aspose-cells-java/)
 Leer hoe u brongegevens van draaitabellen in Excel kunt bijwerken met Aspose.Cells voor Java, zonder de configuratie te wijzigen. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
 
-
-
 ## Aanvullende bronnen
 
 - [Aspose.Cells voor Java-documentatie](https://docs.aspose.com/cells/java/)
@@ -182,12 +172,3 @@ Leer hoe u brongegevens van draaitabellen in Excel kunt bijwerken met Aspose.Cel
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

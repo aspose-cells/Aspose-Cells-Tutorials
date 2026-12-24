@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képletparaméter használata az Aspose.Cells intelligens jelölőmezőben
 
 ## Bevezetés
@@ -114,12 +108,3 @@ Igen, ingyenesen használhatod az Aspose.Cells-t egy próbaverzió elérésével
 Különböző Excel fájlformátumokat hozhat létre, kezelhet és menthet, beleértve az XLSX, XLS, CSV és egyebeket.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Támogatásért látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

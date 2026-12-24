@@ -37,10 +37,6 @@ title: Jak vytvořit Excel sešit v C# s funkcí EXPAND
 url: /cs/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit v C# s funkcí EXPAND
 
 Pokud potřebujete **vytvořit Excel sešit** programově, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte, jak **naplnit sloupec čísly**, použít funkci **EXPAND** k rozšíření dat vodorovně, **vynutit výpočet vzorce** a nakonec **uložit sešit jako XLSX**.  
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vypočítat kotangens v Excelu pomocí C# – Vytvořit sešit, použít EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Jak použít WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

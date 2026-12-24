@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menampilkan Halaman Kosong jika Tidak Ada yang Dicetak di Aspose.Cells
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Anda dapat membeli Aspose.Cells dari [vásárlási oldal](https://purchase.aspos
 Ya, Anda dapat memperoleh lisensi sementara untuk Aspose.Cells [itt](https://purchase.aspose.com/temporary-license/).
 ### Mit tegyek, ha problémákba ütközöm?  
 Ellenőrizze a [támogató fórum](https://forum.aspose.com/c/cells/9) untuk bantuan komunitas atau hubungi dukungan Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

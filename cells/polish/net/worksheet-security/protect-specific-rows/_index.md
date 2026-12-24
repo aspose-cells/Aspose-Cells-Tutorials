@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń określone wiersze w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -119,11 +113,3 @@ Możesz odblokować określone komórki, uzyskując dostęp do ich stylu i ustaw
 Tak, możesz zabezpieczyć cały arkusz kalkulacyjny, stosując ochronę do wszystkich komórek i nie pozostawiając żadnej komórki odblokowanej.
 ### Jak mogę usunąć ochronę arkusza kalkulacyjnego?  
 Możesz usunąć ochronę dzwoniąc pod numer `Unprotect` metodę na arkuszu kalkulacyjnym i podając hasło zabezpieczające (jeśli zostało ustawione).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

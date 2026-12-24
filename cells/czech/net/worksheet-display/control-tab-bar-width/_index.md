@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šířka panelu karet v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -86,12 +80,3 @@ Aspose.Cells se primárně zaměřuje na jazyky .NET, ale má podobné knihovny 
 Prostředí `ShowTabs` Nastavením hodnoty false se skryjí všechny záložky listů v sešitu, což může vylepšit vizuální rozvržení, pokud je nepotřebujete.
 ### Jak získám technickou podporu pro Aspose.Cells?
 Podporu můžete vyhledat na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

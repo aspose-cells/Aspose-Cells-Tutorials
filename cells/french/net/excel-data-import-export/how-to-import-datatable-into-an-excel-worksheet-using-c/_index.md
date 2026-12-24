@@ -38,10 +38,6 @@ title: Comment importer un DataTable dans une feuille Excel à l'aide de C#
 url: /fr/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment importer un DataTable dans une feuille Excel avec C#
 
 Si vous avez besoin de **comment importer datatable** dans une feuille Excel, ce guide montre les étapes exactes en C#. Que vous construisiez un moteur de reporting ou que vous exportiez les données d’une grille, vous verrez comment conserver les en‑têtes de colonnes et les styles de cellules intacts avec Aspose.Cells. La solution fonctionne avec .NET 6+ et ne nécessite que quelques lignes de code.
@@ -236,17 +232,10 @@ Vous disposez maintenant d’une réponse complète et prête pour la production
 
 Prêt à automatiser votre flux de reporting ? Essayez de remplacer le `DataTable` d’exemple par une vraie requête de base de données, expérimentez avec des styles de cellule personnalisés, et intégrez la méthode dans votre couche de service existante. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

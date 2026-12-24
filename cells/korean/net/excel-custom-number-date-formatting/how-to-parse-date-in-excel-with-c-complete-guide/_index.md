@@ -51,10 +51,6 @@ title: C#로 Excel에서 날짜 파싱하는 방법 – 완전 가이드
 url: /ko/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 C#으로 날짜 파싱하기 – 완전 가이드
 
 Excel 워크시트에 저장된 날짜를 문자열 변환을 수동으로 다루지 않고 **날짜를 파싱하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 일본 회계 연도, 유럽식 월‑일 조합, 혹은 어떤 로케일별 문자열을 가져오든, C#에서 신뢰할 수 있는 `DateTime`을 얻는 것은 움직이는 표적을 쫓는 느낌일 수 있습니다.  
@@ -258,8 +254,3 @@ class Program
 - [Excel 사용자 지정 숫자 및 날짜 서식](/cells/english/net/excel-custom-number-date-formatting/)
 - [Excel에서 데이터 프레젠테이션 마스터하기: Aspose.Cells for Java를 사용한 숫자 및 사용자 지정 날짜 서식](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel 사용자 지정 숫자 날짜 서식](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

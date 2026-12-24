@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel のコメントを HTML にエクスポートする方法
 
 ## 導入
@@ -202,11 +195,3 @@ try {
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドは、コメントのエクスポート機能を効果的に実装し、アプリケーションで強化されたユーザー エクスペリエンスを提供できるように設計されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

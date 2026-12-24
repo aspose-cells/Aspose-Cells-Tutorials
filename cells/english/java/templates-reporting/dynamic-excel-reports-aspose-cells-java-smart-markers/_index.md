@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating Dynamic Excel Reports Using Aspose.Cells Java and Smart Markers
 
 ## Introduction
@@ -240,11 +233,3 @@ A: Smart markers allow for nested properties, enabling you to bind hierarchical 
 
 **Q: What are the licensing options for Aspose.Cells?**
 A: Options include a free trial, temporary license, and full purchase. Visit [Aspose's website](https://purchase.aspose.com/buy) for more information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

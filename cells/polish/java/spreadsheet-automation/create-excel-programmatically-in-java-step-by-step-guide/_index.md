@@ -43,10 +43,6 @@ title: Tworzenie plików Excel programowo w Javie – Przewodnik krok po kroku
 url: /pl/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik Excel programowo w Javie – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **tworzyć Excel programowo**, ale nie wiedziałeś od czego zacząć? Z mojego doświadczenia największą przeszkodą jest ustalenie, jak *zapisać wartość liczbową* z dokładną precyzją, której potrzebujesz, jednocześnie będąc w stanie **zapisować pliki Excel** bez problemów.  
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak utworzyć plik Excel w Javie i stylizować go przy użyciu Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

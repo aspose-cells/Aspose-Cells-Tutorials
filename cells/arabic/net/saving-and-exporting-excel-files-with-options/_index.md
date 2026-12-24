@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملفات Excel وتصديرها باستخدام الخيارات
 
 ## مقدمة
@@ -46,13 +42,6 @@
 تعلم خطوة بخطوة كيفية حفظ مصنف Excel باستخدام C# مع دليل شامل لأتمتة Excel عبر Aspose.Cells.
 ### [كيفية استخدام FlatOpcSaveOptions في C# – دليل كامل](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 
-
-
-
-
-
-
-
 ### [كيفية حفظ المصنف في C# – دليل كامل لإزالة الفلاتر وتصدير Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 اكتشف كيفية حفظ المصنف وإزالة الفلاتر وتصدير ملف Excel باستخدام Aspose.Cells لـ .NET خطوة بخطوة.
 ### [حفظ مصنف Excel من JSON – دليل C# كامل](./save-excel-workbook-from-json-complete-c-guide/)
@@ -65,10 +54,3 @@
 ### [كيفية إنشاء ملف xlsb بخصائص ورقة عمل مخصصة في C#](./how-to-create-xlsb-file-with-custom-worksheet-properties-in/)
 ### [إنشاء مصنف Excel باستخدام C# وحفظه كملف XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 تعلم كيفية إنشاء مصنف Excel باستخدام C# وحفظه بصيغة XLSB باستخدام Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

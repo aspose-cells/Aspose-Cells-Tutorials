@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 匯出 Excel 資料：綜合實施指南
 
 **標題：** 使用 Aspose.Cells .NET 匯出 Excel 資料 - 無縫資料匯出完整指南
@@ -175,12 +168,3 @@ DataTable dt = worksheet.Cells.ExportDataTable(0, 0, totalRows, totalColumns, op
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您應該能夠在資料匯出任務中充分發揮 Aspose.Cells for .NET 的潛力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

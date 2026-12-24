@@ -24,10 +24,6 @@ title: Skapa ny arbetsbok – Konvertera Markdown till Excel i C#
 url: /sv/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok – Konvertera Markdown till Excel i C#
 
 Har du någonsin behövt **skapa ny arbetsbok** från en ren‑textkälla och undrat hur du får den datan in i Excel utan att kopiera‑klistra? Du är inte den enda. I många projekt—rapportgeneratorer, data‑migrationsskript eller enkla anteckningsverktyg—har vi en Markdown‑fil liggande och vi vill ha en prydlig `.xlsx`‑fil som slutleverans.  
@@ -199,8 +195,3 @@ Redo för nästa steg? Prova att kedja ihop denna rutin med en fil‑watcher så
 Har du ett eget knep du vill dela, eller stött på ett problem? Lämna en kommentar nedan, så fortsätter vi konversationen. Lycka till med kodandet!  
 
 ![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

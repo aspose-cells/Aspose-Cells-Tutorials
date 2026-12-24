@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका VBA परियोजना
 
 ## परिचय
@@ -44,11 +38,3 @@ Excel में संवेदनशील डेटा से निपटन�
 Aspose.Cells for .NET का उपयोग करके Excel में VBA प्रोजेक्ट सुरक्षा स्थिति की जाँच करना सीखें, निर्माण से लेकर सत्यापन तक। कोड उदाहरणों के साथ आसान गाइड।
 ### [Aspose.Cells का उपयोग करके Excel कार्यपुस्तिका के VBA प्रोजेक्ट को पासवर्ड से सुरक्षित करें](./password-protect-vba-project/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel में अपने VBA प्रोजेक्ट को आसानी से पासवर्ड से सुरक्षित करें। बढ़ी हुई सुरक्षा के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

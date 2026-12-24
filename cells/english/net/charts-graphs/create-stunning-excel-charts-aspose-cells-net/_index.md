@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Chart Creation with Aspose.Cells for .NET
 
 ## Introduction
@@ -224,11 +217,3 @@ class WorkbookSaving {
 3. **Academic Research**: Present research findings effectively using customized charts in academic papers or presentations.
 
 4. **Financial Forecasting**: Develop financial models with dynamic charts to predict future trends and outcomes for better strategic planning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

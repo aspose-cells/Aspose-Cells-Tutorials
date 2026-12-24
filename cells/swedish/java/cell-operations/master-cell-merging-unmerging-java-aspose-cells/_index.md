@@ -12,12 +12,6 @@ url: /sv/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar sammanslagen rubrik‑excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -236,11 +230,3 @@ A: Efter sammanslagning, hämta den översta vänstra cellen och ändra dess `St
 **Senast uppdaterad:** 2026-03-28  
 **Testad med:** Aspose.Cells 25.3 (Java)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

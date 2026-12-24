@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عمليات مصنف Excel باستخدام Aspose.Cells Java: دليل شامل للمطورين
 
 ## مقدمة
@@ -199,11 +192,3 @@ public class FeatureSaveWorkbook {
 3. **أنظمة إدارة المستندات**:تنفيذ الميزات اللازمة لإنشاء وإدارة المستندات المستندة إلى Excel داخل أنظمة المؤسسة بسلاسة.
 4. **الأدوات التعليمية**:تطوير تطبيقات للمعلمين لأتمتة أوراق التقييم أو إنشاء مواد تعليمية مخصصة.
 5. **إدارة المخزون**:استخدم مصنفات العمل للحفاظ على سجلات المخزون وتحديثها بشكل ديناميكي، والتكامل مع قواعد البيانات الموجودة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbetsbladsvisning
 
 ## Introduktion
@@ -80,11 +74,3 @@ Lär dig hur du tar bort rutor från kalkylblad med hjälp av Aspose.Cells för 
 Lär dig hur du delar upp kalkylbladsrutor med Aspose.Cells för .NET i en steg-för-steg-guide. Perfekt för förbättrad dataanalys och vyanpassning.
 ### [Använd zoomfaktor på kalkylblad](./apply-zoom-factor/)
 Lär dig justera zoomfaktorn för Excel-kalkylblad med Aspose.Cells för .NET. Steg-för-steg-guide för förbättrad läsbarhet och datapresentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

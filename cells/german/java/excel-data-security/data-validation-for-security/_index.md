@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenvalidierung für Sicherheit
-
 
 ## Einführung
 
@@ -154,11 +147,3 @@ Ja, Sie können mit Aspose.Cells für Java benutzerdefinierte Datenvalidierungsr
 ### Welche erweiterten Datenvalidierungstechniken gibt es?
 
 Zu den erweiterten Techniken gehören kaskadierende Dropdown-Listen und die Verwendung von Formeln zur Validierung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

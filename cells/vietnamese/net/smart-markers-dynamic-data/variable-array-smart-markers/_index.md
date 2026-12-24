@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Mảng Biến với Smart Markers Aspose.Cells
 
 ## Giới thiệu
@@ -94,12 +88,3 @@ Chắc chắn rồi! Smart Markers có thể được sử dụng cho bất kỳ
 Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9), nơi cộng đồng và nhân viên có thể hỗ trợ bạn giải đáp thắc mắc.
 ### Có bản dùng thử miễn phí cho Aspose.Cells không?  
 Có, bạn có thể dùng thử Aspose.Cells miễn phí bằng cách tải xuống phiên bản dùng thử! [Tải xuống tại đây](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

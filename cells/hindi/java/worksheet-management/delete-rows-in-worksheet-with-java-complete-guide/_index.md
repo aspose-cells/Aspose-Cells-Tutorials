@@ -51,10 +51,6 @@ title: जावा के साथ वर्कशीट में पंक�
 url: /hi/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में पंक्तियों को हटाएँ – पूर्ण जावा ट्यूटोरियल
 
 क्या आपको **वर्कशीट में पंक्तियों को हटाने** की ज़रूरत पड़ी है लेकिन टेबल हेडर हटाने से रोकता है? आप अकेले नहीं हैं। कई Excel ऑटोमेशन परिदृश्यों में पहली पंक्ति एक संरचित टेबल की होती है, और `deleteRows` को एक साधारण कॉल करने से अपवाद उत्पन्न हो सकता है या हेडर अपरिवर्तित रह जाता है।  
@@ -276,8 +272,3 @@ public class DeleteRowsInWorksheetFullDemo {
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

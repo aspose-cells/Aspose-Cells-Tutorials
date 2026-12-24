@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat obrázky do Excelu pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -167,12 +160,3 @@ Pro další zkoumání:
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu ještě dnes a využijte sílu Aspose.Cells pro .NET k vylepšení práce s dokumenty v Excelu. Přejeme vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

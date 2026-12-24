@@ -29,10 +29,6 @@ title: C# ile Excel Çalışma Kitabı Oluştur – Excel'de Anlamlı Rakamları
 url: /tr/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluştur C# – Excel'de Önemli Rakamları Sınırlama
 
 Ever needed to **create excel workbook c#** but weren’t sure how to keep the numbers tidy? You’re not the only one. When you dump a raw double into a cell, Excel loves to show every decimal place—great for scientists, not so much for business reports.  
@@ -164,8 +160,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluştur ve Kaydet](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET Kullanarak Grafiklerle Excel Çalışma Kitabı Oluştur | Adım Adım Kılavuz](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells .NET: Smarta markörer och datatabellintegration
 
 ## Introduktion
@@ -211,11 +204,3 @@ A: Besök [Asposes licenssida](https://purchase.aspose.com/temporary-license/) a
 - **Ladda ner**Hämta den senaste versionen av Aspose.Cells från [den här länken](https://releases.aspose.com/cells/net/).
 - **Köpa**Utforska licensalternativ på [Asposes köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Börja med en gratis provperiod för att utforska funktionerna [här](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

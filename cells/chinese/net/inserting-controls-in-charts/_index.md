@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图表中插入控件
 
 ## 介绍
@@ -48,11 +42,3 @@ Aspose.Cells for .NET 是一个功能强大的库，使开发人员能够轻松�
 了解如何使用 Aspose.Cells for .NET 在 Excel 图表中添加文本框。轻松增强您的数据可视化。
 ### [在图表工作表中插入复选框](./insert-checkbox-in-chart-sheet/)
 通过本分步教程学习如何使用 Aspose.Cells for .NET 在 Excel 图表中轻松插入复选框。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

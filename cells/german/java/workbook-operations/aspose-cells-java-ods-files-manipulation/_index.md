@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java für ODS-Dateien beherrschen: Ein umfassender Leitfaden für Arbeitsmappenoperationen
 
 ## Einführung
@@ -234,11 +227,3 @@ Beachten Sie beim Arbeiten mit Aspose.Cells in Java die folgenden Tipps zur Leis
 ## Abschluss
 
 Sie beherrschen nun das Laden und Bearbeiten von ODS-Dateien mit Aspose.Cells für Java. Vom Zugriff auf Arbeitsblätter bis zum Extrahieren von Hintergrunddetails können Sie Ihre Anwendungen mit ausgefeilten Tabellenkalkulationsfunktionen erweitern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

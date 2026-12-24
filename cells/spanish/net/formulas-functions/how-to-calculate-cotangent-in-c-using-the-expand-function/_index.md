@@ -66,10 +66,6 @@ title: Cómo calcular la cotangente en C# usando la función EXPAND
 url: /es/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo calcular la cotangente en C# usando la función EXPAND
 
 Si necesitas **cómo calcular la cotangente** en un archivo .xlsx desde C#, esta guía te ofrece una solución completa y lista para ejecutar. Verás cómo **agregar fórmula a la celda**, aprovechar la función **EXPAND** para generar matrices dinámicas y, finalmente, **evaluar todas las fórmulas** para que el libro de trabajo contenga los resultados calculados.
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo calcular la cotangente en Excel con C# – Guía paso a paso](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [Cómo evaluar fórmulas en C# – Guía completa de Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [Cómo expandir una matriz en C# con Aspose.Cells – Guía paso a paso](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση συγκεκριμένης αλλαγής σελίδας από το φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 Ναι! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Σελίδα έκδοσης Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω κάποιο πρόβλημα;
 Μπορείτε να επικοινωνήσετε με το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια με τυχόν απορίες ή προβλήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

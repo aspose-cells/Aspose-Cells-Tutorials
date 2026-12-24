@@ -47,10 +47,6 @@ title: C#でWRAPCOLSを使用する方法 – 配列をExcelの行列に変換�
 url: /ja/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で WRAPCOLS を使用する方法 – Excel で配列を行列に変形する
 
 フラットな数値リストを Excel 内のきれいな表に変換する **WRAPCOLS の使い方** を知りたくありませんか？ あなたは一人ではありません。レポートツールを作成しているときでも、データで遊んでいるときでも、配列を行列に変形すれば手作業のコピー＆ペーストを大幅に削減できます。
@@ -279,8 +275,3 @@ C# で **WRAPCOLS を使用する方法** を、ワークブックの作成・�
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV Dosyalarını Açma
 
 ## giriiş
@@ -76,11 +70,3 @@ Ek bir yazılım kurulumuna gerek yoktur, ancak Visual Studio gibi bir .NET geli
 Onlara göz atabilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9) yardım için veya diğer kullanıcılarla bağlantı kurmak için. Parçası olunabilecek harika bir topluluk!
 ### Aspose.Cells'i kullanmaya karar verirsem nereden satın alabilirim?
 Aspose.Cells'i satın almak için şu adresi ziyaret edin: [bu bağlantı](https://purchase.aspose.com/buy) farklı lisanslama seçenekleri için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

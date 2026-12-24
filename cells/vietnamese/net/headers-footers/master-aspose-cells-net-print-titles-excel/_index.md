@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Tự động in tiêu đề trong bảng tính Excel
 
 ## Giới thiệu
@@ -168,12 +161,3 @@ Bây giờ bạn đã thành thạo việc thiết lập tiêu đề in trong b�
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có kiến thức, tại sao không triển khai tính năng này và xem nó có thể biến đổi cách quản lý tài liệu Excel của bạn như thế nào? Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

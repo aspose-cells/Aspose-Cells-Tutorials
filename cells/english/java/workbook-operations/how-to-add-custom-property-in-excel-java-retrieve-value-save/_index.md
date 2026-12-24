@@ -29,10 +29,6 @@ title: How to Add Custom Property in Excel (Java) – Retrieve Value & Save as X
 url: /java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Custom Property in Excel (Java) – Retrieve Value & Save as XLSB
 
 How to add custom property in Excel using Java is a common need when you want to tag worksheets with metadata. In this tutorial we’ll also retrieve custom property value and **save workbook as XLSB**, so you get a complete, end‑to‑end solution that you can drop into any project.
@@ -212,17 +208,10 @@ Open `customOut.xlsb` in Excel, go to **File → Info → Properties → Advance
 |---------|----------------|-----|
 | Forgetting to call `workbook.save(...)` |
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

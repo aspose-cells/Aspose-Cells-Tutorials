@@ -46,10 +46,6 @@ title: 如何使用 Aspose.Cells for Java 將 Excel 轉換為 PowerPoint
 url: /zh-hant/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 將 Excel 轉換為 PowerPoint
 
 如果您需要 **convert Excel to PowerPoint**，本指南將示範使用 Aspose.Cells for Java 的簡易方法。您亦會看到如何在同一流程中 **export Excel chart to PowerPoint**，讓您可以直接將圖表嵌入簡報，而不必手動複製貼上。
@@ -242,7 +238,6 @@ From here you can:
 
 Feel free to experiment with DPI settings, custom slide layouts, or embedding the generated PPTX into email workflows. Happy coding!
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技術緊密相關，提供完整範例程式碼與逐步說明，協助您掌握更多 API 功能並探索其他實作方式：
@@ -250,8 +245,3 @@ Feel free to experiment with DPI settings, custom slide layouts, or embedding th
 - [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step‑by‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to export chart to docx from Excel using Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

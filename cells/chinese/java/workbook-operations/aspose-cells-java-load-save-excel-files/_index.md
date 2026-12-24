@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：高效加载和保存 Excel 文件
 
 ## 介绍
@@ -224,13 +217,3 @@ Aspose.Cells for Java 功能多样，适用于各种实际应用：
    - 建议使用 JDK 8 或更高版本。
 2. **我可以使用 Aspose.Cells 将 Excel 文件保存为不同的格式吗？**
    - 是的，Aspose.Cells 支持多种输出格式，包括 XLSX、PDF、CSV 等。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

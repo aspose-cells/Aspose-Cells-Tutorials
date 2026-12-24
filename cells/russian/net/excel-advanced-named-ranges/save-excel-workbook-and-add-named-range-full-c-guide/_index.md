@@ -30,10 +30,6 @@ title: Сохранение книги Excel и добавление имено�
 url: /ru/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу Excel и добавить именованный диапазон – Полное руководство на C#
 
 Когда‑то вам нужно **сохранить книгу Excel** после того, как вы добавили несколько пользовательских имён на лист? Вы не одиноки. Во многих инструментах отчётности или приложениях, работающих с данными, мы создаём именованный диапазон, затем ссылаемся на него в формулах и, наконец, сохраняем изменения на диск.  
@@ -202,17 +198,10 @@ class Program
 
 *Готовы автоматизировать свои Excel‑отчёты? Оставьте комментарий, поделитесь своими доработками или форкните репозиторий на GitHub. Приятного кодинга!*
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

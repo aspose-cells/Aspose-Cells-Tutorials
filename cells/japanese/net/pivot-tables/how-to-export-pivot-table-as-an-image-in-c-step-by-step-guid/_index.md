@@ -21,10 +21,6 @@ title: C#でピボットテーブルを画像としてエクスポートする�
 url: /ja/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットテーブルを画像としてエクスポートする方法 – 完全ガイド
 
 サードパーティ製のスクリーンショットツールを使わずに **C# でピボットテーブルを画像としてエクスポートする方法** を知りたくありませんか？同じ悩みを抱える開発者は多く、ピボットチャートのきれいな画像を PDF、ウェブページ、メールレポートに埋め込む必要があります。朗報です！数行のコードで Excel ファイルからピボットを直接取得し、PNG として書き出すことができます。
@@ -275,8 +271,3 @@ namespace PivotExportDemo
 **C# でピボットテーブルを画像としてエクスポートする方法** に必要なすべてを網羅しました：ワークブックのロード、ピボット範囲の抽出、画像ファイルへの保存。上記の完全なサンプルは実行可能で、各呼び出しの「なぜ」を解説し、よくある落とし穴も指摘しています。
 
 ぜひ自分の Excel ファイルで試し、解像度を調整したり複数ピボットをループ処理したりしてみてください。可能性は無限に広がります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

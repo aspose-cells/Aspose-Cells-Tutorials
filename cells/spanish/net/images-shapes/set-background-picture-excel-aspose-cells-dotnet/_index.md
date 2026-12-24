@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo establecer una imagen de fondo en una hoja de Excel usando Aspose.Cells .NET
 
 ## Introducción
@@ -196,11 +189,3 @@ Para obtener más información y recursos sobre Aspose.Cells para .NET:
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Esta guía completa te ayudará a implementar correctamente la función de establecer una imagen de fondo en una hoja de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

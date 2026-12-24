@@ -22,10 +22,6 @@ title: How to Create Workbook in C# – Write Value & Format Number
 url: /net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Workbook in C# – Write Value & Format Number
 
 How to create workbook in C# is a common task when you need to generate Excel files on the fly. In this guide we’ll walk you through how to write value to cell and format cell number so the final sheet looks polished.
@@ -224,8 +220,3 @@ You now know **how to create workbook** objects in C#, **write value to cell**, 
 Next up, you might explore **format cell number** for dates, percentages, or conditional formatting—each builds on the same principles we covered. Dive into the Aspose.Cells documentation for deeper styling options, or try combining multiple worksheets into a single workbook for richer reports.
 
 Happy coding, and remember: a well‑formatted spreadsheet is just
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

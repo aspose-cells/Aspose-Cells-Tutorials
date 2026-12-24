@@ -56,10 +56,6 @@ title: تضمين الخطوط في PDF – دليل C# الكامل لتصدي�
 url: /ar/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في PDF – دليل C# الكامل لتصدير Excel إلى PDF
 
 هل تساءلت يومًا كيف **تضمين الخطوط في PDF** عندما تقوم بتحويل ورقة Excel إلى PDF باستخدام C#؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يعود PDF المُنشأ إلى الخطوط الافتراضية، مما يفسد التخطيط الذي عملوا عليه بجد.  
@@ -245,8 +241,3 @@ Embedded fonts:
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertendo arquivo Excel para DOCX programaticamente no .NET
 
 ## Introdução
@@ -125,11 +119,3 @@ Sim, você pode salvar a saída em um fluxo em vez de salvá-la como um arquivo.
 
 ### O layout do arquivo Excel afeta a conversão DOCX?
 layout do arquivo Excel é mantido o máximo possível durante a conversão. No entanto, formatações complexas podem exigir alguns ajustes manuais após a conversão.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

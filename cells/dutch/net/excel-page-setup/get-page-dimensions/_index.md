@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-afmetingen ophalen
 
 ## Invoering
@@ -149,11 +143,3 @@ Ja! U kunt een gratis proefversie krijgen via: [Aspose.Cells gratis proefperiode
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 Voor hulp kunt u het Aspose-ondersteuningsforum bezoeken: [Aspose.Cells-ondersteuning](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

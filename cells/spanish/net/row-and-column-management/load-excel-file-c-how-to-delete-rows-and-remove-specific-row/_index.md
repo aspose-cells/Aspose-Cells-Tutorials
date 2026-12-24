@@ -24,10 +24,6 @@ title: Cargar archivo Excel C# – Cómo eliminar filas y quitar filas específi
 url: /es/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar archivo Excel C# – Cómo eliminar filas y eliminar filas específicas
 
 ¿Alguna vez necesitaste **cargar archivo Excel C#** y luego eliminar filas que no necesitas? Tal vez estés limpiando un volcado de datos, o tengas una plantilla donde ciertas filas deben desaparecer antes de enviar el libro de trabajo a un cliente. De cualquier manera, el problema es el mismo: tienes un `.xlsx` en el disco, quieres abrirlo en .NET, y necesitas **eliminar filas** sin romper ninguna tabla oculta o objeto de lista.
@@ -199,8 +195,3 @@ Hemos recorrido un escenario práctico de **load excel file c#**, demostrado **c
 Pruébalo con un conjunto de datos real—quizá limpies un informe de ventas o elimines filas de prueba de una plantilla. Una vez que te sientas cómodo, experimenta con eliminaciones condicionales y operaciones conscientes de tablas. La API es lo suficientemente robusta para scripts simples y procesadores por lotes de nivel empresarial.
 
 ¡Feliz codificación, y siéntete libre de dejar un comentario si encuentras algún problema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

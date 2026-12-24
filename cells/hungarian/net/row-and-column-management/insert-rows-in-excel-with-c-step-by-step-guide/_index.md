@@ -24,10 +24,6 @@ title: Sorok beszúrása Excelben C#‑val – Lépésről lépésre útmutató
 url: /hu/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok beszúrása Excelben C#‑al – Lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **sorok beszúrására Excelben**, de nem tudtad, hol kezdj? Nem vagy egyedül – a legtöbb fejlesztő ugyanebbe a helyzetbe ütközik, amikor először automatizálja a táblázatokat. A jó hír, hogy néhány C#‑sorral bármely pozícióba be tudsz szúrni sorokat, tömegesen sorokat beszúrni, sőt akár 500 sort is egy lépésben hozzáadhatsz teljesítménycsökkenés nélkül.
@@ -199,8 +195,3 @@ Próbáld ki – módosítsd a `startRow` és `rowsToInsert` változókat, kís�
 Ha érdekelnek a kapcsolódó témák, nézd meg a **sorok helyett oszlopok beszúrása**, **kondicionális formázás kóddal**, vagy **Excel adatok exportálása JSON‑ba** tutorialokat. Mindegyik az általad most elsajátított elveken alapul.
 
 Boldog kódolást, és legyenek rendezettek a táblázataid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Neues Excel‑Arbeitsbuch erstellen – Pivot‑Tabelle kopieren & dupliz
 url: /de/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Excel‑Arbeitsbuch erstellen – Pivot‑Tabelle kopieren & duplizieren
 
 Haben Sie jemals **ein neues Excel‑Arbeitsbuch erstellen** müssen, das eine komplexe Pivot‑Tabelle aus einer bestehenden Datei übernimmt? Sie sind nicht allein – viele Entwickler stoßen bei der Automatisierung von Reporting‑Pipelines auf dieses Problem. Die gute Nachricht ist, dass Sie mit wenigen Zeilen C# und der Aspose.Cells‑Bibliothek **wie man Pivot kopiert** schnell, **Pivot‑Tabelle duplizieren** und **Arbeitsbuch als neu speichern** können, ohne Excel manuell zu öffnen.
@@ -200,8 +196,3 @@ Als Nächstes könnten Sie erkunden:
 * Das Arbeitsbuch in PDF oder CSV für nachgelagerte Systeme exportieren.
 
 Probieren Sie es aus, passen Sie den Bereich an und lassen Sie die Automatisierung die mühselige Arbeit aus Ihrem Reporting‑Workflow übernehmen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

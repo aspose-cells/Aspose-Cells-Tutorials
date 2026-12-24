@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET による Excel 操作のマスター: ワークシートのタブの色の設定
 
 ## 導入
@@ -165,12 +158,3 @@ Aspose.Cells for .NET を使用して Excel ブックを開き、アクセスし
 - **サポートフォーラム:** [ディスカッションに参加する](https://forum.aspose.com/c/cells/9)
 
 コーディングを楽しんで、Excel ファイルをわかりやすく整理して使いましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

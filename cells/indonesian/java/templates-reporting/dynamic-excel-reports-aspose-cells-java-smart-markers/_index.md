@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Laporan Excel Dinamis Menggunakan Aspose.Cells Java dan Smart Markers
 
 ## Bevezetés
@@ -235,11 +228,3 @@ A: Penanda pintar memungkinkan properti bersarang, sehingga Anda dapat mengikat 
 
 **T: Apa saja pilihan lisensi untuk Aspose.Cells?**
 A: Pilihannya meliputi uji coba gratis, lisensi sementara, dan pembelian penuh. Kunjungi [Aspose weboldala](https://purchase.aspose.com/buy) további információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

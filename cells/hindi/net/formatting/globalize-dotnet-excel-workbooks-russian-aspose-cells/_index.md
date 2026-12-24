@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके रूसी में .NET Excel कार्यपुस्तिकाओं को वैश्विक बनाएं
 
 ## परिचय
@@ -205,11 +198,3 @@ public class ApplyGlobalizationSettingsToWorkbook
 
 5. **यदि मुझे Aspose.Cells के साथ कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?**
    दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) आम चुनौतियों पर सामुदायिक और पेशेवर समर्थन के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

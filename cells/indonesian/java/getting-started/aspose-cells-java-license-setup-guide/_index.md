@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan dan Memverifikasi Lisensi Java Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi [Aspose dokumentáció](h
 - **Vásárlás**:Jelajahi opsi pembelian dan jalur peningkatan di [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Mulailah dengan uji coba gratis atau minta lisensi sementara melalui tautan yang disediakan.
 - **Támogatás**:Butuh bantuan? [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) adalah sumber informasi utama Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

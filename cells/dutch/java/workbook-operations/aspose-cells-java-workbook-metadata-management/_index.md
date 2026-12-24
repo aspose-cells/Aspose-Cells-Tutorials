@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekmetadatabeheer in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -179,11 +172,3 @@ A5: Bezoek [Aspose's ondersteuningsforum](https://forum.aspose.com/c/cells/9) vo
 - **Gratis proefperiode:** Start met een gratis proefperiode om de mogelijkheden van Aspose.Cells uit te proberen.
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan voor een grondige evaluatie.
 - **Steun:** Krijg toegang tot community- en professionele ondersteuning via de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

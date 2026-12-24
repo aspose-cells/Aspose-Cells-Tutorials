@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversie naar PDF
 
 ## Invoering
@@ -79,11 +73,3 @@ Leer hoe je PDF's opslaat met fontvariatie-selectors voor nauwkeurige weergave v
 Leer hoe u een Excel-werkmap maakt en opslaat als PDF met behulp van dynamische arrays in Aspose.Cells voor .NET.
 ### [Hoe een werkmap opslaan als PDF met Aspose.Cells in C#](./how-to-save-workbook-as-pdf-with-aspose-cells-in-c/)
 Leer hoe je een Excel-werkmap opslaat als PDF met Aspose.Cells in C# via een stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

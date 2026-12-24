@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление столбца в Aspose.Cells .NET
 
 ## Введение
@@ -91,11 +85,3 @@ fstream.Close();
 Удаление столбца смещает оставшиеся столбцы влево, что может повлиять на ссылки или формулы.
 ### Можно ли удалять строки вместо столбцов?  
 Конечно! Используйте `DeleteRow()` для удаления строк аналогичным образом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

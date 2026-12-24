@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des tableaux croisés dynamiques Excel avec Aspose.Cells Java
 
 ## Introduction
@@ -210,11 +203,3 @@ En suivant ce guide, vous disposez désormais des outils nécessaires pour gére
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Commencez à explorer les capacités d'Aspose.Cells pour Java dès aujourd'hui et améliorez vos processus de gestion des données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Verziók ellenőrzése és XML-térképek betöltése
 
 ## Bevezetés
@@ -215,11 +208,3 @@ V1: Mindig ellenőrizze az aktuális verziót a következővel: `CellsHelper.get
 
 **3. kérdés: Használhatom az Aspose.Cells-t licenc nélkül termelési környezetekben?**
 3. válasz: Az éles környezetben a kiértékelési korlátok megszüntetéséhez elengedhetetlen egy ideiglenes vagy megvásárolt licenc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

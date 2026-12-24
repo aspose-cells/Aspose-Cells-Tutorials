@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Защитите рабочие книги Excel с помощью Aspose.Cells для Java: защита паролем и шифрование
 
 ## Введение
@@ -157,11 +150,3 @@ workbook.save(outDir + "/AEncryption_out.xls");
    - Убедитесь, что все пути указаны правильно и у вас есть права на запись в выходной каталог.
 5. **Совместим ли Aspose.Cells с различными версиями файлов Excel?**
    - Да, Aspose.Cells поддерживает широкий спектр форматов файлов Excel, включая старые версии, такие как `.xls` и более новые, такие как `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

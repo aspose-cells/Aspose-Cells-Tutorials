@@ -7,12 +7,6 @@ weight: 12
 url: /net/xml-map-operations/query-cell-areas-mapped-to-xml-map-path/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Query Cell Areas Mapped to Xml Map Path using Aspose.Cells
 
 ## Introduction
@@ -104,11 +98,3 @@ Yes, a license is required for full functionality. You can try a [free trial](ht
 Absolutely! You can extract queried data and write it to another Excel file or any other format supported by Aspose.Cells.
 ### Is it possible to query XML maps in formats other than Excel (.xlsx)?  
 XML mapping is supported in .xlsx files. For other formats, the functionality may be limited or unsupported.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

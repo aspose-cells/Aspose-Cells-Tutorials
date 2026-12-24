@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja czasu obliczeń w programie Excel przy użyciu opcji rekurencyjnych w Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -188,11 +181,3 @@ Zoptymalizuj, redukując niepotrzebne przeliczenia, właściwie zarządzając za
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Po wykonaniu tego samouczka powinieneś być dobrze wyposażony do wydajnego wykonywania obliczeń w programie Excel za pomocą Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

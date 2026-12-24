@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání hrotu šipky do tvaru v Excelu
 
 ## Zavedení
@@ -127,11 +121,3 @@ Ne, Aspose.Cells je samostatná knihovna. Ujistěte se, že na ni ve svém proje
 Rozhodně! Aspose.Cells podporuje různé tvary, včetně obdélníků, elips a dalších.
 ### Kde najdu další dokumentaci?
 Komplexní dokumentaci k používání Aspose.Cells pro .NET naleznete zde. [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells pro Javu: Průvodce pokročilou správou stylů a písem v Excelu
 
 ## Zavedení
@@ -162,12 +155,3 @@ Více informací naleznete v těchto zdrojích:
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a rozšířili možnosti Aspose.Cells ve svých projektech v Javě. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

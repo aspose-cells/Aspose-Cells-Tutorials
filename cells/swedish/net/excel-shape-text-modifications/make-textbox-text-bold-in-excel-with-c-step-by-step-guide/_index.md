@@ -22,10 +22,6 @@ title: Gör TextBox-text fet i Excel med C# – Steg‑för‑steg‑guide
 url: /sv/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gör TextBox‑text fet i Excel med C# – Steg‑för‑steg‑guide
 
 Behöver du **göra TextBox‑text fet** i en Excel‑fil med C#? I den här handledningen visar vi exakt hur du *läser in en Excel‑arbetsbok*, **ändrar TextBox‑teckensnittsstorlek** och formaterar formens text med Aspose.Cells.  
@@ -211,8 +207,3 @@ Vad blir nästa steg? Prova att loopa igenom varje kalkylblad för att fetstila 
 Har du ett eget twist du vill dela, eller stött på ett oväntat fel? Lämna en kommentar, så håller vi samtalet igång. Lycka till med kodandet! 
 
 ![gör textbox text fet i Excel med C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # मास्टर Aspose.Cells .NET थीम रंग: एक्सेल स्टाइलिंग के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -158,12 +151,3 @@ Aspose.Cells के विस्तृत दस्तावेज़ीकर�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन तकनीकों को अपने अगले प्रोजेक्ट में लागू करने का प्रयास करें और देखें कि वे क्या अंतर ला सकते हैं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

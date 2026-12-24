@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके किसी OLE ऑब्जेक्ट के लेबल तक कैसे पहुँचें और उसे संशोधित करें
 
 ## परिचय
@@ -142,12 +135,3 @@ OLE ऑब्जेक्ट्स में हेरफेर करना स
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells के साथ Excel स्वचालन की पूरी क्षमता को अनलॉक करने के लिए आज इन तकनीकों को लागू करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

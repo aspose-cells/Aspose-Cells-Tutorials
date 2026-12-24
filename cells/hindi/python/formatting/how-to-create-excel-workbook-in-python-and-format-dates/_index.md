@@ -52,10 +52,6 @@ title: How to create Excel workbook in Python and format dates
 url: /hi/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Excel वर्कबुक बनाना और तिथियों को फ़ॉर्मेट करना
 
 यदि आपको **Python में Excel वर्कबुक बनानी** है और तिथियों के आधार पर दृश्य संकेत लागू करने हैं, तो यह गाइड आपको सटीक कदम दिखाता है। आप देखेंगे कि Excel कोशिकाओं में तिथियां कैसे डालें, उन कोशिकाओं को `mm/dd/yyyy` फ़ॉर्मेट में कैसे फ़ॉर्मेट करें, तिथि के आधार पर कोशिकाओं का रंग कैसे बदलें, और अंत में **वर्कबुक को XLSX के रूप में सहेजें**।
@@ -228,8 +224,3 @@ def apply_yesterday_highlight(worksheet, address_range):
 - [Aspose.Cells के साथ Python में Excel वर्कबुक बनाएं](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Aspose.Cells के साथ Python में Excel वर्कबुक बनाना – चरण‑दर‑चरण गाइड](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Aspose.Cells के साथ Python में Excel वर्कबुक बनाना – पूर्ण गाइड](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cara menerapkan format angka di Excel dengan Aspose.Cells
 url: /id/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan format angka excel dengan Aspose.Cells
 
 Jika Anda perlu **apply number format excel** saat memuat data dari `DataTable`, panduan ini menunjukkan secara tepat caranya. Anda juga akan belajar cara **set date format excel**, **set currency format excel**, dan **preserve header row excel** selama impor, sehingga lembar kerja yang dihasilkan terlihat profesional tanpa pemrosesan lanjutan.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [apply number format excel – Panduan Langkah‑per‑Langkah untuk Memformat Kolom](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Buat Excel Workbook C# – Terapkan Format Mata Uang dan Impor DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Set date format in Excel dengan C# – Panduan Lengkap Format Impor](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um objeto de lista no Excel usando Aspose.Cells
 
 ## Introdução
@@ -140,11 +134,3 @@ Não, o Aspose.Cells não exige que o Excel esteja instalado na máquina para cr
 
 ### Onde posso encontrar mais documentação?  
 Para mais informações e documentação detalhada, visite o site [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

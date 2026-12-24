@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umbrechen von Text in Excel-Zellen mit Aspose.Cells 
 
 Durch den Textumbruch in Excel-Zellen wird sichergestellt, dass lange Texteinträge vollständig sichtbar sind, ohne die Spaltenbreite zu erweitern. Mit Aspose.Cells für .NET können Sie Textumbrüche programmgesteuert auf jede Zelle eines Excel-Arbeitsblatts anwenden. Dieses Tutorial führt Sie durch das Erstellen einer neuen Excel-Arbeitsmappe, das Hinzufügen eines Arbeitsblatts, das Einfügen von Text in eine Zelle und das Aktivieren des Textumbruchs. Mit diesen Schritten können Sie Excel-Dokumente in Ihren C#-Anwendungen effizient formatieren.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen:  
 Um Aspose.Cells für .NET zu verwenden, führen Sie die folgenden Schritte aus:  
 
@@ -44,11 +33,3 @@ Um Aspose.Cells für .NET zu verwenden, führen Sie die folgenden Schritte aus:
 Um eine Lizenz zu erwerben, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).  
 Die vollständige Dokumentation finden Sie unter [Aspose.Cells für .NET-Dokumentation](https://docs.aspose.com/cells/net/).  
 Um die vollständige API-Referenz zu erkunden, schauen Sie sich an [Aspose.Cells für .NET API-Referenz](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

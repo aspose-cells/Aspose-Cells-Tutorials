@@ -32,10 +32,6 @@ title: Tạo Nhiều Bảng Tính trong Excel bằng Java – Hướng Dẫn To�
 url: /vi/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Nhiều Sheet trong Excel bằng Java – Hướng Dẫn Toàn Diện Dựa trên Mẫu
 
 Bạn đã bao giờ cần **tạo nhiều sheet** trong một workbook Excel từ ứng dụng Java nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo, một tiện ích xuất dữ liệu, hay chỉ muốn tự động hoá một công việc bảng tính tẻ nhạt, việc nắm vững cách *xuất dữ liệu ra các sheet* có thể tiết kiệm cho bạn hàng giờ làm tay.
@@ -275,14 +271,8 @@ Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc khám 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

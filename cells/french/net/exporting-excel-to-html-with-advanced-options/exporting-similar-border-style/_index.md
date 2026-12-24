@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportation programmatique d'un style de bordure similaire dans Excel
 
 ## Introduction
@@ -90,11 +84,3 @@ Oui ! Aspose.Cells prend en charge plusieurs formats tels que XLSX, CSV, PDF, e
 L'assistance est disponible via le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'aide communautaire.
 ### Comment télécharger Aspose.Cells ?
 Vous pouvez le télécharger directement depuis le [Page de publication d'Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

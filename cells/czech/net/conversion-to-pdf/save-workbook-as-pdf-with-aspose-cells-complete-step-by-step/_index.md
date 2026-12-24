@@ -22,10 +22,6 @@ title: Uložte sešit jako PDF pomocí Aspose.Cells – Kompletní průvodce kro
 url: /cs/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako pdf – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **save workbook as pdf**, ale nebyli jste si jisti, která knihovna zachová vaše čísla beze změny? Nejste sami. V mnoha projektech musíme převést data z Excelu do upraveného PDF a udělat to správně šetří hodiny ladění.  
@@ -237,8 +233,3 @@ Máte nápad, který byste chtěli vyzkoušet? Možná potřebujete PDF chránit
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže a společně je vyřešíme.*
 
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="ukázka uložení sešitu jako pdf zobrazující vygenerovaný PDF soubor"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

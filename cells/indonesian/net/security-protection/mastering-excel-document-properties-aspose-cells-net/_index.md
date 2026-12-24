@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Properti Dokumen Excel dengan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola properti dokumen di Excel dapat meningkatkan organisasi dan aksesibilitas secara signifikan. Tutorial ini akan mengajarkan Anda cara menambahkan dan mengambil properti dokumen kustom menggunakan **Aspose.Cells .NET-hez**—perpustakaan hebat yang dirancang untuk meningkatkan kemampuan manajemen berkas Excel Anda.
@@ -176,11 +169,3 @@ A5: Meskipun panduan ini berfokus pada properti kustom, gunakan `workbook.BuiltI
 - **Támogatás**Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk dukungan dan panduan komunitas.
 
 Dengan menguasai kemampuan ini, Anda akan siap menangani tugas manajemen file Excel tingkat lanjut menggunakan Aspose.Cells dengan .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

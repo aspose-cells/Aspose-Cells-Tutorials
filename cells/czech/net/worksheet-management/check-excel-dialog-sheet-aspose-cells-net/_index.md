@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak identifikovat dialogové listy v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -162,11 +155,3 @@ Dalšími kroky by mohlo být prozkoumání technik manipulace s daty nebo autom
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci na příslušných odkazech.
 
 S tímto komplexním průvodcem budete dobře vybaveni k efektivní integraci a využití Aspose.Cells .NET ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

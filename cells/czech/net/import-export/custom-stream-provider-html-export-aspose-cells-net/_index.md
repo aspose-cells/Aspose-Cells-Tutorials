@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat vlastního poskytovatele streamu pro export HTML pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -197,12 +190,3 @@ Doporučujeme vám vyzkoušet implementaci tohoto řešení ve vašich projektec
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou zkušební verzí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

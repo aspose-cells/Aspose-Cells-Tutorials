@@ -37,10 +37,6 @@ title: Jak używać Aspose.Cells do usuwania wierszy w tabeli Excel, zachowując
 url: /pl/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose.Cells do usuwania wierszy w tabeli Excel zachowując nagłówek
 
 Jeśli potrzebujesz **aspose cells delete rows** z tabeli, ale chcesz zachować wiersz nagłówka, ten przewodnik przedstawia kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, dlaczego bezpośrednie wywołanie `ListObject.DeleteRows` nie działa, gdy tabela jest chroniona, oraz jak obejść to ograniczenie bez naruszania integralności danych.
@@ -273,8 +269,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Aspose Cells Delete Rows – Ochrona wiersza nagłówka w Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

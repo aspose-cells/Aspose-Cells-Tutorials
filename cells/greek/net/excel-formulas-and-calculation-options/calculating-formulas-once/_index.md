@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογισμός τύπων μία φορά μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -97,11 +91,3 @@ workbook.Save(dataDir + "CalculatedBook.xls");
 Το Aspose.Cells υποστηρίζει ένα ευρύ φάσμα μορφών αρχείων, συμπεριλαμβανομένων των XLS, XLSX, CSV και πολλών άλλων.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε απαντήσεις από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

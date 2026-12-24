@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rimuovi gli spazi vuoti e visualizza i fogli Excel come immagini con Aspose.Cells per Java
 
 ## Introduzione
@@ -191,11 +184,3 @@ A2: Ogni foglio viene renderizzato come immagine singola per impostazione predef
 
 **D3: Quali sono i formati immagine supportati in Aspose.Cells per Java?**
 A3: I formati supportati includono EMF, PNG, JPEG, BMP e GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

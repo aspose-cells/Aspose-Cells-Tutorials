@@ -62,10 +62,6 @@ title: Come salvare la cartella di lavoro come CSV e formattare le celle
 url: /it/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare una cartella di lavoro come CSV e formattare le celle
 
 Se hai bisogno di **salvare una cartella di lavoro come CSV** mantenendo la precisione numerica, questa guida ti mostra esattamente come fare. Dimostreremo anche come **anteporre un apostrofo ai valori delle celle** e **impostare CultureInfo ja-JP** per le date dell'era giapponese, il tutto con Aspose.Cells .NET.
@@ -268,8 +264,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

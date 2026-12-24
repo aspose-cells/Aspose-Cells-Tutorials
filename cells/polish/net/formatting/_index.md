@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formatowanie programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -38,23 +31,6 @@ Dzięki tym samouczkom nauczysz się:
 - Zoptymalizuj formatowanie, aby uzyskać lepszą wydajność
 
 ## Popularne samouczki formatowania
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Dodawanie obramowań do zakresu w programie Excel przy użyciu Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Zastosuj kolory i tła w programie Excel za pomocą Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Łączenie komórek w programie Excel przy użyciu Aspose.Cells dla platformy .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Ustaw kolor czcionki w komórkach programu Excel za pomocą Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Ustawianie nazwy czcionki w programie Excel za pomocą Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Ustaw rozmiar czcionki w programie Excel za pomocą Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Poziome wyrównanie tekstu w programie Excel z Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Zawijanie tekstu w komórkach programu Excel za pomocą Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Wszystkie samouczki dotyczące formatowania
 
@@ -273,11 +249,3 @@ Dowiedz się, jak wdrażać i sprawdzać poprawność niestandardowych formatów
 
 ### [Jak zawijać tekst w programie Excel za pomocą Aspose.Cells dla .NET | Samouczek formatowania](./wrap-text-excel-aspose-cells-net)
 Dowiedz się, jak zawijać tekst w plikach programu Excel za pomocą Aspose.Cells dla platformy .NET. Zapewni to profesjonalne formatowanie i lepszą czytelność dzięki widoczności zawartości komórek bez zwiększania szerokości kolumn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

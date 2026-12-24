@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Annuler la fusion de cellules Excel en Java avec Aspose.Cells : guide étape par étape
 
 ## Introduction
@@ -172,11 +165,3 @@ Prêt à développer vos compétences ? Essayez d'implémenter cette solution d
 - **Essai gratuit :** Commencez à expérimenter avec une version d'essai à partir de [Essai gratuit d'Aspose](https://releases.aspose.com/cells/java/).
 - **Licence temporaire :** Demandez des tests prolongés via le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Engagez-vous auprès de la communauté et obtenez de l'aide à [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

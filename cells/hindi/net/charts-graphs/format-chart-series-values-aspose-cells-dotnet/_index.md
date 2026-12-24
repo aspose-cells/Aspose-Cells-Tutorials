@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में चार्ट श्रृंखला मानों को कैसे प्रारूपित करें
 
 ## परिचय
@@ -183,11 +176,3 @@ A5: विस्तृत गाइड और कोड नमूने यह�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों के साथ, आप अपनी परियोजनाओं में .NET के लिए Aspose.Cells का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

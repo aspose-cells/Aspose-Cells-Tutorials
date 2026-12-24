@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlok mentése különböző formátumokban
 
 ## Bevezetés
@@ -65,11 +59,3 @@ Tanuld meg, hogyan menthetsz egyszerűen XLS fájlokat az Aspose.Cells for .NET 
 ### [XLSX fájl mentése](./save-xlsx-file/)
 Fedezze fel, hogyan menthet XLSX fájlokat az Aspose.Cells for .NET segítségével ezzel a lépésről lépésre szóló útmutatóval. Egyszerűsítse Excel-kezelését könnyedén.
 ### [Hogyan fejezzük be a lapos OPC oktatóanyagot az Aspose.Cells használatával C#-ban](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

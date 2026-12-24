@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Použití barev a pozadí v Excelu pomocí Aspose.Cells
   
 Aspose.Cells pro .NET umožňuje vývojářům programově formátovat excelové listy aplikací barev a stylů pozadí na buňky. Tento příklad ukazuje, jak vytvořit excelovský sešit, přidat list, přizpůsobit styly buněk s různými barvami popředí a pozadí a uložit soubor ve formátu Excel 97-2003. Využitím Aspose.Cells mohou vývojáři snadno vylepšit estetiku tabulek a zlepšit čitelnost dat.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li začít s Aspose.Cells pro .NET, postupujte takto:  
 
@@ -48,11 +37,3 @@ Chcete-li začít s Aspose.Cells pro .NET, postupujte takto:
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中刷新自动筛选后获取隐藏行索引
 
 ## 介绍
@@ -138,11 +132,3 @@ Aspose.Cells 提供免费试用，但您需要购买许可证才能继续使用�
 
 ### 在哪里可以找到 Aspose.Cells 的文档？
 完整文档可供查阅 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

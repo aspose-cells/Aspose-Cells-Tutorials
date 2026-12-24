@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # توسيع Excel باستخدام Aspose.Cells: تسجيل واستدعاء الدوال المحددة من قبل المستخدم (UDFs) في .NET
 
 ## مقدمة
@@ -148,12 +141,3 @@ workbook.Save("outputPath\\test_udf.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا للاستفادة من قوة UDFs في مصنفات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

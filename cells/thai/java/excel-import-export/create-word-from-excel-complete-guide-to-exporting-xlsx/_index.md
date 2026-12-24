@@ -45,10 +45,6 @@ title: สร้าง Word จาก Excel – คู่มือครบถ�
 url: /th/java/excel-import-export/create-word-from-excel-complete-guide-to-exporting-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Word จาก Excel – คู่มือฉบับสมบูรณ์สำหรับการส่งออก XLSX
 
 เคยต้องการ **create word from excel** แต่ไม่แน่ใจว่าห้องสมุดไหนทำได้โดยไม่ต้องใช้วิธีแก้ปัญหานับล้านหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเดียวกันเมื่อต้อง **convert excel to word** เพื่อการรายงานหรือเอกสาร  
@@ -214,8 +210,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

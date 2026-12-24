@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení popisků grafů v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -152,12 +145,3 @@ Další kroky? Prozkoumejte více možností, které Aspose.Cells nabízí, a to
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/net/)
 
 Ponořte se do světa automatizovaných řešení pro Excel s Aspose.Cells a vylepšete své schopnosti prezentace dat ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

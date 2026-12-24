@@ -22,10 +22,6 @@ title: पिवट रेफ़रेंस रेंज बनाएं – �
 url: /hi/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पिवट रेफ़रेंस रेंज बनाएं – पिवट टेबल इमेज को PNG के रूप में एक्सपोर्ट करें
 
 क्या आपको C# का उपयोग करके Excel वर्कबुक में **पिवट रेफ़रेंस रेंज** बनानी है? आप केवल कुछ लाइनों के कोड से **पिवट टेबल इमेज एक्सपोर्ट** कर सकते हैं और **Excel रेंज को PNG के रूप में सेव** कर सकते हैं। मेरे अनुभव में, लाइव पिवट को एक स्थैतिक इमेज में बदलना रिपोर्ट, ईमेल या डैशबोर्ड में एनालिटिक्स एम्बेड करने का एक सुविधाजनक तरीका है, बिना पूरे वर्कबुक को साथ लाए।
@@ -228,8 +224,3 @@ doc.Save("YOUR_DIRECTORY/report.docx");
 अब आप बैच एक्सपोर्ट, विभिन्न इमेज फ़ॉर्मेट (SVG, JPEG) या PNG को PDF/Word डॉक्यूमेंट में एम्बेड करने जैसी चीज़ों का अन्वेषण कर सकते हैं। पिवट को स्थैतिक ग्राफ़िक में कैप्चर करने के बाद संभावनाएँ अनंत हैं।
 
 कोई सवाल या जटिल परिदृश्य है? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

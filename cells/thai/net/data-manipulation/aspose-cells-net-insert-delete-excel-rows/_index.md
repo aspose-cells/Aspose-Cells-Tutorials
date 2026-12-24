@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET อย่างเชี่ยวชาญ: แทรกและลบแถว Excel อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -167,11 +160,3 @@ Aspose.Cells สำหรับ .NET สามารถรวมเข้าก�
 - **ซื้อใบอนุญาต:** สำหรับการใช้งานเชิงพาณิชย์ โปรดพิจารณาซื้อใบอนุญาต [ที่นี่](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เริ่มต้นด้วยการทดลองใช้ฟรีหรือขอใบอนุญาตชั่วคราว [ที่นี่](https://releases.aspose.com/cells/net/) และ [ที่นี่](https://purchase.aspose.com/temporary-license/)ตามลำดับ
 - **สนับสนุน:** หากต้องการความช่วยเหลือ โปรดเยี่ยมชมฟอรัม Aspose ได้ที่ [การสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

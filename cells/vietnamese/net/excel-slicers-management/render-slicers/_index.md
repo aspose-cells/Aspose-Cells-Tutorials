@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Slicer trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Có! Bạn có thể bắt đầu với bản dùng thử miễn phí có sẵn 
 Có, bạn có thể thiết lập vùng in thành một phạm vi bao gồm nhiều bộ cắt và kết xuất chúng cùng nhau.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể nhận được sự hỗ trợ của cộng đồng tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

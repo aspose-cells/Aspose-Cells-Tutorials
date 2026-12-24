@@ -75,12 +75,6 @@ url: /ko/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 IF 함수를 사용하여 Aspose.Cells for Java로 성적 계산
 
 ## 소개
@@ -205,12 +199,3 @@ A: 예. 이 라이브러리는 고성능 수식 계산을 제공하고, 50개 �
 - [Aspose.Cells for Java로 Excel 추가 기능 마스터](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Excel 수식 Java 계산: Aspose.Cells로 최적화](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel 데이터 프레젠테이션 마스터: 숫자 및 사용자 정의 날짜 서식 Aspose.Cells for Java와 함께](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

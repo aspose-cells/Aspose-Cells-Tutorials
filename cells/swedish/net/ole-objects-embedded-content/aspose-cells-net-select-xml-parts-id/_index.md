@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Välj anpassade XML-delar efter ID
 
 ## Introduktion
@@ -200,11 +193,3 @@ För vidare lärande och stöd, överväg dessa resurser:
 - **Supportforum**Delta i samtalet på [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra Aspose.Cells för .NET och lås upp nya möjligheter inom Excel-datahantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

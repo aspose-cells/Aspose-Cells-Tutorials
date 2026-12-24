@@ -32,10 +32,6 @@ title: Crea cartella di lavoro Excel con Aspose.Cells – Guida completa
 url: /it/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Excel Workbook – Tutorial Completo Aspose.Cells
 
 Hai mai provato a **create excel workbook** programmaticamente e ti sei imbattuto in un problema quando l'output sembrava semplice o il PDF perdeva i caratteri? Non sei l'unico. In molti progetti reali—pensa a report di vendite mensili o dashboard finanziarie automatizzate—hai bisogno di un foglio di calcolo curato **e** un PDF che rispetti il branding aziendale.  
@@ -237,8 +233,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

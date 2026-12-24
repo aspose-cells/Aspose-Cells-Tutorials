@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste PDF-paginaconversie onder de knie krijgen met Aspose.Cells voor .NET
 
 Welkom bij deze uitgebreide handleiding over het gebruik van Aspose.Cells voor .NET om aangepaste callbacks voor PDF-paginaconversie uit te voeren. Perfect voor wie precisie nodig heeft bij het converteren van Excel-documenten naar PDF's, met name wanneer u pagina's selectief wilt toevoegen of uitsluiten. Deze tutorial stelt u in staat om specifieke pagina's uit een Excel-werkmap naar een PDF-bestand te converteren met behulp van de robuuste functies van Aspose.Cells.
@@ -157,12 +150,3 @@ Experimenteer met andere functies, zoals het exporteren van grafieken of het ber
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Klaar om je nieuwe vaardigheden toe te passen? Begin met het implementeren van deze handleiding in je volgende project en ontdek het volledige potentieel van Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

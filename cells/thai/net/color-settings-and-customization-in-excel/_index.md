@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าสีและการปรับแต่งใน Excel
 
 ## การแนะนำ
@@ -28,11 +22,3 @@
 ## การตั้งค่าสีและการปรับแต่งในบทช่วยสอน Excel
 ### [คำนวณสีที่เลือกโดยโปรแกรม MS Excel](./compute-color-chosen-by-ms-excel/)
 เรียนรู้วิธีการคำนวณสีที่เลือกโดย MS Excel โดยใช้ Aspose.Cells สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อเข้าถึงโปรแกรมการจัดรูปแบบตามเงื่อนไขสีของ Excel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

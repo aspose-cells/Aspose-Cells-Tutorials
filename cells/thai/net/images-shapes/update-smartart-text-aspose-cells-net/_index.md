@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการอัปเดตข้อความ SmartArt ในเวิร์กบุ๊ก Excel แบบอัตโนมัติโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -165,12 +158,3 @@ wb.Save(OutputDir + "outputSmartArt.xlsx", options);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจและนำ Aspose.Cells สำหรับ .NET ไปใช้กับโปรเจ็กต์ของคุณให้ลึกซึ้งยิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

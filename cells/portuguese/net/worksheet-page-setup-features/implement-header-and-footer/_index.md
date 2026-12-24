@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar cabeçalho e rodapé na planilha
 
 ## Introdução
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Aqui, criamos um `Workbook` objeto, que representa nosso arquivo Excel. O `PageSetup` da planilha é onde podemos modificar as opções de cabeçalho e rodapé.
 
-
 ## Etapa 2: acesse as propriedades da planilha e da configuração de página
 
 No Aspose.Cells, cada planilha tem uma `PageSetup` propriedade que controla os recursos de layout, incluindo cabeçalhos e rodapés. Vamos obter o `PageSetup` objeto para nossa planilha.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Com isso, `pageSetup` agora contém todas as configurações necessárias para personalizar cabeçalhos e rodapés.
 
-
 ## Etapa 3: Defina a seção esquerda do cabeçalho
 
 Os cabeçalhos no Excel são divididos em três seções: esquerda, centro e direita. Vamos começar configurando a seção esquerda para exibir o nome da planilha.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Usando `&A` permite exibir dinamicamente o nome da planilha. Isso é particularmente útil se você tiver várias planilhas em uma pasta de trabalho e quiser que cada cabeçalho reflita o título da planilha.
-
 
 ## Etapa 4: adicione data e hora ao centro do cabeçalho
 
@@ -96,7 +87,6 @@ Neste código:
 - `&T` insere a hora atual.
 - `"Times New Roman,Bold"` aplica Times New Roman em negrito a esses elementos.
 
-
 ## Etapa 5: Exibir o nome do arquivo na seção direita do cabeçalho
 
 Para completar o cabeçalho, vamos mostrar o nome do arquivo no lado direito, junto com um ajuste de fonte.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` representa o nome do arquivo, deixando claro a qual arquivo as páginas impressas pertencem.
 - `&12` altera o tamanho da fonte para 12 nesta seção.
 
-
 ## Etapa 6: adicione texto com fonte personalizada à seção de rodapé esquerdo
 
 Passando para os rodapés! Começaremos configurando a seção do rodapé esquerdo com texto personalizado e um estilo de fonte específico.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 O `&\"Courier New\"&14` configuração no código acima aplica a fonte "Courier New" com tamanho 14 ao texto especificado (`123`). O restante do texto permanece na fonte padrão do rodapé.
-
 
 ## Etapa 7: Insira o número da página no centro do rodapé
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Aqui, `&P` Adiciona o número da página atual à seção central do rodapé. É um pequeno detalhe, mas crucial para documentos com aparência profissional.
 
-
 ## Etapa 8: Mostrar a contagem total de páginas na seção de rodapé direito
 
 Por fim, vamos completar o rodapé exibindo a contagem total de páginas na seção direita.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` fornece a contagem total de páginas, informando aos leitores o tamanho do documento.
 
-
 ## Etapa 9: Salve a pasta de trabalho
 
 Depois de configurar seus cabeçalhos e rodapés, é hora de salvar a pasta de trabalho. Esta é a etapa final para gerar um arquivo Excel com cabeçalhos e rodapés totalmente personalizados.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Esta linha salva o arquivo no diretório designado com os cabeçalhos e rodapés personalizados.
-
 
 ## Conclusão
 
@@ -178,11 +163,3 @@ Sim, você pode usar vários códigos dinâmicos (como `&D` para data ou `&P` pa
 
 ### Como posso ajustar a altura do cabeçalho ou rodapé?  
 Aspose.Cells fornece opções dentro do `PageSetup` classe para ajustar as margens do cabeçalho e rodapé, dando a você controle sobre o espaçamento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

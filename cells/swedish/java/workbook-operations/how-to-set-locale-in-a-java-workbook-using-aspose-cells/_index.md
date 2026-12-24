@@ -45,10 +45,6 @@ title: Hur man anger locale i en Java-arbetsbok med Aspose.Cells
 url: /sv/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger språkregion i en Java‑arbetsbok med Aspose.Cells
 
 Att ange språkregion i en Java‑arbetsbok är ett vanligt krav när du behöver anpassa ditt kalkylblad till olika regioner. I den här guiden lär du dig hur du anger språkregion, ändrar arbetsbokens språk och ställer in kalendern till japansk med hjälp av Aspose.Cells‑API:t.
@@ -247,8 +243,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

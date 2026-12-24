@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkbladen toevoegen in Excel met Aspose.Cells voor Java: een complete handleiding
 
 In de huidige datagedreven wereld kan het programmatisch beheren van Excel-spreadsheets cruciaal zijn voor ontwikkelaars. Of u nu rapporten automatiseert of spreadsheetfunctionaliteiten integreert in uw applicaties, effectief omgaan met Excel-bestanden is essentieel. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor Java om naadloos werkbladen toe te voegen aan een bestaand spreadsheet.
@@ -191,11 +184,3 @@ A5: Bekijk de [Aspose-documentatie](https://reference.aspose.com/cells/java/) en
 - **Gratis proefperiode**: Begin met een gratis proefperiode die beschikbaar is op [Aspose releases](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie**: Tijdelijke toegang verkrijgen van [hier](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum**: Doe mee aan discussies en krijg hulp op de [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

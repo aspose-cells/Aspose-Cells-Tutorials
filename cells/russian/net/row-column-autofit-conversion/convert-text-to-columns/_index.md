@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование текста в столбцы в Aspose.Cells .NET
 
 ## Введение
@@ -100,12 +94,3 @@ Aspose.Cells — это надежная библиотека .NET, котора
 Конечно! Благодаря простым примерам и обширной документации даже новички смогут быстро разобраться.
 ### Какие еще функции предлагает Aspose.Cells?
 Помимо обработки текста, Aspose.Cells поддерживает создание диаграмм, проверку данных, расчеты формул и многое другое!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

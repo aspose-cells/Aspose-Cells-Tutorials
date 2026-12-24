@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークシートを名前で取得する C# チュートリアル
 
 ## 導入
@@ -127,11 +121,3 @@ Aspose.Cells は、XLS、XLSX、CSV など、さまざまな形式をサポー�
 
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートを受けるには [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

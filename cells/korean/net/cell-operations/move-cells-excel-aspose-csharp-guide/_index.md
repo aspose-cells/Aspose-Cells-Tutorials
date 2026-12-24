@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 셀 범위를 이동하는 방법
 
 ## 소개
@@ -196,11 +189,3 @@ C#을 사용하여 Aspose.Cells for .NET을 활용하여 Excel에서 특정 범�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 프로젝트에서 Aspose.Cells for .NET을 효과적으로 사용할 수 있게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

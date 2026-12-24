@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar visualização de quebra de página na planilha
 
 ## Introdução
@@ -97,11 +91,3 @@ Sim, você pode! Basta alterar o índice da planilha ou usar o nome da planilha 
 Sim, o Aspose.Cells é compatível com o .NET Framework e o .NET Core, o que o torna versátil para vários aplicativos .NET.
 ### Como posso obter suporte se tiver problemas?  
 Aspose fornece [fóruns de suporte](https://forum.aspose.com/c/cells/9) onde você pode obter ajuda com quaisquer problemas ou dúvidas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

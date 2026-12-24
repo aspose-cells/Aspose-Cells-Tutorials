@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamické excelové sestavy
-
 
 Dynamické excelové sestavy jsou účinným způsobem prezentace dat, která se mohou přizpůsobovat a aktualizovat s ohledem na změny dat. V této příručce se podíváme na to, jak vytvářet dynamické excelové sestavy pomocí rozhraní Aspose.Cells for Java API. 
 
@@ -88,7 +81,6 @@ Dynamické excelové reporty jsou cenným přínosem pro firmy, které se spolé
 
 Nyní máte základ pro vytváření dynamických reportů přizpůsobených vašim specifickým potřebám. Experimentujte s různými funkcemi a budete na cestě k vytváření výkonných reportů v Excelu založených na datech.
 
-
 ## Často kladené otázky
 
 ### 1. Jaká je výhoda použití Aspose.Cells pro Javu?
@@ -110,12 +102,3 @@ Velikost vašich dynamických sestav může být omezena dostupnou pamětí a sy
 ### 5. Mohu exportovat dynamické reporty do jiných formátů?
 
 Ano, Aspose.Cells pro Javu umožňuje exportovat dynamické excelovské sestavy do různých formátů, včetně PDF, HTML a dalších, pro snadné sdílení a distribuci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

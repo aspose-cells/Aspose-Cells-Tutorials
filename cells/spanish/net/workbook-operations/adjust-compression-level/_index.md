@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar el nivel de compresión en el libro de trabajo
 
 ## Introducción
@@ -104,11 +98,3 @@ Aspose.Cells admite múltiples niveles de compresión que van desde el nivel 1 (
 ¡Sí! Puedes obtener una prueba gratuita de Aspose.Cells. [aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?  
 Para cualquier consulta o ayuda, puede visitar el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

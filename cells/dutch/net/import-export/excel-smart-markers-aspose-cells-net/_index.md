@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementatie van Excel Smart Markers met Aspose.Cells voor .NET
 
 Ontdek hoe u moeiteloos een nieuwe Excel-werkmap initialiseert en slimme markeringen verwerkt met Aspose.Cells voor .NET. Deze tutorial begeleidt u bij het instellen, aanleveren van gegevens en opslaan van verwerkte Excel-bestanden.
@@ -182,11 +175,3 @@ Klaar om uw Excel-taken te automatiseren? Implementeer Aspose.Cells vandaag nog 
 - [Gratis proefversie downloaden](https://releases.aspose.com/cells/net/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

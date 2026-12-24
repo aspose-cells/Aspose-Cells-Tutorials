@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη καρτελών υπολογιστικού φύλλου
 
 ## Εισαγωγή
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Είναι το Aspose.Cells το καλύτερο εργαλείο για τον προγραμματισμό αρχείων Excel;  
 Το Aspose.Cells είναι μια από τις πιο ισχυρές βιβλιοθήκες για τον χειρισμό αρχείων Excel σε .NET. Παρέχει ένα ευρύ φάσμα λειτουργιών και λειτουργεί χωρίς να χρειάζεται να εγκατασταθεί το Microsoft Excel στον υπολογιστή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

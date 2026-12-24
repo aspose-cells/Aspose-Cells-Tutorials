@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία δεδομένων χρησιμοποιώντας το R1C1 στο Excel
 
 ## Εισαγωγή 
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "output.xls");
 Επισκεφθείτε το [Τεκμηρίωση Aspose](https://reference.aspose.com/cells/net/) για ολοκληρωμένα παραδείγματα και εκπαιδευτικά βοηθήματα.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να κάνετε ερωτήσεις και να ζητήσετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

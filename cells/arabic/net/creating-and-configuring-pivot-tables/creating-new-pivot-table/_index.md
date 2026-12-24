@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول محوري جديد برمجيًا في .NET
 
 ## مقدمة
@@ -137,11 +131,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية لإنشاء وإدارة 
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia il foglio di lavoro da una cartella di lavoro all'altra utilizzando Aspose.Cells
 
 ## Introduzione
@@ -120,12 +114,3 @@ Puoi usare il `Cells` proprietà per accedere e manipolare celle specifiche all'
 Se preferisci escludere la formattazione, puoi utilizzare codice personalizzato per copiare i valori cella per cella.
 ### Posso testare questa funzionalità senza licenza?  
 Sì, Aspose offre un [prova gratuita](https://releases.aspose.com/) per esplorarne le funzionalità senza limitazioni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρεση και ανανέωση ενσωματωμένων ή θυγατρικών συγκεντρωτικών πινάκων στο .NET
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ for (int idx =0; idx < count; idx++)
 Η βασική γνώση C# ή .NET είναι ωφέλιμη για την αποτελεσματική χρήση του Aspose.Cells.
 ### Πώς μπορώ να λάβω βοήθεια αν αντιμετωπίσω προβλήματα;
 Μπορείτε να ελέγξετε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια ή υποστήριξη από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

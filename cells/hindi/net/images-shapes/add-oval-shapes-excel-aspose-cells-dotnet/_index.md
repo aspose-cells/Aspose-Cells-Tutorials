@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट में अंडाकार आकृतियाँ कैसे जोड़ें
 
 ## परिचय
@@ -236,12 +229,3 @@ Aspose.Cells एक्सेल वर्कशीट में अंडाक�
 ## संसाधन
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)
 - [.NET के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

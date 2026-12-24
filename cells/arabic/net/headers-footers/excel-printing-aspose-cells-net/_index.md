@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان ميزات الطباعة في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -236,11 +229,3 @@ workbook.Save(OutputDir + "/PrintCellErrorsAsNA_out.xls");
 4. **المواد التعليمية**:إنتاج مواد مطبوعة واضحة للاستخدام التعليمي.
 
 من خلال إتقان هذه الميزات، يمكنك تحسين جودة وفعالية عروض مستندات Excel الخاصة بك بشكل كبير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellen vergrendelen en werkbladen beveiligen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -147,11 +140,3 @@ In deze tutorial hebben we uitgelegd hoe je individuele cellen kunt vergrendelen
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Implementeer deze functies vandaag nog en verbeter de beveiliging van uw Excel-werkmappen met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

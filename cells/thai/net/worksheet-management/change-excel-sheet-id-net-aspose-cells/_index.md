@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปลี่ยน ID แผ่นงาน Excel ใน .NET โดยใช้ Aspose.Cells
 
 การจัดการไฟล์ Excel ด้วยโปรแกรมถือเป็นสิ่งสำคัญในสภาพแวดล้อมที่เน้นข้อมูลในปัจจุบัน การเปลี่ยนรหัสแผ่นงาน Excel จะช่วยเพิ่มความสอดคล้องระหว่างระบบ ทำให้บทช่วยสอนนี้มีความจำเป็นสำหรับนักพัฒนาที่ต้องการผสานรวมฟังก์ชัน Excel เข้ากับแอปพลิเคชันหรือสร้างรายงานอัตโนมัติ ในที่นี้ เราจะมาดูวิธีการเปลี่ยนรหัสแผ่นงาน Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET
@@ -138,12 +131,3 @@ workbook.Save(outputDir + "outputSheetId.xlsx");
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วที่จะจัดการ ID แผ่นงาน Excel ด้วยความมั่นใจโดยใช้ Aspose.Cells สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Wie man Schriftarten in SVG einbettet, wenn Excel‑Dateien in SVG und Po
 url: /de/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in SVG einbettet, wenn Excel‑Dateien in SVG und PowerPoint konvertiert werden  
 
 Wenn Sie **Schriftarten in SVG einbetten** müssen, während Sie eine Excel‑Arbeitsmappe konvertieren, zeigt Ihnen diese Anleitung genau, wie das geht. Sie erfahren außerdem, wie Sie **Excel‑Diagramm nach PowerPoint exportieren** und wie Sie **XLSX nach SVG** sowie **XLSX nach PPTX** mit editierbaren Diagrammen konvertieren.  
@@ -285,8 +281,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET in SVG konvertiert (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Excel‑Diagramm nach SVG konvertieren Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

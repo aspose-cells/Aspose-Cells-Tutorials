@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw domyślną czcionkę dla opcji zapisywania PDF
 
 ## Wstęp
@@ -110,11 +104,3 @@ Oczywiście! Aspose.Cells pozwala konwertować pliki Excela do różnych format�
 Aspose.Cells jest produktem komercyjnym, ale możesz wypróbować go za darmo w ograniczonej wersji próbnej. Aby uzyskać pełną funkcjonalność, musisz kupić licencję.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Pomoc dotyczącą Aspose.Cells można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9), gdzie możesz zadawać pytania i dzielić się swoimi spostrzeżeniami z innymi użytkownikami i programistami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

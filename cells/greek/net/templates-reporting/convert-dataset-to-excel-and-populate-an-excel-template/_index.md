@@ -36,10 +36,6 @@ title: Μετατροπή συνόλου δεδομένων σε Excel και σ
 url: /el/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή dataset σε Excel και συμπλήρωση προτύπου Excel
 
 Εάν χρειάζεστε **μετατροπή dataset σε Excel** και αυτόματη συμπλήρωση υπάρχοντος βιβλίου εργασίας, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Cells for .NET. Θα μάθετε πώς να **φορτώνετε πρότυπο Excel**, να αντικαθιστάτε smart markers με δεδομένα, και να **δημιουργείτε Excel από το πρότυπο** με λίγες μόνο γραμμές κώδικα.
@@ -206,7 +202,6 @@ class Program
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -214,8 +209,3 @@ class Program
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

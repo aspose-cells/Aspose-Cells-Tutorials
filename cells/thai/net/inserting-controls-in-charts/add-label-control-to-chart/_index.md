@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการควบคุมฉลากลงในแผนภูมิ
 
 ## การแนะนำ
@@ -167,11 +161,3 @@ Aspose.Cells เป็นผลิตภัณฑ์ที่ต้องชำ�
 
 ### ฉันสามารถหาเอกสาร Aspose.Cells ที่มีรายละเอียดเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำที่ครอบคลุมและการอ้างอิง API
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

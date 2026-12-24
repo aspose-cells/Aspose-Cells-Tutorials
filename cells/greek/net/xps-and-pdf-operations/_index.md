@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λειτουργίες XPS και PDF
 
 ## Εισαγωγή
@@ -54,11 +48,3 @@
 Μάθετε πώς να μετατρέψετε αρχεία Excel σε XPS με C# και Aspose.Cells, βήμα‑βήμα με παραδείγματα κώδικα.
 ### [Πώς να Ενεργοποιήσετε τις Γραμματοσειρές Κατά τη Μετατροπή Excel σε XPS – Πλήρης Οδηγός](./how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/)
 Μάθετε πώς να διασφαλίσετε ότι οι γραμματοσειρές εμφανίζονται σωστά κατά τη μετατροπή αρχείων Excel σε XPS με πρακτικά βήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

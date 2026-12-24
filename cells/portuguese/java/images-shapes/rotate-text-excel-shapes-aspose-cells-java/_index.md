@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Girando Texto com Formas no Excel
 
 ## Introdução
@@ -199,11 +192,3 @@ Neste tutorial, exploramos como manipular texto dentro de formas no Excel usando
 - Licença temporária: [Licença Aspose](https://purchase.aspose.com/temporary-license/)
 
 Experimente essas técnicas e leve suas manipulações de documentos do Excel para o próximo nível usando o Aspose.Cells para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

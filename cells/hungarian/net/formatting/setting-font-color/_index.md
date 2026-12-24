@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Betűszín beállítása Excel cellákban az Aspose.Cells használatával
   
 Ez az oktatóanyag bemutatja, hogyan állíthatja be a betűszínt egy Excel cellában az Aspose.Cells for .NET használatával. Megtanulja, hogyan hozhat létre Excel munkafüzetet, hogyan adhat hozzá munkalapot, hogyan módosíthatja egy cella értékét és stílusát, valamint hogyan alkalmazhat egyéni betűszínt. A következő lépéseket követve programozottan vezérelheti a cellaformázást az Excel fájlokban a C# használatával. Ez különösen hasznos jelentések készítéséhez, fontos adatok kiemeléséhez és a táblázatok olvashatóságának javításához.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Az Aspose.Cells .NET-hez való használatához kövesse az alábbi lépéseket:  
 
@@ -50,11 +39,3 @@ Az Aspose.Cells .NET-hez való használatához kövesse az alábbi lépéseket:
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

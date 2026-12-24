@@ -63,10 +63,6 @@ url: /cs/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte závislost Aspose.Cells Maven pro Excelové vzorce v Javě
 
 Výpočet Excelových vzorců v Javě může být úzkým místem výkonu, zejména u velkých sešitů, které obsahují tisíce vzájemně závislých buněk. Přidáním **aspose cells maven dependency** získáte přístup k výkonnému výpočetnímu enginu Aspose.Cells, který vám umožní povolit řetězení výpočtů, spustit jednorázové vyhodnocení vzorců a automaticky aktualizovat závislé buňky. Tento tutoriál vás provede kompletním nastavením, představí čtyři klíčové funkce a ukáže, jak udržet váš sešit rychlý a přesný. Další podrobnosti najdete v [oficiální dokumentaci](https://reference.aspose.com/cells/java/).
@@ -263,11 +259,3 @@ A: Povolit řetězení výpočtů, zpracovávat listy jednotlivě a podle potře
 - [Jak používat Aspose Cells – Tutoriály Excel Engine pro Javu](/cells/java/calculation-engine/)
 - [Mistrovství v Aspose.Cells Java: Jak přerušit výpočet vzorců v Excelových sešitech](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: Průvodce vlastním výpočetním enginem](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

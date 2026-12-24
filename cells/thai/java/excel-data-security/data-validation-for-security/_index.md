@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบข้อมูลเพื่อความปลอดภัย
-
 
 ## การแนะนำ
 
@@ -154,11 +147,3 @@ workbook.protect(ProtectionType.ALL);
 ### เทคนิคการตรวจสอบข้อมูลขั้นสูงมีอะไรบ้าง?
 
 เทคนิคขั้นสูงได้แก่ การสร้างรายการดรอปดาวน์แบบเรียงซ้อน และการใช้สูตรสำหรับการตรวจสอบความถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

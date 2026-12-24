@@ -48,12 +48,6 @@ url: /ja/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ボタンでインタラクティブなダッシュボードExcelを作成する方法
 
 データ駆動型意思決定が急速に進む世界では、**creating an interactive dashboard excel** により、静的なワークシートをセルフサービスのレポートハブに変換できます。シートにボタンを追加することで、エンドユーザーにクリックで実行できる馴染みのあるコントロールを提供し、チャートを即座に更新したりカスタム Java ロジックを実行したりできます—Excel を離れることはありません。このステップバイステップのチュートリアルでは、空のブックを作成し、データをインポートし、縦棒グラフを作成し、リフレッシュボタンを添付し、最後に Aspose.Cells for Java を使用してダッシュボードを PDF にエクスポートする方法を示します。
@@ -204,11 +198,3 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 - [Aspose.Cells for Java を使用したボタン付き Excel ワークブックの作成：包括的ガイド](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Aspose.Cells for Java を使用したチェックボックス付きインタラクティブチャートの作成](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Aspose.Cells Java で動的 Excel チャートを作成する：開発者向け包括的ガイド](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Markeer snijdende bereiken in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -166,11 +159,3 @@ Je beheerst nu hoe je snijdende bereiken kunt detecteren en markeren met Aspose.
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Nu is het uw beurt om deze oplossing te implementeren en uw Excel-spreadsheetbeheer naar een hoger niveau te tillen met Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

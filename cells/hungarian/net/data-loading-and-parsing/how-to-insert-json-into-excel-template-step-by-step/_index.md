@@ -24,10 +24,6 @@ title: JSON beillesztése Excel sablonba – Lépésről lépésre
 url: /hu/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan illesszünk JSON-t egy Excel sablonba – Teljes útmutató
 
 Gondoltad már valaha, **hogyan illesszünk JSON-t** egy Excel sablonba anélkül, hogy egy tucatnyi rendezetlen kódsort írnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor dinamikus adatokat – például egy személylistát – kell betáplálni egy előre megtervezett munkafüzetbe. A jó hír? Néhány egyszerű lépéssel betöltheted az Excel sablont, befecskendezheted a nyers JSON-t, és a SmartMarker motor elvégzi a nehéz munkát.
@@ -198,8 +194,3 @@ Mindez ugyanazon alapvető koncepciókra épül, amelyeket már bemutattunk: sab
 Lépésről‑lépésre végigvezettük, **hogyan illesszünk JSON-t** egy Excel sablonba, a sablon betöltésétől a végleges munkafüzet mentéséig. Most már egy stabil, production‑kész kódrészlet áll rendelkezésedre, amely bemutatja a **load excel template**, **how to populate workbook** és **populate workbook from json** folyamatokat – mind egy koherens áramlásban.
 
 Próbáld ki, módosítsd a JSON adatot, és nézd meg, ahogy az Aspose.Cells elvégzi a nehéz munkát helyetted. Ha bármilyen akadályba ütközöl, nézd meg újra a „Gyakori buktatók és Pro tippek” táblázatot, vagy írj egy megjegyzést alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

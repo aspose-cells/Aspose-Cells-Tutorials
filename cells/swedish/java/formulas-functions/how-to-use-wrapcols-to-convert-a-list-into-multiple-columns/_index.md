@@ -60,10 +60,6 @@ title: Hur du använder wrapcols för att konvertera en lista till flera kolumne
 url: /sv/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du wrapcols för att konvertera en lista till flera kolumner i Java
 
 Om du behöver **how to use wrapcols** i ett Java‑projekt, visar den här guiden de exakta stegen. Du kommer att lära dig hur du anger formeln, konverterar en lista till kolumner och skapar en flerkolumnslayout utan manuellt kopiera‑och‑klistra.
@@ -223,8 +219,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man använder WRAPCOLS i Java – Komplett guide till Excel‑array‑formler](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Hur man använder WRAPCOLS i Java – Komplett Excel WRAPCOLS‑exempel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Hur man använder Reduce i Excel med Java – Lambda‑formelguide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

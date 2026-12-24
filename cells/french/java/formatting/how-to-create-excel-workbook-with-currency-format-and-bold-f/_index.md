@@ -61,10 +61,6 @@ title: Comment créer un classeur Excel avec un format monétaire et une police 
 url: /fr/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel avec un format monétaire et une police en gras en Java
 
 Si vous devez **créer un classeur Excel** de façon programmatique, ce guide vous montre exactement comment faire. Nous parcourrons la création d’un classeur, l’application d’un format monétaire, l’ajout d’une police en gras, et l’utilisation de la fonctionnalité **how to import style** d’Aspose.Cells afin que chaque cellule importée soit cohérente.
@@ -256,8 +252,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

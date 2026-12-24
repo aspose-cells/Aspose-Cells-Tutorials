@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja obszarów wydruku w programie Excel za pomocą Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -186,11 +179,3 @@ Dalsze informacje i wsparcie znajdziesz w następujących zasobach:
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z automatyzacją przetwarzania danych w programie Excel za pomocą Aspose.Cells i zmień sposób, w jaki przetwarzasz dane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

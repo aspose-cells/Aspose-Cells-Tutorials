@@ -43,10 +43,6 @@ title: Tworzenie skoroszytu Excel w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook in Java – Complete Step‑by‑Step Guide
 
 Ever needed to **create Excel workbook** from scratch in Java but weren’t sure where to begin? You’re not alone. Many developers hit a wall when the first requirement is “output cell value” after applying a complex formula. In this tutorial we’ll walk through a real‑world example that shows you exactly how to **set Excel formula**, turn an **array to range Excel**, and finally **output cell value** using the powerful `WRAPROWS` function.
@@ -231,8 +227,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells Java – Kompletny przewodnik](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Jak ustawić aktywną komórkę w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Jak zaimplementować nazwany zakres z zakresem skoroszytu w Aspose.Cells Java dla ulepszonego zarządzania danymi w Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

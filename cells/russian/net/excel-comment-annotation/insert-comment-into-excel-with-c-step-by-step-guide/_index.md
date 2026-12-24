@@ -75,10 +75,6 @@ title: Вставка комментария в Excel с помощью C# –
 url: /ru/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка комментария в Excel с помощью C# – пошаговое руководство
 
 Если вам нужно **insert comment into Excel** из C# приложения, это руководство покажет вам полное готовое к запуску решение. Используя переиспользуемый шаблон книги, вы можете **populate Excel template** ячейки, добавить комментарий с помощью smart marker и, наконец, **save Excel file C#**‑style без ручного редактирования.
@@ -300,8 +296,3 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 - [Добавить комментарий в Excel – Как заполнить шаблон Excel с помощью Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Как вставить изображения в Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Как вставить связанное изображение в Excel с использованием Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

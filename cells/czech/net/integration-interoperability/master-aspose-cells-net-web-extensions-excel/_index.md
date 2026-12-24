@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí webových rozšíření Aspose.Cells .NET pro Excel
 
 ## Zavedení
@@ -179,11 +172,3 @@ Jste připraveni vylepšit své aplikace Excel? Zkuste toto řešení implemento
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci dne [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

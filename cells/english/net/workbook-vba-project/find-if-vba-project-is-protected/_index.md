@@ -7,12 +7,6 @@ weight: 12
 url: /net/workbook-vba-project/find-if-vba-project-is-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find out if VBA Project is Protected using Aspose.Cells
 
 ## Introduction
@@ -81,11 +75,3 @@ No, protecting a VBA project requires a password. Make sure to choose a password
 Aspose.Cells offers a free trial version, but a license must be purchased for long-term use. You can check out the [pricing options here](https://purchase.aspose.com/buy).
 ### Where can I find further support?  
 You can reach out to the support community for Aspose.Cells [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

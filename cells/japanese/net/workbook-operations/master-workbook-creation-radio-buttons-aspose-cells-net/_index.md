@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用してラジオボタン付きの Excel ブックを作成する方法
 
 ## 導入
@@ -199,11 +192,3 @@ A: はい、ニーズに応じてドロップダウンリストまたはチェ�
 詳細情報とリソースについては、次のリンクをご覧ください。
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API リファレンス](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

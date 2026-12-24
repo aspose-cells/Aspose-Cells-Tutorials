@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートの計算後に軸ラベルを読み取る
 
 ## 導入
@@ -153,11 +147,3 @@ Aspose.Cellsのライセンスは、 [購入ページ](https://purchase。aspose
 
 ### 臨時免許証を取得できますか？
 はい！Asposeは一時ライセンスを提供しており、こちらから申請できます。 [このリンク](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

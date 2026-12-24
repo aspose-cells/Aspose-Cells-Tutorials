@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 OLE 개체 레이블에 액세스
 
 ## 소개
@@ -131,11 +125,3 @@ OLE 개체는 Excel 스프레드시트 내에서 다른 Microsoft Office 응용 
 물론이죠! 루프를 돌릴 수 있어요 `ws.OleObjects` 워크시트에 포함된 모든 OLE 개체에 액세스합니다.
 ### Aspose.Cells 라이선스는 어떻게 구매하나요?  
 라이센스는 다음에서 직접 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

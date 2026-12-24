@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild i Excel-arbetsblad
 
 ## Introduktion
@@ -94,11 +88,3 @@ Ja! Du kan prova Aspose.Cells gratis innan du gör ett köp. Kolla bara. [här](
 Se till att sökvägen till bilden är korrekt och att bildfilen finns i den angivna katalogen.
 ### Kan jag placera bilder över flera celler?
 Ja! Du kan placera bilder så att de täcker flera celler genom att ange önskade rad- och kolumnindex.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

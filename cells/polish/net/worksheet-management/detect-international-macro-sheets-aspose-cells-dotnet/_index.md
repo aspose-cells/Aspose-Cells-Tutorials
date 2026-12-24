@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykrywać międzynarodowe arkusze makr za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -184,12 +177,3 @@ Więcej informacji i zasobów znajdziesz tutaj:
 - [Forum wsparcia i społeczności](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony do implementacji międzynarodowego wykrywania arkuszy makr w swoich aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

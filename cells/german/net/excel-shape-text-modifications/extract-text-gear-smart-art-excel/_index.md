@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahieren Sie Text aus Smart Art vom Typ „Zahnrad“ in Excel
 
 ## Einführung
@@ -121,11 +115,3 @@ Aspose.Cells bietet eine kostenlose Testversion an, für die erweiterte Nutzung 
 Absolut! Community-Support finden Sie unter [Aspose.Cells-Forum](https://forum.aspose.com/c/cells/9).
 ### Kann ich mit dieser Methode andere SmartArt-Typen extrahieren?
 Ja, mit geringfügigen Änderungen können Sie Text aus verschiedenen SmartArt-Formen extrahieren, indem Sie die Bedingungen in Ihrem Code ändern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

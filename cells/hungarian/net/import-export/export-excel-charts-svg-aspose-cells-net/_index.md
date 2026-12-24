@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excel-diagramokat SVG-be az Aspose.Cells for .NET használatával
 
 A mai adatvezérelt világban az információk vizuális megjelenítése jelentősen javíthatja a megértést és a döntéshozatali folyamatokat. Azonban ezeknek a vizuális elemeknek az Excelből webbarátabb formátumokba, például SVG-be (Scalable Vector Graphics) exportálása gyakran kihívást jelent a kompatibilitási problémák és a minőség különböző méretekben történő fenntartásának szükségessége miatt. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells for .NET használatán, amellyel zökkenőmentesen exportálhatja az Excel-diagramokat SVG-fájlokként.
@@ -125,11 +118,3 @@ Az Aspose.Cells további funkcióinak megismeréséhez érdemes áttekinteni a d
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

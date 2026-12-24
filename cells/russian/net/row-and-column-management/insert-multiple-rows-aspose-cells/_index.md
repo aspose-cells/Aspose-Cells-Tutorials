@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка нескольких строк в Aspose.Cells .NET
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Cells — коммерческий продукт, но вы можете
 Вы можете приобрести лицензию у [Купить страницу](https://purchase.aspose.com/buy) или запросить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти дополнительную информацию и поддержку?
 Подробную документацию вы можете найти [здесь](https://reference.aspose.com/cells/net/) и задавайте вопросы на форуме поддержки [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

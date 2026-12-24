@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie leere Spalten in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -168,12 +161,3 @@ Ausführlichere Informationen finden Sie in diesen Ressourcen:
 - **Kostenlose Testversion und temporäre Lizenzen**: [Holen Sie sich eine kostenlose Testversion oder eine temporäre Lizenz](https://releases.aspose.com/cells/net/)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis von Aspose.Cells für .NET zu vertiefen und dessen Möglichkeiten voll auszuschöpfen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

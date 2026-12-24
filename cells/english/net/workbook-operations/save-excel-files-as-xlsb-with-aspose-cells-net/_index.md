@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Save Excel Files as XLSB Format Using Aspose.Cells .NET
 
 ## Introduction
@@ -149,12 +142,3 @@ For more information on Aspose.Cells for .NET:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 With these resources, you can dive deeper into Aspose.Cells' capabilities and streamline your Excel processing tasks.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och utforma Excel-arbetsböcker med Aspose.Cells Java
 ## Introduktion
 datahanteringens värld är det avgörande att skapa visuellt tilltalande och välstrukturerade kalkylblad. Oavsett om du är en utvecklare som bygger automatiserade rapportsystem eller helt enkelt vill förbättra dina Excel-arbetsböcker programmatiskt, erbjuder Aspose.Cells för Java en effektiv lösning. Den här guiden guidar dig genom hur du använder Aspose.Cells för att skapa arbetsböcker, formatera celler och spara dokument som PDF-filer med avancerade anpassningsalternativ.
@@ -145,11 +138,3 @@ Redo att anta nästa utmaning? Försök att implementera en lösning i ditt proj
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

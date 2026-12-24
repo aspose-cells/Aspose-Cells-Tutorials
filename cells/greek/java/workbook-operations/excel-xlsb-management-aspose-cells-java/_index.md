@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση αρχείων Excel XLSB με το Aspose.Cells σε Java
 Διαχειριστείτε εύκολα τα αρχεία Excel σας, μαθαίνοντας πώς να φορτώνετε και να τροποποιείτε συνδέσεις βάσεων δεδομένων σε μορφή XLSB χρησιμοποιώντας το Aspose.Cells για Java.
 
@@ -162,12 +155,3 @@ wb.save(outDir + "/outputExternalConnection_XLSB.xlsb", SaveFormat.AUTO);
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/java/)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας σχετικά με το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

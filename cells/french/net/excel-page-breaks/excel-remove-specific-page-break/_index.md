@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer un saut de page spécifique dans Excel
 
 ## Introduction
@@ -126,11 +120,3 @@ Absolument ! Il suffit de changer le numéro d'index dans `workbook.Worksheets[i
 
 ### Aspose.Cells est-il un outil gratuit ?  
 Aspose.Cells propose un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, vous devrez acheter une licence. Vous pouvez le consulter. [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

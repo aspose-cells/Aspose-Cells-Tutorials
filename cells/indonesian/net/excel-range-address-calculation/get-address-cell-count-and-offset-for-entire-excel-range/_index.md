@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Alamat, Jumlah Sel, dan Offset untuk Seluruh Rentang Excel
 
 ## Bevezetés
@@ -130,11 +124,3 @@ Ya, ada pustaka alternatif, seperti EPPlus dan ClosedXML, tetapi Aspose.Cells me
 Ellenőrizheti a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Untuk dukungan dan pertanyaan, kunjungi [Aspose fórum](https://forum.aspose.com/c/cells/9) di mana Anda dapat menemukan bantuan dari komunitas dan tim dukungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

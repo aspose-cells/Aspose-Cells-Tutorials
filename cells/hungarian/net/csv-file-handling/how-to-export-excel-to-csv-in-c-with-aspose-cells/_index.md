@@ -36,10 +36,6 @@ title: Hogyan exportáljunk Excel-t CSV-be C#-ban az Aspose.Cells segítségéve
 url: /hu/net/csv-file-handling/how-to-export-excel-to-csv-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása CSV-be C#-ban – teljes programozási útmutató
 
 Ha **Excel-t CSV-be szeretnél exportálni** C#-ban, ez az útmutató egy kész‑a‑futtatásra megoldást mutat be. Megmutatjuk, hogyan töltsd be az XLSX munkafüzetet, válassz ki egy adott tartományt, és írd a keletkezett CSV karakterláncot a lemezre — mindezt az Aspose.Cells segítségével. Ugyanazok a lépések válaszolnak a “write CSV file C#” és a “convert XLSX to CSV C#” kérdésekre is.
@@ -254,8 +250,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Exportálás Excel CSV-be üres sorokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Excel mentése CSV-ként C#‑ban – Teljes útmutató az Xlsx CSV-be exportálásához](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
 - [Excel konvertálása CSV-be az Aspose.Cells .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

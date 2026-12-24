@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Δημ�
 url: /el/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Βιβλίου Εργασίας Excel C# – Δημιουργία XLSX από JSON
 
 Έχετε ποτέ χρειαστεί να **create excel workbook c#** από ένα JSON payload και αναρωτηθήκατε γιατί η διαδικασία φαίνεται αδέξια; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από μια καθαρή, ολοκληρωμένη λύση που **generates excel from json** και σας επιτρέπει να **save workbook as xlsx** με λίγες μόνο γραμμές κώδικα.
@@ -209,8 +205,3 @@ namespace JsonToExcelDemo
 Στη συνέχεια, δοκιμάστε να προσθέσετε μια γραμμή κεφαλίδας, να εφαρμόσετε στυλ κελιών ή να φορτώσετε ένα προ‑σχεδιασμένο πρότυπο για να κάνετε το αποτέλεσμα πιο επαγγελματικό. Μπορείτε επίσης να εξερευνήσετε την εξαγωγή πολλαπλών φύλλων εργασίας τροφοδοτώντας ένα αντικείμενο JSON που περιέχει ακολουθίες για κάθε φύλλο—ιδανικό για εργασίες **convert json to spreadsheet** που περιλαμβάνουν σχέσεις master‑detail.
 
 Μην διστάσετε να τροποποιήσετε τον κώδικα, να πειραματιστείτε με μεγαλύτερα σύνολα δεδομένων, και να μοιραστείτε τα αποτελέσματά σας. Καλή προγραμματιστική, και απολαύστε τη μετατροπή JSON σε όμορφα βιβλία εργασίας Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

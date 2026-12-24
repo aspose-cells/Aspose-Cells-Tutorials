@@ -46,10 +46,6 @@ title: Créer un fichier FlatOPC à partir d’un classeur Excel – Guide étap
 url: /fr/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier FlatOPC à partir d'un classeur Excel – Tutoriel complet
 
 Vous vous êtes déjà demandé comment **créer un fichier FlatOPC** directement à partir d'un classeur Excel sans manipuler le XML à la main ? Vous n'êtes pas le seul. Dans de nombreux scénarios d'entreprise, vous avez besoin d'une représentation Flat OPC pour le contrôle de version ou le diff automatisé, et le faire manuellement est pénible.
@@ -306,8 +302,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

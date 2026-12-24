@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hantera formler för namngivna områden i tyska språkinställningar med Aspose.Cells Java
 
 ## Introduktion
@@ -163,11 +156,3 @@ För att utveckla dina färdigheter ytterligare, utforska mer avancerade funktio
 - **Köpa**Överväg att skaffa en fullständig licens för omfattande användning på [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testfunktioner med en [gratis provperiod](https://releases.aspose.com/cells/java/) eller få en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen och få stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

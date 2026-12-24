@@ -37,10 +37,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα βιβλίο εργασίας ως CSV με προσαρμοσμένη μορφοποίηση σε C#
 
 Αν χρειάζεστε να **αποθηκεύσετε ένα βιβλίο εργασίας ως CSV** ελέγχοντας την ακρίβεια των δεκαδικών, την παράθεση τιμών και τη διαχείριση ημερομηνιών ιαπωνικής εποχής, αυτό το σεμινάριο σας δείχνει πώς με το Aspose.Cells για .NET. Θα μάθετε να **εξάγετε το Excel σε CSV**, **ορίζετε τη μορφή αριθμού του Excel**, και **παραθέτετε τιμές CSV** ώστε το αποτέλεσμα να ταιριάζει με τις τυπικές απαιτήσεις ανταλλαγής δεδομένων.
@@ -196,8 +192,3 @@ using (MemoryStream ms = new MemoryStream())
 - [Αποθήκευση βιβλίου εργασίας ως CSV – Πλήρης Οδηγός για Εξαγωγή Excel σε CSV με Ελεγχόμενη](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Αποθήκευση βιβλίου εργασίας ως CSV σε C# – Εξαγωγή Excel σε CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Δημιουργία και Αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

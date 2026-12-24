@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadejte písmo Dálného východu a latinky v Excelu
 
 ## Zavedení
@@ -107,11 +101,3 @@ Ano, Aspose nabízí bezplatnou zkušební verzi. Můžete [stáhněte si to zde
 Můžete požádat o podporu a najít cenné zdroje na [Fóra Aspose](https://forum.aspose.com/c/cells/9).
 ### Kde si mohu koupit Aspose.Cells?
 Aspose.Cells si můžete zakoupit přímo od [Webové stránky Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

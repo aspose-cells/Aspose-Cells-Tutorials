@@ -59,10 +59,6 @@ title: Sematkan font dalam HTML – Ekspor Excel ke HTML dengan C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyematkan font dalam HTML – Mengekspor Excel ke HTML dengan C#
 
 Pernah bertanya-tanya bagaimana cara **embed fonts in HTML** saat Anda mengekspor workbook Excel? Anda tidak sendirian. Ketika Anda membagikan spreadsheet sebagai halaman web, font yang hilang dapat mengubah laporan yang rapi menjadi berantakan—terutama jika penonton tidak memiliki jenis huruf asli yang terpasang.
@@ -246,8 +242,3 @@ Selamat coding, dan semoga spreadsheet Anda selalu terlihat persis seperti yang 
 - [Mengonversi Excel ke HTML di Java Menggunakan Aspose.Cells: Panduan Langkah‑ demi‑Langkah](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Mengekspor Excel ke HTML menggunakan Aspose.Cells Java: Panduan Langkah‑ demi‑Langkah](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak exportovat data z Excelu v C# – krok za krokem
 url: /cs/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat data z Excelu v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli nad **jak exportovat excel** data bez ztráty původního formátování? Možná jste zkusili rychlé kopírování‑vkládání a skončili s daty, kde datum vypadá jako „44728“ nebo chybí záhlaví sloupců. To je frustrující, že? V tomto tutoriálu uvidíte čistý, end‑to‑end způsob, jak načíst list Excelu, zachovat formát čísel, exportovat se jmény sloupců a dokonce vybrat jen řádky, které potřebujete.
@@ -255,8 +251,3 @@ Právě jsme prošli **how to export excel** data pomocí Aspose.Cells, pokrýva
 Jste připraveni na další výzvu? Zkuste exportovat přímo do CSV při zachování původního formátování čísel, nebo vložte `DataTable` do kontextu Entity Framework Core pro hromadné vkládání do databáze. Obě situace staví na stejných základech, které jsme zde probírali.
 
 Pokud vám tento průvodce přišel užitečný
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

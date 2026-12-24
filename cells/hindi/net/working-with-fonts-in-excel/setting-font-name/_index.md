@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में फ़ॉन्ट नाम सेट करना
 
 ## परिचय
@@ -124,11 +118,3 @@ Aspose.Cells एक वाणिज्यिक उत्पाद है, ल�
 बिल्कुल! आप इसे दोहरा सकते हैं `workbook.Worksheets` एक ही कार्यपुस्तिका में एकाधिक कार्यपत्रकों तक पहुंचने और उन्हें संशोधित करने के लिए।
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कहां से प्राप्त कर सकता हूं?  
 आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न या समस्या के लिए सहायता हेतु हमसे संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

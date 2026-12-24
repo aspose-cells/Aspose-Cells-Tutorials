@@ -33,10 +33,6 @@ title: Enregistrer le classeur au format XLSX – Guide complet pour générer E
 url: /fr/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur au format XLSX – Guide complet pour générer Excel avec des données
 
 Vous avez déjà eu besoin de **save workbook as XLSX** mais vous n'étiez pas sûr des appels d'API qui écrivent réellement le fichier sur le disque ? Vous n'êtes pas seul. Que vous construisiez un tableau de bord de reporting ou un bouton d'exportation en un clic, maîtriser comment **generate Excel with data** est une compétence indispensable pour tout développeur .NET.
@@ -197,8 +193,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Générer des rapports Excel dynamiques en utilisant les Smart Markers d’Aspose.Cells .NET](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automatiser les classeurs Excel avec Aspose.Cells .NET&#58; Utiliser les Smart Markers pour un traitement de données efficace](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

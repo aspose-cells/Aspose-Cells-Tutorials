@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra teckenavstånd i Excel-former med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -180,11 +173,3 @@ Försök att implementera dessa tekniker i dina projekt idag!
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ta nästa steg i att bemästra Aspose.Cells för Java och lås upp nya potentialer inom Excel-filmanipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

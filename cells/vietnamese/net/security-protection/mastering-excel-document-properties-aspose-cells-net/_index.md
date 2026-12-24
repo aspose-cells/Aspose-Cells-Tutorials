@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các thuộc tính của tài liệu Excel với Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc quản lý các thuộc tính tài liệu trong Excel có thể cải thiện đáng kể khả năng tổ chức và khả năng truy cập. Hướng dẫn này sẽ hướng dẫn bạn cách thêm và truy xuất các thuộc tính tài liệu tùy chỉnh bằng cách sử dụng **Aspose.Cells cho .NET**—một thư viện mạnh mẽ được thiết kế để cải thiện khả năng quản lý tệp Excel của bạn.
@@ -176,11 +169,3 @@ A5: Trong khi hướng dẫn này tập trung vào các thuộc tính tùy chỉ
 - **Ủng hộ**: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ và hướng dẫn.
 
 Bằng cách thành thạo các khả năng này, bạn sẽ được trang bị tốt để xử lý các tác vụ quản lý tệp Excel nâng cao bằng Aspose.Cells với .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

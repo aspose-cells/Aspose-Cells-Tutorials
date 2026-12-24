@@ -58,10 +58,6 @@ title: Wie man eine Excel‑Vorlage verarbeitet und Arbeitsblätter automatisch 
 url: /de/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So verarbeiten Sie Excel‑Vorlagen und benennen Arbeitsblätter automatisch in C#
 
 Wenn Sie in einer .NET‑Anwendung **Excel‑Vorlagen verarbeiten** müssen, zeigt Ihnen dieser Leitfaden eine zuverlässige Methode, Arbeitsmappen zu erzeugen und **Arbeitsblätter automatisch zu benennen**. Mit dem `SmartMarkerProcessor` von GroupDocs.Parser können Sie Daten an eine Vorlage binden, Detail‑Sheets on the fly erstellen und die Arbeitsmappe übersichtlich halten, ohne manuelles Umbenennen.
@@ -301,8 +297,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel aus Vorlage erstellen – Schritt‑für‑Schritt‑Anleitung für .NET‑Entwickler](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [Excel‑Sheets zusammenführen und umbenennen mit Aspose.Cells für .NET: Schritt‑für‑Schritt‑Anleitung](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Sheets in Excel mit SmartMarker verknüpfen – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

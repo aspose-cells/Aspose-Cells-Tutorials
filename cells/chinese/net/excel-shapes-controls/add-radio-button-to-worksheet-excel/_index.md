@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将单选按钮添加到工作表
 
 ## 介绍
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 不，您可以添加的单选按钮数量没有硬性限制。不过，保持界面友好是明智之举。
 ### 我可以将 Aspose.Cells 与其他编程语言一起使用吗？  
 是的，Aspose.Cells 支持多种编程语言，包括 Java。但本教程主要介绍 .NET。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

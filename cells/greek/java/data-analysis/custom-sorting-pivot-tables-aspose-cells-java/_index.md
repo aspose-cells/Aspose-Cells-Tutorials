@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση προσαρμοσμένης ταξινόμησης σε συγκεντρωτικό πίνακα στο Aspose.Cells με Java
 
 ## Εισαγωγή
@@ -184,11 +177,3 @@ pivotTable.calculateData();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να εξερευνάτε το Aspose.Cells σήμερα και βελτιώστε τις δυνατότητες χειρισμού δεδομένων σας με την Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

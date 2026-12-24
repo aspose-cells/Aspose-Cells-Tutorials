@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proprietà del documento
 
 ## Introduzione
@@ -40,22 +36,8 @@ Scopri come salvare file XLSB includendo proprietà personalizzate usando Aspose
 ### [Come aggiungere proprietà personalizzate a una cartella di lavoro Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Scopri come aggiungere proprietà personalizzate a una cartella di lavoro Excel usando Aspose.Cells per .NET con una guida passo passo.
 
-
-
-
-
-
-
-
 ### [Come salvare XLSB – Aggiungere proprietà personalizzata in C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Scopri come salvare file XLSB aggiungendo una proprietà personalizzata usando Aspose.Cells per .NET in C#.
-
-
-
-
-
-
-
 
 ### [Come salvare XLSB con una proprietà personalizzata – Guida passo‑passo C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Impara a salvare un file XLSB aggiungendo una proprietà personalizzata usando Aspose.Cells per .NET con C# passo dopo passo.
@@ -71,10 +53,3 @@ Scopri come creare proprietà personalizzate in Excel con Aspose.Cells per .NET 
 Scopri come salvare un file XLSB e aggiungere proprietà personalizzate del documento usando Aspose.Cells per .NET in C#.
 ### [Come gestire le proprietà personalizzate di Excel in C# – tutorial passo‑passo](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Scopri come gestire le proprietà personalizzate di un file Excel usando Aspose.Cells per .NET in C# con una guida dettagliata passo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Excel konvertálása XPS-re C#‑ban – Teljes lépésről‑lépésre �
 url: /hu/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása XPS-re C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **Excel konvertálására XPS-re C#‑ban**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár jelentéskészítő motoron dolgozol, táblázatokat archiválsz megfelelőség miatt, vagy csak egy nyomtatható pillanatképet szeretnél, egy `.xlsx` fájl `.xps`‑re alakítása hasznos trükk.
@@ -215,8 +211,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljuk az Excel lapokat XPS formátumba Aspose.Cells Java segítségével](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Excel konvertálása XPS formátumba Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Excel konvertálása XPS‑re Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

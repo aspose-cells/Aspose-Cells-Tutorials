@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các thuộc tính tùy chỉnh trong sổ làm việc Aspose.Cells.NET
 
 Trong thế giới dữ liệu ngày nay, khả năng tùy chỉnh và quản lý hiệu quả sổ làm việc Excel là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Cho dù bạn đang muốn cải thiện tổ chức dữ liệu hay thêm siêu dữ liệu cụ thể vào bảng tính của mình, việc thành thạo các thuộc tính tùy chỉnh trong sổ làm việc .NET bằng Aspose.Cells có thể là một bước ngoặt. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách thêm các thuộc tính tùy chỉnh đơn giản và DateTime vào sổ làm việc Excel bằng Aspose.Cells cho .NET.
@@ -186,11 +179,3 @@ Hãy thử triển khai các giải pháp này ngay hôm nay để hợp lý hó
 - **Ủng hộ**: [Tham gia Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm các chủ đề nâng cao và được cộng đồng hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

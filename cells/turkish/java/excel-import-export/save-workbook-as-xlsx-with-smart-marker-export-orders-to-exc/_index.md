@@ -53,10 +53,6 @@ title: Akıllı İşaretçi ile Çalışma Kitabını XLSX Olarak Kaydet – Sip
 url: /tr/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını XLSX Olarak Kaydet – Akıllı İşaretleyici ile Siparişleri Excel'e Aktar
 
 Hiç **save workbook as xlsx** yapmanız gerektiğinde sipariş koleksiyonunu düzenli Excel sayfalarına nasıl dönüştüreceğinizi bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok raporlama senaryosunda veriler nesnelerde bulunur ve satır ve sütunları elle oluşturmak zorunda kalmadan şık bir elektronik tablo istiyorsunuz.  
@@ -319,17 +315,10 @@ public class ExportOrders {
 
 Sınıfı çalıştırın, `
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Java'da Aspose.Cells ile Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını Kaydet – Tam Kılavuz](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

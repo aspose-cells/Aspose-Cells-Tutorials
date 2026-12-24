@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment détecter les feuilles de calcul vides dans .NET avec Aspose.Cells
 
 Bienvenue dans notre guide complet sur la détection des feuilles de calcul vides avec Aspose.Cells pour .NET. Cette fonctionnalité est essentielle pour gérer des classeurs volumineux, car l'identification des feuilles vides permet de gagner du temps et de l'argent. Dans ce tutoriel, vous apprendrez à identifier efficacement les feuilles de calcul vides dans un classeur en C#.
@@ -173,11 +166,3 @@ Prêt à en faire plus ? Essayez d'appliquer ces techniques à votre prochain p
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

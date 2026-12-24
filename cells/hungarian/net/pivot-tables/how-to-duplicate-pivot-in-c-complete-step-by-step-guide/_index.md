@@ -23,10 +23,6 @@ title: Hogyan duplikáljuk a Pivot-ot C#-ban – Teljes lépésről lépésre ú
 url: /hu/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Duplicate Pivot in C# – Complete Step‑by‑Step Guide
 
 Gondolkodtál már azon, hogy **how to duplicate pivot** táblákat programozottan duplikáljunk anélkül, hogy manuálisan húznánk őket Excelben? Nem vagy egyedül. Sok jelentéskészítési folyamatban ugyanaz a pivot elrendezésre van szükség egy új sorhalmazon, és kézzel végrehajtani időpocsékolás.  
@@ -184,8 +180,3 @@ Most már tudod, hogyan **how to duplicate pivot** táblákat C#‑ban az Aspose
 - A kód integrálása egy ASP.NET Core API‑ba, hogy a felhasználók feltölthessenek egy fájlt és azonnal megkapják a duplikált‑pivot verziót.
 
 Boldog kódolást, és legyen az Excel automatizálásod mindig zökkenőmentes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

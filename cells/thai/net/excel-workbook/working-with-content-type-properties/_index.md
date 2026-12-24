@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับคุณสมบัติประเภทเนื้อหา
 
 ## การแนะนำ
@@ -129,11 +123,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 สำหรับคำแนะนำโดยละเอียดเพิ่มเติม โปรดดูที่ [เอกสารประกอบ Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

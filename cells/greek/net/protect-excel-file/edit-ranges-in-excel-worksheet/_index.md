@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία εύρους σε φύλλο εργασίας Excel
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells;  
 Μπορείτε να εξερευνήσετε την πλήρη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

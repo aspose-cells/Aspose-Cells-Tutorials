@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 행 로드 및 반복
 
 ## 소개
@@ -172,12 +165,3 @@ Aspose.Cells for Java를 사용하여 Excel 파일의 행을 로드하고 반복
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 살펴보면 Aspose.Cells와 그 기능에 대한 이해가 깊어질 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

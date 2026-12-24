@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-grafieken maken met Aspose.Cells voor .NET
 
 ## Invoering
@@ -219,11 +212,3 @@ klasse WerkboekOpslaan {
 3. **Academisch onderzoek**: Presenteer onderzoeksresultaten effectief met behulp van aangepaste grafieken in academische artikelen of presentaties.
 
 4. **Financiële prognoses**:Ontwikkel financiële modellen met dynamische grafieken om toekomstige trends en resultaten te voorspellen voor een betere strategische planning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

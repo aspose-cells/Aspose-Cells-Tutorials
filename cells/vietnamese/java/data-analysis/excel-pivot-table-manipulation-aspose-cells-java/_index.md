@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Workbook và Pivot Table với Aspose.Cells Java
 
 ## Giới thiệu
@@ -208,12 +201,3 @@ Sẵn sàng để lặn sâu hơn? Truy cập [Tài liệu Aspose](https://refer
    - Chắc chắn rồi! Nó tích hợp tốt với nhiều môi trường và khuôn khổ Java khác nhau.
 
 Khám phá thêm tại [Tài nguyên chính thức của Aspose](https://releases.aspose.com/cells/java/) và nếu bạn cần giúp đỡ, đừng ngần ngại hỏi cộng đồng trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9). Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

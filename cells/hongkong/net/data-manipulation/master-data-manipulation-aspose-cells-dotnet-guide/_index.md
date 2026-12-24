@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 綜合指引：使用 Aspose.Cells .NET 進行資料處理
 
 ## 介紹
@@ -226,11 +219,3 @@ PM> Install-Package Aspose.Cells
 
 4. **我可以自訂報告的輸出格式嗎？**
    - 絕對地！ Aspose.Cells 提供廣泛的格式化選項，可根據需要自訂您的報告。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

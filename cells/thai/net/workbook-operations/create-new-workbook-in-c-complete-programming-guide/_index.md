@@ -22,10 +22,6 @@ title: สร้างเวิร์กบุ๊กใหม่ใน C# – �
 url: /th/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเวิร์กบุ๊กใหม่ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **create new workbook** ใน C# แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำอัตโนมัติขั้นตอนการรายงานหรือแค่เล่นกับสูตร Excel ในโค้ด ความสามารถในการสร้างเวิร์กบุ๊ก, ใส่สูตรเช่น `EXPAND` หรือ `COT`, แล้ว **save workbook to file** เป็นทักษะสำคัญสำหรับนักพัฒนา .NET ทุกคน.
@@ -175,8 +171,3 @@ Excel รู้วิธีจัดการการแปลงตรีโ�
 คุณสามารถทดลองได้ตามใจ: เปลี่ยนค่าของอาเรย์, ปรับมุม, หรือเขียนผลลัพธ์ไปยังแผ่นอื่น. ไม่มีขีดจำกัดเมื่อคุณผสาน C# กับเอนจินสูตรสมัยใหม่ของ Excel.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้สเปรดชีตของคุณคำนวณได้อย่างถูกต้องเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

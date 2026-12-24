@@ -67,10 +67,6 @@ title: Aspose.Cells ile Excel'i PowerPoint'e Aktarma – Tam Programlama Rehberi
 url: /tr/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Aktarma Aspose.Cells ile – tam programlama rehberi
 
 Programatik olarak **Excel'i PowerPoint'e aktarmanız** gerekiyorsa, bu rehber Aspose.Cells for .NET ile bunu nasıl yapacağınızı tam olarak gösterir. Ayrıca **kod içinde Excel formüllerini hesaplamayı**, tanımları kaybetmeden pivot tabloları kopyalamayı ve dinamik diziler için yeni Office‑365 EXPAND işlevini kullanmayı öğreneceksiniz.
@@ -218,7 +214,6 @@ Farklı aralıklarla denemeler yapmaktan, diğer Office‑365 işlevlerini (ör.
 
 ---
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -226,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET ile Excel Veri Dışa Aktarımını Otomatikleştirme: Adım Adım Rehber](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel Hücrelerini Görüntüye Dışa Aktarma: Adım Adım Rehber](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

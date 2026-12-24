@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan automatizálható a SmartArt szöveg frissítése az Excel-munkafüzetekben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -165,12 +158,3 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for .NET megértését és megvalósítását a projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

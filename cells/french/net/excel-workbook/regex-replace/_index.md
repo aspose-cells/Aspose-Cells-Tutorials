@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer une expression régulière
 
 ## Introduction
@@ -141,11 +135,3 @@ Oui, vous pouvez créer des modèles d’expressions régulières plus complexes
 
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.Cells ?  
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

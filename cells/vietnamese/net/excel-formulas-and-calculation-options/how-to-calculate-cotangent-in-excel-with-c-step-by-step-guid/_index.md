@@ -23,10 +23,6 @@ title: Cách tính cotang trong Excel bằng C# – Hướng dẫn từng bướ
 url: /vi/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Cotangent trong Excel bằng C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tính cotangent** trực tiếp trong một bảng tính Excel từ ứng dụng C# chưa? Có thể bạn đang xây dựng một mô hình tài chính, một máy tính khoa học, hoặc chỉ đơn giản là tự động hoá một báo cáo, và bạn cần giá trị cotangent của một góc mà không muốn chuyển dữ liệu sang công cụ khác. Tin tốt là gì? Chỉ với vài dòng code, bạn có thể **tạo một workbook Excel**, chèn công thức `COT` vào một ô, và để Excel thực hiện phép tính cho bạn.
@@ -235,8 +231,3 @@ Mỗi chủ đề trên đều liên quan tới **tạo workbook excel**, **đ�
 Chúng ta đã bao quát mọi thứ bạn cần biết về **cách tính cotangent** trong Excel bằng C#. Từ **tạo workbook excel** đến **cách dùng expand**, từ **đặt công thức cho ô** tới **cách lưu excel**, ví dụ chạy được đã nằm trong tay bạn. Mở tệp, chỉnh sửa công thức, và để Excel thực hiện phần tính toán nặng.
 
 Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose.Cells để biết chi tiết API sâu hơn. Chúc bạn lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn trả về giá trị đúng! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

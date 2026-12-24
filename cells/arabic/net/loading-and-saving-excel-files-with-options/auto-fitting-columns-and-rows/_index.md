@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الملاءمة التلقائية للأعمدة والصفوف أثناء تحميل HTML في المصنف
 
 ## مقدمة
@@ -88,11 +82,3 @@ wb.Save(dataDir + "outputWith_AutoFitColsAndRows.xlsx");
 نعم، يدعم Aspose.Cells لـ .NET إصدار .NET Framework 4.0 والإصدارات الأحدث.
 ### هل يمكنني تحميل أنواع أخرى من المحتوى بالإضافة إلى HTML إلى Excel باستخدام Aspose.Cells؟
 نعم، يدعم Aspose.Cells تحميل تنسيقات مختلفة مثل CSV وJSON وXML في Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

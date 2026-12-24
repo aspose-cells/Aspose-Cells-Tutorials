@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm cho một ô hoạt động theo chương trình trong Excel
 
 ## Giới thiệu
@@ -115,12 +109,3 @@ Hoàn toàn đúng! Aspose.Cells được thiết kế để xử lý hiệu qu�
 Không, Aspose.Cells hoạt động độc lập với Microsoft Excel, cho phép bạn tạo và thao tác các tệp Excel trên bất kỳ máy chủ hoặc môi trường nào.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Bạn có thể truy cập hỗ trợ cho Aspose.Cells thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9), nơi bạn có thể đặt câu hỏi và chia sẻ kinh nghiệm với những người dùng khác.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

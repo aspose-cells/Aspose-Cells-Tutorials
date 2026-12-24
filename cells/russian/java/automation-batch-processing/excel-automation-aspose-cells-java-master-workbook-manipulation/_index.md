@@ -53,12 +53,6 @@ url: /ru/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook с Aspose.Cells Java – Полное руководство
 
 ## Введение
@@ -242,12 +236,3 @@ A: Вы можете выбрать временную оценочную лиц
 - [Мастер-урок по манипуляции ячейками Workbook с Aspose.Cells в Java: Полное руководство по автоматизации Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Мастер-урок по стилизации Workbook в Excel с Aspose.Cells Java: Полное руководство для разработчиков](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)
 - [Учебники по автоматизации Excel и пакетной обработке для Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

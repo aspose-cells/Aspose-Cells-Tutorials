@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ Excel Phân tích dữ liệu
-
 
 ## Giới thiệu
 
@@ -121,11 +114,3 @@ Aspose.Cells for Java hỗ trợ nhiều loại biểu đồ, bao gồm biểu �
 ### Tôi có thể tìm thêm tài nguyên và hướng dẫn về Aspose.Cells cho Java ở đâu?
 
 Để biết thêm tài nguyên và hướng dẫn về Aspose.Cells cho Java, hãy truy cập tài liệu tại [đây](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

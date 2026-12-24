@@ -30,10 +30,6 @@ title: Excel을 사용한 메일 병합 방법 – 완전한 C# 가이드
 url: /ko/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 사용한 메일 병합 방법 – 완전한 C# 가이드
 
 매번 Excel을 직접 열지 않고도 **Excel을 사용한 메일 병합** 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 기업 대시보드에서는 미리 서식이 지정된 스프레드시트에 데이터를 삽입한 뒤, 결과물을 클라이언트나 보고 시스템에 전달해야 합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 빈 워크북을 완전한 메일 병합 템플릿으로 바꾸고, 엔진이 무거운 작업을 대신하게 할 수 있다는 것입니다.
@@ -251,7 +247,6 @@ Excel에서 파일을 열면 태그가 설명한 대로 정확히 배치된 것�
 
 이제 **Excel을 사용한 메일 병합**을 시작부터 끝까지 구현하는 완전한 실행 예제를 보유하게 되었으며, **add opening tag to cell**을 통해 컬렉션을 중첩하는 방법도 정확히 이해하셨을 겁니다.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -259,8 +254,3 @@ Excel에서 파일을 열면 태그가 설명한 대로 정확히 배치된 것�
 - [Aspose.Cells for .NET을 사용해 Excel 셀을 이름으로 접근하는 방법: 단계별 가이드](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 셀에 테두리를 추가하는 방법: 단계별 가이드](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용해 Excel에 페이지 나누기를 추가하는 포괄적 가이드](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

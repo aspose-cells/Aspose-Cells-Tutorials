@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu File Excel theo Định dạng 97-2003
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Có, bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com
 Bạn có thể lưu tệp Excel ở nhiều định dạng khác nhau như XLS, XLSX, CSV, PDF, v.v.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

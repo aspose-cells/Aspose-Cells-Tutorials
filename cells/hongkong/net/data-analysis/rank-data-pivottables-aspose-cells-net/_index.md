@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 對 .NET 資料透視表中的資料進行排序
 
 ## 介紹
@@ -194,11 +187,3 @@ Aspose.Cells 支援多種 Excel 檔案格式，包括 .xls 和 .xlsx。始終驗
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 實施這些實務以充分利用 .NET 應用程式中的 Aspose.Cells 並增強您的 Excel 資料管理功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

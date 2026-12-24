@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF könyvjelzők hozzáadása elnevezett célhelyekkel az Aspose.Cells-ben
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Közvetlenül tőlük vásárolhatsz licencet [vásárlási oldal](https://purch
 Különböző formátumokkal képes működni, beleértve az XLSX, XLS, CSV, PDF és sok más fájlformátumot.
 ### Hol kérhetek segítséget, ha problémákba ütközöm?
 Támogatást találhatsz a [Aspose fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

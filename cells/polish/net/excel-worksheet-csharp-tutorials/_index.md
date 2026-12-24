@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące arkusza kalkulacyjnego Excel C#
 
 ## Wstęp
@@ -40,11 +34,3 @@ Dostęp do konkretnych arkuszy roboczych według nazwy lub indeksu może czasami
 | [Pobierz arkusz kalkulacyjny Excel według nazwy Samouczek C#](./get-excel-worksheet-by-name-csharp-tutorial/) | Uzyskaj dostęp do arkuszy kalkulacyjnych programu Excel według nazwy w języku C#, korzystając z instrukcji krok po kroku i korzystając z pakietu Aspose.Cells dla platformy .NET w celu zwiększenia wydajności kodu. |  
 | [Utwórz nowy arkusz w C# – Kompletny przewodnik po formułach dynamicznych tablic](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Dowiedz się, jak dynamicznie tworzyć nowe arkusze i stosować formuły tablicowe w Excelu przy użyciu Aspose.Cells w C#. |  
 | [Utwórz arkusze kalkulacyjne z listy – przewodnik po szablonie Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | Dowiedz się, jak dynamicznie tworzyć wiele arkuszy kalkulacyjnych z listy danych przy użyciu szablonu Excel w C# z Aspose.Cells. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

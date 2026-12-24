@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να τοποθετήσετε μια εικόνα σε πλακίδια ως υφή μέσα σε σχήματα χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -150,11 +143,3 @@ Console.WriteLine("TilePictureAsTextureInsideShape executed successfully.\r\n");
 - **Άδεια Αγοράς:** [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** [Δοκιμάστε το δωρεάν ή αποκτήστε μια προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/net/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

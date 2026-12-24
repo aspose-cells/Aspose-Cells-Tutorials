@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować widoczne wiersze programu Excel za pomocą Aspose.Cells dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -151,11 +144,3 @@ Teraz masz solidne zrozumienie, jak używać Aspose.Cells dla .NET do ładowania
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego [Tutaj](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Złóż wniosek o przetestowanie zaawansowanych możliwości bez ograniczeń.
 - **Wsparcie**:W razie pytań skontaktuj się z nami za pośrednictwem oficjalnego forum wsparcia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

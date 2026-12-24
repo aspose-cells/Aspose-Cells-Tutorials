@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Breedte van een kolom instellen in Excel met Aspose.Cells
 
 ## Invoering
@@ -77,12 +71,3 @@ U kunt de kolombreedte op elke gewenste waarde instellen en de eenheid is in tek
 Om de breedte van een rij in te stellen, kunt u de `SetRowHeight` methode in plaats van de `SetColumnWidth` methode.
 ### Is er een manier om een kolom in een Excel-bestand te verbergen met behulp van Aspose.Cells?
 Ja, u kunt een kolom verbergen door de breedte ervan op 0 in te stellen met behulp van de `SetColumnWidth` methode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

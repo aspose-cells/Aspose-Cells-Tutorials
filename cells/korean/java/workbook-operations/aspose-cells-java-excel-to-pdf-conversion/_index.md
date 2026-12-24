@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 구현 방법: 버전 관리를 통해 Excel을 PDF로 변환
 
 ## 소개
@@ -190,11 +183,3 @@ Excel 파일 내에서 차트 변환이나 데이터 조작 등 Aspose.Cells의 
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드에서는 Aspose.Cells for Java를 사용하여 Excel 파일을 PDF로 변환하는 방법에 대한 포괄적인 개요를 제공하며, 이 솔루션을 효과적으로 구현하는 데 필요한 도구와 지식을 갖추고 있는지 확인합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

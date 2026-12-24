@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegmező vezérlő hozzáadása a diagramhoz
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Az Aspose.Cells egy fizetős könyvtár, de letölthet egy ingyenes próbaverzi�
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 Segítséget kérhet az Aspose támogatási fórumán keresztül. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

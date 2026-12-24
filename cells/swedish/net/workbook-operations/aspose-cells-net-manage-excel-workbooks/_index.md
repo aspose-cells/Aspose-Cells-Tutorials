@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide till att hantera Excel-arbetsböcker med Aspose.Cells för .NET
 ## Introduktion
 dagens datadrivna värld är det avgörande för både företag och utvecklare att effektivt hantera Excel-arbetsböcker. Oavsett om du genererar rapporter, automatiserar uppgifter eller integrerar system kan ett kraftfullt verktyg som Aspose.Cells för .NET spara tid och minska fel. Den här omfattande handledningen guidar dig genom att skapa och hantera Excel-arbetsböcker med Aspose.Cells för .NET – ett mångsidigt bibliotek som förenklar dessa processer. I slutet av handledningen kommer du att vara rustad för att skapa nya arbetsböcker, hantera ark- och cellvärden, införliva formler och uppdatera referenser effektivt.
@@ -155,11 +148,3 @@ den här handledningen har du lärt dig hur du skapar och hanterar Excel-arbetsb
 - **Gratis provperiod**Kom igång med en testversion på [Utgåvor](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**Begär en för utökad utvärdering på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Gå med i gemenskapen och få stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

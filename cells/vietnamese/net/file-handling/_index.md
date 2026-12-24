@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tập tin
 
 ## Giới thiệu
@@ -36,11 +30,3 @@ Mở khóa sức mạnh lưu tệp trong .NET bằng Aspose.Cells. Học cách l
 Tìm hiểu cách lưu tệp Excel vào luồng bằng Aspose.Cells cho .NET với hướng dẫn từng bước có kèm ví dụ này.
 ### [Lưu tệp văn bản với dấu phân cách tùy chỉnh](./file-saving-text-file-with-custom-separator/)
 Tìm hiểu cách lưu tệp văn bản với dấu phân cách tùy chỉnh bằng Aspose.Cells cho .NET. Có kèm hướng dẫn từng bước và mẹo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

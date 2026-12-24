@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-formatting-and-styling/aligning-text-horizontally/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aligning Text Horizontally in Excel Cells
 
 ## Introduction
@@ -96,11 +90,3 @@ Absolutely! Aspose.Cells provides extensive options for cell formatting, includi
 Aspose.Cells supports a wide range of Excel formats, including XLS, XLSX, and more.
 ### Where can I get support for Aspose.Cells?
 You can find help on the [Aspose.Cells support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

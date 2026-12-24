@@ -37,10 +37,6 @@ title: Hur man sparar arbetsbok som PDF med Aspose.Cells i C#
 url: /sv/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du arbetsbok som PDF med Aspose.Cells i C#
 
 Om du snabbt behöver **spara arbetsbok som PDF**, visar den här handledningen exakt kod och resonemang bakom varje steg. Oavsett om du bygger en rapporttjänst, en exportfunktion för en webbapp eller ett automatiserat batchjobb, kommer du att lära dig hur du på ett pålitligt sätt konverterar Excel till PDF med Aspose.Cells.
@@ -234,8 +230,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Spara Excel‑arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Spara arbetsbok som PDF i C# – Exportera Excel till PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

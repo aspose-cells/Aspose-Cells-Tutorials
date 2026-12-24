@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalap törlése index alapján C# oktatóanyag
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Ha a törlés után nem mentetted el a munkafüzetet, egyszerűen újra megnyith
 
 ### Hol találok részletesebb dokumentációt az Aspose.Cells-ről?
 Ellenőrizheti a dokumentációt [itt](https://reference.aspose.com/cells/net/) átfogó útmutatókért és további funkciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

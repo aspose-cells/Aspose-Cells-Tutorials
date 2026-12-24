@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 테마 색상 마스터하기: Excel 스타일링을 위한 포괄적인 가이드
 
 ## 소개
@@ -158,12 +151,3 @@ Aspose.Cells의 광범위한 문서를 살펴보고 보다 복잡한 스타일 �
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 프로젝트에 이러한 기술을 구현해보고 어떤 변화가 생기는지 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

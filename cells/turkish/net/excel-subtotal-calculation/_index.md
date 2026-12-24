@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Alt Toplam ve Hesaplama
 
 ## giriiş
@@ -34,11 +28,3 @@ Hiç o sinir bozucu formülün verilerini nereden çektiğini merak ettiniz mi? 
 Bu kolay adım adım eğitimle Aspose.Cells for .NET kullanarak Excel'de ara toplamların nasıl oluşturulacağını öğrenin.
 ### [Excel'de Önceki Örnekleri İzleme](./tracing-precedents-in-excel/)
 Aspose.Cells for .NET ile Excel'de emsalleri nasıl izleyeceğinizi öğrenin! Elektronik tablo becerilerinizi geliştiren adım adım kod eğitimlerini keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

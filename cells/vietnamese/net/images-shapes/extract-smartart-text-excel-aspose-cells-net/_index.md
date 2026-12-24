@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất văn bản từ SmartArt trong Excel bằng Aspose.Cells cho .NET
 
 Trong lĩnh vực quản lý và trình bày dữ liệu, việc trích xuất văn bản từ các hình dạng phức tạp như SmartArt của Microsoft Excel có thể là một thách thức. Hướng dẫn này sẽ hướng dẫn bạn thực hiện quy trình sử dụng Aspose.Cells cho .NET, giúp đơn giản hóa việc truy cập và thao tác văn bản hình dạng SmartArt trong các tệp Excel.
@@ -167,11 +160,3 @@ Trong hướng dẫn này, bạn đã học cách tải tệp Excel, truy cập 
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bây giờ bạn đã được trang bị kiến thức này, hãy bắt đầu triển khai Aspose.Cells cho .NET vào các dự án của bạn để hợp lý hóa việc quản lý dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

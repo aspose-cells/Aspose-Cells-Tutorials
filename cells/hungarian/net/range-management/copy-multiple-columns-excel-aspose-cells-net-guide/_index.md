@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Több oszlop másolása Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Fontolja meg az Aspose.Cells által kínált további funkciók felfedezését, 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd a tudásodat és fejleszd az alkalmazásaidat az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

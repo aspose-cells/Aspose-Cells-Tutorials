@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Cells Arbeitsblätter zu einer neuen Excel-Datei hinzu
 
 ## Einführung
@@ -109,11 +103,3 @@ Ja, aber die Testversion hat Einschränkungen. Für die volle Funktionalität be
 Verwenden `worksheet.Name = "New Name";` um jedem Arbeitsblatt einen benutzerdefinierten Namen zu geben.
 ### 5. Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Bei Problemen besuchen Sie bitte die [Aspose.Cells Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

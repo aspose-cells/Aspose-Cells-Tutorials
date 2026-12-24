@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khóa ô trong bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Môi trường phát triển: Hướng dẫn này giả định rằng bạn đang sử dụng môi trường phát triển .NET (như Visual Studio). Đảm bảo rằng nó được thiết lập và sẵn sàng để chạy mã C#.
 
 3. Thiết lập giấy phép (Tùy chọn): Mặc dù Aspose.Cells có thể được sử dụng với bản dùng thử miễn phí, bạn sẽ cần giấy phép để có đầy đủ chức năng. Bạn có thể nhận được [giấy phép tạm thời ở đây](https://purchase.aspose.com/temporary-license/) nếu bạn muốn kiểm tra toàn bộ tính năng.
-
 
 ## Nhập gói
 
@@ -116,11 +109,9 @@ Mã này:
 - Lưu sổ làm việc, với các ô bị khóa, vào một tệp mới có tên `output.xlsx` trong thư mục được chỉ định.
 - Nếu bạn muốn ghi đè lên tệp gốc, bạn có thể sử dụng tên tệp gốc.
 
-
 ## Phần kết luận
 
 Và thế là xong! Bạn đã khóa thành công các ô cụ thể trong bảng tính bằng Aspose.Cells for .NET. Bằng cách làm theo các bước này, bạn có thể bảo vệ dữ liệu quan trọng trong các tệp Excel của mình, đảm bảo chỉ những ô bạn chọn mới có thể chỉnh sửa được. Aspose.Cells giúp bạn dễ dàng thêm chức năng này với mã tối thiểu, giúp tài liệu của bạn an toàn và chuyên nghiệp hơn.
-
 
 ## Câu hỏi thường gặp
 
@@ -138,12 +129,3 @@ Bạn có thể thiết lập `IsLocked` ĐẾN `false` trên kiểu ô để m�
 
 ### Có thể bảo vệ bảng tính bằng mật khẩu không?
 Có, Aspose.Cells cho phép bạn thêm mật khẩu khi bảo vệ bảng tính, tăng thêm một lớp bảo mật.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Excel munkafüzet-kapcsolatok kezelése
 
 ## Bevezetés
@@ -205,11 +198,3 @@ Nagy munkafüzetek vagy számos kapcsolat kezelésekor vegye figyelembe az aláb
 - Optimalizálja a memóriahasználatot a nem használt objektumok azonnali bezárásával.
 - Ha hatalmas adathalmazokkal van dolgod, akkor darabokban dolgozd fel az adatokat.
 - Rendszeresen frissítse az Aspose.Cells for Java fájlt, hogy kihasználhassa a teljesítménybeli fejlesztéseket és a hibajavításokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

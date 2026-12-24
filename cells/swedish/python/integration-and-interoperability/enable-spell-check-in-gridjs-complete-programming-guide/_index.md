@@ -60,10 +60,6 @@ title: Aktivera stavningskontroll i GridJs – Komplett programmeringsguide
 url: /sv/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera stavningskontroll i GridJs – Komplett programmeringsguide
 
 Har du någonsin undrat **hur man aktiverar stavningskontroll** för ett GridJs‑kalkylblad utan att gräva igenom ändlösa dokument? Du är inte ensam. I den här handledningen går vi igenom de exakta stegen för att slå på stavningskontroll, aktivera syntaxkontroll, sätta språk för stavningskontrollen och slutligen hämta klientkonfigurations‑JSON så att du kan inspektera eller spara inställningarna.
@@ -283,17 +279,10 @@ Om du stött på problem eller har idéer för att utöka funktionaliteten, läm
 
 ![Skärmbild av GridJs inställningspanel med stavningskontroll aktiverad](https://example.com/images/enable-spell-check.png "Aktivera stavningskontroll i GridJs-inställningar")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man anger språk i Excel-filer med Aspose.Cells .NET för flerspråkigt stöd](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Hur man kontrollerar lösenordsskydd för kalkylblad i Excel med Aspose.Cells för .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Hur man kontrollerar VBA-projekts lås i Excel-filer med Aspose.Cells för .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

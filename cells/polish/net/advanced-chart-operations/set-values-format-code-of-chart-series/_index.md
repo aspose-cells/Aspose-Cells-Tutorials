@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw wartości Format Kodu Serii Wykresów
 
 ## Wstęp
@@ -157,11 +151,3 @@ Możesz uzyskać dostęp do [Dokumentacja Aspose.Cells](https://reference.aspose
 
 ### Jakie formaty są obsługiwane przy zapisywaniu plików Excel?
 Aspose.Cells obsługuje szeroką gamę formatów, w tym XLSX, XLS, CSV, PDF i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

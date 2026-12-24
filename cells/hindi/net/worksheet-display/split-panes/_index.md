@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में पैन विभाजित करें
 
 ## परिचय
@@ -81,12 +75,3 @@ workbook.Save(dataDir + "output.xls");
 हां, इसका उपयोग करें `RemoveSplit()` अपने वर्कशीट से विभाजित पैन को हटाने की विधि।
 ### क्या मुझे Aspose.Cells का उपयोग करने के लिए लाइसेंस की आवश्यकता है?  
 हां, जबकि आप Aspose.Cells को निःशुल्क परीक्षण के साथ आज़मा सकते हैं, अप्रतिबंधित पहुँच के लिए लाइसेंस की आवश्यकता होती है। आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

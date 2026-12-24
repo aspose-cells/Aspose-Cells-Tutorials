@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Subtotale e calcolo di Excel
 
 ## Introduzione
@@ -34,11 +28,3 @@ Vi siete mai chiesti da dove quella fastidiosa formula estragga i suoi dati? Tra
 Scopri come creare subtotali in Excel utilizzando Aspose.Cells per .NET con questo semplice tutorial passo dopo passo.
 ### [Tracciamento dei precedenti in Excel](./tracing-precedents-in-excel/)
 Scopri come tracciare i precedenti in Excel con Aspose.Cells per .NET! Scopri tutorial di codice passo passo che miglioreranno le tue competenze nell'uso dei fogli di calcolo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

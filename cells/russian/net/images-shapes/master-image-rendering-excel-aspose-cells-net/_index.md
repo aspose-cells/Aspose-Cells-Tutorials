@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер-рендеринг изображений в Excel с использованием Aspose.Cells для .NET
 
 ## Как задать формат пикселей и визуализировать изображения с помощью Aspose.Cells для .NET
@@ -161,12 +154,3 @@ sr.ToImage(0, RunExamples.Get_OutputDirectory() + "outputSetPixelFormatRenderedI
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь экспериментировать с кодом и конфигурациями в соответствии с вашими конкретными потребностями, и не стесняйтесь обращаться на форумы Aspose, если у вас возникнут какие-либо проблемы. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

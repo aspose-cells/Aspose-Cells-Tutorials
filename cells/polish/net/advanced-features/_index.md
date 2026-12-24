@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zaawansowane funkcje programu Excel w Aspose.Cells dla .NET
 
 Gdy podstawowa manipulacja arkuszem kalkulacyjnym nie wystarczy, Aspose.Cells for .NET oferuje kompleksowe wsparcie dla najbardziej zaawansowanych funkcji programu Excel. Te samouczki eksplorują zaawansowaną funkcjonalność, która przekształca standardowe skoroszyty w potężne narzędzia biznesowe z ulepszoną interaktywnością, łącznością danych i możliwościami automatyzacji. Dowiedz się, jak wdrożyć profesjonalne rozwiązania Excel, które wykorzystują pełny potencjał platformy arkuszy kalkulacyjnych firmy Microsoft.
@@ -19,7 +12,6 @@ Gdy podstawowa manipulacja arkuszem kalkulacyjnym nie wystarczy, Aspose.Cells fo
 Poznasz techniki pracy z slicerami w celu tworzenia interaktywnych pulpitów nawigacyjnych danych, zarządzania hiperlinkami w celu ulepszonej nawigacji, obsługi połączeń zewnętrznych w celu utrzymania kanałów danych na żywo, manipulowania makrami VBA w celu automatyzacji i wdrażania funkcji niestandardowych w celu rozszerzenia możliwości obliczeniowych. Te zaawansowane funkcje umożliwiają tworzenie bardziej wyrafinowanych rozwiązań Excel, które lepiej odpowiadają złożonym wymaganiom biznesowym i oczekiwaniom użytkowników.
 
 Niezależnie od tego, czy chcesz udoskonalić filtrowanie danych za pomocą fragmentatorów, zarządzać relacjami między dokumentami za pomocą hiperłączy, automatyzować zadania za pomocą kodu VBA czy rozszerzyć funkcjonalność programu Excel za pomocą niestandardowych implementacji, te samouczki zawierają wskazówki niezbędne do opanowania tych zaawansowanych funkcji programowo przy użyciu pakietu Aspose.Cells for .NET.
-
 
 ## Samouczki zaawansowanych funkcji
 
@@ -112,11 +104,3 @@ Dowiedz się, jak programowo aktualizować elementy fragmentatora programu Excel
 
 ### [Jak usunąć autofilter z tabeli i obsłużyć zaawansowane zadania skoroszytu w C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Dowiedz się, jak programowo usunąć autofilter z tabeli i wykonać zaawansowane operacje na skoroszycie przy użyciu Aspose.Cells w C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

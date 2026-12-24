@@ -57,10 +57,6 @@ title: Tworzenie skoroszytu Excel w C# – Kompletny przewodnik po wstawianiu ta
 url: /pl/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w C# – Pełny przewodnik po wstawianiu tablic do komórek
 
 Czy kiedykolwiek potrzebowałeś **create excel workbook c#**, ale nie byłeś pewien, jak wstawić całą tablicę do jednej komórki Excel? Nie jesteś sam. W wielu scenariuszach raportowania masz listę wartości — np. kody produktów lub tagi — i chcesz, aby pojawiły się jako `A, B, C` w jednej komórce, zamiast rozciągać się na wiele wierszy. Dobrą wiadomością jest to, że silnik SmartMarker firmy Aspose.Cells ułatwia to zadanie.
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

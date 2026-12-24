@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificar celdas en un rango con nombre en Excel
 
 ## Introducción
@@ -135,11 +129,3 @@ Si bien no es obligatorio, tener conocimientos básicos de C# o .NET te ayudará
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?
 Comprueba el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

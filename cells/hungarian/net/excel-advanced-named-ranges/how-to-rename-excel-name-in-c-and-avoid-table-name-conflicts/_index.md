@@ -53,10 +53,6 @@ title: Hogyan nevezze át az Excel nevet C#-ban, és kerülje el a táblanév-ü
 url: /hu/net/excel-advanced-named-ranges/how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nevezzen át Excel nevet C#-ban és kerülje el a táblanév ütközéseket
 
 Ha **how to rename excel name**-re van szükséged hiba kiváltása nélkül, ez az útmutató pontos lépéseket mutat. Meg fogod érteni, miért ütközhet egy táblanév egy munkafüzet‑szintű névvel, és hogyan lehet biztonságosan átnevezni, amikor **create excel workbook c#** programokat írsz.
@@ -302,8 +298,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Assign name to Excel table and avoid naming conflicts](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Workbook in C# – Add Named Range & Set Table Name](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

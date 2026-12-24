@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная настройка формата поля страницы в .NET
 
 ## Введение
@@ -116,11 +110,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Подробную поддержку и форумы можно получить по адресу [Поддержка Aspose](https://forum.aspose.com/c/cells/9).
 ### Как мне получить временную лицензию?
 Вы можете получить временную лицензию у [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

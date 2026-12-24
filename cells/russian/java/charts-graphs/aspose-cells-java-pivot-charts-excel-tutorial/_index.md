@@ -62,12 +62,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример диаграмм Aspose Cells: Освоение сводных диаграмм в Java
 
 В современном мире, ориентированном на данные, преобразование сырых чисел в наглядные визуальные инсайты является необходимым. В этом руководстве показан **aspose cells chart example**, который вам нужен для создания динамических сводных диаграмм в Excel с помощью Java. К концу этого руководства вы сможете загрузить книгу, добавить отдельный лист диаграммы, привязать сводную таблицу и экспортировать результат — всё это с помощью всего лишь нескольких строк кода.
@@ -302,11 +296,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Освоение сводных таблиц в Excel с помощью Aspose.Cells для Java: Полное руководство по анализу данных](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Создание книги и добавление диаграмм с Aspose.Cells для Java: Полное руководство](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Настройка диаграмм Excel в Java: Освоение Aspose.Cells для бесшовной визуализации данных](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

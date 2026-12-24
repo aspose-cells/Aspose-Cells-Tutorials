@@ -31,10 +31,6 @@ title: Crea una cartella di lavoro Excel programmaticamente usando Smart Markers
 url: /it/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una cartella di lavoro Excel programmaticamente usando Smart Markers
 
 Se hai bisogno di **creare una cartella di lavoro Excel programmaticamente**, questa guida ti mostra esattamente come farlo con Aspose.Cells .NET. Scoprirai anche **come creare più fogli di dettaglio** da un'unica fonte dati e, infine, **salvare la cartella di lavoro come file xlsx** senza alcun passaggio manuale.  
@@ -244,14 +240,8 @@ Sentiti libero di sperimentare con diversi schemi di denominazione, stili o fogl
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Aspose.Cells 스마트 마커로 마스터‑디테일 워크북 만들�
 url: /ko/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Smart Marker 로 마스터‑디테일 워크북 만들기
 
 마스터‑디테일 워크북을 **생성**해야 했지만 각 데이터 행마다 시트를 복제해야 하는 지점에서 막히신 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 반복적인 VBA를 작성하거나 수동으로 복사‑붙여넣기를 하게 되는데, 이는 오류가 발생하기 쉽고 시간이 많이 소요됩니다.  
@@ -263,7 +259,6 @@ namespace MasterDetailDemo
 
 ## Wrapping Up
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -271,8 +266,3 @@ namespace MasterDetailDemo
 - [Aspose.Cells를 사용하여 Java로 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java를 이용한 마스터 Excel 파일 조작 | 워크북 작업 가이드](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 자동화: 마스터 워크북 생성 및 열/행 가시성](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

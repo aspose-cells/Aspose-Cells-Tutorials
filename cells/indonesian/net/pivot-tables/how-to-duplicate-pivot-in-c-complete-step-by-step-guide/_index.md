@@ -23,10 +23,6 @@ title: Cara Menggandakan Pivot di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggandakan Pivot di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **bagaimana cara menggandakan pivot** tabel secara programatis tanpa harus menyeretnya secara manual di Excel? Anda bukan satu‑satunya. Dalam banyak alur pelaporan, tata letak pivot yang sama diperlukan pada sekumpulan baris baru, dan melakukannya secara manual membuang waktu.  
@@ -200,8 +196,3 @@ Langkah selanjutnya? Coba sesuaikan skrip untuk:
 - Mengintegrasikan kode ke dalam API ASP.NET Core sehingga pengguna dapat mengunggah file dan menerima versi dengan pivot yang digandakan secara instan.
 
 Selamat coding, semoga otomatisasi Excel Anda selalu lancar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

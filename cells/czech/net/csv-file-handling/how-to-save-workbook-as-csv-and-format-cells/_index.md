@@ -61,10 +61,6 @@ title: Jak uložit sešit jako CSV a formátovat buňky
 url: /cs/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit jako CSV a formátovat buňky
 
 Pokud potřebujete **uložit sešit jako CSV** při zachování číselné přesnosti, tento návod vám přesně ukáže, jak na to. Také ukážeme, jak **přidat apostrof k buňce** hodnotám a **nastavit CultureInfo ja-JP** pro japonské datumy v éře, vše s Aspose.Cells .NET.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

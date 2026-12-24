@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć niestandardowe sumy częściowe w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -166,12 +159,3 @@ W tym samouczku pokazano, jak zaimplementować niestandardowe sumy częściowe z
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony, aby wykorzystać moc Aspose.Cells dla .NET do tworzenia niestandardowych sum częściowych i nie tylko. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Change Textbox Font in a Grid – Complete Step‑by‑Step Guide
 url: /net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Textbox Font in a Grid – Complete Step‑by‑Step Guide
 
 Ever needed to **change textbox font** inside a data grid but weren’t sure which property to tweak? You’re not alone—most developers hit this snag when building editable tables or dashboards. In this tutorial we’ll walk through exactly how to change textbox font, set its color programmatically, and even adjust the font size cell‑by‑cell.
@@ -283,17 +279,10 @@ Now you can take this pattern and adapt it to any UI library—whether you’re 
 
 Got another styling challenge? Drop a comment, and let’s tackle it together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

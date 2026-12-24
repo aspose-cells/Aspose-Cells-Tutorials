@@ -64,10 +64,6 @@ title: C# 中的 Excel 資料合併 – 完整 Smart Marker 指南
 url: /zh-hant/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的 Excel 資料合併 – 完整 Smart Marker 指南
 
 是否曾需要在 C# 中執行 **excel data merging** 而不必編寫繁瑣的迴圈？你並非唯一有此需求——開發人員常常會問，*「如何將巢狀集合合併到單一活頁簿，同時保持整潔的明細工作表？」* 好消息是，Aspose.Cells 的 **Smart Marker** 引擎已為你處理這一切，本指南將一步步帶你完成整個流程。
@@ -262,7 +258,6 @@ namespace ExcelDataMergingDemo
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教程涵蓋與本指南技術密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
@@ -270,8 +265,3 @@ namespace ExcelDataMergingDemo
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

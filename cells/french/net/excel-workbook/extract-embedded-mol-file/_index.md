@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le fichier Mol intégré
 
 ## Introduction
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Cela initialise le classeur à l’aide du fichier Excel qui contient vos fichiers MOL intégrés.
-
 
 Décomposons le processus d’extraction en étapes faciles à suivre.
 
@@ -147,11 +140,3 @@ Bien que nous ayons démontré l’utilisation de Visual Studio, vous pouvez uti
 
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Vous pouvez accéder [Forums d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir des conseils et un dépannage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

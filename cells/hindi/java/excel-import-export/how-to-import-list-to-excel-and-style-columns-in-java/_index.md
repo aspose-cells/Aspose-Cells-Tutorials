@@ -58,10 +58,6 @@ title: जावा में सूची को एक्सेल में �
 url: /hi/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में सूची को Excel में आयात करना और कॉलम को स्टाइल करना कैसे करें
 
 यदि आपको Java एप्लिकेशन से **import list to Excel** करना है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे एक Excel वर्कबुक बनाएं, मानचित्रों की सूची को डेटा टेबल के रूप में आयात करें, एक विशिष्ट कॉलम पर बोल्ड स्टाइल लागू करें, और परिणाम को **xlsx** फ़ाइल के रूप में सहेजें।
@@ -236,8 +232,3 @@ public class ImportListToExcelFull {
 - [Aspose.Cells for Java के साथ Excel डेटा वैलिडेशन सूची कैसे बनाएं: चरण‑दर‑चरण गाइड](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel में XML डेटा बनाएं और आयात करें](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java के लिए Excel डेटा आयात और निर्यात ट्यूटोरियल्स](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

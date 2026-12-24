@@ -7,12 +7,6 @@ weight: 10
 url: /net/worksheet-display/control-tab-bar-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control Tab Bar Width in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -86,12 +80,3 @@ Aspose.Cells primarily targets .NET languages but has similar libraries availabl
 Setting `ShowTabs` to false will hide all sheet tabs in the workbook, which can enhance the visual layout if you don’t need them.
 ### How do I get technical support for Aspose.Cells?
 You can seek support by visiting the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

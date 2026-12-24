@@ -32,10 +32,6 @@ title: Hur man formaterar Excel – Importera DataTable med anpassad formatering
 url: /sv/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man formaterar Excel – Importera DataTable med anpassad formatering i Java
 
 Har du någonsin undrat **how to style Excel** blad programatiskt utan att öppna filen manuellt? Du är inte ensam. Många utvecklare behöver generera rapporter där den första kolumnen är fet, den andra visar datum, och resten följer en ren layout. I den här guiden går vi igenom ett komplett, körbart exempel som **imports a DataTable into Excel**, applicerar ett fet rubrik, formaterar en datumkolumn och slutligen **exports DataTable to XLSX**.  
@@ -221,8 +217,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hur man formaterar Excel‑celler och lägger till hyperlänkar med Aspose.Cells för Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells för Java: Hur man skapar och formaterar Excel‑arbetsböcker effektivt](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

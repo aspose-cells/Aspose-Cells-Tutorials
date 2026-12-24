@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menentukan Bahasa File Excel Menggunakan Aspose.Cells .NET
 Dalam lingkungan bisnis global saat ini, mengelola dokumen dalam berbagai bahasa sangatlah penting. Baik Anda sedang mempersiapkan laporan untuk pemangku kepentingan internasional atau memastikan kepatuhan terhadap peraturan setempat, menetapkan bahasa file Excel Anda dapat menjadi tugas yang sederhana namun penting. Panduan ini akan memandu Anda menggunakan Aspose.Cells for .NET untuk menentukan bahasa file Excel dengan mudah.
 
@@ -141,11 +134,3 @@ Untuk informasi lebih rinci dan fitur lanjutan, lihat sumber daya berikut:
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,12 +59,6 @@ url: /nl/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap Java – Hoe Excel automatiseren met Aspose.Cells voor Java
 
 **Inleiding**
@@ -287,16 +281,8 @@ Volgende stappen omvatten het verkennen van geavanceerde functies zoals draaitab
 **Getest met:** Aspose.Cells 25.3 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe Excel‑cellen maken & opmaken met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java | Werkmap‑operaties gids](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hoe rijen verwijderen in Excel met Aspose.Cells voor Java | Gids & tutorial](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

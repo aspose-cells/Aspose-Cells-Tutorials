@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания экземпляров рабочих книг и управления гиперссылками с помощью Aspose.Cells .NET
 
 В современном мире, где все основано на данных, эффективное управление и программная обработка файлов Excel — это кардинальное изменение для компаний и разработчиков. Благодаря возможностям Aspose.Cells для .NET вы можете без труда оптимизировать эти задачи. Это всеобъемлющее руководство проведет вас через создание рабочих книг, получение ссылок на рабочие листы, добавление гиперссылок и сохранение вашей работы с помощью Aspose.Cells. К концу этого руководства вы освоите основные функции, которые расширят ваши возможности обработки файлов Excel.
@@ -167,11 +160,3 @@ Aspose.Cells для .NET универсален и может использов
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Начните свое путешествие с Aspose.Cells для .NET уже сегодня и раскройте весь потенциал автоматизации файлов Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

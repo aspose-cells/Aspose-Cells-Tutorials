@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színátmenetes kitöltési effektusok alkalmazása Excelben
 
 ## Bevezetés
@@ -137,11 +131,3 @@ Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/cells/
 Az ingyenes próbaverziónak vannak bizonyos korlátozásai, beleértve a vízjelet a kimeneti fájlokon. A teljes funkcionalitás eléréséhez érdemes megfontolni egy licenc megvásárlását.
 ### Hol találom az Aspose.Cells dokumentációját?
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimización de libros de Excel con Aspose.Cells .NET: gestión de estilos y exportación HTML
 
 ## Introducción
@@ -206,11 +199,3 @@ R: Por supuesto. Su versatilidad permite la integración con diversos flujos de 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Comience hoy mismo a optimizar sus archivos de Excel con Aspose.Cells para .NET y mejore sus capacidades de gestión de datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式在 Excel 中计算公式
 
 ## 介绍
@@ -118,11 +112,3 @@ Aspose.Cells for .NET 是一个库，允许开发人员以编程方式在 .NET �
 是的，Aspose.Cells 允许您加载现有的 Excel 文件并根据需要修改它们。
 ### 在哪里可以找到有关 Aspose.Cells for .NET 的更多文档？
 您可以找到全面的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

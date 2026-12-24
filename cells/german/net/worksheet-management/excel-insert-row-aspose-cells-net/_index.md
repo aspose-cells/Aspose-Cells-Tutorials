@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Einfügen einer Zeile in Excel mit Aspose.Cells .NET: Ein umfassender Leitfaden für C#-Entwickler
 ## Einführung
 Möchten Sie die Excel-Dateiverwaltung mit C# automatisieren? Aspose.Cells für .NET ist die leistungsstarke Bibliothek, die diese Aufgaben mit umfassenden Funktionen vereinfacht. Diese Anleitung führt Sie durch das Einfügen von Zeilen in ein Excel-Arbeitsblatt mit Aspose.Cells für .NET.
@@ -119,11 +112,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET effizient Zeilen in ei
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Beherrschung der Excel-Manipulation mit Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการตารางสรุปข้อมูล Excel ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -210,11 +203,3 @@ workbook.save(outDir + "DPTableFromWorksheet_out.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มสำรวจความสามารถของ Aspose.Cells สำหรับ Java วันนี้ และยกระดับกระบวนการจัดการข้อมูลของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

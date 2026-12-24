@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képletek programozott kiszámítása Excelben
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Igen, kiszámíthat adott képleteket a munkafüzet adott celláinak vagy tartom
 Az Aspose.Cells számos fájlformátumot támogat, beleértve az XLS, XLSX, CSV és sok más fájlformátumot.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz a következőn keresztül: [Aspose fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehetsz fel és válaszokat kaphatsz a közösségtől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

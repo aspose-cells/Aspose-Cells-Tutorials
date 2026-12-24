@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi le impostazioni della stampante esistenti dai fogli di lavoro
 
 ## Introduzione
@@ -114,11 +108,3 @@ Sì! Come abbiamo dimostrato nel tutorial, puoi scorrere ogni foglio di lavoro p
 No, la rimozione delle impostazioni della stampante non influisce sui dati effettivi nei fogli di lavoro.
 ### Dove posso trovare aiuto per Aspose.Cells?
 Puoi trovare supporto e risorse della comunità su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

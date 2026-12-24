@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके VBA मैक्रोज़ और उपयोगकर्ता फ़ॉर्म की प्रतिलिपि कैसे बनाएँ
 
 आज की डेटा-संचालित दुनिया में, VBA मैक्रोज़ का उपयोग करके Excel में कार्यों को स्वचालित करना उत्पादकता को काफी हद तक बढ़ा सकता है। यह ट्यूटोरियल आपको आसानी से Excel फ़ाइलों के बीच VBA मैक्रोज़ और उपयोगकर्ता फ़ॉर्म कॉपी करने के लिए Aspose.Cells .NET का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -201,11 +194,3 @@ Aspose.Cells द्वारा प्रदान की जाने वाल
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

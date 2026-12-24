@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la spaziatura dei caratteri nelle forme di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -180,11 +173,3 @@ Prova a implementare queste tecniche nei tuoi progetti oggi stesso!
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Fai il passo successivo nella padronanza di Aspose.Cells per Java e scopri nuove potenzialità nella manipolazione dei file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

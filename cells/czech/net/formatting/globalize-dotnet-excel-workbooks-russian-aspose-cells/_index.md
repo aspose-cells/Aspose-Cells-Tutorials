@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Globalizace sešitů aplikace Excel v ruštině pomocí Aspose.Cells
 
 ## Zavedení
@@ -205,11 +198,3 @@ Jste připraveni implementovat? Vyzkoušejte toto řešení ve svém dalším pr
 
 5. **Kde mohu získat podporu, pokud narazím na problémy s Aspose.Cells?**
    Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro komunitní a profesionální podporu při řešení společných problémů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

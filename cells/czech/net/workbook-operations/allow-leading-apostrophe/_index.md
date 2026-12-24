@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit úvodní apostrof v sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -120,11 +114,3 @@ Rozhodně! Můžete začít s bezplatnou zkušební verzí [zde](https://release
 A `WorkbookDesigner` je třída v Aspose.Cells, která se používá pro práci se šablonami souborů aplikace Excel, které obsahují inteligentní značky pro vazbu dat.
 ### Kde mohu najít podporu, pokud mám otázky?  
 Můžete navštívit fórum podpory Aspose [zde](https://forum.aspose.com/c/cells/9) pro pomoc s jakýmikoli dotazy nebo problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

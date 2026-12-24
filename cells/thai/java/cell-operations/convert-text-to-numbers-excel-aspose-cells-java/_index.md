@@ -11,12 +11,6 @@ url: /th/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงข้อความเป็นตัวเลขใน Excel ด้วย Aspose.Cells for Java
 
 การแปลง **ข้อความเป็นตัวเลข** ใน Excel เป็นขั้นตอนการทำความสะอาดข้อมูลที่พบได้บ่อย ซึ่งช่วยป้องกันข้อผิดพลาดในการคำนวณและทำให้รายงานมีความน่าเชื่อถือมากขึ้น ในบทแนะนำนี้คุณจะได้เห็นวิธีใช้ **Aspose.Cells for Java** เพื่อแปลงค่าข้อความใน Excel เป็นประเภทตัวเลขจริงแบบเป็นชุด และบันทึกเวิร์กบุ๊กพร้อมข้อมูลที่แก้ไขแล้ว
@@ -164,11 +158,3 @@ A: Aspose.Cells มีการสนับสนุนฟอร์แมตท�
 **อัปเดตล่าสุด:** 2026-03-20  
 **ทดสอบกับ:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

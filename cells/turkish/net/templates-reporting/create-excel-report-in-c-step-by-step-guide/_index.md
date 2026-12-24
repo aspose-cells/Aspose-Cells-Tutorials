@@ -24,10 +24,6 @@ title: C#'ta Excel Raporu Oluşturma – Adım Adım Rehber
 url: /tr/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel Raporu Oluşturma – Adım‑Adım Kılavuz
 
 Canlı veriden **excel raporu oluşturmak** mı istiyorsunuz? Tek başınıza bu konuda kafanız mı karışıyor? Bu öğreticide **excel'i nasıl dolduracağınızı** SmartMarker‑destekli bir şablon kullanarak gösterecek, ardından **verileri excel’e dışa aktararak** paydaşlara sunabileceğiniz şık bir çalışma kitabı elde edeceksiniz.  
@@ -235,8 +231,3 @@ Artık Aspose.Cells SmartMarker kullanarak C#’ta **excel raporu oluşturma** i
 Deneyin, veri kaynağını değiştirin ve raporun saniyeler içinde yeniden oluşturulmasını izleyin. Sonraki adım olarak grafik eklemeyi, koşullu biçimlendirmeyi ya da çalışma kitabından doğrudan PDF üretmeyi keşfedebilirsiniz—hepsi şu anda kavradığınız kavramların doğal uzantılarıdır.
 
 Sorularınız veya zor bir senaryonuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

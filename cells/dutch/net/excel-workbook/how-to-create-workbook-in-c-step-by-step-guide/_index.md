@@ -24,10 +24,6 @@ title: Hoe een werkmap te maken in C# – Stapsgewijze handleiding
 url: /nl/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkmap te Maken in C# – Complete Programmeertutorial
 
 Heb je je ooit afgevraagd **how to create workbook** in C# zonder uren te zoeken naar voorbeelden? Je bent niet de enige. In veel projecten—of je nu een rapportage‑engine, een factuurgenerator of een data‑exporttool bouwt—maakt het kunnen genereren van een Excel‑bestand on‑the‑fly een enorme productiviteitsboost.
@@ -257,8 +253,3 @@ Handmatig loopen vereist dat je zelf bladen maakt, stijlen kopieert en rij‑ind
 * **Pro tip:** Gebruik betekenisvolle bladnamen (`Detail_${MasterId}`) om de navigatie voor eindgebruikers makkelijker te maken.  
 * **Let op:** Dubbele bladnamen wanneer twee master‑rijen dezelfde ID delen. Zorg ervoor dat je master‑sleutel echt uniek is.  
 * **Performance tip:** Als je duizenden rijen genereert, roep dan `Workbook.BeginUpdate()` aan vóór het verwerken en `Workbook.EndUpdate`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

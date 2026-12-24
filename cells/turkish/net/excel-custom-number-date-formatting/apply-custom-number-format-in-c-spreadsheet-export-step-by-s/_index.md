@@ -24,10 +24,6 @@ title: C# Elektronik Tablo Dışa Aktarımında Özel Sayı Formatı Uygulama �
 url: /tr/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Spreadsheet Export’inde Özel Sayı Biçimi Uygulama – Tam Kılavuz
 
 Hiç bir hücreye **özel sayı biçimi** uygulayıp ardından bu biçimlendirilmiş dizeyi bir elektronik tablodan çıkarmak zorunda kaldınız mı? Yalnız değilsiniz. Birçok geliştirici, bekledikleri güzel, yerel ayar‑duyarlı dize yerine ham değerin çıktığını gördüklerinde takılıp kalıyor. Bu rehberde, elektronik tablo hücrelerinde sayıyı nasıl biçimlendireceğinizi ve popüler bir C# elektronik tablo kütüphanesi kullanarak hücre değerini biçimlendirilmiş bir dize olarak nasıl dışa aktaracağınızı adım adım göstereceğiz.
@@ -208,8 +204,3 @@ Artık bir elektronik tablo hücresine **özel sayı biçimi** uygulamayı, **fo
 Bir sonraki meydan okumaya hazır mısınız? Bu tekniği tarih, para birimi simgeleri veya koşullu biçimlendirme için **how to format numeric cell** ile birleştirmeyi deneyin. Ya da her hücrenin özel biçimini koruyarak birden fazla hücreyi CSV olarak dışa aktarmayı keşfedin. Ufkunuz sınırsız ve bu temellerle sağlam bir altyapıya sahipsiniz.
 
 Keyifli kodlamalar, ve denemeyi unutmayın—bazen en iyi cevaplar, format dizesini birazcık ayarladığınızda ortaya çıkar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

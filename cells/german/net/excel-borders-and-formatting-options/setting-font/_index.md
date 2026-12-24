@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftart programmgesteuert in Excel festlegen
 
 ## Einführung
@@ -114,11 +108,3 @@ Aspose.Cells ist ein kommerzielles Produkt, aber Sie können es kostenlos mit ei
 Ja! Mithilfe der bedingten Formatierung können Sie die Formatierung einer ganzen Zeile oder Spalte basierend auf dem Wert einer bestimmten Zelle festlegen.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?  
 Umfangreiche Dokumentationen und Ressourcen finden Sie auf der [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

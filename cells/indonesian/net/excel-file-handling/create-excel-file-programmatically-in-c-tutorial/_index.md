@@ -35,10 +35,6 @@ title: Buat file Excel secara programatis di C# – tutorial
 url: /id/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat file Excel secara programatis di C# – tutorial
 
 Jika Anda perlu **membuat file Excel secara programatis** Anda dapat melakukannya dalam beberapa baris kode C#. Panduan ini menunjukkan cara menghasilkan workbook Excel dengan Aspose.Cells, mengurai tanggal era Jepang menggunakan **DateTime.ParseExact dengan format khusus**, menulis tanggal tersebut ke sel worksheet, dan akhirnya **menyimpan file Excel gaya C#**. Pada akhir tutorial Anda akan memiliki file *.xlsx* siap pakai yang berisi tanggal Gregorian yang telah dikonversi dengan benar.
@@ -197,17 +193,10 @@ Silakan bereksperimen dengan simbol era yang berbeda, format angka khusus, atau 
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

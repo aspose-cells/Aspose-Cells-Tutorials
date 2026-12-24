@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione di cartelle di lavoro e l'avvolgimento del testo in Aspose.Cells per Java
 
 Desideri sfruttare la potenza di Aspose.Cells per Java per creare cartelle di lavoro Excel dinamiche? Questo tutorial ti guiderà nella creazione di una cartella di lavoro, nella configurazione dei fogli di lavoro, nella regolazione delle dimensioni delle celle, nell'aggiunta di testo con interruzioni di riga esplicite, nell'applicazione di stili alle celle per il ritorno a capo automatico e nel salvataggio del tuo lavoro, il tutto utilizzando Aspose.Cells. Al termine di questa guida, sarai in grado di sfruttare efficacemente queste funzionalità nelle tue applicazioni Java.
@@ -218,11 +211,3 @@ Per ulteriori approfondimenti:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a implementare potenti funzionalità di Excel utilizzando Aspose.Cells per Java nei tuoi progetti. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

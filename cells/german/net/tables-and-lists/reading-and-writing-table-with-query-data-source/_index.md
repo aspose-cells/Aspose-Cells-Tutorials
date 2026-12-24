@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesen und Schreiben einer Tabelle mit Abfragedatenquelle
 
 ## Einführung
@@ -97,11 +91,3 @@ Eine temporäre Lizenz ist verfügbar [Hier](https://purchase.aspose.com/tempora
 Die vollständige Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
 ### Wie kann ich Support für Aspose.Cells erhalten?  
 Bei Fragen oder Problemen können Sie das Aspose-Supportforum besuchen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

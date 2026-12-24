@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Combo Box vào trang tính trong Excel
 
 ## Giới thiệu
@@ -146,11 +140,3 @@ Aspose.Cells hỗ trợ lưu tệp ở nhiều định dạng như XLSX, XLS, CS
 Không, không có giới hạn nghiêm ngặt nào; bạn có thể thêm nhiều hộp kết hợp tùy theo yêu cầu của dự án.
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

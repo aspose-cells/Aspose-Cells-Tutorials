@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'altezza della riga nel foglio di lavoro con Aspose.Cells per .NET
 
 ## Introduzione
@@ -85,11 +79,3 @@ Sì, Aspose.Cells richiede una licenza per uso commerciale. Puoi esplorare un [l
 Assolutamente! Puoi calcolare l'altezza in base al contenuto delle celle e poi impostarla utilizzando un ciclo per adattare ogni riga secondo necessità.
 ### Dove posso trovare ulteriore documentazione?
 Puoi trovare una documentazione estesa [Qui](https://reference.aspose.com/cells/net/) per aiutarti con ulteriori manipolazioni di Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

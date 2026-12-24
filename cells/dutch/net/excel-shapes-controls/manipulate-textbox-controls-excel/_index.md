@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Besturingselementen voor tekstvakken in Excel manipuleren
 
 ## Invoering
@@ -100,11 +94,3 @@ Ja, met Aspose.Cells kunt u nieuwe tekstvakken toevoegen met behulp van de `AddT
 Ja, u moet een licentie aanschaffen, maar Aspose biedt ook een [gratis proefperiode](https://releases.aspose.com/).
 ### Kan ik Aspose.Cells gebruiken met andere programmeertalen dan C#?
 Ja, Aspose.Cells kan worden gebruikt met elke door .NET ondersteunde taal, zoals VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

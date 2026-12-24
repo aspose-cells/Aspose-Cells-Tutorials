@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como combinar pastas de trabalho do Excel usando Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -166,11 +159,3 @@ Para aprimorar ainda mais sua experiência, explore mais recursos do Aspose.Cell
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorando esses recursos, você pode aprofundar seu conhecimento e proficiência com o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

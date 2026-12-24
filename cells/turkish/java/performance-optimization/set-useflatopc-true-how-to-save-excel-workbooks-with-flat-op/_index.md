@@ -64,10 +64,6 @@ title: useflatopc true ayarla – Java’da Düz OPC ile Excel Çalışma Kitapl
 url: /tr/java/performance-optimization/set-useflatopc-true-how-to-save-excel-workbooks-with-flat-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set useflatopc true – Java'da Flat OPC ile Excel Dosyalarını Kaydetme Tam Kılavuzu
 
 Aspose.Cells for Java ile bir Excel çalışma kitabını dışa aktarırken **set useflatopc true** nasıl yapılacağını hiç merak ettiniz mi? Bozuk bir XLSX'i hata ayıklamaya çalışırken bir duvara çarptınız belki, ya da sürüm kontrolü farkları için insan tarafından okunabilir bir paket ihtiyacınız var. Hangi durumda olursanız olun, yalnız değilsiniz. Bu öğreticide flat OPC formatını etkinleştirmek için tam adımları gösterecek, *neden* isteyebileceğinizi açıklayacak ve bugün IDE'nize yapıştırabileceğiniz hazır‑çalıştır bir örnek sunacağız.
@@ -280,8 +276,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Aspose.Cells Java ile XLSX Dosyaları Oluşturma: Geliştiriciler İçin Tam Kılavuz](/cells/english/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
 - [Aspose.Cells Java: Excel Dosyalarının HTML Dönüşümünde Görüntü Tercihlerini Ayarlama](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Aspose.Cells for Java ile Excel'de Aktif Hücreyi Ayarlama: Tam Kılavuz](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel File Manipulation with Aspose.Cells for .NET
 
 ## Introduction
@@ -138,11 +131,3 @@ A: Optimize memory usage by managing workbook objects carefully and using stream
 - **Purchase & Licensing**: [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial and Temporary License**: Explore features before committing with a temporary license.
 - **Support**: For queries, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

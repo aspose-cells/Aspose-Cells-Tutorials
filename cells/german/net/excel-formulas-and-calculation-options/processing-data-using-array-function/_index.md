@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verarbeiten von Daten mit der Array-Funktion in Excel
 
 ## Einführung
@@ -120,11 +114,3 @@ Ja, Alternativen sind beispielsweise EPPlus und NPOI, aber Aspose.Cells ist für
 Sie können Unterstützung vom Aspose-Forum erhalten [Hier](https://forum.aspose.com/c/cells/9) zur Fehlerbehebung oder bei speziellen Fragen.
 ### Wo finde ich eine ausführliche Dokumentation?
 Ausführliche Dokumentation ist verfügbar [Hier](https://reference.aspose.com/cells/net/) für alle Features und Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

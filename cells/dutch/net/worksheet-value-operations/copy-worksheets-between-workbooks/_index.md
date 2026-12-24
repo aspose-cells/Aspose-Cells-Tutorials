@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladen kopiëren tussen twee werkmappen met Aspose.Cells
 
 ## Invoering
@@ -92,11 +86,3 @@ Ja, u kunt een werkblad naar een bestaande werkmap kopiëren door de werkbladind
 Natuurlijk! Gebruik na het kopiëren `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` om het werkblad een andere naam te geven.
 ### Heb ik een licentie nodig om Aspose.Cells te gebruiken?  
 Je kunt Aspose.Cells proberen met een [gratis tijdelijke licentie](https://purchase.aspose.com/temporary-license/) of koop een volledige licentie voor onbeperkte toegang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

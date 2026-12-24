@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 확장 가능한 열 너비 설정
 
 ## 소개
@@ -103,11 +97,3 @@ Aspose에서 직접 라이센스를 구매할 수 있습니다. [구매 페이�
 HTML 외에도 Excel 파일을 XLSX, CSV, PDF 등의 형식으로 변환할 수 있습니다!
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 Aspose를 방문하면 지원을 받을 수 있습니다. [법정](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

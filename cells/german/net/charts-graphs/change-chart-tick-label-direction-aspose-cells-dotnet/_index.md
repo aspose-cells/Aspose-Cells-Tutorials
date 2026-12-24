@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ändern Sie die Richtung der Diagramm-Tick-Beschriftung in Aspose.Cells für .NET
 
 ## Einführung
@@ -181,11 +174,3 @@ Um die Funktionen noch weiter zu erkunden, können Sie tiefer in die anderen Dia
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Tutorial sind Sie nun in der Lage, Ihre Diagramme mit Aspose.Cells für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

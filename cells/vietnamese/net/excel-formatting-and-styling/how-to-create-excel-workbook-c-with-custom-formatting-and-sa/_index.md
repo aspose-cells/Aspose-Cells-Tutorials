@@ -38,10 +38,6 @@ title: Cách tạo workbook Excel bằng C# với định dạng tùy chỉnh v�
 url: /vi/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Excel workbook C# với định dạng tùy chỉnh và lưu dưới dạng XLSX
 
 Nếu bạn cần **create Excel workbook C#** để nhập dữ liệu, áp dụng định dạng số tùy chỉnh và thay đổi màu phông chữ của ô, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ có một ví dụ sẵn sàng chạy, tạo ra tệp `StyleArrayImport.xlsx` có định dạng trong vài giây.
@@ -302,8 +298,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Excel trong C# – Áp dụng Định dạng Số Tùy chỉnh](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Tạo Workbook Excel với Định dạng Tùy chỉnh – Hướng dẫn C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Tạo Workbook Excel C# – Hướng dẫn Từng bước để Ghi ngày & Lưu dưới dạng XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

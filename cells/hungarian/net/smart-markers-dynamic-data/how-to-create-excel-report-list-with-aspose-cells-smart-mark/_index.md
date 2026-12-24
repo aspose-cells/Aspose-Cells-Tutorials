@@ -56,10 +56,6 @@ title: Hogyan készítsünk Excel jelentéslistát az Aspose.Cells okos jelölő
 url: /hu/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk Excel jelentéslistát az Aspose.Cells okos jelölőkkel
 
 Ha **Excel jelentéslistát** kell létrehoznod beágyazott rendelési adatokból, ez a bemutató egy azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan **exportálhatod a rendeléseket Excel-be** az Aspose.Cells okos jelölők használatával, így az egész folyamat egyetlen metódushívással befejeződik.
@@ -289,8 +285,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Excel listaobjektumok létrehozása Aspose.Cells .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Excel táblázatok létrehozása és formázása Aspose.Cells for .NET használatával \| Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Látható Excel sorok exportálása Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

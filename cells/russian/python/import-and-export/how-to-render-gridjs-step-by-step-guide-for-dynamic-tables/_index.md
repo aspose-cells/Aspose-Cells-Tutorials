@@ -62,10 +62,6 @@ title: Как отобразить Gridjs – пошаговое руковод�
 url: /ru/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отобразить Gridjs – пошаговое руководство для динамических таблиц
 
 Когда‑то задумывались **как отобразить Gridjs** на обычной HTML‑странице без тяжёлого фреймворка? Вы не одиноки. Многие разработчики нуждаются в лёгкой, сортируемой таблице, которую можно заполнить данными из JSON‑файла, и Gridjs делает это проще простого. В этом руководстве мы пройдём по каждой строке кода, от подключения CDN‑библиотеки Gridjs до ленивой загрузки конфигурационного JSON и окончательного вызова метода render.
@@ -300,8 +296,3 @@ Gridjs автоматически добавляет ARIA‑атрибуты, н
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

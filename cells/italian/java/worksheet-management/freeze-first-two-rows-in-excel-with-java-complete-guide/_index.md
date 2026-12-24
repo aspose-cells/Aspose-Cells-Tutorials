@@ -36,10 +36,6 @@ title: Blocca le prime due righe in Excel con Java – Guida completa
 url: /it/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Congelare le Prime Due Righe in Excel con Java – Guida Completa
 
 Hai mai dovuto **congelare le prime due righe** in un foglio Excel mentre generi report in modo programmatico? Non sei solo: niente è più frustrante che scorrere oltre una riga di intestazione e perdere il contesto. La buona notizia è che con Aspose.Cells per Java puoi bloccare quelle righe superiori in posizione e persino **salvare la cartella di lavoro come HTML** così lo stato congelato rimane visibile in una visualizzazione web.
@@ -218,14 +214,8 @@ Provalo, modifica il numero di righe o sperimenta con il congelamento delle colo
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

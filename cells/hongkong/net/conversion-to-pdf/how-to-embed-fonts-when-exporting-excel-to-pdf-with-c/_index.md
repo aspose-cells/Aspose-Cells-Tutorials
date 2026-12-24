@@ -58,10 +58,6 @@ title: 如何在使用 C# 將 Excel 匯出為 PDF 時嵌入字型
 url: /zh-hant/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在使用 C# 匯出 Excel 為 PDF 時如何嵌入字型
 
 如果您需要在將 Excel 工作簿匯出為 PDF 時 **嵌入字型**，本指南將展示完整流程。您將學會 **將 Excel 匯出為 PDF** 並嵌入字型，讓最終檔案在任何裝置上皆能正確顯示。
@@ -184,8 +180,3 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 - [如何在將 Excel 轉換為 PDF 時嵌入字型 – 完整指南](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [如何在將 Excel 轉換為 PDF 時嵌入字型 – 步驟說明指南](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [如何從 Excel 匯出 PDF – 完整指南：儲存工作簿為 PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

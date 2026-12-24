@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 設定資料透視表選項：綜合指南
 
 ## 介紹
@@ -167,11 +160,3 @@ wb.save("SettingPivotTableOption_out.xlsx");
 - **免費試用**：使用 [免費試用版](https://releases.aspose.com/cells/java/)
 
 本指南將協助您充分利用 Aspose.Cells for Java 的潛力，有效配置資料透視表。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

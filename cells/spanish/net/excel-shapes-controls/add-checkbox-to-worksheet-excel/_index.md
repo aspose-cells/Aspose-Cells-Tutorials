@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar casilla de verificación a la hoja de cálculo en Excel
 
 ## Introducción
@@ -109,11 +103,3 @@ Aunque puedes usar la versión de prueba gratis, se requiere una licencia de pag
 La documentación completa está disponible [aquí](https://reference.aspose.com/cells/net/).
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Si tiene alguna pregunta o necesita ayuda, puede visitar el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

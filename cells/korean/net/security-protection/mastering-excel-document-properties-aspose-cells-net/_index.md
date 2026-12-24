@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 문서 속성 마스터하기
 
 오늘날 데이터 중심 환경에서 Excel에서 문서 속성을 관리하면 구성과 접근성을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 다음을 사용하여 사용자 지정 문서 속성을 추가하고 검색하는 방법을 설명합니다. **.NET용 Aspose.Cells**—Excel 파일 관리 기능을 개선하도록 설계된 강력한 라이브러리입니다.
@@ -176,11 +169,3 @@ A5: 이 가이드는 사용자 정의 속성에 초점을 맞추지만 다음을
 - **지원하다**: 가입하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회의 지원과 지침을 위해.
 
 이러한 기능을 익히면 .NET과 함께 Aspose.Cells를 사용하여 고급 Excel 파일 관리 작업을 처리하는 데 필요한 역량을 갖추게 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

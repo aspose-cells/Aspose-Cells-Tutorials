@@ -22,10 +22,6 @@ title: Excelでテキストを折り返す方法：セル内でテキストを�
 url: /ja/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でテキストを折り返す方法: セル内での折り返し、列の自動調整、保存
 
 手動で列幅を調整せずに **テキストを折り返す** 方法を知りたくありませんか？ 多くのレポートシナリオでは、長い説明文を 1 つのセルに収めつつ、すべての行がきれいに表示されるだけの幅に列を広げたいものです。朗報です！ Aspose.Cells を使えば、セル内でテキストをプログラム的に折り返し、折り返した行を考慮した状態で列を自動調整し、そして **Excel ファイルを保存** するまでをスムーズに実行できます。
@@ -192,8 +188,3 @@ A: The operation is O(n) in the number of cells. For massive sheets, consider au
 ---
 
 *Happy coding! If you run into any hiccups, drop a comment below or ping me on Twitter @YourHandle. Let’s keep those spreadsheets tidy and your code even tidier.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

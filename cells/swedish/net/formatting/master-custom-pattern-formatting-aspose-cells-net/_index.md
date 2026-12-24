@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra anpassad mönsterformatering i Aspose.Cells för .NET: Förbättra Excel-rapporter
 
 ## Introduktion
@@ -172,12 +165,3 @@ Den här handledningen har utforskat hur man använder anpassad mönsterformater
 - [Gratis provperiod och tillfälliga licenser](https://releases.aspose.com/cells/net/)
 
 Vi hoppas att den här guiden förbättrar din förmåga att effektivt använda Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

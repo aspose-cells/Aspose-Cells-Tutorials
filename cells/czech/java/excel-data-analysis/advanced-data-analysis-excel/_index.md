@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilá analýza dat v Excelu
-
 
 ## Zavedení
 
@@ -208,11 +201,3 @@ Ano, úlohy v Excelu, včetně spouštění maker, můžete automatizovat pomoc�
 ### Do jakých formátů mohu exportovat výsledky analýzy?
 
 Aspose.Cells pro Javu podporuje export výsledků analýzy do různých formátů, včetně PDF a CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

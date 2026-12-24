@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-gegevensverbindingen wijzigen met Aspose.Cells .NET
 
 ## Invoering
@@ -170,11 +163,3 @@ Je beheerst nu hoe je Excel-gegevensverbindingen kunt aanpassen met Aspose.Cells
 - **Gratis proefperiode:** [Aspose gratis proefversies](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

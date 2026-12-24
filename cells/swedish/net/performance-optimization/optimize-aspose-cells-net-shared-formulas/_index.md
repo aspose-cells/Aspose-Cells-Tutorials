@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera Excel-operationer i .NET med Aspose.Cells: Bemästra delade formler
 
 ## Introduktion
@@ -169,12 +162,3 @@ Genom att bemästra delade formler i Aspose.Cells för .NET ger du dina applikat
 - Supportforum: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Börja implementera dessa tekniker i ditt nästa projekt för att se hur Aspose.Cells kan förbättra dina databehandlingsmöjligheter!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

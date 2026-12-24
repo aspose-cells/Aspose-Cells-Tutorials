@@ -23,10 +23,6 @@ title: Создать новую книгу – экспортировать E
 url: /ru/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новую книгу – Экспорт Excel в TXT с полной точностью
 
 Когда‑нибудь нужно было **create new workbook** в C# просто чтобы выгрузить данные в обычный текстовый файл? Возможно, вы извлекаете отчёт из устаревшей системы, а последующий инструмент принимает только поток `.txt`. Хорошая новость? Вам не придётся жертвовать числовой точностью, и вам определённо не нужно вручную формировать CSV‑строки.
@@ -202,8 +198,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 Если вы прошли весь путь, теперь точно знаете, как **create new workbook**, заполнить её и **save worksheet as txt**, сохранив каждый нужный десятичный разряд. Это небольшая часть кода, но она решает довольно распространённую проблему, когда устаревшие конвейеры требуют текстовых входов.
 
 Попробуйте, поиграйте с параметрами, и пусть данные текут именно так, как вам нужно. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

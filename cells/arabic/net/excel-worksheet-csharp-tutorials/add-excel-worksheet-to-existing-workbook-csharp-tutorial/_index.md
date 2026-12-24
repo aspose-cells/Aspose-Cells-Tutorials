@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ورقة عمل Excel إلى مصنف موجود - برنامج تعليمي C#
 
 ## مقدمة
@@ -152,11 +146,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع ملفات Excel في تط
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك طلب ترخيص مؤقت من موقع Aspose [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

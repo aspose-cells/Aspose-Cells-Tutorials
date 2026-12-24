@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel: Membuat Buku Kerja dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -207,12 +200,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan konsep-konsep ini dalam pro
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai otomatisasi Excel dengan Aspose.Cells untuk .NET hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

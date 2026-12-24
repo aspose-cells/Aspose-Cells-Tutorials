@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells का उपयोग करके बड़ी संख्याओं के लिए परिशुद्धता बनाए रखें
 
 ## परिचय
@@ -151,11 +144,3 @@ Aspose.Cells क्या प्रदान करता है, इसका �
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells के साथ अपनी यात्रा शुरू करें और अपनी सभी परियोजनाओं में संख्यात्मक परिशुद्धता सुनिश्चित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatice libros de Excel de forma eficiente con Aspose.Cells para .NET
 
 ## Introducción
@@ -200,11 +193,3 @@ A5: Explorar [Documentación de Aspose](https://reference.aspose.com/cells/net/)
 - **Foro de soporte**: [Únase al foro de la comunidad de Aspose](https://forum.aspose.com/c/cells/9)
 
 Comience su viaje con Aspose.Cells para .NET y mejore sus capacidades de automatización de Excel hoy mismo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

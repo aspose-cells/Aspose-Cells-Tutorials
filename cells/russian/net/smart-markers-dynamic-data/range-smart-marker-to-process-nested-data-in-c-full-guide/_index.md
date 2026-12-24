@@ -72,10 +72,6 @@ title: Умный маркер диапазона для обработки вл
 url: /ru/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Маркер диапазона для обработки вложенных данных в C# – Полный учебник  
 
 Когда‑нибудь задавались вопросом, как **range smart marker to process nested data** без написания бесконечных циклов? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их шаблоны Excel должны отражать иерархические объекты, такие как заказы с позициями.  
@@ -291,17 +287,10 @@ class Program
 
 Счастливого кодинга, и пусть ваши автоматизации Excel остаются чистыми и мощными!  
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

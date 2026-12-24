@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에 호 모양을 추가하는 방법
 
 ## 소개
@@ -193,12 +186,3 @@ excelbook.Save(outputDir + "/book1.out.xls");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 강력한 기능을 실험하여 Excel 자동화를 한 단계 더 발전시키세요. `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

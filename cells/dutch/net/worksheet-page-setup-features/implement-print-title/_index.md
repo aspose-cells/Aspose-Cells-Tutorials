@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementeer afdruktitel in werkblad
 
 ## Invoering
@@ -79,11 +73,3 @@ U kunt de documentatie raadplegen [hier](https://reference.aspose.com/cells/net/
 Je kunt het downloaden van [deze link](https://releases.aspose.com/cells/net/).
 ### Is er een manier om ondersteuning voor Aspose.Cells te krijgen?
 Ja, voor ondersteuning kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

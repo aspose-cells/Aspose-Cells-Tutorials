@@ -23,10 +23,6 @@ title: Δημιουργία κύριου φύλλου σε C# – Πλήρης �
 url: /el/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κύριου φύλλου σε C# – Πλήρης Οδηγός Aspose.Cells
 
 Έχετε ποτέ χρειαστεί να **create master sheet** σε ένα αρχείο Excel αλλά δεν ήσασταν σίγουροι πώς να διαχειριστείτε μια σειρά από φύλλα λεπτομερειών που μοιράζονται το ίδιο βασικό όνομα; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς καταλήγετε με δεκάδες καρτέλες λεπτομερειών, και η προεπιλεγμένη συμπεριφορά των περισσότερων βιβλιοθηκών είναι να πετάξει μια εξαίρεση όταν δύο φύλλα θα έχουν το ίδιο όνομα.  
@@ -223,8 +219,3 @@ namespace MasterSheetDemo
 | Συμβουλή | Γιατί είναι σημαντικό |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

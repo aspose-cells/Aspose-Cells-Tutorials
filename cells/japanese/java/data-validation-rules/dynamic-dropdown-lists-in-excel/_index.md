@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの動的ドロップダウンリスト
-
 
 ## Excel の動的ドロップダウン リストの概要
 
@@ -113,11 +106,3 @@ Aspose.Cells for Java を使用して Excel で動的なドロップダウンリ
 ### ドロップダウン リスト内の項目数に制限はありますか?
 
 ドロップダウンリストの項目数は、Excel の最大ワークシートサイズによって制限されます。ただし、ユーザーエクスペリエンスを向上させるために、リストを簡潔かつコンテキストに関連性のあるものにすることをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

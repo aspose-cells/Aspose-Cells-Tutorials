@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan valósítsunk meg alakzatok másolását munkalapok között az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -226,11 +219,3 @@ További információkért tekintse meg a dokumentációjukat a weboldalukon. [h
 4. **Képes az Aspose.Cells kezelni az összetett alakzatokat, például képeket és diagramokat?**
    
    Igen, támogatja az alakzatok széles skálájának másolását, beleértve a képeket, diagramokat és szövegdobozokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

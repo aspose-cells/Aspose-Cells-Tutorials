@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उपयोगकर्ता को एक्सेल वर्कशीट में रेंज संपादित करने की अनुमति दें
 
 ## परिचय
@@ -150,11 +144,3 @@ Aspose.Cells एक्सेल फाइलों को संभालने 
 
 ### मैं Aspose.Cells पर अधिक जानकारी कहां पा सकता हूं?
 आप जाँच कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शन और संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

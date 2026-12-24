@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare un elenco di convalida dei dati Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -203,11 +196,3 @@ Questa guida ti ha aiutato a creare un elenco di convalida dati in un foglio Exc
 - **Acquistare:** Ottieni una licenza tramite [Portale di acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita:** Prova le funzionalità con una prova gratuita sul sito di Aspose.
 - **Licenza temporanea:** Richiedi una licenza temporanea per una valutazione estesa presso [Pagina della licenza](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

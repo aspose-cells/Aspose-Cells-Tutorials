@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e salvare una cartella di lavoro in formato Excel 97-2003 utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -242,11 +235,3 @@ Esplora queste risorse per approfondire la tua comprensione di Aspose.Cells:
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a gestire la creazione e la manipolazione di file Excel con Aspose.Cells nelle tue applicazioni .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

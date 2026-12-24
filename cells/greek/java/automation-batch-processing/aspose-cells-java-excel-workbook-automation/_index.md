@@ -66,12 +66,6 @@ url: /el/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Υψιγράφημα σε Κελί Excel – Αποθήκευση Αρχείου Excel Java με Aspose.Cells
 
 ## Εισαγωγή
@@ -262,17 +256,8 @@ A: Το επίσημο [Aspose Support Forum](https://forum.aspose.com/c/cells/9
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Excel Automation with Aspose.Cells for Java: Workbook & Cell Styling Guide](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel Automation and Batch Processing Tutorials for Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

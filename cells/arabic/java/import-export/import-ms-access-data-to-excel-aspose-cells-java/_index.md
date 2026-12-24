@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استيراد بيانات MS Access إلى Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -190,11 +183,3 @@ wb.save(outDir + "/outputImportResultSet.xlsx");
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [رخصة تجريبية مجانية](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische Excel-formules en keuzelijsten implementeren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -173,12 +166,3 @@ U hebt geleerd hoe u benoemde bereiken kunt maken, comboboxen kunt toevoegen die
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze handleiding kunt u eenvoudig dynamische en interactieve Excel-rapporten maken. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

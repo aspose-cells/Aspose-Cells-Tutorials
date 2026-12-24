@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Načítání a převod sešitů aplikace Excel do PDF
 
 ## Zavedení
@@ -172,11 +165,3 @@ A: Rozhodně! Můžete snadno iterovat nad kolekcí souborů aplikace Excel, apl
 
 **Otázka: Jak mám při převodu do PDF zpracovat různé lokalizace nebo formáty čísel?**
 A: Aspose.Cells podporuje různá nastavení národního prostředí, která můžete nakonfigurovat během operace ukládání.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

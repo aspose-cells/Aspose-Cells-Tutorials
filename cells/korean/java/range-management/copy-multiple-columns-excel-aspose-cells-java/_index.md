@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 워크시트의 여러 열을 복사하는 방법
 ## 소개
 Aspose.Cells for Java를 사용하여 Excel에서 데이터를 효율적으로 재정렬하세요. 이 종합 가이드는 워크시트 내 여러 열을 자동으로 복사하여 시간을 절약하고 오류를 줄이는 방법을 보여줍니다.
@@ -126,11 +119,3 @@ Aspose.Cells Java를 사용할 때 최적의 성능을 보장하려면:
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa các dòng trống trong Excel bằng Aspose.Cells .NET để dọn dẹp dữ liệu
 
 ## Giới thiệu
@@ -171,11 +164,3 @@ A5: Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net
 - **Dùng thử miễn phí**: Kiểm tra các tính năng bằng bản dùng thử miễn phí có sẵn trên trang web của họ.
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời để đánh giá toàn bộ chức năng.
 - **Ủng hộ**: Để được hỗ trợ thêm, hãy truy cập diễn đàn hỗ trợ Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

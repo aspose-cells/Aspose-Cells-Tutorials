@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelben eltávolítja a megadott oldaltörést
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Feltétlenül! Csak változtasd meg az indexszámot a `workbook.Worksheets[index
 
 ### Az Aspose.Cells egy ingyenes eszköz?  
 Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes funkcionalitás eléréséhez licencet kell vásárolnia. Itt megtekintheti [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で範囲内のハイパーリンクを取得する
 
 ## 導入
@@ -113,11 +107,3 @@ Aspose.Cells は、マシンに Microsoft Excel をインストールしなく�
 ライブラリを効果的に活用するには、C# または .NET の基本的なプログラミング知識が推奨されます。
 ### Aspose.Cells に問題がある場合、どうすればサポートを受けることができますか?
 サポートフォーラムにアクセスできます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

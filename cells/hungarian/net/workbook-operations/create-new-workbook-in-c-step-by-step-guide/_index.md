@@ -22,10 +22,6 @@ title: Új munkafüzet létrehozása C#‑ban – Lépésről lépésre útmutat
 url: /hu/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Szeretnél **új munkafüzetet létrehozni C#‑ban** anélkül, hogy a hajadba fognál? Ebben a bemutatóban végigvezetünk a teljes folyamaton, a **fejlécsor hozzáadásától** a **hibajelzés naplózásáig**, amikor valami balul sül el. Akár egy jelentésfeldolgozó csővezeték automatizálásáról van szó, akár csak egy gyors táblázatra van szükséged egy egyszeri feladathoz, az alábbi lépések gyorsan eljuttatnak a célhoz.
@@ -188,8 +184,3 @@ Most már tudod, hogyan **hozz létre új munkafüzetet** C#‑ban, **adj hozzá
 Próbáld ki a kódot, módosítsd a fejlécneveket, vagy adj hozzá több lapot – bármi, ami a te szituációdhoz illik. Legközelebb érdemes lehet a cellák formázását, képletek beillesztését vagy CSV‑be exportálást felfedezni. Ezek a témák természetes kiterjesztései annak, amit itt bemutattunk, szóval nyugodtan mélyedj el bennük.
 
 Van kérdésed egy konkrét könyvtárral kapcsolatban, vagy segítségre van szükséged a .NET 6‑os környezethez való adaptáláshoz? Írj egy megjegyzést alul, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

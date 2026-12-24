@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Configure Text Boxes in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -152,11 +145,3 @@ For further reading and exploration:
 - **Support Community:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you should now be well-equipped to start integrating Aspose.Cells Java into your projects for enhanced Excel automation and formatting capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de legendatekst van een grafiek in Aspose.Cells instelt in Java
 ## Grafieken en diagrammen
 
@@ -150,11 +143,3 @@ U zou nu vertrouwd moeten zijn met het aanpassen van diagramlegenda's met Aspose
 - **Aankoop**: Koop een licentie voor productiegebruik op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Evalueer functies met een gratis proefversie of tijdelijke licentie.
 - **Steun**Voor hulp, bezoek de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

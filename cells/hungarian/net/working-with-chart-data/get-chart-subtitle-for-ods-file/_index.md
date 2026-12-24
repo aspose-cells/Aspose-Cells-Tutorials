@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram alcímének beszerzése az ODS-fájlhoz
 
 ## Bevezetés
@@ -143,11 +137,3 @@ Ideiglenes licencet igényelhet kiértékelési célokra az Aspose vásárlási 
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 A támogatás az Aspose fórumon érhető el, ahol kérdéseket tehet fel és meglévő megoldásokat találhat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

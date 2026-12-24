@@ -30,10 +30,6 @@ title: Generate Excel from JSON with C# – Complete Step‑by‑Step Guide
 url: /net/data-loading-and-parsing/generate-excel-from-json-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Excel from JSON with C# – Complete Step‑by‑Step Guide
 
 Ever wondered how to **generate Excel from JSON** without opening Excel manually? You're not the only one. Many developers need to turn API responses, configuration files, or simple data dumps into ready‑to‑use spreadsheets—fast, reliable, and without user interaction.  
@@ -248,14 +244,8 @@ Got questions about handling specific JSON structures or tweaking the output for
 
 *Image alt text:* generate excel from json – visual result of the tutorial.
 
-
 ## Related Tutorials
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

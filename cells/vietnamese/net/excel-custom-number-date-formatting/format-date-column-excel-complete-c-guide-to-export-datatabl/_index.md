@@ -54,10 +54,6 @@ title: Định dạng cột ngày trong Excel – Hướng dẫn C# đầy đủ
 url: /vi/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng cột ngày trong Excel – Hướng dẫn C# đầy đủ để xuất DataTable
 
 Bạn đã bao giờ cần **định dạng cột ngày trong Excel** khi lấy dữ liệu từ cơ sở dữ liệu, nhưng các ô vẫn hiển thị dấu thời gian thô? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, việc xuất mặc định sẽ đổ giá trị `DateTime` như `2024‑03‑15 00:00:00` và không ai muốn những dữ liệu rối mắt đó.  
@@ -304,17 +300,10 @@ Bạn có thể khám phá tiếp:
 - **Conditional formatting** để làm nổi bật các ngày quá hạn.  
 - **
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

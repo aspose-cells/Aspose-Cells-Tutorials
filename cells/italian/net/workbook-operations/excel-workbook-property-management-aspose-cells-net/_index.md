@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione delle proprietà personalizzate delle cartelle di lavoro di Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -174,11 +167,3 @@ A5: Aspose.Cells supporta senza problemi sia i formati Excel legacy (.xls) sia q
 - **Prova gratuita**: Prova Aspose.Cells con una prova gratuita tramite [questo collegamento](https://releases.aspose.com/cells/net/).
 - **Licenza temporanea**Ottieni una licenza temporanea per l'accesso completo da [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla comunità e chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

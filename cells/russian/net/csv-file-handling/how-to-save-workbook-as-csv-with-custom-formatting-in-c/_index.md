@@ -36,10 +36,6 @@ title: Как сохранить рабочую книгу в CSV с польз�
 url: /ru/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу в CSV с пользовательским форматированием в C#
 
 Если вам нужно **сохранить книгу в CSV**, контролируя точность десятичных знаков, заключая значения в кавычки и обрабатывая даты в японской эре, этот учебник покажет, как сделать это с помощью Aspose.Cells для .NET. Вы узнаете, как **export Excel to CSV**, **set Excel number format** и **quote CSV values**, чтобы результат соответствовал типичным требованиям обмена данными.
@@ -189,8 +185,3 @@ using (MemoryStream ms = new MemoryStream())
 - [Сохранить книгу в CSV – Полное руководство по экспорту Excel в CSV с контролем](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Сохранить книгу в CSV в C# – Экспорт Excel в CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Создание и сохранение Excel‑книги в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

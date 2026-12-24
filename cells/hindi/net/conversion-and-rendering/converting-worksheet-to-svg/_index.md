@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में वर्कशीट को SVG में परिवर्तित करना
 
 ## परिचय
@@ -133,11 +127,3 @@ SVG (स्केलेबल वेक्टर ग्राफिक्स) �
 
 ### क्या मैं SVG आउटपुट को अनुकूलित कर सकता हूँ?
 हां, आप इसमें बदलाव कर सकते हैं `ImageOrPrintOptions` एसवीजी आउटपुट के विभिन्न पहलुओं, जैसे कि रिज़ोल्यूशन और स्केलिंग को अनुकूलित करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

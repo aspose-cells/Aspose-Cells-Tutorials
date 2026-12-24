@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Đọc các bình luận có luồng trong Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -141,12 +134,3 @@ Việc tích hợp Aspose.Cells cho .NET vào các dự án của bạn có th�
 - **Ủng hộ:** Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng.
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã được trang bị để nâng cao khả năng xử lý Excel của mình bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

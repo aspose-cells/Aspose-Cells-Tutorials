@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके XML मानचित्र का मूल तत्व नाम खोजें
 
 ## परिचय
@@ -79,11 +73,3 @@ XML मानचित्र, Excel वर्कशीट में मौजू
 नहीं, मूल तत्व का नाम XML स्कीमा द्वारा निर्धारित किया जाता है और इसे Aspose.Cells के माध्यम से सीधे संशोधित नहीं किया जा सकता है।
 ### क्या परीक्षण के लिए Aspose.Cells का कोई निःशुल्क संस्करण उपलब्ध है?
 हाँ, Aspose एक प्रदान करता है [मुफ्त परीक्षण](https://releases.aspose.com/) लाइसेंस खरीदने से पहले Aspose.Cells को आज़माना न भूलें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

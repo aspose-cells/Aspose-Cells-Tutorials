@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى TIFF بكفاءة باستخدام Aspose.Cells لـ .NET
 في عالمنا الرقمي اليوم، يُمكن لتحويل جداول بيانات Excel إلى صور أن يُحسّن مشاركة البيانات واتساق العرض بشكل كبير. سيُرشدك هذا البرنامج التعليمي خلال عملية تحويل جداول بيانات Excel إلى صور TIFF عالية الجودة باستخدام **Aspose.Cells لـ .NET**.
 
@@ -136,11 +129,3 @@ for (int j = 0; j < sr.PageCount; j++)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 الآن وقد أتقنتَ الأساسيات، لمَ لا تُطبّق هذا التحويل في مشاريعك؟ برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

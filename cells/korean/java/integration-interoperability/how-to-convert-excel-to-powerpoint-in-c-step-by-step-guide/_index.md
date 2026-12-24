@@ -45,10 +45,6 @@ title: C#에서 Excel을 PowerPoint로 변환하는 방법 – 단계별 가이�
 url: /ko/java/integration-interoperability/how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 PowerPoint로 변환하는 방법 – 단계별 가이드
 
 Excel을 **C#에서 PowerPoint로 변환**해야 하는 경우, 이 가이드는 정확한 방법을 보여줍니다. 먼저 **C#에서 Excel 파일을 로드**하고, 그 다음 **Aspose.Cells 라이브러리를 사용해 스프레드시트를 PowerPoint 프레젠테이션으로 내보내**는 과정을 진행합니다. 튜토리얼을 끝내면 워크북의 내용을 그대로 반영한 `.pptx` 파일을 바로 사용할 수 있게 됩니다.
@@ -208,17 +204,10 @@ public static void ConvertExcelToPowerPoint(string excelPath, string pptxPath)
 
 이 튜토리얼이 도움이 되었다면 Aspose.Cells GitHub 저장소에 ⭐를 남기거나, Excel‑to‑PowerPoint 자동화가 필요한 팀원과 공유해 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to wrap cells and convert Excel to PowerPoint in C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 - [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

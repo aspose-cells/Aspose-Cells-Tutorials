@@ -78,10 +78,6 @@ title: Aspose.Cells के साथ जावा में पिवट टे�
 url: /hi/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Aspose.Cells में Pivot Table कॉपी करना – पूर्ण गाइड
 
 क्या आपको कभी **copy pivot table** एक Excel फ़ाइल से दूसरी में कॉपी करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में हमें एक मास्टर वर्कबुक से पिवट‑ड्रिवेन सारांश को वितरण के लिए एक हल्की फ़ाइल में ले जाना पड़ता है, और इसे मैन्युअल रूप से करना कष्टदायक होता है।  
@@ -281,7 +277,6 @@ A: स्रोत वर्कबुक डिफ़ॉल्ट रूप स�
 
 ![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
@@ -289,8 +284,3 @@ A: स्रोत वर्कबुक डिफ़ॉल्ट रूप स�
 - [Aspose.Cells for Java के साथ Excel Pivot Table स्रोत को अपडेट करने का तरीका: एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells का उपयोग करके Java में Pivot Table लोडिंग को ऑप्टिमाइज़ करना: एक व्यापक गाइड](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Aspose.Cells Java के साथ Excel Pivot Table हेरफेर: एक व्यापक गाइड](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

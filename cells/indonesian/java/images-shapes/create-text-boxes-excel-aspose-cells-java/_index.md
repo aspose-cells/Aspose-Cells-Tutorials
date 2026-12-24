@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Mengonfigurasi Kotak Teks di Excel Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -147,11 +140,3 @@ Untuk bacaan dan eksplorasi lebih lanjut:
 - **Dukungan Komunitas:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda sekarang akan siap untuk mulai mengintegrasikan Aspose.Cells Java ke dalam proyek Anda untuk meningkatkan kemampuan otomatisasi dan pemformatan Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

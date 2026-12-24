@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Przycinanie i zapisywanie plików Excela jako CSV przy użyciu Aspose.Cells w Javie
 
 dzisiejszym środowisku zorientowanym na dane skuteczne zarządzanie plikami Excela i przekształcanie ich w format CSV jest niezbędne do bezproblemowego przetwarzania i integracji danych. Ten samouczek przeprowadzi Cię przez korzystanie z biblioteki Aspose.Cells w Javie w celu załadowania skoroszytu Excela, przycięcia niepotrzebnych pustych wierszy i kolumn oraz zapisania go jako pliku CSV, wszystko to bez uszczerbku dla wydajności lub dokładności.
@@ -154,11 +147,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawa
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/java/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

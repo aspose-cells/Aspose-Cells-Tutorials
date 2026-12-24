@@ -12,11 +12,6 @@ url: /hu/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Cells vizuális oktatóanyagok – Pivot tábla létrehozása
 
 Merüljön el az Aspose.Cells vizuális oktatóanyagainkban, amelyeket fejlesztők és lelkesek számára terveztünk, akik szeretnék elsajátítani a táblázatkezelést. Ebben a központban megtudhatja, hogyan **create pivot table** objektumokat hozhat létre, **resize Excel chart** elemeket, **merge Excel cells**, **add picture Excel** fájlokat, **rotate shape text**, és **wrap text cells**—mind mind rövid, vizuális lépésről‑lépésre útmutatóval. Akár gyors jelentést, akár összetett, adat‑vezérelt műszerfalat épít, ezek az oktatóanyagok gyakorlati tudást nyújtanak a feladat hatékony elvégzéséhez.
@@ -59,62 +54,21 @@ Ezek a lépések az alább linkelt egyes oktatóoldalakon vannak illusztrálva.
 
 Az Aspose.Cells for .NET vizuális oktatóanyagok átfogó, lépésről‑lépésre tanulási élményt nyújtanak a fejlesztőknek, akik az Excel fájlok automatizálását szeretnék .NET alkalmazásokban. Ezek az oktatóanyagok széles feladatkört fednek le, az alapvető táblázatkezeléstől és adatmanipulációtól a fejlett funkciókig, mint a diagramok, pivot táblák és képlet számítások. Minden oktatóanyag úgy van tervezve, hogy vizuálisan vonzó és könnyen követhető legyen, így a komplex Excel automatizálási feladatok is hozzáférhetőek a kevés tapasztalattal rendelkező fejlesztők számára is.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Diagramok elsajátítása az Aspose.Cells segítségével .NET‑ben – Excel diagram átméretezése](./net/charts/)
 
 Ismerje meg, hogyan hozhat létre, testreszabhat és kezelhet diagramokat .NET alkalmazásokban az Aspose.Cells használatával. Fedezze fel a különféle diagramtípusokat egyszerű, hatékony példákon keresztül.
 
-{{< tutorial-card link="./net/charts/applying-3d-format/" title="Create and Format 3D Charts in Excel" imgSrc="./net/charts/applying-3d-format/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/change-chart-size-and-position/" title="Resize and Reposition Chart in Excel" imgSrc="./net/charts/change-chart-size-and-position/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/change-tick-label-direction/" title="Change Chart Tick Label Direction in Excel" imgSrc="./net/charts/change-tick-label-direction/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/create-chart-pdf-with-desired-page-size/" title="Create PDF from Excel Chart with Specified Page Size" imgSrc="./net/charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/create-line-with-data-marker-chart/" title="Create a Line Chart with Data Markers in Aspose.Cells" imgSrc="./net/charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="Find Type of X and Y Values in Chart Points" imgSrc="./net/charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/get-chart-sub-title-for-ods-file/" title="Get Chart Subtitle from ODS File using Aspose.Cells" imgSrc="./net/charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/set-shape-type-of-data-labels-of-chart/" title="Modify Chart Data Label Shape in Excel" imgSrc="./net/charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-{{< tutorial-card link="./net/charts/setting-category-data/" title="Create Excel Chart with Aspose.Cells for .NET" imgSrc="./net/charts/setting-category-data/images/thumb.png" >}}
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Rajzoló objektumok az Aspose.Cells for .NET‑ben – Kép hozzáadása Excelhez & Alakzat szövegének forgatása](./net/drawing-objects/)
 
 Ismerje meg, hogyan hozhat létre, testreszabhat és kezelhet rajzoló objektumokat .NET alkalmazásokban az Aspose.Cells használatával. Fedezze fel a képek beillesztését, az alakzat szövegének forgatását és egyebeket.
 
-{{< tutorial-card link="./net/drawing-objects/access-and-modify-label-of-ole-object/" title="Modify Ole Object Labels in Excel Using Aspose.Cells" imgSrc="./net/drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-{{< tutorial-card link="./net/drawing-objects/adding-pictures/" title="Create and Save Excel Files with Aspose.Cells" imgSrc="./net/drawing-objects/adding-pictures/images/thumb.png" >}}
-{{< tutorial-card link="./net/drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Modify Shape Text Alignment in Excel Using Aspose.Cells" imgSrc="./net/drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-{{< tutorial-card link="./net/drawing-objects/send-shape-front-or-back-in-worksheet/" title="Manipulating Z-Order of Shapes in Excel using Aspose.Cells" imgSrc="./net/drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-{{< tutorial-card link="./net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="Create Excel Workbook with Far East & Latin Fonts" imgSrc="./net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-{{< tutorial-card link="./net/drawing-objects/tile-picture-as-texture-inside-shape/" title="Tiling Texture Fill in Excel with Aspose.Cells" imgSrc="./net/drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Formázás az Aspose.Cells for .NET‑ben – Excel cellák egyesítése & szöveg tördelése cellákban](./net/formatting/)
 
 Ismerje meg, hogyan alkalmazzon formázást az Aspose.Cells for .NET-ben, beleértve a stílusokat, színeket, betűtípusokat, szegélyeket és egyebeket a professzionális Excel jelentésekhez.
 
-{{< tutorial-card link="./net/formatting/adding-borders-to-range/" title="Adding Borders to a Range in Excel using Aspose.Cells" imgSrc="./net/formatting/adding-borders-to-range/images/thumb.png" >}}
-{{< tutorial-card link="./net/formatting/colors-and-background/" title="Apply Colors & Backgrounds in Excel using Aspose.Cells" imgSrc="./net/formatting/colors-and-background/images/thumb.png" >}}
-{{< tutorial-card link="./net/formatting/merging-cells/" title="Merging Cells in Excel using Aspose.Cells for .NET" imgSrc="./net/formatting/merging-cells/images/thumb.png" >}}
-{{< tutorial-card link="./net/formatting/setting-font-color/" title="Set Font Color in Excel Cells using Aspose.Cells" imgSrc="./net/formatting/setting-font-color/images/thumb.png" >}}
-{{< tutorial-card link="./net/formatting/setting-font-name/" title="Setting Font Name in Excel using Aspose.Cells" imgSrc="./net/formatting/setting-font-name/images/thumb.png" >}}
-{{< tutorial-card link="./net/formatting/setting-font-size/" title="Set Font Size in Excel Using Aspose.Cells" imgSrc="./net/formatting/setting-font-size/images/thumb.png" >}}
-{{< tutorial-card link="./net/formatting/text-alignment-horizontal/" title="Horizontal Text Alignment in Excel with Aspose.Cells" imgSrc="./net/formatting/text-alignment-horizontal/images/thumb.png" >}}
-{{< tutorial-card link="./net/formatting/wrapping-text/" title="Wrap Text in Excel Cells Using Aspose.Cells" imgSrc="./net/formatting/wrapping-text/images/thumb.png" >}}
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Pivot táblák az Aspose.Cells for .NET‑ben – Pivot tábla létrehozása](./net/pivot-tables/)
 
 Ismerje meg, hogyan hozhat létre, formázhat és kezelhet pivot táblákat az Aspose.Cells for .NET-ben. Dinamikus jelentéseket generálhat és könnyedén elemezheti az adatokat C#‑ban.
-
-{{< tutorial-card link="./net/pivot-tables/create-pivot-table/" title="Create a Pivot Table in Excel Using Aspose.Cells" imgSrc="./net/pivot-tables/create-pivot-table/images/thumb.png" >}}
-{{< tutorial-card link="./net/pivot-tables/pivot-table-save-in-ods/" title="Save Pivot Table as ODS in Aspose.Cells" imgSrc="./net/pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 Az alábbiakban néhány hasznos erőforrásra mutató link található:
  
@@ -231,9 +185,8 @@ Az alábbiakban néhány hasznos erőforrásra mutató link található:
 
 ## Aspose.Cells for Java oktatóanyagok
 
-{{% alert color="primary" %}}
-Fedezze fel az Aspose.Cells for Java oktatóanyagokat. Sajátítsa el az Excel fájlkezelést kódpéldákkal. Fejlessze Java képességeit még ma!
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel az Aspose.Cells for Java oktatóanyagokat. Sajátítsa el az Excel fájlkezelést kódpéldákkal. Fejlessze Java képességeit még ma!
 
 - [Első lépések](./java/getting-started/)
 - [Adatellenőrzés](./java/data-validation/)
@@ -287,11 +240,3 @@ A: Az Aspose.Cells millió sor feldolgozására képes, a fő korlát a rendelke
 **Legutóbb frissítve:** 2026-02-22  
 **Tesztelve a következővel:** Aspose.Cells latest stable release  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

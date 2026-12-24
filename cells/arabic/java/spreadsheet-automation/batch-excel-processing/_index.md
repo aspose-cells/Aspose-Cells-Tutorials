@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة دفعات Excel
-
 
 قد يكون التعامل مع ملفات Excel متعددة في عملية دفعية أمرًا مستهلكًا للوقت ومعرضًا للأخطاء إذا تم يدويًا. في هذا البرنامج التعليمي، سنستكشف كيفية تبسيط مهام معالجة Excel الدفعية باستخدام Aspose.Cells for Java، وهي واجهة برمجة تطبيقات Java فعّالة للعمل مع ملفات Excel.
 
@@ -111,11 +104,3 @@ fileWorkbook.save("output.pdf", SaveFormat.PDF);
    استكشف وثائق واجهة برمجة التطبيقات على [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) للحصول على معلومات وأمثلة متعمقة.
 
 قم بتحسين مهام معالجة الدفعات في Excel وزيادة الإنتاجية باستخدام Aspose.Cells لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

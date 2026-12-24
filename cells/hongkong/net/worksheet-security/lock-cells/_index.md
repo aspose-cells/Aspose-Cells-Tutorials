@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 鎖定工作表中的儲存格
 
 ## 介紹
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. 開發環境：本教學假設您使用 .NET 開發環境（如 Visual Studio）。確保它已設定並準備好運行 C# 程式碼。
 
 3. 許可證設定（選購）：雖然 Aspose.Cells 可以免費試用，但您需要許可證才能使用全部功能。您可以獲得 [此處為臨時駕照](https://purchase.aspose.com/temporary-license/) 如果您想測試完整的功能集。
-
 
 ## 導入包
 
@@ -116,11 +109,9 @@ workbook.Save(dataDir + "output.xlsx");
 - 將包含鎖定儲存格的工作簿儲存到名為 `output.xlsx` 在指定的目錄中。
 - 如果要覆蓋原文件，可以使用原始文件名代替。
 
-
 ## 結論
 
 就是這樣！您已成功使用 Aspose.Cells for .NET 鎖定工作表中的特定儲存格。透過遵循這些步驟，您可以保護 Excel 文件中的重要數據，確保只有您選擇的儲存格可編輯。 Aspose.Cells 可以輕鬆地以最少的程式碼添加此功能，使您的文件更加安全和專業。
-
 
 ## 常見問題解答
 
@@ -138,12 +129,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### 是否可以用密碼保護工作表？
 是的，Aspose.Cells 允許您在保護工作表時添加密碼，從而增加額外的安全層。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

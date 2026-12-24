@@ -47,10 +47,6 @@ title: C#에서 새 워크북 만들기 – 마크다운을 빠르게 Excel로 �
 url: /ko/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – Markdown을 Excel로 빠르게 변환
 
 Ever wondered how to **create new workbook** from a Markdown source without pulling your hair out? You're not the only one. Turning a simple `.md` file into a fully‑fledged Excel sheet is a surprisingly common need—think weekly reports, data‑driven newsletters, or even a quick budget tracker.  
@@ -292,15 +288,8 @@ class MarkdownToExcel
 
 **예상 출력** (콘솔):
 
-
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET으로 Excel을 Markdown으로 변환하기: 포괄적인 가이드](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel에 배열 가져오기: 단계별 가이드](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

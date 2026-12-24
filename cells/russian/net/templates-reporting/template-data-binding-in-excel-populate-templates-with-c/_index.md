@@ -24,10 +24,6 @@ title: 'Привязка данных к шаблону в Excel: заполне
 url: /ru/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Привязка данных к шаблону в Excel – Заполнение шаблонов с помощью C#
 
 Когда‑то задумывались, как выполнить **привязку данных к шаблону** в Excel без написания бесконечных VBA‑циклов? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно заполнить отчет Excel из кода, особенно если макет уже готов. Хорошие новости? Всего несколькими строками C# вы можете заполнить шаблон Excel, автоматизировать отчётность в Excel и за секунды сгенерировать отчёт из шаблона.
@@ -252,8 +248,3 @@ Smart Markers учитывают существующий числовой фо�
 Есть вопросы или сложный сценарий? Оставьте комментарий ниже, и счастливого кодинга! 
 
 ![пример привязки данных к шаблону в Excel](https://example.com/images/template-data-binding.png "пример привязки данных к шаблону в Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

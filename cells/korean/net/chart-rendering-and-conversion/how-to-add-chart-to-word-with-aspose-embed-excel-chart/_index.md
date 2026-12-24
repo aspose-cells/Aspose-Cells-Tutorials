@@ -62,10 +62,6 @@ title: Aspose를 사용하여 Word에 차트 추가하기 – Excel 차트 삽�
 url: /ko/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 Word에 차트 추가 – Excel 차트 삽입
 
 빠르게 **add chart to Word**를 추가해야 한다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. Excel 차트를 Word 파일에 삽입하고, Excel에서 Word로 차트를 내보내며, 마지막으로 몇 줄의 C# 코드만으로 **save chart Word document**를 저장할 수 있습니다.
@@ -267,8 +263,3 @@ class AddChartToWord
 - [Excel에서 DOCX 저장 방법 – 차트를 Word로 내보내는 완전 가이드](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Aspose.Cells .NET을 사용하여 파이 차트가 포함된 Excel 워크북 만들기 - 종합 가이드](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용하여 Excel에서 버블 차트 만들기: 단계별 가이드](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

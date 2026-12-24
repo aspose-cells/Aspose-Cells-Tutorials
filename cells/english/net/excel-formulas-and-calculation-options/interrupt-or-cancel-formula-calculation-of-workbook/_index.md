@@ -7,12 +7,6 @@ weight: 15
 url: /net/excel-formulas-and-calculation-options/interrupt-or-cancel-formula-calculation-of-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interrupt or Cancel Formula Calculation of Workbook
 
 ## Introduction
@@ -89,12 +83,3 @@ Not at all! Aspose.Cells provides excellent documentation and examples to help y
 Yes! You can apply various logic and calculations based on your application's needs, including conditions for interrupting calculations as shown in this tutorial.
 ### Where can I find support for Aspose.Cells?
 You can get support through the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

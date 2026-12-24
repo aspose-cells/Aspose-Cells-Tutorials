@@ -24,10 +24,6 @@ title: Akıllı İşaretçilerle Çalışma Kitabı Oluşturma – Çıktı Yük
 url: /tr/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretçilerle Çalışma Kitabı Oluşturma – Yüksek Düşük Çıktısı
 
 Hiç **how to create workbook**'in otomatik olarak bir değerin “High” mı “Low” mu olduğunu belirlediğini merak ettiniz mi? Belki finansal bir gösterge paneli oluşturuyorsunuz ve bu mantığın Excel dosyasına yerleştirilmiş olmasına ihtiyacınız var. Bu öğreticide tam olarak bunu adım adım göstereceğiz—Aspose.Cells akıllı işaretçilerini kullanarak **output high low** değerlerini, **create Excel programmatically**, ve sonunda **save workbook xlsx** dağıtım için.
@@ -183,8 +179,3 @@ Artık dinamik Excel üretimi için sağlam, yeniden kullanılabilir bir modelin
 - **Add styling** – use `Style` objects to colour “High” cells red, “Low” cells green.  
 
 Denemeler yapmaktan, şeyleri kırmaktan ve sorularla geri dönmekten çekinmeyin. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

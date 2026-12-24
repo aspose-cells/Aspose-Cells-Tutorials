@@ -10,12 +10,6 @@ keywords:
 - Aspose.Cells for Java tutorial
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create merged header excel with Aspose.Cells for Java
 
 ## Introduction
@@ -235,11 +229,3 @@ A: After merging, retrieve the top‑left cell and modify its `Style` property (
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

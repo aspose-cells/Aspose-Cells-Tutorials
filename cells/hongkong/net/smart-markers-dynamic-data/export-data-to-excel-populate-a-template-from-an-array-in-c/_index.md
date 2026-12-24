@@ -22,10 +22,6 @@ title: 匯出資料至 Excel：在 C# 中從陣列填充範本
 url: /zh-hant/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將資料匯出至 Excel：從陣列填充範本（C#）
 
 你是否曾需要 **export data to Excel**，卻不確定如何將普通陣列轉換成格式精美的活頁簿？你並不孤單——大多數開發人員在首次向非技術利害關係人分享資料時，都會碰到這個問題。好消息是，只要幾行 C# 程式碼，你就能 **load an Excel template**，將資料灑入其中，立即 **generate an Excel report**，呈現出專業的外觀。
@@ -220,8 +216,3 @@ namespace ExcelExportDemo
 接下來可以做什麼？嘗試將匿名型別換成實際的 `Order` 類別，加入更複雜的標記如 `${OrderDate:MM/dd/yyyy}`，或將此邏輯整合到 Web API 中，即時回傳檔案。同樣的模式亦適用於發票、庫存表或任何需要分享的表格輸出。
 
 有任何問題或特殊情境嗎？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

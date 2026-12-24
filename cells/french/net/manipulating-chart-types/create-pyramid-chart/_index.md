@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un graphique pyramidal
 
 ## Introduction
@@ -178,11 +172,3 @@ Assurez-vous que des outils de développement .NET tels que Visual Studio sont c
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Pour obtenir de l'aide, vous pouvez visiter le [Forum d'assistance Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

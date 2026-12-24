@@ -12,12 +12,6 @@ url: /cs/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Vytvořte KPI dashboard v Excelu – Ikony semaforů s Aspose.Cells pro Java  
 
 Excel zůstává hlavním nástrojem pro KPI dashboardy, ale ruční přidávání ikon semaforů, úprava šířek sloupců a udržení výkonu souboru je bolest hlavy. V tomto tutoriálu **vytvoříte KPI dashboard v Excelu** od základů s Aspose.Cells pro Java, naučíte se dynamicky nastavovat šířky sloupců, aplikovat ikony podmíněného formátování a efektivně zpracovávat velké soubory Excel. Na konci budete mít připravený sešit připravený k produkci, který lze uložit jediným řádkem Java kódu.  
@@ -224,11 +218,3 @@ A5: Projděte buňky každého sloupce, vypočítejte maximální délku znaků 
 **Poslední aktualizace:** 2026-04-21  
 **Testováno s:** Aspose.Cells Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

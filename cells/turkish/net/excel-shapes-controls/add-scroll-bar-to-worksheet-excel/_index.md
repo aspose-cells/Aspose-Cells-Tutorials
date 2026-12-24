@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Kaydırma Çubuğu Ekleme
 
 ## giriiş
@@ -147,11 +141,3 @@ Kaydırma çubuğu için gösterilenlere benzer yöntemleri kullanabilirsiniz. D
 Aspose.Cells öncelikle C# ve VB.NET de dahil olmak üzere .NET dillerini destekler.
 ### Sorunlarla karşılaşırsam nereden yardım alabilirim?
 Yardım isteyebilirsiniz [Aspose Forum](https://forum.aspose.com/c/cells/9) Herhangi bir soru veya endişeniz varsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

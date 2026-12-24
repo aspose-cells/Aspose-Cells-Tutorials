@@ -32,10 +32,6 @@ title: Beágyazott tartomány opció engedélyezése az Aspose.Cells SmartMarker
 url: /hu/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott tartomány opció engedélyezése az Aspose.Cells SmartMarkerben
 
 Gondolkodtál már azon, hogyan **engedélyezheted a beágyazott tartomány opciót** az Aspose.Cells SmartMarkerProcessor-ben? Ennek a funkciónak az engedélyezése lehetővé teszi, hogy hierarchikus adatokat, például megrendeléseket és tételsorokat gond nélkül kezelj.
@@ -246,8 +242,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Beágyazott objektumok kezelése Smart Markerekkel Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Excel feltöltése beágyazott adatokkal az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Excel beágyazott adatok feltöltése Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

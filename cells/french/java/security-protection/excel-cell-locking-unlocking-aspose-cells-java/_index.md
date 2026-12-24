@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Déverrouillage et verrouillage des cellules Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -195,11 +188,3 @@ Explorez d'autres fonctionnalités de la bibliothèque Aspose.Cells pour amélio
 - **Essai gratuit**: [Commencez avec un essai gratuit](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Forum d'assistance Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

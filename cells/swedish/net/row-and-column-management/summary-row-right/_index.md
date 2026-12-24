@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sammanfattningsrad höger med Aspose.Cells för .NET
 
 ## Introduktion
@@ -94,11 +88,3 @@ Aspose.Cells kan fungera med olika Excel-format, inklusive XLS, XLSX, CSV och an
 Du kan få stöd genom att besöka [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9).
 ### Kan jag skapa diagram med Aspose.Cells?
 Absolut! Aspose.Cells har stöd för att skapa en mängd olika diagram, vilket gör att du kan visualisera dina data effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

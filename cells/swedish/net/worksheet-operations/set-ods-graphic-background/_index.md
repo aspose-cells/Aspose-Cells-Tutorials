@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in grafisk bakgrund i ODS-fil
 
 ## Introduktion
@@ -162,12 +156,3 @@ Absolut! Du kan upprepa stegen för varje kalkylblad i din arbetsbok.
 
 ### Finns det något stöd tillgängligt för Aspose.Cells?
 Ja, du kan hitta stöd på [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

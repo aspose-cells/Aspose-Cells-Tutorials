@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Apple Sayılarını PDF'ye Dönüştürme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -181,12 +174,3 @@ Java uygulamalarınızı daha da geliştirmek için Aspose.Cells'in veri işleme
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/java/)
 
 Daha fazla öğrenme ve destek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

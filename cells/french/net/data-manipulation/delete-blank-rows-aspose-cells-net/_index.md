@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer les lignes vides dans Excel avec Aspose.Cells .NET pour le nettoyage des données
 
 ## Introduction
@@ -171,11 +164,3 @@ A5 : Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cell
 - **Essai gratuit**:Testez les fonctionnalités avec un essai gratuit disponible sur leur site Web.
 - **Permis temporaire**:Demandez une licence temporaire pour évaluer toutes les fonctionnalités.
 - **Soutien**: Pour obtenir de l'aide, visitez le forum d'assistance Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

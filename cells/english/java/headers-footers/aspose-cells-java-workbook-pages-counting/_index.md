@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calculate Workbook and Worksheet Pages with Aspose.Cells Java
 
 In today's fast-paced digital world, efficiently managing documents is crucial. Whether you're a developer or a data analyst, knowing how many pages your workbook or worksheet will span can be invaluable. With the power of Aspose.Cells for Java, calculating page counts becomes seamless, enabling you to optimize document handling and presentation. This tutorial guides you through implementing a feature that calculates and prints the total number of pages in a workbook and its worksheets using Aspose.Cells Java.
@@ -200,11 +193,3 @@ A5: Yes, Aspose.Cells can be easily integrated into projects using Maven or Grad
 - **Free Trial**: [Start with a Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

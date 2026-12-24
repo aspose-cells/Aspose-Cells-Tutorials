@@ -47,10 +47,6 @@ title: 如何在 Java 中複製工作表並保留樞紐分析表
 url: /zh-hant/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中複製工作表並保留樞紐分析表
 
 在自動化 Excel 報告時，如何在保持樞紐分析表完整的情況下複製工作表是一個常見需求。本指南將示範如何使用 Aspose.Cells for Java 將樞紐分析表複製到新工作簿，並說明在從工作表建立工作簿時如何保留樞紐分析表。
@@ -177,8 +173,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 以下為結合所有步驟的完整程式。將其儲存為 `CopyPivotTable.java`，調整檔案路徑後，即可使用您偏好的 IDE 或透過 `javac`/`java` 執行。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
@@ -186,8 +180,3 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 - [如何使用 Aspose.Cells for Java 在 Excel 中建立樞紐分析表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 樞紐分析表來源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 在樞紐分析表中實作切片器：完整指南](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

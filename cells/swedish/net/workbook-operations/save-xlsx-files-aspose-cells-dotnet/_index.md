@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sparar XLSX-filer med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -162,11 +155,3 @@ Prestandan beror på systemresurser och datamängdstorlek; optimering av sparkon
 - **Gratis provperiod**: [Aspose.Cells Gratis Nedladdningar](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Excel에서 Word 만들기 – 빠른 C# 가이드
 url: /ko/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Word 만들기 – 완전 프로그래밍 튜토리얼
 
 Excel에서 Word를 **create word from excel** 해야 할 때가 있었지만 어떤 API를 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 스프레드시트를 깔끔한 Word 보고서로 변환하려 할 때 같은 장벽에 부딪힙니다.  
@@ -173,8 +169,3 @@ static void BatchConvert(string sourceFolder, string targetFolder)
 - **Export to PDF** 를 DOCX 단계 이후에 수행해 읽기 전용 버전을 생성합니다 (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 자유롭게 실험해 보시고, 다루지 않은 상황이 발생하면 주저하지 말고 댓글을 남겨 주세요. 즐거운 코딩 되시고, 스프레드시트를 깔끔한 Word 보고서로 변환하는 재미를 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

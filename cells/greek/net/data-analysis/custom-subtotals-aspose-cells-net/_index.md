@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε προσαρμοσμένα μερικά αθροίσματα στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -166,12 +159,3 @@ book.Save("outputCustomLabelsSubtotals.xlsx");
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Cells για .NET στη δημιουργία προσαρμοσμένων μερικών αθροισμάτων και όχι μόνο. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

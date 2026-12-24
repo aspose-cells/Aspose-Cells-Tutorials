@@ -58,10 +58,6 @@ title: كيفية استخدام wrapcols لتحويل قائمة إلى عدة 
 url: /ar/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام wrapcols لتحويل قائمة إلى أعمدة متعددة في Java
 
 إذا كنت بحاجة إلى **how to use wrapcols** في مشروع Java، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم كيفية ضبط الصيغة، تحويل قائمة إلى أعمدة، وإنشاء تخطيط متعدد الأعمدة دون نسخ‑لصق يدوي.
@@ -223,8 +219,3 @@ Item 3    Item 36    Item 69    Item 102
 - [كيفية استخدام WRAPCOLS في Java – دليل كامل لصيغ مصفوفة Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [كيفية استخدام WRAPCOLS في Java – مثال كامل على WRAPCOLS في Excel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [كيفية استخدام Reduce في Excel مع Java – دليل صيغ Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

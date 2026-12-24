@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Hücre Aralığı Oluşturma
 
 ## giriiş
@@ -153,11 +147,3 @@ Aspose.Cells öncelikle C#, VB.NET ve daha fazlası gibi .NET dillerini destekle
 
 ### Aspose.Cells için ek belgeleri nerede bulabilirim?
 Kapsamlı dokümantasyon ve örnekleri şu adreste bulabilirsiniz: [Aspose.Cells Belgeler sayfası](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

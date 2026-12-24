@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitta och uppdatera kapslade eller underordnade pivottabeller i .NET
 
 ## Introduktion
@@ -94,11 +88,3 @@ Absolut! Utöver pivottabeller kan du bland annat manipulera diagram, formler oc
 Grundläggande kunskaper i C# eller .NET är fördelaktiga för att effektivt använda Aspose.Cells.
 ### Hur får jag hjälp om jag stöter på problem?
 Du kan kontrollera [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp eller stöd från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

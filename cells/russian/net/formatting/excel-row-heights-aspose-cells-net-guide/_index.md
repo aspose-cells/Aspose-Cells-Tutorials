@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация регулировки высоты строк Excel с помощью Aspose.Cells .NET: пошаговое руководство
 
 ## Введение
@@ -172,12 +165,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.HeightAndWidth
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению манипуляций с Excel с помощью Aspose.Cells .NET уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

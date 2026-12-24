@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nur sichtbare Blätter aus Excel-Datei laden
 
 ## Einführung
@@ -111,12 +105,3 @@ Ja, das können Sie [Laden Sie eine kostenlose Testversion herunter](https://rel
 Der [Dokumentation](https://reference.aspose.com/cells/net/) informiert umfassend über alle Features.
 ### Wie kaufe ich Aspose.Cells?
 Sie können ganz einfach [Aspose.Cells kaufen](https://purchase.aspose.com/buy) von ihrer Kaufseite.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

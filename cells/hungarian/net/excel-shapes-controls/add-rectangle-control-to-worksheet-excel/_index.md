@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalapvezérlő hozzáadása a munkalaphoz az Excelben
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Igen, az Aspose.Cells támogatja a .NET Core-t, valamint a .NET Frameworköt és
 Igen, a téglalapot elhelyezheti adott sorokba és oszlopokba, vagy használhatja a `PlacementType` hogy szabályozza a rögzítés módját.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?  
 Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) a weboldalról, hogy vásárlás előtt kipróbálhassa a könyvtár funkcióit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

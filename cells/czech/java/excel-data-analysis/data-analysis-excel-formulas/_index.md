@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vzorce pro analýzu dat v Excelu
-
 
 ## Úvod do Aspose.Cells pro Javu
 
@@ -117,11 +110,3 @@ Ano, Aspose.Cells podporuje vzorce Excelu v různých jazycích, takže je všes
 ### Kde najdu další návody a zdroje pro Aspose.Cells pro Javu?
 
 Další návody a dokumentaci k Aspose.Cells pro Javu si můžete prohlédnout na adrese [Referenční příručka k rozhraní Aspose.Cells pro Java API](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

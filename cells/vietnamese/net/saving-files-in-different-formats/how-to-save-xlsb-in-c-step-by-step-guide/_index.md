@@ -22,10 +22,6 @@ title: Cách lưu XLSB trong C# – Hướng dẫn từng bước
 url: /vi/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu XLSB trong C# – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu XLSB trong C#** mà không phải vật lộn với các luồng tệp cấp thấp chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, chúng ta cần một sổ làm việc nhị phân gọn nhẹ, và cách nhanh nhất là để một thư viện thực hiện công việc nặng.
@@ -158,8 +154,3 @@ Chúng ta đã bao quát mọi thứ bạn cần biết về **cách lưu XLSB t
 Bước tiếp theo? Hãy thử thêm nhiều worksheet, điền dữ liệu vào các ô, hoặc khám phá các kiểu property khác (ngày, số, Boolean). Bạn cũng có thể tìm hiểu các kỹ thuật **viết Excel C#** cho biểu đồ, công thức, hoặc bảo vệ bằng mật khẩu — tất cả đều dựa trên cùng một đối tượng `Workbook` mà chúng ta đã sử dụng.
 
 Có thêm câu hỏi về tự động hoá Excel, hoặc muốn biết cách nhúng hình ảnh vào XLSB? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

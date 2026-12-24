@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-fájl védelme
 
 ## Bevezetés
@@ -45,8 +39,6 @@ Bármely technológia megértéséhez az egyik legjobb módszer, ha belemerülü
 
 Összefoglalva, az Aspose.Cells for .NET világa gazdag és változatos, hemzseg a lehetőségektől az Excellel kapcsolatos feladatok fejlesztésében. Átfogó oktatóanyagainkban mindent megtalál, amire szüksége van készségei fejlesztéséhez, a folyamatok automatizálásához és az adatbiztonság biztosításához. Szóval, mire vár még? Merüljön el forrásainkban, fedezze fel az egyes oktatóanyagokat, és alakítsa át az Excellel való munkavégzés módját még ma! Ha felkeltette a kíváncsiságát, ne felejtse el... [bővebben](./protect-excel-worksheet/) a konkrét funkciókról, hogy tovább bővíthesd tudásodat.
 
-
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
@@ -59,11 +51,3 @@ Bármely technológia megértéséhez az egyik legjobb módszer, ha belemerülü
 | [Védje meg az egyes cellákat egy Excel-munkalapon](./protect-specific-cells-in-a-excel-worksheet/) | Tanulja meg, hogyan védhet meg adott cellákat egy Excel-munkafüzetben az Aspose.Cells for .NET használatával ebből a lépésről lépésre szóló útmutatóból. |  
 | [Védje az adott oszlopot az Excel munkalapban](./protect-specific-column-in-excel-worksheet/) | Ismerje meg, hogyan védheti meg hatékonyan az Excel adott oszlopait az Aspose.Cells for .NET segítségével, biztosítva adatai biztonságát és megváltoztathatatlanságát. |  
 | [Védje az adott sort az Excel munkalapban](./protect-specific-row-in-excel-worksheet/) | Ismerje meg, hogyan védhet meg bizonyos sorokat Excel-munkafüzetekben az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató fejlesztők számára.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

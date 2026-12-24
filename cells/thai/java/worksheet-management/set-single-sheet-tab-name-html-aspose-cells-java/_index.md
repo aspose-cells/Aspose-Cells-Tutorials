@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งชื่อแท็บชีตเดี่ยวใน HTML โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **ซื้อใบอนุญาต:** รับใบอนุญาตเต็มรูปแบบจาก [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เริ่มต้นด้วยการทดลองใช้ฟรีหรือขอใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาต Aspose](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** เข้าร่วมการสนทนาและรับความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz
 
 ## giriiş
@@ -176,11 +169,3 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemelere erişin ve test için geçici lisans talebinde bulunmak için ilgili sayfalara gidin.
 
 Bu eğitimi takip ederek, artık Aspose.Cells for .NET'i kullanarak karmaşık Excel dosya işlemlerini kolaylıkla halledebilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

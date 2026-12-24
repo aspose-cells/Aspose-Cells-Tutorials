@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj zarządzanie skoroszytami programu Excel dzięki Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -153,12 +146,3 @@ tym samouczku nauczyłeś się, jak zarządzać katalogami i tworzyć, manipulow
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zachęcamy do zapoznania się z tymi zasobami, aby pogłębić swoją wiedzę na temat Aspose.Cells dla platformy .NET. Życzymy przyjemnego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

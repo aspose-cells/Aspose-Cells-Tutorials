@@ -21,10 +21,6 @@ title: Excel에서 일본 연호 날짜를 파싱하기 – C# 개발자를 위�
 url: /ko/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 일본 연호 날짜 파싱 – 완전 C# 튜토리얼
 
 Excel 시트에서 **일본 연호 날짜**를 파싱해야 했지만 값이 이상한 숫자로 변하는 이유가 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 기본 `DateTime` 파서가 일본 달력에서 사용되는 “Reiwa 1/04/01” 형식을 인식하지 못할 때 많은 개발자들이 이 문제에 부딪힙니다.  
@@ -237,8 +233,3 @@ Workbook saved as japan_dates_converted.xlsx
 한 번 시도해 보고 옵션을 조정해 보세요. 라이브러리가 무거운 작업을 대신해 줍니다. 즐거운 코딩 되세요!  
 
 ![콘솔 창에서 파싱된 일본 연호 날짜의 스크린샷 – parse japanese era dates 예시](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

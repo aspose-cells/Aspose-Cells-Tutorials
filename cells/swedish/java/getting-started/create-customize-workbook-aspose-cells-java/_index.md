@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och anpassa arbetsböcker i Java med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -166,12 +159,3 @@ Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) oc
 - **Supportforum:** [Aspose.Cells-gemenskapen](https://forum.aspose.com/c/cells/9)
 
 Med den här omfattande guiden är du väl rustad för att skapa och anpassa Excel-arbetsböcker med Aspose.Cells för Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

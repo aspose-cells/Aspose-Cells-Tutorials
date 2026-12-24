@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Definir cabeçalhos e rodapés no Excel usando Aspose.Cells .NET: um guia passo a passo
 
 ## Introdução
@@ -163,11 +156,3 @@ R: Com certeza! O Aspose.Cells é compatível com o .NET Standard, o que o torna
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprofundar seus conhecimentos e aprimorar suas habilidades em automação do Excel com o Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

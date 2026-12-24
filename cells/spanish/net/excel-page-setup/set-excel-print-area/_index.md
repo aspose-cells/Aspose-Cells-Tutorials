@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el área de impresión de Excel
 
 ## Introducción
@@ -123,11 +117,3 @@ La documentación completa está disponible en [Sitio de documentación de Aspos
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Para cualquier consulta o problema, puede comunicarse con nosotros en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

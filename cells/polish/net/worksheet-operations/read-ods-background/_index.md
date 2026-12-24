@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przeczytaj obraz tła ODS
 
 ## Wstęp
@@ -98,11 +92,3 @@ Tak, możesz przeglądać wiele arkuszy roboczych i ich tła, aby wyodrębnić w
 Oczywiście! Aspose.Cells obsługuje wiele formatów, takich jak XLS, XLSX, CSV i inne.
 ### Gdzie mogę znaleźć pomoc, jeśli utknę?
 Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od społeczności i deweloperów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

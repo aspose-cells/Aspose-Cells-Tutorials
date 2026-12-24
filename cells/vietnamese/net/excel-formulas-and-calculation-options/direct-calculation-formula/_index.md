@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Công thức tính toán trực tiếp trong Excel theo chương trình
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Mặc dù hữu ích, nhưng không nhất thiết phải như vậy. Sử dụn
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/cells/net/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Để được hỗ trợ, vui lòng liên hệ với họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

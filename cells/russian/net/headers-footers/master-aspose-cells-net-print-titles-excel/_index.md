@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: автоматизация заголовков печати в рабочих листах Excel
 
 ## Введение
@@ -168,12 +161,3 @@ workbook.Save(outputDir + "/SetPrintTitle_out.xls");
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда вы вооружены знаниями, почему бы не внедрить эту функцию и не посмотреть, как она может преобразовать ваше управление документами Excel? Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

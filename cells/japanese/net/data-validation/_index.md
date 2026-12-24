@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET によるデータ検証
 
 ## 導入
@@ -136,11 +129,3 @@ Excel には、Aspose.Cells を使用してプログラムで実装できるい�
 4. **ドキュメント検証ルール**実装した検証を明確に文書化しておく
 
 Aspose.Cells for .NET を使用してこれらのデータ検証テクニックを習得すると、Excel をインストールしなくても、プログラムによって、ユーザーが正確にデータを入力し、エラーを防ぎ、高いデータ品質を維持できるように Excel スプレッドシートを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

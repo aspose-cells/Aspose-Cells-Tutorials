@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel stílusának és kezelésének elsajátítása az Aspose.Cells for .NET segítségével: Átfogó útmutató
 
 **Bevezetés**
@@ -166,11 +159,3 @@ Fedezze fel az Aspose.Cells további fejlett funkcióit a következővel kapcsol
 - **Könyvtár letöltése:** Az Aspose.Cells legújabb verziójának elérése [itt](https://releases.aspose.com/cells/net/).
 - **Licenc vásárlása:** Teljes körű licenc beszerzése folyamatos használatra [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Ingyenes próbaverzió letöltésével tesztelheti a funkciókat [itt](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

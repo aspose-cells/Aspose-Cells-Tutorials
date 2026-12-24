@@ -23,10 +23,6 @@ title: Hoe een Pivot te dupliceren in C# – Complete stapsgewijze handleiding
 url: /nl/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te dupliceren in C# – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je een draaitabel** programmatically kunt dupliceren zonder ze handmatig te slepen in Excel? Je bent niet de enige. In veel rapportage‑pipelines is dezelfde draaitabel‑lay‑out nodig op een nieuwe set rijen, en dit handmatig doen is tijdverspilling.  
@@ -202,8 +198,3 @@ Volgende stappen? Probeer het script aan te passen om:
 - De code te integreren in een ASP.NET Core API zodat gebruikers een bestand kunnen uploaden en direct een versie met gedupliceerde draaitabel ontvangen.
 
 Happy coding, en moge je Excel‑automatisering altijd soepel verlopen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

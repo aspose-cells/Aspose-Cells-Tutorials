@@ -5,13 +5,6 @@ weight: 12
 url: "/java/images-shapes/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Images and Shapes Tutorials for Aspose.Cells Java
 
 Our image and shape tutorials show you how to enhance Excel spreadsheets with visual elements using Aspose.Cells in Java. These practical guides walk through inserting and formatting pictures, creating custom shapes, implementing diagrams, and managing drawing objects within worksheets. Each tutorial includes detailed Java code examples for common visual enhancement scenarios, helping you build more engaging spreadsheet applications that effectively combine data with graphical elements.
@@ -22,7 +15,6 @@ Our image and shape tutorials show you how to enhance Excel spreadsheets with vi
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in images & shapes
-
 
 ## Available Tutorials
 
@@ -150,12 +142,3 @@ Learn how to export entire Excel workbooks as high‑quality images using Aspose
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

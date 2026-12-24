@@ -31,10 +31,6 @@ title: Jak dodać niestandardową właściwość w Excelu (Java) – odczytać w
 url: /pl/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać własną właściwość w Excelu (Java) – Pobranie wartości i zapis jako XLSB
 
 Dodawanie własnej właściwości w Excelu przy użyciu Javy to powszechna potrzeba, gdy chcesz oznaczyć arkusze metadanymi. W tym samouczku pobierzemy także wartość własnej właściwości i **zapiszemy skoroszyt jako XLSB**, abyś otrzymał kompletną, end‑to‑end rozwiązanie, które możesz wstawić do dowolnego projektu.
@@ -225,8 +221,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Zarządzanie własnymi właściwościami skoroszytu Excel przy użyciu Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

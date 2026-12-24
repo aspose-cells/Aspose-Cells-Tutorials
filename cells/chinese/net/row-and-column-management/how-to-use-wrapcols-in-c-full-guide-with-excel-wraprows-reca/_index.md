@@ -58,10 +58,6 @@ title: 如何在 C# 中使用 wrapcols – 包含 Excel WRAPROWS 与重新计算
 url: /zh/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 wrapcols – 包含 Excel WRAPROWS 与重新计算公式的完整指南
 
 有没有想过 **如何使用 wrapcols** 来把一长列数据重新排列成整齐的网格？也许你尝试过手动复制‑粘贴的技巧，但那既慢又容易出错，实在让人头疼。好消息是，Excel 的 `WRAPCOLS`（以及它的兄弟函数 `WRAPROWS`）可以帮你完成繁重的工作——*而且*你可以在 C# 代码中调用它们。
@@ -284,8 +280,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 在 Excel 中对行和列进行分组](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 隐藏 Excel 中的行和列：全面指南](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：分步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

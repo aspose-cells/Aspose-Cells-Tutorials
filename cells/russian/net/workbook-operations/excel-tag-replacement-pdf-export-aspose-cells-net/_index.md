@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с рабочими книгами с помощью Aspose.Cells для .NET: замена тегов Excel и экспорт в PDF
 
 ## Введение
@@ -203,12 +196,3 @@ A5: Разделите строку тега и пройдитесь по каж
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/cells/9) 
 
 Начните свое путешествие с Aspose.Cells для .NET уже сегодня и откройте для себя мощные возможности обработки Excel в своих приложениях!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-file-handling/load-visible-sheets-only/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Visible Sheets Only from Excel File
 
 ## Introduction
@@ -111,12 +105,3 @@ Yes, you can [download a free trial](https://releases.aspose.com/) to test its f
 The [documentation](https://reference.aspose.com/cells/net/) provides comprehensive information on all features.
 ### How do I purchase Aspose.Cells?
 You can easily [buy Aspose.Cells](https://purchase.aspose.com/buy) from their purchase page.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

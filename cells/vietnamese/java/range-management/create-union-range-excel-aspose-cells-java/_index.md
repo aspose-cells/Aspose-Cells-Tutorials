@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo một phạm vi hợp nhất trong Excel bằng cách sử dụng Aspose.Cells Java
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Bạn đã học thành công cách triển khai tính năng "Create Union Range
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để sử dụng Aspose.Cells Java để tạo các phạm vi hợp nhất trong Excel một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

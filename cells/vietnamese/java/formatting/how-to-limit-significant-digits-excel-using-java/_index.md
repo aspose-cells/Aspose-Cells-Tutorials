@@ -36,10 +36,6 @@ title: Cách giới hạn chữ số có ý nghĩa trong Excel bằng Java
 url: /vi/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn chữ số có nghĩa trong Excel bằng Java
 
 Nếu bạn cần **giới hạn chữ số có nghĩa trong Excel** cho một bộ dữ liệu lớn, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh. Bạn sẽ thấy cách làm tròn các số tới một số chữ số có nghĩa cố định, giữ cho các bảng tính của bạn gọn gàng, và tránh các lỗi tính toán ở các bước tiếp theo.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách mở tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Cách thêm Worksheet trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

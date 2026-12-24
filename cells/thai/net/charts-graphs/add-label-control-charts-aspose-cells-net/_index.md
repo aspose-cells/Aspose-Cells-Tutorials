@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มการควบคุมป้ายชื่อลงในแผนภูมิโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -164,12 +157,3 @@ A5: แน่นอน ใช้ตรรกะแบบมีเงื่อน
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญการแสดงภาพข้อมูลด้วย Aspose.Cells และยกระดับวิธีการนำเสนอและวิเคราะห์ข้อมูลของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

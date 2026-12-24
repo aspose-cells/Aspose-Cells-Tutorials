@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中實作 XAdES 數位簽名
 
 在當今數位時代，確保文件的真實性和完整性至關重要。無論您是開發人員還是處理敏感資料的組織，添加數位簽章都可以提供額外的安全性。本綜合指南將指導您使用 Aspose.Cells for Java 在 Excel 檔案中實現 XAdES（XML 進階電子簽章）數位簽章。
@@ -179,12 +172,3 @@ workbook.save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - 臨時執照： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 透過遵循本綜合指南，您將掌握使用 Excel 檔案中的數位簽章來增強 Java 應用程式的安全性和可靠性的知識。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha as principais linhas de grade do gráfico
 
 ## Introdução
@@ -173,11 +167,3 @@ Você pode encontrar documentação completa em [Página de referência do Aspos
 
 ### Existe um teste gratuito disponível para o Aspose.Cells?
 Sim! Você pode experimentar baixando em [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

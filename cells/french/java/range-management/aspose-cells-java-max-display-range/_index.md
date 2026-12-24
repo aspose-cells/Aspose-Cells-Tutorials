@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accéder à la plage d'affichage maximale dans les classeurs Excel à l'aide d'Aspose.Cells Java
 ## Introduction
 Naviguer dans de volumineux classeurs Excel peut s'avérer complexe, surtout lorsqu'il est nécessaire d'identifier la plage d'affichage maximale d'une feuille. Ce tutoriel utilise Aspose.Cells pour Java pour accéder efficacement à cet aspect crucial et le comprendre.
@@ -118,11 +111,3 @@ Prêt à mettre cela en pratique ? Essayez d'intégrer cette solution à votre 
 - **Essai gratuit :** [Téléchargements d'essai gratuits d'Aspose](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

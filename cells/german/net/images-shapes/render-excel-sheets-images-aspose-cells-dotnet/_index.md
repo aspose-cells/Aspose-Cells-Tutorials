@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Tabellen mit Aspose.Cells für .NET in Bilder
 
 ## Einführung
@@ -173,12 +166,3 @@ Zu den nächsten Schritten könnte die Integration dieser Funktionen in größer
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Darstellung Ihrer Excel-Daten als Bilder und erschließen Sie sich neue Möglichkeiten zum Teilen und Präsentieren Ihrer Erkenntnisse!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

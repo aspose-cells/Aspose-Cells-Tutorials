@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서 렌더링을 위한 글꼴 지정
 
 ## 소개
@@ -99,11 +93,3 @@ Aspose.Cells for .NET은 개발자가 Excel 문서를 프로그래밍 방식으�
 글꼴 폴더를 지정하지 않거나 폴더가 올바르지 않으면 출력 PDF에서 원하는 글꼴이 제대로 렌더링되지 않을 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?  
 지원에 액세스하거나 질문을 할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

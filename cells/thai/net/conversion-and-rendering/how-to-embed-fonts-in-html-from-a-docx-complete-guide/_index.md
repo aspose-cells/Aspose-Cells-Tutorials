@@ -57,10 +57,6 @@ title: วิธีฝังฟอนต์ใน HTML จากไฟล์ DOC
 url: /th/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML จากไฟล์ DOCX – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์** ขณะแปลงไฟล์ DOCX เป็น HTML หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออาการที่ HTML ที่ได้ดูดีบนเครื่องของตนเอง แต่เมื่อเปิดบนเครื่องอื่นกลับแสดงฟอนต์ผิดพลาด ข่าวดีคือ ด้วยโค้ดเพียงไม่กี่บรรทัด คุณสามารถฝังฟอนต์ทุกตัวลงใน HTML ได้โดยตรง ทำให้แสดงผลเหมือนกับเอกสาร Word ดั้งเดิม—ไม่ต้องอ้างอิงไฟล์ฟอนต์ภายนอก
@@ -264,8 +260,3 @@ foreach (var file in docxFiles)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

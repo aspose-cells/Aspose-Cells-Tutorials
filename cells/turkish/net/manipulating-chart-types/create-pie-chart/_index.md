@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pasta Grafiği Oluştur
 
 ## giriiş
@@ -205,11 +199,3 @@ Evet, her dilime farklı renkler uygulayabilirsiniz. `IsColorVaried` mülk `true
 
 ### Tek bir çalışma kitabında birden fazla grafiğin oluşturulmasını otomatikleştirebilir miyim?
 Evet, tek bir Excel dosyası içerisinde ihtiyacınız kadar çok grafik oluşturabilir ve özelleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

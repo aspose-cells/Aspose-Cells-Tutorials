@@ -45,10 +45,6 @@ title: Tạo Workbook Excel bằng C# – Hướng dẫn toàn diện với Aspo
 url: /vi/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel C# – Hướng Dẫn Toàn Diện với Aspose.Cells
 
 Bạn đã bao giờ cần **tạo workbook Excel C#** từ đầu và tự hỏi làm sao chèn công thức động mà không mở Excel không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo, một trình tạo hoá đơn, hay chỉ tự động hoá việc xử lý dữ liệu, việc thành thạo **viết công thức Excel** bằng chương trình sẽ tiết kiệm hàng giờ công việc thủ công.
@@ -254,8 +250,3 @@ Hãy thoải mái thử nghiệm, và đừng ngần ngại để lại bình lu
 - [Hiển Thị Công Thức trong Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện cho Quản Lý Workbook Hiệu Quả](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Cách Tạo Named Ranges Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Tự Động Hóa Excel với Aspose.Cells .NET: Tạo Workbook & Đặt Liên Kết Ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

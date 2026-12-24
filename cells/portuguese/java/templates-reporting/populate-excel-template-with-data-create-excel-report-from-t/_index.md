@@ -70,10 +70,6 @@ title: Preencher Modelo de Excel com Dados – Criar Relatório de Excel a parti
 url: /pt/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preencher Modelo Excel com Dados – Criar Relatório Excel a partir do Modelo
 
 Já precisou **preencher um modelo Excel com dados** mas não sabia qual biblioteca poderia fazer o trabalho pesado? Você não está sozinho. Quando você está construindo dashboards mensais, faturas ou qualquer tipo de planilha orientada a dados, fazer isso manualmente rapidamente se torna um pesadelo.  
@@ -306,8 +302,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

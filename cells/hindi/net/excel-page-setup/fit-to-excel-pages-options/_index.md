@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पेजों में फ़िट करने के विकल्प
 
 ## परिचय
@@ -115,11 +109,3 @@ Aspose एक फ़ोरम प्रदान करता है जहा�
 
 ### क्या मैं Aspose.Cells के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
 हां, Aspose एक अस्थायी लाइसेंस के लिए एक विकल्प प्रदान करता है, जिसे आप अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

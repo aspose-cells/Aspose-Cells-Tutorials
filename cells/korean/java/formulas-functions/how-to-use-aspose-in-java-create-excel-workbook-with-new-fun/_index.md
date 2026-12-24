@@ -33,10 +33,6 @@ title: Java에서 Aspose 사용 방법 – 새로운 기능으로 Excel 워크�
 url: /ko/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 Java에서 사용하는 방법 – 새로운 함수로 Excel 워크북 만들기
 
 Java용 Aspose를 사용하여 Excel 파일을 생성해야 한다면, 이 가이드는 전체 워크플로우를 보여줍니다. 최신 Excel 함수들을 삽입하는 **create Excel workbook Java** 코드를 배우게 되며, 여기에는 `REDUCE` 수식 안에 **use lambda function java** 를 사용하고 **calculate cot function** 도 포함됩니다.
@@ -229,8 +225,3 @@ public class NewFunctionsDemo {
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

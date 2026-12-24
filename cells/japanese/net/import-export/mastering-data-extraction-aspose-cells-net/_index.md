@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # データ抽出をマスターする: Aspose.Cells for .NET を使用して Excel セルからデータを取得する
 
 ## 導入
@@ -190,12 +183,3 @@ A: 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) �
 - **無料トライアル**： [Aspose.Cells 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar intervalos nomeados no Excel
 
 ## Introdução
@@ -121,11 +115,3 @@ O Aspose.Cells oferece diferentes versões para várias linguagens, incluindo Ja
 Você pode visitar o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência ou fazer perguntas.
 ### Onde posso encontrar a documentação?
 O [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) fornece informações abrangentes sobre todas as classes e métodos disponíveis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

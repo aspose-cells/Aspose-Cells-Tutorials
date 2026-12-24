@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование файла Excel в HTML с подсказкой в .NET
 
 ## Введение
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### Можно ли преобразовать файл Excel с несколькими листами в один HTML-файл?
 Да! Aspose.Cells позволяет вам контролировать обработку нескольких листов во время преобразования. Вы можете экспортировать все листы как отдельные страницы HTML или объединить их в один файл.
 
-
 ### Можно ли настроить внешний вид всплывающих подсказок в HTML?
 Хотя Aspose.Cells добавляет базовые всплывающие подсказки, вы можете дополнительно стилизовать их с помощью CSS и JavaScript в вашем HTML-файле после преобразования.
 
@@ -120,11 +113,3 @@ Aspose.Cells поддерживает широкий спектр формато
 
 ### Могу ли я попробовать Aspose.Cells бесплатно?
 Да, Aspose предлагает [Бесплатная пробная версия](https://releases.aspose.com/) для всех их продуктов, чтобы вы могли изучить все возможности, прежде чем совершить покупку.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

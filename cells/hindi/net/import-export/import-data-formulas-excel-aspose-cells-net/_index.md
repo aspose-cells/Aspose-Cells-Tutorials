@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में फ़ार्मुलों के साथ डेटा आयात करना
 
 ## परिचय
@@ -206,12 +199,3 @@ Aspose.Cells .NET के साथ काम करते समय:
 - **सहायता**: दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 यह गाइड आपको Aspose.Cells .NET का कुशलतापूर्वक उपयोग करके फ़ॉर्मूला के साथ डेटा आयात को लागू करने के लिए तैयार करती है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

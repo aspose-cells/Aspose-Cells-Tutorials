@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS-bestand opslaan
 
 ## Invoering
@@ -104,11 +98,3 @@ U kunt Aspose.Cells gratis gebruiken tijdens de proefperiode, maar voor voortgez
 Ja, Aspose.Cells is geoptimaliseerd voor prestaties en kan grote datasets efficiënt verwerken.
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 U kunt de documentatie raadplegen [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

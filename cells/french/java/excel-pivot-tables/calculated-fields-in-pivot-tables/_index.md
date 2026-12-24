@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Champs calculés dans les tableaux croisés dynamiques
 
 ## Introduction
@@ -85,11 +79,3 @@ Félicitations ! Vous avez appris à créer des champs calculés dans des table
 
 ### Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?
    Vous pouvez explorer la documentation de l'API à l'adresse [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

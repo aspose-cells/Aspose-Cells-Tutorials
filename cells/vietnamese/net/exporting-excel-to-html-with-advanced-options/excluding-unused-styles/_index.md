@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Loại trừ các kiểu không sử dụng khi xuất Excel sang HTML
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Có! Aspose.Cells hỗ trợ chuyển đổi các tệp Excel sang nhiều đị
 Bạn có thể nhận được sự trợ giúp từ cộng đồng Aspose.Cells và diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể bao gồm những kiểu chưa sử dụng nếu cần không?  
 Chắc chắn rồi! Chỉ cần thiết lập `opts.ExcludeUnusedStyles` ĐẾN `false` bao gồm tất cả các kiểu, dù đã sử dụng hay chưa sử dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

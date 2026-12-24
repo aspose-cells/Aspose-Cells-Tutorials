@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिकाएँ और सूचियाँ
 
 ## परिचय
@@ -81,10 +75,3 @@ Aspose.Cells का उपयोग करके Excel तालिका के
 C# कोड का उपयोग करके Excel तालिका का नाम बदलने की प्रक्रिया सीखें, सरल चरणों में पूरी गाइड।
 ### [एकाधिक पंक्तियों को हटाएँ Word – तालिका पंक्तियों को हटाने की पूर्ण गाइड](./delete-multiple-rows-word-complete-guide-to-removing-table-r/)
 इस विस्तृत गाइड में .NET के लिए Aspose.Words का उपयोग करके Word तालिका से कई पंक्तियों को हटाने की प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

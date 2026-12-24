@@ -24,10 +24,6 @@ title: Excel-werkmap maken C# – Genereer XLSX vanuit JSON
 url: /nl/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken C# – Genereer XLSX vanuit JSON
 
 Heb je ooit **create excel workbook c#** moeten maken vanuit een JSON‑payload en je afgevraagd waarom het proces stroef aanvoelt? Je bent niet de enige. In deze tutorial lopen we een schone, end‑to‑end‑oplossing door die **generates excel from json** genereert en je **save workbook as xlsx** laat uitvoeren met slechts een paar regels code.
@@ -208,8 +204,3 @@ Je weet nu hoe je **create excel workbook c#**, het voedt met JSON, en **save wo
 Probeer nu een koprij toe te voegen, celstijlen toe te passen, of een vooraf ontworpen sjabloon te laden om de output te verfijnen. Je kunt ook onderzoeken hoe je meerdere werkbladen exporteert door een JSON‑object te leveren dat arrays voor elk blad bevat—perfect voor **convert json to spreadsheet**‑taken met master‑detail‑relaties.
 
 Voel je vrij om de code aan te passen, met grotere datasets te experimenteren, en je resultaten te delen. Veel plezier met coderen, en geniet van het omzetten van JSON naar prachtige Excel‑werkmappen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

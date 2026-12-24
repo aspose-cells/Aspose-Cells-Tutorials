@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Gaya Tabel Pivot
-
 
 Tabel pivot merupakan alat yang ampuh untuk meringkas dan menganalisis data dalam spreadsheet. Dengan Aspose.Cells untuk API Java, Anda tidak hanya dapat membuat tabel pivot tetapi juga menyesuaikan gayanya untuk membuat presentasi data Anda menarik secara visual. Dalam panduan langkah demi langkah ini, kami akan menunjukkan kepada Anda cara melakukannya dengan contoh kode sumber.
 
@@ -89,11 +82,3 @@ Menyesuaikan gaya tabel pivot di Aspose.Cells untuk API Java mudah dan memungkin
    Anda dapat merujuk ke dokumentasi API di [Referensi API Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/) untuk informasi lebih rinci.
 
 Sekarang Anda memiliki pengetahuan untuk membuat dan menyesuaikan gaya tabel pivot di Aspose.Cells untuk Java. Jelajahi lebih jauh dan buat presentasi data Anda benar-benar luar biasa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

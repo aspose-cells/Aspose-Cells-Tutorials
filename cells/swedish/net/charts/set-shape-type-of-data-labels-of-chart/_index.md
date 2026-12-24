@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra formen på diagramdataetiketten i Excel med hjälp av Aspose.Cells
 I den här handledningen ska vi utforska hur man ändrar formtypen för dataetiketter i ett Excel-diagram med hjälp av Aspose.Cells för .NET. Dataetiketter i diagram ger bättre visualisering, och att ändra deras form kan förbättra läsbarheten. Det här exemplet visar hur man kommer åt ett befintligt Excel-diagram, hämtar seriedataetiketter och ändrar deras formtyp till en pratbubbla med oval form (Wedge Ellipse Callout). Med några rader C#-kod kan du effektivt förbättra dina Excel-diagrams visuella attraktionskraft.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:  
 
 För att använda Aspose.Cells för .NET i ditt projekt, följ dessa steg:  
@@ -51,11 +40,3 @@ För en gratis provperiod, besök [Aspose Gratis Provperiod](https://releases.as
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

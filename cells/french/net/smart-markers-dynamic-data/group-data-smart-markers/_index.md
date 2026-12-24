@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regrouper les données avec des marqueurs intelligents dans Aspose.Cells .NET
 
 ## Introduction
@@ -132,11 +126,3 @@ Vous pouvez accéder à la documentation [ici](https://reference.aspose.com/cell
 Absolument ! Vous pouvez télécharger la version d'essai gratuite. [ici](https://releases.aspose.com/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Pour toute question ou problème, vous pouvez visiter le forum d'assistance [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimice la carga de Excel en Java con Aspose.Cells: implemente filtros de hoja de cálculo personalizados para un mejor rendimiento
 
 ## Introducción
@@ -190,11 +183,3 @@ Al implementar el filtrado personalizado de hojas de cálculo con Aspose.Cells, 
 - **Prueba gratuita:** Comience con una prueba gratuita desde [Página de lanzamiento de Aspose](https://releases.aspose.com/cells/java/).
 - **Licencia temporal:** Obtenga una licencia temporal para realizar pruebas en [Portal de licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Obtenga ayuda y discuta problemas en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

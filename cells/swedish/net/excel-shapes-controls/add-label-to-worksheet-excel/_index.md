@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en etikett i ett kalkylblad i Excel
 
 ## Introduktion
@@ -104,11 +98,3 @@ Ja, även om du kan prova Aspose.Cells gratis med begränsningar, krävs en lice
 Ja, du kan anpassa teckensnitt, storlek och färg på etikettens text, samt dess bakgrunds- och kantstilar.
 ### Hur hanterar jag fel när jag sparar arbetsboken?
 Se till att katalogen du sparar till finns och att du har skrivbehörighet. Du kan också hantera undantag i din kod för att upptäcka eventuella problem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

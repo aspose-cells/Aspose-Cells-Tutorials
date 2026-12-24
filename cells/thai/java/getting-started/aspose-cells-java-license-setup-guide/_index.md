@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้และตรวจสอบใบอนุญาต Java ของ Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ Aspose.Cells สำหรับ Java สามารถรวมเข้าก�
 - **ซื้อ**:สำรวจตัวเลือกการซื้อและเส้นทางการอัพเกรดได้ที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มต้นด้วยการทดลองใช้ฟรีหรือขอใบอนุญาตชั่วคราวผ่านลิงก์ที่ให้ไว้
 - **สนับสนุน**: ต้องการความช่วยเหลือ? [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เป็นแหล่งข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Hur man infogar JSON i en Excel‑mall – Steg för steg
 url: /sv/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar JSON i en Excel‑mall – Komplett guide
 
 Har du någonsin funderat **hur man infogar JSON** i en Excel‑mall utan att skriva ett dussintal rader rörig kod? Du är inte ensam. Många utvecklare stöter på problem när de måste mata in dynamisk data—t.ex. en lista med personer—i en fördesignad arbetsbok. De goda nyheterna? Med några enkla steg kan du ladda en Excel‑mall, injicera rå JSON och låta SmartMarker‑motorn göra det tunga arbetet.
@@ -188,8 +184,3 @@ Alla dessa bygger på samma grundläggande koncept vi gått igenom: ladda en mal
 Vi har gått igenom **hur man infogar JSON** i en Excel‑mall steg för steg, från att ladda mallen till att spara den färdiga arbetsboken. Du har nu ett robust, produktionsklart kodexempel som demonstrerar **load excel template**, **how to populate workbook** och **populate workbook from json** — allt i ett sammanhängande flöde.
 
 Ge det ett försök, justera JSON‑payloaden och låt Aspose.Cells göra det tunga arbetet åt dig. Om du stöter på några problem, kika åter på tabellen “Vanliga fallgropar & pro‑tips” eller lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

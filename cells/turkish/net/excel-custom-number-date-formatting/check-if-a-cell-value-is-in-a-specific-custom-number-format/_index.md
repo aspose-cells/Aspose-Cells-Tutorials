@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Hücre Değerinin Belirli Bir Özel Sayı Biçiminde Olup Olmadığını Kontrol Etme
 
 ## giriiş
@@ -147,11 +141,3 @@ Aspose.Cells öncelikli olarak C# ve VB.NET gibi .NET dillerini destekler.
 
 ### Bir sorunu nasıl bildirebilirim veya destek alabilirim?
 Soru sorabilir veya sorunları bildirebilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

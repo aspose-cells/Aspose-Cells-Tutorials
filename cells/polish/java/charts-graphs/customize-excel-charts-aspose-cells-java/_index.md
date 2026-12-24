@@ -76,10 +76,6 @@ url: /pl/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dostosować wykresy Excel przy użyciu kolorów motywu za pomocą Aspose.Cells Java
 
 ## Wprowadzenie
@@ -276,11 +272,3 @@ A7: Tak — uzyskaj dostęp do tytułu wykresu przez `chart.getTitle()` i ustaw 
 - [Jak zastosować motywy do serii wykresów w Excel przy użyciu Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [Jak zmienić kolory motywu Excel przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [Opanuj Excel z Aspose.Cells Java: Tworzenie skoroszytu i dostosowywanie wykresów](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

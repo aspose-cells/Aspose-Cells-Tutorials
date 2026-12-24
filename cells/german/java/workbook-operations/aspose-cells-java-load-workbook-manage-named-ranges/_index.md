@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Arbeitsmappenoperationen mit Aspose.Cells in Java meistern
 
 ## Einführung
@@ -161,12 +154,3 @@ Bereit für den nächsten Schritt? Besuchen Sie [Asposes Dokumentation](https://
 - [Informationen zur kostenlosen Testversion und zur temporären Lizenz](https://releases.aspose.com/cells/java/)
 
 Dieser umfassende Leitfaden vermittelt Ihnen die notwendigen Tools und Kenntnisse, um Ihre Java-Anwendungen mit Aspose.Cells zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取整个 Excel 范围的地址、单元格计数和偏移量
 
 ## 介绍
@@ -130,11 +124,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 您可以检查 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获取详细指南和 API 参考。
 ### 我如何获得 Aspose.Cells 的支持？  
 如需支持和咨询，请访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 您可以在那里找到社区和支持团队的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

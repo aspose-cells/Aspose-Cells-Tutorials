@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # นำการห่อข้อความไปใช้ใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -220,11 +213,3 @@ A5: คุณสามารถขอความช่วยเหลือไ�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณมีเครื่องมือและความรู้ทั้งหมดแล้ว ลองนำการห่อข้อความไปใช้ในโครงการ Excel ของคุณด้วย Aspose.Cells สำหรับ .NET ดูสิ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποδοτικές λειτουργίες Excel σε Java: Φόρτωση βιβλίου εργασίας και καταμέτρηση κελιών με το Aspose.Cells
 
 ## Εισαγωγή
@@ -153,12 +146,3 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 - **Αγορά & Άδεια Χρήσης**Εξερευνήστε επιλογές αδειοδότησης μέσω του [σελίδα αγοράς](https://purchase.aspose.com/buy).
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον χειρισμό υπολογιστικών φύλλων με το Aspose.Cells και βελτιώστε τις εφαρμογές Java σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

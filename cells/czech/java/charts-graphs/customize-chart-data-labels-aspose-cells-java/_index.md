@@ -71,10 +71,6 @@ url: /cs/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání přizpůsobení grafů v Javě s Aspose.Cells: úprava tvarů popisků dat
 
 ## Úvod
@@ -231,8 +227,6 @@ A: Iterate over `ws.getCharts()` and apply the same `setShapeType` logic to each
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -253,11 +247,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Upravit popisky dat grafu Excel pomocí Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Jak změnit velikost popisků v grafech Excel s Aspose.Cells pro Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Přidat popisky do grafů Excel s Aspose Cells pro Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

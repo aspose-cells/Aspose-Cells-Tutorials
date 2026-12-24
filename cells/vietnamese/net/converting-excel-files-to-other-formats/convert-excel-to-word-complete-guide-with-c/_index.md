@@ -56,10 +56,6 @@ title: Chuyển đổi Excel sang Word – Hướng dẫn đầy đủ với C#
 url: /vi/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang Word – Hướng dẫn đầy đủ với C#
 
 Bạn đã bao giờ tự hỏi làm thế nào **chuyển đổi Excel sang Word** mà không cần sao chép‑dán thủ công chưa? Bạn không phải là người duy nhất. Dù bạn cần gửi một báo cáo, nhúng biểu đồ vào đề xuất, hay chỉ muốn tự động hoá một công việc nhàm chán, việc biến một bảng tính thành tài liệu Word có thể tiết kiệm cho bạn hàng giờ.
@@ -226,15 +222,8 @@ workbook.Save(saveOptions);
 
 Dưới đây là một ứng dụng console đầy đủ, sẵn sàng chạy, minh họa **chuyển đổi excel sang word**, **xuất dữ liệu excel ra tài liệu word**, **cách lưu excel dưới dạng docx**, và **chuyển đổi biểu đồ excel sang word**. Bạn có thể sao chép, dán và chỉnh sửa tùy ý.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

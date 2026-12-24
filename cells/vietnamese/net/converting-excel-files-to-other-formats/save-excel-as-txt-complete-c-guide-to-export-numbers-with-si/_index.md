@@ -23,10 +23,6 @@ title: Lưu Excel dưới dạng txt – Hướng dẫn C# toàn diện để xu
 url: /vi/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng txt – Hướng dẫn C# đầy đủ để xuất số với chữ số có nghĩa
 
 Bạn đã bao giờ cần **save Excel as txt** nhưng lo lắng các số sẽ mất độ chính xác? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng **export Excel to txt** và cuối cùng nhận được hoặc quá nhiều chữ số thập phân hoặc một kết quả bị làm tròn lộn xộn.  
@@ -260,8 +256,3 @@ Nếu gặp khó khăn, hãy để lại bình luận, hoặc chia sẻ cách b�
 
 *Image: A screenshot of the generated `Numbers.txt` file showing rounded values.*  
 *Alt text: “Numbers.txt file displaying 12350, 0.0001235, and -98800 after saving Excel as txt with 4 significant digits.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

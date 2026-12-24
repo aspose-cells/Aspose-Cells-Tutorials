@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して名前付き範囲内のセルを識別する方法
 
 ## 導入
@@ -173,12 +166,3 @@ Aspose.Cells for .NET を使用して、名前付き範囲内のセルを識別�
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/cells/9)
 
 このガイドを読めば、.NETアプリケーションでAspose.Cellsのパワーを最大限に活用できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

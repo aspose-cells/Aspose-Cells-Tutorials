@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ कार्यपुस्तिका और कार्यपत्रक गुणों को HTML में निर्यात करना
 
 ## परिचय
@@ -144,11 +138,3 @@ Aspose.Cells पीडीएफ, सीएसवी, एक्सएमएल, �
 
 ### क्या इसका कोई परीक्षण संस्करण उपलब्ध है?  
 हां, आप Aspose.Cells का निःशुल्क परीक्षण संस्करण प्राप्त कर सकते हैं [वेबसाइट](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

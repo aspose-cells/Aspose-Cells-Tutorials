@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 데이터 추출 마스터하기: Aspose.Cells for .NET을 활용한 종합 가이드
 
 ## 소개
@@ -189,11 +182,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 얻으려면:
 
 **2. Aspose.Cells를 사용하여 숫자가 아닌 데이터를 내보낼 수 있나요?**
 네, 호환성을 위해 적절한 데이터 유형을 사용하거나 문자열로 변환하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

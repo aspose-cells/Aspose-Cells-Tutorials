@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Excel-Arbeitsmappen programmgesteuert erstellen und gestalten
 
 In der heutigen datengetriebenen Geschäftswelt kann die Automatisierung von Excel-Aufgaben die Effizienz und Produktivität deutlich steigern. Mit Aspose.Cells für .NET können Sie Excel-Dateien programmgesteuert erstellen und formatieren. Das spart Zeit und sorgt für Konsistenz in Ihren Workflows. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells zur präzisen Verwaltung von Excel-Arbeitsmappen.
@@ -190,11 +183,3 @@ Für weitere Informationen:
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

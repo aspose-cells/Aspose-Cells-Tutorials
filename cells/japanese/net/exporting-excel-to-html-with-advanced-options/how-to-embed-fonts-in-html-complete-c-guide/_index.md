@@ -20,10 +20,6 @@ title: HTMLでフォントを埋め込む方法 – 完全C#ガイド
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML にフォントを埋め込む方法 – 完全な C# ガイド
 
 Excel ワークブックをエクスポートする際に **HTML にフォントを埋め込む方法** を考えたことがありますか？ あなただけではありません。多くの開発者が、生成された HTML が自分のマシンでは問題なく表示されても、別のデバイスではタイポグラフィが失われる壁にぶつかります。良いニュースは、Aspose.Cells for .NET を使えば、正確なフォントファイルを HTML 出力に直接埋め込むことができ、欠損したグリフがなくなるということです。
@@ -210,8 +206,3 @@ We’ve covered **how to embed fonts in HTML** using Aspose.Cells, shown the imp
 Ready for the next step? Try swapping the embedded font for a custom brand‑specific typeface, or experiment with the `Subset` embedding mode to keep your HTML lightweight. The same pattern works for PDFs, images, and even CSV exports—just change the `SaveOptions` class.
 
 Got more questions about embedding fonts, formula handling, or print area tricks? Drop a comment below or ping me on the Aspose community forums. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

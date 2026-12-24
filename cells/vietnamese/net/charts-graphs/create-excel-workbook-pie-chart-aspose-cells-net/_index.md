@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo sổ làm việc Excel với biểu đồ hình tròn bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -234,11 +227,3 @@ Tạo sổ làm việc Excel với biểu đồ hình tròn bằng Aspose.Cells 
 - "Aspose.Cells cho .NET"
 - "Tạo sổ làm việc Excel"
 - "Biểu đồ hình tròn Excel"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

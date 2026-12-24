@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich mit Aspose.Cells den Diagrammuntertitel aus der ODS-Datei  
 Dieses Beispiel zeigt, wie Sie mit Aspose.Cells für .NET eine ODS-Datei laden, auf ein bestimmtes Diagramm in einem Arbeitsblatt zugreifen und dessen Untertitel abrufen. Mithilfe dieser Anleitung können Entwickler Diagramminformationen aus ODS-Tabellen mit C# effizient lesen und extrahieren. Das Beispiel bietet eine klare, schrittweise Anleitung für die Arbeit mit Diagrammen in Excel-Dateien und gewährleistet so eine reibungslose Implementierung in .NET-Anwendungen.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/get-chart-sub-title-for-ods-file" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen:  
 Um dieses Beispiel zu verwenden, führen Sie die folgenden Schritte aus:  
 
@@ -40,11 +29,3 @@ Für eine kostenlose Testversion besuchen Sie [Kostenlose Aspose-Testversion](ht
 Um eine Lizenz zu erwerben, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).  
 Die vollständige Dokumentation finden Sie unter [Aspose.Cells für .NET-Dokumentation](https://docs.aspose.com/cells/net/).  
 Um die vollständige API-Referenz zu erkunden, schauen Sie sich an [Aspose.Cells für .NET API-Referenz](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

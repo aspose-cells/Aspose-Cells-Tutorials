@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o Aspose.Cells Java: Carregue e salve pastas de trabalho do Excel e acesse formas de planilhas
 
 ## Introdução
@@ -196,11 +189,3 @@ Como próximos passos, considere se aprofundar em funcionalidades mais avançada
 - **Apoiar**: Junte-se à comunidade e faça perguntas sobre [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Pronto para implementar sua solução? Siga estes passos, explore os recursos fornecidos e comece a aprimorar seus aplicativos Java com o Aspose.Cells hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

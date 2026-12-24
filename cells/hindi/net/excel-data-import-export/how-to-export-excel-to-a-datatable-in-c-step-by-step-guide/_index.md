@@ -25,10 +25,6 @@ title: C# में Excel को DataTable में निर्यात क�
 url: /hi/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को C# में DataTable में निर्यात कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आप कभी सोचते रहे हैं **Excel को निर्यात** करने के बारे में `DataTable` में बिना फ़ॉर्मेट खोए? आप अकेले नहीं हैं—डेवलपर्स को लगातार एक स्प्रेडशीट का हिस्सा मेमोरी में लाना पड़ता है रिपोर्टिंग, वैधता, या बल्क‑इंसर्ट ऑपरेशन्स के लिए। अच्छी खबर? कुछ ही पंक्तियों के C# कोड से आप एक सटीक रेंज (जैसे *A1:F11*) निर्यात कर सकते हैं, हर सेल को स्ट्रिंग के रूप में ट्रीट कर सकते हैं, और एक कस्टम नंबर फ़ॉर्मेट भी लागू कर सकते हैं।
@@ -291,8 +287,3 @@ Aspose.Cells एक ही कॉल में डिसजॉइंट रे�
 - **निर्यात पर सेल फ़ॉर्मेटिंग** – तिथि फ़ॉर्मेट, कस्टम कल्चर सेटिंग्स आदि के लिए `ExportTableOptions` को और एक्सप्लोर करें।
 
 कोई प्रश्न या अलग उपयोग‑केस है? टिप्पणी करें, और चर्चा जारी रखें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

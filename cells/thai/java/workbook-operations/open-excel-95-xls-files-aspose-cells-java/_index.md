@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เปิดไฟล์ Excel 95/5.0 ใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ public class OpeningExcel95_5_0XLSFiles {
 - **ทดลองใช้งานฟรี**:ทดลองใช้ Aspose.Cells พร้อมทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อการทดสอบขยายเวลา [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมฟอรัมชุมชนเพื่อถามคำถามและแบ่งปันข้อมูลเชิงลึก [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

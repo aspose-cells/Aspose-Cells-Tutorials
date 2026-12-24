@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szeletelők létrehozása kimutatástáblákban az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -195,12 +188,3 @@ Részletesebb információkért és további forrásokért:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen források felhasználásával tovább fejlesztheted az Aspose.Cells használatában szerzett készségeidet a dinamikus Excel-adatkezeléshez. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να εξάγετε δεδομένα Excel – Οδηγός C# β�
 url: /el/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Δεδομένα Excel – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε δεδομένα Excel** χωρίς να ανοίξετε το φύλλο εργασίας χειροκίνητα; Ίσως χρειάζεται να αποβάλετε έναν πίνακα σε ένα απλό αρχείο κειμένου για ένα παλαιό σύστημα, ή θέλετε μια γρήγορη εξαγωγή CSV για αγωγούς ανάλυσης δεδομένων. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική, ολοκληρωμένη λύση που **γράφει μια συμβολοσειρά σε αρχείο** και σας δείχνει ακριβώς πώς να **convert Excel table** δεδομένα σε μορφή κειμένου με διαχωριστικό χρησιμοποιώντας C#.
@@ -229,8 +225,3 @@ using (StreamWriter writer = new StreamWriter(outputPath))
 Έχετε περισσότερα σενάρια που θέλετε να αντιμετωπίσετε; Ίσως χρειάζεστε να **write string to file** ασύγχρονα, ή θέλετε να συμπιέσετε το αποτέλεσμα άμεσα. Ρίξτε μια ματιά στα επόμενα tutorials μας για *asynchronous file I/O in C#* και *zipping files with .NET* για να συνεχίσετε.
 
 Καλό κώδικα! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De compatibiliteitscontrole van Excel uitschakelen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -175,12 +168,3 @@ A5: Controleer de directorymachtigingen, zorg dat de juiste paden zijn opgegeven
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het stroomlijnen van Excel-bestandsbeheer met Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

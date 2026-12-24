@@ -23,10 +23,6 @@ title: Arbeitsmappe erstellen in C# – DataTable mit Formatierung nach Excel ex
 url: /de/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe erstellen C# – DataTable nach Excel exportieren mit Formatierung
 
 Haben Sie jemals **eine Arbeitsmappe in C# erstellen** und eine `DataTable` mit benutzerdefiniertem Styling nach Excel exportieren müssen? Sie sind nicht allein. In vielen Business‑Anwendungen besteht die Anforderung, ein schön formatiertes Tabellenblatt auszugeben, das ein nicht‑technischer Benutzer sofort öffnen und verstehen kann.  
@@ -286,8 +282,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

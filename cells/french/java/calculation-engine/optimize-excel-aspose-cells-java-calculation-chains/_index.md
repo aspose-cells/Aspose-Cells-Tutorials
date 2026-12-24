@@ -65,10 +65,6 @@ url: /fr/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter la dépendance Maven Aspose.Cells pour les formules Excel en Java
 
 Calculer les formules Excel en Java peut être un goulot d'étranglement de performance, surtout avec de grands classeurs contenant des milliers de cellules inter‑dépendantes. En ajoutant la **aspose cells maven dependency**, vous accédez au puissant moteur de calcul d'Aspose.Cells, qui vous permet d'activer les chaînes de calcul, d'exécuter une évaluation de formule en un seul appel, et de rafraîchir automatiquement les cellules dépendantes. Ce tutoriel vous guide à travers la configuration complète, démontre quatre fonctionnalités clés, et montre comment garder votre classeur rapide et précis. Pour plus de détails, consultez la [official documentation](https://reference.aspose.com/cells/java/).
@@ -265,10 +261,3 @@ R : Activez les chaînes de calcul, traitez les feuilles individuellement, et 
 - [Comment utiliser Aspose Cells – Tutoriels du moteur Excel pour Java](/cells/java/calculation-engine/)
 - [Maîtriser Aspose.Cells Java : comment interrompre le calcul de formules dans les classeurs Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java : guide du moteur de calcul personnalisé](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 항목별 워크시트 만들기 – C#에서 워크시트를 반복하�
 url: /ko/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 항목별 워크시트 생성 – C#에서 워크시트 반복 방법
 
 월 목록을 Excel로 내보낼 때 **create worksheet per item**을 어떻게 할지 궁금하셨나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 컬렉션의 각 항목에 대해 템플릿 시트를 복제하려다 벽에 부딪히며, 일반적인 복사‑붙여넣기 루프는 곧 유지 보수 악몽이 됩니다.
@@ -242,8 +238,3 @@ Aspose.Cells Smart Markers를 사용해 **create worksheet per item**을 구현�
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Pivot‑Tabelle zwischen Arbeitsblättern in C# kopieren – Schritt‑f�
 url: /de/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot‑Tabelle zwischen Arbeitsblättern in C# kopieren – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie eine **Pivot‑Tabelle** von einem Blatt auf ein anderes in einer .xlsx‑Datei kopieren müssen, zeigt Ihnen dieser Leitfaden genau, wie Sie das mit C# erledigen. Sie lernen, wie Sie **Excel‑Arbeitsmappe C# laden**, passende Bereiche definieren und **Bereich in Arbeitsblatt kopieren**, wobei die Pivot‑Tabelle intakt bleibt. Die Lösung funktioniert mit Aspose.Cells .NET, einer Bibliothek, die Pivot‑Definitionen bei Kopier‑Vorgängen bewahrt.
@@ -170,8 +166,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neue Arbeitsmappe erstellen – Wie man ein Arbeitsblatt mit einer Pivot‑Tabelle kopiert](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Neue Excel‑Arbeitsmappe erstellen – Pivot‑Tabelle kopieren & duplizieren](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Wie man Bereiche mit Pivot‑Tabellen in C# kopiert – Komplett‑Leitfaden](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

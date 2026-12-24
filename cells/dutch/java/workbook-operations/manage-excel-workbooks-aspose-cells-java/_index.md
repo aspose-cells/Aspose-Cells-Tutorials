@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer Excel-werkmappen en slicers met Aspose.Cells voor Java
 ## Invoering
 Bent u het beu om complexe Excel-werkmappen vol slicers handmatig te beheren? Of u nu data-analist, professional of softwareontwikkelaar bent, het automatiseren van deze taken kan u talloze uren besparen. Deze uitgebreide handleiding laat u zien hoe u de krachtige Aspose.Cells voor Java-bibliotheek kunt gebruiken om uw Excel-bestanden programmatisch te beheren.
@@ -185,11 +178,3 @@ Volgende stappen: Voer een klein project uit met behulp van deze functionaliteit
    - Met een slicer kunt u op een interactieve manier gegevens filteren en visualiseren in draaitabellen.
 3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
    - Ja, maar met beperkingen. Overweeg een tijdelijke of permanente licentie aan te vragen voor alle functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Добавление пользовательского контекст�
 url: /ru/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить пользовательское контекстное меню в Python – Полное руководство
 
 Когда‑нибудь задумывались, как **добавить пользовательские пункты контекстного меню** в таблицу, которую вы обслуживаете из Python? Возможно, вам нужна быстрая кнопка «Отметить как проверенное», которая появляется при правом клике по ячейке, записывает значение в ячейку Excel и сохраняет обновлённую книгу — всё без выхода из веб‑интерфейса.  
@@ -273,8 +269,3 @@ if __name__ == "__main__":
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

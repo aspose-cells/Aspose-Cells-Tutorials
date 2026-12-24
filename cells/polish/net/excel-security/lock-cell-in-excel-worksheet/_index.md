@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zablokuj komórkę w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -121,11 +115,3 @@ Oczywiście! Możesz odblokować komórki, ustawiając `IsLocked` nieruchomość
 
 ### Czy korzystanie z Aspose.Cells jest bezpłatne?
 Aspose.Cells oferuje użytkownikom bezpłatny okres próbny. Jednak do ciągłego użytkowania należy zakupić licencję. Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Aby uzyskać więcej szczegółów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagramok létrehozása Excelben az Aspose.Cells for .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -236,11 +229,3 @@ Alkalmazd ezeket a technikákat a következő projektedben, és nézd meg, hogya
    - Igen, a diagramtípusok széles skáláját támogatja, beleértve az oszlop-, vonal-, kördiagramokat és egyebeket.
 4. **Milyen programozási nyelveken használható az Aspose.Cells?**
    - Elsősorban a C# és a VB.NET nyelveket támogatja, de API-kat is kínál Java, Python és más nyelvekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

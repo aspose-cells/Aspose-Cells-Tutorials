@@ -60,10 +60,6 @@ title: Salvar Pasta de Trabalho como CSV – Guia Completo para Exportar Excel p
 url: /pt/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como CSV – Guia Completo para Exportar Excel para CSV em C#
 
 Já se perguntou como **save workbook as CSV** sem perder precisão? Talvez você tenha tentado arrastar um arquivo Excel para um editor de texto e acabou com números corrompidos. Essa frustração é real, especialmente quando você precisa que a notação científica permaneça intacta para análises posteriores. Neste tutorial, vamos percorrer os passos exatos para **export Excel to CSV** usando C#, configurar a saída para que os números mantenham sua precisão de cinco dígitos significativos, e responder à pergunta “como salvar Excel como CSV” de uma vez por todas.
@@ -267,8 +263,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Carregar Salvar Excel Csv Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Carregar Salvar Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Recortar Salvar Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

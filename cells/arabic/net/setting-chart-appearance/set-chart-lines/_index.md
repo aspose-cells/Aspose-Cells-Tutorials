@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خطوط الرسم البياني
 
 ## مقدمة
@@ -203,11 +197,3 @@ Aspose.Cells for .NET هي مكتبة قوية للتعامل مع جداول ب
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.Cells؟  
 يمكنك التقدم بطلب للحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) من خلال موقع Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

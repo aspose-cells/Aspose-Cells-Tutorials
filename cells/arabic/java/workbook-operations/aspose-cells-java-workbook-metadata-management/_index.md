@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة بيانات تعريف المصنفات في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -179,11 +172,3 @@ A4: على الرغم من دعم معظم أنواع البيانات، تأك�
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني لاختبار إمكانيات Aspose.Cells.
 - **رخصة مؤقتة:** التقدم بطلب للحصول على ترخيص مؤقت لإجراء تقييم متعمق.
 - **يدعم:** الوصول إلى الدعم المجتمعي والمهني من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

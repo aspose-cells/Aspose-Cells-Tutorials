@@ -11,12 +11,6 @@ url: /th/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิ: แผนภูมิบับเบิลใน Excel ด้วย Aspose.Cells Java
 
 ปรับปรุงรายงาน Excel ของคุณด้วยแผนภูมิบับเบิลแบบไดนามิกโดยใช้ Aspose.Cells for Java ในบทเรียนนี้ คุณจะได้เรียนรู้ **วิธีสร้างแผนภูมิ** ที่แสดงข้อมูลเป็นแผนภูมิบับเบิล ทำให้การนำเสนอของคุณมีความเข้าใจลึกซึ้งและโต้ตอบได้มากขึ้น เราจะเดินผ่านทุกขั้นตอน—from การตั้งค่าสภาพแวดล้อมการพัฒนา ไปจนถึงการกำหนดค่าข้อมูลแผนภูมิและสุดท้ายการบันทึกเวิร์กบุ๊ก.
@@ -202,11 +196,3 @@ A: เยี่ยมชม [Aspose's temporary license page](https://purchase.a
 **อัปเดตล่าสุด:** 2026-04-02  
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

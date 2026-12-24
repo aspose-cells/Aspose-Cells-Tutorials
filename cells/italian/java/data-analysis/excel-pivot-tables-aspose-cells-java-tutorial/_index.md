@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le tabelle pivot in Excel utilizzando Aspose.Cells per Java: una guida completa all'analisi dei dati
 
 ## Come caricare, salvare e modificare le tabelle pivot in Excel utilizzando Aspose.Cells per Java
@@ -175,12 +168,3 @@ Come passo successivo, valuta l'opportunità di esplorare funzionalità aggiunti
 
 ## Risorse
 - [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

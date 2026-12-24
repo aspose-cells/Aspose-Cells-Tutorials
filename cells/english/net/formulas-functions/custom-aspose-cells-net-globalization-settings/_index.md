@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Customizing Cell Formulas with Aspose.Cells .NET
 In today's data-driven world, customizing and localizing spreadsheet formulas is crucial for businesses operating across different regions. This tutorial explores how to utilize Aspose.Cells .NET to customize globalization settings of cell formulas, a powerful feature for developers working on multilingual applications.
 
@@ -154,11 +147,3 @@ A5: Check the official documentation and community forums for additional insight
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 By now, you should have a solid understanding of how to implement and leverage custom globalization settings in Aspose.Cells .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

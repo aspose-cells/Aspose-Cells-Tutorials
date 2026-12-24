@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan egyesíthetünk Excel-táblázatokat egyetlen szövegfájlba az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -188,12 +181,3 @@ További információkért és forrásokért:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kísérletezz ezekkel az eszközökkel és technikákkal, hogy elsajátítsd az Excel adatkezelését .NET alkalmazásokban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Pivot Tablodaki Öğeleri Yenileme ve Hesaplama
 
 ## giriiş
@@ -86,11 +80,3 @@ Kapsamlı belgeleri şurada bulabilirsiniz: [Aspose referans sitesi](https://ref
 Aspose.Cells, XLSX, XLS, CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 ### Aspose.Cells için desteği nasıl alabilirim?
 Aspose.Cells için mevcut topluluk forumlarında yardım arayabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

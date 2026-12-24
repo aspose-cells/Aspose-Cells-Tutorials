@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasına Yakınlaştırma Faktörünü Uygula
 
 ## giriiş
@@ -137,13 +131,3 @@ Aspose.Cells, XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli forma
 
 ### Ek desteği nereden bulabilirim?  
 Aspose forumunda destek bulabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

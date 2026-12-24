@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 워크시트의 특정 열을 보호하는 방법
 
 Aspose.Cells for .NET을 사용하여 특정 워크시트 열을 보호하는 방법을 배우고 Excel 파일의 안전한 데이터 관리 기능을 활용하세요. 이 강력한 라이브러리는 스프레드시트 조작에 매우 적합합니다.
@@ -156,11 +149,3 @@ Aspose.Cells를 사용하는 동안 다음과 같은 성능 팁을 고려하세�
 - **무료 체험**: [무료로 체험해보세요](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

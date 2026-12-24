@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd egenskapen Sheet_SheetId i OpenXml i kalkylbladet
 
 ## Introduktion
@@ -97,12 +91,3 @@ Nej, men att ha förståelse för OpenXml kan förbättra din upplevelse när du
 Du kan få stöd på [Aspose supportforum](https://forum.aspose.com/c/cells/9).
 ### Kan jag skapa Excel-filer från grunden med Aspose.Cells?
 Absolut! Med Aspose.Cells kan du skapa, modifiera och konvertera Excel-filer programmatiskt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

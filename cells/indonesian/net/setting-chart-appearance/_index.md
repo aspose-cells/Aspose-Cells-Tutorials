@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beállítási táblázat megjelenése
 
 ## Bevezetés
@@ -52,11 +46,3 @@ Tanuld meg, hogyan szabhatod testre a diagram vonalait Excelben az Aspose.Cells 
 Tanuld meg, hogyan állíthatsz be címeket és tengelyeket diagramokban az Aspose.Cells for .NET használatával ebből a lépésről lépésre haladó útmutatóból, amely kódpéldákat és tippeket is tartalmaz.
 ### [Cara mempertahankan diagram – mempertahankan format diagram di PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Pelajari cara menjaga format diagram di PowerPoint menggunakan C# dengan contoh kode langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

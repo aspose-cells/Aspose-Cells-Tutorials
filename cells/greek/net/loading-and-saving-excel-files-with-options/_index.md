@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση και αποθήκευση αρχείων Excel με επιλογές
 
 ## Εισαγωγή
@@ -36,11 +30,3 @@
 Μάθετε πώς να δημιουργήσετε νέο βιβλίο εργασίας σε C# και να φορτώσετε Excel με ιαπωνικό ημερολόγιο χρησιμοποιώντας Aspose.Cells για .NET.
 ### [Ανάγνωση αρχείου Excel C# – Πώς να φορτώσετε το βιβλίο εργασίας Excel C# αποδοτικά](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Μάθετε πώς να διαβάζετε αρχεία Excel σε C# και να φορτώνετε αποδοτικά ένα βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: إنشاء مصنف إكسل وكتابة البيانات في C# – د
 url: /ar/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel وكتابة البيانات في C# – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يومًا كيف **تنشئ مصنف Excel وتكتب البيانات** دون فتح Excel بنفسك؟ لست وحدك—المطورون يحتاجون باستمرار إلى تفريغ JSON أو السجلات أو النتائج المحسوبة مباشرةً إلى جدول بيانات. الخبر السار؟ ببضع أسطر من C# يمكنك إنشاء ملف Excel، وضع مصفوفة JSON في خلية واحدة، وحفظ الملف في أي مكان تريد.
@@ -261,8 +257,3 @@ using (MemoryStream ms = new MemoryStream())
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

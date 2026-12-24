@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 希望のページサイズでチャートPDFを作成する
 
 ## 導入
@@ -147,11 +141,3 @@ Asposeコミュニティからサポートを受けることができます。 [
 
 ### Aspose.Cells を購入するにはどうすればよいですか?  
 Aspose.Cellsは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

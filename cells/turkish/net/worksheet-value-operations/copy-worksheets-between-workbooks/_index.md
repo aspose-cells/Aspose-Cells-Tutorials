@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak İki Çalışma Kitabı Arasında Çalışma Sayfalarını Kopyalayın
 
 ## giriiş
@@ -92,11 +86,3 @@ Evet, hedef çalışma kitabında çalışma sayfası dizinini belirterek çalı
 Elbette! Kopyaladıktan sonra, şunu kullanın: `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` çalışma sayfasını yeniden adlandırmak için.
 ### Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?  
 Aspose.Cells'i şu şekilde deneyebilirsiniz: [ücretsiz geçici lisans](https://purchase.aspose.com/temporary-license/) veya sınırsız erişim için tam lisans satın alın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

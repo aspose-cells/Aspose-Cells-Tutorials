@@ -64,10 +64,6 @@ title: Atur format tanggal di Excel dengan C# – Panduan Lengkap Pemformatan Im
 url: /id/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur format tanggal di Excel dengan C# – Panduan Lengkap Format Impor
 
 Pernah perlu **mengatur format tanggal** di lembar Excel yang dihasilkan dari kode C#, tetapi juga ingin kolom memiliki latar belakang atau warna teks khusus? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda mengambil `DataTable` dari basis data, menaruhnya ke lembar kerja, dan kemudian berusaha membuat tanggal terlihat benar serta kolom menonjol dengan warna yang tepat.  
@@ -273,8 +269,6 @@ Kemudian sesuaikan gaya untuk menampilkan format khusus yang menampilkan “N/A�
 
 Berikut adalah program lengkap yang siap disalin‑tempel. Jalankan sebagai aplikasi konsol, dan Anda akan mendapatkan file Excel yang terformat dengan baik.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -282,8 +276,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

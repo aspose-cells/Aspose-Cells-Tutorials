@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher ou masquer les lignes de la grille dans la feuille de calcul
 
 ## Introduction
@@ -86,12 +80,3 @@ Aspose.Cells propose un essai gratuit, mais un achat est requis pour une utilisa
 Absolument ! Aspose.Cells est très polyvalent et offre un large éventail de propriétés pour manipuler les feuilles de calcul, comme le formatage des cellules, l'ajout de formules et bien plus encore.
 ### Où puis-je obtenir de l'aide pour utiliser Aspose.Cells ?
 Pour obtenir de l'aide et des questions concernant Aspose.Cells, vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

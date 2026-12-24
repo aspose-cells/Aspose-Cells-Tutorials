@@ -7,12 +7,6 @@ weight: 12
 url: /net/saving-and-exporting-excel-files-with-options/specifying-document-version-of-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifying Document Version of Excel File Programmatically in .NET
 
 ## Introduction
@@ -81,11 +75,3 @@ You can explore Aspose.Cells with a [free trial](https://releases.aspose.com/) o
 Yes, Aspose.Cells can be used in both desktop and web applications. It’s highly versatile and integrates well with .NET web frameworks.
 ### Where can I get support for Aspose.Cells?  
 You can access community and support through the [Aspose.Cells support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

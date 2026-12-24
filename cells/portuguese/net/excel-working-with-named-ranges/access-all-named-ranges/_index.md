@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acesse todos os intervalos nomeados no Excel
 
 ## Introdução
@@ -81,11 +75,3 @@ O Aspose.Cells oferece um teste gratuito, mas para uso completo é necessária u
 Você pode visitar o [Documentação Aspose](https://reference.aspose.com/cells/net/) para informações mais detalhadas.
 ### O que devo fazer se tiver problemas?
 Se você tiver algum problema, pode procurar suporte no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

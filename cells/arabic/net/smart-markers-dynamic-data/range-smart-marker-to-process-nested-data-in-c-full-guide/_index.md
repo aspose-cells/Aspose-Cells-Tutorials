@@ -70,10 +70,6 @@ title: محدد نطاق ذكي لمعالجة البيانات المتداخل
 url: /ar/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامة النطاق الذكي لمعالجة البيانات المتداخلة في C# – دليل كامل  
 
 هل تساءلت يومًا كيف **تستخدم علامة النطاق الذكي لمعالجة البيانات المتداخلة** دون كتابة حلقات لا نهائية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما تحتاج قوالب Excel الخاصة بهم إلى تمثيل كائنات هرمية مثل الطلبات مع بنودها.  
@@ -289,17 +285,10 @@ class Program
 
 برمجة سعيدة، ولتظل أتمتة Excel لديك مرتبة وقوية!  
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
-
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

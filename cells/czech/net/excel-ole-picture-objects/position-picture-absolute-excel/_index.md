@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozice obrázku (absolutní) v Excelu
 
 ## Zavedení
@@ -95,11 +89,3 @@ Aspose.Cells je komerční produkt, ale můžete začít s bezplatnou zkušební
 O dočasnou licenci můžete požádat prostřednictvím [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/) poskytuje Aspose.
 ### Kde najdu další příklady a dokumentaci?
 Ten/Ta/To [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) obsahuje rozsáhlé zdroje, včetně příkladů kódu a podrobnějších funkcí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Kolom di Aspose.Cells .NET
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Tidak ada fungsi batal bawaan, tetapi Anda dapat membuat cadangan berkas sebelum
 Menghapus kolom akan menggeser kolom yang tersisa ke kiri, yang dapat memengaruhi referensi atau rumus.
 ### Bisakah saya menghapus baris dan bukan kolom?  
 Tentu saja! Gunakan `DeleteRow()` untuk menghapus baris dengan cara yang sama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

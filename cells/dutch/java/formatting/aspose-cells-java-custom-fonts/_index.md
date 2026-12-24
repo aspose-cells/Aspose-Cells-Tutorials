@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u aangepaste lettertype-instellingen implementeert in Aspose.Cells Java voor Excel-opmaak
 
 Ontdek hoe u aangepaste lettertypen naadloos kunt integreren in uw Excel-documenten met Aspose.Cells voor Java. Deze handleiding helpt u bij het efficiënt instellen en configureren van lettertypebronnen, zodat uw applicaties de precieze typografie gebruiken die nodig is.
@@ -195,12 +188,3 @@ Klaar om te implementeren? Begin met het instellen van je omgeving en begin vand
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze uitgebreide handleiding bent u nu in staat om aangepaste lettertype-instellingen in Aspose.Cells voor Java effectief te implementeren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

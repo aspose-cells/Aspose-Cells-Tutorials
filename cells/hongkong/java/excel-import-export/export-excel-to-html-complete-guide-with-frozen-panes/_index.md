@@ -49,10 +49,6 @@ title: 將 Excel 匯出為 HTML – 完整指南（含凍結窗格）
 url: /zh-hant/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 為 HTML – 完整指南（含凍結窗格）
 
 需要 **export Excel to HTML** 嗎？你不是唯一在追求完美的網頁就緒試算表的人。在本教學中，我們將示範如何使用 Aspose.Cells for Java **export Excel to HTML**，同時也會告訴你如何 **save Excel as HTML**，並保留那些方便的凍結窗格。
@@ -202,7 +198,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
@@ -210,8 +205,3 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 - [使用 Aspose.Cells for .NET 匯出 Excel 工作簿與工作表屬性為 HTML](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 匯出 Excel 為 HTML（含格線）](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [使用 Aspose.Cells for Java 匯出 Excel 為 HTML（保留邊框樣式）](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

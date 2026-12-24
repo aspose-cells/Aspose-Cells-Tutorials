@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Legen Sie mit Aspose.Cells Java ein Hintergrundbild in Excel fest
 
 ## Einführung
@@ -163,12 +156,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells Java ein Hintergr
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9) 
 
 Tauchen Sie noch heute in Aspose.Cells Java ein und schalten Sie leistungsstarke Funktionen zur Tabellenkalkulation frei!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

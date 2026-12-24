@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : Gestion des connexions aux classeurs Excel
 
 ## Introduction
@@ -205,11 +198,3 @@ Lorsque vous travaillez avec de grands classeurs ou de nombreuses connexions, te
 - Optimisez l’utilisation de la mémoire en fermant rapidement les objets inutilisés.
 - Traitez les données par blocs si vous traitez des ensembles de données volumineux.
 - Mettez régulièrement à jour Aspose.Cells pour Java pour bénéficier d'améliorations de performances et de corrections de bugs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

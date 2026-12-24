@@ -34,10 +34,6 @@ title: Come creare una cartella di lavoro Excel programmaticamente con C#
 url: /it/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel programmaticamente con C#
 
 Se hai bisogno di **creare una cartella di lavoro Excel programmaticamente**, questo tutorial ti mostra una soluzione completa usando i smart marker di Aspose.Cells e un oggetto dati in stile JSON. Vedrai come inserire un marker, associare un array JSON, elaborare i marker e salvare il risultato—tutto in una singola applicazione console C# eseguibile.
@@ -235,8 +231,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea una cartella di lavoro Excel programmaticamente usando Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Crea una cartella di lavoro Excel da JSON – Guida completa Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Come creare una cartella di lavoro con Smart Markers – Guida Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

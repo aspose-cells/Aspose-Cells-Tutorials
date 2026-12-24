@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Védje Excel-munkafüzeteit az Aspose.Cells segítségével Java-ban
 
 ## Hogyan hozhatunk létre és írhatunk írásvédetté egy szerzővel ellátott munkafüzetet az Aspose.Cells Java használatával
@@ -134,11 +127,3 @@ Az útmutató követésével megtanultad, hogyan teheted biztonságossá egy Exc
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 차트를 PDF로 변환
 
 ## 소개
@@ -104,11 +98,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 네, XLS/XLSX 외에도 Aspose.Cells는 CSV, PDF, HTML 등 다양한 형식을 지원합니다.
 ### Aspose.Cells에 대한 라이선스를 구매할 수 있나요?
 물론입니다! 할 수 있습니다 [라이센스를 구매하다](https://purchase.aspose.com/buy) 전체 버전의 혜택을 보려면 Aspose 웹사이트를 방문하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

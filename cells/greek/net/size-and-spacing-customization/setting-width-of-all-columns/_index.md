@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός πλάτους όλων των στηλών με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ fstream.Close();
 Απολύτως! Μπορείτε να δείτε τη δωρεάν δοκιμαστική έκδοση από [αυτός ο σύνδεσμος](https://releases.aspose.com/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να επικοινωνήσετε για υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9), όπου μια χρήσιμη κοινότητα και μια ομάδα είναι έτοιμες να βοηθήσουν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

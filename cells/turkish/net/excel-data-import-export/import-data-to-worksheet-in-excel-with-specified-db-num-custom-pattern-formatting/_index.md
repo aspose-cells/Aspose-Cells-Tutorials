@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel DB Num Desen Biçimlendirmesi ile Verileri Excel'e Aktarın
 
 ## giriiş
@@ -170,11 +164,3 @@ Aspose.Cells, XLSX, XLS, CSV, PDF ve daha birçok formatı destekler.
 
 ### Daha fazla desteği nereden bulabilirim?  
 Yardıma ihtiyacınız varsa, onları ziyaret edin [destek forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve uzmanlardan yardım isteyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

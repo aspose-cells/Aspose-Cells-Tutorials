@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách truy cập và sửa đổi nhãn của đối tượng OLE bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -142,12 +135,3 @@ Bây giờ bạn đã biết cách truy cập và sửa đổi nhãn của các 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai các kỹ thuật này ngay hôm nay để khai thác toàn bộ tiềm năng tự động hóa Excel với Aspose.Cells cho .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

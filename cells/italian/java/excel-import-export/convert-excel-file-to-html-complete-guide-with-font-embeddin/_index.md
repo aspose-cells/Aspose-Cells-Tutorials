@@ -57,10 +57,6 @@ title: Converti file Excel in HTML – Guida completa con incorporamento dei fon
 url: /it/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti file Excel in HTML – Guida completa con incorporamento dei font
 
 Ti è mai capitato di **convertire un file Excel in HTML** ma temere che i font apparissero sbagliati nel browser? Non sei l'unico. In molti scenari di reporting il layout è perfetto in Excel, ma l'output HTML finisce con font generici, rovinando il design.  
@@ -262,7 +258,6 @@ Hai un file Excel ostico con cui stai avendo problemi? Lascia un commento qui so
 
 ![Esempio di output della conversione da Excel a HTML](https://example.com/images/convert-excel-to-html.png "converti file excel in html")
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -270,8 +265,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Converti Excel in HTML usando Aspose.Cells Java: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Converti Excel in HTML con tooltip usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Esportare i commenti durante il salvataggio del file Excel in HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

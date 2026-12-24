@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте загрузку Java Excel с помощью Aspose.Cells: реализуйте пользовательские фильтры рабочих листов для повышения производительности
 
 ## Введение
@@ -190,11 +183,3 @@ public class ExcelLoader {
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии от [Страница релиза Aspose](https://releases.aspose.com/cells/java/).
 - **Временная лицензия:** Получить временную лицензию на тестирование в [Портал временных лицензий Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Получите помощь и обсудите вопросы на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

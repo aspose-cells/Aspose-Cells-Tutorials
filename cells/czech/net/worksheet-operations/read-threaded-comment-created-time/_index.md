@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Číst čas vytvoření komentářů ve vláknech v pracovním listu
 
 ## Zavedení
@@ -92,11 +86,3 @@ Ano, Aspose.Cells si můžete vyzkoušet zdarma na adrese [stránka s bezplatnou
 Rozhodně! Můžete upravit odkaz na buňku v `GetThreadedComments` metoda pro přístup k komentářům z libovolné buňky.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление внешними ресурсами с помощью настройки рабочей книги
 
 ## Введение
@@ -118,12 +112,3 @@ Aspose.Cells — это мощная библиотека, разработан�
 Aspose.Cells поддерживает различные форматы Excel, включая XLS, XLSX, CSV и другие.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете посетить форум поддержки Aspose по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9) за помощь.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

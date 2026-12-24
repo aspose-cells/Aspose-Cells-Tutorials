@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectar planilha de macro internacional na pasta de trabalho
 
 ## Introdução
@@ -84,11 +78,3 @@ Sim, você pode encontrar a documentação completa do Aspose.Cells [aqui](https
 Aspose.Cells suporta vários formatos do Excel, incluindo `.xls`, `.xlsx`, `.xlsm`, `.csv`, e muito mais.
 ### Onde posso obter suporte para o Aspose.Cells?
 Você pode acessar o suporte através do fórum Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

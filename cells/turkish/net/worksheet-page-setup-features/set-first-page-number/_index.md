@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının İlk Sayfa Numarasını Ayarla
 
 ## giriiş
@@ -79,12 +73,3 @@ Evet, üretim ortamında tam işlevsellik için bir lisansa ihtiyacınız var. [
 Evet, Aspose.Cells başlıklar, altbilgiler ve kenar boşlukları gibi çeşitli çalışma sayfası özelliklerini kontrol etmenizi sağlar.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?  
 Ayrıntılı kılavuzlar ve API referansları için şu adresi ziyaret edin: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

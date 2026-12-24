@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chiều cao hàng trong Excel với Aspose.Cells
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Aspose.Cells hỗ trợ nhiều định dạng như XLSX, XLS, CSV, v.v.
 Chắc chắn rồi! Aspose.Cells được thiết kế để xử lý nhiều ứng dụng khác nhau, bao gồm cả xử lý phía máy chủ.
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Bạn có thể xem tài liệu chi tiết về Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

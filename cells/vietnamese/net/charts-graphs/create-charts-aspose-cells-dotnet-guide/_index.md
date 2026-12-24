@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET để tạo biểu đồ: Hướng dẫn toàn diện để tạo biểu đồ Excel bằng C#
 
 ## Giới thiệu
@@ -198,12 +191,3 @@ Hướng dẫn này cung cấp hướng dẫn từng bước về cách tạo v�
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm về [Tài liệu chính thức của Aspose](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

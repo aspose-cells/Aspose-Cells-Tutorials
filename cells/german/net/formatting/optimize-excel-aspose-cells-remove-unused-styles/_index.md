@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie Ihre Excel-Arbeitsmappen mit Aspose.Cells: Entfernen Sie nicht verwendete Stile
 
 ## Einführung
@@ -162,11 +155,3 @@ Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/n
 - **Kostenlose Testversion**: [Erste Schritte](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Hier bewerben](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

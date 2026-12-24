@@ -23,10 +23,6 @@ title: C#'ta Excel'i DataTable'a Aktarma – Adım Adım Kılavuz
 url: /tr/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i DataTable'a Aktarma C# – Adım Adım Kılavuz
 
 Hiç **Excel'i DataTable'a aktarmak** istediğinizde hangi bayrakları ayarlamanız gerektiğinden emin olmadınız mı? Yalnız değilsiniz—birçok geliştirici, bir elektronik tablo verisini `DataTable`'a ilk kez çekmeye çalıştığında aynı sorunla karşılaşıyor.  
@@ -256,8 +252,3 @@ Denemekten çekinmeyin—belki daha büyük bir sayfa dışa aktarın ya da **ex
 ---
 
 ![Excel → DataTable dönüşüm akışı diyagramı – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

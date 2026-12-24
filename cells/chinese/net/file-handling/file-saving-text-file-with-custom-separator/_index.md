@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自定义分隔符保存文本文件
 
 ## 介绍
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 检查文件路径，并确保你的 Excel 文件未在其他程序中打开。如果问题仍然存在，你可以寻求帮助 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 我可以保存为 CSV 以外的格式吗？
 当然！Aspose.Cells 支持多种格式，包括 XLSX、XLS 甚至 PDF。您只需在保存时更改文件扩展名即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

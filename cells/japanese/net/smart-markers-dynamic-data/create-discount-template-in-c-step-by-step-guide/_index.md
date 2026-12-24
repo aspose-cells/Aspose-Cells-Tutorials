@@ -19,10 +19,6 @@ title: C#で割引テンプレートを作成する – ステップバイステ
 url: /ja/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Discount テンプレートの作成 – 完全 C# ハンドブック
 
 販売レポート用に **discount テンプレートを作成** したいが、数値をスプレッドシートに自動で流し込む方法が分からない…という経験はありませんか？ あなたは一人ではありません。このチュートリアルでは、**discount テンプレートを作成**し、**スプレッドシートのセルに割引を適用**し、**テンプレートにデータを注入**し、さらにスマートマーカー用の **variable prefix** を定義する方法を、クリーンな C# コードで解説します。
@@ -228,8 +224,3 @@ class Program
 これらの拡張はコアアイデアを保ちつつ、discount テンプレートの有用性をさらに高めます。
 
 質問や面白いユースケースがあればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

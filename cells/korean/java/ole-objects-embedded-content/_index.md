@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 위한 Excel OLE 개체 및 내장 콘텐츠 자습서
 
 Java에서 OLE 개체 및 내장 콘텐츠를 다루는 Aspose.Cells 튜토리얼을 통해 복잡한 문서 구성 요소를 마스터하세요. 이 상세한 가이드는 내장 객체를 삽입, 추출 및 조작하고, 연결된 파일을 관리하고, 복합 문서를 프로그래밍 방식으로 처리하는 방법을 보여줍니다. 각 튜토리얼에는 다양한 소스의 내장 콘텐츠를 포함하는 풍부한 Excel 문서를 구현하는 방법을 보여주는 Java 코드 예제가 포함되어 있으며, 멀티미디어 및 인터랙티브 요소로 스프레드시트를 더욱 풍부하게 만들어 줍니다.
@@ -22,7 +15,6 @@ Java에서 OLE 개체 및 내장 콘텐츠를 다루는 Aspose.Cells 튜토리�
 - 완전한 코드 예제를 통한 단계별 구현
 - 모범 사례 및 최적화 기술
 - OLE 객체 및 내장 콘텐츠의 일반적인 문제에 대한 솔루션
-
 
 ## 사용 가능한 튜토리얼
 
@@ -57,12 +49,3 @@ Aspose.Cells for Java를 사용하여 HTML, XPS 및 OLE 내보내기 시 글꼴�
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

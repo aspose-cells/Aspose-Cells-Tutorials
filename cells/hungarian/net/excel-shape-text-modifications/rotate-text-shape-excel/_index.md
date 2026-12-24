@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg elforgatása alakzattal az Excelben
 
 ## Bevezetés
@@ -116,11 +110,3 @@ Igen, a funkció alkalmazható az Aspose.Cells által támogatott régebbi form�
 Átfogó áttekintést nyújthat [dokumentáció](https://reference.aspose.com/cells/net/) további információkért.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatást kérhetsz a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tabloyu Aspose.Cells for .NET'te ODS olarak kaydedin 
 
 .NET için Aspose.Cells, PivotTable'lar da dahil olmak üzere elektronik tablo otomasyonu için güçlü özellikler sunar. Bu eğitim, bir çalışma kitabında PivotTable oluşturma, veri ekleme, PivotTable ayarlarını yapılandırma ve bunu bir ODS dosyası olarak kaydetme konusunda size yol gösterir. Basit bir C# uygulamasıyla dinamik raporları zahmetsizce oluşturabileceksiniz. Finansal verileri, satış raporlarını veya herhangi bir tablo bilgisini işliyor olun, bu kılavuz sorunsuz PivotTable oluşturma ve ODS formatında dışa aktarmayı garanti eder.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/pivot-table-save-in-ods" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 Aspose.Cells for .NET'i kullanmaya başlamak için şu adımları izleyin:  
 
@@ -42,11 +31,3 @@ Aspose.Cells for .NET'i kullanmaya başlamak için şu adımları izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

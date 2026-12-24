@@ -34,10 +34,6 @@ title: كيفية تحويل ماركداون إلى إكسل واستخدام �
 url: /ar/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل markdown إلى Excel واستخدام دالة expand
 
 إذا كنت بحاجة إلى **convert markdown to Excel**، يوضح لك هذا الدليل حلاً كاملاً قابلاً للتنفيذ باستخدام Aspose.Cells لـ .NET. في الوقت نفسه ستتعرف على **use the expand function in Excel** لتوليد مصفوفات ديناميكية دون VBA. كلا المهمتين شائعتان عند بناء خطوط تقارير تبدأ من وثائق markdown خفيفة الوزن وتنتهي بكتب عمل Excel غنية.
@@ -239,8 +235,3 @@ namespace AsposeCellsDemo
 - [كيفية استخدام Aspose.Cells ImportFromMarkdown لإنشاء Excel من Markdown في C# – دليل خطوة بخطوة](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [تحويل Markdown إلى Excel – دليل كامل باستخدام Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [كيفية تحميل Markdown وتحويله إلى Excel – دليل خطوة بخطوة](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

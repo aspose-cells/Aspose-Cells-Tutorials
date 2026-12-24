@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj Excela do HTML za pomocą Aspose.Cells Java
 ## Operacje skoroszytu
 
@@ -168,12 +161,3 @@ Więcej informacji znajdziesz w następujących zasobach:
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Teraz, gdy masz już wszystkie informacje, czas wykorzystać zdobyte umiejętności w praktyce i przekonać się, jak Aspose.Cells może odmienić Twoje możliwości przetwarzania danych!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

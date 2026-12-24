@@ -60,10 +60,6 @@ title: Excel에서 고유값 정렬 – 배열 수식 설정을 위한 완전한
 url: /ko/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sort Unique Values Excel – Complete Java Guide to Set Array Formulas
 
 Excel에서 **고유 값을 정렬**하려고 공식들을 끌어다 놓지 않고도 할 수 있는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고서 시나리오에서 중복되지 않은 항목들의 알파벳 순 정렬 리스트가 필요하지만, 수작업으로 만들기는 번거롭습니다.  
@@ -322,8 +318,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

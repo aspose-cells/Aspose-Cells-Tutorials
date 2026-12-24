@@ -57,10 +57,6 @@ title: Jak wyłączyć filtr automatyczny w Excelu przy użyciu Javy – pełny 
 url: /pl/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyłączyć filtr automatyczny w Excelu przy użyciu Javy – Pełny przewodnik
 
 Zastanawiałeś się kiedyś **jak wyłączyć filtr automatyczny** w skoroszycie Excela bez ręcznego otwierania pliku? Nie jesteś jedyny. W wielu pipeline'ach automatyzacji musimy *usunąć filtr automatyczny w Excelu* wiersze, oczyścić strzałki rozwijane lub po prostu dostarczyć czystą kopię raportu. Dobre wieści? Kilka linijek Javy pozwala wyłączyć filtr w dowolnej tabeli, a wynik to schludny arkusz gotowy do dystrybucji.
@@ -228,8 +224,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak filtrować puste komórki w Excelu przy użyciu Aspose.Cells for Java: kompletny przewodnik](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Uzyskaj indeksy ukrytych wierszy po odświeżeniu filtru automatycznego w Excelu](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## 使用 Aspose.Cells 設定 Excel 儲存格中的字體顏色
   
 本教學課程示範如何使用 Aspose.Cells for .NET 設定 Excel 儲存格中的字體顏色。您將學習如何建立 Excel 工作簿、新增工作表、修改儲存格的值和樣式以及套用自訂字體顏色。透過遵循這些步驟，您可以使用 C# 以程式方式控制 Excel 檔案中的儲存格格式。這對於產生報告、突出顯示重要數據和增強電子表格的可讀性特別有用。  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 若要使用 Aspose.Cells for .NET，請依照下列步驟操作：  
 
@@ -50,11 +39,3 @@
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

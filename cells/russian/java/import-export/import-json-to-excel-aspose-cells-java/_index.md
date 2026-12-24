@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -171,12 +164,3 @@ A: Конечно! Aspose.Cells предлагает возможности дв
 
 **В: Где я могу найти больше примеров и поддержки сообщества?**
 А: Посетите [Форум Aspose](https://forum.aspose.com/c/cells/9) для обсуждения и поддержки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

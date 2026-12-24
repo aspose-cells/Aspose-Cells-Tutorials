@@ -65,10 +65,6 @@ title: Excel을 PDF로 변환할 때 글꼴을 포함하는 방법 – 단계별
 url: /ko/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PDF로 변환할 때 글꼴을 포함하는 방법 – 완전 가이드
 
 Excel을 PDF로 변환할 때 **글꼴을 포함하는 방법**을 궁금해 본 적 있나요? 출력물이 원본 스프레드시트와 똑같이 보이게 하려면 말이죠. 같은 글꼴이 설치되지 않은 동료와 PDF를 공유할 때 글꼴이 누락되거나 대체되는 문제는 흔한 골칫거리입니다. 이 가이드에서는 **Excel을 PDF로 변환**할 뿐만 아니라 글꼴이 파일에 포함되도록 보장하는 간결하고 완전한 솔루션을 단계별로 살펴봅니다.
@@ -253,8 +249,3 @@ A: 가능합니다. `pdfOptions.FontEmbeddingMode = FontEmbeddingMode.Custom` �
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

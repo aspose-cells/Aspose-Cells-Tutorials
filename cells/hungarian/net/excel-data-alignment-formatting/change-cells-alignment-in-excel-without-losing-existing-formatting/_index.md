@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Excel cellák igazításának módosítása a formázás elvesztése nélkül
 
 ## Bevezetés
@@ -184,11 +178,3 @@ Bármilyen kérdés vagy támogatással kapcsolatos probléma esetén látogassa
 
 ### Alkalmazhatok egyszerre több stílust is?
 Igen, létrehozhat több Stílusobjektumot, és szükség szerint egymás után vagy feltételesen alkalmazhatja őket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

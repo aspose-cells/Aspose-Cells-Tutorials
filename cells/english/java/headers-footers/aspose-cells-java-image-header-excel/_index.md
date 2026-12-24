@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add an Image Header in Excel Using Aspose.Cells for Java (Headers & Footers)
 
 ## Introduction
@@ -168,11 +161,3 @@ For further reading and support, visit [Aspose's documentation](https://referenc
 - Free Trial: [Free Downloads](https://releases.aspose.com/cells/java/)
 - Temporary License: [Temporary License Acquisition](https://purchase.aspose.com/temporary-license/)
 - Support Forum: [Aspose Cells Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

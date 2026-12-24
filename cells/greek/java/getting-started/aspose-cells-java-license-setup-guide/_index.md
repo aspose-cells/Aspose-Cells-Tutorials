@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε και να επαληθεύσετε την άδεια χρήσης Java Aspose.Cells: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -196,11 +189,3 @@ public class LicenseSetup {
 - **Αγορά**Εξερευνήστε επιλογές αγοράς και διαδρομές αναβάθμισης στο [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια χρήσης μέσω των παρεχόμενων συνδέσμων.
 - **Υποστήριξη**Χρειάζεστε βοήθεια; [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) είναι ο βασικός σας πόρος.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

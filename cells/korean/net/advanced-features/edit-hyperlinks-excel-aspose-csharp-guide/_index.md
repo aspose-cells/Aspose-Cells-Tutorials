@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 통합 문서 하이퍼링크 편집: 포괄적인 가이드
 
 ## 소개
@@ -184,12 +177,3 @@ Aspose.Cells for .NET을 사용하면 Excel 통합 문서의 하이퍼링크를 
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells로 여정을 시작하고 .NET 애플리케이션에서 Excel 파일을 처리하는 방식을 혁신해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

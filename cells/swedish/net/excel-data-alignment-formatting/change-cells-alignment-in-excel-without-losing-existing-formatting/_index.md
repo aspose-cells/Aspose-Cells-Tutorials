@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra Excel-celljustering utan att förlora formatering
 
 ## Introduktion
@@ -184,11 +178,3 @@ För eventuella frågor eller supportrelaterade problem, besök [supportforum](h
 
 ### Kan jag använda flera stilar samtidigt?
 Ja, du kan skapa flera Style-objekt och tillämpa dem sekventiellt eller villkorligt efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

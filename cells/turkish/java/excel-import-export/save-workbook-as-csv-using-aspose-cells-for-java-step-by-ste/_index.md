@@ -36,10 +36,6 @@ title: Aspose.Cells for Java kullanarak çalışma kitabını CSV olarak kaydet 
 url: /tr/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java kullanarak çalışma kitabını CSV olarak kaydetme – adım adım rehber
 
 Eğer **çalışma kitabını CSV olarak kaydetmek** istiyorsanız ve bunu hızlı ve güvenilir bir şekilde yapmak istiyorsanız, bu öğretici Aspose.Cells for Java ile tam süreci adım adım gösterir. Bir veri hattı oluşturuyor, alt sistemler için raporlar üretiyor ya da sadece bir Excel dosyasının taşınabilir metin temsiline ihtiyacınız varsa, **Excel'i CSV'ye dışa aktarmayı**, her hücreyi string olarak ele almayı ve hatta değerleri büyük harfe çevirme gibi özel dönüşümler uygulamayı öğreneceksiniz.
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Rehber](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells ile Java'da Excel Dosyalarını Kes ve CSV Olarak Kaydet](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Aspose.Cells Kullanarak Java'da Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

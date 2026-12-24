@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderen en exporteren
 
 ## Invoering
@@ -72,11 +66,3 @@ Leer hoe u een referentiegebied voor een draaitabel maakt en deze als PNG-afbeel
 Leer hoe u met Aspose.Cells een PNG‑afbeelding van een draaitabel genereert in C# met een gedetailleerde stap‑voor‑stap handleiding.
 ### [Printgebied instellen in Excel en exporteren naar PNG](./how-to-set-print-area-in-excel-and-export-png/)
 Leer hoe u een printgebied in Excel definieert en deze als PNG-afbeelding exporteert met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

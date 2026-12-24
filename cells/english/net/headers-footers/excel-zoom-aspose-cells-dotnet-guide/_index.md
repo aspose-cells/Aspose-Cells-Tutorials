@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Worksheet Zoom Adjustment using Aspose.Cells for .NET
 
 Are you looking to enhance your Excel file presentations by adjusting the worksheet zoom? This guide will show you how to effortlessly modify the zoom factor of worksheets using the powerful Aspose.Cells library in a .NET environment, making your data more accessible and visually appealing.
@@ -164,11 +157,3 @@ A5: Zoom levels typically range from 10% to 400%. Ensure your desired level fall
 - [Free Trial Version](https://releases.aspose.com/cells/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

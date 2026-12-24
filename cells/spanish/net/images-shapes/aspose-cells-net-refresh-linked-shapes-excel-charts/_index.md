@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Actualice formas vinculadas de gráficos de Excel eficientemente con C#
 
 ## Introducción
@@ -183,11 +176,3 @@ Ya domina la actualización de formas vinculadas en gráficos de Excel con Aspos
 - [Descargar Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)
 - [Comprar licencia de Aspose.Cells](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel の図形の余白を調整する方法
 
 ## 導入
@@ -209,12 +202,3 @@ Aspose.Cells を使用する際に最適なパフォーマンスを確保する�
 - **ドキュメント**詳細なガイドをご覧ください [Aspose.Cells Java ドキュメント](https://reference.aspose.com/cells/java/)
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases.aspose.com/cells/java/)
 - **購入**ライセンスを購入するには、Aspose の公式 Web サイトにアクセスしてください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

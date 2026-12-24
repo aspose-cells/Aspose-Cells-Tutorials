@@ -54,10 +54,6 @@ title: Eksportowanie Excela do HTML w C# – Kompletny przewodnik programistyczn
 url: /pl/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie Excela do HTML w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **eksportować Excel do HTML** bez tracenia włosów z powodu brakującego formatowania? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz portal raportowy, czy potrzebujesz szybkiego sposobu na osadzenie danych z arkusza kalkulacyjnego na stronie internetowej, przekształcenie pliku `.xlsx` w czysty HTML może naprawdę zaoszczędzić czas.
@@ -252,7 +248,6 @@ Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na dalsze ulepszenia, �
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -260,8 +255,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksportowanie Excela do HTML przy użyciu Aspose.Cells dla .NET&#58; Kompletny przewodnik](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Jak eksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Eksportowanie właściwości skoroszytu i arkusza Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

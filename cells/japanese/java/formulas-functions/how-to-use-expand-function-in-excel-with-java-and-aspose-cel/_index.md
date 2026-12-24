@@ -34,10 +34,6 @@ title: Java と Aspose.Cells を使用して Excel の expand 関数を使う方
 url: /ja/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Cells で Excel の expand 関数を使用する方法
 
 Java でスプレッドシートを生成する際に **Excel の expand 関数を使用** する必要がある場合、本ガイドでは正確な手順を示します。ワークブックの作成、`EXPAND` 動的配列数式の挿入、計算の強制、結果の取得を、すべて Aspose.Cells for Java で行う方法が分かります。
@@ -199,8 +195,3 @@ Excel でファイルを確認したい場合は、ディスクに保存しま�
 - [Java で Excel の配列を拡張する – ステップバイステップガイド](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Java の動的配列数式: Excel ワークブック作成とすべての数式計算](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [Java Excel ワークブックで SEQUENCE を使用する – ステップバイステップガイド](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # CSV fájlok betöltése egyéni elemzők használatával Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -242,12 +235,3 @@ Az Aspose.Cells további funkcióinak felfedezéséhez érdemes lehet belemerül
 
 5. **Hol találok támogatást, ha problémákba ütközöm?**
    - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/) közösségi szakértők segítségét kérni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

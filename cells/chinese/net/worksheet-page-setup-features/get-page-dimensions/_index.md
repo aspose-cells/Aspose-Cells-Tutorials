@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取工作表的页面尺寸
 
 ## 介绍
@@ -85,11 +79,3 @@ Console.WriteLine("PaperLetter: " + sheet.PageSetup.PaperWidth + "x" + sheet.Pag
 虽然 Aspose.Cells 不提供图形预览，但您可以以编程方式设置布局并在 Excel 中使用打印预览。
 ### 如何安装 Aspose.Cells for .NET？  
 您可以使用 Visual Studio 中的 NuGet 包管理器安装 Aspose.Cells，或者从 [Aspose.Cells下载页面](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

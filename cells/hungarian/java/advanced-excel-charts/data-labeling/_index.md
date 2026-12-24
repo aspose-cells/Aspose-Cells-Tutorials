@@ -66,12 +66,6 @@ url: /hu/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása Excel munkafüzetből és címkék hozzáadása az Aspose.Cells for Java segítségével
 
 Ebben az útmutatóban megtanulja, **hogyan hozhat létre PDF‑et Excel** fájlokból programozottan az Aspose.Cells for Java használatával. Végigvezetjük egy új Excel munkafüzet létrehozásán, egy fejlécsor hozzáadásán, oszlopcímkék beállításán, képek beillesztésén, majd a lap PDF dokumentummá exportálásán. A megfelelő címkézés a nyers számokat értelmes információvá alakítja, megkönnyítve a táblázatok olvasását, elemzését és a résztvevőkkel való megosztását.
@@ -251,12 +245,3 @@ Most már rendelkezik egy teljes, végponttól végpontig tartó útmutatóval a
 - [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása az Aspose.Cells for Java segítségével](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Hogyan hozhatunk létre és menthetünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java használatával](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel fájl mentése Java‑val az Aspose.Cells‑szel – a munkafüzet automatizálás mestersége](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rimuovere i riquadri in Excel utilizzando Aspose.Cells per .NET (Guida C#)
 
 ## Introduzione
@@ -173,12 +166,3 @@ Seguendo questa guida, hai imparato a rimuovere i riquadri dai fogli Excel utili
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Sfruttando le funzionalità di Aspose.Cells per .NET, puoi portare la gestione dei file Excel a nuovi livelli. Buon divertimento!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

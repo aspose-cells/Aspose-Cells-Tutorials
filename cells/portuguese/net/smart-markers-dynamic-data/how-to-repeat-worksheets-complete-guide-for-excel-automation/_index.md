@@ -77,10 +77,6 @@ title: Como Repetir Planilhas – Guia Completo para Automação no Excel
 url: /pt/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Repetir Planilhas – Guia Completo para Automação no Excel
 
 Já se perguntou **como repetir planilhas** em um arquivo Excel sem copiá‑las manualmente uma a uma? Você não está sozinho. Em muitos cenários de relatórios você tem uma planilha modelo que precisa duplicar para cada mês, departamento ou qualquer outro recorte de dados. A boa notícia? Com algumas linhas de C# você pode **gerar planilhas Excel dinâmicas** automaticamente, permitindo que a pasta de trabalho cresça conforme seus dados.
@@ -248,8 +244,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

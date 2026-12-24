@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 활용한 Excel 셀 스타일링 마스터하기
 ## 소개
 Java에서 Excel 셀 서식을 지정하는 데 어려움을 겪고 계신가요? 보고서를 생성하거나 프로그래밍 방식으로 데이터를 처리할 때 정확한 셀 스타일을 지정하는 것은 매우 중요합니다. 이 튜토리얼에서는 이러한 작업을 위해 설계된 강력한 라이브러리인 Aspose.Cells for Java를 사용하여 Excel 파일의 셀 스타일을 지정하는 방법을 안내합니다.
@@ -142,11 +135,3 @@ Excel 시트에 스타일을 적용할 준비가 되셨나요? 한번 시도해 
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/java/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

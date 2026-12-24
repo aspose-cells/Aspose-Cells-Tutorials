@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yerleşik Sayı Biçimlerini Programlama Yoluyla Kullanma
 
 ## giriiş
@@ -124,12 +118,3 @@ Kesinlikle! Stilleri tüm satırlara veya sütunlara uygulayabilirsiniz. `Rows` 
 Kullanabilirsiniz `Range` birden fazla hücreyi seçip hepsine aynı anda stil uygulamak için nesne.
 ### Aspose.Cells'i kullanmak için Microsoft Excel'in yüklü olması gerekir mi?
 Hayır, Aspose.Cells Microsoft Excel'den bağımsız olarak çalışır, dolayısıyla bilgisayarınızda Excel'in yüklü olmasına gerek yoktur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

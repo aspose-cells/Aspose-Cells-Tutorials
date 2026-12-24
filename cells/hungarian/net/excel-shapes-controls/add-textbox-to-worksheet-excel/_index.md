@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegmező hozzáadása a munkalaphoz az Excelben
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Igen! Letölthet és használhat egy ingyenes próbaverziót [itt](https://relea
 Természetesen! Ha segítségre van szükséged, menj a következőhöz: [Aspose Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 ### Használhatom az Aspose.Cells-t licenc nélkül?
 Bár használhatsz egy ingyenes próbaverziót, a teljes funkcionalitás eléréséhez licencet kell vásárolnod. Nézd meg az árakat. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

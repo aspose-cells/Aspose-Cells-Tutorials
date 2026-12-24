@@ -60,10 +60,6 @@ title: Como copiar intervalo em Java com Aspose.Cells
 url: /pt/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar intervalo em Java com Aspose.Cells
 
 Se você precisa **how to copy range** em Java, o Aspose.Cells torna a tarefa simples. Seja movendo um bloco de células comum ou uma tabela dinâmica completa, a biblioteca lida com a operação de cópia mantendo fórmulas, estilos e o cache da tabela dinâmica intactos. Neste guia você aprenderá a **copy pivot table**, **duplicate pivot table**, e até **export pivot table** para uma nova pasta de trabalho com formatação completa.
@@ -270,8 +266,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: um guia abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Otimizar o carregamento de tabelas dinâmicas em Java usando Aspose.Cells – um guia abrangente](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Como copiar tabela dinâmica em C# – converter Excel para PPTX, copiar intervalo e criar caixa de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

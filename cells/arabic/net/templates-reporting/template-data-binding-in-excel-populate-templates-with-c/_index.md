@@ -22,10 +22,6 @@ title: 'ربط البيانات بالقوالب في إكسل: ملء القو�
 url: /ar/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط بيانات القالب في Excel – تعبئة القوالب باستخدام C#
 
 هل تساءلت يومًا كيف تقوم بـ **template data binding** في Excel دون كتابة حلقات VBA لا نهائية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ملء تقرير Excel من الكود، خاصةً عندما يكون التصميم جاهزًا. الخبر السار؟ ببضع أسطر من C# يمكنك تعبئة قالب Excel، أتمتة تقارير Excel، وإنشاء تقرير من القالب في ثوانٍ.
@@ -250,8 +246,3 @@ namespace ExcelTemplateBindingDemo
 هل لديك أسئلة أو سيناريو صعب؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة! 
 
 ![مثال على ربط بيانات القالب في Excel](https://example.com/images/template-data-binding.png "مثال على ربط بيانات القالب في Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

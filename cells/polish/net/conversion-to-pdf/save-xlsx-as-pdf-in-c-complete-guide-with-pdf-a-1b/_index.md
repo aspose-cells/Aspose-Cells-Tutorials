@@ -49,10 +49,6 @@ title: Zapisz XLSX jako PDF w C# – Kompletny przewodnik z PDF/A‑1b
 url: /pl/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz XLSX jako PDF w C# – Kompletny przewodnik z PDF/A‑1b
 
 Kiedykolwiek potrzebowałeś **zapisz XLSX jako PDF**, ale nie wiedziałeś, które API wybrać? Nie jesteś sam. Niezależnie od tego, czy tworzysz silnik raportowania, czy funkcję eksportu dla aplikacji SaaS, umiejętność **konwersji Excel do PDF** w sposób niezawodny jest niezbędna dla każdego programisty C#.
@@ -240,8 +236,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Utwórz i zapisz skoroszyt Excel PDF w Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Utwórz i zapisz skoroszyt Excel PDF w Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

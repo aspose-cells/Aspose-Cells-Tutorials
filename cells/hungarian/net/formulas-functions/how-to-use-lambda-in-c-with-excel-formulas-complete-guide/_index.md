@@ -27,10 +27,6 @@ title: Hogyan használjuk a lambda kifejezéseket C#-ban Excel képletekkel – 
 url: /hu/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk lambda-t C#-ban Excel képletekkel – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan használjunk lambda-t**, amikor C#-ból automatizálod az Excelt? Nem vagy egyedül. Sok fejlesztő akad el, amikor az Excel új dinamikus tömbfüggvényeinek erejét kell kombinálni a C# `LAMBDA` képességével. A jó hír? Valójában elég egyszerű, ha látod, hogyan illeszkednek egymáshoz a részek.
@@ -236,8 +232,3 @@ Nyugodtan töltsd fel a `B1:C2` tartományt saját számaiddal a futtatás előt
 - **Különleges eset:** Ha a munkafüzet olyan képleteket tartalmaz, amelyek volatilis függvényektől (pl. `NOW()`) függenek, hívd meg a `workbook.Calculate()`-t a képletek beállítása után, hogy minden naprakész legyen.
 - **Teljesítményjegyzet:** Nagy kifolyások esetén fontold meg a méret korlátozását az `EXPAND` hívásban; különben több memóriát foglalhatsz, mint amire szükség van.
 - **Kompatibilitás:** A `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

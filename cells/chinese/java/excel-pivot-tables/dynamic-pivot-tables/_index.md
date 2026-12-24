@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 动态数据透视表
-
 
 数据透视表是数据分析中一个强大的工具，它允许您在电子表格中汇总和操作数据。在本教程中，我们将探索如何使用 Aspose.Cells for Java API 创建动态数据透视表。
 
@@ -109,11 +102,3 @@ pivotTable.calculateData();
 ### Q5：Aspose.Cells 是否支持 Excel 的高级数据透视表功能？
 
 是的，Aspose.Cells 为 Excel 的高级数据透视表功能提供了广泛的支持，允许您创建复杂的数据透视表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

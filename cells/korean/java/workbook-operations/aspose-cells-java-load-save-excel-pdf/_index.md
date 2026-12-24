@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel을 PDF로 로드하고 저장
 
 ## 소개
@@ -153,11 +146,3 @@ Aspose.Cells를 사용하여 성능을 최적화하는 데는 다음이 포함�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 이 강력한 기능 구현을 시작하고 Aspose.Cells for Java로 Excel 통합 문서 처리 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Automatizando pastas de trabalho do Excel
 
 ## Introdução
@@ -214,11 +207,3 @@ Agora você domina a criação e o gerenciamento de pastas de trabalho do Excel 
 
 3. **Há suporte para outros formatos de arquivo do Excel além do XLSX?**
    - Com certeza! O Aspose.Cells suporta vários formatos, incluindo XLS e CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

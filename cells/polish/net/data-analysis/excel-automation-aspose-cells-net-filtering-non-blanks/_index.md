@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zautomatyzuj filtrowanie w programie Excel za pomocą Aspose.Cells .NET: Implementacja autofiltru dla obiektów niepustych
 
 **Automatyzacja analizy danych głównych**:Efektywne filtrowanie wpisów, które nie są puste, w programie Excel przy użyciu zaawansowanej biblioteki Aspose.Cells dla platformy .NET.
@@ -133,11 +126,3 @@ Opanowałeś podstawy korzystania z Aspose.Cells dla .NET do automatyzacji zada�
 - [Bezpłatna wersja próbna Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

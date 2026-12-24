@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestanden maken en opslaan met Aspose.Cells
 Deze tutorial laat zien hoe je Aspose.Cells voor .NET kunt gebruiken om programmatisch een nieuw Excel-bestand te maken. Je leert hoe je controleert of een map bestaat, een werkmapobject instantieert, een werkblad toevoegt, een afbeelding in een specifieke cel invoegt en het bestand opslaat in het gewenste pad. Volg het eenvoudige codefragment om aan de slag te gaan met het verbeteren van je Excel-automatiseringstaken.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 1. Installeer Aspose.Cells: Zorg ervoor dat de Aspose.Cells-bibliotheek geïnstalleerd is. Je kunt dit doen met NuGet Package Manager door het volgende uit te voeren:
    ```
@@ -35,11 +24,3 @@ Voor een gratis proefperiode, bezoek [Aspose gratis proefperiode](https://releas
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

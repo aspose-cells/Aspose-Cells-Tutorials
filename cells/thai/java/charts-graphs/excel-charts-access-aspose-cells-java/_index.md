@@ -62,10 +62,6 @@ url: /th/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด Excel workbook java และอัตโนมัติการเข้าถึงแผนภูมิ
 
 ## บทนำ
@@ -231,11 +227,3 @@ A: เยี่ยมชม [เอกสารอย่างเป็นทา
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [สร้างแผนภูมิ Excel แบบไดนามิกด้วย Aspose.Cells Java&#58; คู่มือเชิงลึกสำหรับนักพัฒนา](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [ปรับแต่งป้ายข้อมูลแผนภูมิ Excel ด้วย Aspose.Cells for Java&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

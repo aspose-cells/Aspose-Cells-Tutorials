@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar assinaturas digitais a arquivos do Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -189,11 +182,3 @@ Agora você aprendeu a adicionar assinaturas digitais a planilhas do Excel usand
 **Próximos passos:**
 - Experimente diferentes tipos de certificados
 - Explore recursos adicionais fornecidos pelo Aspose.Cells para manipulação mais avançada de planilhas
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

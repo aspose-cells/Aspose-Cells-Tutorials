@@ -55,10 +55,6 @@ title: Zmień czcionkę pola tekstowego w siatce – Kompletny przewodnik krok p
 url: /pl/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmienianie czcionki pola tekstowego w siatce – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **change textbox font** wewnątrz siatki danych, ale nie wiedziałeś, którą właściwość zmodyfikować? Nie jesteś sam — większość programistów napotyka ten problem przy tworzeniu edytowalnych tabel lub pulpitów. W tym samouczku pokażemy dokładnie, jak zmienić czcionkę pola tekstowego, ustawić jej kolor programowo i nawet dostosować rozmiar czcionki komórka po komórce.
@@ -292,8 +288,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak zmienić kolor czcionki w Excelu przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Zmiana koloru czcionki Aspose Cells Java – Samouczek](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Zmiana koloru czcionki Aspose Cells Java – Samouczek](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

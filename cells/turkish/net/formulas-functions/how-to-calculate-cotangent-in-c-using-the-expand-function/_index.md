@@ -66,10 +66,6 @@ title: C#'ta EXPAND fonksiyonunu kullanarak kotanjant nasıl hesaplanır
 url: /tr/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta EXPAND işlevi kullanarak kotanjant nasıl hesaplanır
 
 Eğer C# üzerinden bir .xlsx dosyasında **how to calculate cotangent** yapmanız gerekiyorsa, bu rehber size eksiksiz, çalıştırmaya hazır bir çözüm sunar. **add formula to cell** nasıl yapılacağını, dinamik diziler oluşturmak için **EXPAND** işlevini nasıl kullanacağınızı ve sonunda **evaluate all formulas** nasıl yapılacağını göreceksiniz, böylece çalışma kitabı hesaplanmış sonuçları içerir.
@@ -237,14 +233,8 @@ Diğer matematiksel işlevleri (`SIN`, `COS`, `TAN`, `COT`) deneyin ve `EXPAND` 
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri sunar, böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Excel'de C# ile Kotanjant Nasıl Hesaplanır – Adım‑Adım Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [C#'ta Formülleri Değerlendirme – Tam Aspose.Cells Rehberi](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [C# ile Aspose.Cells'ta Dizi Genişletme – Adım‑Adım Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

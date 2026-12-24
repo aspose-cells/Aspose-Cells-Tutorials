@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS 파일 저장
 
 ## 소개
@@ -104,11 +98,3 @@ Aspose.Cells는 무료 평가판으로 사용할 수 있지만, 평가 기간 �
 네, Aspose.Cells는 성능에 최적화되어 있으며 대용량 데이터 세트를 효율적으로 처리할 수 있습니다.
 ### 더 자세한 문서는 어디에서 찾을 수 있나요?
 문서를 참조할 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

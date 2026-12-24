@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschlüsseln von ODS-Dateien in .NET
 
 ## Einführung
@@ -114,11 +108,3 @@ Absolut! Sie können ein Skript einrichten, das Dateien automatisch unter bestim
 Ja, für die kommerzielle Nutzung ist eine Lizenz erforderlich, Sie können jedoch die verfügbaren kostenlosen Testoptionen ausprobieren.
 ### Wo finde ich mehr über die Funktionen von Aspose.Cells?
 Sie können sich die umfangreiche [Dokumentation](https://reference.aspose.com/cells/net/) für weitere Informationen zu Features und Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

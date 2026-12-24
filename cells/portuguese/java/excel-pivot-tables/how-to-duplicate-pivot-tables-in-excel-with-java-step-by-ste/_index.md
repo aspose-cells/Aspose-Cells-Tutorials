@@ -63,10 +63,6 @@ title: Como duplicar tabelas dinâmicas no Excel com Java – guia passo a passo
 url: /pt/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como duplicar tabelas dinâmicas no Excel com Java – guia passo a passo
 
 Se você precisa **como duplicar tabelas dinâmicas** em uma pasta de trabalho do Excel, este tutorial mostra uma solução completa e pronta‑para‑executar. Usando Aspose.Cells for Java você pode copiar uma tabela dinâmica junto com seus dados de origem copiando o intervalo subjacente e, em seguida, salvando o resultado como uma nova pasta de trabalho.
@@ -270,7 +266,6 @@ public class DuplicatePivot {
             destSheet
 ```
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -278,8 +273,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como copiar tabela dinâmica em Java – Guia completo do Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Como criar tabelas dinâmicas no Excel usando Aspose.Cells para Java: Um guia abrangente](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: Um guia abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

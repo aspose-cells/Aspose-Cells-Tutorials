@@ -13,12 +13,6 @@ url: /pt/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Marca d'Água Confidencial em Gráfico do Excel Usando Aspose.Cells para Java
 
 ## Introdução
@@ -189,11 +183,3 @@ A: Localize a forma pelo nome ou índice em `chart.getShapes()` e chame `shape.d
 **Última Atualização:** 2026-03-28  
 **Testado com:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

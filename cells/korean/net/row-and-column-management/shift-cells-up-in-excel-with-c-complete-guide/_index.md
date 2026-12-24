@@ -49,10 +49,6 @@ title: C#로 Excel에서 셀을 위로 이동하기 – 완전 가이드
 url: /ko/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 Excel에서 셀 위로 이동하기 – 완전 가이드
 
 Excel 파일에서 행을 삭제한 후 **셀을 위로 이동**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 가져온 데이터를 정리하거나 방대한 보고서를 다듬을 때, 테이블을 깨뜨리지 않고 첫 번째 행을 제거하는 능력은 모든 C# 개발자에게 필수적인 기술입니다.
@@ -242,8 +238,3 @@ class Program
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

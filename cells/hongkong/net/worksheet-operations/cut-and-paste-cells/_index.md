@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中剪下並貼上單元格
 
 ## 介紹
@@ -94,11 +88,3 @@ Aspose.Cells 提供免費試用。但是，要獲得全部功能，需要購買�
 您可以找到大量文檔 [這裡](https://reference.aspose.com/cells/net/) 了解更多功能和範例。
 ### 如果遇到問題，如何獲得支援？  
 如果您需要協助，可以隨時聯繫 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專家的幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

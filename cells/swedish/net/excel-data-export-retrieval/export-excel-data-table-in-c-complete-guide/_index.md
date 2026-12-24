@@ -23,10 +23,6 @@ title: Exportera Excel-datatabell i C# – Komplett guide
 url: /sv/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel Data Table – Full C# Walkthrough
 
 Behöver du **exportera excel data table** från en arbetsbok till en .NET `DataTable`? Du har kommit till rätt ställe – den här guiden visar exakt hur du gör, behåller kolumnrubrikerna, begränsar decimaler och hämtar bara de första 100 raderna.  
@@ -206,8 +202,3 @@ Run the program, and you’ll see the first 100 rows of your sheet, nicely round
 |----------|--------|
 | **What if my sheet has merged cells?** | `ExportDataTable` flattens merged cells by taking the value of the top‑left cell. If you need custom handling, unmerge first or read the raw `Cell` objects. |
 | **Can I export to a `DataSet` instead?** | Yes—use `ExportDataTable`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

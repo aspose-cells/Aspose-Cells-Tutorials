@@ -30,10 +30,6 @@ title: How to Use Excel for Mail Merge – Complete C# Guide
 url: /net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Excel for Mail Merge – Complete C# Guide
 
 Ever wondered **how to use Excel for mail merge** without opening Excel manually each time? You’re not the only one. In many corporate dashboards we need to sprinkle data into a pre‑formatted spreadsheet, then ship the result to a client or a reporting system. The good news? With a few lines of C# you can turn an empty workbook into a fully‑featured mail‑merge template and let the engine do the heavy lifting.
@@ -251,17 +247,10 @@ The screenshot (alt text includes the primary keyword) shows the exact placement
 
 There you have it—a full, runnable example that demonstrates **how to use Excel for mail merge** from start to finish, and shows you exactly how to **add opening tag to cell** for
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

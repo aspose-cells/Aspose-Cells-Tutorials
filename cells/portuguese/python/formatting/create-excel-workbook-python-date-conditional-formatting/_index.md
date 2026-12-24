@@ -35,10 +35,6 @@ title: Criar formatação condicional de data em planilha Excel com Python
 url: /pt/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar workbook Excel Python com formatação condicional de data
 
 Se você precisa **criar Excel workbook Python** e destacar automaticamente células que correspondam a uma data específica, este tutorial mostra exatamente como fazer. Você aprenderá a aplicar **formatação condicional baseada em data** para que as datas de ontem fiquem em rosa, usando a biblioteca Aspose.Cells.
@@ -254,8 +250,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells Java และ Smart Markers
 
 ## การแนะนำ
@@ -235,11 +228,3 @@ A: เครื่องหมายอัจฉริยะช่วยให�
 
 **ถาม: ตัวเลือกการอนุญาตสิทธิ์สำหรับ Aspose.Cells มีอะไรบ้าง**
 A: ตัวเลือก ได้แก่ ทดลองใช้งานฟรี ใบอนุญาตชั่วคราว และการซื้อแบบเต็มรูปแบบ เยี่ยมชม [เว็บไซต์ของ Aspose](https://purchase.aspose.com/buy) สำหรับข้อมูลเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

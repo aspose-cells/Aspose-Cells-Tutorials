@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの表示
 
 ## 導入
@@ -80,11 +74,3 @@ Aspose.Cells for .NET を使えば、Excel に簡単に改ページプレビュ�
 Aspose.Cells for .NET を使用してワークシートのペインを分割する方法をステップバイステップで解説します。データ分析とビューのカスタマイズ機能の向上に最適です。
 ### [ワークシートにズーム係数を適用する](./apply-zoom-factor/)
 Aspose.Cells for .NET を使用して、Excel ワークシートのズーム率を調整する方法を学びます。読みやすさとデータのプレゼンテーションを向上させるためのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

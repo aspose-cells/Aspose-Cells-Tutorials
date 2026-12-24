@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Aggiungi interruzioni di pagina
 
 ## Introduzione
@@ -127,11 +121,3 @@ Sì! Usa semplicemente il `Add` metodo per più celle per creare ulteriori inter
 ### Esiste una community per il supporto di Aspose?
 
 Certamente! Puoi accedere al forum della community di Aspose per supporto e discussioni. [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

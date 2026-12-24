@@ -36,10 +36,6 @@ title: Hogyan adjunk hozzá váltakozó oszlopszíneket az Excelben C#-val
 url: /hu/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá váltakozó oszlopszíneket az Excelben C#-al
 
 Ha **alternating column colors excel**-re van szükséged egy alkalmazásodból generált jelentésben, ez az útmutató egy teljes megoldást mutat be. Megmutatjuk, hogyan hozhatsz létre egy Excel-fájlt egy `DataTable`-ból, hogyan állítsd be a cella háttérszínét C#-stílusban, és hogyan importáld a datatable-t Excelbe, miközben minden oszlopra külön stílust alkalmazol.
@@ -252,8 +248,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

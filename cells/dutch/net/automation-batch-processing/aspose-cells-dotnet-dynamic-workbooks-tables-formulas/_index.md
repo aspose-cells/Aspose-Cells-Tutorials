@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische Excel-werkmappen met Aspose.Cells .NET
 
 ## Invoering
@@ -182,11 +175,3 @@ Deze tutorial biedt een uitgebreide handleiding voor het maken van dynamische we
    - Een krachtige bibliotheek waarmee ontwikkelaars met Excel-spreadsheets in een .NET-omgeving kunnen werken en die functies biedt zoals het maken van werkmappen, gegevensbewerking en formuleberekeningen.
 2. **Hoe installeer ik Aspose.Cells voor .NET?**
    - Gebruik de hierboven genoemde .NET CLI- of Package Manager Console-opdrachten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

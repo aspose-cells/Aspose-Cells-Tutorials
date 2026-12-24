@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo báo cáo Excel động và cấu hình dấu trang PDF bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -197,11 +190,3 @@ Hướng dẫn này đề cập đến các khía cạnh chính của việc qu�
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Mua giấy phép](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

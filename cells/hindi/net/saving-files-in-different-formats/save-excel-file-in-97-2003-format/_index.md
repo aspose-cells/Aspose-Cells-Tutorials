@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ाइल को 97-2003 प्रारूप में सहेजें
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 आप एक्सेल फाइलों को विभिन्न प्रारूपों जैसे XLS, XLSX, CSV, PDF आदि में सहेज सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 दौरा करना [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) मदद के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

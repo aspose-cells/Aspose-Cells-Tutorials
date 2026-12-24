@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định khả năng tương thích của tệp Excel theo chương trình trong .NET
 
 ## Giới thiệu
@@ -248,11 +242,3 @@ Bạn có thể sử dụng `StringValue` tài sản của một `Cell` đối t
 
 ### Tôi có thể tùy chỉnh định dạng ô ngoài chiều cao và chiều rộng của hàng không?  
 Chắc chắn rồi! Aspose.Cells cho phép định dạng ô mở rộng. Bạn có thể thay đổi kiểu phông chữ, màu sắc, đường viền, định dạng số và nhiều hơn nữa thông qua `Style` lớp học.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

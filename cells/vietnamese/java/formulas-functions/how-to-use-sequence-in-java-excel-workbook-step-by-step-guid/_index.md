@@ -44,10 +44,6 @@ title: Cách Sử Dụng SEQUENCE trong Workbook Excel Java – Hướng Dẫn T
 url: /vi/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng SEQUENCE trong Sổ Làm Việc Excel Java – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách sử dụng sequence** để điền một dải ô mà không cần viết vòng lặp chưa? Bạn không phải là người duy nhất. Trong Excel hiện đại, hàm `SEQUENCE` tạo ra một dải số tràn (spill‑range), và với Java bạn có thể đưa sức mạnh đó trực tiếp vào một sổ làm việc.  
@@ -219,8 +215,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Lưu Sổ Excel với Aspose.Cells cho Java – Hướng Dẫn Toàn Diện](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Cách Tải và Lưu Excel dưới dạng CSV Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java: Cách Thêm Bản Đồ XML và Lưu dưới dạng XLSX (Hướng Dẫn 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumkonverziós folyamatkövetés TIFF formátumban programozottan .NET-ben
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Bár ingyenesen kipróbálható, a teljes funkcionalitás eléréséhez éles k�
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) a közösség és az Aspose csapat segítségéért.
 ### Hogyan kezdjem el az Aspose.Cells használatát?  
 Letöltheted a könyvtárat és megnézheted a [dokumentáció](https://reference.aspose.com/cells/net/) oktatóanyagokért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

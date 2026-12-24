@@ -23,10 +23,6 @@ title: Baca Tulis Excel C# – Panduan Lengkap Membaca dan Menulis Sel Excel
 url: /id/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Panduan Lengkap Membaca dan Menulis Sel Excel
 
 Pernah mencoba **read write Excel C#** dan berakhir dengan pengecualian yang membingungkan atau tanggal yang tidak cocok? Anda tidak sendirian. Banyak pengembang mengalami kesulitan ketika mereka harus mengambil tanggal era Jepang dari lembar kerja dan kemudian menyimpan `DateTime` yang tepat kembali ke sel yang sama.  
@@ -240,8 +236,3 @@ Anda baru saja menguasai **read write Excel C#** dengan mempelajari cara **read 
 Apa selanjutnya? Cobalah memperluas skrip untuk memproses seluruh kolom tanggal era, atau jelajahi opsi pemformatan kaya Aspose.Cells untuk menata sel output. Anda juga dapat bereksperimen dengan pustaka lain seperti EPPlus atau ClosedXML—sebagian besar logika tetap sama, hanya pemanggilan API yang berbeda.
 
 Ada pertanyaan atau skenario Excel yang rumit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,12 +50,6 @@ url: /el/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βασικές Συναρτήσεις Excel
 
 ## Εισαγωγή στις Βασικές Συναρτήσεις Excel
@@ -108,8 +102,6 @@ weight: 10
 ### [Μάθημα Συναρτήσεων Ημερομηνίας Excel](./excel-date-functions-tutorial/)
 Μάθετε τις Συναρτήσεις Ημερομηνίας του Excel χρησιμοποιώντας το Aspose.Cells for Java. Εξερευνήστε οδηγούς βήμα‑βήμα με κώδικα πηγής.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Συχνές Ερωτήσεις
 
 **Q: Ποια βασική συνάρτηση excel πρέπει να χρησιμοποιήσω για να αθροίσω μια στήλη αριθμών;**  
@@ -138,10 +130,3 @@ A: Όχι, το Aspose.Cells υλοποιεί τη δική του μηχανή 
 - [Αποδοτική Διαχείριση Βιβλίου Εργασίας Excel σε Java Χρησιμοποιώντας το Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Μαθήματα Διαχείρισης Δεδομένων Excel για το Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Μαθήματα Αυτοματοποίησης Excel και Επεξεργασίας Μαζικών Εργασιών για το Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

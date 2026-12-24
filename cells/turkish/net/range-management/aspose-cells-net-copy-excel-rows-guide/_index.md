@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel Satır Kopyalama Nasıl Uygulanır: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,11 +163,3 @@ Artık Aspose.Cells for .NET kullanarak Excel'de satırları etkili bir şekilde
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklar ve yukarıda özetlenen adımlarla, Excel otomasyon görevlerinizi geliştirmek için Aspose.Cells for .NET'ten yararlanmaya hazırsınız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

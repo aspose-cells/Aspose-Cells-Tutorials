@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeto de pasta de trabalho VBA
 
 ## Introdução
@@ -44,11 +38,3 @@ Aprenda a copiar com eficiência o Designer de Formulários de Usuário de Macro
 Aprenda a verificar o status de proteção de projetos VBA no Excel usando o Aspose.Cells para .NET, da criação à verificação. Guia fácil com exemplos de código.
 ### [Proteja com senha o projeto VBA da pasta de trabalho do Excel usando Aspose.Cells](./password-protect-vba-project/)
 Proteja facilmente seu projeto VBA no Excel com senha usando o Aspose.Cells para .NET. Siga este guia passo a passo para maior segurança.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

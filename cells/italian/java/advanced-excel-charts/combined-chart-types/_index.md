@@ -88,10 +88,6 @@ url: /it/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta il grafico in PNG e aggiungi serie di dati per un grafico combinato
 
 In questo tutorial **aggiungerai serie di dati** a una cartella di lavoro Excel, **combinerai elementi di grafico a linee e a colonne**, e imparerai come **esportare il grafico in PNG** usando Aspose.Cells per Java. Ti guideremo passo passo—dalla configurazione della cartella di lavoro, all'aggiunta del grafico a un foglio di lavoro, alla personalizzazione della legenda, fino a **salvare la cartella di lavoro come XLSX** e generare un'immagine PNG del grafico. Alla fine, avrai un grafico combinato pronto all'uso che potrai incorporare in report o dashboard.
@@ -239,11 +235,3 @@ R: Documentazione completa e ulteriori esempi sono disponibili sul sito di rifer
 - [Come aggiungere etichette ai grafici Excel usando Aspose.Cells per Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Come creare un grafico Excel con linea di tendenza ed esportarlo in immagine usando Aspose.Cells per Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Esporta grafici Excel in PDF usando Aspose.Cells per Java: Guida alle dimensioni personalizzate della pagina](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Excel Sparkline'larda Ustalaşma
 Aspose.Cells for Java kullanarak kıvılcım çizgilerini zahmetsizce oluşturup yöneterek Excel verilerinizin tüm potansiyelini açığa çıkarın. Bu kapsamlı kılavuz, veri içgörülerini geliştirmek için dinamik görselleştirmeler eklerken çalışma kitaplarını okuma, değiştirme ve kaydetme konusunda size yol gösterecektir.
 
@@ -164,11 +157,3 @@ Bu kılavuzu takip ederek, Excel çalışma kitaplarını ve kıvılcım çizelg
 - Ücretsiz deneme: [Aspose Hücrelerini deneyin](https://releases.aspose.com/cells/java/)
 - Geçici lisans: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - Destek: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekcreatie en -styling onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -234,11 +227,3 @@ Klaar voor de volgende stap? Probeer deze oplossingen vandaag nog!
 - **Download**: Krijg toegang tot de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/net/).
 - **Aankoop- en proeflicenties**: Ontdek de aankoopopties en proeflicenties op [Aspose Aankoop](https://purchase.aspose.com/buy) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina's.
 - **Ondersteuningsforum**: Neem deel aan discussies of stel vragen in de [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

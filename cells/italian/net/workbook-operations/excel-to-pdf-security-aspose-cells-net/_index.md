@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire Excel in PDF in modo sicuro utilizzando Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -205,11 +198,3 @@ A5: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per
 - **Supporto:** Ricevi aiuto dalla comunità Aspose ([Collegamento](https://forum.aspose.com/c/cells/9))
 
 Intraprendi oggi stesso il tuo viaggio verso la conversione sicura dei documenti con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何在 Java 中建立包含日本年號日期的 Excel 工作簿
 url: /zh-hant/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立含有日本元號日期的 Excel 活頁簿
 
 如果您需要 **建立 Excel 活頁簿** 以儲存日本元號日期，本指南將為您示範完整步驟。您將會看到如何將儲存格格式設定為 General、套用儲存格樣式，最後 **儲存活頁簿為 XLSX**，以確保日期能正確被解讀。
@@ -195,8 +191,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Excel 活頁簿初始化與儲存格樣式設定（使用 Aspose.Cells Java）：完整指南](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 活頁簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 活頁簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

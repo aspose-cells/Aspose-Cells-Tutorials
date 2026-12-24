@@ -35,10 +35,6 @@ title: Como excluir tabela do Excel usando C# – guia passo a passo
 url: /pt/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como excluir tabela do Excel usando C# – guia passo a passo
 
 Se você precisa **delete table from Excel** programaticamente, este guia mostra exatamente como fazer isso com C#. Você verá um exemplo completo e executável que carrega uma pasta de trabalho Excel, remove a primeira tabela e salva o resultado. O mesmo padrão também cobre **read excel file c#** e **load excel workbook c#**, para que você possa adaptá-lo a qualquer cenário de automação.
@@ -243,8 +239,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Ler Arquivo Excel C# – Como Carregar Pasta de Trabalho Excel C# de Forma Eficiente](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [Como excluir linhas de uma tabela Excel e mudar seu nome em C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [Como Renomear Tabela no Excel com C# – Guia Passo a Passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

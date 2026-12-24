@@ -25,10 +25,6 @@ title: Как задать параметры PDF в C# – экспорт Exce
 url: /ru/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить параметры PDF в C# – экспорт Excel в PDF
 
 Когда‑нибудь задавались вопросом, **как установить PDF** параметры при необходимости экспортировать книгу Excel из C#? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда вывод PDF по умолчанию выглядит нормально, но не проходит проверку соответствия или упускает нюансы форматирования.  
@@ -278,8 +274,3 @@ A: Use `PdfSaveOptions` with `EnableMemoryOptimization = true` and consider expo
 - Автоматизацию пакетных конвертаций для целых папок Excel‑файлов
 
 Экспериментируйте с параметрами и делитесь в комментариях, какой вариант сэкономил вам больше всего времени. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

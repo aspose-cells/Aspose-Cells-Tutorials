@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 셀 수식 사용자 지정
 오늘날 데이터 중심 세상에서 스프레드시트 수식을 사용자 지정하고 지역화하는 것은 여러 지역에 걸쳐 운영되는 기업에게 매우 중요합니다. 이 튜토리얼에서는 Aspose.Cells .NET을 활용하여 셀 수식의 세계화 설정을 사용자 지정하는 방법을 살펴봅니다. 이는 다국어 애플리케이션 개발자에게 강력한 기능입니다.
 
@@ -149,11 +142,3 @@ A5: 추가 정보와 코드 샘플은 공식 문서와 커뮤니티 포럼에서
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells .NET에서 사용자 지정 전역화 설정을 구현하고 활용하는 방법을 확실히 이해하셨을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

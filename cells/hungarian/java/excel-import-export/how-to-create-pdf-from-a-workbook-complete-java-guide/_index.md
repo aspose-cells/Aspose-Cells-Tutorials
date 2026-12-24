@@ -23,10 +23,6 @@ title: Hogyan készítsünk PDF-et egy munkafüzetből – Teljes Java útmutat�
 url: /hu/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF-et egy munkafüzetből – Teljes Java útmutató
 
 Gondolkodtál már azon, **how to create PDF** közvetlenül egy Excel munkafüzetből, anélkül, hogy harmadik fél konverterekkel kellene bajlódni? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors PDF exportot, HTML előnézetet vagy bonyolult tömbképleteket szeretne – mindezt egy lépésben.  
@@ -294,8 +290,3 @@ A GridJs egy könnyű JavaScript rács, amelyet az Aspose HTML-be tud renderelni
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตัดช่องว่างที่ซ้ำซ้อนออกจาก HTML ด้วย Aspose.Cells สำหรับ .NET
 
 ## วิธีการทำความสะอาดข้อมูล HTML ที่นำเข้าไปยัง Excel โดยใช้ Aspose.Cells สำหรับ .NET
@@ -173,12 +166,3 @@ A: แน่นอน! Aspose.Cells รองรับรูปแบบต่�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมสำหรับการเรียนรู้การนำเข้าและจัดการข้อมูลโดยใช้ Aspose.Cells สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

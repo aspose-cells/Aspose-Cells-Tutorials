@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 서식이 적용된 행 삽입
 
 ## 소개
@@ -158,11 +151,3 @@ Aspose.Cells를 사용하여 Excel에서 서식이 적용된 행을 삽입하는
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 솔루션을 Java 애플리케이션에 구현할 준비가 되셨나요? Aspose.Cells를 사용하여 Excel 파일 작업을 얼마나 간소화할 수 있는지 직접 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

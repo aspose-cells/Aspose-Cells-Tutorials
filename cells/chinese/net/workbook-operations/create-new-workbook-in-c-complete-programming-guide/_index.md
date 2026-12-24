@@ -20,10 +20,6 @@ title: 在 C# 中创建新工作簿 – 完整编程指南
 url: /zh/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作簿 – 完整编程指南
 
 是否曾经需要在 C# 中**创建新工作簿**却不知从何入手？你并非唯一。无论是自动化报告流水线，还是仅在代码中玩转 Excel 公式，能够创建工作簿、插入诸如 `EXPAND` 或 `COT` 的公式，然后**将工作簿保存到文件**，都是任何 .NET 开发者的核心技能。
@@ -173,8 +169,3 @@ Excel 已内置三角函数转换，使用 `COT` 可避免手动计算 `1 / TAN(
 随意实验：更改数组值、调整角度，或将结果写入不同的工作表。将 C# 与 Excel 现代公式引擎结合，天地无限。
 
 祝编码愉快，愿你的电子表格始终正确计算！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit sešit ODS a přidat grafické pozadí v Aspose.Cells pro .NET
 
 ## Zavedení
@@ -174,11 +167,3 @@ A5: Použijte `Workbook` metody třídy pro nastavení různých vlastností, ja
 - **Bezplatná zkušební verze**: [Verze Aspose pro .NET](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

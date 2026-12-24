@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Formen in Java mit Aspose.Cells meistern: Eine vollständige Anleitung
 
 ## Einführung
@@ -192,11 +185,3 @@ Tauchen Sie ein in die erweiterten Funktionen von Aspose.Cells oder experimentie
 - **Kostenlose Testversion**: Beginnen Sie noch heute mit dem Experimentieren mit einer kostenlosen Testversion.
 - **Temporäre Lizenz**: Beantragen Sie vorübergehenden Vollzugriff auf Funktionen.
 - **Support-Forum**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

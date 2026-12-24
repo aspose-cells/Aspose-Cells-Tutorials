@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv laddning av Excel-filer utan diagram med Aspose.Cells .NET
 
 ## Introduktion
@@ -179,11 +172,3 @@ Redo att börja optimera din Excel-bearbetning? Testa att implementera lösninge
 - **Dokumentation**Utforska djupgående guider på [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/).
 - **Ladda ner Aspose.Cells**Hämta den senaste versionen från [Sida med utgåvor](https://releases.aspose.com/cells/net/).
 - **Köplicens**Köp en licens för fullständig åtkomst på [Asposes köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

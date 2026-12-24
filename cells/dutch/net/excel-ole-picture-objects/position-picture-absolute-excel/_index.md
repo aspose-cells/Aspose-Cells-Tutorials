@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Positie Afbeelding (Absoluut) in Excel
 
 ## Invoering
@@ -95,11 +89,3 @@ Aspose.Cells is een commercieel product, maar u kunt beginnen met een gratis pro
 U kunt een tijdelijke vergunning aanvragen via de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) geleverd door Aspose.
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 De [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) bevat uitgebreide bronnen, inclusief codevoorbeelden en meer gedetailleerde functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

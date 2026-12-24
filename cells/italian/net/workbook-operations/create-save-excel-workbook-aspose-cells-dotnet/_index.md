@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e salvare una cartella di lavoro di Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -172,11 +165,3 @@ A5: Visita la loro documentazione ufficiale su [Documentazione di Aspose.Cells](
 - **Supporto**: Partecipa alle discussioni su [Forum Aspose](https://forum.aspose.com/c/cells/9) per il sostegno della comunità. 
 
 Intraprendi oggi stesso il tuo viaggio per creare soluzioni Excel dinamiche utilizzando Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

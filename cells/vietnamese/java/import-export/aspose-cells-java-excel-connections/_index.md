@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Quản lý kết nối sổ làm việc Excel
 
 ## Giới thiệu
@@ -205,11 +198,3 @@ Khi làm việc với các bảng tính lớn hoặc nhiều kết nối, hãy c
 - Tối ưu hóa việc sử dụng bộ nhớ bằng cách đóng ngay các đối tượng không sử dụng.
 - Xử lý dữ liệu thành từng phần nếu phải xử lý khối dữ liệu lớn.
 - Cập nhật Aspose.Cells for Java thường xuyên để cải thiện hiệu suất và sửa lỗi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

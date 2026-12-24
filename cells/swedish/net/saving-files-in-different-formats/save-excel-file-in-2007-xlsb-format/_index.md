@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel-fil i 2007 xlsb-format
 
 ## Introduktion
@@ -75,11 +69,3 @@ Xls-formatet är äldre och baserat på den binära filstrukturen, medan xlsb ä
 Du kan köpa en licens direkt från [Aspose köpsida](https://purchase.aspose.com/buy).
 ### Hur kan jag söka support för Aspose.Cells-problem?
 Om du stöter på några problem eller har frågor är du välkommen att besöka [supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

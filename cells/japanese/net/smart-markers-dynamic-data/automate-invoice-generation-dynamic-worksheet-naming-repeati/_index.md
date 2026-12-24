@@ -19,10 +19,6 @@ title: 請求書生成の自動化 – C#での動的ワークシート命名と
 url: /ja/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 請求書自動生成 – 動的ワークシート命名と繰り返し（C#）
 
 手動でシートをコピーせずに **請求書の自動生成** を行いたいと考えたことはありませんか？同じように、請求書ごとに別々のワークシートが必要で、シート名を注文番号に合わせたいという壁にぶつかる開発者は多いです。このチュートリアルでは、SmartMarker の `SmartMarkerProcessor` を使用してその問題を解決し、**ワークシートを動的に命名** する方法と **レコードごとにワークシートを繰り返す** 方法を紹介します。最後まで読めば、各請求書がそれぞれの名前付きタブに配置されたブックを生成する、実行可能な C# サンプルが手に入ります。
@@ -289,8 +285,3 @@ SmartMarker の **繰り返しワークシート機能** と **巧妙な命名�
 次のステップとして、明細テーブルの追加、条件付き書式の適用、あるいは同データを PDF にエクスポートして完全自動化された請求フローを構築してみてください。
 
 さらにレベルアップしたい方は、「Aspose.Cells を使った大量 Excel エクスポート」や「ワークシートの PDF 変換」や「C# から生成した請求書をメール送信」などの関連トピックを探求してみましょう。可能性は無限大です—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

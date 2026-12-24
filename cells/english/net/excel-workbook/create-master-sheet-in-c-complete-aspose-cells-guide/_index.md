@@ -21,10 +21,6 @@ title: Create master sheet in C# – Complete Aspose.Cells Guide
 url: /net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create master sheet in C# – Complete Aspose.Cells Guide
 
 Ever needed to **create master sheet** in an Excel file but weren’t sure how to handle a bunch of detail sheets that share the same base name? You’re not alone. In many reporting scenarios you end up with dozens of detail tabs, and the default behavior of most libraries is to throw an exception when two sheets would end up with the same name.  
@@ -237,8 +233,3 @@ Absolutely. The `Save` method writes the Open XML package that Excel expects. Yo
 | Tip | Why it matters |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Java ile CSV Nasıl Dışa Aktarılır – Önemli Basamakları Belirle v
 url: /tr/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile CSV Dışa Aktarma – Önemli Basamakları Ayarlama ve Aralığı CSV'ye Aktarma
 
 Hiç Java çalışma kitabından sayısal hassasiyeti kaybetmeden **csv nasıl dışa aktarılır** diye merak ettiniz mi? Belki hızlı bir `toString()` denediniz ve yuvarlama hatalarıyla dolu bir karmaşa ortaya çıktı. Bu, özellikle finansal veriler veya bilimsel sonuçlar için **önemli basamakları ayarlamanız** gerektiğinde yaygın bir sorundur.  
@@ -261,8 +257,3 @@ Ayrıca diskte `output/pivot.png` (pivot varsa) ve `output/commented.xlsx` dosya
 
 - **Sayfam farklı bir sayı yerel ayarı (locale) kullanıyorsa ne yapmalıyım?**  
   Dışa aktarmadan önce `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` çağrısını ekleyin; bu ayar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

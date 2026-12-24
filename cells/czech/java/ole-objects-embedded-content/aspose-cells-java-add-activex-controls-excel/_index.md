@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat ovládací prvky ActiveX do Excelu pomocí Aspose.Cells v Javě: Kompletní průvodce
 
 ## Zavedení
@@ -199,11 +192,3 @@ A: I když je optimalizováno pro výkon, četné složité tvary a ovládací p
 - **Nákup**Zakoupit licenci přes [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatným nebo dočasným přístupem prostřednictvím poskytnutých odkazů.
 - **Podpora**Zapojte se do diskusí nebo se zeptejte na otázky [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

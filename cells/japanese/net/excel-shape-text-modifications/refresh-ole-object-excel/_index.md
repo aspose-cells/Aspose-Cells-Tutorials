@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で OLE オブジェクトを更新する
 
 ## 導入
@@ -76,11 +70,3 @@ OLE オブジェクトを使用すると、さまざまな種類のファイル 
 Aspose.Cellsは無料ではありませんが、無料トライアルをご利用いただけます。ダウンロードしてご利用ください。 [ここ](https://releases。aspose.com/).
 ### Aspose.Cells のサポートはどこで受けられますか?
 Aspose サポートフォーラムは、質問やトラブルシューティングなど、サポートが必要な場合に最適なリソースです ([サポートフォーラム](https://forum.aspose.com/c/cells/9)）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

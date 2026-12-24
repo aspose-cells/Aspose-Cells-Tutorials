@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตรายการสูตร Power Query ในเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -90,12 +84,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 ตรวจสอบเอกสารเพื่อดูคำแนะนำและตัวอย่างโดยละเอียด เยี่ยมชม [เอกสารประกอบ](https://reference-aspose.com/cells/net/).
 ### ฉันจะรายงานจุดบกพร่องหรือปัญหาเกี่ยวกับ Aspose.Cells ได้อย่างไร
 คุณสามารถเข้าถึงฟอรัมที่ได้รับการสนับสนุนเพื่อขอความช่วยเหลือเกี่ยวกับปัญหาใดๆ ที่คุณประสบ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

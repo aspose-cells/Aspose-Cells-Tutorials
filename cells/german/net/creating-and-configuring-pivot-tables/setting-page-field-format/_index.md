@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Festlegen des Seitenfeldformats in .NET
 
 ## Einführung
@@ -116,11 +110,3 @@ Ja, Aspose.Cells ist eine eigenständige Bibliothek, für die keine Installation
 Detaillierten Support und Foren finden Sie unter [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9).
 ### Wie kann ich eine vorläufige Lizenz erhalten?
 Eine temporäre Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

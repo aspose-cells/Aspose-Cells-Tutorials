@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Set Excel Worksheet Tab Color Using Aspose.Cells for Java: A Complete Guide
 
 ## Introduction
@@ -169,12 +162,3 @@ Next steps include experimenting with other features offered by Aspose.Cells or 
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/java/)
 
 Explore these resources to deepen your understanding and expand the capabilities of your Excel file manipulations with Aspose.Cells for Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

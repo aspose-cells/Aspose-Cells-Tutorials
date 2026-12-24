@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-bladen naar JPEG-afbeeldingen met Aspose.Cells voor .NET
 
 In de snelle wereld van vandaag kan het efficiënt converteren van Excel-sheets naar afbeeldingen workflows stroomlijnen en presentaties verbeteren. Deze tutorial begeleidt u bij het transformeren van Excel-werkbladen naar JPEG-afbeeldingen met Aspose.Cells voor .NET, een krachtige bibliotheek die bestandsbewerking vereenvoudigt.
@@ -148,11 +141,3 @@ De volgende stappen omvatten het experimenteren met verschillende renderingoptie
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

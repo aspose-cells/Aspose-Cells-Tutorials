@@ -43,10 +43,6 @@ title: Como excluir o cabeçalho da tabela no Excel com Java – Guia completo
 url: /pt/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Excluir o Cabeçalho da Tabela no Excel com Java – Guia Completo
 
 **Como excluir o cabeçalho da tabela no Excel usando Java** é uma pergunta que surge com frequência quando você começa a automatizar planilhas. Talvez você esteja gerando um relatório e o cabeçalho padrão seja apenas ruído, ou talvez precise **excluir várias linhas Excel** para remover dados obsoletos. Seja qual for o caso, você encontrará um caminho claro aqui, e ainda mostraremos como **remover a primeira linha de dados** sem quebrar a estrutura da tabela.
@@ -242,8 +238,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como excluir linhas no Excel usando Aspose.Cells para Java | Guia e Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Gerenciamento eficiente de linhas no Excel usando Aspose.Cells para Java: Inserir e excluir linhas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Como remover linhas em branco de arquivos Excel usando Aspose.Cells para Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestand openen via stream
 
 ## Invoering
@@ -78,11 +72,3 @@ U kunt ondersteuning en hulp van de community vinden op de [Aspose Forum](https:
 Absoluut! Je kunt de [gratis proefperiode](https://releases.aspose.com/) om te zien of het aan uw behoeften voldoet.
 ### Hoe kan ik Aspose.Cells kopen?
 U kunt Aspose.Cells rechtstreeks bij de [aankooplink](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

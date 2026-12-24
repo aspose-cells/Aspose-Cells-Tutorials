@@ -45,10 +45,6 @@ title: C#でExcelブックを作成 – セルから日付を読み取る完全�
 url: /ja/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブック C# の作成 – セルから日付を読み取る完全ガイド
 
 Excel ワークブック C# を作成する必要があったが、セルから日付を取得する方法が分からなかったことはありませんか？ あなただけではありません。レガシーデータを取り込む場合や、レポートツールを構築する場合、あるいは単にスプレッドシートを自動化する場合でも、日付を正しく扱うのは大変な頭痛の種です—特にソースが非グレゴリオ暦を使用している場合はなおさらです。
@@ -272,8 +268,3 @@ namespace ExcelDateDemo
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

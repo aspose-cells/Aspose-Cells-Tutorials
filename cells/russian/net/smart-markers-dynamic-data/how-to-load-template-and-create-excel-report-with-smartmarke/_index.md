@@ -24,10 +24,6 @@ title: Как загрузить шаблон и создать Excel‑отчё
 url: /ru/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить шаблон и создать Excel‑отчёт с помощью SmartMarker
 
 Когда‑нибудь задавались вопросом, **как загрузить шаблон** и превратить его в готовый Excel‑отчёт всего в несколько строк кода C#? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые пытаются автоматизировать отчётность. Хорошая новость в том, что с Aspose.Cells SmartMarker вы можете **обрабатывать excel‑шаблоны**, автоматически переименовывать листы при необходимости и получать готовую книгу без открытия Excel.
@@ -245,8 +241,3 @@ class ExcelReportGenerator
 Есть вопросы или нашли сложный кейс? Оставляйте комментарий ниже — продолжим обсуждение. Приятного кодинга! 
 
 ![Как загрузить шаблон в Excel с помощью SmartMarker](/images/how-to-load-template-excel.png "как загрузить шаблон")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

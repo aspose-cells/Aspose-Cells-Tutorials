@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie eine Spalte mit Aspose.Cells .NET in C#
 
 Im Datenmanagement ist die programmgesteuerte Aktualisierung und Bearbeitung von Excel-Dateien oft unerlässlich. Das Löschen von Spalten aus Arbeitsblättern aufgrund geänderter Anforderungen oder fehlerhafter Einträge ist eine häufige Aufgabe. Diese Anleitung hilft Ihnen beim nahtlosen Löschen von Spalten mit Aspose.Cells für .NET in Ihren C#-Anwendungen.
@@ -173,12 +166,3 @@ Das Löschen einer Spalte aus einem Excel-Arbeitsblatt mit Aspose.Cells in C# is
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit Aspose.Cells für .NET können Sie Excel-Dateien in Ihren C#-Anwendungen einfach und präzise verwalten. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cách xuất Excel sang HTML mà vẫn giữ các ô cố định
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang HTML đồng thời giữ lại các vùng cố định (frozen panes)
 
 Nếu bạn cần xuất Excel sang HTML và giữ cho các vùng cố định hiển thị, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ học cách chuyển đổi Excel sang HTML, lưu workbook dưới dạng HTML và bảo tồn các vùng cố định mà không cần xử lý hậu kỳ.
@@ -186,8 +182,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Save Excel as HTML with Frozen Panes – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Export Excel to HTML – Preserve Frozen Rows in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Wie man den Kotangens in Excel berechnet – Komplettanleitung
 url: /de/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Kotangens in Excel berechnet – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man den Kotangens in Excel** berechnet, ohne einen wissenschaftlichen Taschenrechner herauszuholen? Sie sind nicht allein. Egal, ob Sie ein Finanzmodell, ein Physik‑Arbeitsblatt erstellen oder einfach nur gerne mit Trigonometrie spielen – die Beherrschung der Kotangens‑Funktion in Excel kann Ihnen jede Menge Zeit sparen.
@@ -227,18 +223,10 @@ Die `MAP`‑Funktion (verfügbar in neueren Excel‑Builds) wendet `COT` auf jed
 
 Unten finden Sie die **gesamte Quellcodedatei**, die Sie in Ihre IDE kopieren‑und‑einfügen können. Keine versteckten Abhängigkeiten, alles, was Sie brauchen, ist hier enthalten.
 
-
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

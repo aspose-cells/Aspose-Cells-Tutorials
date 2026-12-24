@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie obszaru wydruku do pliku HTML w programie Excel programowo
 
 ## Wstęp
@@ -104,11 +98,3 @@ Aspose.Cells oferuje bezpłatny okres próbny, jednak aby móc korzystać z nieg
 Oczywiście! Aspose.Cells umożliwia solidne możliwości automatyzacji dla różnych operacji Excela.
 ### Gdzie mogę znaleźć więcej pomocy lub dokumentacji?
 Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) lub odwiedź [forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

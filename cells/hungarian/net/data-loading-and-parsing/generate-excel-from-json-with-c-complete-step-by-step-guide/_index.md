@@ -31,10 +31,6 @@ title: Excel generálása JSON‑ból C#‑val – Teljes lépésről‑lépésr
 url: /hu/net/data-loading-and-parsing/generate-excel-from-json-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel generálása JSON‑ból C#‑val – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **generálj Excel‑t JSON‑ból** anélkül, hogy manuálisan megnyitnád az Excelt? Nem vagy egyedül. Sok fejlesztőnek kell API‑válaszokat, konfigurációs fájlokat vagy egyszerű adatdumpokat kész, megbízható és felhasználói beavatkozás nélküli táblázatokká alakítania.  
@@ -254,8 +250,3 @@ Van kérdésed konkrét JSON‑szerkezetek kezeléséről vagy a kimeneti formá
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

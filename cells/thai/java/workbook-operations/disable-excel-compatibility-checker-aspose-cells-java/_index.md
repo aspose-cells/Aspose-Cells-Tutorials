@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปิดใช้งานตัวตรวจสอบความเข้ากันได้ในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -134,11 +127,3 @@ workbook.save(dataDir + "DCChecker_out.xls");
 - [รับทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

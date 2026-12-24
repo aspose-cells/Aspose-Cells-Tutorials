@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से Excel फ़ाइल को Markdown में परिवर्तित करना
 
 ## परिचय
@@ -96,11 +90,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 बिल्कुल। आप एक निर्देशिका में कई एक्सेल फ़ाइलों के माध्यम से लूप कर सकते हैं और उन्हें मार्कडाउन या किसी अन्य प्रारूप में परिवर्तित कर सकते हैं।
 ### क्या लाइब्रेरी पुराने एक्सेल प्रारूपों का समर्थन करती है?  
 हाँ, यह पुराने प्रारूपों का समर्थन करता है जैसे `.xls` साथ ही नए जैसे `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

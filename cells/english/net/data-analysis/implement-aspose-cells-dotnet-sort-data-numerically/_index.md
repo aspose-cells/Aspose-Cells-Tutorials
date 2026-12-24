@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Aspose.Cells .NET for Numerical Data Sorting in Excel
 
 Sorting numerical data efficiently is crucial for enhancing insights and productivity. This guide will show you how to use Aspose.Cells for .NET to sort data numerically in Excel files using C#. Whether handling financial data or other datasets, mastering this skill can save time and improve accuracy.
@@ -175,12 +168,3 @@ Ready to implement this solution? Try it out today!
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

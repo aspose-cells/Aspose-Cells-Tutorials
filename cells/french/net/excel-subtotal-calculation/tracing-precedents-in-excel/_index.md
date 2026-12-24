@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suivi des précédents dans Excel
 
 ## Introduction
@@ -94,12 +88,3 @@ Oui, vous pouvez ; parcourez simplement le `ReferredAreaCollection` pour accéde
 Oui, Aspose.Cells prend en charge .NET Core, vous pouvez donc l'utiliser sur différents frameworks .NET.
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Vous pouvez obtenir de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการบีบอัดไฟล์ XLSB ใน Java ด้วย Aspose.Cells
 
 ในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการไฟล์ Excel ขนาดใหญ่อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา ไม่ว่าคุณจะกำลังจัดการรายงานทางการเงินหรือชุดข้อมูลจำนวนมาก การปรับขนาดไฟล์ให้เหมาะสมโดยไม่กระทบต่อประสิทธิภาพการทำงานก็สามารถสร้างการเปลี่ยนแปลงได้ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้งาน **Aspose.Cells สำหรับ Java** เพื่อปรับระดับการบีบอัดของไฟล์ XLSB (Excel Binary Workbook) เพื่อให้ประมวลผลได้เร็วขึ้นและลดความต้องการพื้นที่เก็บข้อมูล
@@ -193,11 +186,3 @@ workbook.save(outDir + "/LargeSampleFile_level_9_out.xlsb", options);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

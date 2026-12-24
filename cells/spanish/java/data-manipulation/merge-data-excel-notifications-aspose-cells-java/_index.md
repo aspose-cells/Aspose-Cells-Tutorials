@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar Aspose.Cells en Java para fusionar datos con notificaciones
 
 ## Introducción
@@ -221,12 +214,3 @@ A continuación se muestran algunos escenarios del mundo real en los que se pued
 ## Conclusión
 
 Siguiendo esta guía, ha aprendido a usar Aspose.Cells para Java eficazmente para combinar datos en plantillas de Excel y recibir notificaciones en tiempo real. Esta funcionalidad es invaluable en escenarios que requieren actualizaciones dinámicas de contenido con supervisión de cada paso.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

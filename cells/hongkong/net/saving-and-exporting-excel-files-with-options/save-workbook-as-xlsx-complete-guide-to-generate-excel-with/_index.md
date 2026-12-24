@@ -28,10 +28,6 @@ title: 將工作簿儲存為 XLSX – 完整指南：生成帶資料的 Excel
 url: /zh-hant/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存工作簿為 XLSX – 完整指南：產生帶資料的 Excel
 
 曾經需要 **儲存工作簿為 XLSX**，卻不清楚到底是哪個 API 呼叫會真正把檔案寫入磁碟嗎？你並不孤單。無論是建立報表儀表板或是一鍵匯出按鈕，掌握 **產生帶資料的 Excel** 都是每位 .NET 開發者必備的技能。
@@ -194,8 +190,3 @@ worksheet.Cells["C1"].PutValue("Result");
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana właściwości fragmentatora w Aspose.Cells .NET
 
 ## Wstęp
@@ -167,11 +161,3 @@ Oczywiście! Możesz się skontaktować na [forum wsparcia](https://forum.aspose
 
 ### Czy mogę używać Aspose.Cells również do tworzenia wykresów?
 Tak! Aspose.Cells ma rozbudowane funkcje tworzenia i manipulowania wykresami, oprócz slicerów i tabel danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع Excel باستخدام Aspose.Cells .NET: ضبط ألوان علامات تبويب ورقة العمل
 
 ## مقدمة
@@ -165,12 +158,3 @@ workbook.Save(outputDir + "outputSetWorksheetTabColor.xlsx");
 - **منتدى الدعم:** [انضم إلى المناقشة](https://forum.aspose.com/c/cells/9)
 
 استمتع بالبرمجة، ودع ملفات Excel الخاصة بك تتألق بالوضوح والتنظيم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

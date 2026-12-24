@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 取消受密碼保護的工作表
 
 ## 介紹
@@ -93,11 +87,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓您以程式設計�
 您可以探索完整的 [文件在這裡](https://reference。aspose.com/cells/net/).
 ### 如何購買 Aspose.Cells？
 您可以直接在以下網址購買 Aspose.Cells [此購買連結](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

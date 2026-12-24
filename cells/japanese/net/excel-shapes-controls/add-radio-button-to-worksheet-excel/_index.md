@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のワークシートにラジオボタンを追加する
 
 ## 導入
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 いいえ、追加できるラジオボタンの数に厳密な制限はありません。ただし、インターフェースはユーザーフレンドリーに保つことが重要です。
 ### Aspose.Cells を他のプログラミング言語で使用できますか?  
 はい、Aspose.CellsはJavaを含む複数のプログラミング言語をサポートしています。ただし、このチュートリアルでは特に.NETに焦点を当てています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

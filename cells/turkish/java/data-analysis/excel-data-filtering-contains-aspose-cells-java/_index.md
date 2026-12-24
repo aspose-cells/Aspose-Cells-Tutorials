@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak İçerir ile Excel Veri Filtrelemesi Nasıl Uygulanır
 
 ## giriiş
@@ -197,11 +190,3 @@ A5: Ziyaret edin [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/te
 - **Destek**: Konuyla ilgili yardım alın [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Bu kapsamlı rehberle, projelerinizde Aspose.Cells for Java'yı etkili bir şekilde uygulamak için donanımlı olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-data-validation-filter/apply-advanced-filter-of-microsoft-excel-in-csharp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Advanced Filter of Microsoft Excel in C#
 
 ## Introduction
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Once you’ve done that, you’re ready to start coding.
-
 
 ## Step 1: Load Your Source Workbook
 
@@ -112,11 +105,3 @@ Absolutely! You can get community support on the [Aspose forum](https://forum.as
 
 ### How do I obtain a temporary license for Aspose.Cells?
 You can request a temporary license from their purchase page [here](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

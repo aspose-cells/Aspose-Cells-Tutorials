@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Прочитать время создания связанных комментариев в рабочем листе
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Конечно! Вы можете изменить ссылку на ячейку в `GetThreadedComments` метод доступа к комментариям из любой ячейки.
 ### Где я могу получить поддержку по Aspose.Cells?
 Для получения поддержки вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

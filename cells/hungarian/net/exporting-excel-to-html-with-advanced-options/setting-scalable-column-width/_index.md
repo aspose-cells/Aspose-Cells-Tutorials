@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skálázható oszlopszélesség beállítása programozottan az Excelben
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Licenc vásárlása közvetlenül az Aspose-tól lehetséges a weboldalukon. [v�
 A HTML mellett Excel fájlokat konvertálhatsz olyan formátumokba, mint az XLSX, CSV, PDF és még sok más!
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz az Aspose felkeresésével [fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

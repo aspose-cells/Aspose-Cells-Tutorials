@@ -30,10 +30,6 @@ title: मेल मर्ज के लिए एक्सेल का उप�
 url: /hi/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel का उपयोग करके मेल मर्ज कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **Excel का उपयोग करके मेल मर्ज कैसे करें** इस बारे में सोचा है बिना हर बार मैन्युअली Excel खोलें? आप अकेले नहीं हैं। कई कॉरपोरेट डैशबोर्ड में हमें डेटा को एक प्री‑फ़ॉर्मेटेड स्प्रेडशीट में डालना पड़ता है, फिर परिणाम को क्लाइंट या रिपोर्टिंग सिस्टम को भेजना होता है। अच्छी खबर? कुछ ही C# लाइनों से आप एक खाली वर्कबुक को पूरी‑फ़ीचर वाला मेल‑मर्ज टेम्पलेट बना सकते हैं और इंजन को भारी काम करने दे सकते हैं।
@@ -258,8 +254,3 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 - [Aspose.Cells for .NET का उपयोग करके Excel सेल को नाम से एक्सेस कैसे करें: चरण‑दर‑चरण गाइड](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel सेल्स में बॉर्डर कैसे जोड़ें: चरण‑दर‑चरण गाइड](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में पेज ब्रेक कैसे जोड़ें - एक व्यापक गाइड](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

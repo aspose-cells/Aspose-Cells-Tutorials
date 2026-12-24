@@ -24,10 +24,6 @@ title: Как использовать WRAPCOLS в C# – Создание Excel
 url: /ru/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS в C# – Создание Excel Workbook с функциями Wrap
 
 Когда‑то задавались вопросом **как использовать WRAPCOLS**, автоматизируя Excel с помощью C#? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда нужно превратить горизонтальный диапазон в вертикальный массив без написания кучи кода. Хорошая новость в том, что Aspose.Cells делает это проще простого.
@@ -207,8 +203,3 @@ sheet["D1"].Formula = "WRAPROWS(A1:B1, 3)";
 * **Pro tip:** Оберните создание книги в блок `using`, если целитесь на .NET Core 3.1+ — это гарантирует своевременное освобождение всех ресурсов.
 * **Watch out for:** Установка одной и той же формулы в большом диапазоне без вызова `CalculateFormula()` может вызвать узкие места в производительности. По возможности группируйте формулы пакетно.
 * **Tip:** Если нужно считать обратно вычисленные значения в коде, вызовите `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

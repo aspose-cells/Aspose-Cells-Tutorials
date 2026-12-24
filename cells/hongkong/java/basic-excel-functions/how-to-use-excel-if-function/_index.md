@@ -73,12 +73,6 @@ url: /zh-hant/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 IF 函數於 Aspose.Cells for Java 計算 Excel 成績
 
 ## 介紹
@@ -203,12 +197,3 @@ A: 適合。此函式庫提供高效能的公式計算，支援 50 多種檔案�
 - [精通 Excel 外掛函數與 Aspose.Cells for Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [使用 Aspose.Cells 優化 Java Excel 公式計算](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [精通 Excel 資料呈現：數字與自訂日期格式化（Aspose.Cells for Java）](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden laden en parsen
 
 ## Invoering
@@ -75,11 +69,3 @@ Leer hoe u Excel-bestanden genereert vanuit JSON met C# met deze volledige staps
 Leer hoe u een Excel-werkmap maakt en datums uit cellen leest met Aspose.Cells voor .NET in C#.
 ### [Japanse era-datum parseren in C# – Complete gids](./parse-japanese-era-date-in-c-complete-guide/)
 Leer hoe u Japanse era-datums parseert in C# met Aspose.Cells voor .NET in deze volledige gids.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

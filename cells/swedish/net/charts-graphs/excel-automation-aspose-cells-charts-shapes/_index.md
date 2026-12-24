@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Skapa diagram och former i Excel-arbetsböcker med Aspose.Cells för .NET
 
 ## Introduktion
@@ -171,12 +164,3 @@ I den här handledningen lärde du dig hur du automatiserar skapandet av Excel-a
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du nu rustad att skapa sofistikerade Excel-arbetsböcker med Aspose.Cells för .NET. Börja utforska och utöka dina automatiseringsmöjligheter idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

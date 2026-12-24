@@ -64,10 +64,6 @@ title: C# kullanarak Excel tablosundan satırları nasıl sileriz
 url: /tr/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel tablosundan satırları silme C# – tam programlama rehberi
 
 Bir .xlsx dosyasında **Excel tablosundan satırları silmeniz** gerekiyorsa, bu öğretici C# ile bunu tam olarak nasıl yapacağınızı gösterir. Excel çalışma kitabını yükleyen, ilk tablodan belirli satırları kaldıran ve sonucu kaydeden kısa, çalıştırılabilir bir örnek göreceksiniz. Yaklaşım, popüler Aspose.Cells kütüphanesiyle çalışır ve diğer .NET Excel API'lerine uyarlanabilir.
@@ -270,8 +266,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Dosyasını Yükle C# – Satırları Silme ve Belirli Satırları Kaldırma](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [Aspose.Cells for .NET ile Excel'e Satır Ekleme ve Silme: Kapsamlı Rehber](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET ile Excel'de Boş Satırları Silme – Veri Temizliği](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

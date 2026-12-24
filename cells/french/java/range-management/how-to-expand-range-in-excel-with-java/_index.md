@@ -34,10 +34,6 @@ title: Comment étendre la plage dans Excel avec Java
 url: /fr/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment étendre une plage dans Excel avec Java
 
 Si vous avez besoin de **how to expand range** dans une feuille de calcul Excel depuis Java, ce guide vous fournit une solution complète et exécutable. Vous verrez comment **automate excel calculations**, **read excel file java**, et appliquer la fonction `EXPAND` sans quitter votre IDE.
@@ -177,8 +173,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Comment utiliser la fonction expand dans le traitement Excel Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Comment utiliser Expand en Java – Guide complet Excel](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

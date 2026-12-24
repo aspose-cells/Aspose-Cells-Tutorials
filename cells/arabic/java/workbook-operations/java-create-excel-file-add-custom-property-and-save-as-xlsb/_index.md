@@ -53,10 +53,6 @@ title: جافا إنشاء ملف إكسل، إضافة خاصية مخصصة و
 url: /ar/java/workbook-operations/java-create-excel-file-add-custom-property-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java إنشاء ملف إكسل، إضافة خاصية مخصصة وحفظه كـ XLSB
 
 إذا كنت بحاجة إلى **java create excel file** يحمل بيانات تعريفية إضافية، يوضح لك هذا الدليل كيفية القيام بذلك بالضبط. باستخدام Aspose.Cells for Java يمكنك إضافة خاصية مخصصة إلى ورقة عمل ثم **حفظ المصنف كـ xlsb** بثلاث خطوات بسيطة.
@@ -220,8 +216,3 @@ if (!projectId.equals(expectedId)) {
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

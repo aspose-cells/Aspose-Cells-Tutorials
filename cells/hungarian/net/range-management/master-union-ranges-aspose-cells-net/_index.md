@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tartományok egyesítése Excelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -159,11 +152,3 @@ Készen állsz a következő lépésre? Alkalmazd ezeket a technikákat a projek
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásra az Aspose.Cells for .NET segítségével, és alakítsd át az Excel fájlok kezelésének módját az alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

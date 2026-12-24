@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití atributu stylu kopírování v inteligentních značkách Aspose.Cells
 
 ## Zavedení
@@ -96,12 +90,3 @@ Aspose.Cells nabízí rozsáhlé možnosti přizpůsobení, které vám umožňu
 Ano, Aspose.Cells je navržen tak, aby byl kompatibilní s širokou škálou verzí Excelu, od Excelu 97 až po nejnovější verze. API dokáže číst, zapisovat a manipulovat se soubory Excelu v různých formátech, včetně XLS, XLSX, CSV a dalších.
 ### Mohu použít Aspose.Cells v produkčním prostředí?
 Rozhodně! Aspose.Cells je vyspělé a zavedené API používané vývojáři po celém světě v produkčních prostředích. Je známé svou spolehlivostí, výkonem a robustní sadou funkcí, což z něj činí spolehlivou volbu pro kritické aplikace.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvakbesturingselement toevoegen aan grafiek
 
 ## Invoering
@@ -166,11 +160,3 @@ U heeft toegang tot uitgebreide documentatie [hier](https://reference.aspose.com
 
 ### Hoe krijg ik ondersteuning als ik problemen ondervind?
 U kunt hulp krijgen via het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

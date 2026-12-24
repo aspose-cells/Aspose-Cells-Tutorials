@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer une colonne avec Aspose.Cells .NET en C#
 
 En gestion de données, la mise à jour et la manipulation programmatiques des fichiers Excel sont souvent essentielles. La suppression de colonnes dans des feuilles de calcul suite à des modifications des besoins ou à des erreurs est une tâche courante. Ce guide vous aidera à supprimer facilement des colonnes à l'aide d'Aspose.Cells pour .NET dans vos applications C#.
@@ -173,12 +166,3 @@ Supprimer une colonne d'une feuille de calcul Excel avec Aspose.Cells en C# est 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à Aspose.Cells pour .NET, gérez efficacement et précisément vos fichiers Excel dans vos applications C#. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

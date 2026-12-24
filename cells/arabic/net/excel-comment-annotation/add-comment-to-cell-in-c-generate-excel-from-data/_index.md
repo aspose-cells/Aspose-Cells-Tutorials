@@ -29,10 +29,6 @@ title: إضافة تعليق إلى خلية في C# – إنشاء Excel من �
 url: /ar/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليق إلى خلية في C# – إنشاء ملف Excel من البيانات
 
 هل احتجت يومًا إلى **إضافة تعليق إلى خلية** أثناء إنشاء ملف Excel تلقائيًا في C#؟ لست وحدك الذي يتعامل مع تقارير تعتمد على البيانات ويرغب في ظهور تلك الملاحظات الصغيرة في المكان المناسب. الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك **إنشاء Excel من البيانات** و**حفظ المصنف كملف xlsx** دون عناء.
@@ -179,8 +175,3 @@ class Program
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

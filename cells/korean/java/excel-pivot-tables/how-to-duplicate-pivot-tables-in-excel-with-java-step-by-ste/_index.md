@@ -62,10 +62,6 @@ title: Java를 사용하여 Excel에서 피벗 테이블 복제하는 방법 –
 url: /ko/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Java로 피벗 테이블 복제하기 – 단계별 가이드
 
 Excel 워크북에서 **피벗 테이블 복제 방법**이 필요하다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. Aspose.Cells for Java를 사용하면 기본 범위를 복사하여 피벗 테이블과 해당 소스 데이터를 함께 복사하고, 결과를 새 워크북으로 저장할 수 있습니다.
@@ -226,8 +222,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 ## 전체 소스 목록 (컴파일 준비 완료)
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -235,8 +229,3 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 - [Java에서 피벗 테이블 복사 방법 – 완전한 Aspose.Cells 가이드](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 만들기: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 피벗 테이블 소스 업데이트하기: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

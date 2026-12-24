@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの数式と計算オプション
 
 ## 導入
@@ -106,11 +100,3 @@ Aspose.Cells for .NET を使用して、C# で数式計算を強制し、ラム�
 Aspose.Cells for .NET を使用して、C# で Excel ワークブックを作成し、数式をプログラム的に設定する手順を解説します。
 ### [C# で動的配列数式を使用して Excel ワークブックを作成する方法](./how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 Aspose.Cells を利用して C# で動的配列数式を使用して Excel ワークブックを作成する手順を詳しく解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

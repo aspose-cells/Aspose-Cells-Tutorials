@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มความคิดเห็นพร้อมรูปภาพใน Excel
 
 ## การแนะนำ
@@ -118,11 +112,3 @@ Aspose.Cells เสนอการทดลองใช้ฟรี แต่ห
 ใช่ คุณสามารถปรับแต่งแบบอักษร ขนาด และสีของข้อความแสดงความคิดเห็นได้ และคุณยังสามารถเปลี่ยนรูปร่างและขนาดของความคิดเห็นนั้นได้อีกด้วย
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมเกี่ยวกับ Aspose.Cells ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Skapa duplicerade detaljblad i Excel med C#
 url: /sv/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa duplicerade detaljblad i Excel med C#
 
 Om du behöver **skapa duplicerade detaljblad** i en Excel-arbetsbok, guidar den här handledningen dig genom hela processen. Du får se hur du **genererar flera kalkylblad** från ett master‑detail‑datamängd och producerar en polerad Excel‑rapport direkt från tabeller.
@@ -251,8 +247,6 @@ Att öppna `DuplicatedDetailSheets.xlsx` bör visa exakt denna struktur.
 
 ## Fullständig källkod (redo att kopiera)
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -260,8 +254,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur du automatiskt namnger blad – Generera flera blad i C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [Hur du skapar kalkylblad – Steg‑för‑steg‑guide för dynamisk Excel‑generering](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [Hur du genererar Excel‑rapport i C# – Fullständig guide med SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

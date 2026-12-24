@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok és oszlopok csoportosítása Excelben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -106,12 +100,3 @@ Feltétlenül. Hívd fel a `GroupRows` vagy `GroupColumns` metódust minden csop
 Igen, bár elérhető egy próbaverzió, a teljes funkcionalitás feloldásához licencre lesz szükséged. Ideiglenes licencet is szerezhetsz. [itt](https://purchase.aspose.com/temporary-license/).
 ### Csoportosíthatom a sorokat és oszlopokat feltételes logikával?  
 Igen! Létrehozhatsz feltételes csoportosítást úgy, hogy a csoportosítás előtt logikát építesz be a kódodba, az egyes sorokban vagy oszlopokban lévő adatok alapján.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

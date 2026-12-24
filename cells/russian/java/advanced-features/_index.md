@@ -8,12 +8,6 @@ url: /ru/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заморозка областей в Excel Java – Продвинутые руководства Aspose.Cells
 
 Если вы создаёте сложные решения для электронных таблиц с **Aspose.Cells for Java**, освоение функций, таких как **заморозка областей**, — и понимание **как заморозить области** — может значительно улучшить опыт конечного пользователя. Этот центр собирает все продвинутые учебные материалы по Excel, необходимые для создания интерактивных, основанных на данных книг, — от срезов и гиперссылок до внешних соединений данных и, конечно же, заморозки областей в Excel с помощью Java.
@@ -143,11 +137,3 @@ weight: 18
 **Последнее обновление:** 2026-02-14  
 **Тестировано с:** Aspose.Cells for Java (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

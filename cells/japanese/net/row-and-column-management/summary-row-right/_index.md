@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET で右集計行を作成する
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Cells は、XLS、XLSX、CSV など、さまざまな Excel 形式で動�
 サポートを受けるには、 [Aspose.Cells サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells でグラフを作成できますか?
 もちろんです！Aspose.Cells は幅広いグラフの作成をサポートしており、データを効果的に視覚化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

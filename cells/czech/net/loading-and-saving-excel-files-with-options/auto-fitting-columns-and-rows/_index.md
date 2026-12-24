@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přizpůsobení sloupců a řádků při načítání HTML v sešitu
 
 ## Zavedení
@@ -88,11 +82,3 @@ Styly můžete aplikovat pomocí rozsáhlých možností stylování Aspose.Cell
 Ano, Aspose.Cells pro .NET podporuje .NET Framework 4.0 a novější.
 ### Mohu do Excelu pomocí Aspose.Cells načíst i jiné typy obsahu než HTML?
 Ano, Aspose.Cells podporuje načítání různých formátů, jako jsou CSV, JSON a XML, do Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

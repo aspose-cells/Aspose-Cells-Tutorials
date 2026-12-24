@@ -65,10 +65,6 @@ title: Wie man Zahlen beim Konvertieren von Excel zu PDF rundet – Vollständig
 url: /de/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zahlen beim Konvertieren von Excel zu PDF rundet – Vollständiger C# Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Zahlen** rundet, wenn Sie eine Excel-Arbeitsmappe in ein PDF konvertieren? Sie sind nicht allein – Entwickler müssen häufig Finanzzahlen übersichtlich oder wissenschaftliche Daten lesbar halten, und die Standardkonvertierung kann Ihnen eine Wand von unhandlichen Dezimalstellen hinterlassen.  
@@ -250,8 +246,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel zu PDF/A konvertiert mit Aspose.Cells für .NET (Umfassender Leitfaden)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Wie man Excel‑Diagramme zu PDF exportiert mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Wie man bestimmte Seiten einer Excel‑Datei als PDF speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

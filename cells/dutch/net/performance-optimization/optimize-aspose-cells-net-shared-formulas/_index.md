@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer Excel-bewerkingen in .NET met Aspose.Cells: Gedeelde formules onder de knie krijgen
 
 ## Invoering
@@ -169,12 +162,3 @@ Door gedeelde formules in Aspose.Cells voor .NET onder de knie te krijgen, krijg
 - Ondersteuningsforum: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Begin met het implementeren van deze technieken in uw volgende project en ontdek hoe Aspose.Cells uw gegevensverwerkingsmogelijkheden kan verbeteren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

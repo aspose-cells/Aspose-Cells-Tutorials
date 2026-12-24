@@ -50,10 +50,6 @@ title: Lưu Sổ làm việc dưới dạng XLSX với Smart Marker – Xuất �
 url: /vi/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng XLSX với Smart Marker – Xuất Đơn Hàng sang Excel
 
 Bạn đã bao giờ cần **save workbook as xlsx** nhưng không chắc làm sao chuyển một tập hợp các đơn hàng thành các bảng Excel gọn gàng? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, dữ liệu tồn tại dưới dạng các đối tượng, và bạn muốn một bảng tính được hoàn thiện mà không phải tự tay tạo các hàng và cột.  
@@ -303,8 +299,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

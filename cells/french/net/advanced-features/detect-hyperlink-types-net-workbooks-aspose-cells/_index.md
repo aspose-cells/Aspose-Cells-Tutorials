@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Détection et gestion des types de liens hypertexte dans les classeurs Excel .NET avec Aspose.Cells
 
 ## Introduction
@@ -164,12 +157,3 @@ A5 : Utilisez le `LinkType` propriété de différencier et de traiter chaque hy
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells et transformez votre façon de gérer les fichiers Excel dans .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

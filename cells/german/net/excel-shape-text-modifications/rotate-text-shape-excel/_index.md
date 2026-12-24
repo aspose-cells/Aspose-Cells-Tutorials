@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen Sie Text mit Form in Excel
 
 ## Einführung
@@ -116,11 +110,3 @@ Ja, die Funktionalität kann auf ältere, von Aspose.Cells unterstützte Formate
 Entdecken Sie die umfassende [Dokumentation](https://reference.aspose.com/cells/net/) für weitere Einblicke.
 ### Wie erhalte ich Support für Aspose.Cells?
 Sie können Unterstützung anfordern, indem Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

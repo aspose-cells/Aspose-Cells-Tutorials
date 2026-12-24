@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Penanda Cerdas Excel dengan Aspose.Cells untuk .NET
 
 Temukan cara mudah untuk menginisialisasi buku kerja Excel baru dan memproses penanda cerdas menggunakan Aspose.Cells for .NET. Tutorial ini akan memandu Anda dalam menyiapkan, menyediakan data, dan menyimpan file Excel yang telah diproses.
@@ -182,11 +175,3 @@ Siap mengotomatiskan tugas Excel Anda? Terapkan Aspose.Cells dalam proyek Anda h
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

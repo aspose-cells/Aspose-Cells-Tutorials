@@ -7,12 +7,6 @@ weight: 13
 url: /net/worksheet-value-operations/copy-worksheet-between-workbooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Worksheet from One Workbook to Another using Aspose.Cells
 
 ## Introduction
@@ -120,12 +114,3 @@ You can use the `Cells` property to access and manipulate specific cells within 
 You can use custom code to copy values cell-by-cell if you prefer to exclude formatting.
 ### Can I test this feature without a license?  
 Yes, Aspose offers a [free trial](https://releases.aspose.com/) to explore its features without limitations.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Αποθήκευση φύλλου εργασίας ως XPS σε C# – �
 url: /el/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Φύλλου Εργασίας ως XPS σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Προσπαθήσατε ποτέ να **αποθηκεύσετε ένα φύλλο εργασίας ως XPS** και αντιμετωπίσατε δυσκολίες επειδή η τεκμηρίωση ήταν ασαφής; Δεν είστε οι μόνοι. Είτε χρειάζεστε μια εκτυπώσιμη έκδοση XPS μιας οικονομικής αναφοράς είτε απλώς πειραματίζεστε με μορφές βασισμένες σε διανύσματα, η μετατροπή ενός φύλλου εργασίας Excel σε έγγραφο XPS είναι εκπληκτικά απλή—αφού γνωρίζετε τις σωστές κλήσεις API.
@@ -256,8 +252,3 @@ class Program
 - [Εξαγωγή Excel σε XPS με Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

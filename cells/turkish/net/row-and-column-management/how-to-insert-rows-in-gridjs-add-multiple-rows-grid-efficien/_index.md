@@ -23,10 +23,6 @@ title: GridJs'de Satır Ekleme – Çoklu Satırları Verimli Bir Şekilde Ekley
 url: /tr/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs'de Satır Ekleme – Grid'de Çoklu Satırları Verimli Şekilde Ekleyin
 
 Hiç **satır ekleme**'nin dev bir GridJs tablosunda UI'yı dondurmadan nasıl yapılacağını merak ettiniz mi? Belki **satır ekleme**'yi tek tek yapmaya çalışırken bir duvara çarptınız ve performans tamamen çöküyor. İyi haber şu ki GridJs, tek bir çağrıda **grid'de çoklu satır ekleme** yapmanızı sağlayan bir batch API sunuyor, böylece milyonlarca kayıtla çalışırken bile sistem hızlı kalıyor.
@@ -251,8 +247,3 @@ Batch API kullanarak GridJs'de **satır ekleme**'yi ele aldık, **satır ekleme*
 Sonra, **satır silme**'yi keşfetmek, batch düzenlemeler için **geri al/yeniden yap** işlevini uygulamak veya GridJs'i talep üzerine veri akışı sağlayan bir back‑end servisiyle entegre etmek isteyebilirsiniz. Bu konular, az önce öğrendiğiniz kavramların üzerine doğrudan inşa edilir.
 
 Deney yapmaktan çekinmeyin—batch boyutunu değiştirin, grid'in en başına eklemeyi deneyin veya tek bir işlemde birden fazla batch'i birleştirin. Ne kadar çok oynarsanız, büyük 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

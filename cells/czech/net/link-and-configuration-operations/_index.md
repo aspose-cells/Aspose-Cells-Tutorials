@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operace propojení a konfigurace
 
 ## Zavedení
@@ -30,11 +24,3 @@ Jste připraveni se do toho pustit? Navštivte naše [Konfigurace vlastnosti odk
 Naučte se, jak propojit vlastnosti dokumentu s obsahem v Excelu pomocí Aspose.Cells pro .NET. Podrobný návod pro vývojáře.
 ### [Vytvoření instance GridJsOptions – Konfigurace možností mřížky v JavaScriptu](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Naučte se, jak vytvořit instanci GridJsOptions a nastavit možnosti mřížky pomocí JavaScriptu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

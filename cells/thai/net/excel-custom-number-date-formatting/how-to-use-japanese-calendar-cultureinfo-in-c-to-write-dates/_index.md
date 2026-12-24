@@ -36,10 +36,6 @@ title: วิธีใช้ CultureInfo ปฏิทินญี่ปุ่น
 url: /th/net/excel-custom-number-date-formatting/how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Japanese calendar CultureInfo ใน C# เพื่อเขียนวันที่ลงใน Excel
 
 หากคุณต้องการ **use Japanese calendar CultureInfo** ขณะทำงานกับวันที่ใน C# คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธีแยกวิเคราะห์สตริงวันที่ที่มีชื่อยุคญี่ปุ่น (เช่น *Reiwa 2/5/1*) แล้วเขียน `DateTime` ที่ได้ลงในเซลล์แรกของแผ่นงาน Excel โดยใช้ไลบรารี NPOI
@@ -276,8 +272,3 @@ dotnet run
 - [สร้าง Excel Workbook ด้วยวันที่ Japanese Calendar – คู่มือเต็ม](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
 - [แยกวิเคราะห์ Japanese Era Dates ใน Excel – คู่มือเต็มสำหรับนักพัฒนา C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [วิธีสร้าง Excel workbook และแยกวิเคราะห์วันที่ญี่ปุ่นใน C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

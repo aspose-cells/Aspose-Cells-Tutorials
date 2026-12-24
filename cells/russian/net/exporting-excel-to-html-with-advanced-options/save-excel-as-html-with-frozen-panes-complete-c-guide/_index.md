@@ -23,10 +23,6 @@ title: Сохранение Excel в HTML с замороженными обла
 url: /ru/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Excel как HTML – Полное руководство на C#
 
 Когда‑то вам нужно **сохранить Excel как HTML**, но вы боитесь, что замороженные строки или столбцы исчезнут? Вы не одиноки. В этом руководстве мы пройдемся по **экспорту Excel в HTML** с сохранением замороженных областей, используя популярную библиотеку Aspose.Cells для .NET.
@@ -247,8 +243,3 @@ class FullExportDemo
 ```
 
 Запустите программу (`dotnet run`) и получите
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

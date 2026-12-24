@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Direkte Berechnungsformel in Excel programmgesteuert
 
 ## Einführung
@@ -93,11 +87,3 @@ Obwohl hilfreich, ist es nicht unbedingt erforderlich. Mit Aspose.Cells können 
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
 ### Wie erhalte ich Support für Aspose.Cells?
 Für Unterstützung wenden Sie sich bitte an ihre [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

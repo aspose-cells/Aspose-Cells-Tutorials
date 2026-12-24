@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके एक्सेल के साथ एक्सेस डेटाबेस को एकीकृत करें
 
 ## परिचय
@@ -199,12 +192,3 @@ wd.Workbook.Save(outputDir + "output.xlsx");
 
 - **प्रलेखन**: [Aspose.Cells .NET दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)
 - **डाउनलोड करना**: [Aspose.Cells विज्ञप्ति](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

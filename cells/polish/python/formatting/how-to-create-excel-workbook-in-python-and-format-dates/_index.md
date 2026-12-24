@@ -51,10 +51,6 @@ title: How to create Excel workbook in Python and format dates
 url: /pl/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel w Pythonie i formatować daty
 
 Jeśli potrzebujesz **create Excel workbook Python** i zastosować wskazówki wizualne oparte na datach, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz, jak wstawić daty do komórek Excel, sformatować te komórki jako `mm/dd/yyyy`, pokolorować komórki w zależności od daty oraz ostatecznie **save workbook as XLSX**.
@@ -229,8 +225,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel w Pythonie z Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Utwórz skoroszyt Excel w Pythonie – Przewodnik krok po kroku z Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Utwórz skoroszyt Excel w Pythonie – Pełny przewodnik z Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

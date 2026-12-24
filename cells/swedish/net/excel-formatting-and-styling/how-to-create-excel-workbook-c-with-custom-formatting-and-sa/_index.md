@@ -36,10 +36,6 @@ title: Hur man skapar en Excel-arbetsbok i C# med anpassad formatering och spara
 url: /sv/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Excel-arbetsbok C# med anpassad formatering och sparar som XLSX
 
 Om du behöver **create Excel workbook C#** som importerar data, tillämpar ett anpassat talformat och ändrar cellens teckensnittsfärg, visar den här handledningen exakt hur du gör. Du får ett färdigt exempel som producerar en formaterad `StyleArrayImport.xlsx`‑fil på några sekunder.
@@ -290,8 +286,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

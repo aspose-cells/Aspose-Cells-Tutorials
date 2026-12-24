@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera kapslade objekt med smarta markörer Aspose.Cells
 
 ## Introduktion
@@ -103,11 +97,3 @@ Du kan prova en [gratis provperiod här](https://releases.aspose.com/) innan du 
 Känn dig fri att få tillgång till [Aspose supportforum](https://forum.aspose.com/c/cells/9) för eventuella frågor.
 ### Kan jag hantera komplexa kapslade datastrukturer?  
 Absolut! Aspose.Cells är utformat för att hantera komplexa kapslade objekt effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

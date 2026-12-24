@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie Text in Spalten in Aspose.Cells .NET
 
 ## Einführung
@@ -100,12 +94,3 @@ Bei Fragen oder Problemen können Sie die [Aspose-Supportforum](https://forum.as
 Absolut! Dank der einfachen Beispiele und der ausführlichen Dokumentation können selbst Anfänger es schnell verstehen.
 ### Welche weiteren Funktionen bietet Aspose.Cells?
 Neben der Textbearbeitung unterstützt Aspose.Cells die Diagrammerstellung, Datenvalidierung, Formelberechnungen und vieles mehr!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

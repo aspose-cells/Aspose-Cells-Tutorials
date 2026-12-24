@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahujte soubory vložených molekul z Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -168,11 +161,3 @@ Vyzkoušejte implementovat tuto funkci extrakce ještě dnes a posuňte své dov
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a maximalizovali potenciál Aspose.Cells pro Javu ve svých projektech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

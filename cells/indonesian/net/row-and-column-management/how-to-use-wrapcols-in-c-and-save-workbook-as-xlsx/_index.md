@@ -60,10 +60,6 @@ title: Cara menggunakan WRAPCOLS dalam C# dan menyimpan workbook sebagai XLSX
 url: /id/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS di C# dan Menyimpan Workbook sebagai XLSX
 
 Jika Anda perlu **cara menggunakan WRAPCOLS** untuk mengatur ulang data dalam file Excel, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Anda akan melihat **contoh excel wrapcols**, belajar cara **memisahkan rentang menjadi baris** dengan WRAPROWS, dan menyelesaikannya dengan **menyimpan workbook sebagai XLSX**—semua dilakukan **secara programatis**.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang 
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

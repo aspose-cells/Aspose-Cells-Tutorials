@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des formules de plage nommée dans .NET avec Aspose.Cells
 
 ## Introduction
@@ -174,12 +167,3 @@ Vous savez maintenant comment implémenter des formules de plage nommée dans un
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Faites passer votre automatisation Excel au niveau supérieur en implémentant dès aujourd'hui des formules de plage nommées avec Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

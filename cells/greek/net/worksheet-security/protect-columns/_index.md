@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία στηλών σε φύλλο εργασίας χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Ναι, μπορείτε να περάσετε έναν κωδικό πρόσβασης ως παράμετρο στο `sheet.Protect("yourPassword")` για να διασφαλιστεί ότι μόνο εξουσιοδοτημένοι χρήστες μπορούν να καταργήσουν την προστασία του φύλλου.
 ### Είναι δυνατή η προστασία μεμονωμένων κελιών αντί για ολόκληρες στήλες;  
 Ναι, μπορείτε να κλειδώσετε μεμονωμένα κελιά αποκτώντας πρόσβαση στο στυλ κάθε κελιού και εφαρμόζοντας την ιδιότητα κλειδώματος σε αυτά.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

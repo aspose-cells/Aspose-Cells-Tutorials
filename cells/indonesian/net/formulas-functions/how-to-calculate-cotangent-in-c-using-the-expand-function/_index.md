@@ -66,10 +66,6 @@ title: Cara menghitung kotangen di C# menggunakan fungsi EXPAND
 url: /id/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghitung cotangent di C# menggunakan fungsi EXPAND
 
 Jika Anda perlu **cara menghitung cotangent** dalam file .xlsx dari C#, panduan ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat cara **menambahkan rumus ke sel**, memanfaatkan fungsi **EXPAND** untuk menghasilkan array dinamis, dan akhirnya **mengevaluasi semua rumus** sehingga workbook berisi hasil perhitungan.
@@ -235,17 +231,10 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 
 Silakan bereksperimen dengan fungsi matematika lainnya (`SIN`, `COS`, `TAN`, `COT`) dan gabungkan dengan `EXPAND` untuk membangun kalkulator berbasis spreadsheet yang kuat langsung dari C#. Selamat mencoba
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

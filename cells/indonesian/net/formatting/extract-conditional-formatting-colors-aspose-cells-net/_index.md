@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Warna Pemformatan Bersyarat dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -186,12 +179,3 @@ Anda telah mempelajari cara mengekstrak warna pemformatan bersyarat menggunakan 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi lebih jauh dan mulailah menerapkan Aspose.Cells dalam proyek Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

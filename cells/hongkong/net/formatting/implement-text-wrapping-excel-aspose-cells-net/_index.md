@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中實作文字換行
 
 ## 介紹
@@ -220,11 +213,3 @@ A5：您可以從 Aspose 論壇尋求協助，那裡的社群成員和專家會�
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 現在您已經掌握了所有工具和知識，請嘗試使用 Aspose.Cells for .NET 在您的 Excel 專案中實作文字換行！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj niestandardowe części XML z ID do skoroszytu
 
 ## Wstęp
@@ -113,12 +107,3 @@ Oczywiście! Możesz dodać tyle niestandardowych części XML, ile potrzebujesz
 Jeśli nie znasz identyfikatorów, możesz przejść przez pętlę `CustomXmlParts` kolekcja umożliwiająca przeglądanie dostępnych części i ich identyfikatorów, co ułatwia ich identyfikację i dostęp do nich.
 ### Gdzie mogę znaleźć więcej materiałów lub pomoc dotyczącą Aspose.Cells?  
 Możesz sprawdzić [dokumentacja](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe wskazówki, odwiedź stronę [forum wsparcia](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

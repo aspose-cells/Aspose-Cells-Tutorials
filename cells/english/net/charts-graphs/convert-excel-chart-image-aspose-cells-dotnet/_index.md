@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert an Excel Chart to an Image Using Aspose.Cells .NET
 
 ## Introduction
@@ -162,11 +155,3 @@ Ready to start converting your charts? Give it a try and explore the flexibility
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this tutorial, you're now equipped to seamlessly convert Excel charts into images using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

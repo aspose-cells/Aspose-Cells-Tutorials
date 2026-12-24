@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apertura de archivos a través de la ruta
 
 ## Introducción
@@ -86,11 +80,3 @@ Aspose.Cells para .NET es una biblioteca .NET que permite a los desarrolladores 
 Aspose.Cells puede abrir .xls, .xlsx, .csv y otros formatos de Excel.
 ### ¿Dónde puedo encontrar la documentación de Aspose.Cells?
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

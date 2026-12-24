@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Otomasyonu için Aspose.Cells'i kullanarak .NET'te Ana Dizin ve Çalışma Kitabı Yönetimi
 
 ## giriiş
@@ -196,11 +189,3 @@ Evet, genişletilmiş işlevsellik için diğer .NET kütüphaneleriyle kolayca 
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzla artık .NET'te Aspose.Cells kullanarak dizinler oluşturup yönetebilir ve Excel çalışma kitaplarını özelleştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

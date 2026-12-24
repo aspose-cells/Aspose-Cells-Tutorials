@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh biểu đồ Excel trong Java bằng Aspose.Cells
 Biểu đồ Excel rất cần thiết cho việc trực quan hóa dữ liệu hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn cách tùy chỉnh biểu đồ Excel bằng cách sử dụng **Aspose.Cells cho Java**, tập trung vào việc vô hiệu hóa chức năng ngắt dòng văn bản để tăng cường độ rõ ràng của nhãn dữ liệu.
 
@@ -152,11 +145,3 @@ Bản dùng thử miễn phí bao gồm hình mờ trên tệp đầu ra và gi�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ tùy chỉnh biểu đồ Excel với Aspose.Cells for Java và nâng cao cách bạn trình bày dữ liệu. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

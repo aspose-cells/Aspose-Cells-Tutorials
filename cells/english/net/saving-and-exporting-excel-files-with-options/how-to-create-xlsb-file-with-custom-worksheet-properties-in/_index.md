@@ -54,10 +54,6 @@ title: How to create an XLSB file with custom worksheet properties using Aspose.
 url: /net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create xlsb file with custom worksheet properties in C#
 
 If you need to **create xlsb file** programmatically, this guide provides a complete solution. You will see exactly **how to add properties** to an Excel worksheet and then **save workbook as xlsb** with Aspose.Cells. The steps work with .NET 6 and later, and they require no manual Excel installation.
@@ -180,11 +176,6 @@ These extensions let you build robust Excel automation pipelines that leverage t
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB]({{< relref "/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/" >}})
-- [How to Save XLSB and Add Custom Document Properties in C#]({{< relref "/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/" >}})
-- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide]({{< relref "/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](../../../cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [How to Save XLSB and Add Custom Document Properties in C#](../../../cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](../../../cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

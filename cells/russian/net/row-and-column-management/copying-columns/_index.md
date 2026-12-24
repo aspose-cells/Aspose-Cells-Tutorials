@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование столбцов с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Cells для .NET предлагает надежное решение д
 Да, загрузив отдельные рабочие книги, вы можете легко копировать данные из одного рабочего листа книги на другой.
 ### Как мне получить поддержку, если у меня возникнут проблемы?  
 Вы можете посетить [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9) за помощь и руководство.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

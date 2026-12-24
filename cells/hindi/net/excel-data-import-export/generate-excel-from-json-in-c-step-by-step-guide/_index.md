@@ -25,10 +25,6 @@ title: C# में JSON से Excel बनाएं – चरण‑दर‑�
 url: /hi/net/excel-data-import-export/generate-excel-from-json-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में JSON से Excel उत्पन्न करें – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **generate Excel from JSON** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी इस काम को संभाल सके? आप अकेले नहीं हैं। कई एंटरप्राइज़ एप्लिकेशन में हमें JSON के रूप में पेलोड मिलते हैं और हमें उस डेटा को सुन्दर फ़ॉर्मेटेड स्प्रेडशीट में डालना पड़ता है—जैसे सेल्स रिपोर्ट, इन्वेंटरी डंप, या ऑडिट लॉग। अच्छी ख़बर? Aspose.Cells के SmartMarker इंजन के साथ आप JSON स्ट्रिंग को कुछ ही लाइनों में एक पूर्ण‑फ़ीचर Excel फ़ाइल में बदल सकते हैं।
@@ -247,8 +243,3 @@ return File(ms, "application/vnd.openxmlformats-officedocument.spreadsheetml.she
 अब आपके पास C# में **generate Excel from JSON** करने की एक पूर्ण, एंड‑टू‑एंड रेसिपी है। `SmartMarkerOptions` को कॉन्फ़िगर करके हमने दिखाया कि कैसे **allow duplicate sheet names** किया जाए, **detail sheet** के नाम को नियंत्रित किया जाए, और अंत में **save workbook C#** शैली में फ़ाइल को सेव किया जाए। यह तरीका पूरी तरह से स्व-निहित है—कोई बाहरी सेवाएँ नहीं, केवल एक ही NuGet पैकेज।
 
 अगला कदम? JSON स्रोत को वास्तविक API से बदलने की कोशिश करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

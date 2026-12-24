@@ -50,10 +50,6 @@ title: 使用 Aspose.Cells C# 向 Excel 单元格添加批注
 url: /zh/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells C# 为 Excel 单元格添加批注
 
 是否曾想过在不手动打开文件的情况下 **为 Excel 单元格添加批注**？你并不孤单——许多开发者在自动化报表生成或质量检查表时都会遇到这个难题。好消息是，借助 Aspose.Cells 的 Smart Marker 引擎，你只需一行 C# 代码即可在任意单元格中插入批注。
@@ -218,8 +214,3 @@ Smart Marker 引擎支持 Aspose.Cells 能读取的所有格式，包括 `.xlsx`
 - [使用 Aspose.Cells for Java 为 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 批注添加图片](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 批注添加图片](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

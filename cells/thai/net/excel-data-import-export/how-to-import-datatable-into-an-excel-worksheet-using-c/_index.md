@@ -36,10 +36,6 @@ title: วิธีนำเข้า DataTable ไปยังแผ่นง�
 url: /th/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการนำเข้า DataTable ไปยังแผ่นงาน Excel ด้วย C#
 
 หากคุณต้องการ **how to import datatable** ไปยังแผ่นงาน Excel คู่มือนี้จะแสดงขั้นตอนที่แน่นอนใน C# ไม่ว่าคุณจะกำลังสร้างเครื่องมือรายงานหรือส่งออกข้อมูลตาราง คุณจะได้เห็นวิธีการรักษาหัวคอลัมน์และสไตล์ของเซลล์ให้คงเดิมด้วย Aspose.Cells โซลูชันนี้ทำงานกับ .NET 6+ และต้องการเพียงไม่กี่บรรทัดของโค้ด
@@ -241,8 +237,3 @@ namespace DataTableImportDemo
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 23
 url: /net/excel-shapes-controls/add-spinner-control-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Spinner Control to Worksheet in Excel
 
 ## Introduction
@@ -128,11 +122,3 @@ Aspose.Cells offers a free trial, but a paid license is required for production 
 For support, visit the [Aspose forum](https://forum.aspose.com/c/cells/9) where you can ask questions and find answers.
 ### Is it possible to add multiple Spinners to the same worksheet?
 Absolutely! You can add as many Spinners as needed by following the same steps for each control.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

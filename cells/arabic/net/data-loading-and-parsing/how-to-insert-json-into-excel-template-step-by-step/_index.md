@@ -22,10 +22,6 @@ title: كيفية إدراج JSON في قالب Excel – خطوة بخطوة
 url: /ar/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج JSON في قالب Excel – دليل كامل
 
 هل تساءلت يومًا **كيف يتم إدراج JSON** في قالب Excel دون كتابة عشرات الأسطر من الشيفرة الفوضوية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تغذية بيانات ديناميكية—مثل قائمة الأشخاص—في مصنف مُصمم مسبقًا. الخبر السار؟ مع بضع خطوات بسيطة يمكنك تحميل قالب Excel، حقن JSON الخام، والسماح لمحرك SmartMarker بالقيام بالعمل الشاق.
@@ -194,8 +190,3 @@ namespace JsonIntoExcelDemo
 لقد استعرضنا **كيفية إدراج JSON** في قالب Excel خطوة بخطوة، من تحميل القالب إلى حفظ المصنف النهائي. لديك الآن مقتطف قوي وجاهز للإنتاج يوضح **load excel template**، **how to populate workbook**، و **populate workbook from json**—كل ذلك في تدفق موحد.
 
 جرّبه، عدّل حمولة JSON، وشاهد Aspose.Cells يقوم بالعمل الشاق نيابةً عنك. إذا واجهت أي مشاكل، راجع جدول “الأخطاء الشائعة والنصائح الاحترافية” أو اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

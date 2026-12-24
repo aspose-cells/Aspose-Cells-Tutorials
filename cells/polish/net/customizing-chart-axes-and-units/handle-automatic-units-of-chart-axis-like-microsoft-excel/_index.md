@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługuj automatyczne jednostki osi wykresu, podobnie jak w programie Microsoft Excel
 
 ## Wstęp
@@ -160,11 +154,3 @@ Oczywiście! Aspose.Cells obsługuje różne formaty, takie jak XLSX, HTML i obr
 
 ### Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?
 Możesz zwrócić się o pomoc do społeczności Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

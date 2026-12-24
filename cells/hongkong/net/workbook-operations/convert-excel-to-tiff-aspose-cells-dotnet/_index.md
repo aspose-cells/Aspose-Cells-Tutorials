@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 轉換為 TIFF：綜合指南
 
 ## 介紹
@@ -145,11 +138,3 @@ wr.toImage("YOUR_OUTPUT_DIRECTORY/outputUseWorkbookRenderForImageConversion.tiff
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 實施此解決方案可以大大增強您的 .NET 應用程式的功能，確保您擁有一個強大的工具，可以輕鬆地將 Excel 工作簿轉換為 TIFF 影像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

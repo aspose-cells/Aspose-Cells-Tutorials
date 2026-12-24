@@ -68,12 +68,6 @@ url: /zh/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 自动化 Excel 智能标记
 
 ## 介绍
@@ -230,17 +224,8 @@ A: 虽然 Aspose.Cells 能高效处理大文件，但建议仅处理必需的工
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [精通 Aspose.Cells for Java：高效加载和保存 Excel 文件](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [精通 Aspose.Cells Java：实现智能标记和公式以实现 Excel 自动化](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [使用 Aspose.Cells Java 和智能标记创建动态 Excel 报告](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -36,10 +36,6 @@ title: Cara mengekspor Excel ke HTML sambil mempertahankan panel beku
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Excel ke HTML sambil mempertahankan frozen panes
 
 Jika Anda perlu mengekspor Excel ke HTML dan menjaga frozen panes tetap terlihat, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan belajar mengonversi Excel ke HTML, menyimpan workbook sebagai HTML, dan mempertahankan freeze panes tanpa pemrosesan tambahan.
@@ -187,8 +183,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Simpan Excel sebagai HTML dengan Frozen Panes – Panduan C# Lengkap](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Cara Mengekspor Excel ke HTML – Pertahankan Frozen Panes di C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Ekspor Excel ke HTML – Pertahankan Baris Frozen di C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

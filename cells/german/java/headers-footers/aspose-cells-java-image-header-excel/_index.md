@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für Java eine Bildkopfzeile in Excel hinzu (Kopf- und Fußzeilen)
 
 ## Einführung
@@ -163,11 +156,3 @@ Weitere Informationen und Unterstützung finden Sie unter [Asposes Dokumentation
 - Kostenlose Testversion: [Kostenlose Downloads](https://releases.aspose.com/cells/java/)
 - Temporäre Lizenz: [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - Support-Forum: [Aspose Cells Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

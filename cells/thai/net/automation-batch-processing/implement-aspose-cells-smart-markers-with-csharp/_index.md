@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells Smart Markers กับ C# สำหรับการรายงาน Excel แบบไดนามิก
 
 ## การแนะนำ
@@ -160,11 +153,3 @@ A5: แน่นอน คุณสามารถใช้ฟีเจอร์
 - **สนับสนุน**- [ฟอรั่ม Aspose - หัวข้อเซลล์](https://forum.aspose.com/c/cells/9)
 
 เจาะลึก Aspose.Cells .NET และเริ่มเปลี่ยนแปลงวิธีการจัดการเอกสาร Excel ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

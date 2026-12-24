@@ -34,10 +34,6 @@ title: Cách mở rộng phạm vi trong Excel bằng Java
 url: /vi/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách mở rộng phạm vi trong Excel bằng Java
 
 Nếu bạn cần **cách mở rộng phạm vi** trong một bảng tính Excel từ Java, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy ngay. Bạn sẽ thấy cách **tự động tính toán excel**, **đọc tệp excel java**, và áp dụng hàm `EXPAND` mà không rời khỏi IDE.
@@ -179,8 +175,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Cách sử dụng hàm expand trong xử lý Excel bằng Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Cách sử dụng Expand trong Java – Hướng dẫn Excel đầy đủ](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

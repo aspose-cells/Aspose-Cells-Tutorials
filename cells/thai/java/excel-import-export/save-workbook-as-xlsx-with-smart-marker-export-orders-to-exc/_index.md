@@ -49,10 +49,6 @@ title: บันทึกเวิร์กบุ๊กเป็น XLSX ด้�
 url: /th/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น XLSX ด้วย Smart Marker – ส่งออก Orders ไปยัง Excel
 
 เคยต้องการ **save workbook as xlsx** แต่ไม่แน่ใจว่าจะเปลี่ยนคอลเลกชันของ orders ให้เป็นแผ่น Excel ที่เรียบร้อยได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานข้อมูลอยู่ในรูปแบบอ็อบเจ็กต์ และคุณต้องการสเปรดชีตที่ดูเป็นมืออาชีพโดยไม่ต้องสร้างแถวและคอลัมน์ด้วยตนเอง  
@@ -322,8 +318,3 @@ public class ExportOrders {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

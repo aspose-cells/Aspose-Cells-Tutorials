@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 OLE 개체 새로 고침
 
 ## 소개
@@ -76,11 +70,3 @@ OLE 개체를 사용하면 다양한 유형의 파일(예: 이미지, Word 문�
 Aspose.Cells는 무료가 아니지만 무료 체험판을 이용할 수 있습니다. 다운로드하실 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 지원 포럼은 질문이나 도움이 필요한 문제 해결에 대한 훌륭한 리소스입니다.[지원 포럼](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

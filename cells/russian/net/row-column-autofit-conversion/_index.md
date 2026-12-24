@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическая подгонка строк и столбцов
 
 ## Введение
@@ -50,11 +44,3 @@
 Узнайте, как эффективно автоматически подгонять строки для объединенных ячеек с помощью Aspose.Cells for .NET, и улучшите свои навыки автоматизации Excel.
 ### [Преобразование текста в столбцы в Aspose.Cells .NET](./convert-text-to-columns/)
 Узнайте, как легко преобразовать текст в столбцы с помощью Aspose.Cells для .NET в этом подробном пошаговом руководстве.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

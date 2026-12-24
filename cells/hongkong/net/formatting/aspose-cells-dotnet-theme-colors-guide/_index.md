@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET 主題顏色：Excel 樣式綜合指南
 
 ## 介紹
@@ -158,12 +151,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 嘗試在您的下一個專案中實施這些技術，看看它們能帶來什麼不同！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε τα χρώματα θεμάτων του Excel με το Aspose.Cells .NET
 ## Εξοικείωση με το Aspose.Cells για αυτοματοποίηση χρωμάτων θεμάτων Excel
 ### Εισαγωγή
@@ -132,11 +125,3 @@ workbook.Save(outputDir + outputFileName);
 - **Δωρεάν δοκιμή**: [Ξεκινήστε](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Κάντε αίτηση εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Συμμετέχετε στη συζήτηση](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

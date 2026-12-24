@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn tích hợp Aspose.Cells cho các ứng dụng Java
 
 Hướng dẫn tích hợp của chúng tôi sẽ chỉ cho bạn cách kết hợp Aspose.Cells với các hệ thống khác để tạo ra các giải pháp xử lý tài liệu toàn diện trong Java. Các hướng dẫn từng bước này sẽ trình bày cách tích hợp với các sản phẩm Aspose khác, thư viện Java của bên thứ ba và các dịch vụ bên ngoài. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java thực tế để triển khai quy trình làm việc đa định dạng và trao đổi dữ liệu giữa các loại tài liệu khác nhau, giúp bạn xây dựng các ứng dụng được kết nối tận dụng toàn bộ sức mạnh của hệ sinh thái xử lý tài liệu của Aspose.
@@ -22,7 +15,6 @@ Hướng dẫn tích hợp của chúng tôi sẽ chỉ cho bạn cách kết h�
 - Triển khai từng bước với các ví dụ mã hoàn chỉnh
 - Thực hành tốt nhất và kỹ thuật tối ưu hóa
 - Giải pháp cho những thách thức chung trong tích hợp và khả năng tương tác
-
 
 ## Hướng dẫn có sẵn
 
@@ -106,12 +98,3 @@ Hướng dẫn chi tiết cách xuất các hình dạng từ tệp Excel sang b
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

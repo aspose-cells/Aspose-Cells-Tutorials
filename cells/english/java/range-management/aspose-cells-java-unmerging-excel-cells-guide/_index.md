@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Unmerge Cells in Excel Using Aspose.Cells for Java: A Step-by-Step Guide
 
 ## Introduction
@@ -156,11 +149,3 @@ Ready to take your spreadsheet management skills to the next level? Try implemen
 - **Temporary License**: Obtain a temporary license for extended testing from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 
 With this guide, you're well-equipped to handle Excel operations in Java using Aspose.Cells. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

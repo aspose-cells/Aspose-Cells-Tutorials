@@ -55,10 +55,6 @@ title: Hogyan használjuk a wrapcols‑t Java‑ban az Aspose.Cells segítségé
 url: /hu/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a wrapcols-t Java-ban az Aspose.Cells segítségével
 
 Ha **how to use wrapcols**-ra van szükséged az Excel munkafüzetben lévő adatok átalakításához, ez a bemutató a teljes folyamatot mutatja be. Meg fogod látni, hogyan alakítja a WRAPCOLS képlet a függőleges tartományt oszlopok halmazává, megkönnyítve a listák egymás mellé helyezését.
@@ -215,8 +211,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan használjuk a wrapcols-t egy lista több oszlopba konvertálásához Java-ban](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes útmutató az Excel tömbképletekhez](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes Excel WRAPCOLS példa](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

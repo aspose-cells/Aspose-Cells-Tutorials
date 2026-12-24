@@ -35,10 +35,6 @@ title: Hur man tillämpar talformat i Excel med Aspose.Cells
 url: /sv/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tillämpar talformat i Excel med Aspose.Cells
 
 Om du behöver **apply number format excel** medan du laddar data från en `DataTable`, visar den här guiden exakt hur. Du kommer också att lära dig hur du **set date format excel**, **set currency format excel**, och **preserve header row excel** under importen, så att det resulterande kalkylbladet ser professionellt ut utan extra efterbehandling.
@@ -222,8 +218,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [apply number format excel – Steg‑för‑steg‑guide för att formatera kolumner](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Skapa Excel‑arbetsbok C# – Tillämpa valutformat och importera DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Ställ in datumformat i Excel med C# – Full guide för importformatering](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

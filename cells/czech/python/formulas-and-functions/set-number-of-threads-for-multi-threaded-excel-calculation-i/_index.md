@@ -30,10 +30,6 @@ title: Nastavte počet vláken pro vícevláknové výpočty v Excelu v Pythonu
 url: /cs/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení počtu vláken pro vícevláknové výpočty v Excelu v Pythonu
 
 Už jste se někdy zamýšleli, jak **nastavit počet vláken**, aby vaše Excelové vzorce běžely rychleji? Nejste jediní — mnoho datových inženýrů narazí na problém, když velké sešity zatěžují CPU. Dobrá zpráva? Pouhých pár řádků Pythonu vám umožní **povolit vícevláknový výpočet** a **výrazně zvýšit rychlost výpočtu v Excelu**.
@@ -236,7 +232,6 @@ Vaše konkrétní čísla se budou lišit, ale měli byste zaznamenat jasné sn�
 
 Právě jsme **nastavili počet vláken** pro workflow Excelu řízený Pythonem, **povolili vícevláknový výpočet** a ukázali, jak to může **zvýšit rychlost výpočtu v Excelu**. Načtením
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -244,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

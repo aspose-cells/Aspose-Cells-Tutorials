@@ -22,10 +22,6 @@ title: 在 C# 中将 Excel 保存为 CSV – 完整的 Xlsx 导出为 CSV 指南
 url: /zh/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 保存为 CSV – 完整 C# 指南
 
 是否曾经需要**将 Excel 保存为 CSV**，却不确定使用哪个 API 调用才能实现？你并不是唯一遇到这种情况的人。无论是构建数据管道、向遗留系统提供数据，还是仅仅需要快速导出文本，将 `.xlsx` 文件转换为 `.csv` 文件都是许多开发者常见的难点。
@@ -225,8 +221,3 @@ using (var outStream = new MemoryStream())
 尝试运行一下，调整 `SignificantDigits` 或分隔符，你会快速体会到 Aspose.Cells API 在日常数据导出任务中的灵活性。需要在其他语言或平台**export xlsx to csv**？概念相同，只需将 .NET 库替换为对应的 Java 或 Python 版本即可。
 
 祝编码愉快，愿你的 CSV 始终干净、格式正确，随时准备进入数据管道的下一阶段！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

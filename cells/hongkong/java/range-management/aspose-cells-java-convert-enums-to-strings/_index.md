@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 將 Excel 中的枚舉轉換為字串
 ## 介紹
 以程式設計方式處理 Excel 檔案可能很複雜，尤其是當您需要精確控制資料表示時。本教學將指導您使用 Aspose.Cells for Java 顯示庫版本並將 HTML 跨類型枚舉值轉換為字串。這些功能增強了管理 Excel 檔案的精確度和靈活性。
@@ -151,11 +144,3 @@ Aspose.Cells for Java 可用於多種場景：
 - [免費試用版下載](https://releases.aspose.com/cells/java/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Jak wyeksportować Excel jako tekst z wyjściem tabulowanym.
 url: /pl/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować Excel jako tekst z wyjściem tabulacyjnym
 
 Jeśli potrzebujesz **wyeksportować Excel jako tekst**, ten samouczek przeprowadzi Cię przez cały proces tworzenia pliku tab‑delimited z skoroszytu. Niezależnie od tego, czy budujesz pipeline migracji danych, czy potrzebujesz szybkiego zrzutu w stylu CSV do dalszego przetwarzania, poniższe kroki pozwolą Ci **zapisać tekst arkusza** z pełną kontrolą nad separatorami i cytowaniem.
@@ -204,8 +200,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [jak wyeksportować excel – Przewodnik po tekście tabulowanym](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Zapisz Excel jako plik tekstowy z niestandardowym separatorem przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Jak zapisać Excel jako tekst przy użyciu Aspose.Cells – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

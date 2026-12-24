@@ -23,10 +23,6 @@ title: นำสีแถวสลับไปใช้ใน C# – คู่�
 url: /th/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้สีแถวสลับใน C# – บทเรียนเต็ม
 
 เคยต้องการ **apply alternating row colors** กับแผ่นงานที่ขับเคลื่อนด้วยข้อมูลแต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว — นักพัฒนาส่วนใหญ่เจออุปสรรคนี้เมื่อลองทำให้ตารางดูเป็นมิตรมากขึ้นครั้งแรก ข่าวดีคือ? เพียงไม่กี่บรรทัดของ C# คุณสามารถ **set row background color**, เติมด้วย **add light yellow background**, และได้กริดที่ดูเรียบหรูซึ่งทำให้การอ่านข้อมูลดีขึ้นทันที
@@ -242,8 +238,3 @@ A: ใช่ หากไลบรารีของคุณรองรับ�
 
 **Q: ถ้าฉันต้องการ **color rows alternately** ในตาราง PDF แทนแผ่นงาน Excel จะทำอย่างไร?**  
 A: ตัวสร้างตาราง PDF ส่วนใหญ่ (เช่น iTextSharp, PdfSharp) ให้คุณตั้งค่า `BackgroundColor` ต่อแถว การคำนวณโมดูลัสเดียวกันก็ใช้ได้— 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

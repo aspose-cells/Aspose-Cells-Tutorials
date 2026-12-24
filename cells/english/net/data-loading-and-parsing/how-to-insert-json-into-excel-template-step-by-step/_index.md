@@ -23,10 +23,6 @@ title: How to Insert JSON into Excel Template – Step‑by‑Step
 url: /net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert JSON into Excel Template – Complete Guide
 
 Ever wondered **how to insert JSON** into an Excel template without writing a dozen lines of messy code? You're not the only one. Many developers hit a wall when they need to feed dynamic data—like a list of people—into a pre‑designed workbook. The good news? With a few straightforward steps you can load an Excel template, inject raw JSON, and have the SmartMarker engine do the heavy lifting.
@@ -197,8 +193,3 @@ All of these build on the same core concepts we covered: loading a template, con
 We’ve walked through **how to insert JSON** into an Excel template step by step, from loading the template to saving the final workbook. You now have a solid, production‑ready snippet that demonstrates **load excel template**, **how to populate workbook**, and **populate workbook from json**—all in one cohesive flow.
 
 Give it a spin, tweak the JSON payload, and watch Aspose.Cells do the heavy lifting for you. If you run into any hiccups, revisit the “Common Pitfalls & Pro Tips” table or drop a comment below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

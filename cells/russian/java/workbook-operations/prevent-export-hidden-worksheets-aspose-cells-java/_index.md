@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как предотвратить экспорт скрытых рабочих листов с помощью Aspose.Cells Java
 
 В современном мире, управляемом данными, эффективное программное управление файлами Excel имеет решающее значение для предприятий и разработчиков. Это руководство проведет вас через использование Aspose.Cells для Java, чтобы предотвратить экспорт скрытых рабочих листов из файла Excel, гарантируя чистые выходные данные.
@@ -177,11 +170,3 @@ A5: Конечно. Aspose.Cells эффективно управляет и эк
 - **Документация**: Изучите подробные руководства на [Документация Aspose](https://reference.aspose.com/cells/java/).
 - **Скачать**: Получите последнюю версию Aspose.Cells с сайта [Релизы](https://releases.aspose.com/cells/java/).
 - **Покупка**: Для полного доступа рассмотрите возможность приобретения лицензии через [Покупка Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

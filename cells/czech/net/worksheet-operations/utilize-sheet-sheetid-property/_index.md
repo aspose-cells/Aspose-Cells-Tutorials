@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Využití vlastnosti Sheet_SheetId v OpenXml v pracovním listu
 
 ## Zavedení
@@ -97,12 +91,3 @@ Ne, ale znalost OpenXml může vylepšit vaše zkušenosti s prací se soubory E
 Podporu můžete získat na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Mohu vytvářet soubory aplikace Excel od nuly pomocí Aspose.Cells?
 Rozhodně! Aspose.Cells umožňuje programově vytvářet, upravovat a převádět soubory aplikace Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

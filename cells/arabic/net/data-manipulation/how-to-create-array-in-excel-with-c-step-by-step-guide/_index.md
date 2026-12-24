@@ -22,10 +22,6 @@ title: كيفية إنشاء مصفوفة في Excel باستخدام C# – د�
 url: /ar/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصفوفة في Excel باستخدام C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **how to create array** في Excel باستخدام C# دون قضاء ساعات في البحث في الوثائق؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى نطاق تفريغ ديناميكي، أو قيمة مثلثية سريعة، أو ببساطة ملف XLSX نظيف يُحفظ على القرص. في هذا الدرس سنحل هذه المشكلة فورًا — من خلال بناء دفتر عمل صغير يكتب صيغة مصفوفة متوسعة، ويضيف حساب الظل المقلوب (cotangent)، ويحفظ كل شيء كملف XLSX.  
@@ -192,8 +188,3 @@ Aspose.Cells يحترم إعدادات اللغة للدفتر. إذا كنت ب
 4. احفظ النتيجة باستخدام `SaveFormat.Xlsx` للحصول على ملف قابل للقراءة عالميًا.
 
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

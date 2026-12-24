@@ -73,10 +73,6 @@ url: /pl/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie Excela do PNG w Javie przy użyciu własnego dostawcy strumieni
 
 W nowoczesnych aplikacjach opartych na danych konwersja **excel to png java** jest powszechnym wymogiem do generowania przyjaznych dla sieci zrzutów arkuszy kalkulacyjnych. Niezależnie od tego, czy musisz osadzić obraz arkusza w pulpicie nawigacyjnym, wysłać statyczny raport e‑mailowo, czy zarchiwizować wizualny zapis, Aspose.Cells for Java upraszcza ten proces. Ten samouczek pokazuje, jak zaimplementować własny dostawca strumieni, aby powiązane obrazy były rozwiązywane z dowolnego źródła — systemu plików, bazy danych lub przechowywania w chmurze — podczas eksportu skoroszytu jako wysokiej jakości PNG.
@@ -208,14 +204,6 @@ Jeśli potrzebujesz dalszej pomocy, odwiedź [forum wsparcia Aspose](https://for
 **Testowano z:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -279,11 +267,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Jak zainicjować własnego dostawcę strumieni dla efektywnego zarządzania plikami](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Implementacja własnych filtrów ładowania i eksportowanie arkuszy Excel jako obrazy](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Optymalizacja ładowania Excela w Javie z Aspose.Cells: Implementacja własnych filtrów arkuszy dla zwiększonej wydajności](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

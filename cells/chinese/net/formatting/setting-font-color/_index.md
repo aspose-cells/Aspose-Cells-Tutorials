@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## 使用 Aspose.Cells 设置 Excel 单元格中的字体颜色
   
 本教程演示如何使用 Aspose.Cells for .NET 设置 Excel 单元格的字体颜色。您将学习如何创建 Excel 工作簿、添加工作表、修改单元格的值和样式以及应用自定义字体颜色。按照这些步骤，您可以使用 C# 以编程方式控制 Excel 文件中的单元格格式。这对于生成报告、突出显示重要数据以及增强电子表格的可读性尤其有用。  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 要使用 Aspose.Cells for .NET，请按照以下步骤操作：  
 
@@ -50,11 +39,3 @@
 要购买许可证，请访问 [Aspose 购买页面](https://purchase。aspose.com/buy).  
 如需完整文档，请访问 [Aspose.Cells for .NET文档](https://docs。aspose.com/cells/net/).  
 要探索完整的 API 参考，请查看 [Aspose.Cells for .NET API参考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

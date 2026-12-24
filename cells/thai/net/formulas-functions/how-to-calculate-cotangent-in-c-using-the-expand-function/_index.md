@@ -65,10 +65,6 @@ title: วิธีคำนวณโคแทนเจนต์ใน C# ด้
 url: /th/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณคอตังเจนต์ใน C# ด้วยฟังก์ชัน EXPAND
 
 หากคุณต้องการ **how to calculate cotangent** ในไฟล์ .xlsx จาก C# คู่มือนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธี **add formula to cell**, ใช้ฟังก์ชัน **EXPAND** เพื่อสร้างอาร์เรย์แบบไดนามิก และสุดท้าย **evaluate all formulas** เพื่อให้สมุดงานมีผลลัพธ์ที่คำนวณแล้ว
@@ -241,8 +237,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [วิธีคำนวณคอตังเจนต์ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [วิธีประเมินสูตรใน C# – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [วิธีขยายอาเรย์ใน C# ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

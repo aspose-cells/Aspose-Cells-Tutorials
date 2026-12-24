@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel でセルをロックし、シートを保護する方法
 
 ## 導入
@@ -147,11 +140,3 @@ workbook.Save(outputDir + "/output.xlsx");
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐこれらの機能を実装し、Aspose.Cells for .NET を使用して Excel ブックのセキュリティを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

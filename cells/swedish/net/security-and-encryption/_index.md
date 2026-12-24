@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Säkerhet och kryptering
 
 ## Introduktion
@@ -38,11 +32,3 @@ Lär dig hur du effektivt identifierar filformatet för krypterade filer i .NET 
 Säkra dina Excel-filer med lösenordsskydd med Aspose.Cells för .NET. Den här guiden guidar dig steg för steg genom kryptering.
 ### [Kryptera ODS-filer i .NET](./encrypting-ods-files/)
 Lär dig hur du krypterar och dekrypterar ODS-filer med Aspose.Cells för .NET. En steg-för-steg-guide för att säkra dina data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

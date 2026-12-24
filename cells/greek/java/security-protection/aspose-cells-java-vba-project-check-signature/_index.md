@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φορτώσετε και να επαληθεύσετε μια υπογραφή έργου VBA στο Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ System.out.println("Is the VBA Project Signed? " + (isSigned ? "Yes" : "No"));
 - **Δωρεάν δοκιμή**: [Αποκτήστε μια δωρεάν δοκιμή του Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

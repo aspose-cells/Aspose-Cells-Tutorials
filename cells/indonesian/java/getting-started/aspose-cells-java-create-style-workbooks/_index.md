@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat & Menata Buku Kerja Excel dengan Aspose.Cells Java
 ## Bevezetés
 Dalam dunia manajemen data, membuat lembar kerja yang menarik secara visual dan terstruktur dengan baik sangatlah penting. Apakah Anda seorang pengembang yang membangun sistem laporan otomatis atau hanya ingin menyempurnakan buku kerja Excel Anda secara terprogram, Aspose.Cells untuk Java menyediakan solusi yang efisien. Panduan ini akan memandu Anda menggunakan Aspose.Cells untuk membuat buku kerja, memberi gaya pada sel, dan menyimpan dokumen sebagai PDF dengan opsi penyesuaian tingkat lanjut.
@@ -145,11 +138,3 @@ Siap menghadapi tantangan berikutnya? Cobalah menerapkan solusi dalam proyek And
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

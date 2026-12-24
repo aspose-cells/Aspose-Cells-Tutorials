@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 VBA 프로젝트가 보호되는지 확인하는 방법
 
 ## 소개
@@ -150,11 +143,3 @@ A5: 리소스 사용량을 면밀히 모니터링하고, 사용되지 않는 리
 - **무료 체험**: 무료 체험판을 통해 기능을 사용해 보세요 [여기](https://releases.aspose.com/cells/java/).
 - **임시 면허**: 임시 면허를 요청하세요 [이 링크](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하신가요? [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

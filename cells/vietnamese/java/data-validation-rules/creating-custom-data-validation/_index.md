@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Xác thực Dữ liệu Tùy chỉnh
-
 
 ## Giới thiệu
 
@@ -114,11 +107,3 @@ Bạn có thể tùy chỉnh thông báo lỗi bằng cách sửa đổi `setErr
 ### Aspose.Cells for Java có hoạt động với các tệp Excel có định dạng khác nhau không?
 
 Có, Aspose.Cells for Java hỗ trợ nhiều định dạng tệp Excel, bao gồm XLS, XLSX, XLSM, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

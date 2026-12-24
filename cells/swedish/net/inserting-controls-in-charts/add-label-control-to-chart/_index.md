@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till etikettkontroll i diagrammet
 
 ## Introduktion
@@ -167,11 +161,3 @@ Om du ställer in placeringstypen till fast kommer den att flyttas med diagramme
 
 ### Var kan jag hitta mer detaljerad dokumentation för Aspose.Cells?
 Kolla in [dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

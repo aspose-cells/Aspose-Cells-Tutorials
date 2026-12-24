@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skonfigurować kolejność stron w programie Excel za pomocą Aspose.Cells .NET
 
 Konfigurowanie kolejności stron dokumentu Excel jest niezbędne do uzyskania pożądanych układów, zwłaszcza podczas przygotowywania raportów lub prezentacji. Aspose.Cells for .NET oferuje potężne narzędzia, które sprawiają, że ten proces jest płynny w Twoich aplikacjach. Ten przewodnik przeprowadzi Cię przez konfigurację ustawień kolejności stron przy użyciu Aspose.Cells for .NET, aby zapewnić precyzyjną kontrolę nad układem wydruku skoroszytu.
@@ -164,11 +157,3 @@ Wypróbuj wdrożenie rozwiązania w swoim kolejnym projekcie i odkryj nowy poten
 - **Bezpłatna wersja próbna i licencja tymczasowa**: [Zapytaj tutaj](https://releases.aspose.com/cells/net/)
 
 Jeśli potrzebujesz wsparcia, skontaktuj się z nami za pośrednictwem [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

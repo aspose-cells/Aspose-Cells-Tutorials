@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πρόσβαση και επεξεργασία τύπων PowerQuery του Excel χρησιμοποιώντας το Aspose.Cells Java
 
 Στον τομέα της διαχείρισης δεδομένων και της ανάλυσης, η εξαγωγή πληροφοριών από βιβλία εργασίας του Excel είναι ζωτικής σημασίας. Με την αυξανόμενη πολυπλοκότητα στις πηγές δεδομένων, οι επαγγελματίες συχνά δυσκολεύονται με τους ενσωματωμένους τύπους PowerQuery σε αρχεία Excel. Αυτό το σεμινάριο θα σας καθοδηγήσει στην πρόσβαση και την επεξεργασία αυτών των τύπων χρησιμοποιώντας το Aspose.Cells για Java, μια ισχυρή βιβλιοθήκη που έχει σχεδιαστεί για να απλοποιεί τέτοιες εργασίες.
@@ -170,11 +163,3 @@ public class InitializeAspose {
 - **Απόδειξη με έγγραφα**Μάθετε περισσότερα για τις λειτουργίες του Aspose.Cells στη διεύθυνση [reference.aspose.com](https://reference.aspose.com/cells/java/).
 - **Λήψη**Αποκτήστε την τελευταία έκδοση του Aspose.Cells από [releases.aspose.com](https://releases.aspose.com/cells/java/).
 - **Αγορά**Αγοράστε μια άδεια χρήσης ή ζητήστε μια δοκιμαστική έκδοση στο [purchase.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

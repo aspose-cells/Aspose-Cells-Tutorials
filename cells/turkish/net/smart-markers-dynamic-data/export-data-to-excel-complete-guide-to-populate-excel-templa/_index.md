@@ -45,10 +45,6 @@ title: Verileri Excel'e Aktar – Akıllı İşaretçilerle Excel Şablonunu Dol
 url: /tr/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verileri Excel'e Aktar – Smart Markers ile Tam Kılavuz
 
 Hiç **verileri Excel'e aktarmanın** yüz satır kod yazmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, mevcut bir elektronik tablo şablonunu hiyerarşik verilerle doldurmaya çalışırken (örneğin master‑detail raporları, faturalar veya sipariş özetleri) bir duvara çarpar. İyi haber? Aspose.Cells’ın Smart Markers özelliği sayesinde **Excel şablonunu** tek bir çağrı ile **doldurabilir**, otomatik olarak **detay sayfası ekleyebilir** ve sonunda **workbook xlsx** dosyasını zahmetsizce **kaydedebilirsiniz**.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Körhivatkozások észlelése Excelben programozottan
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Telepítenie kell a Visual Studio-t, a .NET-keretrendszert és az Aspose.Cells k
 Igen, az Aspose.Cells ingyenes próbaverziót kínál, amellyel felfedezheti a funkcióit.
 ### Hol találok több információt az Aspose.Cells-ről?
 Meglátogathatod a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes információkért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

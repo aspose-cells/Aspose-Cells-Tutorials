@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Konsolidasyon Adları Nasıl Özelleştirilir
 
 ## giriiş
@@ -188,11 +181,3 @@ Deneyin ve özelleştirilmiş konsolidasyon adlarının veri işleme iş akışl
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java'yı kullanma konusunda ek rehberlik ve destek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

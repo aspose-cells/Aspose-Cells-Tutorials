@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать пользовательский IStreamProvider в Aspose.Cells .NET для преобразования Excel в PDF
 
 ## Введение
@@ -212,11 +205,3 @@ class ConvertExcelToPdfWithCustomProvider
 - **Поддерживать**: Взаимодействуйте с сообществом и командой поддержки [Форум Aspose](https://forum.aspose.com/c/cells/9). 
 
 Следуя этому руководству, вы теперь готовы реализовать пользовательских поставщиков потоков для эффективного управления ресурсами при конвертации Excel в PDF с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

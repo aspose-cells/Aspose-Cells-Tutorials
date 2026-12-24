@@ -66,10 +66,6 @@ url: /ko/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 Excel 데이터 새로 고침 자동화
 
 ## 소개
@@ -278,10 +274,3 @@ A: 평가 버전은 생성된 파일에 워터마크를 추가하고 처리 크�
 - [Aspose.Cells Java&#58; 데이터 통합 및 분석을 위한 Excel 워크북 연결 마스터링](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Aspose.Cells Java를 사용한 Excel 피벗 테이블 자동화 for 데이터 분석](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스 업데이트: 종합 가이드](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

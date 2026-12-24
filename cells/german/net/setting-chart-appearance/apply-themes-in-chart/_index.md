@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Themen im Diagramm anwenden
 
 ## Einführung
@@ -170,11 +164,3 @@ Absolut! Sie können durchschleifen `worksheet.Charts` und wenden Sie Themen nac
 
 ### Wo erhalte ich Support für Aspose.Cells?
 Sie können Support erhalten und sich mit einer Community von Benutzern austauschen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

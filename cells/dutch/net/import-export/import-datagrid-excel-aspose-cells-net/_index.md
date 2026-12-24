@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een DataGrid importeren in een Excel-werkmap met Aspose.Cells voor .NET
 
 ## Invoering
@@ -185,11 +178,3 @@ Als u nog meer wilt ontdekken wat Aspose.Cells te bieden heeft, kunt u de uitgeb
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door Aspose.Cells voor .NET te gebruiken, kunt u de mogelijkheden van uw applicatie om met Excel-bestanden te werken aanzienlijk verbeteren en zo een robuuste oplossing bieden voor data-export en rapportage. Probeer deze handleiding vandaag nog in uw project!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

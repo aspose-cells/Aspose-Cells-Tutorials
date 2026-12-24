@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het bijsnijden van voorlopende lege rijen en kolommen tijdens het exporteren
 
 ## Invoering
@@ -89,11 +83,3 @@ U kunt exporteren naar verschillende formaten, waaronder CSV, XLSX, PDF en meer.
 kunt verschillende tutorials en documentatie op de website bekijken. [Aspose.Cells Documentatiesite](https://reference.aspose.com/cells/net/).
 ### Wat moet ik doen als ik problemen ondervind met Aspose.Cells?
 U kunt bij de [Aspose Forum](https://forum.aspose.com/c/cells/9) om hulp te krijgen van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

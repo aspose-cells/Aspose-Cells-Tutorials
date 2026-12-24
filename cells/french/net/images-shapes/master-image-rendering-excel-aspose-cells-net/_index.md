@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le rendu d'images dans Excel avec Aspose.Cells pour .NET
 
 ## Comment définir le format des pixels et afficher des images avec Aspose.Cells pour .NET
@@ -161,12 +154,3 @@ Vous maîtrisez désormais la configuration d'Aspose.Cells pour .NET afin de con
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à tester le code et les configurations pour répondre à vos besoins spécifiques, et n'hésitez pas à nous contacter sur les forums Aspose si vous rencontrez des problèmes. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

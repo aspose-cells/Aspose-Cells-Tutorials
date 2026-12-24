@@ -79,10 +79,6 @@ title: Çalışma Sayfalarını Tekrarlama – Excel Otomasyonu İçin Tam Rehbe
 url: /tr/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfalarını Tekrarlama – Excel Otomasyonu için Tam Kılavuz
 
 Excel dosyasında **çalışma sayfalarını nasıl tekrar edeceğinizi** manuel olarak tek tek kopyalamadan hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda, her ay, departman veya başka bir veri dilimi için çoğaltmanız gereken bir şablon sayfanız olur. İyi haber? Birkaç C# satırıyla **dinamik Excel sayfaları oluşturabilir** ve çalışma kitabının verilerinizle birlikte büyümesini sağlayabilirsiniz.
@@ -248,8 +244,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells .NET Smart Markers Kullanarak Dinamik Excel Raporları Oluşturma](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel'de Çalışma Sayfalarını Birleştirme: Kapsamlı Kılavuz](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

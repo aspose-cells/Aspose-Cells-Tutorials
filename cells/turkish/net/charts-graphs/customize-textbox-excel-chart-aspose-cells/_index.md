@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Grafiklerinde Bir Metin Kutusu Nasıl Özelleştirilir
 
 ## giriiş
@@ -156,12 +149,3 @@ Daha detaylı bilgi için:
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu adımları uygulayarak, özelleştirilmiş metin kutusu denetimleriyle Excel grafik sunumlarınızı geliştirmek için Aspose.Cells for .NET'i etkili bir şekilde kullanma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

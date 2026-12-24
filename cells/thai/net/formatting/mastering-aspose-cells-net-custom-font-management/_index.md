@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการฟอนต์แบบกำหนดเองใน Aspose.Cells .NET สำหรับการจัดรูปแบบเอกสาร Excel
 
 คุณกำลังมองหาโซลูชันที่มีประสิทธิภาพสำหรับการจัดการทรัพยากรแบบอักษรเมื่อสร้างเอกสาร Excel โดยใช้ Aspose.Cells .NET หรือไม่ คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการกำหนดค่าโฟลเดอร์แบบอักษรที่กำหนดเองเพื่อให้แน่ใจว่าแอปพลิเคชันของคุณแสดงเอกสารได้อย่างถูกต้องและสม่ำเสมอ
@@ -173,11 +166,3 @@ FontConfigs.SetFontSubstitutes("Arial", new string[] { "Times New Roman", "Calib
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

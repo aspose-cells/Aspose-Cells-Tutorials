@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση ψηφιακών υπογραφών XAdES στο Excel χρησιμοποιώντας Aspose.Cells για Java
 
 Στη σημερινή ψηφιακή εποχή, η διασφάλιση της αυθεντικότητας και της ακεραιότητας των εγγράφων είναι ζωτικής σημασίας. Είτε είστε προγραμματιστής είτε οργανισμός που χειρίζεται ευαίσθητα δεδομένα, η προσθήκη μιας ψηφιακής υπογραφής μπορεί να προσφέρει αυτό το επιπλέον επίπεδο ασφάλειας. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στην εφαρμογή ψηφιακών υπογραφών XAdES (XML Advanced Electronic Signatures) σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells για Java.
@@ -179,12 +172,3 @@ workbook.save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - Προσωρινή Άδεια: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, έχετε εξοπλίσει τον εαυτό σας με τις γνώσεις για να βελτιώσετε την ασφάλεια και την αξιοπιστία των εφαρμογών Java σας χρησιμοποιώντας ψηφιακές υπογραφές σε αρχεία Excel. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

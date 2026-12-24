@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar barra de desplazamiento a la hoja de cálculo en Excel
 
 ## Introducción
@@ -147,11 +141,3 @@ Puedes usar métodos similares a los mostrados para la barra de desplazamiento. 
 Aspose.Cells admite principalmente lenguajes .NET, incluidos C# y VB.NET.
 ### ¿Dónde puedo encontrar ayuda si tengo problemas?
 Puedes buscar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para cualquier duda o inquietud que tengas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

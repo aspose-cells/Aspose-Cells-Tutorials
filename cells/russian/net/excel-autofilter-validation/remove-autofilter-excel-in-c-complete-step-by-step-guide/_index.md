@@ -24,10 +24,6 @@ title: Удаление автoфильтра в Excel с помощью C# – 
 url: /ru/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # удалить автофильтр excel в C# – Полное пошаговое руководство
 
 Когда‑то вам нужно было **удалить автофильтр excel** из таблицы, но вы не знали, какой вызов API использовать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации отчётов. Хорошая новость в том, что несколькими строками C# можно очистить фильтр, сбросить представление и поддерживать рабочую книгу в порядке.
@@ -224,8 +220,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 Экспериментируйте: пробуйте очищать фильтры в нескольких таблицах, работать с файлами, защищёнными паролем, или даже переключать фильтры «на лету» в зависимости от ввода пользователя. Паттерн остаётся тем же, а результат — более плавная и предсказуемая автоматизация Excel.
 
 Счастливого кодинга, и пусть ваши таблицы Excel остаются без фильтров, когда это необходимо!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

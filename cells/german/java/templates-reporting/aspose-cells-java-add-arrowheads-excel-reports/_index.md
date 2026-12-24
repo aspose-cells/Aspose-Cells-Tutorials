@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Berichte meistern: Pfeilspitzen in Aspose.Cells für Java hinzufügen
 
 ## Einführung
@@ -218,11 +211,3 @@ A: Zugriff auf sie über `getWorksheets().get(index)` mit dem gewünschten Index
 
 **F: Gibt es bei der Verarbeitung großer Arbeitsmappen Leistungsaspekte?**
 A: Ja. Optimieren Sie den Code, indem Sie die Objekterstellung in Schleifen minimieren und die Speichernutzung überwachen, um Speicherlecks zu vermeiden. Nutzen Sie die effizienten Datenstrukturen von Aspose.Cells für eine bessere Leistung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

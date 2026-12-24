@@ -26,10 +26,6 @@ title: Comment copier une plage avec des tableaux croisés dynamiques en C# – 
 url: /fr/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier une plage contenant des tableaux croisés dynamiques en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment copier une plage** contenant un tableau croisé dynamique sans rompre le lien avec ses données source ? Vous n'êtes pas le seul. Dans de nombreux projets réels, je suis tombé sur ce même problème — les fichiers Excel arrivent avec des tableaux croisés dynamiques sophistiqués, et il faut les repositionner ou dupliquer les données ailleurs.  
@@ -199,8 +195,3 @@ Essayez avec vos propres fichiers, ajustez l’adresse de destination et expéri
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

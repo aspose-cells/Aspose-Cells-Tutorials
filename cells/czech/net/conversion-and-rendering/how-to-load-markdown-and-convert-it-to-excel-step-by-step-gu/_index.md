@@ -23,10 +23,6 @@ title: Jak načíst Markdown a převést jej do Excelu – průvodce krok za kro
 url: /cs/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst Markdown a převést jej do Excelu – krok za krokem
 
 Už jste se někdy zamysleli **jak načíst markdown** a okamžitě získat Excel soubor? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést dokumentaci, zprávy nebo dokonce jednoduché poznámky psané v Markdownu do tabulky, kterou mohou obchodní uživatelé upravovat.  
@@ -227,8 +223,3 @@ Co dál? Zkuste rozšířit skript o:
 Klidně experimentujte, sdílejte své poznatky nebo se ptejte v komentářích. Šťastné programování a užívejte si převod vašeho markdownu na výkonné tabulky!  
 
 ![Diagram ukazující, jak markdown soubor prochází MarkdownLoadOptions do Workbook a nakonec do Excel souboru – ilustrující načtení markdownu a jeho převod do Excelu]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

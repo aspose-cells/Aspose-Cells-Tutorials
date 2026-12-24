@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET での ODS ファイルの暗号化
 
 ## 導入
@@ -114,11 +108,3 @@ encryptedWorkbook.Save(dataDir + "DencryptedBook1.out.ods");
 はい、商用利用にはライセンスが必要ですが、無料トライアルオプションをご利用いただけます。
 ### Aspose.Cells の機能に関する詳細はどこで確認できますか?
 豊富な [ドキュメント](https://reference.aspose.com/cells/net/) 機能と機能性の詳細については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

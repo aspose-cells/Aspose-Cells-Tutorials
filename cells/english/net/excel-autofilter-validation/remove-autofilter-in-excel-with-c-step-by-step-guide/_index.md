@@ -64,10 +64,6 @@ title: Remove AutoFilter in Excel with C# – step‑by‑step guide
 url: /net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove AutoFilter in Excel with C# – step‑by‑step guide
 
 If you need to **remove AutoFilter in Excel**, this guide shows you how to delete the filter using C#. You’ll also learn how to clear Excel table filter, save Excel after filter, and load Excel workbook C# without losing data. The solution works with the Aspose.Cells for .NET library, which provides a rich API for Excel manipulation.
@@ -255,17 +251,10 @@ You now know how to **remove AutoFilter in Excel** using C#. The tutorial covere
 
 Feel free to experiment with variations—such as removing filters from multiple worksheets or applying the same logic with the `ClosedXML` library. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Remove AutoFilter from Excel – Complete C# Guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

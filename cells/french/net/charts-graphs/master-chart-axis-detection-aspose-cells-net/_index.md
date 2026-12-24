@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la détection des axes de graphiques avec Aspose.Cells .NET
 
 ## Introduction
@@ -152,11 +145,3 @@ R : Envisagez de demander une licence temporaire ou de renouveler votre licence 
 - **Soutien:** [Forums Aspose](https://forum.aspose.com/c/cells/9)
 
 Bon codage et bonne gestion des graphiques avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

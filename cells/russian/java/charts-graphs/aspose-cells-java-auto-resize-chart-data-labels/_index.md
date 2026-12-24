@@ -11,12 +11,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер меток в диаграммах Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -226,11 +220,3 @@ A: Абсолютно. Примените тот же вызов `setResizeShape
 **Последнее обновление:** 2026-03-31  
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

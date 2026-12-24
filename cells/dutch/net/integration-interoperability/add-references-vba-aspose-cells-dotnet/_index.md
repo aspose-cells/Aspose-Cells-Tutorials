@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwijzingen toevoegen in VBA-projecten met Aspose.Cells voor .NET
 
 ## Invoering
@@ -142,11 +135,3 @@ In deze tutorial heb je geleerd hoe je geregistreerde verwijzingen toevoegt aan 
 - Gratis proefperiode: [Start een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - Tijdelijke licentie: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - Ondersteuningsforum: [Aspose.Cells Gemeenschap](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

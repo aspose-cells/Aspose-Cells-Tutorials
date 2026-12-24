@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：輕鬆將 Excel 匯出為 XPS
 
 在現代世界，數據為王。無論您是希望簡化業務流程的開發人員，還是旨在自動化報告的組織，將 Excel 文件轉換為 XPS 格式對於文件的一致性和安全性都至關重要。本指南將協助您利用 Aspose.Cells for .NET 輕鬆地將 Excel 檔案匯出為 XPS 文件。
@@ -208,11 +201,3 @@ wr.ToImage(outputDir + "out_whole_printingxps.out.xps");
 - **支援論壇**：與社區和專家互動 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過掌握 Aspose.Cells for .NET，您可以將文件處理任務提升到新的高度。盡情探索這個強大的圖書館提供的無數可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

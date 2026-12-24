@@ -69,10 +69,6 @@ title: Jak zaokrąglać liczby Excel w C# – kompletny przewodnik programistycz
 url: /pl/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaokrąglić liczby w Excelu w C# – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **jak zaokrąglić liczby w Excelu** w zautomatyzowanym przepływie pracy, ten przewodnik pokaże Ci dokładne kroki. Korzystając z Aspose.Cells for .NET możesz **załadować skoroszyt Excel C#**, określić liczbę **znaczących cyfr w Excelu**, które mają zostać zachowane, a następnie **wyeksportować Excel z precyzją** do nowego pliku.  
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak załadować HTML do Excela przy użyciu Aspose.Cells for .NET: Przewodnik precyzyjny](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

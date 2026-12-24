@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć formuły zakresów nazwanych w .NET przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -174,12 +167,3 @@ Teraz wiesz, jak implementować formuły nazwanych zakresów w zlokalizowanym ko
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Przenieś automatyzację zadań w programie Excel na wyższy poziom, wdrażając już dziś formuły zakresów nazwanych za pomocą Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

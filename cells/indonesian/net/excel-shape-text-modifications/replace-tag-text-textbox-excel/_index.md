@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Tag dengan Teks di TextBox di Excel
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Aspose.Cells utamanya menangani teks. Namun, Anda dapat memanipulasi gambar seca
 Anda dapat menyimpannya dalam berbagai format termasuk XLSX, PDF, CSV, dll.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda dapat menemukan dukungan dan mengajukan pertanyaan di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

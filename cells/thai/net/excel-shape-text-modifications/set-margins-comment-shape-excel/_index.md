@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าระยะขอบสำหรับความคิดเห็นหรือรูปร่างใน Excel
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.Cells คือไลบรารี .NET ที่ออกแบบม�
 แน่นอน! Aspose.Cells สามารถรวมเข้ากับโครงการ .NET ได้อย่างง่ายดาย และ API ก็ตรงไปตรงมา
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถรับการสนับสนุนผ่าน Aspose [ฟอรั่ม](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

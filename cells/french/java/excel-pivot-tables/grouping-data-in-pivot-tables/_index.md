@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regroupement de données dans des tableaux croisés dynamiques
-
 
 Les tableaux croisés dynamiques sont un outil puissant pour analyser et synthétiser les données dans les feuilles de calcul. Ils permettent de regrouper et de catégoriser les données pour obtenir des informations précieuses. Dans cet article, nous explorerons comment regrouper efficacement les données dans des tableaux croisés dynamiques avec Aspose.Cells pour Java, et nous vous présenterons des exemples de code source.
 
@@ -110,11 +103,3 @@ Vous pouvez personnaliser le regroupement des données dans un tableau croisé d
 ### 3. Puis-je automatiser la création de tableaux croisés dynamiques à l'aide d'Aspose.Cells pour Java ?
 
 Oui, vous pouvez automatiser la création de tableaux croisés dynamiques dans Excel à l’aide d’Aspose.Cells pour Java, comme démontré dans les exemples de code source fournis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

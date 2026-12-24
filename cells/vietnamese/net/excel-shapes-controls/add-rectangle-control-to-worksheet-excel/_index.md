@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm điều khiển hình chữ nhật vào trang tính trong Excel
 
 ## Giới thiệu
@@ -108,11 +102,3 @@ Có, Aspose.Cells hỗ trợ .NET Core cũng như .NET Framework và các nền 
 Có, bạn có thể đặt hình chữ nhật trong các hàng và cột cụ thể hoặc sử dụng `PlacementType` để kiểm soát cách neo giữ.
 ### Có bản dùng thử miễn phí cho Aspose.Cells không?  
 Vâng, bạn có thể nhận được một [dùng thử miễn phí](https://releases.aspose.com/) từ trang web để kiểm tra các tính năng của thư viện trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

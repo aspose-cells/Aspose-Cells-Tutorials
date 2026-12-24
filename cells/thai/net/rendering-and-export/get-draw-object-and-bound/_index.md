@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับขอบเขตของวัตถุที่วาดด้วย Aspose.Cells
-
 
 ## การแนะนำ
 
@@ -162,11 +155,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ รวมถึ
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?
 หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) โดยคุณสามารถสอบถามและขอความช่วยเหลือจากชุมชนได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

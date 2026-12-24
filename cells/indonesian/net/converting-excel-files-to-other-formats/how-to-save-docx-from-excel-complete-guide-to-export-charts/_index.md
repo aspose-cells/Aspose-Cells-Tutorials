@@ -23,10 +23,6 @@ title: Cara Menyimpan DOCX dari Excel – Panduan Lengkap Mengekspor Grafik ke W
 url: /id/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan DOCX dari Excel – Panduan Lengkap Mengekspor Grafik ke Word
 
 Pernah bertanya-tanya **bagaimana cara menyimpan DOCX** langsung dari sebuah workbook Excel tanpa menyalin‑tempel manual? Mungkin Anda sedang membangun mesin pelaporan dan memerlukan grafik muncul secara otomatis di dokumen Word. Kabar baik? Ini sangat mudah dengan pustaka yang tepat. Dalam tutorial ini kami akan menjelaskan cara mengonversi file `.xlsx` menjadi `.docx`, mengekspor seluruh workbook **dan** grafiknya ke Word—semua dalam beberapa baris kode C#.
@@ -243,8 +239,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Anda sekarang tahu **cara menyimpan DOCX** dari workbook Excel, cara **mengonversi Excel ke DOCX**, dan cara **mengekspor grafik ke Word** menggunakan Aspose.Cells untuk .NET. Langkah inti—load, configure, save—sederhana, namun cukup fleksibel untuk skenario dunia nyata seperti menghasilkan laporan siap klien atau mengotomatiskan pipeline dokumen.
 
 Masih ada pertanyaan? Mungkin Anda perlu **export Excel workbook word** dengan header khusus, atau Anda penasaran tentang menggabungkan beberapa file DOCX setelah ekspor. Silakan jelajahi dokumentasi Aspose atau tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah spreadsheet menjadi dokumen Word yang dapat diedit tanpa usaha manual!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

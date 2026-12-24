@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المخططات إلى صور في .NET
 
 ## مقدمة
@@ -127,11 +121,3 @@ System.Console.WriteLine("Image generated successfully.");
 نعم، يمكنك التنقل عبر مخططات متعددة داخل مصنف وتحويلها جميعًا إلى صور في بضعة أسطر فقط من التعليمات البرمجية.
 ### هل هناك حد لعدد المخططات التي يمكنني تحويلها؟
 لا يوجد حد متأصل مفروض بواسطة Aspose.Cells، ولكن معالجة كميات كبيرة من البيانات قد تعتمد على ذاكرة نظامك وقدرات الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

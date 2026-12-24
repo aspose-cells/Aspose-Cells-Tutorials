@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดรูปแบบเซลล์ Excel และการจัดการเวิร์กบุ๊กด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -199,12 +192,3 @@ A5: คุณสามารถเข้าถึงข้อมูลที่�
 - **สนับสนุน**:สำหรับคำถามและการสนับสนุนจากชุมชน โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณจะสามารถจัดการข้อมูล Excel ได้อย่างมีประสิทธิภาพมากขึ้นด้วย Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

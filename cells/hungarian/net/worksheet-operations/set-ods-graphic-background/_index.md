@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafikus háttér beállítása ODS fájlban
 
 ## Bevezetés
@@ -162,12 +156,3 @@ Természetesen! A lépéseket minden egyes munkalapnál megismételheted a munka
 
 ### Van bármilyen támogatás az Aspose.Cells-hez?
 Igen, támogatást találhatsz a következő oldalon: [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

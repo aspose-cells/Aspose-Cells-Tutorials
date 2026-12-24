@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok és oszlopok automatikus illesztése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Abszolút! Az Aspose.Cells ingyenes próbaverzióját itt kezdheted: [ezt a link
 Az Aspose.Cells összes funkcióját részletesen megismerheti a következő oldalon: [dokumentációs oldal](https://reference.aspose.com/cells/net/).
 ### Mi van, ha bármilyen problémába ütközöm az Aspose.Cells használata során?
 Bármilyen kérdés vagy probléma esetén az Aspose fórumon kérhet segítséget. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

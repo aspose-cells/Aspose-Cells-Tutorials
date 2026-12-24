@@ -52,10 +52,6 @@ title: Как сохранить файл шаблона Excel — пошаго�
 url: /ru/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить файл шаблона Excel – Полный учебник C#
 
 Вы когда‑нибудь задумывались **как сохранить файл шаблона Excel**, чтобы можно было многократно использовать один и тот же макет? Вы не одиноки. Многие разработчики ищут простой способ отправить таблицу, которая позже будет заполнена реальными данными, и трюк заключается в том, чтобы встроить заполнители непосредственно в книгу.
@@ -260,8 +256,3 @@ class ExcelTemplateDemo
 - [Как создать и сохранить файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Как сохранять файлы Excel в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Как сохранить книгу Excel в Java с использованием Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

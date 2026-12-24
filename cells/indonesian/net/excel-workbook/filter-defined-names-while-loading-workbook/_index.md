@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiált nevek szűrése munkafüzet betöltése közben
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Ya, Anda bisa mendapatkan uji coba Aspose.Cells gratis untuk menguji kemampuanny
 
 ### Hol találok további példákat és dokumentációt?
 Anda dapat menemukan dokumentasi lengkap dan contoh lebih lanjut di halaman referensi Aspose.Cells [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

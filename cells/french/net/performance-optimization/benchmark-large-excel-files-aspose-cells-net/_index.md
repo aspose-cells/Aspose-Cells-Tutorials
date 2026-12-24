@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Analyse comparative du chargement de fichiers Excel volumineux avec Aspose.Cells .NET
 
 ## Introduction
@@ -192,12 +185,3 @@ Explorez les fonctionnalités supplémentaires d’Aspose.Cells pour améliorer 
 - **Forum d'assistance :** [Visitez le support Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous disposez des connaissances nécessaires pour évaluer les fichiers Excel volumineux à l'aide d'Aspose.Cells pour .NET, essayez-le et voyez comment il peut rationaliser vos tâches de traitement de données !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

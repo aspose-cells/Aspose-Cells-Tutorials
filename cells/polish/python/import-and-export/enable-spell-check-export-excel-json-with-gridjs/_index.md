@@ -32,10 +32,6 @@ title: Włącz sprawdzanie pisowni i eksportuj Excel JSON przy użyciu GridJs
 url: /pl/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz sprawdzanie pisowni i eksportuj Excel JSON przy użyciu GridJs
 
 Czy kiedykolwiek potrzebowałeś **włączyć sprawdzanie pisowni** w interfejsie arkusza kalkulacyjnego opartym na sieci i zastanawiałeś się, jak jednocześnie uzyskać dane w formacie JSON? Nie jesteś sam. Wielu programistów napotyka ten sam problem, gdy próbują **wyeksportować Excel JSON** z zeszytu, zachowując jednocześnie zaawansowane funkcje, takie jak weryfikacja formuł.
@@ -270,8 +266,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksportuj Excel do JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Importuj dane JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

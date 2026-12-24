@@ -38,10 +38,6 @@ title: Benannten Bereich in Excel mit C# definieren – Arbeitsmappe erstellen
 url: /de/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definieren eines benannten Bereichs in Excel mit C# – Arbeitsmappe erstellen
 
 Wenn Sie **einen benannten Bereich in Excel** aus C#‑Code definieren müssen, zeigt Ihnen dieses Tutorial genau, wie das geht. Sie sehen außerdem, wie Sie **eine Tabelle zu einem Arbeitsblatt hinzufügen**, die Arbeitsmappe **programmgesteuert erstellen** und schließlich **die Arbeitsmappe in einer Datei speichern**, ohne die IDE zu verlassen.
@@ -219,17 +215,10 @@ Sie wissen jetzt, wie Sie **einen benannten Bereich in Excel** mit C# definieren
 
 Als Nächstes können Sie verwandte Themen wie **Diagramme zu einem Arbeitsblatt hinzufügen**, **Export nach PDF** oder **Einlesen vorhandener Arbeitsmappen** erkunden. All diese bauen auf den hier behandelten Grundlagen auf, sodass Sie bereit sind, die Lösung auf komplexere Automatisierungsszenarien auszudehnen. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

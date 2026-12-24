@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter la validation des données temporelles avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -181,11 +174,3 @@ A5 : Absolument. Parcourez chaque feuille de calcul `Validations` collection po
 - **Soutien**: [Forum communautaire](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet vous fournit les connaissances et les outils nécessaires pour implémenter la validation des données temporelles dans Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

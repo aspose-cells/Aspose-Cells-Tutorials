@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menampilkan Rumus Lembar Kerja Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -141,11 +134,3 @@ A: Aspose.Cells sangat kompatibel dan dapat diintegrasikan dalam Spring, Hiberna
 - **Ingyenes próbaverzió**: [Coba Gratis](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély igénylése**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

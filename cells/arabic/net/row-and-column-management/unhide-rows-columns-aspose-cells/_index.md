@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إظهار الصفوف والأعمدة في Aspose.Cells .NET
 
 ## مقدمة
@@ -108,11 +102,3 @@ fstream.Close();
 يمكنك إظهار عدة صفوف في حلقة، مع تحديد ارتفاعات مختلفة حسب الحاجة. تذكر فقط ضبط مؤشرات الصفوف في الحلقة.
 ### ماذا يجب أن أفعل إذا واجهت خطأ أثناء العمل مع ملفات Excel؟  
 إذا واجهت أي مشاكل، فراجع رسالة الخطأ بحثًا عن أي تلميحات. يمكنك أيضًا طلب المساعدة من منتدى دعم Aspose لاستكشاف الأخطاء وإصلاحها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

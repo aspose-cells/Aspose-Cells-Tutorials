@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man optimerar Excel till PDF-filstorlek med Aspose.Cells för .NET
 
 ## Introduktion
@@ -171,11 +164,3 @@ Redo att testa det? Börja implementera dessa tekniker i dina projekt idag!
 - [Gratis provversion](https://releases.aspose.com/cells/net/)
 - [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

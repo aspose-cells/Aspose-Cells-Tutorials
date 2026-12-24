@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopf- und Fußzeilen in Excel mit Aspose.Cells .NET festlegen: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -163,11 +156,3 @@ A: Absolut! Aspose.Cells unterstützt .NET Standard und ist somit mit .NET Core 
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten in der Excel-Automatisierung mit Aspose.Cells zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

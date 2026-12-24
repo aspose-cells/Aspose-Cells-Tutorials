@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-formules met voortplantingsformules in Aspose.Cells voor Java
 
 ## Invoering
@@ -208,11 +201,3 @@ Experimenteer gerust en ontdek de uitgebreide mogelijkheden die Aspose.Cells bie
 ## FAQ-sectie
 1. **Wat is een voortplantingsformule in Excel?**
    Een voortplantingsformule wordt automatisch bijgewerkt wanneer er nieuwe gegevensrijen worden toegevoegd. Zo wordt voortdurende nauwkeurigheid gegarandeerd zonder handmatige tussenkomst.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Otomasyonunda Ustalaşma: Veri Yükleme ve Bulma
 
 ## giriiş
@@ -162,12 +155,3 @@ Artık, Excel dosyalarını çalışma kitaplarına yükleme ve Aspose.Cells for
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java ile bugün verimli Excel otomasyonuna doğru yolculuğunuza başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

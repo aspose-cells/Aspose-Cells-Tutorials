@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa SuperScript-effekten på text i Excel
 
 ## Introduktion
@@ -112,12 +106,3 @@ Ja! Aspose.Cells är kompatibelt med både .NET Framework och .NET Core.
 Du kan delta i communityforumet för att få hjälp [här](https://forum.aspose.com/c/cells/9).
 ### Var kan jag ladda ner Aspose.Cells?
 Du kan enkelt ladda ner den från webbplatsen [här](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

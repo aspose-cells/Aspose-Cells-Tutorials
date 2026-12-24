@@ -56,10 +56,6 @@ title: HTML mentési opciók létrehozása C#-ban – Teljes útmutató
 url: /hu/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentési beállítások létrehozása C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozhatsz létre HTML mentési beállításokat**, amelyek minden betűtípust pontosan úgy jelenítenek meg, ahogy az Excelben van? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor az exportált HTML elhagyja az egyedi betűtípusokat, és a lap unalmasnak tűnik. A jó hír? Néhány C#‑sorral **beágyazhatsz minden betűtípust a HTML‑be**, és **mentheted a munkafüzetet HTML‑ként** gond nélkül.
@@ -230,8 +226,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Táblázat elemeinek stílusainak előtagolása HTML mentési beállításokkal](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Alapértelmezett betűtípus beállítása Excel‑HTML konverzióban Aspose.Cells for .NET | Munkafüzet műveletek útmutató](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Excel munkafüzet és munkalap tulajdonságainak exportálása HTML‑be Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία νέου φύλλου εργασίας – Εξαγ�
 url: /el/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου βιβλίου εργασίας – Εξαγωγή Excel σε TXT με Πλήρη Ακρίβεια
 
 Σας έχει συμβεί ποτέ να χρειάζεται να **create new workbook** σε C# μόνο για να αποθηκεύσετε κάποια δεδομένα σε ένα αρχείο απλού κειμένου; Ίσως να εξάγετε μια αναφορά από ένα παλαιό σύστημα και το επόμενο εργαλείο δέχεται μόνο αρχείο `.txt`. Τα καλά νέα; Δεν χρειάζεται να θυσιάσετε την αριθμητική ακρίβεια και σίγουρα δεν χρειάζεται να δημιουργήσετε χειροκίνητα συμβολοσειρές CSV.
@@ -187,8 +183,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 Αν ακολουθήσατε τα βήματα, τώρα ξέρετε ακριβώς πώς να **create new workbook**, να το συμπληρώσετε και να **save worksheet as txt** διατηρώντας κάθε δεκαδικό ψηφίο που σας ενδιαφέρει. Είναι ένα μικρό κομμάτι κώδικα, αλλά λύνει ένα απροσδόκητα κοινό πρόβλημα όταν οι παλαιές γραμμές παραγωγής απαιτούν εισόδους απλού κειμένου.
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές, και αφήστε τα δεδομένα να ρέουν ακριβώς όπως χρειάζεστε. Καλό προγραμματισμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

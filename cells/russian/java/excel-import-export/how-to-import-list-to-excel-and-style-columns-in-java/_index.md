@@ -56,10 +56,6 @@ title: Как импортировать список в Excel и стилизо
 url: /ru/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как импортировать список в Excel и стилизовать столбцы в Java
 
 Если вам нужно **import list to Excel** из Java‑приложения, это руководство покажет вам полное, готовое к запуску решение. Вы увидите, как создать рабочую книгу Excel, импортировать список карт в виде таблицы данных, применить полужирный стиль к определённому столбцу и сохранить результат в файл **xlsx**.
@@ -234,8 +230,3 @@ public class ImportListToExcelFull {
 - [Как создать список проверки данных Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Создание и импорт XML‑данных в Excel с использованием Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Учебники по импорту и экспорту данных Excel для Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

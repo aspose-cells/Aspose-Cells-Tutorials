@@ -52,10 +52,6 @@ title: 如何在 C# 中將 xlsx 匯出為帶凍結窗格的 HTML
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將 xlsx 匯出為含凍結窗格的 html
 
 如果您需要 **將 xlsx 匯出為 html** 並保留原始的凍結窗格，本教學將提供完整、可直接執行的解決方案。您將了解為什麼要保留凍結窗格、如何設定儲存選項，以及最終產生的 HTML 會是什麼樣子。
@@ -232,8 +228,3 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

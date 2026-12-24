@@ -54,10 +54,6 @@ title: Schriftarten in SVG einbetten beim Exportieren von Excel nach SVG
 url: /de/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in SVG einbetten beim Exportieren von Excel nach SVG
 
 Wenn Sie **Schriftarten in SVG einbetten beim Exportieren von Excel nach SVG** müssen, zeigt Ihnen dieses Tutorial genau, wie Sie das mit Aspose.Cells für Java erledigen. Wir behandeln außerdem, wie Sie **den Druckbereich festlegen**, **Druckoptionen setzen** und die **WRAPCOLS‑Funktion** verwenden, um Daten zu formatieren, ohne das Layout zu verlieren.
@@ -226,8 +222,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Druckbereich in Excel mit Aspose.Cells für .NET festlegen](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Définir une zone d’impression dans Excel avec Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

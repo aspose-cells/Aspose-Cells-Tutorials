@@ -59,10 +59,6 @@ title: C#でSEQUENCEを使用する方法 – Excelワークブックを作成
 url: /ja/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で SEQUENCE を使用する方法 – Excel ワークブックの作成
 
 C# から Excel シートに数値のリストを **SEQUENCE の使い方** で出力したいと思ったことはありませんか？ あなた一人ではありません。レポート ダッシュボードを作成したり、データ グリッドにデータを供給したり、単に ID をすばやく生成したりする場合でも、このテクニックをマスターすればループを書き回す手間が省けます。
@@ -253,8 +249,3 @@ C# で **SEQUENCE の使い方** を利用して **Excel ワークブックを�
 - [Aspose.Cells .NET で Excel ワークブックを作成・構成する方法：ステップバイステップ ガイド](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells for .NET で Excel ファイルを作成・保存する完全ガイド](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET（2023 年ガイド）で Excel ワークブックを作成・スタイル設定する方法](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή Εκτύπωσης Τίτλου σε Φύλλο Εργασίας
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "SetPrintTitle_out.xls");
 Μπορείτε να το κατεβάσετε από [αυτός ο σύνδεσμος](https://releases.aspose.com/cells/net/).
 ### Υπάρχει τρόπος να λάβω υποστήριξη για το Aspose.Cells;
 Ναι, για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Создать новый рабочий лист и скопироват
 url: /ru/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новый лист и скопировать диапазон Excel с помощью Aspose.Cells
 
 Если вам нужно **create new worksheet** и перемещать данные в файле Excel, Aspose.Cells делает это простым. Это руководство показывает, как точно скопировать диапазон Excel с одного листа на другой, сохраняя любые сводные таблицы внутри диапазона.
@@ -220,8 +216,3 @@ public class ExcelRangeCopy {
 - [Копирование фигур между листами Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Копирование изображений между листами в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Копирование данных диапазона](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

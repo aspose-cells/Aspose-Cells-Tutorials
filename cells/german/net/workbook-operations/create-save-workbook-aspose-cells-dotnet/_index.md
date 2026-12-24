@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Speichern einer Excel-Arbeitsmappe mit Aspose.Cells für .NET
 
 Das programmgesteuerte Erstellen und Verwalten von Excel-Arbeitsmappen ist für Entwickler, die mit Datenverwaltungsaufgaben befasst sind, von entscheidender Bedeutung. **Aspose.Cells für .NET** optimiert diesen Prozess und ermöglicht Ihnen die einfache Automatisierung der Erstellung und Bearbeitung von Arbeitsmappen. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells, um eine neue Arbeitsmappe zu erstellen, Beschriftungssteuerelemente hinzuzufügen, Eigenschaften zu konfigurieren und Ihr Dokument effizient zu speichern.
@@ -161,11 +154,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie zusätzliche Funktionen 
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

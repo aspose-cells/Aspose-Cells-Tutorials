@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi TextBox di Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -190,12 +183,3 @@ Pertimbangkan untuk menjelajahi fungsi tambahan seperti manipulasi bagan atau ku
 
 ## Erőforrás
 - **Dokumentáció**: Jelajahi panduan terperinci dan 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

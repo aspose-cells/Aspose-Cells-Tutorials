@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok nyomtatása Aspose.Cells.NET és SheetRender használatával
 
 ## Bevezetés
@@ -202,11 +195,3 @@ A5: Miközben `SheetRender` Excel-táblázatokhoz készült, de a nyomtatáshoz 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy hasznosnak találod ezt az útmutatót az Aspose.Cells for .NET használatában. Jó kódolást és nyomtatást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

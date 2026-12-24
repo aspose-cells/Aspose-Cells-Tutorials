@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 读取具有多种编码的 CSV 文件
 
 ## 介绍
@@ -207,11 +200,3 @@ Console.WriteLine("Workbook saved successfully.");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 我们希望本教程能够帮助您更有效地处理包含多种编码的 CSV 文件。如果您还有其他问题，欢迎访问 Aspose 论坛或浏览我们全面的文档，获取更多见解和支持。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

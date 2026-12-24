@@ -44,10 +44,6 @@ title: تعطيل الفلتر التلقائي في إكسل باستخدام �
 url: /ar/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعطيل الفلتر التلقائي في Excel باستخدام Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تعطيل الفلتر التلقائي في Excel** باستخدام Java، فأنت في المكان الصحيح. سواءً كنت تقوم بتنظيف تقرير للتوزيع أو ترغب ببساطة في واجهة مستخدم أنظف للمستخدمين النهائيين، فإن إيقاف القوائم المنسدلة للفلتر هو تعديل بسيط يحدث فرقًا كبيرًا. في هذا الدرس سنظهر لك أيضًا كيفية **load excel workbook java** و **remove autofilter from excel table** دون الإضرار بأي جزء آخر من الملف.
@@ -238,8 +234,3 @@ table.setShowAutoFilter(true);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

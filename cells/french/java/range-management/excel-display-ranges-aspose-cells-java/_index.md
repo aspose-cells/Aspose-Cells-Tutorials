@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les plages d'affichage Excel en Java avec Aspose.Cells
 
 ## Introduction
@@ -198,11 +191,3 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 
 **Q4 : Que se passe-t-il si mon ensemble de données est trop volumineux pour la mémoire de la JVM ?**
 - Envisagez d’utiliser des techniques telles que le streaming de données ou l’optimisation de votre code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

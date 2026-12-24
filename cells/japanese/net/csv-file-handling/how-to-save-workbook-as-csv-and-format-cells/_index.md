@@ -60,10 +60,6 @@ title: ワークブックをCSVとして保存し、セルをフォーマット�
 url: /ja/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックをCSVとして保存し、セルをフォーマットする方法
 
 数値の精度を保持しながら **save workbook as CSV** が必要な場合、本ガイドではその手順を正確に示します。また、**prepend apostrophe to cell** の値を付加する方法と、日本の元号日付用に **set CultureInfo ja-JP** を設定する方法も、すべて Aspose.Cells .NET でデモします。
@@ -266,8 +262,3 @@ class Program
 
 - [Aspose.Cells を使用した正確なフォーマットでワークブックを CSV として保存する方法](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Aspose.Cells を使用して C# で Excel ワークブックを CSV にエクスポートする方法](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

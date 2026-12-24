@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 修改 Excel 图表图例
 ## 综合指南
 使用 Aspose.Cells for .NET 轻松解锁修改 Excel 图表图例的强大功能。本指南将指导您如何加载现有工作簿、访问特定图表和工作表、更改图例属性以及保存更改。学习如何使用这个强大的库来提升您在 Java 中的数据可视化技能。
@@ -160,11 +153,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/outputChartLegendEntry.xlsx", SaveFormat.XL
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 快乐编码，并享受使用 Aspose.Cells 增强您的 Excel 文件操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

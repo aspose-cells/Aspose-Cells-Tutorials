@@ -31,10 +31,6 @@ title: Δημιουργία κατακόρυφου πίνακα στο Excel μ�
 url: /el/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κατακόρυφου πίνακα Excel με Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **create vertical array Excel** απευθείας από κώδικα Java; Δεν είστε οι μόνοι—πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται μια δυναμική λίστα αριθμών χωρίς να τους πληκτρολογούν χειροκίνητα στα κελιά. Τα καλά νέα; Με λίγες γραμμές Java και τη σωστή φόρμουλα, μπορείτε να δημιουργήσετε αυτόν τον πίνακα σε μια στιγμή.
@@ -235,8 +231,3 @@ public class VerticalArrayDemo {
 - [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

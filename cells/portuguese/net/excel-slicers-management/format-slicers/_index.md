@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segmentadores de formato no Aspose.Cells .NET
 
 ## Introdução
@@ -114,11 +108,3 @@ Você pode comprar uma licença [aqui](https://purchase.aspose.com/buy) ou obter
 Com certeza! Os segmentadores permitem que os usuários filtrem e explorem interativamente os dados em seus arquivos do Excel.
 ### Em quais formatos posso salvar minha pasta de trabalho?  
 O Aspose.Cells suporta vários formatos, como XLSX, XLS e CSV, entre outros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 22
 url: /net/workbook-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook Settings
 
 ## Introduction
@@ -54,11 +48,3 @@ Discover how to handle named range formulas in German locale using Aspose.Cells 
 Learn how to create and configure a Japanese workbook in C# using Aspose.Cells for .NET with a detailed step‑by‑step guide.
 ### [Enable Japanese Era Parsing in C# with Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Learn how to enable parsing of Japanese era dates in C# using Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

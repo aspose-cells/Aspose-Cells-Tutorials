@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εντοπισμός τύπων συνδέσμων
 
 ## Εισαγωγή
@@ -153,11 +147,3 @@ Console.WriteLine("DetectLinkTypes executed successfully.");
 
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Για υποστήριξη, ανατρέξτε στο φόρουμ του Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

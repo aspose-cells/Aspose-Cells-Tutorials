@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustawianie marginesów strony w programie Excel przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -173,12 +166,3 @@ Dlaczego by nie spróbować? Zacznij wdrażać te rozwiązania w swoich aplikacj
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś korzystać z Aspose.Cells for .NET i rozszerz możliwości obsługi dokumentów Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

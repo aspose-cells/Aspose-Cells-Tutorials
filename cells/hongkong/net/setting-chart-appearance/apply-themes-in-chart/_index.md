@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖表中應用主題
 
 ## 介紹
@@ -170,11 +164,3 @@ Aspose.Cells 支援各種主題顏色，包括 Accent 樣式和其他樣式。
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 您可以獲得支持並與用戶社群互動 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

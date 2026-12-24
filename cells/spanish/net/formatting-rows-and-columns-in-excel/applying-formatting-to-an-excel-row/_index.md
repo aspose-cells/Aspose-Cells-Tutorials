@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar formato a una fila de Excel mediante programación
 
 ## Introducción
@@ -123,12 +117,3 @@ Puedes recorrer varias filas usando un `for` Haz un bucle y aplica el mismo esti
 Sí, de manera similar a las filas, puedes acceder a las columnas usando el `Columns` colección y aplicarles estilos.
 ### ¿Puedo usar Aspose.Cells con aplicaciones .NET Core?  
 Sí, Aspose.Cells es totalmente compatible con .NET Core, lo que le permite usarlo en diferentes plataformas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

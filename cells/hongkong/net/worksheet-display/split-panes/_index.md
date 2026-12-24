@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作表中分割窗格
 
 ## 介紹
@@ -81,12 +75,3 @@ Excel 中的分割窗格是一項強大的功能，尤其是在處理大型資�
 是的，使用 `RemoveSplit()` 方法從工作表中刪除分割窗格。
 ### 我需要許可證才能使用 Aspose.Cells 嗎？  
 是的，雖然您可以免費試用 Aspose.Cells，但無限制存取需要許可證。您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

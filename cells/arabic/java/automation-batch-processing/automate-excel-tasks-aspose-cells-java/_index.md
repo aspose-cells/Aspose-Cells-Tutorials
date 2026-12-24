@@ -65,12 +65,6 @@ url: /ar/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية أتمتة Excel باستخدام Aspose.Cells للـ Java
 
 ## المقدمة
@@ -237,17 +231,8 @@ wb.save(outDir + "/outputAdvancedFilter.xlsx", SaveFormat.XLSX);
 **تم الاختبار مع:** Aspose.Cells للـ Java 25.3  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دروس أتمتة Excel ومعالجة الدُفعات لـ Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [إتقان أتمتة Excel باستخدام Aspose.Cells للـ Java: إنشاء وحماية دفاتر العمل بسهولة](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [معالجة ملفات Excel الكبيرة بفعالية في Java باستخدام Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

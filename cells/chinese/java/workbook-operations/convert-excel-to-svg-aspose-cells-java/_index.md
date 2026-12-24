@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 将 Excel 表格转换为 SVG
 
 ## 介绍
@@ -185,12 +178,3 @@ for (int i = 0; i < sheetCount; i++) {
    - 除了 SVG，它还支持各种其他图像格式，如 PNG、JPEG 和 PDF。
 5. **如何使用 Java 处理大型 Excel 文件？**
    - 优化内存管理并考虑批处理以有效处理大文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

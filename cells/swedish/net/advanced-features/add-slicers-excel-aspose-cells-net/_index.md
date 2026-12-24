@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till utsnitt i Excel-tabeller med hjälp av Aspose.Cells för .NET
 ## Introduktion
 Förbättra dina Excel-rapporter genom att lägga till dynamiska datafilter med hjälp av utsnitt. Den här omfattande guiden visar hur du lägger till utsnitt i Excel-tabeller programmatiskt med **Aspose.Cells för .NET**, och omvandlar statiska ark till interaktiva dashboards.
@@ -140,11 +133,3 @@ Genom att följa den här guiden har du lärt dig hur du laddar en Excel-fil, ko
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

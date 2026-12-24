@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดรูปแบบข้อมูลใน Java ด้วย Aspose.Cells
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมซึ่งออกแบบมาเพื่อช่วยให้คุณใช้ประโยชน์จาก Aspose.Cells สำหรับ Java โดยเน้นที่ความสามารถในการจัดรูปแบบข้อมูล ไม่ว่าคุณจะกำลังเตรียมรายงานทางการเงิน สร้างใบแจ้งหนี้ หรือวิเคราะห์ชุดข้อมูล การเชี่ยวชาญเทคนิคเหล่านี้จะช่วยปรับปรุงเวิร์กโฟลว์ของคุณและเพิ่มผลผลิต
@@ -211,11 +204,3 @@ validation.addArea("B2", "B10");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางสู่ความเชี่ยวชาญ Excel ด้วย Aspose.Cells สำหรับ Java วันนี้ และปฏิวัติวิธีการจัดการข้อมูลของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

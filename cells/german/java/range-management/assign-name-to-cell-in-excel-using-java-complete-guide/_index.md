@@ -46,10 +46,6 @@ title: Name einer Zelle in Excel mit Java zuweisen – Komplettanleitung
 url: /de/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Name einer Zelle in Excel mit Java zuweisen – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man einer Zelle in einem Excel-Arbeitsblatt **einen Namen zuweist**, ohne die Benutzeroberfläche zu öffnen? Sie sind nicht allein. Viele Entwickler benötigen eine programmgesteuerte Möglichkeit, eine einzelne Zelle zu kennzeichnen, damit Formeln und anderer Code sie über einen benutzerfreundlichen Bezeichner referenzieren können. In diesem Tutorial führen wir Sie durch eine saubere Java-Lösung, die nicht nur einer Zelle einen Namen zuweist, sondern Ihnen auch zeigt, wie man **add named range Excel**, **create named cell**, und schließlich **save workbook as XLSX**.
@@ -217,8 +213,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

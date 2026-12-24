@@ -48,10 +48,6 @@ title: Build Docker Image and Run Docker Container – Complete Guide
 url: /python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Build Docker Image and Run Docker Container – Complete Guide
 
 Ever wondered how to **build docker image** for a simple web app and then get it up and running without a hitch? You're not alone—many devs hit the same wall when they first dabble with containerization. In this tutorial we’ll walk through the entire process, from writing a Dockerfile to exposing the right port and finally using `docker run` to map that port to your host. By the end you’ll know exactly how to **run docker container** with proper port mapping, and you’ll see why exposing a port in Docker matters.
@@ -279,17 +275,10 @@ What’s next? Try swapping the Flask app for a Go binary, add environment varia
 
 Happy container
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

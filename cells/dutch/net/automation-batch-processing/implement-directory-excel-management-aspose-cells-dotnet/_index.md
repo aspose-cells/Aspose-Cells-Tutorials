@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Directory- en Excel-beheer onder de knie krijgen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -180,11 +173,3 @@ Ontdek de geavanceerde functies van Aspose.Cells, zoals het maken van diagrammen
 - **Downloaden:** [Aspose.Cells voor .NET downloaden](https://releases.aspose.com/cells/net/)
 - **Aankoop en proefperiode:** Ontdek de aankoopopties of download een gratis proefversie op [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan op [Aspose's site](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So passen Sie die Schriftgröße in Excel-Zellen mit Aspose.Cells .NET an | Vollständige Anleitung
 ## Einführung
 Möchten Sie die Lesbarkeit und Optik Ihrer Excel-Dateien durch programmgesteuerte Anpassung der Schriftgrößen verbessern? Egal, ob Sie Entwickler oder Büroangestellter sind: Lernen Sie, wie Sie mit Aspose.Cells für .NET bestimmte Schriftgrößen in Excel-Zellen festlegen, um Ihren Workflow zu optimieren. Dieses Tutorial befasst sich mit der häufigen Herausforderung, die Dokumentästhetik direkt über Code zu steuern. 
@@ -131,11 +124,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 Mit dieser Anleitung können Sie Ihre Excel-Dateien effizient und effektiv mit Aspose.Cells für .NET optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

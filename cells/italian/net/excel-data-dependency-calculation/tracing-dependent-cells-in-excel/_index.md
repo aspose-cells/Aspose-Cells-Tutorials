@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracciamento delle celle dipendenti in Excel
 
 ## Introduzione
@@ -148,11 +142,3 @@ Assolutamente sì! Aspose.Cells è progettato per funzionare in modo efficiente 
 
 ### Posso acquistare Aspose.Cells?
 Sì! Puoi acquistare Aspose.Cells tramite il loro [pagina di acquisto](https://purchase.aspose.com/buy) per opzioni di licenza flessibili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

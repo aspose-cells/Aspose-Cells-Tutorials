@@ -60,10 +60,6 @@ title: Как скопировать диапазон в Java с помощью 
 url: /ru/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как копировать диапазон в Java с помощью Aspose.Cells
 
 Если вам нужно **скопировать диапазон** в Java, Aspose.Cells делает эту задачу простой. Независимо от того, перемещаете ли вы обычный блок ячеек или полностью функциональную сводную таблицу, библиотека выполняет операцию копирования, сохраняя формулы, стили и кэш сводных таблиц. В этом руководстве вы узнаете, как **скопировать сводную таблицу**, **дублировать сводную таблицу** и даже **экспортировать сводную таблицу** в новую книгу с полным форматированием.
@@ -267,14 +263,8 @@ public class CopyRangeDemo {
 
 ## Что изучать дальше?
 
-
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Оптимизация загрузки сводных таблиц в Java с использованием Aspose.Cells – Полное руководство](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Как скопировать сводную таблицу в C# – Конвертировать Excel в PPTX, копировать диапазон и создавать текстовое поле](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Automate Print Titles in Excel Worksheets
 
 ## Introduction
@@ -173,12 +166,3 @@ You've now mastered setting print titles in Excel worksheets using Aspose.Cells 
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Now that you're equipped with the knowledge, why not implement this feature and see how it can transform your Excel document management? Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная загрузка файлов Excel без диаграмм с помощью Aspose.Cells .NET
 
 ## Введение
@@ -179,11 +172,3 @@ Aspose.Cells для .NET предлагает несколько реальны�
 - **Документация**: Изучите подробные руководства на [Документация Aspose.Cells .NET](https://reference.aspose.com/cells/net/).
 - **Скачать Aspose.Cells**: Получите последнюю версию с сайта [Страница релизов](https://releases.aspose.com/cells/net/).
 - **Лицензия на покупку**: Купить лицензию для полного доступа на [Страница покупки Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

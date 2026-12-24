@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Métodos de cifrado de libros de trabajo
-
 
 ## Introducción a los métodos de cifrado de libros de trabajo
 
@@ -104,11 +97,3 @@ No, no es posible descifrar un libro de trabajo cifrado sin la contraseña corre
 ### ¿Aspose.Cells para Java admite el cifrado para otros formatos de archivos?
 
 Aspose.Cells para Java se centra principalmente en libros de Excel, pero también puede ofrecer compatibilidad con cifrado para otros formatos de archivo. Consulte la documentación para obtener más información.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

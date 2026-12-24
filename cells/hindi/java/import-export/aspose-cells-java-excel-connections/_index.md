@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel वर्कबुक कनेक्शन प्रबंधित करना
 
 ## परिचय
@@ -205,11 +198,3 @@ public class PrintRelatedListObjects {
 - अप्रयुक्त ऑब्जेक्ट्स को तुरंत बंद करके मेमोरी उपयोग को अनुकूलित करें।
 - यदि बड़े डेटासेट पर काम करना हो तो डेटा को टुकड़ों में संसाधित करें।
 - प्रदर्शन सुधार और बग फिक्स से लाभ उठाने के लिए नियमित रूप से Aspose.Cells for Java को अपडेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

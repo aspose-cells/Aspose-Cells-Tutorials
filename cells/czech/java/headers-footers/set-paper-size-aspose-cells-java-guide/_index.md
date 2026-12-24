@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení hlavní velikosti papíru v Aspose.Cells Java: Snadná konfigurace záhlaví a zápatí
 
 ## Jak nastavit velikost papíru pomocí Aspose.Cells v Javě: Průvodce pro vývojáře
@@ -222,11 +215,3 @@ Dále prozkoumejte další funkce Aspose.Cells nebo se ponořte do pokročilých
 **Další čtení:**
 - [Dokumentace k Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [Základy programování v Javě](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

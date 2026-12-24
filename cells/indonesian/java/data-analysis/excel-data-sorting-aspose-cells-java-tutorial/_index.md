@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penyortiran Data Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -212,11 +205,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi yang dibahas di sini dala
 - **Támogatási fórum**: [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan komprehensif ini, Anda dapat dengan yakin mengimplementasikan dan mengoptimalkan penyortiran data Excel dalam aplikasi Java Anda menggunakan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

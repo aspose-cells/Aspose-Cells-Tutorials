@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Hitta celler med hjälp av reguljära uttryck
 
 ### Introduktion
@@ -159,11 +152,3 @@ Redo att ta nästa steg? Försök att implementera dessa tekniker i dina projekt
 - **Gratis provperiod:** Starta din gratis provperiod genom att ladda ner från [Aspose Gratis Testperioder](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens:** Ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Gå med i Aspose communityforum på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

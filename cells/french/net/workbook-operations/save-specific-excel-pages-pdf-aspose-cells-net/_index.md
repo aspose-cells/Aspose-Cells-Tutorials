@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment enregistrer des pages spécifiques d'un fichier Excel au format PDF avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -183,11 +176,3 @@ Prêt à mettre ces compétences en pratique ? Essayez la solution et constatez
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet vous explique comment convertir des pages spécifiques d'un document Excel en PDF avec Aspose.Cells pour .NET. N'hésitez plus et mettez ces compétences en pratique dans vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ru/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить рабочую книгу Excel java и автоматизировать доступ к диаграммам
 
 ## Введение
@@ -232,12 +228,3 @@ Aspose.Cells поддерживает обработку **более 100 фор
 - [Создать рабочую книгу Excel с помощью Aspose.Cells в Java&#58; Пошаговое руководство](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Создать динамические диаграммы Excel с Aspose.Cells Java&#58; Полное руководство для разработчиков](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Настроить подписи данных диаграмм Excel с помощью Aspose.Cells for Java&#58; Пошаговое руководство](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

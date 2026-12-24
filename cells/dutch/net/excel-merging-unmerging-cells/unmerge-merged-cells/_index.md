@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samengevoegde cellen in Excel ontkoppelen
 
 ## Invoering
@@ -151,11 +145,3 @@ Ja, Aspose.Cells is compatibel met .NET Core, waardoor het veelzijdig is voor di
 
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?  
 U kunt de volledige documentatie op de [Aspose.Cells Referentiepagina](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

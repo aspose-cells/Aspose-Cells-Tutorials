@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-werkmap maken en configureren met Aspose.Cells .NET
 
 ## Invoering
@@ -158,12 +151,3 @@ Je hebt geleerd hoe je een Excel-werkmap maakt en configureert met Aspose.Cells 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin met de implementatie van deze oplossingen in uw projecten en maak gebruik van Aspose.Cells voor .NET om uw Excel-bestandsbeheer te stroomlijnen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 A4 용지 크기 설정: 포괄적인 가이드
 
 ## 소개
@@ -189,11 +182,3 @@ Excel에서 용지 크기를 A4로 설정하는 것은 여러 가지 실용적�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells Java로 여정을 시작하고 Excel 파일 조작의 모든 잠재력을 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

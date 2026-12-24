@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 掌握 Excel XLSB 檔案管理
 透過學習如何使用 Aspose.Cells for Java 載入和修改 XLSB 格式的資料庫連接，輕鬆管理您的 Excel 檔案。
 
@@ -162,12 +155,3 @@ wb.save(outDir + "/outputExternalConnection_XLSB.xlsb", SaveFormat.AUTO);
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/java/)
 
 探索這些資源以加深您對 Aspose.Cells for Java 的理解。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

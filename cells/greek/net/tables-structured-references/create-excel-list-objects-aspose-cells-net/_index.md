@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία αντικειμένων λίστας Excel με το Aspose.Cells .NET
 
 Η δημιουργία δυναμικών και διαδραστικών φύλλων εργασίας Excel είναι απαραίτητη για την αποτελεσματική ανάλυση δεδομένων, την αναφορά και τις εργασίες αυτοματοποίησης. Με το Aspose.Cells για .NET, μπορείτε να προσθέσετε αντικείμενα λίστας όπως πίνακες με σύνολα και φίλτρα στα αρχεία Excel σας αποτελεσματικά μέσω προγραμματισμού. Αυτός ο οδηγός βήμα προς βήμα θα σας δείξει πώς να χρησιμοποιήσετε το Aspose.Cells για να δημιουργήσετε και να χειριστείτε αντικείμενα λίστας στο Excel.
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/net/)
 
 Εξερευνήστε αυτούς τους πόρους για να βελτιώσετε περαιτέρω την κατανόηση και τις δυνατότητές σας με το Aspose.Cells. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: แทรกแถวใน Excel ด้วย C# – คู่มือ�
 url: /th/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกแถวใน Excel ด้วย C# – คู่มือแบบขั้นตอน
 
 เคยต้องการ **insert rows in Excel** แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหน? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคนี้เมื่อต้องทำอัตโนมัติสเปรดชีตครั้งแรก ข่าวดีคือด้วยไม่กี่บรรทัดของ C# คุณสามารถแทรกแถวได้ในตำแหน่งใดก็ได้, แทรกแถวเป็นกลุ่ม, และแม้กระทั่งเพิ่ม 500 แถวในครั้งเดียวโดยไม่กระทบประสิทธิภาพ
@@ -197,8 +193,3 @@ Aspose.Cells จะขยาย worksheet โดยอัตโนมัติ�
 หากคุณสนใจหัวข้อที่เกี่ยวข้อง, ตรวจสอบบทแนะนำเกี่ยวกับ **how to insert columns**, **apply conditional formatting via code**, หรือ **export Excel data to JSON**. แต่ละหัวข้อสร้างบนหลักการเดียวกันที่คุณเพิ่งเรียนรู้.
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและสเปรดชีตของคุณเป็นระเบียบ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

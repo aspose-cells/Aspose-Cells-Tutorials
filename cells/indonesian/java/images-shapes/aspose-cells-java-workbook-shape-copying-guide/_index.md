@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Buku Kerja dan Penyalinan Bentuk dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Aspose.Cells untuk Java dapat digunakan dalam berbagai skenario:
 Saat bekerja dengan buku kerja besar atau bentuk kompleks:
 - Optimalkan penggunaan memori dengan memanfaatkan API streaming Aspose.Cells untuk menangani file besar secara efisien.
 - Minimalkan jumlah operasi bentuk dengan mengelompokkannya bersama-sama jika memungkinkan, sehingga mengurangi waktu pemrosesan dan konsumsi sumber daya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

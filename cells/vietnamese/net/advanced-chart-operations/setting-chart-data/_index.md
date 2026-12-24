@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập dữ liệu biểu đồ
 
 ## Giới thiệu
@@ -166,11 +160,3 @@ Chắc chắn rồi! Bạn có thể truy cập bản dùng thử miễn phí [�
 
 ### Làm thế nào để tôi nhận được hỗ trợ kỹ thuật cho Aspose.Cells?  
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

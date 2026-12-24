@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-character-and-cell-formatting/making-a-cell-active/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Making a Cell Active Programmatically in Excel
 
 ## Introduction
@@ -115,12 +109,3 @@ Absolutely! Aspose.Cells is designed to handle large Excel files efficiently, ma
 No, Aspose.Cells operates independently of Microsoft Excel, allowing you to create and manipulate Excel files on any server or environment.
 ### How can I get support for Aspose.Cells?
 You can access support for Aspose.Cells through the [Aspose Forum](https://forum.aspose.com/c/cells/9), where you can ask questions and share experiences with other users.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

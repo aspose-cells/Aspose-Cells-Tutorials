@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная обработка книг Excel на Java с использованием Aspose.Cells
 
 ## Введение
@@ -232,11 +225,3 @@ System.out.println("Workbook with hyperlink saved successfully!");
 ```
 ## Заключение
 Следуя этому руководству, вы узнали, как эффективно управлять рабочими книгами Excel с помощью Aspose.Cells для Java. Этот мощный инструмент упрощает процесс создания, изменения и улучшения ваших файлов Excel, позволяя вам сосредоточиться на предоставлении высококачественных решений для обработки данных. Продолжайте изучать его функции, чтобы в полной мере использовать его возможности в своих проектах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

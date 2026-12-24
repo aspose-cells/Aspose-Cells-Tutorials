@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenkripsi File dalam .NET
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Ya, Anda dapat mengunduh uji coba gratis dari mereka [weboldal](https://releases
 Dukungan dapat diakses melalui forum Aspose di [Aspose támogatás](https://forum.aspose.com/c/cells/9).
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?
 Anda dapat membeli lisensi dari [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

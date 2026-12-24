@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les dimensions de la page de la feuille de calcul
 
 ## Introduction
@@ -85,11 +79,3 @@ Le format de papier par défaut est généralement le A4. Cependant, ce format p
 Bien qu'Aspose.Cells n'offre pas d'aperçu graphique, vous pouvez configurer des mises en page par programmation et utiliser des aperçus avant impression dans Excel.
 ### Comment installer Aspose.Cells pour .NET ?  
 Vous pouvez installer Aspose.Cells à l'aide du gestionnaire de packages NuGet dans Visual Studio ou télécharger la DLL à partir du [Page de téléchargement d'Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

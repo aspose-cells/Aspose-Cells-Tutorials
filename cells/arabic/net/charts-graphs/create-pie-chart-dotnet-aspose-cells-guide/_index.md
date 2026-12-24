@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مخطط دائري في .NET باستخدام Aspose.Cells: دليل خطوة بخطوة
 
 ## مقدمة
@@ -264,11 +257,3 @@ class SaveWorkbook {
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لإنشاء مخططات دائرية جذابة بصريًا في تطبيقات .NET باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

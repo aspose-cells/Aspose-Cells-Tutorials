@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực dữ liệu để bảo mật
-
 
 ## Giới thiệu
 
@@ -154,11 +147,3 @@ Có, bạn có thể tạo các quy tắc xác thực dữ liệu tùy chỉnh b
 ### Một số kỹ thuật xác thực dữ liệu nâng cao là gì?
 
 Các kỹ thuật nâng cao bao gồm danh sách thả xuống dạng tầng và sử dụng công thức để xác thực.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

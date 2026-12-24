@@ -71,10 +71,6 @@ title: Excel 中的交替列颜色 – 导入带格式的 DataTable
 url: /zh/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中交替列颜色 – 导入 DataTable 并进行格式化
 
 有没有想过如何在不离开代码的情况下为 Excel 导出增添一点视觉美感？**交替列颜色**是让大型表格更易阅读的快速方法，并且在**将 DataTable 导入 Excel**时就可以实现它。在本教程中，我们将逐步演示一个完整的 Java 解决方案，它不仅将数据写入工作表，还会按列应用蓝绿交替的字体样式。
@@ -268,8 +264,3 @@ public class ExcelAlternatingColorsExport {
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

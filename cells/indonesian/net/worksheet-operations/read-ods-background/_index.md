@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS háttérkép olvasása
 
 ## Bevezetés
@@ -98,11 +92,3 @@ Igen, több munkalapon és a hozzájuk tartozó háttereken is végigmehetsz, ho
 Abszolút! Az Aspose.Cells számos formátumot támogat, például XLS, XLSX, CSV és egyebeket.
 ### Hol találok segítséget, ha elakadok?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és a fejlesztőktől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

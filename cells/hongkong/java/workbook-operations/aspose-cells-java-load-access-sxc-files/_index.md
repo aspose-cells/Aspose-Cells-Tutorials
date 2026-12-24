@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Java 中使用 Aspose.Cells 載入和存取 SXC 檔案：綜合指南
 ## 介紹
 處理 OpenOffice Calc 原生的 SXC 等傳統電子表格格式可能頗具挑戰性。使用 Aspose.Cells for Java，您可以利用 Java 的強大功能有效地載入和操作這些檔案。本教學提供了使用 Aspose.Cells 從 SXC 檔案載入和存取資料的逐步指南。
@@ -138,11 +131,3 @@ Aspose.Cells 可以讀取啟用巨集的文件，但執行巨集需要在 Aspose
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 透過遵循這份綜合指南，您現在就可以使用 Aspose.Cells for Java 有效地處理 SXC 檔案。無論您是希望增強應用程式的開發人員，還是旨在簡化資料處理任務的組織，Aspose.Cells 都能提供無縫實現這些目標所需的工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

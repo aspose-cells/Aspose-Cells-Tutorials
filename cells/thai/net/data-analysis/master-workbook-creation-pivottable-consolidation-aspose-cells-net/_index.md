@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างสมุดงานและการรวม PivotTable ด้วย Aspose.Cells .NET สำหรับการวิเคราะห์ข้อมูล
 
 ปลดล็อกศักยภาพของ Aspose.Cells .NET โดยการสร้างเวิร์กบุ๊กจากไฟล์ Excel ที่มีอยู่และใช้ฟังก์ชันการรวมข้อมูลที่มีประสิทธิภาพ เช่น Average และ DistinctCount คู่มือที่ครอบคลุมนี้จะพาคุณผ่านแต่ละขั้นตอน เพื่อเพิ่มพูนทักษะการจัดการข้อมูลของคุณในสภาพแวดล้อม .NET
@@ -196,11 +189,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้งานได�
 - **ดาวน์โหลด:** [การเปิดตัว Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ซื้อใบอนุญาต:** [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/net/)- [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

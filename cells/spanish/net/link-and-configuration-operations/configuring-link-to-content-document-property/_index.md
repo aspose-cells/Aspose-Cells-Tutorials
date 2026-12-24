@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de la propiedad Enlace al documento de contenido en .NET
 
 ## Introducción
@@ -152,11 +146,3 @@ Sí, pero la versión gratuita tiene limitaciones. Puedes obtener una [licencia 
 
 ### ¿Puedo utilizar esta función con otros formatos de documentos como CSV?
 No, esta función es específicamente para archivos Excel, ya que los archivos CSV no admiten propiedades de documento personalizadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

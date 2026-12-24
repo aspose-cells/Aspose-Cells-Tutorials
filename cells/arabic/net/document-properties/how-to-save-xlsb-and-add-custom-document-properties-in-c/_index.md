@@ -30,10 +30,6 @@ title: كيفية حفظ ملف XLSB وإضافة خصائص مستند مخصص
 url: /ar/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ XLSB وإضافة خصائص مستند مخصصة في C#
 
 هل تساءلت يومًا **how to save XLSB** دون فقدان البيانات الوصفية التي أضفتها بعناء؟ لست وحدك. في العديد من خطوط تقارير البيانات، يُعد تنسيق XLSB الثنائي ضرورة لأنه سريع جدًا ومضغوط، ومع ذلك يواجه المطورون صعوبة عندما يحتاجون إلى إرفاق معلومات إضافية—مثل معرفات المشاريع، علامات المراجعة، أو طوابع الإصدارات.
@@ -207,8 +203,3 @@ class Program
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

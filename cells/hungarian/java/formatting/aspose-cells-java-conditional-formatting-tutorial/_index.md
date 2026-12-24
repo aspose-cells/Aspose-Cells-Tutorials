@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Feltételes formázás elsajátítása Aspose.Cells Java-ban: Teljes útmutató
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Igen, a különböző munkalapokon található cellákra a szokásos Excel-hivat
 
 **4. kérdés: Hogyan biztosíthatom a kompatibilitást az Excel régebbi verzióival a munkafüzetek mentésekor?**
 Adja meg a kívánt mentési formátumot (pl. XLS vagy XLSX) a különböző Excel-verziókkal való kompatibilitás megőrzése érdekében. Az Aspose.Cells több formátumot támogat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

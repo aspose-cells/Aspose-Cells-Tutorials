@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eliminare una riga di Excel utilizzando Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -194,11 +187,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells, ti consigliamo di 
 - **Scaricamento**: Ottieni l'ultima versione da [Pagina delle versioni](https://releases.aspose.com/cells/net/).
 - **Acquisto e licenza**: Visita [Pagina di acquisto Aspose](https://purchase.aspose.com/buy) per maggiori informazioni.
 - **Prova gratuita e licenza temporanea**Inizia con una prova gratuita o ottieni una licenza temporanea su [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة Excel في Java: تحميل المصنفات وتطبيق الصيغ المشتركة باستخدام Aspose.Cells
 
 ## مقدمة
@@ -171,12 +164,3 @@ workbook.save(outDir + "/SSharedFormula_out.xlsx", SaveFormat.XLSX);
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك نحو إتقان أتمتة Excel باستخدام Aspose.Cells Java وقم بتغيير الطريقة التي تتعامل بها مع البيانات!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

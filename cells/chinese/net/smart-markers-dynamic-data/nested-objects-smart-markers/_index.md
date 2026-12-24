@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用智能标记 Aspose.Cells 处理嵌套对象
 
 ## 介绍
@@ -103,11 +97,3 @@ Aspose.Cells 中的智能标记允许您使用占位符标记轻松地将数据�
 欢迎访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 如有任何疑问。
 ### 我可以处理复杂的嵌套数据结构吗？  
 当然！Aspose.Cells 旨在高效处理复杂的嵌套对象。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

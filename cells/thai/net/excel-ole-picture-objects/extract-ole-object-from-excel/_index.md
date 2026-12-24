@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกวัตถุ OLE จาก Excel
 
 ## การแนะนำ
@@ -120,11 +114,3 @@ else
 คุณสามารถติดตั้ง Aspose.Cells ได้โดยดาวน์โหลดจาก [หน้าวางจำหน่าย](https://releases-aspose.com/cells/net/).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถรับการสนับสนุนสำหรับ Aspose.Cells ได้ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

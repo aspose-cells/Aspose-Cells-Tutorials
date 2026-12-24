@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi tệp Excel sang HTML tương tác với Tooltips bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -149,11 +142,3 @@ Hãy thử triển khai giải pháp này vào các dự án của bạn để x
 - **Dùng thử miễn phí**: Kiểm tra các tính năng có khả năng hạn chế tại [Thử nghiệm Aspose](https://releases.aspose.com/cells/net/).
 - **Đơn xin cấp giấy phép tạm thời**: Đăng ký để được truy cập tạm thời vào toàn bộ tính năng.
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận và nhận trợ giúp từ cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

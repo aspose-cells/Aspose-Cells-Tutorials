@@ -47,10 +47,6 @@ title: Come usare WRAPCOLS in C# – Rimodellare gli array in matrici
 url: /it/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare WRAPCOLS in C# – Rimodellare gli array in matrici
 
 Ti sei mai chiesto **come usare WRAPCOLS** quando devi trasformare una lista piatta di numeri in una tabella ordinata? Non sei solo—molti sviluppatori si trovano in difficoltà quando provano a convertire una lista unidimensionale in una griglia bidimensionale senza scrivere molto codice di loop. La buona notizia? La funzione WRAPCOLS (a volte chiamata wrap columns function) fa il lavoro pesante in una sola riga, e puoi inserirla direttamente in una cartella di lavoro Excel da C#.
@@ -205,15 +201,8 @@ Ora hai **convertito 1d in 2d** per qualsiasi lunghezza, e ottieni ancora lo ste
 
 ## Esempio completo funzionante (pronto per copia‑incolla)
 
-
-
 ## Tutorial correlati
 
 - [Come usare Aspose.Cells per .NET per mostrare gli intervalli di celle come etichette dati nei grafici](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Come usare Aspose.Cells per .NET per raggruppare righe e colonne in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Come usare la funzione IF di Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

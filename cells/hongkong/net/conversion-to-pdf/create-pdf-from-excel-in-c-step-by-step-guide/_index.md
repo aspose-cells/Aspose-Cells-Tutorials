@@ -23,10 +23,6 @@ title: 在 C# 中從 Excel 產生 PDF – 步驟指南
 url: /zh-hant/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從 Excel 建立 PDF – 完整程式教學
 
 有沒有曾經需要**從 Excel 建立 PDF**，卻不確定該選擇哪個函式庫或設定？你並不孤單。在許多辦公自動化專案中，老闆要求一鍵匯出，而開發者往往要在文件中四處搜尋可靠的解決方案。  
@@ -212,8 +208,3 @@ else
 * **Combining PDFs** – 轉換完成後，使用 **Aspose.Pdf** 合併多個 PDF 成為單一報告。  
 
 歡迎自行嘗試我們提到的進階 `PdfSaveOptions`，或在遇到問題時留下評論。祝開發愉快，盡情體驗將試算表轉換為精美 PDF 的簡易性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

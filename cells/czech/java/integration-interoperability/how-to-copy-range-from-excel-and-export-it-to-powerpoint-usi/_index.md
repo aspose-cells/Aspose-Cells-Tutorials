@@ -36,10 +36,6 @@ title: Jak zkopírovat oblast z Excelu a exportovat ji do PowerPointu pomocí Ja
 url: /cs/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat oblast z Excelu a exportovat ji do PowerPointu pomocí Javy
 
 Pokud potřebujete **how to copy range** z sešitu Excel a poté **export excel to PowerPoint**, tento průvodce vám poskytne kompletní, připravené řešení. Uvidíte přesně, jak zkopírovat oblast obsahující kontingenční tabulku, vytvořit nový list pro kopii a nakonec **convert Excel to PPTX** jedním voláním metody.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do PowerPointu – krok za krokem](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Jak zkopírovat více sloupců v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

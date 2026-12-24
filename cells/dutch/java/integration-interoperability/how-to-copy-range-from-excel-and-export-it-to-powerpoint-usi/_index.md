@@ -36,10 +36,6 @@ title: Hoe een bereik uit Excel te kopiëren en te exporteren naar PowerPoint me
 url: /nl/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bereik te kopiëren vanuit Excel en te exporteren naar PowerPoint met Java
 
 Als je **hoe een bereik te kopiëren** vanuit een Excel-werkmap nodig hebt en vervolgens **excel naar PowerPoint te exporteren**, biedt deze gids een complete, kant‑klaar oplossing. Je ziet precies hoe je een bereik met een draaitabel kopieert, een nieuw werkblad voor de kopie maakt, en uiteindelijk **Excel naar PPTX converteren** met één methode‑aanroep.
@@ -228,8 +224,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

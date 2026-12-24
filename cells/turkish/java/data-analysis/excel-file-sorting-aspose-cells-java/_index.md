@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Dosyalarını Hücre Rengine Göre Sıralama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -180,11 +173,3 @@ Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in veri filtreleme v
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve Java'da Excel dosyalarını işleme şeklinizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

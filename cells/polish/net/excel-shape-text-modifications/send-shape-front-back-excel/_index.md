@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyślij kształt do przodu lub do tyłu w programie Excel
 
 ## Wstęp
@@ -117,11 +111,3 @@ Możesz manipulować różnymi kształtami, takimi jak prostokąty, okręgi, lin
 W celu uzyskania wsparcia lub zadania pytań możesz odwiedzić ich forum społecznościowe [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Czy jest dostępna tymczasowa licencja na Aspose.Cells?  
 Tak, możesz poprosić o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

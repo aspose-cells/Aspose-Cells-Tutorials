@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή όλων των αλλαγών σελίδας από το φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "ClearAllPageBreaks_out.xls");
 Απολύτως! Το Aspose.Cells σάς επιτρέπει να προσθέτετε αλλαγές σελίδας όποτε χρειάζεται, χρησιμοποιώντας μεθόδους όπως `AddHorizontalPageBreak` και `AddVerticalPageBreak`.
 ### Υποστηρίζει το Aspose.Cells άλλες αλλαγές μορφοποίησης;  
 Ναι, το Aspose.Cells παρέχει ένα ισχυρό API για τον χειρισμό αρχείων Excel, συμπεριλαμβανομένης της διαμόρφωσης στυλ, της μορφοποίησης και της εργασίας με σύνθετους τύπους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

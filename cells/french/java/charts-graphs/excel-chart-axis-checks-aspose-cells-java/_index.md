@@ -83,10 +83,6 @@ url: /fr/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vérifier les axes Excel de manière programmatique avec Aspose.Cells pour Java
 
 ### Introduction
@@ -274,12 +270,3 @@ R : Utilisez `WorkbookSettings` pour activer le chargement optimisé en mémoi
 - [How to Change Chart Data Labels and Modify Excel Charts Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Create Excel Workbook Java with Aspose.Cells – Workbook Creation and Chart Customization](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Excel Chart Analysis with Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

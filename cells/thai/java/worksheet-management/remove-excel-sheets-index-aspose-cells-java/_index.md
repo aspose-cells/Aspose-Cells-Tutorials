@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การลบแผ่นงาน Excel อย่างมีประสิทธิภาพด้วยดัชนีด้วย Aspose.Cells สำหรับ Java
 ## การแนะนำ
 การจัดการเวิร์กบุ๊ก Excel ด้วยโปรแกรมอาจเป็นเรื่องท้าทาย โดยเฉพาะเมื่อคุณต้องลบแผ่นงานที่ไม่จำเป็นอย่างมีประสิทธิภาพ บทช่วยสอนนี้จะสาธิตวิธีใช้ **Aspose.Cells สำหรับ Java** เพื่อลบแผ่นงานตามดัชนีอย่างรวดเร็วและมีประสิทธิภาพ
@@ -135,11 +128,3 @@ A: Aspose.Cells รองรับรูปแบบ Excel ต่างๆ ร�
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณใช้ประโยชน์จาก Aspose.Cells สำหรับ Java ได้อย่างเต็มที่ในงานการจัดการข้อมูลของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία γραφημάτων πίτας με γραμμές οδηγού χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -178,11 +171,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

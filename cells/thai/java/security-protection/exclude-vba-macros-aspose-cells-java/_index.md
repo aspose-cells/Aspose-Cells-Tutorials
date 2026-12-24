@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยก VBA Macro จากเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือด้านความปลอดภัย
 
 ## การแนะนำ
@@ -198,11 +191,3 @@ public class ExcludeVbaMacros {
 
 3. **จะเกิดอะไรขึ้นถ้าเวิร์กบุ๊กของฉันยังคงรวม VBA หลังจากการกรองแล้ว?**
    - ตรวจสอบเส้นทางไฟล์ให้ถูกต้องและตรวจสอบว่า `LoadOptions` ได้รับการกำหนดค่าอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

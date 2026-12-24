@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: ładowanie i konwertowanie skoroszytów programu Excel do formatu PDF
 
 ## Wstęp
@@ -172,11 +165,3 @@ A: Oczywiście! Możesz łatwo iterować zbiór plików Excela, stosując to sam
 
 **P: Jak obsługiwać różne ustawienia regionalne i formaty liczb podczas konwersji do formatu PDF?**
 A: Aspose.Cells obsługuje różne ustawienia regionalne, które można skonfigurować podczas operacji zapisywania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

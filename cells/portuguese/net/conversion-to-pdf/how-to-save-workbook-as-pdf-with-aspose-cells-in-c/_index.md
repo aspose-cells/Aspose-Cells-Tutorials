@@ -37,10 +37,6 @@ title: Como salvar a pasta de trabalho como PDF com Aspose.Cells em C#
 url: /pt/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar uma pasta de trabalho como PDF com Aspose.Cells em C#
 
 Se você precisa **salvar uma pasta de trabalho como PDF** rapidamente, este tutorial mostra o código exato e o raciocínio por trás de cada passo. Seja construindo um serviço de relatórios, um recurso de exportação para um aplicativo web ou um job em lote automatizado, você aprenderá como converter Excel para PDF de forma confiável com Aspose.Cells.
@@ -236,8 +232,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Salvar Pasta de Trabalho Excel como PDF com Fontes Personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Salvar Pasta de Trabalho como PDF em C# – Exportar Excel para PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

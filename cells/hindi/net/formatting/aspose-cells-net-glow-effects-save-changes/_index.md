@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel ग्लो इफ़ेक्ट में महारत हासिल करें: चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -175,12 +168,3 @@ Aspose.Cells को अन्य प्रणालियों के साथ
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.Cells का उपयोग करके अपनी Excel फ़ाइलों को बेहतर बनाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

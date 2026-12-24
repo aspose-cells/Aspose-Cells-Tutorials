@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 리본을 비활성화하는 방법
 
 오늘날의 데이터 중심 환경에서는 대규모 데이터 세트를 관리하고 분석하는 것이 필수적입니다. 복잡한 정보를 요약하는 강력한 도구인 피벗 테이블이 포함된 Excel 파일을 다루는 경우가 많습니다. 하지만 Aspose.Cells for Java를 사용하여 피벗 테이블 리본을 비활성화하여 Excel 인터페이스를 간소화하고 싶을 때도 있습니다. 이 튜토리얼에서는 바로 그 과정을 안내합니다.
@@ -163,12 +156,3 @@ A5: 방문 [Aspose 공식 문서](https://reference.aspose.com/cells/java/) 포�
 - **무료 체험:** [Aspose Cells 무료 체험판](https://releases.aspose.com/cells/java/)
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 포럼에 질문하세요](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

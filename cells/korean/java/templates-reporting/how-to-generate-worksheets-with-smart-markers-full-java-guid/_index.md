@@ -50,10 +50,6 @@ title: 스마트 마커를 사용한 워크시트 생성 방법 – 전체 Java 
 url: /ko/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers를 사용한 워크시트 생성 – 전체 Java 가이드
 
 한 번이라도 단일 Excel 템플릿에서 워크시트를 자동으로 **생성하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 리스트의 각 항목마다 별도의 시트가 필요할 때 난관에 부딪히곤 합니다—예를 들어 직원 보고서, 월간 명세서, 제품 카탈로그 등. 좋은 소식은? Smart markers를 사용하면 몇 줄의 코드만으로 이를 구현할 수 있습니다.
@@ -225,8 +221,3 @@ for (Worksheet ws : workbook.getWorksheets()) {
 - [Aspose.Cells for Java를 사용한 Excel 스마트 마커 자동화 방법](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Aspose.Cells for Java를 사용한 Excel 워크시트 추가 방법: 완전 가이드](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

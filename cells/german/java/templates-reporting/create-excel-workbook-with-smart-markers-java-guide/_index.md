@@ -64,10 +64,6 @@ title: Excel-Arbeitsmappe mit Smart-Markern erstellen – Java-Leitfaden
 url: /de/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Smart Markern erstellen – Java‑Leitfaden
 
 Haben Sie schon einmal **eine Excel‑Arbeitsmappe** von Grund auf erstellen müssen, wussten aber nicht, wie Sie dynamische Daten einbinden können, ohne endlosen Zelle‑für‑Zelle‑Code zu schreiben? Sie sind nicht allein. In vielen Unternehmensprojekten wiederholt sich dasselbe Muster: Eine Vorlage liegt auf einem gemeinsamen Laufwerk, eine Objektliste kommt von einem Service, und die fertige Excel‑Datei muss in Sekunden zum Download bereitstehen.  
@@ -265,14 +261,8 @@ Falls Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder scha
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

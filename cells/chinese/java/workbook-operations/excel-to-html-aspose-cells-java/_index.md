@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 将 Excel 转换为 HTML：分步指南
 
 Excel 电子表格对于数据分析至关重要，但分享见解通常需要将其转换为更易于访问的格式，例如 HTML。本指南将向您展示如何使用 Aspose.Cells for Java 将 Excel 文件转换为 HTML，同时保留其显示质量。
@@ -137,11 +130,3 @@ workbook.save(outDir + "EToHPPOption_out.html", options);
 - **下载**： [Aspose.Cells 发布](https://releases.aspose.com/cells/java/)
 - **购买和许可**： [购买 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免费试用**： [Aspose.Cells 免费发布](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

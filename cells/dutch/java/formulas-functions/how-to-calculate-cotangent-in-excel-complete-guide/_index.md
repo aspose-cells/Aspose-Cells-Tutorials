@@ -67,10 +67,6 @@ title: Hoe de cotangens te berekenen in Excel – Complete gids
 url: /nl/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de cotangens berekenen in Excel – Complete gids
 
 Heb je je ooit afgevraagd **hoe je de cotangens in Excel kunt berekenen** zonder een wetenschappelijke rekenmachine te gebruiken? Je bent niet de enige. Of je nu een financieel model bouwt, een natuurkundeboekwerk maakt, of gewoon graag met trigonometrie speelt, het beheersen van de cotangens‑functie in Excel kan je een hoop tijd besparen.
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe de Excel IF‑functie te gebruiken](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Hoe de Excel‑documentversie in te stellen met Aspose.Cells voor Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Hoe de taal in Excel‑bestanden in te stellen met Aspose.Cells .NET voor meertalige ondersteuning](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

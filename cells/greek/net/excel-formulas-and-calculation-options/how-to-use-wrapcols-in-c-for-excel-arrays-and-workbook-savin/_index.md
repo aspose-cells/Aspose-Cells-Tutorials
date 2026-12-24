@@ -51,10 +51,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# για �
 url: /el/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – προσθήκη τύπων, εξαναγκασμός υπολογισμού και αποθήκευση Excel
 
 Αν χρειάζεστε **how to use WRAPCOLS** σε ένα έργο C#, αυτός ο οδηγός σας δείχνει ακριβώς αυτό και γιατί είναι σημαντικό. Θα μάθετε επίσης πώς να **force formula calculation**, **write Excel file C#**, και **save workbook to file** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells.
@@ -243,8 +239,3 @@ class Program
 - [Δημιουργία νέου βιβλίου εργασίας σε C# – Προσθήκη τύπου και αποθήκευση αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Πώς να υπολογίσετε το συνημίτονο σε Excel με C# – Δημιουργία βιβλίου εργασίας, χρήση EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Πώς να αποθηκεύσετε συγκεκριμένες σελίδες αρχείου Excel ως PDF χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

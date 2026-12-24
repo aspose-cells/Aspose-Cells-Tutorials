@@ -70,10 +70,6 @@ title: Schriftarten in HTML einbetten – Vollständiger Leitfaden zur Konvertie
 url: /de/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in HTML einbetten – Vollständiger Leitfaden zum Konvertieren von DOCX zu HTML mit voller Schriftunterstützung
 
 Haben Sie sich schon einmal gefragt, wie man Schriftarten in HTML einbettet, wenn man ein Word‑Dokument konvertiert? Sie sind nicht allein. Viele Entwickler stoßen auf das Problem, dass das exportierte HTML auf ihrem Rechner gut aussieht, auf einem anderen jedoch zusammenbricht, weil die Schriftarten fehlen. Die gute Nachricht? Schriftarten in HTML einzubetten ist ein Kinderspiel, sobald man die richtigen Optionen kennt.
@@ -306,8 +302,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML‑Cross‑Type‑Einstellungen in Aspose.Cells .NET für Excel‑zu‑HTML‑Konvertierung konfiguriert](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [Wie man Kommentare im .NET HTML‑Export mit Aspose.Cells steuert](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [Wie man einen benutzerdefinierten Stream‑Provider für HTML‑Export in Aspose.Cells .NET implementiert](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

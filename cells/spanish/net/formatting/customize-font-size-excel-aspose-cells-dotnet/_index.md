@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo personalizar el tamaño de fuente en celdas de Excel con Aspose.Cells .NET | Guía completa
 ## Introducción
 ¿Busca mejorar la legibilidad y el atractivo visual de sus archivos de Excel personalizando el tamaño de fuente mediante programación? Tanto si es desarrollador como profesional de oficina, aprender a configurar tamaños de fuente específicos en celdas de Excel con Aspose.Cells para .NET puede optimizar su flujo de trabajo. Este tutorial aborda el reto habitual de gestionar la estética de los documentos directamente mediante código. 
@@ -131,11 +124,3 @@ Próximos pasos:
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 Siguiendo esta guía, podrá optimizar sus archivos de Excel con Aspose.Cells para .NET de forma eficiente y eficaz. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

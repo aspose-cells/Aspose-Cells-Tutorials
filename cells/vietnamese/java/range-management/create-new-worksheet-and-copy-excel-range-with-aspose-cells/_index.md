@@ -51,10 +51,6 @@ title: Tạo bảng tính mới và sao chép phạm vi Excel bằng Aspose.Cell
 url: /vi/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo worksheet mới và sao chép vùng Excel bằng Aspose.Cells
 
 Nếu bạn cần **tạo worksheet mới** và di chuyển dữ liệu trong một tệp Excel, Aspose.Cells giúp thực hiện một cách đơn giản. Hướng dẫn này chỉ ra cách sao chép một vùng Excel từ sheet này sang sheet khác đồng thời giữ nguyên các pivot table có trong vùng.
@@ -222,8 +218,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

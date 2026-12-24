@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Belirli Adlandırılmış Aralığa Erişim
 
 ## giriiş
@@ -67,11 +61,3 @@ Evet, çağırarak birden fazla adlandırılmış aralığa erişebilirsiniz `Ge
 Evet, Aspose.Cells .xls, .xlsx ve daha fazlası dahil olmak üzere farklı formatları destekler.
 ### Aspose.Cells için desteği nereden alabilirim?  
 Aspose.Cells için desteği şurada bulabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

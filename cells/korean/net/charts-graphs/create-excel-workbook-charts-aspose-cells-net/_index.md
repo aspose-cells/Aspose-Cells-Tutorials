@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: 차트와 데이터를 사용하여 Excel 통합 문서 만들기
 
 ## 소개
@@ -214,11 +207,3 @@ A5: 사용 `PlotArea.Area.FillFormat.ImageData` 속성을 사용하여 유효한
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells .NET 참조](https://reference.aspose.com/cells/net/)
 - **다운로드**: [최신 릴리스를 받으세요](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

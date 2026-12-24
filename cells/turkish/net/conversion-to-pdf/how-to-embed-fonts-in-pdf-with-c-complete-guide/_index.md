@@ -54,10 +54,6 @@ title: C# ile PDF'ye Yazı Tipi Gömme – Tam Kılavuz
 url: /tr/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'de Fontları C# ile Gömme – Tam Kılavuz
 
 C# ile bir Excel çalışma kitabını PDF olarak dışa aktarırken **PDF'de fontları nasıl gömeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Eksik glifler, beklenmedik yedeklemeler ve o korkunç “font bulunamadı” uyarıları, cilalı bir raporu bir karmaşaya dönüştürebilir.  
@@ -278,8 +274,3 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya daha 
 - [Aspose.Cells for .NET kullanarak Özel Fontlarla Excel Çalışma Kitabını PDF Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel Çalışma Kitabını PDF Olarak Kaydet (Özel Fontlar) Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

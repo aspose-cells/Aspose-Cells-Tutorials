@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-vormen in Java onder de knie krijgen met Aspose.Cells: een complete gids
 
 ## Invoering
@@ -192,11 +185,3 @@ Ontdek de mogelijkheden nog verder door u te verdiepen in de geavanceerdere func
 - **Gratis proefperiode**: Experimenteer vandaag nog met een gratis proefperiode.
 - **Tijdelijke licentie**: Vraag tijdelijk volledige toegang tot functies aan.
 - **Ondersteuningsforum**: Neem deel aan discussies en zoek hulp op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ SXC फ़ाइलों को कैसे लोड और एक्सेस करें: एक व्यापक गाइड
 ## परिचय
 SXC जैसे लीगेसी स्प्रेडशीट प्रारूपों को संभालना, जो OpenOffice Calc के लिए मूल है, चुनौतीपूर्ण हो सकता है। Java के लिए Aspose.Cells के साथ, आप Java की शक्ति का उपयोग करके इन फ़ाइलों को कुशलतापूर्वक लोड और हेरफेर कर सकते हैं। यह ट्यूटोरियल Aspose.Cells के साथ SXC फ़ाइलों से डेटा लोड करने और एक्सेस करने पर चरण-दर-चरण मार्गदर्शिका प्रदान करता है।
@@ -138,11 +131,3 @@ Aspose.Cells मैक्रो-सक्षम फ़ाइलों को प
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 इस व्यापक गाइड का पालन करके, अब आप Java के लिए Aspose.Cells का उपयोग करके SXC फ़ाइलों के साथ कुशलतापूर्वक काम करने के लिए तैयार हैं। चाहे आप अपने अनुप्रयोगों को बेहतर बनाने के इच्छुक डेवलपर हों या डेटा प्रोसेसिंग कार्यों को सुव्यवस्थित करने का लक्ष्य रखने वाला संगठन, Aspose.Cells इन लक्ष्यों को सहजता से प्राप्त करने के लिए आवश्यक उपकरण प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

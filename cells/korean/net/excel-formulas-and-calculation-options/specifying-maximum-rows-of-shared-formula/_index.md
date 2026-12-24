@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 공유 수식의 최대 행 지정
 
 ## 소개
@@ -105,11 +99,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 계속 사용하려면 라�
 Aspose.Cells를 사용하면 Microsoft Excel을 설치하지 않고도 파일을 만들고, 수정하고, 변환하는 등 Excel 파일을 원활하게 조작할 수 있습니다.
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서를 탐색할 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

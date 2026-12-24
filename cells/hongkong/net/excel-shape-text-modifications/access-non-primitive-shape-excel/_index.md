@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中存取非原始形狀
 
 ## 介紹
@@ -128,11 +122,3 @@ foreach (ShapePathPoint pathPoint in segmentPoints)
 Aspose.Cells 提供了強大的功能，可以透過程式設計 Excel 電子表格，而無需在您的機器上安裝 Excel。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以從 Aspose 社群論壇獲得協助和支持 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer líneas de gráfico
 
 ## Introducción
@@ -203,11 +197,3 @@ Sí, Aspose admite varios tipos de gráficos, incluidos gráficos de líneas, ci
 
 ### ¿Cómo obtengo una licencia temporal para Aspose.Cells?  
 Puedes solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/) a través del sitio web de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

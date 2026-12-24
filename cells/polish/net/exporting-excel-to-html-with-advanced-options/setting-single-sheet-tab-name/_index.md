@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie nazwy pojedynczej karty arkusza w eksporcie HTML
 
 ## Wstęp
@@ -115,11 +109,3 @@ Aby uzyskać szczegółową dokumentację, odwiedź stronę [Dokumentacja Aspose
 Ten [Fora Aspose](https://forum.aspose.com/c/cells/9) zapewnij wsparcie społeczności, gdzie możesz zadać pytania i znaleźć rozwiązania.
 ### Czy można zarządzać ukrytymi arkuszami podczas eksportowania do formatu HTML?  
 Absolutnie! Ustawiając `options.ExportHiddenWorksheet = true;`, ukryte arkusze są uwzględniane w eksporcie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

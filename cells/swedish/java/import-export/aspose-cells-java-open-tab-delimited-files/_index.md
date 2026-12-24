@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska Aspose.Cells Java för tabbavgränsade filer
 
 ## Introduktion
@@ -134,11 +127,3 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells ell
 - **Gratis provperiod:** Testa funktioner med en gratis provperiod tillgänglig på deras [släppsida](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens:** Ansök om tillfällig licens via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** För frågor, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

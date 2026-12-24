@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'altezza di tutte le righe in Excel con Aspose.Cells
 
 ## Introduzione
@@ -95,11 +89,3 @@ Assolutamente! Puoi impostare altezze per righe specifiche utilizzando `Cells.Se
 Sì, Aspose.Cells può essere utilizzato in qualsiasi framework .NET, il che lo rende versatile per vari scenari applicativi.
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi cercare aiuto o porre domande nel [Forum Aspose](https://forum.aspose.com/c/cells/9) dedicato agli utenti di Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

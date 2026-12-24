@@ -55,10 +55,6 @@ title: Как экспортировать Excel в текст с табуляц
 url: /ru/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в текст с табуляцией
 
 Если вам нужно **экспортировать Excel в текст**, этот учебник проведёт вас через полный процесс создания табуляционно‑разделённого файла из рабочей книги. Независимо от того, создаёте ли вы конвейер миграции данных или вам нужен быстрый дамп в стиле CSV для последующей обработки, приведённые ниже шаги позволят вам **сохранить текст таблицы** с полным контролем над разделителями и кавычками.
@@ -205,8 +201,3 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 - [как экспортировать excel – руководство по табуляционно‑разделённому тексту](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Сохранить Excel как текстовый файл с пользовательским разделителем с помощью Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Как сохранить Excel в текст с Aspose.Cells – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

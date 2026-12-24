@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett unionsområde av celler i Excel
 
 ## Introduktion
@@ -88,11 +82,3 @@ För hjälp kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) 
 Ja! Aspose.Cells är tillgängligt för flera språk, inklusive Java, Python med flera. Du hittar stöd för ditt valda språk i Aspose-dokumentationen.
 ### Finns det något sätt att få en tillfällig licens för Aspose.Cells?
 Ja, du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för utvärderingsändamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: C#로 Excel 텍스트 상자 글꼴 크기 변경 – 완전 가이드
 url: /ko/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 텍스트 상자 글꼴 크기 변경 – 완전 가이드
 
 C#에서 Excel 워크시트의 **텍스트 상자 글꼴 크기**를 변경해야 하나요? 바로 여기입니다. 보고서를 생성하거나, 대시보드를 구축하거나, 템플릿을 약간 수정하든, 텍스트 상자의 외관을 조정하면 스프레드시트가 훨씬 더 전문적으로 보입니다.
@@ -248,15 +244,8 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 
 모든 내용을 종합하면, 콘솔 프로젝트에 복사‑붙여넣기만 하면 바로 실행할 수 있는 단일 파일 예제가 아래에 있습니다(파일 경로와 시트 이름만 업데이트하면 됩니다).
 
-
-
 ## 다음에 배울 내용은?
 
 - [Excel에서 글꼴 크기 변경](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Aspose.Cells .NET을 사용하여 Excel 셀의 글꼴 크기 사용자 지정 방법 | 완전 가이드](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 글꼴 스타일 설정 방법 (단계별 가이드)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

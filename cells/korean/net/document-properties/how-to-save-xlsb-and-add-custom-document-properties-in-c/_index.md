@@ -29,10 +29,6 @@ title: C#에서 XLSB 저장 및 사용자 지정 문서 속성 추가 방법
 url: /ko/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 XLSB 저장 및 사용자 정의 문서 속성 추가 방법
 
 아무리 힘들게 추가한 메타데이터를 잃지 않고 **XLSB 저장 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 바이너리 XLSB 형식은 빠르고 압축 효율이 뛰어나 필수적이지만, 개발자들은 추가 정보를 첨부해야 할 때 종종 난관에 부딪히곤 합니다—예를 들어 프로젝트 ID, 검토 플래그, 버전 스탬프 등.  
@@ -204,8 +200,3 @@ class Program
 - [Aspose.Cells for .NET를 사용하여 Excel에서 사용자 정의 문서 속성에 접근하는 방법](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Aspose.Cells for Java를 사용하여 사용자 정의 Excel 속성을 PDF로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 Excel 워크북에 사용자 정의 콘텐츠 유형 속성 추가](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

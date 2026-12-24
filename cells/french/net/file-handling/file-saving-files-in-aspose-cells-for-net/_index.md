@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement de fichiers dans Aspose.Cells pour .NET
 
 ## Introduction
@@ -144,11 +138,3 @@ Il prend en charge divers formats tels que XLS, XLSX, XLSB, ODS, PDF, etc.
 
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Vous pouvez obtenir de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

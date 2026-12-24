@@ -44,10 +44,6 @@ title: استيراد JSON إلى Excel باستخدام Aspose.Cells – دلي
 url: /ar/net/excel-data-import-export/import-json-to-excel-with-aspose-cells-complete-programming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد JSON إلى Excel – دليل برمجة كامل
 
 هل تساءلت يومًا **كيف تستورد JSON إلى Excel** دون كتابة محلل مخصص؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل حمولة JSON إلى جدول بيانات منظم لأغراض التقارير أو تحليلات البيانات. الخبر السار؟ باستخدام Aspose.Cells يمكنك **تحويل JSON إلى XLSX** في بضع أسطر فقط، وتكون العملية بأكملها سريعة وآمنة من حيث النوع.
@@ -294,8 +290,3 @@ Console.WriteLine($"First imported name: {firstName}");
 - [استيراد JSON إلى Excel بكفاءة باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [استيراد JSON إلى Excel بسهولة باستخدام Aspose.Cells للـ .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

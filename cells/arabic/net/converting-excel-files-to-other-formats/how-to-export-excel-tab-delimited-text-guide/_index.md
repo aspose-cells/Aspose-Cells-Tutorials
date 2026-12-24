@@ -23,10 +23,6 @@ title: كيفية تصدير إكسل – دليل النص المفصول بع�
 url: /ar/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير إكسل – دليل C# الكامل
 
 هل تساءلت يومًا **كيفية تصدير إكسل** إلى ملف نصي عادي دون فقدان التنسيق؟ ربما تحتاج إلى TSV (قيم مفصولة بعلامات جدولة) سريع لتدفق بيانات، أو أنك تزود نظامًا قديمًا لا يقرأ سوى `.txt`. في كلتا الحالتين، لست وحدك—المطورون يواجهون هذه المشكلة باستمرار عند نقل البيانات من الجداول.
@@ -222,8 +218,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejar objetos anidados con marcadores inteligentes Aspose.Cells
 
 ## Introducción
@@ -103,11 +97,3 @@ Puedes probar un [prueba gratuita aquí](https://releases.aspose.com/) Antes de 
 Siéntete libre de acceder a la [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Para cualquier consulta.
 ### ¿Puedo manejar estructuras de datos anidadas complejas?  
 ¡Por supuesto! Aspose.Cells está diseñado para gestionar objetos anidados complejos de forma eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

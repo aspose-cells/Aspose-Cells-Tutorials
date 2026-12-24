@@ -58,10 +58,6 @@ title: วิธีใช้ wrapcols เพื่อแปลงรายกา
 url: /th/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ wrapcols เพื่อแปลงรายการเป็นหลายคอลัมน์ใน Java
 
 หากคุณต้องการ **วิธีใช้ wrapcols** ในโครงการ Java คำแนะนำนี้จะแสดงขั้นตอนที่แม่นยำให้คุณ คุณจะได้เรียนรู้วิธีตั้งสูตร, แปลงรายการเป็นคอลัมน์, และสร้างเลย์เอาต์หลายคอลัมน์โดยไม่ต้องคัดลอก‑วางด้วยมือ
@@ -223,8 +219,3 @@ Item 3    Item 36    Item 69    Item 102
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में स्लाइसर गुण बदलें
 
 ## परिचय
@@ -167,11 +161,3 @@ Aspose.Cells विभिन्न प्रारूपों में एक�
 
 ### क्या मैं चार्ट बनाने के लिए Aspose.Cells का भी उपयोग कर सकता हूँ?
 हाँ! Aspose.Cells में स्लाइसर और डेटा टेबल के अलावा चार्ट बनाने और उनमें हेरफेर करने के लिए व्यापक सुविधाएँ हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

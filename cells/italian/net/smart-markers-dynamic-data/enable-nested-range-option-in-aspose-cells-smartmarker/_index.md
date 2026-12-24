@@ -32,10 +32,6 @@ title: Abilita l'opzione Intervallo annidato in Aspose.Cells SmartMarker
 url: /it/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilitare l'opzione Nested Range in Aspose.Cells SmartMarker
 
 Ti sei mai chiesto come **abilitare l'opzione nested range** in Aspose.Cells SmartMarkerProcessor? Attivare questa funzionalità ti consente di lavorare con dati gerarchici come ordini e righe di dettaglio senza problemi.  
@@ -246,8 +242,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Gestire oggetti annidati con Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Popolare Excel con dati annidati usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Popolare Excel con dati annidati Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

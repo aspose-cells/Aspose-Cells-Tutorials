@@ -52,10 +52,6 @@ title: Jak vytvořit Gridjs – Kompletní průvodce JavaScriptovou mřížkou
 url: /cs/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Gridjs – Kompletní průvodce JavaScript Gridem
 
 Už jste se někdy zamysleli **jak vytvořit gridjs** a okamžitě vidět elegantní datovou tabulku na své stránce? Nejste v tom sami. Mnoho vývojářů narazí na překážku, když se poprvé snaží nastavit Gridjs, zejména kolem konfiguračního objektu a volání render. Dobrá zpráva? Je to vlastně hračka, jakmile znáte správné kroky.
@@ -269,8 +265,6 @@ Každý grid funguje nezávisle, takže můžete míchat limity paginace, sady s
 
 Níže je kompletní HTML soubor, který můžete uložit jako `gridjs-demo.html` a otevřít přímo v prohlížeči.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
@@ -278,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat Excel sešity](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells for Java | Kompletní průvodce](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

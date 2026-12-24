@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtruj zdefiniowane nazwy podczas ładowania skoroszytu
 
 ## Wstęp
@@ -115,11 +109,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną Aspose.Cells, aby przetestow
 
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Pełną dokumentację i więcej przykładów znajdziesz na stronie referencyjnej Aspose.Cells [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

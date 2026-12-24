@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání HTML RTF do Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -204,11 +197,3 @@ Chcete-li dále prozkoumat, co Aspose.Cells nabízí, zvažte ponoření se do p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 touto příručkou jste nyní vybaveni k vylepšení souborů aplikace Excel pomocí Aspose.Cells pro .NET. Prozkoumejte možnosti a vytvářejte dynamičtější a vizuálně atraktivnější dokumenty ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

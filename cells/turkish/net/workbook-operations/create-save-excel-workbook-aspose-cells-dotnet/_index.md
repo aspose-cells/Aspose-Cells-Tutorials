@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Çalışma Kitabı Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -172,11 +165,3 @@ A5: Resmi belgelerini şu adresten ziyaret edin: [Aspose.Cells Belgeleri](https:
 - **Destek**: Tartışmalara katılın [Aspose Forum](https://forum.aspose.com/c/cells/9) Toplum desteği için. 
 
 Aspose.Cells for .NET kullanarak dinamik Excel çözümleri oluşturma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

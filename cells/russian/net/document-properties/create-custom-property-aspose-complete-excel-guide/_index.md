@@ -48,10 +48,6 @@ title: Создание пользовательского свойства Aspo
 url: /ru/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательского свойства Aspose – Полное руководство по Excel
 
 Когда‑нибудь задумывались, как **create custom property aspose** для книги Excel без использования VBA? Вы не одиноки. Во многих сценариях отчётности требуется пометить лист *ReportId* или другими метаданными, которые находятся прямо внутри файла. К счастью, Aspose.Cells делает это проще простого, и в этом руководстве вы увидите, как **add custom property excel**, **retrieve custom property value**, а также **read excel file aspose** в несколько строк C#.
@@ -189,17 +185,10 @@ We showed how to **create custom property aspose** by loading a workbook, adding
 
 Give it a try in your next reporting project—your future self will thank you for the tidy, searchable metadata you’ve embedded directly into the spreadsheet. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Up an ODS Workbook and Add Graphic Backgrounds in Aspose.Cells for .NET
 
 ## Introduction
@@ -179,11 +172,3 @@ A5: Use the `Workbook` class methods to set various properties like author name,
 - **Free Trial**: [Aspose Releases for .NET](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Aspose Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

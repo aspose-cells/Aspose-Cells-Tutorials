@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az IsBlank kiértékelése intelligens jelölőkkel az Aspose.Cells fájlban
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Ha az adathalmaz üres, az intelligens jelölők nem töltődnek fel adatokkal, 
 Bár elérhető ingyenes próbaverzió, a további használathoz licenc vásárlása szükséges. További részletek itt találhatók. [itt](https://purchase.aspose.com/buy).
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Támogatást találhatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9) ahol a közösség és a technikai támogatás aktív.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

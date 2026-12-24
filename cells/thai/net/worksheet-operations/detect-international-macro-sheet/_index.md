@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับแผ่นแมโครระหว่างประเทศในสมุดงาน
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 Aspose.Cells รองรับรูปแบบ Excel ต่างๆ รวมถึง `.xls`- `.xlsx`- `.xlsm`- `.csv`และอื่นๆอีกมากมาย
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถเข้าถึงการสนับสนุนได้ผ่านฟอรั่ม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

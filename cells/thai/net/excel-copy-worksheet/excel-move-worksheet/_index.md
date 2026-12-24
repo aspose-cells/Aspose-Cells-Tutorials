@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผ่นงานย้าย Excel
 
 ## การแนะนำ
@@ -136,11 +130,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถสร้างรายงาน Excel ด้วย Aspose.Cells ได้หรือไม่
 ใช่! Aspose.Cells มีฟังก์ชันอันทรงพลังในการสร้างและสร้างรายงาน Excel ที่ซับซ้อนได้อย่างราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

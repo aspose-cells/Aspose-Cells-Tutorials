@@ -43,10 +43,6 @@ title: 'Stel numerieke exportprecisie in Java in: stel significante cijfers in'
 url: /nl/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numerieke exportprecisie instellen in Java: significante cijfers instellen
 
 Heb je je ooit afgevraagd hoe je de numerieke exportprecisie kunt instellen wanneer je spreadsheets genereert vanuit Java? Je bent niet de enige—ontwikkelaars lopen constant tegen het probleem aan dat getallen worden afgerond op manieren die ze niet verwachtten. Het goede nieuws? Het aanpassen van die precisie is een fluitje van een cent zodra je weet welke instelling je moet wijzigen.
@@ -207,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

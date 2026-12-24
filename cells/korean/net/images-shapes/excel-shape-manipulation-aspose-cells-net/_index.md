@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 모양 조작 마스터하기
 
 ## 소개
@@ -177,11 +170,3 @@ Excel 문서의 시각적 요소를 직접 관리할 준비가 되셨나요? 지
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells for .NET을 활용한 Excel 문서 조작을 완벽하게 익힐 수 있을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

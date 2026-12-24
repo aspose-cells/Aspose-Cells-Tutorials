@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή πίνακα σε ODS χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -124,11 +118,3 @@ Console.WriteLine("ConvertTableToOds executed successfully.");
 
 ### Τι είδους μορφές αρχείων μπορώ να μετατρέψω με το Aspose.Cells;
 Με το Aspose.Cells, μπορείτε να μετατρέψετε αρχεία μεταξύ διαφόρων μορφών, όπως XLSX, XLS, ODS, CSV και πολλά άλλα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

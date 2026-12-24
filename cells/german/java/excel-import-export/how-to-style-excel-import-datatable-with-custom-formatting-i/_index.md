@@ -33,10 +33,6 @@ title: Wie man Excel formatiert – DataTable mit benutzerdefinierter Formatieru
 url: /de/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel stylt – DataTable mit benutzerdefiniertem Format in Java importieren
 
 Haben Sie sich jemals gefragt, **wie man Excel**-Tabellen programmgesteuert stylt, ohne die Datei manuell zu öffnen? Sie sind nicht allein. Viele Entwickler müssen Berichte erzeugen, bei denen die erste Spalte fett, die zweite Spalte Datumswerte anzeigt und der Rest ein sauberes Layout hat. In diesem Leitfaden gehen wir Schritt für Schritt durch ein vollständiges, ausführbares Beispiel, das **eine DataTable in Excel importiert**, eine fette Kopfzeile anwendet, eine Datumsspalte formatiert und schließlich **DataTable nach XLSX exportiert**.  
@@ -217,17 +213,10 @@ Probieren Sie es aus: Passen Sie das Style‑Array an, fügen Sie weitere Spalte
 
 *Bild‑Alt‑Text: „Styled Excel worksheet created using Java and Aspose.Cells, showing bold header and formatted date column.“*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

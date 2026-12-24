@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите шрифты для отображения рабочей книги
 
 ## Введение
@@ -99,11 +93,3 @@ Aspose.Cells для .NET — это мощная библиотека, позв�
 Если вы не укажете папку со шрифтами или она будет указана неверно, в выходном PDF-файле нужные шрифты могут отображаться неправильно.
 ### Как я могу получить поддержку по Aspose.Cells?  
 Вы можете получить поддержку или задать вопросы на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

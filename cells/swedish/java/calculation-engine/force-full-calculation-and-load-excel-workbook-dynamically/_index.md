@@ -34,10 +34,6 @@ title: Tvinga fullständig beräkning och ladda Excel‑arbetsbok dynamiskt
 url: /sv/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tvinga full beräkning och ladda Excel-arbetsbok dynamiskt
 
 Om du behöver **tvinga full beräkning** när du arbetar med Excel-filer i C#, visar den här guiden exakt hur du gör det med Aspose.Cells. Oavsett om din arbetsbok innehåller dynamiska array-formler, volatila funktioner eller anpassad VBA‑liknande logik, garanterar en full omberäkning att varje cell visar den senaste datan.
@@ -195,8 +191,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man tvingar formelberäkning i Java med Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Hur man laddar en Excel-arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hur man tvingar formelberäkning och använder lambda i Excel med C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

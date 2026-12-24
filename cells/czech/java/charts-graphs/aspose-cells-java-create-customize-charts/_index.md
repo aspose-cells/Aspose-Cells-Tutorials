@@ -14,12 +14,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování sloupcového grafu pomocí Aspose.Cells Java
 
 V dnešních aplikacích řízených daty může **generování sloupcového grafu** rychle a programově proměnit surová čísla v jasné vizuální poznatky. Ať už vytváříte reportingový dashboard, analytický nástroj nebo jednoduchou exportní funkci, Aspose.Cells pro Java vám poskytuje plynulé API pro **create chart java** projekty, aniž byste museli pracovat s uživatelským rozhraním Excelu. V tomto tutoriálu se naučíte, jak nastavit knihovnu, **populate Excel cells**, přidat **chart sheet**, přizpůsobit **chart title** a nakonec **export workbook excel** do souboru.
@@ -243,11 +237,3 @@ A: Naplněte buňky pomocí `cells.importArray()` a minimalizujte překreslován
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Požadavek na dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

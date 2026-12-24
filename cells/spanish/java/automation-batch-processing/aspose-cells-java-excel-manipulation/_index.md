@@ -65,12 +65,6 @@ url: /es/java/automation-batch-processing/aspose-cells-java-excel-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer archivo Excel Java con Aspose.Cells – Guía completa
 
 ## Introducción
@@ -248,17 +242,8 @@ A: Aprovecha las actualizaciones por lotes, evita cambios de estilo innecesarios
 **Probado con:** Aspose.Cells for Java 25.3 (o posterior)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automatización de Excel con Aspose.Cells Java: Guía completa para la manipulación de libros de trabajo](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libros de trabajo](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

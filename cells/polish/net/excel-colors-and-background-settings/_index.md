@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienia kolorów i tła w programie Excel
 
 ## Wstęp
@@ -44,11 +38,3 @@ Dowiedz się, jak programowo zastosować naprzemienne kolory kolumn w arkuszu Ex
 Dowiedz się, jak w Aspose.Cells dla .NET zastosować naprzemienne kolory wierszy w arkuszach C#, aby poprawić czytelność i wygląd danych.
 ### [Zastosowanie naprzemiennych kolorów wierszy w Excelu w C# – Kompletny przewodnik](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Dowiedz się, jak w C# automatycznie stosować naprzemienne kolory wierszy w Excelu, aby zwiększyć czytelność i atrakcyjność tabel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

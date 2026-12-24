@@ -49,10 +49,6 @@ title: ขยายอาร์เรย์ใน Excel ด้วย Java – �
 url: /th/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ขยายอาร์เรย์ใน Excel ด้วย Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแก้ไข **expand array in Excel** อย่างไรโดยไม่ต้องลากเซลล์ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องสร้างช่วงแบบไดนามิกโดยโปรแกรม—โดยเฉพาะเมื่อฟังก์ชัน `EXPAND` ใหม่ของ Excel ยังใหม่อยู่ ในคู่มือนี้เราจะแสดงให้คุณเห็นอย่างชัดเจน **วิธีใช้ EXPAND**, แทรกสูตรลงในแผ่นงาน, และทำให้ผลลัพธ์ล้นลงสู่แถวที่คุณต้องการ. เมื่อจบคุณจะสามารถ **expand array to rows** ด้วยบรรทัดเดียวของโค้ด Java.
@@ -274,8 +270,3 @@ public class ExpandArrayDemo {
 - [วิธีแทรกแถวลงใน Excel Workbooks ด้วย Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [วิธีแทรกคอลัมน์ใน Excel ด้วย Aspose.Cells for Java - คู่มือฉบับครอบคลุม](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [วิธีเลือกช่วงเซลล์ใน Excel ด้วย Aspose.Cells for Java (คู่มือ 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

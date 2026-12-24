@@ -24,10 +24,6 @@ title: Kopiowanie tabeli przestawnej w Javie – zachowaj ją, wyeksportuj do PP
 url: /pl/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skopiuj tabelę przestawną w Javie – zachowaj ją, wyeksportuj do PPTX
 
 Kiedykolwiek potrzebowałeś **skopiować tabelę przestawną** z jednego skoroszytu do drugiego, nie tracąc przy tym definicji tabeli przestawnej? Nie jesteś jedynym, który się nad tym zastanawia. W wielu rzeczywistych projektach będziesz przenosić dane, a ostatnią rzeczą, jaką chcesz, jest zepsuta tabela przestawna, która generuje błędy w czasie wykonywania.  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

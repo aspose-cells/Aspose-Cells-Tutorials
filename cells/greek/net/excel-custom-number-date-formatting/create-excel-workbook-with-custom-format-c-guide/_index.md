@@ -78,10 +78,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με προσ�
 url: /el/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Φύλλου Εργασίας Excel με Προσαρμοσμένη Μορφή – Οδηγός C#
 
 Ποτέ χρειάστηκε να **create excel workbook** από το μηδέν, να βάλετε έναν αριθμό σε ένα κελί και μετά να στείλετε αυτό το αρχείο ως CSV; Δεν είστε ο μόνος. Σε πολλές αλυσίδες αναφορών ο κύριος σκοπός της δημιουργίας ενός αρχείου Excel είναι να το παραδώσετε σε άλλο σύστημα που καταλαβαίνει μόνο CSV, και η σωστή μορφοποίηση μπορεί να είναι επίπονη.  
@@ -223,8 +219,3 @@ A: Το Aspose.Cells υποστηρίζει .NET Standard 2.0 και νεό�
 - [Δημιουργία και Αποθήκευση Φύλλου Εργασίας Excel Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Δημιουργία και Αποθήκευση Φύλλου Εργασίας Excel σε PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Αυτοματοποίηση Excel: Δημιουργία Φύλλου Εργασίας, Προσθήκη Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

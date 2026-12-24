@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에 여러 행 삽입
 
 ## 소개
@@ -86,11 +80,3 @@ Aspose.Cells는 상용 제품이지만 무료로 체험판을 통해 사용해 �
 라이센스는 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy) 또는 임시 면허를 요청하세요 [여기](https://purchase.aspose.com/temporary-license/).
 ### 더 많은 정보와 지원은 어디에서 찾을 수 있나요?
 자세한 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/cells/net/) 지원 포럼에서 질문하세요 [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

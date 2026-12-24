@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie segmentadores em tabelas dinâmicas usando Aspose.Cells para .NET
 
 ## Introdução
@@ -195,12 +188,3 @@ Para informações mais detalhadas e recursos adicionais:
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Aproveitando esses recursos, você pode aprimorar ainda mais suas habilidades no uso do Aspose.Cells para manipulação dinâmica de dados do Excel. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Excel'i HTML olarak kaydederken yazı tiplerini nasıl gömebilirsiniz �
 url: /tr/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML olarak kaydederken yazı tiplerini gömmek – tam kılavuz
 
 Excel çalışma kitabını HTML olarak dışa aktarırken **how to embed fonts** ihtiyacınız varsa, bu kılavuz size tam adımları gösterir. Yazı tiplerini gömmek, oluşturulan HTML dosyasının orijinal çalışma kitabıyla aynı tipografiyi, gerekli yazı tiplerine sahip olmayan sistemlerde bile göstermesini garanti eder. Ayrıca Aspose.Cells for Java kullanarak **enable font embedding** ve **save Excel HTML** işlemini nasıl yapacağınızı öğreneceksiniz.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for C# ile Excel'i HTML olarak kaydederken yazı tiplerini nasıl gömeceğiniz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Excel'i HTML olarak kaydederken wrapcols kullanma ve yazı tiplerini gömme](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Bir çalışma kitabını kaydederken HTML'de yazı tiplerini nasıl gömeceğiniz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

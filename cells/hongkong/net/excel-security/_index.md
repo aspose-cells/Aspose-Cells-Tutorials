@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 安全
 
 ## 介紹
@@ -35,18 +29,9 @@
 
 總而言之，我的 Excel 愛好者朋友們，Aspose.Cells for .NET 的世界充滿了等待解鎖的潛力。我們精心製作的教學是您掌握這些工具的關鍵。祝您學習愉快，別忘了查看連結以獲取更詳細的說明！
 
-
 ## 教學 
 |標題 |描述 |
 | --- | --- |
 | [Excel 工作表的進階保護設定](./advanced-protection-settings-for-excel-worksheet/) |使用 Aspose.Cells for .NET 透過進階保護設定保護您的 Excel 資料！在本綜合教程中學習逐步實現控制。 |  
 | [在 Excel 工作表中鎖定儲存格](./lock-cell-in-excel-worksheet/) |學習使用 Aspose.Cells for .NET 鎖定 Excel 工作表中的儲存格。安全資料管理的簡單逐步教學。 |  
 | [寫入保護 Excel 工作簿時指定作者](./specify-author-while-write-protecting-excel-workbook/) |在本逐步指南中了解如何使用 Aspose.Cells for .NET 指定作者並對您的 Excel 工作簿進行寫入保護。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

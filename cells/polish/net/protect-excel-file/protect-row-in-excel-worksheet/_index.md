@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń wiersz w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -142,11 +136,3 @@ Oczywiście! Aspose.Cells może konwertować i zapisywać skoroszyty do różnyc
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy i wskazówek od społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

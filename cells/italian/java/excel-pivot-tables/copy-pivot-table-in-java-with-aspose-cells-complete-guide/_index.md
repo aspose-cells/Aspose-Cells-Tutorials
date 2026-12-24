@@ -78,10 +78,6 @@ title: Copia della tabella pivot in Java con Aspose.Cells – Guida completa
 url: /it/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia Tabella Pivot in Java con Aspose.Cells – Guida Completa
 
 Hai mai avuto bisogno di **copiare una tabella pivot** da un file Excel a un altro ma non sapevi da dove cominciare? Non sei solo. In molti flussi di reporting dobbiamo spostare un riepilogo basato su pivot da una cartella di lavoro master a un file leggero per la distribuzione, e farlo manualmente è una seccatura.  
@@ -283,7 +279,6 @@ Provalo con i tuoi file, modifica l'intervallo e guarda la pivot migrare senza p
 
 ![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -291,8 +286,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Ottimizzare il caricamento della tabella pivot in Java usando Aspose.Cells: Guida completa](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Manipolazione della tabella pivot Excel con Aspose.Cells Java: Guida completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

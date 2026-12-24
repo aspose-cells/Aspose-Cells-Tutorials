@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opérations sur les cellules avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -106,11 +99,3 @@ Maîtrisez le processus de mise à jour des journaux d'historique des révisions
 Apprenez à lire et écrire des cellules Excel en C# avec Aspose.Cells, incluant des exemples de code et des meilleures pratiques pour la manipulation des données.
 ### [Comment écrire une date Excel en C# – Guide complet de programmation](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Apprenez à écrire des dates dans des cellules Excel en C# avec Aspose.Cells grâce à un guide complet pas à pas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

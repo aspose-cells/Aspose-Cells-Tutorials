@@ -23,10 +23,6 @@ title: GridJs में पंक्तियों को कैसे डा�
 url: /hi/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs में पंक्तियों को सम्मिलित कैसे करें – कई पंक्तियों को जल्दी जोड़ें
 
 क्या आपने कभी सोचा है **how to insert rows** को GridJs डेटा‑ग्रिड में बिना अनंत लूप लिखे जोड़ने के बारे में? आप अकेले नहीं हैं। कई एंटरप्राइज़ ऐप्स में आपको एक बिंदु पर बड़े इम्पोर्ट, टेम्पलेट, या भविष्य के डेटा के लिए सिर्फ एक प्लेसहोल्डर बनाने की जरूरत पड़ेगी। अच्छी खबर? GridJs आपको एक ही मेथड देता है जो यह सब काम आपके लिए करता है।
@@ -204,8 +200,3 @@ namespace GridJsDemo
 अगले कदम? इस तकनीक को CSV फ़ाइलों से बल्क डेटा इम्पोर्ट के साथ मिलाएँ, या उपयोगकर्ता इनपुट के आधार पर कंडीशनल रो क्रिएशन का प्रयोग करें। यदि आप पंक्तियों को डिलीट करने, सॉर्ट करने, या कंडीशनल फ़ॉर्मेटिंग लागू करने में रुचि रखते हैं, तो ये सभी उसी API सतह के प्राकृतिक विस्तार हैं।
 
 कोडिंग का आनंद लें, और आपके ग्रिड हमेशा परफ़ेक्ट साइज में रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

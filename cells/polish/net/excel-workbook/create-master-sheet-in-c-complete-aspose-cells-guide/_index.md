@@ -23,10 +23,6 @@ title: Utwórz arkusz główny w C# – Kompletny przewodnik po Aspose.Cells
 url: /pl/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz arkusz główny w C# – Kompletny przewodnik Aspose.Cells
 
 Czy kiedykolwiek potrzebowałeś **utworzyć arkusz główny** w pliku Excel, ale nie byłeś pewien, jak poradzić sobie z mnóstwem arkuszy szczegółowych, które mają tę samą podstawową nazwę? Nie jesteś sam. W wielu scenariuszach raportowania kończysz z dziesiątkami zakładek szczegółowych, a domyślne zachowanie większości bibliotek to wyrzucenie wyjątku, gdy dwa arkusze miałyby taką samą nazwę.  
@@ -239,8 +235,3 @@ Zdecydowanie tak. Metoda `Save` zapisuje pakiet Open XML, którego oczekuje Exce
 | Wskazówka | Dlaczego jest ważne |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

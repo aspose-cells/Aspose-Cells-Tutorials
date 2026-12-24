@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Inteligentne znaczniki i integracja DataTable
 
 ## Wstęp
@@ -211,11 +204,3 @@ A: Odwiedź [Strona licencyjna Aspose](https://purchase.aspose.com/temporary-lic
 - **Pobierać**:Pobierz najnowszą wersję Aspose.Cells z [ten link](https://releases.aspose.com/cells/net/).
 - **Zakup**:Przeglądaj opcje licencjonowania na [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego, aby poznać możliwości [Tutaj](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Excel maken vanuit sjabloon – Stapsgewijze handleiding voor .NET‑ontw
 url: /nl/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel maken vanuit sjabloon – Complete .NET‑tutorial
 
 Heb je ooit **Excel vanuit een sjabloon moeten maken** en zat je vast tussen JSON‑gegevens en werkbladnamen? Je bent niet de enige. In veel rapportageprojecten bepaalt het sjabloon de lay‑out terwijl de JSON‑payload de feitelijke waarden levert, en het laten samenwerken kan een hoofdpijn zijn.  
@@ -270,8 +266,3 @@ Voel je vrij om te experimenteren met verschillende JSON‑structuren, hernoempa
 We hebben alles behandeld wat je nodig hebt om **Excel vanuit een sjabloon te maken**, **JSON naar Excel te mappen**, **Excel te vullen vanuit JSON**, **dynamic worksheet naming excel** te gebruiken, en uiteindelijk **Excel te genereren met JSON**. De code is compleet, de uitleg vertelt *waarom* elke regel belangrijk is, en je hebt nu een solide basis om grotere rapportage‑pijplijnen te bouwen.
 
 Heb je een eigen twist die je wilt implementeren? Laat een reactie achter, en laten we samen een oplossing vinden. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

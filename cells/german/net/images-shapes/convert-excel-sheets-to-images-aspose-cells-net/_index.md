@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Tabellen mit Aspose.Cells .NET in Bilder: Ein umfassender Leitfaden
 
 ## Einführung
@@ -192,11 +185,3 @@ Experimentieren Sie mit verschiedenen `ImageOrPrintOptions` Einstellungen oder i
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9) 
 
 Dieses Handbuch bietet eine umfassende Anleitung zum Konvertieren von Excel-Arbeitsblättern in Bilder mit Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

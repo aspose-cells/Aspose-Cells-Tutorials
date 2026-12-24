@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja operacji programu Excel w środowisku .NET za pomocą Aspose.Cells: opanowywanie współdzielonych formuł
 
 ## Wstęp
@@ -169,12 +162,3 @@ Opanowując współdzielone formuły w Aspose.Cells for .NET, wyposażasz swoje 
 - Forum wsparcia: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te techniki w swoim kolejnym projekcie i zobacz, jak Aspose.Cells może usprawnić Twoje możliwości przetwarzania danych!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

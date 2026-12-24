@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل: إخفاء القيم الصفرية في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -171,11 +164,3 @@ workbook.save(dataDir + "HDOfZeroValues_out.xls");
 - **تحميل**:يمكنك الوصول إلى أحدث الإصدارات على [تنزيلات Aspose](https://releases.aspose.com/cells/java/)
 - **الشراء والترخيص**:الخيارات المتاحة على [شراء Aspose](https://purchase.aspose.com/buy) و [التراخيص المؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:تواصل مع منتديات مجتمع Aspose للحصول على المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

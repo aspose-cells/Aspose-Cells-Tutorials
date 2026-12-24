@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Özel Ondalık Sayı Biçimlendirmesinde Ustalaşma
 Aspose.Cells kullanarak Java uygulamalarınızda Excel tarzı sayı biçimlendirmesinin gücünü açığa çıkarın. Bu kapsamlı kılavuz, özel Decimal Number (DBNum) biçimlendirmesini uygulama konusunda size yol gösterecek ve veri sunumunuzu hassas ve profesyonel hale getirecektir.
 
@@ -179,11 +172,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu özellikleri projelerinize uygu
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve Java'da Excel verilerini işleme şeklinizi geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

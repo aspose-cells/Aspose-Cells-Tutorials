@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání komentářů ve vláknech z pracovního listu
 
 ## Zavedení
@@ -92,12 +86,3 @@ Aspose.Cells podporuje vláknové komentáře a běžné komentáře v Excelu.
 Ano, Aspose.Cells je kompatibilní se všemi verzemi Excelu, včetně starších formátů jako XLS a novější XLSX.
 ### Podporuje knihovna vícevláknové zpracování?
 Aspose.Cells je z velké části navržen pro použití s jedním vláknem; v případě potřeby však můžete implementovat vláknování ve vaší aplikační logice.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

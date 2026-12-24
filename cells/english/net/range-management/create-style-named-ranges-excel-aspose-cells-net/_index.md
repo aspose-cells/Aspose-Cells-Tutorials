@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -182,12 +175,3 @@ You've now mastered creating and styling named ranges in Excel using Aspose.Cell
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this guide helps you efficiently manage and style your Excel data using Aspose.Cells .NET. If you have any questions, feel free to reach out on the support forum or explore further documentation provided by Aspose. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

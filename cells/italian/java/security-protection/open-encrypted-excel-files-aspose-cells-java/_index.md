@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sblocca i file Excel crittografati con Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -169,11 +162,3 @@ Ti invitiamo a mettere in pratica quanto hai imparato oggi e a scoprire come pu√
 - **Acquistare:** Per l'accesso completo, acquista una licenza su [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita:** Inizia con una prova gratuita per esplorare le funzionalit√† senza impegno.
 - **Supporto:** Unisciti alla community di Aspose sui forum di supporto per ricevere aiuto e discutere.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

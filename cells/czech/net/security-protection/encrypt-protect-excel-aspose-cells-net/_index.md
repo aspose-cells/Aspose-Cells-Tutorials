@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Šifrování a zabezpečení souborů aplikace Excel pomocí Aspose.Cells pro .NET: Komplexní průvodce ochranou dat
 
 ## Zavedení
@@ -159,11 +152,3 @@ A5: Aspose.Cells podporuje robustní hesla o délce až 255 znaků.
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

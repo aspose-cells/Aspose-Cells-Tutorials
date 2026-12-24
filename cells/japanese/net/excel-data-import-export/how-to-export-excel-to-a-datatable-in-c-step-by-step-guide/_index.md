@@ -21,10 +21,6 @@ title: C#でExcelをDataTableにエクスポートする方法 – ステップ�
 url: /ja/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を DataTable にエクスポートする方法（C#） – ステップバイステップ ガイド
 
 **Excel をエクスポート** して `DataTable` に変換する際、書式を失わない方法を考えたことはありませんか？ あなただけではありません。開発者はレポート作成、検証、または一括挿入処理のために、スプレッドシートの一部をメモリに取り込む必要があります。良いニュースは、数行の C# コードで、正確な範囲（例: *A1:F11*）をエクスポートし、すべてのセルを文字列として扱い、さらにカスタム数値書式を適用できることです。
@@ -285,8 +281,3 @@ Aspose.Cells は単一呼び出しで不連続範囲をサポートしていま�
 - **エクスポート時のセル書式設定** – `ExportTableOptions` の日付書式やカスタムカルチャ設定など、さらに高度なオプションを探求してください。
 
 質問や別のユースケースがあればコメントで教えてください。会話を続けましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

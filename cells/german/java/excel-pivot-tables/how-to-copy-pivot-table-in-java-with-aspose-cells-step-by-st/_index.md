@@ -49,10 +49,6 @@ title: Wie man Pivot-Tabellen in Java mit Aspose.Cells kopiert – Schritt‑fü
 url: /de/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen in Java mit Aspose.Cells kopiert – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **wie man Pivot-Tabellen kopiert** in einer Java‑Anwendung benötigen, führt Sie diese Anleitung Schritt für Schritt durch. Egal, ob Sie eine Reporting‑Engine bauen oder die Datenmigration automatisieren, Sie sehen, wie Sie einen Bereich in ein neues Blatt kopieren, wobei die Definition und die Daten der Pivot‑Tabelle erhalten bleiben.
@@ -231,14 +227,8 @@ Experimentieren Sie mit diesen Variationen, um das Muster an Ihre spezifische Re
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man Bereich kopiert und eine Pivot‑Tabelle in Java beibehält](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Neue Arbeitsmappe in Java erstellen – Vollständiger Leitfaden zum Kopieren von Pivot‑Tabellen](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Pivot‑Tabelle zwischen Arbeitsmappen kopieren – Schritt‑für‑Schritt‑Java‑Leitfaden](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

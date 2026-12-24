@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování řádků pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -81,11 +75,3 @@ Rozhodně! `CopyRow` Metoda kopíruje data, formátování, obrázky a dokonce i
 Ano, Aspose.Cells podporuje .NET Framework, .NET Core a .NET Standard, což poskytuje flexibilitu v různých prostředích .NET.
 ### Potřebuji licenci k používání Aspose.Cells pro .NET?  
 I když je k dispozici bezplatná zkušební verze, [dočasná nebo plná licence](https://purchase.aspose.com/buy) se doporučuje pro plnou funkčnost a odstranění jakýchkoli omezení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

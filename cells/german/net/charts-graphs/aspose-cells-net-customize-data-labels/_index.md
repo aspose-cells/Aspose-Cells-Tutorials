@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Passen Sie Excel-Datenbeschriftungen mit Aspose.Cells .NET an
 
 Schöpfen Sie das volle Potenzial Ihrer Excel-Diagramme aus, indem Sie die Anpassung von Datenbeschriftungen mit Aspose.Cells für .NET meistern. Dieses Tutorial führt Sie durch das Laden von Arbeitsmappen, den Zugriff auf Arbeitsblätter und Diagramme sowie die Erweiterung von Datenbeschriftungen mit Rich Text zur Verbesserung der Datenpräsentation.
@@ -167,11 +160,3 @@ A5: Die offizielle Dokumentation unter [Aspose.Cells .NET-Dokumentation](https:/
 - **Kostenlose Testversion**: [Kostenlose Testversion von Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

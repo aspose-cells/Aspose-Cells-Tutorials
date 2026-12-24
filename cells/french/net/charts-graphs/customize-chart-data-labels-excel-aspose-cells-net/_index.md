@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir le type de forme des étiquettes de données dans les graphiques avec Aspose.Cells .NET
 
 ## Introduction
@@ -151,11 +144,3 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui pour transformer v
 - **Essai gratuit**: Commencez dès aujourd'hui avec un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**: Évaluez complètement Aspose.Cells en acquérant une licence temporaire auprès de [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions ou demandez de l'aide dans le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cách lặp lại worksheet trong Excel bằng SmartMarkerProcessor
 url: /vi/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lặp lại worksheet trong Excel với SmartMarkerProcessor
 
 Nếu bạn cần **how to repeat worksheet** khi tạo báo cáo Excel, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Khi kết thúc tutorial, bạn sẽ có thể **populate Excel with array** dữ liệu, **generate multiple worksheets**, và **populate worksheet from list** bằng thư viện SmartMarkerProcessor.
@@ -266,8 +262,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách Lặp Lại Worksheets – Hướng Dẫn Toàn Diện cho Tự Động Hóa Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Tạo Worksheet Cho Mỗi Mục – Cách Lặp Lại Worksheet trong C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Cách mở rộng mảng trong Excel và điền vào mẫu](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

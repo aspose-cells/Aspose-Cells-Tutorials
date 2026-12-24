@@ -23,10 +23,6 @@ title: 테이블을 CSV로 내보내기 – 사용자 지정 숫자 형식이 �
 url: /ko/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블을 CSV로 내보내기 – 사용자 지정 숫자 형식이 포함된 완전한 C# 가이드
 
 테이블을 CSV로 **export table to CSV** 해야 할 때, 숫자를 깔끔하게 유지하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 데이터 내보내기 상황에서 숫자를 보기 좋게 포맷하고, CSV를 디스크에 기록하며, 워크북이 모든 수식과 동기화되기를 원합니다. 이 튜토리얼에서는 정확히 **how to export table to CSV**, **set custom number format**, **write CSV to file**, **enable automatic calculation**을 보여줍니다.
@@ -252,8 +248,3 @@ A: 없습니다. Aspose.Cells 23.9 이상은 .NET Standard 2.0+를 대상으
 ## 요약
 
 우리는 **export table to csv**를 수행하면서 **custom number format**을 유지하는 방법, **write csv to file** 방법, 그리고 워크북이 동기화되도록 **enable automatic calculation**하는 방법을 다루었습니다. 또한 일본 연호를 파싱하는 간단한 데모도 포함했습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

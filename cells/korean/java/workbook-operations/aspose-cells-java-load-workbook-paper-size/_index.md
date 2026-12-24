@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 통합 문서 관리 마스터하기: Aspose.Cells를 사용하여 용지 크기 설정 로드 및 확인
 
 ## 소개
@@ -165,11 +158,3 @@ Aspose.Cells를 더 자세히 알아보려면 방대한 문서를 살펴보거�
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/categories/cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

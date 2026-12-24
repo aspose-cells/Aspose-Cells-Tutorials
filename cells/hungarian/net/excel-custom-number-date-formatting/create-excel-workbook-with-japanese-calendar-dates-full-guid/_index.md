@@ -50,10 +50,6 @@ title: Excel munkafüzet létrehozása japán naptári dátumokkal – Teljes ú
 url: /hu/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása japán naptári dátumokkal – Teljes útmutató
 
 Szükséged volt már arra, hogy **Excel munkafüzetet hozz létre**, amely tiszteletben tartja a japán era naptárat? Nem vagy egyedül – sok fejlesztő akad el, amikor megpróbálja a „令和3年5月1日” típusú dátumokat feldolgozni és egy táblázatba betenni. A jó hír? Gyerekjáték, ha ismered a megfelelő lépéseket.
@@ -248,8 +244,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel automatizálás Aspose.Cells .NET‑vel: munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

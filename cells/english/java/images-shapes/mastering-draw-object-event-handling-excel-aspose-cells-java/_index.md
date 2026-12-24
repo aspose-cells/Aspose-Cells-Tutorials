@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Draw Object Event Handling in Excel with Aspose.Cells Java
 
 ## Introduction
@@ -195,12 +188,3 @@ A: A temporary license allows full access to Aspose.Cells features without evalu
 - **Support Forum:** [Ask Questions](https://forum.aspose.com/c/cells/9)
 
 Start implementing these features today and see the transformation in your Excel handling capabilities!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

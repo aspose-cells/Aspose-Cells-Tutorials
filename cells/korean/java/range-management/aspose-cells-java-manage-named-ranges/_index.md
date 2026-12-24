@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 파일에서 명명된 범위 만들기 및 관리
 
 ## 소개
@@ -214,12 +207,3 @@ Java용 Aspose.Cells는 새로운 가능성의 세계를 열어줍니다.
 
 5. **더 많은 리소스나 지역 사회의 도움을 어디에서 찾을 수 있나요?**
    - 방문하세요 [Aspose.Cells 문서](https://docs.aspose.com/cells/java/) 그리고 그들과 합류하다 [커뮤니티 포럼](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

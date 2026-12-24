@@ -24,10 +24,6 @@ title: Şablonu Yükleme ve SmartMarker ile Excel Raporu Oluşturma
 url: /tr/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şablonu Yükleme ve SmartMarker ile Excel Raporu Oluşturma
 
 Hiç **şablonu nasıl yükleyeceğinizi** ve sadece birkaç C# satırıyla cilalı bir Excel raporuna dönüştürebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici raporlamayı otomatikleştirmeye ilk kez çalıştıklarında bu sorunu yaşıyor. İyi haber şu ki, Aspose.Cells SmartMarker ile **excel şablon dosyalarını işleyebilir**, gerektiğinde sayfaları otomatik olarak yeniden adlandırabilir ve Excel’i hiç açmadan tamamlanmış bir çalışma kitabı elde edebilirsiniz.
@@ -245,8 +241,3 @@ Bir sonraki meydan okumaya hazır mısınız? İşlemciye bir SQL sorgusundan ç
 Sorularınız mı var, ya da zor bir kenar durumu mu fark ettiniz? Aşağıya yorum bırakın—sohbeti sürdürelim. Mutlu kodlamalar!
 
 ![Şablonu Excel’de SmartMarker ile nasıl yükleyeceğiniz](/images/how-to-load-template-excel.png "şablonu nasıl yükleyeceğiniz")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare Aspose.Cells .NET per leggere i commenti con thread nei fogli di lavoro Excel
 
 ## Introduzione
@@ -131,11 +124,3 @@ I prossimi passi potrebbero includere l'esplorazione di altre funzionalità di A
 - **Acquistare**: Per le opzioni di licenza, visitare [Pagina di acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita**Inizia con una versione di prova su [Prova gratuita di Aspose](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: Richiedi una licenza temporanea su [Pagina della licenza](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

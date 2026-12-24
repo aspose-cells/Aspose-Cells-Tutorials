@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理 Excel 纸张大小
 
 ## 介绍
@@ -128,11 +122,3 @@ Aspose.Cells 是一个商业库；不过，它提供免费试用。您可以申�
 
 ### 在哪里可以找到有关 Aspose.Cells 的更多资源和支持？
 您可以在 [文档](https://reference.aspose.com/cells/net/) 或访问 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

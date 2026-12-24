@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Bentuk Non-Primitif di Excel
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Ya, Anda bisa mendapatkan uji coba gratis dari situs web mereka untuk menjelajah
 Aspose.Cells menyediakan fitur-fitur hebat untuk memanipulasi lembar kerja Excel secara terprogram tanpa perlu menginstal Excel di komputer Anda.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan bantuan dan dukungan dari forum komunitas Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

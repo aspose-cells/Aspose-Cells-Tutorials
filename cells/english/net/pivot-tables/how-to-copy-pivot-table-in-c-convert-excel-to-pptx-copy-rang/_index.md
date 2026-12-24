@@ -25,10 +25,6 @@ title: How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Mak
 url: /net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Copy Pivot Table in C# – Complete Excel to PPTX Guide
 
 How to copy pivot table from one workbook to another is a frequent question when you’re automating Excel‑driven reports. In this tutorial we’ll walk through three real‑world scenarios using **Aspose.Cells for .NET**: copying a pivot‑table range, exporting a worksheet to a PPTX file with an editable textbox, and populating a single cell with a JSON array via Smart Markers.  
@@ -244,8 +240,3 @@ A: Yes. Loop through each worksheet, call `Save` with the same `ImageOrPrintOpti
 
 **Q: What if my JSON array contains nested objects?**  
 A: Set `ArrayAsSingle = false` and use a custom template that iterates over
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

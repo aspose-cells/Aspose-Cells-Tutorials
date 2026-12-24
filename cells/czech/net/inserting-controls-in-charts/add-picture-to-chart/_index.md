@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat obrázek do grafu
 
 ## Zavedení
@@ -166,11 +160,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro plné funkce je vyža
 
 ### Kde najdu další příklady?
 Podívejte se na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro podrobnější příklady a funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

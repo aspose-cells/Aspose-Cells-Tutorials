@@ -23,10 +23,6 @@ title: C# में नया वर्कबुक बनाएं – मा�
 url: /hi/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – मार्कडाउन को Excel में इम्पोर्ट करें
 
 क्या आपने कभी सोचा है कि **create new workbook** को मार्कडाउन स्रोत से बिना सिर दर्द के कैसे बनाएं? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें साधारण‑टेक्स्ट दस्तावेज़ को एक सुंदर फ़ॉर्मेटेड Excel शीट में बदलना होता है, विशेष रूप से जब डेटा `.md` फ़ाइल में रहता है।  
@@ -262,8 +258,3 @@ class Program
 इसे आज़माएँ, फ़ॉर्मेटिंग को समायोजित करें, और स्प्रेडशीट ऑटोमेशन को आपके लिए भारी काम करने दें। कोई प्रश्न या अजीब Markdown फ़ाइल जो इम्पोर्ट नहीं हो रही है? नीचे कमेंट करें—हैप्पी कोडिंग!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

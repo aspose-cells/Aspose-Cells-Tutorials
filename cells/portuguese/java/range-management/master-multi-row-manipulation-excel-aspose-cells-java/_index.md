@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine a manipulação de várias linhas no Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -195,11 +188,3 @@ R5: Salve e abra sua pasta de trabalho no Excel para inspecionar visualmente as 
 - **Apoiar**: Para qualquer problema, entre em contato pelo [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Explore estes recursos para aprofundar seu conhecimento e suas capacidades com o Aspose.Cells para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

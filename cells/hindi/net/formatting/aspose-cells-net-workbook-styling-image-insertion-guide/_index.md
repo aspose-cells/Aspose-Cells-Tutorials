@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ Excel को स्वचालित करें: कार्यपुस्तिका स्टाइलिंग और छवि प्रविष्टि
 
 ## Aspose.Cells .NET में महारत हासिल करना: कार्यपुस्तिका स्टाइलिंग और चित्र प्रविष्टि के लिए एक व्यापक गाइड
@@ -198,11 +191,3 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 अब, आगे बढ़ें और .NET के लिए Aspose.Cells का उपयोग करके अपने समाधान को लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

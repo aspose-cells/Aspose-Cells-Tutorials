@@ -30,10 +30,6 @@ title: Copia tabella pivot in un altro foglio – Guida completa C#
 url: /it/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia Tabella Pivot in un'Altra Scheda – Guida Completa C#
 
 Hai mai avuto bisogno di **copiare una tabella pivot in un'altra scheda** ma temuto di perdere i slicer, i campi calcolati o la formattazione? Non sei solo. Molti sviluppatori incontrano questo problema quando automatizzano i report Excel, e la frustrazione è reale. In questa guida percorreremo una soluzione pulita, end‑to‑end che **preserva la tabella pivot** esattamente come appare.
@@ -199,8 +195,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come Modificare i Dati di Origine della Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Padroneggiare la Formattazione delle Tabelle Pivot in .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Accedere alle Fonti Dati Esterne delle Tabelle Pivot in .NET usando Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

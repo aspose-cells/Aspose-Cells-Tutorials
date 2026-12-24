@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawiać obiekty OLE za pomocą Aspose.Cells .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -198,11 +191,3 @@ Gotowy, aby spróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie, aby
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten samouczek został stworzony, aby przeprowadzić Cię przez niuanse wstawiania obiektów OLE przy użyciu Aspose.Cells dla .NET, zapewniając zarówno techniczną głębię, jak i praktyczne spostrzeżenia. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 데이터 검증 기술
-
 
 ## 소개
 
@@ -111,11 +104,3 @@ Aspose.Cells for Java는 다음에서 다운로드할 수 있습니다. [다운�
 ### Java용 Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 자세한 문서와 참고문헌은 다음에서 찾을 수 있습니다. [Java API 참조용 Aspose.Cells](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

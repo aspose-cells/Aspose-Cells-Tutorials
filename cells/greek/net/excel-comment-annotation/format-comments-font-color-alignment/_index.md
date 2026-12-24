@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση σχολίων - Γραμματοσειρά, Χρώμα, Στοίχιση
 
 ## Εισαγωγή
@@ -137,11 +131,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Ναι, μπορείτε να κάνετε επανάληψη σε μια περιοχή κελιών και να προσθέσετε σχόλια μέσω προγραμματισμού χρησιμοποιώντας μια παρόμοια προσέγγιση που περιγράφεται σε αυτό το σεμινάριο.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, μπορείτε να επισκεφθείτε το φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

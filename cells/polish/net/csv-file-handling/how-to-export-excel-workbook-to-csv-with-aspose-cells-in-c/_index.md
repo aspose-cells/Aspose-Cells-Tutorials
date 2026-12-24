@@ -47,10 +47,6 @@ title: Jak wyeksportować skoroszyt Excel do CSV przy użyciu Aspose.Cells w C#
 url: /pl/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie skoroszytu Excel do CSV przy użyciu Aspose.Cells w C#
 
 Jeśli potrzebujesz **eksportować skoroszyt Excel do CSV**, ten przewodnik pokaże Ci, jak to zrobić przy użyciu Aspose.Cells w C#. Zobaczysz także, jak **przekonwertować plik xlsx na CSV**, kontrolując separatory dziesiętne i znaczące cyfry.
@@ -319,8 +315,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksportuj Excel do CSV z pustymi wierszami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Konwertuj Excel na CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Zapisz skoroszyt jako CSV w C# – Eksportuj Excel do CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operace s mapou XML
 
 ## Zavedení
@@ -38,11 +32,3 @@ V tomto podrobném tutoriálu snadno vyhledejte a zobrazte název kořenového p
 Naučte se, jak získat cestu XML z tabulky objektů List v Excelu pomocí Aspose.Cells pro .NET. Podrobný návod pro vývojáře .NET.
 ### [Dotazování oblastí buněk mapovaných na cestu mapy XML pomocí Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Naučte se, jak v Excelu dotazovat oblasti buněk mapované v XML pomocí Aspose.Cells pro .NET. Tato podrobná příručka vám pomůže bezproblémově extrahovat strukturovaná data XML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

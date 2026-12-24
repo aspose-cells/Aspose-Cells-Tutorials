@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Pivot Tablo Yüklemesini Optimize Edin
 
 ## giriiş
@@ -159,12 +152,3 @@ Aspose.Cells'in grafik düzenleme veya gelişmiş veri doğrulama teknikleri gib
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java'yı kullanma becerilerinizi geliştirmek ve anlayışınızı derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

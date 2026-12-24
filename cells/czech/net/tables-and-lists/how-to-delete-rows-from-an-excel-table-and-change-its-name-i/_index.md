@@ -35,10 +35,6 @@ title: Jak smazat řádky z tabulky Excel a změnit její název v C#
 url: /cs/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit řádky z tabulky v Excelu a změnit její název v C#
 
 Pokud potřebujete **odstranit řádky z tabulky v Excelu** při práci s C#, tento návod ukazuje přesné kroky, které jsou potřeba. Uvidíte, jak **načíst sešit Excelu v C#**, odstranit konkrétní řádky z tabulky a poté **aktualizovat název tabulky v Excelu**, aby soubor zůstal konzistentní.
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でExcelブックを作成 – 日付を書き込んでXLSXとして保
 url: /ja/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを C# で作成 – 日付を書き込み & XLSX として保存
 
 最初から **create Excel workbook C#** を作成し、セルに正しい日付値を入れる方法が分からないことはありませんか？ あなただけではありません。多くの業務アプリでは、最初にスプレッドシートを出力しようとしますが、日本の元号日付を挿入しようとした瞬間に API が予期せぬエラーを投げます。  
@@ -232,8 +228,3 @@ class Program
 次のステップに進む準備はできましたか？ データテーブル全体のエクスポート、数式の追加、チャートの生成など、すべて同じ Aspose.Cells API で実現できます。問題が発生した場合は、Aspose のコミュニティが活発で、公式ドキュメントにはスタイリングやピボットテーブルなどの詳細情報が掲載されています。
 
 コーディングを楽しんでください。そして、スプレッドシートが常に「問題が見つかりました」という警告なしに開けますように！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

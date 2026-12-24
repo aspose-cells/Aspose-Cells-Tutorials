@@ -25,10 +25,6 @@ title: C#'ta Excel tarih formatını ayarlama – Tam Adım Adım Kılavuz
 url: /tr/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel tarih formatını ayarla – Tam C# Kılavuzu
 
 Canlı olarak elektronik tablo oluştururken **excel tarih formatını ayarlamak**ta zorlandınız mı? Yalnız değilsiniz. Birçok geliştirici, hücrenin uygun bir tarih yerine ham bir dize göstermesiyle, özellikle Japon dönemi tarihleri veya özel yerel ayar dizeleriyle karşılaştığında bir duvara çarpar.  
@@ -180,8 +176,3 @@ Diagram akışı gösterir: **dize yaz → sayı formatı uygula → yeniden hes
 - **Saat dilimi duyarlı tarihler:** Küresel uygulamalar için Excel seri numaralarıyla `DateTimeOffset` birleştirin.
 
 Denemeler yapın, koşullu biçimlendirme ekleyin ya da tarihleri bir veritabanına gönderin. Herhangi bir sorunla karşılaşırsanız yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका की सूत्र गणना को बाधित या रद्द करें
 
 ## परिचय
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 हाँ! आप अपने एप्लिकेशन की ज़रूरतों के आधार पर विभिन्न तर्क और गणनाएँ लागू कर सकते हैं, जिसमें इस ट्यूटोरियल में दिखाए गए अनुसार गणनाओं को बाधित करने की शर्तें भी शामिल हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप Aspose फ़ोरम के माध्यम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

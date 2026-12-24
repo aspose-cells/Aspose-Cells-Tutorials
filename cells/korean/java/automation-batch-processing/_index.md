@@ -7,12 +7,6 @@ url: /ko/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Java 생성 – Aspose.Cells 로 처리
 
 이 컬렉션에서는 Aspose.Cells for Java를 사용하여 **create Excel workbook Java** 애플리케이션을 만드는 방법을 배우게 되며, 이를 통해 **generate Excel report Java** 를 생성하고 대규모 배치 처리를 자동화할 수 있습니다. 실전 시나리오—수십 개의 스프레드시트를 배치 처리하고, 워크플로 자동화를 연결하며, 반복적인 Excel 작업을 예약하는 방법—을 단계별로 안내하여 견고하고 유지보수가 적은 솔루션을 구축할 수 있도록 돕습니다.
@@ -141,11 +135,3 @@ A: Yes—use `PdfSaveOptions options = new PdfSaveOptions(); workbook.save("outp
 **Last Updated:** 2026-03-01  
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

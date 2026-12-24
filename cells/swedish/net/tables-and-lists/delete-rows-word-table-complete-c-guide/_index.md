@@ -57,10 +57,6 @@ title: Ta bort rader i Word‑tabell – Komplett C#‑guide
 url: /sv/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort rader i Word-tabell – Komplett C#-guide
 
 Har du någonsin behövt **delete rows word table** men varit osäker på var du ska börja? Du är inte ensam; många utvecklare stöter på detta problem när de rensar upp genererade rapporter eller trimmar datadrivna tabeller. Den goda nyheten? Med några rader C# och Aspose.Words kan du enkelt ta bort oönskade rader, oavsett om det är en enskild rad eller en hel batch. I den här guiden går vi igenom *how to delete rows* och täcker även det knepigare fallet **delete multiple rows word** på en gång.
@@ -236,8 +232,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

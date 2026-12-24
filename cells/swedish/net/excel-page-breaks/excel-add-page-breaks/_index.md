@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sidbrytningar i Excel
 
 ## Introduktion
@@ -127,11 +121,3 @@ Du kan spara filer i format som .xls, .xlsx, .csv och flera andra beroende på d
 ### Finns det en gemenskap för Aspose-support?
 
 Absolut! Du kan besöka Aspose community forum för support och diskussioner [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

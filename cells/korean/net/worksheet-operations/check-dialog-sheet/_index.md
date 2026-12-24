@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트가 대화 상자 시트인지 확인하세요
 
 ## 소개
@@ -133,12 +127,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션에서 Excel 파일을 만들고
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?  
 당신은에 대한 도움을 얻을 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

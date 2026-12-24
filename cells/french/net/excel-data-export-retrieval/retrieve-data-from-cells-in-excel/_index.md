@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer des données à partir de cellules dans Excel
 
 ## Introduction
@@ -46,7 +40,6 @@ Une fois ces espaces de noms importés, vous êtes prêt à commencer à coder. 
 
 La première étape consiste à définir le chemin d'accès au répertoire de vos documents où se trouve votre fichier Excel. Ce chemin est crucial, car il indique à l'application où trouver le fichier à utiliser.
 
-
 ```csharp
 // Le chemin vers le répertoire des documents.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Remplacer `"Your Document Directory"` avec le chemin réel où votre `book1.xls`
 ## Étape 2 : Ouvrir le classeur existant
 
 Maintenant que le répertoire de documents est configuré, l’étape suivante consiste à ouvrir le classeur (fichier Excel) avec lequel vous souhaitez travailler.
-
 
 ```csharp
 // Ouvrir un classeur existant
@@ -70,7 +62,6 @@ Ici, nous créons un `Workbook` en transmettant le chemin complet du fichier Exc
 
 Après avoir ouvert le classeur, vous devrez accéder à la feuille de calcul dont vous souhaitez extraire les données. Dans ce cas, nous accéderons à la première feuille de calcul.
 
-
 ```csharp
 // Accéder à la première feuille de calcul
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Le `Worksheets` La collection vous permet d'accéder aux différentes feuilles d
 ## Étape 4 : Parcourir les cellules
 
 Maintenant que vous avez la feuille de calcul, il est temps de parcourir chaque cellule pour récupérer les données. C'est là que la magie opère !
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Vous pouvez obtenir de l'aide en visitant le [Forum Aspose](https://forum.aspose
 
 ### Existe-t-il une licence temporaire disponible ?  
 Oui, Aspose propose une licence temporaire à des fins d'évaluation. Vous trouverez plus d'informations ici. [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

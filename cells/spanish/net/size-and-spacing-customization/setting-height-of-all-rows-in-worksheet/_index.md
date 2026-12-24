@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la altura de fila en una hoja de cálculo con Aspose.Cells para .NET
 
 ## Introducción
@@ -85,11 +79,3 @@ Sí, Aspose.Cells requiere una licencia para uso comercial. Puedes explorar una 
 ¡Claro! Puedes calcular la altura según el contenido de las celdas y luego configurarla mediante un bucle para ajustar cada fila según sea necesario.
 ### ¿Dónde puedo encontrar más documentación?
 Puede encontrar documentación extensa [aquí](https://reference.aspose.com/cells/net/) para ayudarle con futuras manipulaciones de Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

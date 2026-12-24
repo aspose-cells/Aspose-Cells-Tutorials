@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Steuern Sie die Breite der Registerkartenleiste im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -86,12 +80,3 @@ Aspose.Cells zielt in erster Linie auf .NET-Sprachen ab, verfügt aber über äh
 Einstellung `ShowTabs` auf „false“ werden alle Blattregisterkarten in der Arbeitsmappe ausgeblendet, was das visuelle Layout verbessern kann, wenn Sie sie nicht benötigen.
 ### Wie erhalte ich technischen Support für Aspose.Cells?
 Sie können Unterstützung erhalten, indem Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

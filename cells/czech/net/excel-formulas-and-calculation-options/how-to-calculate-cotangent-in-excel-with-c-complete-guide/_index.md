@@ -33,10 +33,6 @@ title: Jak vypočítat kotangens v Excelu pomocí C# – kompletní průvodce
 url: /cs/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat kotangens v Excelu pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vypočítat kotangens** přímo v listu Excelu z C# kódu? Nejste jediní — vývojáři, kteří vytvářejí nástroje pro reportování nebo vědecké kalkulačky, se s tímto problémem setkávají neustále. V tomto tutoriálu projdeme praktickým příkladem, který nejen ukazuje výpočet kotangensu, ale také demonstruje, jak **vytvořit Excel sešit**, **nastavit vzorec buňky**, **zapsat maticový vzorec** a nakonec **získat hodnotu buňky** — vše pomocí Aspose.Cells.
@@ -179,17 +175,10 @@ Dále můžete zkoumat pokročilejší vzorce — například `SUMPRODUCT` s
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Jak upravit velikost buňky v Excelu v pixelech pomocí Aspose.Cells pro .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

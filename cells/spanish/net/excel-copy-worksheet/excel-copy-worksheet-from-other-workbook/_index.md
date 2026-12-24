@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar hoja de cálculo de Excel desde otro libro
 
 ## Introducción
@@ -149,11 +143,3 @@ Puede encontrar documentación detallada [aquí](https://reference.aspose.com/ce
 
 ### ¿Hay algún soporte disponible para los usuarios de Aspose.Cells?  
 ¡Por supuesto! Puedes obtener ayuda a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

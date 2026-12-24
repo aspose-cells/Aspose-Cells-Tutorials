@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: Учебное пособие по загрузке и изменению книг Excel
 
 ## Введение
@@ -173,12 +166,3 @@ A: Да, вы можете открывать и изменять несколь
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните автоматизировать свои задачи Excel уже сегодня с помощью Aspose.Cells для .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

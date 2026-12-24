@@ -14,12 +14,6 @@ url: /ko/java/cell-operations/populate-excel-aspose-cells-smart-markers/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 Access DB에 연결하고 Aspose.Cells로 Excel 채우기
 
 **소개**
@@ -202,11 +196,3 @@ A: 선택적인 SQL 쿼리를 사용하고, JDBC 객체를 즉시 닫으며, 전
 **마지막 업데이트:** 2026-03-23  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

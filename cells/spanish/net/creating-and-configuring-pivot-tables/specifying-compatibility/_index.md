@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar la compatibilidad de un archivo de Excel mediante programación en .NET
 
 ## Introducción
@@ -248,11 +242,3 @@ Puedes utilizar el `StringValue` propiedad de un `Cell` objeto para obtener el c
 
 ### ¿Puedo personalizar el formato de celda más allá del alto y el ancho de la fila?  
 ¡Por supuesto! Aspose.Cells permite un amplio formato de celdas. Puedes cambiar estilos de fuente, colores, bordes, formatos de números y mucho más a través de... `Style` clase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

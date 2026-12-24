@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skonfigurować katalogi i utworzyć skoroszyty za pomocą Aspose.Cells .NET
 
 W nowoczesnym rozwoju oprogramowania skuteczne zarządzanie katalogami plików i automatyzacja tworzenia skoroszytów programu Excel to podstawowe umiejętności w zadaniach przetwarzania danych. Ten samouczek przeprowadzi Cię przez programowe tworzenie katalogów i używanie Aspose.Cells dla .NET do tworzenia i manipulowania skoroszytami programu Excel bez konieczności instalacji pakietu Microsoft Office.
@@ -244,11 +237,3 @@ Przejrzyj poniższe zasoby, aby pogłębić swoją wiedzę:
 - **Bezpłatna wersja próbna**: [Aspose.Cells Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

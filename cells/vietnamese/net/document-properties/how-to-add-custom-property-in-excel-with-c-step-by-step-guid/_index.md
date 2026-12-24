@@ -24,10 +24,6 @@ title: Cách Thêm Thuộc Tính Tùy Chỉnh trong Excel bằng C# – Hướng
 url: /vi/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Thuộc Tính Tùy Chỉnh trong Excel bằng C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách thêm thuộc tính tùy chỉnh** vào một tệp Excel bằng C# chưa? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tải một workbook Excel, truy cập các thuộc tính tùy chỉnh và in kết quả ra console. Đây là một tình huống khá phổ biến khi bạn cần gắn thẻ một sheet bằng siêu dữ liệu như “Department” hoặc “Budget” mà không làm thay đổi dữ liệu hiển thị.
@@ -227,8 +223,3 @@ Chúng tôi vừa trình bày **cách thêm thuộc tính tùy chỉnh** vào m�
 Tiếp theo, bạn có thể khám phá **access custom properties c#** ở mức workbook, hoặc thử nghiệm với các kiểu dữ liệu phức tạp hơn như ngày tháng và boolean. Nếu bạn muốn tự động hoá việc tạo báo cáo, hãy xem hướng dẫn của chúng tôi về **write console output c#** để ghi log các bộ dữ liệu lớn, hoặc khám phá series **load excel workbook c#** để thao tác sheet nâng cao.
 
 Bạn có thể tự do điều chỉnh tên thuộc tính, thêm metadata của riêng mình, và tích hợp mẫu này vào các pipeline xử lý dữ liệu lớn hơn. Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn được chú thích phong phú!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

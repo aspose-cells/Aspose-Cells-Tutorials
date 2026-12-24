@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Buku Kerja dan Menambahkan Peta XML di Dalamnya Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -185,11 +178,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat buku kerja Ex
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat lebih jauh mengeksplorasi fungsionalitas Aspose.Cells dan meningkatkan kemampuan manajemen data Anda dalam aplikasi .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

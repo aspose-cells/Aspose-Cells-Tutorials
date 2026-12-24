@@ -11,12 +11,6 @@ url: /ko/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 텍스트를 숫자로 변환하는 방법 (Aspose.Cells for Java 사용)
 
 Excel에서 **텍스트를 숫자로 변환**하는 것은 계산 오류를 방지하고 보고서를 신뢰할 수 있게 유지하는 일반적인 데이터 정리 단계입니다. 이 튜토리얼에서는 **Aspose.Cells for Java**를 사용하여 Excel 텍스트 값을 실제 숫자 형식으로 일괄 변환하고, 수정된 데이터를 포함해 워크북을 저장하는 방법을 정확히 보여줍니다.
@@ -165,11 +159,3 @@ A: Aspose.Cells는 더 풍부한 형식 지원, 더 빠른 대량 작업, 그리
 **마지막 업데이트:** 2026-03-20  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

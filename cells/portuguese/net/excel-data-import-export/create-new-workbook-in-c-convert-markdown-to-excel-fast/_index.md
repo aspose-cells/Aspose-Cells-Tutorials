@@ -49,10 +49,6 @@ title: Criar nova pasta de trabalho em C# – Converter Markdown para Excel rapi
 url: /pt/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova pasta de trabalho em C# – Converter Markdown para Excel Rápido
 
 Já se perguntou como **create new workbook** a partir de uma fonte Markdown sem perder a cabeça? Você não é o único. Transformar um simples arquivo `.md` em uma planilha Excel completa é uma necessidade surpreendentemente comum — pense em relatórios semanais, newsletters baseadas em dados ou até mesmo um rastreador de orçamento rápido.  
@@ -294,15 +290,8 @@ class MarkdownToExcel
 
 **Saída esperada** (console):
 
-
-
 ## Tutoriais Relacionados
 
 - [Como Criar e Configurar Pastas de Trabalho Excel com Aspose.Cells .NET: Um Guia Passo a Passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Converter Excel para Markdown com Aspose.Cells .NET: Um Guia Abrangente](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Como Importar Arrays para Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

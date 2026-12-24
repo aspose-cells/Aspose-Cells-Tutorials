@@ -12,12 +12,6 @@ url: /id/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells performance: Mengambil Data Sel Excel dengan Java
 
 ## Pendahuluan
@@ -229,11 +223,3 @@ A: Gunakan `LoadOptions.setLoadFilter(new LoadFilter())` untuk menentukan baris/
 **Terakhir Diperbarui:** 2026-03-07  
 **Diuji Dengan:** Aspose.Cells 25.3  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

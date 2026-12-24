@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj wykres liniowy
 
 ## Wstęp
@@ -166,11 +160,3 @@ Sprawdź dokumentację [Tutaj](https://reference.aspose.com/cells/net/).
 
 ### Co zrobić, jeśli podczas korzystania z Aspose.Cells wystąpi problem?
 Pamiętaj, aby szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

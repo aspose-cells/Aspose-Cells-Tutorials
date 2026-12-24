@@ -55,10 +55,6 @@ title: Snabba upp Excel-formler med parallell beräkning – Fullständig guide
 url: /sv/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snabba upp Excel-formler med parallell beräkning – Fullständig guide
 
 **Snabba upp Excel-formler** genom att aktivera parallell beräkning i Aspose.Cells. I den här handledningen kommer du att se exakt **hur du aktiverar parallell** bearbetning, **omräkna alla formler**, och slutligen **förbättra Excels beräkningshastighet** för massiva arbetsböcker.  
@@ -248,8 +244,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai AutoFilter trong .NET C# với Aspose.Cells: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -150,11 +143,3 @@ Sẵn sàng thử nghiệm kỹ năng của bạn chưa? Hãy thử áp dụng c
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Khám phá công cụ quản lý dữ liệu Excel tự động và nâng cao năng suất của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

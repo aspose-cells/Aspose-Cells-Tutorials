@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบตัวเลขและวันที่แบบกำหนดเองของ Excel
 
 ## การแนะนำ
@@ -86,10 +80,3 @@
 เรียนรู้วิธีตั้งค่ารูปแบบสกุลเงินขณะนำเข้าข้อมูลไปยังไฟล์ Excelด้วย C# ผ่าน Aspose.Cells
 ### [กำหนดรูปแบบตัวเลขของเซลล์และแปลงวันที่ญี่ปุ่นใน C#](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 เรียนรู้วิธีกำหนดรูปแบบตัวเลขของเซลล์และแปลงวันที่ญี่ปุ่นใน Excel ด้วย Aspose.Cells สำหรับ .NET ผ่าน C#
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

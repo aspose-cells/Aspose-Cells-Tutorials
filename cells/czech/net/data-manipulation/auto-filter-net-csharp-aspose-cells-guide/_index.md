@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace automatického filtru v .NET C# s Aspose.Cells: Komplexní průvodce
 
 ## Zavedení
@@ -150,11 +143,3 @@ Jste připraveni otestovat své dovednosti? Zkuste tyto kroky implementovat v uk
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 
 Ponořte se do automatizované správy dat v Excelu a zvyšte svou produktivitu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

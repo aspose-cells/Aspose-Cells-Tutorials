@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 實現工作表的列印品質
 
 ## 介紹
@@ -78,12 +72,3 @@ Aspose.Cells 是一個 .NET 函式庫，旨在建立、操作和轉換 Excel 文
 是的！如有疑問或需要支持，您可以訪問 [Aspose.Cells論壇](https://forum。aspose.com/c/cells/9).
 ### 如何取得臨時執照？
 您可以申請臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

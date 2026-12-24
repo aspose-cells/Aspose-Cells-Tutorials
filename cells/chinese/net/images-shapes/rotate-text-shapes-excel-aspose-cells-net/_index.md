@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中旋转带有形状的文本
 
 ## 介绍
@@ -138,11 +131,3 @@ A：设置 `RotateTextWithShape` 为真 `ShapeTextAlignment` 目的。
 - **支持**：如有任何疑问，请访问支持论坛 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 
 立即利用 Aspose.Cells for .NET 增强您的 Excel 文档并发现数据呈现的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

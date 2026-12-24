@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलें प्रिंट करते समय जॉब नाम कैसे निर्दिष्ट करें
 
 ## परिचय
@@ -167,11 +160,3 @@ A4: हालाँकि नए संस्करण अनुशंसित 
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इन तकनीकों में महारत हासिल करके, आप Aspose.Cells का उपयोग करके अपने .NET अनुप्रयोगों के भीतर जटिल मुद्रण कार्यों को संभालने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

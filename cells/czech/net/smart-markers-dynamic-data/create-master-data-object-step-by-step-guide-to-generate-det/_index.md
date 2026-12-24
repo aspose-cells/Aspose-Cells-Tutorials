@@ -23,10 +23,6 @@ title: Vytvoření objektu hlavních dat – průvodce krok za krokem pro vytvo�
 url: /cs/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření objektu hlavních dat – Kompletní tutoriál
 
 Už jste někdy potřebovali **create master data object** pro list Excel, ale nebyli jste si jisti, jak ho propojit s detailním listem SmartMarker? Nejste v tom sami. V mnoha scénářích reportování hlavní objekt řídí dynamický detailní list a správné propojení může připomínat skládání puzzle bez obrázku.  
@@ -211,8 +207,3 @@ Odtud můžete zkoumat:
 - Export vygenerovaného sešitu do PDF pomocí `workbook.SaveAsPdf(...)`
 
 Neváhejte experimentovat, rozbít věci a pak je znovu spojit. To je nejrychlejší cesta, jak zvládnout automatizaci listů. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

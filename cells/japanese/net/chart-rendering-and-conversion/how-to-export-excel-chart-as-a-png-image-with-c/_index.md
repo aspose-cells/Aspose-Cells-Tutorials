@@ -33,10 +33,6 @@ title: C#でExcelチャートをPNG画像としてエクスポートする方法
 url: /ja/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelチャートをPNG画像としてエクスポートする方法
 
 ポータブル画像として **how to export Excel chart** が必要な場合、このガイドでは完全で実行可能なソリューションを示します。Aspose.Cells を使用すると、たった3行のコードで **save Excel chart image** を PNG 形式で保存でき、チュートリアルでは **set image format png** と **save Excel picture file** の方法も安全に解説します。
@@ -207,8 +203,3 @@ using (var ms = new MemoryStream())
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Export Chart as PNG – Complete Guide to Convert Excel to HTML with Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

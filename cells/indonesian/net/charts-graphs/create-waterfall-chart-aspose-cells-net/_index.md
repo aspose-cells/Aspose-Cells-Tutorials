@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Bagan Waterfall di .NET menggunakan Aspose.Cells: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -174,11 +167,3 @@ V: Használat `chart.NSeries[0].UpBars.Area.ForegroundColor` és `chart.NSeries[
 
 **T: Dapatkah saya menggunakan Aspose.Cells untuk .NET dalam aplikasi web?**
 A: Ya, Aspose.Cells untuk .NET dapat diintegrasikan ke dalam berbagai jenis aplikasi, termasuk aplikasi web. Pastikan Anda telah menyiapkan izin dan konfigurasi yang diperlukan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

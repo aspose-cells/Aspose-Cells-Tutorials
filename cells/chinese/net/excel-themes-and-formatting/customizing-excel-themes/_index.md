@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过编程方式自定义 Excel 主题
 
 ## 介绍
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 您可以将其保存为各种格式，如 XLSX、XLS、CSV 等！
 ### 在哪里可以找到有关 Aspose.Cells 的文档？  
 您可以找到全面的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройки и настройка цвета в Excel
 
 ## Введение
@@ -28,11 +22,3 @@
 ## Настройки и настройка цвета в обучающих материалах Excel
 ### [Вычислить цвет, выбранный MS Excel программным способом](./compute-color-chosen-by-ms-excel/)
 Узнайте, как вычислить цвет, выбранный MS Excel, с помощью Aspose.Cells для .NET. Следуйте этому пошаговому руководству, чтобы получить программный доступ к цвету условного форматирования Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

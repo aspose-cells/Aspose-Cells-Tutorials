@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menemukan dan Mengelola Sel Rumus di Excel Menggunakan Aspose.Cells untuk .NET
 
 Selamat datang di panduan lengkap kami tentang penggunaan Aspose.Cells untuk .NET. Temukan bagaimana pustaka canggih ini dapat membantu Anda memanipulasi file Excel secara terprogram, terutama saat menangani kumpulan data besar dan rumus yang rumit.
@@ -119,11 +112,3 @@ További kutatáshoz:
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) 
 
 Mulailah menyederhanakan manipulasi berkas Excel Anda dengan Aspose.Cells untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

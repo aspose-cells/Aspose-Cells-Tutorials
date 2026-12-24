@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET'te Pivot Tabloları Ustalaştırın: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -193,12 +186,3 @@ A: Artık ihtiyaç duyulmayan nesnelerden kurtulmak ve verileri yönetilebilir g
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)
 - **İndirmek:** [.NET için Aspose.Cells](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

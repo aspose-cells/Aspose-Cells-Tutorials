@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel ピボットテーブルのスタイル設定と保存を自動化する
 
 ## 導入
@@ -207,11 +200,3 @@ workbook.save(outDir + "/FPTCells_out.xlsx");
 ## リソース
 - [Aspose.Cells Java ドキュメント](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells for Javaをダウンロード](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

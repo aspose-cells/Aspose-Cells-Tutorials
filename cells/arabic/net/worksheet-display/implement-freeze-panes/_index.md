@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ تجميد الأجزاء في ورقة العمل
 
 ## مقدمة
@@ -102,11 +96,3 @@ fstream.Close();
 نعم، سيتم الحفاظ على أجزاء التجميد في معظم تنسيقات Excel (على سبيل المثال، XLS، XLSX) المدعومة بواسطة Aspose.Cells.
 ### هل يمكنني إزالة التجميد عن الألواح؟
 لإزالة ألواح التجميد، ما عليك سوى الاتصال `UnfreezePanes()` على ورقة العمل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel 주석 서식 마스터하기
 
 ## 소개
@@ -202,12 +195,3 @@ Aspose.Cells를 사용하여 Excel에서 대용량 데이터 세트로 작업할
 
 **3. 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
 - 성능 고려 사항 섹션에 설명된 대로 메모리 사용 및 데이터 구조를 최적화합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

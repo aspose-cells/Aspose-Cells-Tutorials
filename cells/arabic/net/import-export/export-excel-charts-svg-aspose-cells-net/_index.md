@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير مخططات Excel إلى SVG باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُحسّن عرض المعلومات بصريًا عمليات الفهم واتخاذ القرارات بشكل كبير. ومع ذلك، غالبًا ما يُشكّل تصدير هذه العناصر المرئية من Excel إلى صيغ أكثر ملاءمةً للويب، مثل SVG (رسومات متجهية قابلة للتطوير)، تحديًا نظرًا لمشاكل التوافق والحاجة إلى الحفاظ على الجودة على مختلف المقاييس. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لتصدير مخططات Excel بسلاسة كملفات SVG.
@@ -125,11 +118,3 @@ Console.WriteLine("ExportChartToSvgWithViewBox executed successfully.");
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaskadliknande rullgardinsmenyer i Excel
-
 
 ## Introduktion till kaskadlistor i Excel
 
@@ -128,11 +121,3 @@ Ja, Aspose.Cells för Java är mångsidigt och kan användas i projekt av alla s
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.Cells för Java?
 
 Du kan få tillgång till omfattande dokumentation och resurser för Aspose.Cells för Java på [här](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

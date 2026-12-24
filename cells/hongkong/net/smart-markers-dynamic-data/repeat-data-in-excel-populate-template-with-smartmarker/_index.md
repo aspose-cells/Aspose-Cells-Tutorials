@@ -21,10 +21,6 @@ title: 在 Excel 中重複資料 – 使用 SmartMarker 填充範本
 url: /zh-hant/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中重複資料 – 使用 SmartMarker 填充範本
 
 是否曾需要在 **Excel 中重複資料** 卻不知如何避免手動複製貼上？你並不孤單。在許多報告情境下，你會有一個項目清單必須自動展開成多列，手動操作很容易出錯。
@@ -195,8 +191,3 @@ class Program
 ## 結論
 
 現在你已掌握如何透過 SmartMarkerProcessor **在 Excel 中重複資料**，只要定義簡單的資料物件、載入範本活頁簿，並呼叫 `Process`，即可 **填充 Excel 範本**、**在 Excel 中重複列**，以及一般的 **...**（此處內容略） 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

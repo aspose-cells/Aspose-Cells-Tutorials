@@ -24,10 +24,6 @@ title: Masquer les flèches de filtre Excel avec C# – Guide complet
 url: /fr/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel avec C# – Guide complet
 
 Vous vous êtes déjà demandé comment **hide filter arrows excel** sans cliquer manuellement sur chaque colonne ? Vous n'êtes pas le seul—ces petites flèches déroulantes peuvent être gênantes lorsque vous intégrez une feuille de calcul dans un rapport ou partagez un fichier avec des utilisateurs non techniques. La bonne nouvelle, c'est que vous pouvez les désactiver programmatiquement en quelques lignes de C#.
@@ -261,8 +257,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **hid
 Bon codage, et que vos classeurs restent impeccables ! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

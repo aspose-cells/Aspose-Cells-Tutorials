@@ -22,10 +22,6 @@ title: สร้างไฟล์ Excel ด้วย C# – คู่มือ�
 url: /th/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – เขียนวันที่และบันทึกเป็น XLSX
 
 เคยต้อง **create Excel workbook C#** ตั้งแต่ต้นแล้วไม่แน่ใจว่าจะใส่ค่าที่เป็นวันที่ที่ถูกต้องลงในเซลล์อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายแอปธุรกิจ สิ่งแรกที่ทำคือการสร้างสเปรดชีตออกมา และพอพยายามใส่วันที่ตามยุคญี่ปุ่น API จะโยนข้อผิดพลาดกลับมา
@@ -233,8 +229,3 @@ class Program
 พร้อมก้าวต่อไปหรือยัง? ลองส่งออกตารางข้อมูลเต็มรูปแบบ, เพิ่มสูตร, หรือสร้างแผนภูมิ—ทั้งหมดด้วย Aspose.Cells API เดียวกัน หากเจอปัญหาใด ๆ, ชุมชน Aspose มีความกระตือรือร้น, และเอกสารอย่างเป็นทางการมีรายละเอียดเชิงลึกเกี่ยวกับสไตล์, pivot table, และอื่น ๆ อีกมาก
 
 Happy coding, and may your spreadsheets always open without a single “We found a problem” warning! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

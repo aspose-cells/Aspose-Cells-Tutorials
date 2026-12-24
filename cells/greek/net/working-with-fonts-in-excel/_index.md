@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με γραμματοσειρές στο Excel
 
 ## Εισαγωγή
@@ -74,11 +68,3 @@
 Μάθετε πώς να αντιγράψετε τη μορφοποίηση γραμματοσειράς από ένα κελί Excel σε ένα TextBox χρησιμοποιώντας Aspose.Cells για .NET.
 ### [Εφαρμογή έντονης γραμματοσειράς σε πλαίσιο κειμένου – Οδηγός βήμα‑βήμα C#](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Μάθετε πώς να εφαρμόζετε έντονη γραμματοσειρά σε πλαίσιο κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells για .NET σε αυτόν τον βήμα‑βήμα οδηγό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

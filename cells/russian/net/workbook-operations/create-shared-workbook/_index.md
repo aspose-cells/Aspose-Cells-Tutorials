@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание общей книги с помощью Aspose.Cells
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Конечно! Aspose.Cells разработан для эффективной обработки больших наборов данных.
 ### Где я могу получить поддержку по Aspose.Cells?  
 Вы можете получить доступ к форуму поддержки [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

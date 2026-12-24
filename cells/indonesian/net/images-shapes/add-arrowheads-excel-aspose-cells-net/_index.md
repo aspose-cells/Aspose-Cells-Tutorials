@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Kepala Panah di Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Langkah selanjutnya? Lakukan eksperimen dengan konfigurasi garis yang berbeda da
 - **Licenc vásárlása**: Dapatkan lisensi penuh Anda untuk penggunaan komersial [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Unduh versi sementara untuk menguji fitur di [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/).
 - **Támogatás**:Untuk pertanyaan, bergabunglah dengan forum komunitas Aspose di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

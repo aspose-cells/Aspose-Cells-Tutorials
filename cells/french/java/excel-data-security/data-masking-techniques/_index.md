@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniques de masquage des données
-
 
 ## Introduction
 
@@ -131,11 +124,3 @@ L'impact du masquage des données sur les performances dépend largement de la c
 ### Comment puis-je en savoir plus sur les meilleures pratiques en matière de masquage des données ?
 
 Pour explorer les meilleures pratiques en matière de masquage et de sécurité des données, pensez à vous référer aux directives spécifiques à votre secteur et à consulter des experts en sécurité des données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

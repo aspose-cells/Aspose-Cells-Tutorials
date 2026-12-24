@@ -7,12 +7,6 @@ weight: 80
 url: /net/excel-display-settings-csharp-tutorials/get-paper-width-and-height-of-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Paper Width And Height Of Worksheet
 
 ## Introduction
@@ -114,11 +108,3 @@ Basic coding knowledge helps, but you can follow tutorials for easier understand
 
 ### Where can I find more examples?
 The [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) offers a wealth of examples and tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

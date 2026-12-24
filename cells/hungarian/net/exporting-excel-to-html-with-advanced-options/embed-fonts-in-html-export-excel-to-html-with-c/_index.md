@@ -60,10 +60,6 @@ title: Betűtípusok beágyazása HTML-be – Excel exportálása HTML-be C#-val
 url: /hu/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása HTML-be – Excel exportálása HTML-be C#-vel
 
 Gondolkodtál már azon, hogyan **ágyazz be betűtípusokat HTML-be**, miközben egy Excel munkafüzetet exportálsz? Nem vagy egyedül. Ha egy táblázatot weboldalként osztasz meg, a hiányzó betűtípusok egy kifinomult jelentést összezavart káoszzá változtathatnak – különösen, ha a nézőnek nincs telepítve az eredeti betűkészlet.
@@ -229,8 +225,3 @@ Boldog kódolást, és legyenek a táblázataid mindig pontosan úgy, ahogy elk�
 - [Excel konvertálása HTML-re Java-val az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Excel exportálása HTML-re Aspose.Cells Java-val: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Excel konvertálása HTML-re eszköztippekkel az Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

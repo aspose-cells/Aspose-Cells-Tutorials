@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-arbetsböcker till formaterade PDF-filer med Aspose.Cells för .NET
 
 ## Introduktion
@@ -180,12 +173,3 @@ Den här handledningen guidade dig genom att skapa och utforma Excel-arbetsböck
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade användarguider på [Aspose-dokumentation](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

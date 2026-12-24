@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace operací v Excelu v .NET s Aspose.Cells: Zvládnutí sdílených vzorců
 
 ## Zavedení
@@ -169,12 +162,3 @@ Zvládnutím sdílených vzorců v Aspose.Cells pro .NET posilujete své aplikac
 - Fórum podpory: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte tyto techniky implementovat ve svém dalším projektu a uvidíte, jak vám Aspose.Cells může vylepšit možnosti zpracování dat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

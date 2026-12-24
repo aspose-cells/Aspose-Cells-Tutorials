@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren von Aspose.Cells Java: Beherrschen der bedingten Formatierung mit Formeln
 
 ## Einführung
@@ -232,11 +225,3 @@ A: Ja, die Verwendung der Streaming-API hilft dabei, die Speichernutzung für gr
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie diese Schritte und Ressourcen befolgen, sind Sie bestens gerüstet, um Aspose.Cells für Java effektiv in Ihren Projekten zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

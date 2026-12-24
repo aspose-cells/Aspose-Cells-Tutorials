@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập vùng in trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Áp dụng các kỹ thuật này vào 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells cho .NET, bạn có thể quản lý hiệu quả các vùng in trong sổ làm việc Excel và cải thiện quy trình xử lý tài liệu của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

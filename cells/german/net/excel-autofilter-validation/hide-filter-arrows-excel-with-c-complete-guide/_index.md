@@ -24,10 +24,6 @@ title: Filterpfeile in Excel mit C# ausblenden – Komplettanleitung
 url: /de/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filterpfeile in Excel ausblenden – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, wie man **Filterpfeile in Excel ausblenden** kann, ohne jede Spalte manuell anzuklicken? Sie sind nicht allein – diese kleinen Dropdown‑Pfeile können störend sein, wenn Sie ein Arbeitsblatt in einen Bericht einbetten oder eine Datei mit nicht‑technischen Benutzern teilen. Die gute Nachricht: Sie können sie programmgesteuert mit nur wenigen Zeilen C# deaktivieren.
@@ -261,8 +257,3 @@ Ab hier können Sie verwandte Themen wie **Excel‑Datei C# laden** für die Mas
 Viel Spaß beim Coden, und mögen Ihre Tabellen stets aufgeräumt bleiben! 
 
 ![Filterpfeile in Excel ausblenden Beispiel](https://example.com/images/hide-filter-arrows-excel.png "Filterpfeile in Excel ausblenden")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

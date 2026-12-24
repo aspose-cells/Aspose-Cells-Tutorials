@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel의 이미지 및 모양
 시각적 요소는 Excel 문서를 단순한 데이터 저장소에서 매력적이고 유익한 프레젠테이션으로 탈바꿈시킵니다. Aspose.Cells for .NET은 개발자에게 이미지, 차트, SmartArt 및 기타 그래픽 구성 요소를 프로그래밍 방식으로 생성, 수정 및 관리할 수 있는 강력하고 유연한 API를 제공합니다. 보고서 생성, 대화형 대시보드 제작, 데이터 시각화 향상 등 어떤 작업을 하든 이 튜토리얼은 고급 이미지 및 도형 조작 기술을 안내합니다. 사용자 지정 일러스트레이션 추가부터 정교한 스타일 및 렌더링 효과 적용까지, Aspose.Cells를 활용하여 최소한의 코딩 작업으로 전문적이고 시각적으로 매력적인 스프레드시트를 만드는 방법을 배우게 됩니다.
     
-
 ## 이미지 및 모양 튜토리얼
 
 ### [Aspose.Cells for .NET을 사용하여 Excel에 호 모양을 추가하는 방법: 단계별 가이드](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Aspose.Cells for .NET을 사용하여 도형 안에 이미지를 텍스처로 �
 
 ### [Aspose.Cells .NET을 사용하여 Excel에서 SmartArt 텍스트 업데이트를 자동화하는 방법](./update-smartart-text-aspose-cells-net)
 Aspose.Cells for .NET을 사용하여 Excel 통합 문서의 SmartArt 텍스트를 자동으로 업데이트하는 방법을 알아보고, 시간을 절약하고 오류를 줄이세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

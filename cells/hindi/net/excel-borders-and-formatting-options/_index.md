@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल बॉर्डर्स और फ़ॉर्मेटिंग विकल्प
 
 ## परिचय
@@ -38,11 +32,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके Excel में प्रोग्रामेटिक रूप से फ़ॉन्ट सेट करना सीखें। स्टाइलिश फ़ॉन्ट के साथ अपनी स्प्रेडशीट को बेहतर बनाएँ।
 ### [एक्सेल में प्रोग्रामेटिक रूप से पैटर्न सेट करना](./setting-pattern/)
 इस चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में प्रोग्रामेटिक रूप से पैटर्न सेट करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

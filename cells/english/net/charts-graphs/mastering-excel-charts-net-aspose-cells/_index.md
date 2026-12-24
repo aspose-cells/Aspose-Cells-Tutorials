@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Charts in .NET: A Comprehensive Guide with Aspose.Cells
 
 ## Introduction
@@ -192,12 +185,3 @@ For further reading and tools, explore these resources:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel file manipulation with Aspose.Cells for .NET and enhance your application's data processing capabilities today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domínio das opções de impressão do Excel com Aspose.Cells .NET: um guia completo
 
 ## Introdução
@@ -215,11 +208,3 @@ R: Sim, basta acessar a planilha desejada e aplicar as configurações de impres
 
 **P: Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
 R: Divida as tarefas de processamento ou aumente os recursos do sistema para gerenciar arquivos maiores de forma eficaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

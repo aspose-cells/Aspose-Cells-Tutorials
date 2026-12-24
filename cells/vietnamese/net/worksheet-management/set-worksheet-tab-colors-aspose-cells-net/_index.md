@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác Excel với Aspose.Cells .NET: Thiết lập màu tab bảng tính
 
 ## Giới thiệu
@@ -165,12 +158,3 @@ Bạn đã học cách mở, truy cập và sửa đổi sổ làm việc Excel 
 - **Diễn đàn hỗ trợ:** [Tham gia thảo luận](https://forum.aspose.com/c/cells/9)
 
 Chúc bạn viết mã vui vẻ và để các tệp Excel của bạn trở nên rõ ràng và có tổ chức hơn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

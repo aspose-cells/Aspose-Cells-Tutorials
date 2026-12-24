@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderování a export
 
 ## Zavedení
@@ -72,11 +66,3 @@ Naučte se, jak exportovat kontingenční tabulku z Excelu do PNG pomocí Aspose
 Naučte se, jak vytvořit PNG obrázek pivotu v C# pomocí Aspose.Cells s podrobným krok za krokem návodem.
 ### [Jak nastavit oblast tisku v Excelu a exportovat PNG](./how-to-set-print-area-in-excel-and-export-png/)
 Naučte se nastavit oblast tisku v Excelu a exportovat ji jako PNG pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

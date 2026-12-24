@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ingesloten molecuulbestanden uit Excel extraheren met Aspose.Cells .NET
 
 ## Invoering
@@ -171,12 +164,3 @@ Absoluut! Aspose.Cells voor .NET is zeer compatibel met diverse .NET-frameworks,
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze handleiding nuttig is geweest. Probeer de oplossing te implementeren en ontdek hoe u uw gegevensverwerkingsmogelijkheden kunt verbeteren met Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

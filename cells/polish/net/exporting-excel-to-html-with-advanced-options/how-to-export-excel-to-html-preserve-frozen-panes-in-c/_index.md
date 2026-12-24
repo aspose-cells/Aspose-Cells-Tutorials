@@ -24,10 +24,6 @@ title: Jak wyeksportować Excel do HTML – zachować zamrożone okienka w C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować Excel do HTML – zachować zamrożone okienka w C#
 
 Zastanawiałeś się kiedyś **jak wyeksportować Excel** do formatu przyjaznego dla sieci, nie tracąc tych przydatnych zamrożonych wierszy lub kolumn? Nie jesteś jedyny. Kiedy musisz udostępnić arkusz kalkulacyjny na stronie internetowej, ostatnią rzeczą, jaką chcesz, jest zepsuty widok, w którym nagłówek znika podczas przewijania.  
@@ -255,8 +251,3 @@ Teraz możesz osadzać arkusze kalkulacyjne w portalu intranetowym, udostępnia�
 **Kolejne kroki:** eksperymentuj z własnym CSS, spróbuj eksportować tylko wybrane arkusze lub zintegrować tę logikę z API ASP.NET Core, aby użytkownicy mogli przesłać plik XLSX i natychmiast otrzymać dopracowany podgląd HTML.  
 
 Masz pytania dotyczące *freeze panes export* lub innych dziwactw Excel‑to‑HTML? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

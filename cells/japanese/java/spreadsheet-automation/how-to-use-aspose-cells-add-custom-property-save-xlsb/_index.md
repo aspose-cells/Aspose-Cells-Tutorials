@@ -34,10 +34,6 @@ title: Aspose.Cells の使い方：カスタム プロパティを追加して X
 url: /ja/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells の使い方 – カスタムプロパティの追加と XLSB の保存
 
 スプレッドシートに少しだけメタデータを付加し、コンパクトなバイナリファイルとして配布する方法として **Aspose.Cells の使い方** を考えたことはありませんか？ あなただけではありません。多くのエンタープライズシナリオでは、ワークブックにプロジェクト識別子をタグ付けし、XLSB 形式しか理解できない下流システムに渡す必要があります。  
@@ -224,8 +220,3 @@ ProjectId read from file: 12345
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells を使用して Java で Excel ワークブックを保存する方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

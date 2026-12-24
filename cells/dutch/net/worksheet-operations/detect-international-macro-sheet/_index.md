@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detecteer internationaal macroblad in werkmap
 
 ## Invoering
@@ -84,11 +78,3 @@ Ja, u kunt de volledige documentatie voor Aspose.Cells vinden [hier](https://ref
 Aspose.Cells ondersteunt verschillende Excel-indelingen, waaronder `.xls`, `.xlsx`, `.xlsm`, `.csv`, en meer.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning krijgen via het Aspose-forum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

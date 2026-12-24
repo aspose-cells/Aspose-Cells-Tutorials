@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja wykresu na obraz w .NET
 
 ## Wstęp
@@ -127,11 +121,3 @@ Tak, Aspose.Cells pozwala kontrolować rozdzielczość obrazu i ustawienia jako�
 Tak, możesz przeglądać wiele wykresów w skoroszycie i konwertować je wszystkie na obrazy za pomocą zaledwie kilku linijek kodu.
 ### Czy liczba wykresów, które mogę przekonwertować, jest ograniczona?
 Aspose.Cells nie nakłada żadnych ograniczeń, ale przetwarzanie dużych ilości danych może zależeć od pamięci i wydajności systemu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

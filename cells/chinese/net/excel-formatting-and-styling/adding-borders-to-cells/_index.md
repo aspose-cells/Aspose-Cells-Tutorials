@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中为单元格添加边框
 
 ## 介绍
@@ -118,11 +112,3 @@ Aspose.Cells 是一个强大的 .NET 库，允许开发人员管理和操作 Exc
 是的，您可以申请临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
 ### 我可以使用 Aspose.Cells 自定义边框以外的内容吗？
 当然！您可以更改单元格颜色、字体、公式等等。可能性无穷无尽。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

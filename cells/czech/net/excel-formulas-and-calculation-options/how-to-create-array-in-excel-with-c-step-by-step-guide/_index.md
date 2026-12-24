@@ -48,10 +48,6 @@ title: Jak vytvořit pole v Excelu pomocí C# – krok za krokem průvodce
 url: /cs/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit pole v Excelu pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak vytvořit pole** v listu Excelu bez otevření uživatelského rozhraní? Nejste jediní – vývojáři se neustále ptají, *jak vytvořit pole* programově, když potřebují hromadná data, šablonové zprávy nebo dynamické dashboardy. Dobrá zpráva? Několika řádky C# můžete vytvořit sešit, vložit vzorec, který se rozšíří do pole, přepočítat a uložit soubor – a to vše bez ručního zásahu do Excelu.
@@ -226,8 +222,3 @@ Neváhejte experimentovat, upravovat vzorec nebo integrovat tento úryvek do vě
 - [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Jak vytvořit a stylovat pojmenované oblasti v Excelu pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Jak vytvořit a použít sjednocené oblasti v Excelu s Aspose.Cells .NET (průvodce C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

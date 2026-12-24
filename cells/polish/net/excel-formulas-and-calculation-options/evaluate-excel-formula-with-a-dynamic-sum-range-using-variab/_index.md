@@ -54,10 +54,6 @@ title: Ocena formuły Excel z dynamicznym zakresem sumowania przy użyciu zmienn
 url: /pl/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ewaluacja formuły Excel z dynamicznym zakresem sumy przy użyciu zmiennych
 
 Jeśli potrzebujesz **evaluate Excel formula**, która dostosowuje się do zmieniających się danych, ten przewodnik pokaże Ci, jak zrobić to przy użyciu **dynamic sum range**. Korzystając z **variables in the formula**, możesz **automate sum formula** tworzyć bez twardego kodowania adresów komórek, co sprawia, że Twoje arkusze kalkulacyjne są bardziej łatwe w utrzymaniu, a kod bardziej wielokrotnego użytku.
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Generowanie pliku Excel w Java – Przewodnik po formule SUM w Excel](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [Jak stworzyć skoroszyt Excel w C# z dynamiczną formułą tablicową](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Utwórz skoroszyt Excel z formułą EXPAND – Kompletny przewodnik](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

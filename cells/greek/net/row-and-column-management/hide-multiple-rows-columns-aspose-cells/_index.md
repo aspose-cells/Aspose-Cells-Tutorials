@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη πολλαπλών γραμμών και στηλών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ fstream.Close();
 Το Aspose.Cells υποστηρίζει διάφορες μορφές αρχείων, όπως XLS, XLSX, CSV και άλλες. Ελέγξτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για την πλήρη λίστα.
 ### Πώς μπορώ να δοκιμάσω το Aspose.Cells δωρεάν;  
 Μπορείτε να κατεβάσετε ένα [δωρεάν δοκιμή](https://releases.aspose.com/) ή κάντε αίτηση για ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

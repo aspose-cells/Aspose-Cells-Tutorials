@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποφυγή κενής σελίδας στο PDF εξόδου στο Aspose.Cells
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ Console.WriteLine("AvoidBlankPageInOutputPdfWhenThereIsNothingToPrint executed s
 Μπορείτε να το κατεβάσετε από το [δικτυακός τόπος](https://releases.aspose.com/cells/net/).
 ### Πώς μπορώ να χρησιμοποιήσω το Aspose.Cells στο έργο μου;
 Μετά τη λήψη, μπορείτε να συμπεριλάβετε το Aspose.Cells στο έργο σας μέσω του NuGet Package Manager ή προσθέτοντας αναφορές απευθείας στα DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 C# 中创建新工作簿 – 将 Markdown 导入 Excel
 url: /zh/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作簿 – 将 Markdown 导入 Excel
 
 是否曾想过如何 **从 Markdown 源创建新工作簿** 而不抓狂？你并不孤单。许多开发者在需要把纯文本文档转换为格式良好的 Excel 表格时会卡住，尤其是当数据存放在 `.md` 文件中时。  
@@ -276,8 +272,3 @@ class Program
 动手试一试，调整格式，让电子表格自动化为你分担繁重工作。有什么问题或奇怪的 Markdown 文件导入不了？在下方留言——祝编码愉快！  
 
 ![从 Markdown 文件到 Excel 工作簿的流程图
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

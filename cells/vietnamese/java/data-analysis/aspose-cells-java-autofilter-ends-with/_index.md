@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai bộ lọc tự động 'Kết thúc bằng' trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -157,12 +150,3 @@ Sẵn sàng nâng cao kỹ năng tự động hóa của bạn? Hãy tìm hiểu
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

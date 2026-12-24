@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Validasi Sel Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -211,11 +204,3 @@ Saat bekerja dengan file Excel yang besar atau aturan validasi yang rumit, kiner
 - Optimalkan pemuatan dan manipulasi buku kerja dengan membatasi jumlah sel yang diproses sekaligus.
 - Gunakan struktur data yang efisien untuk mengelola aturan validasi.
 - Profilkan aplikasi Anda untuk mengidentifikasi hambatan dan mengoptimalkannya sebagaimana mestinya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

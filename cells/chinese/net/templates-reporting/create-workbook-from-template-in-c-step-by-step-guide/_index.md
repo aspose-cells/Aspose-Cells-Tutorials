@@ -22,10 +22,6 @@ title: 使用 C# 从模板创建工作簿 – 步骤指南
 url: /zh/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从模板创建工作簿 – 完整编程指南
 
 是否曾经需要**从模板创建工作簿**但不知从何入手？也许你有一个空白电子表格、一个预先格式化的发票，或是一个想要反复使用的数据转储。在本教程中，我们将逐步演示——如何从现有模板生成新的 Excel 文件、以 Excel 方式复制范围、将结果保存为 XLSX 文件，甚至导出为 PDF——全部使用 C# 中的 Aspose.Cells。
@@ -193,8 +189,3 @@ class Program
 - **流式处理大型工作簿**以避免高内存消耗（使用 `Workbook.LoadOptions` 的 `MemoryOptimization`）
 
 欢迎尝试这些想法，并向社区分享你的使用体验。祝编码愉快，愿你的电子表格始终保持整洁！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

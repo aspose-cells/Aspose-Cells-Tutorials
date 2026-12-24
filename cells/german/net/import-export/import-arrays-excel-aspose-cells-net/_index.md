@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So importieren Sie Arrays in Excel mit Aspose.Cells für .NET: Eine Schritt-für-Schritt-Anleitung
 
 Sind Sie es leid, Daten manuell in Ihre Excel-Tabellen einzugeben? Die Automatisierung dieser Aufgabe spart Ihnen Zeit und reduziert Fehler. Diese Anleitung zeigt Ihnen, wie Sie mit Aspose.Cells für .NET Arrays direkt in Excel-Dateien importieren.
@@ -180,12 +173,3 @@ Sie haben gelernt, wie Sie die Dateneingabe in Excel mit Aspose.Cells für .NET 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem umfassenden Leitfaden sind Sie nun bestens gerüstet, Aspose.Cells für .NET in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Mengekspor Lembar Kerja ke HTML
 
 ## Bevezetés
@@ -178,11 +171,3 @@ Kami mendorong Anda untuk mencoba solusi ini dalam proyek Anda dan berbagi penga
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan dapat memanfaatkan Aspose.Cells for Java dalam mengekspor lembar kerja Excel sebagai HTML. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

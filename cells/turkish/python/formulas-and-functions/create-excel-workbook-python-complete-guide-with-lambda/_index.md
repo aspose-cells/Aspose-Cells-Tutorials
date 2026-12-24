@@ -29,10 +29,6 @@ title: Python ile Excel Çalışma Kitabı Oluşturma – Lambda ile Tam Rehber
 url: /tr/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Excel Çalışma Kitabı Oluşturma – Lambda ile Tam Kılavuz
 
 Hiç **create Excel workbook Python** betiklerinin sıkıcı sayı‑işlemelerini otomatikleştirdiğini merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir sayfa oluşturup içine bir formül yerleştirip sonuçları kodlarına geri çekmeleri gerektiğinde bir duvara çarpar.  
@@ -226,17 +222,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve onları genişleten konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Aspose.Cells Java ile Excel Çalışma Kitabı Oluşturma - Tam Kılavuz](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Aspose.Cells ile Excel Çalışma Kitabı Oluşturma & Raporları Otomatikleştirme](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

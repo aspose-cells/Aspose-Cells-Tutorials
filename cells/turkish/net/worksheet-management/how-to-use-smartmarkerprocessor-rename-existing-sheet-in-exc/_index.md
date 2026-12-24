@@ -48,10 +48,6 @@ title: SmartMarkerProcessor Nasıl Kullanılır – Excel’de Mevcut Sayfayı Y
 url: /tr/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerProcessor Nasıl Kullanılır – Excel'de Mevcut Sayfayı Yeniden Adlandırma
 
 Veri doldururken mevcut bir sayfayı yeniden adlandırmak için **SmartMarkerProcessor**'ı nasıl kullanacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, şablonlarında zaten bir “Detail” çalışma sayfası bulunduğunda ve SmartMarker motoru aynı isimde başka bir sayfa oluşturmaya çalıştığında bir engelle karşılaşıyor. İyi haber? Birkaç satır kodla **Excel sayfa yeniden adlandırmayı otomatikleştirebilir** ve iş akışınızı bozmazsınız.
@@ -287,8 +283,3 @@ Denemekten çekinmeyin—belki her çalıştırmada otomatik olarak bir sürüm 
 - [Aspose.Cells for .NET ile Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells ile .NET'te Excel Sayfa ID'lerini Değiştirme: Kapsamlı Rehber](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Aspose.Cells for .NET ile Excel'de Satır ve Sütunları Gruplama](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

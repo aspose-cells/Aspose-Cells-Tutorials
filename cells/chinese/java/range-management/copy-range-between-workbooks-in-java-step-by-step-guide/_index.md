@@ -35,10 +35,6 @@ title: 在 Java 中跨工作簿复制范围——一步一步指南
 url: /zh/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中复制工作簿之间的范围 – 步骤指南
 
 如果您需要在 Java 中 **复制工作簿之间的范围**，Aspose.Cells 提供了一个简洁的 API，能够处理诸如数据透视表和图片等复杂对象。本教程展示了如何 **复制数据透视表工作簿**、**将图片导出到 PowerPoint**，以及 **从 Excel 表中删除 AutoFilter**，同时保持代码易于阅读和维护。
@@ -222,8 +218,3 @@ Aspose.Cells 可以标记图片，以便导出为可编辑的 PowerPoint 对象�
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

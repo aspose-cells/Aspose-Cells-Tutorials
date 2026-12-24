@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 통합 문서 및 슬라이서 관리
 ## 소개
 슬라이서로 가득 찬 복잡한 Excel 통합 문서를 수동으로 관리하는 데 지치셨나요? 데이터 분석가, 비즈니스 전문가, 소프트웨어 개발자 등 누구든 이러한 작업을 자동화하면 엄청난 시간을 절약할 수 있습니다. 이 종합 가이드에서는 강력한 Aspose.Cells for Java 라이브러리를 사용하여 Excel 파일을 프로그래밍 방식으로 관리하는 방법을 보여줍니다.
@@ -185,11 +178,3 @@ Aspose.Cells for Java를 사용하여 Excel 통합 문서와 슬라이서를 관
    - 슬라이서는 피벗 테이블 내에서 데이터를 필터링하고 시각화하는 대화형 방법을 제공합니다.
 3. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
    - 네, 하지만 제한이 있습니다. 모든 기능을 사용하려면 임시 또는 영구 라이선스를 신청하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

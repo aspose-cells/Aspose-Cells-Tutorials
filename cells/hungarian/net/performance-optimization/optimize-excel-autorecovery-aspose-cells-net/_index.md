@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja a munkafüzet automatikus helyreállítási beállításait az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -139,11 +132,3 @@ A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9)
 - **Aspose.Cells letöltése:** Szerezd meg a legújabb verziót innen: [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
 - **Vásárlás és licencelés:** A teljes hozzáférésért látogasson el ide: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Kezdje ingyenes próbaverzióval, vagy szerezzen be ideiglenes licencet a következő címen: [Az Aspose licencelési oldala](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

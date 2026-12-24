@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera dynamiska Excel-formler och kombinationsrutor med Aspose.Cells för .NET
 
 ## Introduktion
@@ -173,12 +166,3 @@ Du har lärt dig hur du skapar namngivna områden, lägger till kombinationsruto
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här guiden hjälper dig att enkelt skapa dynamiska och interaktiva Excel-rapporter. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

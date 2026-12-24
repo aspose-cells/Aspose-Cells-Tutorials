@@ -20,10 +20,6 @@ title: 將 Excel 另存為 txt – 完整 C# 指南：匯出具有效位數的�
 url: /zh-hant/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 儲存為 txt – 完整 C# 指南：匯出具有效位數的數字
 
 有沒有曾經需要 **save Excel as txt** 但擔心數字會失去精度？你並不孤單。許多開發者在嘗試 export Excel to txt 時會卡住，結果要麼小數位過多，要麼被四捨五入成一團糟。  
@@ -257,8 +253,3 @@ class Program
 
 *Image: A screenshot of the generated `Numbers.txt` file showing rounded values.*  
 *Alt text: “Numbers.txt file displaying 12350, 0.0001235, and -98800 after saving Excel as txt with 4 significant digits.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

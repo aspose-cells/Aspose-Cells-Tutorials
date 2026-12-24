@@ -25,10 +25,6 @@ title: Wie man den Kotangens in Excel mit C# berechnet – Schritt‑für‑Schr
 url: /de/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Kotangens in Excel mit C# berechnet – Komplettes Tutorial
 
 Haben Sie sich jemals gefragt, **wie man den Kotangens** direkt in einem Excel‑Blatt aus einer C#‑Anwendung berechnet? Vielleicht erstellen Sie ein Finanzmodell, einen wissenschaftlichen Rechner oder automatisieren einfach einen Bericht und benötigen den Kotangens eines Winkels, ohne die Daten in ein separates Tool zu übertragen. Die gute Nachricht? Mit ein paar Code‑Zeilen können Sie **ein Excel‑Arbeitsbuch erstellen**, eine `COT`‑Formel in eine Zelle einfügen und Excel die Berechnung erledigen lassen.
@@ -217,8 +213,3 @@ Jedes dieser Themen beinhaltet natürlich **excel workbook erstellen**, **Zellfo
 Wir haben alles behandelt, was Sie über **wie man Kotangens berechnet** in Excel mit C# wissen müssen. Von **excel workbook erstellen** über **wie man expand verwendet**, von **Zellformel setzen** bis **wie man excel speichert**, das komplette, ausführbare Beispiel liegt jetzt in Ihren Händen. Öffnen Sie die Datei, passen Sie die Formeln an und lassen Sie Excel die schwere Arbeit erledigen.
 
 Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder schauen Sie in die Aspose.Cells‑Dokumentation für tiefere API‑Details. Viel Spaß beim Programmieren, und mögen Ihre Tabellen immer die richtigen Werte zurückliefern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

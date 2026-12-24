@@ -22,10 +22,6 @@ title: Wie man Elemente in Excel wiederholt – Dynamische Zeilengenerierung mit
 url: /de/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Elemente in Excel wiederholt – Dynamische Zeilenerzeugung mit C#
 
 Haben Sie sich jemals gefragt, **wie man Elemente in Excel wiederholt**, ohne Zeilen manuell zu kopieren? Vielleicht haben Sie eine Liste von Bestellungen, jede mit mehreren Positionen, und benötigen ein übersichtliches Arbeitsblatt, das sich automatisch erweitert. In diesem Tutorial sehen Sie genau das: Wir werden Excel‑Zeilen dynamisch erzeugen und **ein Excel‑Template mit C# füllen** mithilfe der leistungsstarken Smart‑Marker‑Funktion von Aspose.Cells.
@@ -231,8 +227,3 @@ Was kommt als Nächstes? Versuchen Sie, Summen hinzuzufügen, bedingte Formatier
 Wenn Ihnen diese Anleitung geholfen hat, geben Sie ihr einen Stern auf GitHub, teilen Sie sie mit Teamkollegen oder hinterlassen Sie unten einen Kommentar. Viel Spaß beim Programmieren und genießen Sie die Macht der automatisierten Excel‑Erzeugung!
 
 ![Screenshot der generierten Excel‑Zeilen, die zeigen, wie man Elemente in Excel wiederholt](/images/repeat-items-excel.png "wie man Elemente in Excel wiederholt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

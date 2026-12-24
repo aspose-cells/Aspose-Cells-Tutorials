@@ -35,10 +35,6 @@ title: Criar Pasta de Trabalho do Excel com a Fórmula EXPAND – Guia Completo
 url: /pt/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel com Fórmula EXPAND – Guia Completo
 
 Já se perguntou como **criar pasta de trabalho excel** programaticamente e deixar uma única fórmula preencher toda uma tabela para você? Você não está sozinho. Em muitos cenários de relatórios ou exportação de dados, você precisa colocar uma pasta de trabalho na pasta Downloads do usuário, espalhar uma fórmula pelas células e fazer com que ela seja avaliada automaticamente.  
@@ -232,8 +228,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automação Excel com Aspose.Cells .NET: Criar Pasta de Trabalho & Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: स्मार्टमार्कर के साथ पदानु�
 url: /hi/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker के साथ पदानुक्रम कैसे बनाएं – पूर्ण गाइड
 
 क्या आपने कभी **पदानुक्रम कैसे बनाएं** इस बारे में सोचा है, बिना सिर दर्द हुए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको पैरेंट‑चाइल्ड संबंध चाहिए—जैसे विभाग और उनमें काम करने वाले लोग। अच्छी बात यह है कि SmartMarker सही चरणों को जानने पर इसे बहुत आसान बना देता है।
@@ -227,8 +223,3 @@ class Program
 ![How to create hierarchy diagram](image.png){alt="विभाग‑कर्मचारी संबंध दिखाने वाला पदानुक्रम आरेख"}
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी करें—मैं मदद करने के लिए तैयार हूँ।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 통합 문서 관리를 위한 Aspose.Cells Java 마스터하기
 
 ## Excel 통합 문서 조작을 위한 Aspose.Cells Java 구현 방법
@@ -161,11 +154,3 @@ Aspose.Cells for Java는 데이터베이스와 웹 서비스와 잘 통합되어
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells for Java를 사용하여 Excel 통합 문서를 만들거나 수정하여 새로운 기술을 시험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

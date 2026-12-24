@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاءمة الصفوف والأعمدة تلقائيًا
 
 ## مقدمة
@@ -50,11 +44,3 @@
 تعرف على كيفية ملاءمة الصفوف تلقائيًا للخلايا المدمجة باستخدام Aspose.Cells لـ .NET بشكل فعال وتعزيز مهارات أتمتة Excel لديك.
 ### [تحويل النص إلى أعمدة في Aspose.Cells .NET](./convert-text-to-columns/)
 تعرف على كيفية تحويل النص إلى أعمدة بسهولة باستخدام Aspose.Cells لـ .NET في هذا البرنامج التعليمي المفصل خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

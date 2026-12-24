@@ -38,10 +38,6 @@ title: Utilizza la funzione Lambda in Java per creare un esempio di cartella di 
 url: /it/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare Lambda Function Java per Creare un Esempio di Cartella di Lavoro Excel
 
 Vuoi **use lambda function java** per creare una cartella di lavoro Excel? In questo tutorial percorreremo un esempio completo usando Aspose.Cells che non solo crea il file ma mostra anche come **use expand function excel**, **use reduce function excel** e **calculate array functions excel** in un unico script facile da seguire.
@@ -185,8 +181,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

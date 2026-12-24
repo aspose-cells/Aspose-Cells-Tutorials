@@ -24,10 +24,6 @@ title: إزالة الفلتر التلقائي في إكسل باستخدام C
 url: /ar/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الفلتر التلقائي في Excel باستخدام C# – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **إزالة الفلتر التلقائي في Excel** من جدول لكن لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند أتمتة التقارير. الخبر السار هو أنه ببضع أسطر من C# يمكنك مسح الفلتر، إعادة ضبط العرض، والحفاظ على نظافة المصنف.
@@ -224,8 +220,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 لا تتردد في التجربة: جرّب مسح الفلاتر على جداول متعددة، التعامل مع ملفات محمية بكلمة مرور، أو حتى تبديل الفلاتر ديناميكيًا بناءً على مدخلات المستخدم. النمط يبقى نفسه، والنتيجة هي تجربة أتمتة Excel أكثر سلاسة وتوقعًا.
 
 برمجة سعيدة، ولتظل جداول Excel خالية من الفلاتر عندما تحتاج ذلك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

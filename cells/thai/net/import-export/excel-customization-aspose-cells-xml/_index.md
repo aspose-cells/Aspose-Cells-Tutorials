@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปรับปรุงประสบการณ์ Excel ของคุณ: การอ่าน XML และการปรับแต่ง Ribbon ด้วย Aspose.Cells .NET
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การเพิ่มประสิทธิภาพการทำงานสูงสุดมักหมายถึงการปรับแต่งเครื่องมือของคุณให้เหมาะกับเวิร์กโฟลว์เฉพาะ นี่คือจุดที่ความสามารถในการปรับแต่งริบบิ้น Excel อัตโนมัติโดยใช้ไฟล์ XML เข้ามามีบทบาท ด้วย Aspose.Cells สำหรับ .NET คุณสามารถอ่านการกำหนดค่า XML ได้อย่างง่ายดายและนำไปใช้กับเวิร์กบุ๊ก Excel ของคุณ ซึ่งจะช่วยเปลี่ยนแปลงวิธีการโต้ตอบกับสเปรดชีตของคุณ
@@ -178,11 +171,3 @@ wb.Save(OutputFilePath);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณจะพร้อมปรับปรุงแอปพลิเคชัน Excel ของคุณด้วย Aspose.Cells สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أوراق عمل إلى ملف Excel موجود باستخدام Aspose.Cells
 
 ## مقدمة
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 إذا كنت تعمل على إصدار مرخص، فاستخدم ترخيصك للاستفادة من كامل إمكانات المكتبة. للحصول على ترخيص مؤقت، راجع [هذا الرابط](https://purchase.aspose.com/temporary-license/).
 
-
 ## استيراد الحزم
 
 قبل الغوص في الكود، تأكد من استيراد حزمة Aspose.Cells وSystem.IO اللازمة للتعامل مع الملفات.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 دعونا نقسم العملية إلى خطوات واضحة لمساعدتك على فهم كيفية ترابط كل شيء معًا.
-
 
 ## الخطوة 1: تحديد مسار الملف
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 يجب أن يشير هذا الدليل إلى المكان الذي تريده `book1.xls` تم حفظ الملف. إذا لم تكن متأكدًا من المسار، فاستخدم المسار المطلق (مثلًا، `C:\\Users\\YourName\\Documents\\`).
 
-
 ## الخطوة 2: فتح ملف Excel كملف FileStream
 
 للعمل مع ملف Excel موجود، افتحه كملف `FileStream`يتيح هذا لـ Aspose.Cells قراءة بيانات الملف ومعالجتها.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 هنا، `FileMode.Open` يخبر البرنامج بفتح الملف إذا كان موجودًا. تأكد `book1.xls` تم تسميته بشكل صحيح ووضعه في الدليل الخاص بك لتجنب الأخطاء.
-
 
 ## الخطوة 3: إنشاء كائن المصنف
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 الآن، `workbook` يحتفظ بملف Excel الخاص بك، جاهزًا للتعديل.
 
-
 ## الخطوة 4: إضافة ورقة عمل جديدة إلى المصنف
 
 بعد إنشاء نسخة المصنف، الخطوة التالية هي إضافة ورقة عمل جديدة. هنا، يوفر Aspose.Cells طريقة سهلة `Add()` طريقة للتعامل مع هذا.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 ال `Add()` تعيد الطريقة فهرس ورقة العمل المضافة حديثًا، والذي يمكنك استخدامه للوصول إليها وتعديلها.
-
 
 ## الخطوة 5: الوصول إلى ورقة العمل المضافة حديثًا عن طريق الفهرس
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 هنا، `worksheet` يمثل الورقة الفارغة الجديدة الخاصة بك ضمن المصنف.
 
-
 ## الخطوة 6: إعادة تسمية ورقة العمل الجديدة
 
 تسمية ورقة العمل تساعد في التنظيم، خاصةً عند التعامل مع أوراق عمل متعددة. حدّد الاسم باستخدام `Name` ملكية.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 لا تتردد في إعادة تسميته إلى شيء ذي معنى لسياق مشروعك.
-
 
 ## الخطوة 7: حفظ ملف Excel المعدّل
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 حفظه باسم `output.out.xls` يُبقي الملف الأصلي سليمًا. إذا أردت استبدال الملف الحالي، فاستخدم نفس اسم ملف الإدخال.
 
-
 ## الخطوة 8: إغلاق FileStream
 
 أخيرًا، أغلق FileStream لتحرير الموارد.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 يعد إغلاق التدفق أمرًا ضروريًا لمنع تسرب الذاكرة، خاصةً إذا كنت تعمل مع ملفات كبيرة أو تدفقات متعددة في برنامج واحد.
-
 
 ## خاتمة
 
@@ -165,11 +149,3 @@ fstream.Close();
 
 ### هل يدعم Aspose.Cells تنسيقات ملفات أخرى مثل CSV أو PDF؟
 نعم، يدعم Aspose.Cells مجموعة واسعة من تنسيقات الملفات، بما في ذلك CSV وPDF وHTML والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

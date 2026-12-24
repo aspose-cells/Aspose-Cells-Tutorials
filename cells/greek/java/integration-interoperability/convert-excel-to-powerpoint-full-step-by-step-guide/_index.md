@@ -66,10 +66,6 @@ title: Μετατροπή Excel σε PowerPoint – Πλήρης Οδηγός Β
 url: /el/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Excel σε PowerPoint – Πλήρης Οδηγός Βήμα‑βήμα
 
 Αναρωτηθήκατε ποτέ πώς να **μετατρέψετε Excel σε PowerPoint** χωρίς να αντιγράφετε χειροκίνητα κάθε γράφημα; Δεν είστε οι μόνοι—προγραμματιστές που δημιουργούν dashboards αναφορών ή αυτοματοποιημένες ροές παρουσίασης συναντούν αυτό το πρόβλημα συνεχώς. Τα καλά νέα είναι ότι με λίγες γραμμές κώδικα Java μπορείτε να κάνετε όλη τη δουλειά, μετατρέποντας ένα ολόκληρο βιβλίο εργασίας σε ένα κομψό αρχείο PPTX σε δευτερόλεπτα.
@@ -256,8 +252,3 @@ public class ExcelToPowerPointDemo {
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

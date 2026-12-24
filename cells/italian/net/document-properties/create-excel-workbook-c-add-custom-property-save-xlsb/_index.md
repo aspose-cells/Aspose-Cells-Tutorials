@@ -25,10 +25,6 @@ title: Creare una cartella di lavoro Excel in C# – Aggiungere una proprietà p
 url: /it/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un workbook Excel in C# – Aggiungere una proprietà personalizzata e salvare in XLSB
 
 Hai bisogno di **creare un workbook Excel in C#** e incorporare dei metadati personalizzati? In questa guida vedremo come aggiungere una proprietà personalizzata, **salvare il workbook come XLSB**, e successivamente **recuperare il valore della proprietà personalizzata**—tutto con codice conciso e pronto all'uso.  
@@ -200,8 +196,3 @@ Ora sai come **creare un workbook Excel in C#**, incorporare una proprietà pers
 Sentiti libero di modificare l'esempio, sostituire l'ID numerico con un GUID, o sperimentare con formati di file diversi. L'API è lineare; il vero potere nasce da come utilizzi i metadati nascosti nella tua logica di business.
 
 Buon coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

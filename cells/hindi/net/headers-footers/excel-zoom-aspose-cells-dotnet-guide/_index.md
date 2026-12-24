@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके मास्टर एक्सेल वर्कशीट ज़ूम समायोजन
 
 क्या आप वर्कशीट ज़ूम को समायोजित करके अपनी एक्सेल फ़ाइल प्रस्तुतियों को बेहतर बनाना चाहते हैं? यह मार्गदर्शिका आपको दिखाएगी कि .NET वातावरण में शक्तिशाली Aspose.Cells लाइब्रेरी का उपयोग करके वर्कशीट के ज़ूम फैक्टर को आसानी से कैसे संशोधित किया जाए, जिससे आपका डेटा अधिक सुलभ और दृश्यमान रूप से आकर्षक बन सके।
@@ -159,11 +152,3 @@ A5: ज़ूम स्तर आम तौर पर 10% से 400% तक ह
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

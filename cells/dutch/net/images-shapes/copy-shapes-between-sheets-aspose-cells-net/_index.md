@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vormen kopiëren tussen werkbladen implementeren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -226,11 +219,3 @@ Voor verdere verkenning kunt u de documentatie op hun website raadplegen. [offic
 4. **Kan Aspose.Cells complexe vormen zoals afbeeldingen en grafieken verwerken?**
    
    Ja, het ondersteunt het kopiëren van een breed scala aan vormen, waaronder afbeeldingen, diagrammen en tekstvakken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

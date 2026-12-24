@@ -82,10 +82,6 @@ url: /java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom chart templates
 
 In today’s data‑driven applications, **dynamic chart generation** is the key to turning raw numbers into compelling visual stories. The **aspose.cells bar chart example** shows exactly how you can automate this process in Java. Aspose.Cells for Java gives you a full‑featured API to build, style, and reuse custom chart templates directly from your code, letting you **generate Excel chart from data** on the fly for any reporting scenario.
@@ -225,11 +221,3 @@ By mastering **dynamic chart generation** with Aspose.Cells for Java, you can au
 - [Master Excel with Aspose.Cells Java: Workbook Creation and Chart Customization](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java: A Comprehensive Guide for Developers](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – Create Excel Chart with Annotations](/cells/java/advanced-excel-charts/chart-annotations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

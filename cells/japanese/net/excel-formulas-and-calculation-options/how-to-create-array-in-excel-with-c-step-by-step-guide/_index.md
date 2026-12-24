@@ -46,10 +46,6 @@ title: C#でExcelに配列を作成する方法 – ステップバイステッ�
 url: /ja/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel に配列を作成する方法 – 完全ガイド
 
 UI を開かずに Excel シート内に **配列を作成する方法** を知りたくありませんか？ あなたは唯一ではありません—開発者は大量データやテンプレートレポート、動的ダッシュボードが必要なときに、プログラムで **配列を作成する方法** を頻繁に尋ねます。 良いニュースは、数行の C# でブックを作成し、配列に展開される数式を投入し、再計算してファイルを保存できることです—Excel を手動で操作する必要はありません。
@@ -228,8 +224,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

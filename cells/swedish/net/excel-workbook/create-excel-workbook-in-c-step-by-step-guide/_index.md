@@ -23,10 +23,6 @@ title: Skapa Excel‑arbetsbok i C# – Steg‑för‑steg‑guide
 url: /sv/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok i C# – Steg‑för‑steg‑guide
 
 Har du någonsin behövt **create Excel workbook** i C# för ett rapporteringsverktyg, men var osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på samma hinder när de först försöker automatisera kalkylblad. Den goda nyheten är att med några rader kod kan du skapa en arbetsbok, kontrollera hur siffror visas, skriva ett värde till en cell och spara filen på disk.  
@@ -198,8 +194,3 @@ Du vet nu hur man **create Excel workbook** i C#, styr visningsprecisionen med `
 Redo för nästa steg? Prova att byta ut Aspose.Cells‑beroendet mot EPPlus och se hur API‑et skiljer sig, eller experimentera med styling (typsnitt, färger) för att få de genererade kalkylbladen att se produktionsklara ut. Världen av **c# generate excel file** är stor, och du har just tagit det första, viktigaste steget.
 
 Lycka till med kodandet, och må dina kalkylblad alltid vara perfekt precisa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε μη πρωτόγονα σχήματα στο Excel
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ foreach (ShapePathPoint pathPoint in segmentPoints)
 Το Aspose.Cells παρέχει ισχυρές λειτουργίες για τον προγραμματισμό υπολογιστικών φύλλων Excel χωρίς να χρειάζεται να εγκατασταθεί το Excel στον υπολογιστή σας.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε βοήθεια και υποστήριξη από το φόρουμ της κοινότητας Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

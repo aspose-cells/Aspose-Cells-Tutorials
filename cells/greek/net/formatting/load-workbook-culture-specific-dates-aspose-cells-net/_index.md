@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Φόρτωση βιβλίων εργασίας Excel με ημερομηνίες που αφορούν συγκεκριμένες καλλιέργειες χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -184,11 +177,3 @@ class LoadWorkbookWithSpecificCultureInfoDateFormat
 
 5. **Πού μπορώ να βρω περισσότερους πόρους σχετικά με το Aspose.Cells;**
    - Επισκεφθείτε το [επίσημη τεκμηρίωση](https://reference.aspose.com/cells/net/) για ολοκληρωμένους οδηγούς και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

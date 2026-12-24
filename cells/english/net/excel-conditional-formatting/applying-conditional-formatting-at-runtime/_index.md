@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-conditional-formatting/applying-conditional-formatting-at-runtime/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applying Conditional Formatting at Runtime in Excel
 
 ## Introduction
@@ -159,12 +153,3 @@ You can get support by visiting the [Aspose support forum](https://forum.aspose.
 
 ### Do I need a license to use Aspose.Cells?
 Yes, a license is required for commercial use, but you can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

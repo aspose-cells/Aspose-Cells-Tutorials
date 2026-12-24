@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvataggio di tabelle pivot con ordinamento personalizzato e nascondimento in .NET
 
 ## Introduzione
@@ -116,11 +110,3 @@ Assolutamente sì! Aspose.Cells è una libreria standalone, quindi non è necess
 Per qualsiasi domanda o problema, puoi visitare il [Forum di Aspose](https://forum.aspose.com/c/cells/9), dove troverai supporto dalla community e dal team Aspose.
 ### È disponibile una prova gratuita per Aspose.Cells?
 Sì! Puoi scaricare una versione di prova gratuita di Aspose.Cells per testarne le funzionalità prima di acquistarlo. Visita il sito [pagina di prova gratuita](https://releases.aspose.com/) per iniziare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

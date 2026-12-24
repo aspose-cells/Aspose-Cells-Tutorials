@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai Group Box & Radio Button Controls trong Excel bằng Aspose.Cells cho .NET
 
 Tạo biểu mẫu tương tác trong Excel có thể tăng đáng kể hiệu quả nhập dữ liệu bằng cách cho phép người dùng nhập dữ liệu có cấu trúc. Với Aspose.Cells for .NET, bạn có thể dễ dàng thêm các điều khiển hộp nhóm và nút radio vào bảng tính Excel của mình. Hướng dẫn toàn diện này sẽ hướng dẫn bạn thực hiện quy trình bằng C#.
@@ -146,11 +139,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách cải thiện
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

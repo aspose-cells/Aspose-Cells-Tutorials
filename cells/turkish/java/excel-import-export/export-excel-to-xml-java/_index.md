@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i XML'e Aktar Java
-
 
 Bu kapsamlı kılavuzda, Aspose.Cells for Java kullanarak Excel verilerini XML'e aktarma sürecinde size yol göstereceğiz. Ayrıntılı açıklamalar ve kaynak kodu örnekleriyle, bu temel görevi kısa sürede ustalaşacaksınız.
 
@@ -124,11 +117,3 @@ Tebrikler! Java'da Aspose.Cells for Java kullanarak Excel verilerini XML'e nası
 
 ### 5. Aspose.Cells for Java'yı kullanmak için herhangi bir lisanslama gereksinimi var mı?
    Evet, kütüphaneyi üretim ortamında kullanmak için Aspose'dan geçerli bir lisans almanız gerekecektir. Lisanslama ayrıntıları için web sitelerini ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

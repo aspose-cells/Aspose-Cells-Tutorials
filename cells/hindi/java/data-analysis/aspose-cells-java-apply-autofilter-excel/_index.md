@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ एक्सेल फ़िल्टरिंग को स्वचालित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -154,11 +147,3 @@ try {
 - **डाउनलोड करना**: नवीनतम रिलीज़ प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/).
 - **खरीद और परीक्षण**: मिलने जाना [Aspose खरीद](https://purchase.aspose.com/buy) लाइसेंस के लिए और [निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/) प्रारंभ करना।
 - **सहायता**: समुदाय फोरम में शामिल हों [Aspose समर्थन](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

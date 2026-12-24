@@ -24,10 +24,6 @@ title: Cara Menggunakan WRAPCOLS di C# – Membuat Workbook Excel dengan Fungsi 
 url: /id/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS di C# – Membuat Workbook Excel dengan Fungsi Wrap
 
 Pernah bertanya-tanya **bagaimana cara menggunakan WRAPCOLS** saat Anda mengotomatisasi Excel dengan C#? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ketika mereka perlu mengubah rentang horizontal menjadi array vertikal tanpa menulis banyak kode. Kabar baiknya, Aspose.Cells membuatnya sangat mudah.
@@ -207,8 +203,3 @@ Dengan mengantisipasi variasi ini, Anda dapat menyesuaikan pola inti untuk hampi
 * **Pro tip:** Bungkus pembuatan workbook dalam blok `using` jika Anda menargetkan .NET Core 3.1+ untuk memastikan semua sumber daya dilepaskan dengan cepat.
 * **Waspadai:** Menetapkan formula yang sama pada rentang besar tanpa memanggil `CalculateFormula()` dapat menyebabkan bottleneck kinerja. Proses formula secara batch bila memungkinkan.
 * **Tip:** Jika Anda perlu membaca kembali nilai yang dihitung dalam kode, panggil `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

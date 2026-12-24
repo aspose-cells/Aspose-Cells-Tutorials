@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Ölçeklenebilir Sütun Genişliğini Programlı Olarak Ayarlama
 
 ## giriiş
@@ -103,11 +97,3 @@ Lisansınızı doğrudan Aspose'dan satın alabilirsiniz. [satın alma sayfası]
 HTML'in yanı sıra Excel dosyalarını XLSX, CSV, PDF ve daha birçok formata dönüştürebilirsiniz!
 ### Aspose.Cells için nasıl destek alabilirim?
 Aspose'u ziyaret ederek destek alabilirsiniz. [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

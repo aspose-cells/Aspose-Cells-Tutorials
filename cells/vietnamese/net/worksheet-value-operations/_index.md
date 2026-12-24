@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng tính giá trị hoạt động
 
 ## Giới thiệu
@@ -48,11 +42,3 @@ Tìm hiểu cách sao chép các bảng tính giữa các sổ làm việc Excel
 Học cách di chuyển các trang tính trong sổ làm việc Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Nâng cao khả năng quản lý tệp Excel của bạn.
 ### [Xóa ngắt trang cụ thể khỏi trang tính bằng Aspose.Cells](./remove-specific-page-break/)
 Tìm hiểu cách xóa ngắt trang cụ thể trong bảng tính Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước chi tiết này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

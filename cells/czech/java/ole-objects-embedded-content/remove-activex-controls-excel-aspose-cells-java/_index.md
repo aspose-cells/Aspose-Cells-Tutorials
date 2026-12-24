@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odebrat ovládací prvky ActiveX ze sešitů aplikace Excel pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -190,11 +183,3 @@ Proč čekat? Začněte tyto techniky implementovat do svých projektů ještě 
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells Java ještě dnes a odemkněte plný potenciál manipulace s Excelovými soubory!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

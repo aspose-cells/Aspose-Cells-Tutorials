@@ -69,12 +69,6 @@ url: /es/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel con Aspose.Cells para Java: agregar una forma de etiqueta
 
 ## Introducción
@@ -282,11 +276,3 @@ Al seguir esta guía, ahora tiene una base sólida para **crear archivos de libr
 - [Aspose.Cells Java: crear y guardar libros de Excel - Guía paso a paso](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)  
 - [Crear un libro de Excel con un botón usando Aspose.Cells para Java: Guía completa](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)  
 - [Crear libro de Excel con Aspose.Cells Java - Guía completa](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

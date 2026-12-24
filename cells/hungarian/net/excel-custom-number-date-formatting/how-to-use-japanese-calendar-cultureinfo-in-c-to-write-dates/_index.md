@@ -36,10 +36,6 @@ title: Hogyan használjuk a japán naptár CultureInfo-ot C#-ban a dátumok Exce
 url: /hu/net/excel-custom-number-date-formatting/how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a japán naptár CultureInfo‑t C#‑ban dátumok Excel‑be írásához
 
 Ha **a japán naptár CultureInfo‑t** kell használnod a C#‑ban dátumok kezelése közben, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan kell egy olyan dátumkarakterláncot elemezni, amely japán korszaknevet tartalmaz (például *Reiwa 2/5/1*), majd az eredményül kapott `DateTime`‑ot beírni egy Excel munkalap első cellájába a NPOI könyvtár segítségével.
@@ -276,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása japán naptári dátumokkal – Teljes útmutató](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
 - [Japán korszak dátumok elemzése Excelben – Teljes útmutató C# fejlesztőknek](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Excel munkafüzet létrehozása és japán dátumok elemzése C#‑ban](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

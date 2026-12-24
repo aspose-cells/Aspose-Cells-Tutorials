@@ -45,10 +45,6 @@ title: Créer un classeur Excel en C# – Guide complet avec Aspose.Cells
 url: /fr/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Guide complet avec Aspose.Cells
 
 Vous avez déjà eu besoin de **create Excel workbook C#** à partir de zéro et vous vous êtes demandé comment injecter des formules dynamiques sans ouvrir Excel vous-même ? Vous n'êtes pas le seul. Que vous construisiez un moteur de reporting, un générateur de factures, ou simplement automatisiez le traitement de données, maîtriser comment **write Excel formulas** programmatiquement vous fait gagner des heures de travail manuel.
@@ -254,8 +250,3 @@ N'hésitez pas à expérimenter, et n'hésitez pas à laisser un commentaire si 
 - [Afficher les formules dans Excel avec Aspose.Cells .NET : Guide complet pour une gestion efficace des classeurs](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Comment créer des plages nommées à l'échelle du classeur dans Excel avec Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatisation Excel avec Aspose.Cells .NET : Créer un classeur & définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

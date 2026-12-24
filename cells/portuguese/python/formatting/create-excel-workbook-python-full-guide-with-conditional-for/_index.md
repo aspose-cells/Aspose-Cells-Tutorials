@@ -38,10 +38,6 @@ title: Criar Pasta de Trabalho Excel em Python – Guia Completo com Formataçã
 url: /pt/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook Python – Guia Completo com Formatação Condicional
 
 Já se perguntou como criar scripts **create excel workbook python** que pareçam polidos sem abrir o Excel manualmente? Você não está sozinho. Em muitos projetos orientados a dados, precisamos gerar planilhas, colorir células e até marcar datas que caem dentro de um intervalo específico — tudo a partir de código Python puro.
@@ -211,8 +207,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Automação Excel com Aspose.Cells .NET: Criar Workbook & Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Criar e Salvar Workbook Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Criar e Salvar Workbook Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

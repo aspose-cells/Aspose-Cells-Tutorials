@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 시트를 SVG로 변환
 
 ## 소개
@@ -185,12 +178,3 @@ Java에서 Aspose.Cells를 사용할 때 다음 팁을 고려하세요.
    - SVG 외에도 PNG, JPEG, PDF 등 다양한 이미지 형식을 지원합니다.
 5. **Java를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 합니까?**
    - 메모리 관리를 최적화하고 일괄 처리를 고려하여 대용량 파일을 효율적으로 처리합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

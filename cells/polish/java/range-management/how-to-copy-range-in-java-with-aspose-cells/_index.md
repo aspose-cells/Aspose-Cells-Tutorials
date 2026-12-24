@@ -60,10 +60,6 @@ title: Jak skopiować zakres w Javie przy użyciu Aspose.Cells
 url: /pl/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować zakres w Javie przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **jak skopiować zakres** w Javie, Aspose.Cells ułatwia to zadanie. Niezależnie od tego, czy przenosisz zwykły blok komórek, czy w pełni funkcjonalną tabelę przestawną, biblioteka obsługuje operację kopiowania, zachowując formuły, style i pamięć podręczną tabeli przestawnej. W tym przewodniku nauczysz się **copy pivot table**, **duplicate pivot table**, a nawet **export pivot table** do nowego skoroszytu z pełnym formatowaniem.
@@ -270,8 +266,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optymalizacja ładowania tabeli przestawnej w Javie przy użyciu Aspose.Cells – Kompletny przewodnik](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Jak skopiować tabelę przestawną w C# – Konwertuj Excel do PPTX, kopiuj zakres i twórz pole tekstowe](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

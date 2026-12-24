@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rumus Excel dan Opsi Perhitungan
 
 ## Bevezetés
@@ -110,11 +104,3 @@ Pelajari cara membuat workbook Excel menggunakan fungsi EXPAND di C# dengan pand
 Pelajari cara membuat workbook Excel menggunakan C# dengan rumus array dinamis melalui Aspose.Cells dalam panduan langkah demi langkah.
 ### [Cara Membuat Workbook Excel di C# dan Menetapkan Rumus](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 Pelajari cara membuat workbook Excel menggunakan C# dan menetapkan rumus dengan Aspose.Cells dalam panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

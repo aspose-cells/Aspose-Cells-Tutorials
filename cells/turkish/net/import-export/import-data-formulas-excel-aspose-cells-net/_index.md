@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Formüllerle Verileri Excel'e Aktarma
 
 ## giriiş
@@ -206,12 +199,3 @@ Artık Aspose.Cells for .NET kullanarak formüllerle verileri Excel çalışma s
 - **Destek**: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuz, Aspose.Cells .NET'i kullanarak formüllerle veri içe aktarımlarını verimli bir şekilde uygulamanızı sağlar. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

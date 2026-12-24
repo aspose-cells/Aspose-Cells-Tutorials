@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการโหลดไฟล์ Excel อย่างมีประสิทธิภาพโดยไม่ต้องใช้แผนภูมิโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -155,12 +148,3 @@ workbook.save(outDir + "LoadSourceExcelFile_out.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ใช้พลังของ Aspose.Cells สำหรับ Java เพื่อปรับปรุงกระบวนการประมวลผลไฟล์ Excel ของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

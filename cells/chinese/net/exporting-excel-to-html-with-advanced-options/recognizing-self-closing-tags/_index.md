@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式识别自闭合标签
 
 ## 介绍
@@ -83,11 +77,3 @@ Console.WriteLine("RecognizeSelfClosingTags executed successfully.\r\n");
 是的，Aspose.Cells 与多个 .NET 版本兼容，包括 .NET Core。
 ### 如何购买 Aspose.Cells 的许可证？  
 你可以 [在这里购买许可证](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

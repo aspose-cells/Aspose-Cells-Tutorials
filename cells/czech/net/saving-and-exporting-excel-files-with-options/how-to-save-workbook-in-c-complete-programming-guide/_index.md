@@ -58,10 +58,6 @@ title: Jak uložit sešit v C# – Kompletní programovací průvodce
 url: /cs/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit v C# – Kompletní programovací průvodce
 
 Už jste se někdy ptali, **jak uložit sešit** po provedení změn programově? Možná jste načetli list Excelu, upravili několik buněk a nyní potřebujete soubor zpět na disk—*bez* ztráty nejnovějších výsledků vzorců. Dobrá zpráva? Je to poměrně jednoduché, zejména s robustní knihovnou jako Aspose.Cells.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (2023 průvodce)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách truy cập và xác thực thuộc tính ô trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -168,11 +161,3 @@ A: Có, bạn có thể tạo và áp dụng mới `Validation` các đối tư�
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái tìm hiểu tài liệu hoặc diễn đàn cộng đồng nếu bạn cần thêm trợ giúp. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

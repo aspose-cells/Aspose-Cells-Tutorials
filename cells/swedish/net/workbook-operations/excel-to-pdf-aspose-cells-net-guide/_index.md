@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel till PDF med Aspose.Cells .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -175,11 +168,3 @@ Utforska avancerade funktioner som cellformatering eller datatypshantering i Asp
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att integrera Aspose.Cells i dina projekt får du tillgång till kraftfulla dokumentbehandlingsfunktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bereken de schaalfactor van de pagina-instelling met Aspose.Cells .NET
 
 ## Invoering
@@ -163,11 +156,3 @@ Probeer de oplossing zelf te implementeren en zie hoe het uw documentvoorbereidi
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose-releases](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie voor uitgebreide tests van [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Word lid van de community en ontvang ondersteuning op [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

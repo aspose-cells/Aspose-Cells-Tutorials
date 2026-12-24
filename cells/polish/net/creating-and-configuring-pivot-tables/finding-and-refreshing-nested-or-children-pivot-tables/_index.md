@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znajdowanie i odświeżanie zagnieżdżonych lub podrzędnych tabel przestawnych w .NET
 
 ## Wstęp
@@ -94,11 +88,3 @@ Oczywiście! Poza tabelami przestawnymi możesz manipulować wykresami, formuła
 Podstawowa znajomość języka C# lub .NET będzie pomocna w efektywnym wykorzystaniu Aspose.Cells.
 ### Jak uzyskać pomoc, jeśli napotkam problemy?
 Możesz sprawdzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc lub wsparcie ze strony społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

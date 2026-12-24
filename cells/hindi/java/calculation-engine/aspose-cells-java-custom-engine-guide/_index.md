@@ -76,12 +76,6 @@ url: /hi/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java में महारत: एक कस्टम कैलकुलेशन इंजन लागू करना
 
 ## परिचय
@@ -294,17 +288,8 @@ public void run() {
 **परीक्षित संस्करण:** Aspose.Cells for Java 25.3  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Cells Java का उपयोग करके Excel में कस्टम SUM फ़ंक्शन: अपनी गणनाओं को बेहतर बनाएं](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel सेल्स बनाना और फ़ॉर्मेट करना: चरण‑दर‑चरण गाइड](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java में कस्टम फ़ॉन्ट्स लागू करना: सुसंगत वर्कबुक रेंडरिंग के लिए व्यापक गाइड](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

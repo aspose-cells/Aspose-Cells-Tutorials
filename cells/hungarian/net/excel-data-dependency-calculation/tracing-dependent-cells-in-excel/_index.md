@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Függő cellák követése Excelben
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Abszolút! Az Aspose.Cells-t úgy tervezték, hogy hatékonyan működjön nagym
 
 ### Megvásárolhatom az Aspose.Cells-t?
 Igen! Az Aspose.Cells-t megvásárolhatod a következőn keresztül: [vásárlási oldal](https://purchase.aspose.com/buy) rugalmas licencelési lehetőségekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

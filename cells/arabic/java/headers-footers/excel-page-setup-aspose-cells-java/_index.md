@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إعداد صفحات Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -233,12 +226,3 @@ public class SetupWorkbook {
 - رخصة مؤقتة: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 
 استكشف هذه الموارد لتعميق فهمك وتوسيع قدراتك مع Aspose.Cells لجافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

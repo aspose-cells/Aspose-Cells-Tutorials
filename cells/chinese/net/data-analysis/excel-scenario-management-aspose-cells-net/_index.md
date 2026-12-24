@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 场景管理
 
 ## 介绍
@@ -157,12 +150,3 @@ Console.WriteLine("Scenario management executed successfully.\r\n");
 - **支持论坛**与社区互动 [Aspose 支持](https://forum.aspose.com/c/cells/9) 
 
 有了本指南，您就能在项目中充分运用 Aspose.Cells for .NET。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

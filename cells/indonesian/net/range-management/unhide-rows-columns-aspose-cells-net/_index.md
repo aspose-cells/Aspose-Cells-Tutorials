@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menampilkan Baris & Kolom di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -124,11 +117,3 @@ A: Jelajahi [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) un
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells for .NET segítségével még ma, és aknázd ki az Excel automatizálásában rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

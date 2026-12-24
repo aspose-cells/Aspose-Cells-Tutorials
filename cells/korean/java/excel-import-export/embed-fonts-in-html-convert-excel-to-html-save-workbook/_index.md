@@ -47,10 +47,6 @@ title: HTML에 글꼴 포함 – Excel을 HTML로 변환하고 워크북 저장
 url: /ko/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에 글꼴 삽입 – Excel을 HTML로 변환하고 워크북 저장
 
 Excel을 HTML로 변환할 때 **HTML에 글꼴을 삽입**해야 했던 적이 있나요? 보고서 포털을 구축 중인데 기본 웹 글꼴로는 부족할 수도 있습니다. 좋은 소식은 평범하고 일반적인 모양에 만족할 필요가 없다는 것입니다—Aspose.Cells를 사용하면 스프레드시트에서 사용한 정확한 글꼴을 생성된 HTML 파일에 바로 포함시킬 수 있습니다.
@@ -235,8 +231,3 @@ Aspose.Cells for Java를 사용해 **Excel을 HTML로 변환**하고 **워크북
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

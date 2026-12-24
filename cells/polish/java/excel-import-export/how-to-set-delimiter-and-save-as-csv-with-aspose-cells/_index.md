@@ -59,10 +59,6 @@ title: Jak ustawić separator i zapisać jako CSV przy użyciu Aspose.Cells
 url: /pl/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić separator i zapisać jako CSV przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **how to set delimiter** podczas eksportowania danych z skoroszytu Excel, ten przewodnik pokazuje kompletną, end‑to‑end rozwiązanie przy użyciu Aspose.Cells for Java. Nauczysz się, jak skonfigurować separator CSV, ograniczyć liczbę istotnych cyfr, wyeksportować ciąg CSV oraz odświeżyć formuły dynamic‑array po załadowaniu skoroszytu.
@@ -305,8 +301,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Load a CSV File Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [How to Load CSV Files Using Custom Parsers in Java with Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tập tin ở định dạng HTML
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Với Aspose.Cells, bạn có thể lưu tệp ở nhiều định dạng khác 
 Chắc chắn rồi! Bạn có thể tìm thấy sự hỗ trợ trong [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để tôi có thể xin được giấy phép tạm thời?
 Bạn có thể yêu cầu cấp giấy phép tạm thời thông qua liên kết này: [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

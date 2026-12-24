@@ -24,10 +24,6 @@ title: Excel munkafüzet létrehozása – Egyéni tulajdonságok hozzáadása �
 url: /hu/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása – Egyéni tulajdonságok hozzáadása és mentés XLSB formátumba
 
 Valaha is szükséged volt **Excel munkafüzet** programozottan létrehozni, miközben némi metaadatot is csatolni? Lehet, hogy egy jelentéskészítő motoron dolgozol, amely minden fájlt egy jelentésazonosítóval, szerző nevével vagy verziószámmal lát el. Ebben az esetben, ha megtanulod, hogyan **adj hozzá egyéni tulajdonságokat**, miközben **beállítod a munkalap nevét**, és végül **XLSB‑ként mented**, sok kézi utófeldolgozást takaríthatsz meg.
@@ -240,8 +236,3 @@ Ha bármilyen problémába ütközöl, nyugodtan írj kommentet, vagy oszd meg, 
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Excel munkafüzet egyéni tulajdonságokkal"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

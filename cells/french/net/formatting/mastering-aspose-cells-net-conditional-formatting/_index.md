@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la mise en forme conditionnelle dans Excel avec Aspose.Cells .NET
 ## Introduction
 Vous souhaitez mettre en évidence visuellement les points de données critiques dans vos feuilles de calcul Excel en C# ? Ce guide complet vous explique comment appliquer facilement la mise en forme conditionnelle dynamique avec Aspose.Cells pour .NET. Grâce à ses puissantes fonctionnalités, vous pouvez implémenter des formats personnalisables qui optimisent l'analyse et la présentation des données.
@@ -156,11 +149,3 @@ Visitez le [Dépôt GitHub Aspose.Cells](https://github.com/aspose-cells) pour u
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 En suivant ce guide, vous serez bien équipé pour exploiter tout le potentiel d'Aspose.Cells pour .NET dans vos projets Excel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

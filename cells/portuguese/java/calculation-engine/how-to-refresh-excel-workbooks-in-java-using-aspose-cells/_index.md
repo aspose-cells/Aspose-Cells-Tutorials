@@ -57,10 +57,6 @@ title: Como atualizar pastas de trabalho do Excel em Java usando Aspose.Cells
 url: /pt/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como atualizar pastas de trabalho do Excel em Java usando Aspose.Cells
 
 Se você precisa **como atualizar arquivos Excel** programaticamente, este guia mostra exatamente isso usando Java e Aspose.Cells. Ao final do tutorial você saberá como carregar uma pasta de trabalho do Excel, disparar uma recalculação completa de fórmulas e salvar o resultado atualizado — tudo em poucos passos concisos.
@@ -221,8 +217,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

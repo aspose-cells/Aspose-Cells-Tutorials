@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 页面设置
 
 ## 介绍
@@ -60,7 +54,6 @@ Aspose.Cells for .NET 是一款功能强大的 Excel 文件处理工具。它提
 
 如此丰富的教程触手可及，掌握 Aspose.Cells for .NET 并非难事。每个指南都旨在提供清晰易懂的实践解决方案，提升您的电子表格管理技能。从打印设置到页面尺寸，每个教程都助您更接近 Excel 专家。准备好升级您的电子表格了吗？立即开始探索我们的教程，释放数据管理的潜力！ 
 
-
 ## 教程 
 标题 | 描述 |
 | --- | --- |
@@ -82,11 +75,3 @@ Aspose.Cells for .NET 是一款功能强大的 Excel 文件处理工具。它提
 | [设置 Excel 打印质量](./set-excel-print-quality/) 学习如何使用 Aspose.Cells for .NET 设置 Excel 打印质量，并遵循我们的分步指南。简单的编码技巧，助您获得更佳的打印效果。|  
 | [设置 Excel 打印标题](./set-excel-print-title/) 学习如何使用 Aspose.Cells for .NET 高效设置 Excel 打印标题。遵循我们的分步指南，简化您的打印流程。|  
 | [设置 Excel 缩放因子](./set-excel-scaling-factor/) 学习使用 Aspose.Cells for .NET 轻松操作 Excel 文件并自定义缩放因子。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

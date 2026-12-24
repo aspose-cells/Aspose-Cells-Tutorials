@@ -43,10 +43,6 @@ title: Arbeitsmappe aus XLSX mit Aspose.Cells SmartMarkerProcessor erstellen
 url: /de/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe aus XLSX mit Aspose.Cells SmartMarkerProcessor erstellen
 
 Haben Sie jemals **Arbeitsmappe aus XLSX erstellen** müssen, waren sich aber nicht sicher, welchen API-Aufruf Sie verwenden sollen? Sie sind nicht allein – die meisten Entwickler stoßen an diese Grenze, wenn sie von einem einfachen Dateilesen zu einer vollwertigen Vorlagen-Engine wechseln.
@@ -213,8 +209,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Excel‑Arbeitsbuch als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man arbeitsmappen‑lokale benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel‑Automatisierung: Arbeitsmappe erstellen und ListBox hinzufügen mit Aspose.Cells für .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

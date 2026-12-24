@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेगेक्स बदलें
 
 ## परिचय
@@ -141,11 +135,3 @@ Console.WriteLine("RegexReplace executed successfully.");
 
 ### मैं Aspose.Cells के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?  
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

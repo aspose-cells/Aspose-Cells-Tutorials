@@ -37,10 +37,6 @@ title: How to create conditional formatting rule for dates in Python
 url: /ru/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать правило условного форматирования для дат в Python
 
 Если вам нужно **create conditional formatting rule**, реагирующее на даты, это руководство покажет, как сделать это с помощью Aspose.Cells for Python. Независимо от того, создаёте ли вы панель отчётов или автоматизированную таблицу, вы увидите, как выделять даты вчерашнего дня, применять пользовательский цвет фона и **auto fit column** ширины столбцов, чтобы результат выглядел аккуратно.
@@ -227,8 +223,3 @@ print(f"Workbook saved to {output_path}")
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

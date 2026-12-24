@@ -77,12 +77,6 @@ url: /id/java/charts-graphs/aspose-cells-java-excel-charts-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Aspose.Cells Java: Membuat dan Menyesuaikan Grafik Excel
 
 ## Pendahuluan
@@ -301,17 +295,8 @@ A: Ya, pustaka ini sepenuhnya kompatibel dengan Java 8 sampai Java 17 dan 
 **Diuji Dengan:** Aspose.Cells 24.10 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Buat Grafik Excel Dinamis dengan Aspose.Cells Java: Panduan Komprehensif untuk Pengembang](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Buat Grafik Bubble di Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

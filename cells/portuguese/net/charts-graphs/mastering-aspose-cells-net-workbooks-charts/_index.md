@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Criando e personalizando pastas de trabalho e gráficos de linhas
 
 Deseja aprimorar suas habilidades de automação do Excel usando C#? Seja desenvolvendo aplicativos de negócios, automatizando relatórios ou explorando recursos de visualização de dados, dominar o Aspose.Cells para .NET pode otimizar significativamente seu fluxo de trabalho. Este tutorial o guiará pela criação de uma pasta de trabalho e pela adição de gráficos de linhas personalizáveis às suas planilhas usando o Aspose.Cells para .NET.
@@ -220,12 +213,3 @@ Como próximo passo, considere explorar tipos de gráficos mais avançados, trab
 
 5. **Onde posso encontrar recursos adicionais para aprender Aspose.Cells?**
    - Visite o [documentação oficial](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

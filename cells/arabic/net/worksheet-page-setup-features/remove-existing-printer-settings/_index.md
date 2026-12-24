@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة إعدادات الطابعة الموجودة من أوراق العمل
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Cells هي مكتبة .NET تتيح للمطورين العمل مع مل
 لا، إن إزالة إعدادات الطابعة لا تؤثر على البيانات الفعلية الموجودة في أوراق العمل الخاصة بك.
 ### أين يمكنني العثور على المساعدة فيما يتعلق بـ Aspose.Cells؟
 يمكنك العثور على الدعم والموارد المجتمعية في [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

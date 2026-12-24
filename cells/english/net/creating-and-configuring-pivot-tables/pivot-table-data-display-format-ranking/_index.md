@@ -7,12 +7,6 @@ weight: 30
 url: /net/creating-and-configuring-pivot-tables/pivot-table-data-display-format-ranking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Table Data Display Format Ranking in .NET
 
 ## Introduction
@@ -107,11 +101,3 @@ Yes, Aspose.Cells provides robust features to create and manage Pivot Tables pro
 You can refer to the comprehensive [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for detailed guidance and API references.
 ### What if I encounter issues?
 If you face any problems, feel free to reach out to the community and support on the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan védhetünk meg bizonyos oszlopokat egy Excel-munkalapban az Aspose.Cells .NET használatával?
 
 Ismerd meg az Excel-fájlok biztonságos adatkezelésének lehetőségeit az Aspose.Cells for .NET használatával, és ismerd meg, hogyan védhetsz meg bizonyos munkalap oszlopokat. Ez a robusztus könyvtár tökéletes a táblázatkezeléshez.
@@ -156,11 +149,3 @@ Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cell
 - **Ingyenes próbaverzió**: [Próbálja ki ingyenesen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

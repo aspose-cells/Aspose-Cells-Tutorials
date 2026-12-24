@@ -21,10 +21,6 @@ title: Aspose Cells Smazat řádky – Chránit řádek záhlaví v Excelu
 url: /cs/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Ochrana řádku záhlaví v Excelu
 
 Už jste někdy zkusili **aspose cells delete rows** z tabulky a zjistili, že záhlaví zmizelo? To je častý úskalí při programové manipulaci s listy Excelu. V tomto průvodci vás provedeme kompletním, spustitelným řešením, které **chrání řádek záhlaví**, ukáže vám, jak **retrieve first table**, a bezpečně **delete Excel table rows** bez narušení struktury.
@@ -272,8 +268,3 @@ Pokud se vám tento tutoriál líbil, dejte mu palec nahoru, sdílejte ho s kole
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

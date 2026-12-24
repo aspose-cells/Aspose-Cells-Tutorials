@@ -69,10 +69,6 @@ title: Wie man ein PDF aus einer Excel-Arbeitsmappe mit Aspose.Cells speichert
 url: /de/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF aus einer Excel-Arbeitsmappe mit Aspose.Cells speichert
 
 Wenn Sie **PDF speichern** aus einer Excel-Arbeitsmappe benötigen, zeigt Ihnen dieser Leitfaden einen produktionsbereiten Workflow mit Aspose.Cells für .NET. Sie lernen, wie man einen Bereich dynamisch erweitert, Unicode‑Font‑Variationsselektoren beim Speichern beibehält, ein Markdown‑Dokument direkt in ein Arbeitsblatt importiert und Smart‑Marker‑Logik mit bedingten Ausdrücken anwendet.
@@ -277,8 +273,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man bestimmte Seiten einer Excel‑Datei als PDF speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriften speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Wie man PDF aus Excel exportiert – Komplett‑Leitfaden zum Speichern einer Arbeitsmappe als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

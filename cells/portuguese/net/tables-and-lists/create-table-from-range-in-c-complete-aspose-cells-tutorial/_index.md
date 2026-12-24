@@ -23,10 +23,6 @@ title: Criar Tabela a partir de um Intervalo em C# – Tutorial Completo do Aspo
 url: /pt/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Tabela a partir de Intervalo em C# – Tutorial Completo do Aspose.Cells
 
 Já precisou **criar tabela a partir de intervalo** em C# mas não sabia como transformar um bloco de dados simples em uma tabela do Excel completa? Você não está sozinho. Seja automatizando relatórios, gerando placares ou apenas limpando dados para análise posterior, dominar esse pequeno truque pode economizar muito trabalho manual.
@@ -224,8 +220,3 @@ A seguir, você pode querer explorar:
 Sinta‑se à vontade para experimentar diferentes conjuntos de dados, estilos de tabela ou até múltiplas planilhas. A API é flexível o suficiente para lidar com qualquer coisa, desde um pequeno placar até um enorme livro‑razão financeiro.
 
 Tem perguntas ou encontrou algum problema? Deixe um comentário abaixo ou me chame no GitHub. Boa codificação e aproveite transformar intervalos brutos em tabelas Excel refinadas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

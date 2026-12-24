@@ -32,10 +32,6 @@ title: Java에서 숫자 정밀도를 유지하며 워크북을 PDF로 저장하
 url: /ko/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 숫자 정밀도를 유지하며 워크북을 PDF로 저장하는 방법
 
 If you need to **save workbook as PDF** while preserving the exact numeric format, this guide shows you exactly how. You’ll learn to **export Excel to PDF**, control the number of significant digits, and ensure the resulting PDF matches your spreadsheet’s precision.
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Excel에서 PDF 내보내기 – 워크북을 PDF로 저장하는 완전 가이드](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [C#에서 PDF 옵션 설정 – Excel을 PDF로 완전 제어하여 내보내기](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [C#에서 워크북을 PDF로 저장 – Excel을 PDF/A‑3b로 내보내기](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

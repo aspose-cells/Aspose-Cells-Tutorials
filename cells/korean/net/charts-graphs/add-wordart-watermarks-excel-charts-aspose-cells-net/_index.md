@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 차트에 WordArt 워터마크 추가: 단계별 가이드
 
 ## 소개
@@ -191,11 +184,3 @@ Aspose.Cells를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - [무료 평가판 및 임시 라이센스 정보](https://releases.aspose.com/cells/net/)
 
 이 가이드를 따라 하면 Aspose.Cells를 활용하여 .NET 기반 Excel 차트에 WordArt 워터마크를 추가하는 방법을 확실히 이해하셨을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

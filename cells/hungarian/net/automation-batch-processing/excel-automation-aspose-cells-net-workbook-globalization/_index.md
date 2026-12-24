@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás Aspose.Cells .NET segítségével: Master Workbook műveletek és globalizáció
 
 ## Bevezetés
@@ -186,12 +179,3 @@ A következő lépések magukban foglalhatják ezen automatizálási feladatok i
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Nyugodtan böngészd át ezeket az erőforrásokat, és kérj segítséget, ha szükséges. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

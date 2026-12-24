@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके ग्रिड लाइनों के साथ Excel को HTML में कैसे निर्यात करें
 
 ## परिचय
@@ -181,12 +174,3 @@ Aspose.Cells .NET के आगे अन्वेषण के लिए, इ�
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 
 खुश कोडिंग, और .NET के लिए Aspose.Cells की शक्ति का आनंद लें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

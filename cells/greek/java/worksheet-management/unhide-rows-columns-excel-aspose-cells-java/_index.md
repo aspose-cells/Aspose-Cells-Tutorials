@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εμφανίσετε γραμμές και στήλες στο Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -230,12 +223,3 @@ public class UnhideRowsColumns {
 
 **Ε5: Πώς μπορώ να αντιμετωπίσω συνηθισμένα προβλήματα κατά την εργασία με το Aspose.Cells;**
 - Ανατρέξτε στο δικό τους [απόδειξη με έγγραφα](https://reference.aspose.com/cells/java) και φόρουμ κοινότητας για υποστήριξη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

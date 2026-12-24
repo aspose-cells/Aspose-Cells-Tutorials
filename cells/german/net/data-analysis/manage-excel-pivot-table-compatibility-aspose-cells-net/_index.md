@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verwalten Sie die Excel-Pivot-Tabellenkompatibilität mit Aspose.Cells für .NET
 ## Einführung
 Beim Arbeiten mit Excel-Dateien treten häufig Kompatibilitätsprobleme auf, wenn Pivot-Tabellen über verschiedene Excel-Versionen oder Plattformen hinweg verarbeitet werden. Unterschiede in der Datenverarbeitung zwischen älteren Versionen wie Excel 2003 und neueren können zu Komplikationen führen. Diese Anleitung zeigt Ihnen, wie Sie diese Herausforderungen mit Aspose.Cells für .NET bewältigen.
@@ -163,12 +156,3 @@ A: Ja, Sie können Stile wie Schriftgröße und Farbe anpassen und Textumbruch a
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Beherrschung der Excel-Dateiverwaltung mit Aspose.Cells für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

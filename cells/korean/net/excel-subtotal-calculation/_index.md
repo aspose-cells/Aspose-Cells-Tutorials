@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 소계 및 계산
 
 ## 소개
@@ -34,11 +28,3 @@ Excel 파일을 다루는 것은 특히 합계를 계산하고 세부적인 작�
 이 간단한 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel에서 소계를 만드는 방법을 알아보세요.
 ### [Excel에서 선례 추적](./tracing-precedents-in-excel/)
 Aspose.Cells for .NET을 사용하여 Excel에서 선례를 추적하는 방법을 알아보세요! 스프레드시트 활용 능력을 향상시키는 단계별 코드 튜토리얼을 확인해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

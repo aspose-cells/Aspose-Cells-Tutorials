@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट को छिपाएँ, दिखाएँ
 
 ## परिचय
@@ -93,11 +87,3 @@ Aspose.Cells for .NET एक लाइब्रेरी है जिसे .NE
 आप आसानी से जाँच कर सकते हैं `IsVisible` वर्कशीट की प्रॉपर्टी। अगर यह रिटर्न करता है `false`, कार्यपत्रक छिपा हुआ है.
 ### मुझे Aspose.Cells समस्याओं के लिए समर्थन कहां मिल सकता है?
 किसी भी समस्या या प्रश्न के लिए, आप यहां जा सकते हैं [Aspose.Cells समर्थन फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

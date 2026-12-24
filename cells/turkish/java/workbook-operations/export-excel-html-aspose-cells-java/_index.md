@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'i HTML'ye Aktarma
 ## Çalışma Kitabı İşlemleri
 
@@ -168,12 +161,3 @@ Daha fazla bilgi için şu kaynaklara göz atın:
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Artık tüm bilgilere sahip olduğunuza göre, bu becerileri pratiğe dökmenin ve Aspose.Cells'in veri işleme yeteneklerinizi nasıl dönüştürebileceğini görmenin zamanı geldi!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

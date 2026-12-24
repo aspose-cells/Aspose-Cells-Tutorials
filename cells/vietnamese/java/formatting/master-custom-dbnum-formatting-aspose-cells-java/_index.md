@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ định dạng số thập phân tùy chỉnh với Aspose.Cells trong Java
 Mở khóa sức mạnh của định dạng số theo phong cách Excel trong các ứng dụng Java của bạn bằng Aspose.Cells. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách triển khai định dạng Số thập phân (DBNum) tùy chỉnh, giúp trình bày dữ liệu của bạn chính xác và chuyên nghiệp.
 
@@ -179,11 +172,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các tín
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells ngay hôm nay và cải thiện cách bạn xử lý dữ liệu Excel trong Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

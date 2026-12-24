@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してセル範囲を画像にエクスポートする
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Cellsは非常に堅牢ですが、極端に大きな範囲を扱うと�
 もちろんです！このコードをより大きなアプリケーションやスクリプトに統合して、Excel タスクを自動化できます。
 ### 追加のサポートはどこで受けられますか?
 さらに詳しいサポートについては、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

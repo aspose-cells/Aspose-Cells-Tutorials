@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải hình dạng hiệu quả với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -135,11 +128,3 @@ A: Sử dụng diễn đàn Aspose hoặc liên hệ với bộ phận dịch v�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách thành thạo các kỹ thuật này, bạn có thể cải thiện đáng kể khả năng xử lý tệp Excel trong các ứng dụng .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

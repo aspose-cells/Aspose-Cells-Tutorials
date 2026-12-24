@@ -34,10 +34,6 @@ title: Hur man sparar arbetsbok som CSV med anpassad formatering i C#
 url: /sv/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar arbetsbok som CSV med anpassad formatering i C#
 
 Om du behöver **spara arbetsbok som CSV** samtidigt som du styr decimalprecision, citerar värden och hanterar japanska era‑datum, visar den här handledningen hur du gör det med Aspose.Cells för .NET. Du kommer att lära dig att **exportera Excel till CSV**, **ange Excel-nummerformat** och **cita CSV‑värden** så att resultatet matchar vanliga datautbyteskrav.
@@ -193,8 +189,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara arbetsbok som CSV – Komplett guide för att exportera Excel till CSV med kontrollerad](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Spara arbetsbok som CSV i C# – Exportera Excel till CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

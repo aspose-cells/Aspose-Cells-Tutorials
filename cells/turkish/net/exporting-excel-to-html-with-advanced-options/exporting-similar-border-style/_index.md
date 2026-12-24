@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benzer Kenarlık Stilini Excel'de Programatik Olarak Dışa Aktarma
 
 ## giriiş
@@ -90,11 +84,3 @@ Evet! Aspose.Cells XLSX, CSV, PDF ve daha fazlası gibi birden fazla formatı de
 Destek şu şekilde mevcuttur: [Aspose forumu](https://forum.aspose.com/c/cells/9) Toplum yardımı için.
 ### Aspose.Cells'i nasıl indirebilirim?
 Bunu doğrudan şu adresten indirebilirsiniz: [Aspose.Cells Sürümleri sayfası](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

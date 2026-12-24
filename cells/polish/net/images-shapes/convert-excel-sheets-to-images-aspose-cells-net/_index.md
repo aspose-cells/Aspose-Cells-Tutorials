@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj arkusze Excela na obrazy za pomocą Aspose.Cells .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -192,11 +185,3 @@ Eksperymentuj z różnymi `ImageOrPrintOptions` ustawienia lub zintegrować tę 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) 
 
 W tym przewodniku znajdziesz kompleksowy opis konwersji arkuszy kalkulacyjnych programu Excel na obrazy przy użyciu pakietu Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

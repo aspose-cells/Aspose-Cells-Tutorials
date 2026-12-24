@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra diagrammets storlek och position
 
 ## Introduktion
@@ -139,11 +133,3 @@ Du kan hitta stöd i deras dedikerade [Supportforum](https://forum.aspose.com/c/
 
 ### Finns det en tillfällig licens tillgänglig?  
 Ja, du kan skaffa en tillfällig licens för att utvärdera Aspose.Cells under en kort period, vilket är tillgängligt. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

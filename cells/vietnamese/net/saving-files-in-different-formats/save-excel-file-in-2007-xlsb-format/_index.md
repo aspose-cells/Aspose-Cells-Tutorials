@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu File Excel ở Định dạng xlsb 2007
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Chắc chắn rồi! Bạn có thể sử dụng [dùng thử miễn phí](https
 Bạn có thể mua giấy phép trực tiếp từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm kiếm sự hỗ trợ cho các vấn đề liên quan đến Aspose.Cells bằng cách nào?
 Nếu bạn gặp bất kỳ vấn đề hoặc có thắc mắc nào, vui lòng truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

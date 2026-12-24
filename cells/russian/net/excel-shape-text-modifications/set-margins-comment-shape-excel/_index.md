@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка полей для комментариев или фигур в Excel
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells — это библиотека .NET, предназначенна�
 Конечно! Aspose.Cells легко интегрируется в проекты .NET, а его API прост.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить поддержку через Aspose [форум](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

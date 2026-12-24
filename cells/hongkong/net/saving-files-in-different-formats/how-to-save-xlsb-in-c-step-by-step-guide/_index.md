@@ -20,10 +20,6 @@ title: 如何在 C# 中儲存 XLSB – 步驟指南
 url: /zh-hant/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 XLSB – 完整程式教學
 
 有沒有想過 **如何在 C# 中儲存 XLSB**，卻不必與低階檔案串流糾纏？你並不孤單。在許多企業應用程式中，我們需要一個緊湊的二進位活頁簿，而最快的方法就是讓函式庫處理繁重的工作。
@@ -156,8 +152,3 @@ namespace XlsbDemo
 接下來可以嘗試加入更多工作表、填入資料，或實驗其他屬性類型（日期、數字、布林值）。你也可以探索 **write Excel C#** 的圖表、公式或密碼保護等技巧——這些都建立在同一個 `Workbook` 物件上。
 
 還有其他 Excel 自動化的問題，或想了解如何在 XLSB 中嵌入圖片？歡迎留言，祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

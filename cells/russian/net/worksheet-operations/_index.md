@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции с рабочим листом
 
 ## Введение
@@ -78,11 +72,3 @@
 Узнайте, как переименовать лист Excel в C# с помощью Aspose.Cells, шаг за шагом с примерами кода.
 ### [Создать лист для каждого элемента – Как повторять лист в C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Узнайте, как программно создавать отдельный лист для каждого элемента данных в Excel с помощью Aspose.Cells для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

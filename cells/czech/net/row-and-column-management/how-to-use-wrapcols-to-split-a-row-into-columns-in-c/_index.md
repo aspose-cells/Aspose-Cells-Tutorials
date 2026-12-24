@@ -51,10 +51,6 @@ title: Jak použít WRAPCOLS k rozdělení řádku do sloupců v C#
 url: /cs/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít WRAPCOLS k rozdělení řádku na sloupce v C#
 
 Pokud potřebujete **how to use WRAPCOLS** v projektu C#, tento průvodce vám ukáže kompletní, spustitelné řešení. Uvidíte, jak rozdělit řádek na sloupce, automatizovat sešit Excel, spustit výpočet Excelových vzorců a nakonec uložit soubor Excel ve stylu C#.
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [jak použít wrapcols v C# – Kompletní průvodce s Excel WRAPROWS a přepočtem vzorců](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Jak použít WRAPCOLS – Kompletní průvodce pro C# Excel automatizaci](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [Jak použít WRAPCOLS v C# – Přetvořit pole na matici v Excelu](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

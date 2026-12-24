@@ -24,10 +24,6 @@ title: 'Vorlagen‑Datenbindung in Excel: Vorlagen mit C# füllen'
 url: /de/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorlagen‑Datenbindung in Excel – Vorlagen mit C# füllen
 
 Haben Sie sich jemals gefragt, wie man **template data binding** in Excel durchführt, ohne endlose VBA‑Schleifen zu schreiben? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie einen Excel‑Report aus Code füllen müssen, besonders wenn das Layout bereits gestaltet ist. Die gute Nachricht? Mit ein paar Zeilen C# können Sie eine Excel‑Vorlage füllen, Excel‑Reporting automatisieren und in Sekunden einen Bericht aus einer Vorlage generieren.
@@ -256,8 +252,3 @@ Experimentieren Sie, brechen Sie Dinge und reparieren Sie sie dann – denn so m
 Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie unten einen Kommentar und happy coding! 
 
 ![Vorlagen‑Datenbindung Beispiel in Excel](https://example.com/images/template-data-binding.png "Vorlagen‑Datenbindung Beispiel in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

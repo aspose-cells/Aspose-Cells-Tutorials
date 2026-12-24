@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegang krijgen tot een Excel-cel op naam met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -167,12 +160,3 @@ Ontdek de meer geavanceerde functies van Aspose.Cells of integreer de bibliothee
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Als u deze handleiding volgt, bent u goed toegerust om Aspose.Cells voor .NET in uw projecten te implementeren en de manier waarop u programmatisch met Excel-bestanden werkt, te verbeteren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Boyutlarını Al
 
 ## giriiş
@@ -149,11 +143,3 @@ Evet! Ücretsiz deneme sürümünü şuradan edinebilirsiniz: [Aspose.Cells Ücr
 
 ### Aspose.Cells için nasıl destek alabilirim?
 Aspose destek forumunu ziyaret ederek yardım alabilirsiniz: [Aspose.Cells Desteği](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

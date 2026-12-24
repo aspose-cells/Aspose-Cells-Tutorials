@@ -31,10 +31,6 @@ title: Cách tạo workbook Excel với smart markers cho báo cáo Excel độn
 url: /vi/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel với smart markers cho báo cáo Excel động
 
 Nếu bạn cần **tạo workbook Excel** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách sử dụng smart markers, bạn có thể **chèn dữ liệu vào Excel** mà không cần viết mã từng ô, giúp việc tạo **báo cáo Excel động** nhanh chóng và dễ bảo trì.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo workbook Excel bằng cách lập trình sử dụng Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Tạo workbook Excel C# – Hướng dẫn đầy đủ về chèn mảng vào ô](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Tạo workbook Excel và ghi dữ liệu trong C# – Hướng dẫn chi tiết từng bước](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

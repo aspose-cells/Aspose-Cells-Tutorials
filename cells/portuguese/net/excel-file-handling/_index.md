@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de arquivos do Excel
 
 ## Introdução
@@ -40,11 +34,3 @@ Aprenda a manter separadores para linhas em branco no Excel usando o Aspose.Cell
 Aprenda como carregar somente planilhas visíveis de arquivos do Excel usando o Aspose.Cells para .NET neste guia passo a passo.
 ### [Criar arquivo Excel programaticamente em C# – tutorial](./create-excel-file-programmatically-in-c-tutorial/)
 Aprenda a criar arquivos Excel programaticamente em C# usando Aspose.Cells para .NET neste tutorial passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: استخدام دالة لامدا في جافا لإنشاء مثال ل
 url: /ar/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم دالة لامدا في جافا لإنشاء مثال على دفتر عمل إكسل
 
 هل تريد **use lambda function java** لإنشاء دفتر عمل إكسل؟ في هذا الدليل سنستعرض مثالًا كاملاً باستخدام Aspose.Cells لا يقتصر فقط على إنشاء الملف بل يوضح أيضًا كيفية **use expand function excel**، **use reduce function excel**، و**calculate array functions excel** في سكريبت واحد سهل المتابعة.
@@ -180,8 +176,3 @@ public class Office365FunctionsDemo {
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

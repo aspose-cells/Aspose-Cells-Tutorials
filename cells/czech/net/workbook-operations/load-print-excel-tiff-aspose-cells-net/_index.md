@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst a vytisknout sešity aplikace Excel ve formátu TIFF pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -180,12 +173,3 @@ Vyzkoušejte tato řešení implementovat ještě dnes a uvidíte, jak mohou zre
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Pokud máte další otázky nebo potřebujete pomoc s Aspose.Cells pro .NET, neváhejte se obrátit na fórum!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

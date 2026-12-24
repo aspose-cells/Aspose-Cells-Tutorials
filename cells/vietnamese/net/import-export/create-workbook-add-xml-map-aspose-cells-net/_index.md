@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo sổ làm việc và thêm bản đồ XML vào bên trong bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -185,11 +178,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo một s
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách sử dụng các tài nguyên này, bạn có thể khám phá thêm các chức năng của Aspose.Cells và nâng cao khả năng quản lý dữ liệu của mình trong các ứng dụng .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

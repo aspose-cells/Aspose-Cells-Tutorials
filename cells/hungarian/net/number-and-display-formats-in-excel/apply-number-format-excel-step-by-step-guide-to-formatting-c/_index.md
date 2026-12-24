@@ -26,10 +26,6 @@ title: Számformátum alkalmazása Excelben – Lépésről lépésre útmutató
 url: /hu/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – Hogyan formázzuk az Excel oszlopokat C#-ban
 
 Gondolkodtál már azon, hogyan **apply number format excel** miközben már egy `DataTable`-t iterálsz? Nem vagy egyedül. A legtöbb fejlesztő szembejön egy falakkal, amikor kék‑színű fejlécet *és* pénznem‑stílusú oszlopot akar egy import műveletben. A jó hír? Néhány C# sorral és a megfelelő stílusobjektumokkal megoldható, anélkül, hogy a lapot utólag kellene formázni.
@@ -272,8 +268,3 @@ Nyugodtan bővítsd a mintát: adj hozzá feltételes formázást, egyesíts cel
 - Próbáld ki a **set column number format**‑ot dátumok, százalékok vagy egyedi tudományos jelölés esetén.
 
 Próbáltál már valami saját megoldást? Oszd meg a kommentekben – tartsuk életben a tudáscserét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

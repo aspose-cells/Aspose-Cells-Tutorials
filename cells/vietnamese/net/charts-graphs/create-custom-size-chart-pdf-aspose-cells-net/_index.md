@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo biểu đồ kích thước tùy chỉnh PDF với Aspose.Cells .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -138,11 +131,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các kỹ thuật
 - **Dùng thử miễn phí:** Bắt đầu bằng bản dùng thử miễn phí để kiểm tra tính năng.
 - **Giấy phép tạm thời:** Nộp đơn xin quyền truy cập tạm thời để đánh giá đầy đủ Aspose.Cells.
 - **Ủng hộ:** Nếu có bất kỳ câu hỏi nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

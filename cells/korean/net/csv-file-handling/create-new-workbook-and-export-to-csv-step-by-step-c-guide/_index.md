@@ -23,10 +23,6 @@ title: 새 워크북 만들기 및 CSV로 내보내기 – 단계별 C# 가이�
 url: /ko/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 워크북 만들기 및 CSV 내보내기 – 완전 C# 튜토리얼
 
 C#에서 **새 워크북 만들기**가 필요했지만 정밀도를 잃지 않고 *CSV 내보내는 방법*을 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 데이터 파이프라인 프로젝트에서 최종 단계는 깔끔한 CSV 파일이며, 형식을 올바르게 맞추는 것이 골칫거리가 될 수 있습니다.  
@@ -211,8 +207,3 @@ namespace CsvExportDemo
 이 아이디어들을 자유롭게 실험해 보고, 문제가 발생하면 댓글을 남겨 주세요. 즐거운 코딩 되시고, CSV 내보내기가 항상 올바른 유효숫자를 유지하길 바랍니다! 
 
 ![CSV 파일로 저장되는 C# 워크북의 일러스트 – 새 워크북 만들기](/images/create-new-workbook-csv.png "새 워크북 일러스트")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में पिवट टेबल्स में महारत हासिल करना: डेटा विश्लेषण के लिए एक व्यापक गाइड
 
 ## जावा के लिए Aspose.Cells का उपयोग करके Excel में पिवट टेबल को कैसे लोड, सेव और संशोधित करें
@@ -175,12 +168,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 
 ## संसाधन
 - [Aspose.Cells for Java दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

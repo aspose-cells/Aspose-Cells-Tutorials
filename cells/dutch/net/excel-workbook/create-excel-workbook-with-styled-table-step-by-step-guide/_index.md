@@ -24,10 +24,6 @@ title: Maak Excel-werkmap met gestylede tabel – Stapsgewijze handleiding
 url: /nl/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken – Complete programmeertutorial
 
 Heb je ooit moeten **create excel workbook** die er direct uit de code professioneel uitziet? Misschien haal je gegevens uit een database en wil je dat de datums in het juiste formaat verschijnen zonder later in Excel te moeten sleutelen. Dat is een veelvoorkomend pijnpunt—vooral wanneer de output in de inbox van een klant belandt en zij verwachten dat alles direct bruikbaar is.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Je hebt nu een complete, end‑to‑end recept om **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, en **format excel cells date** uit te voeren—alles in minder dan een dozijn C#‑regels. De aanpak is snel, betrouwbaar, en houdt opmaak‑zaken binnen de code, zodat het uiteindelijke spreadsheet klaar is voor zakelijke gebruikers op het moment dat ze het openen.
 
 Klaar voor de volgende uitdaging? Probeer conditionele opmaak toe te voegen, grafieken in te voegen, of het te converteren naar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

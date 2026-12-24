@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ Excel चार्ट बनाएं
 यह उदाहरण दर्शाता है कि .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिका कैसे बनाई जाए, उसमें नमूना डेटा कैसे भरा जाए, तथा कॉलम चार्ट कैसे बनाया जाए। चरण-दर-चरण मार्गदर्शिका में कार्यपुस्तिका बनाना, डेटा जोड़ना, श्रेणी लेबल सेट करना, तथा चार्ट कॉन्फ़िगर करना शामिल है। Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइल निर्माण और हेरफेर को स्वचालित करने के लिए एक शक्तिशाली API प्रदान करता है, जिससे प्रोग्रामेटिक रूप से गतिशील चार्ट बनाना आसान हो जाता है।  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 .NET के लिए Aspose.Cells का उपयोग करने के लिए, इन चरणों का पालन करें:  
@@ -46,11 +35,3 @@
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

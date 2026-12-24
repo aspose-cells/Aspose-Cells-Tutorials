@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中實作群組框和單選按鈕控制項
 
 在 Excel 中建立互動式表單可以透過允許使用者進行結構化輸入來顯著提高資料輸入效率。使用 Aspose.Cells for .NET，您可以將群組框控制項和單選按鈕無縫新增至 Excel 工作表。本綜合指南將引導您完成使用 C# 的整個過程。
@@ -146,11 +139,3 @@ excelbook.Save(outputDir + "/GroupedShapes.xls");
 - [免費試用版下載](https://releases.aspose.com/cells/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

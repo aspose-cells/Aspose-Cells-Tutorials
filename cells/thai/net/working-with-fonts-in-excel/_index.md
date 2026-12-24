@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับแบบอักษรใน Excel
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ Supercripts จะช่วยยกระดับเอกสารของ�
 เรียนรู้วิธีฝังฟอนต์ในไฟล์ Excel ที่ส่งออกจาก C# ด้วย Aspose.Cells สำหรับ .NET อย่างละเอียด
 ### [วิธีคัดลอกแบบอักษรจากเซลล์ Excel ไปยัง TextBox – คู่มือทีละขั้นตอน](./how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/)
 เรียนรู้วิธีคัดลอกแบบอักษรจากเซลล์ Excel ไปยัง TextBox ด้วย Aspose.Cells สำหรับ .NET อย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

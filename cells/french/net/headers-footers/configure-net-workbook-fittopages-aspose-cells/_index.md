@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment configurer et enregistrer un classeur .NET pour l'impression avec Aspose.Cells : Guide FitToPages
 
 ## Introduction
@@ -179,11 +172,3 @@ A5 : Le forum d'assistance Aspose est disponible à l'adresse [Forum Aspose](ht
 - **Achat**: Pour un accès complet, visitez [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Commencez par un essai ou demandez une licence temporaire à [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**Besoin d'aide ? Rejoignez la discussion communautaire sur [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

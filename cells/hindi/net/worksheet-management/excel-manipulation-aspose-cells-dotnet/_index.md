@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ एक्सेल शीट मैनिपुलेशन में महारत हासिल करें: वर्कबुक के भीतर और बीच में वर्कशीट को कॉपी और मूव करें
 
 ## परिचय
@@ -196,12 +189,3 @@ excelWorkbook6.Save(outputDir + "outputCopyMoveWorksheets_MoveWorksheetsBetweenW
 ## संसाधन
 - [प्रलेखन](https://reference.aspose.com/cells/net/)
 - [डाउनलोड](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

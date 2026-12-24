@@ -32,10 +32,6 @@ title: 在 C# 中为 JSON 数组配置 SmartMarkerOptions 的 ArrayAsSingle
 url: /zh/net/smart-markers-dynamic-data/configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中为 JSON 数组配置 SmartMarkerOptions ArrayAsSingle
 
 如果您在使用 Aspose.Cells 生成 Excel 文件时需要 **配置 SmartMarkerOptions ArrayAsSingle**，本指南将手把手教您如何实现。您将看到如何将 JSON 数组保持在单元格中，而不是将其元素分散到多行。
@@ -228,8 +224,3 @@ namespace SmartMarkerDemo
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Create Configure Excel Workbook Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Create Configure Excel Workbook Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

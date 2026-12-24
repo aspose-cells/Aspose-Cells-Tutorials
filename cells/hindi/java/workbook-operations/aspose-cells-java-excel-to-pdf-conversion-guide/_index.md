@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel वर्कबुक को लोड करना और PDF में बदलना
 
 ## परिचय
@@ -172,11 +165,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 
 **प्रश्न: पीडीएफ में रूपांतरण करते समय मैं विभिन्न स्थानों या संख्या प्रारूपों को कैसे संभालूँ?**
 उत्तर: Aspose.Cells विभिन्न स्थानीय सेटिंग्स का समर्थन करता है, जिन्हें आप सेव ऑपरेशन के दौरान कॉन्फ़िगर कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

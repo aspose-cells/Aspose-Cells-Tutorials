@@ -47,10 +47,6 @@ title: إنشاء مصنف إكسل بايثون – دليل التنسيق ا�
 url: /ar/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف إكسل باستخدام بايثون – دليل التنسيق الشرطي
 
 هل تساءلت يومًا كيف **تنشئ مصنف إكسل بايثون** من الصفر وتجعله يبدو مصقولًا دون فتح الواجهة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى **تعيين لون خلفية الخلية** أو تطبيق أنماط تعتمد على التاريخ برمجيًا.  
@@ -264,8 +260,3 @@ print(f"Workbook saved to: {output_path}")
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

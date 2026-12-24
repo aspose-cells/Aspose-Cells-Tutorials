@@ -22,10 +22,6 @@ title: สร้างสมุดงาน Excel – แปลงอาร์�
 url: /th/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook – แปลง Array เป็น Matrix ด้วย WRAPCOLS
 
 เคยต้อง **สร้าง Excel workbook** ตั้งแต่เริ่มต้นและเจออุปสรรคเมื่อพยายามปรับรูปแบบข้อมูลหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนมักใช้ array ง่าย ๆ แล้วพบว่า Excel ต้องการช่วงข้อมูล 2‑D ที่เหมาะสม  
@@ -190,8 +186,3 @@ class Program
 ---
 
 **Bottom line:** คุณมีวิธีที่กระชับและทำงานได้เต็มรูปแบบเพื่อสร้างไฟล์ Excel, แปลงข้อมูลแบนด้วย `WRAPCOLS`, ทำให้ค่าถูกคำนวณ, และบันทึกผลลัพธ์ลงดิสก์แล้ว Grab โค้ด, ปรับเปลี่ยน array, แล้วให้ภารกิจการส่งออกข้อมูลครั้งต่อไปเป็นเรื่องง่าย สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

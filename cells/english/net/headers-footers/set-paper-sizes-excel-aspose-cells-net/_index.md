@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set and Customize Paper Sizes in Excel Using Aspose.Cells .NET
 
 In today's digital landscape, tailoring print layouts is essential for professional documents such as reports, invoices, or data-heavy presentations. This tutorial will show you how to set and customize paper sizes in Excel using Aspose.Cells for .NET—a powerful library for spreadsheet management.
@@ -207,11 +200,3 @@ In this tutorial, you've learned how to set and display various paper sizes in E
 - **Free Trial**: [Try Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

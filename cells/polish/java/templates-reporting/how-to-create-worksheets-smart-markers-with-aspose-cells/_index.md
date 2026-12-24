@@ -69,10 +69,6 @@ title: Jak tworzyć inteligentne znaczniki arkuszy w Aspose.Cells
 url: /pl/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć arkusze robocze ze smart markerami przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **tworzyć smart markery w arkuszach** w skoroszycie Java, ten przewodnik pokaże Ci dokładne kroki, jak to zrobić przy użyciu Aspose.Cells. Zobaczysz, jak skonfigurować `SmartMarkerOptions`, aby każdy arkusz szczegółowy otrzymał unikalną, przewidywalną nazwę.
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Mistrzostwo Aspose.Cells Java: Wykorzystaj Smart Markery do dynamicznych danych w arkuszach](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Tworzenie dynamicznych wykresów ze Smart Markerami w Aspose.Cells dla Java | Przewodnik krok po kroku](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markery w arkuszach](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

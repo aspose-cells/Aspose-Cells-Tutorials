@@ -73,10 +73,6 @@ title: Excelシートを画像として保存する方法 – 完全C#ガイド
 url: /ja/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelシートを画像として保存する方法 – 完全なC#ガイド
 
 Excelシートを画像として保存する方法に興味があるなら、ここが正解です。レポート用にすばやくスナップショットが必要な場合や、ウェブページにチャートを埋め込みたい場合でも、適切なライブラリを使えばExcelシートをPNGに変換するのは驚くほど簡単です。このチュートリアルでは、**ピボットテーブルを画像としてエクスポートする方法**、**ワークブックをPNGとして保存する方法**、さらには**Excelの範囲を画像に変換する方法**も取り上げます。
@@ -288,8 +284,3 @@ class Program
 - [Aspose.Cells for Java を使用してトレンドライン付き Excel チャートを作成し画像としてエクスポートする方法](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells for Java を使用した Excel ワークブックの画像エクスポート：ステップバイステップガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose Cells for Java を使用した Excel ワークブックの画像エクスポート](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

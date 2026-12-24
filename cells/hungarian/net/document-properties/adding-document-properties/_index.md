@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtulajdonságok hozzáadása .NET-ben
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál. A teljes funkciók használatá
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
 ### Mi van, ha segítségre van szükségem az Aspose.Cells használata során?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségüktől és a támogató csapatuktól.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

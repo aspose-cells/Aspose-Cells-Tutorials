@@ -24,10 +24,6 @@ title: Copia della tabella pivot in C# – Guida passo passo
 url: /it/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia tabella pivot in C# – Guida completa alla programmazione
 
 Ti è mai capitato di dover **copiare una tabella pivot** da una parte di una cartella di lavoro a un'altra, senza perdere le connessioni dati sottostanti? Non sei il solo. Molti sviluppatori incontrano questo ostacolo quando automatizzano report Excel, soprattutto quando la pivot è inserita in un blocco dati più grande. La buona notizia? Con Aspose.Cells puoi copiare la tabella pivot **esattamente come appare**, e imparerai anche a **copiare un intervallo Excel**, **duplicare una pivot Excel**, e persino **copiare una pivot su un foglio** con poche righe di C#.
@@ -236,8 +232,3 @@ Abbiamo appena coperto come **copiare una tabella pivot** in C# usando Aspose.Ce
 Sentiti libero di sperimentare: cambia le coordinate di destinazione, copia in una cartella di lavoro nuova, o anche itera su più fogli per creare un report consolidato. Le possibilità sono infinite, e con le basi che ora possiedi, potrai adattare il codice a praticamente qualsiasi compito di automazione Excel.
 
 Buon coding, e che le tue pivot rimangano sempre perfettamente sincronizzate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 중첩된 데이터로 Excel 채우기
 
 ## 소개
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 이 가이드를 따라 하면 Aspose.Cells for Java를 사용하여 중첩된 데이터가 포함된 Excel 통합 문서를 효율적으로 관리하고 채우는 방법을 배우게 됩니다. 이 방법은 복잡한 데이터 세트의 처리를 간소화할 뿐만 아니라 데이터 관리 프로세스의 유연성도 향상시킵니다.
 
 더 자세히 알아보려면 Aspose.Cells의 고급 기능을 살펴보거나 다양한 유형의 데이터 구조를 실험해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

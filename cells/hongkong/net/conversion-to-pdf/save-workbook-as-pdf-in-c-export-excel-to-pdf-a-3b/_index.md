@@ -22,10 +22,6 @@ title: 將工作簿儲存為 PDF（C#）– 匯出 Excel 為 PDF/A‑3b
 url: /zh-hant/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將活頁簿另存為 PDF – 匯出 Excel 為 PDF/A‑3b
 
 需要從 C# 應用程式 **save workbook as PDF** 嗎？您來對地方了。無論您是在構建報表引擎、發票系統，或只是需要快速將 `.xlsx` 檔案轉換為精美的 PDF，本教學將一步步帶您完成整個流程。
@@ -226,8 +222,3 @@ class PdfAExportDemo
 ## 結論
 
 我們剛剛示範了如何使用 C# **save workbook as PDF**，涵蓋了從基本的 **convert xlsx to pdf** 流程到更進階的 **embed XMP metadata pdf** 場景，以符合 PDF/A‑3b 標準。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

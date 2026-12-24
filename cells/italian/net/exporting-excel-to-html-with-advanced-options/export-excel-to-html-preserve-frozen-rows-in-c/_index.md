@@ -25,10 +25,6 @@ title: Esporta Excel in HTML – Mantieni le righe bloccate in C#
 url: /it/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta Excel in HTML – Conserva le righe bloccate in C#
 
 Ti è mai capitato di **esportare Excel in HTML** e chiederti se le righe bloccate che hai impostato per ore sopravvivranno alla conversione? Non sei solo. In molti cruscotti di reporting le righe più in alto rimangono fissate mentre gli utenti scorrono, e perdere quel layout nella visualizzazione HTML è un vero problema.  
@@ -204,8 +200,3 @@ Ricorda, i passaggi chiave sono:
 Da qui puoi approfondire ulteriormente—magari elaborare in batch un'intera cartella, iniettare il tuo CSS, o incorporare l'HTML in un portale di reporting più ampio. Lo stesso schema funziona per **save workbook as html** in qualsiasi progetto .NET, sia che tu stia puntando a un'utilità desktop o a un servizio cloud.
 
 Hai domande su come gestire grafici, immagini o proteggere dati sensibili durante l'esportazione? Lascia un commento o consulta i nostri tutorial correlati su **convert xlsx to html** con stile personalizzato e **export excel with freeze** per cartelle di lavoro multi‑foglio. Buona programmazione e goditi la transizione fluida da Excel al web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

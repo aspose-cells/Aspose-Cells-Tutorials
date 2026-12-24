@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Sayfalarını XPS Formatına Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -190,11 +183,3 @@ A5: Ziyaret [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temp
 - **Satın almak:** Lisansı doğrudan satın alın [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy) eğer gerekirse.
 - **Ücretsiz Deneme:** Yazılımın yeteneklerini değerlendirmek için ücretsiz denemeye başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/java/).
 - **Destek:** Tartışmalara katılın ve yardım isteyin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

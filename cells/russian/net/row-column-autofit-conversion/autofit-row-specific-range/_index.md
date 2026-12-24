@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическое подгонка строки в указанном диапазоне Aspose.Cells .NET
 
 ## Введение
@@ -95,12 +89,3 @@ Aspose.Cells — мощная библиотека .NET для программ�
 Конечно! Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) полностью изучить возможности библиотеки без ограничений.
 ### Как я могу получить поддержку по Aspose.Cells?  
 Для получения поддержки вы можете посетить [Форумы Aspose](https://forum.aspose.com/c/cells/9) где вы можете задавать вопросы и делиться идеями с другими пользователями.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

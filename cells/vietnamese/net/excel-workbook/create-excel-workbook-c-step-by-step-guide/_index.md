@@ -23,10 +23,6 @@ title: Tạo Workbook Excel bằng C# – Hướng dẫn từng bước
 url: /vi/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ cần **tạo workbook Excel C#** bằng code để ghi công thức và lưu file, nhưng không biết bắt đầu từ đâu? Bạn không đơn độc. Trong tutorial này chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy được, cho thấy **cách sử dụng EXPAND**, **cách tính cotangent**, và chính xác **cách ghi công thức vào ô** bằng thư viện Aspose.Cells phổ biến. Khi kết thúc, bạn sẽ có một file .xlsx có thể mở trong Excel và thấy kết quả ngay lập tức.
@@ -215,8 +211,3 @@ Tiếp theo, bạn có thể muốn khám phá:
 * Xuất workbook sang PDF hoặc CSV cho các pipeline báo cáo.
 
 Hãy thử những ý tưởng này, khám phá các hàm Excel khác, và để tự động hoá thực hiện phần nặng của công việc. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

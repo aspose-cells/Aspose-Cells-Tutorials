@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omfattande guide till att uppdatera och beräkna kapslade pivottabeller med Aspose.Cells för Java
 
 ## Introduktion
@@ -201,11 +194,3 @@ I den här guiden har du lärt dig hur du effektivt hanterar kapslade pivottabel
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden kommer du att vara väl rustad för att ta itu med komplexa Excel-datahanteringsuppgifter med Aspose.Cells för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

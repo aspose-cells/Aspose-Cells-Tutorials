@@ -46,10 +46,6 @@ title: FlatOPC fájl létrehozása Excel munkafüzetből – Lépésről lépés
 url: /hu/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FlatOPC fájl létrehozása Excel munkafüzetből – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre FlatOPC fájlt** közvetlenül egy Excel munkafüzetből anélkül, hogy kézzel babrálnál az XML-lel? Nem vagy egyedül. Sok vállalati helyzetben szükség van egy lapos OPC ábrázolásra a verziókezeléshez vagy az automatikus diff-hez, és a kézi megoldás fájdalmas.
@@ -306,8 +302,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

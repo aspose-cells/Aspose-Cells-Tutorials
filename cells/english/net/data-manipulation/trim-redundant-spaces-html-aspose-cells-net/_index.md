@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trim Redundant Spaces from HTML with Aspose.Cells for .NET
 
 ## How to Cleanse HTML Data Import into Excel Using Aspose.Cells for .NET
@@ -178,12 +171,3 @@ A: Absolutely! Aspose.Cells supports a variety of formats including CSV, PDF, an
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 With these resources, you're well-equipped to master data import and manipulation using Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

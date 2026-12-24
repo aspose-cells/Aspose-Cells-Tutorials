@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Nama Kolom Duplikat Secara Otomatis Saat Mengekspor Data Excel
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Anda dapat menyesuaikan `RenameStrategy` agar lebih sesuai dengan kebutuhan Anda
 Forum komunitas Aspose adalah sumber yang bagus untuk pemecahan masalah dan saran: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
 ### Van ideiglenes licenc az Aspose.Cells-hez?
 Ya! Anda dapat mengajukan permohonan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/) untuk mencoba semua fitur tanpa batasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

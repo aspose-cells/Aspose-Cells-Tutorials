@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rileva il formato dei file crittografati in .NET
 
 ## Introduzione
@@ -84,11 +78,3 @@ Purtroppo senza la password non sarà possibile accedere al formato del file.
 Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/).
 ### Dove posso trovare una documentazione più dettagliata?
 Puoi esplorare la documentazione completa su Aspose.Cells [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

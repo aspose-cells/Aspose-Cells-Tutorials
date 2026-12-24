@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo biểu đồ động trong .NET bằng Aspose.Cells
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Aspose.Cells hỗ trợ nhiều loại biểu đồ 3D, bao gồm biểu đồ d
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

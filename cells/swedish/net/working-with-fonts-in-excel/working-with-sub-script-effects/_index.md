@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med underskripteffekter i Excel
 
 ## Introduktion
@@ -108,11 +102,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för längre tids användning m�
 Du kan få hjälp och ställa frågor på [Aspose supportforum](https://forum.aspose.com/c/cells/9).
 ### Hur får jag en tillfällig licens för Aspose.Cells?
 Du kan ansöka om ett tillfälligt körkort via [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat objekty OLE pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -198,11 +191,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tento tutoriál je vytvořen tak, aby vás provedl nuancemi vkládání objektů OLE pomocí Aspose.Cells pro .NET a poskytl vám jak technickou hloubku, tak i praktické poznatky. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

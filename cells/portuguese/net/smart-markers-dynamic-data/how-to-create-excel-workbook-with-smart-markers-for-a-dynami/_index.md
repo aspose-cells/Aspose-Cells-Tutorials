@@ -35,10 +35,6 @@ title: Como criar uma pasta de trabalho Excel com marcadores inteligentes para u
 url: /pt/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel com marcadores inteligentes para um relatório Excel dinâmico
 
 Se você precisa **criar uma pasta de trabalho Excel** programaticamente, este guia mostra exatamente como fazer. Usando marcadores inteligentes, você pode **inserir dados no Excel** sem escrever código célula por célula, o que torna a geração de um **relatório Excel dinâmico** rápida e fácil de manter.
@@ -217,8 +213,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatfüggőség és számítás
-
 
 ## Bevezetés
 Az Excel automatizálásának egyik legfontosabb aspektusa az adatfüggőségek megértése – vagyis hogy egy cella értékét hogyan befolyásolhatják mások. Az Aspose.Cells for .NET kiváló funkciókat biztosít ezeknek a forgatókönyveknek a kezeléséhez. Akár egyszerű számításokon, akár összetett, adatvezérelt függőségeken dolgozik, ezek az oktatóanyagok segíthetnek Önnek.
@@ -26,11 +19,3 @@ Elgondolkodtál már azon, hogyan lehet nyomon követni, hogy mely cellák függ
 ## Excel adatfüggőségi és számítási oktatóanyagok
 ### [Függő cellák követése Excelben](./tracing-dependent-cells-in-excel/)
 Tanuld meg, hogyan követheted nyomon a függő cellákat Excelben az Aspose.Cells for .NET használatával ezzel a könnyen követhető oktatóanyaggal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

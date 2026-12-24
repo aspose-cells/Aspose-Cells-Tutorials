@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel の OLE オブジェクト管理ガイド
 
 ## Aspose.Cells for .NET を使用して埋め込み OLE オブジェクトのクラス識別子を取得および設定する方法
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **無料トライアル**Aspose.Cells の機能をテストするには試用版をダウンロードしてください [ここ](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**評価目的で一時ライセンスをリクエストする [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**さらに詳しいヘルプについては、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

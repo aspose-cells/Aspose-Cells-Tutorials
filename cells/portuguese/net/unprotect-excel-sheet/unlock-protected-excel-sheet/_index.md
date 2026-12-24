@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desbloquear planilha protegida do Excel
 
 ## Introdução
@@ -134,11 +128,3 @@ Com certeza! Após desbloquear, você pode salvar a pasta de trabalho em diferen
 
 ### Onde posso encontrar mais tutoriais do Aspose.Cells?
 Você pode verificar o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

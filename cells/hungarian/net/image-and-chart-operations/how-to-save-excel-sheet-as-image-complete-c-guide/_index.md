@@ -76,10 +76,6 @@ title: Hogyan menthetünk Excel munkalapot képként – Teljes C# útmutató
 url: /hu/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az Excel munkalapot képként – Teljes C# útmutató
 
 Ha valaha is azon tűnődtél, **hogyan mentheted el az Excel munkalapot képként**, jó helyen jársz. Akár egy gyors pillanatképre van szükséged egy jelentéshez, akár egy diagramot szeretnél beágyazni egy weboldalra, egy Excel munkalap PNG‑vé alakítása meglepően egyszerű a megfelelő könyvtárral. Ebben az útmutatóban azt is bemutatjuk, hogyan **exportálhatod a pivot táblát képként**, hogyan **mentheted el a munkafüzetet PNG‑ként**, és még azt is, hogyan **konvertálhatod az Excel tartományt képpé** azokban a szél‑eset szcenáriókban.
@@ -291,8 +287,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

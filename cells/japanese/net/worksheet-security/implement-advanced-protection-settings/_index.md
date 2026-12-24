@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートに高度な保護設定を実装する
 
 ## 導入
@@ -105,12 +99,3 @@ Aspose.Cells は、XLS、XLSX、CSV など、幅広い形式をサポートし�
 はい、Aspose.Cells では、必要に応じてセルを選択的にロックおよびロック解除できます。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 訪問することができます [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティのサポートと問い合わせのため。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

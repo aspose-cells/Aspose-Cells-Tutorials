@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizza la scheda nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -80,11 +74,3 @@ Puoi acquistare una licenza direttamente da [Pagina di acquisto di Aspose](https
 No, Aspose.Cells è progettato per funzionare indipendentemente da Microsoft Excel.
 ### Dove posso trovare ulteriore supporto per Aspose.Cells?
 Puoi ottenere supporto o porre domande nel [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

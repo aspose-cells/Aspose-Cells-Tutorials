@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить водяной знак WordArt на лист Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -187,11 +180,3 @@ A: Явных ограничений нет, но производительно
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Сделайте следующий шаг в автоматизации Excel с Aspose.Cells для .NET и изучите его всеобъемлющие возможности. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

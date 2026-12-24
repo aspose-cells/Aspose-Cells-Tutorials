@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ bảng Pivot trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -193,12 +186,3 @@ A: Sử dụng các biện pháp quản lý bộ nhớ hiệu quả, chẳng h�
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải xuống:** [Aspose.Cells cho .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

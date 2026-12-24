@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать срезы в сводных таблицах с помощью Aspose.Cells для Java: подробное руководство
 
 ## Введение
@@ -210,11 +203,3 @@ class FeatureAddSlicerToPivotTable {
 **Объяснение:**
 - **Параметры и возвращаемые значения:** Принимает `Worksheet` и `PivotTable` в качестве входных данных и не возвращает никакого значения, но изменяет рабочий лист, добавляя срез.
 - **Цель:** Добавляет срез для улучшения интерактивности данных в сводной таблице.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

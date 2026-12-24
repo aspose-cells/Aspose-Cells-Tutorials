@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con propiedades de tipo de contenido
 
 ## Introducción
@@ -129,11 +123,3 @@ Puede descargar una versión de prueba gratuita desde [sitio](https://releases.a
 
 ### ¿Dónde puedo encontrar más documentación?
 Para obtener una guía más detallada, consulte la [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

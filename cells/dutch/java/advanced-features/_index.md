@@ -8,12 +8,6 @@ url: /nl/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevriezen van Rijen/kolommen in Excel Java – Geavanceerde Aspose.Cells Tutorials
 
 Als je geavanceerde spreadsheet‑oplossingen bouwt met **Aspose.Cells for Java**, dan kan het beheersen van functies zoals **freeze panes**—en weten **how to freeze panes**—de gebruikerservaring aanzienlijk verbeteren. Deze hub verzamelt alle geavanceerde Excel‑tutorials die je nodig hebt om interactieve, data‑gedreven werkboeken te maken—variërend van slicers en hyperlinks tot externe gegevensverbindingen en, uiteraard, freeze panes in Excel met Java.
@@ -103,11 +97,3 @@ A: Roep `worksheet.freezePanes(0, 0)` aan om eventuele bestaande bevriezingsconf
 **Laatst Bijgewerkt:** 2026-02-14  
 **Getest Met:** Aspose.Cells for Java (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

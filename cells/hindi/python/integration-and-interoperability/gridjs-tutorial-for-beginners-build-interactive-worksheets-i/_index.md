@@ -33,10 +33,6 @@ title: gridjs ट्यूटोरियल शुरुआती के लि
 url: /hi/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs ट्यूटोरियल शुरुआती लोगों के लिए – Python में इंटरैक्टिव वर्कशीट बनाएं
 
 क्या आपने कभी सोचा है कि एक साधारण Excel‑स्टाइल वर्कशीट को बिना एक भी JavaScript लाइन लिखे एक चिकनी, वेब‑रेडी ग्रिड में कैसे बदलें? **gridjs ट्यूटोरियल शुरुआती लोगों के लिए** आपके लिए है। इस गाइड में हम एक `GridJs` इंस्टेंस बनाएंगे, एक वर्कशीट को जोड़ेंगे, उपयोगी फ़ॉर्मूला‑व्याख्या फीचर को चालू करेंगे, टूलटिप देरी को फाइन‑ट्यून करेंगे, और अंत में डिबगिंग या एम्बेडिंग के लिए क्लाइंट‑साइड कॉन्फ़िगरेशन JSON निकालेंगे।
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

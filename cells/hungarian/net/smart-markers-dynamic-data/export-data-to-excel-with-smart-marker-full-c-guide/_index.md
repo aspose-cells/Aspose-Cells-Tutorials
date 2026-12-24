@@ -56,10 +56,6 @@ title: Adatok exportálása Excelbe a Smart Marker segítségével – Teljes C#
 url: /hu/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportálás Excelbe Smart Marker‑rel – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **exportálj adatot Excelbe** anélkül, hogy COM interop‑tal vagy végtelen ciklusokkal bajlódnál? Nem vagy egyedül. Sok üzleti alkalmazásban a legnagyobb fájdalom pont az, hogy egy objektumgyűjteményt egy kifinomult táblázattá alakítsunk – gondolj csak a számlákra, készletlistákra vagy értékesítési műszerfalakra.  
@@ -204,14 +200,8 @@ Készen állsz a következő lépésre? Próbálj meg diagramokat, feltételes f
 
 Boldog kódolást, és legyenek a táblázataid mindig hibamentesek!
 
-
 ## Mit tanulj meg legközelebb?
 
 - [Hogyan exportálj Excel adatot HTML5‑re Aspose.Cells Java‑val](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [XML adat exportálása Excelből Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Hogyan olvass ki adatot Excel cellákból Aspose.Cells Java‑val: Átfogó útmutató](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crittografia e protezione delle cartelle di lavoro di Excel tramite Aspose.Cells Java: una guida completa
 
 ## Introduzione
@@ -179,11 +172,3 @@ Successivamente, prova a implementare queste tecniche nei tuoi progetti o approf
    - Assicuratevi che abbiano la password corretta e verificate se è necessario impostare ulteriori autorizzazioni.
 3. **Posso usare Aspose.Cells per l'elaborazione batch di file?**
    - Sì, supporta operazioni batch che possono aumentare significativamente la produttività quando si gestiscono più file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

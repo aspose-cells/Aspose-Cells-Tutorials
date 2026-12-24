@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera sidinställningar från ett annat kalkylblad
 
 ## Introduktion
@@ -158,11 +152,3 @@ Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/
 
 ### Kan jag få en tillfällig licens för Aspose.Cells?  
 Absolut! Du kan begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/) att utvärdera produkten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

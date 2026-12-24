@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 특정 CultureInfo 숫자 형식으로 통합 문서를 로드하는 방법
 
 ## 소개
@@ -167,11 +160,3 @@ using (var workbook = new Workbook(inputStream, options))
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells for .NET으로 여정을 시작하고 자신감을 가지고 지역별 서식 지정 과제를 해결하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

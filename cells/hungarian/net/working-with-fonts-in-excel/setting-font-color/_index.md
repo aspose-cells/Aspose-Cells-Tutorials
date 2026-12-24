@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűszín beállítása Excelben
 
 ## Bevezetés
@@ -122,11 +116,3 @@ Abszolút! Az Aspose.Cells kompatibilis számos keretrendszerrel, beleértve a .
 A dokumentáció rengeteg példát és útmutatót tartalmaz. Megnézheted [itt](https://reference.aspose.com/cells/net/).
 ### Mi van, ha támogatásra van szükségem?  
 Problémák esetén felkeresheti a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

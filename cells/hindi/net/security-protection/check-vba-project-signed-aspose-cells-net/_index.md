@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # उन्नत सुरक्षा के लिए Aspose.Cells .NET का उपयोग करके Excel फ़ाइलों में VBA प्रोजेक्ट हस्ताक्षर को कैसे सत्यापित करें
 
 ## परिचय
@@ -170,12 +163,3 @@ Aspose.Cells सुविधा संपन्न है, लेकिन व�
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको .NET के लिए Aspose.Cells के साथ अपनी Excel फ़ाइल हैंडलिंग क्षमताओं को बढ़ाने में सक्षम बनाता है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

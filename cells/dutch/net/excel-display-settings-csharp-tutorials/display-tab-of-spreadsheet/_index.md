@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabblad van spreadsheet weergeven
 
 ## Invoering
@@ -101,11 +95,3 @@ Ja, Aspose.Cells ondersteunt het converteren van Excel-bestanden naar verschille
 
 ### Is er een gratis proefversie voor Aspose.Cells?
 Ja, u kunt een [gratis proefperiode hier](https://releases.aspose.com/) om alle functies van Aspose.Cells te verkennen voordat u tot aankoop overgaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

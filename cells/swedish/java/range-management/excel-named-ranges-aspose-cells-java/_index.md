@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra namngivna områden i Excel med Aspose.Cells för Java
 
 Lås upp kraften hos namngivna områden i Excel med Aspose.Cells för Java för att effektivisera dina datahanteringsuppgifter.
@@ -192,11 +185,3 @@ Du har nu bemästrat hur du skapar och använder namngivna områden med Aspose.C
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du väl rustad att utnyttja kraften hos namngivna områden med Aspose.Cells för Java i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar columnas en blanco en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -168,12 +161,3 @@ Para obtener información más detallada, visite estos recursos:
 - **Prueba gratuita y licencias temporales**: [Obtenga una prueba gratuita o una licencia temporal](https://releases.aspose.com/cells/net/)
 
 Explora estos recursos para profundizar tu comprensión de Aspose.Cells para .NET y aprovechar al máximo sus capacidades. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

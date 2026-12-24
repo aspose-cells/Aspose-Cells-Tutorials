@@ -35,10 +35,6 @@ title: Comment définir la zone d'impression dans Excel et exporter en PNG
 url: /fr/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la zone d'impression dans Excel et exporter en PNG
 
 Si vous devez **set print area excel** avant de créer une image, ce guide vous montre exactement comment le faire. Vous apprendrez également **how to export png** des fichiers à partir d'une plage spécifique, **save range as image**, et **add picture to worksheet** dans un flux de travail unique et répétable.
@@ -194,8 +190,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Définir la zone d'impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Exporter la zone d'impression Excel vers HTML avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Comment définir une zone d'impression dans Excel en utilisant Aspose.Cells pour .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

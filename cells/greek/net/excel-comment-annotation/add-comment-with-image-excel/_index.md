@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίου με εικόνα στο Excel
 
 ## Εισαγωγή
@@ -118,11 +112,3 @@ workbook.Save(dataDir + "book1.out.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 Ναι, μπορείτε να προσαρμόσετε τη γραμματοσειρά, το μέγεθος και το χρώμα του κειμένου του σχολίου, ενώ μπορείτε επίσης να αλλάξετε το σχήμα και το μέγεθος του ίδιου του σχολίου.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση στο Aspose.Cells [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

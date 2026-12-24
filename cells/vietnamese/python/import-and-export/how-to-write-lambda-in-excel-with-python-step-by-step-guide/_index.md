@@ -48,10 +48,6 @@ title: Cách viết Lambda trong Excel bằng Python – Hướng dẫn từng b
 url: /vi/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Viết Lambda trong Excel bằng Python – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách viết lambda** trong công thức Excel khi tự động hoá bảng tính bằng Python chưa? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi muốn kết hợp sức mạnh của các hàm mảng động mới của Excel với quy trình làm việc dựa trên Python. Trong tutorial này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy được, cho thấy chính xác cách thực hiện — cùng với các chủ đề **tạo workbook excel python**, **cách đọc ô**, và mẫu hữu ích **cách sử dụng byrow**.
@@ -211,14 +207,8 @@ Có câu hỏi hoặc muốn chia sẻ mẹo lambda của bạn? Để lại bì
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

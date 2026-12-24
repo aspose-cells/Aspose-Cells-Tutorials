@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Tabellen meistern: Konvertieren in Bereiche mit Aspose.Cells .NET
 
 In der Welt des Datenmanagements kann die Konvertierung von Excel-Tabellen in Bereiche entscheidend sein, wenn Sie mehr Flexibilität oder spezifische Funktionen benötigen, die Standardtabellenfunktionen nicht bieten. Diese umfassende Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET, um eine Excel-Tabelle nahtlos in einen Bereich zu konvertieren. Ob Sie Berichte automatisieren, in andere Systeme integrieren oder einfach Ihre Datenmanipulationsfähigkeiten in C# verfeinern möchten – dieses Tutorial ist genau das Richtige für Sie.
@@ -160,11 +153,3 @@ Sind Sie bereit, Ihr neu erworbenes Wissen in die Praxis umzusetzen? Legen Sie n
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und schöpfen Sie das volle Potenzial der Excel-Datenmanipulation aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyayı Bir Yere Kaydetme
 
 ## giriiş
@@ -111,12 +105,3 @@ Evet, sınırlı deneme sürümüne erişerek Aspose.Cells'i ücretsiz deneyebil
 Kesinlikle! Yardımı şurada bulabilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nereden satın alabilirim?
 Aspose.Cells lisanslarını satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

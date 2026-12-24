@@ -7,12 +7,6 @@ weight: 12
 url: /net/chart-rendering-and-conversion/create-chart-pdf-with-desired-page-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Chart PDF with Desired Page Size
 
 ## Introduction
@@ -147,11 +141,3 @@ You can seek help from the Aspose community on their [support forum](https://for
 
 ### How can I purchase Aspose.Cells?  
 You can buy Aspose.Cells from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

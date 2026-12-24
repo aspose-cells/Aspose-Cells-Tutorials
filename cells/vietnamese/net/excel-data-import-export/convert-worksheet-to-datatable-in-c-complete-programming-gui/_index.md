@@ -29,10 +29,6 @@ title: Chuyển đổi Worksheet sang DataTable trong C# – Hướng dẫn lậ
 url: /vi/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Worksheet sang DataTable trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ cần **convert worksheet to DataTable** nhưng không chắc API nào nên gọi? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi tự động hoá báo cáo hoặc đưa dữ liệu Excel vào cơ sở dữ liệu. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể đọc một tệp Excel vào `DataTable` và sẵn sàng thực hiện các truy vấn LINQ, bulk insert, hoặc bất kỳ công việc nào tiếp theo.
@@ -233,8 +229,3 @@ Các tutorial sau đây đề cập tới các chủ đề liên quan chặt ch�
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

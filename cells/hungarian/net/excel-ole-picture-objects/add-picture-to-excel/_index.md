@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása az Excel munkalaphoz
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Igen! Ingyenesen kipróbálhatod az Aspose.Cells-t vásárlás előtt. Csak elle
 Győződjön meg arról, hogy a kép elérési útja helyes, és hogy a képfájl a megadott könyvtárban található.
 ### Elhelyezhetek képeket több cellába?
 Igen! A képeket több cellát is lefedheti a kívánt sor- és oszlopindexek megadásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

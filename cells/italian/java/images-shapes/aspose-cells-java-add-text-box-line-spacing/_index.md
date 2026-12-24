@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere una casella di testo e impostare l'interlinea in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -280,12 +273,3 @@ Hai imparato con successo come aggiungere una casella di testo e impostare l'int
 - "Impostare l'interlinea in Excel"
 - "Cartella di lavoro Excel con testo formattato"
 - "Java e Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

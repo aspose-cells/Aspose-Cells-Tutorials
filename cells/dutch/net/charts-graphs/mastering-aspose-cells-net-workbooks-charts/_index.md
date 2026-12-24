@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: werkmappen en lijndiagrammen maken en aanpassen
 
 Wilt u uw Excel-automatiseringsvaardigheden verbeteren met C#? Of u nu zakelijke applicaties ontwikkelt, rapporten automatiseert of de mogelijkheden van datavisualisatie verkent, het beheersen van Aspose.Cells voor .NET kan uw workflow aanzienlijk stroomlijnen. Deze tutorial begeleidt u bij het maken van een werkmap en het toevoegen van aanpasbare lijndiagrammen aan uw werkbladen met Aspose.Cells voor .NET.
@@ -220,12 +213,3 @@ Als volgende stap kunt u overwegen om geavanceerdere grafiektypen te verkennen, 
 
 5. **Waar kan ik aanvullende bronnen vinden om Aspose.Cells te leren?**
    - Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

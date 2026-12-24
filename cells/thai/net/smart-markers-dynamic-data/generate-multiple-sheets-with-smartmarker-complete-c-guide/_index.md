@@ -45,10 +45,6 @@ title: สร้างหลายแผ่นงานด้วย SmartMarker 
 url: /th/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างหลายชีตด้วย SmartMarker – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **generate multiple sheets** จากเทมเพลตเดียวแต่ไม่แน่ใจว่าจะทำให้กระบวนการเป็นแบบไดนามิกจริงหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อทำงานกับการอัตโนมัติของ Excel. โชคดีที่เอนจิน **SmartMarker** ของ Aspose.Cells ทำให้ **create dynamic sheets** เป็นเรื่องง่ายโดยไม่ต้องเขียนโค้ดลูประดับต่ำ
@@ -249,7 +245,6 @@ Generated sheets:
 
 ![Diagram showing the flow from data array → SmartMarker processing → multiple worksheets](/images/generate-multiple-sheets-diagram.png "generate multiple sheets using SmartMarker")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -257,8 +252,3 @@ Generated sheets:
 - [วิธีรวมและเปลี่ยนชื่อชีต Excel ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [วิธีรวมชีต Excel เป็นไฟล์ข้อความเดียวด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [แปลงชีต Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

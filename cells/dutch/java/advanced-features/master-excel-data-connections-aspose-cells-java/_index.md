@@ -68,10 +68,6 @@ url: /nl/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatiseer excel-gegevensverversing met Aspose.Cells voor Java
 
 ## Introductie
@@ -281,11 +277,3 @@ A: De evaluatieversie voegt watermerken toe aan gegenereerde bestanden en kan de
 - [Aspose.Cells Java: Meesterlijke Excel-werkmapverbindingen voor gegevensintegratie en analyse](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Automatiseer Excel-draaitabellen met Aspose.Cells Java voor data‑analyse](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Hoe Excel‑draaitabelbron bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

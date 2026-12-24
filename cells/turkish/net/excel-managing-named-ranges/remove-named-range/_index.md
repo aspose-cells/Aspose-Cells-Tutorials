@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralığı Kaldır
 
 ## giriiş
@@ -222,11 +216,3 @@ Başlıca .NET dillerini (C# ve VB.NET dahil) destekler.
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Herhangi bir sorunuz varsa yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # تعيين حجم الخط في Excel باستخدام Aspose.Cells
 
 يُعدّ ضبط حجم الخط في ملفات Excel أمرًا بالغ الأهمية لتحسين قابلية القراءة وإبراز نقاط البيانات الرئيسية. باستخدام Aspose.Cells لـ .NET، يمكنك بسهولة تعديل حجم خط أي خلية برمجيًا. يوضح هذا البرنامج التعليمي كيفية إنشاء مصنف Excel جديد، وإضافة ورقة عمل، وملء خلية بنص، وتغيير حجم الخط، وحفظ الملف بتنسيق Excel. باتباع هذا الدليل التفصيلي، ستتقن عملية تخصيص مظهر النص في ملفات Excel باستخدام لغة C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 للبدء في استخدام Aspose.Cells لـ .NET، اتبع خطوات التثبيت التالية:  
@@ -47,11 +36,3 @@
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

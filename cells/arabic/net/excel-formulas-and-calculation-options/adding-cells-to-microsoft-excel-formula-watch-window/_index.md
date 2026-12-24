@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خلايا إلى نافذة مراقبة صيغة Microsoft Excel
 
 ## مقدمة
@@ -156,12 +150,3 @@ wb.Save(outputDir + "outputAddCellsToMicrosoftExcelFormulaWatchWindow.xlsx", Sav
 
 ### كيف يمكنني الإبلاغ عن المشكلات أو طلب الدعم لـ Aspose.Cells؟  
 يمكنك الحصول على المساعدة من مجتمع Aspose في [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

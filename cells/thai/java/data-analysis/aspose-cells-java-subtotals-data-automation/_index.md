@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างระบบอัตโนมัติสำหรับผลรวมย่อยของ Excel ใน Java โดยใช้ Aspose.Cells
 ## การแนะนำ
 การจัดการชุดข้อมูลขนาดใหญ่มักต้องสรุปข้อมูลอย่างมีประสิทธิภาพ การใช้ผลรวมย่อยในการเขียนโปรแกรมเป็นวิธีที่มีประสิทธิภาพในการบรรลุเป้าหมายนี้ โดยเฉพาะอย่างยิ่งเมื่อทำงานกับสเปรดชีตผ่าน Java บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างกระบวนการอัตโนมัติในการเพิ่มผลรวมย่อยในไฟล์ Excel โดยใช้ **Aspose.Cells สำหรับ Java**ด้วยการใช้ประโยชน์จาก API อันแข็งแกร่งของ Aspose.Cells ปรับปรุงงานวิเคราะห์ข้อมูลของคุณโดยตรงจากแอปพลิเคชัน Java ของคุณ
@@ -150,11 +143,3 @@ Aspose.Cells ต้องใช้ JDK 8 ขึ้นไป
 - **ทดลองใช้งานฟรี**- [Aspose.Cells ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

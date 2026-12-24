@@ -25,10 +25,6 @@ title: Come creare una cartella di lavoro in C# – Scrivere valori e formattare
 url: /it/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Creare un Workbook in C# – Scrivere Valori e Formattare Numeri
 
 Creare un workbook in C# è un compito comune quando è necessario generare file Excel al volo. In questa guida ti mostreremo come scrivere un valore in una cella e formattare il numero della cella affinché il foglio finale abbia un aspetto curato.
@@ -227,8 +223,3 @@ Ora sai **come creare oggetti workbook** in C#, **scrivere valori nella cella** 
 Successivamente, potresti esplorare **formattare il numero della cella** per date, percentuali o formattazione condizionale — ognuno si basa sugli stessi principi trattati. Approfondisci la documentazione di Aspose.Cells per opzioni di stile più avanzate, o prova a combinare più fogli in un unico workbook per report più ricchi.
 
 Buon coding, e ricorda: un foglio di calcolo ben formattato è solo
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

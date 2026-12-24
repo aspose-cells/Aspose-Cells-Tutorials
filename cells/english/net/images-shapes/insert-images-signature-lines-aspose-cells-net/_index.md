@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Insert Images & Add Signature Lines in Excel Using Aspose.Cells for .NET
 
 In today's digital age, automating document workflows is crucial for developers aiming to boost productivity. Whether you're generating invoices, reports, or contracts, embedding images and signature lines into Excel workbooks can significantly streamline your processes. This tutorial will guide you through using Aspose.Cells for .NET—a powerful library—to insert an image into a workbook and add a digital signature line efficiently.
@@ -159,11 +152,3 @@ A: A trial version is available, but for full functionality, a license must be p
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you've taken the first step towards mastering document automation with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

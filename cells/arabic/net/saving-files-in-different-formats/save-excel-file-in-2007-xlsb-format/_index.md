@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف Excel بتنسيق 2007 xlsb
 
 ## مقدمة
@@ -75,11 +69,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تتيح للمطورين إنش
 يمكنك شراء الترخيص مباشرة من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 ### كيف يمكنني الحصول على الدعم لمشاكل Aspose.Cells؟
 إذا واجهت أي مشاكل أو كان لديك أسئلة، فلا تتردد في زيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

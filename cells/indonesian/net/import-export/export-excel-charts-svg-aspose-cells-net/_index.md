@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekspor Grafik Excel ke SVG Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, menyajikan informasi secara visual dapat meningkatkan pemahaman dan proses pengambilan keputusan secara signifikan. Namun, mengekspor visual ini dari Excel ke format yang lebih ramah web seperti SVG (Scalable Vector Graphics) sering kali menimbulkan tantangan karena masalah kompatibilitas dan kebutuhan untuk mempertahankan kualitas pada skala yang berbeda. Tutorial ini akan memandu Anda menggunakan Aspose.Cells for .NET untuk mengekspor bagan Excel sebagai file SVG dengan lancar.
@@ -125,11 +118,3 @@ Untuk mengeksplorasi lebih jauh apa yang ditawarkan Aspose.Cells, pertimbangkan 
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: PDF'ye Yazı Tipi Gömme – Excel'i PDF'ye Dışa Aktarmak için Tam C# 
 url: /tr/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Yazı Tipi Gömme – Excel'i PDF'e Aktarmak İçin Tam C# Rehberi
 
 C# ile bir Excel sayfasını PDF'e dönüştürürken **PDF'ye yazı tipi gömme** nasıl yapılır hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, oluşturulan PDF'in varsayılan yazı tiplerine geri dönmesi ve uzun uğraştıkları düzenin bozulması sorunuyla karşılaşıyor.  
@@ -241,14 +237,8 @@ Bir sonraki meydan okumaya hazır mısınız? Su işaretleri eklemeyi, PDF’i �
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Java'da bir listeyi birden çok sütuna dönüştürmek için wrapcols na
 url: /tr/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da bir listeyi birden çok sütuna dönüştürmek için wrapcols nasıl kullanılır
 
 Java projesinde **how to use wrapcols**'a ihtiyacınız varsa, bu rehber size tam adımları gösterir. Formülü nasıl ayarlayacağınızı, bir listeyi sütunlara nasıl dönüştüreceğinizi ve manuel kopyala‑yapıştırmadan çok‑sütunlu bir düzen nasıl oluşturacağınızı öğreneceksiniz. Bu öğretici, proje kurulumundan kenar‑durum yönetimine kadar her şeyi kapsar, böylece tek‑sütunlu bir liste içeren herhangi bir elektronik tabloya çözümü uygulayabilirsiniz. Aspose.Cells for Java dışındaki ek araçlara gerek yoktur.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

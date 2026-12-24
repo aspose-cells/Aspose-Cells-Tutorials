@@ -56,10 +56,6 @@ title: วิธีส่งออกเวิร์กชีตเป็น CSV
 url: /th/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกแผ่นงานเป็น CSV พร้อมความแม่นยำใน Java
 
 หากคุณต้องการ **export worksheet to CSV** พร้อมการควบคุมจำนวนหลักสำคัญ คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนที่ทำได้อย่างแม่นยำด้วย Aspose.Cells for Java คุณจะได้เรียนรู้วิธีโหลดไฟล์ Excel, ตั้งค่าความแม่นยำที่ต้องการ, และ **save workbook as CSV** ในไม่กี่ขั้นตอนที่ง่ายดาย
@@ -223,8 +219,3 @@ Aspose.Cells จะประมวลผลไฟล์เป็นชิ้น�
 - [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [วิธีส่งออก CSV ด้วย Java – ตั้งค่าหลักสำคัญ & ส่งออกช่วงเป็น CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [ตัดและบันทึกไฟล์ Excel เป็น CSV ด้วย Aspose.Cells ใน Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

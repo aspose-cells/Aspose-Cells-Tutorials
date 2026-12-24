@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till HTML med avancerade alternativ
 
 ## Introduktion
@@ -45,10 +39,8 @@ Och låt oss inte glömma kraften i CSS. Att förstå hur man exporterar CSS fö
 
 ### [How to embed fonts html when you convert an XLSX to HTML with Aspose.Cells](./how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/)
 
-
 ### [Bädda in teckensnitt i HTML – Konvertera Excel till HTML med C#](./how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 Lär dig hur du bäddar in teckensnitt i HTML när du konverterar Excel till HTML med C# med Aspose.Cells för .NET i den här steg-för-steg-guiden.
-
 
 ## Dölja överlagrat innehåll med Cross Hide Right när du sparar till HTML
 
@@ -164,11 +156,3 @@ Lär dig hur du använder wrapcols‑alternativet och bäddar in teckensnitt vid
 Lär dig hur du bäddar in teckensnitt när du sparar en Excel-fil som HTML med C# och Aspose.Cells för .NET.
 
 ### [Hur man konverterar Excel till HTML med full formatering i C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

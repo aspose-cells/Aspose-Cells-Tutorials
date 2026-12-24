@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # طباعة جداول بيانات Excel باستخدام Aspose.Cells.NET وSheetRender
 
 ## مقدمة
@@ -202,11 +195,3 @@ Console.WriteLine("PrintingUsingSheetRender executed successfully.");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 نأمل أن تجد هذا الدليل مفيدًا في رحلتك مع Aspose.Cells لـ .NET. برمجة وطباعة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

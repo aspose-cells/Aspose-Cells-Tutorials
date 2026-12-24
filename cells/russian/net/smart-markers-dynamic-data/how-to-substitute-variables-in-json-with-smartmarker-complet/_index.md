@@ -24,10 +24,6 @@ title: Как заменять переменные в JSON с помощью Sm
 url: /ru/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заменять переменные в JSON с помощью SmartMarker – Полное руководство
 
 Когда‑то задумывались **как заменять переменные** внутри JSON‑payload без написания собственного парсера? Вы не одиноки. Во многих сценариях интеграции — будь то счета‑фактуры, ценовые движки или динамические файлы конфигурации — необходимо внедрять значения во время выполнения, применять простые условия и, возможно, быстро выполнить умножение. Этот учебник покажет, **как заменять переменные** с помощью библиотеки SmartMarker, при этом сохраняя JSON чистым и читаемым.
@@ -251,8 +247,3 @@ Generated JSON:
 - Исследуйте другие библиотеки шаблонизации (например, Handlebars.NET) для сравнения, особенно если требуется более богатый синтаксис.
 
 Есть вопросы или конкретный кейс, с которым вы боретесь? Оставьте комментарий ниже, и давайте разбираться вместе. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

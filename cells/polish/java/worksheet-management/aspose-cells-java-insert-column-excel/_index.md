@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawić kolumnę do programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -176,11 +169,3 @@ Eksperymentuj dalej, poznając inne funkcje Aspose.Cells, takie jak wstawianie w
 - [Bezpłatny Pakiet Próbny](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

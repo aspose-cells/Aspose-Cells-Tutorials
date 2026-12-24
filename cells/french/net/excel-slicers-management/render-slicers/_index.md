@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre les slicers dans Aspose.Cells .NET
 
 ## Introduction
@@ -104,11 +98,3 @@ Oui ! Vous pouvez commencer avec un essai gratuit disponible. [ici](https://rel
 Oui, vous pouvez définir la zone d’impression sur une plage qui inclut plusieurs segments et les restituer ensemble.
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Vous pouvez obtenir du soutien communautaire à l'adresse [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή αρχείων Excel σε PDF με αναδειγματοληψία εικόνας χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -150,12 +143,3 @@ workbook.save(outputPath, pdfSaveOptions);
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Με αυτόν τον οδηγό, είστε άρτια εξοπλισμένοι για να αντιμετωπίσετε μετατροπές από Excel σε PDF με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สมุดงาน Excel แบบไดนามิกพร้อม Aspose.Cells .NET
 
 ## การแนะนำ
@@ -182,11 +175,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้งานได�
    - ไลบรารีอันทรงพลังที่ช่วยให้นักพัฒนาสามารถทำงานกับสเปรดชีต Excel ในสภาพแวดล้อม .NET พร้อมด้วยฟีเจอร์ต่างๆ เช่น การสร้างเวิร์กบุ๊ก การจัดการข้อมูล และการคำนวณสูตร
 2. **ฉันจะติดตั้ง Aspose.Cells สำหรับ .NET ได้อย่างไร?**
    - ใช้คำสั่ง .NET CLI หรือ Package Manager Console ที่ให้ไว้ข้างต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

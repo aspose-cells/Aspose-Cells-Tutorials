@@ -32,10 +32,6 @@ title: Vytvořte v Excelu více listů pomocí Javy – Kompletní průvodce zal
 url: /cs/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření více listů v Excelu pomocí Javy – Kompletní průvodce založený na šabloně
 
 Už jste někdy potřebovali **vytvořit více listů** v sešitu Excelu z Java aplikace, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už budujete reportingový engine, nástroj pro export dat, nebo se jen snažíte automatizovat nudný úkol v tabulce, zvládnutí toho, jak *exportovat data do listů*, vám může ušetřit hodiny ruční práce.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření a přístup k listům Excel, přidání PDF záložek pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export listů Excel do obrázků pomocí Aspose.Cells pro Java – komplexní průvodce](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

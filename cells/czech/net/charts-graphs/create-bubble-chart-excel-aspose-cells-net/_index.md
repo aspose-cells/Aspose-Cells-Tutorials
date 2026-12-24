@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte bublinový graf v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -182,12 +175,3 @@ Probrali jsme základy vytvoření bublinového grafu pomocí Aspose.Cells pro .
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu byste nyní měli být dobře vybaveni k vytváření a manipulaci s bublinovými grafy v Excelu pomocí Aspose.Cells pro .NET. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

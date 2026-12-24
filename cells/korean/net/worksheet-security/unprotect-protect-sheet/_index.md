@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 시트 보호 해제
 
 ## 소개
@@ -96,12 +90,3 @@ Aspose.Cells는 비밀번호 복구 기능을 기본적으로 제공하지 않�
 비밀번호가 올바르지 않으면 예외가 발생하여 무단 접근이 차단됩니다. 제공된 비밀번호가 시트 보호에 사용된 비밀번호와 일치하는지 확인하세요.
 ### Aspose.Cells는 다양한 Excel 파일 형식과 호환됩니까?  
 네, Aspose.Cells는 XLSX, XLS, XLSM 등 다양한 Excel 형식을 지원하므로 다양한 파일 형식으로 작업할 때 유연성을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Stillerini Programatik Olarak Nasıl Değiştirirsiniz - C# Eğitimi
 
 ## giriiş
@@ -172,11 +165,3 @@ Aspose.Cells sürümünüzün güncel olduğundan emin olun, stil adlarını iki
 - **Ücretsiz Deneme:** [Ücretsiz Sürümü Deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans İsteği](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Cách sử dụng WRAPCOLS trong C# cho mảng Excel và lưu workbook
 url: /vi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng WRAPCOLS trong C# – thêm công thức, buộc tính toán và lưu Excel
 
 Nếu bạn cần **cách sử dụng WRAPCOLS** trong một dự án C#, hướng dẫn này sẽ cho bạn thấy chính xác cách thực hiện và lý do quan trọng. Bạn cũng sẽ học cách **buộc tính toán công thức**, **ghi tệp Excel C#**, và **lưu workbook vào tệp** bằng thư viện Aspose.Cells.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Workbook mới trong C# – Thêm công thức và Lưu tệp Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Cách tính Cotangent trong Excel với C# – Tạo Workbook, Sử dụng EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Cách lưu các trang cụ thể của tệp Excel thành PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

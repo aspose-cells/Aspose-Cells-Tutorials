@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar inbäddade molekylfiler från Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -171,12 +164,3 @@ Absolut! Aspose.Cells för .NET är mycket kompatibelt med olika .NET-ramverk, v
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här guiden har varit till hjälp. Försök att implementera lösningen och utforska vidare för att förbättra dina databehandlingsmöjligheter med Aspose.Cells för .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

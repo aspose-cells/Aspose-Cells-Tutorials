@@ -33,10 +33,6 @@ title: วิธีส่งออกแผนภูมิ Excel เป็นภ
 url: /th/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออกแผนภูมิ Excel เป็นภาพ PNG ด้วย C#
 
 หากคุณต้องการ **how to export Excel chart** ไปเป็นภาพที่พกพาได้ คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน ด้วย Aspose.Cells คุณสามารถ **save Excel chart image** ในรูปแบบ PNG ได้ด้วยเพียงสามบรรทัดของโค้ด และบทแนะนำยังอธิบายวิธี **set image format png** และ **save Excel picture file** อย่างปลอดภัย
@@ -207,8 +203,3 @@ using (var ms = new MemoryStream())
 - [แปลงแผนภูมิวงกลม Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [ส่งออกแผนภูมิเป็น PNG – คู่มือครบถ้วนสำหรับแปลง Excel เป็น HTML ด้วย Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [ส่งออกเซลล์ Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

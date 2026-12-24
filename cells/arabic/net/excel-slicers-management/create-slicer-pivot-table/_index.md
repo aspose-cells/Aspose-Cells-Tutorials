@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شريحة لجدول محوري في Aspose.Cells .NET
 
 ## مقدمة
@@ -107,11 +101,3 @@ Aspose.Cells هي مكتبة مدفوعة الأجر، ولكن يمكنك تج�
 يمكنك التحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) لمزيد من التفاصيل.
 ### هل هناك طريقة للحصول على الدعم لـ Aspose.Cells؟
 بالتأكيد! يمكنك التواصل للحصول على الدعم عبر [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

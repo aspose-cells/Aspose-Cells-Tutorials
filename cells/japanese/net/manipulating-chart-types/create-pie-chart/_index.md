@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 円グラフを作成する
 
 ## 導入
@@ -205,11 +199,3 @@ Aspose.Cells for .NET を使った円グラフの作成は、シンプルでカ�
 
 ### 1 つのワークブック内で複数のグラフの生成を自動化できますか?
 はい、1 つの Excel ファイル内で必要な数のグラフを作成し、カスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

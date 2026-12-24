@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # FormulaText implementálása az Aspose.Cells-ben Java-ban: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Készen állsz arra, hogy a táblázatkezelő automatizálási készségeidet a 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells Java-val való kombinálásával hatékonyan kezelheti és manipulálhatja az Excel-fájlokat alkalmazásaiban. Fedezzen fel további funkciókat, hogy maximalizálhassa a benne rejlő lehetőségeket projektjeiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

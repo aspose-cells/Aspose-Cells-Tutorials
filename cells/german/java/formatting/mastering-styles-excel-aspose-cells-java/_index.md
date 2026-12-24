@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen von Stilen in Excel-Dateien mit Aspose.Cells Java
 ## Einführung
 Möchten Sie die Optik Ihrer Excel-Dateien mit Java verbessern? Egal, ob Sie Entwickler oder Administrator sind: Das programmgesteuerte Erstellen und Anpassen von Stilen kann entscheidend sein. Dieses Tutorial führt Sie durch die Erstellung eines Stilobjekts mit der Klasse CellsFactory in Aspose.Cells für Java – einer leistungsstarken Bibliothek, die die Arbeit mit Excel-Dateien vereinfacht.
@@ -133,11 +126,3 @@ Im nächsten Schritt erkunden Sie weitere Funktionen von Aspose.Cells oder integ
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

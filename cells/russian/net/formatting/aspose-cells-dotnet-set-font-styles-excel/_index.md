@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить стили шрифтов в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -173,11 +166,3 @@ workbook.Save(outputPath, SaveFormat.Excel97To2003);
 - **Бесплатная пробная версия**: Тестируйте функции без ограничений. [Начните здесь](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: Продлите пробный период с помощью временной лицензии. [Подать заявку сейчас](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к сообществу для вопросов и обсуждений. [Посетить форум](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

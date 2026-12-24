@@ -26,10 +26,6 @@ title: C# में पिवट टेबल को कैसे कॉपी �
 url: /hi/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Pivot Table कैसे कॉपी करें – पूर्ण Excel से PPTX गाइड
 
 एक वर्कबुक से दूसरी वर्कबुक में Pivot Table कॉपी करना अक्सर पूछे जाने वाला सवाल है जब आप Excel‑आधारित रिपोर्टों को ऑटोमेट कर रहे होते हैं। इस ट्यूटोरियल में हम **Aspose.Cells for .NET** का उपयोग करके तीन वास्तविक परिदृश्यों को देखेंगे: Pivot‑Table रेंज कॉपी करना, एक वर्कशीट को PPTX फ़ाइल में एक्सपोर्ट करना जिसमें एडिटेबल टेक्स्टबॉक्स हो, और Smart Markers के ज़रिए एक JSON एरे को एकल सेल में भरना।  
@@ -245,8 +241,3 @@ A: हाँ। प्रत्येक वर्कशीट पर लूप 
 
 **Q: अगर मेरे JSON एरे में नेस्टेड ऑब्जेक्ट्स हों तो क्या करें?**  
 A: `ArrayAsSingle = false` सेट करें और एक कस्टम टेम्प्लेट बनाएँ जो नेस्टेड स्ट्रक्चर को इटररेट करे।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

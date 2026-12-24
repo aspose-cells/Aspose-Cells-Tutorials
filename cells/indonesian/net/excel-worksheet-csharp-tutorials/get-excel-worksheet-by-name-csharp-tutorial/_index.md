@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Mendapatkan Lembar Kerja Excel Berdasarkan Nama C#
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Meskipun ada [ingyenes próba](https://releases.aspose.com/) tersedia, Anda akhi
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan melalui mereka [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

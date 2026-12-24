@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykrywanie odwołań cyklicznych w programie Excel programowo
 
 ## Wstęp
@@ -125,11 +119,3 @@ Potrzebne są zainstalowane programy Visual Studio, .NET Framework i biblioteka 
 Tak, Aspose.Cells oferuje bezpłatny okres próbny, dzięki któremu możesz poznać jego funkcje.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?
 Możesz odwiedzić [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe informacje i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

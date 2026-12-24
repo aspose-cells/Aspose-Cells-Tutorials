@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ορισμός εικόνας φόντου στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -163,12 +156,3 @@ workbook.save(outDir + "SBPforWorksheet.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) 
 
 Βουτήξτε στην Aspose.Cells Java και ξεκλειδώστε ισχυρές δυνατότητες χειρισμού υπολογιστικών φύλλων σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

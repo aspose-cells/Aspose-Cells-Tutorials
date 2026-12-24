@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort befintliga skrivarinställningar från kalkylblad
 
 ## Introduktion
@@ -114,11 +108,3 @@ Ja! Som vi visade i handledningen kan du loopa igenom varje kalkylblad för att 
 Nej, att ta bort skrivarinställningar påverkar inte de faktiska uppgifterna i dina kalkylblad.
 ### Var kan jag hitta hjälp angående Aspose.Cells?
 Du kan hitta stöd och resurser i samhället på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

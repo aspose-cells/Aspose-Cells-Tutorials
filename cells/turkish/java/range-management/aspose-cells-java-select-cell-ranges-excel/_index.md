@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'de Hücre Aralıkları Nasıl Seçilir
 
 ## giriiş
@@ -148,11 +141,3 @@ Daha fazla araştırma için farklı veri türlerini işlemeyi veya çözümün�
 - **Destek Forumu:** [Aspose.Cells Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java ile Excel manipülasyonunda ustalaşın ve veri odaklı uygulamalarınızın tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für Java ein WordArt-Wasserzeichen zu Excel hinzu
 
 ## Einführung
@@ -235,11 +228,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie es in andere System
 - **Kostenlose Testversion**: Erhalten Sie eine Testlizenz über [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz**: Fordern Sie vorübergehenden Zugriff an über [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum**: Engagieren Sie sich mit der Community auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

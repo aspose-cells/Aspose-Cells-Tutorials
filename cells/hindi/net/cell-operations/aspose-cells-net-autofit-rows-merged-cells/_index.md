@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके मर्ज किए गए कक्षों में पंक्तियों को ऑटोफिट करना सीखें
 
 ## परिचय
@@ -209,11 +202,3 @@ Aspose.Cells मेमोरी उपयोग और प्रसंस्क�
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण डाउनलोड के साथ सुविधाओं का परीक्षण करें।
 - **अस्थायी लाइसेंस**विस्तारित परीक्षण क्षमताओं के लिए आवेदन करें।
 - **सहायता**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

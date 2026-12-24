@@ -35,10 +35,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα βιβλίο εργασίας ως CSV σε C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε να **αποθηκεύσετε ένα βιβλίο εργασίας ως CSV** γρήγορα, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που μετατρέπει ένα αρχείο Excel σε αρχείο CSV ενώ περιορίζει την αριθμητική ακρίβεια.  
@@ -240,8 +236,3 @@ public IActionResult ConvertToCsv()
 - [Αποθήκευση Βιβλίου Εργασίας ως CSV – Πλήρης Οδηγός για Εξαγωγή Excel σε CSV σε C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [Πώς να εξάγετε βιβλίο εργασίας Excel σε CSV με Aspose.Cells σε C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [Πώς να αποθηκεύσετε βιβλίο εργασίας ως CSV με ακριβή μορφοποίηση χρησιμοποιώντας Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

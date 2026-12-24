@@ -56,10 +56,6 @@ title: 如何在 Java 中使用 Aspose.Cells 复制范围
 url: /zh/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 复制范围
 
 如果您需要在 Java 中 **复制范围**，Aspose.Cells 让任务变得简单。无论是移动普通单元格块还是完整功能的透视表，库都会在保持公式、样式和透视缓存完整的情况下处理复制操作。在本指南中，您将学习 **复制透视表**、**复制透视表副本**，以及甚至 **导出透视表** 到一个具有完整格式的新工作簿。
@@ -268,8 +264,3 @@ public class CopyRangeDemo {
 - [如何使用 Aspose.Cells for Java 更新 Excel 透视表源：综合指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [在 Java 中使用 Aspose.Cells 优化透视表加载 – 综合指南](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [如何在 C# 中复制透视表 – 将 Excel 转换为 PPTX，复制范围并创建文本框](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

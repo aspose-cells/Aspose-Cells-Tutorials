@@ -23,10 +23,6 @@ title: 如何從 Excel 將字型嵌入 HTML – 完整指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 在 HTML 中嵌入字體 – 完整指南
 
 有沒有想過 **如何在由 Excel 工作簿產生的 HTML 檔案中嵌入字體**？你並不是唯一的遇到此問題的人。許多開發者在匯出的 HTML 在自己的機器上看起來正常，但在其他裝置上卻失去原本的排版。好消息是？使用 Aspose.Cells 解決方案相當簡單，你可以將字體直接嵌入到 HTML 輸出中。
@@ -192,8 +188,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **Dynamic HTML generation in ASP.NET Core** – 直接將 HTML 串流至瀏覽器，無需寫入檔案系統。
 
 歡迎自行嘗試各種選項，若遇到問題請留下評論，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

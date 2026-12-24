@@ -30,10 +30,6 @@ title: บันทึก Excel เป็น HTML – คู่มือเต�
 url: /th/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel เป็น HTML – บทเรียนการส่งออก C# อย่างสมบูรณ์
 
 เคยลอง **บันทึก Excel เป็น HTML** แล้วได้หน้าเว็บที่เต็มไปด้วยสไตล์อินไลน์ที่อ่านยากหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นแดชบอร์ดรายงานหรือโปรแกรมดูข้อมูลบนเว็บ—การ **ส่งออก Excel ไปเป็น HTML** เป็นปัญหาที่เจอบ่อย ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ C# และไลบรารีที่เหมาะสม คุณสามารถ **แปลง Excel เป็น HTML** อย่างสะอาดตา รักษาเลย์เอาต์ แผ่นที่ตรึง (frozen panes) และแม้กระทั่งสูตรได้
@@ -243,8 +239,3 @@ class Program
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

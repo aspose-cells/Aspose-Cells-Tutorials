@@ -26,10 +26,6 @@ title: Cómo guardar un libro de trabajo en C# – Guía completa para eliminar 
 url: /es/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un libro de trabajo en C# – Guía completa para eliminar filtros y exportar Excel
 
 ¿Alguna vez te has preguntado **cómo guardar un libro de trabajo** después de haber eliminado esas molestas flechas de filtro? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan eliminar un filtro programáticamente, leer un archivo Excel en C# y luego conservar los cambios sin perder datos. ¿La buena noticia? Es bastante sencillo una vez que conoces los pasos correctos.
@@ -226,8 +222,3 @@ Pruébalo, ajusta las rutas y experimenta con tablas o hojas de cálculo adicion
 ¿Tienes preguntas o un escenario complicado de Excel? Deja un comentario abajo y solucionemos juntos. ¡Feliz codificación!  
 
 ![Diagrama que muestra la carga del libro de trabajo, la eliminación de filtros y el proceso de guardado – cómo guardar un libro de trabajo](/images/save-workbook-flow.png "cómo guardar un libro de trabajo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

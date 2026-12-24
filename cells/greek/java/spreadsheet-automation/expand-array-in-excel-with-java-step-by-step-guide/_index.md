@@ -51,10 +51,6 @@ title: Επέκταση Πίνακα στο Excel με Java – Οδηγός Β�
 url: /el/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επέκταση Πίνακα στο Excel με Java – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **επεκτείνετε έναν πίνακα στο Excel** χωρίς να σύρετε τα κελιά χειροκίνητα; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν πρέπει να δημιουργήσουν δυναμικό εύρος προγραμματιστικά—ειδικά τώρα που η νέα λειτουργία `EXPAND` του Excel είναι ακόμη φρέσκια. Σε αυτόν τον οδηγό θα σας δείξουμε ακριβώς **πώς να χρησιμοποιήσετε το EXPAND**, πώς να εισάγετε τον τύπο σε ένα φύλλο εργασίας και πώς να κάνετε το αποτέλεσμα να «χύνεται» στις γραμμές που θέλετε. Στο τέλος θα μπορείτε να **επεκτείνετε πίνακα σε γραμμές** με μία μόνο γραμμή κώδικα Java.
@@ -282,8 +278,3 @@ public class ExpandArrayDemo {
 - [Πώς να Εισάγετε Γραμμές σε Excel Workbooks Χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Πώς να Εισάγετε Στήλη σε Excel Χρησιμοποιώντας Aspose.Cells for Java - Ένας Πλήρης Οδηγός](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Πώς να Επιλέξετε Περιοχές Κελιών σε Excel Χρησιμοποιώντας Aspose.Cells for Java (Οδηγός 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

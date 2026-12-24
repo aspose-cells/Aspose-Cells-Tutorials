@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppera data i pivottabeller
-
 
 Pivottabeller är ett kraftfullt verktyg för att analysera och sammanfatta data i kalkylblad. De låter dig gruppera och kategorisera data för att få värdefulla insikter. I den här artikeln ska vi utforska hur man effektivt grupperar data i pivottabeller med hjälp av Aspose.Cells för Java, tillsammans med exempel på källkod.
 
@@ -110,11 +103,3 @@ Du kan anpassa grupperingen av data i en pivottabell med hjälp av `PivotField` 
 ### 3. Kan jag automatisera skapandet av pivottabeller med Aspose.Cells för Java?
 
 Ja, du kan automatisera skapandet av pivottabeller i Excel med hjälp av Aspose.Cells för Java, vilket visas i de medföljande källkodsexemplen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

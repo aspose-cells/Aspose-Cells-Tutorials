@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres sorok és oszlopok levágása exportálás közben
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Különböző formátumokba exportálhat, beleértve a CSV, XLSX, PDF és egyebe
 Különböző oktatóanyagokat és dokumentációkat böngészhetsz a következő oldalon: [Aspose.Cells dokumentációs webhely](https://reference.aspose.com/cells/net/).
 ### Mit tegyek, ha problémákba ütközöm az Aspose.Cells használatával?
 Tanácsot és támogatást kérhetsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) hogy segítséget kapjon a közösségtől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

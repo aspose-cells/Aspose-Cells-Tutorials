@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất Excel sang HTML Giữ nguyên kiểu đường viền bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -208,11 +201,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Trang web tham khảo của Aspose](https://reference.aspose.com/cells/java/).
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Mua**: Mua giấy phép tại [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/) để sử dụng lâu dài.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 將 Excel 另存為 HTML 時嵌入字型的完整指南
 url: /zh-hant/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 Excel 儲存為 HTML 時嵌入字型 – 完整指南
 
 如果您需要在將 Excel 活頁簿匯出為 HTML 時**嵌入字型**，本指南將向您展示具體步驟。嵌入字型可確保產生的 HTML 檔案在字型缺失的系統上仍能呈現與原始活頁簿相同的排版。您還將學習如何使用 Aspose.Cells for Java **啟用字型嵌入**，這是一種可靠的 **儲存 Excel 為 HTML** 並保持完整視覺相容性的方式。
@@ -215,8 +211,3 @@ Aspose.Cells 只能嵌入 JVM 能夠定位的字型。如果收到類似 *“Fon
 - [How to embed fonts when saving Excel to HTML with Aspose.Cells for C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [How to use wrapcols and embed fonts saving Excel to HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [How to embed fonts in HTML when saving a workbook](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

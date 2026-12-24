@@ -24,10 +24,6 @@ title: Automatizace generování faktur – Dynamické pojmenování listů a op
 url: /cs/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace generování faktur – Dynamické pojmenování listů a opakování v C#
 
 Už jste se někdy zamýšleli, jak **automatizovat generování faktur** bez ručního kopírování listů pro každou objednávku? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují samostatný list pro každou fakturu, ale zároveň chtějí, aby název listu odrážel číslo objednávky. V tomto tutoriálu vyřešíme tento problém pomocí `SmartMarkerProcessor` ze SmartMarker a ukážeme vám **jak dynamicky pojmenovávat listy** a zároveň pokryjeme **jak opakovat list** pro každý záznam. Na konci budete mít připravený C# příklad, který vytvoří sešit, kde každá faktura má svůj vlastní, pěkně pojmenovaný list.
@@ -276,8 +272,3 @@ Právě jsme **automatizovali generování faktur** využitím funkce opakován�
 Od načtení dat, nastavení šablony, konfigurace `SmartMarkerOptions` až po řešení okrajových případů máte nyní kompletní, spustitelný řešení. Dále můžete přidat tabulky položek, aplikovat podmíněné formátování nebo exportovat stejná data do PDF pro plně automatizovaný fakturační proces.
 
 Jste připraveni posunout se dál? Prozkoumejte související témata jako „hromadný export do Excelu s Aspose.Cells“, „konverze listů do PDF“ nebo „odesílání vygenerovaných faktur e-mailem přímo z C#“. Možnosti jsou neomezené – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

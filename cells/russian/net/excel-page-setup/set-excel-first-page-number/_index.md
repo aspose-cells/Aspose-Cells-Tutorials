@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить номер первой страницы Excel
 
 ## Введение
@@ -125,11 +119,3 @@ Aspose.Cells — это библиотека .NET, предназначенна�
 
 ### Могу ли я использовать Aspose.Cells в облачной среде?
 Да, Aspose.Cells можно интегрировать в любое приложение .NET, включая облачные установки, при условии поддержки среды выполнения .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Huvudarbetsboksanslutningar med Aspose.Cells för .NET: Avancerad datahantering i Excel
 
 ## Introduktion
@@ -230,11 +223,3 @@ Du har nu bemästrat hur man laddar Excel-arbetsböcker och inspekterar deras ex
 - **Gratis provperiod**: [Testfunktioner](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

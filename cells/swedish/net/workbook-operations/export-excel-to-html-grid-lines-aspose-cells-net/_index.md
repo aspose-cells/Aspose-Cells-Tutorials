@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man exporterar Excel till HTML med rutnätslinjer med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -181,12 +174,3 @@ För ytterligare utforskning av Aspose.Cells .NET, överväg dessa resurser:
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Lycka till med kodningen och njut av kraften i Aspose.Cells för .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana buněk a oblastí v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -104,11 +98,3 @@ Chcete-li ochránit celý list, jednoduše použijte `Protect()` metoda s heslem
 Rozhodně! Voláním můžete přidat libovolný počet upravitelných rozsahů. `allowRanges.Add()` vícekrát.
 ### Jaké další bezpečnostní funkce nabízí Aspose.Cells?
 Aspose.Cells podporuje různé bezpečnostní funkce, jako je šifrování sešitů, nastavení hesel souborů a ochrana buněk a listů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

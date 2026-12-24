@@ -7,14 +7,7 @@ weight: 18
 url: /java/data-validation-rules/input-message-in-data-validation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Input Message in Data Validation
-
 
 ## Introduction to Data Validation
 
@@ -151,11 +144,3 @@ Yes, you can set different error messages for different validation rules in Aspo
 ### Where can I find more information about Aspose.Cells for Java?
 
 For more information about Aspose.Cells for Java and its features, you can visit the documentation at [here](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

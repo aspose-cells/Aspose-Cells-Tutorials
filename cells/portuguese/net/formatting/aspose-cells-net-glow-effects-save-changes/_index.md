@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando os efeitos de brilho do Excel com Aspose.Cells .NET: guia passo a passo
 
 ## Introdução
@@ -175,12 +168,3 @@ Para uma exploração mais aprofundada, considere se aprofundar na extensa docum
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Com este guia, você estará bem equipado para aprimorar seus arquivos do Excel usando o Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

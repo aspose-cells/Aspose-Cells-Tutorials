@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Темы и форматирование Excel
 
 ## Введение
@@ -38,11 +32,3 @@
 Узнайте, как получить и установить цвета темы в Excel с помощью Aspose.Cells для .NET с помощью этого простого руководства. Полное пошаговое руководство и примеры кода включены.
 ### [Использование цветов темы в Excel программным способом](./utilizing-theme-colors/)
 Узнайте, как применять цвета темы в Excel программно с помощью Aspose.Cells для .NET. Следуйте нашему подробному руководству с примерами кода и пошаговыми инструкциями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

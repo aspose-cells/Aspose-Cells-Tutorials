@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bedingte Formatierung in Aspose.Cells Java beherrschen: Eine vollständige Anleitung
 
 ## Einführung
@@ -182,11 +175,3 @@ Ja, Sie können Zellen über verschiedene Tabellen hinweg referenzieren, indem S
 
 **F4: Wie stelle ich beim Speichern von Arbeitsmappen die Kompatibilität mit älteren Excel-Versionen sicher?**
 Geben Sie das gewünschte Speicherformat (z. B. XLS oder XLSX) an, um die Kompatibilität mit verschiedenen Excel-Versionen sicherzustellen. Aspose.Cells unterstützt mehrere Formate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

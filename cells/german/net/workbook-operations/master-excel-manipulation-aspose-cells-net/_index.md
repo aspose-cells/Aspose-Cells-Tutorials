@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Excel-Dateimanipulation mit Aspose.Cells für .NET
 
 ## Einführung
@@ -133,11 +126,3 @@ A: Optimieren Sie die Speichernutzung, indem Sie Arbeitsmappenobjekte sorgfälti
 - **Kauf & Lizenzierung**: [Aspose.Cells kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: Erkunden Sie die Funktionen, bevor Sie sich für eine temporäre Lizenz entscheiden.
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

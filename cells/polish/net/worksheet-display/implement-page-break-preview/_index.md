@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie podglądu podziału stron w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -97,11 +91,3 @@ Tak, możesz! Wystarczy zmienić indeks arkusza lub użyć nazwy arkusza, aby wy
 Tak, Aspose.Cells jest kompatybilny z .NET Framework i .NET Core, co czyni go wszechstronnym rozwiązaniem dla różnych aplikacji .NET.
 ### Jak mogę uzyskać pomoc, jeśli wystąpią problemy?  
 Aspose zapewnia [fora wsparcia](https://forum.aspose.com/c/cells/9) gdzie możesz uzyskać pomoc w razie jakichkolwiek problemów lub pytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

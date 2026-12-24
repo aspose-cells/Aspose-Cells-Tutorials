@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afdrukgebied van werkblad implementeren
 
 ## Invoering
@@ -82,11 +76,3 @@ Ja, Aspose.Cells voor .NET is compatibel met zowel .NET Framework- als .NET Core
 Absoluut. Elk werkblad heeft zijn eigen `PageSetup` eigenschappen, zodat u voor elk afdrukgebied een uniek afdrukgebied kunt instellen.
 ### Hoe krijg ik een gratis proefversie van Aspose.Cells?  
 U kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/) of vraag een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

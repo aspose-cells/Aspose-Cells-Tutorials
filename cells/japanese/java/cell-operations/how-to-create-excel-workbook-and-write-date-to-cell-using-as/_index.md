@@ -33,10 +33,6 @@ title: JavaでAspose.Cellsを使用してExcelブックを作成し、セルに�
 url: /ja/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Java で Excel ワークブックを作成し、セルに日付を書き込む方法
 
 プログラムで **create excel workbook** が必要な場合、このチュートリアルで具体的な手順を示します。日本の元号日付を解析し、結果の `DateTime` 値をワークシートのセルに書き込む完全な Java の例が確認できます。ガイドの最後までに、Aspose.Cells を使用する任意の Java プロジェクトでこのソリューションを複製できるようになります。
@@ -209,8 +205,3 @@ Aspose.Cells を使用して **create excel workbook** と **write date to cell*
 - [Aspose.Cells を使用した Java での Excel ワークブック作成: ステップバイステップ ガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Java で日本の元号日付を使用して Excel ワークブックを作成する方法](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [Aspose.Cells for Java を使用した Excel セルの作成と書式設定: ステップバイステップ ガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกเอกสารเวิร์กบุ๊กและคุณสมบัติของเวิร์กชีตในรูปแบบ HTML
 
 ## การแนะนำ
@@ -144,11 +138,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ รวมถึ
 
 ### มีเวอร์ชันทดลองใช้งานไหม?  
 ใช่ คุณสามารถรับ Aspose.Cells เวอร์ชันทดลองใช้งานฟรีได้จาก [เว็บไซต์](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

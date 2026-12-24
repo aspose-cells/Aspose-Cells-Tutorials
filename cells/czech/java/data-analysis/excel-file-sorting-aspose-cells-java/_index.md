@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak seřadit soubory Excelu podle barvy buněk pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -180,11 +173,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je filtrování dat a generován�
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells ještě dnes a transformujte způsob, jakým pracujete se soubory Excel v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

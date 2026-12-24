@@ -48,10 +48,6 @@ url: /ru/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать интерактивный график Excel с флажками
 
 ## Введение
@@ -345,11 +341,3 @@ public class ChartWithCheckbox {
 - [How to Add a Checkbox in Excel Using Aspose.Cells for Java: Step‑By‑Step Guide](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java: A Comprehensive Guide for Developers](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Add Data Labels to Excel Chart with Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

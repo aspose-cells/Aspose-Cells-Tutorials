@@ -20,10 +20,6 @@ title: 如何在網格欄位中格式化貨幣 – 步驟指南
 url: /zh-hant/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Grid 欄位中格式化貨幣 – 完整程式教學
 
 有沒有想過 **如何在資料格欄位中格式化貨幣**，卻又不想抓狂？你並不是唯一有此困擾的人。當你看到像 `1234.5` 這樣的純數字，卻希望它能神奇地顯示成 `$1,234.50` 時，答案通常只需要幾行設定。  
@@ -224,8 +220,3 @@ Formatted Currency Grid:
 
 - **動態語系** – 依使用者的語系切換格式字串。  
 - **條件式**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

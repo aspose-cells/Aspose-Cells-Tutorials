@@ -73,10 +73,6 @@ title: Jak skopiować tabelę przestawną, zachowując arkusze
 url: /pl/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną zachowując arkusze
 
 Jeśli potrzebujesz **how to copy pivot table** z jednego skoroszytu do drugiego bez utraty podstawowego cache tabeli przestawnej, ten przewodnik zapewnia gotowe rozwiązanie. Zobaczysz także, jak **copy worksheet with pivot** oraz jak **save workbook as pptx** zachowując edytowalne pola tekstowe. Wszystkie przykłady używają najnowszego Aspose.Cells for .NET, więc możesz wkleić kod do dowolnego projektu C# i od razu zobaczyć wyniki.
@@ -327,8 +323,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nowy skoroszyt – Jak skopiować arkusz z tabelą przestawną](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Jak skopiować tabelę przestawną w C# – Konwertuj Excel do PPTX, kopiuj zakres i twórz pole tekstowe](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Kopiowanie arkuszy w obrębie skoroszytu przy użyciu Aspose.Cells for .NET – Przewodnik krok po kroku](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

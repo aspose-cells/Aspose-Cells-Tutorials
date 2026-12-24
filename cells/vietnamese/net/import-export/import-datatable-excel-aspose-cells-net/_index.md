@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhập DataTable vào bảng tính Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -184,12 +177,3 @@ Các bước tiếp theo bao gồm khám phá các tùy chọn nâng cao trong A
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Nếu bạn có bất kỳ câu hỏi nào, hãy liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9). Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

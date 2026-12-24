@@ -30,10 +30,6 @@ title: 'Excel 내보내기 방법: CSV 변환 단계별 가이드'
 url: /ko/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 내보내기 방법: 완전 CSV 변환 튜토리얼
 
 스프레드시트를 직접 열지 않고 **Excel을 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 *.xlsx* 워크북을 일반 텍스트 CSV 파일로 빠르게 프로그래밍 방식으로 변환하는 방법이 필요합니다. 이 가이드에서는 Excel 워크북을 CSV로 변환하고, 특정 범위를 내보내며, 최종적으로 그 CSV 문자열을 파일에 쓰는 과정을 단계별로 살펴봅니다. 끝까지 읽으면 정확히 그 작업을 수행하는 독립적인 Java 코드 조각을 얻게 됩니다.
@@ -190,8 +186,3 @@ public class ExcelToCsvExporter {
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

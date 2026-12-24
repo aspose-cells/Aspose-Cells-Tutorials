@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra manipulation av arbetsböcker och kalkylblad med Aspose.Cells för .NET
 
 Hantera Excel-arbetsböcker effektivt i dina .NET-applikationer med hjälp av det kraftfulla Aspose.Cells-biblioteket. Den här omfattande guiden guidar dig genom hur du skapar nya arbetsböcker, öppnar kalkylblad, hanterar cellområden, infogar värden, tillämpar textbrytning, anpassar rader automatiskt och sparar arbetsböcker.
@@ -192,11 +185,3 @@ Aspose.Cells stöder olika kalkylbladsformat som CSV, ODS, etc.
 - **Gratis provperiod:** [Få en gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose.Cells Community Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

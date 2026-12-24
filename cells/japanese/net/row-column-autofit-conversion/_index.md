@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行と列の自動調整
 
 ## 導入
@@ -50,11 +44,3 @@ Aspose.Cells for .NET を使って、Excel の行と列を自動調整する方�
 Aspose.Cells for .NET を使用して結合されたセルの行を効果的に自動調整し、Excel の自動化スキルを向上させる方法を学習します。
 ### [Aspose.Cells .NET でテキストを列に変換する](./convert-text-to-columns/)
 この詳細なステップバイステップのチュートリアルでは、Aspose.Cells for .NET を使用してテキストを簡単に列に変換する方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

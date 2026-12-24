@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop automatikus illesztése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Az Aspose.Cells egy fizetős könyvtár, de ingyenes próbaverziót kínál, ame
 Részletes dokumentációt és példákat talál a következő címen: [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Ha kérdése van, vagy segítségre van szüksége, látogasson el a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

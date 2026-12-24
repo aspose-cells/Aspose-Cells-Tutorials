@@ -26,10 +26,6 @@ title: Java에서 피벗 테이블을 PNG로 내보내기 – 완전 프로그�
 url: /ko/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export pivot table to PNG in Java – Complete Programming Guide
 
 Excel 워크북에서 **피벗 테이블을 내보내**고 싶지만 깔끔한 이미지 파일을 얻는 방법을 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 보고 대시보드를 만들 때 이 문제에 부딪힙니다. 좋은 소식은 몇 줄의 Java 코드만으로 어떤 피벗 테이블이든 선명한 **Excel 피벗 이미지**로 PNG 형식으로 저장할 수 있다는 것입니다.  
@@ -258,8 +254,3 @@ public class PivotTableExporter {
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

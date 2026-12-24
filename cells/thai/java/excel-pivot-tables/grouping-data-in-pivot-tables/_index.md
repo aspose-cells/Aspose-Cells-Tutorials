@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดกลุ่มข้อมูลในตารางสรุปข้อมูล
-
 
 ตารางสรุปข้อมูลเป็นเครื่องมือที่มีประสิทธิภาพสำหรับการวิเคราะห์และสรุปข้อมูลในสเปรดชีต โดยช่วยให้คุณสามารถจัดกลุ่มและจัดหมวดหมู่ข้อมูลเพื่อให้ได้ข้อมูลเชิงลึกที่มีค่า ในบทความนี้ เราจะมาสำรวจวิธีการจัดกลุ่มข้อมูลในตารางสรุปข้อมูลอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java พร้อมกับตัวอย่างโค้ดต้นฉบับ
 
@@ -110,11 +103,3 @@ workbook.save("output_custom_grouping.xlsx");
 ### 3. ฉันสามารถใช้ Aspose.Cells สำหรับ Java เพื่อสร้างตารางสรุปข้อมูลแบบอัตโนมัติได้หรือไม่
 
 ใช่ คุณสามารถทำให้การสร้างตารางสรุปข้อมูลใน Excel เป็นแบบอัตโนมัติได้โดยใช้ Aspose.Cells สำหรับ Java ตามที่สาธิตในตัวอย่างโค้ดต้นฉบับที่ให้มา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

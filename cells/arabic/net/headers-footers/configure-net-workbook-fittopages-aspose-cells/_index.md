@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تكوين وحفظ مصنف .NET للطباعة باستخدام Aspose.Cells: دليل FitToPages
 
 ## مقدمة
@@ -179,11 +172,3 @@ A5: منتدى دعم Aspose متاح على [منتدى أسبوزي](https://f
 - **شراء**:للحصول على الوصول الكامل، قم بزيارة [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بفترة تجريبية أو اطلب ترخيصًا مؤقتًا على [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:هل تحتاج مساعدة؟ انضم إلى نقاشات المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

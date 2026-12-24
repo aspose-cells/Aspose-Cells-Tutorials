@@ -21,10 +21,6 @@ title: ExcelからWordを作成 – 簡単C#ガイド
 url: /ja/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から Word を作成 – 完全プログラミングチュートリアル
 
 **create word from excel** が必要だったのに、どの API を使えば良いか分からなかったことはありませんか？ あなたは一人ではありません—多くの開発者がスプレッドシートを洗練された Word レポートに変換しようとして同じ壁にぶつかります。  
@@ -172,8 +168,3 @@ static void BatchConvert(string sourceFolder, string targetFolder)
 - DOCX ステップの後に **Export to PDF** を行い、読み取り専用バージョンを作成する（`doc.Save(pdfPath, SaveFormat.Pdf)`）。
 
 自由に試してみてください。また、取り上げていないシナリオに遭遇した場合は遠慮なくコメントを残してください。コーディングを楽しみ、スプレッドシートを洗練された Word レポートに変換する喜びを味わってください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Insert rows in Excel with C# – Step‑by‑step guide
 url: /net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert rows in Excel with C# – Step‑by‑step guide
 
 Ever needed to **insert rows in Excel** but weren’t sure where to start? You’re not the only one—most developers hit that wall when they first automate spreadsheets. The good news is that with a few lines of C# you can insert rows at any position, bulk‑insert rows, and even add 500 rows in one shot without a performance hit.
@@ -197,8 +193,3 @@ Give it a spin—modify the `startRow` and `rowsToInsert` variables, experiment 
 If you’re curious about related topics, check out tutorials on **how to insert columns**, **apply conditional formatting via code**, or **export Excel data to JSON**. Each builds on the same principles you just mastered.
 
 Happy coding, and may your spreadsheets stay tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

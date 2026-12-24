@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé techniky ověřování dat
-
 
 ## Zavedení
 
@@ -111,11 +104,3 @@ Ano, můžete definovat rozbalovací seznamy s předdefinovanými možnostmi pro
 ### Kde najdu další dokumentaci k Aspose.Cells pro Javu?
 
 Podrobnou dokumentaci a reference naleznete na [Reference Aspose.Cells pro Java API](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

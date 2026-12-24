@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering .NET Excel Automation: Lägga till hyperlänkar med Aspose.Cells
 
 ## Introduktion
@@ -199,11 +192,3 @@ Utforska ytterligare funktioner i Aspose.Cells eller integrera lösningen i stö
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser är du väl rustad att fördjupa dig i Excel-automation med Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

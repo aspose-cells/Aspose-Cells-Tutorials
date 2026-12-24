@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Diagram Lingkaran Excel menjadi Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -134,12 +127,3 @@ Anda kini telah mempelajari cara mengonversi diagram pai dari file Excel menjadi
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells dan tingkatkan cara Anda menangani visualisasi data dalam aplikasi .NET hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

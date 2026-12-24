@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar dados de origem da tabela dinâmica programaticamente no .NET
 
 ## Introdução
@@ -113,11 +107,3 @@ Não! Aspose.Cells é uma biblioteca independente, o que significa que você nã
 O Aspose.Cells oferece uma versão de teste gratuita, mas para a funcionalidade completa, você terá que comprar uma licença. Você pode encontrar os detalhes [aqui](https://purchase.aspose.com/buy).
 ### Onde posso encontrar mais exemplos e suporte?
 Para mais exemplos e suporte, confira o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) e seu fórum comunitário [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,12 +49,6 @@ url: /el/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ετικετών δεδομένων σε γράφημα Excel και αλλαγή τύπου γραφήματος – Aspose.Cells Java
 
 Τα διαδραστικά γραφήματα δίνουν στις αναφορές Excel σας ένα νέο επίπεδο κατανόησης, και **πώς να προσθέσετε υποδείξεις** κάνουν τις πληροφορίες άμεσα αναγνώσιμες. Σε αυτό το σεμινάριο θα μάθετε πώς να **προσθέσετε ετικέτες δεδομένων σε γράφημα Excel**, **αλλάξετε τον τύπο του γραφήματος**, και να δημιουργήσετε διαδραστικές λύσεις Java με το Aspose.Cells. Θα σας δείξουμε επίσης πώς να προσθέσετε υποδείξεις και έναν απλό υπερσύνδεσμο drill‑down ώστε το κοινό σας να μπορεί να εξερευνήσει τα δεδομένα σε βάθος.
@@ -211,11 +205,3 @@ A: Επισκεφθείτε το [Aspose.Cells Java API Reference](https://refer
 - [Πώς να τροποποιήσετε τα γραφήματα Excel και τις ετικέτες δεδομένων χρησιμοποιώντας Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Εξαγωγή ετικετών άξονα γραφήματος Excel χρησιμοποιώντας Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Δημιουργία γραφημάτων φυσαλίδων σε Excel χρησιμοποιώντας Aspose.Cells for Java: Οδηγός βήμα‑βήμα](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

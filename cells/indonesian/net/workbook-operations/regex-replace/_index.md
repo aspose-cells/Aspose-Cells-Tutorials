@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex csere munkafüzetben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Az Aspose.Cells .NET-re készült; azonban .NET alkalmazásokat futtathatsz macO
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose Fórum](https://forum.aspose.com/c/cells/9) segítségért és kérdésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

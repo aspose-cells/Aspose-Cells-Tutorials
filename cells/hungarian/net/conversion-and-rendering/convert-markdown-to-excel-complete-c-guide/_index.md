@@ -24,10 +24,6 @@ title: Markdown konvertálása Excelbe – Teljes C# útmutató
 url: /hu/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown konvertálása Excelbe – Teljes C# útmutató
 
 Valaha is szükséged volt **markdown Excelbe konvertálására**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok jelentéskészítő folyamatban a csapatok markdown táblázatként kapják az adatokat, majd manuálisan kell beilleszteniük őket a táblázatokba – fájdalmas és hibára hajlamos.  
@@ -220,8 +216,3 @@ Ez a megközelítés megszünteti a kézi másolás‑beillesztést, garantálja
 - Kísérletezz a stílusbeállításokkal (betűtípusok, színek) az `importOptions.PreserveFormatting` segítségével.  
 
 További kérdésed van **markdown importálásával** kapcsolatban, vagy segítségre van szükséged nagy képek kezeléséhez? Hagyj egy megjegyzést alább, vagy nézd meg az Aspose.Cells dokumentációját a mélyebb testreszabáshoz. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

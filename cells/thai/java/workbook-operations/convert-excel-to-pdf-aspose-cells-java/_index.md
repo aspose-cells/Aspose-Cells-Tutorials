@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีแปลง Excel เป็น PDF ใน Java โดยใช้ Aspose.Cells: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ A5: ปัญหาทั่วไป ได้แก่ เส้นทาง�
 - **ซื้อ:** [ซื้อผลิตภัณฑ์ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Cells ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

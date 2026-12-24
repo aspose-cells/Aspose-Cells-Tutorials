@@ -60,10 +60,6 @@ title: Hogyan duplikáljunk egy Excel munkalapot, és tartsuk meg a pivot tábl�
 url: /hu/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan duplikáljunk egy Excel munkalapot, és tartsuk meg a pivot táblákat Java-ban
 
 Ha **Excel munkalapot kell duplikálni**, miközben minden pivot táblát élő állapotban tart, ez az útmutató pontosan megmutatja, hogyan. Egy tömör megoldást láthatsz, amely egy munkalapot másol, egy meghatározott tartományt másol, és még egy pivot táblát is átmásol egy másik munkafüzetbe – mindezt tiszta Java-val az Aspose.Cells használatával.
@@ -214,8 +210,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

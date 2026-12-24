@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين التعليقات على كائنات قائمة Excel باستخدام Aspose.Cells لـ Java
 
 في مجال إدارة البيانات، يُعدّ التعليق التوضيحي الفعّال على جداول البيانات أمرًا أساسيًا لتحقيق الوضوح والتعاون. إذا واجهتَ صعوبة في إضافة تعليقات مباشرةً إلى كائنات مُحددة داخل مُصنّف Excel باستخدام Java، فسيُساعدك هذا الدليل. سنستكشف كيفية إضافة تعليقات لكائنات الجدول أو القائمة في ورقة عمل Excel باستخدام Aspose.Cells for Java، وهو حلّك الشامل للتعاملات المُتقدمة مع Excel.
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/ModifiedWorkbook_out.xlsx", com.aspose.cell
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد أثناء مواصلة رحلتك مع Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

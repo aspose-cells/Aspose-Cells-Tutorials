@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Java Aspose.Cells: Adicionando e estilizando caixas de texto no Excel
 
 No âmbito da gestão de dados, apresentar informações de forma eficaz é crucial. Seja para criar relatórios detalhados ou painéis interativos, um arquivo Excel bem estruturado pode fazer toda a diferença. Este guia o guiará pela adição e estilização de caixas de texto usando o Aspose.Cells para Java — uma biblioteca poderosa que conecta perfeitamente seus aplicativos com arquivos do Microsoft Excel.
@@ -189,11 +182,3 @@ Experimente implementar essas técnicas em seus projetos hoje mesmo e confira a 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

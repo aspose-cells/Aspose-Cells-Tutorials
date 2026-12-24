@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaskadowe listy rozwijane w programie Excel
-
 
 ## Wprowadzenie do kaskadowych menu rozwijanych w programie Excel
 
@@ -128,11 +121,3 @@ Chociaż podstawowa znajomość Javy jest pomocna, Aspose.Cells for Java zapewni
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Cells dla Java?
 
 Pełną dokumentację i zasoby dotyczące Aspose.Cells dla języka Java można uzyskać pod adresem [Tutaj](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

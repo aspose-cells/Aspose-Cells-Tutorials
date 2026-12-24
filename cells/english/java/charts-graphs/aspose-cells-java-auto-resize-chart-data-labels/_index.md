@@ -10,12 +10,6 @@ keywords:
 - Excel charts customization
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Resize Labels in Excel Charts with Aspose.Cells for Java
 
 ## Introduction
@@ -222,11 +216,3 @@ A: Absolutely. Apply the same `setResizeShapeToFitText(true)` call after you gen
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

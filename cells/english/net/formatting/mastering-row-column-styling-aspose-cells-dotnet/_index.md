@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Row and Column Styling in Excel with Aspose.Cells .NET: A Comprehensive Guide for Developers
 ## Introduction
 Are you looking to transform the way you format rows and columns in your Excel files using C#? Tired of repetitive manual formatting tasks that eat into your productivity? This comprehensive guide solves exactly that problem by leveraging the power of Aspose.Cells for .NET. By mastering this tool, you can automate styling operations effortlessly.
@@ -166,11 +159,3 @@ A5: Use Aspose's data processing capabilities like bulk operations and caching t
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

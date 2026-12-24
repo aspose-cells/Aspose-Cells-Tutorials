@@ -23,10 +23,6 @@ title: Buat Workbook Excel dengan Tabel Bergaya – Panduan Langkah demi Langkah
 url: /id/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel – Tutorial Pemrograman Lengkap
 
 Pernahkah Anda perlu **create excel workbook** yang tampak rapi langsung dari kode? Mungkin Anda menarik data dari basis data, dan ingin tanggal‑tanggalnya muncul dalam format yang tepat tanpa harus mengutak‑atik di Excel nanti. Itu adalah titik sakit yang umum—terutama ketika outputnya dikirim ke kotak masuk klien dan mereka mengharapkan semuanya siap pakai.
@@ -261,8 +257,3 @@ workbook.CalculateFormula();
 Anda kini memiliki resep lengkap, ujung‑ke‑ujung untuk **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, dan **format excel cells date**—semua dalam kurang dari selusin baris kode C#. Pendekatan ini cepat, dapat diandalkan, dan menempatkan urusan format di dalam kode, sehingga spreadsheet akhir siap untuk pengguna bisnis begitu mereka membukanya.
 
 Siap untuk tantangan berikutnya? Coba tambahkan conditional formatting, sisipkan chart, atau konversi file…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la largeur et la hauteur du papier pour l'impression des feuilles de calcul
 
 ## Introduction
@@ -91,12 +85,3 @@ Aspose.Cells propose une version d'essai pour explorer ses fonctionnalités. Pou
 Aspose.Cells prend en charge différents formats de papier, notamment A2, A3, A4, Letter et bien d'autres.
 ### Où puis-je trouver plus de ressources ou d'assistance pour Aspose.Cells ?
 Vous pouvez vérifier le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'aide communautaire et la [documentation](https://reference.aspose.com/cells/net/) pour les tutoriels et les documents de référence.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

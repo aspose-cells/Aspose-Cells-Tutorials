@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells kullanarak Sütunları Kopyala
 
 ## giriiş
@@ -86,11 +80,3 @@ Hayır, Aspose.Cells Excel'den bağımsız olarak çalışır, bu yüzden Excel'
 Evet, ayrı çalışma kitapları yükleyerek, bir çalışma kitabının çalışma sayfasından diğerine kolayca veri kopyalayabilirsiniz.
 ### Sorun yaşarsam nasıl destek alabilirim?  
 Ziyaret edebilirsiniz [Aspose.Cells destek forumu](https://forum.aspose.com/c/cells/9) yardım ve rehberlik için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

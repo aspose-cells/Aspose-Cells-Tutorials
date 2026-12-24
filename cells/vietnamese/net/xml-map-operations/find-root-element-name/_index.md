@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm tên phần tử gốc của bản đồ Xml bằng Aspose.Cells
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Mặc dù Aspose.Cells không xác thực XML theo lược đồ nhưng nó hỗ
 Không, tên phần tử gốc được xác định bởi lược đồ XML và không thể sửa đổi trực tiếp thông qua Aspose.Cells.
 ### Có phiên bản Aspose.Cells miễn phí để thử nghiệm không?
 Có, Aspose cung cấp một [dùng thử miễn phí](https://releases.aspose.com/) để bạn dùng thử Aspose.Cells trước khi mua giấy phép.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

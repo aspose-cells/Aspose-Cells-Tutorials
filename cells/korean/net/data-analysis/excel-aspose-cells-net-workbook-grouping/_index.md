@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 통합 문서 그룹화 및 요약 마스터하기
 
 Excel은 데이터 분석에 필수적인 도구이지만, 대용량 데이터 세트를 관리하는 것은 어려울 수 있습니다. Aspose.Cells for .NET을 사용하면 통합 문서를 손쉽게 초기화하고, 행이나 열을 그룹화하고, 요약 열을 설정하고, 파일을 효율적으로 저장할 수 있습니다. 이 가이드에서는 Excel 파일 관리를 향상시키는 이러한 기능들을 안내합니다.
@@ -193,11 +186,3 @@ Excel 실력을 한 단계 끌어올릴 준비가 되셨나요? 오늘 프로젝
 ---
 
 이 가이드를 따라 하면 Aspose.Cells for .NET을 사용하여 Excel 파일을 다루는 법을 익히는 데 한 걸음 더 다가갈 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

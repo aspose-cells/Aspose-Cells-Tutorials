@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ عامل القياس في ورقة العمل
 
 ## مقدمة
@@ -29,7 +23,6 @@
 - الترخيص: للحصول على الإمكانيات الكاملة، احصل على [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) أو فكر في شراء [رخصة كاملة](https://purchase.aspose.com/buy).
 
 تأكد من تثبيت Aspose.Cells لـ .NET. بعد أن يصبح كل شيء جاهزًا، لنبدأ باستيراد مساحات الأسماء اللازمة.
-
 
 ## استيراد الحزم
 
@@ -52,9 +45,7 @@ using System;
 string dataDir = "Your Document Directory";
 ```
 
-
 يُنشئ هذا السطر مسارًا للمجلد الذي سيتم حفظ ملف الإخراج فيه. استبدل `"Your Document Directory"` مع المسار الفعلي الذي تريد وضع ملف Excel فيه. الأمر بسيط، أليس كذلك؟ لننتقل إلى الخطوة التالية.
-
 
 ## الخطوة 2: إنشاء كائن المصنف
 
@@ -65,9 +56,7 @@ string dataDir = "Your Document Directory";
 Workbook workbook = new Workbook();
 ```
 
-
 هنا، نقوم بتهيئة ملف جديد `Workbook` كائن. تخيّل المصنف كملف Excel كامل يحتوي على عدة أوراق عمل. حاليًا، هو فارغ ولكنه جاهز لإجراء التعديلات.
-
 
 ## الخطوة 3: الوصول إلى ورقة العمل الأولى
 
@@ -78,9 +67,7 @@ Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` يُستخدم هنا للحصول على ورقة العمل الأولى. إذا كنت معتادًا على العمل مع Excel، ففكّر في هذا ببساطة كتحديد الورقة الأولى في مصنفك. نعمل على الورقة الأولى لتسهيل الأمور.
-
 
 ## الخطوة 4: تعيين عامل المقياس لورقة العمل
 
@@ -91,9 +78,7 @@ Worksheet worksheet = workbook.Worksheets[0];
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 في هذا السطر، نُطبّق عامل تحجيم بنسبة ١٠٠٪، مما يعني أن ورقة العمل ستعرض بحجمها الحقيقي. يمكنك تغيير هذه القيمة لتناسب احتياجاتك، مثل ضبطها إلى ٥٠ لعرض أصغر أو ١٥٠ لتكبيرها. هذا مفيد بشكل خاص لملاءمة البيانات في صفحة واحدة أو تعديلها لتناسب أجهزة مختلفة.
-
 
 ## الخطوة 5: احفظ المصنف مع تطبيق عامل القياس
 
@@ -104,9 +89,7 @@ worksheet.PageSetup.Zoom = 100;
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 هنا، نقوم بحفظ المصنف باسم الملف `ScalingFactor_out.xls`سيحتوي هذا الملف على ورقة العمل الخاصة بك مع تطبيق عامل القياس. تأكد من أن المسار المحدد (في `dataDir`) صحيح، لذلك لن تواجه أي مشاكل في العثور على الملف.
-
 
 ## خاتمة
 
@@ -128,11 +111,3 @@ workbook.Save(dataDir + "ScalingFactor_out.xls");
 
 ### هل أحتاج إلى ترخيص لاستخدام ميزة عامل التوسع في Aspose.Cells لـ .NET؟  
 يمكنك تجربته مع [نسخة تجريبية مجانية](https://releases.aspose.com/)، ولكن للحصول على الوظيفة الكاملة، أ [مؤقت](https://purchase.aspose.com/temporary-license/) أو يوصى باستخدام ترخيص مدفوع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

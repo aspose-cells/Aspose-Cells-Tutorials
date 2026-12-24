@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestimmte Spalte im Excel-Arbeitsblatt schützen
 
 ## Einführung
@@ -163,11 +157,3 @@ Aspose.Cells unterstützt eine Vielzahl von Formaten, darunter XLSX, XLS, CSV un
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Hilfe und Community-Support finden Sie bei der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

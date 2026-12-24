@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 調整 Excel 標籤列寬度
 
 ## 介紹
@@ -186,11 +179,3 @@ workbook.Save(dataDir + "output.xls");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 我們希望本指南對使用 Aspose.Cells for .NET 調整 Excel 標籤欄寬度有所幫助。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovaal toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -118,11 +112,3 @@ Aspose.Cells ondersteunt meerdere formaten, zoals onder andere XLSX, CSV en PDF.
 Ja, u kunt de lijnkleur van het ovaal wijzigen met behulp van de `Line.Color` eigendom.
 ### Is een licentie voor Aspose.Cells nodig?
 Hoewel u Aspose.Cells kunt uitproberen met een gratis proefperiode, heeft u een [licentie](https://purchase.aspose.com/buy) voor langdurig gebruik of voor toegang tot geavanceerde functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

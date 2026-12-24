@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中识别命名范围内的单元格
 
 ## 介绍
@@ -135,11 +129,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许开发人员以编程�
 
 ### 在哪里可以找到有关 Aspose.Cells 的更多信息？
 检查 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和 API 参考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

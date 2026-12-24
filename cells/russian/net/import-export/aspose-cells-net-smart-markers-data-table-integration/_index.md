@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер Aspose.Cells .NET: интеллектуальные маркеры и интеграция DataTable
 
 ## Введение
@@ -211,11 +204,3 @@ A: Убедитесь, что ваш DataTable правильно структу
 - **Скачать**: Получите последнюю версию Aspose.Cells с сайта [эта ссылка](https://releases.aspose.com/cells/net/).
 - **Покупка**: Изучите варианты лицензирования на сайте [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы изучить возможности [здесь](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิ Excel ด้วย Aspose.Cells สำหรับ .NET
 ตัวอย่างนี้สาธิตวิธีการสร้างเวิร์กบุ๊ก Excel การป้อนข้อมูลตัวอย่าง และสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนครอบคลุมถึงการสร้างเวิร์กบุ๊ก การเพิ่มข้อมูล การตั้งค่าป้ายหมวดหมู่ และการกำหนดค่าแผนภูมิ Aspose.Cells มอบ API ที่มีประสิทธิภาพสำหรับการสร้างและจัดการไฟล์ Excel โดยอัตโนมัติในแอปพลิเคชัน .NET ทำให้การสร้างแผนภูมิแบบไดนามิกด้วยโปรแกรมเป็นเรื่องง่าย  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 ในการใช้ Aspose.Cells สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
@@ -46,11 +35,3 @@
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

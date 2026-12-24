@@ -26,10 +26,6 @@ title: Utwórz zakres odniesienia przestawnego – Eksportuj obraz tabeli przest
 url: /pl/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz zakres odniesienia tabeli przestawnej – wyeksportuj obraz tabeli przestawnej jako PNG
 
 Potrzebujesz **utworzyć zakres odniesienia tabeli przestawnej** w skoroszycie Excel przy użyciu C#? Możesz także **wyeksportować obraz tabeli przestawnej** i **zapisać zakres Excela jako png** w kilku linijkach kodu. Z mojego doświadczenia, przekształcenie żywej tabeli przestawnej w statyczny obraz to wygodny sposób na osadzenie analiz w raportach, e‑mailach lub pulpitach nawigacyjnych bez przenoszenia całego skoroszytu.
@@ -232,8 +228,3 @@ Właśnie nauczyłeś się, jak **create pivot reference range**, **export pivot
 Od tego momentu możesz eksplorować eksport wsadowy, różne formaty obrazu (SVG, JPEG) lub nawet osadzanie PNG w PDF‑ach lub dokumentach Word. Możliwości są nieograniczone, gdy masz pivot zamknięty w statycznej grafice.
 
 Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

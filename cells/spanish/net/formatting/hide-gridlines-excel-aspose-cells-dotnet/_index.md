@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Ocultar líneas de cuadrícula en Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -151,12 +143,3 @@ Siguiendo este tutorial, aprendió a usar Aspose.Cells para .NET para ocultar l�
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a experimentar con Aspose.Cells hoy y lleve la manipulación de sus archivos de Excel al siguiente nivel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

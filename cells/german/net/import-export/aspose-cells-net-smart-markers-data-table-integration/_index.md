@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Smart Markers & DataTable-Integration
 
 ## Einführung
@@ -211,11 +204,3 @@ A: Besuchen [Lizenzierungsseite von Aspose](https://purchase.aspose.com/temporar
 - **Herunterladen**: Holen Sie sich die neueste Version von Aspose.Cells von [dieser Link](https://releases.aspose.com/cells/net/).
 - **Kaufen**: Entdecken Sie Lizenzierungsoptionen unter [Asposes Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu erkunden [Hier](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

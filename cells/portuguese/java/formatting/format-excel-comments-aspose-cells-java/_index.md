@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a formatação de comentários do Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -202,12 +195,3 @@ Se você tiver alguma dúvida ou precisar de ajuda, visite o [Fórum de suporte 
 
 **3. Como lidar com arquivos grandes do Excel de forma eficiente?**
 - Otimize o uso de memória e as estruturas de dados conforme descrito na seção considerações de desempenho.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

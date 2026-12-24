@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java को लागू करें: सूत्रों के साथ सशर्त स्वरूपण में महारत हासिल करें
 
 ## परिचय
@@ -232,11 +225,3 @@ workbook.save(outDir + "/CFBasedOnFormula_out.xls", SaveFormat.EXCEL_97_TO_2003)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन चरणों और संसाधनों का पालन करके, आप अपनी परियोजनाओं में Aspose.Cells for Java को प्रभावी ढंग से लागू करने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

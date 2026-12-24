@@ -26,10 +26,6 @@ title: Cellastílus létrehozása C#‑ban – Hogyan alkalmazz stílust egy cel
 url: /hu/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellastílus létrehozása C#‑ban – Teljes útmutató a stílusok alkalmazásához és a szöveg középre helyezéséhez
 
 Valaha szükséged volt már **create cell style** létrehozására egy Excel munkalapon, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok automatizálási projektben a **apply style to cell** objektumok alkalmazásának képessége a közönséges táblázat és a kifinomult jelentés közötti különbség.
@@ -228,8 +224,3 @@ Ha kíváncsi vagy a következő lépésekre, próbáld ki:
 Ne feledd, a formázás ugyanolyan mértékben a olvashatóságról szól, mint az esztétikáról. Kísérletezz, iterálj, és hamarosan a táblázataid olyan professzionálisak lesznek, mint a kódod.
 
 *Boldog kódolást!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

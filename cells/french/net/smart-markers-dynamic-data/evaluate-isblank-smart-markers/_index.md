@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Évaluer IsBlank avec des marqueurs intelligents dans Aspose.Cells
 
 ## Introduction
@@ -118,11 +112,3 @@ Si l'ensemble de données est vide, les marqueurs intelligents ne seront remplis
 Bien qu'un essai gratuit soit disponible, une utilisation continue nécessitera l'achat d'une licence. Plus d'informations sont disponibles ici. [ici](https://purchase.aspose.com/buy).
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez trouver du soutien dans le [Forum Aspose](https://forum.aspose.com/c/cells/9) où la communauté et le support technique sont actifs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

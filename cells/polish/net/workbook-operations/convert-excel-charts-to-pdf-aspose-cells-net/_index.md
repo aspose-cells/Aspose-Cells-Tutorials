@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj wykresy Excela do PDF za pomocą Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -190,12 +183,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak konwertować wyk
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz bezproblemowo integrować dane Excela ze swoimi aplikacjami i udostępniać je w powszechnie dostępnych formatach, takich jak PDF. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

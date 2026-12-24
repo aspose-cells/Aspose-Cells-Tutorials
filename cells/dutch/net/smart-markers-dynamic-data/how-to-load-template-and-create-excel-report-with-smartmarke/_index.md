@@ -24,10 +24,6 @@ title: Hoe een sjabloon te laden en een Excel‑rapport te maken met SmartMarker
 url: /nl/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een sjabloon te laden en een Excel‑rapport te maken met SmartMarker
 
 Heb je je ooit afgevraagd **how to load template** en dit om te zetten in een gepolijst Excel‑rapport met slechts een paar regels C#? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst proberen rapportage te automatiseren. Het goede nieuws is dat je met Aspose.Cells SmartMarker **process excel template**‑bestanden kunt verwerken, automatisch werkbladen kunt hernoemen wanneer nodig, en een voltooid werkboek kunt genereren zonder Excel te openen.
@@ -245,8 +241,3 @@ Klaar voor de volgende uitdaging? Probeer de processor te voeden met een `DataTa
 Heb je vragen, of een lastig randgeval ontdekt? Laat een reactie achter—laten we het gesprek gaande houden. Veel plezier met coderen! 
 
 ![Hoe sjabloon te laden in Excel met SmartMarker](/images/how-to-load-template-excel.png "hoe sjabloon te laden")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

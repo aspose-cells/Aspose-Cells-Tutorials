@@ -43,10 +43,6 @@ title: Excel'i TSV Olarak Kaydet – Çalışma Sayfalarını Metne Dışa Aktar
 url: /tr/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i TSV Olarak Kaydet – Çalışma Sayfalarını Metne Aktarmanın Tam Kılavuzu
 
 Hiç **Excel'i TSV olarak kaydetmek** istediğinizde hangi API çağrısını kullanacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, bir elektronik tabloyu aşağı akış işlemleri için sekme‑ayırıcı bir dosyaya dönüştürmeye çalışırken bir engelle karşılaşıyor. İyi haber? Birkaç Java satırı ve Aspose.Cells ile bir çalışma sayfasını metne, çalışma sayfasını düz metne ve hatta Excel veri dizesini sorunsuz bir şekilde dışa aktarabilirsiniz.
@@ -267,8 +263,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

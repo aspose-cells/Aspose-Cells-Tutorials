@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров формата столбца
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.Cells для .NET — это библиотека, которая поз�
 Да, Aspose.Cells для .NET поддерживает как .NET Framework, так и .NET Core.
 ### Могу ли я попробовать Aspose.Cells перед покупкой?  
 Да, вы можете получить [бесплатная пробная версия](https://releases.aspose.com/) или запросить [временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

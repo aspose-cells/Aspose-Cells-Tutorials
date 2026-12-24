@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja ładowania Java Excel za pomocą Aspose.Cells: Implementacja niestandardowych filtrów arkusza kalkulacyjnego w celu zwiększenia wydajności
 
 ## Wstęp
@@ -190,11 +183,3 @@ Gotowy, aby przenieść swoje umiejętności przetwarzania Java i Excel na wyżs
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego [Strona wydania Aspose](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję na przeprowadzanie testów w [Portal licencji tymczasowych Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Uzyskaj pomoc i omów problemy na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

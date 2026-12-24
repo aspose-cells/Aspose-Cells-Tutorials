@@ -52,10 +52,6 @@ title: Cách tải dữ liệu Excel một cách lười biếng trong Python �
 url: /vi/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải dữ liệu Excel một cách lười trong Python – Hướng dẫn đầy đủ
 
 Cách tải lazy các workbook Excel lớn trong Python là một thách thức phổ biến đối với bất kỳ ai phải xử lý hàng gigabyte dữ liệu. Đã bao giờ bạn mở một bảng tính và thấy script của mình chậm hẳn không? Trong tutorial này bạn sẽ khám phá **cách tải lazy** dữ liệu một cách hiệu quả, **cách bind worksheet** vào GridJs, **cách limit columns**, và **cách get config** cho thành phần GridJs phía client — tất cả đều dựa trên workflow `load excel workbook python` đơn giản.
@@ -253,14 +249,8 @@ Tiếp theo bạn muốn làm gì? Hãy thử thay endpoint REST bằng một wr
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm code mẫu đầy đủ với giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

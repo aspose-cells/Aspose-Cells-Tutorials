@@ -45,10 +45,6 @@ title: Como definir a localidade em uma planilha Java usando Aspose.Cells
 url: /pt/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir o locale em uma pasta de trabalho Java usando Aspose.Cells
 
 Definir o locale em uma pasta de trabalho Java é um requisito comum quando você precisa adaptar sua planilha a diferentes regiões. Neste guia, você aprenderá como definir o locale, alterar o idioma da pasta de trabalho e definir o calendário para japonês usando a API Aspose.Cells.
@@ -247,8 +243,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Formato de Data Aspose Cells: Como Definir Formato de Data Personalizado em Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [Como Definir Idioma em Arquivos Excel Usando Aspose.Cells .NET para Suporte Multilíngue](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Como definir formato numérico de célula e converter datas japonesas em C# usando Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

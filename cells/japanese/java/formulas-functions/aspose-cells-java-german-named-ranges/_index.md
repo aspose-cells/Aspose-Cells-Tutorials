@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用してドイツ語ロケールで名前付き範囲の数式を管理する
 
 ## 導入
@@ -163,11 +156,3 @@ Aspose.Cells を使用する際に最適なパフォーマンスを確保する�
 - **購入**広範囲に使用する場合はフルライセンスの取得を検討してください [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**機能をテストする [無料トライアル](https://releases.aspose.com/cells/java/) または取得する [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加してサポートを受ける [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

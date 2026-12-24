@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và cấu hình hộp văn bản trong Excel bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -147,11 +140,3 @@ A: Mặc dù Aspose.Cells cho phép linh hoạt trong việc tạo hình dạng,
 - **Cộng đồng hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có đủ khả năng để bắt đầu tích hợp Aspose.Cells Java vào các dự án của mình để nâng cao khả năng định dạng và tự động hóa Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

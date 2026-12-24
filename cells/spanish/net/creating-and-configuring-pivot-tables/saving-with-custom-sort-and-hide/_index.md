@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar tablas dinámicas con ordenamiento personalizado y ocultamiento en .NET
 
 ## Introducción
@@ -116,11 +110,3 @@ Puede solicitar una licencia temporal a través de [página de licencia temporal
 Para cualquier duda o incidencia podéis visitar la [Foro de Aspose](https://forum.aspose.com/c/cells/9), donde encontrarás apoyo de la comunidad y del equipo de Aspose.
 ### ¿Hay una prueba gratuita disponible para Aspose.Cells?
 ¡Sí! Puedes descargar una versión de prueba gratuita de Aspose.Cells para probar sus funciones antes de comprarla. Visita [página de prueba gratuita](https://releases.aspose.com/) Para empezar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hogyan adjon megjegyzést az Excelhez az Aspose.Cells okos jelölőkkel
 url: /hu/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk megjegyzést az Excelhez az Aspose.Cells okos jelölők használatával
 
 Ha programozott módon **add comment to Excel**-t kell hozzáadni, ez az útmutató egy tömör, termelésre kész megoldást mutat be az Aspose.Cells okos jelölők használatával. Akár jelentéseket generálsz, adatokat annotálsz, vagy audit nyomvonalat építesz, pontosan látni fogod, hogyan illeszthetsz megjegyzést egy cellába manuális szerkesztés nélkül.
@@ -223,8 +219,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Megjegyzés hozzáadása Excelhez – Hogyan töltsünk fel egy Excel sablont okos jelölőkkel](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Kép hozzáadása Excel megjegyzéshez az Aspose.Cells for Java-val: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Megjegyzés automatizálása az Excel okos jelölőkkel az Aspose.Cells for Java segítségével](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir la largeur des colonnes en pixels avec Aspose.Cells .NET
 
 ## Introduction
@@ -173,11 +166,3 @@ Dans ce guide, vous avez appris à définir la largeur des colonnes en pixels à
 - **Soutien**:Rejoignez le forum communautaire pour obtenir du soutien et des discussions.
 
 En suivant ce guide complet, vous pourrez définir en toute confiance la largeur des colonnes en pixels dans vos fichiers Excel avec Aspose.Cells .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

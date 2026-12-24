@@ -23,10 +23,6 @@ title: Excel से PPT बनाएं – पूर्ण C# ऑटोमे�
 url: /hi/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से PPT बनाएं – पूर्ण C# ऑटोमेशन गाइड
 
 क्या आपने कभी सोचा है कि PowerPoint को मैन्युअली खोले बिना **Excel से PPT कैसे बनाएं**? आप अकेले नहीं हैं। कई डेवलपर्स को स्प्रेडशीट को तुरंत स्लाइड डेक में बदलने की जरूरत पड़ती है, चाहे वह साप्ताहिक रिपोर्ट, सेल्स डैशबोर्ड, या ऑटोमेटेड ईमेल न्यूज़लेटर के लिए हो। अच्छी खबर? कुछ ही C# लाइनों के साथ आप **Excel को PPT में बदल सकते** हैं, और यहाँ तक कि **Excel से PPT को ऑटोमेट** भी कर सकते हैं, बड़े वर्कफ़्लो का हिस्सा बनाकर।
@@ -266,8 +262,3 @@ A: Aspose.Cells दृश्यमान डेटा और चार्ट्�
 
 **Q: क्या मैं PowerPoint 97‑2003 (`.ppt`) को टारगेट कर सकता हूँ `.pptx` की बजाय?**  
 A: हाँ—सिर्फ `SaveFormat` एनेम बदलें: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

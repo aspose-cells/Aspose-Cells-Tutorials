@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So deaktivieren Sie Frame-Skripte und Dokumenteigenschaften während des HTML-Exports mit Aspose.Cells für Java
 
 ## Einführung
@@ -156,11 +149,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie die [offizielle Dok
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells und verbessern Sie Ihre Java-Anwendungen durch die nahtlose Verarbeitung von Excel-Daten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

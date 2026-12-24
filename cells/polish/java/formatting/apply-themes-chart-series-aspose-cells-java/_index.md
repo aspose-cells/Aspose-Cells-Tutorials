@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować motywy do serii wykresów w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -185,11 +178,3 @@ Nauczyłeś się, jak stosować motywy do serii wykresów za pomocą Aspose.Cell
 - **Bezpłatna wersja próbna:** [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

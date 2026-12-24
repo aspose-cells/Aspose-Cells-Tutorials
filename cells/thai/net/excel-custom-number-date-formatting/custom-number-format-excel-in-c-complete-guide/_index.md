@@ -25,10 +25,6 @@ title: การกำหนดรูปแบบตัวเลขแบบก�
 url: /th/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบตัวเลขแบบกำหนดเองใน Excel – บทเรียน Full‑Stack C#
 
 เคยสงสัยไหมว่าจะแปลงสไตล์ **custom number format excel** อย่างไรโดยตรงจาก C#? บางทีคุณอาจเคยลองส่ง DataTable ไปยังสเปรดชีตแล้วเห็นแค่ตัวเลขธรรมดา ไม่มีสีและไม่มีการจัดรูปแบบสกุลเงิน นั่นเป็นปัญหาที่พบบ่อย—โดยเฉพาะเมื่อคุณต้องการรายงานที่ดูเป็นมืออาชีพสำหรับผู้มีส่วนได้ส่วนเสีย
@@ -290,8 +286,3 @@ Aspose จะใช้สไตล์เริ่มต้นกับคอล�
 ## สรุป
 
 เราได้ครอบคลุมทุกอย่างที่คุณต้องการเพื่อ **custom number format excel** ไฟล์จาก C#: ดึงข้อมูลจาก `DataTable`, **import datatable to excel**, ใช้ **set column background color**, ใช้ **format column as currency**, และสุดท้าย **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

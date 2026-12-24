@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Aspose.Cells untuk Java: Menguasai Pencarian Sel Berbasis Gaya di Excel
 
 ## Bevezetés
@@ -191,12 +184,3 @@ A4: Pastikan gaya sel sama persis dan lembar kerja dimuat dengan benar. Periksa 
 A5: Gunakan `save()` metode pada suatu `Workbook` objek, yang menentukan jalur keluaran.
 
 Untuk sumber daya lebih lanjut, Anda dapat mengunjungi [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/), atau jika Anda memiliki pertanyaan spesifik, hubungi mereka [támogató fórum](https://forum.aspose.com/c/cells/9)Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

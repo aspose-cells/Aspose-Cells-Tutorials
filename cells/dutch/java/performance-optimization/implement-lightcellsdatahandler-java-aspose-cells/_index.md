@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # LightCellsDataHandler implementeren in Java met behulp van Aspose.Cells
 
 ## Invoering
@@ -200,11 +193,3 @@ In deze gids hebt u geleerd hoe u `LightCellsDataHandler` in Java met Aspose.Cel
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Door deze handleiding te volgen, bent u goed op weg om Excel-bestandsverwerking in Java onder de knie te krijgen met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

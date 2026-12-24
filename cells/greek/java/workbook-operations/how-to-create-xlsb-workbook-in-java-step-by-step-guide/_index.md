@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε ένα βιβλίο εργασία
 url: /el/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας XLSB σε Java – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **να δημιουργήσετε βιβλίο εργασίας XLSB σε Java**, αυτό το tutorial σας δείχνει τα ακριβή βήματα για να το κάνετε με το Aspose.Cells. Θα μάθετε επίσης πώς να **αποθηκεύσετε το βιβλίο εργασίας ως XLSB** προσθέτοντας προσαρμοσμένες ιδιότητες φύλλου εργασίας, ώστε το αρχείο να είναι έτοιμο για επεξεργασία ή αναφορά.
@@ -190,8 +186,3 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 - [Πώς να αποθηκεύσετε αρχεία xlsb με προσαρμοσμένες ιδιότητες χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Δημιουργία νέου βιβλίου εργασίας Aspose – προσθήκη προσαρμοσμένης ιδιότητας Excel και αποθήκευση ως XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Δημιουργία βιβλίου εργασίας Excel σε Java χρησιμοποιώντας το Aspose.Cells – Πλήρης Οδηγός](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

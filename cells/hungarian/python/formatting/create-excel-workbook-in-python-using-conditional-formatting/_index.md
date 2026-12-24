@@ -36,10 +36,6 @@ title: Excel munkafüzet létrehozása Pythonban feltételes formázással
 url: /hu/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban feltételes formázással
 
 Ha **excel workbook python** szkripteket szeretnél készíteni, amelyek automatikusan kiemelik a dátumokat, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan **állíts be cella háttérszínt**, adj hozzá egy „Tegnap” szabályt, és mentsd el a fájlt – mindezt az Aspose.Cells for Python segítségével.
@@ -253,8 +249,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Az Excel cellaformázás és munkafüzet‑kezelés elsajátítása Aspose.Cells for .NET segítségével](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel automatizálás Aspose.Cells .NET‑vel: munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hogyan hozzunk létre munkafüzet‑szintű névvel ellátott tartományokat Excelben az Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

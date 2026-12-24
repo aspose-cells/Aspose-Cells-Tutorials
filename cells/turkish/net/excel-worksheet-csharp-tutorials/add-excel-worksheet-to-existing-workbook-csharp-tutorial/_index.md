@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mevcut Çalışma Kitabına Excel Çalışma Sayfası Ekleme C# Eğitimi
 
 ## giriiş
@@ -152,11 +146,3 @@ Destek bulabilir ve sorularınızı sorabilirsiniz [destek forumu](https://forum
 
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Aspose'un web sitesinden geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

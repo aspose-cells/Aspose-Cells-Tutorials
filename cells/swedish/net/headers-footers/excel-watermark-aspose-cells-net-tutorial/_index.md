@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till vattenstämplar i Excel med hjälp av Aspose.Cells .NET
 
 dagens digitala värld är det avgörande att skydda känsliga data när man delar dokument som kalkylblad. Att lägga till vattenstämplar – en subtil men kraftfull visuell signal – kan indikera konfidentialitet eller ägarskap. Den här omfattande guiden guidar dig genom att använda Aspose.Cells för .NET för att lägga till och anpassa vattenstämpeltexteffekter i Excel-ark.
@@ -171,12 +164,3 @@ Utforska ytterligare anpassningsalternativ i [Aspose.Cells-dokumentation](https:
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Nu när du har kunskapen är det dags att omsätta dessa tekniker i praktiken och säkra dina Excel-dokument effektivt!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

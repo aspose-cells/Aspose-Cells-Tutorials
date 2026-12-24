@@ -51,10 +51,6 @@ title: Excel-werkmap maken in C# en opslaan als XLSB
 url: /nl/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel‑werkmap C# en sla op als XLSB
 
 Als je een **Excel‑werkmap C#** moet **maken** voor een rapportageroutine, wil je waarschijnlijk ook dat het bestand extra metadata bevat, zoals de eigenaar van het rapport. Deze tutorial laat zien hoe je een **werkblad‑aangepaste eigenschap** kunt **instellen** en vervolgens de **werkmap kunt opslaan als XLSB** in één reproduceerbare workflow.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

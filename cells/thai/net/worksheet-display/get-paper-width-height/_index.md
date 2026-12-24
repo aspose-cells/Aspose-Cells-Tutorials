@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับความกว้างและความสูงของกระดาษสำหรับการพิมพ์เวิร์กชีต
 
 ## การแนะนำ
@@ -91,12 +85,3 @@ Aspose.Cells นำเสนอเวอร์ชันทดลองใช้�
 Aspose.Cells รองรับขนาดกระดาษต่างๆ รวมถึง A2, A3, A4, Letter และอื่นๆ อีกมากมาย
 ### ฉันสามารถหาทรัพยากรเพิ่มเติมหรือการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถตรวจสอบได้ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อช่วยเหลือชุมชนและ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับบทช่วยสอนและเอกสารอ้างอิง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

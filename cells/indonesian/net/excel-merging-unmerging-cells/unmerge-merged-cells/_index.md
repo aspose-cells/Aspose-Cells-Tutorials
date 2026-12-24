@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memisahkan Sel yang Digabung di Excel
 
 ## Bevezetés
@@ -151,11 +145,3 @@ Ya, Aspose.Cells kompatibel dengan .NET Core, membuatnya serbaguna untuk berbaga
 
 ### Hol találok további dokumentációt az Aspose.Cells-ről?  
 Anda dapat menjelajahi dokumentasi lengkap di [Halaman Referensi Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

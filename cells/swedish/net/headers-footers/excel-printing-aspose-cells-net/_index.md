@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excels utskriftsfunktioner med Aspose.Cells .NET
 
 ## Introduktion
@@ -236,11 +229,3 @@ Dessa utskriftsfunktioner är särskilt användbara i scenarier som:
 4. **Utbildningsmaterial**Producera tydligt tryckt material för utbildningsändamål.
 
 Genom att bemästra dessa funktioner kan du avsevärt förbättra kvaliteten och effektiviteten i dina Excel-dokumentpresentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

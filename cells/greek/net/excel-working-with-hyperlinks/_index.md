@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με υπερσυνδέσμους στο Excel
 
 ## Εισαγωγή
@@ -35,11 +29,3 @@
 Μάθετε να προσθέτετε εσωτερικούς συνδέσμους σε κελιά σε φύλλα Excel χρησιμοποιώντας το Aspose.Cells για .NET. Βελτιώστε την πλοήγηση στα υπολογιστικά σας φύλλα χωρίς κόπο.
 ### [Προσθήκη συνδέσμου σε διεύθυνση URL στο Excel](./add-link-to-url/)
 Ανακαλύψτε πώς να προσθέσετε εύκολα έναν υπερσύνδεσμο URL στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το λεπτομερές σεμινάριο. Βελτιστοποιήστε τα υπολογιστικά σας φύλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

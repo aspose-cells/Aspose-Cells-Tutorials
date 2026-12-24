@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie den Formtyp von Datenbeschriftungen in Diagrammen mit Aspose.Cells .NET fest
 
 ## Einführung
@@ -151,11 +144,3 @@ Versuchen Sie noch heute, diese Lösung zu implementieren, um Ihre Datenpräsent
 - **Kostenlose Testversion**: Starten Sie noch heute mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Testen Sie Aspose.Cells vollständig, indem Sie eine temporäre Lizenz erwerben von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil oder suchen Sie Hilfe im [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

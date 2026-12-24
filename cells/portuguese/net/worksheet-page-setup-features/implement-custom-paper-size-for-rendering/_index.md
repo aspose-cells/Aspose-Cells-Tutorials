@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar tamanho de papel personalizado na planilha para renderização
 
 ## Introdução
@@ -95,11 +89,3 @@ Você pode salvar sua pasta de trabalho em vários formatos, incluindo XLSX, XLS
 O Aspose.Cells oferece um teste gratuito; no entanto, é necessário adquirir uma licença para uso contínuo além do período de teste. Você pode explorar mais [aqui](https://purchase.aspose.com/buy).
 ### Onde posso obter suporte se tiver problemas?
 Você pode obter suporte e se envolver com a comunidade no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

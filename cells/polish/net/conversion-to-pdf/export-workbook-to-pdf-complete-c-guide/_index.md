@@ -25,10 +25,6 @@ title: Eksportowanie skoroszytu do PDF – Kompletny przewodnik C#
 url: /pl/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie skoroszytu do PDF – Kompletny przewodnik C#
 
 Eksportowanie skoroszytu do PDF jest częstym wymogiem, gdy trzeba udostępnić raporty interesariuszom, którzy nie mają zainstalowanego Excela. W tym samouczku pokażemy także, jak **wyeksportować wykresy do PowerPoint**, skopiować **arkusz tabeli przestawnej** oraz osadzić czcionki, aby PDF wyglądał dokładnie tak jak projekt na ekranie.  
@@ -225,8 +221,3 @@ Operacja kopiowania obejmuje pamięć podręczną, nie zewnętrzne połączenie.
 
 - **Dynamiczne źródła danych** – Dowiedz się, jak podawać JSON lub DataTable do Smart Markers w celu raportowania w czasie rzeczywistym.  
 - **Zaawansowane stylowanie PDF** – Zbadaj `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية حفظ المصنف كملف PDF مع الدقة العددي�
 url: /ar/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف PDF مع الدقة العددية في Java
 
 إذا كنت بحاجة إلى **save workbook as PDF** مع الحفاظ على التنسيق العددي الدقيق، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم **export Excel to PDF**، التحكم في عدد الأرقام المهمة، وضمان أن ملف PDF الناتج يطابق دقة جدول البيانات الخاص بك.
@@ -160,8 +156,3 @@ import com.aspose.cells.PdfSaveOptions;
 - [كيفية تصدير PDF من Excel – دليل كامل لحفظ المصنف كملف PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [كيفية ضبط خيارات PDF في C# – تصدير Excel إلى PDF مع تحكم كامل](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [حفظ المصنف كملف PDF في C# – تصدير Excel إلى PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

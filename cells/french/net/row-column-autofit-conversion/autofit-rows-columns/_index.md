@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustement automatique des lignes et des colonnes dans Aspose.Cells .NET
 
 ## Introduction
@@ -87,11 +81,3 @@ Absolument ! Vous pouvez essayer Aspose.Cells gratuitement en visitant [ce lien
 Vous pouvez explorer toutes les fonctionnalités d'Aspose.Cells en détail sur leur [page de documentation](https://reference.aspose.com/cells/net/).
 ### Que faire si je rencontre des problèmes lors de l’utilisation d’Aspose.Cells ?
 Pour toute question ou problème, vous pouvez obtenir de l'aide sur le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

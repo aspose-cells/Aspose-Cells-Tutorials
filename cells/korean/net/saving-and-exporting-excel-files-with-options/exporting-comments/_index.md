@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일을 HTML로 저장하는 동안 주석 내보내기
 
 ## 소개
@@ -87,11 +81,3 @@ ExportCommentsWhileSavingExcelFileToHtml executed successfully.
 Aspose.Cells는 주석 배치를 자동으로 처리하여 Excel 파일에서처럼 적절한 위치에 주석이 표시되도록 합니다.
 ### Aspose.Cells는 모든 버전의 Excel과 호환됩니까?  
 네, Aspose.Cells는 모든 주요 Excel 버전에서 작동하도록 설계되어 XLS, XLSX 또는 기타 Excel 형식이든 파일과의 호환성을 보장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

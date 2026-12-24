@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Data di Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -211,12 +204,3 @@ Untuk memperdalam pengetahuan Anda, pertimbangkan untuk menjelajahi fitur yang l
 - **Vásárlás és licencelés**: Jelajahi opsi pembelian dan dapatkan lisensi sementara di [Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
 Bereksperimenlah dengan apa yang telah Anda pelajari hari ini, dan jangan ragu untuk menghubungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk pertanyaan atau bantuan apa pun. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

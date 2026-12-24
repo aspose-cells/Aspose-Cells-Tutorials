@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergelijkbare randstijlen programmatisch exporteren in Excel
 
 ## Invoering
@@ -90,11 +84,3 @@ Jazeker! Aspose.Cells ondersteunt meerdere formaten, zoals XLSX, CSV, PDF en mee
 Ondersteuning is beschikbaar via de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp aan de gemeenschap.
 ### Hoe download ik Aspose.Cells?
 U kunt het rechtstreeks downloaden van de [Aspose.Cells Releases-pagina](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

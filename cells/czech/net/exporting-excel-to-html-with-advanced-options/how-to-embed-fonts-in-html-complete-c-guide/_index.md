@@ -22,10 +22,6 @@ title: Jak vložit fonty do HTML – Kompletní průvodce C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do HTML – Kompletní průvodce v C#  
 
 Už jste se někdy zamysleli **jak vložit písma do HTML** při exportu sešitu Excel? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když vygenerované HTML vypadá na jejich počítači dobře, ale na jiném zařízení ztratí typografii. Dobrá zpráva? S Aspose.Cells pro .NET můžete vložit přesné soubory písem přímo do výstupu HTML – žádné chybějící glyfy.  
@@ -190,8 +186,3 @@ Probrali jsme **jak vložit písma do HTML** pomocí Aspose.Cells, ukázali důl
 Připraveni na další krok? Zkuste vyměnit vložené písmo za vlastní firemní typografii, nebo experimentujte s režimem vložení `Subset`, abyste udrželi HTML lehké. Stejný vzor funguje pro PDF, obrázky a dokonce i CSV exporty – stačí změnit třídu `SaveOptions`.  
 
 Máte další otázky ohledně vkládání písem, práce s vzorci nebo triků s tiskovou oblastí? Zanechte komentář níže nebo mě kontaktujte na fórech komunity Aspose. Šťastné programování!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

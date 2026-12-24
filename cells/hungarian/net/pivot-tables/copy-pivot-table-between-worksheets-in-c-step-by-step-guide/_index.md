@@ -34,10 +34,6 @@ title: Pivot tábla másolása munkalapok között C#‑ban – lépésről‑l�
 url: /hu/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása munkalapok között C#‑ban – lépésről‑lépésre útmutató
 
 Ha **pivot táblát** kell másolni egy munkalapról a másikra egy .xlsx fájlban, ez az útmutató pontosan megmutatja, hogyan teheted ezt C#‑ban. Megtanulod, hogyan **load Excel workbook C#**, meghatározd a megfelelő tartományokat, és **copy range to worksheet**, miközben a pivot érintetlen marad. A megoldás az Aspose.Cells .NET‑tel működik, egy olyan könyvtárral, amely a másolás során megőrzi a pivot definíciókat.
@@ -170,8 +166,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Új munkafüzet létrehozása – Hogyan másoljunk munkalapot pivot táblával](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Új Excel munkafüzet – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Hogyan másoljunk tartományt pivot táblákkal C#‑ban – Teljes útmutató](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

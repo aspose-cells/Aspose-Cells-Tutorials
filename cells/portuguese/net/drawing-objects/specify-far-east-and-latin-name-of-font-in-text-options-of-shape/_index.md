@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma pasta de trabalho do Excel com fontes do Extremo Oriente e Latinas
 
 Este exemplo demonstra como usar o Aspose.Cells para .NET para criar uma pasta de trabalho do Excel, adicionar uma caixa de texto a uma planilha e definir nomes de fontes do Extremo Oriente e da América Latina para o texto dentro dessa caixa de texto. O código demonstra como inicializar o espaço de trabalho, manipular elementos da planilha e salvar a pasta de trabalho com formatação de fonte específica, adaptada para diversos requisitos de idioma.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 1. Instalar Aspose.Cells para .NET: 
    - Use o Gerenciador de Pacotes NuGet no seu projeto do Visual Studio:
@@ -40,11 +29,3 @@ Este exemplo demonstra como usar o Aspose.Cells para .NET para criar uma pasta d
 Para adquirir uma licença, acesse [Página de compra da Aspose](https://purchase.aspose.com/buy).  
 Para documentação completa, visite [Documentação do Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar a referência completa da API, confira [Referência da API Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

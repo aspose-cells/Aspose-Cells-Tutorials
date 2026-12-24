@@ -70,10 +70,6 @@ title: Criar pasta de trabalho Excel em Python e definir o fundo da célula
 url: /pt/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pasta de trabalho Excel em Python e definir cor de fundo da célula
 
 Crie uma pasta de trabalho Excel em Python e aplique formatação condicional com apenas algumas linhas de código. Este tutorial mostra **como criar arquivos excel** programaticamente, definir a cor de fundo da célula, ajustar automaticamente as colunas do Excel e preencher datas no Excel usando a biblioteca Aspose.Cells.
@@ -235,8 +231,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Criar Pasta de Trabalho Excel Python – Guia Completo](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Criar Pasta de Trabalho Excel Python – Guia Completo Passo a Passo](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Criar Pasta de Trabalho Excel Python – Guia Completo com Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

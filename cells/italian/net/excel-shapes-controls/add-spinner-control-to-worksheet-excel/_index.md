@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere il controllo Spinner al foglio di lavoro in Excel
 
 ## Introduzione
@@ -128,11 +122,3 @@ Aspose.Cells offre una prova gratuita, ma per l'uso in produzione è richiesta u
 Per supporto, visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) dove puoi porre domande e trovare risposte.
 ### È possibile aggiungere più Spinner allo stesso foglio di lavoro?
 Assolutamente! Puoi aggiungere tutti gli Spinner che desideri seguendo la stessa procedura per ogni controllo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

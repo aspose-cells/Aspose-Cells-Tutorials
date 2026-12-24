@@ -49,12 +49,6 @@ url: /pl/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać wykres w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik
 
 ## Wprowadzenie
@@ -211,17 +205,8 @@ Stosowanie tych najlepszych praktyk zapewnia płynne działanie nawet przy arkus
 **Testowane z:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz skoroszyt i dodaj wykresy przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Opanuj Excel z Aspose.Cells Java: Tworzenie skoroszytu i dostosowywanie wykresów](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Jak dodać etykiety do wykresów Excel przy użyciu Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

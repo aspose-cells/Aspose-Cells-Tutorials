@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottenere collegamenti ipertestuali in un intervallo in .NET
 
 ## Introduzione
@@ -113,11 +107,3 @@ La versione di prova potrebbe presentare alcune limitazioni di funzionalità, co
 Per utilizzare efficacemente la libreria si consiglia una conoscenza di base della programmazione in C# o .NET.
 ### Come posso ottenere supporto se ho problemi con Aspose.Cells?
 Puoi accedere al forum di supporto [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

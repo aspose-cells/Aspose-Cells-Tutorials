@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 도형과 텍스트를 회전하는 방법
 
 ## 소개
@@ -138,11 +131,3 @@ A: 방문 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 포괄�
 - **지원하다**: 문의사항이 있으시면 지원 포럼을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 
 오늘부터 Aspose.Cells for .NET을 활용하여 Excel 문서를 향상시키고 데이터 표현의 새로운 가능성을 발견해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

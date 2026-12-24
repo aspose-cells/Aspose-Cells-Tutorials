@@ -59,10 +59,6 @@ title: تعيين تنسيق رقم الخلية وتحويل التواريخ �
 url: /ar/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق رقم الخلية وتحويل التواريخ اليابانية في C#
 
 إذا كنت بحاجة إلى **تعيين تنسيق رقم الخلية** في مشروع أتمتة Excel باستخدام C#، فإن هذا الدليل يوضح لك كيفية **تطبيق تنسيق تاريخ Excel** وإجراء **تحويل تاريخ Excel في C#** لتواريخ العصور اليابانية. ستحصل على مثال كامل قابل للتنفيذ يحول سلسلة عصر ريوا (مثال: `R3/04/01`) إلى التاريخ الميلادي `2021‑04‑01`.
@@ -241,8 +237,3 @@ wb.CalculateFormula();
 - [set excel date format in C# – Complete Step‑by‑Step Guide](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [How to apply a custom number format excel in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyicilerde Dinamik Formülleri Kullanın Aspose.Cells
 
 ## giriiş 
@@ -82,11 +76,3 @@ Kapsamlı dokümantasyonu inceleyebilirsiniz [Burada](https://reference.aspose.c
 Evet! Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose.Cells indirme sayfası](https://releases.aspose.com/).
 ### Aspose.Cells kullanırken sorunlarla karşılaşırsam ne yapmalıyım?  
 Destek almak için şuraya başvurabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9) Herhangi bir sorun veya sorunuz varsa yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

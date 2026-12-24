@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des lignes dans Excel à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -190,11 +183,3 @@ Prêt à mettre ces connaissances en pratique ? Commencez par expérimenter ave
 - **Soutien:** [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet vise à vous fournir les connaissances et les outils nécessaires pour utiliser efficacement Aspose.Cells Java et améliorer vos documents Excel. Commencez à mettre en œuvre ces techniques dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

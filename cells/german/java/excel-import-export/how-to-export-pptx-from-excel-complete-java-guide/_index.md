@@ -51,10 +51,6 @@ title: Wie man PPTX aus Excel exportiert – kompletter Java-Leitfaden
 url: /de/java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PPTX aus Excel exportiert – Vollständiger Java‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man pptx** direkt aus einer Excel‑Arbeitsmappe exportiert, ohne die Bearbeitbarkeit zu verlieren? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie Tabellenkalkulationen on‑the‑fly in Präsentationsfolien umwandeln müssen, insbesondere wenn Diagramme und Formen editierbar bleiben sollen. In diesem Tutorial führen wir Sie durch eine praktische Lösung mit Aspose.Cells und Aspose.Slides und zeigen Ihnen genau **wie man pptx** exportiert, während das ursprüngliche Layout erhalten bleibt.
@@ -255,17 +251,10 @@ Wenn Sie mehr wissen möchten, schauen Sie sich diese angrenzenden Themen an (je
 - **Batch convert multiple workbooks** – automatisieren Sie groß angelegte Reporting‑Pipelines.
 - **Customize
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

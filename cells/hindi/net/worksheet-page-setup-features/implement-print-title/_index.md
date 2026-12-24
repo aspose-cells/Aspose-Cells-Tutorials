@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में प्रिंट शीर्षक लागू करें
 
 ## परिचय
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "SetPrintTitle_out.xls");
 आप इसे यहां से डाउनलोड कर सकते हैं [इस लिंक](https://releases.aspose.com/cells/net/).
 ### क्या Aspose.Cells के लिए समर्थन पाने का कोई तरीका है?
 हां, सहायता के लिए आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

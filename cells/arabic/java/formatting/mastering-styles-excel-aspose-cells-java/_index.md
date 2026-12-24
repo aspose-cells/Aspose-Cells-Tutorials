@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الأنماط في ملفات Excel باستخدام Aspose.Cells Java
 ## مقدمة
 هل ترغب في تحسين المظهر المرئي لملفات Excel باستخدام Java؟ سواء كنت مطورًا أو مسؤولًا، فإن إنشاء الأنماط وتخصيصها برمجيًا يُحدث فرقًا كبيرًا. سيرشدك هذا البرنامج التعليمي خلال إنشاء كائن نمط باستخدام فئة CellsFactory في Aspose.Cells لـ Java، وهي مكتبة فعّالة تُبسّط العمل مع ملفات Excel.
@@ -133,11 +126,3 @@ workbook.save(dataDir + "CreateStyleobject_out.xlsx");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

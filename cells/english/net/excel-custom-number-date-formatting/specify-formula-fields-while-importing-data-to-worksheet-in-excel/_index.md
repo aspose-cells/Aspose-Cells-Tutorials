@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-custom-number-date-formatting/specify-formula-fields-while-importing-data-to-worksheet-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Formula Fields When Importing Data to Excel Sheet
 
 ## Introduction
@@ -186,12 +180,3 @@ Additional examples and documentation can be found at the [Aspose documentation 
 
 ### What if I encounter issues while using Aspose?
 You can seek help from the Aspose support forum [here](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

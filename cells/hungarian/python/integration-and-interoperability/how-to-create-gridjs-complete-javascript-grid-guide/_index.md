@@ -52,10 +52,6 @@ title: Hogyan hozzunk létre Gridjs-et – Teljes JavaScript rács útmutató
 url: /hu/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Gridjs‑t – Teljes JavaScript rács útmutató
 
 Valaha is elgondolkodtál **hogyan hozzunk létre gridjs**‑t, és azonnal egy elegáns adat táblát látsz az oldalon? Nem vagy egyedül. Sok fejlesztő elakad, amikor először próbálja összekapcsolni a Gridjs‑t, különösen a konfigurációs objektumnál és a render hívásnál. A jó hír? Valójában egyszerű, ha ismered a helyes lépéseket.
@@ -269,8 +265,6 @@ Minden rács önállóan működik, így keverheted a lapozási korlátokat, osz
 
 Az alábbi teljes HTML fájlt mentsd el `gridjs-demo.html` néven, és nyisd meg közvetlenül a böngészőben.
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -278,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Hogyan exportáljunk Excel‑t HTML‑re Aspose.Cells Java‑val | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan hozzunk létre és egyesítsünk Excel munkafüzeteket Aspose.Cells for Java‑val | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

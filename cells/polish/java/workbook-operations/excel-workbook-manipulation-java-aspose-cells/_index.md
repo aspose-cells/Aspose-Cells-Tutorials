@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywna manipulacja skoroszytem programu Excel w Javie przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -232,11 +225,3 @@ System.out.println("Workbook with hyperlink saved successfully!");
 ```
 ## Wniosek
 Dzięki temu samouczkowi nauczyłeś się, jak skutecznie manipulować skoroszytami programu Excel przy użyciu Aspose.Cells for Java. To potężne narzędzie upraszcza proces tworzenia, modyfikowania i ulepszania plików programu Excel, pozwalając Ci skupić się na dostarczaniu wysokiej jakości rozwiązań danych. Kontynuuj eksplorację jego funkcji, aby w pełni wykorzystać jego możliwości w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

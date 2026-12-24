@@ -71,10 +71,6 @@ title: C# में नेस्टेड डेटा प्रोसेस क
 url: /hi/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नेस्टेड डेटा को प्रोसेस करने के लिए रेंज स्मार्ट मार्कर – पूर्ण ट्यूटोरियल  
 
 क्या आपने कभी सोचा है कि **range smart marker to process nested data** को अंतहीन लूप लिखे बिना कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके Excel टेम्पलेट को ऑर्डर जैसी पदानुक्रमित वस्तुओं के साथ लाइन आइटम्स को दर्शाना पड़ता है।  
@@ -290,17 +286,10 @@ class Program
 
 Happy coding, and may your Excel automations stay tidy and powerful!
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

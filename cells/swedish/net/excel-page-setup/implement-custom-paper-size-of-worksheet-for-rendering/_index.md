@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera anpassad pappersstorlek för kalkylblad för rendering
 
 ## Introduktion
@@ -145,11 +139,3 @@ Du kan nå dem via Asposes supportforum [här](https://forum.aspose.com/c/cells/
 
 ### Kan jag anpassa andra aspekter av kalkylbladet med Aspose.Cells?
 Absolut! Aspose.Cells erbjuder en robust uppsättning funktioner för att anpassa kalkylblad, inklusive stilar, formler och mycket mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

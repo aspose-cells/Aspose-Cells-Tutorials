@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rilevare i tipi di valore X e Y nei grafici .NET utilizzando Aspose.Cells: una guida completa
 ## Introduzione
 Comprendere l'esatta natura dei punti dati di un grafico è fondamentale nella visualizzazione dei dati. Che siate analisti aziendali o sviluppatori, sapere se i valori X e Y del vostro grafico sono date, categorie o numeri può influenzare i processi di analisi e decisionali. Questa guida vi guiderà nell'utilizzo di Aspose.Cells per .NET per identificare in modo efficiente questi tipi di valore nei grafici di Excel.
@@ -121,11 +114,3 @@ Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ric
 - **Acquista licenze**: Scopri di più sull'acquisto di una licenza o sull'ottenimento di una prova gratuita su [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Supporto e forum**: Accedi al supporto della community e ai forum per ulteriore assistenza.
 Grazie a queste risorse, sarai pronto a potenziare le tue capacità di visualizzazione dei dati utilizzando Aspose.Cells nelle applicazioni .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

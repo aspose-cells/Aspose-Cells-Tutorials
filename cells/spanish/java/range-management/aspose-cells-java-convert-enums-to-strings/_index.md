@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir enumeraciones en cadenas en Excel con Aspose.Cells para Java
 ## Introducción
 Gestionar archivos de Excel mediante programación puede ser complejo, especialmente cuando se necesita un control preciso sobre la representación de datos. Este tutorial le guía en el uso de Aspose.Cells para Java para mostrar la versión de la biblioteca y convertir valores de enumeración de tipos cruzados HTML en cadenas. Estas funcionalidades mejoran la precisión y la flexibilidad en la gestión de archivos de Excel.
@@ -151,11 +144,3 @@ Ya aprendió a mostrar la versión de Aspose.Cells para Java y a convertir valor
 - [Descarga de prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

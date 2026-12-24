@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 自動化 Excel 列印順序
 
 ## 介紹
@@ -179,12 +172,3 @@ workbook.save(testFile);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 有了這些資源，您就可以開始在 Java 專案中實作 Aspose.Cells。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

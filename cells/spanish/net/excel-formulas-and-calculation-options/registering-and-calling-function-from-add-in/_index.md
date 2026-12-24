@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo registrar y llamar a una función desde un complemento en Excel
 
 ## Introducción
@@ -113,11 +107,3 @@ Puedes visitar su [página de licencia temporal](https://purchase.aspose.com/tem
 ¡Sí! Puedes registrar varias funciones desde el mismo archivo de complemento usando el `RegisterAddInFunction` método.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?  
 Puede explorar su documentación completa en el sitio. [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

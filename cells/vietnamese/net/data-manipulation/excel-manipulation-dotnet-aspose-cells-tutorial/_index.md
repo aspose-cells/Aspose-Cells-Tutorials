@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác Excel trong .NET với Aspose.Cells: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ Khám phá các tính năng nâng cao như thao tác dữ liệu, định dạng
 Để khám phá và hỗ trợ thêm:
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

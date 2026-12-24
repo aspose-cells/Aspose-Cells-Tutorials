@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل: معالجة البيانات باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -226,11 +219,3 @@ PM> Install-Package Aspose.Cells
 
 4. **هل يمكنني تخصيص تنسيق إخراج تقاريري؟**
    - بالتأكيد! يوفر Aspose.Cells خيارات تنسيق شاملة لتخصيص تقاريرك حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

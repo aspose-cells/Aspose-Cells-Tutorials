@@ -85,10 +85,6 @@ url: /zh/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图表导出为 PNG 并为组合图添加数据系列
 
 在本教程中，您将 **添加数据系列** 到 Excel 工作簿，**组合折线图和柱形图** 元素，并学习如何使用 Aspose.Cells for Java **将图表导出为 PNG**。我们将逐步演示——从设置工作簿、向工作表添加图表、定制图例，到 **将工作簿保存为 XLSX** 并生成图表的 PNG 图像。完成后，您将拥有一个可直接用于报告或仪表板的组合图表。
@@ -236,10 +232,3 @@ chart.toImage("CombinedChart.png", ImageFormat.getPng());
 - [如何使用 Aspose.Cells for Java 为 Excel 图表添加标签](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [如何使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图像](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [使用 Aspose.Cells for Java 将 Excel 图表导出为 PDF：自定义页面尺寸指南](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

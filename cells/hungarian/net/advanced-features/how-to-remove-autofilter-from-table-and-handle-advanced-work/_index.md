@@ -38,10 +38,6 @@ title: Hogyan távolítsuk el az automatikus szűrőt a táblázatból, és keze
 url: /hu/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el az autofiltert a táblázatból és kezeljük a fejlett munkafüzet feladatokat C#-ban
 
 Ha **remove autofilter from table**-t kell eltávolítania egy Excel fájlban, ez az útmutató bemutatja a pontos lépéseket az Aspose.Cells for .NET használatával. Emellett megmutatjuk, hogyan **copy range to workbook**, **export charts to Powerpoint**, és **save workbook as pptx**, miközben a formákat szerkeszthetőnek tartjuk. A teljes, futtatható kód is benne van, így egyszerűen beillesztheti a projektjébe és azonnal láthatja az eredményt.
@@ -245,8 +241,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan távolítsuk el az autofiltert a táblázatból Excelben Java használatával](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Hogyan másoljunk tartományt Excelből és exportáljuk PowerPointba Java használatával](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Hogyan mentsünk PPTX‑t Excelből – Teljes útmutató az Excel lap PowerPointba exportálásához](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Formen und -Steuerelemente
 
 ## Einführung
@@ -50,7 +44,6 @@ Stellen Sie sich Ihre typische Excel-Tabelle vor. Sie ist funktional, aber wahrs
 Mit Aspose.Cells können Sie viel mehr als nur einfache Dateneingaben durchführen. Möchten Sie eine [Gruppenfeld](./add-group-box-to-worksheet-excel/) um zusammengehörige Steuerelemente zusammenzuhalten oder [Kontrollkästchen](./add-checkbox-to-worksheet-excel/) Aufgaben als erledigt markieren? Das alles ist nur ein paar Zeilen Code entfernt. Und wenn Sie interaktive Formulare erstellen müssen, [Optionsfeld](./add-radio-button-to-worksheet-excel/) Das Tutorial zeigt Ihnen, wie Sie nahtlos Einzelauswahloptionen hinzufügen.
 
 ## Vereinfachung komplexer Dateninteraktionen
-
 
 Der [Bildlaufleiste](./add-scroll-bar-to-worksheet-excel/) Diese Funktion eignet sich ideal für große Datensätze, in denen Benutzer schnell navigieren müssen, ohne den Überblick zu verlieren. Und mit detaillierten Tutorials zu jedem Steuerelement, von einfachen Formen wie [Pfeile](./add-arrow-head-to-shape-excel/) zu komplexen Objekten wie [Rechteck-Steuerelemente](./add-rectangle-control-to-worksheet-excel/)erfahren Sie, wie Sie jeden Aspekt Ihrer Excel-Dateien verbessern können.
 
@@ -97,11 +90,3 @@ Erfahren Sie in einer ausführlichen Schritt-für-Schritt-Anleitung, wie Sie mit
 Erfahren Sie in diesem umfassenden Tutorial, wie Sie mit Aspose.Cells für .NET Zeilensteuerelemente in Excel-Arbeitsblättern hinzufügen und anpassen.
 ### [Arc Control mit Verbindungspunkten hinzufügen](./add-arc-control-with-connection-points/)
 Entdecken Sie in dieser ausführlichen Anleitung, wie Sie mit Aspose.Cells für .NET Bogensteuerelemente mit Verbindungspunkten hinzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

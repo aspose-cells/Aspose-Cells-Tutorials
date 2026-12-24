@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أجزاء XML مخصصة مع معرف إلى المصنف
 
 ## مقدمة
@@ -113,12 +107,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية تسمح للمطورين 
 إذا كنت لا تعرف المعرفات، فيمكنك المرور عبر `CustomXmlParts` مجموعة لرؤية الأجزاء المتوفرة ومعرفاتها، مما يجعل من السهل التعرف عليها والوصول إليها.
 ### أين يمكنني العثور على المزيد من الموارد أو الدعم لـ Aspose.Cells؟  
 يمكنك التحقق من [التوثيق](https://reference.aspose.com/cells/net/) للحصول على إرشادات مفصلة، أو قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9) للمساعدة المجتمعية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

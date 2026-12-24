@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel Dosyalarını HTML Olarak Dışa Aktarma
 
 ## giriiş
@@ -215,12 +208,3 @@ C5: Evet, doğru şifreyi girerseniz şifrelenmiş dosyaları açmayı destekler
 - **Destek Forumu:** [Aspose.Cells Desteği](https://forum.aspose.com/c/cells/9)
 
 Anlayışınızı derinleştirmek ve Aspose.Cells for Java kullanımınızı geliştirmek için bu kaynaklardan yararlanın. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中為儲存格或形狀新增註釋
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.Cells 提供免費試用，但要使用全部功能，您可能需要購�
 您可以透過訪問 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 ### 如何取得 Aspose.Cells 的臨時授權？
 臨時駕照可從 [Aspose 許可證頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

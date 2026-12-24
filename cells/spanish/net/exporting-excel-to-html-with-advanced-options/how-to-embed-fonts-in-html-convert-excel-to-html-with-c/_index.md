@@ -22,10 +22,6 @@ title: Cómo incrustar fuentes en HTML – Convertir Excel a HTML con C#
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en HTML – Convertir Excel a HTML con C#
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes en HTML** para que tu conversión de Excel‑a‑HTML quede pixel‑perfecta? No eres el único. Cuando exportas un libro a HTML, el comportamiento predeterminado es referenciar las fuentes del sistema, lo que puede romper el diseño en máquinas que no tengan esas fuentes instaladas.  
@@ -200,8 +196,3 @@ A continuación, podrías explorar **crear HTML desde Excel** para múltiples ho
 Pruébalo, ajusta las opciones y deja que las fuentes incrustadas hagan el trabajo pesado. Si encuentras algún problema, deja un comentario—¡feliz codificación!  
 
 ![Ejemplo de cómo incrustar fuentes en HTML](https://example.com/images/embed-fonts.png "Cómo incrustar fuentes en HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

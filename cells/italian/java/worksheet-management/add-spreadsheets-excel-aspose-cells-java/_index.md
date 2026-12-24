@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere fogli di lavoro in Excel utilizzando Aspose.Cells per Java: una guida completa
 
 Nell'attuale mondo basato sui dati, la gestione dei fogli di calcolo Excel a livello di programmazione può essere cruciale per gli sviluppatori. Che si tratti di automatizzare report o di integrare funzionalità di fogli di calcolo nelle proprie applicazioni, gestire efficacemente i file Excel è fondamentale. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells per Java per aggiungere fogli di lavoro a un foglio di calcolo esistente in modo semplice e intuitivo.
@@ -191,11 +184,3 @@ A5: Dai un'occhiata al [Documentazione di Aspose](https://reference.aspose.com/c
 - **Prova gratuita**: Inizia con una prova gratuita disponibile su [Rilasci di Aspose](https://releases.aspose.com/cells/java/).
 - **Licenza temporanea**: Ottieni l'accesso temporaneo da [Qui](https://purchase.aspose.com/temporary-license/).
 - **Forum di supporto**: Partecipa alle discussioni e ricevi aiuto su [forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

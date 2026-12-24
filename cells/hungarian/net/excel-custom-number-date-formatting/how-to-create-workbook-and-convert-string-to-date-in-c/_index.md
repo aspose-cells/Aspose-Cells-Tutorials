@@ -26,10 +26,6 @@ title: Hogyan hozhatunk létre munkafüzetet, és konvertálhatjuk a karakterlá
 url: /hu/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet és konvertáljunk karakterláncot dátummá C#‑ban
 
 Valaha is elgondolkodtál **hogyan hozzunk létre munkafüzetet**, amely egy egyszerű szöveget, például `"R3-04-01"`-et valós `DateTime` értékké alakít? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor örökölt rendszerekből vagy felhasználói bevitelből származó adatokat dolgoz fel. A jó hír? Néhány C#‑os sor és az Aspose.Cells segítségével pillanatok alatt megoldható, manuális feldolgozás nélkül.
@@ -189,8 +185,3 @@ Innen tovább bővítheted a logikát teljes oszlopokra, CSV‑importálásra, v
 Készen állsz a következő szintre? Próbáld ki egy egyedi számformátum (`Number = 22`) használatát, hogy a dátumok `yyyy-mm-dd` formában jelenjenek meg, vagy fedezd fel az Aspose.Cells `DateTimeConversion` segédeszközeit összetettebb forgatókönyvekhez.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

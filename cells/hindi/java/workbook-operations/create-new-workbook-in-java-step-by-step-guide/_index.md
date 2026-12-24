@@ -29,10 +29,6 @@ title: जावा में नया वर्कबुक बनाएं �
 url: /hi/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में नया वर्कबुक बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **जावा में नया वर्कबुक** कैसे बनाया जाए बिना लो‑लेवल फ़ाइल स्ट्रीम्स से जूझे? आप अकेले नहीं हैं। चाहे आप एक रिपोर्टिंग इंजन बना रहे हों या प्रोजेक्ट‑स्पेसिफिक एक्सेल फ़ाइल शिप करनी हो, प्रोग्रामेटिकली एक्सेल वर्कबुक बनाना एक आवश्यक कौशल है।  
@@ -198,7 +194,6 @@ Loaded ProjectId: 12345
 
 प्रयोग करने में संकोच न करें: प्रॉपर्टी नाम बदलें, चार्ट जोड़ें, या आउटपुट फ़ॉर्मेट को `XLSX` करके ह्यूमन‑रीडेबल संस्करण बनाएं। अगर कोई अड़चन आती है, तो Aspose डॉक्यूमेंटेशन और कम्युनिटी फ़ोरम बेहतरीन रिसोर्स हैं। हैप्पी कोडिंग!
 
-
 ## आगे क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूरा कार्यशील कोड और स्टेप‑बाय‑स्टेप एक्सप्लानेशन है, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -206,8 +201,3 @@ Loaded ProjectId: 12345
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

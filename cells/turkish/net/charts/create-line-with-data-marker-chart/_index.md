@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Veri İşaretleyicileriyle Bir Çizgi Grafiği Oluşturun
 
 Bu eğitim, Aspose.Cells for .NET kullanarak bir Excel çalışma kitabında veri işaretleyicileriyle bir çizgi grafiğinin nasıl oluşturulacağını gösterir. Rastgele veri üretmeyi, bir çalışma sayfasına eklemeyi ve özelleştirilebilir stillerle görsel olarak çekici bir grafik yapılandırmayı öğreneceksiniz. Kılavuz, çalışma kitabınızı kurmaktan son dosyayı kaydetmeye kadar her şeyi kapsar. Excel raporlarını otomatikleştiriyor veya veri görselleştirmesini geliştiriyor olun, bu adım adım örnek, C# kullanarak çizgi grafiklerini zahmetsizce uygulamanıza yardımcı olacaktır.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 
 Projenizde Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:  
@@ -54,11 +43,3 @@ Projenizde Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası Güvenliği
 
 ## giriiş
@@ -78,11 +72,3 @@ Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak Excel'deki hücreleri
 Bu adım adım eğitimde, Aspose.Cells for .NET kullanarak bir Excel çalışma kitabını yazmaya karşı korurken bir yazarın nasıl belirleneceğini öğrenin.
 ### [Excel'e Parola Ekle – Tam Sayfa Koruma Rehberi](./add-password-to-excel-complete-sheet-protection-guide/)
 Aspose.Cells for .NET kullanarak Excel çalışma sayfasına parola ekleyerek tam koruma sağlamayı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

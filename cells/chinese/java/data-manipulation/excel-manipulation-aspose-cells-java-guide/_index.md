@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 掌握 Excel 文件操作
 ## 介绍
 以编程方式处理 Excel 文件可能颇具挑战性，尤其是在加载或保存文档以及管理工作表中的形状等任务时。借助 Java 中强大的 Aspose.Cells 库，这些挑战将变得易于管理且高效。本教程将指导您使用 Aspose.Cells for Java 加载和保存 Excel 文件，以及在电子表格中操作形状的 Z 轴位置。
@@ -161,11 +154,3 @@ sh4.toFrontOrBack(-2); // 通过减少其值来向后移动
 - **免费试用：** [开始免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照：** [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 细胞支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

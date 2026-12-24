@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells Java 中實作自訂字體設定以進行 Excel 格式化
 
 了解如何使用 Aspose.Cells for Java 將自訂字體無縫整合到您的 Excel 文件中。本指南將幫助您有效地設定和配置字體來源，確保您的應用程式使用所需的精確字體。
@@ -195,12 +188,3 @@ Aspose.Cells 可以與各種基於 Java 的系統無縫集成，包括使用 Spr
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過這份全面的指南，您現在就可以在 Aspose.Cells for Java 中有效地實現自訂字體設定。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

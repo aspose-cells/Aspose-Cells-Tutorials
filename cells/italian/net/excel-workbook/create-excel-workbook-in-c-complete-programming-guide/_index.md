@@ -50,10 +50,6 @@ title: Crea cartella di lavoro Excel in C# – Guida completa alla programmazion
 url: /it/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un Excel Workbook in C# – Guida completa alla programmazione
 
 Ti sei mai chiesto come **create Excel workbook** in C# senza lottare con l'interoperabilità COM o trucchi CSV ingarbugliati? Non sei solo. Molti sviluppatori hanno bisogno di un modo pulito, nativo .NET, per generare un file .xlsx, inserire un numero in una cella e poi esportare quel valore come una stringa formattata correttamente.  
@@ -276,8 +272,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Padroneggia le operazioni sui Workbook in Aspose.Cells .NET: carica file Excel e traccia i precedenti delle celle in modo efficace](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Padroneggia la formattazione delle celle Excel e la gestione dei Workbook con Aspose.Cells per .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Padroneggia Aspose.Cells per .NET: gestione avanzata di Workbook e celle Excel](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

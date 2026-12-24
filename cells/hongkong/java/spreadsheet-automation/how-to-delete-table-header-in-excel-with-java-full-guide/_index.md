@@ -39,10 +39,6 @@ title: 如何使用 Java 在 Excel 中刪除表格標題 – 完整指南
 url: /zh-hant/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 刪除 Excel 表格標題 – 完整指南
 
 **How to delete table header in Excel using Java** 是在開始自動化試算表時常見的問題。也許你在產生報告時，預設的標題只是多餘的噪音，或是你需要 **delete multiple rows Excel** 來清除過時的資料。無論如何，你都能在此找到清晰的解決方案，我們甚至會示範如何 **remove first data row** 而不破壞表格結構。
@@ -238,8 +234,3 @@ Workbook saved as sample_modified.xlsx
 - [如何使用 Aspose.Cells for Java 刪除 Excel 列 | 指南與教學](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 高效管理 Excel 列：插入與刪除列](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [如何使用 Aspose.Cells for Java 移除 Excel 檔案中的空白列](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

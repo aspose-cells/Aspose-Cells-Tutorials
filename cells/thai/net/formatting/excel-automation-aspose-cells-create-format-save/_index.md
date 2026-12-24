@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: สร้าง จัดรูปแบบ และบันทึกสมุดงาน
 
 ## การแนะนำ
@@ -199,12 +192,3 @@ workbook.Save(outputDir + "output_out.xlsx");
 - **ดาวน์โหลด**: เริ่มต้นใช้งาน Aspose.Cells โดยใช้ [หน้าวางจำหน่าย](https://releases.aspose.com/cells/net/)
 - **ซื้อ**:สำรวจตัวเลือกการออกใบอนุญาตบน [หน้าการซื้อ](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:ดาวน์โหลดรุ่นทดลองใช้เพื่อทดสอบคุณสมบัติได้ที่ [การเปิดตัว Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

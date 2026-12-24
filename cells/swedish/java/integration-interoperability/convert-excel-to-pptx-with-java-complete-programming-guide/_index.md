@@ -44,10 +44,6 @@ title: Konvertera Excel till PPTX med Java – Komplett programmeringsguide
 url: /sv/java/integration-interoperability/convert-excel-to-pptx-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel till PPTX med Java – Komplett programmeringsguide
 
 Har du någonsin behövt **convert Excel to PPTX** men varit osäker på vilket bibliotek som kan hantera jobbet utan en massa kring‑lösningar? Du är inte ensam. I många företagsprojekt dyker behovet av att **save workbook as PowerPoint** upp när rapporterings‑dashboards måste delas med användare som inte använder Excel.  
@@ -218,8 +214,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells i Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Hur man skapar och konfigurerar textrutor i Excel med Aspose.Cells Java för förbättrad datapresentation](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
 - [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

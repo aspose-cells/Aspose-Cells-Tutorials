@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Veri Etiketlerini Özelleştirin
 
 Aspose.Cells for .NET ile veri etiketi özelleştirmesinde ustalaşarak Excel grafiklerinizin tüm potansiyelini ortaya çıkarın. Bu eğitim, çalışma kitaplarını yükleme, çalışma sayfalarına ve grafiklere erişme ve veri sunumunu iyileştirmek için zengin metinle veri etiketlerini geliştirme konusunda size rehberlik eder.
@@ -167,11 +160,3 @@ A5: Resmi belgeler [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/ce
 - **Ücretsiz Deneme**: [Aspose.Cells Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

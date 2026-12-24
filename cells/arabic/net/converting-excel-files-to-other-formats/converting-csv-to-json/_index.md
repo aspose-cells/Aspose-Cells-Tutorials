@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل CSV إلى JSON برمجيًا في .NET
 
 ## مقدمة
@@ -93,11 +87,3 @@ Console.WriteLine(data);
 بالتأكيد! يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك Excel (XLSX وXLS)، ويمكنك استخدام عملية مشابهة لتحويلها إلى JSON.
 ### هل يدعم Aspose.Cells تحويل البيانات مرة أخرى من JSON إلى CSV أو Excel؟  
 نعم، يوفر Aspose.Cells مرونة كاملة ليس فقط لتصدير البيانات إلى JSON ولكن أيضًا لاستيراد البيانات من JSON، مما يسمح لك بتحويل البيانات بين التنسيقات بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

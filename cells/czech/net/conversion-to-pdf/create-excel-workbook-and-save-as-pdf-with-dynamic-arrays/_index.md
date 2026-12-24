@@ -35,10 +35,6 @@ title: Vytvořte sešit Excel a uložte jej jako PDF s dynamickými poli
 url: /cs/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu Excel a uložení jako PDF s dynamickými poli
 
 Pokud potřebujete **programově vytvořit sešit Excel** a poté **uložit sešit jako PDF**, tento průvodce vám ukáže kompletní řešení od začátku do konce v C#. Také uvidíte, jak **rozšířit výsledky dynamického pole** pomocí **funkce EXPAND**, což je moderní způsob generování polí bez VBA.  
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

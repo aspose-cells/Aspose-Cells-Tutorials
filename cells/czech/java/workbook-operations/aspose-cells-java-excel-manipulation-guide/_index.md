@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Průvodce Aspose.Cells v Javě: Zvládnutí manipulace se sešitem v Excelu
 
 ## Zavedení
@@ -225,11 +218,3 @@ Pro zajištění optimálního výkonu při používání Aspose.Cells:
 Dodržováním této příručky jste se naučili základní techniky pro manipulaci se soubory Excel pomocí Aspose.Cells v Javě. Tyto dovednosti vám umožní efektivně automatizovat a zefektivnit procesy správy dat.
 
 Chcete-li pokračovat v prozkoumávání možností Aspose.Cells, zvažte ponoření se do pokročilých funkcí, jako je vytváření grafů, ověřování dat a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

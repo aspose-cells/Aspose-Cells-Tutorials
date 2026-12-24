@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sformatować wartości serii wykresów w programie Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -183,11 +176,3 @@ A5: Przeglądaj szczegółowe przewodniki i przykłady kodu na stronie [Dokument
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki tym zasobom jesteś dobrze wyposażony, aby zacząć korzystać z Aspose.Cells dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

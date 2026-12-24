@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट प्रकारों में हेरफेर
 
 ## परिचय
@@ -55,11 +49,3 @@
 इस विस्तृत, चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में लाइन चार्ट को संशोधित करना सीखें।
 ### [पाई चार्ट संशोधित करें](./modify-pie-chart/)
 अपने एक्सेल पाई चार्ट को आसानी से संशोधित करने के लिए Aspose.Cells for .NET की शक्ति को अनलॉक करें। चरण-दर-चरण मार्गदर्शन के लिए इस ट्यूटोरियल का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

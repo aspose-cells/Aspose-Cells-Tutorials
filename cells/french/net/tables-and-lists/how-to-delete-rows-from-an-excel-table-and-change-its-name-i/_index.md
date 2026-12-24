@@ -37,10 +37,6 @@ title: Comment supprimer des lignes d’un tableau Excel et changer son nom en C
 url: /fr/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer des lignes d'un tableau Excel et changer son nom en C#
 
 Si vous devez **supprimer des lignes d'un tableau Excel** tout en travaillant avec C#, ce guide montre les étapes exactes requises. Vous verrez comment **charger un classeur Excel en C#**, supprimer des lignes spécifiques d'un tableau, puis **mettre à jour le nom du tableau Excel** afin que le fichier reste cohérent.
@@ -253,8 +249,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment renommer un tableau dans Excel avec C# – Guide étape par étape](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Créer un tableau Excel en C# – Guide étape par étape](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Obtenir le premier tableau d'un classeur Excel en C# – Guide complet](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifikasi Bentuk dan Teks Excel
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Pelajari cara mengakses bentuk non-primitif di Excel menggunakan Aspose.Cells fo
 Pelajari cara menyegarkan objek OLE di Excel menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah, yang akan meningkatkan keterampilan otomatisasi Excel Anda dengan mulus.
 ### [Ubah Ukuran Font Kotak Teks di Excel dengan C# – Panduan Lengkap](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Pelajari cara mengubah ukuran font kotak teks di Excel menggunakan Aspose.Cells untuk .NET dengan contoh kode C# langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

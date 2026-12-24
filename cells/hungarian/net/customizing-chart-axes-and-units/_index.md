@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramtengelyek és mértékegységek testreszabása
 
 ## Bevezetés
@@ -33,11 +27,3 @@ Most, hogy elsajátítottad az automatikus mértékegységek kezelését, itt az
 Tanuld meg, hogyan kezelheted a diagramtengelyek automatikus mértékegységeit Excelben profi módon az Aspose.Cells for .NET segítségével! Lépésről lépésre bemutatót tartalmaz.
 ### [Tengelyfeliratok olvasása a diagram kiszámítása után](./read-axis-labels-after-calculating-chart/)
 Engedd szabadjára a benned rejlő lehetőségeket az Aspose.Cells for .NET segítségével. Tanuld meg, hogyan olvashatod el egyszerűen a diagramtengelyek feliratait részletes, lépésről lépésre szóló útmutatónkban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

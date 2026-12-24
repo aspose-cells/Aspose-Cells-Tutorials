@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells kullanarak Satırları Kopyala
 
 ## giriiş
@@ -81,11 +75,3 @@ Kesinlikle! `CopyRow` yöntem verileri, biçimlendirmeyi, görüntüleri ve hatt
 Evet, Aspose.Cells .NET Framework, .NET Core ve .NET Standard'ı destekleyerek farklı .NET ortamlarında esneklik sağlar.
 ### Aspose.Cells for .NET'i kullanmak için lisansa ihtiyacım var mı?  
 Ücretsiz bir deneme sürümü mevcut olsa da, [geçici veya tam lisans](https://purchase.aspose.com/buy) Tam işlevsellik ve tüm sınırlamaların kaldırılması için önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

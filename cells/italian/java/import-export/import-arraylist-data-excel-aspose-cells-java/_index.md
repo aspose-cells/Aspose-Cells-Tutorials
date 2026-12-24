@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come importare dati da un ArrayList in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -175,11 +168,3 @@ Per approfondire ulteriormente, si consiglia di sperimentare funzionalità più 
 - **Licenza temporanea:** Richiedi una valutazione estesa tramite [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Questa guida ti aiuterà a utilizzare efficacemente Aspose.Cells per Java nei tuoi progetti, migliorando la gestione dei dati e la produttività. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

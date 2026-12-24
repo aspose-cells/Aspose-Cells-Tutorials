@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 OLE 物件插入 Excel
 
 ## 介紹
@@ -132,11 +126,3 @@ OLE 物件是一個可以嵌入到文件中的文件，允許不同的應用程�
 Aspose.Cells for .NET 主要為.NET 平台設計。但是，在不同的 Windows、Mac 或雲端環境中，功能可能會有所不同。
 ### 如果我遇到問題，如何獲得協助？
 您可以透過以下方式獲得支持 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 開發人員在這裡分享見解和解決方案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

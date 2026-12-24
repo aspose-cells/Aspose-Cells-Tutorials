@@ -68,12 +68,6 @@ url: /th/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook Java – ไฟล์ขนาดใหญ่ด้วย Aspose.Cells
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **create excel workbook java** พร้อมกับการจัดการสเปรดชีตขนาดมหาศาลอย่างมีประสิทธิภาพ การจัดการไฟล์ Excel ด้วยโปรแกรมอาจเป็นความท้าทาย โดยเฉพาะเมื่อคุณต้อง **handle large Excel files** ด้วยเครื่องมือที่เหมาะสม—**Aspose.Cells for Java**—คุณสามารถทำการสร้าง, แก้ไข, และปกป้องเวิร์กบุ๊กได้อย่างมั่นใจ เราจะสาธิตการสร้าง Excel workbook, การสร้างไฟล์เปล่า, และการปกป้องด้วยรหัสผ่าน ทั้งหมดนี้โดยคำนึงถึงประสิทธิภาพสำหรับชุดข้อมูลขนาดใหญ่
@@ -243,17 +237,8 @@ A: สำรวจ [Aspose.Cells documentation](https://reference.aspose.com/cel
 **ทดสอบด้วย:** Aspose.Cells for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การจัดการไฟล์ Excel ขนาดใหญ่อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [การจัดการ Workbook ขั้นสูงใน Aspose.Cells for Java&#58; จัดการเวอร์ชันและรูปแบบ Excel อย่างมีประสิทธิภาพ](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java&#58; จัดการคุณสมบัติของ Workbook และบันทึกไฟล์อย่างมีประสิทธิภาพ](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

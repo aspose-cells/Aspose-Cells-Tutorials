@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń arkusz kalkulacyjny Excel według indeksu C# Tutorial
 
 ## Wstęp
@@ -135,11 +129,3 @@ Jeśli nie zapisałeś skoroszytu po jego usunięciu, możesz po prostu ponownie
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Cells?
 Możesz sprawdzić dokumentację [Tutaj](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i dodatkowe informacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

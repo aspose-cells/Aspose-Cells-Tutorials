@@ -22,10 +22,6 @@ title: แปลงสตริงเป็น DateTime ใน C# – เขี�
 url: /th/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงสตริงเป็น DateTime – เขียนและอ่านวันที่ใน Excel ด้วย C#
 
 เคยต้อง **แปลงสตริงเป็น DateTime** ขณะทำงานกับไฟล์ Excel ใน C# หรือไม่? บางทีคุณอาจได้รับวันที่ในรูปแบบ `"R3/04/01"` จากระบบภายนอกและไม่แน่ใจว่าจะเปลี่ยนเป็นอ็อบเจ็กต์ `DateTime` อย่างไร ข่าวดีคือวิธีแก้ง่ายมาก—เพียงไม่กี่บรรทัดโค้ดและเทคนิค “บังคับให้สูตรคำนวณ” เล็กน้อย
@@ -181,8 +177,3 @@ class ExcelDateDemo
 อย่ากลัวทดลองเปลี่ยนสตริงอินพุต, ทดลองกับภูมิภาคต่าง ๆ, หรือขยายตรรกะให้ครอบคลุมคอลัมน์ทั้งหมด เมื่อคุณเชี่ยวชาญพื้นฐานเหล่านี้ การจัดการวันที่ใน Excel จะกลายเป็นเรื่องง่ายเหมือนเค้ก
 
 **ขั้นตอนต่อไป** – สำรวจหัวข้อที่เกี่ยวข้องเช่น **การจัดรูปแบบเซลล์เป็นวันที่**, **การใช้รูปแบบตัวเลขกำหนดเอง**, หรือ **การส่งออก workbook กลับเป็นสตรีมสำหรับ Web API**. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

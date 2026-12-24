@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm nhãn tùy chỉnh với Smart Markers trong Aspose.Cells
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Bạn có thể cài đặt Aspose.Cells cho .NET bằng trình quản lý gói 
 Có, Aspose.Cells cho .NET cung cấp một [dùng thử miễn phí](https://releases.aspose.com/) cho phép bạn đánh giá các tính năng và chức năng của thư viện trước khi mua.
 ### Tôi có thể tìm thêm thông tin và hỗ trợ cho Aspose.Cells cho .NET ở đâu?
 Bạn có thể tìm thấy [tài liệu](https://reference.aspose.com/cells/net/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) cho Aspose.Cells cho .NET trên trang web Aspose. Ngoài ra, bạn có thể mua [một giấy phép](https://purchase.aspose.com/buy) hoặc [yêu cầu giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) nếu bạn cần sử dụng thư viện trong một dự án thương mại.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

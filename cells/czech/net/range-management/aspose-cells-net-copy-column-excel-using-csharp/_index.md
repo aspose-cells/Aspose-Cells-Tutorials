@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zkopírovat jeden sloupec v Excelu pomocí C# s Aspose.Cells .NET
 
 ## Zavedení
@@ -152,12 +145,3 @@ Pro lepší pochopení zkuste experimentovat s různými metodami, které nabíz
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Neváhejte a prozkoumejte tyto zdroje, abyste si rozšířili své dovednosti s Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

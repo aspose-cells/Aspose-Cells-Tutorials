@@ -22,10 +22,6 @@ title: Buat File Excel Secara Programatis dengan C# – Panduan Langkah demi Lan
 url: /id/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat File Excel Secara Programatis dengan C# – Tutorial Lengkap
 
 Pernah membutuhkan untuk **create Excel file programmatically** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Baik Anda sedang membangun mesin pelaporan, mengekspor data dari sebuah web API, atau sekadar mengotomatisasi spreadsheet harian, menguasai tugas ini dapat menghemat Anda berjam‑jam kerja manual.
@@ -211,8 +207,3 @@ Anda kini tahu cara **create Excel file programmatically** dalam C#, cara **add 
 Silakan bereksperimen—ganti string, ubah alamat sel, atau coba format penyimpanan lain (CSV, PDF, dll.). Pola dasar tetap sama, dan dengan Aspose.Cells Anda memiliki toolbox yang kuat di ujung jari.
 
 Selamat coding, semoga spreadsheet Anda selalu rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

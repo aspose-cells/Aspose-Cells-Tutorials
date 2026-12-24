@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में ऑटोफ़िल्टर कहाँ से शुरू होता है
 
 ## परिचय
@@ -155,11 +149,3 @@ Console.WriteLine("AutofilterBeginsWith executed successfully.\r\n");
 
 ### मैं Aspose.Cells for .NET पर अधिक जानकारी कहां पा सकता हूं?  
 आप दस्तावेज़ की जांच कर सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

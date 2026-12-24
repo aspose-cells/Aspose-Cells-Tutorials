@@ -25,10 +25,6 @@ title: Come formattare la valuta in una colonna della griglia – Guida passo‑
 url: /it/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to format currency in a Grid Column – Complete Programming Tutorial
 
 Ti sei mai chiesto **come formattare una valuta** in una colonna di una griglia senza impazzire? Non sei l'unico. Quando guardi un numero semplice come `1234.5` e desideri che appaia magicamente come `$1,234.50`, la risposta è solitamente solo qualche riga di configurazione.  
@@ -229,8 +225,3 @@ Se sei pronto a spingerti oltre, prova:
 
 - **Culture dinamiche** – cambia la stringa di formato in base alla locale dell’utente.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

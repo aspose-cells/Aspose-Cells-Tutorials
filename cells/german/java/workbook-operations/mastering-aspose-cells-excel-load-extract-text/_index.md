@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells für Java meistern: Text effizient aus Excel-Arbeitsmappen laden und extrahieren
 
 ## Einführung
@@ -198,11 +191,3 @@ Im nächsten Schritt erkunden Sie weitere Funktionen von Aspose.Cells, wie z. B.
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für Java und schöpfen Sie das volle Potenzial der Excel-Dateiverarbeitung aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

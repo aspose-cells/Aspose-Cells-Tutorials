@@ -53,10 +53,6 @@ title: 如何使用 Java 與 Aspose.Cells 從 Excel 匯出 txt 檔
 url: /zh-hant/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 與 Aspose.Cells 從 Excel 匯出 txt
 
 如果您需要 **如何匯出 txt** 從 Excel 工作簿，本指南提供完整解決方案。您將會看到如何設定有效位數、保留有效位數，並最終僅用幾行 Java 程式碼將工作簿儲存為 txt。
@@ -240,8 +236,3 @@ txtOptions.setEnableMemoryOptimization(true);
 - [將 Excel 儲存為 txt – 完整 C# 指南：以有效位數匯出數字](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [如何使用 Java 匯出 Excel 為 TXT（限制有效位數）](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [設定自訂儲存格分隔符號 – 匯出 Excel 表格為 TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

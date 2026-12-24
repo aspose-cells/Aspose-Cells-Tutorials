@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้จานสีที่มีใน Excel
 
 ## การแนะนำ
@@ -148,11 +142,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Auto);
 
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 เยี่ยมชมเอกสาร Aspose.Cells สำหรับ .NET ([https://reference.aspose.com/เซลล์/เน็ต/](https://reference.aspose.com/cells/net/)) สำหรับข้อมูลและตัวอย่างโค้ดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: 如何使用 Aspose.Cells 在 C# 中将 Excel 保存为 PowerPoint
 url: /zh/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 C# 中将 Excel 保存为 PowerPoint
 
 如果您需要以编程方式 **将 Excel 保存为 PowerPoint**，本教程为您提供一个完整、可直接运行的解决方案。无论您是在构建报表引擎还是自动化幻灯片生成器，下面的步骤都能让您仅用几行代码将 Excel 工作表转换为可编辑的 PPTX 幻灯片。
@@ -209,8 +205,3 @@ namespace ExcelToPowerPointDemo
 - [如何使用 C# 和 Aspose.Cells 将 Excel 保存为 PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [如何从 Excel 保存 PPTX – 导出 Excel 工作表为 PowerPoint 的完整指南](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [将 Excel 转换为 PowerPoint – 完整分步指南](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

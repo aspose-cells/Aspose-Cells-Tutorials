@@ -25,10 +25,6 @@ title: Kopírování kontingenční tabulky v C# – Kompletní průvodce krok z
 url: /cs/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování kontingenční tabulky v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **copy pivot table** z jednoho sešitu do druhého a přemýšleli, zda logika kontingenční tabulky přežije přesun? Nejste v tom jediní. V mnoha reportingových řetězcích generujeme hlavní sešit a poté odesíláme odlehčenou kopii, která stále umožňuje koncovým uživatelům data rozřezávat. Dobrá zpráva? S několika řádky C# a Aspose.Cells můžete přesně to provést – bez ručního mačkání.
@@ -232,8 +228,3 @@ Probrali jsme vše, co potřebujete k **copy pivot table** pomocí C# a Aspose.C
 Nyní, když víte, *jak programově kopírovat kontingenční tabulku*, můžete automatizovat distribuci reportů, vytvářet generátory šablon nebo integrovat Excel analytiku do větších .NET služeb. Dalším krokem může být prozkoumání **export pivot table file** do dalších formátů (PDF, CSV) nebo vložení sešitu do webového API pro analýzu za běhu.
 
 Máte nějaký tip, který byste chtěli sdílet – třeba kopírování kontingenčních tabulek mezi různými verzemi Excelu nebo práci s modely PowerPivot? Zanechte komentář a pojďme konverzaci dál rozvíjet. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

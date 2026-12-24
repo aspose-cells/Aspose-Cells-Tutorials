@@ -62,12 +62,6 @@ url: /es/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de Gráficos de Aspose Cells: Dominando los Gráficos Dinámicos en Java
 
 En el mundo actual impulsado por los datos, convertir números crudos en ideas visuales claras es esencial. Este tutorial le muestra el **aspose cells chart example** que necesita para crear gráficos dinámicos de tabla dinámica en Excel con Java. Al final de esta guía podrá cargar un libro de trabajo, agregar una hoja de gráfico dedicada, vincular una tabla dinámica y exportar el resultado, todo con solo unas pocas líneas de código.
@@ -301,10 +295,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Dominar las tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa de análisis de datos](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Crear un libro de trabajo y agregar gráficos con Aspose.Cells para Java: Guía completa](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Personalización de gráficos de Excel en Java: Dominando Aspose.Cells para una visualización de datos fluida](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

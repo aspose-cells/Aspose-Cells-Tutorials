@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide to Creating and Formatting Workbooks with Aspose.Cells for Java
 
 ## Introduction
@@ -193,11 +186,3 @@ To deepen your understanding of Aspose.Cells, explore the [official documentatio
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/) 
 
 Embark on your journey with Aspose.Cells for Java and unlock the full potential of Excel automation in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

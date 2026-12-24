@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση Αυτόματου Φίλτρου σε .NET C# με Aspose.Cells: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -150,11 +143,3 @@ using Aspose.Cells;
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Βυθιστείτε στην αυτοματοποιημένη διαχείριση δεδομένων Excel και βελτιώστε την παραγωγικότητά σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

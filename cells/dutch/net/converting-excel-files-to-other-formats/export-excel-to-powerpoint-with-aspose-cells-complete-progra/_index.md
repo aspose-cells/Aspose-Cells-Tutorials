@@ -67,10 +67,6 @@ title: Excel exporteren naar PowerPoint met Aspose.Cells – volledige programme
 url: /nl/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exporteren naar PowerPoint met Aspose.Cells – volledige programmeergids
 
 Als je **Excel naar PowerPoint** programmatically wilt exporteren, laat deze gids je precies zien hoe je dat doet met Aspose.Cells voor .NET. Je leert ook hoe je **Excel-formules in code kunt berekenen**, draaitabellen kunt kopiëren zonder definities te verliezen, en de nieuwe Office‑365 EXPAND-functie voor dynamische arrays kunt gebruiken.
@@ -218,7 +214,6 @@ Voel je vrij om te experimenteren met verschillende bereiken, andere Office‑36
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -226,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Automatiseer Excel-gegevensexport met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Hoe Excel‑diagrammen exporteren naar PDF met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel‑cellen exporteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze gids](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

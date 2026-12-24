@@ -32,10 +32,6 @@ title: Excel çalışma sayfasını PNG'ye – Excel'i resim olarak kaydetmek i�
 url: /tr/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel çalışma sayfasını PNG’ye – Excel'i Görüntü Olarak Kaydetmek için Tam C# Rehberi
 
 Ekran görüntüsü almadan bir **excel worksheet to png**'yi nasıl dönüştürebileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici raporlar, e-posta ekleri veya API yanıtları için **save excel as image**'e ihtiyaç duyuyor ve bunu C#'ta programlı olarak yapmak, panoyla uğraşmaktan çok daha temiz.
@@ -219,8 +215,3 @@ Sorularınız mı var ya da uç durumlarla mı karşılaştınız? Aşağıya bi
 - [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Excel Çalışma Sayfası Görüntüsü Render Etme Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Excel Çalışma Sayfası Görüntüsü Render Etme Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

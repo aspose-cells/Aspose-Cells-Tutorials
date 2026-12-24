@@ -25,10 +25,6 @@ title: 在 Java 中將樞紐分析表匯出為 PNG – 完整程式設計指南
 url: /zh-hant/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出樞紐分析表為 PNG（Java） – 完整程式指南
 
 是否曾需要 **匯出樞紐分析表** 從 Excel 活頁簿，但不確定如何取得乾淨的影像檔案？您並非唯一遇到此問題的人——許多開發者在建立報表儀表板時都會碰到這個障礙。好消息是，只要幾行 Java 程式碼，就能將任何樞紐分析表轉換為清晰的 **Excel 樞紐影像**，並儲存為 PNG。  
@@ -257,8 +253,3 @@ public class PivotTableExporter {
 - [如何使用 Aspose.Cells for Java 更新 Excel 樞紐分析表來源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自動化 Excel 樞紐分析表樣式與儲存：完整指南](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [使用 Aspose.Cells Java 操作 Excel 樞紐分析表：完整指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

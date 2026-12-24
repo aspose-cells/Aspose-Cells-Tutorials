@@ -70,10 +70,6 @@ title: Incrustar fuentes en HTML – Guía completa para convertir DOCX a HTML c
 url: /es/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en HTML – Guía completa para convertir DOCX a HTML con soporte total de fuentes
 
 ¿Alguna vez te has preguntado cómo incrustar fuentes en HTML cuando estás convirtiendo un documento de Word? No estás solo. Muchos desarrolladores se topan con un problema cuando el HTML exportado se ve bien en su máquina pero se descompone en otra porque faltan las fuentes. ¿La buena noticia? Incrustar fuentes en HTML es pan comido una vez que conoces las opciones correctas.
@@ -306,8 +302,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di celle alla finestra di controllo delle formule di Microsoft Excel
 
 ## Introduzione
@@ -156,12 +150,3 @@ Puoi trovare la documentazione dettagliata su Aspose.Cells [Qui](https://referen
 
 ### Come posso segnalare problemi o cercare supporto per Aspose.Cells?  
 Puoi ottenere aiuto dalla comunità Aspose nel loro [Forum di supporto](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

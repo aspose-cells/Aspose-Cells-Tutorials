@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين عرض Excel باستخدام Aspose.Cells .NET: إتقان محاذاة النص ودقته
 
 ## مقدمة
@@ -206,11 +199,3 @@ using (FileStream pngStream = new FileStream(outputDir + "outputCrossType.png", 
 - **نسخة تجريبية مجانية**:استكشف Aspose.Cells مجانًا مع [نسخة تجريبية](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:تواصل مع المجتمع واحصل على المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

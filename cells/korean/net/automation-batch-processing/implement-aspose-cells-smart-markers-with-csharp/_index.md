@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C#을 사용하여 동적 Excel 보고서를 위한 Aspose.Cells 스마트 마커를 구현하는 방법
 
 ## 소개
@@ -160,11 +153,3 @@ A5: 물론입니다. 다양한 Aspose.Cells 기능을 사용하여 필요에 따
 - **지원하다**: [Aspose 포럼 - 세포 섹션](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET을 살펴보고 오늘부터 Excel 문서를 처리하는 방식을 바꿔보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

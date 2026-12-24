@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc sửa đổi hình dạng Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -226,11 +219,3 @@ A5: Mặc dù không có giới hạn nghiêm ngặt, hiệu suất có thể th
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình đơn giản hóa các sửa đổi hình dạng trong Excel ngay hôm nay với Aspose.Cells dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana rozmiaru i położenia wykresu w programie Excel za pomocą Aspose.Cells 
 Aspose.Cells dla .NET zapewnia potężne API do programowej pracy z plikami Excel. Ten przykład pokazuje, jak zmienić rozmiar i położenie wykresu w skoroszycie Excela za pomocą Aspose.Cells. Niezależnie od tego, czy musisz dostosować wymiary wykresu, czy przenieść go do określonej pozycji, ten samouczek przeprowadzi Cię przez proces za pomocą łatwego do naśladowania kodu C#. Wykorzystując Aspose.Cells, możesz bezproblemowo manipulować wykresami Excela, zapewniając precyzyjne formatowanie raportów i wizualnych prezentacji danych.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-chart-size-and-position" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 
 Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki:  
@@ -55,11 +44,3 @@ Aby skorzystać z bezpłatnej wersji próbnej, odwiedź stronę [Bezpłatna wers
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

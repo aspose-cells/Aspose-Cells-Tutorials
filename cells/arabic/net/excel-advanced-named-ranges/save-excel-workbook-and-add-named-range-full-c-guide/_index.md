@@ -29,10 +29,6 @@ title: حفظ ملف Excel وإضافة نطاق مسمى – دليل C# الك
 url: /ar/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر عمل Excel وإضافة نطاق مسمى – دليل C# الكامل
 
 هل احتجت يومًا إلى **حفظ دفتر عمل Excel** بعد إضافة بعض الأسماء المخصصة حول الورقة؟ لست وحدك. في العديد من أدوات التقارير أو التطبيقات المعتمدة على البيانات، ننتهي بإنشاء نطاق مسمى، ثم الإشارة إليه في الصيغ، وأخيرًا حفظ التغييرات على القرص.  
@@ -208,8 +204,3 @@ class Program
 - [إنشاء وحفظ دفتر عمل Excel Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [إنشاء وحفظ دفتر عمل Excel بصيغة PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

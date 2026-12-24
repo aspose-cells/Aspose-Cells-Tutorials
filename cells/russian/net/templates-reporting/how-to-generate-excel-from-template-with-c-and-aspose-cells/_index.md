@@ -34,10 +34,6 @@ title: Как создать Excel из шаблона с помощью C# и A
 url: /ru/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация Excel из шаблона в C# – полное пошаговое руководство
 
 Если вам нужно **генерировать Excel из шаблона** в проекте .NET, этот учебник покажет готовое к запуску решение. С помощью Aspose.Cells Smart Markers вы можете заполнить заранее разработанную книгу данными master‑detail и получить отшлифованный отчет без необходимости писать специфические формулы Excel вручную.
@@ -294,8 +290,3 @@ namespace ExcelTemplateDemo
 - [Как сгенерировать Excel‑отчёт, объединяя Excel‑шаблон со Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [Как сгенерировать Excel‑отчёт в C# – Полное руководство с использованием SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Генерация Excel из модели в C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

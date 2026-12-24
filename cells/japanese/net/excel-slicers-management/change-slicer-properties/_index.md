@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET でスライサーのプロパティを変更する
 
 ## 導入
@@ -167,11 +161,3 @@ Aspose.Cells は、さまざまな形式の Excel ファイルを管理するた
 
 ### Aspose.Cells を使用してグラフも作成できますか?
 はい！Aspose.Cells には、スライサーやデータ テーブルに加えて、グラフを作成および操作するための豊富な機能があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

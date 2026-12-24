@@ -30,10 +30,6 @@ title: 동적 Excel 보고서를 위한 스마트 마커가 포함된 Excel 워�
 url: /ko/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커를 사용한 동적 Excel 보고서를 위한 Excel 워크북 생성 방법
 
 프로그래밍 방식으로 **excel workbook**을 생성해야 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. 스마트 마커를 사용하면 셀 단위 코드를 작성하지 않고도 **excel에 데이터 삽입**이 가능해져 **동적 excel 보고서**를 빠르고 유지 보수하기 쉽게 생성할 수 있습니다.
@@ -212,8 +208,3 @@ namespace ExcelSmartMarkerDemo
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatering och utseende av pivottabeller programmatiskt i .NET
 
 ## Introduktion
@@ -109,11 +103,3 @@ Aspose.Cells erbjuder olika fördefinierade stilar, som kan nås via `PivotTable
 Du kan skapa en pivottabell i Excel genom att använda fliken "Infoga" i verktygsfältet och välja "Pivottabell" från alternativen.
 ### Var kan jag få support för Aspose.Cells?
 Du kan hitta hjälp på Aspose-forumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: ExcelブックからHTMLへフォントを埋め込む方法 – Java
 url: /ja/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックから HTML にフォントを埋め込む方法 – Java
 
 Ever wondered **how to embed fonts** in HTML when you’re converting an Excel workbook with Java? You’re not alone—many developers hit a snag when the generated HTML falls back to generic fonts, breaking the design they painstakingly crafted in Excel.  
@@ -196,8 +192,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells Java を使用して Excel ファイルからフォントをロードおよび抽出する方法: 完全ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Aspose.Cells Java を使用した Excel から HTML への変換: ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java を使用した Excel データの HTML5 へのエクスポート方法](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

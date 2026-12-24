@@ -23,10 +23,6 @@ title: تضمين الخطوط في HTML عند تصدير Excel – دليل C#
 url: /ar/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين خطوط html عند تصدير Excel – دليل C# الكامل
 
 هل احتجت إلى **embed fonts html** أثناء تحويل دفتر عمل Excel إلى صفحة جاهزة للويب؟ لست وحدك—العديد من المطورين يواجهون مشكلة عندما يبدو HTML المُولد جيدًا على جهازهم لكنه يفقد الخطوط الدقيقة على متصفح آخر. الخبر السار؟ ببضع أسطر من C# و Aspose.Cells يمكنك **export excel html** التي تحمل الخطوط الأصلية داخل الملف.
@@ -192,8 +188,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 ما الخطوة التالية؟ جرّب تصدير أوراق متعددة إلى صفحة HTML واحدة، استكشف خيارات معالجة الصور المختلفة (`HtmlSaveOptions.ImageFormat`)، أو اجمع ذلك مع تحويل PDF لتقديم صيغ ويب وطباعة معًا. السماء هي الحد، والآن لديك التقنية الأساسية تحت يدك.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: 如何重複工作表 – Excel 自動化完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何重複工作表 – Excel 自動化完整指南
 
 有沒有想過在 Excel 檔案中 **如何重複工作表** 而不必手動一個一個複製？你並不是唯一有此疑問的人。在許多報告情境下，你會有一個模板工作表，需要為每個月份、部門或其他資料切片複製一次。好消息是，只要幾行 C# 程式碼，你就可以自動 **產生動態 Excel 工作表**，讓活頁簿隨著資料的增長而擴展。
@@ -244,8 +240,3 @@ namespace ExcelWorksheetRepeater
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

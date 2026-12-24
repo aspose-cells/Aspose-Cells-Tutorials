@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere un'immagine a un commento Excel con Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -173,11 +166,3 @@ Per informazioni più approfondite e funzionalità aggiuntive:
 - [Licenza di acquisto o di prova](https://purchase.aspose.com/buy)
 - [Versione di prova gratuita](https://releases.aspose.com/cells/java/)
 - [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

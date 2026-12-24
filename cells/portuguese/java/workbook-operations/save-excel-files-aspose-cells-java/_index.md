@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como salvar arquivos do Excel em vários formatos usando Aspose.Cells Java
 
 ## Introdução
@@ -174,11 +167,3 @@ Pronto para começar a salvar suas pastas de trabalho em vários formatos? Exper
 - **Fórum de Suporte**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells Java e transforme a maneira como você gerencia arquivos do Excel em diferentes formatos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

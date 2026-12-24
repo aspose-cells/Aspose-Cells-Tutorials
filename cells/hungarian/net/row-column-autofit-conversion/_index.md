@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor és oszlop automatikus illesztése
 
 ## Bevezetés
@@ -50,11 +44,3 @@ Tanuld meg, hogyan illesztheted automatikusan a sorokat és oszlopokat az Excelb
 Tanuld meg, hogyan illesztheted automatikusan a sorokat az egyesített cellákhoz az Aspose.Cells for .NET használatával, és fejleszd Excel automatizálási készségeidet.
 ### [Szöveg konvertálása oszlopokká az Aspose.Cells .NET-ben](./convert-text-to-columns/)
 Tanuld meg, hogyan konvertálhatsz szöveget könnyedén oszlopokká az Aspose.Cells for .NET segítségével ebben a részletes, lépésről lépésre bemutató oktatóanyagban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

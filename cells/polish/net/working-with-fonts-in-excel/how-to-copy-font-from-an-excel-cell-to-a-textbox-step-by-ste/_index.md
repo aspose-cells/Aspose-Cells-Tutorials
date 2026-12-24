@@ -26,10 +26,6 @@ title: Jak skopiować czcionkę z komórki Excel do pola tekstowego – przewodn
 url: /pl/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak skopiować czcionkę z komórki Excel do TextBox – kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **skopiować czcionkę** z komórki arkusza i sprawić, by pole tekstowe w interfejsie wyglądało dokładnie tak samo? Nie jesteś jedyny. W wielu narzędziach raportujących lub własnych pulpitach nawigacyjnych znajdziesz się w sytuacji, w której pobierasz dane z Excela i starasz się zachować wierność wizualną — rodzinę czcionki, rozmiar i kolor — nienaruszoną.  
@@ -279,8 +275,3 @@ Masz więcej pytań? zostaw komentarz lub zagłęb się w powiązane tematy, tak
 ---
 
 ![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

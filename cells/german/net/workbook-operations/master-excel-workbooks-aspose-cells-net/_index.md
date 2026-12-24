@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie Excel-Arbeitsmappen mit Aspose.Cells .NET
 ## So erstellen und verwalten Sie Excel-Arbeitsmappen mit Aspose.Cells .NET
 ### Einführung
@@ -147,12 +140,3 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen in 
    - Neben XLSX unterstützt es verschiedene Formate, darunter CSV, PDF und mehr, und bietet so Flexibilität bei den Ausgabeoptionen.
 5. **Wie behebe ich Probleme mit Formeln, die nicht richtig berechnet werden?**
    - Stellen Sie sicher, dass alle Referenzen korrekt sind. Verwenden Sie `book.CalculateFormula()` um eine Neuberechnung zu erzwingen und nach Fehlern in der Formelsyntax zu suchen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

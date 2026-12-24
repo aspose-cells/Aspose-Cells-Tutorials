@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação e personalização de pastas de trabalho em Java usando Aspose.Cells
 
 ## Introdução
@@ -166,12 +159,3 @@ Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/jav
 - **Fórum de suporte:** [Comunidade Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Com este guia completo, você estará bem equipado para criar e personalizar pastas de trabalho do Excel usando o Aspose.Cells para Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

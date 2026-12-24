@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पृष्ठ आयाम प्राप्त करें
 
 ## परिचय
@@ -149,11 +143,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसका उ�
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप Aspose सहायता फ़ोरम पर जाकर सहायता प्राप्त कर सकते हैं: [Aspose.Cells समर्थन](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

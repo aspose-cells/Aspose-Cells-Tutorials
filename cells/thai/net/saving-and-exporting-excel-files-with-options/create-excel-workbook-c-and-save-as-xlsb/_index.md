@@ -48,10 +48,6 @@ title: สร้างเวิร์กบุ๊ก Excel ด้วย C# แ�
 url: /th/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook C# และบันทึกเป็น XLSB
 
 หากคุณต้องการ **create Excel workbook C#** สำหรับกระบวนการรายงาน คุณอาจต้องการให้ไฟล์เก็บเมตาดาต้าเพิ่มเติมเช่นเจ้าของรายงาน คู่มือนี้จะแสดงวิธี **set worksheet custom property** แล้ว **save workbook as XLSB** ในขั้นตอนเดียวที่ทำซ้ำได้
@@ -219,8 +215,3 @@ namespace ExcelAutomation
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

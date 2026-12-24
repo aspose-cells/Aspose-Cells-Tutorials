@@ -66,10 +66,6 @@ title: كيفية نسخ جدول محوري في جافا – دليل Aspose.C
 url: /ar/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري في Java – دليل Aspose.Cells الكامل
 
 هل تساءلت يومًا **كيف تنسخ جدولًا محوريًا** من مصنف Excel إلى آخر باستخدام Java؟ الخبر السار هو أن Aspose.Cells يجعل الأمر سهلًا **لنسخ النطاق بين المصنفات** مع الحفاظ على كل تفاصيل الجدول المحوري.  
@@ -270,8 +266,3 @@ Destination: YOUR_DIRECTORY/copied-with-pivot.xlsx
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Come rinominare una tabella in C# – Guida completa
 url: /it/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Rinominare una Tabella in C# – Guida Completa
 
 Ti sei mai chiesto **come rinominare una tabella** in un documento Word mentre scrivi codice di automazione C#? Non sei l'unico—gli sviluppatori si imbattono spesso nel problema in cui una tabella ha già un nome e l'API lancia un'eccezione. In questo tutorial ti guideremo attraverso un metodo pulito e difensivo per rinominare quella tabella, **impostare il nome della tabella c#** in modo sicuro, e persino **assegnare un nome unico alla tabella** quando si verificano collisioni.
@@ -300,8 +296,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come Unire e Rinomare Fogli Excel Usando Aspose.Cells per .NET: Guida Passo‑Passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Come Rimuovere Fogli di Lavoro Excel per Nome Usando Aspose.Cells in .NET per una Gestione Efficiente dei File](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [Come Personalizzare il Nome della Scheda di un Singolo Foglio in HTML Usando Aspose.Cells per .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

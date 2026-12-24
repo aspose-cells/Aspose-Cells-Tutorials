@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trouver le nom de l'élément racine d'une carte XML à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -79,11 +73,3 @@ Bien qu'Aspose.Cells ne valide pas XML par rapport à un schéma, il prend en ch
 Non, le nom de l'élément racine est déterminé par le schéma XML et ne peut pas être modifié directement via Aspose.Cells.
 ### Existe-t-il une version gratuite d'Aspose.Cells pour les tests ?
 Oui, Aspose propose un [essai gratuit](https://releases.aspose.com/) pour que vous puissiez essayer Aspose.Cells avant d'acheter une licence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

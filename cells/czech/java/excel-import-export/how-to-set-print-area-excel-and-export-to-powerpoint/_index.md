@@ -36,10 +36,6 @@ title: Jak nastavit oblast tisku v Excelu a exportovat do PowerPointu
 url: /cs/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit oblast tisku v Excelu a exportovat do PowerPointu
 
 Pokud potřebujete **nastavit oblast tisku v Excelu** před sdílením dat v prezentaci, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak nakonfigurovat oblast tisku, a poté **exportovat Excel do PPTX** při zachování editovatelných textových polí, takže výsledná prezentace PowerPoint je připravena k dalším úpravám.
@@ -161,7 +157,6 @@ Zvládnutím **set print area excel**, **export excel to pptx**, **convert works
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -169,8 +164,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

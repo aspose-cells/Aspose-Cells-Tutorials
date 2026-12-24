@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Insert Images into Headers and Footers Using Aspose.Cells .NET
 
 ## Introduction
@@ -190,11 +183,3 @@ Next steps include experimenting with different header/footer configurations and
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This comprehensive guide should equip you with the knowledge to confidently use Aspose.Cells for .NET in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

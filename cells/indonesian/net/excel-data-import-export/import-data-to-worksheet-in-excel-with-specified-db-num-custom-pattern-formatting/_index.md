@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengimpor Data ke Excel dengan Pemformatan Pola Angka DB Kustom
 
 ## Bevezetés
@@ -170,11 +164,3 @@ Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, CSV, PDF, dan masih b
 
 ### Di mana saya dapat menemukan dukungan lebih lanjut?  
 Jika Anda memerlukan bantuan, kunjungi [támogató fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari masyarakat dan para ahli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

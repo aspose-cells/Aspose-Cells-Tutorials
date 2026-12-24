@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-slicers-management/create-slicer-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Slicer for Pivot Table in Aspose.Cells .NET
 
 ## Introduction
@@ -107,11 +101,3 @@ Aspose.Cells is a paid library, but you can try it out for free during the trial
 You can check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for more details.
 ### Is there a way to get support for Aspose.Cells?
 Absolutely! You can reach out for support on [Aspose's forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

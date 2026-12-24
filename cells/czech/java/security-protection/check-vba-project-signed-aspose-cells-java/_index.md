@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zkontrolovat, zda je projekt VBA podepsán v sešitu Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -151,11 +144,3 @@ Jste připraveni zabezpečit své excelové sešity? Začněte s implementací t
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

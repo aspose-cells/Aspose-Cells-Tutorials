@@ -72,10 +72,6 @@ title: Excel-werkboek maken met Python – volledige gids
 url: /nl/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met Python – Volledige gids
 
 Heb je je ooit afgevraagd hoe je **excel workbook python**‑stijl kunt maken zonder Excel zelf te openen? Misschien moet je een lijst met Celsius‑temperaturen omzetten naar Fahrenheit‑waarden on‑the‑fly, en wil je niet handmatig formules kopiëren‑plakken. In deze tutorial lossen we precies dat op: je ziet hoe je een Excel‑bestand maakt, een kolom met Celsius‑data toevoegt, en vervolgens **celsius naar fahrenheit** converteert met één elegante formule die de **MAP‑functie** en een **lambda** gebruikt.
@@ -213,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

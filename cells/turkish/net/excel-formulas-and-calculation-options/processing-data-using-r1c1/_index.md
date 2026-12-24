@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de R1C1 Kullanarak Veri İşleme
 
 ## giriiş 
@@ -79,11 +73,3 @@ Aspose.Cells ücretsiz deneme sürümü sunuyor ancak daha uzun süreli kullanı
 Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı örnekler ve eğitimler için.
 ### Aspose.Cells için nasıl destek alabilirim?
 Sorularınızı sorabilir ve destek alabilirsiniz. [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

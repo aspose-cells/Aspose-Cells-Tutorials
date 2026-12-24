@@ -23,10 +23,6 @@ title: Rabattvorlage in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 url: /de/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rabattvorlage erstellen – Vollständige C# Anleitung
 
 Haben Sie jemals eine **create discount template** für einen Verkaufsbericht benötigt, wussten aber nicht, wie Sie die Zahlen automatisch in eine Tabelle einfügen können? Sie sind nicht allein. In diesem Tutorial zeigen wir Ihnen genau, wie Sie **create discount template** erstellen, dann **apply discount in spreadsheet** Zellen anwenden, **inject data into template** einfügen und sogar **define variable prefix** für Ihre Smart Marker festlegen – alles mit sauberem C#‑Code.
@@ -232,8 +228,3 @@ Bereit für die nächste Stufe? Versuchen Sie:
 Diese Erweiterungen erhalten die Kernidee, erweitern jedoch die Nützlichkeit Ihrer Rabattvorlage.
 
 Haben Sie Fragen oder ein cooles Anwendungsbeispiel? Hinterlassen Sie unten einen Kommentar und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

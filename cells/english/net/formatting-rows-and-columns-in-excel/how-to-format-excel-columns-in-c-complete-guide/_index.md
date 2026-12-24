@@ -30,10 +30,6 @@ title: How to Format Excel Columns in C# – Complete Guide
 url: /net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Format Excel Columns in C# – Complete Guide
 
 Ever wondered **how to format Excel columns** in C# without pulling your hair out? You're not the only one. Whether you're spitting out a sales report or dumping a database dump into a spreadsheet, getting those columns to look tidy can make the difference between “meh” and “wow”.
@@ -215,17 +211,10 @@ Feel free to tweak the colors, add borders, or switch to a different library if 
 
 Got questions or want to share your own styling tricks? Drop a comment below and let’s keep the conversation rolling. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak załadować i zapisać plik Excel jako CSV przy użyciu Aspose.Cells dla języka Java
 ## Wstęp
 Konwersja zestawów danych Excela do formatów tekstowych, takich jak CSV, przy jednoczesnym zachowaniu określonych szczegółów, takich jak separatory, może być trudna. Ten kompleksowy przewodnik pokazuje, jak używać Aspose.Cells dla Java do wydajnego ładowania, konfigurowania i zapisywania skoroszytów Excela jako plików CSV. Do końca tego samouczka opanujesz te procesy w swoich aplikacjach Java.
@@ -124,11 +117,3 @@ Poznaj inne funkcje pakietu Aspose.Cells, takie jak manipulacja danymi i zaawans
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

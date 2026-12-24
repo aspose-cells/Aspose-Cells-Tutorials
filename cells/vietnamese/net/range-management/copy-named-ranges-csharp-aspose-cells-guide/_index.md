@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sao chép các phạm vi được đặt tên trong C# bằng cách sử dụng Aspose.Cells: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -167,12 +160,3 @@ A5: Triển khai các khối try-catch xung quanh mã của bạn để quản l
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells và thay đổi cách bạn quản lý dữ liệu Excel trong các ứng dụng .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Chèn hàng trong Excel bằng C# – Hướng dẫn từng bước
 url: /vi/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hàng trong Excel bằng C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **chèn hàng trong Excel** nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất—hầu hết các nhà phát triển gặp khó khăn này khi họ lần đầu tự động hóa bảng tính. Tin tốt là với một vài dòng C# bạn có thể chèn hàng ở bất kỳ vị trí nào, chèn hàng hàng loạt, và thậm chí thêm 500 hàng trong một lần mà không ảnh hưởng đến hiệu năng.
@@ -197,8 +193,3 @@ Hãy thử nghiệm—thay đổi các biến `startRow` và `rowsToInsert`, th�
 Nếu bạn muốn khám phá các chủ đề liên quan, hãy xem các hướng dẫn về **cách chèn cột**, **áp dụng định dạng có điều kiện bằng code**, hoặc **xuất dữ liệu Excel sang JSON**. Mỗi phần đều dựa trên các nguyên tắc bạn vừa nắm vững.
 
 Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn gọn gàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

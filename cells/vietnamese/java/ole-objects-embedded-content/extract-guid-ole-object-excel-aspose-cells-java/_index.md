@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất GUID từ đối tượng OLE trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -192,12 +185,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells
 - **Mua**: [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Tải xuống bản dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

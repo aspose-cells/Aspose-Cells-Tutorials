@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren von Rändern im Arbeitsblatt
 
 ## Einführung
@@ -90,11 +84,3 @@ Sie finden Unterstützung im Aspose-Forum, das sich mit [Aspose.Zellen](https://
 Absolut! Aspose.Cells bietet umfangreiche Formatierungsoptionen über Ränder hinaus, einschließlich Schriftarten, Farben und Rahmen.
 ### Wie erwerbe ich eine Lizenz für Aspose.Cells?  
 Sie können eine Lizenz direkt von der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

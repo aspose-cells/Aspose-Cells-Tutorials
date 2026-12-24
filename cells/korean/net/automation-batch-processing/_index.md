@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 자동화 및 일괄 처리
 
 ## 소개
@@ -199,11 +193,3 @@ Aspose.Cells Net에 대한 코드 튜토리얼
 
 ### [Aspose.Cells .NET을 사용하여 디렉토리 설정 및 통합 문서 만들기](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aspose.Cells Net에 대한 코드 튜토리얼
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

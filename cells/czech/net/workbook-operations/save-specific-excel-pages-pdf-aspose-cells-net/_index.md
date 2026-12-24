@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -183,11 +176,3 @@ Jste připraveni tyto dovednosti uvést do praxe? Zkuste implementovat toto ře�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato komplexní příručka vás provedl procesem převodu konkrétních stránek z dokumentu aplikace Excel do PDF pomocí nástroje Aspose.Cells pro .NET. Nyní se pusťte do implementace těchto dovedností ve svých projektech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

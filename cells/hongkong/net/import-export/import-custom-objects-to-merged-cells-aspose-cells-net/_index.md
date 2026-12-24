@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：將自訂物件匯入合併儲存格
 
 ## 介紹
@@ -187,11 +180,3 @@ workbook.Save("outputDirectory/sampleMergedTemplate_out.xlsx", SaveFormat.Xlsx);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 快樂編碼，並探索 Aspose.Cells 在您的 .NET 應用程式中的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

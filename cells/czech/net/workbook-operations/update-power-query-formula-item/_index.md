@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace položky vzorce Power Query v sešitu
 
 ## Zavedení
@@ -90,12 +84,3 @@ Popsaný proces se zaměřuje na aktualizaci položek Power Query, takže pokud 
 Podrobné pokyny a příklady naleznete v dokumentaci. Navštivte [dokumentace](https://reference.aspose.com/cells/net/).
 ### Jak mohu nahlásit chyby nebo problémy s Aspose.Cells?
 S případnými problémy, se kterými se setkáte, se můžete obrátit na jejich podporované fórum.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

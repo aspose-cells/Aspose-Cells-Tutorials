@@ -58,10 +58,6 @@ title: Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#
 url: /net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#
 
 Ever wondered how to **save workbook as CSV** without losing precision? Maybe you’ve tried dragging an Excel file into a text editor and ended up with mangled numbers. That frustration is real, especially when you need scientific notation to stay intact for downstream analytics. In this tutorial we’ll walk through the exact steps to **export Excel to CSV** using C#, configure the output so numbers keep their five‑significant‑digit accuracy, and answer the “how to save Excel as CSV” question once and for all.
@@ -266,17 +262,10 @@ If you found this guide helpful, give it a star on GitHub, share it with teammat
 
 ![save workbook as csv illustration](https://example.com/images/save-workbook-as-csv.png "save workbook as csv")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 시트에 체크박스 삽입
 
 ## 소개
@@ -149,11 +143,3 @@ Aspose.Cells를 다음에서 구매할 수 있습니다. [구매 링크](https:/
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?  
 Aspose는 질문을 하고 해결책을 찾을 수 있는 지원 포럼을 제공합니다. [지원 페이지](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

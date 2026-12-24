@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación y formato de rangos con nombre en Excel
 
 ## Introducción
@@ -44,11 +38,3 @@ En resumen, Aspose.Cells para .NET ofrece potentes herramientas para crear y for
 Aprenda a crear fácilmente un rango de celdas con nombre en Excel usando Aspose.Cells para .NET con esta guía paso a paso. Optimice la gestión de datos.
 ### [Formato de rangos en Excel](./format-ranges/)
 Domine el arte de formatear rangos en Excel con Aspose.Cells para .NET con nuestra completa guía paso a paso. Mejore la presentación de sus datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

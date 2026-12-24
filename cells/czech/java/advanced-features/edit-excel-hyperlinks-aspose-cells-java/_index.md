@@ -53,12 +53,6 @@ url: /cs/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit hypertextové odkazy v Excelu Java – Zpracování více souborů
 
 Když potřebujete **edit Excel hyperlinks Java** napříč dávkou sešitů, provádění toho ručně je náchylné k chybám a časově náročné. Ať už migrujete firemní web, opravujete zastaralé URL adresy nebo čistíte nefunkční odkazy po migraci dat, Aspose.Cells pro Java vám umožní programově načíst objekty Excel workbook Java, upravit URL hypertextových odkazů a bezpečně odstranit nefunkční odkazy v Excelu – vše v jednom automatizovaném běhu. Tento průvodce vás provede celým pracovním postupem, od nastavení projektu až po uložení aktualizovaných souborů.
@@ -272,17 +266,8 @@ A: Pravidelně kontrolujte stav předplatného na Aspose dashboardu a v případ
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Master Aspose.Cells for Java&#58; Load and Modify Excel Workbooks Efficiently](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Mastering Aspose.Cells for Java&#58; Load and Save Excel Files Efficiently](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Extract URL from Excel with Aspose.Cells for Java – Load Data Connections](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

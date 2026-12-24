@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Visualizzare tabelle pivot con Aspose.Cells Java: forme compatte, strutturate e tabellari
 
 ## Introduzione
@@ -185,12 +178,3 @@ Esplora le funzionalità più avanzate di Aspose.Cells immergendoti nella sua co
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/) 
 
 Prova a implementare queste soluzioni nei tuoi progetti ed esplora le potenti funzionalità di Aspose.Cells Java. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

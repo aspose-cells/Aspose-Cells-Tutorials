@@ -73,10 +73,6 @@ url: /vi/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang PNG trong Java với custom stream provider
 
 Trong các ứng dụng hiện đại dựa trên dữ liệu, việc chuyển đổi **excel to png java** là một yêu cầu phổ biến để tạo các ảnh chụp nhanh thân thiện với web của bảng tính. Cho dù bạn cần nhúng hình ảnh của worksheet vào bảng điều khiển, gửi email báo cáo tĩnh, hoặc lưu trữ bản ghi hình ảnh, Aspose.Cells for Java giúp quá trình này trở nên đơn giản. Hướng dẫn này sẽ chỉ cho bạn cách triển khai một custom stream provider để các hình ảnh được liên kết được giải quyết từ bất kỳ nguồn nào—hệ thống tệp, cơ sở dữ liệu, hoặc lưu trữ đám mây—khi bạn xuất workbook dưới dạng PNG chất lượng cao.
@@ -210,14 +206,6 @@ Nếu cần hỗ trợ thêm, truy cập [diễn đàn hỗ trợ Aspose](https:
 **Kiểm tra với:** Aspose.Cells 25.3 (Java)  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -281,11 +269,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Cách khởi tạo Custom Stream Provider để quản lý tệp hiệu quả](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Triển khai Custom Load Filters và Xuất các sheet Excel dưới dạng hình ảnh](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Tối ưu tải Excel Java với Aspose.Cells: Triển khai Custom Worksheet Filters để nâng cao hiệu năng](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

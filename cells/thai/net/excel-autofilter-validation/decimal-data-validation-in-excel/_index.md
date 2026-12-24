@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบข้อมูลทศนิยมใน Excel
 
 ## การแนะนำ
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 ลองนึกถึงสมุดงานเป็นผืนผ้าใบเปล่าสำหรับข้อมูลของคุณ ณ จุดนี้ สมุดงานไม่มีเนื้อหาใดๆ แต่พร้อมที่จะวาดลงสีแล้ว
 
 ## ขั้นตอนที่ 4: สร้างและเข้าถึงเวิร์กชีต
-
 
 ตอนนี้เรามาสร้างเวิร์กชีตและเข้าถึงแผ่นงานแรกในเวิร์กบุ๊กกัน:
 
@@ -218,11 +211,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 
 ### ฉันสามารถหาเอกสาร Aspose.Cells เพิ่มเติมได้ที่ไหน
 คุณสามารถสำรวจเอกสารประกอบที่ครอบคลุม [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

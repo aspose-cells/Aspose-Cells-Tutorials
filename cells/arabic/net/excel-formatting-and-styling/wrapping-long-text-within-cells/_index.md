@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التفاف النص الطويل داخل الخلايا في Excel
 
 ## مقدمة
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLSX، وCSV، وPDF، وغيرها.
 ### أين يمكنني العثور على وثائق مفصلة حول Aspose.Cells؟  
 تحقق من [التوثيق](https://reference.aspose.com/cells/net/) لمزيد من المعلومات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

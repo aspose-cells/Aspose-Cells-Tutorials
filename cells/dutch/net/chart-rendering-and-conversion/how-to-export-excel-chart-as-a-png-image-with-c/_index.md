@@ -35,10 +35,6 @@ title: Hoe een Excel‑grafiek exporteren als PNG‑afbeelding met C#
 url: /nl/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑grafiek exporteren als PNG‑afbeelding met C#
 
 Als je een **hoe je een Excel‑grafiek exporteert** naar een draagbaar beeld wilt, toont deze gids een complete, kant‑klaar oplossing. Met Aspose.Cells kun je **Excel‑grafiek opslaan als afbeelding** in PNG‑formaat met slechts drie regels code, en de tutorial legt ook uit hoe je **afbeeldingsformaat png instelt** en **Excel‑afbeeldingsbestand opslaat** op een veilige manier.
@@ -211,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel‑taartdiagram converteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Grafiek exporteren als PNG – Complete gids om Excel naar HTML te converteren met Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Excel‑cellen exporteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して、名前付き宛先を持つ PDF ブックマークを作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -183,11 +176,3 @@ A5: もちろんです! ここで説明したのと同様のロジックを使�
 - **購入と無料トライアル:** 無料トライアルから始めるか、ライセンスを購入してください。 [Aspose 購入](https://purchase.aspose.com/buy) そして [無料トライアル](https://releases。aspose.com/cells/net/).
 - **一時ライセンス申請:** ライセンスを申請すると、一時的に全機能にアクセスできます [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム:** コミュニティに参加したり、助けを求めたり [Aspose フォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

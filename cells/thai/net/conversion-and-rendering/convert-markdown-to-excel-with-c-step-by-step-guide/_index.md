@@ -43,10 +43,6 @@ title: แปลง Markdown เป็น Excel ด้วย C# – คู่ม
 url: /th/net/conversion-and-rendering/convert-markdown-to-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Markdown เป็น Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัยไหมว่า จะ **convert markdown to excel** อย่างไรโดยไม่ต้องเปิดโปรแกรมสเปรดชีตก่อน? คุณไม่ได้เป็นคนเดียว; นักพัฒนาจำนวนมากต้องการแปลงเอกสาร, รายงาน, หรือบันทึกง่าย ๆ ให้เป็นไฟล์ XLSX ที่เป็นระเบียบสำหรับการประมวลผลต่อไป.
@@ -252,8 +248,3 @@ class Program
 - [Convert Excel to Markdown with Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

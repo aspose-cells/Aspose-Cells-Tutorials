@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: การกรองและการดึงข้อมูลดัชนีแถวที่ซ่อนอยู่
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การทำงานกับไฟล์ Excel อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือวิเคราะห์ชุดข้อมูล ความสามารถในการจัดการสเปรดชีต Excel ด้วยโปรแกรมสามารถประหยัดเวลาได้นับไม่ถ้วน บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells .NET เพื่อใช้ตัวกรองและดึงดัชนีแถวที่ซ่อนอยู่ในลักษณะที่มีประสิทธิภาพ
@@ -172,11 +165,3 @@ for (int i = 0; i < rowIndices.Length; i++)
 - **การซื้อและทดลองใช้**: สำหรับการอนุญาต กรุณาเยี่ยมชม [การซื้อ Aspose](https://purchase.aspose.com/buy) และลองด้วย [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการข้อมูล Excel โดยใช้ Aspose.Cells สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

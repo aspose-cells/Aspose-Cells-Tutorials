@@ -22,10 +22,6 @@ title: كيفية إنشاء دفتر عمل وتحويل السلسلة إلى 
 url: /ar/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل وتحويل النص إلى تاريخ في C#
 
 هل تساءلت يومًا **كيف تنشئ دفتر عمل** يحول نصًا عاديًا مثل `"R3-04-01"` إلى قيمة `DateTime` حقيقية؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند سحب البيانات من الأنظمة القديمة أو مدخلات المستخدم. الخبر السار؟ ببضع أسطر من C# و Aspose.Cells يمكنك إنجاز ذلك بسرعة، دون الحاجة إلى تحليل يدوي.
@@ -185,8 +181,3 @@ targetCell.PutValue(cleaned);
 هل أنت مستعد للارتقاء؟ جرّب تطبيق تنسيق رقم مخصص (`Number = 22`) لعرض التواريخ كـ `yyyy-mm-dd`، أو استكشف أدوات `DateTimeConversion` في Aspose.Cells لمواقف أكثر تعقيدًا.
 
 برمجة سعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

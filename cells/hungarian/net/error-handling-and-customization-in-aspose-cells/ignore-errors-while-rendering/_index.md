@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hibák figyelmen kívül hagyása az Excel PDF-be konvertálása során az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Ideiglenes jogosítványt szerezhetsz [itt](https://purchase.aspose.com/temporar
 Váratlan viselkedés esetén forduljon a [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9) útmutatásért vagy segítségért.
 ### Van elérhető ingyenes próbaverzió az Aspose.Cells-ből?
 Igen! Ingyenesen kipróbálhatod az Aspose.Cells-t letöltéssel. [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

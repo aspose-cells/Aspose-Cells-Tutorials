@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中运行时应用条件格式
 
 ## 介绍
@@ -159,12 +153,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员以编程方式创建、操�
 
 ### 我需要许可证才能使用 Aspose.Cells 吗？
 是的，商业使用需要许可证，但您可以申请临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

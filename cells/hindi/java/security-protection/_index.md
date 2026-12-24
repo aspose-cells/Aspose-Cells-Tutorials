@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के लिए Excel सुरक्षा और संरक्षण ट्यूटोरियल
 
 जावा डेवलपर्स के लिए हमारे व्यापक Aspose.Cells सुरक्षा ट्यूटोरियल के साथ एक्सेल दस्तावेज़ों को सुरक्षित करना सीखें। ये विस्तृत गाइड प्रदर्शित करते हैं कि पासवर्ड सुरक्षा को कैसे लागू किया जाए, डिजिटल हस्ताक्षर कैसे लागू किए जाएं, दस्तावेज़ एन्क्रिप्शन को कैसे प्रबंधित किया जाए और उपयोगकर्ता अनुमतियों को प्रोग्रामेटिक रूप से कैसे नियंत्रित किया जाए। प्रत्येक ट्यूटोरियल सामान्य सुरक्षा परिदृश्यों के लिए कार्यशील जावा कोड उदाहरण प्रदान करता है, जिससे आपको स्प्रेडशीट सामग्री पर उचित सहयोग का समर्थन करते हुए डेटा गोपनीयता और अखंडता बनाए रखने वाले एप्लिकेशन बनाने में मदद मिलती है।
@@ -22,7 +15,6 @@
 - संपूर्ण कोड उदाहरणों के साथ चरण-दर-चरण कार्यान्वयन
 - सर्वोत्तम अभ्यास और अनुकूलन तकनीकें
 - सुरक्षा एवं संरक्षण में आम चुनौतियों के समाधान
-
 
 ## उपलब्ध ट्यूटोरियल
 
@@ -116,8 +108,6 @@ Aspose.Words Java के लिए एक कोड ट्यूटोरिय�
 ### [जावा के लिए Aspose.Cells का उपयोग करके Excel में XAdES डिजिटल हस्ताक्षर लागू करें: एक व्यापक गाइड](./xades-digital-signatures-excel-aspose-cells-java/)
 जानें कि Aspose.Cells for Java का उपयोग करके अपने Excel दस्तावेज़ों को XAdES डिजिटल हस्ताक्षरों से कैसे सुरक्षित करें। यह मार्गदर्शिका सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।
 
-
-
 ## अतिरिक्त संसाधन
 
 - [Aspose.Cells for Java दस्तावेज़ीकरण](https://docs.aspose.com/cells/java/)
@@ -125,12 +115,3 @@ Aspose.Words Java के लिए एक कोड ट्यूटोरिय�
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس صيغ ووظائف Excel لـ Aspose.Cells Java
 
 أتقن قدرات Excel الحسابية مع دروسنا الشاملة لصيغ Aspose.Cells لمطوري Java. توضح لك هذه الأدلة العملية كيفية إنشاء وإدارة تعبيرات حسابية، وتنفيذ دوال Excel المضمنة، ومعالجة مراجع الصيغ، والتحكم في سلوك إعادة الحساب. يوفر كل درس أمثلة مفصلة على أكواد Java للعمل مع أنواع مختلفة من الصيغ، من العمليات الحسابية البسيطة إلى الدوال المالية والإحصائية والمنطقية المعقدة، مما يساعدك على بناء ميزات معالجة بيانات فعّالة في تطبيقاتك.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في الصيغ والوظائف
-
 
 ## البرامج التعليمية المتاحة
 
@@ -63,12 +55,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

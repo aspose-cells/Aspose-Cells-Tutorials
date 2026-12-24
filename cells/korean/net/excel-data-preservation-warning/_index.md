@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터 보존 및 경고
 
 ## 소개
@@ -40,11 +34,3 @@ Excel에서 데이터 정렬은 간단해 보이죠? 하지만 복잡한 데이�
 이 간단한 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel 셀에서 작은따옴표 접두사를 유지하는 방법을 알아보세요.
 ### [Excel에서 데이터 정렬 시 정렬 경고 지정](./specify-sort-warning-while-sorting-data-in-excel/)
 Aspose.Cells for .NET을 사용하여 Excel 데이터를 손쉽게 정렬해 보세요. 이 포괄적인 튜토리얼에서 Excel 데이터를 효과적으로 관리하는 단계별 전략을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

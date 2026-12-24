@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in horisontell textjustering i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -190,11 +183,3 @@ Redo att ta det ett steg längre? Implementera dessa tekniker i ditt nästa proj
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja utforska dessa resurser för att förbättra dina Excel-hanteringsmöjligheter i Java-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

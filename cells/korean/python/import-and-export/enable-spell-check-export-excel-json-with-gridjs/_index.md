@@ -30,10 +30,6 @@ title: GridJs로 맞춤법 검사 및 Excel JSON 내보내기 활성화
 url: /ko/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs로 맞춤법 검사 및 Excel JSON 내보내기 활성화
 
 웹 기반 스프레드시트 UI에서 **맞춤법 검사를 활성화**하고 동시에 데이터를 JSON 형태로 추출해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **Excel JSON 내보내기**를 시도하면서 수식 검증 같은 고급 기능을 유지하는 데 어려움을 겪습니다.
@@ -261,17 +257,10 @@ GridJs는 모든 시트를 자동으로 순회하므로 결과 JSON에 `sheets` 
 
 ![GridJs에서 맞춤법 검사 활성화](/images/enable-spell-check-gridjs.png "GridJs UI에서 맞춤법 검사가 활성화된 스크린샷")
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [Export Excel to JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة شريط التمرير إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -147,11 +141,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 يدعم Aspose.Cells بشكل أساسي لغات .NET، بما في ذلك C# وVB.NET.
 ### أين يمكنني العثور على المساعدة إذا واجهت مشاكل؟
 يمكنك طلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) لأي أسئلة أو مخاوف لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握資料透視表優化
 
 ## 介紹
@@ -158,11 +151,3 @@ Console.WriteLine("Pivot table options set successfully.");
 - **購買**透過以下方式取得許可證 [Aspose 購買門戶](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**：從免費試用開始或在各自的連結處申請臨時許可證。
 - **支援**如有任何疑問，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

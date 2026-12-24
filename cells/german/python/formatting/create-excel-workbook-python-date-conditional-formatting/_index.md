@@ -36,10 +36,6 @@ title: 'Excel-Arbeitsmappe mit Python erstellen: Bedingte Formatierung für Datu
 url: /de/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Python erstellen – Datumsbasierte bedingte Formatierung
 
 Wenn Sie **Excel-Arbeitsmappe mit Python erstellen** und automatisch Zellen hervorheben möchten, die einem bestimmten Datum entsprechen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie lernen, **bedingte Formatierung basierend auf Datum** anzuwenden, sodass die Daten von gestern in Rosa leuchten, mit der Aspose.Cells-Bibliothek.
@@ -253,8 +249,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe mit Aspose.Cells in Java erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel-Arbeitsmappe mit Diagrammen mithilfe von Aspose.Cells .NET \| Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel‑Automatisierung: Arbeitsmappe erstellen und ListBox hinzufügen mit Aspose.Cells für .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

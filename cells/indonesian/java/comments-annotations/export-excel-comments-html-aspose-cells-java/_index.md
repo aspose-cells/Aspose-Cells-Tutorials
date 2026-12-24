@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekspor Komentar Excel ke HTML Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -202,11 +195,3 @@ Siap untuk mencobanya? Terapkan solusi ini hari ini!
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan komprehensif ini dirancang untuk membantu Anda menerapkan fungsi ekspor komentar secara efektif, memastikan aplikasi Anda memberikan pengalaman pengguna yang lebih baik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /tr/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel tarih sistemini 1904'e Aspose.Cells Java ile değiştirin
 
 Bu öğreticide, Aspose.Cells for Java kullanarak **Excel tarih sistemini değiştir** 1904 formatına nasıl yapacağınızı öğreneceksiniz. 1904 sistemi, eski Mac‑tabanlı tarihleri korumanız gerektiğinde veya bu dönemi bekleyen finansal modellerle uyum sağlamak istediğinizde gereklidir. Kütüphaneyi kurma, bir çalışma kitabını yükleme, tarih sistemini değiştirme ve sonucu kaydetme adımlarını—sunucuda Microsoft Excel gerektirmeden—gözden geçireceğiz.
@@ -223,10 +219,3 @@ Artık Aspose.Cells for Java kullanarak **Excel tarih sistemini** 1904'e nasıl 
 - [Aspose.Cells for Java kullanarak Özel Tarih Formatlarıyla Excel'i PDF'e Verimli Bir Şekilde Dönüştür](/cells/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Aspose.Cells for Java: Excel Çalışma Kitaplarını Verimli Bir Şekilde Oluşturma ve Biçimlendirme](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Aspose.Cells for Java ile Excel Manipülasyonunda Uzmanlaşın: Çalışma Kitabı İşlemleri ve Hücre Stil Rehberi](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

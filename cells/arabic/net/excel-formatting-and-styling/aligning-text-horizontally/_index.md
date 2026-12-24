@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة النص أفقيًا في خلايا Excel
 
 ## مقدمة
@@ -96,11 +90,3 @@ Aspose.Cells هي مكتبة .NET قوية تمكن المطورين من إنش
 يدعم Aspose.Cells مجموعة واسعة من تنسيقات Excel، بما في ذلك XLS وXLSX والمزيد.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك العثور على المساعدة على [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

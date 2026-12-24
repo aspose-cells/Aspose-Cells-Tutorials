@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med teckensnitt i kalkylblad
 
 ## Introduktion
@@ -40,11 +34,3 @@ Lär dig hur du ställer in standardteckensnitt för PDF-sparalternativ med Aspo
 Lär dig hur du anger anpassade teckensnitt för rendering av arbetsböcker med Aspose.Cells för .NET. En steg-för-steg-guide för att säkerställa perfekt PDF-utdata.
 ### [Ändra textrutans teckensnitt i ett rutnät – Komplett steg‑för‑steg‑guide](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Lär dig hur du ändrar teckensnittet i en textruta inom ett rutnät med Aspose.Cells för .NET genom en detaljerad steg‑för‑steg‑guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

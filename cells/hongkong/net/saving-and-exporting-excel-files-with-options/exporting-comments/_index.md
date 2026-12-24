@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 檔案儲存為 HTML 時匯出註釋
 
 ## 介紹
@@ -87,11 +81,3 @@ ExportCommentsWhileSavingExcelFileToHtml executed successfully.
 Aspose.Cells 自動處理註解的放置，確保它們出現在 Excel 檔案中的適當位置。
 ### Aspose.Cells 是否與所有版本的 Excel 相容？  
 是的，Aspose.Cells 設計用於與所有主要版本的 Excel 相容，確保與您的檔案相容，無論它們是 XLS、XLSX 還是其他 Excel 格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

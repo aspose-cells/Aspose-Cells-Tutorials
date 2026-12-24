@@ -25,10 +25,6 @@ title: Genera Excel da JSON in C# – Guida passo‑passo
 url: /it/net/excel-data-import-export/generate-excel-from-json-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generare Excel da JSON in C# – Guida passo‑passo
 
 Ti è mai capitato di **generare Excel da JSON** ma non eri sicuro quale libreria potesse gestire il lavoro pesante? Non sei l'unico. In molte applicazioni aziendali riceviamo payload come JSON e dobbiamo trasferire quei dati in fogli di calcolo ben formattati—pensa a report di vendite, dump di inventario o log di audit. La buona notizia? Con il motore SmartMarker di Aspose.Cells puoi trasformare una stringa JSON in un file Excel completo in poche righe.
@@ -247,8 +243,3 @@ return File(ms, "application/vnd.openxmlformats-officedocument.spreadsheetml.she
 Ora hai una ricetta completa, end‑to‑end, per **generare Excel da JSON** in C#. Configurando `SmartMarkerOptions` abbiamo dimostrato come **consentire nomi di foglio duplicati**, controllare la denominazione del **foglio di dettaglio**, e infine **salvare il workbook in stile C#**. L'approccio è completamente autonomo—nessun servizio esterno, solo un singolo pacchetto NuGet.
 
 Prossimi passi? Prova a sostituire la sorgente JSON con una API reale
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

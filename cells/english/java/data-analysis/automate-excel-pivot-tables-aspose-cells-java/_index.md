@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Pivot Tables Using Aspose.Cells Java for Data Analysis
 
 ## Introduction
@@ -181,12 +174,3 @@ Ready to try it out? Dive into the [Aspose.Cells Documentation](https://referenc
 - **Purchase:** Buy a license at [Aspose Purchase Page](https://purchase.aspose.com/buy)
 - **Free Trial:** Test features with a [Free Trial License](https://releases.aspose.com/cells/java/)
 - **Temporary License:** Apply for temporary access via the [Temporary License Page](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

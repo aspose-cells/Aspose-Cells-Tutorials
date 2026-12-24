@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De verwerking van Draw Object-gebeurtenissen in Excel beheersen met Aspose.Cells Java
 
 ## Invoering
@@ -190,12 +183,3 @@ A: Een tijdelijke licentie geeft volledige toegang tot Aspose.Cells-functies zon
 - **Ondersteuningsforum:** [Stel vragen](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met de implementatie van deze functies en zie de transformatie in uw Excel-verwerkingsmogelijkheden!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

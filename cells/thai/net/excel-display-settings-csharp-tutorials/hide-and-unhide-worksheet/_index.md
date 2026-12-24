@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนและแสดงแผ่นงาน
 
 ## การแนะนำ
@@ -150,11 +144,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ เช่น XL
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถเข้าถึงการสนับสนุนได้ผ่านทาง [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) หากมีคำถามหรือปัญหาใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

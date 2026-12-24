@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 문서 변환 진행 상황 추적
 
 ## 소개
@@ -112,11 +106,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 물론입니다! 통합 문서를 저장할 때 출력 파일 이름을 원하는 대로 지정할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 방문하시면 지원을 받으실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

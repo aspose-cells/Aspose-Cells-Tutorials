@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formátování Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -38,23 +31,6 @@ S těmito tutoriály se naučíte, jak:
 - Optimalizace formátování pro lepší výkon
 
 ## Oblíbené tutoriály o formátování
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Přidání ohraničení do oblasti v Excelu pomocí Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Použití barev a pozadí v Excelu pomocí Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Sloučení buněk v Excelu pomocí Aspose.Cells pro .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Nastavení barvy písma v buňkách aplikace Excel pomocí Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Nastavení názvu písma v Excelu pomocí Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Nastavení velikosti písma v Excelu pomocí Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Horizontální zarovnání textu v Excelu s Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Zalamování textu v buňkách aplikace Excel pomocí Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Všechny tutoriály o formátování
 
@@ -273,11 +249,3 @@ Naučte se, jak implementovat a ověřovat vlastní číselné formáty pomocí 
 
 ### [Jak zalamovat text v Excelu pomocí Aspose.Cells pro .NET | Tutoriál formátování](./wrap-text-excel-aspose-cells-net)
 Naučte se, jak zalamovat text v souborech Excelu pomocí Aspose.Cells pro .NET a jak zajistit profesionální formátování a lepší čitelnost tím, že obsah buněk zůstane viditelný bez zvětšení šířky sloupců.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

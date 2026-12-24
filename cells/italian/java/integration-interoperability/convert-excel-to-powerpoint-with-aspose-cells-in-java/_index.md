@@ -48,10 +48,6 @@ title: Converti Excel in PowerPoint con Aspose.Cells in Java
 url: /it/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti Excel in PowerPoint con Aspose.Cells in Java
 
 Se hai bisogno di **convertire Excel in PowerPoint**, questa guida ti mostra un modo conciso e pronto per la produzione. Vedrai come esportare un grafico in PPTX, mantenere le caselle di testo modificabili e **salvare la cartella di lavoro come PPTX** in sole tre righe di codice Java.
@@ -213,17 +209,10 @@ Queste estensioni ti permettono di costruire pipeline di reporting completamente
 
 **Riepilogo:** Questo tutorial ha mostrato un modo affidabile per **convertire Excel in PowerPoint** usando Aspose.Cells per Java. Caricando la cartella di lavoro, configurando `PdfSaveOptions` per mantenere le caselle di testo modificabili e salvando con `SaveFormat.PPTX`, ottieni un file PowerPoint che contiene grafici dinamici e forme modificabili — perfetto per presentazioni aziendali dinamiche. Sentiti libero di adattare il codice per l’elaborazione batch o integrarlo in soluzioni di reporting più ampie.
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

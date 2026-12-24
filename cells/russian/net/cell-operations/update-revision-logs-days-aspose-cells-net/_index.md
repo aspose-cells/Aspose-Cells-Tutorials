@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обновить дни, сохранив историю журналов изменений в общих книгах с помощью Aspose.Cells .NET
 
 ## Введение
@@ -173,11 +166,3 @@ wb.Save(outputDir + "outputShared_DaysPreservingHistory.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы будете хорошо подготовлены к эффективному управлению журналами изменений в общих книгах с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

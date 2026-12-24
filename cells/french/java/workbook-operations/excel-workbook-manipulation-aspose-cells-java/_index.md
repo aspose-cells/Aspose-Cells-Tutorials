@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation d'Aspose.Cells : manipulation de classeurs Excel en Java
 
 ## Introduction
@@ -171,12 +164,3 @@ Explorez des fonctionnalités supplémentaires d'Aspose.Cells telles que la mani
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet vous apporte les connaissances nécessaires pour manipuler efficacement des fichiers Excel avec Aspose.Cells pour Java. Explorez tout son potentiel dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

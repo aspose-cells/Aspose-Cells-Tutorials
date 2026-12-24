@@ -24,10 +24,6 @@ title: Comment insérer des lignes dans GridJs – Ajouter plusieurs lignes rapi
 url: /fr/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer des lignes dans GridJs – Ajouter plusieurs lignes rapidement
 
 Vous vous êtes déjà demandé **comment insérer des lignes** dans une grille de données GridJs sans écrire une boucle qui s’éternise ? Vous n'êtes pas le seul. Dans de nombreuses applications d’entreprise, vous arriverez à un moment où vous devez libérer de l’espace pour une importation massive, un modèle, ou simplement un espace réservé pour de futures données. La bonne nouvelle ? GridJs vous propose une méthode unique qui fait le travail lourd pour vous.
@@ -203,8 +199,3 @@ Nous avons parcouru une solution claire, de bout en bout, pour **comment insére
 Prochaines étapes ? Essayez de combiner cette technique avec des importations massives de données depuis des fichiers CSV, ou expérimentez la création conditionnelle de lignes en fonction de l’entrée utilisateur. Si vous êtes curieux de la suppression de lignes, du tri ou de l’application de formatage conditionnel, ce sont des extensions naturelles de la même API.
 
 Bon codage, et que vos grilles restent toujours parfaitement dimensionnées !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός αρχείων
 
 ## Εισαγωγή
@@ -36,11 +30,3 @@
 Μάθετε πώς να αποθηκεύετε ένα αρχείο Excel σε μια ροή χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον οδηγό βήμα προς βήμα γεμάτο με παραδείγματα.
 ### [Αποθήκευση αρχείου κειμένου με προσαρμοσμένο διαχωριστικό](./file-saving-text-file-with-custom-separator/)
 Μάθετε πώς να αποθηκεύετε ένα αρχείο κειμένου με ένα προσαρμοσμένο διαχωριστικό χρησιμοποιώντας το Aspose.Cells για .NET. Περιλαμβάνονται αναλυτικός οδηγός και συμβουλές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

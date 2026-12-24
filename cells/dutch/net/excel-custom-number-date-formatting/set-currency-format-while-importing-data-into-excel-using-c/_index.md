@@ -52,10 +52,6 @@ title: Valuta‑indeling instellen tijdens het importeren van gegevens in Excel 
 url: /nl/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel valuta‑indeling in bij het importeren van gegevens in Excel met C#
 
 Als je **valuta‑indeling** moet instellen in een Excel‑werkblad, laat deze gids je zien hoe je **cijferindeling** kunt instellen en de kolommen kunt opmaken tijdens een **excel‑werkblad import**. Je ziet een volledig, uitvoerbaar voorbeeld dat de juiste cijferindeling toewijst aan elke kolom van een `DataTable` en de gegevens importeert met de gewenste opmaak.
@@ -214,8 +210,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Volledig, uitvoerbaar voorbeeld
 
-
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -223,8 +217,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel‑bestand maken c# – cellen opmaken en valuta‑indeling instellen](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [Hoe Excel‑kolommen opmaken in C# – Complete gids](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Excel‑werkboek maken C# – Valuta‑indeling toepassen en DataTable importeren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

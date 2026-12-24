@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение оптимизации листов Excel с объединенными ячейками с помощью Aspose.Cells для Java
 
 ## Введение
@@ -210,12 +203,3 @@ workbook.save(dataDir);
 - **Бесплатная пробная версия**: Попробуйте Aspose.Cells с бесплатной пробной версией, доступной по адресу [эта ссылка](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**Подайте заявку на временную лицензию для изучения расширенных функций [здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: По любым вопросам посетите [Форум Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

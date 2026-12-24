@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mettre en évidence les plages qui se croisent dans Excel à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -166,11 +159,3 @@ Vous maîtrisez désormais la détection et la mise en évidence des plages qui 
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 C'est maintenant à votre tour de mettre en œuvre cette solution et d'améliorer la gestion de vos feuilles de calcul Excel avec Aspose.Cells !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

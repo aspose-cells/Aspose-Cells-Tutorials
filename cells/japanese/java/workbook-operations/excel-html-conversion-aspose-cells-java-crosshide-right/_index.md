@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用した Excel から HTML への変換: CrossHideRight メソッドの習得
 
 今日のデータドリブンな世界では、ExcelファイルをHTML形式に変換することは非常に重要なスキルです。Webアプリケーションの拡張を目指す開発者でも、プラットフォーム間でインサイトを共有したいビジネスプロフェッショナルでも、この変換をマスターすることでシームレスな情報配信が可能になります。このチュートリアルでは、Aspose.Cells for JavaがCrossHideRightメソッドを用いてオーバーレイされたコンテンツを処理し、Excelスプレッドシートを最適化されたHTMLファイルに変換する方法について説明します。
@@ -151,11 +144,3 @@ wb.save(outDir + "/outputHidingOverlavedContentWithCross.html", opts);
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルは、Aspose.Cells for Java を使用して Excel ファイルを HTML に変換し、Web プレゼンテーションの明瞭性と機能性を確保するための包括的なガイドとして機能します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

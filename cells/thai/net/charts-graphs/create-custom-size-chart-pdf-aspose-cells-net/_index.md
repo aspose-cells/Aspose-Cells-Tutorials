@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างแผนภูมิ PDF ขนาดกำหนดเองด้วย Aspose.Cells .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -138,11 +131,3 @@ Aspose.Cells ช่วยให้สามารถใช้งานจริ�
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติต่างๆ
 - **ใบอนุญาตชั่วคราว:** สมัครเข้าใช้งานชั่วคราวเพื่อประเมิน Aspose.Cells อย่างเต็มรูปแบบ
 - **สนับสนุน:** หากมีคำถามใด ๆ โปรดเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

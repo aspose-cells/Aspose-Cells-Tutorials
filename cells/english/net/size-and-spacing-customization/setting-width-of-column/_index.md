@@ -7,12 +7,6 @@ weight: 16
 url: /net/size-and-spacing-customization/setting-width-of-column/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Width of a Column in Excel with Aspose.Cells
 
 ## Introduction
@@ -77,12 +71,3 @@ You can set the column width to any value, and the unit is in characters. The de
 To set the width of a row, you can use the `SetRowHeight` method instead of the `SetColumnWidth` method.
 ### Is there a way to hide a column in an Excel file using Aspose.Cells?
 Yes, you can hide a column by setting its width to 0 using the `SetColumnWidth` method.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

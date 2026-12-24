@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace vlastních filtrů v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -165,11 +158,3 @@ A5: Filtrování velkých datových sad může být náročné na zdroje. Optima
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí automatizace Excelu s Aspose.Cells pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

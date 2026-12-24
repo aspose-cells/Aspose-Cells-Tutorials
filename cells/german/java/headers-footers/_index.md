@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorials zu Excel-Kopf- und Fußzeilen für Aspose.Cells Java
 
 Meistern Sie Seitenlayout und Druckeinstellungen mit unseren ausführlichen Aspose.Cells-Tutorials für Kopf- und Fußzeilen in Java. Diese praktischen Anleitungen zeigen Ihnen, wie Sie professionelle, druckfertige Excel-Dokumente erstellen, indem Sie Seitenausrichtung, Ränder, Skalierungsoptionen sowie benutzerdefinierte Kopf- und Fußzeilen konfigurieren. Jedes Tutorial enthält funktionierende Java-Codebeispiele, die zeigen, wie Sie eine konsistente Seitennummerierung und ein einheitliches Layout über mehrere Arbeitsblätter hinweg implementieren und so sicherstellen, dass Ihre Tabellen sowohl auf dem Bildschirm als auch im Druck perfekt aussehen.
@@ -22,7 +15,6 @@ Meistern Sie Seitenlayout und Druckeinstellungen mit unseren ausführlichen Aspo
 - Schrittweise Implementierung mit vollständigen Codebeispielen
 - Best Practices und Optimierungstechniken
 - Lösungen für häufige Herausforderungen in Kopf- und Fußzeilen
-
 
 ## Verfügbare Tutorials
 
@@ -92,8 +84,6 @@ Erfahren Sie, wie Sie Ihre Excel-Datei mit Aspose.Cells Java für das A4-Format 
 ### [Master-Papiergrößen-Setup in Aspose.Cells Java: Kopf- und Fußzeilen einfach konfigurieren](./set-paper-size-aspose-cells-java-guide/)
 Erfahren Sie, wie Sie Papierformate wie A4, A3, A2 und Letter mit Aspose.Cells für Java festlegen und abrufen. Diese Anleitung deckt alles ab, von der Einrichtung bis hin zu erweiterten Konfigurationen.
 
-
-
 ## Weitere Ressourcen
 
 - [Aspose.Cells für Java-Dokumentation](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Erfahren Sie, wie Sie Papierformate wie A4, A3, A2 und Letter mit Aspose.Cells f
 - [Laden Sie Aspose.Cells für Java herunter](https://releases.aspose.com/cells/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -228,11 +221,3 @@ In questa guida, hai imparato come creare e configurare cartelle di lavoro di Ex
    - Sì, puoi applicare stili agli intervalli utilizzando `StyleFlag` classe.
 3. **Quali formati di file supporta Aspose.Cells per Java?**
    - Supporta vari formati Excel, tra cui XLSX e CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hoe lettertypen inbedden bij het converteren van Excel naar HTML met Aspo
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het converteren van Excel naar HTML met Aspose.Cells
 
 Hoe lettertypen in HTML inbedden bij het converteren van een Excel‑werkmap is essentieel om het oorspronkelijke uiterlijk in verschillende browsers te behouden. Als je Excel naar HTML wilt converteren en daarbij aangepaste lettertypen intact wilt houden, laat deze gids het volledige proces zien. Je ziet ook hoe je Excel als HTML kunt exporteren en waarom het inbedden van lettertypen in HTML belangrijk is voor consistente weergave.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

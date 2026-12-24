@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 列表对象上设置注释
 
 在数据管理领域，有效地注释电子表格对于清晰度和协作至关重要。如果您在使用 Java 直接向 Excel 工作簿中的特定对象添加注释时遇到困难，本指南将为您提供帮助。我们将探索如何使用 Aspose.Cells for Java（您用于高级 Excel 操作的全面解决方案）为 Excel 工作表中的表格或列表对象设置注释。
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/ModifiedWorkbook_out.xlsx", com.aspose.cell
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 在继续使用 Aspose.Cells for Java 的过程中探索这些资源！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

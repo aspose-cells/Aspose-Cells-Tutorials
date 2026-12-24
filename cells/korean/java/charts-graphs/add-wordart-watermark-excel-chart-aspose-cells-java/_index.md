@@ -11,12 +11,6 @@ url: /ko/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 Excel 차트에 기밀 워터마크 추가하는 방법
 
 ## 소개
@@ -187,11 +181,3 @@ A: `chart.getShapes()`에서 이름이나 인덱스로 도형을 찾아 `shape.d
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

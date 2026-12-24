@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल वैल्यू या रेंज का सिंगल कोट प्रीफ़िक्स सुरक्षित रखें
 
 ## परिचय
@@ -205,11 +199,3 @@ Console.WriteLine("Quote Prefix of Cell A1: " + st.QuotePrefix);
 
 ### क्या मैं बिना खरीदे Aspose.Cells आज़मा सकता हूँ?  
 बिलकुल! आप निःशुल्क परीक्षण का लाभ उठा सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania skoroszytami za pomocą Aspose.Cells dla języka Java: bezproblemowe tworzenie i zapisywanie plików programu Excel
 
 ## Wstęp
@@ -201,11 +194,3 @@ Wypróbuj nasze rozwiązanie już dziś i poznaj bliżej możliwości Aspose.Cel
 - **Bezpłatna wersja próbna:** [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

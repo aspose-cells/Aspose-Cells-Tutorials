@@ -22,10 +22,6 @@ title: Uložte Excel jako text – Kompletní průvodce C# pro export Excelu do 
 url: /cs/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Excelu jako text – Kompletní průvodce C#
 
 Už jste někdy potřebovali **save Excel as text**, ale nebyli si jisti, kterou API volání použít? Nejste sami. Mnoho vývojářů narazí na problém, když se snaží **export Excel to txt**, protože výchozí knihovny interop jsou nešikovné a pomalé.  
@@ -215,8 +211,3 @@ Nebojte se experimentovat — měnit oddělovač, upravovat přesnost čísl
 ---
 
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže nebo napište na Aspose komunitní fórum. Všichni jsme v tom spolu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

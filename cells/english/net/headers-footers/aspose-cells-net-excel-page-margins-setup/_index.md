@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Set Page Margins in Excel Using Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -178,12 +171,3 @@ Why not give it a try? Start implementing these solutions in your own applicatio
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start using Aspose.Cells for .NET today and enhance your Excel document handling capabilities.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

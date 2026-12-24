@@ -51,10 +51,6 @@ title: Hur man laddar Excel-data i Python på ett lazy sätt – Komplett guide
 url: /sv/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lazy loadar du Excel‑data i Python – Komplett guide
 
 Att lazy ladda stora Excel‑arbetsböcker i Python är en vanlig utmaning för alla som hanterar gigabyte av rader. Har du någonsin öppnat ett kalkylblad och sett ditt skript gå i stå? I den här handledningen kommer du att upptäcka **how to lazy load** data effektivt, **how to bind worksheet**‑objekt, **how to limit columns**, och **how to get config** för klient‑sidan GridJs‑komponenten—allt medan du använder det enkla `load excel workbook python`‑arbetsflödet.
@@ -257,8 +253,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

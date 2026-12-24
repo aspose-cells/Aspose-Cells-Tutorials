@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert HTML to Excel with Aspose.Cells Java: A Comprehensive Guide
 
 In today's data-driven world, converting web-based data into structured formats like Excel is a common necessity. Whether you're extracting financial reports from web pages or transforming HTML content into spreadsheets for analysis, the process can be streamlined using powerful tools. In this tutorial, we'll explore how to convert an HTML string into an Excel workbook with Aspose.Cells Java, making it easier to manipulate and analyze data in a familiar format.
@@ -189,11 +182,3 @@ A: Yes, Aspose.Cells supports multiple output formats including CSV and PDF.
 - **Free Trial**: [Aspose Free Downloads](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

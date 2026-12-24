@@ -58,10 +58,6 @@ title: Пересчитать все формулы Excel с помощью Java
 url: /ru/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пересчитать все формулы excel с Java Aspose.Cells
 
 Если вам нужно **пересчитать все формулы excel** после изменения данных в рабочей книге, это руководство покажет, как сделать это на Java. Загрузив файл Excel с помощью Aspose.Cells, вызвав один метод и сохранив результат, вы сможете обновить динамические массивы и любые зависимые вычисления за секунды.
@@ -260,8 +256,3 @@ public class ExcelFormulaRefresher {
 - [Оптимизация вычисления формул Excel в Java с Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Автоматизация Excel в Java: загрузка книг и применение общих формул с Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Обнаружение и поиск формул в Excel с помощью Aspose.Cells для Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

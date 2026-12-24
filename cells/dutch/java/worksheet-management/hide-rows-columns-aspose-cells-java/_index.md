@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen en kolommen verbergen in Excel met Aspose.Cells voor Java
 
 In de dynamische zakenwereld is efficiënt spreadsheetbeheer cruciaal. Of u nu rapporten genereert of gegevens organiseert, het verbergen van specifieke rijen of kolommen kan de leesbaarheid aanzienlijk verbeteren en processen stroomlijnen. Deze uitgebreide handleiding begeleidt u bij het gebruik van de Aspose.Cells-bibliotheek met Java om rijen en kolommen in Excel-bestanden naadloos te verbergen.
@@ -147,11 +140,3 @@ Je hebt geleerd hoe je Aspose.Cells met Java kunt gebruiken om specifieke rijen 
 - [Koop een licentie of ontvang een gratis proefversie](https://purchase.aspose.com/buy)
 
 Klaar om uw Excel-bestandsbeheer te verbeteren? Implementeer deze oplossingen vandaag nog in uw projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

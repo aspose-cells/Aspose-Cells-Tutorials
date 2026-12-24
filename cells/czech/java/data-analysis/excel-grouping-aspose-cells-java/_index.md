@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní seskupování řádků a sloupců v Excelu v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -181,12 +174,3 @@ tomto tutoriálu jsme si prošli kroky seskupování a skrytí řádků a sloupc
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro Javu a transformujte způsob, jakým spravujete data z Excelu ve svých aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

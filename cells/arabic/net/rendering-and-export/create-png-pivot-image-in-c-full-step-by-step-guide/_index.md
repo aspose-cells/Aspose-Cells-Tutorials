@@ -53,10 +53,6 @@ title: إنشاء صورة محور PNG في C# – دليل كامل خطوة �
 url: /ar/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة Pivot بصيغة PNG في C# – دليل خطوة‑بخطوة كامل
 
 هل تريد **إنشاء صورة Pivot بصيغة PNG** مباشرةً من مصنف Excel باستخدام C#؟ في هذا الدرس سنوضح لك كيفية **تصدير صورة جدول Pivot**، وتحويل **جدول Pivot إلى PNG**، و**حفظ صورة Pivot** في ثلاث أسطر من الشيفرة فقط.  
@@ -252,8 +248,3 @@ output/
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Satır ve Sütunları Biçimlendirme
 
 ## giriiş
@@ -27,7 +21,6 @@ Satış verileriyle dolu bir Excel sayfasıyla uğraştığınızı düşünün.
 
 Artık sütunlarınız keskin göründüğüne göre, satırları unutmayalım! Satırları biçimlendirmek, verilerinizi canlandırabilir, eğilimleri veya önemli ölçümleri vurgulamanıza yardımcı olabilir. Aspose.Cells ile Excel satırına biçimlendirmeyi programatik olarak uygulamak çocuk oyuncağıdır; sadece birkaç satır kodla çarpıcı sonuçlar elde edebilirsiniz. [Excel satırına biçimlendirmeyi programlı olarak uygulama](./applying-formatting-to-an-excel-row/) Bu süreçte size sorunsuz bir şekilde rehberlik etmek için tasarlanmıştır. 
 
-
 ## Excel'de Satır ve Sütun Biçimlendirme Eğitimleri
 ### [Bir Sütunun Biçim Ayarlarını Özelleştirme](./customizing-a-column/)
 Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak Excel'de bir sütunun biçimini nasıl özelleştireceğinizi öğrenin. Excel görevlerini otomatikleştiren geliştiriciler için mükemmeldir.
@@ -39,11 +32,3 @@ Aspose.Cells for .NET kullanarak bir Excel çalışma kitabı oluşturun, sütun
 Aspose.Cells for .NET kullanarak C# ile Excel sütunlarını biçimlendirmeyi adım adım öğrenin. Profesyonel raporlar için gerekli tüm ayarlar.
 ### [C# ile wrapcols kullanarak Excel'de verileri kaydırma](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Aspose.Cells for .NET ile C# kullanarak wrapcols fonksiyonunu nasıl uygulayacağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

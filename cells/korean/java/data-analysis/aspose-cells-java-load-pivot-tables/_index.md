@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel에서 피벗 테이블을 효율적으로 로드하고 액세스하기
 
 ## 소개
@@ -199,11 +192,3 @@ A1: 대용량 파일의 경우 통합 문서의 필요한 부분만 로드하여
 
 **질문 2: 클라우드 서비스에서 Aspose.Cells for Java를 사용할 수 있나요?**
 A2: 네, Aspose.Cells는 다양한 클라우드 플랫폼에 호스팅된 애플리케이션에 통합될 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

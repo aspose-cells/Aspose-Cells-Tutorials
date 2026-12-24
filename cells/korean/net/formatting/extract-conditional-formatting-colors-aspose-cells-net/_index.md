@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 조건부 서식 색상을 추출하는 방법
 
 ## 소개
@@ -186,12 +179,3 @@ Aspose.Cells 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 더 자세히 알아보고 오늘부터 Aspose.Cells를 프로젝트에 구현해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

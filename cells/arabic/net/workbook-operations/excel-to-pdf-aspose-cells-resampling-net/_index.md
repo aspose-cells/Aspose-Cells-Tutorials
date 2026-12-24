@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ملفات Excel إلى PDF باستخدام إعادة أخذ العينات من الصور باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -150,12 +143,3 @@ workbook.save(outputPath, pdfSaveOptions);
 - **منتدى الدعم:** [دعم مجتمع Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل، أنت جاهزٌ تمامًا لتحويل ملفات Excel إلى PDF باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में कस्टम DrawObject इवेंट हैंडलर में महारत हासिल करना
 
 .NET के लिए Aspose.Cells में कस्टम DrawObject इवेंट हैंडलर लागू करके अपने Excel दस्तावेज़ रेंडरिंग को बेहतर बनाएँ। यह ट्यूटोरियल आपको सेल और इमेज पर ध्यान केंद्रित करते हुए ड्राइंग ऑपरेशन को प्रोसेस और कस्टमाइज़ करने के लिए कस्टम हैंडलर बनाने में मार्गदर्शन करता है।
@@ -170,11 +163,3 @@ public static void Run()
 - [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

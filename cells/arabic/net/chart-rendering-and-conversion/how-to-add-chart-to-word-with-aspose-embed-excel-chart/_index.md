@@ -64,10 +64,6 @@ title: كيفية إضافة مخطط إلى Word باستخدام Aspose – ت
 url: /ar/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة مخطط إلى Word باستخدام Aspose – تضمين مخطط Excel
 
 إذا كنت بحاجة إلى **إضافة مخطط إلى Word** بسرعة، فإن هذا الدرس يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على كيفية تضمين مخطط Excel في ملف Word، وتصدير المخطط من Excel إلى Word، وأخيرًا **حفظ مستند Word بالمخطط** باستخدام بضع أسطر فقط من C#.
@@ -269,8 +265,3 @@ class AddChartToWord
 - [كيفية حفظ DOCX من Excel – دليل كامل لتصدير المخططات إلى Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [إنشاء مصنف Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [إنشاء مخطط فقاعة في Excel باستخدام Aspose.Cells .NET&#58; دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

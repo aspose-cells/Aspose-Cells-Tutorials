@@ -23,10 +23,6 @@ title: ส่งออกตารางข้อมูล Excel ใน C# – �
 url: /th/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกตารางข้อมูล Excel – คู่มือเต็ม C#
 
 ต้องการ **export excel data table** จาก workbook ไปยัง .NET `DataTable` หรือไม่? คุณมาถูกที่แล้ว—คู่มือนี้จะแสดงวิธีทำอย่างละเอียด รักษาชื่อคอลัมน์, จำกัดจำนวนตำแหน่งทศนิยม, และดึงเฉพาะ 100 แถวแรกเท่านั้น  
@@ -206,8 +202,3 @@ class ExportExcelDemo
 |----------|--------|
 | **What if my sheet has merged cells?** | `ExportDataTable` จะทำให้เซลล์ที่รวมกันกลายเป็นค่าเดียวโดยใช้ค่าจากเซลล์บน‑ซ้าย หากต้องการการจัดการแบบกำหนดเอง ให้ยกเลิกการรวมเซลล์ก่อนหรืออ่านอ็อบเจ็กต์ `Cell` ดิบ |
 | **Can I export to a `DataSet` instead?** | ใช่—ใช้ `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

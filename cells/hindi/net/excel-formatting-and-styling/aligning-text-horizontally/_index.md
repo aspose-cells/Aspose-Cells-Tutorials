@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल सेल्स में टेक्स्ट को क्षैतिज रूप से संरेखित करना
 
 ## परिचय
@@ -96,11 +90,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 Aspose.Cells एक्सेल प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जिसमें XLS, XLSX, और अधिक शामिल हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप यहाँ सहायता पा सकते हैं [Aspose.Cells समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

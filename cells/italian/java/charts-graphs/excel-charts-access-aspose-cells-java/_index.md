@@ -63,10 +63,6 @@ url: /it/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica cartella di lavoro Excel java e automatizza l'accesso ai grafici
 
 ## Introduzione
@@ -232,12 +228,3 @@ A: Visita la [documentazione ufficiale](https://reference.aspose.com/cells/java/
 - [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo passo](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Crea grafici Excel dinamici con Aspose.Cells Java: Guida completa per sviluppatori](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Personalizza le etichette dati dei grafici Excel usando Aspose.Cells per Java: Guida passo passo](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

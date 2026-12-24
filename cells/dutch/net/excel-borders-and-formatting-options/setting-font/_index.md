@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype programmatisch instellen in Excel
 
 ## Invoering
@@ -114,11 +108,3 @@ Aspose.Cells is een commercieel product, maar u kunt het gratis uitproberen met 
 Ja! Met voorwaardelijke opmaak kunt u de opmaak voor een hele rij of kolom instellen op basis van de waarde van een specifieke cel.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?  
 Uitgebreide documentatie en bronnen vindt u op de [Aspose.Cells Documentatiepagina](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

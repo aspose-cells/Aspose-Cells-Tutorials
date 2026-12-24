@@ -51,10 +51,6 @@ title: 使用 Java 清除 Excel 自動篩選的完整指南
 url: /zh-hant/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 清除 AutoFilter – 完整指南
 
 有沒有想過 **如何在程式中清除自動篩選**？也許你已經寫好資料匯入的流程，但殘留的篩選會隱藏列，導致計算結果不正確。在本教學中，我們將一步步說明一個簡潔、可投入生產環境的解決方案，**在 Excel 檔案中使用 Java 清除 AutoFilter**。
@@ -283,8 +279,3 @@ POI 的寫法較為冗長，這也是許多開發者偏好 Aspose 的原因。
 - [How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

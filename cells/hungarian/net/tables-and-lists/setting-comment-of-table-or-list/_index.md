@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat vagy lista megjegyzésének beállítása Excelben
 
 ## Bevezetés
@@ -86,12 +80,3 @@ Ha a próbaverzió korlátozásain túl is szeretnéd használni az Aspose.Cells
 Természetesen! Segítséget kérhetsz a támogatói fórumukon. [itt](https://forum.aspose.com/c/cells/9).
 ### Hol találok további részleteket az Aspose.Cells funkcióiról?  
 A részletes dokumentációért látogasson el a következő oldalra: [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

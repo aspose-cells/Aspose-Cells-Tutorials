@@ -23,10 +23,6 @@ title: एक्सेल को पावरपॉइंट में निर
 url: /hi/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में निर्यात कैसे करें – पूर्ण ट्यूटोरियल
 
 क्या आप कभी सोचते थे कि **Excel को PowerPoint में कैसे निर्यात करें** बिना आपके सुंदर चार्ट्स को स्थिर छवियों में बदले? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में **Excel को PowerPoint में बदलने** की आवश्यकता रोज़ आती है, और सामान्य कॉपी‑पेस्ट ट्रिक्स या तो लेआउट को बिगाड़ देती हैं या चार्ट डेटा को लॉक कर देती हैं।
@@ -183,8 +179,3 @@ pres.Save(@"YOUR_DIRECTORY\FinalPresentation.pptx", SaveFormat.Pptx);
 ---
 
 *कोडिंग का आनंद लें! यदि आप **Excel को PowerPoint के रूप में सहेजते** समय किसी समस्या का सामना करते हैं, तो नीचे टिप्पणी छोड़ें या नवीनतम अपडेट के लिए Aspose.Cells दस्तावेज़ देखें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

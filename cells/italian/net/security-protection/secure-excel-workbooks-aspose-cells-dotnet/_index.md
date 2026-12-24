@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come proteggere le cartelle di lavoro di Excel con Aspose.Cells per .NET: una guida completa
 Sfrutta la potenza della protezione delle cartelle di lavoro Excel condivise senza sforzo utilizzando Aspose.Cells per .NET. In questa guida imparerai come proteggere e rimuovere la protezione dalle cartelle di lavoro, gestire le proprietà e ottimizzare le prestazioni.
 
@@ -148,11 +141,3 @@ Per migliorare ulteriormente la tua competenza:
 - **Scaricamento:** Accedi alle ultime versioni di Aspose.Cells per .NET [Qui](https://releases.aspose.com/cells/net/).
 - **Acquista licenza:** Acquista una licenza completa per sbloccare tutte le funzionalità senza limitazioni.
 - **Prova gratuita:** Inizia con la prova gratuita per valutare le funzionalità di Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

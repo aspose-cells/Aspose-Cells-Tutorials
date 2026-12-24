@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中向工作表添加滚动条
 
 ## 介绍
@@ -147,11 +141,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，允许开发人员以编程方�
 Aspose.Cells主要支持.NET语言，包括C#和VB.NET。
 ### 如果我遇到问题，我可以在哪里找到帮助？
 您可以在 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 如有任何问题或疑虑。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: How to Create Workbook in C# – Step‑by‑Step Guide
 url: /net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Workbook in C# – Complete Programming Tutorial
 
 Ever wondered **how to create workbook** in C# without spending hours hunting for examples? You're not alone. In many projects—whether you're building a reporting engine, an invoice generator, or a data‑export tool—being able to spin up an Excel file on the fly is a real productivity booster.
@@ -257,8 +253,3 @@ Manual looping requires you to create sheets, copy styles, and manage row indice
 * **Pro tip:** Use meaningful sheet names (`Detail_${MasterId}`) to make navigation easier for end‑users.  
 * **Watch out for:** Duplicate sheet names when two master rows share the same ID. Ensure your master key is truly unique.  
 * **Performance tip:** If you’re generating thousands of rows, call `Workbook.BeginUpdate()` before processing and `Workbook.EndUpdate
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

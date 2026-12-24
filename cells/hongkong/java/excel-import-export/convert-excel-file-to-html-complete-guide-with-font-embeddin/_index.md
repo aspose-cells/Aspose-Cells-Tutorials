@@ -54,10 +54,6 @@ title: 將 Excel 檔案轉換為 HTML – 完整指南（含字型嵌入）
 url: /zh-hant/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 檔案轉換為 HTML – 完整指南與字型嵌入
 
 有沒有曾經需要 **將 Excel 檔案轉換為 HTML**，但擔心瀏覽器中的字型顯示不正確？你並不孤單。在許多報表情境下，Excel 中的版面配置完美無缺，但輸出的 HTML 卻使用通用字型，破壞了設計。
@@ -261,7 +257,6 @@ A: 將轉換邏輯放入迴圈中，重複使用同一個 `HtmlSaveOptions` 實�
 
 ![將 Excel 檔案轉換為 HTML 範例輸出](https://example.com/images/convert-excel-to-html.png "將 Excel 檔案轉換為 HTML")
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -269,8 +264,3 @@ A: 將轉換邏輯放入迴圈中，重複使用同一個 `HtmlSaveOptions` 實�
 - [使用 Aspose.Cells Java 將 Excel 轉換為 HTML：逐步指南](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [使用 Aspose.Cells for .NET 轉換 Excel 為 HTML 並加入工具提示：逐步指南](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [儲存 Excel 為 HTML 時匯出註解](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση παραμέτρων σύνδεσης με την ιδιότητα εγγράφου περιεχομένου στο .NET
 
 ## Εισαγωγή
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### Μπορώ να χρησιμοποιήσω αυτήν τη λειτουργία με άλλες μορφές εγγράφων όπως το CSV;
 Όχι, αυτή η λειτουργία αφορά συγκεκριμένα αρχεία Excel, καθώς τα αρχεία CSV δεν υποστηρίζουν προσαρμοσμένες ιδιότητες εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ladda och spara Excel som PDF med Aspose.Cells Java
 
 ## Introduktion
@@ -153,11 +146,3 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells ell
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja implementera dessa kraftfulla funktioner idag och förbättra dina bearbetningsmöjligheter för Excel-arbetsböcker med Aspose.Cells för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

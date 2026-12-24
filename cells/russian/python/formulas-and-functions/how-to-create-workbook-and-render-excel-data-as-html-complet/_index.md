@@ -71,10 +71,6 @@ title: Как создать рабочую книгу и отобразить �
 url: /ru/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу и отобразить данные Excel в виде HTML – Полное руководство
 
 Когда‑нибудь задумывались **как создать рабочую книгу** программно и затем показать эту таблицу в браузере без тяжёлого надстроения Excel? Вы не одиноки. Многие разработчики нуждаются в *преобразовании Excel в HTML* «на лету», особенно при построении панелей мониторинга или порталов отчётности. В этом руководстве мы пройдёмся по созданию рабочей книги, **заполнению листа данными**, и, наконец, **отображению данных Excel в веб‑дружественном виде** с помощью лениво‑загружаемого рендерера GridJs.
@@ -254,17 +250,10 @@ if __name__ == "__main__":
 
 ![how to create workbook HTML grid example](excel_grid_example.png "Screenshot showing the rendered HTML grid after how to create workbook steps")
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

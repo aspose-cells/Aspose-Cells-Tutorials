@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XLS fájlok konvertálása PDF-be az Aspose.Cells for .NET használatával
 A mai adatvezérelt világban elengedhetetlen a dokumentumok hatékony konvertálása és megosztása. Akár üzleti szakember vagy, akinek jelentéseket kell terjesztenie, akár fejlesztő, aki automatizálja a dokumentum-munkafolyamatokat, az Excel-fájlok kiváló minőségű PDF-ekké alakítása egyszerűsítheti a folyamatokat. Ez az útmutató segít Önnek... **Aspose.Cells .NET-hez** XLS fájlok PDF formátumba konvertálásához könnyedén.
 
@@ -141,11 +134,3 @@ Az Aspose.Cells számos formátumot támogat, többek között az XLSX-et, a CSV
 - **Ingyenes próbaverzió**: [Próbaverziók letöltése](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

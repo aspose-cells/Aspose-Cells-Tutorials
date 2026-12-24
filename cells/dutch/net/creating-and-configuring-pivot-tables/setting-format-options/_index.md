@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaakopties voor draaitabellen in .NET instellen
 
 ## Invoering
@@ -112,11 +106,3 @@ Ja, met Aspose.Cells kunt u draaitabellen maken, wijzigen en manipuleren.
 Aspose.Cells is een betaalde bibliotheek, maar er is een gratis proefversie beschikbaar.
 ### Waar kan ik meer Aspose.Cells-documentatie vinden?
 Bekijk de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

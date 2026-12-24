@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất nhập khẩu Excel
-
 
 ## Giới thiệu về Nhập và Xuất Excel bằng Aspose.Cells cho Java:
 
@@ -205,11 +198,3 @@ Hướng dẫn chi tiết cách lưu workbook thành tệp CSV bằng Aspose.Cel
 
 ### [Lưu workbook dưới dạng CSV với định dạng số chính xác trong Java](./how-to-save-workbook-as-csv-with-precise-numeric-formatting/)
 Hướng dẫn chi tiết cách lưu workbook thành tệp CSV trong Java, duy trì định dạng số chính xác bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

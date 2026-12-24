@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planilha Operações de Valor
 
 ## Introdução
@@ -48,11 +42,3 @@ Aprenda a copiar planilhas entre pastas de trabalho do Excel usando o Aspose.Cel
 Aprenda a mover planilhas em pastas de trabalho do Excel usando o Aspose.Cells para .NET com este tutorial passo a passo. Aprimore seu gerenciamento de arquivos do Excel.
 ### [Remover quebra de página específica da planilha usando Aspose.Cells](./remove-specific-page-break/)
 Aprenda a remover quebras de página específicas em planilhas do Excel usando o Aspose.Cells para .NET com este guia passo a passo detalhado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

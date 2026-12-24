@@ -12,12 +12,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat graf mezi listy pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -218,11 +212,3 @@ A: Aspose.Cells pro Java podporuje JDK 8 a novější.
 **Poslední aktualizace:** 2026-04-05  
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกข้อความจาก Smart Art ประเภทเกียร์ใน Excel
 
 ## การแนะนำ
@@ -121,11 +115,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 แน่นอน! คุณสามารถค้นหาการสนับสนุนจากชุมชนได้ที่ [ฟอรั่ม Aspose.Cells](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถแยกประเภท SmartArt อื่น ๆ โดยใช้วิธีนี้ได้หรือไม่
 ใช่ ด้วยการปรับเปลี่ยนเล็กน้อย คุณสามารถดึงข้อความจากรูปร่าง SmartArt ต่างๆ ได้โดยการเปลี่ยนแปลงเงื่อนไขในโค้ดของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

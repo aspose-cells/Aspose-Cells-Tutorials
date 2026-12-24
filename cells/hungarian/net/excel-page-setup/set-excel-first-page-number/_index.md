@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel első oldalszámának beállítása
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Bármilyen támogatással kapcsolatos kérdés esetén látogassa meg a követke
 
 ### Használhatom az Aspose.Cells-t felhőalapú környezetben?
 Igen, az Aspose.Cells integrálható bármilyen .NET alkalmazásba, beleértve a felhőalapú beállításokat is, amennyiben a .NET futtatókörnyezet támogatott.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

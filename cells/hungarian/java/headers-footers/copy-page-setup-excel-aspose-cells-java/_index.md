@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalbeállítások másolása munkalapok között Excelben az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Következő lépésként érdemes lehet az Aspose.Cells egyéb funkcióit is fel
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Ideiglenes kérés](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

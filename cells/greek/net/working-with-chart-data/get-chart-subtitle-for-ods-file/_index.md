@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη υπότιτλων γραφήματος για αρχείο ODS
 
 ## Εισαγωγή
@@ -143,11 +137,3 @@ Console.WriteLine("GetChartSubTitleForODSFile executed successfully.");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Υποστήριξη διατίθεται μέσω του φόρουμ Aspose, όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε υπάρχουσες λύσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

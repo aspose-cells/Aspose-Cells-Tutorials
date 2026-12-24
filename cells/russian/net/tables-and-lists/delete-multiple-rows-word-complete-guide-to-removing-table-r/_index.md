@@ -30,10 +30,6 @@ title: Удаление нескольких строк в Word – Полн
 url: /ru/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление нескольких строк Word – Полное руководство по удалению строк таблицы
 
 Когда‑нибудь вам нужно было **удалить несколько строк word** в документах, но вы не знали, какой вызов API использовать? Вы не одиноки — большинство разработчиков сталкиваются с той же проблемой, пытаясь сократить таблицу, сохранив заголовок нетронутым.  
@@ -205,8 +201,3 @@ class Program
 - [Как вставлять и удалять строки в Excel с Aspose.Cells для .NET: Полное руководство](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Удаление нескольких строк в Excel с Aspose.Cells .NET: Полное руководство по манипуляции данными](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Удаление нескольких строк в Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

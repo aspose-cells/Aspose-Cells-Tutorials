@@ -29,10 +29,6 @@ title: gridjs 初學者教學 – 用 Python 建立互動式工作表
 url: /zh-hant/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs 初學者教學 – 使用 Python 建立互動式工作表
 
 有沒有想過如何將普通的 Excel 風格工作表，變成一個時尚、可直接在網頁上使用的表格，且完全不需要寫任何 JavaScript？**gridjs 初學者教學** 為你解決這個問題。在本指南中，我們會建立一個 `GridJs` 實例、掛載工作表、開啟便利的公式說明功能、微調提示框延遲，最後取得用於除錯或嵌入的 client‑side 設定 JSON。
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - [顯示公式 Aspose Cells Java 教學](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [使用 Aspose.Cells for Java 刪除 Excel 列 – 教學與指南](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [使用 Aspose.Cells for .NET 在 Excel 中建立核取方塊 – 資料驗證教學](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

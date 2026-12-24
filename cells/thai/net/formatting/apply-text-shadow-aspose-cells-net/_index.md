@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้เงาข้อความใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -142,11 +135,3 @@ A: ใช่ ต้องมีใบอนุญาตสำหรับกา�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมิน Aspose.Cells
 - **ใบอนุญาตชั่วคราว**:ขออันหนึ่งหากคุณต้องการการเข้าถึงแบบขยาย
 - **สนับสนุน**:เข้าถึงได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

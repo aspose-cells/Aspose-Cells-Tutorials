@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET
 
 ## Introducción
@@ -181,12 +174,3 @@ Para explorar más a fondo Aspose.Cells .NET, considere estos recursos:
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Feliz codificación y disfruta del poder de Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

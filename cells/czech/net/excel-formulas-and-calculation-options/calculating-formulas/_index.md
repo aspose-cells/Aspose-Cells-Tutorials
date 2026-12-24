@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výpočet vzorců v Excelu programově
 
 ## Zavedení
@@ -118,11 +112,3 @@ Rozhodně! Můžete získat bezplatnou zkušební verzi [zde](https://releases.a
 Ano, Aspose.Cells umožňuje načíst existující soubory aplikace Excel a podle potřeby je upravit.
 ### Kde najdu další dokumentaci k Aspose.Cells pro .NET?
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

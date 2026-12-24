@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ truy vấn bản đồ XML trong Excel với Aspose.Cells cho .NET
 
 Trong bối cảnh dữ liệu ngày nay, việc xử lý và truy vấn dữ liệu XML hiệu quả trong bảng tính Excel là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Thư viện Aspose.Cells cung cấp giải pháp mạnh mẽ để tích hợp và truy vấn bản đồ XML một cách liền mạch trong các ứng dụng .NET của bạn bằng C#. Hướng dẫn toàn diện này sẽ hướng dẫn bạn thực hiện quy trình triển khai truy vấn bản đồ XML với Aspose.Cells cho .NET, cho phép bạn mở khóa các khả năng mạnh mẽ trong quản lý dữ liệu.
@@ -152,11 +145,3 @@ Bây giờ bạn đã học cách thiết lập và sử dụng Aspose.Cells cho
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng tận dụng Aspose.Cells cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

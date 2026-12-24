@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập hướng trang Excel
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Bạn có thể yêu cầu giấy phép tạm thời từ [đây](https://purcha
 
 ### Aspose.Cells có thể xử lý các tệp Excel lớn không?
 Có, Aspose.Cells được tối ưu hóa để xử lý các tệp lớn và có thể thực hiện nhiều thao tác khác nhau một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

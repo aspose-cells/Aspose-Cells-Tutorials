@@ -24,10 +24,6 @@ title: 'डेटा को एक्सेल में निर्यात �
 url: /hi/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा को Excel में निर्यात करें: C# में एरे से टेम्पलेट भरें
 
 क्या आपको कभी **डेटा को Excel में निर्यात** करने की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि साधारण एरे को एक सुन्दर फॉर्मेटेड वर्कबुक में कैसे बदला जाए? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को यह समस्या पहली बार तब आती है जब वे गैर‑तकनीकी स्टेकहोल्डर्स के साथ डेटा साझा करने की कोशिश करते हैं। अच्छी खबर यह है कि कुछ ही पंक्तियों के C# कोड से आप **Excel टेम्पलेट लोड** कर सकते हैं, उसमें अपना डेटा डाल सकते हैं, और तुरंत **एक प्रोफ़ेशनल दिखने वाला Excel रिपोर्ट** जेनरेट कर सकते हैं।
@@ -228,8 +224,3 @@ namespace ExcelExportDemo
 अब आगे क्या? Anonymous type को वास्तविक `Order` क्लास से बदलें, `${OrderDate:MM/dd/yyyy}` जैसे जटिल मार्कर्स जोड़ें, या इस लॉजिक को एक Web API में इंटीग्रेट करें जो मांग पर फ़ाइल रिटर्न करे। यही पैटर्न इनवॉइस, इन्वेंटरी शीट्स, या किसी भी टेबलर आउटपुट के लिए काम करता है जिसे आप शेयर करना चाहते हैं।
 
 कोई सवाल या जटिल केस है? नीचे कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvarů v Excelu v Javě s Aspose.Cells: Kompletní průvodce
 
 ## Zavedení
@@ -192,11 +185,3 @@ Prozkoumejte dále ponořením se do pokročilejších funkcí Aspose.Cells nebo
 - **Bezplatná zkušební verze**Začněte experimentovat s bezplatnou zkušební verzí ještě dnes.
 - **Dočasná licence**: Požádejte o dočasný plný přístup k funkcím.
 - **Fórum podpory**Zapojte se do diskusí a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Workbook Grouping and Summarization in Excel with Aspose.Cells .NET
 
 Excel is an indispensable tool for data analysis, but managing large datasets can be challenging. With Aspose.Cells for .NET, you can effortlessly initialize workbooks, group rows or columns, set summary columns, and save your files efficiently. This guide will walk you through these features to enhance your Excel file management.
@@ -200,11 +193,3 @@ Ready to take your Excel skills to the next level? Try implementing these featur
 ---
 
 By following this guide, you're well on your way to mastering Excel file manipulation using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

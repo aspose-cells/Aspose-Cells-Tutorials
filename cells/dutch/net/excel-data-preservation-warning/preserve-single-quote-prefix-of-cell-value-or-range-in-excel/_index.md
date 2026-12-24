@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkelvoudig aanhalingsteken als voorvoegsel van celwaarde of celbereik in Excel behouden
 
 ## Invoering
@@ -205,11 +199,3 @@ U kunt de [ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp va
 
 ### Kan ik Aspose.Cells uitproberen zonder te kopen?  
 Absoluut! Je kunt een gratis proefperiode aanvragen. [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

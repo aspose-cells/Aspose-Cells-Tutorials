@@ -55,10 +55,6 @@ title: C#로 Excel 차트를 PowerPoint로 내보내기 – 완전한 Aspose.Cel
 url: /ko/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel 차트를 PowerPoint로 내보내기 – 완전한 Aspose.Cells 가이드
 
 Excel 차트를 PowerPoint로 **내보내야** 하는 경우, 이 튜토리얼에서는 C#에서 Aspose.Cells와 Aspose.Slides를 사용하여 수행하는 방법을 보여줍니다. 차트 데이터와 도형을 보존하는 완전 편집 가능한 PPTX를 얻을 수 있어, 변환 후 추가 디자인 작업이 가능합니다.
@@ -274,8 +270,3 @@ license.SetLicense("Aspose.Cells.lic");
 - [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET를 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells .NET를 사용하여 Excel 셀을 이미지로 내보내는 방법: 단계별 가이드](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

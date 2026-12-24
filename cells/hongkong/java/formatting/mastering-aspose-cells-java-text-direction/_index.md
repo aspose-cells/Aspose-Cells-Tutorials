@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 儲存格中的文字方向：綜合指南
 
 在當今數據驅動的世界中，有效地管理和客製化電子表格內容對於業務運營和清晰度至關重要。無論您是從事企業應用程式的開發人員還是自動化報告的自由工作者，Aspose.Cells for Java 都提供了強大的功能來以程式設計方式操作 Excel 檔案。本教學重點在於如何使用 Aspose.Cells 設定 Excel 工作簿中儲存格的文字方向，確保您的資料呈現完全符合使用者期望。
@@ -218,12 +211,3 @@ workbook.save(dataDir + "/ChangeTextDirection_out.xls");
 - **支持：** 加入討論或尋求協助 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells for Java，您可以使用強大的 Excel 檔案處理功能來增強您的應用程式。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

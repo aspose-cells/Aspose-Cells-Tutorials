@@ -60,10 +60,6 @@ title: Excel फ़ाइल बनाएं C# – सेल्स को स�
 url: /hi/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel फ़ाइल बनाएं c# – सेल्स को स्टाइल करें और मुद्रा फ़ॉर्मेट सेट करें
 
 यदि आपको **create excel file c#** पेशेवर दिखनी चाहिए, तो यह गाइड आपको बिल्कुल बताता है कि Excel सेल्स को कैसे स्टाइल करें और किसी कॉलम को मुद्रा के रूप में फ़ॉर्मेट करें। आप एक पूर्ण, एंड‑टू‑एंड उदाहरण देखेंगे जो एक `DataTable` को इम्पोर्ट करता है, बोल्ड हेडर लागू करता है, और प्राइस कॉलम के लिए `$#,##0.00` नंबर फ़ॉर्मेट सेट करता है।
@@ -292,8 +288,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

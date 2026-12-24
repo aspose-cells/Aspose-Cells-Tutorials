@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن قائمة في Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -140,11 +134,3 @@ Aspose.Cells عبارة عن واجهة برمجة تطبيقات قوية لإ�
 
 ### أين يمكنني العثور على مزيد من الوثائق؟  
 لمزيد من المعلومات والتوثيق المتعمق، قم بزيارة الموقع [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

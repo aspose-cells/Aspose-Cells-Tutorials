@@ -47,10 +47,6 @@ title: 使用 C# 插入 Excel 註解 – 完整 SmartMarker 指南
 url: /zh-hant/net/excel-comment-annotation/insert-excel-comment-with-c-complete-smartmarker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 插入 Excel 註解 – 完整 SmartMarker 指南
 
 有沒有想過如何在不手動開啟檔案的情況下 **insert excel comment**？你並不孤單；許多開發人員在需要自動在試算表中添加註解時都會卡住。好消息是？使用 Aspose.Cells SmartMarker，你只需幾行程式碼就能 **add comment to excel** 檔案。
@@ -260,8 +256,3 @@ c.Author = "AutomationBot";
 - [使用 Aspose.Cells for Java 為 Excel 註解加入圖片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Excel 註解中加入圖片 – Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Excel 註解中加入圖片 – Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

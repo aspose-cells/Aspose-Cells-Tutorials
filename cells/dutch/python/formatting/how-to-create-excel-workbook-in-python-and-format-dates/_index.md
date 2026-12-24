@@ -52,10 +52,6 @@ title: Hoe maak je een Excel-werkmap in Python en formatteer je datums
 url: /nl/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkmap te maken in Python en datums te formatteren
 
 Als je een **Excel-werkmap in Python** moet maken en visuele aanwijzingen op basis van datums wilt toepassen, laat deze gids je de exacte stappen zien. Je ziet hoe je datums in Excel-cellen invoegt, die cellen formatteert met `mm/dd/yyyy`, cellen kleurt op basis van datum, en uiteindelijk **de werkmap opslaat als XLSX**.
@@ -230,8 +226,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel Workbook Python with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

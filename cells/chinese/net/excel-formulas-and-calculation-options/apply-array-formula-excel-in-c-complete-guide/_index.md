@@ -49,10 +49,6 @@ title: 在 C# 中应用 Excel 数组公式 – 完整指南
 url: /zh/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中应用数组公式 Excel – 完整编程教程
 
 是否曾经需要 **apply array formula excel**，但不确定如何在 C# 代码中实现？你并不孤单。许多开发者在尝试生成包含动态数组公式（如 `EXPAND` 或 `COT`）的电子表格时会遇到困难。  
@@ -250,7 +246,6 @@ for (int i = 0; i < values.Length; i++)
 
 祝编码愉快！ 🚀
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -258,8 +253,3 @@ for (int i = 0; i < values.Length; i++)
 - [创建并保存 Excel 文件 Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

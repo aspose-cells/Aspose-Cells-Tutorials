@@ -47,10 +47,6 @@ title: Wie man doppelte Detailblätter in Aspose.Cells für Java erstellt
 url: /de/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man doppelte Detailblätter in Aspose.Cells für Java erstellt
 
 Wenn Sie **doppelte Detailblätter** in einer Excel‑Arbeitsmappe erstellen müssen, macht Aspose.Cells für Java das unkompliziert. Dieses Tutorial zeigt genau, wie Sie doppelte Blattnamen zulassen können, während Sie Detailblätter mit SmartMarkerProcessor erzeugen, sodass Sie eine Arbeitsmappe erhalten, die mehrere Blätter mit demselben Namen enthält.
@@ -210,8 +206,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

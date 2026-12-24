@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tisk komentářů z Excelu v PDF pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -145,12 +138,3 @@ Dodržováním tohoto návodu jste se naučili, jak tisknout komentáře z listu
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Integrací Aspose.Cells do vašich .NET projektů můžete odemknout výkonné funkce pro zpracování Excelu a generování PDF. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

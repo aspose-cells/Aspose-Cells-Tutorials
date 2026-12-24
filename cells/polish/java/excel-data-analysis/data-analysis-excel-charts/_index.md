@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykresy analizy danych w programie Excel
-
 
 ## Wstęp
 
@@ -121,11 +114,3 @@ Aspose.Cells for Java obsługuje szeroki zakres typów wykresów, w tym wykresy 
 ### Gdzie mogę znaleźć więcej materiałów i samouczków dotyczących Aspose.Cells dla języka Java?
 
 Więcej zasobów i samouczków dotyczących Aspose.Cells dla języka Java można znaleźć w dokumentacji pod adresem [Tutaj](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

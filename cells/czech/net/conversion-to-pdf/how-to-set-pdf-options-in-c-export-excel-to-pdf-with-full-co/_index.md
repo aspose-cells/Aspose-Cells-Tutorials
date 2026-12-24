@@ -25,10 +25,6 @@ title: Jak nastavit PDF možnosti v C# – Export Excelu do PDF s plnou kontrolo
 url: /cs/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit PDF možnosti v C# – Export Excel do PDF
 
 Už jste se někdy zamysleli nad **tím, jak nastavit PDF** parametry, když potřebujete exportovat sešit Excelu z C#? Nejste v tom sami. Mnoho vývojářů narazí na problém, když výchozí PDF výstup vypadá dobře, ale neprojde kontrolou souladu nebo postrádá drobnosti formátování.  
@@ -276,8 +272,3 @@ Dále můžete zkoumat:
 - Automatizaci hromadných konverzí pro celé složky Excel souborů
 
 Klidně experimentujte s možnostmi a dejte nám vědět v komentářích, která varianta vám ušetřila nejvíc času. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

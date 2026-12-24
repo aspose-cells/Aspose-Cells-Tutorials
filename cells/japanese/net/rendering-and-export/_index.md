@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レンダリングとエクスポート
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Cells for .NET を使用して、ピボットテーブルの参照範囲�
 Aspose.Cells for .NET を使用して、C# でピボットテーブルを PNG 画像としてエクスポートする手順を学びます。
 ### [C# で PNG ピボット画像を作成する – 完全ステップバイステップガイド](./create-png-pivot-image-in-c-full-step-by-step-guide/)
 Aspose.Cells for .NET を使用して、C# でピボットテーブルの PNG 画像を作成する手順を詳しく解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

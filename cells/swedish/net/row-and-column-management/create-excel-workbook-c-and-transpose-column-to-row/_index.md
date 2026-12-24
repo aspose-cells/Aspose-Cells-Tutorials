@@ -35,10 +35,6 @@ title: Skapa Excel-arbetsbok i C# och transponera kolumn till rad
 url: /sv/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# och transponera kolumn till rad
 
 Om du behöver **create excel workbook c#** och omedelbart omvandla en vertikal lista till en horisontell rad, visar den här handledningen exakt hur du gör. Du får se ett komplett, färdigt‑att‑köra exempel som använder Aspose.Cells, tvingar formeln att beräkna och lämnar arbetsboken inställd på automatisk beräkning av framtida ändringar.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Mästra rad‑ och kolumnformatering i Excel med Aspose.Cells .NET: En omfattande guide för utvecklare](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Skapa Excel‑arbetsbok med cirkeldiagram med Aspose.Cells .NET – Omfattande guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Cách xuất Excel dưới dạng văn bản với định dạng tách b
 url: /vi/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel dưới dạng văn bản với định dạng phân tách bằng tab
 
 Nếu bạn cần **export Excel as text**, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình tạo một tệp tab‑delimited từ một workbook. Dù bạn đang xây dựng một pipeline di chuyển dữ liệu hay cần một bản dump kiểu CSV nhanh cho việc xử lý downstream, các bước dưới đây cho phép bạn **save spreadsheet text** với kiểm soát đầy đủ về delimiters và quoting.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [cách xuất excel – Hướng dẫn văn bản phân tách bằng Tab](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

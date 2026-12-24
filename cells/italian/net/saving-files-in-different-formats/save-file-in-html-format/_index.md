@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva file in formato HTML
 
 ## Introduzione
@@ -85,11 +79,3 @@ Con Aspose.Cells puoi salvare i file in vari formati, tra cui PDF, HTML, CSV e m
 Assolutamente! Puoi trovare assistenza nel [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
 ### Come posso ottenere una licenza temporanea?
 Puoi richiedere una licenza temporanea tramite questo link: [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

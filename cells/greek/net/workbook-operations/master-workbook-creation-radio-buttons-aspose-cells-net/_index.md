@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε βιβλία εργασίας Excel με RadioButtons χρησιμοποιώντας Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ excelbook.Save(outputDir + "RadioButtons.out.xls");
 Για περισσότερες πληροφορίες και πόρους, επισκεφθείτε τους ακόλουθους συνδέσμους:
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Αναφορά API Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

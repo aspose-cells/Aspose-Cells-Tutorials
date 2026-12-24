@@ -24,10 +24,6 @@ title: Hogyan exportáljunk Excel-t – Teljes útmutató C# fejlesztőknek
 url: /hu/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása – Teljes útmutató C# fejlesztőknek
 
 Valaha is elgondolkodtál már azon, **hogyan exportáljunk Excel-t** egy C# alkalmazásból anélkül, hogy a COM interop vagy a rendetlen CSV trükkök között vergődnék? Nem vagy egyedül. Sok fejlesztő akad el, amikor valós időben kell kifinomult táblázatokat generálni, különösen ha a kimenetnek meg kell egyeznie egy előre megtervezett sablonnal.  
@@ -262,8 +258,3 @@ Kellemes kódolást, és legyenek a jelentéseid mindig hibamentesek!
 --- 
 
 ![hogyan exportáljunk Excel-t például](excel-export.png){alt="hogyan exportáljunk Excel-t például"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

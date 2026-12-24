@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do HTML pomocí Aspose.Cells v Javě: Podrobný návod
 
 Tabulky aplikace Excel jsou klíčové pro analýzu dat, ale sdílení poznatků často vyžaduje jejich převod do přístupnějšího formátu, jako je HTML. Tato příručka vám ukáže, jak pomocí nástroje Aspose.Cells pro Javu převést soubor aplikace Excel do formátu HTML a zároveň zachovat kvalitu jeho prezentace.
@@ -137,11 +130,3 @@ Jste připraveni převést si vlastní tabulky? Začněte tím, že do svého pr
 - **Stáhnout**: [Vydání Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Nákup a licencování**: [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Aspose.Cells - Bezplatná verze](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

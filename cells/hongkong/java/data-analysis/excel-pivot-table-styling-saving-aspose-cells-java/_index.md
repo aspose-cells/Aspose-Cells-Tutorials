@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 自動設定 Excel 資料透視表樣式並儲存
 
 ## 介紹
@@ -207,11 +200,3 @@ workbook.save(outDir + "/FPTCells_out.xlsx");
 ## 資源
 - [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)
 - [下載 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

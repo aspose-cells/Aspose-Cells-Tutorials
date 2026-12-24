@@ -52,10 +52,6 @@ title: Hogyan töltsünk be JSON-t Excelbe az Aspose.Cells for Java segítségé
 url: /hu/java/excel-import-export/how-to-load-json-into-excel-with-aspose-cells-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON betöltése Excelbe az Aspose.Cells for Java segítségével
 
 Ha **JSON-t kell betölteni Excelbe**, ez a bemutató megbízható módot mutat be, hogyan teheted ezt meg az Aspose.Cells for Java segítségével. Megmutatjuk, hogyan generálj XLSX-et JSON-ból, hogyan töltsd fel az Excelt JSON-ból, és végül **mentsd el a munkafüzetet XLSX formátumban** – mindezt egyetlen, önálló programban.
@@ -242,8 +238,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel munkafüzet létrehozása JSON-ból – Teljes Aspose.Cells útmutató](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Excel munkafüzet létrehozása C# – JSON beszúrása és mentése XLSX‑ként](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
 - [Excel munkafüzet mentése JSON-ból – Teljes útmutató](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

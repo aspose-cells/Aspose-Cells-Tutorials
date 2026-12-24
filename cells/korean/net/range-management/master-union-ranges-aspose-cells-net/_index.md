@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용한 Excel의 범위 합집합
 
 ## 소개
@@ -159,11 +152,3 @@ Aspose.Cells에서 범위 합집합을 마스터하면 여러 가지 실용적�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET으로 여정을 시작하고 애플리케이션에서 Excel 파일을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

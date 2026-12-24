@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση σχολίων σε νήματα από το φύλλο εργασίας
 
 ## Εισαγωγή
@@ -92,12 +86,3 @@ Console.WriteLine("RemoveThreadedComments executed successfully.");
 Ναι, το Aspose.Cells είναι συμβατό με όλες τις εκδόσεις του Excel, συμπεριλαμβανομένων παλαιότερων μορφών όπως XLS και νεότερων XLSX.
 ### Υποστηρίζει η βιβλιοθήκη πολλαπλά νήματα;
 Το Aspose.Cells έχει σχεδιαστεί σε μεγάλο βαθμό για χρήση σε ένα μόνο νήμα. Ωστόσο, μπορείτε να εφαρμόσετε τη χρήση νημάτων στη λογική της εφαρμογής σας, εάν χρειάζεται.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

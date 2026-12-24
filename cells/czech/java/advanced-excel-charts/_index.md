@@ -56,10 +56,6 @@ url: /cs/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat animaci do grafů Excelu pomocí Javy
 
 V dnešním prostředí řízeném daty vám učení **přidat animaci do Excelu** grafů pomocí Javy poskytuje moc proměnit statické tabulky v poutavé vizuály vyprávějící příběh. Pomocí Aspose.Cells for Java můžete programově vytvářet, stylovat a **přidat animaci do Excelu** sešity, aniž byste kdykoli otevírali soubor v Microsoft Office. Tento tutoriál vás provede koncepty, výhodami a krok‑za‑krokem implementací potřebnou k **vytvořit animované grafy Excelu**, které ohromí zainteresované strany a automatizují generování reportů.
@@ -169,11 +165,3 @@ A: I když Aspose.Cells může nastavit vlastnosti animace, jejich spuštění p
 - [Vytvořit sešity a grafy Excelu s Aspose.Cells for Java: Kompletní průvodce](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Vytvořit dynamické grafy Excelu s Aspose.Cells Java: Kompletní průvodce pro vývojáře](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Jak přidat popisky do grafů Excelu pomocí Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

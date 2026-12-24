@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 종합 가이드: Aspose.Cells for Java를 사용하여 Excel에서 0 값 숨기기
 
 ## 소개
@@ -171,11 +164,3 @@ workbook.save(dataDir + "HDOfZeroValues_out.xls");
 - **다운로드**: 최신 릴리스에 액세스하세요 [Aspose 다운로드](https://releases.aspose.com/cells/java/)
 - **구매 및 라이센스**: 사용 가능한 옵션 [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 도움이 필요하면 Aspose 커뮤니티 포럼에 문의하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

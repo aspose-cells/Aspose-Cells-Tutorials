@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crear un gráfico de burbujas en Excel usando Aspose.Cells .NET
 
 ## Introducción
@@ -182,12 +175,3 @@ Hemos cubierto los aspectos básicos para crear un gráfico de burbujas con Aspo
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya estarás bien preparado para crear y manipular gráficos de burbujas en Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

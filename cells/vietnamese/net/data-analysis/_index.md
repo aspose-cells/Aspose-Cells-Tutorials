@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích dữ liệu trong Excel
 
 Phân tích dữ liệu là nền tảng của việc ra quyết định sáng suốt và Excel cung cấp các công cụ mạnh mẽ để chuyển đổi dữ liệu thô thành thông tin chi tiết có ý nghĩa. Aspose.Cells for .NET cung cấp cho các nhà phát triển một bộ API toàn diện để tự động hóa và nâng cao quy trình phân tích dữ liệu. Các hướng dẫn này sẽ hướng dẫn bạn cách tận dụng các tính năng nâng cao như PivotTable, lọc tinh vi, sắp xếp tùy chỉnh, quản lý tình huống và các kỹ thuật nhóm dữ liệu phức tạp. Cho dù bạn đang làm việc về báo cáo tài chính, trí tuệ kinh doanh hay nghiên cứu khoa học, bạn sẽ học cách trích xuất, thao tác và trực quan hóa dữ liệu theo chương trình với hiệu quả và độ chính xác chưa từng có.    
@@ -145,13 +139,3 @@ Hướng dẫn mã cho Aspose.Cells Net
 
 ### [Tạo kiểu cho bảng Pivot với Aspose.Cells cho .NET](./styling-pivot-tables-aspose-cells-dotnet)
 Hướng dẫn mã cho Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

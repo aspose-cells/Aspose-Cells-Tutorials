@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET kullanarak Excel'de Veri Doğrulamada Ustalaşma
 
 ## giriiş
@@ -204,11 +197,3 @@ Bu eğitim boyunca, dizinler oluşturmayı, çalışma sayfalarıyla yeni bir Ex
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, artık Aspose.Cells for .NET kullanarak Excel çalışma kitaplarınızda gelişmiş veri doğrulama özelliklerini uygulamak için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

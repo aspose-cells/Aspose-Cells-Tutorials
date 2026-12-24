@@ -24,10 +24,6 @@ title: Cách xuất Excel – Hướng dẫn văn bản phân tách bằng tab
 url: /vi/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to export excel – Complete C# Tutorial
 
 Bạn đã bao giờ tự hỏi **cách xuất excel** dữ liệu ra file văn bản thuần mà không mất định dạng chưa? Có thể bạn cần một file TSV (giá trị phân tách bằng tab) nhanh cho một pipeline dữ liệu, hoặc bạn đang cung cấp dữ liệu cho một hệ thống cũ chỉ đọc `.txt`. Dù sao, bạn cũng không đơn độc—các nhà phát triển thường gặp khó khăn này khi di chuyển dữ liệu ra khỏi bảng tính.
@@ -223,8 +219,3 @@ Hãy chạy thử, điều chỉnh ký tự phân tách, và để dữ liệu c
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit a konfigurovat textová pole v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -147,11 +140,3 @@ Pro další čtení a zkoumání:
 - **Komunita podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu byste nyní měli být dobře připraveni začít integrovat Aspose.Cells Java do svých projektů pro vylepšené možnosti automatizace a formátování v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

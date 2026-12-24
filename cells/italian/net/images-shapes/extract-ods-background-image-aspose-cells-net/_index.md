@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrarre l'immagine di sfondo ODS utilizzando Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -151,12 +144,3 @@ Pronti a provarlo? Immergetevi nella documentazione e iniziate a implementarlo!
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/net/)
 
 Per ulteriore supporto, visita il [Forum Aspose](https://forum.aspose.com/c/cells/9)Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

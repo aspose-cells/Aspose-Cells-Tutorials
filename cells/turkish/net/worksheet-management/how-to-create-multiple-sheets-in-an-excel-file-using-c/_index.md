@@ -53,10 +53,6 @@ title: C# kullanarak bir Excel dosyasında birden fazla sayfa nasıl oluşturulu
 url: /tr/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile bir Excel dosyasında birden fazla sayfa nasıl oluşturulur?
 
 Eğer C# üzerinden bir Excel çalışma kitabında **birden fazla sayfa** oluşturmanız gerekiyorsa, bu öğretici size çalıştırmaya hazır bir çözüm sunar. Kılavuzun sonunda, bir ana sayfa (master sheet) oluşturan, akıllı işaretçiler (smart markers) aracılığıyla detay sayfaları ekleyen ve sonucu **XLSX** dosyası olarak kaydeden bir programınız olacak—ve aynı zamanda **yinelenen sayfa adları** güvenli bir şekilde ele alınacak.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve konuyl
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie arkuszy kalkulacyjnych do arkusza kalkulacyjnego projektanta za pomocą Aspose.Cells
 
 ## Wstęp
@@ -103,12 +97,3 @@ Tak, możesz określić pozycję za pomocą `Insert` metoda raczej niż `Add()`.
 Absolutnie! Po prostu ustaw `Name` własność `Worksheet` sprzeciw wobec nowej nazwy.
 ### 5. Czy Aspose.Cells wymaga zainstalowania programu Microsoft Excel?
 Nie, Aspose.Cells jest samodzielną biblioteką, więc nie ma potrzeby instalowania programu Excel na swoim komputerze.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

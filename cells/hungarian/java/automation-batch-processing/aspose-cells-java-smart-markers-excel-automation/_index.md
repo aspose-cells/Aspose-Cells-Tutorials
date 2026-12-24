@@ -62,12 +62,6 @@ url: /hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Excel automatizálása Java-val
 
 ## Bevezetés
@@ -277,11 +271,3 @@ A: Győződjön meg arról, hogy a jelölő neve pontosan egyezik az adatforrás
 - [Aspose.Cells Java mesterfokon: Okos jelölők és képletek implementálása az Excel automatizálásához](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)  
 - [Aspose.Cells Java mesterkurzus: Munkafüzetek példányosítása és okos jelölők kihasználása az adatmanipulációhoz](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)  
 - [Dinamikus Excel jelentések létrehozása Aspose.Cells Java és okos jelölők használatával](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

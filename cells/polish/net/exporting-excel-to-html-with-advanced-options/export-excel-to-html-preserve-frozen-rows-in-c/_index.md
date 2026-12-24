@@ -25,10 +25,6 @@ title: Eksportuj Excel do HTML – zachowaj zamrożone wiersze w C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj Excel do HTML – Zachowaj zamrożone wiersze w C#
 
 Czy kiedykolwiek potrzebowałeś **eksportować Excel do HTML** i zastanawiałeś się, czy zamrożone wiersze, które spędziłeś godziny na konfigurowaniu, przetrwają konwersję? Nie jesteś sam. W wielu pulpitach nawigacyjnych raportów najgórniejsze wiersze pozostają przypięte podczas przewijania, a utrata tego układu w widoku HTML jest prawdziwym problemem.  
@@ -204,8 +200,3 @@ Pamiętaj, kluczowe kroki to:
 Od tego momentu możesz dalej eksperymentować — może przetwarzać wsadowo cały folder, wstrzykiwać własny CSS lub osadzać HTML w większym portalu raportowym. Ten sam wzorzec działa dla **zapisania skoroszytu jako html** w każdym projekcie .NET, niezależnie od tego, czy tworzysz narzędzie desktopowe, czy usługę w chmurze.
 
 Masz pytania dotyczące obsługi wykresów, obrazów lub ochrony wrażliwych danych podczas eksportu? Dodaj komentarz lub sprawdź nasze powiązane samouczki o **konwertowaniu xlsx do html** z własnym stylowaniem oraz **eksportowaniu excel z zamrożeniem** dla skoroszytów wieloarkuszowych. Szczęśliwego kodowania i ciesz się płynnym przejściem z Excela na web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 查找 XLS 和 XLSX 格式支持的最大行数和列数
 
 ## 介绍
@@ -86,12 +80,3 @@ XLSX（Excel 2007 及更高版本）格式支持的最大行数为 1,048,576。
 XLSX（Excel 2007 及更高版本）格式支持的最大列数为 16,384。
 ### 我可以使用 Aspose.Cells for .NET 库来处理其他 Excel 文件格式吗？
 是的，Aspose.Cells for .NET 库支持多种 Excel 文件格式，包括 XLS、XLSX、ODS 等。您可以探索 [文档](https://reference.aspose.com/cells/net/) 了解可用的特性和功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

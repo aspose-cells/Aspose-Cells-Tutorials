@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 스마트 마커와 Aspose.Cells for .NET을 사용하여 Excel 보고서 자동화
 
 ## 소개
@@ -199,11 +192,3 @@ Aspose.Cells for .NET을 사용하여 사용자 지정 데이터 소스에 스�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 프로젝트에서 Aspose.Cells for .NET의 잠재력을 최대한 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

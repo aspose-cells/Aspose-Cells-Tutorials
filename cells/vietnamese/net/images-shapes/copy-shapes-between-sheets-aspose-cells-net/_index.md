@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai sao chép hình dạng giữa các trang tính bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -226,11 +219,3 @@ Trong hướng dẫn này, bạn đã học cách sao chép hiệu quả các h�
 4. **Aspose.Cells có thể xử lý các hình dạng phức tạp như hình ảnh và biểu đồ không?**
    
    Có, nó hỗ trợ sao chép nhiều loại hình dạng, bao gồm hình ảnh, biểu đồ và hộp văn bản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

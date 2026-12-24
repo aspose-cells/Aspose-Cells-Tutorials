@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Thiết lập tùy chọn hình ảnh để chuyển đổi HTML
 
 ## Giới thiệu
@@ -162,12 +155,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells for Java ngay hôm nay và thay đổi cách bạn xử lý dữ liệu Excel trong thời đại kỹ thuật số!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

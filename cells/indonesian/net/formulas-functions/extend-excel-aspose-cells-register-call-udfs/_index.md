@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memperluas Excel dengan Aspose.Cells: Mendaftarkan dan Memanggil Fungsi yang Ditentukan Pengguna (UDF) di .NET
 
 ## Bevezetés
@@ -148,12 +141,3 @@ Anda kini siap untuk memperluas kemampuan Excel menggunakan Aspose.Cells untuk m
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap memanfaatkan kekuatan UDF dalam buku kerja Excel menggunakan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

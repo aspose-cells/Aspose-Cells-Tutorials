@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üstbilgi Altbilgiye Resim Ekle
 
 ## giriiş
@@ -157,11 +151,3 @@ Görüntü yolunun doğru olduğundan ve dosyanın mevcut olduğundan emin olun.
 
 ### Aspose.Cells için ek belgeleri nerede bulabilirim?
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

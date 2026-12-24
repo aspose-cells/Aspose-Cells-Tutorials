@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φορτώσετε αποτελεσματικά αρχεία Excel χωρίς γραφήματα χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -155,12 +148,3 @@ workbook.save(outDir + "LoadSourceExcelFile_out.pdf");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Αγκαλιάστε τη δύναμη του Aspose.Cells για Java για να βελτιστοποιήσετε τις εργασίες επεξεργασίας αρχείων Excel σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

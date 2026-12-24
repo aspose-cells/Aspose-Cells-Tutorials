@@ -57,10 +57,6 @@ title: Javaでロケールを使用した日付の解析 – 完全ステップ�
 url: /ja/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでロケール付き日付を解析する – 完全ステップバイステップガイド
 
 Javaで **parse date with locale** が必要になったことはありませんか？どのクラスを使えば良いか分からずに戸惑うことも多いでしょう。非グレゴリオ暦や地域固有のフォーマットを扱うのは、まるで暗号を解読するような感覚です。このチュートリアルでは、実際の例として日本の元号文字列 `R5/04/01` を標準的なグレゴリオ日付 `2023‑04‑01` の `Date` オブジェクトに変換する手順を解説します。最後まで読めば、ロケール固有の日付フォーマット全般に使える再利用可能なパターンが手に入ります。
@@ -248,8 +244,3 @@ DateTimeFormatter thaiFormatter = new DateTimeFormatterBuilder()
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

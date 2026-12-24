@@ -56,10 +56,6 @@ title: Duplicált részletes munkalapok létrehozása Excelben C#‑val
 url: /hu/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kettőzött részletező munkalapok létrehozása Excelben C#‑val
 
 Ha **kettőzött részletező munkalapokat** kell létrehoznod egy Excel munkafüzetben, ez az útmutató végigvezeti a teljes folyamaton. Megmutatjuk, hogyan **generálj több munkalapot** egy master‑detail adatkészletből, és hogyan készíts egy kifinomult Excel jelentést közvetlenül táblázatokból.
@@ -308,7 +304,6 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -316,8 +311,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan nevezze el automatikusan a lapokat – Több lap generálása C#‑ban](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [Hogyan hozzunk létre munkalapokat – Lépésről‑lépésre útmutató dinamikus Excel generáláshoz](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [Hogyan generáljunk Excel jelentést C#‑ban – Teljes útmutató a SmartMarker használatával](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

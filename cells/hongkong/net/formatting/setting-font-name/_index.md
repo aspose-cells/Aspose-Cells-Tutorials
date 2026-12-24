@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中設定字體名稱
 
 在 Excel 文件中設定字體名稱對於保持專業和一致的文件格式至關重要。使用 Aspose.Cells for .NET，您可以輕鬆建立 Excel 工作簿、新增工作表以及修改儲存格樣式。本教學將引導您完成在 C# 中為特定儲存格設定自訂字體名稱的過程。按照逐步指南，輕鬆增強您的 Excel 文件格式。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 
 若要使用 Aspose.Cells for .NET，請依照下列步驟操作：  
@@ -49,11 +38,3 @@
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

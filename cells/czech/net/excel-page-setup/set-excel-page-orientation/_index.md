@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení orientace stránky v Excelu
 
 ## Zavedení
@@ -115,11 +109,3 @@ O dočasnou licenci můžete požádat od [zde](https://purchase.aspose.com/temp
 
 ### Dokáže Aspose.Cells zpracovat velké soubory aplikace Excel?
 Ano, Aspose.Cells je optimalizován pro práci s velkými soubory a dokáže efektivně provádět různé operace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

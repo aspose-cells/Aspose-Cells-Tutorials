@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan készítsünk Excel munkafüzetet Aspose.Cells és Images segítségével Java-ban?
 
 ## Bevezetés
@@ -207,12 +200,3 @@ Amikor az Aspose.Cells-szel dolgozol, és nagy adathalmazokat vagy számos képe
 ## Következtetés
 
 Az útmutató követésével megtanultad, hogyan integrálhatsz képeket Excel-munkafüzetekbe Java és Aspose.Cells használatával. Ez a technika felbecsülhetetlen értékű a jelentések és prezentációk vizuális tartalommal való kiegészítéséhez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

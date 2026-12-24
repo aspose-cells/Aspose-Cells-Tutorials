@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดการสูตรช่วงชื่อในภาษาเยอรมันด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -163,11 +156,3 @@ wbSource.save("sampleOutputNamedRangeTest.xlsm");
 - **ซื้อ**:ควรพิจารณาซื้อใบอนุญาตเต็มรูปแบบเพื่อใช้งานอย่างครอบคลุมที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดสอบคุณสมบัติด้วย [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/) หรือรับ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมชุมชนและรับการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

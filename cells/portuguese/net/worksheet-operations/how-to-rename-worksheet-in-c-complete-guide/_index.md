@@ -32,10 +32,6 @@ title: Como Renomear Planilha em C# – Guia Completo
 url: /pt/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Renomear Worksheet no C# – Guia Completo
 
 Já se perguntou **como renomear worksheet** programaticamente sem abrir o Excel? Você não está sozinho. Muitos desenvolvedores precisam gerar relatórios rapidamente, e a primeira coisa que perguntam é como renomear worksheet para algo significativo como “Report”. Neste guia, vamos percorrer um exemplo completo e executável que mostra **como renomear worksheet**, além de alguns truques extras, como criar uma Excel workbook, definir o nome da worksheet e até criar uma worksheet de relatório que pode ser reutilizada mais tarde.
@@ -229,8 +225,3 @@ Se você encontrou algum problema — talvez um erro de “invalid sheet name”
 - [Como Dividir Painéis da Worksheet no Excel Usando Aspose.Cells .NET para Análise de Dados Aprimorada](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Definir Cores das Abas da Worksheet no Excel Usando Aspose.Cells .NET - Um Guia Abrangente](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Como Verificar a Proteção por Senha da Worksheet no Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

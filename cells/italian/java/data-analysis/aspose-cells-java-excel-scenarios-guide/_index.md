@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare scenari Excel utilizzando Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -183,11 +176,3 @@ Assicurati di modificare il foglio di lavoro corretto e controlla che il codice 
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Scaricamento**: Ottieni l'ultima versione da [Download di Aspose](https://releases.aspose.com/cells/java/)
 - **Acquistare**: Acquista una licenza direttamente su [Acquisto Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

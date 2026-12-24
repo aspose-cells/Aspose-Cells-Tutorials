@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกเวิร์กชีตระหว่างเวิร์กบุ๊กสองเล่มโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 แน่นอนครับ! หลังจากคัดลอกแล้วใช้ `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` เพื่อเปลี่ยนชื่อแผ่นงาน
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Cells หรือไม่?  
 คุณสามารถลองใช้ Aspose.Cells ด้วย [ใบอนุญาตชั่วคราวฟรี](https://purchase.aspose.com/temporary-license/) หรือซื้อใบอนุญาตเต็มรูปแบบเพื่อการเข้าถึงแบบไม่มีข้อจำกัด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

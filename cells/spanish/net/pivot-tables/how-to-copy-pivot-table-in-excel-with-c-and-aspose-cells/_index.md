@@ -36,10 +36,6 @@ title: Cómo copiar una tabla dinámica en Excel con C# y Aspose.Cells
 url: /es/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar una tabla dinámica en Excel con C# y Aspose.Cells
 
 Si necesitas **copiar una tabla dinámica** de un libro a otro, este tutorial te muestra una solución completa y ejecutable. Verás exactamente cómo cargar un archivo de origen, definir el rango que contiene la tabla dinámica, copiar las filas (incluida la definición de la tabla dinámica) y guardar el resultado. Ya sea que estés automatizando una canalización de informes o construyendo una herramienta de migración, los pasos a continuación te permiten duplicar una tabla dinámica con solo unas pocas líneas de C#.
@@ -247,17 +243,10 @@ Ahora sabes **cómo copiar una tabla dinámica** de un libro de Excel a otro usa
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Lambda
 url: /cs/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Lambda
 
 Už jste se někdy zamýšleli, jak **create Excel workbook Python** skripty, které automatizují nudné počítání čísel? Nejste sami – mnoho vývojářů narazí na problém, když potřebují vygenerovat list, vložit do něj vzorec a načíst výsledky zpět do svého kódu.  
@@ -212,7 +208,6 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -220,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu s Aspose.Cells Java – Kompletní průvodce](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Vytvoření Excel sešitu a automatizace reportů s Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

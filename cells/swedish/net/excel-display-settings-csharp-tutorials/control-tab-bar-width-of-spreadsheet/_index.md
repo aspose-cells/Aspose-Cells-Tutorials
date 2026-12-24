@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollflikens bredd på kalkylbladet
 
 ## Introduktion
@@ -115,11 +109,3 @@ Nej, Aspose.Cells tillåter inte individuella justeringar av flikbredden, bara d
 
 ### Stöder Aspose.Cells andra anpassningsalternativ för flikarna?
 Ja, du kan också styra flikfärg, synlighet och andra visningsalternativ med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

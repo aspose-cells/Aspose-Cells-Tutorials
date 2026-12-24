@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggere e scrivere la connessione esterna del file XLSB
 
 ## Introduzione
@@ -143,11 +137,3 @@ Assolutamente sì! Aspose.Cells supporta una varietà di formati di file, tra cu
 
 ### Dove posso chiedere aiuto se riscontro dei problemi?  
 Puoi ottenere supporto dai forum di Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

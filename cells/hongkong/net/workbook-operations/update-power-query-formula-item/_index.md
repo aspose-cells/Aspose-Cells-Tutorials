@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新工作簿中的 Power Query 公式項
 
 ## 介紹
@@ -90,12 +84,3 @@ Aspose.Cells 提供免費試用，但要持續使用，則需要許可證。您�
 查看文件以獲得全面的指導和範例。訪問 [文件](https://reference。aspose.com/cells/net/).
 ### 如何回報 Aspose.Cells 的錯誤或問題？
 您可以訪問其支援的論壇以獲取有關您遇到的任何問題的協助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

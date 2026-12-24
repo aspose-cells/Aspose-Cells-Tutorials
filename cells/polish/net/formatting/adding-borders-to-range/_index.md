@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie obramowań do zakresu w programie Excel przy użyciu Aspose.Cells
   
 Aspose.Cells for .NET to potężna biblioteka, która umożliwia programistom programowe tworzenie, manipulowanie i formatowanie plików Excel. W tym przykładzie pokazujemy, jak dodać obramowania do określonego zakresu komórek w skoroszycie Excela przy użyciu języka C#. Dowiesz się, jak utworzyć skoroszyt, uzyskać dostęp do arkusza, zdefiniować zakres i zastosować grube obramowania w różnych kierunkach. Ten samouczek zapewnia praktyczne podejście do formatowania Excela, ułatwiając ulepszenie wizualnej struktury arkuszy kalkulacyjnych.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki instalacji:  
 
@@ -49,11 +38,3 @@ Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki instalacji:
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

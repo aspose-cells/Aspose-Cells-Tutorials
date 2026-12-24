@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporter Excel vers XPS avec Aspose.Cells pour Java : guide étape par étape
 
 ## Introduction
@@ -185,12 +178,3 @@ Prêt à l'essayer ? Plongez dans [Documentation d'Aspose.Cells](https://referen
 - **Forum d'assistance :** [Prise en charge des cellules Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide, vous serez prêt à convertir des fichiers Excel avec Aspose.Cells en Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

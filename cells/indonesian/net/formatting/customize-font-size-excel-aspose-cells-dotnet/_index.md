@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyesuaikan Ukuran Font di Sel Excel Menggunakan Aspose.Cells .NET | Panduan Lengkap
 ## Bevezetés
 Apakah Anda ingin meningkatkan keterbacaan dan daya tarik visual file Excel Anda dengan menyesuaikan ukuran font secara terprogram? Baik Anda seorang pengembang atau profesional kantor, mempelajari cara mengatur ukuran font tertentu dalam sel Excel menggunakan Aspose.Cells untuk .NET dapat memperlancar alur kerja Anda. Tutorial ini membahas tantangan umum dalam mengelola estetika dokumen secara langsung melalui kode. 
@@ -131,11 +124,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 Dengan mengikuti panduan ini, Anda siap untuk menyempurnakan file Excel Anda dengan Aspose.Cells for .NET secara efisien dan efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

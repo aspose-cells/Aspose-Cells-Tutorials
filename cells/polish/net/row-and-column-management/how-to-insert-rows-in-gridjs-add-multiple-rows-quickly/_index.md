@@ -23,10 +23,6 @@ title: Jak wstawiać wiersze w GridJs – Dodaj wiele wierszy szybko
 url: /pl/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawiać wiersze w GridJs – szybko dodawaj wiele wierszy
 
 Zastanawiałeś się kiedyś **jak wstawiać wiersze** do siatki danych GridJs bez pisania pętli, która ciągnie się w nieskończoność? Nie jesteś jedyny. W wielu aplikacjach korporacyjnych natrafisz na moment, w którym musisz zrobić miejsce na masowy import, szablon lub po prostu placeholder na przyszłe dane. Dobra wiadomość? GridJs udostępnia jedną metodę, która wykona ciężką pracę za Ciebie.
@@ -204,8 +200,3 @@ Przeprowadziliśmy Cię przez klarowne, end‑to‑end rozwiązanie **jak wstawi
 Co dalej? Spróbuj połączyć tę technikę z masowymi importami danych z plików CSV lub eksperymentuj z warunkowym tworzeniem wierszy na podstawie danych wprowadzanych przez użytkownika. Jeśli interesuje Cię usuwanie wierszy, sortowanie lub stosowanie formatowania warunkowego, to naturalne rozszerzenia tej samej powierzchni API.
 
 Happy coding, and may your grids always stay perfectly sized!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

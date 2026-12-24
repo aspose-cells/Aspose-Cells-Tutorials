@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET'te Güvenli Excel Çalışma Kitapları: Yazma Koruması ve Yazar Atıfı Uygulama
 
 ## giriiş
@@ -164,11 +157,3 @@ C5: Evet, sağlam bir uygulama kurulumu için çeşitli .NET bileşenleriyle sor
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET ile Excel çalışma kitaplarınızı etkili bir şekilde güvence altına alma ve yönetme yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

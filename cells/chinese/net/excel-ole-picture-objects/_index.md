@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE 和图片对象
 
 ## 介绍
@@ -46,11 +40,3 @@
 了解如何使用 Aspose.Cells for .NET 在 Excel 中按比例定位图像。让您的电子表格更具视觉吸引力。
 ### [Excel 中的参考图片单元格](./reference-picture-cell-excel/)
 通过本分步教程，学习如何使用 Aspose.Cells for .NET 在 Excel 中引用图片单元格。增强您的电子表格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

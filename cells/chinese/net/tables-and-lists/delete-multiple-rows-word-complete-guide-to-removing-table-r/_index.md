@@ -27,10 +27,6 @@ title: Word 删除多行 – 完整的表格行删除指南
 url: /zh/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除多个行 Word – 完整的表格行删除指南
 
 是否曾需要在 **Word 文档中删除多个行**，却不确定该使用哪个 API 调用？你并不孤单——大多数开发者在尝试在保留表头的同时裁剪表格时都会遇到同样的难题。
@@ -202,8 +198,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [使用 Aspose.Cells .NET 删除 Excel 中的多行：数据操作完整指南](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [在 Aspose.Cells .NET 中删除多行](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementovat oblast tisku pracovního listu
 
 ## Zavedení
@@ -82,11 +76,3 @@ Ano, Aspose.Cells pro .NET je kompatibilní s prostředími .NET Framework i .NE
 Rozhodně. Každý pracovní list má svůj vlastní `PageSetup` vlastnosti, což vám umožňuje nastavit pro každou z nich jedinečné oblasti tisku.
 ### Jak získám bezplatnou zkušební verzi Aspose.Cells?  
 Můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.com/) nebo požádejte o [dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

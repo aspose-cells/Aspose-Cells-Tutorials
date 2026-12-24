@@ -44,10 +44,6 @@ title: 使用 C# 建立 Excel 活頁簿 – 使用 EXPAND 的完整指南
 url: /zh-hant/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 建立 Excel 工作簿 – 完整的 EXPAND 使用指南
 
 Ever wondered how to **create excel workbook** from scratch using C#? In this tutorial we'll show you exactly that, plus **how to use expand** to build a **dynamic array formula**. We'll also cover **write excel file** steps and **add sample data** so you can see the result instantly.  
@@ -194,8 +190,3 @@ class Program
 - [Excel 自動化：使用 Aspose.Cells for .NET 建立工作簿並加入 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中建立核取方塊 | 資料驗證教學](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 建立工作簿範圍的命名範圍](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

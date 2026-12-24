@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi văn bản thành cột trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -100,12 +94,3 @@ Có! Bạn có thể bắt đầu với bản dùng thử miễn phí có sẵn 
 Chắc chắn rồi! Với các ví dụ trực quan và tài liệu hướng dẫn chi tiết, ngay cả người mới bắt đầu cũng có thể học nhanh chóng.
 ### Aspose.Cells còn cung cấp những tính năng nào khác?
 Ngoài việc chỉnh sửa văn bản, Aspose.Cells còn hỗ trợ tạo biểu đồ, xác thực dữ liệu, tính toán công thức và nhiều chức năng khác!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

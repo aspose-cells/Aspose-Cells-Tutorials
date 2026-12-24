@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Area Validasi ke Sel di Excel
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Aspose menawarkan pustaka untuk berbagai bahasa pemrograman, termasuk C#, Java, 
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat mencari bantuan melalui mereka [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

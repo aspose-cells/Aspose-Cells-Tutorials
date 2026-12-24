@@ -51,10 +51,6 @@ title: 'Aspose Cells okos jelölők: Excel generálása modellből C#‑ban'
 url: /hu/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells okos jelölők: Excel generálása modellből C#-ban
 
 Elgondolkodtál már azon, hogy a **aspose cells smart markers** hogyan tud egy egyszerű C# objektumot egy teljesen kitöltött Excel munkafüzetté alakítani? Nem vagy egyedül. Amikor gyorsan kell *c# generate excel file* – például egy havi jelentéshez vagy egy alkalmazotti névsorhoz – az okos jelölők a titkos összetevő, amely megment a végtelen ciklusoktól és a celláról‑cellára történő hozzárendelésektől.
@@ -296,8 +292,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs och skriv extern anslutning av XLSB-fil
 
 ## Introduktion
@@ -143,11 +137,3 @@ Absolut! Aspose.Cells stöder en mängd olika filformat, inklusive XLSX, CSV och
 
 ### Var kan jag söka hjälp om jag stöter på problem?  
 Du kan få support från Aspose-forumen [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

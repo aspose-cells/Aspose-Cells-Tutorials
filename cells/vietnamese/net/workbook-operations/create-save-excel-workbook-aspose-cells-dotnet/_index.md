@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và lưu sổ làm việc Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ A5: Truy cập tài liệu chính thức của họ tại [Tài liệu Aspose.Ce
 - **Ủng hộ**:Tham gia thảo luận về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng. 
 
 Hãy bắt đầu hành trình tạo ra các giải pháp Excel năng động bằng Aspose.Cells cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

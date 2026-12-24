@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 HTML 내보내기 중 프레임 스크립트 및 문서 속성을 비활성화하는 방법
 
 ## 소개
@@ -156,11 +149,3 @@ Aspose.Cells의 더 많은 기능을 확인하려면 다음을 확인하세요. 
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells로 여정을 시작하고 Excel 데이터를 원활하게 처리하여 Java 애플리케이션을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

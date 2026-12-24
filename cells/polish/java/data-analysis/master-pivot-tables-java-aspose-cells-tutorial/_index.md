@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tabel przestawnych w Javie z Aspose.Cells
 
 ## Wstęp
@@ -185,12 +178,3 @@ Dzięki opanowaniu Aspose.Cells for Java możesz zautomatyzować złożone zadan
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, zdobędziesz umiejętności potrzebne do efektywnego wykorzystania Aspose.Cells for Java w zadaniach przetwarzania danych. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

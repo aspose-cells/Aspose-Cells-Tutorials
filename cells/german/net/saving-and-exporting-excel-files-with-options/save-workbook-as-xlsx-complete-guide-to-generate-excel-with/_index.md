@@ -32,10 +32,6 @@ title: Arbeitsmappe als XLSX speichern – Vollständige Anleitung zur Erstellun
 url: /de/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als XLSX speichern – Vollständige Anleitung zum Generieren von Excel mit Daten
 
 Haben Sie jemals **Arbeitsmappe als XLSX speichern** müssen, waren sich aber nicht sicher, welche API‑Aufrufe die Datei tatsächlich auf die Festplatte schreiben? Sie sind nicht allein. Egal, ob Sie ein Reporting‑Dashboard oder einen Ein‑Klick‑Export‑Button erstellen, das Beherrschen von **generate Excel with data** ist eine unverzichtbare Fähigkeit für jeden .NET‑Entwickler.
@@ -196,8 +192,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markern generieren](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Excel‑Arbeitsmappen mit Aspose.Cells .NET automatisieren&#58; Smart Marker für effiziente Datenverarbeitung nutzen](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Excel‑Arbeitsmappe in ASP.NET mit Aspose.Cells als PDF erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

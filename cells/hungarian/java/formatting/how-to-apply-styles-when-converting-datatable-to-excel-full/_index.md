@@ -55,10 +55,6 @@ title: Stílusok alkalmazása DataTable Excel-be konvertálásakor – Teljes Ja
 url: /hu/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzunk stílusokat a DataTable Excel-be konvertálásakor – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan alkalmazz stílusokat**, amikor **DataTable-t kell Excel-be konvertálni**? Nem vagy egyedül. Sok belső eszközben adatokat húzunk adatbázisokból, egy `DataTable`‑be helyezzük, majd elvárjuk, hogy egy szép kinézetű táblázat jöjjön létre extra munka nélkül. Spoiler: meg kell mondanod a könyvtárnak *pontosan*, mit jelent a „szép”.
@@ -259,8 +255,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan alkalmazz stílusokat az Excel cellákra az Aspose.Cells for Java használatával – Teljes útmutató](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Cellák egyesítése és stílusok alkalmazása Excelben az Aspose.Cells for Java használatával – Teljes útmutató](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Hogyan importálj DataTable-t Excel-be az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

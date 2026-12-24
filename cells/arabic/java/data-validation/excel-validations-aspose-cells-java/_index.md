@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التحقق من صحة بيانات Excel في Java باستخدام Aspose.Cells
 ## مقدمة
 يُعد ضمان سلامة البيانات أمرًا بالغ الأهمية عند إدارة مجموعات البيانات المعقدة في Excel. قد تؤدي الإدخالات غير الصحيحة أو غير المتسقة إلى أخطاء في التحليل واتخاذ القرارات. Aspose.Cells لـ Java هي مكتبة فعّالة تتيح لك أتمتة مهام Excel مباشرةً من تطبيقات Java. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لتحميل المصنفات، والوصول إلى أوراق العمل، وإدارة قواعد التحقق، وتحديد مناطق الخلايا للتحقق، وحفظ التغييرات - كل ذلك بسهولة.
@@ -147,12 +140,3 @@ workbook.save(outDir + "/ValidationsSample_out.xlsx");
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 يساعدك هذا الدليل على تنفيذ عمليات التحقق من صحة Excel باستخدام Aspose.Cells في تطبيقات Java. للاستفسارات الأخرى، تفضل بزيارة قسم الأسئلة الشائعة أو تواصل مع مجتمع دعم Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

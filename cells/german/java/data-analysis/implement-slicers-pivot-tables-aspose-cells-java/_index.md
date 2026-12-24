@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Slicer in Pivot-Tabellen mit Aspose.Cells für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -210,11 +203,3 @@ Der Zugriff auf den Slicer ermöglicht weitere Anpassungen oder Überprüfungen.
 **Erläuterung:**
 - **Parameter und Rückgabewerte:** Nimmt eine `Worksheet` Und `PivotTable` als Eingaben und gibt keinen Wert zurück, ändert aber das Arbeitsblatt durch Hinzufügen eines Slicers.
 - **Zweck:** Fügt einen Slicer hinzu, um die Dateninteraktivität innerhalb der Pivot-Tabelle zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

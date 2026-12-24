@@ -26,10 +26,6 @@ title: Crear Excel a partir de una plantilla – Guía paso a paso para desarrol
 url: /es/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel a partir de una plantilla – Tutorial completo de .NET
 
 ¿Alguna vez necesitaste **crear Excel a partir de una plantilla** pero te sentiste atascado manejando datos JSON y nombres de hojas de cálculo? No eres el único. En muchos proyectos de informes la plantilla contiene el diseño mientras que la carga JSON impulsa los valores reales, y lograr que se comuniquen puede ser un dolor de cabeza.  
@@ -271,8 +267,3 @@ Siéntete libre de experimentar con diferentes estructuras JSON, patrones de ren
 Hemos cubierto todo lo que necesitas para **create excel from template**, **map JSON to Excel**, **populate Excel from JSON**, usar **dynamic worksheet naming excel**, y finalmente **generate Excel using JSON**. El código está completo, las explicaciones te indican *por qué* cada línea es importante, y ahora tienes una base sólida para construir pipelines de informes más grandes.
 
 ¿Tienes alguna variante que estás intentando implementar? Deja un comentario abajo y solucionemoslo juntos. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

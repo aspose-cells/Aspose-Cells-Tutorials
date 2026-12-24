@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie wiersza w Aspose.Cells .NET
 
 ## Wstęp
@@ -87,12 +81,3 @@ Używać `worksheet.Cells.DeleteColumn(columnIndex)` Gdzie `columnIndex` jest in
 Oczywiście. Możesz użyć instrukcji warunkowych, aby zidentyfikować i usunąć wiersze na podstawie danych lub wartości w określonych komórkach.
 ### Jak mogę otrzymać Aspose.Cells za darmo?  
 Możesz wypróbować Aspose.Cells za darmo, pobierając [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) lub pobranie [bezpłatna wersja próbna](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

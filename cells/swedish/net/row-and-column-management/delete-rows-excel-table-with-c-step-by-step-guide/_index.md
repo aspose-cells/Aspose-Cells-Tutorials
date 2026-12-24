@@ -24,10 +24,6 @@ title: Ta bort rader i Excel‑tabell med C# – Steg‑för‑steg‑guide
 url: /sv/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort rader i Excel‑tabell med C# – Komplett programmeringshandledning
 
 Har du någonsin behövt **ta bort rader i excel‑tabell** från en arbetsbok men varit osäker på vilket API‑anrop du ska använda? Du är inte ensam – de flesta utvecklare stöter på samma hinder när de första gången försöker trimma en tabell programatiskt.  
@@ -238,8 +234,3 @@ Den kompletta lösningen finns i kodsnutten ovan – kopiera, klistra in och kö
 * Automatisera massuppdateringar i dussintals arbetsböcker med en enkel `foreach (var file in Directory.GetFiles(...))`‑loop.
 
 Har du fler frågor om Excel‑automation i C#? Lämna en kommentar, så fortsätter vi samtalet. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

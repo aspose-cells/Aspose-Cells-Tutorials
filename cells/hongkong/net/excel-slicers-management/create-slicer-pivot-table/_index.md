@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中為資料透視表建立切片器
 
 ## 介紹
@@ -107,11 +101,3 @@ Aspose.Cells 是一個付費庫，但您可以在試用期內免費試用。
 您可以檢查 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 了解更多詳情。
 ### 有沒有辦法獲得 Aspose.Cells 的支援？
 絕對地！您可以透過以下方式尋求支持 [Aspose 的論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

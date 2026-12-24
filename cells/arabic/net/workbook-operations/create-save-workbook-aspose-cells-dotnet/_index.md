@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مصنف Excel وحفظه باستخدام Aspose.Cells لـ .NET
 
 يعد إنشاء مصنفات Excel وإدارتها برمجيًا أمرًا بالغ الأهمية للمطورين الذين يتعاملون مع مهام إدارة البيانات. **Aspose.Cells لـ .NET** يُبسّط هذه العملية، مما يسمح لك بأتمتة إنشاء المصنفات ومعالجتها بسهولة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لإنشاء مصنف جديد، وإضافة عناصر تحكم في التسمية، وتكوين الخصائص، وحفظ مستندك بكفاءة.
@@ -161,11 +154,3 @@ workbook.Save(System.IO.Path.Combine(SourceDir, "book1.xlsx"));
 - [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

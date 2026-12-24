@@ -34,10 +34,6 @@ title: إنشاء مصنف إكسل باستخدام C# وتحويل العمو�
 url: /ar/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel C# وتحويل العمود إلى صف
 
 إذا كنت بحاجة إلى **create excel workbook c#** وتحويل قائمة عمودية إلى صف أفقي على الفور، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سترى مثالًا كاملاً جاهزًا للتنفيذ يستخدم Aspose.Cells، يجبر الصيغة على الحساب، ويترك دفتر العمل مضبوطًا على الحساب التلقائي للتغييرات المستقبلية.
@@ -231,8 +227,3 @@ namespace ExcelTransposeDemo
 - [إنشاء دفتر عمل جديد في C# – إضافة صيغة وحفظ ملف Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [إتقان تنسيق الصف والعمود في Excel باستخدام Aspose.Cells .NET: دليل شامل للمطورين](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [إنشاء دفتر عمل Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

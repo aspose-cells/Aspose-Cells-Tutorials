@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Phát hiện và quản lý các loại siêu liên kết trong sổ làm việc Excel .NET với Aspose.Cells
 
 ## Giới thiệu
@@ -164,12 +157,3 @@ A5: Sử dụng `LinkType` Thuộc tính để phân biệt và xử lý từng 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells ngay hôm nay và thay đổi cách bạn xử lý các tệp Excel trong .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

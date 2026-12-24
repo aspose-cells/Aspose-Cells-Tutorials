@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการเวิร์กบุ๊กระดับปรมาจารย์และการคัดลอกรูปทรงด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ Aspose.Cells สำหรับ Java สามารถใช้ได้ใน�
 เมื่อทำงานกับสมุดงานขนาดใหญ่หรือรูปร่างที่ซับซ้อน:
 - เพิ่มประสิทธิภาพการใช้หน่วยความจำโดยใช้ประโยชน์จาก API สตรีมมิ่งของ Aspose.Cells เพื่อจัดการไฟล์ขนาดใหญ่ได้อย่างมีประสิทธิภาพ
 - ลดจำนวนการดำเนินการเกี่ยวกับรูปร่างให้เหลือน้อยที่สุดโดยการจัดกลุ่มการดำเนินการเหล่านั้นไว้ด้วยกันหากเป็นไปได้ ซึ่งจะช่วยลดเวลาในการประมวลผลและการใช้ทรัพยากร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

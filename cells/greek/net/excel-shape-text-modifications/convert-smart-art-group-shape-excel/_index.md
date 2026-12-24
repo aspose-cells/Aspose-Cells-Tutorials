@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Smart Art σε σχήμα ομάδας στο Excel
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ Console.WriteLine("ConvertSmartArtToGroupShape executed successfully.\r\n");
 Ναι, μπορείτε να βρείτε χρήσιμους πόρους και υποστήριξη [εδώ](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να κατεβάσω το Aspose.Cells ως πακέτο NuGet;
 Ναι, μπορείτε εύκολα να το προσθέσετε στο έργο σας μέσω του NuGet Package Manager.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

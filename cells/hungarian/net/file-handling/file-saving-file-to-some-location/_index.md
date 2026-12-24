@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájl mentése valamilyen helyre
 
 ## Bevezetés
@@ -111,12 +105,3 @@ Igen, ingyenesen kipróbálhatja az Aspose.Cells-t egy korlátozott próbaverzi�
 Természetesen! Segítséget találhatsz a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 ### Hol vásárolhatok Aspose.Cells-t?
 Aspose.Cells licenceket vásárolhatsz [itt](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

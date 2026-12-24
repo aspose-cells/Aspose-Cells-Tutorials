@@ -44,10 +44,6 @@ title: สร้างไฟล์ OPC แบบแบนด้วย C# – ค
 url: /th/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ flat OPC ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า จะ **สร้างไฟล์ flat OPC** อย่างไรโดยไม่ต้องต่อสู้กับ XML ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการตัวแทนที่มีน้ำหนักเบาของเวิร์กบุ๊ก Excel สำหรับการควบคุมเวอร์ชัน, การทดสอบอัตโนมัติ, หรือแค่ความอยากรู้อยากเห็น, รูปแบบ Flat OPC เป็นเครื่องมือที่สะดวก.
@@ -243,8 +239,3 @@ class Program
 - [สร้างและบันทึกไฟล์ Excel ด้วย Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [สร้างและบันทึกไฟล์ Excel ด้วย Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [สร้างและบันทึกไฟล์ Excel ด้วย Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Как загрузить Markdown и преобразовать его �
 url: /ru/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить Markdown и преобразовать его в Excel – пошаговое руководство
 
 Когда‑то задумывались **как загрузить markdown** и мгновенно получить из него файл Excel? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить документацию, отчёты или даже простые заметки, написанные в Markdown, в таблицу, с которой могут работать бизнес‑пользователи.  
@@ -239,8 +235,3 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 Не стесняйтесь экспериментировать, делиться результатами или задавать вопросы в комментариях. Приятного кодинга и удачной трансформации вашего markdown в мощные таблицы!  
 
 ![Диаграмма, показывающая поток markdown‑файла через MarkdownLoadOptions в Workbook и, наконец, в файл Excel – иллюстрирует процесс загрузки markdown и преобразования его в Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

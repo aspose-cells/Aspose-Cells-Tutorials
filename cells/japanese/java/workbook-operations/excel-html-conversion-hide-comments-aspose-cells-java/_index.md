@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel を HTML に変換し、コメントを非表示にする
 
 ## 導入
@@ -159,12 +152,3 @@ Excelブックの読み込み、HTML保存オプションの設定、そして�
 - **ダウンロード**最新バージョンを入手する [リリースページ](https://releases.aspose.com/cells/java/)
 - **購入と試用**価格を調べて試用ライセンスを取得する [Aspose の購入ページ](https://purchase.aspose.com/buy) または [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加する [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

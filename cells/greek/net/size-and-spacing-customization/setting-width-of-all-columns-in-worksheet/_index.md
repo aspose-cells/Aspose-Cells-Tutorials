@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός πλάτους όλων των στηλών στο φύλλο εργασίας με το Aspose.Cells
 
 ## Εισαγωγή
@@ -90,12 +84,3 @@ fstream.Close();
 Μπορείτε να αγοράσετε το Aspose.Cells για .NET απευθείας από το [Ιστότοπος Aspose](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και υποστήριξη για το Aspose.Cells για .NET;
 Μπορείτε να βρείτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) στον ιστότοπο της Aspose και, εάν χρειάζεστε περαιτέρω βοήθεια, μπορείτε να επικοινωνήσετε με τον [Ομάδα υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

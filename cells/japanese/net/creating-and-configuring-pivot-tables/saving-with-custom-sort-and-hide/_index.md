@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でカスタム並べ替えと非表示を設定してピボット テーブルを保存する
 
 ## 導入
@@ -116,11 +110,3 @@ Aspose.Cells for .NETは、Microsoft Excelに依存せずにExcelスプレッド
 ご質問や問題がある場合は、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)ここでは、コミュニティと Aspose チームからのサポートが受けられます。
 ### Aspose.Cells の無料トライアルはありますか?
 はい！ご購入前にAspose.Cellsの無料トライアル版をダウンロードして機能をお試しください。 [無料トライアルページ](https://releases.aspose.com/) 始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

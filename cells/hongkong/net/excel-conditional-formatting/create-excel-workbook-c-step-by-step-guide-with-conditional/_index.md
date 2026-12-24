@@ -22,10 +22,6 @@ title: 使用 C# 建立 Excel 活頁簿 – 含條件格式化的逐步指南
 url: /zh-hant/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 完整程式教學
 
 是否曾經需要即時 **create excel workbook c#**，卻不知從何開始？你並非唯一遇到此問題的人——許多開發者在首次自動化報表時都會卡住。於本指南中，我們將完整示範如何使用 Aspose.Cells **create excel workbook c#**、套用條件格式、將 DataTable 匯入 Excel，最後將工作簿儲存為 xlsx。  
@@ -216,8 +212,3 @@ class SmartMarkerConditionalDemo
 ---
 
 *想親自試試看嗎？取得程式碼、執行，然後開啟產生的 `SmartMarkersConditional.xlsx`。若遇到任何問題，請在下方留言——祝編程愉快！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

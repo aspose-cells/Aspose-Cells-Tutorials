@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação e o estilo de pastas de trabalho do Excel com Aspose.Cells para Java
 No mundo atual, movido a dados, gerenciar planilhas com eficiência é crucial. Se você busca automatizar ou aprimorar suas tarefas do Excel usando Java, o "Aspose.Cells para Java" oferece um kit de ferramentas poderoso. Este tutorial guiará você na criação e estilização de pastas de trabalho do Excel, adicionando e configurando caixas de texto com estilos de WordArt predefinidos.
 
@@ -168,11 +161,3 @@ Para explorar mais, considere integrar essas técnicas em aplicativos maiores ou
 - **Teste grátis**: [Experimente o Aspose.Cells gratuitamente](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

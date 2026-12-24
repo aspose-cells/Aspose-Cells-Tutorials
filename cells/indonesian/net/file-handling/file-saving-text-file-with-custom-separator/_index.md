@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan File Teks dengan Pemisah Kustom
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Ya! Anda dapat membuat, mengubah, dan menyimpan file Excel yang ada menggunakan 
 Periksa jalur file Anda dan pastikan file Excel Anda tidak terbuka di program lain. Jika masalah tetap ada, Anda dapat mencari bantuan di [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Bisakah saya menyimpan dalam format selain CSV?
 Tentu saja! Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, dan bahkan PDF. Anda hanya perlu mengubah ekstensi file sesuai kebutuhan saat menyimpan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

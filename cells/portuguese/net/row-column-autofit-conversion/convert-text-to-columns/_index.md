@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter texto em colunas no Aspose.Cells .NET
 
 ## Introdução
@@ -100,12 +94,3 @@ Para qualquer dúvida ou problema, você pode visitar o [Fórum de suporte Aspos
 Com certeza! Com exemplos simples e documentação extensa, até mesmo iniciantes podem aprender rapidamente.
 ### Quais outros recursos o Aspose.Cells oferece?
 Além da manipulação de texto, o Aspose.Cells suporta criação de gráficos, validação de dados, cálculos de fórmulas e muito mais!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

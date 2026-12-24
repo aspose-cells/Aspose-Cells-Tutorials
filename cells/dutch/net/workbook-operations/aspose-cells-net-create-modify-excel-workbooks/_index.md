@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET-zelfstudie: Excel-werkmappen maken en wijzigen
 
 ## Invoering
@@ -175,11 +168,3 @@ Door de functies en technieken die in deze handleiding worden beschreven onder d
 - [Gratis proefversie en tijdelijke licentieopties](https://releases.aspose.com/cells/net/)
 
 Met deze gids bent u goed op weg om Excel-bestandsmanipulatie met Aspose.Cells voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

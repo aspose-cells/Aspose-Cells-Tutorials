@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して XML マップ パスにマップされたセル領域をクエリする
 
 ## 導入
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 もちろんです！クエリされたデータを抽出し、別の Excel ファイルや Aspose.Cells でサポートされている他の形式に書き込むことができます。
 ### Excel (.xlsx) 以外の形式で XML マップをクエリすることは可能ですか?  
 XMLマッピングは.xlsxファイルでサポートされています。他の形式では、機能が制限されるか、サポートされない場合があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan dengan Opsi Halaman Excel
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Aspose menawarkan forum tempat Anda bisa mendapatkan dukungan dan mendiskusikan 
 
 ### Bisakah saya memperoleh lisensi sementara untuk Aspose.Cells?
 Ya, Aspose menyediakan opsi lisensi sementara, yang dapat Anda minta [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Wie man Gridjs erstellt – Vollständiger JavaScript‑Grid‑Leitfaden
 url: /de/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Gridjs erstellt – Vollständiger JavaScript‑Grid‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man gridjs erstellt** und sofort eine elegante Datentabelle auf Ihrer Seite sieht? Sie sind nicht allein. Viele Entwickler stoßen an eine Wand, wenn sie zum ersten Mal versuchen, Gridjs zu integrieren, insbesondere beim Konfigurationsobjekt und dem Render‑Aufruf. Die gute Nachricht? Es ist wirklich ein Kinderspiel, sobald Sie die richtigen Schritte kennen.
@@ -270,8 +266,6 @@ Jedes Grid arbeitet unabhängig, sodass Sie Paginierungs‑Grenzwerte, Spalten�
 
 Unten finden Sie die komplette HTML‑Datei, die Sie als `gridjs-demo.html` speichern und direkt im Browser öffnen können.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -279,8 +273,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

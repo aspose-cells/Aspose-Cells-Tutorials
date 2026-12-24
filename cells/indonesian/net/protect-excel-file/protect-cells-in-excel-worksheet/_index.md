@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melindungi Sel di Lembar Kerja Excel
 
 ## Bevezetés
@@ -165,11 +159,3 @@ Dokumentasinya dapat ditemukan [itt](https://reference.aspose.com/cells/net/).
 
 ### Dalam format file apa saya dapat menyimpan file Excel?
 Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, CSV, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

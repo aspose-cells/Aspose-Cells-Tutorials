@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel sang PDF bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -200,11 +193,3 @@ Trong hướng dẫn này, bạn đã học cách tự động chuyển đổi c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có kiến thức để chuyển đổi bảng tính Excel thành PDF bằng Aspose.Cells cho .NET, hãy bắt đầu tự động hóa quy trình làm việc của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

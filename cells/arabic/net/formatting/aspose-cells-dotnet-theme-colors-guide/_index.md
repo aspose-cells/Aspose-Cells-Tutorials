@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان ألوان سمات Aspose.Cells .NET: دليل شامل لتصميم Excel
 
 ## مقدمة
@@ -158,12 +151,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 حاول تطبيق هذه التقنيات في مشروعك القادم وشاهد الفرق الذي يمكن أن تحدثه!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

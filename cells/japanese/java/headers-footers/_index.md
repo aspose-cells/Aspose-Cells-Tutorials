@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 向け Excel ヘッダーとフッターのチュートリアル
 
 Javaでヘッダーとフッターを作成するための詳細なAspose.Cellsチュートリアルで、ページレイアウトと印刷設定をマスターしましょう。これらの実践的なガイドでは、ページの向き、余白、拡大縮小オプション、カスタムヘッダーとフッターを設定することで、プロフェッショナルな印刷対応のExcelドキュメントを作成する方法を説明します。各チュートリアルには、複数のワークシート間で一貫したページ番号とレイアウトを実装する方法を示すJavaコード例が含まれており、スプレッドシートが画面上と印刷の両方で完璧に表示されるようになります。
@@ -22,7 +15,6 @@ Javaでヘッダーとフッターを作成するための詳細なAspose.Cells�
 - 完全なコード例によるステップバイステップの実装
 - ベストプラクティスと最適化手法
 - ヘッダーとフッターの一般的な課題に対する解決策
-
 
 ## 利用可能なチュートリアル
 
@@ -92,8 +84,6 @@ Aspose.Cells Javaを使用してExcelファイルをA4用紙サイズに設定�
 ### [Aspose.Cells Java で用紙サイズの設定をマスター: ヘッダーとフッターを簡単に設定](./set-paper-size-aspose-cells-java-guide/)
 Aspose.Cells for Javaを使って、A4、A3、A2、レターなどの用紙サイズを設定・取得する方法を学びましょう。このガイドでは、セットアップから高度な設定まで、あらゆる内容を網羅しています。
 
-
-
 ## 追加リソース
 
 - [Aspose.Cells for Java ドキュメント](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Aspose.Cells for Javaを使って、A4、A3、A2、レターなどの用紙サ�
 - [Aspose.Cells for Javaをダウンロード](https://releases.aspose.com/cells/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

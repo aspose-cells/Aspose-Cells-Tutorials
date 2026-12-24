@@ -24,10 +24,6 @@ title: Eksport tabeli danych Excel w C# – Kompletny przewodnik
 url: /pl/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport tabeli danych Excel – Pełny przewodnik C#
 
 Potrzebujesz **eksportować tabelę danych Excel** z skoroszytu do .NET `DataTable`? Jesteś we właściwym miejscu — ten przewodnik pokaże Ci dokładnie, jak to zrobić, zachować nagłówki kolumn, ograniczyć miejsca dziesiętne i pobrać tylko pierwsze 100 wierszy.  
@@ -207,8 +203,3 @@ Uruchom program, a zobaczysz pierwsze 100 wierszy swojego arkusza, ładnie zaokr
 |----------|--------|
 | **Co jeśli mój arkusz ma scalone komórki?** | `ExportDataTable` spłaszcza scalone komórki, przyjmując wartość z lewej‑górnej komórki. Jeśli potrzebujesz własnej obsługi, najpierw odłącz scalanie lub odczytaj surowe obiekty `Cell`. |
 | **Czy mogę wyeksportować do `DataSet` zamiast?** | Tak — użyj `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

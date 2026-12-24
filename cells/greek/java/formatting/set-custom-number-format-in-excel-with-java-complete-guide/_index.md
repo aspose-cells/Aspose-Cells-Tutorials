@@ -53,10 +53,6 @@ title: Ορισμός προσαρμοσμένης μορφής αριθμού �
 url: /el/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Προσαρμοσμένης Μορφής Αριθμού στο Excel με Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **ορίσετε προσαρμοσμένη μορφή αριθμού** σε ένα φύλλο Excel ενώ εργάζεστε με Java; Δεν είστε ο μόνος. Είτε δημιουργείτε μια μηχανή αναφορών είτε απλώς προσπαθείτε να εμφανίσετε σωστά ημερομηνίες της ιαπωνικής εποχής, η κατάκτηση αυτού του κόλπου σας εξοικονομεί αμέτρητες ώρες μετα‑επεξεργασίας. Σε αυτό το tutorial θα περάσουμε από ένα πραγματικό παράδειγμα που **δημιουργεί Excel workbook Java**, εφαρμόζει μορφή ειδική για την τοπική ρύθμιση, επανυπολογίζει τύπους και τελικά **παίρνει DateTime από κελί** για **να εμφανίσει την τιμή datetime**.
@@ -244,8 +240,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 Αν προτιμάτε ένα μόνο αρχείο χωρίς επιπλέον σχόλια, εδώ είναι η ελάχιστη έκδοση:
 
-
-
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
@@ -253,8 +247,3 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 - [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Κατάκτηση Παρουσίασης Δεδομένων στο Excel: Αριθμοί και Προσαρμοστική Μορφοποίηση Ημερομηνιών με Aspose.Cells για Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

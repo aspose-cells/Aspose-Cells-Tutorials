@@ -34,10 +34,6 @@ title: วิธีลบแถวจากตาราง Excel และเป
 url: /th/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบแถวจากตาราง Excel และเปลี่ยนชื่อตารางใน C#
 
 หากคุณต้อง **ลบแถวจากตาราง Excel** ขณะทำงานกับ C# คู่มือนี้จะแสดงขั้นตอนที่ต้องทำอย่างละเอียด คุณจะได้เห็นวิธี **โหลดไฟล์ Excel workbook ใน C#** ลบแถวเฉพาะจากตาราง แล้ว **อัปเดตชื่อของตาราง Excel** เพื่อให้ไฟล์คงความสอดคล้องกัน
@@ -243,7 +239,6 @@ using (Workbook wb = new Workbook(inputPath))
 
 ต่อไปให้สำรวจหัวข้อที่เกี่ยวข้องเช่น **การอัปเดตค่าเซลล์ในตาราง Excel**, **การเพิ่มแถวใหม่โดยโปรแกรม**, และ **การส่งออกข้อมูลตารางเป็น CSV** การเชี่ยวชาญในขั้นตอนเหล่านี้จะทำให้คุณควบคุมไฟล์ Excel ได้อย่างเต็มที่จากแอปพลิเคชัน C# ของคุณ
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -251,8 +246,3 @@ using (Workbook wb = new Workbook(inputPath))
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء وتكوين المصنفات باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -251,11 +244,3 @@ workbook.save(outDir + "/DataValidationWorkbook.xls");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن وقد أصبحت جميع الأدوات والمعرفة في متناول يديك، ابدأ بتجربة Aspose.Cells لجافا لتبسيط مهام Excel في تطبيقات جافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

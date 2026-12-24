@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở tệp TSV trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -142,12 +135,3 @@ Sẵn sàng nâng cao kỹ năng quản lý dữ liệu của bạn? Hãy thử 
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 
 Khám phá thế giới quản lý dữ liệu hiệu quả với Aspose.Cells cho .NET và mở ra những khả năng mới cho các dự án của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

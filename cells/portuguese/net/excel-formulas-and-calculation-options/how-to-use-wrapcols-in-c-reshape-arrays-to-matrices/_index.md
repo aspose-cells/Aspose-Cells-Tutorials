@@ -47,10 +47,6 @@ title: Como usar WRAPCOLS em C# – Redimensionar arrays para matrizes
 url: /pt/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar WRAPCOLS em C# – Redimensionar Arrays para Matrizes
 
 Já se perguntou **como usar WRAPCOLS** quando precisa transformar uma lista plana de números em uma tabela organizada? Você não está sozinho — muitos desenvolvedores esbarram em um obstáculo ao tentar converter uma lista unidimensional em uma grade bidimensional sem escrever muito código de loop. A boa notícia? A função WRAPCOLS (às vezes chamada de função wrap columns) faz o trabalho pesado em uma única linha, e você pode inseri‑la diretamente em uma planilha Excel a partir do C#.
@@ -207,15 +203,8 @@ Agora você **converteu 1d para 2d** para qualquer comprimento, e ainda obtém a
 
 ## Exemplo Completo (Pronto para Copiar‑Colar)
 
-
-
 ## Tutoriais Relacionados
 
 - [Como usar Aspose.Cells para .NET para exibir intervalos de células como rótulos de dados em gráficos](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Como usar Aspose.Cells para .NET para agrupar linhas e colunas no Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Como usar a função IF do Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

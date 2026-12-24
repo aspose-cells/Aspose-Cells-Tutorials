@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Imposta un'immagine di sfondo in Excel utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -163,12 +156,3 @@ In questo tutorial abbiamo spiegato come impostare un'immagine di sfondo per un 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) 
 
 Scopri Aspose.Cells Java e scopri subito le potenti funzionalità di manipolazione dei fogli di calcolo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين هوامش صفحات Excel باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -173,11 +166,3 @@ workbook.save(dataDir);
    - إنه يوفر وظائف شاملة مع أداء عالي ودعم لتنسيقات Excel المختلفة، مما يجعله متعدد الاستخدامات لتلبية احتياجات مختلفة.
 5. **كيف يمكنني حل الأخطاء المتعلقة بالتبعيات المفقودة في مشروعي؟**
    - تأكد من أن تكوين البناء الخاص بك (Maven أو Gradle) يتضمن إدخال التبعية الصحيح لـ Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

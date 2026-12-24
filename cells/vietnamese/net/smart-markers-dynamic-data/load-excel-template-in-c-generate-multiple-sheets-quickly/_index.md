@@ -51,10 +51,6 @@ title: Tải mẫu Excel trong C# – Tạo nhanh nhiều trang tính
 url: /vi/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Excel Template in C# – Generate Multiple Sheets Quickly
 
 Bạn đã bao giờ tự hỏi làm thế nào để **load excel template** trong C# và ngay lập tức tạo một workbook với một sheet cho mỗi nhân viên, khách hàng hoặc giao dịch chưa? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, bạn bắt đầu với một mẫu được định dạng đẹp, sau đó bạn cần **fill excel with data** và **generate multiple sheets** mà không phải viết vòng lặp sao chép worksheets một cách thủ công.
@@ -225,8 +221,6 @@ Nếu bất kỳ sheet nào xuất hiện trống, hãy kiểm tra lại rằng 
 
 ## Full Working Example (Copy‑Paste Ready)
 
-
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -234,8 +228,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách hợp nhất và đổi tên các sheet Excel bằng Aspose.Cells cho .NET : Hướng dẫn từng bước](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Cách chuyển đổi các sheet Excel thành hình ảnh bằng Aspose.Cells .NET (Hướng dẫn từng bước)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Cách nhập dữ liệu XML vào Excel với Aspose.Cells cho .NET : Hướng dẫn từng bước](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Lưu Excel thành Docx bằng C# – Hướng dẫn chi tiết từng bư
 url: /vi/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng Docx bằng C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **save Excel as Docx** nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một khó khăn khi muốn *convert Excel to Word* trong khi vẫn giữ nguyên biểu đồ. Trong hướng dẫn này, chúng tôi sẽ đi qua đoạn mã chính xác bạn cần, giải thích lý do mỗi dòng quan trọng, và chỉ cho bạn cách nhúng biểu đồ Excel mà không mất chất lượng.
@@ -243,8 +239,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử tự động hoá chuyển 
 Có câu hỏi hoặc một workbook khó chịu không chuyển đổi? Hãy để lại bình luận, và chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ!  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

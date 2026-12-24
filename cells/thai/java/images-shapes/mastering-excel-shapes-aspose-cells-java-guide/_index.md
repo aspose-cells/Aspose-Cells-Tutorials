@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้รูปร่าง Excel ใน Java ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ Aspose.Cells Java มีความสามารถหลากหลาย�
 - **ทดลองใช้งานฟรี**:เริ่มทดลองใช้งานฟรีได้แล้ววันนี้
 - **ใบอนุญาตชั่วคราว**:สมัครขอรับสิทธิเข้าใช้งานฟีเจอร์ต่างๆ แบบเต็มรูปแบบเป็นการชั่วคราว
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

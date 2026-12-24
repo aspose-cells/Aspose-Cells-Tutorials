@@ -53,10 +53,6 @@ title: Comment préserver les graphiques – préserver le formatage des graphiq
 url: /fr/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment préserver les graphiques – conserver le format des graphiques dans PowerPoint C#
 
 Vous êtes-vous déjà demandé **comment préserver les graphiques** lorsque vous devez exporter ou manipuler un fichier PowerPoint de façon programmatique ? Peut‑être avez‑vous effectué un enregistrement rapide et le graphique s’est transformé en image statique, rompant ainsi l’éditabilité dont vous comptiez.  
@@ -205,8 +201,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment exporter des graphiques Excel au format PDF avec Aspose.Cells pour .NET&#58; guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Comment convertir des graphiques Excel en SVG avec Aspose.Cells pour .NET (guide étape par étape)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Comment créer des graphiques dans Excel avec Aspose.Cells pour .NET&#58; guide du développeur](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

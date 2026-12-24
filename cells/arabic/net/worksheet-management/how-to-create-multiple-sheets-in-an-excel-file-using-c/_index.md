@@ -51,10 +51,6 @@ title: كيفية إنشاء عدة أوراق في ملف إكسل باستخد
 url: /ar/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أوراق متعددة في ملف Excel باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء أوراق متعددة** في مصنف Excel من C#، فإن هذا الدليل يقدّم لك حلاً جاهزًا للتنفيذ. بنهاية الشرح ستحصل على برنامج يولّد ورقة رئيسية، وينشئ أوراق تفصيلية عبر العلامات الذكية، ويحفظ النتيجة كملف **XLSX**—مع معالجة آمنة لأسماء الأوراق **المكررة**.
@@ -247,8 +243,3 @@ namespace ExcelMultipleSheetsDemo
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

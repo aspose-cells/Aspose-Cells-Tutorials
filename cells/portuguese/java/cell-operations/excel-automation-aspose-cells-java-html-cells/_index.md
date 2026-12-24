@@ -23,12 +23,6 @@ Also note the instruction: "For Portuguese, ensure proper RTL formatting if need
 
 Proceed to produce final markdown.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Workbook com Aspose.Cells para Java: Incorporando HTML em Células
 
 ## Introdução
@@ -224,14 +218,6 @@ A: Absolutamente. A biblioteca é pura Java e funciona em qualquer ambiente onde
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

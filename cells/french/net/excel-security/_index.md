@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sécurité Excel
 
 ## Introduction
@@ -35,18 +29,9 @@ Votre classeur peut contenir des informations sensibles, et il est tout à fait 
 
 En conclusion, chers amis passionnés d'Excel, l'univers d'Aspose.Cells pour .NET regorge de possibilités à exploiter. Nos tutoriels soigneusement conçus sont la clé pour maîtriser ces outils. Bon apprentissage ! N'oubliez pas de consulter les liens pour des instructions plus détaillées !
 
-
 ## Tutoriels 
 | Titre | Description |
 | --- | --- |
 | [Paramètres de protection avancés pour la feuille de calcul Excel](./advanced-protection-settings-for-excel-worksheet/) Sécurisez vos données Excel grâce à des paramètres de protection avancés grâce à Aspose.Cells pour .NET ! Apprenez à implémenter des contrôles étape par étape dans ce tutoriel complet. |  
 | [Verrouiller une cellule dans une feuille de calcul Excel](./lock-cell-in-excel-worksheet/) | Apprenez à verrouiller des cellules dans des feuilles de calcul Excel avec Aspose.Cells pour .NET. Tutoriel simple et étape par étape pour une gestion sécurisée des données. |  
 | [Spécifier l'auteur lors de la protection en écriture du classeur Excel](./specify-author-while-write-protecting-excel-workbook/) | Apprenez à protéger votre classeur Excel en écriture tout en spécifiant un auteur à l'aide d'Aspose.Cells pour .NET dans ce guide étape par étape. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

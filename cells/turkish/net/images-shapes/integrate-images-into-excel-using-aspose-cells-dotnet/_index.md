@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Resimleri Excel'e Nasıl Entegre Edebilirsiniz: Adım Adım Kılavuz
 
 ## giriiş
@@ -204,12 +197,3 @@ C5: JPEG, PNG ve BMP gibi yaygın resim formatları Aspose.Cells ile işlenebili
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kaynakları keşfederek, anlayışınızı derinleştirebilir ve Aspose.Cells for .NET kullanarak uygulamalarınızı geliştirebilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

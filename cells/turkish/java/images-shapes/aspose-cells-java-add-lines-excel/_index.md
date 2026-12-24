@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Satır Ekleme
 
 ## giriiş
@@ -190,11 +183,3 @@ Bu bilgiyi pratiğe dökmeye hazır mısınız? Projelerinizde çizgi şekilleri
 - **Destek:** [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı rehber, Excel belgelerinizi geliştirmek için Aspose.Cells Java'yı etkili bir şekilde kullanmanız için gereken bilgi ve araçları size sağlamayı amaçlamaktadır. Bu teknikleri bugün uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

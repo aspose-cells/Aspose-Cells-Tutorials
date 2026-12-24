@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления каталогами и Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -180,11 +173,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - **Скачать:** [Получить Aspose.Cells для .NET](https://releases.aspose.com/cells/net/)
 - **Покупка и пробная версия:** Изучите варианты покупки или загрузите бесплатную пробную версию на сайте [Страница покупки Aspose](https://purchase.aspose.com/buy)
 - **Временная лицензия:** Подать заявку на временную лицензию [Сайт Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

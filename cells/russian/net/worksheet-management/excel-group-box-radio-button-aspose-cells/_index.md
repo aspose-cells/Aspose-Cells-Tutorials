@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация элементов управления Group Box и Radio Button в Excel с использованием Aspose.Cells для .NET
 
 Создание интерактивных форм в Excel может значительно повысить эффективность ввода данных, позволяя пользователям структурировать ввод. С Aspose.Cells for .NET вы можете легко добавлять элементы управления групповыми полями и переключатели в свои рабочие листы Excel. Это полное руководство проведет вас через весь процесс с использованием C#.
@@ -146,11 +139,3 @@ excelbook.Save(outputDir + "/GroupedShapes.xls");
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

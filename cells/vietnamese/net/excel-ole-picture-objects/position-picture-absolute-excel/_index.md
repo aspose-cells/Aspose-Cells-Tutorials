@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vị trí hình ảnh (Tuyệt đối) trong Excel
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Aspose.Cells là một sản phẩm thương mại, nhưng bạn có thể bắt
 Bạn có thể nộp đơn xin giấy phép tạm thời thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) được cung cấp bởi Aspose.
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Các [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) chứa nhiều tài nguyên, bao gồm các ví dụ mã và các tính năng chi tiết hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

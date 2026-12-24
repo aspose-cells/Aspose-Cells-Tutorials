@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpečení sešitů Excelu pomocí Aspose.Cells pro Javu: Ochrana heslem a šifrování
 
 ## Zavedení
@@ -157,11 +150,3 @@ tomto tutoriálu jste se naučili, jak zabezpečit sešity aplikace Excel pomoc�
    - Ujistěte se, že jsou všechny cesty správně zadány a že máte oprávnění k zápisu do výstupního adresáře.
 5. **Je Aspose.Cells kompatibilní s různými verzemi souborů aplikace Excel?**
    - Ano, Aspose.Cells podporuje širokou škálu formátů souborů Excelu, včetně starších verzí, jako je `.xls` novější jako `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

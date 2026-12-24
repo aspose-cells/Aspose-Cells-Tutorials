@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'intégration des données et des graphiques dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -209,12 +202,3 @@ Envisagez d’explorer davantage en vous plongeant dans des fonctionnalités plu
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Plongez dans Aspose.Cells pour .NET et commencez à transformer vos flux de travail Excel dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

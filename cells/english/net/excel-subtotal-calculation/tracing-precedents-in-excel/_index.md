@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-subtotal-calculation/tracing-precedents-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracing Precedents in Excel
 
 ## Introduction
@@ -94,12 +88,3 @@ Yes, you can; just loop through the `ReferredAreaCollection` to access sheets.
 Yes, Aspose.Cells supports .NET Core, so you can use it across various .NET frameworks.
 ### Where can I find support for Aspose.Cells?  
 You can get help on the [Aspose support forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

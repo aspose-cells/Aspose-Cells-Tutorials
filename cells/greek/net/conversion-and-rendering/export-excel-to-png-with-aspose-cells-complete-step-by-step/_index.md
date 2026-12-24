@@ -49,10 +49,6 @@ title: Εξαγωγή Excel σε PNG με το Aspose.Cells – Πλήρης Ο�
 url: /el/net/conversion-and-rendering/export-excel-to-png-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε PNG – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **εξάγετε Excel σε PNG** αλλά δεν ήξερες ποια βιβλιοθήκη θα το έκανε χωρίς βαριά διεπαφή χρήστη; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς θέλετε μια στατική εικόνα ενός φύλλου—ίσως για μικρογραφία σε email ή γρήγορη προεπισκόπηση—οπότε η εκμάθηση του πώς να **αποθηκεύσετε Excel ως PNG** είναι ένα χρήσιμο κόλπο για κάθε .NET προγραμματιστή.
@@ -261,8 +257,3 @@ rangeRenderer.ToImage(0, @"C:\Data\range.png");
 - [Πώς να Εξάγετε ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Μετατροπή Excel σε PNG Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Export Excel To Png Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

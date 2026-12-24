@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de la paleta de colores disponibles en Excel
 
 ## Introducción
@@ -148,11 +142,3 @@ Sí, Aspose.Cells permite crear degradados de color personalizados para celdas o
 
 ### ¿Dónde puedo encontrar más ejemplos y documentación?
 Visite la documentación de Aspose.Cells para .NET ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) para obtener información detallada y ejemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

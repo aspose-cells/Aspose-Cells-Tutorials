@@ -55,10 +55,6 @@ title: Wie man Excel als Text mit tabulatorgetrennter Ausgabe exportiert
 url: /de/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel als Text mit Tab‑getrenntem Output exportiert
 
 Wenn Sie **Excel als Text exportieren** müssen, führt Sie dieses Tutorial durch den gesamten Prozess, aus einer Arbeitsmappe eine tab‑getrennte Datei zu erstellen. Egal, ob Sie eine Daten‑Migrations‑Pipeline aufbauen oder einen schnellen CSV‑ähnlichen Dump für die nachgelagerte Verarbeitung benötigen, die nachstehenden Schritte ermöglichen Ihnen, **Tabellendaten als Text zu speichern** mit voller Kontrolle über Trennzeichen und Anführungszeichen.
@@ -206,8 +202,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel exportiert – Tab‑getrennter Text Leitfaden](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Excel als Textdatei mit benutzerdefiniertem Trennzeichen speichern mit Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Wie man Excel als Text mit Aspose.Cells speichert – Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

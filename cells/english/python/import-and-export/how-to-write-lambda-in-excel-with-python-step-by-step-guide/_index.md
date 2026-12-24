@@ -47,10 +47,6 @@ title: How to Write Lambda in Excel with Python – Step‑by‑Step Guide
 url: /python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Write Lambda in Excel with Python – Step‑by‑Step Guide
 
 Ever wondered **how to write lambda** in an Excel formula when you’re automating spreadsheets from Python? You’re not alone. Many developers hit a wall trying to combine the power of Excel’s new dynamic array functions with a Python‑driven workflow. In this tutorial we’ll walk through a complete, runnable example that shows you exactly that — plus we’ll touch on **create excel workbook python**, **how to read cells**, and the handy **how to use byrow** pattern.
@@ -208,17 +204,10 @@ Got questions or want to share your own lambda tricks? Drop a comment below, and
 
 ![how to write lambda in Excel using Python](image.png){alt="how to write lambda in Excel using Python"}
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

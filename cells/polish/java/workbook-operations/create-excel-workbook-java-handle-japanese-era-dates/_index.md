@@ -37,10 +37,6 @@ title: 'Utwórz skoroszyt Excel w Javie: obsługa japońskich dat ery'
 url: /pl/java/workbook-operations/create-excel-workbook-java-handle-japanese-era-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w Javie: obsługa dat w japońskim systemie ery
 
 Jeśli potrzebujesz **tworzyć skoroszyt Excel w Javie** i pracować z datami w japońskim systemie ery, ten tutorial pokaże Ci dokładnie, jak to zrobić. Nauczysz się wprowadzać datę w formacie „R3/05/01”, aby Aspose.Cells zinterpretował ją jako datę gregoriańską, a następnie **zapisz skoroszyt jako xlsx**.
@@ -181,8 +177,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

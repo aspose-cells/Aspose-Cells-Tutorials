@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عمليات مصنف Excel باستخدام Aspose.Cells Java
 
 يُعدّ Excel أداةً فعّالة، ولكن قد تعجز إمكانياته الأصلية أحيانًا عن أداء مهام معالجة البيانات المعقدة أو دمجها في أنظمة أكبر. استخدم Aspose.Cells لـ Java، وهي مكتبة فعّالة تُبسّط إنشاء مصنفات Excel وتحميلها وتعديلها برمجيًا. في هذا الدليل الشامل، سنستكشف كيفية تسخير قوة Aspose.Cells Java لإجراء عمليات أساسية على مصنفات Excel.
@@ -218,11 +211,3 @@ excelWorkbook.save(outDir + "CopyingRows_out.xls");
 - **يدعم**:انضم إلى المجتمع واطلب المساعدة في منتدى Aspose: [دعم المجتمع](https://forum.aspose.com/c/cells/9).
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لاستخدام إمكانيات Aspose.Cells لجافا في مشاريعك المتعلقة بـ Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

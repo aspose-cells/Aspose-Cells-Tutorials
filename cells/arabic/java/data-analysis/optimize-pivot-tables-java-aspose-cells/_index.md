@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين جداول البيانات المحورية في جافا باستخدام Aspose.Cells: دليل شامل
 ## مقدمة
 هل ترغب في تحسين قدراتك في تحليل البيانات من خلال تحسين جداول البيانات المحورية في ملفات Excel باستخدام جافا؟ إذا كان الأمر كذلك، فقد صُمم هذا البرنامج التعليمي لحل هذه المشكلة من خلال توضيح كيفية الاستفادة من الميزات القوية لبرنامج Aspose.Cells لجافا. في عالمنا اليوم الذي يعتمد على البيانات، تُحسّن إدارة جداول البيانات المحورية وتحديثها بكفاءة سير عملك بشكل ملحوظ.
@@ -167,11 +160,3 @@ workbook.save(outDir + "/ClearPivotFields_out.xlsx");
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/) (رابط إلى أحدث إصدار تجريبي)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

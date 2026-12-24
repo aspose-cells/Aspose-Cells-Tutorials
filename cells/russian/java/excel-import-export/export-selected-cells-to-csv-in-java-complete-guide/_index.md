@@ -36,10 +36,6 @@ title: Экспорт выбранных ячеек в CSV на Java – пол
 url: /ru/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт выбранных ячеек в CSV на Java – полное руководство
 
 Если вам нужно **export selected cells to CSV** из рабочей книги Excel, этот учебник покажет готовое решение. К концу руководства вы сможете **export Excel range to CSV** с пользовательской точностью цифр, делая вывод чистым для последующей обработки.
@@ -199,8 +195,3 @@ public class CsvExportExample {
 - [Экспорт Excel в CSV с пустыми строками с использованием Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Экспорт Excel CSV пустые строки Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Как экспортировать пользовательские свойства Excel в PDF с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

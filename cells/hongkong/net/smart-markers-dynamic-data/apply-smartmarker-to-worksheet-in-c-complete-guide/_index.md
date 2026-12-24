@@ -43,10 +43,6 @@ title: 在 C# 中將 SmartMarker 應用於工作表 – 完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 SmartMarker 套用至工作表 – 完整指南
 
 有沒有想過 **套用 SmartMarker 至工作表** 時，不必與低階儲存格參照糾纏？你並不是唯一有此疑問的人。在許多報表情境下，你會有主從資料模型，且需要試算表自動展開——這正是 SmartMarker 的強項。
@@ -240,8 +236,3 @@ smartMarkerOptions.PostProcess = (processor, sheet) =>
 - [.NET 中的 Excel 自動化：使用 Aspose.Cells 建立 FileStream 與工作表保護](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [使用 Aspose.Cells .NET 在 Excel 中分割工作表窗格以提升資料分析](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [使用 Aspose.Cells for .NET 產生 Excel 工作表縮圖 | 步驟指南](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

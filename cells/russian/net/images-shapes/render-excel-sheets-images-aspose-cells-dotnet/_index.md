@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование таблиц Excel в изображения с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -173,12 +166,3 @@ sr.ToImage(0, OutputDir + "/outputWorksheetToImageDesiredSize.png");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните преобразовывать данные Excel в изображения уже сегодня и откройте для себя новые возможности для обмена и представления своих идей!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

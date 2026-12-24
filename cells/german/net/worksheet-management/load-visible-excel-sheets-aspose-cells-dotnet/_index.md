@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden Sie mit Aspose.Cells für .NET nur sichtbare Blätter in Excel
 ## Einführung
 Der Umgang mit großen Excel-Arbeitsmappen kann mühsam sein, wenn Sie nicht alle Daten benötigen. Das Laden nur sichtbarer Tabellenblätter verbessert die Leistung und Effizienz erheblich. Dieses Tutorial führt Sie durch die Verwendung von **Aspose.Cells für .NET** Um dies zu erreichen, wird eine leistungsstarke Bibliothek benötigt, die eine nahtlose Interaktion mit Excel-Dateien in .NET-Umgebungen ermöglicht.
@@ -130,11 +123,3 @@ Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

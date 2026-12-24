@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงไฟล์ Excel เป็น DOCX โดยใช้ Aspose.Cells สำหรับ .NET
 
 คุณเบื่อกับการแปลงสเปรดชีต Excel เป็นเอกสาร Word ด้วยตนเองหรือไม่ การแปลงไฟล์ Excel เป็น Word อาจใช้เวลานานและเกิดข้อผิดพลาดได้ โดยเฉพาะอย่างยิ่งกับชุดข้อมูลขนาดใหญ่หรือการจัดรูปแบบที่ซับซ้อน บทช่วยสอนนี้จะแสดงวิธีการทำให้กระบวนการนี้เป็นแบบอัตโนมัติโดยใช้ Aspose.Cells สำหรับ .NET ใน C# ด้วยการใช้ประโยชน์จากคุณสมบัติอันทรงพลังของ Aspose.Cells คุณสามารถแปลงสเปรดชีตของคุณเป็นเอกสาร Word ที่แก้ไขได้อย่างง่ายดายและมีประสิทธิภาพ
@@ -149,11 +142,3 @@ A5: แน่นอน! ทำให้กระบวนการแปลง�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและขยายความสามารถของ Aspose.Cells ในแอปพลิเคชันของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

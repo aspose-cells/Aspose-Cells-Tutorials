@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Table menüszalag programozott letiltása .NET-ben
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Természetesen! Kérdéseket tehetsz fel és tanácsokat kaphatsz az Aspose-on. 
 Az Aspose.Cells számos formátumot támogat, beleértve az XLS-t, XLSX-et, ODS-t és még sok mást.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes jogosítványt a következő címen szerezhet be: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

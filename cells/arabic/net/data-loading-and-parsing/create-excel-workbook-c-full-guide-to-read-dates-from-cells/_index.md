@@ -48,10 +48,6 @@ title: إنشاء مصنف إكسل C# – دليل كامل لقراءة الت
 url: /ar/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام C# – دليل كامل لقراءة التواريخ من الخلايا
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel C#** لكنك لم تكن متأكدًا من كيفية استخراج التاريخ من خلية؟ لست وحدك. سواء كنت تستورد بيانات قديمة، أو تبني أداة تقارير، أو مجرد أتمتة جدول بيانات، فإن التعامل مع التواريخ بشكل صحيح قد يكون صداعًا حقيقيًا—خاصة عندما يستخدم المصدر تقويمًا غير غريغوري.
@@ -275,8 +271,3 @@ namespace ExcelDateDemo
 - [إتقان معالجة Excel باستخدام Aspose.Cells للـ Java: دليل عمليات المصنف وتنسيق الخلايا](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [عمليات Excel Aspose Cells Java: تكرار خلايا المصنف](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [عمليات Excel Aspose Cells Java: تحميل المصنف وعدّ الخلايا](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

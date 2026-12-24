@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crear rangos no secuenciados usando Aspose.Cells .NET
 
 ## Introducción
@@ -195,11 +188,3 @@ Para más lecturas y recursos:
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo este tutorial, estarás en el camino correcto para gestionar y aprovechar eficientemente los rangos no secuenciados en Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

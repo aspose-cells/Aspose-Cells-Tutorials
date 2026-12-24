@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurasikan Spasi Baris Kotak Teks dengan Aspose.Cells .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -157,11 +150,3 @@ Langkah selanjutnya dapat mencakup mengintegrasikan teknik ini ke dalam alur ker
 
 5. **Bagaimana cara memformat teks dalam suatu bentuk?**
    - Akses `TextBody` properti bentuk untuk mengubah properti teks seperti spasi baris, seperti yang ditunjukkan dalam tutorial ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

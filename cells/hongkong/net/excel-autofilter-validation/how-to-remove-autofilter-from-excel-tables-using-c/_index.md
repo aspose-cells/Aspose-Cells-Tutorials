@@ -31,10 +31,6 @@ title: 如何使用 C# 從 Excel 表格中移除自動篩選
 url: /zh-hant/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 從 Excel 表格中移除自動篩選
 
 如果您需要 **從 Excel 中移除自動篩選**，本指南將示範如何使用 C# 以程式方式完成。您將學會如何隱藏 Excel 的篩選箭頭以及停用表格篩選，使工作表保持乾淨。
@@ -216,8 +212,3 @@ namespace ExcelFilterRemoval
 - [隱藏 Excel 篩選箭頭的完整 C# 教學 – 完整指南](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [在 Excel 中使用 C# 清除篩選 UI – 移除 AutoFilter 按鈕](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [如何在 C# Excel 自動化中使用 AutoFilter – 完整步驟指南](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

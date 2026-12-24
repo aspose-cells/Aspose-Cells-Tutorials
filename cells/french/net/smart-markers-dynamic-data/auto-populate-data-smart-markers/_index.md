@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplissage automatique des données sur plusieurs feuilles dans Aspose.Cells
 
 ## Introduction
@@ -125,11 +119,3 @@ Oui, Aspose.Cells offre des fonctionnalités telles que le chargement différé 
 Absolument ! Aspose.Cells peut fonctionner avec diverses sources de données, y compris les bases de données. Vous pouvez utiliser l' `DataTableReader` ou le `DataReader` classe pour se connecter à votre base de données et utiliser les données pour le remplissage automatique.
 ### Existe-t-il un moyen d’automatiser l’ensemble du processus de remplissage automatique des données sur les feuilles ?
 Oui, vous pouvez créer un composant ou une méthode réutilisable qui encapsule les étapes abordées dans ce tutoriel. Ainsi, vous pourrez facilement intégrer la logique de remplissage automatique à votre application ou script, pour un processus fluide et automatisé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

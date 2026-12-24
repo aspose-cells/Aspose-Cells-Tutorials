@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 위한 Excel 이미지 및 도형 튜토리얼
 
 이미지 및 도형 튜토리얼에서는 Java에서 Aspose.Cells를 사용하여 Excel 스프레드시트에 시각적 요소를 추가하는 방법을 보여줍니다. 이 실용적인 가이드는 그림 삽입 및 서식 지정, 사용자 지정 도형 생성, 다이어그램 구현, 워크시트 내 그리기 개체 관리 방법을 단계별로 안내합니다. 각 튜토리얼에는 일반적인 시각적 향상 시나리오에 대한 자세한 Java 코드 예제가 포함되어 있어 데이터와 그래픽 요소를 효과적으로 결합하는 더욱 매력적인 스프레드시트 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -22,7 +15,6 @@
 - 완전한 코드 예제를 통한 단계별 구현
 - 모범 사례 및 최적화 기술
 - 이미지 및 모양에서 흔히 발생하는 문제에 대한 솔루션
-
 
 ## 사용 가능한 튜토리얼
 
@@ -148,12 +140,3 @@ Aspose.Cells for Java를 활용해 Excel 워크시트를 고품질 이미지 파
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

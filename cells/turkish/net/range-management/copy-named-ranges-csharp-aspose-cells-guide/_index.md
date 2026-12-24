@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak C#'ta Adlandırılmış Aralıkları Kopyalama: Adım Adım Kılavuz
 
 ## giriiş
@@ -167,12 +160,3 @@ C5: İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-cat
 - **Destek Forumu**: [Aspose.Cells Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza başlayın ve .NET uygulamaları içerisinde Excel verilerinizi yönetme şeklinizi değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

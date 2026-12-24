@@ -61,10 +61,6 @@ url: /sv/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Excel-diagram som bild och skapar 3D-pie-diagram i Java
 
 ## Introduktion till 3D-diagram
@@ -184,13 +180,6 @@ A: Ja. Använd `chart.toImage("chart.pdf", ImageFormat.getPdf())` eller spara he
 - [aspose cells java – Skapa Excel-diagram med kommentarer](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Lägg till datalabels i Excel-diagram med Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -235,10 +224,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

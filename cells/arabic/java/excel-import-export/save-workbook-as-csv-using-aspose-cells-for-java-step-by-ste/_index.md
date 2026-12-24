@@ -34,10 +34,6 @@ title: حفظ المصنف كملف CSV باستخدام Aspose.Cells للغة J
 url: /ar/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف CSV باستخدام Aspose.Cells للـ Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **حفظ دفتر العمل كملف CSV** بسرعة وبشكل موثوق، فإن هذا البرنامج التعليمي يشرح لك العملية بالكامل باستخدام Aspose.Cells للـ Java. سواءً كنت تبني خط أنابيب بيانات، أو تولد تقارير للأنظمة المت downstream، أو ببساطة تحتاج إلى تمثيل نصي محمول لملف Excel، ستتعلم كيفية **تصدير Excel إلى CSV**، وإجبار كل خلية على أن تُعامل كسلسلة نصية، وحتى تطبيق تحويلات مخصصة مثل تحويل القيم إلى أحرف كبيرة.
@@ -231,8 +227,3 @@ ID,NAME,DATE,AMOUNT
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

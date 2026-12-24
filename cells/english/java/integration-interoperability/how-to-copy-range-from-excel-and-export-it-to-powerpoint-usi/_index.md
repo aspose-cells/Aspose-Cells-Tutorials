@@ -35,10 +35,6 @@ title: How to copy range from Excel and export it to PowerPoint using Java
 url: /java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy range from Excel and export it to PowerPoint using Java
 
 If you need to **how to copy range** from an Excel workbook and then **export excel to PowerPoint**, this guide gives you a complete, ready‑to‑run solution. You’ll see exactly how to copy a pivot‑table‑containing range, create a new worksheet for the copy, and finally **convert Excel to PPTX** with a single method call.
@@ -220,17 +216,10 @@ You now know **how to copy range** from an Excel workbook, **export excel to Pow
 
 Feel free to experiment with the options and adapt the code to your own reporting pipeline. If you run into any issues, the Aspose.Cells for Java documentation provides deeper insight into `CopyOptions` and `ImageOrPrintOptions`. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

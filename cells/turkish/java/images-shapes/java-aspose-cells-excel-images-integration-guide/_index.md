@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ve Images ile Excel Çalışma Kitabı Nasıl Oluşturulur
 
 ## giriiş
@@ -207,12 +200,3 @@ Aspose.Cells ile çalışırken ve büyük veri kümelerini veya çok sayıda g�
 ## Çözüm
 
 Bu kılavuzu takip ederek, Java ve Aspose.Cells kullanarak Excel çalışma kitaplarına görselleri nasıl entegre edeceğinizi öğrendiniz. Bu teknik, görsel içerikli raporları ve sunumları geliştirmek için paha biçilmezdir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

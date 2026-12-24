@@ -63,10 +63,6 @@ title: كيفية تقريب الأرقام عند تحويل Excel إلى PDF �
 url: /ar/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقريب الأرقام عند تحويل Excel إلى PDF – دليل C# الكامل
 
 هل تساءلت يومًا **كيف يتم تقريب الأرقام** عند تحويل مصنف Excel إلى PDF؟ لست وحدك—غالبًا ما يحتاج المطورون إلى الحفاظ على الأرقام المالية مرتبة أو البيانات العلمية قابلة للقراءة، وقد يتركك التحويل الافتراضي مع جدار من الكسور العشرية غير العملية.  
@@ -252,8 +248,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

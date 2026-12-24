@@ -56,10 +56,6 @@ title: Wie man Diagramme exportiert – Vollständiger PowerPoint C#‑Leitfad
 url: /de/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So exportieren Sie Diagramme – Vollständiger PowerPoint C# Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Diagramme** aus einer PowerPoint‑Präsentation exportiert, ohne die Möglichkeit zu verlieren, sie später zu bearbeiten? Sie sind nicht allein. In vielen Reporting‑Pipelines befinden sich die Diagrammdaten innerhalb der PPTX, und sobald Sie die Datei weitergeben, muss der Empfänger oft einen Wert anpassen oder eine Beschriftung ändern. Die gute Nachricht: Mit ein paar Zeilen C# können Sie die Bearbeitbarkeit erhalten und gleichzeitig eingebettete OLE‑Objekte exportieren.
@@ -232,8 +228,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel‑Diagramme nach PDF exportiert mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Wie man Excel‑Diagramme nach SVG konvertiert mit Aspose.Cells für .NET (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Wie man Themen auf Excel‑Diagramme anwendet mit Aspose.Cells .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

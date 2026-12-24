@@ -27,10 +27,6 @@ title: Comment copier la police d’une cellule Excel vers une zone de texte –
 url: /fr/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment copier la police d’une cellule Excel vers une TextBox – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **copier la police** d’une cellule de feuille de calcul et de faire en sorte qu’une zone de texte UI ressemble exactement ? Vous n’êtes pas seul. Dans de nombreux outils de reporting ou tableaux de bord personnalisés, vous vous retrouvez à extraire des données d’Excel puis à essayer de conserver la fidélité visuelle — famille de police, taille et couleur—intactes.  
@@ -280,8 +276,3 @@ Des questions ? Laissez un commentaire ou explorez des sujets connexes comme �
 ---
 
 ![exemple de copie de police](placeholder-image.jpg "comment copier la police d’une cellule Excel vers une TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

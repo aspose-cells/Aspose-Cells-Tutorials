@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกช่วงที่ตั้งชื่อใน Excel
 
 ## การแนะนำ
@@ -121,11 +115,3 @@ Aspose.Cells นำเสนอเวอร์ชันต่างๆ สำห
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือหรือสอบถามคำถาม
 ### ฉันสามารถหาเอกสารได้ที่ไหน
 การ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) ให้ข้อมูลที่ครอบคลุมเกี่ยวกับคลาสและวิธีการทั้งหมดที่มีอยู่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

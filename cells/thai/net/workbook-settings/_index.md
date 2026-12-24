@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าสมุดงาน
 
 ## การแนะนำ
@@ -54,11 +48,3 @@
 สร้างสมุดงานภาษาญี่ปุ่นใน C# ด้วย Aspose.Cells สำหรับ .NET ตามขั้นตอนเต็มรูปแบบ
 ### [เปิดใช้งานการแยกวิเคราะห์ยุคญี่ปุ่นใน C# ด้วย Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 เรียนรู้วิธีเปิดใช้งานการแยกวิเคราะห์ยุคญี่ปุ่นใน C# ด้วย Aspose.Cells สำหรับ .NET อย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

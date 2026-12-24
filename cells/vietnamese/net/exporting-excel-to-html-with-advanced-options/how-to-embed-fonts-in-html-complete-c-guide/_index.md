@@ -22,10 +22,6 @@ title: Cách Nhúng Phông Chữ trong HTML – Hướng Dẫn Toàn Diện C#
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ trong HTML – Hướng dẫn C# đầy đủ
 
 Bạn có bao giờ tự hỏi **cách nhúng phông chữ trong HTML** khi xuất một workbook Excel không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi HTML được tạo ra trông ổn trên máy của họ nhưng mất kiểu chữ trên thiết bị khác. Tin tốt là gì? Với Aspose.Cells cho .NET, bạn có thể nhúng các tệp phông chữ chính xác ngay vào đầu ra HTML—không còn thiếu glyph nữa.
@@ -216,8 +212,3 @@ Chúng tôi đã trình bày **cách nhúng phông chữ trong HTML** bằng Asp
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế phông chữ đã nhúng bằng một kiểu chữ tùy chỉnh của thương hiệu, hoặc thử nghiệm chế độ nhúng `Subset` để giữ HTML nhẹ. Cùng mẫu này cũng hoạt động cho PDF, hình ảnh, và thậm chí xuất CSV—chỉ cần thay đổi lớp `SaveOptions`.
 
 Có thêm câu hỏi về việc nhúng phông chữ, xử lý công thức, hoặc mẹo vùng in? Để lại bình luận bên dưới hoặc nhắn tin cho tôi trên diễn đàn cộng đồng Aspose. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

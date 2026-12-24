@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : charger et enregistrer des classeurs Excel et accéder aux formes des feuilles de calcul
 
 ## Introduction
@@ -196,11 +189,3 @@ Dans les prochaines étapes, envisagez d’approfondir les fonctionnalités plus
 - **Soutien**:Rejoignez la communauté et posez des questions sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Prêt à implémenter votre solution ? Suivez ces étapes, explorez les ressources fournies et commencez dès aujourd'hui à améliorer vos applications Java avec Aspose.Cells !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

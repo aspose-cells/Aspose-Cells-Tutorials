@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment préfixer les styles de tableau en HTML avec Aspose.Cells pour Java
 
 ## Introduction
@@ -180,12 +173,3 @@ Ce tutoriel explique comment utiliser Aspose.Cells pour Java pour formater les c
 - **Essai gratuit :** [Commencez par un essai gratuit](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Rejoignez le forum Aspose pour obtenir de l'aide](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

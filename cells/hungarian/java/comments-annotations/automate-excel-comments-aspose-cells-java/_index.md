@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-megjegyzések automatizálása Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -194,11 +187,3 @@ A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak 
 - **Támogatás**: [Aspose Fórumok Segítségnyújtásért](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Aspose.Cells for Java elsajátításának útját még ma, és egyszerűsítse Excel-munkafolyamatait könnyedén!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

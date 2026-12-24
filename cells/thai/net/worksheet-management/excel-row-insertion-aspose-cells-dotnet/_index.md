@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแทรกและเพิ่มแถวใน Excel ด้วย Aspose.Cells .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ Aspose.Cells สำหรับ .NET มีความหลากหลาย�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เจาะลึก Aspose.Cells สำหรับ .NET และปลดล็อกศักยภาพทั้งหมดของการจัดการไฟล์ Excel ในโครงการของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

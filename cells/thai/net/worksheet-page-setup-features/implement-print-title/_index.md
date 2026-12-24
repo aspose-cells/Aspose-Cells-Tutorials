@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำ Print Title ไปใช้งานในเวิร์คชีต
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "SetPrintTitle_out.xls");
 คุณสามารถดาวน์โหลดได้จาก [ลิงค์นี้](https://releases-aspose.com/cells/net/).
 ### มีวิธีรับการสนับสนุนสำหรับ Aspose.Cells หรือไม่
 ใช่ หากต้องการการสนับสนุน คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

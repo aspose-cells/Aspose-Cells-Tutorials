@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consenti l'apostrofo iniziale nella cartella di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -120,11 +114,3 @@ Assolutamente! Puoi iniziare con una prova gratuita disponibile [Qui](https://re
 UN `WorkbookDesigner` è una classe in Aspose.Cells utilizzata per lavorare con file modello Excel che contengono marcatori intelligenti per l'associazione dati.
 ### Dove posso trovare supporto se ho domande?  
 Puoi visitare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/cells/9) per ricevere assistenza per qualsiasi domanda o problema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Aspose.Cells का उपयोग करके C# में Excel व�
 url: /hi/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ C# में Excel वर्कबुक को CSV में निर्यात करें
 
 यदि आपको **Excel वर्कबुक को CSV में निर्यात** करना है, तो यह गाइड आपको दिखाएगा कि इसे Aspose.Cells के साथ C# में कैसे किया जाए। आप यह भी देखेंगे कि **xlsx फ़ाइल को CSV में कैसे परिवर्तित** किया जाए जबकि दशमलव विभाजक और महत्वपूर्ण अंकों को नियंत्रित किया जा रहा है।
@@ -319,8 +315,3 @@ Sample Numbers
 - [Aspose.Cells for .NET का उपयोग करके ब्लैंक रो के साथ Excel को CSV में निर्यात करें](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose.Cells .NET का उपयोग करके Excel को CSV में परिवर्तित करें: एक पूर्ण गाइड](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [C# में वर्कबुक को CSV के रूप में सहेजें – Excel को CSV में निर्यात करें](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

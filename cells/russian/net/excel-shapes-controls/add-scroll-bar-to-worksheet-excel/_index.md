@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить полосу прокрутки на лист в Excel
 
 ## Введение
@@ -147,11 +141,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Aspose.Cells в первую очередь поддерживает языки .NET, включая C# и VB.NET.
 ### Где я могу найти помощь, если у меня возникнут проблемы?
 Вы можете обратиться за помощью по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9) по любым вопросам или проблемам, которые у вас возникли.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

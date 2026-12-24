@@ -24,10 +24,6 @@ title: C#'de Tüm Formülleri Yeniden Hesapla – Excel'i Yenile
 url: /tr/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Tüm Formülleri Yeniden Hesapla – Excel'i Yenile
 
 Hiç **tüm formülleri yeniden hesaplamak** için bir Excel çalışma kitabını manuel olarak açmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, dinamik dizileri ve diğer hesaplamaları kod üzerinden güncel tutmanın bir yoluna sürekli ihtiyaç duyuyor. Bu öğreticide tam olarak bunu adım adım göstereceğiz: bir Excel dosyasını yüklemek, tam bir formül yenilemesi zorlamak ve ardından çalışma kitabını kaydetmek ya da tekrar açmak.  
@@ -244,8 +240,3 @@ Burada ele alınmayan bir senaryonuz mu var? Bir yorum bırakın ya da GitHub'da
 <img src="placeholder.png" alt="C# kullanarak Excel çalışma kitabındaki tüm formülleri yeniden hesaplama" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Başlıklar ve Altbilgiler Ayarlama: Adım Adım Kılavuz
 
 ## giriiş
@@ -163,11 +156,3 @@ C: Kesinlikle! Aspose.Cells .NET Standard'ı destekler ve bu da onu .NET Core il
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Excel otomasyonunda Aspose.Cells ile anlayışınızı derinleştirmek ve becerilerinizi geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

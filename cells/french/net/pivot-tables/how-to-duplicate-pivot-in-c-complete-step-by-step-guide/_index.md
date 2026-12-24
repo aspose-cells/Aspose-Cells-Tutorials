@@ -24,10 +24,6 @@ title: Comment dupliquer le pivot en C# – Guide complet étape par étape
 url: /fr/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dupliquer un tableau croisé dynamique en C# – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment dupliquer un tableau croisé dynamique** de manière programmatique sans les faire glisser manuellement dans Excel ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, la même mise en page de tableau croisé dynamique est nécessaire sur un nouvel ensemble de lignes, et le faire à la main est une perte de temps.  
@@ -184,8 +180,3 @@ Prochaines étapes ? Essayez d’adapter le script pour :
 - Intégrer le code dans une API ASP.NET Core afin que les utilisateurs puissent télécharger un fichier et recevoir immédiatement une version dupliquée du tableau croisé dynamique.
 
 Bonne programmation, et que votre automatisation Excel soit toujours fluide !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

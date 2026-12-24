@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldaltörések eltávolítása Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -144,11 +137,3 @@ Ebben az oktatóanyagban megtanultad, hogyan kezelheted és távolíthatod el ha
 - **Ingyenes próbaverzió**: [Szerezd meg az Aspose.Cells ingyenes próbaverzióját](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

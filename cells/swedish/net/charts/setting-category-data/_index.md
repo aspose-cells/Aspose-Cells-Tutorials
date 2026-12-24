@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-diagram med Aspose.Cells för .NET
 Det här exemplet visar hur man skapar en Excel-arbetsbok, fyller den med exempeldata och genererar ett kolumndiagram med hjälp av Aspose.Cells för .NET. Steg-för-steg-guiden beskriver hur man skapar en arbetsbok, lägger till data, anger kategorietiketter och konfigurerar diagrammet. Aspose.Cells tillhandahåller ett kraftfullt API för att automatisera skapande och manipulering av Excel-filer i .NET-applikationer, vilket gör det enkelt att generera dynamiska diagram programmatiskt.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 För att använda Aspose.Cells för .NET, följ dessa steg:  
@@ -46,11 +35,3 @@ För att använda Aspose.Cells för .NET, följ dessa steg:
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Ukuran Kertas Kustom Lembar Kerja Untuk Rendering
 
 ## Bevezetés
@@ -145,11 +139,3 @@ Anda dapat menghubungi melalui forum dukungan Aspose [itt](https://forum.aspose.
 
 ### Bisakah saya menyesuaikan aspek lain dari lembar kerja dengan Aspose.Cells?
 Tentu saja! Aspose.Cells menawarkan serangkaian fitur yang tangguh untuk menyesuaikan lembar kerja, termasuk gaya, rumus, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

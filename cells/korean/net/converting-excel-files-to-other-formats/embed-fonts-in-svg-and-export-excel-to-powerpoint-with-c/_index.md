@@ -46,10 +46,6 @@ title: SVG에 글꼴 삽입 및 C#로 Excel을 PowerPoint로 내보내기
 url: /ko/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 SVG에 글꼴 삽입 및 Excel을 PowerPoint로 내보내기
 
 C#에서 Excel 파일을 다룰 때 **SVG에 글꼴을 삽입**해야 한다면, 이 가이드는 완전한 엔드‑투‑엔드 솔루션을 제공합니다. 또한 **Excel을 PowerPoint로 내보내기**, **워크북을 SVG로 저장하기**, 그리고 Aspose.Cells for .NET을 사용하여 **JSON에서 Excel 채우기** 방법을 배울 수 있습니다.
@@ -227,8 +223,6 @@ Smart Marker는 `${}` 로 둘러싸인 자리 표시자를 템플릿에서 검�
 
 아래는 네 가지 시나리오를 모두 하나의 실행 파일에서 보여주는 최소 콘솔 애플리케이션입니다. 파일 경로를 조정한 후 실행할 수 있습니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -236,8 +230,3 @@ Smart Marker는 `${}` 로 둘러싸인 자리 표시자를 템플릿에서 검�
 - [Excel 파일을 SVG 및 PowerPoint로 변환할 때 SVG에 글꼴을 삽입하는 방법](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Aspose.Cells for .NET를 사용하여 사용자 지정 글꼴로 Excel 워크북을 PDF로 저장하기](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [HTML에 글꼴 삽입 – Aspose.Cells로 Excel 워크북을 HTML로 내보내기](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

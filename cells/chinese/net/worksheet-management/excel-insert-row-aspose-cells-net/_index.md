@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中插入一行：C# 开发人员综合指南
 ## 介绍
 您是否正在考虑使用 C# 实现 Excel 文件管理的自动化？Aspose.Cells for .NET 是一个功能强大的库，它通过提供全面的功能简化了这些任务。本指南将指导您如何使用 Aspose.Cells for .NET 在 Excel 工作表中插入行。
@@ -119,11 +112,3 @@ fstream.Close();
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上使用 Aspose.Cells for .NET 掌握 Excel 操作的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

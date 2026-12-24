@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Başlık: Aspose.Cells ile Java'da Özel Grafik Yerelleştirmesini Uygulama
 
 ## giriiş
@@ -196,11 +189,3 @@ Daha fazla özelleştirme seçeneğini keşfedin ve gelişmiş işlevsellik içi
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Java uygulamalarınızın erişimini ve etkisini artırarak Aspose.Cells ile grafikleri etkili bir şekilde yerelleştirme yolculuğunuza başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

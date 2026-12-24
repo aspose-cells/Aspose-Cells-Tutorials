@@ -77,10 +77,6 @@ title: Hur man upprepar arbetsblad – Komplett guide för Excel‑automatiserin
 url: /sv/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här upprepar du kalkylblad – Komplett guide för Excel‑automatisering
 
 Har du någonsin undrat **how to repeat worksheets** i en Excel‑fil utan att manuellt kopiera dem en‑och‑en? Du är inte ensam. I många rapporteringsscenarier har du ett mallblad som du behöver duplicera för varje månad, avdelning eller någon annan datasnitt. Den goda nyheten? Med några rader C# kan du **generate dynamic Excel sheets** automatiskt, så att arbetsboken växer i takt med dina data.
@@ -246,8 +242,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Hur man slår ihop och byter namn på Excel‑blad med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hur man slår ihop kalkylblad i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

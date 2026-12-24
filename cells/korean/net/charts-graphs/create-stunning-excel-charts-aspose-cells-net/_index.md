@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 활용한 Excel 차트 제작 마스터하기
 
 ## 소개
@@ -219,11 +212,3 @@ Aspose.Cells를 사용하여 Excel 파일을 만드는 프로세스는 초기화
 3. **학술 연구**: 학술 논문이나 프레젠테이션에서 맞춤형 차트를 사용하여 연구 결과를 효과적으로 제시합니다.
 
 4. **재무 예측**: 더 나은 전략적 계획을 위해 미래의 추세와 결과를 예측하는 동적 차트를 포함하는 재무 모델을 개발합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

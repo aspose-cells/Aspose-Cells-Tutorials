@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare i font per il rendering della cartella di lavoro
 
 ## Introduzione
@@ -99,11 +93,3 @@ In genere sì! Puoi usare qualsiasi font installato sul tuo sistema o incluso ne
 Se non si specifica la cartella dei font o se la cartella è errata, il PDF di output potrebbe non riprodurre correttamente i font desiderati.
 ### Come posso ottenere supporto per Aspose.Cells?  
 Puoi accedere al supporto o porre domande su [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して行と列のインデックスで Excel セルにアクセスする
 
 ## 導入
@@ -150,11 +143,3 @@ A5: XLS、XLSX、CSVなど、幅広いフォーマットをサポートしてい
 - **無料トライアル**試用版から始める [ダウンロードセクション](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**応募する [ここ](https://purchase.aspose.com/temporary-license/)
 - **サポート**コミュニティに参加したり、質問したりするには [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

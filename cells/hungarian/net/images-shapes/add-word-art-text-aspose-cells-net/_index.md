@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Word Art szöveg hozzáadása az Aspose.Cells .NET beépített stílusaival
 
 ## Bevezetés
@@ -145,11 +138,3 @@ Készen állsz Excel-dokumentumaid fejlesztésére? Merülj el a [Aspose.Cells d
 - **Támogatási fórum**: Lépjen kapcsolatba a közösséggel a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el útját lenyűgöző Excel dokumentumok készítésével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

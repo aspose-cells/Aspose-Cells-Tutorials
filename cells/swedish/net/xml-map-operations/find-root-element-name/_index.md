@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitta rotelementnamnet för XML-kartan med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -79,11 +73,3 @@ Absolut! Du kan komma åt flera XML-mappningar med hjälp av `XmlMaps` egenskap 
 Nej, rotelementets namn bestäms av XML-schemat och kan inte ändras direkt via Aspose.Cells.
 ### Finns det en gratisversion av Aspose.Cells för testning?
 Ja, Aspose erbjuder en [gratis provperiod](https://releases.aspose.com/) för att du ska kunna prova Aspose.Cells innan du köper en licens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

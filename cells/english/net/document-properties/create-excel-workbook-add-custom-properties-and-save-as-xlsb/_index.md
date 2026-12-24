@@ -22,10 +22,6 @@ title: Create Excel Workbook – Add Custom Properties and Save as XLSB
 url: /net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook – Add Custom Properties and Save as XLSB
 
 Ever needed to **create Excel workbook** programmatically but also keep some metadata attached? Maybe you’re building a reporting engine that tags each file with a report ID, author name, or version number. In that case, learning how to **add custom properties** while you **set worksheet name** and finally **save as XLSB** will save you a lot of manual post‑processing.
@@ -238,8 +234,3 @@ Feel free to drop a comment if you hit any snags, or share how you’ve extended
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Create Excel workbook with custom properties"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

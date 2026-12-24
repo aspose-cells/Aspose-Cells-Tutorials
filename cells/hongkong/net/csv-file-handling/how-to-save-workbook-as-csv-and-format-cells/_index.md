@@ -58,10 +58,6 @@ title: 如何將工作簿另存為 CSV 並格式化儲存格
 url: /zh-hant/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將活頁簿另存為 CSV 並格式化儲存格
 
 如果您需要在保留數值精度的情況下 **save workbook as CSV**，本指南將逐步說明。 我們亦會示範如何 **prepend apostrophe to cell** 值以及 **set CultureInfo ja-JP** 以處理日本元號日期，全部使用 Aspose.Cells .NET。
@@ -264,8 +260,3 @@ class Program
 
 - [如何使用 Aspose.Cells 以精確格式將活頁簿另存為 CSV](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [如何使用 Aspose.Cells 在 C# 中匯出 Excel 活頁簿為 CSV](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une ligne avec mise en forme dans Aspose.Cells .NET
 
 ## Introduction
@@ -105,12 +99,3 @@ Oui, il est important de fermer le flux de fichiers pour libérer toutes les res
 Aspose.Cells prend en charge divers formats, notamment XLSX, CSV et PDF, entre autres.
 ### Comment puis-je en savoir plus sur les fonctionnalités d'Aspose.Cells ?
 Vous pouvez explorer davantage de fonctionnalités et de fonctionnalités en visitant le [documentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

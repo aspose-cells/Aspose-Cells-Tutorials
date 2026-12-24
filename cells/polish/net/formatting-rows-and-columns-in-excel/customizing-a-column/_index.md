@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie ustawień formatu kolumny
 
 ## Wstęp
@@ -127,11 +121,3 @@ Najnowszą wersję można pobrać ze strony [Tutaj](https://releases.aspose.com/
 Tak, Aspose.Cells dla .NET obsługuje zarówno .NET Framework, jak i .NET Core.
 ### Czy mogę wypróbować Aspose.Cells przed zakupem?  
 Tak, możesz dostać [bezpłatny okres próbny](https://releases.aspose.com/) lub poproś o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

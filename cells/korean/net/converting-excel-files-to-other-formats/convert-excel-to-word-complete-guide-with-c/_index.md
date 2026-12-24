@@ -55,10 +55,6 @@ title: Excel을 Word로 변환 – C# 완전 가이드
 url: /ko/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 Word로 변환 – C# 완전 가이드
 
 수동 복사‑붙여넣기 없이 **Excel을 Word로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 보고서를 전달하거나, 제안서에 차트를 삽입하거나, 지루한 작업을 자동화하고 싶을 때, 스프레드시트를 Word 문서로 바꾸면 몇 시간을 절약할 수 있습니다.
@@ -225,15 +221,8 @@ workbook.Save(saveOptions);
 
 아래는 **Excel을 Word로 변환**, **Excel 데이터를 Word 문서에 내보내기**, **Excel을 DOCX로 저장하기**, **Excel 차트를 Word에 삽입하기**를 모두 보여주는 완전한 콘솔 애플리케이션 예제입니다. 자유롭게 복사·붙여넣기·수정해 사용하세요.
 
-
-
 ## 다음에 배울 내용은?
 
 - [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

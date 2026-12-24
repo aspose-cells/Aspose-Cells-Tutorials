@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validation des données pour la sécurité
-
 
 ## Introduction
 
@@ -154,11 +147,3 @@ Oui, vous pouvez créer des règles de validation de données personnalisées à
 ### Quelles sont les techniques avancées de validation des données ?
 
 Les techniques avancées incluent les listes déroulantes en cascade et l’utilisation de formules pour la validation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

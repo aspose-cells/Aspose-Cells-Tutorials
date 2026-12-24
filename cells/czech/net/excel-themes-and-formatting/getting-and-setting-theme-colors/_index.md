@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání a nastavení barev motivu v Excelu
 
 ## Zavedení
@@ -103,11 +97,3 @@ Ano, barvy motivů jednotlivých listů v sešitu můžete upravovat tak, že je
 Ano, pokud se chcete vrátit k výchozím barvám motivu, můžete je načíst a obnovit pomocí stejných metod GetThemeColor a SetThemeColor.
 ### Mohu tento proces automatizovat pro více sešitů?
 Rozhodně! Aspose.Cells umožňuje programově aplikovat změny motivů napříč více sešity v dávkovém procesu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

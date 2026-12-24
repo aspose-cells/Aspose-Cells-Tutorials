@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import a export do Excelu
-
 
 ## Úvod do importu a exportu z Excelu pomocí Aspose.Cells pro Javu:
 
@@ -142,11 +135,3 @@ Naučte se, jak při exportu Excelu do SVG vložit písma přímo do SVG souboru
 ### [Jak exportovat txt z Excelu pomocí Javy a Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 ### [Jak exportovat Excel do HTML s Grid.js v Javě](./how-to-export-excel-to-html-with-grid-js-in-java/)
 Naučte se exportovat soubory Excel do HTML pomocí knihovny Grid.js v Javě s podrobným ukázkovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

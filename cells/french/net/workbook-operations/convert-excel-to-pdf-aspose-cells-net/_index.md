@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des classeurs Excel en PDF stylisés avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -180,12 +173,3 @@ Ce tutoriel vous a guidé dans la création et la mise en forme de classeurs Exc
 
 ## Ressources
 - **Documentation**: Explorez les guides d'utilisation détaillés sur [Documentation Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # السماح للمستخدمين بتحرير النطاقات في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -106,11 +100,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 إذا لم تقم بتحديد نطاقات قابلة للتحرير، فستكون ورقة العمل بأكملها غير قابلة للتحرير بمجرد حمايتها.
 ### هل النطاق المحمي مرئي للمستخدمين الآخرين؟
 لا، الحماية داخلية. سيُطلب من المستخدمين إدخال كلمة مرور فقط عند محاولة تعديل المنطقة المحمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

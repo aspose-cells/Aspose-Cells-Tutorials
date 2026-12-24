@@ -57,10 +57,6 @@ title: Java'da pivot tabloyu yeni bir çalışma kitabına nasıl kopyalarım?
 url: /tr/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Pivot Tablosunu Yeni Bir Çalışma Kitabına Kopyalama
 
 Bir Excel dosyasından diğerine **copy pivot table** (pivot tablosunu) kopyalamanız gerekiyorsa, bu rehber size eksiksiz, çalıştırılabilir bir çözüm sunar. Pivot tanımını nasıl koruyacağınızı, tüm biçimlendirmeyi nasıl tutacağınızı ve bir Excel aralığını kopyalarken yaygın hatalardan nasıl kaçınacağınızı göreceksiniz.
@@ -190,8 +186,3 @@ Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsaya
 - [Java'da Yeni Çalışma Kitabı Oluşturma – Pivot Tablosunu Kopyalama Tam Rehberi](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Çalışma Kitapları Arasında Pivot Tablosu Kopyalama – Adım Adım Java Rehberi](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Java'da Aralığı Nasıl Kopyalar ve Pivot Tablosunu Nasıl Korur](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

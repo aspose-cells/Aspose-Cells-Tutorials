@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить текстовое поле в диаграммах Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -156,12 +149,3 @@ lineformat.DashStyle = Aspose.Cells.Drawing.MsoLineDashStyle.Solid;
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Выполнив эти шаги, вы будете на пути к эффективному использованию Aspose.Cells для .NET для улучшения презентаций диаграмм Excel с помощью настраиваемых элементов управления текстовыми полями. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

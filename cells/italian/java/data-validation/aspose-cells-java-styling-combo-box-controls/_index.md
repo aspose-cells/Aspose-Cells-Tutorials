@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: Stilizzare le celle e aggiungere controlli ComboBox
 ## Introduzione
 Hai difficoltà ad automatizzare le attività di Excel o a migliorare le funzionalità dei fogli di calcolo con Java? **Aspose.Cells per Java** Permette di creare, personalizzare e gestire fogli di lavoro Excel a livello di codice. Questo tutorial illustra funzionalità essenziali come l'applicazione di stili alle celle e l'aggiunta di controlli casella combinata in un foglio di lavoro Excel utilizzando Aspose.Cells per Java.
@@ -136,11 +129,3 @@ Prova a implementare queste soluzioni nei tuoi progetti per scoprire come posson
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells per Java e sfrutta appieno il potenziale dell'automazione di Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otworzyć skoroszyt programu Excel ze strumienia za pomocą Aspose.Cells Java
 
 **Wstęp**
@@ -171,11 +164,3 @@ W tym przewodniku omówiliśmy, jak otworzyć skoroszyt programu Excel ze strumi
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze przygotowany do wykorzystania Aspose.Cells for Java w swoich projektach, zwiększając ich funkcjonalność i wydajność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

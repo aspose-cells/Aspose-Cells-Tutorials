@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la larghezza di una colonna in Excel con Aspose.Cells
 
 ## Introduzione
@@ -77,12 +71,3 @@ Sì, puoi usare il `AutoFitColumn` Metodo per regolare automaticamente la larghe
 Per impostare la larghezza di una riga, puoi utilizzare `SetRowHeight` metodo invece del `SetColumnWidth` metodo.
 ### Esiste un modo per nascondere una colonna in un file Excel utilizzando Aspose.Cells?
 Sì, puoi nascondere una colonna impostandone la larghezza su 0 utilizzando `SetColumnWidth` metodo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

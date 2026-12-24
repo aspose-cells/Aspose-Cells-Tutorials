@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Снимите защиту с просто защищенного листа с помощью Aspose.Cells
 
 ## Введение
@@ -82,12 +76,3 @@ Aspose.Cells for .NET — мощная библиотека для работы 
 Да, можно. Aspose.Cells поддерживает множество форматов, включая `XLSX`. Просто измените формат сохранения соответствующим образом в `Save` метод.
 ### Доступен ли Aspose.Cells для платформ, отличных от .NET?
 Да, Aspose.Cells имеет версии для Java и других платформ, обеспечивая схожую функциональность в различных средах программирования.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

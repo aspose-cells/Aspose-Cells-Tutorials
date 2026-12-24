@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat obrázky a přidávat řádky podpisu v Excelu pomocí Aspose.Cells pro .NET
 
 V dnešní digitální době je automatizace pracovních postupů s dokumenty klíčová pro vývojáře, kteří se snaží zvýšit produktivitu. Ať už generujete faktury, reporty nebo smlouvy, vkládání obrázků a řádků pro podpis do sešitů aplikace Excel může výrazně zefektivnit vaše procesy. Tento tutoriál vás provede používáním Aspose.Cells pro .NET – výkonné knihovny – pro efektivní vkládání obrázku do sešitu a přidání řádku pro digitální podpis.
@@ -153,11 +146,3 @@ A: Zkušební verze je k dispozici, ale pro plnou funkčnost je nutné zakoupit 
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste udělali první krok k zvládnutí automatizace dokumentů s Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Implementera anpassad diagramlokalisering i Java med Aspose.Cells
 
 ## Introduktion
@@ -196,11 +189,3 @@ Utforska ytterligare anpassningsalternativ och överväg att integrera andra Asp
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa för att lokalisera diagram effektivt med Aspose.Cells, vilket förbättrar dina Java-applikationers räckvidd och effekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

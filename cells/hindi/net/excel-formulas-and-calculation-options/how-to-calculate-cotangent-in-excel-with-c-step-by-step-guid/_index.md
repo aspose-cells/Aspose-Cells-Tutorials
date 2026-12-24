@@ -25,10 +25,6 @@ title: C# के साथ Excel में कोटैन्जेंट कै
 url: /hi/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ कोटैन्जेंट कैसे गणना करें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है **कोटैन्जेंट कैसे गणना करें** सीधे Excel शीट में C# एप्लिकेशन से? शायद आप एक वित्तीय मॉडल, एक वैज्ञानिक कैलकुलेटर बना रहे हैं, या सिर्फ रिपोर्ट को ऑटोमेट कर रहे हैं, और आपको कोण का कोटैन्जेंट चाहिए बिना डेटा को किसी अलग टूल में ले जाए। अच्छी खबर? कुछ लाइनों के कोड के साथ आप **एक Excel वर्कबुक बना सकते हैं**, एक `COT` फ़ॉर्मूला को सेल में डाल सकते हैं, और देख सकते हैं कि Excel आपके लिए गणना करता है।
@@ -237,8 +233,3 @@ double cotValue = worksheet.Cells["B1"].DoubleValue; // should be 1.0
 हमने **Excel में C# का उपयोग करके कोटैन्जेंट कैसे गणना करें** के बारे में सभी आवश्यक बातें कवर कर ली हैं। **excel वर्कबुक बनाना** से लेकर **expand का उपयोग करना**, **सेल फ़ॉर्मूला सेट करना** और **excel को कैसे सेव करें** तक, पूरा, चलाने‑योग्य उदाहरण अब आपके हाथ में है। फ़ाइल खोलें, फ़ॉर्मूले को ट्यून करें, और देखें कि Excel भारी गणना खुद कर रहा है।
 
 यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें या गहरी API जानकारी के लिए Aspose.Cells डॉक्यूमेंटेशन देखें। कोडिंग का आनंद लें, और आपकी स्प्रेडशीट्स हमेशा सही वैल्यू रिटर्न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

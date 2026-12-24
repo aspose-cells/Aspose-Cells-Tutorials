@@ -35,10 +35,6 @@ title: Gebruik Lambda-functie in Java om een Excel-werkboek te maken – voorbee
 url: /nl/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik Lambda-functie Java om een Excel-werkmapvoorbeeld te maken
 
 Wil je **use lambda function java** gebruiken om een Excel-werkmap te maken? In deze tutorial lopen we een volledig voorbeeld door met Aspose.Cells dat niet alleen het bestand maakt, maar ook laat zien hoe je **use expand function excel**, **use reduce function excel**, en **calculate array functions excel** kunt gebruiken in één eenvoudig te volgen script.
@@ -180,8 +176,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

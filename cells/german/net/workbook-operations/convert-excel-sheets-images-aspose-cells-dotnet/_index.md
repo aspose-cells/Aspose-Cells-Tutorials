@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Excel-Tabellen mit Aspose.Cells .NET in Bilder
 
 ## Einführung
@@ -209,11 +202,3 @@ Das EMF-Format (Enhanced Metafile) gewährleistet eine hohe Qualität und unters
 
 ### 3. Kann ich die Bildauflösung beim Rendern anpassen?
 Ja, Sie können die `Resolution` Eigentum in `ImageOrPrintOptions` um die Ausgabeauflösung anzupassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

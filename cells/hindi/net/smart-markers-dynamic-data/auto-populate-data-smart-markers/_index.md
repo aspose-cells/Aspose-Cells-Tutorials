@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में शीट्स में डेटा को स्वचालित रूप से पॉप्युलेट करें
 
 ## परिचय
@@ -125,11 +119,3 @@ Aspose.Cells कई तरह के फ़ॉर्मेटिंग विक
 बिल्कुल! Aspose.Cells डेटाबेस सहित विभिन्न डेटा स्रोतों के साथ काम कर सकता है। आप इसका उपयोग कर सकते हैं `DataTableReader` या `DataReader` क्लास का उपयोग करके अपने डेटाबेस से कनेक्ट करें और ऑटो-पॉपुलेशन के लिए डेटा का उपयोग करें।
 ### क्या शीटों में डेटा को स्वचालित रूप से भरने की पूरी प्रक्रिया को स्वचालित करने का कोई तरीका है?
 हां, आप एक पुन: प्रयोज्य घटक या विधि बना सकते हैं जो इस ट्यूटोरियल में हमारे द्वारा कवर किए गए चरणों को समाहित करता है। इस तरह, आप आसानी से अपने एप्लिकेशन या स्क्रिप्ट में ऑटो-पॉपुलेशन लॉजिक को एकीकृत कर सकते हैं, जिससे यह एक सहज और स्वचालित प्रक्रिया बन जाती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

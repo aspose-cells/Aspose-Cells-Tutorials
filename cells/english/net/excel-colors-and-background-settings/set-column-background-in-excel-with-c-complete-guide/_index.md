@@ -53,10 +53,6 @@ title: Set Column Background in Excel with C# – Complete Guide
 url: /net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Column Background in Excel with C# – Complete Guide
 
 Ever needed to **set column background** in an Excel worksheet from C# but weren’t sure where to start? You’re not alone—many developers hit this snag when they first try to style spreadsheets programmatically. The good news? With just a few lines of code you can **style specific column**, change the **background color excel column**, and even **import datatable excel** in one smooth operation.
@@ -270,14 +266,8 @@ Next, you might explore:
 
 Feel free to tweak the colors, expand the style array, or plug in your own data source. The sky’s the limit when you combine Aspose.Cells’ powerful API with a little C# creativity. Happy coding!
 
-
 ## Related Tutorials
 
 - [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

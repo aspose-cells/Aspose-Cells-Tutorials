@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels sur les objets OLE Excel et le contenu intégré pour Aspose.Cells Java
 
 Maîtrisez les composants de documents complexes grâce à nos tutoriels Aspose.Cells pour les objets OLE et le contenu incorporé en Java. Ces guides détaillés expliquent comment insérer, extraire et manipuler des objets incorporés, gérer des fichiers liés et manipuler des documents composés par programmation. Chaque tutoriel inclut des exemples de code Java fonctionnels qui montrent comment implémenter des documents Excel enrichis de contenu incorporé provenant de diverses sources, enrichissant ainsi vos feuilles de calcul d'éléments multimédias et interactifs.
@@ -22,7 +15,6 @@ Maîtrisez les composants de documents complexes grâce à nos tutoriels Aspose.
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants liés aux objets OLE et au contenu intégré
-
 
 ## Tutoriels disponibles
 
@@ -57,12 +49,3 @@ Apprenez à intégrer des polices dans les fichiers HTML, XPS et OLE lors de l'e
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

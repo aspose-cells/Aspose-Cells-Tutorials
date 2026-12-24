@@ -32,10 +32,6 @@ title: Carregar Arquivo JSON Java – Guia Completo para Converter JSON em Excel
 url: /pt/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar Arquivo JSON Java – Guia Completo para Converter JSON em Excel
 
 Já precisou **load JSON file Java** e ver magicamente esses dados em uma planilha? Em muitos projetos—dashboards de relatórios, ferramentas de migração de dados ou scripts administrativos simples—você vai desejar uma forma de um clique para transformar JSON em um arquivo Excel organizado.  
@@ -234,8 +230,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Importar Dados JSON para Excel Usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importar Dados Json para Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importar Dados Json para Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

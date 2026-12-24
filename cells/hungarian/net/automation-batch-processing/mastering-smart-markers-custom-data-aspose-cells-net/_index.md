@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-jelentések automatizálása intelligens jelölők és az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Elsajátítottad az intelligens jelölők használatát egyéni adatforrással a
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már felkészült vagy arra, hogy kihasználd az Aspose.Cells for .NET teljes potenciálját a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personnaliser les étiquettes des tableaux croisés dynamiques dans .NET à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -207,11 +200,3 @@ A5 : Contactez l'assistance Aspose avec les détails de votre licence actuelle 
 - **Télécharger:** [Téléchargements d'Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Achat:** [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Commencez un essai gratuit](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

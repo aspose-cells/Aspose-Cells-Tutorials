@@ -7,12 +7,6 @@ weight: 23
 url: /net/worksheet-operations/remove-threaded-comments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Threaded Comments from Worksheet
 
 ## Introduction
@@ -92,12 +86,3 @@ Aspose.Cells supports threaded comments and regular comments in Excel.
 Yes, Aspose.Cells is compatible with all versions of Excel, including older formats like XLS and newer XLSX.
 ### Does the library support multi-threading?
 Aspose.Cells is largely designed for single-thread usage; however, you can implement threading in your application logic if needed.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

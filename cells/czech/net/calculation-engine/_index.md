@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výpočtový engine Excel pro aplikace .NET
 
 ## Přehled
@@ -72,13 +67,3 @@ Naučte se, jak pomocí Aspose.Cells rozšířit jednorozměrné pole na matici 
 - Řešení business intelligence vyžadující implementaci vlastních vzorců
 
 Prozkoumejte naše tutoriály a zvládněte funkce výpočetního enginu v Aspose.Cells pro .NET a posuňte automatizaci Excelu na další úroveň.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

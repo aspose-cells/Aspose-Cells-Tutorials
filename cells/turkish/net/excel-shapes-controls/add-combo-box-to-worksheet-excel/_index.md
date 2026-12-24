@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Birleşik Kutu Ekleme
 
 ## giriiş
@@ -146,11 +140,3 @@ Aspose.Cells, dosyaların XLSX, XLS, CSV, PDF ve daha birçok formatta kaydedilm
 Hayır, kesin bir sınır yoktur; projenizin gerektirdiği kadar çok kombo kutusu ekleyebilirsiniz.
 ### Aspose.Cells için desteği nasıl alabilirim?
 Destek alabilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

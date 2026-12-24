@@ -64,12 +64,6 @@ schemas:
       a service bean, and call the API from a REST controller.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Automate Excel with Aspose.Cells for Java
 
 ## Introduction
@@ -236,17 +230,8 @@ A: Yes. Add the Maven/Gradle dependency, inject the processing logic into a serv
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Excel Automation and Batch Processing Tutorials for Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [Master Excel Automation with Aspose.Cells for Java: Create and Protect Workbooks Easily](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [Handling Large Excel Files Efficiently in Java with Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

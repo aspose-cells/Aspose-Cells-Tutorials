@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Categoriegegevens instellen
 
 ## Invoering
@@ -190,11 +184,3 @@ U kunt grafieken toevoegen door een nieuw grafiekobject te maken en dit te koppe
 
 ### Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?
 U kunt meer voorbeelden en gedetailleerde documentatie bekijken op de [Aspose.Cells Documentatiepagina](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

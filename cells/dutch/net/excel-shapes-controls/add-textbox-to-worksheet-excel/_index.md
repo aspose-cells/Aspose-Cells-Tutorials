@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een tekstvak toevoegen aan een werkblad in Excel
 
 ## Invoering
@@ -158,11 +152,3 @@ U kunt uitgebreide documentatie raadplegen op [Aspose.Cells-documentatie](https:
 Absoluut! Als je hulp nodig hebt, ga dan naar de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor hulp.
 ### Kan ik Aspose.Cells gebruiken zonder licentie?
 Hoewel u een gratis proefversie kunt gebruiken, moet u een licentie aanschaffen om toegang te krijgen tot de volledige functionaliteit. Bekijk de prijzen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

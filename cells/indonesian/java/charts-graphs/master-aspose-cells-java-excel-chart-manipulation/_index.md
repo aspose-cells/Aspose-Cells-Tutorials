@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Menyederhanakan Manipulasi Grafik Excel untuk Pengembang dan Analis
 
 ## Bevezetés
@@ -193,11 +186,3 @@ Untuk eksplorasi lebih lanjut dan informasi lebih rinci:
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda sudah berada di jalur yang tepat untuk menjadi ahli dengan Aspose.Cells untuk Java, yang membuat manipulasi bagan Excel menjadi mudah dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

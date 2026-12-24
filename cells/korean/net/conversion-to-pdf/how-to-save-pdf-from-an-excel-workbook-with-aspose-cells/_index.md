@@ -67,10 +67,6 @@ title: Aspose.Cells를 사용하여 Excel 워크북을 PDF로 저장하는 방�
 url: /ko/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel 통합 문서에서 PDF 저장하는 방법
 
 Excel 통합 문서에서 **PDF 저장 방법**이 필요하다면, 이 가이드는 Aspose.Cells for .NET을 사용한 실무 수준 워크플로우를 보여줍니다. 동적으로 범위를 확장하는 방법, 저장 시 Unicode 글꼴 변형 선택자를 보존하는 방법, Markdown 문서를 워크시트에 직접 가져오는 방법, 그리고 조건식이 포함된 Smart Marker 로직을 적용하는 방법을 배울 수 있습니다.
@@ -275,8 +271,3 @@ class Program
 - [Aspose.Cells for .NET를 사용하여 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용하여 사용자 지정 글꼴로 Excel 통합 문서를 PDF로 저장하기](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel에서 PDF 내보내기 – 통합 문서를 PDF로 저장하는 완전 가이드](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

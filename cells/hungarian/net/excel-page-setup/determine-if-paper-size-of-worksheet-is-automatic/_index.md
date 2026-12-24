@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Határozza meg, hogy a munkalap papírmérete automatikus-e
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Ahogy az útmutatóban is látható, ellenőrizheti a `IsAutomaticPaperSize` a t
 
 ### Hol találok több információt az Aspose.Cells-ről?
 Átfogó dokumentációt és oktatóanyagokat találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

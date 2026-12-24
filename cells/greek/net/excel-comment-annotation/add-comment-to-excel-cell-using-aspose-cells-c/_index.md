@@ -53,10 +53,6 @@ title: Προσθήκη σχολίου σε κελί Excel χρησιμοποι�
 url: /el/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίου σε κελί Excel χρησιμοποιώντας Aspose.Cells C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **προσθέσετε σχόλιο σε κελί Excel** χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν αυτοματοποιούν τη δημιουργία αναφορών ή φύλλα ελέγχου ποιότητας. Τα καλά νέα; Με τη μηχανή Smart Marker του Aspose.Cells μπορείτε να προσθέσετε ένα σχόλιο σε οποιοδήποτε κελί με μία μόνο γραμμή κώδικα C#.
@@ -221,8 +217,3 @@ sm.Apply(new { Comment = "Line 1\nLine 2\nLine 3" });
 - [Προσθήκη εικόνας σε σχόλιο Excel με Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Προσθήκη εικόνας σε σχόλιο Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Προσθήκη εικόνας σε σχόλιο Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

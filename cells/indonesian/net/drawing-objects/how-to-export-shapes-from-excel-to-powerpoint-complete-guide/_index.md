@@ -65,10 +65,6 @@ title: Cara Mengekspor Bentuk dari Excel ke PowerPoint – Panduan Lengkap
 url: /id/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Bentuk dari Excel ke PowerPoint – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara mengekspor bentuk** dari file Excel dan tetap dapat diedit di dalam deck PowerPoint? Anda bukan satu‑satunya. Baik Anda sedang membangun pipeline pelaporan atau hanya membutuhkan cara cepat mengubah spreadsheet menjadi presentasi, kemampuan **mengonversi worksheet ke PowerPoint** tanpa kehilangan kemampuan mengedit bentuk dapat menghemat berjam‑jam pekerjaan manual.
@@ -267,17 +263,10 @@ Siap untuk tantangan berikutnya? Coba tambahkan master slide kustom, sisipkan ga
 
 *Jika Anda menemukan **tutorial excel ke powerpoint** ini berguna, beri bintang di GitHub atau bagikan kepada kolega yang masih menyalin‑tempel spreadsheet ke slide. Selamat coding!*
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: C#에서 Excel 템플릿 로드 – 여러 시트를 빠르게 생성
 url: /ko/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 템플릿 로드 – 여러 시트 빠르게 생성하기
 
 C#에서 **load excel template**을(를) 사용해 직원, 고객 또는 거래마다 시트를 가진 워크북을 즉시 만들 수 있는지 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 깔끔하게 포맷된 템플릿으로 시작한 뒤, **fill excel with data**와 **generate multiple sheets**를 수행해야 하지만 워크시트를 수동으로 복제하는 루프를 작성하고 싶지는 않습니다.
@@ -208,8 +204,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 ## 전체 작업 예제 (복사‑붙여넣기 가능)
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 전체 작업 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -217,8 +211,3 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 - [Aspose.Cells for .NET을 사용하여 Excel 시트를 병합하고 이름 바꾸는 방법: 단계별 가이드](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 변환하는 방법 (단계별 가이드)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET으로 XML 데이터를 Excel에 가져오는 방법: 단계별 가이드](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

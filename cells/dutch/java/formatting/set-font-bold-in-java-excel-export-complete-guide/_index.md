@@ -55,10 +55,6 @@ title: Lettertype vet maken in Java Excel-export – Complete gids
 url: /nl/java/formatting/set-font-bold-in-java-excel-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vetgedrukte Lettertype Instellen in Java Excel Export – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je lettertype vetgedrukt kunt maken** voor specifieke kolommen terwijl je **datatabel‑excelbestanden importeert**? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een mooi gestileerde spreadsheet nodig hebben zonder handmatig elke cel aan te passen. Het goede nieuws? Met een paar regels Java kun je een `DataTable` importeren, vetgedrukte lettertypen toepassen en zelfs wat **conditional formatting code** toevoegen—alles programmatically.
@@ -331,8 +327,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Implement Custom Font Settings in Aspose.Cells Java for Excel Formatting](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
 - [Set Font Size in Excel Using Aspose.Cells Java - Comprehensive Guide](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

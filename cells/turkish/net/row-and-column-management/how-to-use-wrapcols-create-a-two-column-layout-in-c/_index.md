@@ -22,10 +22,6 @@ title: 'WRAPCOLS Nasıl Kullanılır: C#''ta İki Sütunlu Düzen Oluşturma'
 url: /tr/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS Nasıl Kullanılır: C#'ta İki Sütunlu Düzen Oluşturma
 
 Ever wondered **how to use WRAPCOLS** when you need a quick two‑column view inside an Excel‑style worksheet? You’re not alone. Many developers hit a wall when they try to split a generated list into neat columns without writing a loop for each cell. The good news? With the `WRAPCOLS` function you can drop a single formula into `A1` and let Excel (or a compatible engine) do the heavy lifting.
@@ -213,8 +209,3 @@ Sonraki adımda şunları keşfedebilirsiniz:
 - Düzen oluşturulduktan sonra **Exporting to CSV** yaparak sonraki işlem için dışa aktarma.
 
 Deneyin, sütun sayısını ayarlayın ve karmaşık elektronik tabloları ne kadar hızlı prototipleyebileceğinizi görün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

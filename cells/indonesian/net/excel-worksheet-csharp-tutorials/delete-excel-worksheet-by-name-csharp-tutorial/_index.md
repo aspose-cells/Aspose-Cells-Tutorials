@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Menghapus Lembar Kerja Excel Berdasarkan Nama C#
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Setelah lembar kerja dihapus dan perubahan disimpan, Anda tidak dapat memulihkan
 
 ### Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?
 Anda dapat memeriksa yang komprehensif [dokumentáció](https://reference.aspose.com/cells/net/) tersedia untuk menjelajahi lebih banyak fitur dan fungsi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

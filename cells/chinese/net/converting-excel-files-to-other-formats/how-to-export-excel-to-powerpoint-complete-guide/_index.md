@@ -39,10 +39,6 @@ title: 如何将Excel导出到PowerPoint – 完整指南
 url: /zh/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 导出到 PowerPoint – 完整指南
 
 有没有想过 **how to export excel** 数据直接导入 PowerPoint 幻灯片而不失去可编辑性？你并不孤单。在本教程中，我们将展示一种实用的方法，**create PowerPoint from Excel**，同时保持文本框和形状完全可编辑。
@@ -220,8 +216,3 @@ File saved as PowerPoint: C:\Data\output.pptx
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [如何在 Excel 中添加和访问文本框（Aspose.Cells .NET）| 步骤指南](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [如何在 .NET 中使用 Aspose.Cells 导出 Excel 文件：综合指南](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

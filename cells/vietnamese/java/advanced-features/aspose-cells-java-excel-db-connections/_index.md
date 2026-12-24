@@ -15,12 +15,6 @@ url: /vi/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý kết nối DB Excel cho Bảng điều khiển Excel Động với Aspose.Cells cho Java
 
 Trong các ứng dụng dựa trên dữ liệu ngày nay, **quản lý kết nối DB Excel** là một kỹ năng quan trọng, đặc biệt khi bạn muốn xây dựng một **bảng điều khiển excel động** có thể tự động làm mới từ các cơ sở dữ liệu trực tiếp. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose.Cells cho Java để **liệt kê các kết nối dữ liệu excel**, truy xuất **chi tiết kết nối db**, và **sửa đổi các tham số kết nối db excel** để các bảng điều khiển của bạn luôn cập nhật mà không cần can thiệp thủ công.
@@ -205,11 +199,3 @@ A: Sử dụng `dbConn.setCommand("NEW SQL QUERY")` và sau đó lưu workbook �
 **Cập nhật lần cuối:** 2026-03-17  
 **Đã kiểm tra với:** Aspose.Cells for Java 25.3  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

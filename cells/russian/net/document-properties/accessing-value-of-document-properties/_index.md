@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к значению свойств документа в .NET
 
 ## Введение
@@ -91,11 +85,3 @@ Aspose.Cells — это мощная библиотека .NET для созда
 Свойства документа могут быть различных типов, включая строку, число, дату и логическое значение.
 ### Существует ли бесплатная пробная версия Aspose.Cells?
 Конечно! Вы можете найти бесплатную пробную версию на [эта ссылка](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

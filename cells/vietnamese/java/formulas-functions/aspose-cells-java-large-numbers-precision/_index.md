@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Duy trì độ chính xác cho số lượng lớn bằng cách sử dụng Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -151,11 +144,3 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for J
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells ngay hôm nay và đảm bảo độ chính xác về mặt số liệu trong mọi dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

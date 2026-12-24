@@ -24,10 +24,6 @@ title: Come incorporare i font – Guida completa per l'esportazione HTML, XPS e
 url: /it/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font – Guida completa per HTML, XPS e esportazione OLE
 
 Ti sei mai chiesto **come incorporare i font** quando trasformi una cartella di lavoro Excel in una pagina web o in un documento stampabile? Non sei l'unico. Molti sviluppatori si trovano di fronte a un ostacolo quando l'output sembra corretto sulla loro macchina ma si rompe su un'altra perché i font richiesti sono mancanti.  
@@ -227,8 +223,3 @@ Una nuova cartella di lavoro (`smartMarkerResult.xlsx`) in cui i segnaposto del 
 1. Apri `embeddedFonts.html` in Chrome/Firefox. La tabella dovrebbe visualizzarsi usando il font incorporato (ad es., Arial) anche se quel font non è installato sulla macchina.  
 2. Apri `withVariations.xps` nel Visualizzatore XPS di Windows. Emoji come 👍 dovrebbero essere renderizzate correttamente.  
 3. Apri `oleEditable.pptx` in PowerPoint. Fai doppio clic sulla forma OLE;  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

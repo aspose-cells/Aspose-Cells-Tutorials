@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel にスピナー コントロールを追加する
 
 ## 導入
@@ -157,12 +150,3 @@ A5: 図形の追加やセルのリンクに関連する例外をキャッチす�
 - **サポートフォーラム**： [Aspose.Cells コミュニティ](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルに従うことで、Aspose.Cells for .NET を使用した動的でインタラクティブな Excel アプリケーションを作成できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

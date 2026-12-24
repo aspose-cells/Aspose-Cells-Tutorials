@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسمية كائن OLE في Access في Excel
 
 ## مقدمة
@@ -131,11 +125,3 @@ Console.WriteLine("AccessAndModifyLabelOfOleObject executed successfully.");
 بالتأكيد! يمكنك تكرار ذلك `ws.OleObjects` للوصول إلى كافة كائنات OLE المضمنة في ورقة العمل.
 ### كيف يمكنني شراء ترخيص لـ Aspose.Cells؟  
 يمكنك شراء الترخيص مباشرة من [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

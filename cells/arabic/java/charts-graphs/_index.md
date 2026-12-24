@@ -7,12 +7,6 @@ url: /ar/java/charts-graphs/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط Excel بلغة Java باستخدام Aspose.Cells
 
 تعلم **create excel chart java** وإنشاء تصورات بيانات جذابة مع دروس مخططات Aspose.Cells للـ Java. تُرشدك هذه الأدلة التفصيلية خطوة بخطوة لإنشاء أنواع مختلفة من المخططات، تخصيص عناصر المخطط، تنسيق المكونات البصرية، والعمل مع مصادر بيانات ديناميكية. يتضمن كل درس أمثلة عملية بلغة Java تُظهر كيفية تنفيذ مخططات ذات مظهر احترافي تُظهر بيانات جدولك بفعالية، مما يعزز قدرات التحليل في تطبيقات Java المعتمدة على Excel.
@@ -212,14 +206,6 @@ weight: 9
 - [تحميل Aspose.Cells للـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة الشائعة
 

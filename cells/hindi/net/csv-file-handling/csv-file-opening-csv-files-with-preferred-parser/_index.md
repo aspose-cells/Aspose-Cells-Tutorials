@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पसंदीदा पार्सर के साथ CSV फ़ाइलें खोलना
 
 ## परिचय
@@ -134,11 +128,3 @@ Aspose.Cells for .NET में पसंदीदा पार्सर के 
 आप कस्टम पार्सर का उपयोग करके विशिष्ट दिनांक प्रारूप निर्धारित कर सकते हैं, जिससे दिनांक मानों की सही पार्सिंग सुनिश्चित हो सके।
 ### क्या मैं कार्यपुस्तिका को अन्य प्रारूपों में सहेज सकता हूँ?
 हां, Aspose.Cells आपको कार्यपुस्तिका को विभिन्न प्रारूपों जैसे XLSX, CSV, PDF, आदि में सहेजने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

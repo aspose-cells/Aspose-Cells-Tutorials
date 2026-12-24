@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Designs mit Aspose.Cells .NET anpassen: Ein umfassender Leitfaden für Programmierer
 
 ## Einführung
@@ -156,11 +149,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Designs mit Aspose.Cells fü
 - **Kostenlose Testversion:** Beginnen Sie mit einer Testversion, um die Funktionen zu bewerten. [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/net/)
 
 Die Implementierung benutzerdefinierter Designs in Excel mit Aspose.Cells für .NET kann Ihre Datenpräsentation transformieren. Probieren Sie es aus und erleben Sie den Unterschied in Ihren Projekten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

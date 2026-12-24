@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्करों के साथ चर सरणी को लागू करें Aspose.Cells
 
 ## परिचय
@@ -94,12 +88,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 आप यहां पर सहायता पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9), जहां समुदाय और कर्मचारी आपकी प्रश्नावली में सहायता कर सकते हैं।
 ### क्या Aspose.Cells के लिए कोई निःशुल्क परीक्षण उपलब्ध है?  
 हां, आप उनके परीक्षण संस्करण को डाउनलोड करके मुफ्त में Aspose.Cells आज़मा सकते हैं! [यहाँ पर डाउनलोड करो](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

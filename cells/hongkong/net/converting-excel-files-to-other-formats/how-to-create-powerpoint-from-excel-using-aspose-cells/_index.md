@@ -52,10 +52,6 @@ title: 如何使用 Aspose.Cells 從 Excel 建立 PowerPoint
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 從 Excel 建立 PowerPoint
 
 如果您需要從 Excel 建立 PowerPoint，本指南將提供簡潔、端到端的解決方案。您將看到如何複製樞紐分析表、匯出選取的範圍，並僅用幾行 C# 程式碼將結果儲存為 PPTX 檔案。
@@ -198,7 +194,6 @@ namespace ExcelToPowerPointDemo
 
 祝開發順利，玩得開心，讓您的試算表變身為精緻的簡報吧！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能在此基礎上延伸更多 API 功能與實作方式，並提供完整可執行的程式碼範例與逐步說明，協助您在專案中靈活運用。
@@ -206,8 +201,3 @@ namespace ExcelToPowerPointDemo
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

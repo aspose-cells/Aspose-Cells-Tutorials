@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Gaya dalam File Excel dengan Aspose.Cells Java
 ## Bevezetés
 Apakah Anda ingin meningkatkan daya tarik visual file Excel Anda menggunakan Java? Baik Anda seorang pengembang atau administrator, membuat dan menyesuaikan gaya secara terprogram dapat menjadi pengubah permainan. Tutorial ini akan memandu Anda membuat objek gaya menggunakan kelas CellsFactory di Aspose.Cells untuk Java—pustaka canggih yang menyederhanakan pekerjaan dengan file Excel.
@@ -133,11 +126,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Cells lainnya atau m
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

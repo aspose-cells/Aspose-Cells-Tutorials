@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Pozisyon Resmi (Mutlak)
 
 ## giriiş
@@ -95,11 +89,3 @@ Aspose.Cells ticari bir üründür, ancak kendi sitelerinde mevcut olan ücretsi
 Geçici lisans için başvurunuzu şu şekilde yapabilirsiniz: [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Aspose tarafından sağlanmıştır.
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 The [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) kod örnekleri ve daha detaylı özellikler de dahil olmak üzere kapsamlı kaynaklar içerir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

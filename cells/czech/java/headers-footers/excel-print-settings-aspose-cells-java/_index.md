@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí nastavení tisku v Excelu s Aspose.Cells v Javě
 
 ## Zavedení
@@ -183,11 +176,3 @@ Zvládnutím těchto funkcí nastavení tisku pomocí knihovny Aspose.Cells v Ja
    - Zkontrolujte nastavení tisku, jako je velikost stránky, orientace a okraje, abyste se ujistili, že odpovídají vašim očekáváním.
 4. **Je Aspose.Cells vhodný pro rozsáhlé zpracování v Excelu?**
    - Rozhodně! Je navržen pro efektivní zpracování velkých datových sad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

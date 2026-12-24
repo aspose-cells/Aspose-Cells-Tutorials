@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل ورقة العمل داخل المصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -91,11 +85,3 @@ Aspose.Cells هي مكتبة .NET قوية مصممة لقراءة ملفات Ex
 يدعم Aspose.Cells تنسيقات Excel المختلفة، بما في ذلك XLS، وXLSX، وCSV، وغيرها الكثير.
 ### هل هناك نسخة مجانية من Aspose.Cells؟  
 نعم، يوفر Aspose.Cells نسخة تجريبية مجانية يمكنك استكشافها قبل الشراء. تحقق من [رابط التجربة المجانية](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитить или снять защиту паролем общую книгу
 
 ## Введение
@@ -87,11 +81,3 @@ Aspose.Cells предоставляет бесплатную пробную ве
 Больше примеров и подробную документацию вы можете найти на сайте [Страница документации Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Что делать, если у меня возникнут проблемы со службой поддержки?
 Если у вас возникнут какие-либо проблемы, не стесняйтесь посетить [Форум Aspose](https://forum.aspose.com/c/cells/9) для поддержки сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

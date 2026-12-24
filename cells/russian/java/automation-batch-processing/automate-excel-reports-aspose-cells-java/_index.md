@@ -12,12 +12,6 @@ url: /ru/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Создание KPI‑дашборда в Excel – значки светофора с Aspose.Cells Java  
 
 Excel остаётся основным инструментом для KPI‑дашбордов, но ручное добавление значков светофора, настройка ширины столбцов и поддержание производительности файла – настоящая головная боль. В этом руководстве вы **создадите KPI‑дашборд в Excel** с нуля с помощью Aspose.Cells for Java, научитесь динамически настраивать ширину столбцов, применять значки условного форматирования и эффективно работать с большими файлами Excel. К концу вы получите готовую к использованию книгу, которую можно сохранить одной строкой кода Java.  
@@ -224,11 +218,3 @@ A5: Пройдитесь по ячейкам каждого столбца, вы
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

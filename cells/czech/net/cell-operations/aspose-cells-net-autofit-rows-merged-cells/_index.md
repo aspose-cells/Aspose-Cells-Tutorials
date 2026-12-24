@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatického přizpůsobení řádků ve sloučených buňkách pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -209,11 +202,3 @@ Postupujte podle našeho průvodce nastavením a prozkoumejte [Dokumentace Aspos
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatným stažením zkušební verze.
 - **Dočasná licence**Požádejte o rozšířené testovací možnosti.
 - **Podpora**Zapojte se do diskusí nebo vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

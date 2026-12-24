@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Baris dan Kolom
 
 ## Bevezetés
@@ -94,10 +88,3 @@ Panduan langkah demi langkah menggunakan WRAPCOLS untuk membagi satu baris menja
 Pelajari cara menambahkan beberapa baris sekaligus di GridJs dengan cepat melalui contoh kode praktis.
 ### [Cara menghapus baris dari tabel Excel dengan C#](./how-to-delete-rows-from-excel-table-with-c/)
 Panduan langkah demi langkah untuk menghapus baris dari tabel Excel menggunakan C# dengan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

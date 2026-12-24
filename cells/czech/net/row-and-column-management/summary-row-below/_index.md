@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte níže uvedený souhrnný řádek pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -80,12 +74,3 @@ Rozhodně! Můžete seskupit libovolný počet řádků. Stačí upravit paramet
 Podporuje různé formáty včetně XLSX, XLS, CSV a dalších.
 ### Kde najdu více informací o Aspose.Cells?  
 Můžete navštívit [dokumentace](https://reference.aspose.com/cells/net/) pro podrobné návody a reference API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

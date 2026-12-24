@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Protégez vos feuilles de calcul Excel avec Aspose.Cells pour .NET : un guide complet
 
 ## Introduction
@@ -196,11 +189,3 @@ Pour une exploration plus approfondie et une documentation détaillée sur Aspos
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce guide vous permettra de mettre en œuvre des mesures de sécurité robustes pour vos fichiers Excel avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

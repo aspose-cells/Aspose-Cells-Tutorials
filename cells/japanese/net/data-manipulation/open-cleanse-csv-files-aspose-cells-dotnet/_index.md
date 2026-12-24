@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して CSV ファイルを開き、クレンジングする方法 (データ操作)
 
 ## 導入
@@ -166,11 +159,3 @@ Aspose.Cells for .NET を使ってCSVファイルを開き、クレンジング�
 - **無料トライアル:** [始める](https://releases.aspose.com/cells/net/)
 - **一時ライセンス:** [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [質問する](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

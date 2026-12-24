@@ -30,10 +30,6 @@ title: Criar Nova Pasta de Trabalho em Java – Guia Passo a Passo
 url: /pt/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho em Java – Guia de Programação Completo
 
 Já se perguntou como **criar uma nova pasta de trabalho** em Java sem lidar com fluxos de arquivos de baixo nível? Você não está sozinho. Seja construindo um mecanismo de relatórios ou precisando gerar um arquivo Excel específico de um projeto, a capacidade de criar programaticamente uma pasta de trabalho Excel é uma habilidade indispensável.  
@@ -206,8 +202,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

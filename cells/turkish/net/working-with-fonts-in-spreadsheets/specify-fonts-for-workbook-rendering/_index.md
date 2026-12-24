@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Oluşturma için Yazı Tiplerini Belirleyin
 
 ## giriiş
@@ -99,11 +93,3 @@ Genel olarak evet! Sisteminizde yüklü olan veya özel font klasörünüzde bul
 Yazı tipi klasörünü belirtmezseniz veya klasör yanlışsa, çıktı PDF'i istenen yazı tiplerini düzgün bir şekilde gösteremeyebilir.
 ### Aspose.Cells için nasıl destek alabilirim?  
 Desteğe erişebilir veya soru sorabilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

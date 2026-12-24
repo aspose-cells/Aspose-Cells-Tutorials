@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自定义 Excel 主题：程序员综合指南
 
 ## 介绍
@@ -156,11 +149,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - **免费试用：** 开始试用以评估功能 [Aspose 免费试用](https://releases.aspose.com/cells/net/)
 
 使用 Aspose.Cells for .NET 在 Excel 中实现自定义主题可以彻底改变您的数据呈现方式。立即尝试，见证您的项目成果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

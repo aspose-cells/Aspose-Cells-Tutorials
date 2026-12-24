@@ -72,12 +72,6 @@ url: /id/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggabungkan sel menggunakan fungsi teks Excel di Java
 
 Dalam tutorial ini Anda akan menemukan **cara menggabungkan sel** dan bekerja dengan fungsi teks Excel penting lainnya dengan menggunakan API Aspose.Cells untuk Java. Apakah Anda perlu menggabungkan nama, membuat URL dinamis, atau membersihkan data yang diimpor, menguasai fungsi-fungsi ini akan membuat spreadsheet Anda jauh lebih kuat dan kode Java Anda lebih bersih.
@@ -270,12 +264,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Cara Mengonversi Teks ke Angka di Excel Menggunakan Aspose.Cells untuk Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Menguasai Manipulasi Sel Workbook dengan Aspose.Cells di Java: Panduan Lengkap Otomasi Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Menguasai Fungsi Add-In Excel dengan Aspose.Cells untuk Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

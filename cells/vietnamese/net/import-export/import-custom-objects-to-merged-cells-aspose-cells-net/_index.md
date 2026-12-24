@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Nhập các đối tượng tùy chỉnh vào các ô đã hợp nhất
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách nh�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Chúc bạn viết code vui vẻ và khám phá toàn bộ tiềm năng của Aspose.Cells cho các ứng dụng .NET của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

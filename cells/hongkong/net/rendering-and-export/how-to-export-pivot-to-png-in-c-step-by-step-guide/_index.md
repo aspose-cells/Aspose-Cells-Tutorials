@@ -20,10 +20,6 @@ title: 如何在 C# 中將 Pivot 匯出為 PNG – 步驟指南
 url: /zh-hant/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將樞紐分析表匯出為 PNG – 完整教學
 
 有沒有想過 **如何將樞紐分析表** 從 Excel 工作表匯出成清晰的 PNG 檔案？你並不是唯一有此需求的人——開發者常常需要快速取得樞紐分析表的視覺圖像，用於報表、儀表板或電子郵件附件。好消息是？只要使用 Aspose.Cells，你就能載入 Excel 活頁簿、取得第一個樞紐分析表、將它轉成影像，並 **儲存樞紐分析表影像**，只需幾行 C# 程式碼。
@@ -236,8 +232,3 @@ Pivot exported successfully → YOUR_DIRECTORY\pivot.png
 ---
 
 ![如何匯出樞紐分析表範例輸出](assets/pivot-export-example.png "如何匯出樞紐分析表範例輸出")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

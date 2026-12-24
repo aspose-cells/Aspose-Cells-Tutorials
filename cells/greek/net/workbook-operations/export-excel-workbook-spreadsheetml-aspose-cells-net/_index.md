@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή βιβλίων εργασίας Excel σε SpreadsheetML χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -143,11 +136,3 @@ workbook.Save(dataDir + "output.xml", SaveFormat.SpreadsheetML);
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να επικοινωνήσετε στο φόρουμ υποστήριξης εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα ή έχετε περαιτέρω ερωτήσεις. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

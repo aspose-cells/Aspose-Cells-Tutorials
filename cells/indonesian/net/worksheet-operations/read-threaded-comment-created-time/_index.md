@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A témaként kapcsolódó megjegyzések létrehozási idejének olvasása a munkalapon
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Igen, ingyenesen kipróbálhatja az Aspose.Cells-t a következő címen: [ingyen
 Természetesen! Módosíthatod a cellahivatkozást a `GetThreadedComments` módszer a megjegyzések eléréséhez bármely cellából.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a következőt: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

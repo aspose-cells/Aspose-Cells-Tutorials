@@ -57,10 +57,6 @@ title: Wie man ein Arbeitsblatt in Java präzise als CSV exportiert
 url: /de/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt mit Präzision nach CSV exportieren in Java
 
 Wenn Sie **ein Arbeitsblatt nach CSV exportieren** möchten und dabei die Anzahl signifikanter Stellen steuern wollen, zeigt Ihnen diese Anleitung genau, wie Sie dies mit Aspose.Cells für Java erledigen. Sie lernen, wie Sie eine Excel‑Datei laden, die gewünschte Präzision festlegen und **die Arbeitsmappe als CSV speichern** in wenigen einfachen Schritten.
@@ -221,14 +217,8 @@ Viel Spaß beim Coden und genießen Sie die präzisionsgesteuerten CSV‑Exporte
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Export CSV with Java – Set Significant Digits & Export Range to CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

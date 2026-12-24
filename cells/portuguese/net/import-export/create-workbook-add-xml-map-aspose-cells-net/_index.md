@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar uma pasta de trabalho e adicionar um mapa XML dentro dela usando Aspose.Cells .NET
 
 ## Introdução
@@ -185,11 +178,3 @@ Seguindo este tutorial, você aprendeu a criar uma nova pasta de trabalho do Exc
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao utilizar esses recursos, você pode explorar ainda mais as funcionalidades do Aspose.Cells e aprimorar seus recursos de gerenciamento de dados em aplicativos .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

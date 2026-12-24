@@ -54,10 +54,6 @@ title: Java와 Aspose.Cells를 사용하여 Excel에서 txt를 내보내는 방�
 url: /ko/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Cells를 사용하여 Excel에서 txt 내보내는 방법
 
 Excel 워크북에서 **txt 내보내는 방법**이 필요하다면, 이 가이드는 완전한 솔루션을 제공합니다. 중요한 자릿수를 설정하고, 중요한 자릿수를 유지하며, 마지막으로 몇 줄의 Java 코드만으로 워크북을 txt로 저장하는 방법을 확인할 수 있습니다.
@@ -241,8 +237,3 @@ txtOptions.setEnableMemoryOptimization(true);
 - [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [How to export Excel to TXT with limited significant digits using Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [Set Custom Cell Separator – Export Excel Table to TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

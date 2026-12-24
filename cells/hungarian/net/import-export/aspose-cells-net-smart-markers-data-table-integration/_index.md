@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Intelligens jelölők és adattábla-integráció
 
 ## Bevezetés
@@ -211,11 +204,3 @@ V: Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/tempo
 - **Letöltés**Szerezd meg az Aspose.Cells legújabb verzióját innen: [ezt a linket](https://releases.aspose.com/cells/net/).
 - **Vásárlás**Fedezze fel a licencelési lehetőségeket a következő címen: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval a funkciók felfedezését [itt](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

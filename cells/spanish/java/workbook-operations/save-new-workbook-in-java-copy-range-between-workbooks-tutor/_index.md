@@ -38,10 +38,6 @@ title: Guardar nuevo libro de trabajo en Java – Tutorial para copiar rango ent
 url: /es/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar nuevo libro de trabajo en Java – Tutorial de copiar rango entre libros de trabajo
 
 ¿Alguna vez necesitaste **save new workbook** después de mover datos de un archivo Excel a otro, pero no estabas seguro de cómo mantener el estilo original? No estás solo. En muchas aplicaciones empresariales tenemos que **transfer Excel range** de una plantilla a un archivo generado por el usuario, y el truco es asegurarse de que el formato sobreviva al traslado.
@@ -213,8 +209,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo implementar un rango nombrado con alcance de libro de trabajo en Aspose.Cells Java para una mejor gestión de datos Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Guardar libro de trabajo Excel con Aspose.Cells para Java – Guía completa](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Guardar archivo Excel Java con Aspose.Cells – Dominando la automatización de libros de trabajo](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

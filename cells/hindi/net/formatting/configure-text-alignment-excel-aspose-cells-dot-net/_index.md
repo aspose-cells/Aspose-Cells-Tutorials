@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्ट संरेखण कैसे सेट करें
 
 ## परिचय
@@ -165,11 +158,3 @@ workbook.Save(dataDir + "formatted_book1.xls", SaveFormat.Excel97To2003);
 - **सहयता मंच:** [एस्पोज सेल्स फोरम](https://forum.aspose.com/c/cells/9)
 
 अब जब आप .NET के लिए Aspose.Cells का उपयोग करके Excel में पाठ संरेखण के ज्ञान से लैस हैं, तो इन कौशलों को अपनी परियोजनाओं में लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

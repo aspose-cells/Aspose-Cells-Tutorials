@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du format des champs de page par programmation dans .NET
 
 ## Introduction
@@ -116,11 +110,3 @@ Oui, Aspose.Cells est une bibliothèque autonome qui ne nécessite pas l’insta
 Vous pouvez accéder à une assistance détaillée et à des forums sur [Assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Comment puis-je obtenir un permis temporaire ?
 Vous pouvez acquérir une licence temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

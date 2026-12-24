@@ -24,10 +24,6 @@ title: Как вставить строки в GridJs – быстро доба
 url: /ru/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставлять строки в GridJs – быстро добавлять несколько строк
 
 Когда‑то задавались вопросом **как вставлять строки** в data‑grid GridJs без написания бесконечного цикла? Вы не одиноки. Во многих корпоративных приложениях наступает момент, когда нужно освободить место для массового импорта, шаблона или просто заполнителя для будущих данных. Хорошая новость: GridJs предоставляет один метод, который делает всю тяжёлую работу за вас.
@@ -205,8 +201,3 @@ namespace GridJsDemo
 Что дальше? Попробуйте сочетать эту технику с массовым импортом данных из CSV‑файлов или экспериментировать с условным созданием строк на основе ввода пользователя. Если интересует удаление строк, сортировка или условное форматирование, это естественные продолжения того же API.
 
 Счастливого кодинга, и пусть ваши сетки всегда имеют идеальный размер!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

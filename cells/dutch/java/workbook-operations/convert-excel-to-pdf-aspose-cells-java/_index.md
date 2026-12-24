@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel naar PDF converteren in Java met Aspose.Cells: een stapsgewijze handleiding
 
 ## Invoering
@@ -195,11 +188,3 @@ A5: Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden, onvoldoe
 - **Aankoop:** [Koop Aspose-producten](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Probeer Aspose Cells gratis](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

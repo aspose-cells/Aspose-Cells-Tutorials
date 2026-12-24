@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS ve XLSX Biçimleri Tarafından Desteklenen Maksimum Satır ve Sütunları Bul
 
 ## giriiş
@@ -86,12 +80,3 @@ XLSX (Excel 2007 ve sonrası) biçimi tarafından desteklenen maksimum satır sa
 XLSX (Excel 2007 ve sonrası) biçimi tarafından desteklenen maksimum sütun sayısı 16.384'tür.
 ### Aspose.Cells for .NET kitaplığını diğer Excel dosya formatlarıyla çalışmak için kullanabilir miyim?
 Evet, Aspose.Cells for .NET kitaplığı XLS, XLSX, ODS ve daha fazlası dahil olmak üzere çok çeşitli Excel dosya biçimlerini destekler. [belgeleme](https://reference.aspose.com/cells/net/) Mevcut özellikler ve işlevler hakkında bilgi edinmek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

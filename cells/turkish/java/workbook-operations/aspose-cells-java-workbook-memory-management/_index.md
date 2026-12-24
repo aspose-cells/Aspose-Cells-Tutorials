@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Bellekte Verimli Çalışma Kitabı Yönetimi
 
 ## giriiş
@@ -188,11 +181,3 @@ Daha fazla araştırma yapmanızı ve bu çözümleri kendi Java uygulamaların�
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)
 - [Lisans Satın Al](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

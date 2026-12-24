@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operaciones con libros de trabajo en Aspose.Cells .NET: una guía completa para cargar libros de trabajo y rastrear precedentes de celdas
 
 ## Introducción
@@ -148,11 +141,3 @@ A lo largo de esta guía, hemos explorado cómo Aspose.Cells para .NET simplific
 - [Licencia de prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

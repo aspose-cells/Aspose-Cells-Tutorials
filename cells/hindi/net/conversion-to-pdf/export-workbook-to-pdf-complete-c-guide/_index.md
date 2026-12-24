@@ -25,10 +25,6 @@ title: वर्कबुक को PDF में निर्यात कर�
 url: /hi/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक को PDF में निर्यात करें – पूर्ण C# गाइड
 
 Export workbook to PDF एक सामान्य आवश्यकता है जब आपको रिपोर्ट्स को उन हितधारकों के साथ साझा करना होता है जिनके पास Excel स्थापित नहीं हो सकता। इस ट्यूटोरियल में हम आपको दिखाएंगे कि कैसे **export charts to PowerPoint**, **pivot table worksheet** को कॉपी करें, और फ़ॉन्ट एम्बेड करें ताकि PDF आपके स्क्रीन पर दिखने वाले डिज़ाइन के बिल्कुल समान दिखे।  
@@ -223,8 +219,3 @@ reportWorkbook.Save(@"C:\Temp\CustomFontReport.pdf", pdfOpts);
 
 - **Dynamic Data Sources** – सीखें कैसे JSON या DataTable को Smart Markers में फ़ीड करें रीयल‑टाइम रिपोर्टिंग के लिए।  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

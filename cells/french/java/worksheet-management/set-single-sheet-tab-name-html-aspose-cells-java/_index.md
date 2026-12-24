@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir un nom d'onglet pour une seule feuille en HTML avec Aspose.Cells Java
 
 ## Introduction
@@ -176,11 +169,3 @@ Pensez à essayer cette solution pour voir comment elle peut rationaliser vos fl
 - **Licence d'achat :** Obtenez une licence complète auprès de [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** Commencez par un essai gratuit ou demandez une licence temporaire à [Licences Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** Rejoignez les discussions et obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sửa đổi & Xác minh Nhãn Đối tượng OLE trong Excel bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -239,11 +232,3 @@ Aspose.Cells for Java không chỉ là sửa đổi nhãn đối tượng OLE. K
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách sửa đổi và xác minh nhãn đối tượng OLE bằng Aspose.Cells for Java. Những kỹ năng này sẽ giúp bạn quản lý các tệp Excel hiệu quả hơn trong nhiều tình huống chuyên nghiệp khác nhau. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng khác của Aspose.Cells để mở khóa tiềm năng lớn hơn nữa trong các tác vụ quản lý dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

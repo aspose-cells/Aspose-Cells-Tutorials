@@ -24,10 +24,6 @@ title: Excel exportálása PowerPointba – Teljes C# útmutató
 url: /hu/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása PowerPointba – Teljes C# útmutató
 
 Szükséged van **Excel exportálására PowerPointba**? Jó helyen jársz. Akár heti értékesítési prezentációt építesz, akár jelentéskészítő folyamatot automatizálsz, egy Excel munkalap PowerPoint diavetítésévé alakítása órákat takaríthat meg a másolás‑beillesztés munkájában.  
@@ -240,8 +236,3 @@ Most megtanultad, hogyan **exportálj Excelből PowerPointba**, miközben pontos
 Futtasd a kódot, finomítsd a nyomtatási területet, és nézd meg, ahogy az Excel adataid varázslatosan megjelennek PowerPointban – manuális másolás‑beillesztés nélkül. Ha problémába ütközöl, nézd meg az Aspose.Cells dokumentációját vagy hagyj megjegyzést alább. Boldog kódolást!  
 
 ![Diagram az Excel exportálásáról PowerPointba](/images/export-excel-to-powerpoint.png "Diagram az Excel exportálásáról PowerPointba")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: كيفية تكرار العناصر في إكسل – إنشاء صفو�
 url: /ar/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار العناصر في Excel – إنشاء صفوف ديناميكية باستخدام C#
 
 هل تساءلت يومًا **كيف تُكرر العناصر في Excel** دون الحاجة إلى نسخ الصفوف يدويًا؟ ربما لديك قائمة طلبات، كل طلب يحتوي على عدة بنود، وتحتاج إلى ورقة عمل مرتبة تتوسع تلقائيًا. في هذا الدرس ستشاهد ذلك بالضبط: سنُولِّد صفوف Excel ديناميكيًا ونُـ“populate an Excel template C#” باستخدام ميزة Smart Marker القوية في Aspose.Cells.
@@ -229,8 +225,3 @@ new { Name = "Banana", Price = 0.59M }
 إذا وجدت هذا الدليل مفيدًا، أعطه نجمة على GitHub، شاركه مع زملائك، أو اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بقوة توليد Excel الآلي! 
 
 ![Screenshot of generated Excel rows showing how to repeat items in Excel](/images/repeat-items-excel.png "how to repeat items in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen des Arbeitsmappendesigns mit SmartMarkers in Aspose.Cells .NET
 
 ## Einführung
@@ -205,11 +198,3 @@ Erwägen Sie die Verarbeitung von Arbeitsmappen in kleineren Stapeln und die Ver
 
 **F3: Kann ich SmartMarkers für andere Dateiformate als Excel verwenden?**
 Aspose.Cells ist in erster Linie für Excel-Dateien konzipiert. Sie können jedoch auch andere Dateiformate in Excel konvertieren, bevor Sie SmartMarkers anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

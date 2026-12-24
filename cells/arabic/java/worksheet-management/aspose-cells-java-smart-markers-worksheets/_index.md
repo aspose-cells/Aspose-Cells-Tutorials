@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: استخدام العلامات الذكية للبيانات الديناميكية في أوراق العمل
 
 أهلاً بكم في الدليل الشامل حول كيفية تسخير قوة Aspose.Cells لجافا لتطبيق علامات ذكية والوصول إلى جداول العمل بسلاسة. في هذا البرنامج التعليمي، سنستكشف كيفية أتمتة إنشاء ملفات Excel ببيانات ديناميكية باستخدام ميزات Aspose.Cells القوية.
@@ -204,11 +197,3 @@ A3: فكر في استخدام واجهات برمجة التطبيقات الم
 - **نسخة تجريبية مجانية**: [تنزيلات تجريبية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

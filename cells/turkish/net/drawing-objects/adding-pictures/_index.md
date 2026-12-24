@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel Dosyaları Oluşturun ve Kaydedin
 Bu eğitim, yeni bir Excel dosyasını programatik olarak oluşturmak için Aspose.Cells for .NET'i nasıl kullanacağınızı gösterir. Bir dizinin varlığını kontrol etmeyi, bir Çalışma Kitabı nesnesi oluşturmayı, bir çalışma sayfası eklemeyi, belirli bir hücreye bir resim eklemeyi ve dosyayı istediğiniz yola kaydetmeyi öğreneceksiniz. Excel otomasyon görevlerinizi geliştirmeye başlamak için sağlanan basit kod parçacığını izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 1. Aspose.Cells'i yükleyin: Aspose.Cells kütüphanesinin yüklü olduğundan emin olun. Bunu NuGet Paket Yöneticisi'ni kullanarak şu komutu çalıştırarak yapabilirsiniz:
    ```
@@ -35,11 +24,3 @@ Bu eğitim, yeni bir Excel dosyasını programatik olarak oluşturmak için Aspo
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

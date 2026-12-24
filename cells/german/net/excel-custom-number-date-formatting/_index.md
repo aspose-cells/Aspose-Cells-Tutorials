@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte Zahlen- und Datumsformatierung in Excel
 
 ## Einführung
@@ -106,10 +100,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe in C# e
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET das Datumsformat einer Excel‑Spalte festlegen und Daten aus einer DataTable exportieren.
 ### [Japanische Kalenderkonvertierung in C# – Vollständiger Leitfaden](./japanese-calendar-conversion-in-c-full-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET japanische Kalenderdaten in C# konvertieren und verarbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

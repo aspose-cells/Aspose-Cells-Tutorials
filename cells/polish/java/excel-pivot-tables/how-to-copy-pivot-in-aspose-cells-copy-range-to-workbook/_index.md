@@ -58,10 +58,6 @@ title: Jak skopiować tabelę przestawną w Aspose.Cells – skopiuj zakres do s
 url: /pl/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną w Aspose.Cells – kopiowanie zakresu do skoroszytu
 
 Jeśli potrzebujesz **jak skopiować tabelę przestawną** w pliku Excel przy użyciu Aspose.Cells, ten przewodnik pokaże Ci dokładny proces. Po zakończeniu samouczka będziesz w stanie **skopiować zakres do skoroszytu**, zachowując definicję tabeli przestawnej.
@@ -207,8 +203,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Jak wdrożyć segmentatory w tabelach przestawnych przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

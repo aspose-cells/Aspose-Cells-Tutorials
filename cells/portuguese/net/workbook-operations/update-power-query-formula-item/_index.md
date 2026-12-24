@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar item de fórmula do Power Query na pasta de trabalho
 
 ## Introdução
@@ -90,12 +84,3 @@ O processo descrito se concentra na atualização de itens do Power Query, porta
 Consulte a documentação para obter orientações e exemplos abrangentes. Visite o [documentação](https://reference.aspose.com/cells/net/).
 ### Como posso relatar bugs ou problemas com o Aspose.Cells?
 Você pode entrar em contato com o fórum de suporte deles para obter assistência sobre qualquer problema que encontrar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

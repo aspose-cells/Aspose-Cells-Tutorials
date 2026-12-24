@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Verimli CSV'den JSON'a Dönüştürme
 
 ## giriiş
@@ -177,11 +170,3 @@ Bu kılavuzu takip ederek, Java için Aspose.Cells kullanarak CSV'yi JSON'a dön
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

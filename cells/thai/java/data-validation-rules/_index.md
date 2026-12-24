@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กฎการตรวจสอบข้อมูล
-
 
 ## ทำความเข้าใจกฎการตรวจสอบข้อมูล
 กฎการตรวจสอบข้อมูลเป็นส่วนสำคัญของการสร้างและจัดการแผ่นงาน Excel ด้วย Aspose.Cells สำหรับ Java คุณสามารถพัฒนาทักษะ Excel ของคุณและรับรองความถูกต้องของข้อมูลได้อย่างง่ายดาย ในชุดบทช่วยสอนนี้ เราจะเจาะลึกเข้าไปในโลกของกฎการตรวจสอบข้อมูลและแนะนำคุณตลอดทุกขั้นตอนของกระบวนการ
@@ -44,11 +37,3 @@ Aspose.Cells ช่วยให้คุณสามารถสร้างก�
 เรียนรู้วิธีนำการตรวจสอบข้อมูลแบบมีเงื่อนไขมาใช้โดยใช้ Aspose.Cells สำหรับ Java คำแนะนำแบบทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการจัดการข้อมูลอย่างแม่นยำในสเปรดชีต Excel
 ### [ป้อนข้อความในการตรวจสอบข้อมูล](./input-message-in-data-validation/)
 เรียนรู้วิธีปรับปรุงการตรวจสอบข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ดเพื่อปรับปรุงความแม่นยำของข้อมูลและคำแนะนำสำหรับผู้ใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

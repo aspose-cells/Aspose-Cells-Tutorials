@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera anpassad pappersstorlek i kalkylblad för rendering
 
 ## Introduktion
@@ -95,11 +89,3 @@ Du kan spara din arbetsbok i olika format, inklusive XLSX, XLS och PDF, bland an
 Aspose.Cells erbjuder en gratis provperiod; dock krävs köp av en licens för fortsatt användning efter provperioden. Du kan utforska mer [här](https://purchase.aspose.com/buy).
 ### Var kan jag få stöd om jag stöter på problem?
 Du kan få stöd och engagera dig i samhället på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

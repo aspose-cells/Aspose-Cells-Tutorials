@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna hlavních mřížkových čar v grafu
 
 ## Zavedení
@@ -199,11 +193,3 @@ Aspose.Cells podporuje více formátů souborů, včetně XLSX, XLS, CSV a dalš
 
 ### Kde najdu dokumentaci k Aspose.Cells?  
 Podrobnou dokumentaci si můžete prohlédnout na adrese [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /th/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิกระดิกแบบไดนามิกด้วย Java โดยใช้ไลบรารี Aspose.Cells
 
 ## บทนำ
@@ -316,10 +312,3 @@ A: ใช่, Aspose.Cells for Java รองรับ Java 8 และเว�
 - [สร้างแผนภูมิ Excel แบบไดนามิกด้วย Aspose.Cells Java: คู่มือเชิงลึกสำหรับนักพัฒนา](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [เชี่ยวชาญ Pivot Charts ใน Java: สร้างการแสดงผล Excel แบบไดนามิกด้วย Aspose.Cells](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
 - [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells Java และ Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

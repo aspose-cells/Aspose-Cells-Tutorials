@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie eine Zusammenfassungszeile rechts mit Aspose.Cells für .NET
 
 ## Einführung
@@ -94,11 +88,3 @@ Aspose.Cells kann mit verschiedenen Excel-Formaten arbeiten, darunter XLS, XLSX,
 Sie erhalten Unterstützung durch den Besuch der [Aspose.Cells Support-Forum](https://forum.aspose.com/c/cells/9).
 ### Kann ich mit Aspose.Cells Diagramme erstellen?
 Absolut! Aspose.Cells unterstützt die Erstellung einer Vielzahl von Diagrammen, mit denen Sie Ihre Daten effektiv visualisieren können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

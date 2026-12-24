@@ -44,10 +44,6 @@ title: แปลงไฟล์ Excel Workbook เป็น CSV – คู่ม
 url: /th/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel Workbook เป็น CSV – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะ **แปลง Excel workbook เป็น CSV** อย่างไรโดยไม่สูญเสียความแม่นยำที่คุณต้องการ? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายาม *write Excel data to CSV file* แล้วได้ตัวเลขที่บิดเบี้ยวหรือเครื่องหมายคั่นที่เสียหาย
@@ -236,8 +232,3 @@ ID,Amount
 - [แปลง Excel เป็น CSV ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [วิธีแปลงไฟล์ Excel เป็น MHTML ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [วิธีแปลงแผ่น Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

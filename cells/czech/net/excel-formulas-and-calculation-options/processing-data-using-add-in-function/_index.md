@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování dat pomocí doplňkových funkcí v Excelu
 
 ## Zavedení
@@ -115,11 +109,3 @@ Rozhodně! Můžete získat bezplatnou zkušební verzi Aspose.Cells. [zde](http
 Podporu pro Aspose.Cells můžete najít prostřednictvím jejich [fórum podpory](https://forum.aspose.com/c/cells/9).
 ### Kde si mohu koupit Aspose.Cells?
 Aspose.Cells si můžete zakoupit přímo z webových stránek [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

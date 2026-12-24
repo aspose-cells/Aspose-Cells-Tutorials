@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация пользовательских фильтров в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -165,11 +158,3 @@ A5: Фильтрация больших наборов данных может �
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению автоматизации Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

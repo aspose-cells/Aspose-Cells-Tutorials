@@ -49,10 +49,6 @@ title: How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide
 url: /net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide
 
 Ever wondered **how to link sheets** in Excel without manually copying rows or writing endless VBA loops? You're not alone. Most developers hit a wall when they need a clean master‑detail report that stays in sync as data changes. The good news? SmartMarkerProcessor does the heavy lifting for you, turning a few lines of C# into a fully‑fledged master‑detail workbook.
@@ -212,14 +208,8 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master External Link Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Master Dynamic Excel Reports Using Aspose.Cells Java&#58; Named Ranges & Complex Formulas](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

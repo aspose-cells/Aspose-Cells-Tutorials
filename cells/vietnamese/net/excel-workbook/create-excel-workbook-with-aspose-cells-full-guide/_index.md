@@ -31,10 +31,6 @@ title: Tạo Sổ làm việc Excel với Aspose.Cells – Hướng dẫn đầy
 url: /vi/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Excel – Hướng Dẫn Đầy Đủ Aspose.Cells
 
 Bạn đã bao giờ **tạo excel workbook** bằng mã và gặp khó khăn khi kết quả trông đơn giản hoặc file PDF mất phông chữ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như báo cáo doanh thu hàng tháng hoặc bảng điều khiển tài chính tự động—bạn cần một bảng tính được trình bày chuyên nghiệp **và** một PDF tuân thủ thương hiệu công ty.  
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

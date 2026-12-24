@@ -32,10 +32,6 @@ title: JavaのExcel処理でexpand関数を使用する方法
 url: /ja/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Excel 処理で EXPAND 関数を使用する方法
 
 Java で Excel ファイルを扱う際に **expand 関数の使い方** が必要な場合、このガイドが具体的に示します。チュートリアルの最後までに、`EXPAND` 公式を使ってセル範囲を動的に拡張する Excel ファイルの読み書きができるようになります。
@@ -217,7 +213,6 @@ public class ExpandFunctionDemo {
 
 *ハッピーコーディング！*
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -225,8 +220,3 @@ public class ExpandFunctionDemo {
 - [Java Excel ワークブックで SEQUENCE を使用する方法 – ステップバイステップガイド](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [Java で WRAPCOLS を使用する方法 – 完全な Excel WRAPCOLS 例](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Java で Excel の Reduce を使用する方法 – ラムダ数式ガイド](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

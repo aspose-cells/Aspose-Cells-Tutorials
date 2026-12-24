@@ -61,10 +61,6 @@ title: Atur format nomor sel dan konversi tanggal Jepang di C#
 url: /id/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur format nomor sel dan konversi tanggal Jepang di C#
 
 Jika Anda perlu **set cell number format** dalam proyek otomatisasi Excel C#, panduan ini menunjukkan cara **apply Excel date format** dan melakukan **C# Excel date conversion** untuk tanggal era Jepang. Anda akan mendapatkan contoh lengkap yang dapat dijalankan yang mengonversi string era Reiwa (mis., `R3/04/01`) menjadi tanggal Gregorian `2021‑04‑01`.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [atur format tanggal excel di C# – Panduan Lengkap Langkah‑per‑Langkah](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Cara menerapkan format nomor excel dengan Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Cara menerapkan format nomor khusus excel di C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

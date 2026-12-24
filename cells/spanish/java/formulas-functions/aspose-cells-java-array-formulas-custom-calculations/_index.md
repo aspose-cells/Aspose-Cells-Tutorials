@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando fórmulas matriciales y cálculos personalizados con Aspose.Cells Java
 
 ## Introducción
@@ -233,11 +226,3 @@ Ya domina la creación de fórmulas matriciales, la aplicación de estilos numé
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Comprar una licencia](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

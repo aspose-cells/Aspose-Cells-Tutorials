@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 标题：使用 Aspose.Cells 在 Java 中实现自定义图表本地化
 
 ## 介绍
@@ -196,11 +189,3 @@ public void localizeChart(Chart chart) {
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells 开始有效地本地化图表，增强 Java 应用程序的覆盖面和影响力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

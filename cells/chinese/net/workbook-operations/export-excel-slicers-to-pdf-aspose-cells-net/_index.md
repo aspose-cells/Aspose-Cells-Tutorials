@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将 Excel 切片器导出为 PDF
 ## 介绍
 还在为如何高效地将 Excel 切片器导出为 PDF 格式而苦恼吗？本指南将助您一臂之力！借助 .NET 中的 Aspose.Cells 库，将 Excel 切片器导出为 PDF 非常简单。在本教程中，我们将探索如何使用 Aspose.Cells for .NET 简化您的文档转换流程。
@@ -100,11 +93,3 @@ workbook.Save(OutputDir + "SampleSlicerChart.pdf", SaveFormat.Pdf);
 - **免费试用**： [免费试用 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

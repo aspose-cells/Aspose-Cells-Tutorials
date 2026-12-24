@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Migliora la visualizzazione di Excel: applica effetti di riflessione alle forme utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -189,12 +182,3 @@ A5: Visita il forum di Aspose e i link alla documentazione forniti nella sezione
 - **Prova gratuita:** [Prova Aspose gratuitamente](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bereik- en adresberekening
 
 ## Invoering
@@ -27,17 +21,8 @@ Heb je ooit meerdere niet-aangrenzende cellen willen combineren tot één bereik
 
 Laten we het nu hebben over de basisprincipes van bereikmanipulatie! Ben je ooit verdwaald geraakt in een zee van data en had je moeite om te volgen waar alles zich bevindt? De tutorial over [Adres, celaantal en offset voor het volledige Excel-bereik ophalen](./get-address-cell-count-and-offset-for-entire-excel-range/) is ontworpen om je te helpen weer grip te krijgen op Excel. We leggen uit hoe je het adres van een bereik ophaalt, het aantal cellen telt dat het beslaat en snel en nauwkeurig offsets berekent. Zie het als een gps voor je gegevens: je hoeft niet meer te raden waar alles zich bevindt. Aan het einde van deze handleiding begrijp je niet alleen de theorie, maar kun je ook zelf aan de slag met praktische voorbeelden die praktische toepassingen laten zien.
 
-
 ## Zelfstudies voor Excel-bereik- en adresberekening
 ### [Een verenigd celbereik maken in Excel](./create-union-range-of-cells-in-excel/)
 Leer hoe je in eenvoudige stappen een cellenbereik in Excel kunt maken met Aspose.Cells voor .NET. Verbeter je Excel-vaardigheden met behulp van programma's.
 ### [Adres, celaantal en offset voor het volledige Excel-bereik ophalen](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Leer hoe u Excel-bereiken kunt bewerken met Aspose.Cells voor .NET. Krijg inzicht in adressen, offsets en meer met onze eenvoudige tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

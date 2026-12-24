@@ -52,10 +52,6 @@ title: Kopírování řádků z jednoho listu do druhého – kompletní průvod
 url: /cs/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování řádků z jednoho listu do druhého – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **kopírovat řádky z jednoho listu do druhého**, ale nebyli jste si jisti, jak zachovat vzorce a kontingenční tabulky? Nejste v tom sami. V mnoha reportingových pipelinech musíme vyjmout část dat z hlavního listu a vložit ji do nového sešitu pro další zpracování. Dobrá zpráva? S Aspose.Cells to můžete provést programově a celá operace zabere jen několik řádků.  
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)  
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)  
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

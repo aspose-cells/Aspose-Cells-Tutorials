@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelişmiş Grafik İşlemleri
 
 ## giriiş
@@ -75,11 +69,3 @@ Veri görselleştirmesini geliştirmek için mükemmel olan ayrıntılı, adım 
 Bu detaylı adım adım eğitimle Aspose.Cells for .NET'te grafik serilerinin değer biçimi kodunun nasıl ayarlanacağını öğrenin. Yeni başlayanlar için mükemmel.
 ### [Sparklines'ı Kullanma](./using-sparklines/)
 Aspose.Cells for .NET ile Excel'de kıvılcım çizgilerini etkili bir şekilde nasıl kullanacağınızı öğrenin. Sorunsuz bir deneyim için adım adım kılavuz dahildir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

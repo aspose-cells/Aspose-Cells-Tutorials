@@ -24,10 +24,6 @@ title: Cómo exportar datos de Excel – guía paso a paso en C#
 url: /es/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar datos de Excel – Guía completa de C#
 
 ¿Alguna vez te has preguntado **cómo exportar Excel** sin abrir la hoja de cálculo manualmente? Tal vez necesites volcar una tabla a un archivo de texto simple para un sistema heredado, o quieras una exportación rápida a CSV para tuberías de análisis de datos. En este tutorial recorreremos una solución práctica, de extremo a extremo, que **escribe una cadena en un archivo** y te muestra exactamente cómo **convertir tabla de Excel** a un formato de texto delimitado usando C#.
@@ -229,8 +225,3 @@ Siéntete libre de experimentar—cambia el delimitador, incluye encabezados o r
 ¿Tienes más escenarios que te gustaría abordar? Tal vez necesites **escribir cadena en archivo** de forma asíncrona, o quieras comprimir la salida al vuelo. Consulta nuestros próximos tutoriales sobre *E/S de archivos asíncrona en C#* y *comprimir archivos con .NET* para mantener el impulso.
 
 ¡Feliz codificación! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

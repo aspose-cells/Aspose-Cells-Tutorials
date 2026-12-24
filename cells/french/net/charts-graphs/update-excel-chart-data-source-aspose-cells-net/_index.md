@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modifier la source de données d'un graphique Excel à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -175,11 +168,3 @@ Prêt à appliquer vos connaissances ? Mettez ces solutions en pratique dans vo
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour améliorer votre compréhension et l'application d'Aspose.Cells dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

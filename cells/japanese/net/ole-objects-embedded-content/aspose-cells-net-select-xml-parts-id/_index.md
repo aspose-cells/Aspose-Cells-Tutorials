@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: ID でカスタム XML パーツを選択する
 
 ## 導入
@@ -200,11 +193,3 @@ A: インジェクション攻撃やデータ破損を防ぐために、XML デ�
 - **サポートフォーラム**会話に参加しましょう [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET をマスターする旅に乗り出し、Excel データ管理の新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

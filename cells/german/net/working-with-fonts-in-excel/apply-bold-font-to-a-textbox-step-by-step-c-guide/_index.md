@@ -24,10 +24,6 @@ title: Fette Schrift auf ein Textfeld anwenden – Schritt‑für‑Schritt C#�
 url: /de/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fettschrift auf ein Textfeld anwenden – Vollständiges C#‑Tutorial
 
 Haben Sie jemals **Fettschrift anwenden** auf ein Textfeld benötigt, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen UI‑Frameworks wirkt die API etwas verstreut, und das Wort „bold“ kann hinter Eigenschaften wie `Bold`, `Weight` oder sogar einem separaten `FontStyle`‑Enum versteckt sein.  
@@ -233,8 +229,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, diese Technik zu kombin
 Experimentieren Sie, iterieren Sie und lassen Sie Ihre UI dort lauter sprechen, wo es zählt – mit fettem Text. Viel Spaß beim Coden!  
 
 ![Screenshot eines Fensters, das ein fettes „Note“-Textfeld zeigt – Beispiel für apply bold font](https://example.com/images/bold-font-textbox.png "Beispiel für apply bold font")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Werkmap maken C# – DataTable exporteren naar Excel met opmaak
 url: /nl/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap maken C# – DataTable exporteren naar Excel met opmaak
 
 Heb je ooit **create workbook C#** moeten gebruiken en een `DataTable` naar Excel dumpen met aangepaste opmaak? Je bent niet de enige. In veel line‑of‑business‑applicaties is de eis om een mooi opgemaakte spreadsheet te genereren die een niet‑technische gebruiker direct kan openen en begrijpen.  
@@ -283,8 +279,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

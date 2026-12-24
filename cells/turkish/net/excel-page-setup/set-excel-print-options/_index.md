@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Yazdırma Seçeneklerini Ayarla
 
 ## giriiş
@@ -164,11 +158,3 @@ Destek için Aspose forumunu ziyaret edin [Burada](https://forum.aspose.com/c/ce
 
 ### Aspose.Cells büyük Excel dosyaları için uygun mudur?  
 Kesinlikle! Aspose.Cells büyük Excel dosyalarını verimli bir şekilde işlemek için tasarlanmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

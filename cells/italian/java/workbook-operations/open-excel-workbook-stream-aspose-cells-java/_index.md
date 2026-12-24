@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aprire una cartella di lavoro di Excel da un flusso utilizzando Aspose.Cells Java
 
 **Introduzione**
@@ -171,11 +164,3 @@ In questa guida abbiamo spiegato come aprire una cartella di lavoro di Excel da 
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, sarai pronto a sfruttare Aspose.Cells per Java nei tuoi progetti, migliorandone sia la funzionalità che l'efficienza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

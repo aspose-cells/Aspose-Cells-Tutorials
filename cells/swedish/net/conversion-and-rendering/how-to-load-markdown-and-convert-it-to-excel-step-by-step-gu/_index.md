@@ -24,10 +24,6 @@ title: Hur man laddar Markdown och konverterar det till Excel – Steg‑för‑
 url: /sv/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så laddar du Markdown och konverterar det till Excel – Steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man laddar markdown** och direkt får en Excel‑fil av den? Du är inte ensam. Många utvecklare fastnar när de måste omvandla dokumentation, rapporter eller enkla anteckningar skrivna i Markdown till ett kalkylblad som affärsanvändare kan manipulera.  
@@ -240,8 +236,3 @@ Vad blir nästa steg? Prova att utöka skriptet för att:
 Dela gärna dina erfarenheter, ställ frågor i kommentarerna eller experimentera fritt. Lycka till med kodandet, och njut av att förvandla din markdown till kraftfulla kalkylblad!  
 
 ![Diagram som visar hur en markdown‑fil flödar genom MarkdownLoadOptions in i en Workbook och slutligen en Excel‑fil – illustrerar hur man laddar markdown och konverterar det till Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel .NET: adicionando hiperlinks com Aspose.Cells
 
 ## Introdução
@@ -199,11 +192,3 @@ Explore outras funcionalidades do Aspose.Cells ou integre esta solução a proje
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Com esses recursos, você estará bem equipado para se aprofundar na automação do Excel com o Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Πώς να εξάγετε Πίνακα Pivot ως PNG – Πλήρης �
 url: /el/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Pivot Table ως PNG – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε δεδομένα pivot** από ένα βιβλίο εργασίας Excel χωρίς να χάσετε το στυλ του; Ίσως χρειάζεστε αυτό το pivot chart για μια αναφορά, ένα συνημμένο email ή μια γρήγορη μικρογραφία σε έναν πίνακα ελέγχου. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για **αποθήκευση περιοχής ως PNG** χρησιμοποιώντας το Aspose.Cells for Java, και θα εξηγήσουμε γιατί κάθε γραμμή είναι σημαντική. Χωρίς περιττές πληροφορίες, μόνο μια εκτελέσιμη λύση που μπορείτε να αντιγράψετε‑επικολλήσετε σήμερα.
@@ -203,8 +199,3 @@ public class ExportPivotAsPng {
 - [Πώς να Εξάγετε ένα Worksheet Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Εξαγωγή Excel Workbook ως Εικόνα Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Πώς να Δημιουργήσετε Pivot Tables στο Excel Χρησιμοποιώντας Aspose.Cells for Java: Αναλυτικός Οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

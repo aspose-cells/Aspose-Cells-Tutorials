@@ -73,10 +73,6 @@ title: Excel exportálása HTML-be – Teljes útmutató a fagyasztott panelek m
 url: /hu/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása HTML‑re – Teljes útmutató a rögzített panelek megőrzéséhez
 
 Valaha szükséged volt **export Excel to HTML**-re, de aggódtál, hogy a rögzített sorok eltűnnek a böngészőben? Nem vagy egyedül. Sok jelentés‑dashboardon a legfelső fejlécsorok láthatóak maradnak görgetés közben, és ennek hiánya a felhasználói felületet töröttnek érzékelteti. A jó hír? Néhány C# sorral **convert xlsx to HTML**-t tudsz végrehajtani, megőrizve a rögzített paneleket, és egy tiszta, böngésző‑kész fájlt kapsz.
@@ -322,8 +318,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

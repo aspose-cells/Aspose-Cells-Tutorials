@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteja com senha o projeto VBA da pasta de trabalho do Excel usando Aspose.Cells
 
 ## Introdução
@@ -76,12 +70,3 @@ Se você esquecer a senha, não poderá acessar o projeto VBA sem um software de
 Sim, você pode desproteger o projeto VBA usando o `Unprotect` método fornecendo a senha correta.
 ### A proteção por senha funciona para todas as versões do Excel?
 Sim, desde que o arquivo do Excel esteja em um formato adequado (.xlsm), a proteção por senha deve funcionar em diferentes versões do Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

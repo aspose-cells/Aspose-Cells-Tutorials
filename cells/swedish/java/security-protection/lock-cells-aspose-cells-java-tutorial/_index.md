@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lås celler i Excel med hjälp av Aspose.Cells för Java
 Frigör potentialen hos säker datahantering genom att lära dig att låsa celler i en Excel-arbetsbok med Aspose.Cells för Java. Den här omfattande guiden täcker allt från att konfigurera din miljö till att implementera cellskydd.
 
@@ -161,12 +154,3 @@ A5: Använd strömningsfunktioner och bearbeta data i bitar för att hantera min
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ta nästa steg i din datahanteringsresa med Aspose.Cells för Java och börja implementera dessa kraftfulla funktioner idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

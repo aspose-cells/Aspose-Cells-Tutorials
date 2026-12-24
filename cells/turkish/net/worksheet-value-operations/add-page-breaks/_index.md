@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak çalışma sayfasına sayfa sonları ekleyin
 
 ## giriiş
@@ -80,12 +74,3 @@ Bir sayfa sonunu kaldırmak için şunu kullanabilirsiniz: `HveyaizontalPageBrea
 Aspose.Cells, içerik boyutuna göre sayfa sonları eklemek için otomatik bir özellik sağlamaz; ancak satır/sütun sayısına göre sayfa sonlarının nerede olacağını programlı olarak hesaplayabilirsiniz.
 ### Belirli bir hücre aralığına göre sayfa sonları ayarlayabilir miyim?
 Evet, "A1" veya "B15" gibi ilgili hücre referansını sağlayarak herhangi bir hücre veya aralık için sayfa sonları belirtebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

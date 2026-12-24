@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átlátszó PNG-k létrehozása Excelből az Aspose.Cells .NET használatával
 
 A mai adatvezérelt világban az információk vizuális bemutatása kulcsfontosságú a hatékony kommunikációhoz. Gyakran előfordulhat, hogy Excel-táblázatokat kell képekké alakítani, amelyek zökkenőmentesen integrálhatók a weboldalakba vagy prezentációkba. Ez az oktatóanyag végigvezet azon, hogyan konvertálhat egy Excel-táblázatot átlátszó PNG-képpé az Aspose.Cells for .NET használatával.
@@ -144,11 +137,3 @@ Próbáljon meg különböző típusú lapokat konvertálni, és fedezze fel az 
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes próbaverziók](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

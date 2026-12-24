@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter pontos de conexão de formas no Excel
 
 ## Introdução
@@ -107,11 +101,3 @@ Para carregar um arquivo existente, passe o caminho do arquivo para o `Workbook`
 ```csharp
 Workbook workbook = new Workbook("path_to_file.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

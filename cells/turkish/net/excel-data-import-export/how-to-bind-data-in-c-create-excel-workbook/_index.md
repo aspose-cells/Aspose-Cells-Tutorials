@@ -24,10 +24,6 @@ title: C#'ta Verileri Bağlama – Excel Çalışma Kitabı Oluşturma
 url: /tr/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Veri Bağlama – Excel Çalışma Kitabı Oluşturma
 
 Hiç **veriyi bir grafiğe bağlamanın** C#’ta nasıl yapılacağını merak ettiniz mi? Saçlarınızı çekmeden! Tek başınıza değilsiniz. Birçok geliştirici, manuel olarak oluşturdukları Excel dosyalarına benzer *görünüm*de dosyalar üretmek zorunda kaldıklarında bir duvara çarpıyor.  
@@ -190,8 +186,3 @@ Artık **how to bind data** in C#, **create excel workbook c#**, **how to add ch
 Bir sonraki adıma hazır mısınız? Birden fazla seri ekleyin, yığılmış grafiklerle deney yapın ya da aylık raporların otomatik olarak oluşturulup paydaşlara e‑posta ile gönderilmesini sağlayın. Excel otomasyonu temellerini Aspose.Cells ile kavradığınızda sınır yoktur.
 
 Kodlamanın tadını çıkarın, ve tablolarınız her zaman kusursuz render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt số trang đầu tiên của Excel
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Có! Bạn có thể dùng thử Aspose.Cells miễn phí bằng cách tải xu�
 
 ### Tôi có thể sử dụng Aspose.Cells trong môi trường đám mây không?
 Có, Aspose.Cells có thể được tích hợp vào bất kỳ ứng dụng .NET nào, bao gồm cả các thiết lập dựa trên đám mây, miễn là thời gian chạy .NET được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

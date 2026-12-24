@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghitung Rumus Sekali Secara Terprogram di Excel
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Ya, Anda dapat menghitung rumus tertentu dengan menargetkan sel atau rentang ter
 Aspose.Cells mendukung berbagai format file, termasuk XLS, XLSX, CSV, dan masih banyak lagi.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan melalui [Aspose fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan dan mendapatkan jawaban dari komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

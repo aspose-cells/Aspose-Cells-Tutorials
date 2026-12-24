@@ -23,10 +23,6 @@ title: Tạo PowerPoint từ Excel – Hướng dẫn từng bước
 url: /vi/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PowerPoint từ Excel – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo PowerPoint từ Excel** nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi muốn chuyển bảng tính thành bộ slide mà không phải sao chép‑dán thủ công.  
@@ -200,8 +196,3 @@ Từ đây bạn có thể khám phá:
 - Tích hợp mã vào một API ASP.NET Core để người dùng tải lên file Excel và nhận ngay PPTX.
 
 Hãy thử nghiệm, điều chỉnh kích thước slide, thêm tiêu đề tùy chỉnh—có rất nhiều không gian để làm cho đầu ra thực sự là của bạn. Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

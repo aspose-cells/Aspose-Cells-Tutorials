@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение и настройка цветов темы в Excel
 
 ## Введение
@@ -103,11 +97,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 Да, если вы хотите вернуться к цветам темы по умолчанию, вы можете получить и сбросить их, используя те же методы GetThemeColor и SetThemeColor.
 ### Могу ли я автоматизировать этот процесс для нескольких рабочих книг?
 Конечно! Aspose.Cells позволяет программно применять изменения темы к нескольким книгам в пакетном режиме.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

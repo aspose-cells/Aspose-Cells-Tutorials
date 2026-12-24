@@ -47,10 +47,6 @@ title: Jak použít SmartMarkerProcessor pro dynamické pojmenování listů
 url: /cs/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít SmartMarkerProcessor pro dynamické pojmenování listů
 
 Už jste se někdy zamysleli **jak použít SmartMarkerProcessor**, když potřebujete vygenerovat spoustu detailních listů ze šablony? Nejste jediní — vývojáři neustále narazí na problém udržet názvy listů přehledné, zatímco data generují desítky řádků. Dobrá zpráva? Několika řádky Javy můžete nechat SmartMarkerProcessor udělat těžkou práci a automaticky každému vygenerovanému listu přiřadit smysluplný název ve stylu Excelu (např. `Detail_1`, `Detail_2`, …). Na konci tohoto tutoriálu budete přesně vědět, co jednotlivé řádky dělají, proč je důležitý pojmenovací vzor a jak upravit kód pro okrajové případy, jako jsou speciální znaky nebo vlastní umístění složek.
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose.Cells pro automatizaci Excel Slicer v Javě](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [Jak použít Aspose pro správu Excel hypertextových odkazů v Javě](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

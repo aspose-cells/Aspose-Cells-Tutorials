@@ -34,10 +34,6 @@ title: كيفية إنشاء مصنف Excel في C# وتعيين الصيغ
 url: /ar/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel في C# وتعيين الصيغ
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel C#** يكتب صيغة في خلية، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيفية تعيين صيغة في ورقة عمل، واستخدام الدالة المدمجة PI، وحساب الظل المقلوب لزاوية—كل ذلك باستخدام Aspose.Cells.
@@ -175,8 +171,3 @@ Cotangent of PI/4 = 1
 - [كيفية حساب الظل المقلوب في Excel باستخدام C# – إنشاء مصنف، استخدام EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [كيفية استخدام WRAPCOLS في C# – إنشاء مصنف Excel مع وظائف التغليف](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

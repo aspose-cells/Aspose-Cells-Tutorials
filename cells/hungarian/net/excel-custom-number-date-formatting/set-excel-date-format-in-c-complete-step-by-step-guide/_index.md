@@ -23,10 +23,6 @@ title: Excel dátumformátum beállítása C#‑ban – Teljes lépésről‑lé
 url: /hu/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set excel date format – Teljes C# útmutató
 
 Előfordult már, hogy nehezen tudtad **set excel date format**-ot beállítani, amikor futás közben generálsz táblázatokat? Nem vagy egyedül. Sok fejlesztő akad el, amikor a cella nyers karakterláncot mutat a megfelelő dátum helyett, különösen a japán era dátumok vagy egyedi helyi beállítású karakterláncok esetén.  
@@ -178,8 +174,3 @@ Mindezt lefedtük, amire szükséged van a **set excel date format**, **read exc
 - **Time‑zone aware dates:** Kombináld a `DateTimeOffset`-et az Excel sorozatszámaival globális alkalmazásokhoz.
 
 Nyugodtan kísérletezz, adj hozzá feltételes formázást, vagy küldd a dátumokat egy adatbázisba. Ha bármilyen akadályba ütközöl, hagyj megjegyzést – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเรนเดอร์เวิร์กชีตว่างเป็นรูปภาพ PNG โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -160,12 +153,3 @@ sr.ToImage(0, "YOUR_OUTPUT_DIRECTORY\OutputBlankPageWhenNothingToPrint.png");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ใช้ประโยชน์จากทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและการใช้งาน Aspose.Cells สำหรับ .NET ของคุณ เขียนโค้ดอย่างมีความสุข!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

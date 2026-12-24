@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar texto en celdas de Excel con Aspose.Cells 
 
 Ajustar el texto en celdas de Excel garantiza que las entradas de texto largas sean completamente visibles sin aumentar el ancho de la columna. Con Aspose.Cells para .NET, puede ajustar el texto programáticamente a cualquier celda de una hoja de cálculo de Excel. Este tutorial le guiará en la creación de un nuevo libro de Excel, la adición de una hoja de cálculo, la inserción de texto en una celda y la activación del ajuste de texto. Siguiendo estos pasos, podrá dar formato eficiente a documentos de Excel en sus aplicaciones de C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación:  
 Para utilizar Aspose.Cells para .NET, siga estos pasos:  
 
@@ -44,11 +33,3 @@ Para utilizar Aspose.Cells para .NET, siga estos pasos:
 Para comprar una licencia, vaya a [Página de compra de Aspose](https://purchase.aspose.com/buy).  
 Para obtener la documentación completa, visite [Documentación de Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar la referencia completa de la API, consulte [Referencia de la API de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

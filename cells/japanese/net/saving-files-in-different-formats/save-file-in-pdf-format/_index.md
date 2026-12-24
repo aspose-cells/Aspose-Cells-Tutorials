@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ファイルをPDF形式で保存
 
 ## 導入
@@ -90,11 +84,3 @@ PDF 以外にも、XLSX、CSV、HTML などのさまざまな形式でファイ�
 彼らを通じて連絡を取ることができます [サポートフォーラム](https://forum.aspose.com/c/cells/9) 援助をお願いします。
 ### Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?
 その [Aspose ドキュメント](https://reference.aspose.com/cells/net/) さまざまなコード例やチュートリアルの優れたリソースです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

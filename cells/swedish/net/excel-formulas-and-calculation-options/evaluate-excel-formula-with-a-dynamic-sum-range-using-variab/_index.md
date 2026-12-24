@@ -54,10 +54,6 @@ title: Utvärdera Excel-formel med ett dynamiskt summeringsintervall med variabl
 url: /sv/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utvärdera Excel-formel med ett dynamiskt summaintervall med variabler
 
 Om du behöver **utvärdera Excel-formel** som anpassar sig till förändrade data, visar den här guiden hur du gör det med ett **dynamiskt summaintervall**. Genom att använda **variabler i formeln** kan du **automatisera sum-formel**‑skapandet utan att hårdkoda celladresser, vilket gör dina kalkylblad mer underhållbara och din kod mer återanvändbar.
@@ -228,17 +224,10 @@ Känn dig fri att experimentera:
 
 * Ändra `StartRow` och `EndRow` till
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

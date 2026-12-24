@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके चार्ट में छवि कैसे जोड़ें
 
 ## परिचय
@@ -149,12 +142,3 @@ Console.WriteLine("AddingPictureInChart executed successfully.");
 - **क्रय लाइसेंस:** [Aspose खरीद](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

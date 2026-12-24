@@ -56,10 +56,6 @@ title: تحويل ملف إكسل إلى HTML – دليل كامل مع تضم�
 url: /ar/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملف Excel إلى HTML – دليل كامل مع تضمين الخطوط
 
 هل احتجت يومًا إلى **convert Excel file to HTML** لكنك كنت قلقًا من أن الخطوط قد تظهر غير صحيحة في المتصفح؟ لست وحدك. في العديد من سيناريوهات التقارير يكون التخطيط مثاليًا في Excel، لكن مخرجات HTML تنتهي بخطوط عامة، مما يفسد التصميم.  
@@ -263,7 +259,6 @@ public class ExcelToHtml {
 
 ![مثال ناتج تحويل ملف Excel إلى HTML](https://example.com/images/convert-excel-to-html.png "تحويل ملف excel إلى html")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -271,8 +266,3 @@ public class ExcelToHtml {
 - [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [تحويل Excel إلى HTML مع تلميحات الأدوات باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [تصدير التعليقات أثناء حفظ ملف Excel إلى HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

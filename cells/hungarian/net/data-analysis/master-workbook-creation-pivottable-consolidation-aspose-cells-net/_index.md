@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-készítés és kimutatás-konszolidáció elsajátítása Aspose.Cells .NET segítségével adatelemzéshez
 
 Az Aspose.Cells .NET lehetőségeit kihasználva munkafüzeteket hozhat létre meglévő Excel-fájlokból, és alkalmazhat hatékony konszolidációs függvényeket, mint például az Average és a DistinctCount. Ez az átfogó útmutató végigvezeti Önt minden lépésen, fejlesztve adatkezelési készségeit .NET környezetben.
@@ -196,11 +189,3 @@ Készen állsz arra, hogy az Excel automatizálásodat a következő szintre eme
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)
 - **Licenc vásárlása:** [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/), [Ideiglenes engedély](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

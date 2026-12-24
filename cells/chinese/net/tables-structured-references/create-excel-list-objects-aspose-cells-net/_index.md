@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 创建 Excel 列表对象
 
 创建动态交互式 Excel 工作表对于高效的数据分析、报表和自动化任务至关重要。使用 Aspose.Cells for .NET，您可以高效地以编程方式将列表对象（例如带有总计和筛选器的表格）添加到 Excel 文件中。本分步指南将向您展示如何使用 Aspose.Cells 在 Excel 中创建和操作列表对象。
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [免费试用和临时许可证](https://releases.aspose.com/cells/net/)
 
 探索这些资源，进一步加深您对 Aspose.Cells 的理解和使用能力。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

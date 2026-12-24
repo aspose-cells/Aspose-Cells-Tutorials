@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorwaardelijke opmaak in Excel
 
 ## Invoering
@@ -25,8 +19,6 @@ Met Aspose.Cells voor .NET is het toepassen van voorwaardelijke opmaak ongeloofl
 
 Wil je meer voorbeelden ontdekken? Duik in de [Voorwaardelijke opmaak toepassen tijdens runtime in Excel](./applying-conditional-formatting-at-runtime/) handleiding om deze functie onder de knie te krijgen.
 
-
-
 ## Zelfstudies over voorwaardelijke opmaak in Excel
 ### [Voorwaardelijke opmaak toepassen tijdens runtime in Excel](./applying-conditional-formatting-at-runtime/)
 Leer hoe u voorwaardelijke opmaak kunt toepassen tijdens runtime in Excel met Aspose.Cells voor .NET in deze uitgebreide, stapsgewijze handleiding.
@@ -35,11 +27,3 @@ Leer hoe u voorwaardelijke opmaak maakt in Excel met Aspose.Cells in deze duidel
 
 ### [Excel-werkmap maken in C# – Stapsgewijze handleiding met voorwaardelijke opmaak](./create-excel-workbook-c-step-by-step-guide-with-conditional/)
 Leer hoe u een Excel-werkmap maakt in C# met voorwaardelijke opmaak stap voor stap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

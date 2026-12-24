@@ -25,10 +25,6 @@ title: Jak ustawić opcje PDF w C# – Eksportuj Excel do PDF z pełną kontrol�
 url: /pl/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić opcje PDF w C# – Eksportuj Excel do PDF
 
 Zastanawiałeś się kiedyś **jak ustawić PDF** parametry, gdy musisz wyeksportować skoroszyt Excel z C#? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy domyślny wynik PDF wygląda dobrze, ale nie przechodzi kontroli zgodności lub pomija niuanse formatowania.  
@@ -278,8 +274,3 @@ Następnie możesz zbadać:
 - Automatyzacja konwersji wsadowych dla całych folderów plików Excel
 
 Śmiało eksperymentuj z opcjami i daj nam znać w komentarzach, która wariacja zaoszczędziła Ci najwięcej czasu. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

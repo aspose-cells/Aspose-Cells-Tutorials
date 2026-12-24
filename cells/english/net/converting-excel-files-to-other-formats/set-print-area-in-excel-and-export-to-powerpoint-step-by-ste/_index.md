@@ -25,10 +25,6 @@ title: Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Gui
 url: /net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Print Area in Excel and Export to PowerPoint – Complete Programming Tutorial
 
 Ever needed to **set print area** in an Excel worksheet and then turn that slice into a PowerPoint slide? You're not the only one. In many reporting pipelines the same data that prints nicely also needs to appear in a presentation, often with the first row repeated as a title. The good news? With a few lines of C# you can **convert excel to powerpoint**, keep all text boxes editable, and even **repeat title row** automatically.
@@ -179,8 +175,3 @@ We’ve covered how to **set print area** in an Excel worksheet, repeat the firs
 Ready for the next step? Try automating a batch conversion of dozens of reports, or add custom slide layouts using the PowerPoint SDK after the export. The sky’s the limit—experiment, break things, and enjoy the power of programmatic document generation.
 
 If you found this tutorial useful, give it a share, drop a comment with your own tweaks, or explore our other guides on **export excel to pptx** and related automation topics. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

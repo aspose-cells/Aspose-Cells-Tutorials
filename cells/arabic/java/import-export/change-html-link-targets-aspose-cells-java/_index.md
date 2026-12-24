@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تغيير أهداف روابط HTML باستخدام Aspose.Cells في Java: دليل شامل
 
 ## مقدمة
@@ -198,12 +191,3 @@ System.out.println("File saved at " + outputPath);
 - **نسخة تجريبية مجانية:** [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

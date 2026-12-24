@@ -51,10 +51,6 @@ title: Wie man ein Arbeitsblatt dupliziert und Pivot-Tabellen in Java beibehält
 url: /de/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsblatt dupliziert und Pivot‑Tabellen in Java beibehält
 
 Ein Arbeitsblatt zu duplizieren und dabei die Pivot‑Tabelle unverändert zu lassen, ist ein häufiges Bedürfnis, wenn Sie Excel‑Berichte automatisieren. Dieser Leitfaden zeigt Ihnen, wie Sie eine Pivot‑Tabelle in eine neue Arbeitsmappe mit Aspose.Cells für Java kopieren und erklärt außerdem, wie Sie die Pivot‑Tabelle beibehalten, wenn Sie eine Arbeitsmappe aus einem Blatt erstellen.
@@ -214,17 +210,10 @@ public class CopyPivotTable {
         Workbook createdFromSheet =
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

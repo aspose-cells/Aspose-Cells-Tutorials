@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή γραμμής στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -87,12 +81,3 @@ fstream.Close();
 Απολύτως. Μπορείτε να χρησιμοποιήσετε εντολές υπό όρους για να αναγνωρίσετε και να διαγράψετε γραμμές με βάση δεδομένα ή τιμές σε συγκεκριμένα κελιά.
 ### Πώς μπορώ να αποκτήσω το Aspose.Cells δωρεάν;  
 Μπορείτε να δοκιμάσετε το Aspose.Cells δωρεάν αποκτώντας ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) ή λήψη του [δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hogyan menthetünk munkafüzetet CSV-ként egyedi formázással C#-ban
 url: /hu/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk munkafüzetet CSV‑ként egyéni formázással C#‑ban
 
 Ha **munkafüzetet CSV‑ként szeretnél menteni**, miközben a tizedes pontosságot, az értékek idézőjelezését és a japán korszak dátumok kezelését is szabályozni szeretnéd, ez a bemutató megmutatja, hogyan teheted ezt meg az Aspose.Cells for .NET‑tel. Megtanulod, hogyan **exportálj Excel‑t CSV‑be**, **állíts be Excel számformátumot**, és **idézőjelezd a CSV értékeket**, hogy a kimenet megfeleljen a tipikus adatcsere‑követelményeknek.
@@ -194,8 +190,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Munkafüzet mentése CSV‑ként – Teljes útmutató az Excel CSV‑be exportálásához szabályozott módon](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Munkafüzet mentése CSV‑ként C#‑ban – Excel exportálása CSV‑be](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

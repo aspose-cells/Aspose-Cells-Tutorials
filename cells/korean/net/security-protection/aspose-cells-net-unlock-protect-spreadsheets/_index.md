@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 워크시트 잠금 해제 및 보호 방법
 Aspose.Cells for .NET을 사용하여 열 잠금 해제, 행 잠금 및 워크시트 보호 방법을 익혀 Excel 스프레드시트의 잠재력을 최대한 활용하세요. 이 종합 가이드는 이러한 기능을 효과적으로 구현하는 방법을 안내하여 데이터 관리 작업의 유연성과 보안을 모두 보장합니다.
 
@@ -191,11 +184,3 @@ Aspose.Cells의 기능을 더 자세히 알아보려면 차트 생성이나 PDF 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET을 사용하여 Excel 자동화를 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

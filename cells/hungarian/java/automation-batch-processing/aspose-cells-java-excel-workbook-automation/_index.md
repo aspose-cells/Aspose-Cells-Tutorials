@@ -67,12 +67,6 @@ url: /hu/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felső index hozzáadása Excel cellához – Excel fájl mentése Java-val az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -265,17 +259,8 @@ Használja ezeket az eszközöket, hogy elsajátítsa a **create excel workbook 
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Excel automatizálás Aspose.Cells for Java: Munkafüzet és cella stílus útmutató](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Munkafüzet cella manipuláció mestersége Aspose.Cells Java-ban: Teljes útmutató az Excel automatizáláshoz](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel automatizálás és kötegelt feldolgozás oktatóanyagok Aspose.Cells Java számára](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

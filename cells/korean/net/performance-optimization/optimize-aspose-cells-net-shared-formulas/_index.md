@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 Excel 작업 최적화: 공유 수식 마스터하기
 
 ## 소개
@@ -169,12 +162,3 @@ Aspose.Cells for .NET에서 공유 수식을 완벽하게 활용하면 애플리
 - 지원 포럼: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 다음 프로젝트에서 이러한 기술을 구현하여 Aspose.Cells가 데이터 처리 역량을 어떻게 향상시킬 수 있는지 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: สร้างไฟล์ Excel ด้วย Java – คู่มื�
 url: /th/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel ด้วย Java – คู่มือขั้นตอนเต็ม
 
 Ever wondered how to **generate Excel file Java** without wrestling with low‑level POI APIs? You're not alone. Many developers hit a wall when they need to create an Excel workbook, apply new functions, and export it as an *.xlsx* in a single, clean flow.  
@@ -256,8 +252,3 @@ The following tutorials cover closely related topics that build on the technique
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [บันทึกไฟล์ Excel ด้วย Java ด้วย Aspose.Cells – การทำงานอัตโนมัติของ Workbook](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

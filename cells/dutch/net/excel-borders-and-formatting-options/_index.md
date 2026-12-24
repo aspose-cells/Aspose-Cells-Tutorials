@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-randen en opmaakopties
 
 ## Invoering
@@ -38,11 +32,3 @@ Leer hoe u programmatisch randen instelt in Excel met Aspose.Cells voor .NET. Be
 Leer hoe u programmatisch lettertypen instelt in Excel met Aspose.Cells voor .NET. Verfraai uw spreadsheets met stijlvolle lettertypen.
 ### [Patroon programmatisch instellen in Excel](./setting-pattern/)
 Leer hoe u patronen programmatisch in Excel kunt instellen met Aspose.Cells voor .NET met deze stapsgewijze zelfstudie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

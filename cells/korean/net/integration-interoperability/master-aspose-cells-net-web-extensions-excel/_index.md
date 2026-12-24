@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 웹 확장을 위한 Aspose.Cells .NET 마스터하기
 
 ## 소개
@@ -179,11 +172,3 @@ Excel 애플리케이션을 더욱 강화할 준비가 되셨나요? 지금 바�
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 임시 면허를 요청하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하고 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

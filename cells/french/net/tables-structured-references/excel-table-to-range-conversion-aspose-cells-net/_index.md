@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des tableaux Excel en plages avec Aspose.Cells pour .NET : guide complet
 
 **Exploitez la puissance de la manipulation des données : maîtrisez la conversion de tableaux Excel avec Aspose.Cells pour .NET**
@@ -192,12 +185,3 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Cells en plongeant dans 
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet devrait vous donner les connaissances nécessaires pour convertir efficacement des tableaux Excel. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

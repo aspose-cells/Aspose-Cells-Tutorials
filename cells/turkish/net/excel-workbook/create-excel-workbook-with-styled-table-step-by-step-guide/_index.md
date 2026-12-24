@@ -24,10 +24,6 @@ title: Stil Verilmiş Tabloyla Excel Çalışma Kitabı Oluşturma – Adım Ad�
 url: /tr/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma – Tam Programlama Öğreticisi
 
 Koddan doğrudan şık görünen bir **create excel workbook** oluşturmanız gerektiğinde hiç zorlandınız mı? Belki bir veritabanından veri çekiyorsunuz ve tarihlerin Excel’de sonradan uğraşmadan doğru formatta görünmesini istiyorsunuz. Bu, özellikle çıktının bir müşterinin e‑postasına düştüğü ve her şeyin kullanıma hazır olmasını beklediği durumlarda sıkça karşılaşılan bir sorundur.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Artık **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel** ve **format excel cells date** işlemlerini tek bir düzine C# satırıyla tamamlayan eksiksiz bir tarifiniz var. Yaklaşım hızlı, güvenilir ve formatlama sorumluluğunu kod içinde tutarak, son spreadsheet’in iş kullanıcıları tarafından anında kullanılabilir olmasını sağlıyor.
 
 Bir sonraki meydan okumaya hazır mısınız? Koşullu biçimlendirme eklemeyi, grafik yerleştirmeyi ya da dönüştürmeyi deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

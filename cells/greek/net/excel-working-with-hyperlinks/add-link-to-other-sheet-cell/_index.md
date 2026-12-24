@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συνδέσμου σε άλλο κελί φύλλου στο Excel
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ Console.WriteLine("AddingLinkToOtherSheetCell executed successfully.");
 Απολύτως! Μπορείτε να δημιουργήσετε πολλαπλούς υπερσυνδέσμους που να οδηγούν σε διαφορετικά φύλλα χρησιμοποιώντας την ίδια προσέγγιση.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να επικοινωνήσετε με την κοινότητα Aspose για υποστήριξη [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

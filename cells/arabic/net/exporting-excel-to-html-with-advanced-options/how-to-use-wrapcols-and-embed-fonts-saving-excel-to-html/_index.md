@@ -35,10 +35,6 @@ title: كيفية استخدام wrapcols وتضمين الخطوط عند حف�
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام wrapcols وتضمين الخطوط وحفظ Excel كـ HTML
 
 إذا كنت بحاجة إلى **كيفية استخدام wrapcols** في صيغة Aspose.Cells، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعلم أيضًا **كيفية تضمين الخطوط في HTML** و**حفظ Excel كـ HTML** بحيث يبدو الناتج متطابقًا عبر المتصفحات.  
@@ -136,7 +132,6 @@ class HtmlExportDemo
 
 > **حالة خاصة:** إذا كان دفتر العمل المصدر يشير إلى خط غير مثبت على الخادم، سيعود Aspose.Cells إلى خط افتراضي ويصدر تحذيرًا. تأكد من توفر الخطوط المطلوبة
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -144,8 +139,3 @@ class HtmlExportDemo
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Embed Fonts in HTML – Convert Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

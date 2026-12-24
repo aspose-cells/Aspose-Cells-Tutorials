@@ -31,10 +31,6 @@ title: 如何使用 C# 从 Excel 中删除表格 – 步骤指南
 url: /zh/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 删除 Excel 表格 – 步骤指南
 
 如果您需要以编程方式 **delete table from Excel**，本指南将向您展示如何使用 C# 完成此操作。您将看到一个完整的、可运行的示例，加载 Excel 工作簿，删除第一个表格，并保存结果。同样的模式也涵盖 **read excel file c#** 和 **load excel workbook c#**，因此您可以将其适配到任何自动化场景。
@@ -238,8 +234,3 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 - [读取 Excel 文件 C# – 如何高效加载 Excel 工作簿 C#](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [如何在 C# 中删除 Excel 表格中的行并更改其名称](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [如何使用 C# 重命名 Excel 表格 – 步骤指南](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

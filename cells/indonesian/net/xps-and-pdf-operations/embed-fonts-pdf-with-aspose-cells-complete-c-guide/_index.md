@@ -31,10 +31,6 @@ title: Menyematkan Font PDF dengan Aspose.Cells – Panduan Lengkap C#
 url: /id/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed fonts PDF dengan Aspose.Cells – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **embed fonts PDF** saat Anda mengonversi workbook Excel dengan Aspose.Cells? Anda tidak sendirian—banyak pengembang mengalami masalah ketika PDF yang dihasilkan terlihat salah di mesin yang tidak memiliki font sumber terpasang.  
@@ -227,8 +223,6 @@ Karena cache pivot berada di worksheet, menyalin baris **tidak** memutus pivot. 
 
 Menggabungkan semuanya, berikut program lengkap yang dapat Anda masukkan ke dalam aplikasi console dan jalankan langsung:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -236,8 +230,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

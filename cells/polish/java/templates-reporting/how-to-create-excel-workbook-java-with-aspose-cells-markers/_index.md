@@ -70,10 +70,6 @@ title: Jak utworzyć skoroszyt Excel w Javie z markerami Aspose.Cells
 url: /pl/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel w Javie z markerami Aspose.Cells
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel w Javie** kod, który zapisuje tablicę JSON w jednej komórce, ten samouczek pokaże Ci dokładnie, jak to zrobić. Korzystając z inteligentnych znaczników Aspose.Cells, możesz traktować całą tablicę jako jedną wartość, unikając ręcznych pętli i zapisywania komórka po komórce.
@@ -232,8 +228,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Eksportowanie skoroszytu Excel jako obrazu przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

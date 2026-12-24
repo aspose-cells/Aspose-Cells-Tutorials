@@ -35,10 +35,6 @@ title: Вставка заполнителя умного маркера в Exce
 url: /ru/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка маркера‑заполнителя в Excel с помощью C#
 
 Если вам нужно **вставить маркер‑заполнителя** в лист Excel, этот учебник покажет точные шаги с использованием C#. Независимо от того, генерируете ли вы счета, отчёты или персонализированные таблицы, маркеры‑заполнители позволяют привязывать данные к ячейкам без написания ручных формул. Мы используем **Aspose.Cells** и **SmartMarkerProcessor**, чтобы продемонстрировать чистое, повторяемое решение.
@@ -234,8 +230,3 @@ class Program
 - [Как вставить комментарий в Excel с помощью маркеров‑заполнителей Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [Как вставить изображения в Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Создание Excel из JSON с помощью Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

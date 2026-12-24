@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าปัจจัยการซูมของเวิร์กชีตโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -146,12 +139,3 @@ workbook.save(outDir + "ZoomFactor_out.xls");
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการปรับปรุงการจัดการไฟล์ Excel ของคุณวันนี้โดยใช้ประโยชน์จากฟีเจอร์อันทรงพลังของ Aspose.Cells สำหรับ Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Crea una cartella di lavoro Excel in C# e trasponi colonna in riga
 url: /it/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel C# e trasponi colonna in riga
 
 Se hai bisogno di **creare una cartella di lavoro Excel C#** e trasformare istantaneamente un elenco verticale in una riga orizzontale, questo tutorial ti mostra esattamente come. Vedrai un esempio completo, pronto‑da‑eseguire, che utilizza Aspose.Cells, forza il calcolo della formula e lascia la cartella di lavoro impostata su auto‑calcolo per le modifiche future.
@@ -234,8 +230,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Padroneggiare lo stile di righe e colonne in Excel con Aspose.Cells .NET&#58; Guida completa per sviluppatori](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Crea cartella di lavoro Excel con grafico a torta usando Aspose.Cells .NET - Guida completa](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

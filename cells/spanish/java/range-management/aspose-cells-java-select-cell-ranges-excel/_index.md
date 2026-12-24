@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo seleccionar rangos de celdas en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -148,11 +141,3 @@ Para explorar más a fondo, intente manipular diferentes tipos de datos o integr
 - **Foro de soporte:** [Soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 ¡Domine la manipulación de Excel con Aspose.Cells para Java y descubra todo el potencial de sus aplicaciones basadas en datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

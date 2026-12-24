@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した Excel から PDF へのレンダリングでエラーを無視する
 
 ## 導入
@@ -84,11 +78,3 @@ Aspose.Cells は、開発者がプログラムで Excel ファイルを作成、
 予期しない動作が発生した場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) 指導や援助を求める。
 ### Aspose.Cells の無料試用版はありますか?
 はい！Aspose.Cellsは無料でダウンロードしてお試しいただけます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίων σε νήματα στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ Console.WriteLine("AddThreadedComments executed successfully."); // Μήνυμα
 Αφού προσθέσετε σχόλια, μπορείτε να τα δείτε τοποθετώντας τον δείκτη του ποντικιού πάνω από το κελί όπου τοποθετείται το σχόλιο ή μέσω του παραθύρου σχολίων.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells;  
 Μπορείτε να ανατρέξετε στο [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για περισσότερες πληροφορίες και λεπτομερή παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

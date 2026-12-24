@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ पिक्सेल में कॉलम की चौड़ाई सेट करें
 
 ## परिचय
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 Aspose.Cells मुख्य रूप से .NET भाषाओं के लिए डिज़ाइन किया गया है, लेकिन इसमें Java, Android और अन्य प्लेटफ़ॉर्म के लिए भी संस्करण हैं।
 ### क्या मेरे द्वारा किये गए परिवर्तनों को पूर्ववत करने का कोई तरीका है?
 यदि आप किसी नई फ़ाइल में परिवर्तन सहेजते हैं, तो मूल फ़ाइल अपरिवर्तित रहेगी। संशोधन करते समय हमेशा बैकअप रखें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

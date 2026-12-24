@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda gradientfyllningseffekter i Excel
 
 ## Introduktion
@@ -137,11 +131,3 @@ Du kan komma åt supportforumet [här](https://forum.aspose.com/c/cells/9) om du
 Den kostnadsfria provversionen har vissa begränsningar, inklusive en vattenstämpel på utdatafiler. Överväg att köpa en licens för full funktionalitet.
 ### Var kan jag hitta Aspose.Cells-dokumentationen?
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

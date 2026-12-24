@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering met Aspose.Cells .NET: een werkmap maken en externe koppelingen instellen
 
 ## Invoering
@@ -232,12 +225,3 @@ Zorg ervoor dat alle paden en bladnamen correct zijn en controleer de syntaxis v
 Verken deze bronnen om uw begrip van de mogelijkheden van Aspose.Cells te verdiepen. Voor verdere ondersteuning kunt u zich aanmelden bij de [Aspose Forum](https://forum.aspose.com/c/cells/9) en maak contact met andere gebruikers en experts.
 
 Met deze uitgebreide handleiding bent u goed toegerust om Aspose.Cells voor .NET te gebruiken in uw Excel-automatiseringsprojecten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

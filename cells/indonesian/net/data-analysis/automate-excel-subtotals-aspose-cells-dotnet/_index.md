@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Subtotal Excel Menggunakan Aspose.Cells di .NET
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Cobalah menerapkan solusi ini hari ini dan lihat berapa banyak waktu yang dapat 
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9) 
 
 Dengan menjelajahi sumber daya ini, Anda dapat memperdalam pemahaman dan memperluas fungsionalitas Aspose.Cells untuk memenuhi kebutuhan pemrosesan data yang lebih kompleks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 18
 url: /net/excel-formatting-and-styling/customizing-orientation-settings-for-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customizing Orientation Settings for Text in Excel
 
 ## Introduction
@@ -159,11 +153,3 @@ Absolutely! You can get support from the Aspose forum specifically dedicated to 
 
 ### How to obtain a temporary license for Aspose.Cells?
 You can request a temporary license on the Aspose purchase page [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: إنشاء دفتر عمل رئيسي-تفصيلي باستخدام ال�
 url: /ar/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل رئيسي وتفصيلي باستخدام Aspose.Cells Smart Marker
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل رئيسي وتفصيلي** لكن شعرت بالعقبة عندما يتعين عليك تكرار الأوراق لكل صف بيانات؟ لست وحدك. في العديد من سيناريوهات التقارير تنتهي بكتابة VBA متكررة أو نسخ‑لصق يدوي، وهو أمر عرضة للأخطاء ويستغرق وقتاً طويلاً.  
@@ -270,8 +266,3 @@ namespace MasterDetailDemo
 - [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [إتقان معالجة ملفات Excel باستخدام Aspose.Cells للـ Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [أتمتة Excel باستخدام Aspose.Cells Java: إنشاء دفتر عمل رئيسي وإظهار/إخفاء الأعمدة والصفوف](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

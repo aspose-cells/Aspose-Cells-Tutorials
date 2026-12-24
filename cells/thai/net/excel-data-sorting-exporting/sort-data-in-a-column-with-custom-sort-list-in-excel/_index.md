@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียงลำดับข้อมูลในคอลัมน์ด้วยรายการเรียงลำดับแบบกำหนดเองใน Excel
 
 ## การแนะนำ
@@ -144,11 +138,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถดาวน์โหลดตัวอย่างหรือเอกสารสำหรับ Aspose.Cells ได้หรือไม่
 ใช่! Aspose มีเอกสารประกอบและโครงการตัวอย่างมากมายซึ่งสามารถช่วยเหลือคุณได้เป็นอย่างดี ลองดู [เอกสารประกอบ Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

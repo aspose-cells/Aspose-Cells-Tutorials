@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: implementazione di filtri di caricamento personalizzati ed esportazione di fogli Excel come immagini
 
 ## Introduzione
@@ -187,12 +180,3 @@ I passaggi successivi prevedono la sperimentazione di altre funzionalità di Asp
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a sfruttare la potenza di Aspose.Cells per Java nei tuoi progetti. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

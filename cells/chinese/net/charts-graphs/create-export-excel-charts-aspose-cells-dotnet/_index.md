@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells for .NET 创建和导出 Excel 图表
 
 ## 介绍
@@ -223,12 +216,3 @@ chart.ToPdf(outputDir + "/outputChartRendering.pdf");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循本指南，您将掌握使用 Aspose.Cells for .NET 创建引人注目的 Excel 图表所需的知识。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

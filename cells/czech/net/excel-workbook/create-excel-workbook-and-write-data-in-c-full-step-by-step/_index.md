@@ -51,10 +51,6 @@ title: Vytvořte Excel sešit a zapisujte data v C# – Úplný návod krok po k
 url: /cs/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu Excel a zápis dat v C# – Kompletní průvodce krok za krokem
 
 Už jste se někdy ptali, jak **vytvořit sešit Excel a zapisovat data** bez toho, abyste otevírali Excel sami? Nejste jediní – vývojáři často potřebují přímo do tabulky uložit JSON, logy nebo vypočítané výsledky. Dobrá zpráva? Několika řádky C# můžete vytvořit soubor Excel, vložit JSON pole do jedné buňky a soubor uložit kamkoliv chcete.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit sešit Excel jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit sešit Excel PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Vytvořit a uložit sešit Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

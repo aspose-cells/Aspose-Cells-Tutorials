@@ -71,10 +71,6 @@ title: ส่งออก Excel เป็น HTML – คู่มือฉบ�
 url: /th/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel เป็น HTML – คู่มือฉบับสมบูรณ์สำหรับการรักษาแถบคงที่
 
 เคยต้อง **ส่งออก Excel เป็น HTML** แต่กังวลว่าแถวที่คงที่จะหายไปในเบราว์เซอร์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแดชบอร์ดการรายงาน แถวหัวเรื่องด้านบนสุดจะคงอยู่ขณะเลื่อนหน้า และการสูญเสียพฤติกรรมนี้ทำให้ UI รู้สึกเสียหาย ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **convert xlsx to html** คงแถบคงที่ไว้ และได้ไฟล์ที่สะอาดพร้อมใช้งานในเบราว์เซอร์
@@ -320,8 +316,3 @@ A: สไตล์การพิมพ์ของเบราว์เซอ�
 - [ส่งออก Excel เป็น HTML ใน .NET ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [วิธีส่งออกสไตล์เส้นขอบที่คล้ายกันจาก Excel ไปยัง HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

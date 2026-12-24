@@ -25,10 +25,6 @@ title: Simpan buku kerja sebagai CSV di C# – Ekspor Excel ke CSV
 url: /id/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan workbook sebagai CSV di C# – Ekspor Excel ke CSV
 
 Pernah perlu **menyimpan workbook sebagai CSV** tetapi tidak yakin bagaimana menjaga angka tetap rapi? Anda tidak sendirian. Dalam banyak skenario pipeline data kita harus **mengekspor Excel ke CSV** sambil mempertahankan jumlah digit signifikan tertentu, dan pustaka Aspose.Cells membuatnya sangat mudah.
@@ -250,8 +246,3 @@ Anda kini memiliki resep siap produksi untuk **menyimpan workbook sebagai CSV** 
 - Jelajahi `CsvLoadOptions` milik Aspose.Cells jika Anda pernah perlu membaca CSV kembali ke workbook.
 
 Silakan sesuaikan presisi, tambahkan header khusus, atau hubungkan exporter
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

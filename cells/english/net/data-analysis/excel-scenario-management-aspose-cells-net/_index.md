@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Scenario Management with Aspose.Cells for .NET
 
 ## Introduction
@@ -162,12 +155,3 @@ Check out the [Aspose documentation](https://reference.aspose.com/cells/net/) or
 - **Support Forum**: Engage with the community on [Aspose Support](https://forum.aspose.com/c/cells/9) 
 
 With this guide, you're well-equipped to leverage Aspose.Cells for .NET in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

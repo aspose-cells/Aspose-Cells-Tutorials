@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keamanan Excel
 
 ## Bevezetés
@@ -35,18 +29,9 @@ Buku kerja Anda mungkin berisi informasi sensitif, dan wajar saja jika Anda ingi
 
 Sebagai penutup, para penggemar Excel, dunia Aspose.Cells untuk .NET penuh dengan potensi yang menunggu untuk dikembangkan. Tutorial yang kami buat dengan saksama adalah kunci Anda untuk menguasai alat-alat ini. Selamat belajar, dan jangan lupa untuk memeriksa tautan untuk petunjuk yang lebih terperinci!
 
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
 | [Pengaturan Perlindungan Lanjutan Untuk Lembar Kerja Excel](./advanced-protection-settings-for-excel-worksheet/) Amankan data Excel Anda dengan pengaturan perlindungan tingkat lanjut menggunakan Aspose.Cells untuk .NET! Pelajari cara menerapkan kontrol langkah demi langkah dalam tutorial komprehensif ini. |  
 | [Kunci Sel Di Lembar Kerja Excel](./lock-cell-in-excel-worksheet/) | Pelajari cara mengunci sel di lembar kerja Excel menggunakan Aspose.Cells for .NET. Tutorial langkah demi langkah yang mudah untuk manajemen data yang aman. |  
 | [Tentukan Penulis Saat Melindungi Buku Kerja Excel](./specify-author-while-write-protecting-excel-workbook/) | Pelajari cara melindungi buku kerja Excel Anda saat menentukan penulis menggunakan Aspose.Cells untuk .NET dalam panduan langkah demi langkah ini. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

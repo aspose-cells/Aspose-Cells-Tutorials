@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 모양 설정
 
 ## 소개
@@ -52,11 +46,3 @@ Aspose.Cells for .NET을 사용하여 Excel 차트의 잠재력을 최대한 활
 이 단계별 가이드에서는 코드 예제와 팁이 포함되어 있으며, Aspose.Cells for .NET을 사용하여 차트에 제목과 축을 설정하는 방법을 알아봅니다.
 ### [PowerPoint C#에서 차트 서식 유지](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Aspose.Slides for .NET을 사용하여 PowerPoint C#에서 차트 서식을 유지하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

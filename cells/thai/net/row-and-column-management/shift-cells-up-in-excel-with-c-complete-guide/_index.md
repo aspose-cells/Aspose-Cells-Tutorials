@@ -48,10 +48,6 @@ title: ย้ายเซลล์ขึ้นใน Excel ด้วย C# – �
 url: /th/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เลื่อนเซลล์ขึ้นใน Excel ด้วย C# – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **การเลื่อนเซลล์ขึ้น** หลังจากลบแถวในไฟล์ Excel ทำอย่างไร? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นการทำความสะอาดข้อมูลที่นำเข้า หรือการตัดรายงานขนาดใหญ่ ความสามารถในการลบแถวแรกโดยไม่ทำลายตารางเป็นทักษะที่จำเป็นสำหรับนักพัฒนา C# ทุกคน
@@ -241,8 +237,3 @@ class Program
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

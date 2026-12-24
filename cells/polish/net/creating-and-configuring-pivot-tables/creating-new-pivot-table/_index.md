@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nową tabelę przestawną programowo w .NET
 
 ## Wstęp
@@ -137,11 +131,3 @@ Możesz sprawdzić [dokumentacja](https://reference.aspose.com/cells/net/) aby u
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Eğitimi: Excel Çalışma Kitapları Nasıl Oluşturulur ve Değiştirilir
 
 ## giriiş
@@ -175,11 +168,3 @@ Bu kılavuzda özetlenen özellikleri ve teknikleri öğrenerek, Excel dosyalar�
 - [Ücretsiz Deneme ve Geçici Lisans Seçenekleri](https://releases.aspose.com/cells/net/)
 
 Bu kılavuzla, Aspose.Cells for .NET ile Excel dosya yönetiminde ustalaşma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

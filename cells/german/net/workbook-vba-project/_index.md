@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe VBA-Projekt
 
 ## Einführung
@@ -44,11 +38,3 @@ Erfahren Sie mit unserem umfassenden Schritt-für-Schritt-Tutorial, wie Sie den 
 Erfahren Sie, wie Sie den Schutzstatus von VBA-Projekten in Excel mit Aspose.Cells für .NET von der Erstellung bis zur Überprüfung überprüfen. Einfache Anleitung mit Codebeispielen.
 ### [Schützen Sie das VBA-Projekt der Excel-Arbeitsmappe mit Aspose.Cells mit einem Kennwort](./password-protect-vba-project/)
 Schützen Sie Ihr VBA-Projekt in Excel ganz einfach mit einem Passwort – mit Aspose.Cells für .NET. Folgen Sie dieser Schritt-für-Schritt-Anleitung für mehr Sicherheit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

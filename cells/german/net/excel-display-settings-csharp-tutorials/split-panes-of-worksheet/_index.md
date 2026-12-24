@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geteilte Bereiche des Arbeitsblatts
 
 ## Einführung
@@ -114,11 +108,3 @@ Ja, die `Split()` Die Methode funktioniert sowohl für das XLS- als auch für da
 
 ### Kann ich Aspose.Cells ohne Lizenz verwenden?  
 Ja, aber es gibt Einschränkungen. Für ein umfassendes Erlebnis empfiehlt sich ein [vorübergehend](https://purchase.aspose.com/tempoderary-license/) or [bezahlte Lizenz](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

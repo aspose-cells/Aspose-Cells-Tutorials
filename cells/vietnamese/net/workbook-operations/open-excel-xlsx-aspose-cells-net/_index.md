@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở và thao tác các tệp Microsoft Excel 2007 XLSX bằng Aspose.Cells cho .NET
 
 **Giới thiệu**
@@ -170,11 +163,3 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình với Aspose.Cells cho .NET ngay hôm nay và khai thác toàn bộ tiềm năng của việc thao tác tệp Excel trong ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

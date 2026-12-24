@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programová změna zdrojových dat kontingenční tabulky v .NET
 
 ## Zavedení
@@ -113,11 +107,3 @@ Ne! Aspose.Cells je samostatná knihovna, což znamená, že pro práci se soubo
 Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro plnou funkčnost si budete muset zakoupit licenci. Podrobnosti naleznete [zde](https://purchase.aspose.com/buy).
 ### Kde najdu další příklady a podporu?
 Pro více příkladů a podporu se podívejte na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) a jejich komunitní fórum [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

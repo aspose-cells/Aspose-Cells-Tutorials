@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल रंग और पृष्ठभूमि सेटिंग्स
 
 ## परिचय
@@ -44,11 +38,3 @@ C# का उपयोग करके एक्सेल में वैकल
 Aspose.Cells का उपयोग करके .NET में वर्कशीट की पंक्तियों को वैकल्पिक रंगों से स्वरूपित करने की पूरी प्रक्रिया सीखें।
 ### [C# के साथ एक्सेल में वैकल्पिक पंक्तियों के रंग लागू करना – पूर्ण गाइड](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 C# और Aspose.Cells का उपयोग करके एक्सेल शीट में वैकल्पिक पंक्तियों के रंग कैसे लागू करें, सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

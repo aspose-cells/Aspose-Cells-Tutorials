@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci immagine nell'intestazione e nel piè di pagina del foglio di lavoro
 
 ## Introduzione
@@ -106,11 +100,3 @@ Puoi approfondire le caratteristiche e le funzioni di Aspose.Cells visitando il 
 Sì, se disponi dell'ambiente di runtime .NET, puoi utilizzare Aspose.Cells in qualsiasi ambiente di sviluppo compatibile con .NET.
 ### Cosa devo fare se riscontro dei problemi?
 Se riscontri problemi o hai bisogno di supporto, controlla il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla comunità e dagli sviluppatori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

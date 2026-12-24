@@ -25,10 +25,6 @@ title: Hoe valuta te formatteren in een gridkolom – Stapsgewijze gids
 url: /nl/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe valuta te formatteren in een Grid‑kolom – Complete Programmeertutorial
 
 Heb je je ooit afgevraagd **hoe je valuta moet formatteren** in een grid‑kolom zonder je haar uit te trekken? Je bent niet de enige. Als je naar een simpel getal kijkt zoals `1234.5` en je wilt dat het magisch verschijnt als `$1,234.50`, is het antwoord meestal slechts een paar regels configuratie.  
@@ -229,8 +225,3 @@ Als je klaar bent om verder te gaan, probeer dan:
 
 - **Dynamische culturen** – wissel de opmaakstring op basis van de locale van de gebruiker.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

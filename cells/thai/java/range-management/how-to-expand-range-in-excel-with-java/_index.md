@@ -33,10 +33,6 @@ title: วิธีขยายช่วงใน Excel ด้วย Java
 url: /th/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีขยายช่วงใน Excel ด้วย Java
 
 หากคุณต้องการ **วิธีขยายช่วง** ในแผ่นงาน Excel จาก Java คู่มือนี้จะให้โซลูชันที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธีอัตโนมัติการคำนวณใน Excel, อ่านไฟล์ Excel ด้วย Java, และใช้ฟังก์ชัน `EXPAND` โดยไม่ต้องออกจาก IDE ของคุณ
@@ -178,8 +174,3 @@ public class ExpandRangeDemo {
 
 - [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

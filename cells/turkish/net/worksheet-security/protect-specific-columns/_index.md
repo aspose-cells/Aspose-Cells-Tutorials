@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Belirli Sütunları Koru
 
 ## giriiş
@@ -109,12 +103,3 @@ Evet, hücre stilini değiştirerek ve hücre korumasını ayarlayarak tek tek h
 Evet, çalışma sayfasındaki tüm sütunların kilidini açtığımız gibi, bir dizi hücre veya sütun arasında dolaşabilir ve bunların kilidini açabilirsiniz.
 ### Farklı sütunlara farklı koruma ayarları uygulayabilir miyim?
 Evet, stiller ve koruma bayraklarının bir kombinasyonunu kullanarak farklı sütunlara veya hücrelere farklı koruma ayarları uygulayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

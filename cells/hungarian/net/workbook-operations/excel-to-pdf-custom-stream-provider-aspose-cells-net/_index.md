@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk egyéni IStreamProvider-t az Aspose.Cells .NET-ben Excelből PDF-be konvertáláshoz
 
 ## Bevezetés
@@ -212,11 +205,3 @@ Most, hogy szilárd alapokkal rendelkezik, miért ne próbálná meg megvalósí
 - **Támogatás**: Lépjen kapcsolatba a közösséggel és a támogató csapattal a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9). 
 
 Az útmutató követésével most már felkészült arra, hogy egyéni adatfolyam-szolgáltatókat valósítson meg a hatékony erőforrás-kezeléshez az Excel-PDF konverziók során az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

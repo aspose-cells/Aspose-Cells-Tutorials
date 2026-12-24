@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí stylování a zarovnání buněk v Excelu s Aspose.Cells v Javě
 
 ## Zavedení
@@ -197,11 +190,3 @@ Jste připraveni vylepšit své pracovní postupy v Excelu? Vyzkoušejte impleme
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose zdarma](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fóra podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

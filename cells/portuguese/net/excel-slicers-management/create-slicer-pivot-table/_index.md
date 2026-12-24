@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar um Slicer para Tabela Dinâmica no Aspose.Cells .NET
 
 ## Introdução
@@ -107,11 +101,3 @@ Aspose.Cells é uma biblioteca paga, mas você pode experimentá-la gratuitament
 Você pode verificar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para mais detalhes.
 ### Existe uma maneira de obter suporte para o Aspose.Cells?
 Com certeza! Você pode entrar em contato para obter suporte em [Fórum do Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

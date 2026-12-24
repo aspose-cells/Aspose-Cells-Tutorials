@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # CSV-bestanden laden met aangepaste parsers in Java met Aspose.Cells
 
 ## Invoering
@@ -242,12 +235,3 @@ Als u verder wilt ontdekken wat Aspose.Cells te bieden heeft, kunt u zich verdie
 
 5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
    - Bezoek de [Aspose Forum](https://forum.aspose.com/) voor hulp van experts uit de gemeenschap.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

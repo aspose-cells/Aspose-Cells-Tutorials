@@ -69,10 +69,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας Exce
 url: /el/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Excel workbook Java με δείκτες Aspose.Cells
 
 Αν χρειάζεστε κώδικα **create Excel workbook Java** που γράφει έναν πίνακα JSON σε ένα μόνο κελί, αυτό το tutorial σας δείχνει ακριβώς πώς. Χρησιμοποιώντας τα smart markers του Aspose.Cells μπορείτε να αντιμετωπίσετε έναν ολόκληρο πίνακα ως μία τιμή, αποφεύγοντας τις χειροκίνητες βρόχους και τις εγγραφές κελί‑κα‑κελί.
@@ -234,8 +230,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells for Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงช่วงที่ตั้งชื่อทั้งหมดใน Excel
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 คุณสามารถเยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/cells/net/) เพื่อดูข้อมูลโดยละเอียดเพิ่มเติม
 ### ฉันควรทำอย่างไรหากพบปัญหา?
 หากคุณประสบปัญหาใดๆ คุณสามารถขอรับการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

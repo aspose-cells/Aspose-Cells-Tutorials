@@ -46,10 +46,6 @@ title: C# में वर्कबुक को XPS के रूप में 
 url: /hi/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक को XPS के रूप में सहेजें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी **save workbook as XPS** करने की कोशिश की और दस्तावेज़ अस्पष्ट होने के कारण रुक गए? आप अकेले नहीं हैं। चाहे आपको किसी वित्तीय रिपोर्ट का प्रिंटेबल XPS संस्करण चाहिए या आप सिर्फ वेक्टर‑आधारित फ़ॉर्मेट्स के साथ प्रयोग कर रहे हों, Excel वर्कबुक को XPS दस्तावेज़ में बदलना आश्चर्यजनक रूप से सरल है—जब आप सही API कॉल्स जानते हैं।
@@ -257,8 +253,3 @@ class Program
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

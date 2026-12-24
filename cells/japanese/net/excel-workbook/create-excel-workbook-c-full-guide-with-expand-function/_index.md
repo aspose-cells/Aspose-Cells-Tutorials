@@ -60,10 +60,6 @@ title: C#でExcelブックを作成 – 拡張機能付き完全ガイド
 url: /ja/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブック C# の作成 – Expand 関数を使った完全ガイド
 
 COM interopやXMLをいじることなく **create Excel workbook C#** したことがありますか？ あなただけではありません。多くの .NET プロジェクトではスプレッドシートを出力し、数式を埋め込み、技術的でないユーザーに渡す必要があります。良いニュースは、**Aspose.Cells** のようなモダンなライブラリを使えば、全工程がとても簡単になることです。
@@ -233,8 +229,3 @@ A: はい、`workbook.Save(stream, SaveFormat.Xlsx);` は、ファイルをダ�
 - [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET (C# ガイド) で Excel のユニオン範囲を作成・使用する方法](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Aspose.Cells .NET を使用してチャート付き Excel ワークブックを作成する方法 | ステップバイステップ ガイド](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

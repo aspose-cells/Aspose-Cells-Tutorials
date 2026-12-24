@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar estilo a celdas de Excel fácilmente con Aspose.Cells .NET: una guía completa para desarrolladores de C#
 
 Descubra cómo agilizar el proceso de diseño de celdas de Excel con Aspose.Cells para .NET, mejorando tanto la apariencia como la funcionalidad de sus hojas de cálculo.
@@ -190,11 +183,3 @@ Ya ha aprendido a crear y aplicar estilo a un rango de celdas con Aspose.Cells p
 - **Apoyo**:Interactúe con la comunidad o busque ayuda en el foro de Aspose. 
 
 ¡Comience a transformar sus archivos de Excel hoy mismo con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

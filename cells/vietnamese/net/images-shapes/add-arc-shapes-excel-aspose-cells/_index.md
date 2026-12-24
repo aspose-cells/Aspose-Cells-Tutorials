@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm hình vòng cung trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -193,12 +186,3 @@ Bây giờ, bạn đã hiểu rõ cách kết hợp các hình cung vào sổ l�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Nâng cao khả năng tự động hóa Excel của bạn lên một tầm cao mới bằng cách thử nghiệm các tính năng mạnh mẽ này trong `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

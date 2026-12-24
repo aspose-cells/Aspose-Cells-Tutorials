@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 和 Aspose.Cells 在 Excel 中新增簽名行
 
 ## 介紹
@@ -175,12 +168,3 @@ workbook.save(dataDir + "CSignatureLine_out.xlsx");
 - **文件:** 詳細指南請見 [Aspose 參考](https://reference。aspose.com/cells/java/).
 - **下載庫：** 造訪最新版本 [發布頁面](https://releases。aspose.com/cells/java/).
 - **購買許可證：** 訪問 [購買 Aspose Cells](https://purchase.aspose.com/buy) 取得永久執照。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

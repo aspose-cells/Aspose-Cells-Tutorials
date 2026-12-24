@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les commentaires en fil de discussion de la feuille de calcul
 
 ## Introduction
@@ -92,12 +86,3 @@ Aspose.Cells prend en charge les commentaires filetés et les commentaires régu
 Oui, Aspose.Cells est compatible avec toutes les versions d'Excel, y compris les anciens formats comme XLS et le plus récent XLSX.
 ### La bibliothèque prend-elle en charge le multithreading ?
 Aspose.Cells est largement conçu pour une utilisation à thread unique ; cependant, vous pouvez implémenter le threading dans la logique de votre application si nécessaire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

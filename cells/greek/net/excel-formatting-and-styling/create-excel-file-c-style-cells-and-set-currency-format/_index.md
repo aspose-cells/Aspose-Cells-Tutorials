@@ -60,10 +60,6 @@ title: Δημιουργία αρχείου Excel C# – μορφοποίηση �
 url: /el/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου Excel c# – μορφοποίηση κελιών και ορισμός μορφής νομίσματος
 
 Αν χρειάζεστε **create excel file c#** που να φαίνεται επαγγελματικό, αυτός ο οδηγός σας δείχνει ακριβώς πώς να μορφοποιήσετε κελιά Excel και να ορίσετε μια στήλη ως νόμισμα. Θα δείτε ένα πλήρες, ολοκληρωμένο παράδειγμα που εισάγει ένα `DataTable`, εφαρμόζει έντονη κεφαλίδα και θέτει τη μορφή αριθμού `$#,##0.00` για τη στήλη τιμής.
@@ -292,8 +288,3 @@ Console.WriteLine(isCurrency ? "Currency format applied." : "Currency format mis
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

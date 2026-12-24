@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで異なるフォントスタイルを適用する
 
 ## 導入
@@ -123,11 +117,3 @@ Aspose.Cellsは無料トライアルを提供しています。継続してご�
 Aspose.Cells は、XLSX、XLS、CSV など、さまざまな形式をサポートしています。
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 助けを求めるには [Asposeフォーラム](https://forum.aspose.com/c/cells/9) ライブラリに関するご質問は、こちらまで。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

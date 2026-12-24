@@ -7,12 +7,6 @@ weight: 10
 url: /net/working-with-chart-data/create-line-with-data-marker-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Line with Data Marker Chart
 
 ## Introduction
@@ -204,11 +198,3 @@ Yes, you can export charts directly as images using the `Chart.ToImage` method.
 
 ### Does Aspose.Cells support 3D charts?  
 Yes, Aspose.Cells supports a wide range of chart types, including 3D charts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Styling Excel-ark och lägg till radioknappar
 
 ## Introduktion
@@ -200,11 +193,3 @@ I den här handledningen utforskade vi hur man skapar och formaterar ett kalkylb
 
 ## Resurser
 - **Dokumentation**Omfattande guider och API-referenser finns på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

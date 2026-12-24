@@ -56,10 +56,6 @@ title: Use Aspose.Cells to Save a Workbook as CSV and Format Cells
 url: /net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save workbook as CSV and format cells
 
 If you need to **save workbook as CSV** while preserving numeric precision, this guide shows you exactly how. We'll also demonstrate how to **prepend apostrophe to cell** values and **set CultureInfo ja-JP** for Japanese era dates, all with Aspose.Cells .NET.
@@ -256,16 +252,9 @@ You now know how to **save workbook as CSV** with controlled precision, **prepen
 
 Feel free to experiment with these techniques in your own projects, and share your findings in the comments. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save workbook as CSV with precise formatting using Aspose.Cells]({{< relref "cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as" >}})
 - [How to export Excel workbook to CSV with Aspose.Cells in C#]({{< relref "cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

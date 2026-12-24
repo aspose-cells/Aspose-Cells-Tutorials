@@ -7,12 +7,6 @@ weight: 17
 url: /net/excel-formatting-and-styling/merging-cells-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merging Cells and Formatting in Excel
 
 ## Introduction
@@ -95,11 +89,3 @@ Yes! You can get a free trial from [here](https://releases.aspose.com/).
 You can find support on the Aspose [support forum](https://forum.aspose.com/c/cells/9).
 ### Is there a temporary license for Aspose.Cells?
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

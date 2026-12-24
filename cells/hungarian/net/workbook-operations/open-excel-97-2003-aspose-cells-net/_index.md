@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Microsoft Excel 97-2003 fájlok megnyitása az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Próbáld ki ezt a megoldást a projektjeidben, és nézd meg, hogyan egyszerűs
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat az ingyenes próbaverzióval, amely elérhető a következő címen: [Aspose.Cells .NET-hez letöltések](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Ideiglenes engedély igénylése a következőn keresztül: [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

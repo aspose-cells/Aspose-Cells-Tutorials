@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как задать пользовательский размер бумаги в Aspose.Cells .NET для рендеринга PDF
 ## Введение
 Вы боретесь с размерами бумаги по умолчанию при рендеринге рабочих листов в PDF-файлы с использованием библиотек .NET? С Aspose.Cells для .NET вы можете настраивать размеры бумаги в соответствии с конкретными требованиями бизнеса или печати. Это руководство поможет вам настроить пользовательский размер бумаги для рендеринга рабочих листов.
@@ -144,11 +137,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 Возьмите под контроль рендеринг документов с помощью Aspose.Cells и начните оптимизировать свой рабочий процесс уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

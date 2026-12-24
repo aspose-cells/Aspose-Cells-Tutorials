@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 가져오기 내보내기
-
 
 ## Java용 Aspose.Cells를 사용한 Excel 가져오기 및 내보내기 소개:
 
@@ -159,11 +152,3 @@ Aspose.Cells for Java를 사용하여 Excel 파일을 HTML로 변환하고, 글�
 Aspose.Cells for Java를 사용하여 Excel 파일을 HTML로 변환하고, 글꼴을 삽입한 뒤 워크북을 저장하는 방법을 단계별로 안내합니다.
 ### [HTML에 글꼴 삽입 – Excel을 HTML로 변환하고 워크북 저장](./embed-fonts-in-html-convert-excel-to-html-save-workbook/)
 Aspose.Cells for Java를 사용하여 Excel 파일을 HTML로 변환하고, 글꼴을 삽입한 뒤 워크북을 저장하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

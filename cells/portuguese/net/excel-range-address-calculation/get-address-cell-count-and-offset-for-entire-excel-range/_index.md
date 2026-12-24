@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha endereço, contagem de células e deslocamento para todo o intervalo do Excel
 
 ## Introdução
@@ -130,11 +124,3 @@ Sim, existem bibliotecas alternativas, como EPPlus e ClosedXML, mas o Aspose.Cel
 Você pode verificar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias detalhados e referências de API.
 ### Como posso obter suporte para o Aspose.Cells?  
 Para suporte e dúvidas, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) onde você pode encontrar ajuda da comunidade e da equipe de suporte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

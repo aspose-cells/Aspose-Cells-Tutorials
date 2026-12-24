@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでデータテーブル行を挿入するときに最初の行を下に移動
 
 ## 導入
@@ -182,11 +176,3 @@ XLSX、XLS、CSV など、さまざまな Excel ファイル形式を作成で�
 
 ### Aspose.Cells のサポートはどこで受けられますか?
 質問したり、ヘルプが必要な場合は、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

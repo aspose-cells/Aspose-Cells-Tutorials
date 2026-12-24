@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zaimplementować zakres nazwany z zakresem skoroszytu przy użyciu Aspose.Cells Java
 
 ## Wstęp
@@ -149,11 +142,3 @@ A4: Użyj narzędzi do zarządzania zależnościami, np. Maven lub Gradle, jak p
 A5: Upewnij się, że nazwy zakresów są unikalne i prawidłowe w całym skoroszycie, aby uniknąć konfliktów.
 
 Aby uzyskać więcej informacji, zapoznaj się z materiałami dostępnymi na stronie [Pobieranie Aspose](https://releases.aspose.com/cells/java/) i rozważ uzyskanie tymczasowej licencji zapewniającej pełny dostęp do funkcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Wie man das Gebietsschema in einer Java-Arbeitsmappe mit Aspose.Cells fes
 url: /de/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man das Gebietsschema in einer Java-Arbeitsmappe mit Aspose.Cells festlegt
 
 Das Festlegen des Gebietsschemas in einer Java-Arbeitsmappe ist ein häufiges Bedürfnis, wenn Sie Ihre Tabelle an verschiedene Regionen anpassen müssen. In diesem Leitfaden lernen Sie, wie Sie das Gebietsschema festlegen, die Sprache der Arbeitsmappe ändern und den Kalender auf Japanisch einstellen, mithilfe der Aspose.Cells API.
@@ -248,8 +244,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

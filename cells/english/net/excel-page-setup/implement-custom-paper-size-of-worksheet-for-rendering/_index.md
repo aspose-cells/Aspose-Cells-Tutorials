@@ -7,12 +7,6 @@ weight: 50
 url: /net/excel-page-setup/implement-custom-paper-size-of-worksheet-for-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Custom Paper Size Of Worksheet For Rendering
 
 ## Introduction
@@ -145,11 +139,3 @@ You can reach out via the Aspose support forum [here](https://forum.aspose.com/c
 
 ### Can I customize other aspects of the worksheet with Aspose.Cells?
 Absolutely! Aspose.Cells offers a robust set of features for customizing worksheets, including styles, formulas, and much more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

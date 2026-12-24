@@ -21,10 +21,6 @@ title: รีเฟรช Pivot Table ของ Excel ใน C# – ส่งอ
 url: /th/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รีเฟรช Pivot Table ของ Excel ใน C# – ส่งออกเป็นภาพ PNG
 
 เคยต้องการ **รีเฟรช Pivot Table ของ Excel** จากแอปพลิเคชัน C# แล้วแปลงเป็นภาพหรือไม่? คุณไม่ได้เป็นคนเดียวที่สับสนกับเรื่องนี้ ในบทแนะนำนี้เราจะอธิบายขั้นตอนอย่างละเอียดว่าอย่างไรที่จะ **รีเฟรช Pivot Table ของ Excel**, **โหลด Excel workbook C#**, และสุดท้าย **ส่งออก Pivot เป็นภาพ** — ทั้งหมดในโค้ดสั้น ๆ ที่สามารถรันได้
@@ -209,8 +205,3 @@ A: Aspose.Cells สามารถรีเฟรชการเชื่อม�
 อย่าลังเลที่จะทดลอง, ทำให้เกิดข้อผิดพลาด, และถามคำถามในคอมเมนต์ — ขอให้สนุกกับการเขียนโค้ด! 
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

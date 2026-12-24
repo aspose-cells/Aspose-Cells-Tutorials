@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy dữ liệu từ các ô trong Excel
 
 ## Giới thiệu
@@ -46,7 +40,6 @@ Với các không gian tên đã nhập, bạn đã sẵn sàng để bắt đ�
 
 Bước đầu tiên là xác định đường dẫn đến thư mục tài liệu nơi tệp Excel của bạn nằm. Điều này rất quan trọng vì nó cho ứng dụng biết nơi tìm tệp bạn muốn làm việc.
 
-
 ```csharp
 // Đường dẫn đến thư mục tài liệu.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Thay thế `"Your Document Directory"` với con đường thực tế nơi bạ
 ## Bước 2: Mở Workbook hiện có
 
 Bây giờ bạn đã thiết lập xong thư mục tài liệu, bước tiếp theo là mở bảng tính (tệp Excel) mà bạn muốn làm việc.
-
 
 ```csharp
 // Mở một bảng tính hiện có
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 Sau khi mở sổ làm việc, bạn sẽ muốn truy cập vào trang tính cụ thể mà bạn muốn lấy dữ liệu. Trong trường hợp này, chúng ta sẽ truy cập trang tính đầu tiên.
 
-
 ```csharp
 // Truy cập vào bảng tính đầu tiên
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Các `Worksheets` bộ sưu tập cho phép bạn truy cập vào các trang tí
 ## Bước 4: Lặp qua các ô
 
 Bây giờ bạn đã có bảng tính, đã đến lúc lặp qua từng ô để lấy dữ liệu. Đây chính là nơi phép thuật xảy ra!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn
 
 ### Có giấy phép tạm thời không?  
 Có, Aspose cung cấp giấy phép tạm thời cho mục đích đánh giá. Bạn có thể tìm thêm thông tin [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

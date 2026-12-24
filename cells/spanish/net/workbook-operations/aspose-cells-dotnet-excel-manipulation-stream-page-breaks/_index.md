@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la manipulación de archivos .NET Excel con Aspose.Cells: secuencias y saltos de página
 
 En el dinámico campo del desarrollo de software, dominar la manipulación programática de archivos de Excel es esencial. Ya sea que genere informes, automatice el procesamiento de datos o integre sistemas complejos, la gestión eficiente de archivos de Excel puede ahorrarle incontables horas. Esta guía completa le guiará en el uso de Aspose.Cells para .NET para abrir un archivo de Excel mediante FileStream y manipular saltos de página en hojas de cálculo, transformando su enfoque en la automatización de Excel.
@@ -149,11 +142,3 @@ Para mejorar aún más sus capacidades, explore las funciones adicionales de Asp
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial te ayude a manejar archivos de Excel con confianza. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

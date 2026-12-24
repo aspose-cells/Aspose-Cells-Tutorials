@@ -43,10 +43,6 @@ title: Hoe de tabelkop in Excel met Java te verwijderen – volledige gids
 url: /nl/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een tabelkop verwijderen in Excel met Java – Volledige gids
 
 **How to delete table header in Excel using Java** is een vraag die vaak opduikt wanneer je begint met het automatiseren van spreadsheets. Misschien genereer je een rapport en is de standaardkop gewoon ruis, of misschien moet je **delete multiple rows Excel** om verouderde gegevens te verwijderen. Hoe het ook zij, je vindt hier een duidelijke oplossing, en we laten je zelfs zien hoe je **remove first data row** kunt verwijderen zonder de tabelstructuur te breken.
@@ -235,7 +231,6 @@ Workbook saved as sample_modified.xlsx
 
 Als de bibliotheek weigert de kop te verwijderen, zie je in plaats daarvan het fallback‑bericht, maar het programma zal toch netjes eindigen
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -243,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 'Comment exporter Excel : guide étape par étape pour la conversion en C
 url: /fr/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter Excel : Tutoriel complet de conversion CSV
 
 Vous êtes-vous déjà demandé **comment exporter Excel** sans ouvrir manuellement le classeur ? Vous n'êtes pas seul — de nombreux développeurs recherchent une méthode rapide et programmatique pour transformer un classeur *.xlsx* en fichier texte CSV. Dans ce guide, nous parcourrons la conversion d’un classeur Excel en CSV, l’exportation d’une plage spécifique, puis l’écriture de cette chaîne CSV dans un fichier. À la fin, vous disposerez d’un extrait Java autonome qui fait exactement cela.
@@ -187,17 +183,10 @@ Ensuite, vous pourriez explorer :
 
 Essayez, ajustez la plage, et laissez la génération de CSV devenir une partie sans effort de votre boîte à outils Java. Bon codage !
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

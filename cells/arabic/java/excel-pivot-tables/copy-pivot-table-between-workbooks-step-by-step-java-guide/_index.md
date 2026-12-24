@@ -33,10 +33,6 @@ title: نسخ جدول محوري بين دفاتر العمل – دليل جا
 url: /ar/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول Pivot بين دفاتر العمل – دليل Java الكامل
 
 هل احتجت إلى **نسخ جدول Pivot** من دفتر عمل إلى آخر وتساءلت لماذا تُفشل حيل النسخ‑اللصق التقليدية في الحفاظ على التخطيط؟ لست وحدك. في العديد من خطوط تقارير البيانات يعيش الـ Pivot في ملف رئيسي، لكن العمليات اللاحقة تتطلب نسخة خفيفة الوزن.
@@ -224,8 +220,3 @@ public class CopyPivotTableExample {
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

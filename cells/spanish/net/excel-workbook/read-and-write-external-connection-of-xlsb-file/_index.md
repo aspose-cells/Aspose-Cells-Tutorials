@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer y escribir una conexión externa de un archivo XLSB
 
 ## Introducción
@@ -143,11 +137,3 @@ Puedes descargarlo fácilmente desde el sitio web de Aspose [aquí](https://rele
 
 ### ¿Dónde puedo buscar ayuda si tengo problemas?  
 Puede obtener ayuda en los foros de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

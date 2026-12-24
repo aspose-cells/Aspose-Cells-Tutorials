@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj wykresy Excela do PDF za pomocą Aspose.Cells dla Java: Przewodnik po niestandardowych rozmiarach stron
 
 Opanuj sztukę eksportowania wykresów Excela jako wysokiej jakości plików PDF, zachowując jednocześnie niestandardowe rozmiary stron dzięki Aspose.Cells for Java. Ten samouczek przeprowadzi Cię przez proces, zapewniając, że Twoje dokumenty będą zarówno atrakcyjne wizualnie, jak i profesjonalnie sformatowane.
@@ -176,12 +169,3 @@ A: Aby uzyskać optymalne rezultaty, można dostosować opcje renderowania, taki
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for Java już dziś i zmień sposób, w jaki przetwarzasz dane w programie Excel w projektach zawodowych lub akademickich!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

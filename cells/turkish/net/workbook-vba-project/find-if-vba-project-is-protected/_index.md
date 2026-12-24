@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak VBA Projesinin Korunup Korunmadığını Öğrenin
 
 ## giriiş
@@ -81,11 +75,3 @@ Hayır, bir VBA projesini korumak bir parola gerektirir. Gelecekteki erişimlerd
 Aspose.Cells ücretsiz deneme sürümü sunar, ancak uzun süreli kullanım için bir lisans satın alınması gerekir. Şuraya göz atabilirsiniz [fiyatlandırma seçenekleri burada](https://purchase.aspose.com/buy).
 ### Daha fazla desteği nereden bulabilirim?  
 Aspose.Cells için destek topluluğuna ulaşabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

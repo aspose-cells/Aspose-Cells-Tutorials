@@ -23,10 +23,6 @@ title: how to export excel – Tab‑Delimited Text Guide
 url: /net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to export excel – Complete C# Tutorial
 
 Ever wondered **how to export excel** data into a plain‑text file without losing formatting? Maybe you need a quick TSV (tab‑separated values) for a data‑pipeline, or you’re feeding a legacy system that only reads `.txt`. Either way, you’re not alone—developers constantly hit this wall when moving data out of spreadsheets.
@@ -222,8 +218,3 @@ Give it a spin, tweak the delimiter, and let the data flow wherever you need it.
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

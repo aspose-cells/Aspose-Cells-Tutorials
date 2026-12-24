@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní řazení kontingenčních tabulek programově v .NET
 
 ## Zavedení
@@ -136,11 +130,3 @@ Ano! Můžete si to vyzkoušet zdarma na adrese [Odkaz na bezplatnou zkušební 
 Rozhodně! Můžete přidat a seřadit více polí podle vašich požadavků.
 ### Kde najdu podporu pro Aspose.Cells?
 Komunita je docela aktivní a můžete klást otázky na jejich fóru. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

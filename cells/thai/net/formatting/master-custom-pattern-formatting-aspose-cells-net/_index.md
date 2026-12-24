@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญการจัดรูปแบบรูปแบบที่กำหนดเองใน Aspose.Cells สำหรับ .NET: ปรับปรุงรายงาน Excel
 
 ## การแนะนำ
@@ -172,12 +165,3 @@ using Aspose.Cells;
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณใช้ Aspose.Cells สำหรับ .NET ได้อย่างมีประสิทธิภาพมากขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

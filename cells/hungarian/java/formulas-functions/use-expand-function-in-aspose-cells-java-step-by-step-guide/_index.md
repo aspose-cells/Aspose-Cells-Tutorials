@@ -37,10 +37,6 @@ title: Az expand függvény használata az Aspose.Cells Java-ban – lépésről
 url: /hu/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az expand függvény használata Aspose.Cells Java-ban – lépésről‑lépésre útmutató
 
 Ha **use expand function**‑t kell használnod egy Java‑val generált Excel munkafüzetben, ez az útmutató megmutatja, hogyan teheted ezt meg az Aspose.Cells segítségével. Megtanulod, hogyan **create excel workbook java**, alkalmazd a `EXPAND` függvényt, **retrieve first array value**, **read cell value java**, és végül **write excel file aspose** a lemezre.
@@ -218,8 +214,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Excel Workbook Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook Button Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

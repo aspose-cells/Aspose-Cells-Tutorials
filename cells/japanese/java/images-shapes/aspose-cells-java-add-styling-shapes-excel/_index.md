@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel に図形を追加し、スタイルを設定する方法
 
 ## 導入
@@ -176,11 +169,3 @@ Aspose.Cells for Javaを使用して、Excelブックに図形を追加し、ス
 - **ダウンロード：** Aspose.Cellsのリリースにアクセスする [ここ](https://releases。aspose.com/cells/java/).
 - **購入：** すべての機能をご利用になるには、ライセンスの購入を検討してください [ここ](https://purchase。aspose.com/buy).
 - **サポート：** 助けを求める [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

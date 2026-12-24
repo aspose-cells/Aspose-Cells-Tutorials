@@ -66,10 +66,6 @@ title: Comment dupliquer des tableaux croisés dynamiques dans Excel avec Java �
 url: /fr/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dupliquer des tableaux croisés dynamiques dans Excel avec Java – guide étape par étape
 
 Si vous devez **dupliquer des tableaux croisés dynamiques** dans un classeur Excel, ce tutoriel vous montre une solution complète, prête à l'emploi. En utilisant Aspose.Cells for Java, vous pouvez copier un tableau croisé dynamique avec ses données source en copiant la plage sous‑jacente, puis enregistrer le résultat dans un nouveau classeur.
@@ -273,7 +269,6 @@ public class DuplicatePivot {
             destSheet
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -281,8 +276,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment copier un tableau croisé dynamique en Java – Guide complet Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

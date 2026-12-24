@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Numbers-Tabellen mit Aspose.Cells .NET in PDF
 
 ## Einführung
@@ -151,11 +144,3 @@ Sind Sie bereit, diese Lösung in Ihrem nächsten Projekt zu implementieren? Pro
 - **Kostenlose Testversion:** [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

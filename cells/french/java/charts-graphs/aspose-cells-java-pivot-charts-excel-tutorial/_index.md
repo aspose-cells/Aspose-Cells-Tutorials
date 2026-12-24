@@ -64,12 +64,6 @@ url: /fr/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple de graphique Aspose Cells : Maîtriser les graphiques croisés dynamiques en Java
 
 Dans le monde actuel axé sur les données, transformer des nombres bruts en visualisations claires est essentiel. Ce tutoriel vous montre l'**exemple de graphique Aspose Cells** dont vous avez besoin pour créer des graphiques croisés dynamiques dynamiques dans Excel avec Java. À la fin de ce guide, vous pourrez charger un classeur, ajouter une feuille de graphique dédiée, lier un tableau croisé dynamique et exporter le résultat — le tout en quelques lignes de code.
@@ -304,11 +298,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Maîtriser les tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : guide complet d’analyse de données](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Créer un classeur et ajouter des graphiques avec Aspose.Cells pour Java : guide complet](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Personnalisation des graphiques Excel en Java : maîtriser Aspose.Cells pour une visualisation fluide des données](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

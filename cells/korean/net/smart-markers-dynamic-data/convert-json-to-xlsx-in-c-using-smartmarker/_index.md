@@ -54,10 +54,6 @@ title: SmartMarker를 사용하여 C#에서 JSON을 XLSX로 변환
 url: /ko/net/smart-markers-dynamic-data/convert-json-to-xlsx-in-c-using-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 SmartMarker를 사용해 JSON을 XLSX로 변환하기
 
 JSON을 **C#에서 XLSX로 변환**해야 한다면, 이 가이드는 **JSON을 Excel에 가져오기**하고 **JSON으로 Excel 채우기**를 몇 줄의 코드만으로 수행하는 방법을 보여줍니다. **C#으로 Excel 워크북 만들기**, SmartMarker 프로세서를 구성하고, 마지막으로 **워크시트 셀에 JSON 가져오기**까지 진행합니다.
@@ -195,17 +191,10 @@ SmartMarker 태그는 `&` 로 둘러싼 일반 텍스트 플레이스홀더입�
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 상세 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
 - [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [How to Insert JSON into Excel Template – Step‑by‑Step](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

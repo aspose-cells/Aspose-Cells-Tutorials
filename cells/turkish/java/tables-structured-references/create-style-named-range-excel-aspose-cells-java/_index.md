@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'de Adlandırılmış Aralıklar Oluşturma ve Stil Verme: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -192,11 +185,3 @@ C5: Verimli bellek yönetimi uygulamalarını kullanın ve performans sorunları
 - **Destek ve Topluluk Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Java için Aspose.Cells'i kullanarak Excel otomasyon görevlerinizi yeni bir verimlilik ve netlik düzeyine yükseltebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

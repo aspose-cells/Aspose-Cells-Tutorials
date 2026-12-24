@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel में XML मैप डेटा को क्वेरी और मैनिपुलेट करना
 
 ## परिचय
@@ -149,11 +142,3 @@ Excel में XML मैप डेटा क्वेरी करने क�
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस ट्यूटोरियल का अनुसरण करके, आप एक्सेल फ़ाइलों के भीतर XML मैप डेटा क्वेरी करने में जावा के लिए Aspose.Cells की शक्ति का उपयोग करने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

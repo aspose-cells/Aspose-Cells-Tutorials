@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Τίτλος: Μετατροπή Master Excel σε HTML με προσαρμοσμένες ρυθμίσεις εικόνας χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -160,11 +153,3 @@ book.Save($"{OutputDir}/output.html", saveOptions);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να υλοποιήσετε μετατροπές από Excel σε HTML υψηλής ποιότητας με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

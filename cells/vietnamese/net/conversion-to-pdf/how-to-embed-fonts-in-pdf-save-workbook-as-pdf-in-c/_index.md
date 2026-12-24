@@ -24,10 +24,6 @@ title: Cách nhúng phông chữ vào PDF – Lưu Workbook dưới dạng PDF t
 url: /vi/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ vào PDF – Lưu Workbook dưới dạng PDF trong C#
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** khi xuất một bảng tính Excel ra PDF chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cảnh báo “missing font” đáng sợ sau khi lưu workbook dưới dạng PDF, chỉ để phát hiện file cuối cùng hiển thị sai trên máy khác.  
@@ -221,8 +217,3 @@ Lưu lại dưới tên `Program.cs`, biên dịch dự án và chạy. PDF sẽ
 Chúng ta đã tìm hiểu **cách nhúng phông chữ** khi **save workbook as pdf** bằng Aspose.Cells, đi qua từng dòng mã, và giải thích tại sao việc nhúng lại quan trọng cho một quy trình **convert excel to pdf** đáng tin cậy. Giờ bạn đã biết cách **export spreadsheet to pdf**, kiểm tra việc nhúng, và xử lý các trường hợp đặc biệt như phông chữ tùy chỉnh hay workbook lớn.  
 
 Tiếp theo, bạn có thể khám phá việc thêm header/footer, bảo vệ PDF bằng mật khẩu, hoặc xử lý hàng loạt nhiều workbook trong một lần chạy. Mỗi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

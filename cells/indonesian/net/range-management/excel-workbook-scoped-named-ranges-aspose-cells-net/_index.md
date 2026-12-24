@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Rentang Nama Bercakupan Buku Kerja di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -161,11 +154,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan Aspose.Cells
 - **Ingyenes próbaverzió**: [Ideiglenes engedély](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

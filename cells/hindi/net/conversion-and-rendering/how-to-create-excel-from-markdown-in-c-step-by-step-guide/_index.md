@@ -53,10 +53,6 @@ title: C# में Markdown से Excel कैसे बनाएं – च�
 url: /hi/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Markdown से Excel बनाना – चरण‑दर‑चरण गाइड
 
 यदि आपको **markdown से Excel बनाना** है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने‑योग्य समाधान दिखाता है। आप सीखेंगे कि **markdown फ़ाइल को पढ़ना**, **markdown को Excel में बदलना**, और अंत में **Excel फ़ाइल के रूप में सहेजना** Aspose.Cells for .NET लाइब्रेरी का उपयोग करके कैसे किया जाता है।  
@@ -304,8 +300,3 @@ Success! Excel file created at 'C:\Path\To\Project\output.xlsx'.
 - [Convert markdown to Excel – पूर्ण C# गाइड](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
 - [Markdown को Excel में लोड करने का तरीका – पूर्ण C# गाइड](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
 - [Markdown को Excel में लोड करने का तरीका – Aspose.Cells के साथ Markdown फ़ाइल आयात करें](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

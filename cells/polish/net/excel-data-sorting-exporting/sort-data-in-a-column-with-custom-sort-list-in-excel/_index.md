@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortowanie danych w kolumnie za pomocą niestandardowej listy sortowania w programie Excel
 
 ## Wstęp
@@ -144,11 +138,3 @@ Oczywiście! Możesz nabyć tymczasową licencję, jeśli chcesz przetestować p
 
 ### Czy mogę pobrać przykłady lub dokumentację dla Aspose.Cells?
 Tak! Aspose udostępnia obszerną dokumentację i przykładowe projekty, które mogą Ci bardzo pomóc. Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع تقدم تحويل المستندات برمجيًا في .NET
 
 ## مقدمة
@@ -112,11 +106,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 بالتأكيد! يمكنك تحديد أي اسم لملف الإخراج عند حفظ المصنف.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

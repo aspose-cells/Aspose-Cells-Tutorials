@@ -64,12 +64,6 @@ url: /zh-hant/java/automation-batch-processing/automate-excel-tasks-aspose-cells
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 自動化 Excel
 
 ## 介紹
@@ -234,17 +228,8 @@ wb.save(outDir + "/outputAdvancedFilter.xlsx", SaveFormat.XLSX);
 **測試環境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Excel 自動化與批次處理教學（Aspose.Cells Java）](/cells/java/automation-batch-processing/)
 - [精通 Aspose.Cells for Java 的 Excel 自動化：輕鬆建立與保護活頁簿](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [在 Java 中使用 Aspose.Cells 高效處理大型 Excel 檔案](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

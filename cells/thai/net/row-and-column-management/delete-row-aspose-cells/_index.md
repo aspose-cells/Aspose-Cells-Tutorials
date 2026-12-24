@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแถวใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -87,12 +81,3 @@ fstream.Close();
 แน่นอน คุณสามารถใช้คำสั่งเงื่อนไขเพื่อระบุและลบแถวตามข้อมูลหรือค่าในเซลล์เฉพาะได้
 ### ฉันจะได้รับ Aspose.Cells ฟรีได้อย่างไร?  
 คุณสามารถทดลองใช้ Aspose.Cells ได้ฟรีโดยรับ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หรือการดาวน์โหลด [เวอร์ชันทดลองใช้งานฟรี](https://releases-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

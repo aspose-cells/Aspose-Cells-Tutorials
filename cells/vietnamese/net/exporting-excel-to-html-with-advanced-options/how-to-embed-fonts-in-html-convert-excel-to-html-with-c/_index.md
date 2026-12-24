@@ -22,10 +22,6 @@ title: Cách nhúng phông chữ trong HTML – Chuyển đổi Excel sang HTML 
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ vào HTML – Chuyển đổi Excel sang HTML bằng C#
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ vào HTML** để việc chuyển đổi Excel‑to‑HTML của bạn trông hoàn hảo pixel‑perfect chưa? Bạn không phải là người duy nhất. Khi xuất một workbook sang HTML, hành vi mặc định là tham chiếu đến các phông chữ hệ thống, điều này có thể làm hỏng bố cục trên các máy không có những phông chữ đó được cài đặt.  
@@ -200,8 +196,3 @@ Tiếp theo, bạn có thể khám phá **create HTML from Excel** cho nhiều w
 Hãy thử, tinh chỉnh các tùy chọn, và để phông chữ đã nhúng lo phần còn lại. Nếu gặp khó khăn, hãy để lại bình luận—chúc lập trình vui vẻ!  
 
 ![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

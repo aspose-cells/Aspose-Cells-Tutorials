@@ -31,10 +31,6 @@ title: 如何使用 C# 和 Aspose.Cells 从模板生成 Excel
 url: /zh/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从模板生成 Excel – 完整分步指南
 
 如果您需要在 .NET 项目中 **从模板生成 Excel**，本教程为您展示一个可直接运行的解决方案。使用 Aspose.Cells Smart Markers，您可以在预先设计好的工作簿中填充主从数据，并生成精美的报告，而无需自行编写任何 Excel 特定的公式。
@@ -307,8 +303,3 @@ namespace ExcelTemplateDemo
 - [如何通过合并 Excel 模板与 Smart Markers 生成 Excel 报表](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [如何在 C# 中生成 Excel 报表 – 使用 SmartMarker 的完整指南](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers：在 C# 中从模型生成 Excel](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

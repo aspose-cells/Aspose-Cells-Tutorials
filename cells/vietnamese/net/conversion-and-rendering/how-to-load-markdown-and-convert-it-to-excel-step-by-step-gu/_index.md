@@ -23,10 +23,6 @@ title: Cách tải Markdown và chuyển đổi sang Excel – Hướng dẫn t�
 url: /vi/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải Markdown và chuyển đổi nó thành Excel – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi **cách tải markdown** và ngay lập tức có được một tệp Excel từ đó chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần chuyển đổi tài liệu, báo cáo, hoặc thậm chí các ghi chú đơn giản viết bằng Markdown thành một bảng tính mà người dùng kinh doanh có thể thao tác.  
@@ -223,8 +219,3 @@ Tiếp theo? Hãy thử mở rộng script để:
 Hãy thoải mái thử nghiệm, chia sẻ những phát hiện của bạn, hoặc đặt câu hỏi trong phần bình luận. Chúc lập trình vui vẻ, và tận hưởng việc biến markdown của bạn thành các bảng tính mạnh mẽ!  
 
 ![Sơ đồ cho thấy cách tệp markdown đi qua MarkdownLoadOptions vào Workbook và cuối cùng thành tệp Excel – minh họa cách tải markdown và chuyển đổi nó thành Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des fichiers Excel avec Aspose.Cells .NET : regroupement de lignes et de colonnes
 
 ## Introduction
@@ -194,11 +187,3 @@ En maîtrisant le regroupement de lignes et de colonnes dans Aspose.Cells, vous 
 - **Soutien**:Rejoignez le forum de la communauté Aspose pour obtenir de l'aide.
 
 Prêt à améliorer vos compétences en gestion de fichiers Excel ? Commencez dès aujourd'hui à exploiter ces puissantes fonctionnalités avec Aspose.Cells !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

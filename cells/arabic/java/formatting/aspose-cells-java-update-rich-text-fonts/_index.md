@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تحديث خلايا النص الغني وإعدادات الخط
 
 ## مقدمة
@@ -201,12 +194,3 @@ A5: دمجه مع تطبيقات الويب المستندة إلى Java أو ن
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 حاول تنفيذ هذا الحل في مشروع Java التالي الخاص بك وتجربة قوة Aspose.Cells بشكل مباشر!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

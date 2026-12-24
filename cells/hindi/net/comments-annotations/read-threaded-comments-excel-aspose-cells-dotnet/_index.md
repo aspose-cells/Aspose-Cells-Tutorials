@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel में थ्रेडेड टिप्पणियाँ पढ़ें
 
 ## परिचय
@@ -141,12 +134,3 @@ Aspose.Cells के प्रदर्शन को अनुकूलित क
 - **सहायता:** दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक समर्थन के लिए.
 
 इस व्यापक गाइड के साथ, अब आप .NET के लिए Aspose.Cells का उपयोग करके अपनी एक्सेल हैंडलिंग क्षमताओं को बढ़ाने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

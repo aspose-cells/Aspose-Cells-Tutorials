@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 안전한 시트 명명을 구현하는 방법
 
 ## 소개
@@ -146,11 +139,3 @@ A5: 중복된 이름에 고유 식별자를 추가하는 추가 논리를 구현
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 프로젝트에 이 솔루션을 구현하고 .NET용 Aspose.Cells의 모든 잠재력을 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

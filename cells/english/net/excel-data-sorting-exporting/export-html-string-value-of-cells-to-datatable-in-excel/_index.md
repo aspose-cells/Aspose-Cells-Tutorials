@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-data-sorting-exporting/export-html-string-value-of-cells-to-datatable-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export HTML String Value of Cells to DataTable in Excel
 
 ## Introduction
@@ -142,11 +136,3 @@ Absolutely! You can customize `ExportTableOptions` to fit your specific needs.
 
 ### Where can I find more detailed documentation for Aspose.Cells?  
 You can find extensive documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

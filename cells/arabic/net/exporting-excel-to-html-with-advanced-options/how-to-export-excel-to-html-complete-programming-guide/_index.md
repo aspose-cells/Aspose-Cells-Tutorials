@@ -56,10 +56,6 @@ title: كيفية تصدير Excel إلى HTML – دليل برمجي شامل
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel إلى HTML – دليل برمجة كامل
 
 هل تساءلت يومًا **كيف تصدر Excel** مباشرةً إلى تنسيق جاهز للويب دون فقدان تفاصيل التخطيط؟ لست وحدك—المطورون يحتاجون باستمرار إلى مشاركة جداول البيانات مع مستخدمين قد لا يكون لديهم Excel مثبتًا. الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك **تحويل جدول البيانات إلى HTML**، والحفاظ على الألواح المجمدة، والحصول على ملف HTML نظيف يحبه المتصفحات.
@@ -269,8 +265,3 @@ namespace ExcelToHtmlDemo
 - [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [كيفية تصدير أنماط الحدود المتشابهة من Excel إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [تصدير خصائص دفتر عمل Excel والورقة إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

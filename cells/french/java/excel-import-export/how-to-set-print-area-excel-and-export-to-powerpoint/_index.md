@@ -37,10 +37,6 @@ title: Comment définir la zone d’impression dans Excel et l’exporter vers P
 url: /fr/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la zone d’impression Excel et exporter vers PowerPoint
 
 Si vous devez **définir la zone d’impression Excel** avant de partager les données dans une présentation, ce tutoriel vous montre exactement comment procéder. Vous verrez comment configurer la zone d’impression, puis **exporter Excel vers pptx** tout en conservant les zones de texte modifiables, de sorte que le PowerPoint résultant soit prêt pour des modifications ultérieures.
@@ -162,17 +158,10 @@ En maîtrisant **set print area excel**, **export excel to pptx**, **convert wor
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

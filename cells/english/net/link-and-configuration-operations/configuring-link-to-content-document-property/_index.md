@@ -7,12 +7,6 @@ weight: 10
 url: /net/link-and-configuration-operations/configuring-link-to-content-document-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuring Link to Content Document Property in .NET
 
 ## Introduction
@@ -152,11 +146,3 @@ Yes, but the free version has limitations. You can get a [temporary license](htt
 
 ### Can I use this feature with other document formats like CSV?
 No, this feature is specifically for Excel files, as CSV files don’t support custom document properties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

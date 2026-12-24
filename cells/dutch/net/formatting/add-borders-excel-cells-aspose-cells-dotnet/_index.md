@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Randen toevoegen aan Excel-cellen met Aspose.Cells voor .NET
 In de huidige datagedreven wereld is het cruciaal om informatie duidelijk en effectief te presenteren. Of u nu dashboards, financiële overzichten of projectplannen maakt, het toevoegen van randen kan de visuele aantrekkingskracht van uw documenten aanzienlijk verbeteren. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor .NET om stijlvolle randen toe te voegen aan Excel-cellen met C#.
 
@@ -148,11 +141,3 @@ Het toevoegen van randen aan cellen met Aspose.Cells voor .NET is een eenvoudig 
 - **Gratis proefperiode**: Test de bibliotheek uit met een gratis proefversie [hier](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan voor volledige toegang tot alle functies [hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**Neem deel aan discussies of stel vragen op de [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

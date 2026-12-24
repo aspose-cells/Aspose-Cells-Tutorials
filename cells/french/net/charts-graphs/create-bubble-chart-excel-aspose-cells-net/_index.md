@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer un graphique à bulles dans Excel à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -182,12 +175,3 @@ Nous avons abordé les bases de la création d'un graphique à bulles avec Aspos
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez désormais bien équipé pour créer et manipuler des graphiques à bulles dans Excel avec Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

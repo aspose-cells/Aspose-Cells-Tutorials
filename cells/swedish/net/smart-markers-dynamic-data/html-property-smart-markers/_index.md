@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd HTML-egenskap i smarta markörer Aspose.Cells .NET
 
 ## Introduktion
@@ -91,11 +85,3 @@ Ja, så länge du formaterar de smarta markörerna korrekt kan du använda HTML 
 Den fungerar främst med Excel-format som XLS, XLSX och CSV.
 ### Finns det kundsupport tillgänglig för Aspose.Cells?
 Ja, du kan få support från [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

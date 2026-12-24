@@ -35,10 +35,6 @@ title: كيفية إنشاء تنسيق شرطي في إكسل باستخدام 
 url: /ar/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تنسيق شرطي في Excel باستخدام Python
 
 إذا كنت بحاجة إلى **إنشاء تنسيق شرطي** في ملف Excel أثناء العمل بـ Python، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم **إنشاء دفتر عمل Excel باستخدام Python**‑style، وتحديد نطاق تنسيق، وتلوين التواريخ دون مغادرة بيئة التطوير المتكاملة.
@@ -207,8 +203,3 @@ print(f"Workbook saved to {output_path}")
 - [إنشاء دفتر عمل Excel Python تنسيق شرطي للتاريخ](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [كيفية تطبيق تنسيق شرطي لفترة زمنية في Excel باستخدام Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [إنشاء دفتر عمل Excel Python – دليل كامل للتنسيق الشرطي والتصميم](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

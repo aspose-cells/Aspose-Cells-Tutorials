@@ -51,10 +51,6 @@ url: /pl/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wyodrębnić hiperłącza z excela – zaawansowane zarządzanie
 
 W dzisiejszym świecie napędzanym danymi, **jak wyodrębnić hiperłącza z Excel** szybko i niezawodnie jest kluczowym wymogiem dla każdego, kto automatyzuje raportowanie w Excelu. Niezależnie od tego, czy tworzysz pulpit finansowy, narzędzie do migracji danych, czy usługę generowania dokumentów, obsługa skoroszytów pełnych hiperłączy może być powszechnym wyzwaniem. W tym samouczku nauczysz się, jak załadować skoroszyt Excel, uzyskać dostęp do jego arkuszy i **pobrać hiperłącza z Excel** przy użyciu Aspose.Cells for Java. Po zakończeniu będziesz gotowy zintegrować przetwarzanie hiperłączy w własnych aplikacjach i nawet **przetwarzać wsadowo pliki Excel** w scenariuszach na dużą skalę.
@@ -274,11 +270,3 @@ Jeśli masz więcej pytań, odwiedź [forum wsparcia Aspose](https://forum.aspos
 - [Jak dodać hiperłącze do Excela przy użyciu Aspose.Cells for Java – przewodnik krok po kroku](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Przetwarzanie dużych plików Excel: zarządzanie hiperłączami za pomocą Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Jak znaleźć ukryte zewnętrzne linki w skoroszytach Excel przy użyciu Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

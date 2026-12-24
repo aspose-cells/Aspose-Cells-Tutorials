@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Policz liczbę komórek w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -83,12 +77,3 @@ Możesz wykorzystać `CountLarge` Właściwość dla skoroszytów zawierających
 Możesz dowiedzieć się więcej na [Strona dokumentacji Aspose](https://reference.aspose.com/cells/net/).
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Pomoc można znaleźć na stronie [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

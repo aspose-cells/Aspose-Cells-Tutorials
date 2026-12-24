@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar villkorsstyrd formatering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -186,12 +179,3 @@ Du har lärt dig hur man extraherar färger för villkorsstyrd formatering med A
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska vidare och börja implementera Aspose.Cells i dina projekt idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

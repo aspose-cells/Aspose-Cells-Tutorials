@@ -24,10 +24,6 @@ title: Tworzenie skoroszytu Excel w C# – Lambda, SEQUENCE i EXPAND – przewod
 url: /pl/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w C# – Lambda, SEQUENCE i EXPAND – Przewodnik
 
 Kiedykolwiek potrzebowałeś **create Excel workbook C#** do automatycznego raportu, ale nie byłeś pewien, które wywołania API użyć? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy po raz pierwszy zagłębia się w programowe generowanie Excela. W tym przewodniku zobaczysz kompletny, działający przykład, który obejmuje wszystko, od nowej **SEQUENCE function Excel** po potężną **LAMBDA function Excel**, a nawet jak **expand array Excel** zwraca wyniki.  
@@ -206,8 +202,3 @@ A gdy otworzysz *NewFunctions.xlsx*, zobaczysz te same liczby rozmieszczone w pi
 
 - **Zapis do strumienia zamiast pliku?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 템플릿 및 보고서 생성
 
 ## 소개
@@ -80,11 +74,3 @@ Aspose.Cells를 활용해 Excel 템플릿에 데이터를 채우고, 반복 시�
 
 ### [C#와 Aspose.Cells를 사용하여 템플릿에서 Excel 생성하는 방법](./how-to-generate-excel-from-template-with-c-and-aspose-cells)
 C#와 Aspose.Cells를 활용해 템플릿 기반 Excel 파일을 손쉽게 생성하는 단계별 가이드.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Önceden Tanımlanmış Stilleri ve Biçimlendirmeyi Kullanma
 
 ## giriiş
@@ -106,11 +100,3 @@ Deneme sürümü bazı özellikleri sınırlayabilir, ancak başlamak ve kütüp
 Yazı tiplerini, renkleri, kenarlıkları ve daha fazlasını biçimlendirebilir, böylece elektronik tablolarınızın kapsamlı bir şekilde özelleştirilmesine olanak tanıyabilirsiniz.
 ### Daha detaylı dokümanları nerede bulabilirim?
 Kapsamlı kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) Daha fazla örnek ve özellik için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

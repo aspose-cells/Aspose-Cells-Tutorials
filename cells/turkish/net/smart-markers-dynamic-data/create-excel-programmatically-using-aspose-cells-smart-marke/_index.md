@@ -32,10 +32,6 @@ title: Aspose.Cells Akıllı İşaretçileri Kullanarak Programlı Olarak Excel 
 url: /tr/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Akıllı İşaretçiler Kullanarak Programlı Olarak Excel Oluşturma
 
 Hiç **Excel'i programlı olarak oluşturmanın** sıkıcı hücre‑hücre kodlarıyla boğulmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, değişen veri setlerine uyum sağlaması gereken *Excel dosyası yazma* içeriği oluştururken bir duvara çarpıyor. İyi haber? Aspose.Cells’ın **smart markers** bir formülü bir kez tanımlamanıza ve kütüphanenin sizin için sayıları doldurmasına olanak tanıyor.  
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veriyle Doldurma](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Dinamik Excel Raporlaması için C#'ta Aspose.Cells Smart Markers Nasıl Uygulanır](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Aspose.Cells .NET Smart Markers Kullanarak Dinamik Excel Raporları Oluşturma](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

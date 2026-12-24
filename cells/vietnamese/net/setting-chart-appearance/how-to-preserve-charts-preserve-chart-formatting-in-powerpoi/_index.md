@@ -51,10 +51,6 @@ title: Cách bảo tồn biểu đồ – bảo lưu định dạng biểu đồ
 url: /vi/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bảo tồn biểu đồ – bảo tồn định dạng biểu đồ trong PowerPoint C#
 
 Bạn đã bao giờ tự hỏi **cách bảo tồn biểu đồ** khi cần xuất hoặc thao tác với tệp PowerPoint một cách lập trình chưa? Có thể bạn đã thử lưu nhanh và biểu đồ biến thành hình ảnh tĩnh, làm mất khả năng chỉnh sửa mà bạn mong muốn.  
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Create Charts in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

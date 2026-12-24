@@ -60,10 +60,6 @@ title: تحويل إكسل إلى PDF – دليل جافا الكامل مع As
 url: /ar/java/excel-import-export/convert-excel-to-pdf-complete-java-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Excel إلى PDF – دليل Java الكامل مع Aspose.Cells
 
 هل احتجت يومًا إلى **convert Excel to PDF** لكنك واجهت تحذيرات فقدان الخط أو أحرف مشوشة؟ لست وحدك. سواءً كنت تبني محرك تقارير، أو مولد فواتير، أو ميزة تصدير بيانات، فإن تحويل جدول بيانات إلى PDF دقيق هو مطلب يومي للعديد من مطوري Java.
@@ -287,8 +283,3 @@ public class ExcelToPdfConverter {
 - [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Convert Excel to Compliant PDF using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

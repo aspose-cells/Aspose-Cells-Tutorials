@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabında Uluslararası Makro Sayfasını Algıla
 
 ## giriiş
@@ -84,11 +78,3 @@ Evet, Aspose.Cells için eksiksiz belgeleri bulabilirsiniz [Burada](https://refe
 Aspose.Cells, aşağıdakiler de dahil olmak üzere çeşitli Excel biçimlerini destekler: `.xls`, `.xlsx`, `.xlsm`, `.csv`ve daha fazlası.
 ### Aspose.Cells için desteği nereden alabilirim?
 Aspose forumu aracılığıyla desteğe erişebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

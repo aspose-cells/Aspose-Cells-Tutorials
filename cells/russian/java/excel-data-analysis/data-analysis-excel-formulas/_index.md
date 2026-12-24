@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формулы анализа данных Excel
-
 
 ## Введение в Aspose.Cells для Java
 
@@ -117,11 +110,3 @@ Aspose.Cells для Java с легкостью обрабатывает боль
 ### Где я могу найти больше руководств и ресурсов по Aspose.Cells для Java?
 
 Дополнительные руководства и документацию по Aspose.Cells для Java можно изучить по адресу [Справочник по API Java Aspose.Cells](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

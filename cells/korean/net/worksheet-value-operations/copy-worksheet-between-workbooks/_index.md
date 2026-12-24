@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 한 통합 문서에서 다른 통합 문서로 워크시트 복사
 
 ## 소개
@@ -120,12 +114,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetFromWorkbookToOther_out.xls");
 서식을 제외하려면 사용자 정의 코드를 사용하여 셀별로 값을 복사할 수 있습니다.
 ### 라이선스 없이도 이 기능을 테스트할 수 있나요?  
 예, Aspose는 다음을 제공합니다. [무료 체험](https://releases.aspose.com/) 제한 없이 그 기능을 탐색해보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

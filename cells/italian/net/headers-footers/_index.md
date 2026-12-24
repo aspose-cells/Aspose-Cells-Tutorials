@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Intestazioni e piè di pagina di Excel in Aspose.Cells per .NET
 
 documenti Excel professionali richiedono un'attenzione meticolosa al layout di pagina e alle impostazioni di stampa. Aspose.Cells per .NET offre potenti funzionalità per configurare a livello di codice intestazioni, piè di pagina, margini e altre opzioni di impostazione della pagina che migliorano la presentazione del documento. Questi tutorial vi guideranno nell'implementazione di soluzioni complete per il layout di pagina che garantiscono un aspetto impeccabile dei vostri fogli di calcolo, sia visualizzati a schermo che in stampa.
@@ -19,7 +12,6 @@ documenti Excel professionali richiedono un'attenzione meticolosa al layout di p
 Imparerai tecniche per creare intestazioni e piè di pagina personalizzati con testo, immagini e campi dinamici, regolare i margini di pagina per una visualizzazione ottimale dei contenuti, impostare le aree di stampa per concentrarsi sui dati rilevanti, configurare i formati carta per diverse esigenze di output e controllare le interruzioni di pagina per una separazione logica dei contenuti. Queste funzionalità di impostazione della pagina sono essenziali per generare report professionali, documenti ufficiali e fogli di calcolo stampabili che mantengano un aspetto coerente in diversi ambienti di visualizzazione.
 
 Che tu debba creare report aziendali con intestazioni personalizzate, preparare rendiconti finanziari con layout di pagina coerenti o generare esportazioni di dati con impostazioni di stampa appropriate, questi tutorial forniscono la guida pratica necessaria per padroneggiare le funzionalità di impostazione delle pagine di Excel a livello di programmazione con Aspose.Cells per .NET.
-
 
 ## Tutorial su intestazioni e piè di pagina
 
@@ -109,13 +101,3 @@ Scopri come specificare i nomi dei processi di stampa quando stampi file Excel c
 
 ### [Come impostare le dimensioni della carta in .NET Excel utilizzando Aspose.Cells per una stampa accurata](./tutorial-set-paper-size-net-excel-aspose-cells)
 Scopri come regolare le impostazioni delle dimensioni della carta nei documenti .NET Excel con Aspose.Cells, assicurando formati di stampa precisi come A4 o Letter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

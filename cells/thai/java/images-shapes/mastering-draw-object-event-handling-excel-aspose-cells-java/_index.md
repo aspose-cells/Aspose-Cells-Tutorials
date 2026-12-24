@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเหตุการณ์วัตถุวาดใน Excel ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -190,12 +183,3 @@ A: ใบอนุญาตชั่วคราวช่วยให้เข�
 - **ฟอรั่มการสนับสนุน:** [ถามคำถาม](https://forum.aspose.com/c/cells/9)
 
 เริ่มนำคุณลักษณะเหล่านี้ไปใช้ตั้งแต่วันนี้และดูการเปลี่ยนแปลงในความสามารถในการจัดการ Excel ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

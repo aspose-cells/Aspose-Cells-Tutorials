@@ -27,10 +27,6 @@ title: Создание книги Excel – пошаговое руковод
 url: /ru/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook – Полное руководство C# по таблицам и именованию
 
 Когда‑то вам **нужно было создать excel workbook** программно и вы задавались вопросом, почему имя вашей таблицы вдруг конфликтует с именованным диапазоном? Вы не одиноки. Во многих проектах автоматизации в тот момент, когда вы пытаетесь дать таблице дружелюбный идентификатор, Excel бросает *ошибку именованного диапазона*, останавливая весь процесс.
@@ -190,8 +186,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *Счастливого кодинга, и пусть ваши книги никогда не конфликтуют!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

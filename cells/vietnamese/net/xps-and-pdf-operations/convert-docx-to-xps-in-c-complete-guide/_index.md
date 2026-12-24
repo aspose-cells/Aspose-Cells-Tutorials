@@ -22,10 +22,6 @@ title: Chuyển đổi docx sang xps trong C# – Hướng dẫn đầy đủ
 url: /vi/net/xps-and-pdf-operations/convert-docx-to-xps-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang xps trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi docx sang xps** nhưng không chắc nên gọi API nào? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi tự động tạo báo cáo hoặc lưu trữ file Word ở định dạng bố cục cố định. Tin tốt là gì? Chỉ với vài dòng C# và một số tùy chọn phù hợp, bạn có thể xuất Word sang XPS, tải docx trong code, và lưu tài liệu dưới dạng XPS mà không cần công cụ bên ngoài.
@@ -189,8 +185,3 @@ Mỗi mục trên đều dựa trên các bước cốt lõi mà chúng ta đã 
 Nếu bạn đã làm theo các bước, giờ đây bạn đã thoải mái **exporting Word to XPS**, **loading docx in code**, và **saving the document as XPS** cho bất kỳ ứng dụng .NET nào. Hãy thoải mái tùy chỉnh các tùy chọn, thử nghiệm xử lý hàng loạt, hoặc kết hợp với các thư viện Aspose khác để có quy trình tài liệu đầu‑tới‑cuối.
 
 Có câu hỏi hay gặp khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

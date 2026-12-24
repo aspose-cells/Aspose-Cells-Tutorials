@@ -46,12 +46,6 @@ url: /ko/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java 마스터하기: Excel 워크북에서 수식 계산 중단하기
 
 ## 소개
@@ -211,12 +205,3 @@ A: 포괄적인 가이드와 API 레퍼런스는 [Aspose documentation](https://
 - [Aspose.Cells Java로 Excel 워크북 최적화 마스터하기: 성능 및 VBA 향상](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Aspose.Cells로 Java에서 Excel 파일 저장 – 워크북 자동화 마스터](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells Java로 Excel 워크북 작업 마스터하기: 개발자를 위한 포괄적인 가이드](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

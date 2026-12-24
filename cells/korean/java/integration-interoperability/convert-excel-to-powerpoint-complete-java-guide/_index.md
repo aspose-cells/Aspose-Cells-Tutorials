@@ -27,10 +27,6 @@ title: Excel을 PowerPoint로 변환 – 완전한 Java 가이드
 url: /ko/java/integration-interoperability/convert-excel-to-powerpoint-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 변환 – 완전한 Java 가이드
 
 각 차트를 수동으로 복사하지 않고 **Excel을 PowerPoint로 변환**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—주간 보고서를 작성하는 팀은 종종 슬라이드에서 시각 자료를 다시 만드는 데 너무 많은 시간을 소비합니다.  
@@ -201,8 +197,3 @@ public class Main {
 - [Java에서 Aspose.Cells를 사용하여 Excel 차트를 SVG로 변환하는 방법](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [.NET용 Aspose.Cells를 사용하여 Excel을 PowerPoint로 변환하는 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [.NET용 Aspose.Cells를 사용하여 Excel 차트를 SVG로 변환하는 단계별 가이드](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

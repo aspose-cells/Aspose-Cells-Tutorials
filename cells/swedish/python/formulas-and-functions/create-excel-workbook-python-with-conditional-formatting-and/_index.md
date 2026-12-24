@@ -56,10 +56,6 @@ title: Skapa Excel-arbetsbok i Python med villkorsstyrd formatering och cellbakg
 url: /sv/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok python med villkorsstyrd formatering och cellbakgrundsfärg
 
 Om du snabbt behöver **create Excel workbook python**, visar den här guiden exakt hur. Du får se ett komplett, körbart exempel som lägger till **excel conditional formatting python**, ändrar **cell background color python**, och **format cells date python** för en “Yesterday”-markering.  
@@ -287,8 +283,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Skapa Excel Workbook Python – Komplett guide med Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Skapa och spara Excel-arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

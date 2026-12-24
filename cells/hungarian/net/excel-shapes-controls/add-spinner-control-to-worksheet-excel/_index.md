@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spinner vezérlő hozzáadása a munkalaphoz Excelben
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de éles használathoz fizetős
 Támogatásért látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehetsz fel és válaszokat kaphatsz.
 ### Lehetséges több Spinnert hozzáadni ugyanahhoz a munkalaphoz?
 Természetesen! Annyi Spinnert adhatsz hozzá, amennyire szükséged van, ha minden vezérlőhöz ugyanazokat a lépéseket követed.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

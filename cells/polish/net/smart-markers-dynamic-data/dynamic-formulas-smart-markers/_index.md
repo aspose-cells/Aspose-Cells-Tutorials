@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj dynamicznych formuł w inteligentnych znacznikach Aspose.Cells
 
 ## Wstęp 
@@ -82,11 +76,3 @@ Możesz sprawdzić kompleksową dokumentację [Tutaj](https://reference.aspose.c
 Tak! Możesz pobrać bezpłatną wersję próbną z [Strona pobierania Aspose.Cells](https://releases.aspose.com/).
 ### Co powinienem zrobić, jeśli napotkam problemy podczas korzystania z Aspose.Cells?  
 Możesz szukać wsparcia poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc w razie jakichkolwiek problemów lub zapytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

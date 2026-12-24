@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar um intervalo nomeado com escopo de pasta de trabalho usando Aspose.Cells Java
 
 ## Introdução
@@ -149,11 +142,3 @@ A4: Use ferramentas de gerenciamento de dependências como Maven ou Gradle, conf
 A5: Certifique-se de que os nomes de intervalo sejam exclusivos e válidos em toda a pasta de trabalho para evitar conflitos.
 
 Para obter mais informações, explore os recursos disponíveis em [Downloads do Aspose](https://releases.aspose.com/cells/java/) e considere obter uma licença temporária para acesso completo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

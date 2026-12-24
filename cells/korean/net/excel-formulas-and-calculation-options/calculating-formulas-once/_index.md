@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 수식을 한 번 계산하기
 
 ## 소개
@@ -97,11 +91,3 @@ Aspose.Cells for .NET은 개발자가 Microsoft Excel을 설치하지 않고도 
 Aspose.Cells는 XLS, XLSX, CSV 등 다양한 파일 형식을 지원합니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 다음을 통해 지원을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 질문을 하고, 커뮤니티에서 답변을 찾을 수 있는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

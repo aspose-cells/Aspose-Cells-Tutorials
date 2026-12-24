@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ التحقق من صحة التاريخ في .NET باستخدام Aspose.Cells
 ## التحقق من صحة البيانات في تطبيقات .NET باستخدام Aspose.Cells
 
@@ -172,11 +165,3 @@ A2: نعم، يسمح Aspose.Cells بقواعد تحقق متعددة على م�
 - **نسخة تجريبية مجانية:** ابدأ بالتجربة باستخدام نسخة تجريبية مجانية [هنا](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة:** تقدم بطلب للحصول على ترخيص مؤقت لاستكشاف الميزات الكاملة [هنا](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم:** لمزيد من الأسئلة، انضم إلى مناقشات المجتمع [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

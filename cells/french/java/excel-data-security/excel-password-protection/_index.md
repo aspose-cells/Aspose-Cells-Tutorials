@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protection par mot de passe Excel
-
 
 ## Introduction à la protection par mot de passe Excel
 
@@ -131,11 +124,3 @@ Oui, vous pouvez modifier le mot de passe d’un fichier Excel déjà protégé 
 ### Existe-t-il des limites à la protection par mot de passe dans les fichiers Excel ?
 
 La protection par mot de passe dans les fichiers Excel est une mesure de sécurité solide, mais il est essentiel de choisir des mots de passe forts et de les garder confidentiels pour maximiser la sécurité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

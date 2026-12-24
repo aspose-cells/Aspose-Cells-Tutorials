@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha índices de linhas ocultos após atualizar o filtro automático no Excel
 
 ## Introdução
@@ -138,11 +132,3 @@ Você pode buscar suporte na comunidade Aspose através do [Fórum Aspose](https
 
 ### Onde posso encontrar a documentação do Aspose.Cells?
 A documentação completa está disponível [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

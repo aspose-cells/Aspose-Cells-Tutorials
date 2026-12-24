@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าพื้นหลังสีในไฟล์ ODS
 
 ## การแนะนำ
@@ -105,11 +99,3 @@ Aspose.Cells คือไลบรารี .NET ที่ได้รับก�
 แน่นอน! คุณสามารถรับ Aspose.Cells รุ่นทดลองใช้งานฟรีได้จาก [หน้าทดลองใช้ Aspose.Cells](https://releases-aspose.com/).
 ### ฉันสามารถสร้างไฟล์ประเภทใดได้บ้างโดยใช้ Aspose.Cells?
 คุณสามารถสร้างรูปแบบสเปรดชีตต่างๆ รวมถึง XLSX, XLS, ODS และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

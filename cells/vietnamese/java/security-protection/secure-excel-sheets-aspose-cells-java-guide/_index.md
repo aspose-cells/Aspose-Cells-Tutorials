@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bảo mật bảng tính Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Bạn đã sẵn sàng bảo vệ bảng tính Excel của mình chưa? Hãy b�
 Để được hỗ trợ thêm, hãy tham gia [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9) để kết nối với những người dùng và chuyên gia khác.
 
 Hãy bắt đầu hành trình bảo vệ sổ làm việc Excel của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

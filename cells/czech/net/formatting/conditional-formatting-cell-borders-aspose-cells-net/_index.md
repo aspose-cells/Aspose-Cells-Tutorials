@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení podmíněných ohraničení buněk v .NET pomocí Aspose.Cells
 
 oblasti správy dat je srozumitelná prezentace informací klíčová. Podmíněné formátování umožňuje snadno vizuálně rozlišit konkrétní data pomocí Aspose.Cells pro .NET. Ať už připravujete zprávy nebo analyzujete tabulky, podmíněné nastavení ohraničení buněk zvyšuje efektivitu a vizuální atraktivitu.
@@ -152,11 +145,3 @@ Naučili jste se, jak v Excelu pomocí Aspose.Cells pro .NET používat podmín�
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu můžete efektivně využít Aspose.Cells k vylepšení souborů aplikace Excel pomocí podmíněného formátování, čímž zlepšíte jak viditelnost dat, tak i rozhodovací procesy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

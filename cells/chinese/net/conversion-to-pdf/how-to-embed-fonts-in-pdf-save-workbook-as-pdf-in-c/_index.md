@@ -20,10 +20,6 @@ title: 如何在 PDF 中嵌入字体 – 在 C# 中将工作簿保存为 PDF
 url: /zh/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中嵌入字体 – 在 C# 中将工作簿保存为 PDF
 
 有没有想过在将 Excel 电子表格导出为 PDF 时 **如何嵌入字体**？你并不孤单。许多开发者在将工作簿保存为 PDF 后会收到令人头疼的 “missing font” 警告，随后发现文件在另一台机器上显示异常。
@@ -217,8 +213,3 @@ namespace PdfExportDemo
 我们已经介绍了使用 Aspose.Cells **how to embed fonts** 并 **save workbook as pdf** 的完整步骤，逐行解释了代码，并说明了嵌入字体对可靠的 **convert excel to pdf** 工作流为何重要。现在，你已经掌握了 **export spreadsheet to pdf** 的方法，能够验证嵌入情况，并处理常见的边缘情况，如自定义字体或大型工作簿。
 
 接下来，您可以尝试添加页眉/页脚、使用密码保护 PDF，或在一次运行中批量处理多个工作簿。每个
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

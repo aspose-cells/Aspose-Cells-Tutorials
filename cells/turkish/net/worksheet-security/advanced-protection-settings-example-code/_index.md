@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Örnek Kod ile Gelişmiş Koruma Ayarlarını Uygulayın
 
 ## giriiş
@@ -137,12 +131,3 @@ Evet! Bir tane edinebilirsiniz [ücretsiz deneme](https://releases.aspose.com/) 
 Aspose.Cells, XLS, XLSX, CSV ve diğerleri dahil olmak üzere çeşitli formatları destekler.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Topluluk desteğine şu şekilde erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

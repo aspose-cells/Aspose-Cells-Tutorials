@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกเซลล์ Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -209,12 +202,3 @@ Aspose.Cells สำหรับ Java มีความหลากหลาย�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและการนำ Aspose.Cells สำหรับ Java ไปใช้งาน เขียนโค้ดให้สนุก!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

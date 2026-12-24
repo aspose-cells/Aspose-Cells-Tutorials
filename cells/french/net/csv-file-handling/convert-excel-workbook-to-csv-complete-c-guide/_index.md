@@ -46,10 +46,6 @@ title: Convertir un classeur Excel en CSV – Guide complet C#
 url: /fr/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un classeur Excel en CSV – Guide complet C#  
 
 Vous vous êtes déjà demandé comment **convertir un classeur Excel en CSV** sans perdre la précision dont vous avez besoin ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient de *écrire des données Excel dans un fichier CSV* et se retrouvent avec des nombres déformés ou des délimiteurs cassés.
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Convertir Excel en CSV avec Aspose.Cells .NET : Guide complet](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Comment convertir des fichiers Excel en MHTML avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Comment convertir des feuilles Excel en images avec Aspose.Cells .NET (Guide étape par étape)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

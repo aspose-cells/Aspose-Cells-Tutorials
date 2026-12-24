@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carregar e iterar linhas do Excel com Aspose.Cells em Java
 
 ## Introdução
@@ -172,12 +165,3 @@ Você aprendeu com sucesso a carregar e iterar linhas em um arquivo Excel usando
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Explorando esses recursos, você pode aprofundar seu conhecimento sobre o Aspose.Cells e seus recursos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

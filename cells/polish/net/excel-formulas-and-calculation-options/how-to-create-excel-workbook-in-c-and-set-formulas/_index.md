@@ -35,10 +35,6 @@ title: Jak utworzyć skoroszyt Excel w C# i ustawić formuły
 url: /pl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel w C# i ustawić formuły
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel C#** kod, który zapisuje formułę w komórce, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak ustawić formułę w arkuszu, użyć wbudowanej funkcji PI oraz obliczyć cotangens kąta — wszystko przy użyciu Aspose.Cells.
@@ -171,17 +167,10 @@ Kolejne kroki, które możesz rozważyć:
 
 Śmiało eksperymentuj z różnymi kątami, funkcjami i układami arkuszy. Opanowanie obsługi formuł w C# otwiera drzwi do w pełni zautomatyzowanych potoków raportowania w Excelu. Powodzenia w kodowaniu!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

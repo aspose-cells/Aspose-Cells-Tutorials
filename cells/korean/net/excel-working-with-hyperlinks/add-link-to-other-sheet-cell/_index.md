@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 다른 시트 셀에 링크 추가
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Cells는 Microsoft Excel을 사용하지 않고도 Excel 파일을 만들
 물론입니다! 같은 방법으로 여러 시트를 가리키는 하이퍼링크를 여러 개 만들 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?  
 지원을 받으려면 Aspose 커뮤니티에 문의하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

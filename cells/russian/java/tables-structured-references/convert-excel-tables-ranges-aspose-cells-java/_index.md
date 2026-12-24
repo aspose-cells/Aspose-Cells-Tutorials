@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells Java: подробное руководство
 
 ## Введение
@@ -174,12 +167,3 @@ wb.save(outDir + "ConvertTableToRange_out.xlsx");
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Используйте Aspose.Cells для своих проектов Java и оптимизируйте управление файлами Excel уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

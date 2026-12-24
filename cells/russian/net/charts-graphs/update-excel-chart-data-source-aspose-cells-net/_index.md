@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Изменение источника данных диаграммы Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -175,11 +168,3 @@ wb.Save(outputDir + "/outputWorkbook.xlsx", SaveFormat.Xlsx);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы улучшить свое понимание и применение Aspose.Cells в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

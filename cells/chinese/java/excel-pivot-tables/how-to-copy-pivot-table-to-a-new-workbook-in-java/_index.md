@@ -53,10 +53,6 @@ title: 如何在 Java 中将数据透视表复制到新工作簿
 url: /zh/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将数据透视表复制到新工作簿
 
 如果您需要将 **copy pivot table** 从一个 Excel 文件复制到另一个文件，本指南将为您展示一个完整、可运行的解决方案。您将看到如何保留数据透视表的定义、保持所有格式，并避免在复制 Excel 区域时常见的陷阱。
@@ -186,8 +182,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [在 Java 中创建新工作簿 – 完整的复制数据透视表指南](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [在工作簿之间复制数据透视表 – 步骤式 Java 指南](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [如何在 Java 中复制范围并保留数据透视表](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

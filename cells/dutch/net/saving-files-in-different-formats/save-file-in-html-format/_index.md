@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestand opslaan in HTML-formaat
 
 ## Invoering
@@ -85,11 +79,3 @@ Met Aspose.Cells kunt u bestanden in verschillende formaten opslaan, waaronder P
 Absoluut! Je kunt hulp krijgen in de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Hoe verkrijg ik een tijdelijk rijbewijs?
 Via deze link kunt u een tijdelijke licentie aanvragen: [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

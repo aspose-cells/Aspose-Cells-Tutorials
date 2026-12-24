@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Lebar Kolom yang Dapat Diskalakan Secara Terprogram di Excel
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Anda dapat membeli lisensi langsung dari Aspose di situs web mereka [vásárlás
 Selain HTML, Anda dapat mengonversi file Excel ke format seperti XLSX, CSV, PDF, dan banyak lagi!
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan dengan mengunjungi Aspose [fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

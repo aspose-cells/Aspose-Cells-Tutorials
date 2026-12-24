@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 隐藏行和数据重复管理
 
 ## 介绍
@@ -36,11 +30,3 @@
 了解如何使用 Aspose.Cells for .NET 在 Excel 中刷新自动筛选后检索隐藏的行索引。简化您的数据管理。
 ### [导出 Excel 数据时自动重命名重复列](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 使用 Aspose.Cells for .NET 自动重命名 Excel 中的重复列！按照我们的分步指南，轻松简化数据导出。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

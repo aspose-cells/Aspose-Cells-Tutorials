@@ -49,10 +49,6 @@ title: Definieer celgebied in Aspose.Cells en kopieer Excel-bereik in C#
 url: /nl/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definieer celgebied in Aspose.Cells en kopieer Excel-bereik in C#
 
 Als je een **define cell area** moet definiëren voor een bereik en vervolgens dat bereik op hetzelfde werkblad wilt kopiëren, laat deze gids je precies zien hoe je dat doet met Aspose.Cells voor .NET. Of je nu een pivot‑gedreven rapport verplaatst of een datablock dupliceert, je leert het volledige proces in slechts een paar stappen.
@@ -215,8 +211,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

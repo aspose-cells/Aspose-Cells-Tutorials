@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi Bagan Excel ke Gambar Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -155,11 +148,3 @@ Siap untuk mulai mengonversi grafik Anda? Cobalah dan jelajahi fleksibilitas yan
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda kini siap mengonversi grafik Excel menjadi gambar dengan mudah menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

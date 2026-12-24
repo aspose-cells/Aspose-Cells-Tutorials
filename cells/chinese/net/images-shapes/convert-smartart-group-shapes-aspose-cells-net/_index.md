@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 将 SmartArt 转换为 Excel 中的组形状
 
 ## 介绍
@@ -154,11 +147,3 @@ Console.WriteLine("Is Group Shape After Conversion: " + sh.GetResultOfSmartArt()
 - 购买： [购买 Aspose.Cells](https://purchase.aspose.com/buy)
 - 免费试用： [下载试用版](https://releases.aspose.com/cells/net/)
 - 临时执照： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

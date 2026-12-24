@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS Dosyasında Hücre Doğrulamasını Alın
 
 ## giriiş
@@ -85,12 +79,3 @@ Aspose.Cells öncelikle C# ve VB.NET de dahil olmak üzere .NET dillerini destek
 Topluluk forumunda yardım bulabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### ODS dosyasında hücre doğrulamasını nasıl uygularım?
 Doğrulamayı kullanarak uygulayabilirsiniz. `Validation` mülkiyeti `Cell` Aspose.Cells kütüphanesindeki sınıf.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

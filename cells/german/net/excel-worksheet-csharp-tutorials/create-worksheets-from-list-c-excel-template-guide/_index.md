@@ -45,10 +45,6 @@ title: Arbeitsblätter aus Liste erstellen – C# Excel‑Vorlagen‑Leitfaden
 url: /de/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblätter aus einer Liste erstellen – C# Excel‑Vorlagen‑Leitfaden
 
 Hatten Sie schon einmal das Bedürfnis, **Arbeitsblätter aus einer Liste** zu erstellen, wussten aber nicht, wie Sie eine einfache Sammlung in eine vollwertige Excel‑Datei verwandeln können? Sie sind nicht allein. In vielen Reporting‑ oder HR‑Szenarien beginnen Sie mit einer einzigen Vorlage, übergeben ihr eine Liste von Abteilungen und erwarten ein frisches Arbeitsblatt für jeden Eintrag – und das alles, ohne die Blätter manuell zu kopieren.
@@ -273,17 +269,10 @@ Probieren Sie es aus – ersetzen Sie die `Dept`‑Property durch Ihre eigenen D
 
 ![Diagram illustrating the flow from loading a workbook template, processing a list, and
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

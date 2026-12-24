@@ -32,10 +32,6 @@ title: C#でワークブックをCSVとして保存する方法 – ステップ
 url: /ja/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックを CSV として保存する方法 – ステップバイステップガイド
 
 If you need to **save workbook as CSV** quickly, this tutorial shows you exactly how. You’ll see a complete, runnable example that converts an Excel file to a CSV file while limiting numeric precision.  
@@ -237,8 +233,3 @@ The following tutorials cover closely related topics that build on the technique
 - [ブックを CSV として保存 – C# で Excel を CSV にエクスポートする完全ガイド](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [Aspose.Cells を使用して C# で Excel ブックを CSV にエクスポートする方法](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [Aspose.Cells を使用して正確な書式でブックを CSV として保存する方法](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

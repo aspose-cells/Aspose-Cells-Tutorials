@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní převod Excelu do PDF v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -136,11 +129,3 @@ A5: Zkontrolujte cesty k souborům, ujistěte se, že máte správná oprávněn
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte nástroje a znalosti, začněte efektivně převádět soubory Excelu do PDF pomocí Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

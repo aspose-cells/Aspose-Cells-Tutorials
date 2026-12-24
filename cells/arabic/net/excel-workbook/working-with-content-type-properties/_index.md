@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع خصائص نوع المحتوى
 
 ## مقدمة
@@ -129,11 +123,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإنشاء ملفات Excel و�
 
 ### أين يمكنني العثور على مزيد من الوثائق؟
 لمزيد من الإرشادات التفصيلية، راجع [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

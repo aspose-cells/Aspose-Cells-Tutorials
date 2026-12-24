@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία συγκεκριμένων στηλών σε φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -109,12 +103,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Ναι, μπορείτε να κάνετε επανάληψη σε μια περιοχή κελιών ή στηλών και να τα ξεκλειδώσετε με παρόμοιο τρόπο που ξεκλειδώσαμε όλες τις στήλες στο φύλλο εργασίας.
 ### Μπορώ να εφαρμόσω διαφορετικές ρυθμίσεις προστασίας σε διαφορετικές στήλες;
 Ναι, μπορείτε να εφαρμόσετε διαφορετικές ρυθμίσεις προστασίας σε διαφορετικές στήλες ή κελιά χρησιμοποιώντας έναν συνδυασμό στυλ και σημαιών προστασίας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

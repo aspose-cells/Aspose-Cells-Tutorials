@@ -53,10 +53,6 @@ title: A WRAPCOLS használata – Teljes útmutató C# Excel automatizáláshoz
 url: /hu/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS‑t – Teljes útmutató C# Excel automatizáláshoz
 
 Valaha is elgondolkodtál **hogyan használjuk a WRAPCOLS‑t**, amikor egy lapos listát szeretnél egy rendezett táblázattá alakítani egy C#‑ból generált Excel‑fájlban? Nem vagy egyedül. Akár jelentéskészítő motoron dolgozol, akár felmérési eredményeket exportálsz, vagy csak adatokat játszadozol, a WRAPCOLS függvény azonnal átalakítja a tömböt a megadott oszlopszámra.  
@@ -344,8 +340,3 @@ Az alábbi tutorialok szorosan kapcsolódnak ehhez az útmutatóhoz, és tovább
 - [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyembunyikan Baris dan Kolom di Aspose.Cells .NET
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Tidak, menyembunyikan baris atau kolom hanya akan membuatnya tidak terlihat. Dat
 Ya, dengan melakukan perulangan melalui `Worksheets` koleksi dalam buku kerja, Anda dapat menerapkan tindakan menyembunyikan dan menampilkan kembali ke beberapa lembar.
 ### Szükségem van licencre az Aspose.Cells for .NET használatához?  
 Aspose menawarkan opsi lisensi sementara [itt](https://purchase.aspose.com/temporary-license/) jika Anda ingin mencobanya. Untuk lisensi lengkap, periksa [rincian harga](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

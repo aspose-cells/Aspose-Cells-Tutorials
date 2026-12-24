@@ -70,10 +70,6 @@ title: Crear libro de Excel en Python y establecer el fondo de la celda
 url: /es/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel en Python y establecer el fondo de la celda
 
 Crea un libro de Excel en Python y aplica formato condicional con solo unas pocas líneas de código. Este tutorial te muestra **cómo crear archivos excel** de forma programática, establecer el color de fondo de una celda, ajustar automáticamente el ancho de columnas de Excel y rellenar fechas en Excel usando la biblioteca Aspose.Cells.
@@ -235,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear libro de Excel Python – Guía completa](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Crear libro de Excel Python – Guía paso a paso completa](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Crear libro de Excel Python – Guía completa con Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

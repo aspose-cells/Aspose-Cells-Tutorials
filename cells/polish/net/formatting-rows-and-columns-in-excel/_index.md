@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie wierszy i kolumn w programie Excel
 
 ## Wstęp
@@ -27,7 +21,6 @@ Wyobraź sobie, że masz do czynienia z arkuszem Excela wypełnionym danymi sprz
 
 Teraz, gdy kolumny wyglądają ostro, nie zapomnijmy o wierszach! Formatowanie wierszy może ożywić Twoje dane, pomagając wyróżnić trendy lub ważne wskaźniki. Dzięki Aspose.Cells programowe stosowanie formatowania do wiersza programu Excel jest dziecinnie proste — za pomocą zaledwie kilku linijek kodu możesz osiągnąć oszałamiające rezultaty. Nasz samouczek na temat [programowe stosowanie formatowania do wiersza programu Excel](./applying-formatting-to-an-excel-row/) ma na celu płynne przeprowadzenie Cię przez ten proces. 
 
-
 ## Formatowanie wierszy i kolumn w samouczkach programu Excel
 ### [Dostosowywanie ustawień formatu kolumny](./customizing-a-column/)
 Dowiedz się, jak dostosować format kolumny w programie Excel przy użyciu Aspose.Cells dla .NET, korzystając z tego przewodnika krok po kroku. Idealne dla programistów automatyzujących zadania w programie Excel.
@@ -39,11 +32,3 @@ Dowiedz się, jak programowo utworzyć skoroszyt Excel, ustawić zawijanie tekst
 Dowiedz się, jak programowo używać wrapcols w C# do zawijania danych w arkuszu Excel przy użyciu Aspose.Cells dla .NET.
 ### [Jak formatować kolumny Excela w C# – Kompletny przewodnik](./how-to-format-excel-columns-in-c-complete-guide/)
 Dowiedz się, jak formatować kolumny w Excelu przy użyciu Aspose.Cells dla .NET w C#. Kompletny przewodnik krok po kroku dla programistów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

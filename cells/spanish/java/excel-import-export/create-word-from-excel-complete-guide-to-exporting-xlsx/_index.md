@@ -47,10 +47,6 @@ title: Crear Word desde Excel – Guía completa para exportar XLSX
 url: /es/java/excel-import-export/create-word-from-excel-complete-guide-to-exporting-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Word desde Excel – Guía Completa para Exportar XLSX
 
 ¿Alguna vez necesitaste **crear word desde excel** pero no estabas seguro de qué biblioteca podía hacerlo sin un millón de soluciones alternativas? No estás solo. Muchos desarrolladores se topan con el mismo obstáculo cuando intentan **convertir excel a word** para informes o documentación.  
@@ -209,17 +205,10 @@ Ahora que sabes **how to convert xlsx**, siéntete libre de experimentar: prueba
 
 ¿Tienes preguntas o encuentras un caso límite? Deja un comentario abajo o consulta la documentación de Aspose.Cells para obtener detalles más profundos de la API. ¡Feliz codificación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

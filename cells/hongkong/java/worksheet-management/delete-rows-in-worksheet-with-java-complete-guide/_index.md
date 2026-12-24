@@ -47,10 +47,6 @@ title: 使用 Java 刪除工作表中的列 – 完整指南
 url: /zh-hant/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除工作表中的列 – 完整 Java 教程
 
 有沒有曾經需要 **delete rows in worksheet**，卻因為表格標題（header）不肯讓步而卡住？你並不是唯一遇到這種情況的人。在許多 Excel 自動化情境中，第一列屬於結構化表格，若直接呼叫 `deleteRows`，會拋出例外或根本不會刪除標題列。  
@@ -270,8 +266,3 @@ public class DeleteRowsInWorksheetFullDemo {
 - [使用 Aspose.Cells for Java 的高效列管理：插入與刪除列](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [如何使用 Aspose.Cells for Java 移除 Excel 檔案中的空白列](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 刪除 Excel 列 | 指南與教學](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ασφάλεια και Κρυπτογράφηση
 
 ## Εισαγωγή
@@ -38,11 +32,3 @@
 Ασφαλίστε τα αρχεία Excel σας με προστασία με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Cells για .NET. Αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα στην κρυπτογράφηση.
 ### [Κρυπτογράφηση αρχείων ODS σε .NET](./encrypting-ods-files/)
 Μάθετε πώς να κρυπτογραφείτε και να αποκρυπτογραφείτε αρχεία ODS χρησιμοποιώντας το Aspose.Cells για .NET. Ένας οδηγός βήμα προς βήμα για την ασφάλεια των δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

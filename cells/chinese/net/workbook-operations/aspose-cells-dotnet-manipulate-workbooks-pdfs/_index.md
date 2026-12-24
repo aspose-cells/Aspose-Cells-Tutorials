@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：工作簿和 PDF 书签操作
 
 在当今的数字化环境中，数据管理对于旨在简化运营和提高效率的企业至关重要。无论您是处理大型数据集，还是需要系统地组织文档中的信息，有效地管理 Excel 工作簿和配置 PDF 书签都可以节省时间并提高生产力。本教程将指导您如何使用 Aspose.Cells .NET 操作工作簿单元格并在 PDF 中创建结构化书签。
@@ -243,11 +236,3 @@ A5：使用流式和批处理技术来有效管理内存使用。有关处理大
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells .NET 之旅，在您的应用程序中充分发挥 Excel 和 PDF 操作的潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

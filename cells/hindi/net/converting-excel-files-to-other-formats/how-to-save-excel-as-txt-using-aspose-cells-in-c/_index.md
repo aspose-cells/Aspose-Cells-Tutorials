@@ -52,10 +52,6 @@ title: Aspose.Cells का उपयोग करके C# में Excel क�
 url: /hi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Excel as TXT using Aspose.Cells in C#
 
 यदि आपको **Excel को TXT के रूप में सहेजना** जल्दी से करना है, तो यह ट्यूटोरियल पाँच मिनट से कम समय में पूरी प्रक्रिया दिखाता है। आप देखेंगे कि Excel को TXT में कैसे एक्सपोर्ट करें, सेल में वैल्यू कैसे लिखें, और सिग्निफिकेंट डिजिट्स कैसे सेट करें ताकि टेक्स्ट फ़ाइल में ठीक वही डेटा हो जो आप चाहते हैं।
@@ -219,8 +215,3 @@ Happy coding!
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Create New Workbook and Export Excel to TXT with Precision](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [Create new workbook – Export Excel to TXT with Full Precision](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

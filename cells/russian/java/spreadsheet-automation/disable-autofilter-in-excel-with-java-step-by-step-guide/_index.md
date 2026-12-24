@@ -45,10 +45,6 @@ title: Отключить автофильтр в Excel с помощью Java �
 url: /ru/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отключить автофильтр в Excel с помощью Java – Пошаговое руководство
 
 Если вам нужно **disable autofilter in Excel** с помощью Java, вы попали по адресу. Будь то очистка отчёта перед распространением или просто желание предоставить более чистый интерфейс конечным пользователям, отключение выпадающих списков фильтра — небольшая настройка, которая даёт большой эффект. В этом руководстве мы также покажем, как **load excel workbook java** и **remove autofilter from excel table** без нарушения остальных частей файла.
@@ -239,8 +235,3 @@ table.setShowAutoFilter(true);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

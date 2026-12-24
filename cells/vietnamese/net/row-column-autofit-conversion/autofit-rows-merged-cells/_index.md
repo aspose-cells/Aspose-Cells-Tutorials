@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điều chỉnh các hàng cho các ô đã hợp nhất Aspose.Cells .NET
 
 ## Giới thiệu
@@ -146,11 +140,3 @@ Bạn có thể dễ dàng cài đặt nó bằng NuGet trong Visual Studio vớ
 Được thiết kế chủ yếu cho .NET, Aspose.Cells cũng có thể được sử dụng với các ngôn ngữ tương thích .NET khác như C# và VB.NET.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy trợ giúp và tài nguyên trên diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

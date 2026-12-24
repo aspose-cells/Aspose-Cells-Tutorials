@@ -23,10 +23,6 @@ title: إنشاء دفتر عمل جديد وتصديره إلى CSV – دلي�
 url: /ar/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد وتصديره إلى CSV – دليل C# الكامل
 
 هل احتجت يوماً إلى **create new workbook** في C# فقط لتتساءل *how to export CSV* دون فقدان الدقة؟ لست وحدك. في العديد من مشاريع خطوط البيانات، الخطوة الأخيرة هي ملف CSV نظيف، والحصول على التنسيق الصحيح يمكن أن يكون صداعاً.  
@@ -211,8 +207,3 @@ namespace CsvExportDemo
 لا تتردد في تجربة هذه الأفكار، واترك تعليقًا إذا واجهت أي صعوبات. برمجة سعيدة، ولتظل تصديرات CSV دائمًا تحتفظ بالعدد الصحيح من الأرقام المهمة! 
 
 ![توضيح لمصنف C# يتم حفظه كملف CSV – إنشاء مصنف جديد](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

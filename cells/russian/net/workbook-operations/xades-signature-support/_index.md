@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка XAdESSignature в рабочей книге с использованием Aspose.Cells
 
 ## Введение
@@ -106,11 +100,3 @@ XAdES (XML Advanced Electronic Signatures) — стандарт электрон
 Конечно! Вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/).
 ### Где я могу найти больше примеров и руководств?
 Вы можете изучить больше примеров и подробную документацию на [Сайт Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

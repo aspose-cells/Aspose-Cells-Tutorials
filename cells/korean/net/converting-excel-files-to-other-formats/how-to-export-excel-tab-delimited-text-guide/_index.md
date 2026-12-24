@@ -22,10 +22,6 @@ title: 엑셀 내보내기 방법 – 탭 구분 텍스트 가이드
 url: /ko/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 엑셀 내보내기 방법 – 완전 C# 튜토리얼
 
 Ever wondered **how to export excel** data into a plain‑text file without losing formatting? Maybe you need a quick TSV (tab‑separated values) for a data‑pipeline, or you’re feeding a legacy system that only reads `.txt`. Either way, you’re not alone—developers constantly hit this wall when moving data out of spreadsheets.
@@ -221,8 +217,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Как встроить шрифты при конвертации Excel 
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрять шрифты при конвертации Excel в HTML с помощью Aspose.Cells
 
 Внедрение шрифтов в HTML при конвертации книги Excel является важным для сохранения оригинального вида в разных браузерах. Если вам нужно конвертировать Excel в HTML, сохранив пользовательские шрифты, это руководство покажет полный процесс. Вы также увидите, как экспортировать Excel как HTML и почему внедрение шрифтов в HTML имеет значение для согласованного отображения.
@@ -238,8 +234,3 @@ Happy coding!
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

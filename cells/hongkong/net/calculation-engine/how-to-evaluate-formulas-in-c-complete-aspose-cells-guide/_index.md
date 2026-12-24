@@ -45,10 +45,6 @@ title: 如何在 C# 中評估公式 – 完整 Aspose.Cells 指南
 url: /zh-hant/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中評估公式 – 完整 Aspose.Cells 指南
 
 有沒有想過 **how to evaluate formulas** 在不開啟 Excel 的情況下就能在試算表中執行？也許你需要在伺服器上產生報表，或是正在建構一條即時輸出 Excel 檔案的資料管線。簡而言之，你需要一種可靠的方式以程式方式計算儲存格。
@@ -310,8 +306,3 @@ Row 5: 2
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

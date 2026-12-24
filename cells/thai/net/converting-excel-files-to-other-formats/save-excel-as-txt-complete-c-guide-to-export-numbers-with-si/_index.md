@@ -22,10 +22,6 @@ title: บันทึก Excel เป็น txt – คู่มือ C# ฉ�
 url: /th/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel เป็น txt – คู่มือ C# ฉบับสมบูรณ์สำหรับการส่งออกตัวเลขด้วยหลักสำคัญ
 
 เคยต้องการ **save Excel as txt** แต่กังวลว่าตัวเลขจะสูญเสียความแม่นยำหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายาม export Excel to txt แล้วได้ผลลัพธ์ที่มีทศนิยมเกินไปหรือถูกปัดเศษอย่างไม่เหมาะสม  
@@ -259,8 +255,3 @@ class Program
 
 *Image: A screenshot of the generated `Numbers.txt` file showing rounded values.*  
 *Alt text: “ไฟล์ Numbers.txt แสดงค่า 12350, 0.0001235, และ -98800 หลังบันทึก Excel เป็น txt ด้วย 4 หลักสำคัญ.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

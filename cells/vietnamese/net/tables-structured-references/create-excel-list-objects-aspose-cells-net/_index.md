@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo đối tượng danh sách Excel với Aspose.Cells .NET
 
 Tạo các bảng tính Excel động và tương tác là điều cần thiết cho các tác vụ phân tích dữ liệu, báo cáo và tự động hóa hiệu quả. Với Aspose.Cells for .NET, bạn có thể lập trình thêm các đối tượng danh sách như bảng có tổng và bộ lọc vào các tệp Excel của mình một cách hiệu quả. Hướng dẫn từng bước này sẽ chỉ cho bạn cách sử dụng Aspose.Cells để tạo và thao tác các Đối tượng danh sách trong Excel.
@@ -167,12 +160,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và cấu hình Đối t
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Khám phá các tài nguyên này để nâng cao hơn nữa sự hiểu biết và khả năng của bạn với Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

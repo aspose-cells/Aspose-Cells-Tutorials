@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Identify Cells in a Named Range Using Aspose.Cells for .NET
 
 ## Introduction
@@ -178,12 +171,3 @@ Consider exploring more features of Aspose.Cells, such as creating or modifying 
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 With this guide, you're well-equipped to harness the power of Aspose.Cells in your .NET applications. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare la direzione delle etichette di spunta del grafico in Aspose.Cells per .NET
 
 ## Introduzione
@@ -181,11 +174,3 @@ Per approfondire ulteriormente, ti consigliamo di approfondire altre funzionalit
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questo tutorial, sarai pronto a migliorare i tuoi grafici con Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

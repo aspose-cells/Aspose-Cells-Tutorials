@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ładowanie skoroszytów programu Excel z datami specyficznymi dla kultury przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -184,11 +177,3 @@ Kolejne kroki obejmują eksplorację większej liczby funkcji pakietu Aspose.Cel
 
 5. **Gdzie znajdę więcej materiałów na temat Aspose.Cells?**
    - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

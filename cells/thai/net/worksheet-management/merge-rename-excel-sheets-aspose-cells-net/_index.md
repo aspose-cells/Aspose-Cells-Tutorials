@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการผสานและเปลี่ยนชื่อแผ่นงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -176,11 +169,3 @@ workbook.Save(YOUR_OUTPUT_DIRECTORY + "/outputMergeFiles.xls");
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เข้าถึงการทดลองใช้ฟรีและขอใบอนุญาตชั่วคราวสำหรับการทดสอบได้ที่หน้าที่เกี่ยวข้อง
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณจะพร้อมรับมือกับการดำเนินการไฟล์ Excel ที่ซับซ้อนได้อย่างง่ายดายด้วย Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 範囲式ローカルと同様にセル式ローカルを実装する
 
 ## 導入
@@ -89,12 +83,3 @@ Console.WriteLine("Formula Local: " + cell.FormulaLocal);
 いいえ、 `GlobalizationSettings` クラスはExcelの組み込み関数の動作をオーバーライドするものであり、カスタム関数を作成するためのものではありません。カスタム関数を作成する必要がある場合は、 `UserDefinedFunction` Aspose.Cells のクラス。
 ### この機能は Aspose.Cells for .NET のすべてのバージョンで使用できますか?
 はい、 `GlobalizationSettings` クラスと関数名をカスタマイズする機能は、Aspose.Cells for .NET のすべてのバージョンで利用できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

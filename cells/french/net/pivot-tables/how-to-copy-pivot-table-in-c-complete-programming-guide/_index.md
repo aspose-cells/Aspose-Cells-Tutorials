@@ -71,10 +71,6 @@ title: Comment copier un tableau croisé dynamique en C# – Guide complet de pr
 url: /fr/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier un tableau croisé dynamique en C# – Guide de programmation complet
 
 Vous vous êtes déjà demandé **comment copier un tableau croisé dynamique** d'un fichier Excel à un autre sans perdre le modèle de données sous‑jacent ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, vous devez dupliquer un tableau croisé dynamique, l'envoyer à un client ou le stocker dans une archive — essentiellement tout scénario où la même analyse se trouve dans un classeur différent.  
@@ -265,8 +261,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

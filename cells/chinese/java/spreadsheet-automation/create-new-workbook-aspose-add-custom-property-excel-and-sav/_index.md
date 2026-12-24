@@ -52,10 +52,6 @@ title: 创建新工作簿 Aspose – 添加自定义属性到 Excel 并保存为
 url: /zh/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新的工作簿 Aspose – 添加自定义属性 Excel 并保存为 XLSB
 
 如果您需要在 Java 应用程序中 **create new workbook Aspose**，本指南将准确展示如何操作。您将学习 **add custom property Excel**、检索该值，以及 **save workbook as XLSB**，且不会丢失任何元数据。
@@ -226,8 +222,3 @@ public class CustomPropertiesXlsb {
 - [创建并保存 Excel 工作簿 Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 创建 Excel 工作簿并添加标签](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

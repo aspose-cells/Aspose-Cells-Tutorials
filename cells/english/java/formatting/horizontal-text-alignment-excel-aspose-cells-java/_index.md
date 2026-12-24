@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Horizontal Text Alignment in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -195,11 +188,3 @@ Ready to take it a step further? Implement these techniques in your next project
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start exploring these resources to enhance your Excel handling capabilities in Java applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

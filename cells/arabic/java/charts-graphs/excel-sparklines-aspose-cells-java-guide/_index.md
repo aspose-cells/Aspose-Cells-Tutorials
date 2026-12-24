@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان رسم المخططات البيانية في Excel باستخدام لغة Java باستخدام Aspose.Cells
 أطلق العنان لإمكانات بيانات Excel لديك من خلال إنشاء وإدارة مخططات بيانية سهلة باستخدام Aspose.Cells لـ Java. سيرشدك هذا الدليل الشامل خلال قراءة المصنفات وتعديلها وحفظها، مع إضافة تصورات ديناميكية لتحسين رؤى البيانات.
 
@@ -164,11 +157,3 @@ workbook.save(outDir + "/CopySparkline_out.xlsx");
 - تجربة مجانية: [جرب خلايا Aspose](https://releases.aspose.com/cells/java/)
 - رخصة مؤقتة: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

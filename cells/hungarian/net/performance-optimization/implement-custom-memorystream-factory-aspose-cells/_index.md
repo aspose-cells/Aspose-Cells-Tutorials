@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan valósítsunk meg egyéni MemoryStream gyárat .NET-ben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Javasoljuk, hogy próbáld meg megvalósítani ezeket a megoldásokat a projektj
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével jó úton haladsz majd az egyéni igények kielégítése felé. `MemoryStream` implementációk .NET alkalmazásokban az Aspose.Cells segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

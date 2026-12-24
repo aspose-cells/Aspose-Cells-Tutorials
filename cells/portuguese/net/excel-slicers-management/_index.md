@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de Slicers do Excel
 
 ## Introdução
@@ -51,11 +45,3 @@ Aprenda como remover facilmente segmentadores de arquivos do Excel usando o Aspo
 Domine os segmentadores de renderização com o Aspose.Cells para .NET. Siga nosso guia detalhado e crie apresentações em Excel visualmente atraentes sem esforço.
 ### [Atualizar Slicers no Aspose.Cells .NET](./update-slicers/)
 Aprenda como atualizar segmentadores no Excel usando o Aspose.Cells para .NET com este guia passo a passo e aprimore suas habilidades de análise de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells ใน Java: การทำให้เวิร์กบุ๊ก Excel เป็นอัตโนมัติ
 
 ## การแนะนำ
@@ -214,11 +207,3 @@ Aspose.Cells สำหรับ Java สามารถใช้งานได�
 
 3. **มีการสนับสนุนรูปแบบไฟล์ Excel อื่นนอกเหนือจาก XLSX หรือไม่**
    - แน่นอน! Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLS และ CSV
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

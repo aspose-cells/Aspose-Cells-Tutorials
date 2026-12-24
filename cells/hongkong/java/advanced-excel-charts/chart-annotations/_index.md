@@ -43,10 +43,6 @@ url: /zh-hant/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖表註解
 
 ## 使用 Aspose.Cells for Java 的圖表註解簡介
@@ -191,10 +187,3 @@ textFrame.getText().getCharacters().setColor(Color.getRed());
 - [使用 Aspose.Cells for Java 建立活頁簿與圖表：完整指南](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [使用 Aspose.Cells Java 為 Excel 圖表新增文字方塊](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自訂 Excel 圖表資料標籤：一步一步指南](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

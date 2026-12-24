@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přístup k buňkám v Excelu podle indexu řádků a sloupců pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -150,11 +143,3 @@ A5: Podporuje širokou škálu formátů včetně XLS, XLSX, CSV a dalších. Na
 - **Bezplatná zkušební verze**Začněte se zkušební verzí od [Sekce ke stažení](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**Požádejte o to [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Připojte se ke komunitě nebo se zeptejte na [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

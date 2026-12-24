@@ -46,10 +46,6 @@ title: วิธีประเมินสูตรใน C# – คู่ม�
 url: /th/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีประเมินสูตรใน C# – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีประเมินสูตร** ในสเปรดชีตโดยไม่ต้องเปิด Excel หรือไม่? บางครั้งคุณอาจต้องสร้างรายงานบนเซิร์ฟเวอร์ หรือกำลังสร้าง data‑pipeline ที่สร้างไฟล์ Excel แบบเรียลไทม์ สรุปคือคุณต้องการวิธีที่เชื่อถือได้ในการคำนวณเซลล์แบบโปรแกรมเมติก  
@@ -311,8 +307,3 @@ Row 5: 2
 - [วิธีทำ Named Range Formulas ใน .NET ด้วย Aspose.Cells สำหรับการอัตโนมัติ Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอน‑โดย‑ขั้นตอน](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [วิธีสร้างและจัดรูปแบบ Named Ranges ใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน‑โดย‑ขั้นตอน](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

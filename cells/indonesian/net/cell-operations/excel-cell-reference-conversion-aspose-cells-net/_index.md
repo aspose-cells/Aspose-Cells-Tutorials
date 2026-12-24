@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Konversi Referensi Sel Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Untuk informasi lebih lanjut dan alat yang terkait dengan Aspose.Cells untuk .NE
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai operasi Excel dengan Aspose.Cells hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hogyan nevezhetünk át biztonságosan egy Excel táblát az Aspose.Cells
 url: /hu/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nevezhetünk át biztonságosan egy Excel táblát az Aspose.Cells Java segítségével
 
 Ha **excel tábla átnevezése**-t kell végrehajtanod anélkül, hogy munkafüzet‑szintű névütközést okozna, ez az útmutató pontosan megmutatja, hogyan teheted ezt Java‑ban. Az Aspose.Cells képes észlelni a névütközést és kivételt dobni, ezért kezelned kell a helyzetet a munkafüzet stabilitásának megőrzése érdekében.
@@ -237,8 +233,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

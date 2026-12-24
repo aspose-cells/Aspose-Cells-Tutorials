@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में Excel उप-योगों को स्वचालित करें
 ## परिचय
 बड़े डेटासेट को प्रबंधित करने के लिए अक्सर डेटा को कुशलतापूर्वक सारांशित करना आवश्यक होता है। प्रोग्रामेटिक रूप से सबटोटल लागू करना इसे प्राप्त करने का एक शक्तिशाली तरीका है, खासकर जब जावा के माध्यम से स्प्रेडशीट के साथ काम करना हो। यह ट्यूटोरियल आपको एक्सेल फ़ाइलों में सबटोटल जोड़ने की प्रक्रिया को स्वचालित करने के बारे में मार्गदर्शन करेगा **जावा के लिए Aspose.Cells**Aspose.Cells के मजबूत API का लाभ उठाकर, अपने जावा अनुप्रयोगों से सीधे अपने डेटा विश्लेषण कार्यों को सुव्यवस्थित करें।
@@ -150,11 +143,3 @@ Aspose.Cells को JDK 8 या उच्चतर की आवश्यकत
 - **मुफ्त परीक्षण**: [Aspose.Cells निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀 내에서 긴 텍스트 줄바꿈
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Cells for .NET을 사용하여 몇 가지 간단한 단계만으로 Excel
 Aspose.Cells는 XLSX, CSV, PDF 등 다양한 형식을 지원합니다.
 ### Aspose.Cells에 대한 자세한 문서는 어디에서 찾을 수 있나요?  
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 내용은.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

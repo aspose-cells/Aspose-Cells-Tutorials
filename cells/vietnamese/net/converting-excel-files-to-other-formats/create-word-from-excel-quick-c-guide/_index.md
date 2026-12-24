@@ -23,10 +23,6 @@ title: Tạo Word từ Excel – Hướng dẫn nhanh C#
 url: /vi/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Word từ Excel – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ cần **tạo word từ excel** nhưng không chắc API nào nên dùng? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một khó khăn khi họ cố gắng chuyển một bảng tính thành một báo cáo Word hoàn chỉnh.  
@@ -174,8 +170,3 @@ Tiếp theo bạn có thể cân nhắc các ý tưởng sau:
 - **Xuất ra PDF** sau bước DOCX để có phiên bản chỉ đọc (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Hãy thoải mái thử nghiệm, và đừng ngần ngại để lại bình luận nếu bạn gặp trường hợp chúng tôi chưa đề cập. Chúc bạn lập trình vui vẻ và tận hưởng việc biến các bảng tính thành những báo cáo Word chuyên nghiệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

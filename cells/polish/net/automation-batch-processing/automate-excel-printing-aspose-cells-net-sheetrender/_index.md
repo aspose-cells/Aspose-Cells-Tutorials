@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Drukowanie arkuszy Excela przy użyciu Aspose.Cells.NET i SheetRender
 
 ## Wstęp
@@ -202,11 +195,3 @@ A5: Podczas gdy `SheetRender` jest przeznaczony do arkuszy Excela, możesz jedna
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten przewodnik okaże się pomocny w Twojej podróży z Aspose.Cells dla .NET. Miłego kodowania i drukowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

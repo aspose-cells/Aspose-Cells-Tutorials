@@ -64,10 +64,6 @@ title: วิธีเพิ่มแผนภูมิลงใน Word ด้�
 url: /th/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มแผนภูมิลงใน Word ด้วย Aspose – ฝังแผนภูมิ Excel
 
 หากคุณต้องการ **เพิ่มแผนภูมิลงใน Word** อย่างรวดเร็ว บทแนะนำนี้จะให้โซลูชันที่พร้อมใช้งานและทำงานได้ทันที คุณจะได้เห็นวิธีฝังแผนภูมิ Excel ลงในไฟล์ Word, ส่งออกแผนภูมิจาก Excel ไปยัง Word, และสุดท้าย **บันทึกเอกสาร Word ที่มีแผนภูมิ** เพียงไม่กี่บรรทัดของ C#.
@@ -269,8 +265,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Save DOCX from Excel – Complete Guide to Export Charts to Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Create a Bubble Chart in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

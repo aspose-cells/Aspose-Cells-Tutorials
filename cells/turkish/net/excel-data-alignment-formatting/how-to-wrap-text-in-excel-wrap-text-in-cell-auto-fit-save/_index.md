@@ -24,10 +24,6 @@ title: 'Excel''de Metni Kaydırma: Hücrede Metni Kaydır, Otomatik Sığdır ve
 url: /tr/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Metni Kaydırma: Hücrede Metni Kaydır, Otomatik Sığdır & Kaydet
 
 Excel çalışma sayfasında sütun genişliklerini manuel olarak ayarlamadan **metni nasıl kaydıracağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda uzun bir açıklama tek bir hücrede kalmalı, ancak yine de sütunun her satırı düzgün bir şekilde gösterecek kadar genişlemesini istersiniz. İyi haber? Aspose.Cells ile bir hücrede programlı olarak metni kaydırabilir, bu kaydırılmış satırları dikkate alarak sütunu otomatik sığdırabilir ve ardından **Excel dosyasını kaydedebilirsiniz** tek bir akıcı adımda.
@@ -194,8 +190,3 @@ Bu konular, burada ele alınan kavramları doğal olarak genişletir ve sağlam 
 ---
 
 *İyi kodlamalar! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Twitter’da @YourHandle üzerinden bana ulaşın. Elektronik tabloları düzenli, kodunuzu ise daha da düzenli tutalım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

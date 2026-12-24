@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen maken en stylen in Java met Aspose.Cells
 
 ## Invoering
@@ -254,12 +247,3 @@ Voor verdere verkenning kunt u zich verdiepen in geavanceerdere functies zoals g
 - Primair trefwoord: "Aspose.Cells Java"
 - Secundair trefwoord 1: "Excel-werkmap maken"
 - Secundair trefwoord 2: "Excelcellen stylen met Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

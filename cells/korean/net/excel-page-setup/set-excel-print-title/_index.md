@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 인쇄 제목 설정
 
 ## 소개
@@ -141,11 +135,3 @@ XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 
 ### 더 많은 정보는 어디에서 찾을 수 있나요?
 문서를 탐색할 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

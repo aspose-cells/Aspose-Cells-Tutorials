@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add HTML-Rich Text in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -154,12 +147,3 @@ A: While HTML can style text, for specific formatting like currency or date styl
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embrace the power of Aspose.Cells for Java to transform your Excel data handling and presentation. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

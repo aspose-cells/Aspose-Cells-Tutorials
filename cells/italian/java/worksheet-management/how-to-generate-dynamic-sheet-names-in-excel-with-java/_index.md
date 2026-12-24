@@ -51,10 +51,6 @@ title: Come generare nomi di fogli dinamici in Excel con Java
 url: /it/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare nomi di foglio dinamici in Excel con Java
 
 Se hai bisogno di **nomi di foglio dinamici** quando popoli un modello Excel in Java, questa guida ti accompagna attraverso l'intero processo. Vedrai come *generare più fogli* da una raccolta di dati e come ogni foglio riceva automaticamente un nome unico. Alla fine avrai un esempio eseguibile che crea fogli dai dati e salva il risultato con la convenzione di denominazione desiderata.
@@ -216,8 +212,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Gestisci fogli Excel dinamici in Java con Aspose.Cells: Guida completa](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Guida ai fogli Excel dinamici Aspose Cells Java](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Guida ai fogli Excel dinamici Aspose Cells Java](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

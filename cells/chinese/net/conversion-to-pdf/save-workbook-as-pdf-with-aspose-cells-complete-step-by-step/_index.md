@@ -22,10 +22,6 @@ title: 使用 Aspose.Cells 将工作簿保存为 PDF – 完整的分步指南
 url: /zh/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿保存为 PDF – 完整分步指南
 
 是否曾经需要 **将工作簿保存为 pdf**，却不确定哪个库能够保持数字的精度？你并不孤单。在许多项目中，我们必须将 Excel 数据转换为精美的 PDF，而正确的做法可以节省大量调试时间。
@@ -239,8 +235,3 @@ class Program
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="将工作簿保存为 pdf 示例，显示生成的 PDF 文件"}
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言，我们一起排查。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

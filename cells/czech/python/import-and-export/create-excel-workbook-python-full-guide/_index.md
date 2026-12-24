@@ -72,10 +72,6 @@ title: Vytvoření Excel sešitu v Pythonu – kompletní průvodce
 url: /cs/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit Excel workbook python**‑styl bez toho, abyste museli otevírat Excel? Možná potřebujete převést seznam teplot v Celsiích na Fahrenheit „za běhu“ a raději byste nechtěli ručně kopírovat a vkládat vzorce. V tomto tutoriálu vyřešíme právě to: uvidíte, jak vytvořit Excel soubor, vložit sloupec dat v Celsiích a poté **convert celsius to fahrenheit** jedním elegantním vzorcem, který používá **MAP funkci** a **lambda**.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

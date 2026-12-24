@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная настройка формата поля данных в .NET
 
 ## Введение
@@ -119,11 +113,3 @@ workbook.Save(dataDir + "output.xls");
 У вас есть несколько вариантов! Вы можете приобрести лицензию на [Купить страницу](https://purchase.aspose.com/buy). В качестве альтернативы, [Временная лицензия](https://purchase.aspose.com/temporary-license/) также доступен.
 ### Где я могу найти поддержку, если у меня возникнут проблемы?
 Вы можете найти поддержку на их сайте [Форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

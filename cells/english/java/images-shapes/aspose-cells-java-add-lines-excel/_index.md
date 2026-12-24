@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Lines in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -195,11 +188,3 @@ Ready to put this knowledge into practice? Start by experimenting with line shap
 - **Support:** [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 This comprehensive guide aims to equip you with the knowledge and tools necessary for effectively using Aspose.Cells Java to enhance your Excel documents. Start implementing these techniques today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

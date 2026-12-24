@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren Sie Textumbruch in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -220,11 +213,3 @@ A5: Sie können im Aspose-Forum Hilfe suchen, wo Community-Mitglieder und Expert
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Nachdem Sie nun über alle Tools und Kenntnisse verfügen, versuchen Sie, mit Aspose.Cells für .NET Textumbruch in Ihren Excel-Projekten zu implementieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

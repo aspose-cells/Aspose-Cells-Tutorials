@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε ένα βιβλίο εργασία
 url: /el/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πρόγραμμα Excel workbook με C#
 
 Εάν χρειάζεται να **δημιουργήσετε πρόγραμμα Excel workbook**, αυτό το tutorial σας παρουσιάζει μια πλήρη λύση χρησιμοποιώντας smart markers του Aspose.Cells και ένα αντικείμενο δεδομένων τύπου JSON. Θα δείτε πώς να εισάγετε έναν marker, να δεσμεύσετε έναν πίνακα JSON, να επεξεργαστείτε τους markers και να αποθηκεύσετε το αποτέλεσμα—όλα σε μια ενιαία, εκτελέσιμη εφαρμογή C# console.
@@ -238,8 +234,3 @@ namespace ExcelSmartMarkerDemo
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

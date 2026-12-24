@@ -20,10 +20,6 @@ title: 如何在 GridJs 中插入行 – 快速新增多行
 url: /zh-hant/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 GridJs 中插入行 – 快速新增多行
 
 有沒有想過 **如何插入行** 到 GridJs 資料格中，而不需要寫一個永無止境的迴圈？你並不是唯一有此疑問的人。在許多企業應用程式中，你會遇到需要為大量匯入、範本，或只是未來資料的佔位符騰出空間的情況。好消息是？GridJs 提供了一個單一方法，幫你完成繁重的工作。
@@ -199,8 +195,3 @@ namespace GridJsDemo
 下一步？試著將此技巧與 CSV 檔案的批次資料匯入結合，或依使用者輸入條件動態建立行。若你對刪除行、排序或套用條件格式化感興趣，這些都是同一套 API 的自然延伸。
 
 祝程式開發愉快，願你的 grid 永遠保持完美大小！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,12 +38,6 @@ url: /pl/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj segmentator do tabeli przestawnej w Excelu przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -214,17 +208,8 @@ Gotowy, aby wdrożyć te techniki w swoim projekcie? Spróbuj już dziś!
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Opanuj Aspose.Cells dla Javy: Efektywne ładowanie i dostęp do tabel przestawnych w Excelu](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Zapisz plik Excel w Javie i zaktualizuj segmentatory przy użyciu Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Odśwież segmentator w Excelu i dostosuj go przy użyciu Aspose.Cells dla Javy](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

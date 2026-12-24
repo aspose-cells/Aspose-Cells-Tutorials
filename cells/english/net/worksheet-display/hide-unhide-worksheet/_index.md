@@ -7,12 +7,6 @@ weight: 18
 url: /net/worksheet-display/hide-unhide-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide, Unhide Worksheet using Aspose.Cells
 
 ## Introduction
@@ -93,11 +87,3 @@ Absolutely! You can implement C# logic to determine whether a worksheet should b
 You can simply check the `IsVisible` property of a worksheet. If it returns `false`, the worksheet is hidden.
 ### Where can I get support for Aspose.Cells issues?
 For any issues or questions, you can visit the [Aspose.Cells Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

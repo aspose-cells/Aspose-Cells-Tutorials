@@ -56,10 +56,6 @@ title: Πώς να Εξάγετε Διαγράμματα – Πλήρης Οδη
 url: /el/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Διαγράμματα – Πλήρης Οδηγός PowerPoint C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε διαγράμματα** από μια παρουσίαση PowerPoint χωρίς να χάσετε τη δυνατότητα επεξεργασίας τους αργότερα; Δεν είστε οι μόνοι. Σε πολλές αλυσίδες αναφοράς τα δεδομένα του διαγράμματος βρίσκονται μέσα στο PPTX και, μόλις παραδώσετε το αρχείο, ο παραλήπτης συχνά χρειάζεται να προσαρμόσει μια τιμή ή να αλλάξει μια ετικέτα. Τα καλά νέα είναι ότι με μερικές γραμμές C# μπορείτε να διατηρήσετε την επεξεργασιμότητα και ακόμη και να εξάγετε ενσωματωμένα αντικείμενα OLE ταυτόχρονα.
@@ -232,8 +228,3 @@ foreach (ISlide slide in presentation.Slides)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

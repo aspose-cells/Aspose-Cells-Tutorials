@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implement Whole Number Data Validation in Excel with Aspose.Cells for Java
 
 ## Introduction
@@ -192,11 +185,3 @@ Next steps could include exploring other types of data validation provided by As
 - **Free Trial:** https://releases.aspose.com/cells/java/
 - **Temporary License:** https://purchase.aspose.com/temporary-license/
 - **Support:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

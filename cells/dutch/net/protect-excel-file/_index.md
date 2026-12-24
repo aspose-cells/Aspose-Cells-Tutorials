@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand beveiligen
 
 ## Invoering
@@ -45,8 +39,6 @@ Een van de beste manieren om technologie te begrijpen, is door je erin te verdie
 
 Kortom, de wereld van Aspose.Cells voor .NET is rijk en gevarieerd, boordevol mogelijkheden om je Excel-taken te verbeteren. Met onze uitgebreide tutorials vind je alles wat je nodig hebt om je vaardigheden te verbeteren, processen te automatiseren en de beveiliging van je gegevens te waarborgen. Dus waar wacht je nog op? Duik in onze bronnen, verken elke tutorial en transformeer vandaag nog je manier van werken met Excel! Als je nieuwsgierig bent geworden, vergeet dan niet om... [lees verder](./protect-excel-worksheet/) over specifieke functionaliteiten om uw kennis verder te vergroten.
 
-
-
 ## Zelfstudies 
 | Titel | Beschrijving |
 | --- | --- |
@@ -59,11 +51,3 @@ Kortom, de wereld van Aspose.Cells voor .NET is rijk en gevarieerd, boordevol mo
 | [Specifieke cellen in een Excel-werkblad beveiligen](./protect-specific-cells-in-a-excel-worksheet/) | Leer hoe u specifieke cellen in een Excel-werkblad kunt beveiligen met Aspose.Cells voor .NET met deze stapsgewijze zelfstudie. |  
 | [Specifieke kolom in Excel-werkblad beveiligen](./protect-specific-column-in-excel-worksheet/) | Leer hoe u specifieke kolommen in Excel effectief kunt beveiligen met Aspose.Cells voor .NET, zodat uw gegevens veilig en onveranderlijk blijven. |  
 | [Specifieke rij in Excel-werkblad beveiligen](./protect-specific-row-in-excel-worksheet/) | Leer hoe u specifieke rijen in Excel-werkbladen kunt beveiligen met Aspose.Cells voor .NET. Een stapsgewijze handleiding speciaal voor ontwikkelaars. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

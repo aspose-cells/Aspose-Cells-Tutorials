@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 행과 열 그룹 해제
 
 ## 소개
@@ -102,11 +96,3 @@ Excel 파일을 저장하면 원본 파일의 백업이 없는 한 이전 상태
 지원을 받으려면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)질문을 하고 해결책을 찾을 수 있는 곳입니다.
 ### 라이선스 없이 Aspose.Cells를 사용할 수 있나요?
 예, 특정 제한 사항이 있는 Aspose.Cells를 무료로 사용할 수 있으며 시작할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 모든 기능을 사용하려면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

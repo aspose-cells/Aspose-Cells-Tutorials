@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells สำหรับ Java: เข้าถึงข้อมูลตารางสรุปข้อมูลในไฟล์ Excel
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ String type = pivotTable.getExternalConnectionDataSource().getType();
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/java/)
 
 เจาะลึก Aspose.Cells ขยายทักษะ Java ของคุณ และปฏิวัติวิธีการโต้ตอบกับข้อมูล Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

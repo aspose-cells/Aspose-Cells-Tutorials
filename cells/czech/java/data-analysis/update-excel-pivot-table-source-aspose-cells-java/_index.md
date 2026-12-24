@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -201,11 +194,3 @@ V této příručce jste se naučili, jak změnit zdrojová data kontingenční 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji a tímto komplexním průvodcem jste nyní vybaveni k efektivnímu zpracování změn zdrojových dat kontingenčních tabulek pomocí Aspose.Cells v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: วิธีฝังฟอนต์ใน HTML – คู่มือ C#
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์ใน HTML** เมื่อส่งออกเวิร์กบุ๊ก Excel หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อ HTML ที่สร้างขึ้นดูดีบนเครื่องของตนเองแต่สูญเสียการจัดรูปแบบตัวอักษรบนอุปกรณ์อื่น ข่าวดีคือ? ด้วย Aspose.Cells for .NET คุณสามารถฝังไฟล์ฟอนต์ที่ต้องการลงในผลลัพธ์ HTML ได้โดยตรง—ไม่ต้องกังวลเรื่องตัวอักษรหาย
@@ -215,8 +211,3 @@ Aspose.Cells จะฝังเฉพาะฟอนต์ที่ *พร้�
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเปลี่ยนฟอนต์ที่ฝังเป็นฟอนต์เฉพาะแบรนด์ของคุณ, หรือทดลองใช้โหมดฝัง `Subset` เพื่อทำให้ HTML ของคุณเบาขึ้น รูปแบบเดียวกันนี้ทำงานกับ PDF, ภาพ, และแม้กระทั่งการส่งออก CSV — เพียงเปลี่ยนคลาส `SaveOptions`
 
 มีคำถามเพิ่มเติมเกี่ยวกับการฝังฟอนต์, การจัดการสูตร, หรือเทคนิคการตั้งพื้นที่พิมพ์? แสดงความคิดเห็นด้านล่างหรือสอบถามในฟอรั่มชุมชนของ Aspose. ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

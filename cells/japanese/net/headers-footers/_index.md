@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET の Excel ヘッダーとフッター
 
 プロフェッショナルなExcelドキュメントでは、ページレイアウトと印刷設定に細心の注意を払う必要があります。Aspose.Cells for .NETは、ヘッダー、フッター、余白、その他のページ設定オプションをプログラムで設定し、ドキュメントの見栄えを向上させる強力な機能を提供します。これらのチュートリアルでは、画面上でも印刷物でも洗練されたスプレッドシートの見栄えを実現する包括的なページレイアウトソリューションの実装方法を解説します。
@@ -19,7 +12,6 @@
 テキスト、画像、ダイナミックフィールドを使ったカスタムヘッダーとフッターの作成、最適なコンテンツ表示のためのページ余白の調整、関連データに重点を置くための印刷範囲の設定、様々な出力要件に合わせた用紙サイズの設定、そして論理的なコンテンツの分離のための改ページ制御といったテクニックを習得します。これらのページ設定機能は、様々な表示環境で一貫した外観を維持する、プロフェッショナルなレポート、公式文書、印刷可能なスプレッドシートを作成するために不可欠です。
 
 ブランド化されたヘッダーを持つ企業レポートを作成したり、一貫したページ レイアウトで財務諸表を準備したり、適切な印刷設定でデータ エクスポートを生成したりする必要がある場合、これらのチュートリアルでは、Aspose.Cells for .NET を使用してプログラムで Excel のページ設定機能を習得するために必要な実践的なガイダンスが提供されます。
-
 
 ## ヘッダーとフッターのチュートリアル
 
@@ -109,13 +101,3 @@ Aspose.Cells for .NET を使用して Excel ファイルを印刷する際にジ
 
 ### [.NET ExcelでAspose.Cellsを使用して用紙サイズを設定し、正確な印刷を行う方法](./tutorial-set-paper-size-net-excel-aspose-cells)
 Aspose.Cells を使用して .NET Excel ドキュメントの用紙サイズ設定を調整し、A4 やレターなどの正確な印刷形式を確保する方法を学習します。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε έναν Συγκεντρωτικό Πίνακα στο Excel χρησιμοποιώντας το Aspose.Cells
 
 Η δημιουργία Συγκεντρωτικών Πινάκων στο Excel μέσω προγραμματισμού δεν ήταν ποτέ ευκολότερη! Με το Aspose.Cells για .NET, μπορείτε να δημιουργήσετε ένα βιβλίο εργασίας του Excel, να προσθέσετε δομημένα δεδομένα και να δημιουργήσετε έναν Συγκεντρωτικό Πίνακα για δυναμική ανάλυση δεδομένων. Αυτό το σεμινάριο σας καθοδηγεί στην αρχικοποίηση ενός βιβλίου εργασίας, τη συμπλήρωση δεδομένων, την εισαγωγή ενός Συγκεντρωτικού Πίνακα και τη διαμόρφωση της δομής του—όλα σε C#. Είτε αυτοματοποιείτε αναφορές είτε αναλύετε δεδομένα πωλήσεων, αυτό το παράδειγμα θα σας βοηθήσει να βελτιστοποιήσετε τη διαδικασία αποτελεσματικά.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 Για να χρησιμοποιήσετε το Aspose.Cells για .NET στο έργο σας, ακολουθήστε τα εξής βήματα:  
 
@@ -52,11 +41,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

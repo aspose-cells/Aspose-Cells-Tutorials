@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel: إنشاء الصيغ وإدارتها باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -203,11 +196,3 @@ wb.Save(outputDir + "SetAndAddFormulasToWatchWindow.xlsx", SaveFormat.Xlsx);
 - **يدعم:** هل تحتاج مساعدة؟ تحقق من [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9). 
 
 ابدأ رحلتك في أتمتة Excel اليوم مع Aspose.Cells، وقم بتغيير طريقة تعاملك مع البيانات بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Come ricalcolare una cartella di lavoro in Python – Guida all'automazio
 url: /it/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ricalcolare una cartella di lavoro in Python – Guida all'automazione di Excel
 
 Ti sei mai chiesto **come ricalcolare una cartella di lavoro** dopo aver inserito una formula in un foglio? Non sei l'unico. In molti progetti reali, invii dati da Python, aggiungi una elegante combinazione MAP/LAMBDA in Excel, e poi rimani a fissare un foglio inattivo perché il motore non ha mai eseguito il calcolo.  
@@ -221,8 +217,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Come caricare una cartella di lavoro Excel senza nomi definiti usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

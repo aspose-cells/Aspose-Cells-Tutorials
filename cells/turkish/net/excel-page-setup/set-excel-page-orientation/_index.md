@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfa Yönlendirmesini Ayarla
 
 ## giriiş
@@ -115,11 +109,3 @@ Geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/t
 
 ### Aspose.Cells büyük Excel dosyalarını işleyebilir mi?
 Evet, Aspose.Cells büyük dosyaları işlemek için optimize edilmiştir ve çeşitli işlemleri verimli bir şekilde gerçekleştirebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

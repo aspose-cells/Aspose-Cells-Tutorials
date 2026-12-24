@@ -49,10 +49,6 @@ title: วิธีใช้ WRAPCOLS ใน C# – แปลงอาเรย�
 url: /th/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS ใน C# – แปลงอาเรย์เป็นเมทริกซ์ใน Excel
 
 เคยสงสัย **วิธีใช้ WRAPCOLS** เพื่อเปลี่ยนรายการตัวเลขแบนให้เป็นตารางเรียบร้อยใน Excel หรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงานหรือแค่เล่นกับข้อมูล การแปลงอาเรย์เป็นเมทริกซ์สามารถช่วยลดการคัดลอก‑วางด้วยมือได้มาก
@@ -281,8 +277,3 @@ catch (Exception ex)
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

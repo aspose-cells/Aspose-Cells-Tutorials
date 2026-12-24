@@ -24,10 +24,6 @@ title: Xóa bộ lọc tự động trong Excel bằng C# – Hướng dẫn chi
 url: /vi/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # xóa autofilter excel trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **remove autofilter excel** khỏi một bảng nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi tự động hoá báo cáo. Tin tốt là chỉ với vài dòng C# bạn có thể xóa bộ lọc, đặt lại giao diện và giữ workbook của mình gọn gàng.
@@ -222,8 +218,3 @@ Bây giờ bạn có thể nhúng logic này vào các pipeline xử lý dữ li
 Hãy thoải mái thử nghiệm: thử xóa filter trên nhiều bảng, xử lý tệp có mật khẩu bảo vệ, hoặc thậm chí bật/tắt filter ngay dựa trên đầu vào của người dùng. Mẫu mã vẫn giống nhau, và lợi ích là trải nghiệm tự động hoá Excel mượt mà, dự đoán được hơn.
 
 Chúc lập trình vui vẻ, và hy vọng các bảng Excel của bạn luôn không có filter khi bạn cần!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

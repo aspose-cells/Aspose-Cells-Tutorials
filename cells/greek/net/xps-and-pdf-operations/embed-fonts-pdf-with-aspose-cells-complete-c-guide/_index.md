@@ -31,10 +31,6 @@ title: Ενσωμάτωση γραμματοσειρών PDF με το Aspose.Ce
 url: /el/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών PDF με Aspose.Cells – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **ενσωματώσετε γραμματοσειρές PDF** όταν μετατρέπετε ένα βιβλίο εργασίας Excel με το Aspose.Cells; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν πρόβλημα όταν το παραγόμενο PDF φαίνεται λανθασμένο σε μηχανές που δεν έχουν εγκατεστημένες τις αρχικές γραμματοσειρές.  
@@ -227,8 +223,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 Συνδυάζοντας όλα τα παραπάνω, εδώ είναι το πλήρες πρόγραμμα που μπορείτε να τοποθετήσετε σε μια εφαρμογή console και να τρέξετε αμέσως:
 
-
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
@@ -236,8 +230,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

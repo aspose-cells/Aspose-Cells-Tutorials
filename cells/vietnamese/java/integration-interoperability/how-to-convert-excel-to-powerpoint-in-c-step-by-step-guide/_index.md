@@ -45,10 +45,6 @@ title: Cách chuyển đổi Excel sang PowerPoint trong C# – hướng dẫn t
 url: /vi/java/integration-interoperability/how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi Excel sang PowerPoint trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **convert Excel to PowerPoint in C#**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Chúng ta sẽ bắt đầu bằng **loading an Excel file in C#** và sau đó **export the spreadsheet to a PowerPoint presentation** bằng thư viện Aspose.Cells. Khi kết thúc tutorial, bạn sẽ có một tệp `.pptx` sẵn sàng sử dụng phản ánh nội dung của workbook.
@@ -213,8 +209,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cách gói các ô và chuyển đổi Excel sang PowerPoint trong C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 - [Cách chuyển đổi tệp Excel sang MHTML bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

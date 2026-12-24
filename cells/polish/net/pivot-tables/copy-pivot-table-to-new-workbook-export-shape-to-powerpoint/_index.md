@@ -69,10 +69,6 @@ title: Skopiuj tabelę przestawną do nowego skoroszytu, wyeksportuj kształt do
 url: /pl/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skopiuj tabelę przestawną do nowego skoroszytu, wyeksportuj kształt do PowerPointa
 
 Jeśli potrzebujesz **skopiować tabelę przestawną do nowego skoroszytu** zachowując jej funkcjonalność, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells. Zobaczysz także najszybszy sposób na **wyeksportować edytowalny kształt do PowerPointa**, aby pole tekstowe pozostało edytowalne po konwersji.
@@ -234,8 +230,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

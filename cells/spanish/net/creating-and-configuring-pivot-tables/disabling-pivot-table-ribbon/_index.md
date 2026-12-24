@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deshabilitar la cinta de opciones de la tabla dinámica mediante programación en .NET
 
 ## Introducción
@@ -93,11 +87,3 @@ Sí, puedes utilizar el [Prueba gratuita](https://releases.aspose.com/) para exp
 Aspose.Cells admite una gran cantidad de formatos, incluidos XLS, XLSX, ODS y muchos más.
 ### ¿Cómo puedo adquirir una licencia temporal para Aspose.Cells?
 Puede obtener una licencia temporal visitando el [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

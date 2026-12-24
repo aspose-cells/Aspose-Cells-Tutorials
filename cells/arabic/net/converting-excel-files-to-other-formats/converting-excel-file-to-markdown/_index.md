@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملف Excel إلى Markdown برمجيًا في .NET
 
 ## مقدمة
@@ -96,11 +90,3 @@ Aspose.Cells for .NET هي مكتبة تسمح للمطورين بإنشاء م�
 بالتأكيد. يمكنك تصفح ملفات Excel متعددة في مجلد واحد وتحويلها إلى تنسيق Markdown أو أي تنسيق آخر.
 ### هل تدعم المكتبة تنسيقات Excel القديمة؟  
 نعم، فهو يدعم التنسيقات القديمة مثل `.xls` وكذلك الأحدث مثل `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

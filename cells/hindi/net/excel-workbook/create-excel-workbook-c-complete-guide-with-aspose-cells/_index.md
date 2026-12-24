@@ -45,10 +45,6 @@ title: C# में Excel वर्कबुक बनाएं – Aspose.Cells
 url: /hi/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook C# बनाना – Aspose.Cells के साथ पूर्ण गाइड
 
 क्या आपको कभी शुरू से **Excel workbook C#** बनाना पड़ा और यह सोचते रहे कि बिना Excel खोले लाइव फ़ॉर्मूले कैसे डालें? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग इंजन, इनवॉइस जेनरेटर बना रहे हों, या सिर्फ डेटा प्रोसेसिंग को ऑटोमेट कर रहे हों, प्रोग्रामेटिकली **Excel फ़ॉर्मूले लिखना** सीखना मैन्युअल काम में घंटों की बचत करता है।
@@ -246,8 +242,3 @@ namespace ExcelAutomationDemo
 - [Aspose.Cells .NET का उपयोग करके Excel में फ़ॉर्मूले दिखाएँ: कुशल वर्कबुक प्रबंधन के लिए एक व्यापक गाइड](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Aspose.Cells .NET का उपयोग करके Excel में वर्कबुक-स्कोप्ड नेम्ड रेंज कैसे बनाएं](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन: वर्कबुक बनाएं और एक्सटर्नल लिंक सेट करें](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

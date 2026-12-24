@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cambiar la fuente de datos de un gráfico de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -175,11 +168,3 @@ Ya aprendió a cambiar la fuente de datos de un gráfico de Excel con Aspose.Cel
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para comprender mejor y aplicar Aspose.Cells en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Java ile Excel'de Otomatik Filtreyi Kapatma – Tam Rehber
 url: /tr/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Otomatik Filtreyi Java ile Nasıl Kapatılır – Tam Kılavuz
 
 Excel çalışma kitabını manuel olarak açmadan **otomatik filtreyi nasıl kapatır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok otomasyon hattında *otomatik filtre excel* satırlarını kaldırmamız, açılır okları temizlememiz ya da sadece raporun temiz bir kopyasını göndermemiz gerekir. İyi haber? Birkaç satır Java kodu ile herhangi bir tablo üzerindeki filtreyi devre dışı bırakabilir ve sonuç olarak dağıtıma hazır, düzenli bir elektronik tablo elde edersiniz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

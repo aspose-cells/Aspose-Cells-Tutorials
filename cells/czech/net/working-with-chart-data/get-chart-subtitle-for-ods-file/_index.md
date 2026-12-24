@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat titulky grafu pro soubor ODS
 
 ## Zavedení
@@ -143,11 +137,3 @@ Dočasnou licenci pro účely vyhodnocení si můžete vyžádat na nákupní pl
 
 ### Kde najdu podporu pro Aspose.Cells?
 Podpora je k dispozici prostřednictvím fóra Aspose, kde můžete klást otázky a hledat existující řešení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

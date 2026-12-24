@@ -25,10 +25,6 @@ title: Wie man eine Vorlage lädt und einen Excel‑Bericht mit SmartMarker erst
 url: /de/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Vorlage lädt und einen Excel-Bericht mit SmartMarker erstellt
 
 Haben Sie sich jemals gefragt, **wie man eine Vorlage lädt** und sie in nur wenigen Zeilen C# in einen professionellen Excel-Bericht verwandelt? Sie sind nicht allein – viele Entwickler stoßen beim ersten Versuch, Berichte zu automatisieren, auf dieses Problem. Die gute Nachricht ist, dass Sie mit Aspose.Cells SmartMarker **Excel‑Vorlagen verarbeiten** können, bei Bedarf Arbeitsblätter automatisch umbenennen und ein fertiges Arbeitsbuch ausgeben können, ohne Excel zu öffnen.
@@ -246,8 +242,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, dem Prozessor ein `Data
 Haben Sie Fragen oder einen kniffligen Sonderfall entdeckt? Hinterlassen Sie unten einen Kommentar – lassen Sie uns die Diskussion fortsetzen. Viel Spaß beim Coden! 
 
 ![Wie man Vorlage in Excel mit SmartMarker lädt](/images/how-to-load-template-excel.png "wie man Vorlage lädt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

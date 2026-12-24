@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak OLE Nesneleri Nasıl Eklenir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -198,11 +191,3 @@ Denemeye hazır mısınız? OLE nesnelerinin gücünü eylem halinde görmek iç
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitim, Aspose.Cells for .NET kullanarak OLE nesneleri eklemenin nüansları arasında size rehberlik etmek için hazırlanmıştır ve hem teknik derinlik hem de pratik içgörüler sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

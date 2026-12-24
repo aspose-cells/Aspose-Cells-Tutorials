@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les paramètres d'impression existants des feuilles de calcul
 
 ## Introduction
@@ -167,11 +161,3 @@ Vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l
 
 ### Existe-t-il une licence temporaire disponible ?  
 Absolument ! Vous pouvez postuler pour un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour accéder à toutes les fonctionnalités sans limitations pendant une durée limitée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

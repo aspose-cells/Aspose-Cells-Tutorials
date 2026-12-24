@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية خلايا محددة في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -106,11 +100,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 لإلغاء حماية ورقة العمل، استخدم `Unprotect()` الطريقة، مع توفير كلمة المرور بشكل اختياري إذا تم تعيين كلمة مرور أثناء الحماية.
 ### هل يمكنني استخدام Aspose.Cells لإجراء عمليات أخرى في Excel، مثل إضافة الصيغ أو المخططات البيانية؟
 بالتأكيد! Aspose.Cells مكتبة قوية تتيح لك تنفيذ مجموعة واسعة من عمليات Excel، بما في ذلك إضافة الصيغ وإنشاء المخططات البيانية وغير ذلك الكثير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

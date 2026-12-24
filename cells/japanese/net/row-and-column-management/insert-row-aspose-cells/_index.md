@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET で行を挿入する
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Cells は、XLS、XLSX、CSV など、さまざまな Excel ファイル�
 Aspose.Cellsは無料トライアルを提供していますが、本番環境での使用にはライセンスが必要です。 [ここ](https://purchase。aspose.com/buy).
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートを受けたり質問したりできます [Aspose.Cells フォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

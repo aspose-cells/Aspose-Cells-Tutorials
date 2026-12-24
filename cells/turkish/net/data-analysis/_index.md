@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Veri Analizi
 
 Veri analizi, bilinçli karar almanın temel taşıdır ve Excel, ham verileri anlamlı içgörülere dönüştürmek için sağlam araçlar sağlar. .NET için Aspose.Cells, geliştiricilere veri analizi iş akışlarını otomatikleştirmek ve geliştirmek için kapsamlı bir API paketi sunar. Bu eğitimler, PivotTable'lar, gelişmiş filtreleme, özel sıralama, senaryo yönetimi ve karmaşık veri gruplama teknikleri gibi gelişmiş özelliklerden nasıl yararlanacağınızı öğretecektir. İster finansal raporlama, ister iş zekası veya bilimsel araştırma üzerinde çalışıyor olun, verileri benzeri görülmemiş verimlilik ve hassasiyetle programatik olarak nasıl çıkaracağınızı, işleyeceğinizi ve görselleştireceğinizi öğreneceksiniz.    
@@ -145,13 +139,3 @@ Aspose.Cells Net için bir kod eğitimi
 
 ### [.NET için Aspose.Cells ile Pivot Tabloları Şekillendirme](./styling-pivot-tables-aspose-cells-dotnet)
 Aspose.Cells Net için bir kod eğitimi
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

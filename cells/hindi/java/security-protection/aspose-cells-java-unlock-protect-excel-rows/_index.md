@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel में वर्कशीट पंक्तियों को अनलॉक और सुरक्षित कैसे करें
 
 ## परिचय
@@ -180,11 +173,3 @@ A5: निःशुल्क परीक्षण पूर्ण पहुँ�
 - **डाउनलोड करना**: नवीनतम संस्करण [Aspose का डाउनलोड पृष्ठ](https://releases.aspose.com/cells/java/).
 - **खरीदना**: सीधे लाइसेंस खरीदें [Aspose का खरीद पोर्टल](https://purchase.aspose.com/buy) निर्बाध पहुंच के लिए।
 - **सहायता**: दौरा करना [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

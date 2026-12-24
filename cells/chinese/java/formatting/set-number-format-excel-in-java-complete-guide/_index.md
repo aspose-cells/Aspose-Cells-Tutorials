@@ -49,10 +49,6 @@ title: 在 Java 中设置 Excel 数字格式 – 完整指南
 url: /zh/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置 Excel 数字格式 – 完整指南
 
 Ever wondered how to **set number format Excel** from a Java program without pulling your hair out? You’re not the only one. Whether you’re cranking out financial reports or dumping sensor logs, getting those huge numbers to display nicely in an *.xlsx* file is a must‑have skill.
@@ -262,7 +258,6 @@ public class ExcelNumberFormatDemo {
 
 *图示工作流的图片（alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”）*
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -270,8 +265,3 @@ public class ExcelNumberFormatDemo {
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

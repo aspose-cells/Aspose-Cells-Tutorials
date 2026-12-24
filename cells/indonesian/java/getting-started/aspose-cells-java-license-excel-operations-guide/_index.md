@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementasi Aspose.Cells di Java: Panduan Pengaturan Lisensi & Operasi Excel
 
 ## Bevezetés
@@ -217,11 +210,3 @@ Anda kini telah mempelajari cara menyiapkan Aspose.Cells di Java, membuka dan me
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan Aspose.Cells dalam aplikasi Java Anda untuk otomatisasi Excel yang tangguh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

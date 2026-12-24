@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中為工作表新增線控制
 
 ## 介紹
@@ -135,11 +129,3 @@ Aspose.Cells 是一個付費庫，但你可以從 [免費試用](https://release
 絕對地！你可以使用線條的 `LineColor` 財產。
 ### 我可以在哪裡尋求技術支援？
 您可以從 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 社群成員和 Aspose 團隊成員為使用者提供協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

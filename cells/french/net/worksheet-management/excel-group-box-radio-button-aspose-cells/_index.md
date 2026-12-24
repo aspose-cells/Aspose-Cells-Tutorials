@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation de contrôles de zone de groupe et de boutons radio dans Excel à l'aide d'Aspose.Cells pour .NET
 
 Créer des formulaires interactifs dans Excel peut considérablement améliorer l'efficacité de la saisie de données en permettant aux utilisateurs de saisir des données structurées. Avec Aspose.Cells pour .NET, vous pouvez facilement ajouter des zones de groupe et des boutons radio à vos feuilles de calcul Excel. Ce guide complet vous guidera pas à pas avec C#.
@@ -146,11 +139,3 @@ En suivant ce guide, vous avez appris à enrichir vos feuilles de calcul Excel a
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

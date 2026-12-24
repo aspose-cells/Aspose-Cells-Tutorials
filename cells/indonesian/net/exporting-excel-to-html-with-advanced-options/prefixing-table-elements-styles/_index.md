@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Elemen Tabel ke Gaya Awal dengan Opsi Penyimpanan HTML
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Ya! Anda dapat melakukan pengulangan melalui serangkaian sel dan menerapkan gaya
 Tentu saja! Anda dapat mengambil [ingyenes próba itt](https://releases.aspose.com/) untuk menguji perpustakaan.
 ### Bisakah saya mengajukan pertanyaan tentang Aspose.Cells?  
 Ya, Anda bisa mendapatkan dukungan komunitas dengan memposting pertanyaan Anda di [Aspose fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

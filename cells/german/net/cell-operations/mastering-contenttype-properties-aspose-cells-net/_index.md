@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ContentType-Eigenschaften in Excel mit Aspose.Cells für .NET beherrschen
 
 ## Einführung
@@ -168,11 +161,3 @@ Bereit, Ihre Excel-Lösungen zu verbessern? Implementieren Sie diese Lösung in 
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Die Implementierung von Aspose.Cells für .NET zur Verwaltung von ContentType-Eigenschaften verbessert nicht nur Ihre Excel-Arbeitsmappen, sondern verleiht Ihren Anwendungen auch mehr Flexibilität und Leistung. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

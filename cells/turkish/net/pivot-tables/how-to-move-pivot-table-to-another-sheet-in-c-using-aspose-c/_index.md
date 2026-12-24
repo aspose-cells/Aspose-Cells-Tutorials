@@ -59,10 +59,6 @@ title: Aspose.Cells kullanarak C#'de pivot tabloyu başka bir sayfaya nasıl ta�
 url: /tr/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ve Aspose.Cells ile Pivot Tablosunu Başka Bir Sayfaya Taşıma
 
 Eğer bir .xlsx dosyasında **pivot tablosunu başka bir sayfaya taşımak** istiyorsanız, bu kılavuz tam adımları gösterir. Ayrıca **Excel çalışma kitabını C# ile yükleme**, ilişkili pivot tablosunu kopyalama ve sonucu veri bağlantılarını kaybetmeden kaydetme konularını da öğreneceksiniz.
@@ -284,8 +280,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Pivot Tablosunu Başka Bir Sayfaya Kopyala – Tam C# Kılavuzu](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [C# ve Aspose.Cells ile Excel’de pivot tablo kopyalama](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Aspose.Cells for .NET ile Excel’de Pivot Tablo Oluşturma](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

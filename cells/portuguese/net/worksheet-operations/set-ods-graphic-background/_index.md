@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir plano de fundo gráfico no arquivo ODS
 
 ## Introdução
@@ -162,12 +156,3 @@ Com certeza! Você pode repetir os passos para cada planilha da sua apostila.
 
 ### Existe algum suporte disponível para o Aspose.Cells?
 Sim, você pode encontrar suporte no [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

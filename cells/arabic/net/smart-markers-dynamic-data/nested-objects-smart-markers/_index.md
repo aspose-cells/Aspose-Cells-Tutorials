@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع الكائنات المتداخلة باستخدام العلامات الذكية Aspose.Cells
 
 ## مقدمة
@@ -103,11 +97,3 @@ designer.Workbook.Save(dataDir + "output.xlsx");
 لا تتردد في الوصول إلى [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) لأي استفسار.
 ### هل يمكنني التعامل مع هياكل البيانات المتداخلة المعقدة؟  
 بالتأكيد! صُمم Aspose.Cells للتعامل بكفاءة مع الكائنات المتداخلة المعقدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

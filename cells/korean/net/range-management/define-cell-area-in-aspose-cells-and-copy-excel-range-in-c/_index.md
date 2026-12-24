@@ -47,10 +47,6 @@ title: Aspose.Cells에서 셀 영역 정의 및 C#로 Excel 범위 복사
 url: /ko/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 셀 영역 정의 및 C#에서 Excel 범위 복사
 
 범위에 대해 **define cell area** 를 지정하고 동일한 워크시트에서 해당 범위를 복사해야 하는 경우, 이 가이드는 Aspose.Cells for .NET을 사용하여 정확히 수행하는 방법을 보여줍니다. 피벗 기반 보고서를 이동하거나 데이터 블록을 복제하든, 몇 단계만으로 전체 과정을 배울 수 있습니다.
@@ -213,8 +209,3 @@ class Program
 - [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet 범위 데이터 복사](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inteligentní markery v Aspose.Cells pro dynamická data
 
 ## Zavedení
@@ -177,10 +173,3 @@ Naučte se vytvořit hlavní a podrobný sešit v Excelu pomocí Aspose.Cells Sm
 
 ### [Rozšíření listových inteligentních značek v C# pro šablony Excel](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
 Naučte se, jak rozšířit listové inteligentní značky v C# pro dynamické šablony Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

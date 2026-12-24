@@ -32,10 +32,6 @@ title: 如何從範本建立 Excel 並產生重複工作表
 url: /zh-hant/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從範本建立 Excel 並產生重複工作表
 
 如果您需要 **從範本建立 Excel**，並自動為 `DataSet` 中的每一列複製工作表，本教學將一步步示範如何操作。使用 Aspose.Cells 的智慧標記，您可以 **匯出資料集至工作表**、重複工作表，最終得到一個包含 **多個工作表** 的活頁簿，且不必自行撰寫迴圈程式碼。
@@ -224,8 +220,3 @@ namespace ExcelTemplateRepeater
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج نقاط اتصال الشكل باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 في عالم أتمتة Excel، يُعدّ استخراج نقاط اتصال الأشكال مهمةً بالغة الأهمية للمطورين الذين يعملون على المخططات والمخططات الانسيابية المعقدة. يستفيد هذا البرنامج التعليمي من مكتبة Aspose.Cells for .NET القوية لاسترجاع هذه النقاط بكفاءة باستخدام لغة C#. سواءً كنت تُؤتمت التقارير أو تُنشئ أدوات لتصور البيانات، فإن فهم كيفية الوصول إلى نقاط اتصال الأشكال يُمكن أن يُحسّن وظائف تطبيقك بشكل كبير.
@@ -118,11 +111,3 @@ foreach (var pt in connectionPoints)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,12 +46,6 @@ url: /ar/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة العولمة في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -271,11 +265,3 @@ public void Run() throws Exception {
 - [Aspose.Cells Java: دليل محرك الحساب المخصص](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java](/cells/java/calculation-engine/)
 - [اعتماد Maven لـ Aspose Cells – إدارة اتصالات بيانات Excel باستخدام Aspose.Cells في Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

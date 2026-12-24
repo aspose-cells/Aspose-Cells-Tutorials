@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 Aspose.Cells for Java 中管理字體替換警告：完整指南
 
 ## 介紹
@@ -171,11 +164,3 @@ public class FontSubstitutionHandler {
 - **文件:** 探索詳細的 API 參考 [Aspose Cells 文檔](https://reference。aspose.com/cells/java/).
 - **下載庫：** 從以下位置造訪 Aspose.Cells 的最新版本 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **購買和授權：** 取得許可證或透過以下方式免費試用 [Aspose 購買](https://purchase.aspose.com/buy) 或者 [Aspose 免費試用](https://releases。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

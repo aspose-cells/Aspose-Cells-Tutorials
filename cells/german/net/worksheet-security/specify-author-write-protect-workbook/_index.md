@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geben Sie den Autor an, während Sie die Arbeitsmappe mit Aspose.Cells schreiben und schützen
 
 ## Einführung
@@ -85,12 +79,3 @@ Sie können eine temporäre Lizenz über das [Aspose-Website](https://purchase.a
 Ja, Aspose.Cells ist mit verschiedenen .NET-Anwendungen kompatibel, einschließlich Desktop-, Web- und serviceorientierten Projekten.
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?
 Eine umfassende Dokumentation finden Sie unter [Aspose.Cells-Referenzhandbuch](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक में डेटाग्रिड कैसे आयात करें
 
 ## परिचय
@@ -185,11 +178,3 @@ Aspose.Cells क्या पेशकश कर सकता है, इसक�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells का लाभ उठाकर, आप अपने एप्लिकेशन की Excel फ़ाइलों के साथ इंटरैक्ट करने की क्षमता को महत्वपूर्ण रूप से बढ़ा सकते हैं, जिससे डेटा निर्यात और रिपोर्टिंग आवश्यकताओं के लिए एक मजबूत समाधान मिल सकता है। आज ही अपने प्रोजेक्ट में इस गाइड को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

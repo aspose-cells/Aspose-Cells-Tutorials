@@ -54,10 +54,6 @@ title: Excel-Arbeitsmappe erstellen und in C# in Datei speichern
 url: /de/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe erstellen und in C# in Datei speichern
 
 Wenn Sie **create excel workbook** von Grund auf neu erstellen müssen, zeigt Ihnen dieses Tutorial, wie Sie dies in C# mit Aspose.Cells tun. Sie sehen ein prägnantes, End‑to‑End‑Beispiel, das nicht nur die Arbeitsmappe erstellt, sondern auch **save workbook to file** und demonstriert, wie man **create excel file programmatically**.
@@ -222,8 +218,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Arbeitsmappe als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

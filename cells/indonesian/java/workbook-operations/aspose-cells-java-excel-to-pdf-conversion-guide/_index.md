@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Memuat dan Mengonversi Buku Kerja Excel ke PDF
 
 ## Bevezetés
@@ -172,11 +165,3 @@ A: Tentu saja! Anda dapat dengan mudah mengulang sekumpulan file Excel, menerapk
 
 **T: Bagaimana cara menangani lokal dan format angka yang berbeda saat mengonversi ke PDF?**
 A: Aspose.Cells mendukung berbagai pengaturan lokal, yang dapat Anda konfigurasikan selama operasi penyimpanan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

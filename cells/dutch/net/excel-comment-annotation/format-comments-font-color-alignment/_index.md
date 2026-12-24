@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaakopmerkingen - Lettertype, kleur, uitlijning
 
 ## Invoering
@@ -137,11 +131,3 @@ Ja, Aspose.Cells ondersteunt verschillende formaten zoals XLSX, XLSM, CSV, ODS e
 Ja, u kunt door een cellenbereik heen lussen en programmatisch opmerkingen toevoegen met behulp van een vergelijkbare aanpak die in deze tutorial wordt beschreven.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 Voor ondersteuning kunt u het Aspose-forum bezoeken [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

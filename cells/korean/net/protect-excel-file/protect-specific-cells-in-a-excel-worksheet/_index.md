@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에서 특정 셀 보호하기
 
 ## 소개
@@ -158,11 +152,3 @@ XLSX, XLS, CSV 등 다양한 형식으로 Excel 파일을 저장할 수 있습�
 
 ### Aspose.Cells에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?  
 Aspose.Cells for .NET에 대한 자세한 내용은 설명서에서 확인할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

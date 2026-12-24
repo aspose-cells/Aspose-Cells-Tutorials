@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में Excel शीट आईडी कैसे बदलें
 
 आज के डेटा-केंद्रित वातावरण में एक्सेल फ़ाइलों को प्रोग्रामेटिक रूप से प्रबंधित करना महत्वपूर्ण है। एक्सेल शीट आईडी बदलने से सिस्टम में स्थिरता बढ़ सकती है, जिससे यह ट्यूटोरियल डेवलपर्स के लिए आवश्यक हो जाता है जो एक्सेल कार्यक्षमता को अनुप्रयोगों में एकीकृत करते हैं या रिपोर्ट को स्वचालित करते हैं। यहाँ, हम .NET के लिए Aspose.Cells का उपयोग करके एक्सेल शीट आईडी को कुशलतापूर्वक बदलने का तरीका जानेंगे।
@@ -138,12 +131,3 @@ workbook.Save(outputDir + "outputSheetId.xlsx");
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/net/)
 
 इस व्यापक गाइड के साथ, अब आप .NET के लिए Aspose.Cells का उपयोग करके आत्मविश्वास के साथ Excel शीट आईडी प्रबंधित करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Microsoft Excel 97-2003-bestanden openen met Aspose.Cells .NET
 
 ## Invoering
@@ -182,11 +175,3 @@ Probeer deze oplossing in uw projecten uit en zie hoe het werken met oudere Exce
 - **Gratis proefperiode**: Test functies met de gratis proefversie die beschikbaar is op [Aspose.Cells voor .NET-downloads](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan via [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

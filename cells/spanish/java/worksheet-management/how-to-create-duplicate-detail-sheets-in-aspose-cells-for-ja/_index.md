@@ -48,10 +48,6 @@ title: Cómo crear hojas de detalle duplicadas en Aspose.Cells para Java
 url: /es/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear hojas de detalle duplicadas en Aspose.Cells para Java
 
 Si necesita **crear hojas de detalle duplicadas** en un libro de Excel, Aspose.Cells para Java lo hace sencillo. Este tutorial muestra exactamente cómo permitir nombres de hoja duplicados al generar hojas de detalle con SmartMarkerProcessor, de modo que pueda producir un libro que contenga varias hojas que comparten el mismo nombre.
@@ -211,8 +207,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear y acceder a hojas de Excel, agregar marcadores PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Crear acceso a hojas de Excel, agregar marcadores PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Crear acceso a hojas de Excel, agregar marcadores PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

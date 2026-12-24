@@ -22,10 +22,6 @@ title: How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel
 url: /net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Worksheets – Complete C# Tutorial
 
 Ever wondered **how to create worksheets** on the fly without manually opening Excel every time? You’re not alone. Many developers hit a wall when they need to **generate Excel sheets** from data sources and want each sheet to carry a meaningful, dynamic name. The good news? With Aspose.Cells you can automate the whole process, **process master sheet**, and finally **save workbook as XLSX** in just a few lines of code.
@@ -270,8 +266,3 @@ Each of these extensions builds on the same **process master sheet** concept, so
 We’ve covered the entire pipeline: from initializing a workbook, inserting a smart‑marker, configuring **dynamic worksheet names**, processing the master sheet to **generate Excel sheets**, and finally **saving the workbook as XLSX**. The example is complete, runnable, and showcases best practices for both performance and maintainability.  
 
 Give it a try, tweak the naming pattern, feed it real business data, and watch your Excel automation take off. If you hit any snags, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

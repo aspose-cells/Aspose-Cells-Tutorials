@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i stylizować nazwane zakresy w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -177,12 +170,3 @@ Opanowałeś już tworzenie i stylizowanie nazwanych zakresów w programie Excel
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci sprawnie zarządzać danymi w programie Excel i stylizować je za pomocą Aspose.Cells .NET. Jeśli masz jakieś pytania, skontaktuj się z nami na forum pomocy technicznej lub przejrzyj dalszą dokumentację udostępnioną przez Aspose. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

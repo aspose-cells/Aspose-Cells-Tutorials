@@ -62,10 +62,6 @@ title: Wie man SEQUENCE in C# verwendet – Excel-Arbeitsmappe erstellen
 url: /de/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SEQUENCE in C# verwendet – Excel-Arbeitsmappe erstellen
 
 Haben Sie sich jemals gefragt, **wie man SEQUENCE** verwendet, um eine Liste von Zahlen in einem Excel‑Blatt aus C# auszugeben? Sie sind nicht der Einzige. Egal, ob Sie ein Reporting‑Dashboard erstellen, ein Data‑Grid füttern oder einfach nur schnell IDs generieren müssen, das Beherrschen dieses Tricks erspart Ihnen das Herumfummeln mit Schleifen.
@@ -256,8 +252,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Paylaşılan Çalışma Kitabı Oluşturun
 
 ## giriiş
@@ -89,11 +83,3 @@ Aspose.Cells ücretsiz deneme sunuyor. Ancak, devam eden kullanım için bir lis
 Kesinlikle! Aspose.Cells büyük veri kümelerini verimli bir şekilde işlemek için tasarlanmıştır.
 ### Aspose.Cells için desteği nereden alabilirim?  
 Destek forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

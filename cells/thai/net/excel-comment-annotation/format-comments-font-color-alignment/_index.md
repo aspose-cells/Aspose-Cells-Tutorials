@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบความคิดเห็น - แบบอักษร, สี, การจัดตำแหน่ง
 
 ## การแนะนำ
@@ -137,11 +131,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 ใช่ คุณสามารถวนซ้ำผ่านช่วงเซลล์และเพิ่มความคิดเห็นผ่านโปรแกรมได้โดยใช้วิธีการที่คล้ายกันตามที่อธิบายไว้ในบทช่วยสอนนี้
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 หากต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

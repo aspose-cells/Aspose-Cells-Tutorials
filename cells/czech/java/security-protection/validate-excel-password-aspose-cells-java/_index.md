@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ověřit hesla v Excelu pomocí Aspose.Cells v Javě
 
 **Odemkněte sílu zabezpečení Excelu: Zvládnutí Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5: Navštivte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/j
 - **Podpora**https://forum.aspose.com/c/cells/9
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a vylepšili implementaci Aspose.Cells v projektech Java. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

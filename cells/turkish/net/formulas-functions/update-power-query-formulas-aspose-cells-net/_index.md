@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET kullanarak Excel'de Power Query Formülleri Nasıl Güncellenir
 
 ### giriiş
@@ -189,11 +182,3 @@ Excel ile ilgili görevlerinizi kolaylaştırmak için bu teknikleri projelerini
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu öğreticiyi takip ederek, artık Power Query formüllerini güncellemede Aspose.Cells for .NET'in gücünden yararlanmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

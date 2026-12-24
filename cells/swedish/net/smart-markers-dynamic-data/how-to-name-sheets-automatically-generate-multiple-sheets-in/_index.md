@@ -22,10 +22,6 @@ title: Hur du namnger blad automatiskt – Generera flera blad i C#
 url: /sv/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man namnger blad automatiskt – Generera flera blad i C#
 
 Har du någonsin undrat **hur man namnger blad** i en Excel-arbetsbok utan att manuellt klicka på “Rename” varje gång? Du är inte ensam. I många rapporteringsscenario slutar du med dussintals detaljblad som behöver systematiska namn, och att göra det för hand är en mardröm.  
@@ -236,8 +232,3 @@ Du vet nu **hur man namnger blad** i en C#‑arbetsbok, hur man **genererar fler
 Vad är nästa steg? Prova att byta datakälla till en databasfråga, experimentera med anpassade suffixformat, eller kedja flera SmartMarker‑grupper för en fullfjädrad rapporteringsmotor. Himlen är gränsen när du låter biblioteket sköta det repetitiva namngivningsarbetet.
 
 Om du tyckte att den här guiden var hjälpsam, ge den en stjärna på GitHub, dela den med kollegor, eller lämna en kommentar nedan med dina egna namngivningstrick. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

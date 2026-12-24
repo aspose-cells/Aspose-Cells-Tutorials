@@ -25,10 +25,6 @@ title: Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah demi Lan
 url: /id/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah‑ demi‑ Langkah
 
 Pernah bertanya-tanya **bagaimana cara mengganti nama tabel** dalam workbook Excel secara programatis? Mungkin Anda mengotomatisasi laporan bulanan dan default “Table1” tidak memadai. Kabar baik? Mengganti nama tabel sangat mudah ketika Anda menggunakan C# dan library Aspose.Cells.  
@@ -246,8 +242,3 @@ Kami telah membahas **bagaimana cara mengganti nama tabel** di Excel menggunakan
 Silakan coba pada laporan Anda sendiri—mungkin ganti tabel “RawData” menjadi sesuatu yang lebih ramah bisnis, atau hasilkan nama secara dinamis berdasarkan bulan saat ini. Pola ini dapat diskalakan, baik Anda menangani satu sheet maupun seluruh koleksi workbook.  
 
 Jika Anda menemukan panduan ini berguna, pertimbangkan untuk menjelajahi topik terkait seperti **cara menambahkan tabel baru**, **cara menghapus tabel**, atau **cara memformat gaya tabel secara programatis**. Terus bereksperimen, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

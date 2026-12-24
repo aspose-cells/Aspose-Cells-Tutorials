@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET でスライサーを削除する
 
 ## 導入
@@ -101,11 +95,3 @@ Aspose.Cells for .NET を使って Excel ファイルからスライサーを削
 Aspose.Cellsは、 [無料トライアル](https://releases.aspose.com/) バージョンですが、完全な機能を使用するには有料ライセンスが必要です。
 ### Aspose.Cells を .NET Core アプリケーションで使用できますか?
 はい、Aspose.Cells は .NET Core をサポートしているため、.NET Core プロジェクトで使用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

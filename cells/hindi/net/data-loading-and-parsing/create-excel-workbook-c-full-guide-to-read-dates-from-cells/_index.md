@@ -48,10 +48,6 @@ title: C# में Excel वर्कबुक बनाएं – सेल्
 url: /hi/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Full Guide to Read Dates from Cells
 
 क्या आपको कभी **create Excel workbook C#** करने की ज़रूरत पड़ी है लेकिन सेल से डेट निकालने का तरीका नहीं पता था? आप अकेले नहीं हैं। चाहे आप लेगेसी डेटा इन्जेस्ट कर रहे हों, रिपोर्टिंग टूल बना रहे हों, या सिर्फ़ स्प्रेडशीट को ऑटोमेट कर रहे हों, डेट को सही तरीके से हैंडल करना एक बड़ी समस्या बन सकता है—ख़ासकर जब स्रोत गैर‑ग्रेगोरियन कैलेंडर का उपयोग करता हो।
@@ -275,8 +271,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

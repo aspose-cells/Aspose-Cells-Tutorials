@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Charger du code HTML dans Excel avec ajustement automatique à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -169,12 +162,3 @@ A5 : Pour les CSS complexes, pensez à simplifier votre HTML ou à ajuster manu
 - [Forums de soutien](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir votre compréhension et votre maîtrise d'Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

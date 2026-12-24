@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Testreszabhatja a Pivot Table globalizációját és a PDF exportálását Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -188,12 +181,3 @@ Készen állsz a megoldások megvalósítására? Kezdj egy egyszerű projekt ki
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Tedd meg a következő lépést az adatkezelési utadon az Aspose.Cells for Java segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

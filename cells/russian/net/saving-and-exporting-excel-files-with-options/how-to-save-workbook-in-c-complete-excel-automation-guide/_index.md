@@ -25,10 +25,6 @@ title: Как сохранить рабочую книгу в C# – Полно
 url: /ru/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить рабочую книгу в C# – Полное руководство по автоматизации Excel
 
 Когда‑нибудь задумывались **how to save workbook** в C# после того, как обработали данные? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда отчет выглядит идеально на экране, но отказывается сохраняться на диск. В этом руководстве мы пройдем полный пример, который не только покажет вам **how to save workbook**, но также охватит **how to load Excel**, **how to create sheet**, **how to reuse sheet** и **how to generate report** — всё с помощью Aspose.Cells.
@@ -191,8 +187,3 @@ namespace ExcelReportDemo
 Готовы к следующему вызову? Попробуйте добавить диаграмму, визуализирующую количество заказов, или переключите формат вывода на CSV для дальнейшей обработки. Те же принципы — загрузка, обработка и сохранение — остаются применимыми, поэтому вы будете использовать этот шаблон во многих задачах отчётности.
 
 Если столкнётесь с проблемой или у вас есть идеи для расширений, оставляйте комментарий. Приятного кодинга и наслаждайтесь гладким процессом, наконец‑то позволяющим **save workbook** именно так, как вам нужно!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

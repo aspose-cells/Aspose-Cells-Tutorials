@@ -47,10 +47,6 @@ title: Как использовать WRAPCOLS в C# — преобразов�
 url: /ru/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS в C# – Преобразование массивов в матрицы
 
 Ever wondered **how to use WRAPCOLS** when you need to turn a flat list of numbers into a tidy table? You’re not alone—many developers hit a wall when they try to convert a 1‑dimensional list into a 2‑dimensional grid without writing a lot of looping code. The good news? The WRAPCOLS function (sometimes called the wrap columns function) does the heavy lifting in a single line, and you can drop it straight into an Excel workbook from C#.
@@ -205,15 +201,8 @@ Now you’ve **converted 1d to 2d** for any length, and you still get the same c
 
 ## Полный рабочий пример (готовый к копированию и вставке)
 
-
-
 ## Похожие руководства
 
 - [How to Use Aspose.Cells for .NET to Show Cell Ranges as Data Labels in Charts](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

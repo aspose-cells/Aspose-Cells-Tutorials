@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートにズーム係数を適用する
 
 ## 導入
@@ -137,13 +131,3 @@ Aspose.Cells は、XLS、XLSX、CSV などさまざまな形式をサポート�
 
 ### 追加のサポートはどこで受けられますか?  
 Asposeフォーラムでサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

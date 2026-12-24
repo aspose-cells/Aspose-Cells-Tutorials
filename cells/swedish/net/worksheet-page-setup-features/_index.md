@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funktioner för sidinställningar för arbetsblad
 
 ## Introduktion
@@ -82,11 +76,3 @@ Lär dig hur du ställer in utskriftsområdet i ett Excel-kalkylblad med Aspose.
 Lär dig hur du implementerar utskriftskvalitet för kalkylblad i Aspose.Cells för .NET i den här lättförståeliga guiden. Perfekt för att hantera Excel-dokument effektivt.
 ### [Implementera Skriv ut titel i kalkylblad](./implement-print-title/)
 Lär dig hur du implementerar tryckta titlar i Excel-kalkylblad med Aspose.Cells för .NET med hjälp av den här enkla steg-för-steg-handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

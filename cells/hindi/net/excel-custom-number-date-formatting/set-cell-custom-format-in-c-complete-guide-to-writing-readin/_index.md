@@ -25,10 +25,6 @@ title: C# में सेल कस्टम फ़ॉर्मेट सेट
 url: /hi/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेट सेल कस्टम फ़ॉर्मेट – C# का उपयोग करके Excel में तिथियों को लिखें और पढ़ें
 
 क्या आपको C# से Excel फ़ाइल में **सेल कस्टम फ़ॉर्मेट** सेट करने की ज़रूरत पड़ी है लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। कई रिपोर्टिंग टूल्स या डेटा‑एक्सपोर्ट यूटिलिटीज़ में तिथि को एक विशिष्ट लोकेल में दिखाना पड़ता है—जैसे जापानी युग तिथियां, वित्तीय कैलेंडर, या ISO‑8601 स्ट्रिंग्स।  
@@ -201,8 +197,3 @@ foreach (var culture in cultures)
 - **बड़े CSV फ़ाइलें पढ़ें** और उन्हें उसी डेट हैंडलिंग लॉजिक के साथ Excel में कन्वर्ट करने की कोशिश करें।  
 
 विभिन्न लोकेल्स, कस्टम पैटर्न, या यहाँ तक कि टाइम ज़ोन्स के साथ प्रयोग करने में संकोच न करें। यदि आपको कोई समस्या आती है, तो नीचे कमेंट छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

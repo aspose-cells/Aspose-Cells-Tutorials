@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan szerkeszthetjük az Excel menetes megjegyzéseit az Aspose.Cells .NET használatával
 
 mai gyors tempójú üzleti környezetben a hatékony együttműködés kulcsfontosságú. A csapattagok gyakran megjegyzéseket fűznek a megosztott Excel-fájlokhoz, hogy tisztázzák az adatpontokat vagy változtatásokat javasoljanak, ami a kulcsfontosságú cellákban lévő, menetes megjegyzések zsúfoltságához vezet. Ha hatékony módszert keres ezeknek a menetes megjegyzéseknek a programozott kezelésére és szerkesztésére, az Aspose.Cells .NET hatékony megoldást kínál. Ez az oktatóanyag végigvezeti Önt a menetes megjegyzések Excelben történő szerkesztésén az Aspose.Cells for .NET használatával.
@@ -192,11 +185,3 @@ Az Excelben a hozzászólásláncokba rendezett megjegyzések Aspose.Cells segí
 - **Támogatás:** Lépjen kapcsolatba más fejlesztőkkel, és kérjen támogatást a következőn: [Aspose fórum](https://forum.aspose.com/c/cells/9).
 
 Az útmutató követésével felkészült leszel arra, hogy az Aspose.Cells .NET segítségével fejlesszd Excel-alapú alkalmazásaidat. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

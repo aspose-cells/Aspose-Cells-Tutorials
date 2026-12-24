@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό Excel με το Aspose.Cells Java: Φόρτωση και εύρεση δεδομένων
 
 ## Εισαγωγή
@@ -162,12 +155,3 @@ Cell cell = cells.find("SH", null, findOptions); // Αναζητήστε κελ�
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας προς την αποτελεσματική αυτοματοποίηση του Excel σήμερα με το Aspose.Cells για Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

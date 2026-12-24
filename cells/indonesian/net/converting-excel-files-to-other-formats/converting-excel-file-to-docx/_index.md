@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi File Excel ke DOCX Secara Terprogram di .NET
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Ya, Anda dapat menyimpan output ke aliran alih-alih menyimpannya sebagai file. I
 
 ### Apakah tata letak berkas Excel memengaruhi konversi DOCX?
 Tata letak berkas Excel dipertahankan semaksimal mungkin selama konversi. Namun, format yang rumit mungkin memerlukan beberapa penyesuaian manual setelah konversi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

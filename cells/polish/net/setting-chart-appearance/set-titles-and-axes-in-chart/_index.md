@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw tytuły i osie na wykresie
 
 ## Wstęp
@@ -221,11 +215,3 @@ Pełną dokumentację można znaleźć pod adresem [Strona referencyjna Aspose.C
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie społeczności na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

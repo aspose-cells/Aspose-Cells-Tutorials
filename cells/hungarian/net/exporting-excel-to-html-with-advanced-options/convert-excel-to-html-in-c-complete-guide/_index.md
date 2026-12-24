@@ -49,10 +49,6 @@ title: Excel konvertálása HTML-re C#-ban – Teljes útmutató
 url: /hu/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása HTML-re C#-ban – Teljes útmutató
 
 Valaha szükséged volt már **Excel konvertálására HTML-re** egy .NET alkalmazásban, de nem tudtad, hol kezdj hozzá? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor táblázat adatokat szeretne megjeleníteni egy weboldalon anélkül, hogy nehéz kliens‑oldali könyvtárakat kellene betölteni.  
@@ -251,8 +247,3 @@ Próbáld ki – cseréld le a bemeneti fájlt, finomhangold a `HtmlSaveOptions`
 - [Hogyan konvertáljunk Excel fájlokat HTML-re az Aspose.Cells for .NET: átfedett tartalom elrejtése](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Excel konvertálása HTML-re tooltippekkel az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [HTML konvertálása Excel-re az Aspose.Cells .NET: átfogó útmutató](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

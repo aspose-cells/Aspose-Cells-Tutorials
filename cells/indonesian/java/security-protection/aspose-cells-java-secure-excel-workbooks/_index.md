@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Amankan Buku Kerja Excel dengan Aspose.Cells untuk Java: Proteksi Kata Sandi & Enkripsi
 
 ## Bevezetés
@@ -157,11 +150,3 @@ Dalam tutorial ini, Anda telah mempelajari cara mengamankan buku kerja Excel And
    - Pastikan semua jalur ditentukan dengan benar dan Anda memiliki izin menulis untuk direktori keluaran Anda.
 5. **Apakah Aspose.Cells kompatibel dengan berbagai versi file Excel?**
    - Ya, Aspose.Cells mendukung berbagai format file Excel, termasuk versi lama seperti `.xls` dan yang lebih baru seperti `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

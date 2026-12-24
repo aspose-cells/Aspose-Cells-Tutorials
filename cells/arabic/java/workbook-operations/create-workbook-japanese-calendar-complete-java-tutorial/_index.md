@@ -30,10 +30,6 @@ title: إنشاء دفتر عمل لتقويم ياباني – دورة جاف�
 url: /ar/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل تقويم ياباني – دليل Java كامل
 
 هل تساءلت يومًا كيف تنشئ إدخالات **create workbook japanese calendar** في دفتر العمل دون الوقوع في مشاكل الإعدادات الإقليمية؟ لست وحدك. عندما تحتاج إلى تخزين تواريخ مثل *Reiwa 3/05/01* داخل ملف Excel، فإن التحليل الغريغوري العادي لا يكفي.  
@@ -186,8 +182,3 @@ public class JapaneseEraDateExample {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

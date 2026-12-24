@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # スマートマーカーと Aspose.Cells for .NET を使用して Excel レポートを自動化する
 
 ## 導入
@@ -199,11 +192,3 @@ Aspose.Cells for .NET を使用して、カスタムデータソースでスマ�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells for .NET のポテンシャルをプロジェクトで最大限に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

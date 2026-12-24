@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中將群組框新增至工作表
 
 ## 介紹
@@ -151,11 +145,3 @@ Aspose.Cells 是一個用於管理 Excel 檔案的 .NET 程式庫，支援以程
 是的！您可以存取以下網址免費試用 [Aspose 免費試用](https://releases。aspose.com/).
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資源或支援？
 這 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 是尋求幫助和與社區分享知識的絕佳場所。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

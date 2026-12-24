@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中创建文本删除线效果
 
 ## 介绍
@@ -125,11 +119,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中管理 
 是的，你可以在 [Aspose.Cells文档](https://reference。aspose.com/cells/net/).
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以从 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

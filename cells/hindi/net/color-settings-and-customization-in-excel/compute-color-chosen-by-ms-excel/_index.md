@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Excel द्वारा प्रोग्रामेटिक रूप से चुने गए रंग की गणना करें
 
 ## परिचय
@@ -93,11 +87,3 @@ The `ToArgb()` विधि हमें ARGB प्रारूप (अल्�
 आप .NET के लिए Aspose.Cells का निःशुल्क परीक्षण यहाँ से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं Aspose.Cells के साथ बड़ी Excel फ़ाइलों को कैसे संभालूँ?
 Aspose.Cells को प्रदर्शन के लिए अनुकूलित किया गया है, यहां तक कि बड़ी फ़ाइलों के साथ काम करते समय भी। आप बड़े डेटा को कुशलतापूर्वक संभालने के लिए स्ट्रीमिंग API का उपयोग कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

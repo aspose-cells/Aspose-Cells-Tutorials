@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークブックから OData の詳細を取得する
 
 ## 導入
@@ -86,11 +80,3 @@ Aspose.Cellsを以下のサイトからダウンロードして始めること�
 助けが必要な場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)では、質問したり、他のユーザーとつながったりすることができます。
 ### Aspose.Cells を商用目的で使用できますか?  
 はい、可能です！ただし、ライセンスを購入する必要がありますのでご注意ください。価格オプションについては、 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

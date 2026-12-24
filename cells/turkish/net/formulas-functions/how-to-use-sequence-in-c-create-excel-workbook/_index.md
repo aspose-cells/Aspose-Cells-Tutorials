@@ -61,10 +61,6 @@ title: C#'de SEQUENCE Nasıl Kullanılır – Excel Çalışma Kitabı Oluşturm
 url: /tr/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta SEQUENCE Nasıl Kullanılır – Excel Çalışma Kitabı Oluşturma
 
 Ever wondered **how to use SEQUENCE** to spit out a list of numbers in an Excel sheet from C#? You're not the only one. Whether you're building a reporting dashboard, feeding a data‑grid, or just need a quick way to generate IDs, mastering this trick saves you from fiddling with loops.
@@ -255,8 +251,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma: Adım Adım Kılavuz](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitaplarını Oluşturma ve Stil Verme (2023 Rehberi)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

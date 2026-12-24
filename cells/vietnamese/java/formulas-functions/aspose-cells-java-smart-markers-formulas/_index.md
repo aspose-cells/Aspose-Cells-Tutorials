@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Triển khai các công thức và đánh dấu thông minh để tự động hóa Excel
 
 ## Giới thiệu
@@ -205,11 +198,3 @@ Bằng cách triển khai các tính năng được đề cập trong hướng d
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Mua:** Truy cập các tùy chọn cấp phép khác nhau thông qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời:** Bắt đầu với bản dùng thử miễn phí hoặc lấy giấy phép tạm thời tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

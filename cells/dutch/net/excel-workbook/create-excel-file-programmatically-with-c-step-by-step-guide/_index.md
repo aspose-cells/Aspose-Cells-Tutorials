@@ -22,10 +22,6 @@ title: Excel‑bestand programmatically maken met C# – Stapsgewijze gids
 url: /nl/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel‑bestand programmatisch met C# – Volledige tutorial
 
 Heb je ooit een **Excel‑bestand programmatisch moeten maken** maar wist je niet waar te beginnen? Je bent niet de enige. Of je nu een rapportage‑engine bouwt, gegevens exporteert vanuit een web‑API, of gewoon een dagelijkse spreadsheet automatiseert, het beheersen van deze taak kan je uren handmatig werk besparen.
@@ -211,8 +207,3 @@ Je weet nu hoe je **een Excel‑bestand programmatisch maakt** in C#, hoe je **t
 Voel je vrij om te experimenteren—vervang de string, wijzig het celadres, of probeer een ander opslaan‑formaat (CSV, PDF, enz.). Het onderliggende patroon blijft gelijk, en met Aspose.Cells heb je een krachtige gereedschapskist binnen handbereik.
 
 Veel programmeerplezier, en moge je spreadsheets altijd netjes blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-grafieken onder de knie krijgen met Aspose.Cells voor .NET
 
 In de huidige datagedreven omgeving is effectieve informatievisualisatie essentieel voor weloverwogen besluitvorming. Deze uitgebreide handleiding begeleidt u bij het maken en aanpassen van Excel-grafieken met Aspose.Cells voor .NET. Of u nu ontwikkelaar of businessanalist bent, het beheersen van deze technieken kan uw mogelijkheden voor datapresentatie aanzienlijk verbeteren.
@@ -206,11 +199,3 @@ Voor meer informatie kunt u de volgende bronnen raadplegen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Zet de volgende stap en begin te experimenteren met Aspose.Cells om krachtige datavisualisatiemogelijkheden in uw .NET-toepassingen te ontgrendelen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

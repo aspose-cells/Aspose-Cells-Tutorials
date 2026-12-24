@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ पिवट टेबल प्रदर्शित करें: कॉम्पैक्ट, आउटलाइन और टेबुलर फॉर्म
 
 ## परिचय
@@ -185,12 +178,3 @@ Aspose.Cells की अधिक उन्नत सुविधाओं का
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/) 
 
 अपनी परियोजनाओं में इन समाधानों को लागू करने का प्रयास करें और Aspose.Cells Java की शक्तिशाली क्षमताओं का पता लगाएं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

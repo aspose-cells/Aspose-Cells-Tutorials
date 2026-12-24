@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera anpassade beräkningar i Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -170,11 +163,3 @@ Genom att implementera en anpassad beräkningsmotor med Aspose.Cells för .NET l
 - **Ladda ner:** Hämta ditt exemplar från [den här länken](https://releases.aspose.com/cells/net/).
 - **Köpa:** För fullständiga licenser, besök [Asposes köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens:** Få tillgång till provversioner och tillfälliga licensalternativ på [nedladdningssida](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

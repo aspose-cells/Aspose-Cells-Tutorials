@@ -47,10 +47,6 @@ title: วิธีฝังฟอนต์ใน SVG เมื่อแปล�
 url: /th/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน SVG เมื่อแปลงไฟล์ Excel เป็น SVG และ PowerPoint  
 
 หากคุณต้องการ **ฝังฟอนต์ใน SVG** ขณะแปลงเวิร์กบุ๊ก Excel คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณยังจะได้เรียนรู้วิธี **ส่งออกแผนภูมิ Excel ไปยัง PowerPoint**, วิธี **แปลง XLSX เป็น SVG** และ **แปลง XLSX เป็น PPTX** พร้อมแผนภูมิที่แก้ไขได้  
@@ -282,8 +278,3 @@ class ExcelExportDemo
 - [วิธีแปลงแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells for .NET (คู่มือขั้นตอน) ](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)  
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)  
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

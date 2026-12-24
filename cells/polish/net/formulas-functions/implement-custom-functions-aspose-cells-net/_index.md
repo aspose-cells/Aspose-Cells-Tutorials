@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć funkcje niestandardowe w Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -192,11 +185,3 @@ A: Funkcje niestandardowe utworzone za pomocą Aspose.Cells są specyficzne dla 
 
 **P: Co zrobić, jeśli moja funkcja niestandardowa będzie wymagała dostępu do zewnętrznych źródeł danych?**
 A: Upewnij się, że Twoja logika uwzględnia potencjalne opóźnienia i obsługę błędów podczas uzyskiwania dostępu do tych źródeł.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

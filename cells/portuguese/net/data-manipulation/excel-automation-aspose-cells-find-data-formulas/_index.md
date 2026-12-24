@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize pesquisas de dados e fórmulas do Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -168,11 +161,3 @@ Experimente implementar essas técnicas hoje mesmo e experimente o poder do proc
 - **Teste gratuito:** Experimente o Aspose.Cells com um teste gratuito disponível em [Lançamentos Aspose](https://releases.aspose.com/cells/net/).
 - **Licença temporária:** Obtenha acesso temporário para avaliação via [Licença Temporária](https://purchase.aspose.com/temporary-license/).
 - **Apoiar:** Participe da discussão sobre problemas e soluções comuns no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

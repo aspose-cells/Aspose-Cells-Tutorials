@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中隱藏多行和多列
 
 ## 介紹
@@ -109,11 +103,3 @@ fstream.Close();
 Aspose.Cells 支援各種檔案格式，包括 XLS、XLSX、CSV 等。檢查 [文件](https://reference.aspose.com/cells/net/) 完整列表。
 ### 如何免費試用 Aspose.Cells？  
 您可以下載 [免費試用](https://releases.aspose.com/) 或申請 [臨時執照](https://purchase.aspose.com/temporary-license/) 適用於 Aspose.Cells。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Papierbreite und -höhe des Arbeitsblatts ermitteln
 
 ## Einführung
@@ -114,11 +108,3 @@ Grundlegende Programmierkenntnisse sind hilfreich, Sie können aber auch Tutoria
 
 ### Wo finde ich weitere Beispiele?
 Der [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) bietet eine Fülle von Beispielen und Tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

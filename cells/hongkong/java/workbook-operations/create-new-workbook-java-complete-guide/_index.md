@@ -56,10 +56,6 @@ title: 創建新工作簿 Java – 完整指南
 url: /zh-hant/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新 Workbook Java – 完整指南
 
 是否曾需要 **create new workbook java** 來建立報告模組，但不知從何下手？本教學將一步步示範如何使用功能強大的 Aspose.Cells 程式庫建立新 workbook java，並 **save workbook as xlsb**。完成後，你也會了解如何可靠地 **save Excel binary format**，即使加入自訂工作表屬性也沒問題。
@@ -269,7 +265,6 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - 名為 **Report** 的工作表  
 - 兩列水果資料
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南主題緊密相關，能進一步深化你對 API 的運用，並探索在實務專案中的其他實作方式。每篇資源皆提供完整程式碼範例與逐步說明。
@@ -277,8 +272,3 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

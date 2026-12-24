@@ -65,12 +65,6 @@ url: /it/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF da cartella di lavoro Excel e aggiungi etichette con Aspose.Cells per Java
 
 In questo tutorial imparerai **come creare PDF da Excel** file programmaticamente usando Aspose.Cells per Java. Vedremo come creare una nuova cartella di lavoro Excel, aggiungere una riga di intestazione, etichettare le colonne, inserire immagini e infine esportare il foglio in un documento PDF. Una corretta etichettatura trasforma i numeri grezzi in informazioni significative, rendendo i tuoi fogli di calcolo più facili da leggere, analizzare e condividere con le parti interessate.
@@ -250,11 +244,3 @@ Ora hai una guida completa, end‑to‑end, per **creare PDF da Excel** file, ag
 - [Crea e accedi a fogli Excel, aggiungi segnalibri PDF usando Aspose.Cells per Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Salva file Excel Java con Aspose.Cells – Mastering Workbook Automation](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

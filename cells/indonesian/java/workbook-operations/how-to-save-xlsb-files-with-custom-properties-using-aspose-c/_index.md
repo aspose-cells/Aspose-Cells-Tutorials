@@ -57,10 +57,6 @@ title: Cara menyimpan file xlsb dengan properti khusus menggunakan Aspose.Cells 
 url: /id/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan file xlsb dengan properti khusus menggunakan Aspose.Cells untuk Java
 
 Jika Anda perlu mengetahui **how to save xlsb** sambil mempertahankan metadata tambahan, tutorial ini memberikan solusi lengkap yang siap dijalankan. Anda akan belajar membuat workbook, menambahkan properti khusus, dan menulis properti tersebut agar tetap ada setelah konversi XLSB.  
@@ -270,8 +266,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Cara Menyimpan Workbook Excel di Java Menggunakan Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Cara Menyimpan XLSB dengan Properti Khusus – Panduan Langkah‑per‑Langkah C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: caricamento ed esportazione dell'area di stampa di Excel in HTML
 
 ## Introduzione
@@ -228,11 +221,3 @@ Pronti a implementare queste soluzioni? Immergetevi nella documentazione fornita
 - **Prova gratuita:** Accedi alle licenze di prova per testare le funzionalità su [Prove gratuite di Aspose](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea:** Richiedi una licenza temporanea per una valutazione estesa a [Pagina della licenza](https://purchase.aspose.com/temporary-license/).
 - **Supporto:** Ottieni assistenza dalla community o dal team di supporto di Aspose sul loro [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

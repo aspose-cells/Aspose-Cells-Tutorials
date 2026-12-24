@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Data Management with Aspose.Cells .NET: A Comprehensive Guide for Developers and Analysts
 
 ## Introduction
@@ -161,11 +154,3 @@ A5: Explore its API for seamless integration with databases, cloud services, and
 - **Support**: Visit the [Aspose Forum](https://forum.aspose.com/c/cells/9) for community support.
 
 Start your journey with Aspose.Cells today and transform how you handle Excel data in .NET applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

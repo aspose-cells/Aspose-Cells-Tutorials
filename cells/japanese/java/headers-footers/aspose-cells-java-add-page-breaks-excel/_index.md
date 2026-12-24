@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel に改ページを追加する: 包括的なガイド
 
 データ管理とレポート作成の分野では、情報を明確に提示することが重要です。多くの場合、長いスプレッドシートは適切にフォーマットされていないと、扱いにくくなってしまいます。このチュートリアルでは、Aspose.Cells for Javaを使用してExcelファイルに水平および垂直の改ページを効率的に追加する方法を示し、この課題に対処します。
@@ -181,12 +174,3 @@ Aspose.Cells for Java の改ページ機能をマスターすることで、Exce
 - [サポート](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドに従うことで、Excel関連のプロジェクトでAspose.Cells for Javaのパワーを最大限に活用できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

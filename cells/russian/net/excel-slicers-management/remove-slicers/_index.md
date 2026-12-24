@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить срезы в Aspose.Cells .NET
 
 ## Введение
@@ -101,11 +95,3 @@ Console.WriteLine("Removing Slicer executed successfully.");
 Aspose.Cells предлагает [бесплатная пробная версия](https://releases.aspose.com/) версия, но для полной функциональности вам понадобится платная лицензия.
 ### Могу ли я использовать Aspose.Cells с приложениями .NET Core?
 Да, Aspose.Cells поддерживает .NET Core, поэтому вы можете использовать его в своих проектах .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 允許使用者使用 Aspose.Cells 編輯工作表中的範圍
 
 ## 介紹
@@ -106,11 +100,3 @@ Aspose.Cells for .NET 提供了一個絕佳的方式來管理 Excel 檔案中的
 如果您不定義可編輯範圍，則整個工作表一旦受到保護將無法編輯。
 ### 受保護的範圍對其他使用者可見嗎？
 不，保護是內部的。只有當使用者嘗試編輯受保護區域時，才會提示輸入密碼。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

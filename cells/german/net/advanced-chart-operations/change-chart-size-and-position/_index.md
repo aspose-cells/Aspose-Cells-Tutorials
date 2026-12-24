@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammgröße und -position ändern
 
 ## Einführung
@@ -139,11 +133,3 @@ Unterstützung erhalten Sie in deren engagierten [Support-Forum](https://forum.a
 
 ### Ist eine temporäre Lizenz verfügbar?  
 Ja, Sie können eine temporäre Lizenz erwerben, um Aspose.Cells für einen kurzen Zeitraum zu testen. Diese ist verfügbar [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

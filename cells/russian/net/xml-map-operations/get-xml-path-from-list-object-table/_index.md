@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить XML-путь из таблицы объектов списка с помощью Aspose.Cells
 
 ## Введение
@@ -84,11 +78,3 @@ Console.WriteLine(url);
 Да, Aspose.Cells полностью совместим с .NET Core, .NET Framework и другими платформами, что делает его универсальным для различных проектов.
 ### Нужна ли мне лицензия для использования Aspose.Cells для .NET?
 Да, Aspose.Cells требует лицензию для производственного использования. Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) или приобрести полную лицензию у [Страница покупки Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

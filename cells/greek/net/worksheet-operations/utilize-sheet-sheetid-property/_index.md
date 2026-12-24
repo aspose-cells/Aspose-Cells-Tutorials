@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση της ιδιότητας Sheet_SheetId του OpenXml στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -97,12 +91,3 @@ Console.WriteLine("UtilizeSheet_SheetId_PropertyOfOpenXml executed successfully.
 Μπορείτε να λάβετε υποστήριξη στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να δημιουργήσω αρχεία Excel από την αρχή χρησιμοποιώντας το Aspose.Cells;
 Απολύτως! Το Aspose.Cells σάς επιτρέπει να δημιουργείτε, να τροποποιείτε και να μετατρέπετε αρχεία Excel μέσω προγραμματισμού.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

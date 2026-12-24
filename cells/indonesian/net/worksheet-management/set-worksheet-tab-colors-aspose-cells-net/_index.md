@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipuláció elsajátítása az Aspose.Cells .NET segítségével: Munkalapfülek színeinek beállítása
 
 ## Bevezetés
@@ -165,12 +158,3 @@ Megtanultad, hogyan nyithatsz meg, érhetsz el és módosíthatsz Excel-munkafü
 - **Támogatási fórum:** [Csatlakozz a beszélgetéshez](https://forum.aspose.com/c/cells/9)
 
 Jó programozást, és hagyd, hogy az Excel-fájljaid tisztán és szervezetten ragyogjanak!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

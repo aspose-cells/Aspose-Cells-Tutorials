@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het maximale aantal rijen van een gedeelde formule in Excel specificeren
 
 ## Invoering
@@ -105,11 +99,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor verder gebruik moet u 
 Met Aspose.Cells kunt u Excel-bestanden naadloos bewerken. U kunt bestanden maken, wijzigen en converteren zonder dat u Microsoft Excel hoeft te installeren.
 ### Waar kan ik meer documentatie voor Aspose.Cells vinden?
 U kunt uitgebreide documentatie bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

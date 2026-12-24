@@ -47,10 +47,6 @@ title: كيفية تضمين الخطوط عند تحويل Excel إلى HTML �
 url: /ar/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تحويل Excel إلى HTML – دليل شامل
 
 هل تساءلت يومًا **كيف يتم تضمين الخطوط** حتى يبدو HTML المستخرج من Excel مطابقًا تمامًا للجدول الأصلي؟ لست وحدك. عند تحويل ملف Excel إلى HTML، غالبًا ما يتم حذف الخطوط المخصصة، مما يجعل صفحتك تبدو باهتة وغير متطابقة. الخبر السار؟ ببضع أسطر من Java يمكنك الحفاظ على تلك الخطوط، مما يجعل مخرجات HTML تبدو بدقة البكسل.
@@ -207,8 +203,3 @@ import java.io.IOException;
 - [كيفية تحميل واستخراج الخطوط من ملفات Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: كيفية ضبط تفضيلات الصور لتحويل Excel إلى HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

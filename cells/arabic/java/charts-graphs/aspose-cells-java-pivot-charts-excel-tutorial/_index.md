@@ -60,12 +60,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال Aspose Cells للرسوم البيانية: إتقان الرسوم البيانية المحورية في Java
 
 في عالم اليوم القائم على البيانات، تحويل الأرقام الخام إلى رؤى بصرية واضحة أمر أساسي. يوضح هذا الدرس **aspose cells chart example** الذي تحتاجه لإنشاء رسوم بيانية محورية ديناميكية في Excel باستخدام Java. بنهاية هذا الدليل ستتمكن من تحميل دفتر عمل، إضافة ورقة رسوم بيانية مخصصة، ربط جدول محوري، وتصدير النتيجة—كل ذلك ببضع أسطر من الشيفرة.
@@ -300,11 +294,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [إتقان الجداول المحورية في Excel باستخدام Aspose.Cells لـ Java: دليل شامل لتحليل البيانات](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)  
 - [إنشاء دفتر عمل وإضافة رسوم بيانية باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)  
 - [تخصيص رسوم Excel في Java: إتقان Aspose.Cells لتصور البيانات بسلاسة](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

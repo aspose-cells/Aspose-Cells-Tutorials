@@ -43,10 +43,6 @@ title: Hogyan töröljük a táblázat fejléceit Excelben Java-val – Teljes �
 url: /hu/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljük a táblázat fejléceket Excelben Java-val – Teljes útmutató
 
 **How to delete table header in Excel using Java** gyakran felmerülő kérdés, amikor elkezdesz táblázatkezelőket automatizálni. Lehet, hogy jelentést generálsz, és az alapértelmezett fejléc csak zavaró, vagy esetleg **delete multiple rows Excel**-t kell végrehajtanod, hogy eltávolítsd a régi adatokat. Bármelyik eset is legyen, itt megtalálod a világos megoldást, és még azt is megmutatjuk, hogyan **remove first data row**-t hajtsd végre a táblázat struktúrájának megszakítása nélkül.
@@ -243,8 +239,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan töröljünk sorokat Excelben Aspose.Cells for Java használatával | Útmutató és tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Hatékony sorkezelés Excelben Aspose.Cells for Java használatával: sorok beszúrása és törlése](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Hogyan távolítsunk el üres sorokat Excel fájlokból Aspose.Cells for Java használatával](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

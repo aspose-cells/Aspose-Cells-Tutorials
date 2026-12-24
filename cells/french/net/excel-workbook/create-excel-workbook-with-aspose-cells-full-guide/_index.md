@@ -32,10 +32,6 @@ title: Créer un classeur Excel avec Aspose.Cells – Guide complet
 url: /fr/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel – Tutoriel complet Aspose.Cells
 
 Vous avez déjà essayé de **créer un classeur Excel** de façon programmatique et vous êtes heurté à un mur lorsque le résultat était trop simple ou que le PDF perdait ses polices ? Vous n'êtes pas le seul. Dans de nombreux projets réels — pensez aux rapports de ventes mensuels ou aux tableaux de bord financiers automatisés — vous avez besoin d’une feuille de calcul soignée **et** d’un PDF qui respecte l’identité visuelle de l’entreprise.  
@@ -232,14 +228,8 @@ Vous savez maintenant comment **créer un classeur Excel** avec Aspose.Cells, **
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer et enregistrer un classeur Excel en PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Créer enregistrer classeur Excel PDF Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Créer et enregistrer un classeur Excel PDF Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

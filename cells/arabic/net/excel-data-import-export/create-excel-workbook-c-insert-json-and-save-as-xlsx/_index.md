@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل C# – إدراج JSON وحفظه كملف X
 url: /ar/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel C# – إدراج JSON وحفظه كـ XLSX
 
 هل احتجت يومًا إلى **create Excel workbook C#** وإسقاط بعض JSON مباشرةً في خلية؟ لست الوحيد—غالبًا ما يواجه المطورون نفس اللغز عندما يكون لديهم حمولات API أو ملفات تكوين تحتاج إلى الوصول إلى جدول بيانات للتقارير أو المشاركة.  
@@ -226,8 +222,3 @@ workbook.Save("JsonSingleCell.xls", SaveFormat.Excel97To2003);
 هل أنت مستعد للخطوة التالية؟ جرّب تحويل مصفوفة JSON إلى جدول مناسب (اضبط `ArrayAsSingle = false`) أو استكشف تنسيق الورقة بعد الإدراج. نفس النهج يعمل مع CSV، XML، أو حتى كائنات مخصصة—فقط عدل نوع Smart Marker.  
 
 برمجة سعيدة، ولا تتردد في التجربة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو اطلع على الوثائق الرسمية لـ Aspose لمزيد من التفاصيل حول Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

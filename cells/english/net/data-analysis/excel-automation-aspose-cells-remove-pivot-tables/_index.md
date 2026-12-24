@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Removing Pivot Tables with Aspose.Cells .NET
 
 In today's fast-paced business environment, efficient data management is crucial. Excel remains a go-to tool for many professionals, especially when it comes to summarizing and analyzing large datasets using pivot tables. However, managing these pivot tables—whether updating or removing outdated ones—can be cumbersome. This guide will show you how to automate the process of accessing and removing pivot tables in an Excel file with Aspose.Cells for .NET by both object reference and position index.
@@ -169,11 +162,3 @@ A: Absolutely! Aspose.Cells provides extensive functionality for modifying pivot
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By implementing these steps, you can efficiently manage pivot tables in Excel using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

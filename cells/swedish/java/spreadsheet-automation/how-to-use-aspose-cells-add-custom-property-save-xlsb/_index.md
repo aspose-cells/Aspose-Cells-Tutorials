@@ -35,10 +35,6 @@ title: 'Hur man använder Aspose.Cells: Lägg till anpassad egenskap och spara X
 url: /sv/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose.Cells – Lägg till anpassad egenskap & spara XLSB
 
 Har du någonsin undrat **how to use Aspose.Cells** för att strö lite metadata i dina kalkylblad och sedan skicka dem som en kompakt binärfil? Du är inte ensam. I många företags‑scenarier måste vi märka en arbetsbok med en projektidentifierare, för att sedan överlämna den till ett nedströmsystem som bara förstår XLSB‑formatet.  
@@ -225,8 +221,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Guide för arbetsbokoperationer](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hur man sparar Excel‑arbetsbok i Java med Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

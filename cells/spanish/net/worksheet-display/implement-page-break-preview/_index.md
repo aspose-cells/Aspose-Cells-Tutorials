@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar la vista previa de salto de página en la hoja de cálculo
 
 ## Introducción
@@ -97,11 +91,3 @@ Sí, necesitará una licencia para disfrutar de todas las funciones. Puede obten
 Sí, Aspose.Cells es compatible con .NET Framework y .NET Core, lo que lo hace versátil para diversas aplicaciones .NET.
 ### ¿Cómo puedo obtener ayuda si tengo problemas?  
 Aspose proporciona [foros de soporte](https://forum.aspose.com/c/cells/9) Donde podrá obtener ayuda con cualquier problema o pregunta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

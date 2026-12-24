@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Memformat PivotTable Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -214,12 +207,3 @@ Anda telah berhasil mempelajari cara membuat dan memformat PivotTable menggunaka
 - "Buat PivotTable dengan Aspose.Cells"
 - "Memformat Data Excel menggunakan Aspose.Cells"
 - "Analisis data dalam aplikasi .NET dengan Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

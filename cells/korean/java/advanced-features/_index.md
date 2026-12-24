@@ -7,12 +7,6 @@ url: /ko/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – 고급 Aspose.Cells 튜토리얼
 
 복잡한 스프레드시트 솔루션을 **Aspose.Cells for Java**로 구축하고 있다면, **freeze panes**와 **how to freeze panes**와 같은 기능을 마스터하는 것이 최종 사용자 경험을 크게 향상시킬 수 있습니다. 이 허브는 슬라이서와 하이퍼링크, 외부 데이터 연결 등 다양한 인터랙티브하고 데이터 기반 워크북을 만들기 위해 필요한 모든 고급 Excel 튜토리얼을 모아두었으며, 물론 Java를 사용한 Excel에서의 freeze panes도 포함합니다.
@@ -102,11 +96,3 @@ A: `worksheet.freezePanes(0, 0)`를 호출하여 기존 freeze 설정을 해제�
 **마지막 업데이트:** 2026-02-14  
 **테스트 환경:** Aspose.Cells for Java (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

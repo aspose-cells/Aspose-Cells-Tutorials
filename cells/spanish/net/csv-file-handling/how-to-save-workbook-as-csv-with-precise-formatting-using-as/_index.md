@@ -37,10 +37,6 @@ title: Cómo guardar el libro de trabajo como CSV con formato preciso usando Asp
 url: /es/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un libro de trabajo como CSV con formato preciso usando Aspose.Cells
 
 Si necesita **guardar el libro de trabajo como CSV** mientras conserva solo un número específico de dígitos significativos, esta guía le muestra exactamente cómo. Aprenderá a configurar **opciones de exportación CSV**, establecer la cantidad de **dígitos significativos** y generar un archivo CSV numérico limpio en solo unas pocas líneas de C#.
@@ -220,8 +216,3 @@ Desde aquí puede:
 - [Guardar libro de trabajo en formato CSV de texto](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Recortar y guardar archivos Excel como CSV usando Aspose.Cells en Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

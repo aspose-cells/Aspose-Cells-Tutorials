@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijn maken met gegevensmarkeringsgrafiek
 
 ## Invoering
@@ -204,11 +198,3 @@ Ja, u kunt grafieken rechtstreeks als afbeeldingen exporteren met behulp van de 
 
 ### Ondersteunt Aspose.Cells 3D-diagrammen?  
 Ja, Aspose.Cells ondersteunt een breed scala aan grafiektypen, waaronder 3D-grafieken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

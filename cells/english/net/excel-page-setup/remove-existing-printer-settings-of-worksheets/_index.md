@@ -7,12 +7,6 @@ weight: 80
 url: /net/excel-page-setup/remove-existing-printer-settings-of-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Existing Printer Settings Of Worksheets
 
 ## Introduction
@@ -167,11 +161,3 @@ You can visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for communi
 
 ### Is there a temporary license available?  
 Absolutely! You can apply for a [temporary license](https://purchase.aspose.com/temporary-license/) to access all features without limitations for a limited time.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

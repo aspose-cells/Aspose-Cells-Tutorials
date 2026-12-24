@@ -22,10 +22,6 @@ title: Excel을 txt 파일로 저장 – 유효숫자를 포함한 숫자 내보
 url: /ko/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits
 
 Excel를 **txt 파일로 저장**하려고 할 때 숫자의 정밀도가 손실될까 걱정한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 Excel을 txt로 내보내려다 소수점이 너무 많아지거나 반올림된 결과를 얻는 문제에 부딪히곤 합니다.  
@@ -259,8 +255,3 @@ class Program
 
 *Image: 생성된 `Numbers.txt` 파일의 스크린샷으로, 반올림된 값들을 보여줍니다.*  
 *Alt text: “Numbers.txt 파일이 4자리 유효 숫자로 저장된 후 12350, 0.0001235, -98800을 표시하고 있습니다.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

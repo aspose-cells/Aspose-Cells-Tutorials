@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie obramowania programowo w programie Excel
 
 ## Wstęp
@@ -157,11 +151,3 @@ Oczywiście! Możesz uzyskać dostęp do pełnej dokumentacji [Tutaj](https://re
 
 ### Gdzie mogę uzyskać pomoc, jeśli wystąpią problemy?  
 W przypadku jakichkolwiek pytań lub problemów możesz odwiedzić forum pomocy technicznej Aspose: [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

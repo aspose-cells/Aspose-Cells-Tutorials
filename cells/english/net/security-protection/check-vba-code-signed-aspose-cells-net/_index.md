@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Check if VBA Code is Signed Using Aspose.Cells for .NET
 
 ## Introduction
@@ -163,11 +156,3 @@ Try implementing these steps in your own .NET application to enhance its securit
 - **Temporary License**: Secure a temporary license via [Temporary License Page](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to secure and manage VBA projects in Excel files effectively with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

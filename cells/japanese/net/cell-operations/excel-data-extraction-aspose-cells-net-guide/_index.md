@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel データ抽出をマスターする: Aspose.Cells for .NET を使用した包括的なガイド
 
 ## 導入
@@ -189,11 +182,3 @@ Aspose.Cells を使用する際の最適なパフォーマンスを得るには:
 
 **2. Aspose.Cells を使用して数値以外のデータをエクスポートできますか?**
 はい、適切なデータ型を使用するか、互換性のために文字列に変換してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

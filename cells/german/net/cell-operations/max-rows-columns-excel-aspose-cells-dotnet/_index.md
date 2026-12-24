@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ermitteln Sie mit Aspose.Cells .NET die maximale Anzahl an Zeilen und Spalten in Excel
 
 ## Einführung
@@ -172,11 +165,3 @@ Obwohl Aspose.Cells hocheffizient ist, erfordern extrem große Datensätze mögl
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen:** [Holen Sie sich die neueste Version](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

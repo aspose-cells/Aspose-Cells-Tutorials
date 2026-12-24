@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقييم IsBlank باستخدام العلامات الذكية في Aspose.Cells
 
 ## مقدمة
@@ -118,11 +112,3 @@ workbook.Save(outputDir + @"outputSampleIsBlank.xlsx");
 على الرغم من توفر نسخة تجريبية مجانية، إلا أن الاستمرار في الاستخدام يتطلب شراء ترخيص. يمكنك الاطلاع على مزيد من التفاصيل. [هنا](https://purchase.aspose.com/buy).
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك العثور على الدعم في [منتدى Aspose](https://forum.aspose.com/c/cells/9) حيث ينشط المجتمع والدعم الفني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

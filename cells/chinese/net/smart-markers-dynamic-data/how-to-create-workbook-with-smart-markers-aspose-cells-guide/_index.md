@@ -20,10 +20,6 @@ title: 如何使用智能标记创建工作簿 – Aspose.Cells指南
 url: /zh/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用智能标记创建工作簿 – Aspose.Cells 指南
 
 有没有想过 **如何创建工作簿** 并自动从 JSON 源填充数据？你并不是唯一的——开发者经常询问如何添加能够从数组中提取值的标记，尤其是在使用 Aspose.Cells 时。好消息是？只要掌握了智能标记的概念，这其实相当简单。在本教程中，我们将一步步演示如何创建工作簿、添加标记、使用 JSON 数组，以及在 Aspose.Cells 中配置智能标记，从而实现即时生成 Excel 文件。
@@ -200,8 +196,3 @@ class SmartMarkerDemo
 动手试一试代码，修改 JSON，尝试添加更多标记。当你熟练掌握这些构建块后，生成复杂的 Excel 报表将轻而易举。有什么问题或想分享酷炫的使用案例？欢迎在下方留言——祝编码愉快！
 
 ![展示如何在 Aspose.Cells 中使用智能标记创建工作簿的示意图](https://example.com/images/create-workbook-smart-markers.png "如何在 Aspose.Cells 中使用智能标记创建工作簿")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hogyan exportáljunk CSV-t az Excel celláiból – Teljes útmutató
 url: /hu/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk CSV‑t Excel cellákból – Teljes útmutató
 
 A kérdés, hogy hogyan exportáljunk CSV‑t egy Excel munkalapról, minden alkalommal felmerül, amikor egy adatcsővezetéknek lapos fájlra van szüksége. Ebben az oktatóanyagban végigvezetünk a **CSV exportálás** folyamatán az Aspose.Cells for Java segítségével, és megmutatjuk, **hogyan állítsuk be a számjegyeket**, hogy a számok megőrizzék a kívánt pontosságot. Akár **excel adat csv exportálás**, **excel cellák csv exportálás**, vagy **kiválasztott cellák csv exportálás** a cél, az alábbi lépések gond nélkül eljuttatnak a megoldáshoz.
@@ -193,7 +189,6 @@ Nyugodtan kísérletezz – változtasd a számjegy‑számot, cseréld az elvá
 
 Boldog kódolást, és legyenek a CSV fájljaid mindig tökéletesen formázottak!
 
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódnak a jelenben bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak a saját projektjeidben.
@@ -201,8 +196,3 @@ A következő oktatóanyagok szorosan kapcsolódnak a jelenben bemutatott techni
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

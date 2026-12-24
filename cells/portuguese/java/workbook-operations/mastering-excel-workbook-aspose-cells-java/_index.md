@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação e estilização de pastas de trabalho do Excel em Java com Aspose.Cells
 
 ## Introdução
@@ -254,12 +247,3 @@ Para explorar mais a fundo, considere explorar recursos mais avançados, como ma
 - Palavra-chave primária: "Aspose.Cells Java"
 - Palavra-chave secundária 1: "Criação de pasta de trabalho do Excel"
 - Palavra-chave secundária 2: "estilizar células do Excel com Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

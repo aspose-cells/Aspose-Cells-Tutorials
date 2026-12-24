@@ -25,10 +25,6 @@ title: C# ile Excel'de Kotanjant Nasıl Hesaplanır – Çalışma Kitabı Oluş
 url: /tr/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'de Kotanjant Nasıl Hesaplanır – Tam Kılavuz
 
 C# ile oluşturulan bir Excel dosyası içinde **cotangent nasıl hesaplanır** hiç merak ettiniz mi? Belki finansal bir model, bilimsel bir rapor oluşturuyorsunuz ya da sadece sıkıcı bir tablo görevini otomatikleştiriyorsunuz. İyi haber? Bunu birkaç satır kodla yapabilirsiniz—manuel formüllere, kopyala‑yapıştır akrobatiklerine gerek yok.
@@ -211,8 +207,3 @@ C# ile oluşturulan bir Excel sayfasında **cotangent nasıl hesaplanır** konus
 Sonraki adımlar? Kullanıcıların derece girmesine izin vermek için `COT` formülündeki açıyı bir referans hücresiyle (`=COT(PI()*A1/180)`) değiştirin. Ya da `SIN`, `COS` ve `ATAN2` gibi diğer matematiksel işlevleri keşfedin—hepsi oluşturulan bir çalışma kitabında aynı şekilde çalışır.
 
 Kodlamaktan keyif alın ve tablolarınız hatasız olsun! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

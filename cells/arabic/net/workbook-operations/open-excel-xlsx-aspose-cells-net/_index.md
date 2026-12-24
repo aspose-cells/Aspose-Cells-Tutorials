@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح ملفات Microsoft Excel 2007 XLSX ومعالجتها باستخدام Aspose.Cells لـ .NET
 
 **مقدمة**
@@ -170,11 +163,3 @@ Console.WriteLine("Microsoft Excel 2007 workbook opened successfully!");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم واكتشف الإمكانات الكاملة لمعالجة ملفات Excel في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

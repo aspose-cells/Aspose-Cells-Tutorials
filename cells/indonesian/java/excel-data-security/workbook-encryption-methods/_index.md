@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metode Enkripsi Buku Kerja
-
 
 ## Pengantar Metode Enkripsi Buku Kerja
 
@@ -104,11 +97,3 @@ Tidak, dekripsi buku kerja terenkripsi tanpa kata sandi yang benar tidak dimungk
 ### Apakah Aspose.Cells untuk Java mendukung enkripsi untuk format file lain?
 
 Aspose.Cells untuk Java terutama berfokus pada buku kerja Excel, tetapi mungkin juga menawarkan dukungan enkripsi untuk format file lain. Periksa dokumentasi untuk detail selengkapnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

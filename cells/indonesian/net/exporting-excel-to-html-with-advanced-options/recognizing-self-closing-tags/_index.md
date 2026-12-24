@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Tag Penutupan Otomatis Secara Terprogram di Excel
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Támogatásért látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cell
 Ya, Aspose.Cells memiliki kompatibilitas dengan beberapa versi .NET, termasuk .NET Core.
 ### Bagaimana saya dapat membeli lisensi untuk Aspose.Cells?  
 Kamu bisa [beli lisensi di sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

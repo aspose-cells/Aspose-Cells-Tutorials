@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση της υπογράμμισης γραμματοσειράς στο Excel
 
 ## Εισαγωγή
@@ -124,11 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLS, XLSX, CSV και πολλές άλλες.
 ### Πού μπορώ να βρω βοήθεια ή υποστήριξη για το Aspose.Cells;
 Μπορείτε να αποκτήσετε πρόσβαση στην υποστήριξη της κοινότητας και στα φόρουμ στον ιστότοπο Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

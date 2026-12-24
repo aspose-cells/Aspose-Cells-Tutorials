@@ -51,10 +51,6 @@ title: Hur man använder ett anpassat talformat i Excel med C#
 url: /sv/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du använder ett anpassat talformat i Excel med C#
 
 Om du behöver ett **anpassat talformat i Excel** som visar ett specifikt antal signifikanta siffror, visar den här guiden exakt hur du gör det i C#. Du får se hur du ställer in signifikanta siffror, skapar en Excel-arbetsbok och sparar arbetsboken som en XLSX‑fil – allt med några få kodrader.
@@ -208,8 +204,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

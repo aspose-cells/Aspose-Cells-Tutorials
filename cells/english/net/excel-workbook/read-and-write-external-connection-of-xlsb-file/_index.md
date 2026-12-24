@@ -7,12 +7,6 @@ weight: 130
 url: /net/excel-workbook/read-and-write-external-connection-of-xlsb-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read And Write External Connection Of XLSB File
 
 ## Introduction
@@ -143,11 +137,3 @@ Absolutely! Aspose.Cells supports a variety of file formats, including XLSX, CSV
 
 ### Where can I seek help if I run into issues?  
 You can get support from the Aspose forums [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyesuaikan Tema Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Programmer
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyesuaikan tema Exc
 - **Ingyenes próbaverzió:** Mulailah dengan uji coba untuk mengevaluasi fitur di [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 
 Menerapkan tema khusus di Excel menggunakan Aspose.Cells untuk .NET dapat mengubah presentasi data Anda. Cobalah dan lihat perbedaannya dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

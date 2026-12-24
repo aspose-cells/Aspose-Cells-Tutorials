@@ -56,10 +56,6 @@ title: C# ile Excel özel özelliklerini yönetme – adım adım öğretici
 url: /tr/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel özel özellikler öğreticisi – C# geliştiricileri için tam rehber
 
 Bir Excel çalışma kitabının içinde incelemeci adları, sürüm numaraları veya proje tanımlayıcıları gibi meta verileri depolamanız gerekiyorsa, bu **excel custom properties tutorial** C# ile bunu tam olarak nasıl yapacağınızı gösterir. Rehberin sonunda, Aspose.Cells kütüphanesini kullanarak bir *.xlsb* dosyasında özel özellikleri ekleyebilecek, alabilecek ve kalıcı hâle getirebileceksiniz.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Excel Çalışma Kitabı Oluştur – Özel Özellikler Ekle ve XLSB Olarak Kaydet](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Aspose.Cells for .NET Kullanarak Excel'de Özel Belge Özelliklerine Nasıl Erişilir](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel Özel Özelliklerini Kullanarak Gelişmiş Veri Yönetimi](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

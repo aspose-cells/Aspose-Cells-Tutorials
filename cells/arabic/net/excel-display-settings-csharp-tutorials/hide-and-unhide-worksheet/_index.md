@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء وإظهار ورقة العمل
 
 ## مقدمة
@@ -150,11 +144,3 @@ worksheet.IsVisible = true;
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك الوصول إلى الدعم من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9) لأي أسئلة أو مشاكل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

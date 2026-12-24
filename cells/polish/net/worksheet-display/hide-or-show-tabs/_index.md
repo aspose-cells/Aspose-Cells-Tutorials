@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukrywanie lub pokazywanie kart w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -129,11 +123,3 @@ Oczywiście! Możesz uzyskać dostęp do [bezpłatny okres próbny](https://rele
 
 ### Jak mogę uzyskać pomoc, jeśli wystąpią problemy?
 Pomocy możesz szukać na dedykowanym forum wsparcia, które znajdziesz [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

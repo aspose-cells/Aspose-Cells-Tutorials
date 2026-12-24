@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาประเภทของค่า X และ Y ของจุดในชุดแผนภูมิ
 
 ## การแนะนำ
@@ -143,11 +137,3 @@ Aspose.Cells รองรับแผนภูมิประเภทต่า�
 
 ### มีใบอนุญาตชั่วคราวสำหรับ Aspose.Cells หรือไม่
 ใช่ คุณสามารถร้องขอได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อประเมินผลิตภัณฑ์ได้อย่างอิสระ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

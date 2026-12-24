@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε την προσαρμογή ύψους γραμμής Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -189,11 +182,3 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 - **Επιλογές Αγοράς**Βρείτε λεπτομέρειες αδειοδότησης στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.Cells με τη δωρεάν δοκιμαστική έκδοση που είναι διαθέσιμη [εδώ](https://releases.aspose.com/cells/java/).
 - **Φόρουμ υποστήριξης**: Συμμετέχετε σε συζητήσεις και κάντε ερωτήσεις στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

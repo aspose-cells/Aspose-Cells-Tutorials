@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة العناوين برمجيًا في Excel
 
 ## مقدمة
@@ -79,11 +73,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 يمكنك الوصول إلى منتدى الدعم [هنا](https://forum.aspose.com/c/cells/9) لجميع استفساراتك واحتياجاتك في استكشاف الأخطاء وإصلاحها.
 ### هل يمكن استخدام Aspose.Cells مع لغات برمجة أخرى؟  
 نعم، يتميز Aspose.Cells بإصدارات خاصة بـJava وPython ولغات أخرى، مما يسمح بالتطوير المتنوع عبر الأنظمة الأساسية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med innehållstypegenskaper i arbetsboken
 
 ## Introduktion
@@ -85,11 +79,3 @@ Du kan köpa Aspose.Cells genom att besöka [köplänk här](https://purchase.as
 Absolut! Du kan kolla in den kostnadsfria provperioden från [den här länken](https://releases.aspose.com/).
 ### Var kan jag hitta support för Aspose.Cells?
 För eventuella supportfrågor kan du kontakta [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

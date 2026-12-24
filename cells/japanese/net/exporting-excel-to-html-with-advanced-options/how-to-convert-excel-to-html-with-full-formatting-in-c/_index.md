@@ -32,10 +32,6 @@ title: C#でExcelを完全な書式設定付きでHTMLに変換する方法
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で完全な書式設定でExcelをHTMLに変換する方法
 
 Excelのセルスタイル、固定ウィンドウ、数式を保持したまま **ExcelをHTMLに変換** したい場合は、このガイドのソリューションをご活用ください。Aspose.Cells を使用して **ブックをHTMLとして保存** する方法を学べます。
@@ -198,8 +194,3 @@ Excel ファイルのスクリーンショットとレンダリングされた H
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,12 +62,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład wykresu Aspose Cells: Opanowanie wykresów przestawnych w Javie
 
 W dzisiejszym świecie opartym na danych, przekształcanie surowych liczb w przejrzyste wizualne wnioski jest niezbędne. Ten samouczek pokazuje **aspose cells chart example**, którego potrzebujesz, aby zbudować dynamiczne wykresy przestawne w Excelu przy użyciu Javy. Po zakończeniu tego przewodnika będziesz w stanie załadować skoroszyt, dodać dedykowany arkusz wykresu, powiązać tabelę przestawną i wyeksportować wynik — wszystko w kilku linijkach kodu.
@@ -302,11 +296,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Opanowanie tabel przestawnych w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik po analizie danych](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Utwórz skoroszyt i dodaj wykresy przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Dostosowywanie wykresów Excel w Javie: Opanowanie Aspose.Cells dla płynnej wizualizacji danych](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

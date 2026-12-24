@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak rozdělit seskupení řádků a sloupců v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -166,12 +159,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Cells nebo integrovat pokročilejš�
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/java/)
 
 Neváhejte se obrátit na [Fórum Aspose](https://forum.aspose.com/c/cells/9) Pokud máte další otázky nebo potřebujete pomoc, začněte implementovat tato řešení ještě dnes a zefektivnite správu dat v Excelu s Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

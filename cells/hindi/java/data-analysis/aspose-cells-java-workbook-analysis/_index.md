@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में वर्कबुक और वर्कशीट विश्लेषण में महारत हासिल करें
 
 ## परिचय
@@ -207,11 +200,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 **प्रश्न 2: मैं बड़ी कार्यपुस्तिकाओं को कुशलतापूर्वक कैसे संभालूँ?**
 मेमोरी उपयोग को प्रभावी ढंग से प्रबंधित करने के लिए स्ट्रीमिंग एपीआई का उपयोग करने और प्रोसेसिंग को छोटे-छोटे कार्यों में विभाजित करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

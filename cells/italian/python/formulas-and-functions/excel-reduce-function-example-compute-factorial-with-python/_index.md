@@ -32,10 +32,6 @@ title: 'Esempio della funzione REDUCE di Excel: Calcolare il fattoriale con Pyth
 url: /it/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esempio della funzione Excel REDUCE: Calcolare il fattoriale con Python
 
 Ti sei mai chiesto come ottenere un **esempio della funzione Excel REDUCE** senza dover combattere con macro VBA? Non sei l’unico. In questa guida vedremo come usare la funzione REDUCE insieme alla funzione SEQUENCE per calcolare un fattoriale—tutto da uno script Python che interagisce con una cartella di lavoro Excel.
@@ -160,8 +156,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come usare la funzione IF di Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Wie man die Excel‑IF‑Funktion verwendet](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Comment utiliser la fonction IF d’Excel](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

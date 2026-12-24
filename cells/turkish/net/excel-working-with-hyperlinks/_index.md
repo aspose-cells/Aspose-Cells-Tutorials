@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Köprülerle Çalışma
 
 ## giriiş
@@ -35,11 +29,3 @@ Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak Excel'e harici dosya 
 Aspose.Cells for .NET kullanarak Excel sayfalarındaki hücrelere dahili bağlantılar eklemeyi öğrenin. E-tablolarınızdaki gezinmeyi zahmetsizce geliştirin.
 ### [Excel'de URL'ye Bağlantı Ekle](./add-link-to-url/)
 Bu detaylı eğitimle Aspose.Cells for .NET kullanarak Excel'de bir URL köprüsünü nasıl kolayca ekleyeceğinizi keşfedin. E-tablolarınızı kolaylaştırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

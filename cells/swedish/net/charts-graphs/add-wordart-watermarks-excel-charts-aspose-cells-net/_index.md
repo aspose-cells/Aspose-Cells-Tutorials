@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till WordArt-vattenstämplar i Excel-diagram med Aspose.Cells .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -191,11 +184,3 @@ den här handledningen utforskade vi hur man lägger till WordArt-vattenstämpla
 - [Information om gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/net/)
 
 Genom att följa den här guiden borde du nu ha en gedigen förståelse för hur man använder Aspose.Cells för att lägga till WordArt-vattenstämplar i Excel-diagram med hjälp av .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

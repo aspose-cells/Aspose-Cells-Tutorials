@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 페이지 설정
 
 ## 소개
@@ -60,7 +54,6 @@ Excel 문서의 서식을 올바르게 적용하는 것은 전문적인 프레�
 
 다양한 튜토리얼을 손쉽게 활용할 수 있으므로 Aspose.Cells for .NET을 마스터하는 것이 어렵지 않습니다. 각 가이드는 스프레드시트 관리 기술을 향상시키는 명확하고 실용적인 솔루션을 제공하도록 설계되었습니다. 인쇄 설정부터 페이지 크기까지, 각 튜토리얼은 Excel 전문가가 되는 데 한 걸음 더 다가가도록 도와줍니다. 스프레드시트를 업그레이드할 준비가 되셨나요? 지금 바로 튜토리얼을 살펴보고 데이터 관리의 잠재력을 펼쳐보세요! 
 
-
 ## 튜토리얼 
 | 제목 | 설명 |
 | --- | --- |
@@ -82,11 +75,3 @@ Excel 문서의 서식을 올바르게 적용하는 것은 전문적인 프레�
 | [Excel 인쇄 품질 설정](./set-excel-print-quality/) Aspose.Cells for .NET을 사용하여 Excel 인쇄 품질을 설정하는 방법을 단계별 가이드를 통해 알아보세요. 더 나은 인쇄 결과를 위한 간단한 코딩 기법도 소개합니다. |  
 | [Excel 인쇄 제목 설정](./set-excel-print-title/) | Aspose.Cells for .NET을 사용하여 Excel 인쇄 제목을 효율적으로 설정하는 방법을 알아보세요. 단계별 가이드를 통해 인쇄 프로세스를 간소화하세요. |  
 | [Excel 배율 인수 설정](./set-excel-scaling-factor/) | Aspose.Cells for .NET을 사용하여 Excel 파일을 쉽게 조작하고 크기 조정 요소를 사용자 지정하는 방법을 알아보세요. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

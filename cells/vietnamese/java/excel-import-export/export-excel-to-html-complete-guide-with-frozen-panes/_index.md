@@ -51,10 +51,6 @@ title: Xuất Excel sang HTML – Hướng dẫn toàn diện với các pane c�
 url: /vi/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – Hướng Dẫn Toàn Diện với Các Ô Đóng Băng
 
 Cần **export Excel to HTML**? Bạn không phải là người duy nhất đang tìm kiếm bảng tính web‑ready hoàn hảo. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách **export Excel to HTML** bằng Aspose.Cells for Java, và cũng sẽ chỉ cho bạn cách **save Excel as HTML** trong khi giữ nguyên các ô đóng băng tiện lợi.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Xuất Thuộc Tính Workbook và Worksheet sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [Cách Xuất Excel sang HTML với Đường Lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Xuất Excel sang HTML Giữ Nguyên Kiểu Đường Viền bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

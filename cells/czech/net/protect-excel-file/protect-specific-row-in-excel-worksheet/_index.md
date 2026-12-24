@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana konkrétního řádku v listu aplikace Excel
 
 ## Zavedení
@@ -158,11 +152,3 @@ Ne, Aspose.Cells je knihovna .NET a po instalaci může fungovat offline.
 
 ### Kde mohu získat podporu pro Aspose.Cells?  
 V případě jakýchkoli dotazů nebo potřeby podpory můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

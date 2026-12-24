@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة رابط إلى خلية ورقة أخرى في Excel
 
 ## مقدمة
@@ -109,11 +103,3 @@ Aspose.Cells هي مكتبة .NET قوية لإنشاء ملفات Excel ومع�
 بالتأكيد! يمكنك إنشاء عدة روابط تشعبية تُشير إلى أوراق مختلفة باستخدام نفس النهج.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك التواصل مع مجتمع Aspose للحصول على الدعم [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

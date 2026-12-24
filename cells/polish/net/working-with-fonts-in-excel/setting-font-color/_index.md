@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie koloru czcionki w programie Excel
 
 ## Wstęp
@@ -122,11 +116,3 @@ Oczywiście! Aspose.Cells jest kompatybilny z różnymi frameworkami, w tym .NET
 Dokumentacja zawiera bogactwo przykładów i przewodników. Możesz ją sprawdzić [Tutaj](https://reference.aspose.com/cells/net/).
 ### A co jeśli będę potrzebować wsparcia?  
 Jeśli napotkasz problemy, możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

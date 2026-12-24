@@ -23,10 +23,6 @@ title: Buat buku kerja dari templat di C# – Panduan Langkah demi Langkah
 url: /id/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat workbook dari templat di C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **create workbook from template** tetapi tidak yakin harus mulai dari mana? Mungkin Anda memiliki spreadsheet kosong, faktur yang sudah diformat sebelumnya, atau dump data yang ingin Anda gunakan berulang kali. Dalam tutorial ini kami akan membahas secara detail—cara membuat file Excel baru dari templat yang ada, menyalin rentang ala Excel, menyimpan hasilnya sebagai file XLSX, dan bahkan mengekspornya ke PDF—semua dengan Aspose.Cells di C#.
@@ -193,8 +189,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 - **Streaming large workbooks** untuk menghindari konsumsi memori tinggi (`Workbook.LoadOptions` dengan `MemoryOptimization`)
 
 Silakan bereksperimen dengan ide‑ide tersebut, dan beri tahu komunitas bagaimana hasilnya bagi Anda. Selamat coding, semoga spreadsheet Anda selalu rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

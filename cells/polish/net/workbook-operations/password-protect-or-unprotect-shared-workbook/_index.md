@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpieczanie hasłem lub usuwanie zabezpieczenia udostępnionego skoroszytu
 
 ## Wstęp
@@ -87,11 +81,3 @@ Choć ten samouczek skupia się na platformie .NET, Aspose.Cells jest również 
 Więcej przykładów i szczegółową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Co powinienem zrobić, jeśli napotkam problemy z pomocą techniczną?
 Jeśli napotkasz jakiekolwiek wyzwania, możesz odwiedzić naszą stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

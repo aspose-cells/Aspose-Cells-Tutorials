@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel 통합 문서를 만들고 스타일을 지정하는 방법
 
 ## 소개
@@ -199,12 +192,3 @@ Aspose.Cells의 더 많은 기능을 탐색하려면 다음을 살펴보세요. 
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 통해 이제 Aspose.Cells for Java의 모든 잠재력을 프로젝트에서 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Excel에서 교차 열 색상 – 서식이 적용된 DataTable 가져오
 url: /ko/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 교차 열 색상 적용 – 서식과 함께 DataTable 가져오기
 
 코드에서 벗어나지 않고 Excel 내보내기에 시각적인 멋을 더하고 싶으셨나요? **Alternating column colors**는 큰 테이블을 읽기 쉽게 만드는 빠른 방법이며, **import datatable to excel**을 수행하면서도 적용할 수 있습니다. 이 튜토리얼에서는 데이터를 워크시트에 가져올 뿐만 아니라 열별로 파란‑녹색 글꼴 패턴을 적용하는 완전한 Java 솔루션을 단계별로 살펴보겠습니다.
@@ -270,8 +266,3 @@ public class ExcelAlternatingColorsExport {
 - [Aspose.Cells Java를 사용한 열 색상으로 Excel 데이터 정렬 방법: 완전 가이드](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 열 보호 마스터: 종합 가이드](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel에 열 삽입하기 - 종합 가이드](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

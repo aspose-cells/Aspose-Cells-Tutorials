@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crittografia dei file in .NET
 
 ## Introduzione
@@ -90,11 +84,3 @@ Sì, puoi scaricare una prova gratuita dal loro [sito web](https://releases.aspo
 È possibile accedere al supporto tramite il forum Aspose all'indirizzo [Supporto Aspose](https://forum.aspose.com/c/cells/9).
 ### Come posso acquistare Aspose.Cells?
 Puoi acquistare una licenza da [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

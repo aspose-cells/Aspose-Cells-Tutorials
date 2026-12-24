@@ -24,10 +24,6 @@ title: Hoe een werkmap met slimme markers te maken – Uitvoer Hoog Laag
 url: /nl/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkmap te Maken met Smart Markers – Output High Low
 
 Heb je je ooit afgevraagd **hoe je een werkmap maakt** die automatisch beslist of een waarde “High” of “Low” is? Misschien bouw je een financieel dashboard en heb je die logica direct in het Excel‑bestand nodig. In deze tutorial lopen we precies dat door—met Aspose.Cells smart markers om **output high low** waarden **uit te voeren**, **Excel programmatisch te maken**, en uiteindelijk **werkmap xlsx op te slaan** voor distributie.
@@ -183,8 +179,3 @@ Nu heb je een solide, herbruikbaar patroon voor dynamische Excel‑generatie. Wi
 - **Add styling** – gebruik `Style`‑objecten om “High”‑cellen rood te kleuren, “Low”‑cellen groen.  
 
 Voel je vrij om te experimenteren, dingen kapot te maken, en met vragen terug te komen. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

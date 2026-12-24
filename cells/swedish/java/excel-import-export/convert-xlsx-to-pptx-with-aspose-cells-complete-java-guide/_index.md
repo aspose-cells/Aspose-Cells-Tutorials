@@ -58,10 +58,6 @@ title: Konvertera xlsx till pptx med Aspose.Cells – komplett Java‑guide
 url: /sv/java/excel-import-export/convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera xlsx till pptx med Aspose.Cells – komplett Java‑guide
 
 Om du behöver **convert xlsx to pptx** samtidigt som du bevarar redigerbara diagram, visar den här handledningen exakt hur du gör. Med Aspose.Cells för Java kan du **save Excel as PowerPoint** i en enda kodrad, vilket gör diagrammet och eventuella inbäddade OLE‑objekt fullt redigerbara i PowerPoint.
@@ -202,8 +198,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar PPTX från Excel – Komplett guide för att exportera Excel‑blad till PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Hur man konverterar Excel till PowerPoint med Aspose.Cells för Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
 - [Hur man exporterar Excel‑blad till PowerPoint med Aspose.Cells i Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

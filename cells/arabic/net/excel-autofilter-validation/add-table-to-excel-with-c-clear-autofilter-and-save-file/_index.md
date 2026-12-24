@@ -47,10 +47,6 @@ title: إضافة جدول إلى Excel باستخدام C# – مسح الفل�
 url: /ar/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة جدول إلى Excel باستخدام C# – مسح الفلتر التلقائي وحفظ الملف
 
 هل تساءلت يومًا **كيف تضيف جدولًا إلى Excel** باستخدام C# دون أن تشعر بالإحباط؟ لست وحدك. يواجه معظم المطورين مشكلة عندما يحاولون إنشاء جدول منظم، ثم يضيفون AutoFilter إليه، ثم يدركون لاحقًا أنهم بحاجة إلى مسح هذا الفلتر قبل الحفظ. في هذا الدرس سنستعرض العملية بالكامل — إضافة جدول إلى Excel، تطبيق **excel autofilter example c#**، مسح ذلك الفلتر، وأخيرًا **save excel file c#** دون أي بقايا.
@@ -260,8 +256,3 @@ namespace ExcelTableDemo
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

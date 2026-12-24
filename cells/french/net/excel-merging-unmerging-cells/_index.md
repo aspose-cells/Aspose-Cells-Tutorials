@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionner et dissocier des cellules dans Excel
 
 ## Introduction
@@ -28,11 +22,3 @@ Dans notre tutoriel sur [fusionner des cellules fusionnées dans Excel](./unmerg
 ## Tutoriels sur la fusion et la séparation de cellules dans Excel
 ### [Annuler la fusion des cellules fusionnées dans Excel](./unmerge-merged-cells/)
 Annulez facilement la fusion de cellules dans Excel grâce à Aspose.Cells pour .NET. Suivez notre guide étape par étape pour créer de meilleures feuilles de calcul.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

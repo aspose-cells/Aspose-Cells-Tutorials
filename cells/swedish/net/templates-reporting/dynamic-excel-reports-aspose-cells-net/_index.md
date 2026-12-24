@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra dynamiska Excel-rapporter med smarta markörer och diagram med Aspose.Cells för .NET
 
 ## Introduktion
@@ -183,11 +176,3 @@ A3: Utmaningar inkluderar minnesförbrukning och långsam prestanda. Optimera ge
 - **Stöd**För frågor, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9).
 
 Nu när du är utrustad med denna kunskap, implementera dessa funktioner i dina projekt för att effektivisera datarapporteringen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

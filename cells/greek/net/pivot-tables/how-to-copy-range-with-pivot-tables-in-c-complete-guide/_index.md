@@ -24,10 +24,6 @@ title: Πώς να αντιγράψετε εύρος με πίνακες Pivot �
 url: /el/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε περιοχή με συγκεντρωτικούς πίνακες σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αντιγράψετε μια περιοχή** που περιέχει έναν συγκεντρωτικό πίνακα χωρίς να σπάσει η σύνδεση με τα δεδομένα προέλευσης; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα έχω αντιμετωπίσει αυτό το ακριβές πρόβλημα — τα αρχεία Excel έρχονται με πολύπλοκους συγκεντρωτικούς πίνακες, και η απαίτηση είναι να τους μετακινήσετε ή να αντιγράψετε τα δεδομένα αλλού.  
@@ -181,8 +177,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

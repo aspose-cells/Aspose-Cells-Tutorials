@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zrušení sloučení buněk v Excelu
 
 ## Zavedení
@@ -151,11 +145,3 @@ Ano, Aspose.Cells je kompatibilní s .NET Core, takže je všestranný pro různ
 
 ### Kde najdu další dokumentaci k Aspose.Cells?  
 Kompletní dokumentaci si můžete prohlédnout na [Referenční stránka Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

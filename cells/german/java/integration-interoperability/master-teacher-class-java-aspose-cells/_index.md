@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Java-Lehrerklassenimplementierung mit Aspose.Cells-Integration
 
 ## Einführung
@@ -148,12 +141,3 @@ Mit diesem Leitfaden haben Sie gelernt, eine `Teacher` Klasse, die sich erstreck
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie diese Konzepte beherrschen und Aspose.Cells nutzen, sind Sie bestens gerüstet, um komplexe Datenverwaltungsaufgaben in Java-Anwendungen zu bewältigen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

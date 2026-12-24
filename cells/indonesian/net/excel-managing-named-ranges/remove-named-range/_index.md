@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Rentang Bernama di Excel
 
 ## Bevezetés
@@ -222,11 +216,3 @@ Aplikasi ini terutama mendukung bahasa .NET seperti C# dan VB.NET, antara lain.
 
 ### Di mana saya dapat mencari dukungan jika saya menghadapi masalah?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan atas pertanyaan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

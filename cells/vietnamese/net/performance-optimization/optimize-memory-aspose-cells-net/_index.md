@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa việc sử dụng bộ nhớ trong sổ làm việc Excel .NET với Aspose.Cells
 
 ## Giới thiệu
@@ -160,11 +153,3 @@ Hướng dẫn này khám phá cách tối ưu hóa việc sử dụng bộ nh�
 - **Dùng thử miễn phí:** Tải xuống bản dùng thử miễn phí từ [Aspose phát hành](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời:** Nộp đơn xin giấy phép tạm thời qua [Mua Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Tham gia cộng đồng và tìm kiếm sự giúp đỡ tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

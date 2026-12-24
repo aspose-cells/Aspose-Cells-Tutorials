@@ -52,12 +52,6 @@ url: /zh-hant/java/basic-excel-functions/average-function-in-excel/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 在 Excel 中計算平均值
 
 ## Excel 中 AVERAGE 函數簡介
@@ -211,11 +205,3 @@ A: 請參考 Aspose.Cells for Java 文件，以取得完整功能清單與進階
 - [Aspose.Cells Java 的 Excel 自動化與批次處理教學](/cells/java/automation-batch-processing/)
 - [精通 Aspose.Cells for Java 工作簿儲存格操作：Excel 自動化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [使用 Aspose.Cells for Java 在 Excel 中高效雙重排序資料：步驟指南](/cells/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

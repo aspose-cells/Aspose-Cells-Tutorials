@@ -31,10 +31,6 @@ title: 在 C# 中建立 Excel 工作簿並在工作表中加入日期
 url: /zh-hant/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 活頁簿並在工作表中加入日期（C#）
 
 如果您需要 **以程式方式建立 Excel 活頁簿**，本教學將示範如何 **將日期寫入 Excel** 以及 **將 Excel 檔案儲存** 為 *.xlsx* 活頁簿。您將看到一個完整、可執行的範例，該範例會解析日文皇紀字串，並將產生的 `DateTime` 儲存於儲存格 A1。
@@ -228,7 +224,6 @@ class Program
 
 接下來您可以
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能進一步擴展您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您熟悉其他 API 功能，並在專案中探索替代實作方式。
@@ -236,8 +231,3 @@ class Program
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook – Wrap Columns and Save as XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

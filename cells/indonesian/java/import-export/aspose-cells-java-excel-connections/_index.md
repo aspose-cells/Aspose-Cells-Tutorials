@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Mengelola Koneksi Buku Kerja Excel
 
 ## Bevezetés
@@ -205,11 +198,3 @@ Saat bekerja dengan buku kerja besar atau sejumlah koneksi, pertimbangkan kiat b
 - Optimalkan penggunaan memori dengan segera menutup objek yang tidak digunakan.
 - Memproses data dalam potongan-potongan jika menangani kumpulan data besar.
 - Perbarui Aspose.Cells untuk Java secara berkala untuk mendapatkan manfaat peningkatan kinerja dan perbaikan bug.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

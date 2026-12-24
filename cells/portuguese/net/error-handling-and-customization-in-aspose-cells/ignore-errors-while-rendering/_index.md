@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorar erros na renderização do Excel para PDF com Aspose.Cells
 
 ## Introdução
@@ -84,11 +78,3 @@ Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/tem
 Caso ocorram comportamentos inesperados, consulte o [Fóruns de suporte Aspose](https://forum.aspose.com/c/cells/9) para orientação ou assistência.
 ### Existe uma versão de teste gratuita do Aspose.Cells disponível?
 Sim! Você pode experimentar o Aspose.Cells gratuitamente baixando-o [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Kopieer draaitabel in C# – Stapsgewijze handleiding
 url: /nl/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draaitabel kopiëren in C# – Complete Programmeergids
 
 Heb je ooit een **draaitabel** moeten **kopiëren** van het ene deel van een werkmap naar het andere, maar wist je niet hoe je dat kon doen zonder de onderliggende gegevensverbindingen te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan bij het automatiseren van Excel‑rapporten, vooral wanneer de draaitabel zich binnen een groter gegevensblok bevindt. Het goede nieuws? Met Aspose.Cells kun je de draaitabel **exact zoals deze verschijnt** kopiëren, en leer je ook hoe je **excelbereik kunt kopiëren**, **excel‑draaitabel kunt dupliceren**, en zelfs **draaitabel naar blad kunt kopiëren** met slechts een paar regels C#.
@@ -236,8 +232,3 @@ We hebben net behandeld hoe je **draaitabel** kunt **kopiëren** in C# met Aspos
 Voel je vrij om te experimenteren: wijzig de doelcoördinaten, kopieer naar een gloednieuwe werkmap, of loop over meerdere werkbladen om een geconsolideerd rapport te maken. De mogelijkheden zijn eindeloos, en met de basis die je nu hebt, kun je de code aanpassen aan vrijwel elke Excel‑automatiseringstaak.
 
 Happy coding, en moge je draaitabellen altijd perfect gesynchroniseerd blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

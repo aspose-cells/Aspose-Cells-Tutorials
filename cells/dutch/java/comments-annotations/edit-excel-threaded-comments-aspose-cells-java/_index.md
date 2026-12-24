@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bewerk Excel-threadcommentaren met Aspose.Cells in Java
 
 Excel is essentieel voor samenwerking en gegevensbeheer, maar het programmatisch bewerken van opmerkingen met een thread kan lastig zijn. Deze tutorial begeleidt je bij het gebruik van de Aspose.Cells-bibliotheek om opmerkingen met een thread efficiënt te bewerken in een Excel-bestand met Java.
@@ -161,12 +154,3 @@ Als je deze tutorial nuttig vond, probeer deze technieken dan eens in je project
 - **Gratis proefperiode**: [Probeer Aspose.Cells gratis](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

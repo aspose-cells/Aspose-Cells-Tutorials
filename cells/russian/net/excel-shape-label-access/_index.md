@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к формам и меткам Excel
 
 ## Введение
@@ -36,11 +30,3 @@
 Узнайте, как получить доступ и изменить метки объектов OLE в Excel с помощью Aspose.Cells для .NET. Простое руководство с включенными примерами кода.
 ### [Определите, является ли форма интеллектуальным искусством в Excel](./determine-smart-art-shape-excel/)
 Узнайте, как легко проверить, является ли фигура в Excel Smart Art, используя Aspose.Cells для .NET с помощью этого пошагового руководства. Идеально подходит для автоматизации задач Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

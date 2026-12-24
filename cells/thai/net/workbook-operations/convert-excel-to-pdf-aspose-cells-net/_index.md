@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงสมุดงาน Excel เป็น PDF ที่มีรูปแบบโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -180,12 +173,3 @@ workbook.Save(outputDir + "/SampleOutput2_out.pdf", opts);
 
 ## ทรัพยากร
 - **เอกสารประกอบ**:สำรวจคู่มือการใช้งานโดยละเอียดได้ที่ [เอกสารประกอบ Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

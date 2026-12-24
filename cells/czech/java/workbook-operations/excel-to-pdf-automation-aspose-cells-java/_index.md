@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace převodu z Excelu do PDF pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -165,11 +158,3 @@ Jste připraveni to vyzkoušet? Ponořte se s jistotou do automatizované manipu
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Převezměte kontrolu nad svými daty v Excelu ještě dnes s Aspose.Cells Java a užijte si sílu automatizace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

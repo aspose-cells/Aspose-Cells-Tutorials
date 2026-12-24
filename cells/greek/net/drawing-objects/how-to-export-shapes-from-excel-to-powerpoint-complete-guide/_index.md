@@ -65,10 +65,6 @@ title: Πώς να εξάγετε σχήματα από το Excel στο PowerP
 url: /el/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Σχήματα από το Excel στο PowerPoint – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε σχήματα** από ένα αρχείο Excel και να τα διατηρήσετε επεξεργάσιμα σε μια παρουσίαση PowerPoint; Δεν είστε ο μόνος. Είτε δημιουργείτε μια αλυσίδα αναφορών είτε χρειάζεστε απλώς έναν γρήγορο τρόπο να μετατρέψετε ένα υπολογιστικό φύλλο σε παρουσίαση, η δυνατότητα **convert worksheet to PowerPoint** χωρίς να χάσετε την επεξεργασιμότητα των σχημάτων μπορεί να σας εξοικονομήσει ώρες χειροκίνητης εργασίας.
@@ -274,8 +270,3 @@ Exported worksheet with editable shapes.
 - [Πώς να Εξάγετε ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Πώς να Εξάγετε Κελιά Excel ως Εικόνες Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [Πώς να Εξάγετε Γραφήματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

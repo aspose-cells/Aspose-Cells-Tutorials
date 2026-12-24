@@ -15,12 +15,6 @@ url: /ar/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة اتصالات قاعدة بيانات Excel لواجهة لوحة تحكم Excel ديناميكية باستخدام Aspose.Cells for Java
 
 في التطبيقات المعتمدة على البيانات اليوم، **إدارة اتصالات قاعدة بيانات Excel** مهارة حاسمة، خاصة عندما تريد بناء **لوحة تحكم Excel ديناميكية** تتجدد تلقائيًا من قواعد البيانات الحية. يشرح هذا البرنامج التعليمي كيفية استخدام Aspose.Cells for Java لـ **قائمة اتصالات بيانات Excel**، استرجاع **تفاصيل اتصال قاعدة البيانات**، و**تعديل معلمات اتصال قاعدة بيانات Excel** بحيث تظل لوحات التحكم محدثة دون تدخل يدوي.
@@ -205,11 +199,3 @@ for (int i = 0; i < connectionCount; i++) {
 **آخر تحديث:** 2026-03-17  
 **تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

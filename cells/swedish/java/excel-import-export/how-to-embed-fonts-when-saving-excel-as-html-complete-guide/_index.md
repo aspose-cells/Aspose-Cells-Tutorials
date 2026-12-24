@@ -54,10 +54,6 @@ title: Hur man bäddar in teckensnitt när man sparar Excel som HTML – komplet
 url: /sv/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bäddar du in teckensnitt när du sparar Excel som HTML – komplett guide
 
 Om du behöver **how to embed fonts** när du exporterar en Excel-arbetsbok till HTML, visar den här guiden de exakta stegen. Att bädda in teckensnitt garanterar att den genererade HTML-filen visar samma typografi som den ursprungliga arbetsboken, även på system som saknar de nödvändiga teckensnitten. Du kommer också att lära dig hur du **enable font embedding** med Aspose.Cells for Java, ett pålitligt sätt att **save Excel HTML** med full visuell trohet.
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man bäddar in teckensnitt när man sparar Excel till HTML med Aspose.Cells för C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Hur man använder wrapcols och bäddar in teckensnitt när man sparar Excel till HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Hur man bäddar in teckensnitt i HTML när man sparar en arbetsbok](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

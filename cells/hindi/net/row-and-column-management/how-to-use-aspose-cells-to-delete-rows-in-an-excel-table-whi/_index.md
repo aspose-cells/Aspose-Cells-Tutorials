@@ -38,10 +38,6 @@ title: Aspose.Cells का उपयोग करके Excel तालिका
 url: /hi/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use Aspose.Cells to delete rows in an Excel table while keeping the header
 
 यदि आपको **aspose cells delete rows** किसी टेबल से हटाने हैं लेकिन हेडर रो को रखना है, तो यह गाइड एक पूर्ण, चलाने योग्य समाधान दिखाती है। आप देखेंगे कि जब टेबल प्रोटेक्टेड हो तो `ListObject.DeleteRows` को सीधे कॉल करने पर क्यों विफलता आती है, और डेटा इंटेग्रिटी को नुकसान पहुँचाए बिना उस सीमा को कैसे पार किया जाए।
@@ -274,8 +270,3 @@ Modified workbook saved to: YOUR_DIRECTORY/TableProtection_Modified.xlsx
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

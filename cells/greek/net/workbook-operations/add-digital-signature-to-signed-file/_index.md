@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ψηφιακής υπογραφής σε υπογεγραμμένο αρχείο Excel
 
 ## Εισαγωγή
@@ -111,12 +105,3 @@ Console.WriteLine("AddDigitalSignatureToAnAlreadySignedExcelFile executed succes
 Αν επιχειρήσετε να προσθέσετε μια ψηφιακή υπογραφή σε ένα έγγραφο που δεν είναι ήδη υπογεγραμμένο, θα λειτουργήσει χωρίς προβλήματα, αλλά η αρχική υπογραφή δεν θα υπάρχει.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells;
 Μπορείτε να ελέγξετε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και αναφορές API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

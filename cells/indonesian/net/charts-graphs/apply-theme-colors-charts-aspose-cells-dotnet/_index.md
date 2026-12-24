@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Warna Tema dalam Rangkaian Bagan Menggunakan Aspose.Cells untuk .NET
 ## Bevezetés
 Membuat bagan yang menarik secara visual sangat penting untuk penyajian data yang efektif, dan menerapkan warna tema dapat meningkatkan visual Excel Anda secara signifikan. Jika Anda pernah kesulitan mencocokkan estetika bagan dengan skema warna perusahaan atau pribadi, tutorial ini akan membantu menyederhanakan proses menggunakan Aspose.Cells untuk .NET.
@@ -131,11 +124,3 @@ A5: Untuk pembaruan dinamis, pertimbangkan untuk menyegarkan buku kerja atau bag
 - **Ingyenes próbaverzió**: [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Forum Komunitas Aspose untuk Dukungan](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

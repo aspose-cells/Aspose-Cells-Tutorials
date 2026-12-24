@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الاحتفاظ بفواصل للصفوف الفارغة في Excel
 
 ## مقدمة
@@ -83,11 +77,3 @@ Aspose.Cells عبارة عن مكتبة قوية للعمل مع ملفات Exce
 يمكنك الرجوع إلى الدليل الشامل [التوثيق](https://reference.aspose.com/cells/net/) ومنتدى دعم المجتمع [هنا](https://forum.aspose.com/c/cells/9).
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك الحصول على ترخيص مؤقت لأغراض التقييم [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式設計方式從 Excel 儲存格取得 HTML5 字串
 
 ## 介紹
@@ -92,11 +86,3 @@ Aspose.Cells 支援多種程式語言，包括 C#、Java 和 Python。
 Aspose.Cells 針對性能進行了最佳化，可以有效地處理大型電子表格，適合企業級應用程式。
 ### 在哪裡可以找到更多使用 Aspose.Cells 的範例？  
 您可以參考完整的 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 了解更多範例和深入教學。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

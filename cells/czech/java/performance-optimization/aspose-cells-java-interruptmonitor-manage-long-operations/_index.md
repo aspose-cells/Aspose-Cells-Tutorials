@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa dlouhých operací v Javě pomocí Aspose.Cells InterruptMonitor
 
 ## Zavedení
@@ -169,12 +162,3 @@ A5: Bezproblémově se integruje prostřednictvím svého API a podporuje běžn
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 S touto příručkou jste vybaveni pro efektivní správu dlouhých operací v Javě pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

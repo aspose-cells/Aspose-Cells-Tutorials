@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuleparameter gebruiken in Smart Marker-veld Aspose.Cells
 
 ## Invoering
@@ -114,12 +108,3 @@ Ja, u kunt Aspose.Cells gratis gebruiken door een proefversie te downloaden [hie
 U kunt verschillende Excel-bestandsindelingen maken, bewerken en opslaan, waaronder XLSX, XLS, CSV en meer.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?  
 Voor ondersteuning, bezoek de [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

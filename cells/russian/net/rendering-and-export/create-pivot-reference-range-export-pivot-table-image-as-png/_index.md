@@ -26,10 +26,6 @@ title: Создать диапазон ссылок сводной таблиц�
 url: /ru/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание диапазона ссылки на сводную таблицу – Экспорт изображения сводной таблицы в PNG
 
 Нужно **создать диапазон ссылки на сводную таблицу** в рабочей книге Excel с помощью C#? Вы также можете **экспортировать изображение сводной таблицы** и **сохранить диапазон Excel в png** всего несколькими строками кода. По моему опыту, преобразование живой сводной таблицы в статическое изображение — удобный способ внедрить аналитику в отчёты, электронные письма или панели мониторинга, не перенося всю рабочую книгу.
@@ -232,8 +228,3 @@ doc.Save("YOUR_DIRECTORY/report.docx");
 Отсюда вы можете исследовать пакетный экспорт, другие форматы изображений (SVG, JPEG) или даже встраивание PNG в PDF или Word‑документы. Возможности безграничны, как только у вас есть статическая графика сводной таблицы.
 
 Есть вопросы или сложный сценарий? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

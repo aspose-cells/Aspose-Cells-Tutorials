@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De root-elementnaam van een XML-kaart in Excel vinden met Aspose.Cells voor .NET
 
 In de huidige datagedreven wereld is het efficiënt beheren en bewerken van spreadsheetgegevens cruciaal. Vaak moet u met XML-toewijzingen in Excel-bestanden werken, bijvoorbeeld om ze te integreren in andere systemen of simpelweg hun structuur te analyseren. Begrijpen hoe u specifieke details uit deze XML-toewijzingen kunt halen, zoals de naam van het hoofdelement, kan tijd besparen en uw dataverwerkingsworkflows verbeteren. Deze handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om de naam van het hoofdelement van een XML-toewijzing in Excel-bestanden te vinden, een krachtige tool die complexe spreadsheettaken vereenvoudigt.
@@ -170,11 +163,3 @@ Je hebt geleerd hoe je effectief de root-elementnaam van een XML-map kunt vinden
 - **Steun**: Voor hulp kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Implementeer deze oplossing vandaag nog in uw projecten en ontgrendel krachtige mogelijkheden voor Excel-bestandsbeheer met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

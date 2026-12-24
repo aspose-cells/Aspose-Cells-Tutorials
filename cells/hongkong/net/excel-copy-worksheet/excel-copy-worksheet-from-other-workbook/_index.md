@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 從其他工作簿複製工作表
 
 ## 介紹
@@ -149,11 +143,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員建立、操作、轉�
 
 ### 是否有任何針對 Aspose.Cells 使用者的支援？  
 絕對地！您可以透過 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

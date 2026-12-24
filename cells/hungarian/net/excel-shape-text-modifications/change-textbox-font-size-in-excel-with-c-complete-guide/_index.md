@@ -48,10 +48,6 @@ title: A szövegdoboz betűméretének módosítása Excelben C#‑val – Telje
 url: /hu/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegdoboz betűméretének módosítása Excelben C#‑vel – Teljes útmutató
 
 Szükséged van **a szövegdoboz betűméretének módosítására** egy Excel munkalapon C#‑ból? Jó helyen jársz. Akár jelentéseket generálsz, irányítópultot építesz, vagy csak egy sablont finomítasz, a szövegdoboz megjelenésének beállítása sokkal professzionálisabbá teheti a táblázatodat.
@@ -250,8 +246,3 @@ Ha egy gyors vizuális támpontot kedvelsz, képzeld el a következő diagramot:
 - [Betűméret módosítása Excelben](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Hogyan testre szabjuk a betűméretet Excel cellákban Aspose.Cells .NET használatával | Teljes útmutató](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Hogyan állítsuk be a betűstílusokat Excelben Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

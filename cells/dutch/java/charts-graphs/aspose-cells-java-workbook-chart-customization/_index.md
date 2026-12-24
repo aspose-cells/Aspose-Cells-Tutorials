@@ -56,12 +56,6 @@ url: /nl/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersen van Werkboekcreatie en Grafiekaanpassing met Aspose.Cells Java
 
 ## Introductie
@@ -232,17 +226,8 @@ A: Absoluut—grafiekobjecten bieden eigenschappen voor type, stijl, palet en in
 **Getest met:** Aspose.Cells 25.3 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde Tutorials
 
 - [Maak een Excel-werkboek met een knop met Aspose.Cells voor Java: Een uitgebreide gids](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Excel-bestand opslaan Java met Aspose.Cells – Werkboekautomatisering beheersen](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Excel-werkboeken en grafieken maken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

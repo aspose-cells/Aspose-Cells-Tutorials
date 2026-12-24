@@ -23,10 +23,6 @@ title: Aspose Cells Satırları Sil – Excel'de Başlık Satırını Koru
 url: /tr/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Excel'de Başlık Satırını Korumak
 
 Hiç bir tablodan **aspose cells delete rows** yapmayı denediniz ve başlığın kaybolduğunu fark ettiniz mi? Bu, Excel sayfalarını programlı olarak manipüle ederken yaygın bir tuzaktır. Bu rehberde, **başlık satırını koruyan**, **ilk tabloyu almayı** gösteren ve yapıyı bozmadan **Excel tablo satırlarını silen** tam, çalıştırılabilir bir çözümü adım adım inceleyeceğiz.
@@ -274,8 +270,3 @@ Bu öğreticiyi faydalı bulduysanız beğenin, ekip arkadaşlarınızla paylaş
 ---
 
 ![Aspose Cells Delete Rows Örneği – Başlık Satırı Korunmuş](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

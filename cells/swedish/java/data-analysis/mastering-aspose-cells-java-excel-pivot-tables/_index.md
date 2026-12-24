@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells för Java: Förbättra dina Excel-arbetsböcker med dynamiska pivottabeller
 
 ## Introduktion
@@ -212,11 +205,3 @@ A5: Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/
 - **Stöd**: [Gemenskapsforum](https://forum.aspose.com/c/cells/9)
 
 Lycka till med kodningen, och utforska gärna mer med Aspose.Cells för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

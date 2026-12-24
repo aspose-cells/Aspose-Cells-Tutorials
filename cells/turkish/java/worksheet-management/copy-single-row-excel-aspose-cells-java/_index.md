@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'de Tek Bir Satır Nasıl Kopyalanır
 
 ## giriiş
@@ -170,11 +163,3 @@ A5: Büyük dosyalar ve karmaşık işlemler bellek kullanımını artırabilir.
 - **Destek Forumu**: [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java hakkındaki anlayışınızı derinleştirmek ve uygulamalarınızda Excel manipülasyonunun tüm potansiyelini ortaya çıkarmak için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

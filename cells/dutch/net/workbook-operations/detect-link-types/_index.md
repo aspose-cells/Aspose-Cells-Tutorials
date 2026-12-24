@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppelingstypen in werkmap detecteren
 
 ## Invoering
@@ -90,11 +84,3 @@ Ja, u kunt bereiken maken die hele werkbladen, specifieke rijen of specifieke ko
 Zorg ervoor dat uw Excel-bestand hyperlinks bevat en dat u naar het juiste bereik in het werkblad verwijst.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 De [documentatie](https://reference.aspose.com/cells/net/) is een fantastische bron om meer te leren over de functies ervan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualización de la hoja de trabajo
 
 ## Introducción
@@ -80,11 +74,3 @@ Aprenda a eliminar paneles de hojas de cálculo usando Aspose.Cells para .NET en
 Aprenda a dividir paneles de hojas de cálculo con Aspose.Cells para .NET con una guía paso a paso. Ideal para mejorar el análisis de datos y la personalización de vistas.
 ### [Aplicar factor de zoom a la hoja de cálculo](./apply-zoom-factor/)
 Aprenda a ajustar el zoom de las hojas de cálculo de Excel con Aspose.Cells para .NET. Guía paso a paso para mejorar la legibilidad y la presentación de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách tạo mảng trong Excel bằng C# – Hướng dẫn từng bướ
 url: /vi/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo mảng trong Excel bằng C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi **cách tạo mảng** trong Excel bằng C# mà không phải mất hàng giờ lục lọi tài liệu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một vùng spill động, một giá trị lượng giác nhanh, hoặc chỉ đơn giản là một tệp XLSX sạch sẽ được lưu vào đĩa. Trong hướng dẫn này, chúng ta sẽ giải quyết vấn đề ngay lập tức—bằng cách xây dựng một workbook nhỏ viết công thức mảng mở rộng, chèn tính toán cotangent, và lưu mọi thứ dưới dạng tệp XLSX.  
@@ -208,8 +204,3 @@ Vậy là bạn đã có—**cách tạo mảng** trong Excel bằng C# từ đ�
 4. Lưu kết quả bằng `SaveFormat.Xlsx` để có tệp có thể đọc được trên mọi nền tảng.
 
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

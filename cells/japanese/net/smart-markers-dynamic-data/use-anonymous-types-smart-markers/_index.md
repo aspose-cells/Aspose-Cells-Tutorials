@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートマーカーで匿名型を使用する Aspose.Cells
 
 ## 導入
@@ -120,12 +114,3 @@ Aspose.Cells は有料製品ですが、無料トライアルでその機能を�
 XLS、XLSX、CSV など、幅広いファイル形式をサポートしています。
 ### Aspose.Cells の詳細情報はどこで入手できますか?
 詳細については、 [ドキュメント](https://reference.aspose.com/cells/net/) または、 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

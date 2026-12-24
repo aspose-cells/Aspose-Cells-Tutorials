@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式设置可缩放列宽
 
 ## 介绍
@@ -103,11 +97,3 @@ Aspose.Cells 是一个用于在 .NET 应用程序中管理 Excel 文件的综合
 除了 HTML，您还可以将 Excel 文件转换为 XLSX、CSV、PDF 等格式！
 ### 我如何获得 Aspose.Cells 的支持？
 您可以通过访问 Aspose 获得支持 [论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

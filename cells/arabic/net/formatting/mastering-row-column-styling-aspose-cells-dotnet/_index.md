@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق الصفوف والأعمدة في Excel باستخدام Aspose.Cells .NET: دليل شامل للمطورين
 ## مقدمة
 هل ترغب في تغيير طريقة تنسيق الصفوف والأعمدة في ملفات Excel باستخدام C#؟ هل سئمت من مهام التنسيق اليدوية المتكررة التي تؤثر سلبًا على إنتاجيتك؟ هذا الدليل الشامل يحل هذه المشكلة تمامًا بالاستفادة من قوة Aspose.Cells لـ .NET. بإتقان هذه الأداة، يمكنك أتمتة عمليات التنسيق بسهولة.
@@ -161,11 +154,3 @@ A5: استخدم إمكانيات معالجة البيانات الخاصة ب�
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak používat Expand v Javě – Kompletní průvodce Excel
 url: /cs/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat funkci EXPAND v Javě – kompletní průvodce pro Excel
 
 Už jste se někdy zamýšleli **jak používat expand**, když automatizujete Excel pomocí Javy? Nejste jediní – vývojáři se neustále ptají, jak rozšířit pole do řádků bez psaní nekonečných smyček. Dobrou zprávou je, že to můžete udělat jedním vzorcem a Java kód, který tento vzorec vloží do sešitu, je překvapivě krátký.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

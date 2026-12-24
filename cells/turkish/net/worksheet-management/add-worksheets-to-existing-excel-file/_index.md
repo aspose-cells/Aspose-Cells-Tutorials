@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak mevcut Excel dosyasına çalışma sayfaları ekleyin
 
 ## giriiş
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 Lisanslı bir sürüm üzerinde çalışıyorsanız, kütüphanenin tüm potansiyelini ortaya çıkarmak için lisansınızı uygulayın. Geçici lisanslama için, kontrol edin [bu bağlantı](https://purchase.aspose.com/temporary-license/).
 
-
 ## Paketleri İçe Aktar
 
 Koda dalmadan önce, dosya işleme için gerekli Aspose.Cells paketini ve System.IO'yu içe aktardığınızdan emin olun.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Her şeyin nasıl bir araya geldiğini anlamanıza yardımcı olmak için süreci net adımlara bölelim.
-
 
 ## Adım 1: Dosya Yolunu Tanımlayın
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 Bu dizin, sizin nerede olduğunuzu göstermelidir. `book1.xls` dosya kaydedilir. Yoldan emin değilseniz, mutlak yolu kullanın (örneğin, `C:\\Users\\YourName\\Documents\\`).
 
-
 ## Adım 2: Excel Dosyasını FileStream Olarak Açın
 
 Mevcut bir Excel dosyasıyla çalışmak için onu bir Excel dosyası olarak açın. `FileStream`Bu, Aspose.Cells'in dosya verilerini okumasını ve düzenlemesini sağlar.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 Burada, `FileMode.Open` programa dosya varsa dosyayı açmasını söyler. `book1.xls` Hatalardan kaçınmak için dizininize doğru bir şekilde adlandırılmış ve yerleştirilmiştir.
-
 
 ## Adım 3: Çalışma Kitabı Nesnesini Örneklendirin
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 Şimdi, `workbook` Excel dosyanızı değişikliklere hazır halde tutar.
 
-
 ## Adım 4: Çalışma Kitabına Yeni Bir Çalışma Sayfası Ekleyin
 
 Çalışma kitabı örneği oluşturulduktan sonraki adım yeni bir çalışma sayfası eklemektir. Burada, Aspose.Cells kolay bir `Add()` Bunu ele almanın yöntemi.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 The `Add()` metodu, yeni eklenen çalışma sayfasının dizinini döndürür; bu dizini kullanarak çalışma sayfasına erişebilir ve çalışma sayfasını değiştirebilirsiniz.
-
 
 ## Adım 5: Dizin ile Yeni Eklenen Çalışma Sayfasına Erişim
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 Burada, `worksheet` çalışma kitabınızdaki yeni boş sayfanızı temsil eder.
 
-
 ## Adım 6: Yeni Çalışma Sayfasını Yeniden Adlandırın
 
 Çalışma sayfasına isim vermek, özellikle birden fazla sayfayla uğraşırken organizasyona yardımcı olabilir. İsmi şu şekilde ayarlayın: `Name` mülk.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 Projenizin bağlamına uygun anlamlı bir isim vermekten çekinmeyin.
-
 
 ## Adım 7: Değiştirilen Excel Dosyasını Kaydedin
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 Bunu şu şekilde kaydediyorum: `output.out.xls` orijinal dosyayı dokunulmadan tutar. Mevcut dosyanın üzerine yazmak istiyorsanız, giriş dosyasıyla aynı dosya adını kullanmanız yeterlidir.
 
-
 ## Adım 8: FileStream'i kapatın
 
 Son olarak kaynakları serbest bırakmak için FileStream'i kapatın.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 Özellikle büyük dosyalarla veya bir programda birden fazla akışla çalışıyorsanız, bellek sızıntılarını önlemek için akışı kapatmak önemlidir.
-
 
 ## Çözüm
 
@@ -165,11 +149,3 @@ Evet, kullanarak bir parola belirleyebilirsiniz `workbook.Settings.Password = "y
 
 ### Aspose.Cells CSV veya PDF gibi diğer dosya formatlarını destekliyor mu?
 Evet, Aspose.Cells CSV, PDF, HTML ve daha fazlası dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

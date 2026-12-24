@@ -20,10 +20,6 @@ title: Excel を PowerPoint にエクスポートする方法 – ステップ�
 url: /ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PowerPoint にエクスポートする方法 – 完全チュートリアル
 
 美しいチャートを静的な画像に変換せずに **Excel を PowerPoint にエクスポートする方法** を考えたことがありますか？ あなただけではありません。多くのレポートパイプラインでは、**Excel を PowerPoint に変換する** 必要性が日々発生しており、従来のコピー＆ペーストの手法ではレイアウトが崩れたり、チャートデータがロックされたりします。  
@@ -180,8 +176,3 @@ pres.Save(@"YOUR_DIRECTORY\FinalPresentation.pptx", SaveFormat.Pptx);
 ---
 
 *コーディングを楽しんでください！ **Excel を PowerPoint として保存** 中に問題が発生した場合は、下にコメントを残すか、最新情報については Aspose.Cells のドキュメントをご確認ください。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wykrywanie i rozdzielanie połączonych komórek w programie Excel za pomocą Aspose.Cells dla platformy .NET
 ## Przewodnik po zarządzaniu zasięgiem
 
@@ -149,11 +142,3 @@ Przed eksportem należy zastosować powyższą logikę, aby mieć pewność, że
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ulepsz zarządzanie plikami Excela dzięki Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

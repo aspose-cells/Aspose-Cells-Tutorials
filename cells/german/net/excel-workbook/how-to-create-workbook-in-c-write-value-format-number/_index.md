@@ -24,10 +24,6 @@ title: Wie man eine Arbeitsmappe in C# erstellt – Wert schreiben & Zahl format
 url: /de/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Workbook in C# erstellt – Wert schreiben & Zahlen formatieren
 
 Ein Workbook in C# zu erstellen ist eine gängige Aufgabe, wenn Sie Excel‑Dateien on the fly generieren müssen. In diesem Leitfaden zeigen wir Ihnen, wie Sie einen Wert in eine Zelle schreiben und die Zellzahl formatieren, sodass das endgültige Blatt professionell aussieht.
@@ -226,8 +222,3 @@ Sie wissen jetzt, **wie man ein Workbook** in C# erstellt, **Wert in Zelle schre
 Als Nächstes könnten Sie **format cell number** für Daten, Prozentsätze oder bedingte Formatierung erkunden – jedes baut auf den gleichen Prinzipien auf, die wir behandelt haben. Tauchen Sie in die Aspose.Cells‑Dokumentation für weiterführende Styling‑Optionen ein oder versuchen Sie, mehrere Arbeitsblätter zu einem einzigen Workbook zu kombinieren, um reichhaltigere Berichte zu erstellen.
 
 Viel Spaß beim Coden, und denken Sie daran: Ein gut formatiertes Tabellenblatt ist nur
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

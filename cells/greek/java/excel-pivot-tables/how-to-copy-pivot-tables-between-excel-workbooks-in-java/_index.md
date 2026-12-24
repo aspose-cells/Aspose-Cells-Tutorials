@@ -65,10 +65,6 @@ title: Πώς να αντιγράψετε δυναμικούς πίνακες μ
 url: /el/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε πίνακες Pivot μεταξύ βιβλίων εργασίας Excel σε Java
 
 Αν χρειάζεστε **how to copy pivot** πίνακες από ένα αρχείο Excel σε άλλο, αυτός ο οδηγός σας παρέχει μια έτοιμη προς εκτέλεση λύση. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε ακριβώς ποιες κλήσεις API διατηρούν τον ορισμό του pivot ενώ αντιγράφετε το εύρος δεδομένων.
@@ -261,8 +257,3 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 - [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Πώς να αντιγράψετε πολλαπλές στήλες στο Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Αντιγραφή εικόνων μεταξύ φύλλων στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

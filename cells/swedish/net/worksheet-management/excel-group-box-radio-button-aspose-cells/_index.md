@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera grupprutor och radioknappskontroller i Excel med Aspose.Cells för .NET
 
 Att skapa interaktiva formulär i Excel kan avsevärt öka effektiviteten vid datainmatning genom att möjliggöra strukturerad inmatning från användare. Med Aspose.Cells för .NET kan du sömlöst lägga till grupprutekontroller och radioknappar i dina Excel-kalkylblad. Den här omfattande guiden guidar dig genom processen med C#.
@@ -146,11 +139,3 @@ Genom att följa den här guiden har du lärt dig hur du förbättrar dina Excel
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

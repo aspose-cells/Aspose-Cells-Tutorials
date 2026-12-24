@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 내장 숫자 형식을 프로그래밍 방식으로 사용하기
 
 ## 소개
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 당신은 사용할 수 있습니다 `Range` 여러 셀을 선택하고 모든 셀에 스타일을 한 번에 적용합니다.
 ### Aspose.Cells를 사용하려면 Microsoft Excel을 설치해야 합니까?
 아니요, Aspose.Cells는 Microsoft Excel과 독립적으로 작동하므로 컴퓨터에 Excel을 설치할 필요가 없습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

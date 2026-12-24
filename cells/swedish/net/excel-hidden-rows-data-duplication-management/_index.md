@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dolda rader och datadupliceringshantering i Excel
 
 ## Introduktion
@@ -36,11 +30,3 @@ Nu ska vi prata om dataduplicering, ett vanligt men ofta förbisedd problem. Har
 Upptäck hur du hämtar dolda radindex efter att du uppdaterat Auto Filter i Excel med Aspose.Cells för .NET. Förenkla din datahantering.
 ### [Byt automatiskt namn på duplicerade kolumner vid export av Excel-data](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Byt automatiskt namn på duplicerade kolumner i Excel med Aspose.Cells för .NET! Följ vår steg-för-steg-guide för att enkelt effektivisera dina dataexporter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

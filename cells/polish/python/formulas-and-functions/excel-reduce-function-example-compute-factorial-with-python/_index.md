@@ -31,10 +31,6 @@ title: 'Przykład funkcji REDUCE w Excelu: Obliczanie silni w Pythonie'
 url: /pl/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład funkcji Excel REDUCE: Obliczanie silni w Pythonie
 
 Zastanawiałeś się kiedyś, jak uzyskać czysty **przykład funkcji Excel REDUCE** bez walki z makrami VBA? Nie jesteś sam. W tym przewodniku przejdziemy przez użycie funkcji REDUCE razem z funkcją SEQUENCE, aby obliczyć silnię — wszystko z poziomu skryptu Pythona, który komunikuje się z arkuszem Excel.
@@ -157,8 +153,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak używać funkcji Excel IF](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Jak używać funkcji Excel IF](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Jak używać funkcji Excel IF](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

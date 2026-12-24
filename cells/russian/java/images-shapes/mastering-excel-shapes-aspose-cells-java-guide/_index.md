@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение фигур Excel в Java с помощью Aspose.Cells: полное руководство
 
 ## Введение
@@ -192,11 +185,3 @@ Aspose.Cells Java невероятно универсален. Вот неско
 - **Бесплатная пробная версия**: Начните экспериментировать с бесплатной пробной версией уже сегодня.
 - **Временная лицензия**: Подайте заявку на временный полный доступ к функциям.
 - **Форум поддержки**: Присоединяйтесь к обсуждениям и ищите помощь по [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

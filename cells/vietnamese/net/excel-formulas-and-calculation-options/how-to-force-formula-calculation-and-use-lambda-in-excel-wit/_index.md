@@ -55,10 +55,6 @@ title: Cách buộc tính toán công thức và sử dụng lambda trong Excel 
 url: /vi/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách buộc tính toán công thức và sử dụng lambda trong Excel với C#
 
 Nếu bạn cần **buộc tính toán công thức** trong một workbook Excel từ C#, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Khi kết thúc tutorial, bạn sẽ biết cách **tạo spill range trong Excel**, **sử dụng lambda trong Excel**, và làm việc với **các hàm mảng động C#** bằng thư viện Aspose.Cells.
@@ -217,8 +213,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantı ve Yapılandırma İşlemleri
 
 ## giriiş
@@ -31,11 +25,3 @@ Aspose.Cells for .NET kullanarak Excel'de belge özelliklerinin içeriğe nasıl
 
 ### [GridJsOptions Örneği Oluştur – Grid Seçeneklerini JavaScript ile Yapılandır](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 GridJsOptions nesnesi oluşturup, JavaScript'te grid seçeneklerini nasıl yapılandıracağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

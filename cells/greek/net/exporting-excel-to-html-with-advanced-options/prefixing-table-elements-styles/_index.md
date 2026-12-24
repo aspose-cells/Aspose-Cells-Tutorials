@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προθέματος σε στυλ στοιχείων πίνακα με επιλογές αποθήκευσης HTML
 
 ## Εισαγωγή
@@ -105,11 +99,3 @@ Console.WriteLine("PrefixTableElementsStylesWithHtmlSaveOptions_TableCssIdProper
 Απολύτως! Μπορείτε να πάρετε ένα [δωρεάν δοκιμή εδώ](https://releases.aspose.com/) για να δοκιμάσετε τη βιβλιοθήκη.
 ### Μπορώ να δημοσιεύσω ερωτήσεις σχετικά με το Aspose.Cells;  
 Ναι, μπορείτε να λάβετε υποστήριξη από την κοινότητα δημοσιεύοντας τις ερωτήσεις σας στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

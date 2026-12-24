@@ -24,10 +24,6 @@ title: Skapa Excel‑arbetsbok med formaterad tabell – Steg‑för‑steg‑gu
 url: /sv/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok – Komplett programmeringshandledning
 
 Har du någonsin behövt **skapa excel workbook** som ser professionell ut direkt från koden? Kanske hämtar du data från en databas och vill att datumen ska visas i rätt format utan att behöva justera i Excel senare. Det är ett vanligt smärtpunkts‑scenario—särskilt när resultatet hamnar i en kunds inkorg och de förväntar sig att allt är färdigt att använda.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Du har nu ett komplett, end‑to‑end‑recept för att **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel** och **format excel cells date**—allt på under ett dussin rader C#‑kod. Metoden är snabb, pålitlig och håller formateringsaspekterna i koden, så att det färdiga kalkylbladet är redo för affärsanvändare så snart de öppnar det.
 
 Redo för nästa utmaning? Prova att lägga till villkorsstyrd formatering, infoga diagram, eller konvertera 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

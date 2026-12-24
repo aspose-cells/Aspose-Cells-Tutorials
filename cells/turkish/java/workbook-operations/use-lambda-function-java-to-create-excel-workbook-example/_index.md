@@ -38,10 +38,6 @@ title: Lambda Fonksiyonu Java Kullanarak Excel Çalışma Kitabı Oluşturma Ör
 url: /tr/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lambda Fonksiyon Java Kullanarak Excel Çalışma Kitabı Oluşturma Örneği
 
 Excel çalışma kitabı oluşturmak için **use lambda function java** kullanmak ister misiniz? Bu öğreticide, dosyayı oluşturmanın yanı sıra **use expand function excel**, **use reduce function excel** ve **calculate array functions excel** nasıl kullanılacağını tek bir, kolay‑takip edilebilir komut dosyasında gösteren Aspose.Cells kullanarak eksiksiz bir örnek üzerinden ilerleyeceğiz.
@@ -183,8 +179,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose Cells Nasıl Kullanılır – Java için Excel Motoru Öğreticileri](/cells/english/java/calculation-engine/)
 - [Aspose.Cells Java ile Excel'de Özel SUM Fonksiyonu&#58; Hesaplamalarınızı Geliştirin](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Aspose.Cells'i Java'da Excel Dilimleyici Otomasyonu için Nasıl Kullanılır](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

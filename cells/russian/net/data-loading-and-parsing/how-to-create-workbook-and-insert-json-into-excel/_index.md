@@ -24,10 +24,6 @@ title: Как создать рабочую книгу и вставить JSON 
 url: /ru/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу и вставить JSON в Excel
 
 Когда‑нибудь задумывались **как создать рабочую книгу**, уже содержащую нужные данные, без ручного копирования‑вставки строк? Возможно, у вас есть JSON‑полезная нагрузка, получаемая от веб‑сервиса, и вы хотите увидеть её сразу в листе Excel. В этом руководстве мы пошагово разберём именно это — **как создать рабочую книгу**, загрузить JSON в Excel и даже настроить параметры SmartMarker, чтобы массивы вели себя так, как вы ожидаете.
@@ -210,8 +206,3 @@ namespace JsonToExcelDemo
 Есть вопросы или интересный кейс, которым хотите поделиться? Оставляйте комментарий ниже, и давайте поддерживать разговор. Приятного кодинга!  
 
 ![how to create workbook illustration](workbook-json.png){alt="пример создания рабочей книги"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Jak używać SEQUENCE w C# – Tworzenie skoroszytu Excel
 url: /pl/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać SEQUENCE w C# – Tworzenie skoroszytu Excel
 
 Zastanawiałeś się kiedyś **jak używać SEQUENCE**, aby wyświetlić listę liczb w arkuszu Excel z C#? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz pulpit nawigacyjny raportów, zasilasz siatkę danych, czy po prostu potrzebujesz szybkiego sposobu generowania identyfikatorów, opanowanie tej sztuczki oszczędza ci ręczne pisanie pętli.
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

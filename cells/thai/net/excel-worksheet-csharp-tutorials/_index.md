@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แบบฝึกหัด Excel C#
 
 ## การแนะนำ
@@ -40,11 +34,3 @@
 | [รับแผ่นงาน Excel ตามชื่อบทช่วยสอน C#](./get-excel-worksheet-by-name-csharp-tutorial/) | เข้าถึงเวิร์กชีต Excel ตามชื่อใน C# พร้อมคำแนะนำทีละขั้นตอนโดยใช้ Aspose.Cells สำหรับ .NET เพื่อประสิทธิภาพโค้ดที่ดีขึ้น  
 | [สร้างแผ่นงานใหม่ใน C# – คู่มือฉบับสมบูรณ์สำหรับสูตรอาร์เรย์แบบไดนามิก](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | เรียนรู้วิธีสร้างแผ่นงานใหม่ใน Excel ด้วย C# พร้อมสูตรอาร์เรย์แบบไดนามิกโดยใช้ Aspose.Cells สำหรับ .NET  
 | [สร้างแผ่นงานจากรายการ – คำแนะนำเทมเพลต Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | เรียนรู้วิธีสร้างแผ่นงานหลายแผ่นจากรายการข้อมูลโดยใช้เทมเพลต Excel ใน C# ด้วย Aspose.Cells  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

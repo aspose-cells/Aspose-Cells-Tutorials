@@ -35,10 +35,6 @@ title: 如何在 C# 中使用 Aspose.Cells 將 Excel 儲存為 DOCX
 url: /zh-hant/java/integration-interoperability/how-to-save-excel-as-docx-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 C# 中將 Excel 儲存為 DOCX
 
 如果您需要 **將 Excel 儲存為 DOCX**，本指南將逐步說明在 C# 中所需的精確步驟。無論您想 **將 Excel 轉換為 Word** 以便後續編輯，或是將 Excel 圖表嵌入 Word 報告中，以下解決方案都能以最少的程式碼處理這兩種情況。
@@ -240,8 +236,6 @@ class Program
 
 ### 預期的主控台輸出
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術緊密相關的主題，並在此基礎上進一步說明 API 功能與替代實作方式。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中掌握更多技巧。
@@ -249,8 +243,3 @@ class Program
 - [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

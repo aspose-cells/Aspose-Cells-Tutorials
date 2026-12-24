@@ -57,10 +57,6 @@ title: Πώς να εξάγετε το φύλλο εργασίας σε CSV με
 url: /el/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή φύλλου εργασίας σε CSV με ακρίβεια σε Java
 
 Αν χρειάζεστε **export worksheet to CSV** ενώ ελέγχετε τον αριθμό των σημαντικών ψηφίων, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells for Java. Θα μάθετε πώς να φορτώσετε ένα αρχείο Excel, να ορίσετε την επιθυμητή ακρίβεια και **save workbook as CSV** σε μερικά απλά βήματα.
@@ -224,8 +220,3 @@ workbook.save("largeFile.csv", SaveFormat.CSV, exportOptions);
 - [Πώς να Φορτώσετε και να Αποθηκεύσετε Excel ως CSV Χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Πώς να Εξάγετε CSV με Java – Ορισμός Σημαντικών Ψηφίων & Εξαγωγή Περιοχής σε CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Περικοπή & Αποθήκευση Αρχείων Excel ως CSV Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

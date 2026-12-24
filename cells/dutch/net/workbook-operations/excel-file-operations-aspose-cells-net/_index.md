@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestandsbewerkingen onder de knie krijgen met Aspose.Cells .NET: openen, openen, sorteren en opslaan
 
 ## Invoering
@@ -243,11 +236,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden kunt opene
 - **Ondersteuningsforum:** [Aspose.Cells-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door Aspose.Cells te integreren in uw .NET-projecten, krijgt u een robuuste toolset voor Excel-bestandsbeheer die de productiviteit en gegevensverwerking aanzienlijk kan verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp XLS
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Mặc dù bạn có thể sử dụng Aspose.Cells với bản dùng thử miễ
 Có, Aspose.Cells được tối ưu hóa về hiệu suất và có thể xử lý hiệu quả các tập dữ liệu lớn.
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Bạn có thể tham khảo tài liệu [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

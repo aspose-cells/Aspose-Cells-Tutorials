@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการโหลดและพิมพ์สมุดงาน Excel ในรูปแบบ TIFF โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -180,12 +173,3 @@ catch (Exception ex)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 อย่าลังเลที่จะติดต่อเราทางฟอรัมหากคุณมีคำถามเพิ่มเติมหรือต้องการความช่วยเหลือเกี่ยวกับ Aspose.Cells สำหรับ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

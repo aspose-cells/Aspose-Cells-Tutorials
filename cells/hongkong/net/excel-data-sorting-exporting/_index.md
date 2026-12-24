@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 資料排序與匯出
 
 ## 介紹
@@ -36,11 +30,3 @@
 在本綜合教學中學習如何使用 Aspose.Cells for .NET 的自訂排序清單對 Excel 中的資料進行排序。
 ### [將儲存格的 HTML 字串值匯出到 Excel 中的資料表](./export-html-string-value-of-cells-to-datatable-in-excel/)
 透過簡單的逐步教學來了解如何使用 Aspose.Cells for .NET 將 HTML 字串值從 Excel 儲存格匯出到 DataTable。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

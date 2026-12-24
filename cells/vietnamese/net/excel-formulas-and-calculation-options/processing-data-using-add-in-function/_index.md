@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý dữ liệu bằng hàm Add-In trong Excel
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Chắc chắn rồi! Bạn có thể dùng thử Aspose.Cells miễn phí [đây
 Bạn có thể tìm thấy sự hỗ trợ cho Aspose.Cells thông qua [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể mua Aspose.Cells ở đâu?
 Bạn có thể mua Aspose.Cells trực tiếp từ trang web [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

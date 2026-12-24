@@ -25,10 +25,6 @@ title: एक्सेल को HTML में निर्यात करे�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – C# में Frozen Rows को सुरक्षित रखें
 
 क्या आपको कभी **export Excel to HTML** करने की ज़रूरत पड़ी है और यह सोचते रहे हैं कि वह फ्रीज़्ड रोज़ जो आपने घंटों सेट किए थे, रूपांतरण के बाद भी बचेंगे? आप अकेले नहीं हैं। कई रिपोर्टिंग डैशबोर्ड्स में सबसे ऊपर की रोज़ स्क्रॉल करते समय पिन्ड रहती हैं, और HTML व्यू में वह लेआउट खोना एक वास्तविक समस्या है।  
@@ -204,8 +200,3 @@ namespace ExcelToHtmlExport
 अब आप आगे अन्वेषण कर सकते हैं—शायद पूरे फ़ोल्डर को बैच‑प्रोसेस करें, अपनी CSS इंजेक्ट करें, या HTML को बड़े रिपोर्टिंग पोर्टल में एम्बेड करें। वही पैटर्न किसी भी .NET प्रोजेक्ट में **save workbook as html** के लिए काम करता है, चाहे आप डेस्कटॉप यूटिलिटी बना रहे हों या क्लाउड सर्विस।
 
 यदि आपके पास चार्ट, इमेज, या एक्सपोर्ट के दौरान संवेदनशील डेटा की सुरक्षा से संबंधित प्रश्न हैं, तो टिप्पणी छोड़ें या हमारे संबंधित ट्यूटोरियल देखें **convert xlsx to html** कस्टम स्टाइलिंग के साथ और **export excel with freeze** मल्टी‑शीट वर्कबुक के लिए। कोडिंग का आनंद लें, और Excel से वेब तक का सुगम संक्रमण अनुभव करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

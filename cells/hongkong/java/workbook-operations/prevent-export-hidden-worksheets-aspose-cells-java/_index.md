@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 防止匯出隱藏工作表
 
 在當今數據驅動的世界中，以程式設計方式高效管理 Excel 文件對於企業和開發人員至關重要。本教學將指導您使用 Aspose.Cells for Java 防止從 Excel 檔案匯出隱藏的工作表，確保輸出乾淨。
@@ -177,11 +170,3 @@ A5：當然。 Aspose.Cells 有效地管理和匯出具有複雜公式計算的�
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference。aspose.com/cells/java/).
 - **下載**：從以下位置取得 Aspose.Cells 的最新版本 [發布](https://releases。aspose.com/cells/java/).
 - **購買**：如需完全存取權限，請考慮透過以下方式購買許可證 [Aspose 購買](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C# में Excel से PDF बनाएं – चरण-दर-चर
 url: /hi/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel से PDF बनाएं – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **Excel से PDF बनाना** पड़ा है लेकिन यह नहीं पता था कि कौन सा लाइब्रेरी या सेटिंग चुनें? आप अकेले नहीं हैं। कई ऑफिस‑ऑटोमेशन प्रोजेक्ट्स में बॉस एक‑क्लिक एक्सपोर्ट चाहता है, और डेवलपर विश्वसनीय समाधान के लिए दस्तावेज़ों में खोज करता रहता है।
@@ -216,8 +212,3 @@ else
 * **Combining PDFs** – कन्वर्ज़न के बाद, कई PDFs को **Aspose.Pdf** से मिलाकर एक रिपोर्ट बनाएं।
 
 उन्नत `PdfSaveOptions` के साथ प्रयोग करने में संकोच न करें, या यदि कोई समस्या आती है तो टिप्पणी छोड़ें। कोडिंग का आनंद लें, और स्प्रेडशीट्स को परिष्कृत PDFs में बदलने की सरलता का आनंद उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

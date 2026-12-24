@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation du filtre automatique en .NET C# avec Aspose.Cells : guide complet
 
 ## Introduction
@@ -150,11 +143,3 @@ Prêt à mettre vos compétences à l'épreuve ? Essayez de mettre en pratique 
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 
 Plongez dans la gestion automatisée des données Excel et améliorez votre productivité dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

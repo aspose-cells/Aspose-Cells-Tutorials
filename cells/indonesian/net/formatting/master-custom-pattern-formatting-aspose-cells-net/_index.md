@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Pemformatan Pola Kustom di Aspose.Cells untuk .NET: Tingkatkan Laporan Excel
 
 ## Bevezetés
@@ -172,12 +165,3 @@ Pertimbangkan untuk bereksperimen dengan format lain, mengeksplorasi opsi integr
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/cells/net/)
 
 Kami harap panduan ini meningkatkan kemampuan Anda untuk menggunakan Aspose.Cells for .NET secara efektif. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

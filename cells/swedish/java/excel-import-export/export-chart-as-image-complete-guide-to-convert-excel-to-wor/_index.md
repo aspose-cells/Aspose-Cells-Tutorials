@@ -55,10 +55,6 @@ title: Exportera diagram som bild – Komplett guide för att konvertera Excel t
 url: /sv/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera diagram som bild – Komplett guide för att konvertera Excel till Word
 
 Har du någonsin undrat hur man exporterar diagram som bild från en Excel-arbetsbok och placerar den direkt i ett Word-dokument? Du är inte ensam—utvecklare frågar ständigt, “Hur exporterar jag diagram från XLSX och bäddar in det i DOCX utan att förlora kvalitet?”
@@ -226,8 +222,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Konvertera Excel‑diagram till bild med Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [Hur man skapar Excel‑diagram med trendlinje och exporterar till bild med Aspose.Cells för Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Konvertera Excel‑cirkeldiagram till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

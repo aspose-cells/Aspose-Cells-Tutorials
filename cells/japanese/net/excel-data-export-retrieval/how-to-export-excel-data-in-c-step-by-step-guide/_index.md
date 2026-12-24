@@ -23,10 +23,6 @@ title: C#でExcelデータをエクスポートする方法 – ステップバ�
 url: /ja/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelデータをエクスポートする方法 – 完全プログラミングガイド
 
 元の書式を失わずに **Excel データをエクスポートする方法** を考えたことはありませんか？ コピー＆ペーストだけで試したら、日付が “44728” のように表示されたり、列ヘッダーが欠落したりした経験があるかもしれません。イライラしますよね。この記事では、Excel ワークシートを読み込み、数値書式を保持し、列名付きでエクスポートし、必要な行だけを抽出する、クリーンでエンドツーエンドな手順をご紹介します。
@@ -273,8 +269,3 @@ namespace ExcelExportDemo
 次のステップに挑戦してみませんか？ 元の数値書式を保ったまま CSV へ直接エクスポートしたり、`DataTable` を Entity Framework Core のコンテキストに渡して一括データベース挿入を行うなど、ここで学んだ基礎を応用できます。
 
 もし本ガイドが役に立ったら
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

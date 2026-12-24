@@ -52,10 +52,6 @@ title: C#でExcelをHTMLにエクスポート – 完全プログラミングガ
 url: /ja/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel を HTML にエクスポート – 完全プログラミングガイド
 
 フォーマットが崩れることにイライラしながら **Excel を HTML にエクスポート** したいと思ったことはありませんか？ あなただけではありません。レポートポータルを構築している場合や、スプレッドシートのデータをウェブページに埋め込む簡単な方法が必要な場合、`.xlsx` ファイルをきれいな HTML に変換できれば、時間の大幅な節約になります。
@@ -255,8 +251,3 @@ HTML には `excel_` プレフィックスが付いた CSS クラスが含まれ
 - [Aspose.Cells for .NET を使用した Excel の HTML エクスポート：完全ガイド](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用したグリッドライン付き Excel の HTML エクスポート方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel ワークブックおよびワークシートプロパティの HTML エクスポート](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

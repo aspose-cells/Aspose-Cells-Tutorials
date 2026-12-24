@@ -57,10 +57,6 @@ title: Chuyển đổi tệp Excel sang HTML – Hướng dẫn đầy đủ v�
 url: /vi/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Tệp Excel Sang HTML – Hướng Dẫn Đầy Đủ Với Nhúng Phông
 
 Bạn đã bao giờ cần **convert Excel file to HTML** nhưng lo lắng rằng phông chữ sẽ hiển thị không đúng trong trình duyệt? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, bố cục trong Excel hoàn hảo, nhưng khi xuất ra HTML lại sử dụng phông chữ chung, làm phá vỡ thiết kế.  
@@ -264,7 +260,6 @@ Có tệp Excel khó xử lý? Để lại bình luận bên dưới, chúng tô
 
 ![Convert Excel file to HTML example output](https://example.com/images/convert-excel-to-html.png "convert excel file to html")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -272,8 +267,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển Đổi Excel sang HTML Sử Dụng Aspose.Cells Java: Hướng Dẫn Từng Bước](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Chuyển Đổi Excel sang HTML với Tooltip Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Xuất Bình Luận Khi Lưu Tệp Excel Sang HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

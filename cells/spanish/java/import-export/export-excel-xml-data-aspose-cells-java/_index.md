@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar datos XML desde Excel con Aspose.Cells en Java
 
 ## Introducción
@@ -153,11 +146,3 @@ Considere explorar funcionalidades adicionales como leer, modificar o guardar ar
 - **Compra**:Adquirir una licencia comercial a través de [Compra de Aspose](https://purchase.aspose.com/buy) para acceso completo al producto.
 - **Prueba gratuita**:Comience con una prueba gratuita para evaluar las funciones en [Pruebas gratuitas de Aspose](https://releases.aspose.com/cells/java/).
 - **Licencia temporal**:Obtener una licencia temporal de [Licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

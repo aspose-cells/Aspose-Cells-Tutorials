@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение встроенных числовых форматов в Aspose.Cells для .NET
 
 В современном мире, управляемом данными, программирование и управление файлами Excel является важнейшим навыком для разработчиков. Если вам поручено форматировать числа в файле Excel с помощью C#, то это всеобъемлющее руководство по внедрению встроенных числовых форматов с помощью Aspose.Cells для .NET станет для вас идеальным решением. Это руководство проведет вас через настройку и использование Aspose.Cells для настройки числовых дисплеев, гарантируя, что представление ваших данных будет как точным, так и визуально привлекательным.
@@ -175,11 +168,3 @@ A: Для более сложных задач форматирования из
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии от [Загрузки Aspose](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Получите временную лицензию для полнофункциональной оценки по адресу [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Получите помощь по [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

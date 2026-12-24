@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel com Aspose.Cells Java: Carregar pastas de trabalho e recuperar resultados de tabelas de consulta
 
 ## Introdução
@@ -186,12 +179,3 @@ Pronto para dar o próximo passo? Experimente implementar essas soluções em se
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Aproveite o poder da automação com o Aspose.Cells Java e transforme a maneira como você interage com arquivos do Excel em seus aplicativos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

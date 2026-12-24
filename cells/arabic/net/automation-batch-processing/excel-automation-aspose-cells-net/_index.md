@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء مصنف وتعيين الروابط الخارجية
 
 ## مقدمة
@@ -232,12 +225,3 @@ class Program
 استكشف هذه الموارد لتعميق فهمك لقدرات Aspose.Cells. لمزيد من المساعدة، انضم إلى [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) والتواصل مع المستخدمين والخبراء الآخرين.
 
 بفضل هذا الدليل الشامل، ستكون مجهزًا بشكل جيد للاستفادة من Aspose.Cells لـ .NET في مشاريع أتمتة Excel الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

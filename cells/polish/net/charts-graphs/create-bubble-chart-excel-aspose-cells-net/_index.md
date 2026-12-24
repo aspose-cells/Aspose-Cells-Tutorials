@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie wykresu bąbelkowego w programie Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -182,12 +175,3 @@ Omówiliśmy podstawy tworzenia wykresu bąbelkowego przy użyciu Aspose.Cells d
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz dobrze wyposażony do tworzenia i manipulowania wykresami bąbelkowymi w programie Excel przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

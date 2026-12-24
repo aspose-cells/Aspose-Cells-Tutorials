@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sichern Sie Excel VBA-Projekte mit Aspose.Cells in Java
 
 ## Einführung
@@ -211,12 +204,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie eine Excel-Arbeitsmappe laden, auf
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

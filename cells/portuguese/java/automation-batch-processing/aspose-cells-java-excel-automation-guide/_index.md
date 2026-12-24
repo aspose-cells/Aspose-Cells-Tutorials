@@ -12,12 +12,6 @@ url: /pt/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Intervalo Nomeado no Excel com Aspose Cells Java
 
 ## Introduction
@@ -228,11 +222,3 @@ A: Sim, é puro Java e roda no Windows, Linux e macOS com qualquer JDK 8+.
 **Última atualização:** 2026-03-04  
 **Testado com:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

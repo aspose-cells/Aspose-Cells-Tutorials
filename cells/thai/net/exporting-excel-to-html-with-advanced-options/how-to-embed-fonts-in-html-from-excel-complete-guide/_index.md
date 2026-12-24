@@ -23,10 +23,6 @@ title: วิธีฝังฟอนต์ใน HTML จาก Excel – ค�
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML จาก Excel – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์** ลงในไฟล์ HTML ที่สร้างจากเวิร์กบุ๊ก Excel ไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา เมื่อ HTML ที่ส่งออกมาดูดีบนเครื่องของคุณแต่สูญเสียการจัดรูปแบบตัวอักษรเดิมบนอุปกรณ์อื่น ข่าวดีคือ? วิธีแก้ง่ายมากด้วย Aspose.Cells และคุณสามารถฝังฟอนต์ไว้ในผลลัพธ์ HTML ได้โดยตรง
@@ -194,8 +190,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **การสร้าง HTML แบบไดนามิกใน ASP.NET Core** – สตรีม HTML ไปยังเบราว์เซอร์โดยตรงโดยไม่ต้องบันทึกไฟล์
 
 ลองปรับแต่งตัวเลือกต่าง ๆ, แสดงความคิดเห็นหากเจออุปสรรค, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

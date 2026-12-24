@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bezpieczeństwo plików Excel: ładowanie i weryfikacja haseł za pomocą Aspose.Cells dla .NET
 ## Wstęp
 dzisiejszym środowisku opartym na danych zabezpieczenie poufnych informacji jest kluczowe. Niezależnie od tego, czy zarządzasz raportami finansowymi, czy poufnymi dokumentami projektowymi, ochrona plików Excel przed nieautoryzowanym dostępem jest najważniejsza. Ten samouczek przeprowadzi Cię przez ładowanie zaszyfrowanych skoroszytów Excel i sprawdzanie poprawności haseł za pomocą Aspose.Cells dla .NET, aby bezproblemowo wzmocnić bezpieczeństwo.
@@ -122,11 +115,3 @@ Gotowy do wdrożenia? Wypróbuj te techniki i podnieś bezpieczeństwo zarządza
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells za darmo](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

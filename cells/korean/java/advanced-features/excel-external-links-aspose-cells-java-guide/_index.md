@@ -62,10 +62,6 @@ url: /ko/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 Excel 외부 링크 업데이트하는 방법
 
 ## 소개
@@ -232,11 +228,3 @@ A: 올바른 기본 경로를 사용해 `setAbsolutePath()`를 호출하면 모�
 - [Aspose.Cells for Java를 사용하여 Excel 워크북에서 숨겨진 외부 링크 찾는 방법](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 데이터 연결 수정 – 단계별 가이드](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de visualización de Excel
 
 ## Introducción
@@ -69,11 +63,3 @@ Encontrar el enfoque que mejor se adapte a ti es clave. Sumérgete en los tutori
 | [Vista previa del salto de página de la hoja de cálculo](./page-break-preview-of-worksheet/) | Aprenda a utilizar Aspose.Cells para .NET para habilitar vistas previas de saltos de página en hojas de cálculo de Excel a través de un sencillo tutorial paso a paso.  
 | [Eliminar paneles de la hoja de cálculo](./remove-panes-of-worksheet/) Descubra cómo eliminar paneles sin esfuerzo de una hoja de cálculo de Excel usando Aspose.Cells para .NET con nuestra guía paso a paso. |  
 | [Paneles divididos de la hoja de cálculo](./split-panes-of-worksheet/) Aprenda a dividir paneles de hojas de cálculo en Aspose.Cells para .NET con nuestra guía paso a paso. Mejore la navegación en archivos de Excel con este sencillo tutorial.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

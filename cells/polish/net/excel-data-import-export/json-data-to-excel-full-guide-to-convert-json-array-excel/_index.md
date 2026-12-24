@@ -67,10 +67,6 @@ title: dane JSON do Excela – Kompletny przewodnik konwersji tablicy JSON do Ex
 url: /pl/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json data to excel – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **json data to excel** bez kopiowania i wklejania ogromnego ciągu? Nie jesteś jedyny. Większość programistów napotyka ten sam problem, gdy muszą wrzucić tablicę JSON bezpośrednio do arkusza i oczekują, że będzie wyglądać schludnie.  
@@ -275,8 +271,3 @@ Zgłębianie tych tematów pogłębi Twoją wiedzę zarówno o obsłudze JSON, j
 - [Importuj dane JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Jak importować dane XML do Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [Jak stworzyć listę walidacji danych w Excelu przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

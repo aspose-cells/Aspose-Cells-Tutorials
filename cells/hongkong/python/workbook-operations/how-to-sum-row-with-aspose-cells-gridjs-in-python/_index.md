@@ -66,10 +66,6 @@ title: 如何在 Python 中使用 Aspose.Cells GridJs 加總行
 url: /zh-hant/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.Cells GridJs 求和行
 
 有沒有想過 **如何在巨大的 Excel 工作表中求和行**，卻不讓瀏覽器卡死？你並不孤單——大量資料的 Grid 會瞬間變得遲緩。好消息是？使用 Aspose.Cells GridJs，你可以延遲載入行、加入自訂的 GridJs 右鍵選單，並即時在瀏覽器內計算行總和。
@@ -282,8 +278,3 @@ print(grid_config_json)   # export GridJs JSON
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

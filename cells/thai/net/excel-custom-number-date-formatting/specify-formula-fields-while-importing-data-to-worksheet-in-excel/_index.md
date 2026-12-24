@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุฟิลด์สูตรเมื่อนำเข้าข้อมูลไปยังแผ่นงาน Excel
 
 ## การแนะนำ
@@ -186,12 +180,3 @@ Aspose.Cells คือไลบรารี .NET ที่ได้รับก�
 
 ### จะเกิดอะไรขึ้นหากฉันประสบปัญหาขณะใช้ Aspose?
 คุณสามารถขอความช่วยเหลือจากฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

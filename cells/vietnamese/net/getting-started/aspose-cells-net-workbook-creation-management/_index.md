@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo và quản lý sổ làm việc Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -191,11 +184,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - **Dùng thử miễn phí**: Kiểm tra các tính năng với bản dùng thử miễn phí tại [Tải xuống bản dùng thử](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận và tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel वर्कबुक में पंक्तियाँ कैसे डालें
 
 ## परिचय
@@ -199,11 +192,3 @@ Aspose.Cells Java को विभिन्न एंटरप्राइज़
 - **सहायता:** चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 
 आज ही Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें, और Excel डेटा को संभालने के तरीके में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

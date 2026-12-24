@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的表格和結構化引用
 
 表格和結構化引用是強大的 Excel 功能，可將原始資料轉換為有組織的、動態的且易於管理的資訊。 Aspose.Cells for .NET 使開發人員能夠自動執行複雜的表格操作、建立動態命名範圍以及實施複雜的資料管理策略。這些教程將指導您利用結構化參考來增強數據分析、報告和商業智慧工作流程。了解如何以程式設計方式建立、設定樣式和操作 Excel 表、實現自訂資料範圍，以及以最少的編碼工作量充分發揮 Excel 資料組織功能的潛力。    
@@ -40,13 +34,3 @@ Aspose.Cells Net 代碼教程
 
 ### [如何使用 Aspose.Cells for .NET 擷取查詢表格結果：綜合指南](./retrieve-query-table-results-aspose-cells-net)
 透過本綜合指南了解如何使用 Aspose.Cells for .NET 從 Excel 檔案中有效地擷取查詢表結果。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

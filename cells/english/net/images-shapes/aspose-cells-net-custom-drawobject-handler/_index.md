@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering the Custom DrawObject Event Handler in Aspose.Cells .NET
 
 Enhance your Excel document rendering by implementing a Custom DrawObject Event Handler in Aspose.Cells for .NET. This tutorial guides you through creating a custom handler to process and customize drawing operations, focusing on cells and images.
@@ -175,11 +168,3 @@ A: Modify the `Draw` method to write information to a file or another logging me
 - [Get a Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

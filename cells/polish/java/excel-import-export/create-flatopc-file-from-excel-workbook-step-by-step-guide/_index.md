@@ -46,10 +46,6 @@ title: Utwórz plik FlatOPC z skoroszytu Excel – Przewodnik krok po kroku
 url: /pl/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik FlatOPC z skoroszytu Excel – Pełny samouczek
 
 Zastanawiałeś się kiedyś, jak **utworzyć plik FlatOPC** bezpośrednio z skoroszytu Excel, nie majstrując ręcznie z XML? Nie jesteś sam. W wielu scenariuszach korporacyjnych potrzebna jest płaska reprezentacja OPC do kontroli wersji lub automatycznego porównywania, a robienie tego ręcznie to prawdziwa uciążliwość.
@@ -306,8 +302,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

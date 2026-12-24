@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Utwórz skoroszyt programu Excel za pomocą Aspose.Cells w języku Java
 ## Przewodnik krok po kroku
 
@@ -197,12 +190,3 @@ Postępując zgodnie z tym przewodnikiem, masz teraz solidne rozwiązanie do two
 - „Aspose.Cells dla Javy”
 - „Automatyzacja skoroszytu programu Excel”
 - „Integracja Java Excel”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

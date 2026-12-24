@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le tabelle pivot di Excel con Aspose.Cells in Java: una guida completa per l'analisi dei dati
 
 ## Introduzione
@@ -188,11 +181,3 @@ A5: Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per ricevere
 - **Acquistare**: Ottieni una licenza completa per sbloccare tutte le funzionalità su [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Prova Aspose.Cells con i loro [Prova gratuita](https://releases.aspose.com/cells/java/).
 - **Licenza temporanea**: Accesso temporaneo sicuro per test completi presso [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

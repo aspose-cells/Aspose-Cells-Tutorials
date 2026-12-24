@@ -7,12 +7,6 @@ weight: 14
 url: /net/advanced-chart-operations/set-shape-type-of-data-labels-of-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Shape Type of Data Labels of Chart
 
 ## Introduction
@@ -162,11 +156,3 @@ Aspose.Cells is a commercial product, but they offer a free trial, which you can
 
 ### Where can I get help if I face issues with Aspose.Cells?  
 If you encounter any issues, their [support forum](https://forum.aspose.com/c/cells/9) is a great resource to get assistance from experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

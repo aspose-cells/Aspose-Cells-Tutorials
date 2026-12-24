@@ -31,10 +31,6 @@ title: Δημιουργία γραμμικής sparkline στο Excel με C# �
 url: /el/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραμμικής sparkline στο Excel με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **create line sparkline** σε ένα αρχείο Excel χρησιμοποιώντας C#; Δεν είστε οι μόνοι—οι προγραμματιστές ρωτούν συνεχώς, “πώς να προσθέσω sparkline σε μια αναφορά χωρίς να ανοίξω το Excel χειροκίνητα;” Τα καλά νέα είναι ότι με λίγες γραμμές κώδικα μπορείτε να δημιουργήσετε μια κομψή γραμμική sparkline απευθείας μέσα στο βιβλίο εργασίας, χωρίς UI.
@@ -240,8 +236,3 @@ namespace SparklineDemo
 - [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Αυτοματοποίηση Excel: Δημιουργία Βιβλίου Εργασίας και Προσθήκη ListBox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

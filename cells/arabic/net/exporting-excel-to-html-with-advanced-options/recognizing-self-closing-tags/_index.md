@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على علامات الإغلاق الذاتي برمجيًا في Excel
 
 ## مقدمة
@@ -83,11 +77,3 @@ Console.WriteLine("RecognizeSelfClosingTags executed successfully.\r\n");
 نعم، يتمتع Aspose.Cells بالتوافق مع إصدارات .NET المتعددة، بما في ذلك .NET Core.
 ### كيف يمكنني شراء ترخيص لـ Aspose.Cells؟  
 أنت تستطيع [اشتري ترخيص هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

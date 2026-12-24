@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с цветами Excel программным способом
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Cells — мощная библиотека, позволяющая ра�
 
 ### Могу ли я получить временную лицензию для Aspose.Cells?
 Да, Aspose позволяет вам получить временную лицензию для ознакомительных целей. Вы можете найти ее [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm TextBox vào trang tính trong Excel
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Bạn có thể truy cập tài liệu toàn diện tại [Tài liệu Aspose.Ce
 Chắc chắn rồi! Nếu bạn cần trợ giúp, hãy đến [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 ### Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?
 Mặc dù bạn có thể sử dụng phiên bản dùng thử miễn phí, để truy cập đầy đủ chức năng, bạn sẽ cần phải mua giấy phép. Kiểm tra giá [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

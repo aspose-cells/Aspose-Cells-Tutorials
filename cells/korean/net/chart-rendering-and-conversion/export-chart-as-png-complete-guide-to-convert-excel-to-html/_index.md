@@ -54,10 +54,6 @@ title: 차트를 PNG로 내보내기 – Aspose.Cells를 사용한 Excel을 HTML
 url: /ko/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트를 PNG로 내보내기 – Aspose.Cells를 사용한 Excel을 HTML로 변환하는 완전 가이드
 
 Excel 워크북에서 **export chart as PNG** 를 직접 내보내면서 전체 시트를 깔끔하고 반응형 HTML로 변환하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 차트를 별도의 이미지 파일 없이 웹‑준비 보고서에 표시해야 할 때 많은 개발자들이 난관에 봉착합니다. 좋은 소식은 Aspose.Cells가 이를 손쉽게 해결해 준다는 것입니다.
@@ -308,8 +304,3 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 - [Aspose.Cells for .NET를 사용한 Excel을 HTML로 내보내기: 완전 가이드](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용한 프레임 스크립트 없이 Excel을 HTML로 내보내기](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [Aspose.Cells Java를 사용해 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

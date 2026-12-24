@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过路径打开文件
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Cells for .NET 是一个 .NET 库，允许开发人员创建、操作和�
 Aspose.Cells 可以打开.xls、.xlsx、.csv 和其他 Excel 格式。
 ### 在哪里可以找到 Aspose.Cells 文档？
 您可以找到全面的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

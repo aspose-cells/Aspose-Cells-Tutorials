@@ -31,10 +31,6 @@ title: 'Jak exportovat Excel: krok za krokem průvodce konverzí do CSV'
 url: /cs/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel: Kompletní tutoriál převodu do CSV
 
 Už jste se někdy zamýšleli, **jak exportovat Excel** data, aniž byste museli ručně otevírat tabulku? Nejste v tom sami — mnoho vývojářů potřebuje rychlý, programový způsob, jak převést sešit *.xlsx* na prostý textový soubor CSV. V tomto průvodci vás provedeme převodem sešitu Excel na CSV, exportem konkrétní oblasti a nakonec zápisem řetězce CSV do souboru. Na konci budete mít samostatný úryvek Java, který to přesně provede.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel do CSV s prázdnými řádky pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv prázdné řádky Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv prázdné řádky Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha a largura e a altura do papel para impressão de planilhas
 
 ## Introdução
@@ -91,12 +85,3 @@ O Aspose.Cells oferece uma versão de teste, que você pode usar para explorar s
 O Aspose.Cells suporta vários tamanhos de papel, incluindo A2, A3, A4, Carta e muitos outros.
 ### Onde posso encontrar mais recursos ou suporte para o Aspose.Cells?
 Você pode verificar o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para ajuda da comunidade e [documentação](https://reference.aspose.com/cells/net/) para tutoriais e materiais de referência.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

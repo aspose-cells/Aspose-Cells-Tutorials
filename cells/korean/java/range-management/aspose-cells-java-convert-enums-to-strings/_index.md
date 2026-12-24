@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 열거형을 문자열로 변환하는 방법
 ## 소개
 Excel 파일을 프로그래밍 방식으로 처리하는 것은 복잡할 수 있으며, 특히 데이터 표현을 정밀하게 제어해야 할 때 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 라이브러리 버전을 표시하고 HTML 교차 유형 열거형 값을 문자열로 변환하는 방법을 안내합니다. 이러한 기능은 Excel 파일 관리의 정확성과 유연성을 향상시킵니다.
@@ -151,11 +144,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하는 것은 필수입니다.
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/java/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

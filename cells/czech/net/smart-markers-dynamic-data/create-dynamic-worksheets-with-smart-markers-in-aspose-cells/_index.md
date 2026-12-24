@@ -21,10 +21,6 @@ title: Vytvořte dynamické pracovní listy pomocí inteligentních značek v As
 url: /cs/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dynamické listy pomocí Smart Markers v Aspose.Cells
 
 Už jste se někdy zamysleli, jak **vytvořit dynamické listy**, které se automaticky rozšiřují podle vašich dat? Možná jste se dívali na statickou šablonu Excelu a pomysleli si: „Musí existovat chytřejší způsob.“ Dobrou zprávou je, že můžete **vytvořit dynamické listy** během chvilky pomocí **smart markers aspose.cells**.  
@@ -242,8 +238,3 @@ Spuštěním tohoto programu se vygeneruje soubor `Output\DynamicReport.xlsx` s 
 Nyní máte solidní, end‑to‑end recept na **vytvoření dynamických listů** s pomocí smart markers v Aspose.Cells. Připravením zdroje dat, načtením šablony bohaté na markery, doladěním `SmartMarkerOptions` a vyvoláním procesoru necháte knihovnu udělat veškerou těžkou práci.  
 
 From here
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

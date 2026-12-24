@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Lembar Kerja ke Gambar dalam .NET
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Aspose.Cells mendukung berbagai format gambar, termasuk JPEG, PNG, BMP, dan GIF.
 Anda dapat mengakses forum dukungan untuk Aspose.Cells [itt](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Lisensi sementara dapat diperoleh dengan mengunjungi [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

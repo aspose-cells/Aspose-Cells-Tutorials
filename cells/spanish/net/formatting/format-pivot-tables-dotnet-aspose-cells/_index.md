@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar el formato de tablas dinámicas en .NET con Aspose.Cells
 
 ## Introducción
@@ -161,12 +154,3 @@ Ya aprendió a formatear tablas dinámicas con Aspose.Cells para .NET. Esta pote
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Al aprovechar Aspose.Cells, puede llevar las capacidades de manipulación de Excel de su aplicación .NET al siguiente nivel. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

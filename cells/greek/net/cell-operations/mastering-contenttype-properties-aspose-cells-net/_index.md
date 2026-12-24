@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις ιδιότητες ContentType στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -168,11 +161,3 @@ namespace Aspose.Cells.Examples.CSharp._Workbook
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Η εφαρμογή του Aspose.Cells για .NET για τη διαχείριση των ιδιοτήτων ContentType όχι μόνο βελτιώνει τα βιβλία εργασίας του Excel, αλλά προσθέτει και ένα επίπεδο ευελιξίας και ισχύος στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

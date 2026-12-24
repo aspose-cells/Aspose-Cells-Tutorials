@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik anonieme typen met slimme markers Aspose.Cells
 
 ## Invoering
@@ -120,12 +114,3 @@ Aspose.Cells is een betaald product, maar u kunt beginnen met een gratis proefpe
 Het ondersteunt een breed scala aan bestandsformaten, waaronder XLS, XLSX, CSV en meer.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 Voor meer details, bekijk de [documentatie](https://reference.aspose.com/cells/net/) of bezoek de [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

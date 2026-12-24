@@ -24,10 +24,6 @@ title: Πώς να φορτώσετε το πρότυπο και να δημιο
 url: /el/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε πρότυπο και να δημιουργήσετε αναφορά Excel με το SmartMarker
 
 Έχετε αναρωτηθεί ποτέ **πώς να φορτώσετε πρότυπο** και να το μετατρέψετε σε μια επαγγελματική αναφορά Excel με λίγες μόνο γραμμές C#; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν για πρώτη φορά να αυτοματοποιήσουν τις αναφορές. Τα καλά νέα είναι ότι με το Aspose.Cells SmartMarker μπορείτε να **επεξεργαστείτε excel template** αρχεία, να μετονομάζετε αυτόματα φύλλα όταν χρειάζεται, και να δημιουργήσετε ένα ολοκληρωμένο βιβλίο εργασίας χωρίς ποτέ να ανοίξετε το Excel.
@@ -245,8 +241,3 @@ class ExcelReportGenerator
 Έχετε ερωτήσεις ή εντοπίσατε μια δύσκολη περίπτωση; Αφήστε ένα σχόλιο παρακάτω—ας συνεχίσουμε τη συζήτηση. Καλό κώδικα!
 
 ![Πώς να φορτώσετε πρότυπο σε Excel χρησιμοποιώντας SmartMarker](/images/how-to-load-template-excel.png "πώς να φορτώσετε πρότυπο")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

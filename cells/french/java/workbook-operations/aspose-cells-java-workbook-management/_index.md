@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet sur la gestion des classeurs avec Aspose.Cells Java
 
 ## Introduction
@@ -150,12 +143,3 @@ A5 : Vérifiez les journaux d’erreurs pour détecter d’éventuelles excepti
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce guide vous a été utile. Plongez dans l'univers de l'automatisation d'Excel avec Aspose.Cells pour Java et exploitez tout son potentiel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

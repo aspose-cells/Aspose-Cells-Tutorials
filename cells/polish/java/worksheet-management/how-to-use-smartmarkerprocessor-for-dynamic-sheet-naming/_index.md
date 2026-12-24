@@ -47,10 +47,6 @@ title: Jak używać SmartMarkerProcessor do dynamicznego nazewnictwa arkuszy
 url: /pl/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać SmartMarkerProcessor do dynamicznego nazewnictwa arkuszy
 
 Zastanawiałeś się kiedyś **jak używać SmartMarkerProcessor**, gdy potrzebujesz wygenerować mnóstwo arkuszy szczegółowych z szablonu? Nie jesteś sam — programiści ciągle napotykają problem utrzymania porządku w nazwach arkuszy, gdy dane generują dziesiątki wierszy. Dobra wiadomość? Kilka linijek Javy pozwoli Ci pozostawić ciężką pracę SmartMarkerProcessor, a każdy wygenerowany arkusz otrzyma automatycznie znaczącą nazwę.
@@ -230,8 +226,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

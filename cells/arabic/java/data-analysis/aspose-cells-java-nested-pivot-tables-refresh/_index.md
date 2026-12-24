@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لتحديث وحساب جداول البيانات المحورية المتداخلة باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -201,11 +194,3 @@ for (int idx = 0; idx < ptChildren.length; idx++) {
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا للتعامل مع مهام إدارة بيانات Excel المعقدة باستخدام Aspose.Cells لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

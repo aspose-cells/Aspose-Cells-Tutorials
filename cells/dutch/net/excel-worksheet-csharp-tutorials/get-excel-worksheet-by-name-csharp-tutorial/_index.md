@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-zelfstudie voor het ophalen van Excel-werkbladen op naam
 
 ## Invoering
@@ -127,11 +121,3 @@ Terwijl er een [gratis proefperiode](https://releases.aspose.com/) beschikbaar i
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen via hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

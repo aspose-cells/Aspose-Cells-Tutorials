@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल आकार और पाठ संशोधन
 
 ## परिचय
@@ -72,11 +66,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्टबॉक्स के टेक्स्ट को बोल्ड करने का तरीका जानें। चरण‑दर‑चरण मार्गदर्शिका और कोड उदाहरण शामिल हैं।
 ### [C# के साथ Excel में टेक्स्टबॉक्स फ़ॉन्ट आकार बदलें – पूर्ण गाइड](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्टबॉक्स के फ़ॉन्ट आकार को बदलने का तरीका सीखें। चरण-दर-चरण मार्गदर्शिका और कोड उदाहरण शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

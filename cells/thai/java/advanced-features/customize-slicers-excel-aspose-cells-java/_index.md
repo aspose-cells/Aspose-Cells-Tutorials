@@ -79,10 +79,6 @@ url: /th/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการปรับแต่ง Slicer ใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -317,11 +313,3 @@ workbook.save("outputChangeSlicerProperties.xlsx", SaveFormat.XLSX);
 - [บันทึกไฟล์ Excel Java & อัปเดต Slicers ด้วย Aspose.Cells สำหรับ Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [วิธีรีเฟรชสมุดงาน Excel ใน Java ด้วย Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [วิธีใช้ Aspose.Cells สำหรับ Java – เพิ่มปุ่มใน Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

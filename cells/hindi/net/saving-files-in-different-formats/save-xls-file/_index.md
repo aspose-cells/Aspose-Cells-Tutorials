@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS फ़ाइल सहेजें
 
 ## परिचय
@@ -104,11 +98,3 @@ if (response != null)
 हां, Aspose.Cells प्रदर्शन के लिए अनुकूलित है और बड़े डेटा सेट को कुशलतापूर्वक संभाल सकता है।
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 आप दस्तावेज़ का संदर्भ ले सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

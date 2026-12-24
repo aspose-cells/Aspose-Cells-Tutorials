@@ -56,10 +56,6 @@ title: Jak zapisać Excel jako PPT z edytowalnymi polami tekstowymi w C#
 url: /pl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Excel jako PPT z edytowalnymi polami tekstowymi w C#
 
 Jeśli potrzebujesz **zapisać Excel jako PPT** i zachować każde pole tekstowe oraz kształt jako edytowalne, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Korzystając z Aspose.Cells for .NET możesz **konwertować Excel do PowerPoint** w kilku linijkach kodu, zachowując oryginalny układ, tak aby otrzymana prezentacja mogła być edytowana w PowerPoint bez utraty jakichkolwiek obiektów.
@@ -212,8 +208,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

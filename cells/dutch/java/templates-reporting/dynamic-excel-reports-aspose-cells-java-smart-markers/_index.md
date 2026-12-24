@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische Excel-rapporten maken met Aspose.Cells Java en slimme markeringen
 
 ## Invoering
@@ -235,11 +228,3 @@ A: Slimme markeringen maken geneste eigenschappen mogelijk, waardoor u moeiteloo
 
 **V: Wat zijn de licentieopties voor Aspose.Cells?**
 A: Opties zijn onder andere een gratis proefperiode, een tijdelijke licentie en een volledige aankoop. Bezoek [De website van Aspose](https://purchase.aspose.com/buy) voor meer informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

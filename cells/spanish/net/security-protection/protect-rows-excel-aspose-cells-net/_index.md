@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo proteger filas en Excel usando Aspose.Cells para .NET
 
 ## Introducción
@@ -156,11 +149,3 @@ Para explorar más a fondo las funciones de Aspose.Cells, considere explorar fun
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para profundizar tu comprensión y habilidades con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

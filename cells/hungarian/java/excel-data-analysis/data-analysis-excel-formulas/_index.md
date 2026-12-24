@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatelemzés Excel képletek
-
 
 ## Bevezetés az Aspose.Cells Java-ba
 
@@ -117,11 +110,3 @@ Igen, az Aspose.Cells támogatja az Excel képleteket különböző nyelveken, �
 ### Hol találok további oktatóanyagokat és forrásokat az Aspose.Cells for Java-hoz?
 
 További oktatóanyagokat és dokumentációt az Aspose.Cells for Java-ról itt talál: [Aspose.Cells Java API referencia](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

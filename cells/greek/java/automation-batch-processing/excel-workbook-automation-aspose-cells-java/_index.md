@@ -54,12 +54,6 @@ url: /el/java/automation-batch-processing/excel-workbook-automation-aspose-cells
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Excel σε PDF χρησιμοποιώντας το Aspose.Cells για Java – Οδηγός
 
 ## Εισαγωγή
@@ -277,17 +271,8 @@ wb.save(outDir + "/ARefreshOLEobject_out.xlsx", SaveFormat.XLSX);
 **Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Μετατροπή Excel σε βελτιστοποιημένο PDF χρησιμοποιώντας Aspose.Cells Java&#58; Οδηγός βήμα προς βήμα](/cells/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Μετατροπή Excel σε PDF χρησιμοποιώντας Aspose.Cells Java&#58; Οδηγός Συμμόρφωσης για PDFA-1a](/cells/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/)
 - [Βελτιστοποίηση βιβλίων εργασίας Excel σε Java χρησιμοποιώντας Aspose.Cells&#58; Οδηγός Απόδοσης](/cells/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

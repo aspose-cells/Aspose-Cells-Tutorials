@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα θέσης (απόλυτη) στο Excel
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια μέσω του [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/) παρέχεται από την Aspose.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Ο [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) Περιέχει εκτενείς πόρους, συμπεριλαμβανομένων παραδειγμάτων κώδικα και πιο λεπτομερών χαρακτηριστικών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

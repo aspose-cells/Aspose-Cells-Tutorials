@@ -33,10 +33,6 @@ title: 如何在 Java 中创建 XLSB 工作簿——一步步指南
 url: /zh/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建 XLSB 工作簿 – 步骤指南
 
 如果您需要 **在 Java 中创建 XLSB 工作簿**，本教程将向您展示使用 Aspose.Cells 完成此操作的确切步骤。您还将学习如何 **将工作簿保存为 XLSB** 并添加自定义工作表属性，使文件准备好进行后续处理或报告。
@@ -187,8 +183,3 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 - [如何使用 Aspose.Cells for Java 保存带有自定义属性的 xlsb 文件](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [创建新工作簿 Aspose – 添加自定义属性并保存为 XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [使用 Aspose.Cells 创建 Java Excel 工作簿 – 完整指南](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

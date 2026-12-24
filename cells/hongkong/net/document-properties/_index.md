@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件屬性
 
 ## 介紹
@@ -40,22 +36,8 @@ Excel 中的文件屬性就像是關於文件的元資料一樣。想像一下�
 ### [如何在 Excel 活頁簿中新增自訂屬性](./how-to-add-custom-properties-to-an-excel-workbook/)
 本教學說明如何使用 Aspose.Cells for .NET 在 Excel 活頁簿中新增自訂屬性。
 
-
-
-
-
-
-
-
 ### [如何在 C# 中儲存 XLSB 並新增自訂屬性](./how-to-save-xlsb-add-custom-property-in-c/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中將工作簿儲存為 XLSB 並加入自訂屬性。
-
-
-
-
-
-
-
 
 ### [如何以自訂屬性儲存 XLSB – C# 步驟指南](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 透過本分步指南了解如何在 C# 中使用 Aspose.Cells for .NET 以自訂屬性儲存 XLSB 檔案。
@@ -72,10 +54,3 @@ Excel 中的文件屬性就像是關於文件的元資料一樣。想像一下�
 
 ### [如何在 C# 中管理 Excel 自訂屬性 – 步驟教學](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 說明如何使用 Aspose.Cells for .NET 在 C# 中管理 Excel 的自訂屬性，提供完整的步驟指引。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

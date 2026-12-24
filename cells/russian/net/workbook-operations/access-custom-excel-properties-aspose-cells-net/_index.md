@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить доступ к пользовательским свойствам документа в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -177,12 +170,3 @@ Console.WriteLine($"Name: {customProperty2.Name}, Value: {customProperty2.Value}
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить навыки работы с Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

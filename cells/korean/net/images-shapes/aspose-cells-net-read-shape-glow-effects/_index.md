@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 모양 광선 효과를 읽는 방법: 포괄적인 가이드
 
 오늘날 데이터 중심 세상에서 시각적으로 매력적인 프레젠테이션을 만드는 것은 정보를 효과적으로 전달하는 데 필수적입니다. Excel 파일에서 도형 광선 효과와 같은 시각적 속성을 프로그래밍 방식으로 추출하고 조작하는 것은 어려울 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 C#에서 도형의 광선 효과 색상을 읽는 방법을 안내합니다. 이 튜토리얼을 마치면 이 강력한 라이브러리를 능숙하게 활용하여 Excel 자동화 작업을 향상시키게 될 것입니다.
@@ -144,12 +137,3 @@ A5: 네, Aspose 포럼은 동료와 Aspose 팀 모두에게 도움을 구할 수
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET을 사용하여 Excel 자동화를 마스터하는 여정을 시작하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

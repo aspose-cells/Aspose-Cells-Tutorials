@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizzare le etichette delle tabelle pivot in .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -207,11 +200,3 @@ A5: Contatta l'assistenza Aspose fornendo i dettagli della tua licenza attuale p
 - **Scaricamento:** [Download di Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Acquistare:** [Acquista Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Inizia una prova gratuita](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

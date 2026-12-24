@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Data Desimal di Excel
 
 ## Bevezetés
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Bayangkan buku kerja sebagai kanvas kosong untuk data Anda. Pada titik ini, tidak ada konten yang tersedia tetapi siap untuk diwarnai.
 
 ## Langkah 4: Membuat dan Mengakses Lembar Kerja
-
 
 Sekarang, mari buat lembar kerja dan akses lembar pertama di buku kerja:
 
@@ -218,11 +211,3 @@ Dengan Aspose.Cells, Anda dapat memvalidasi berbagai tipe data termasuk bilangan
 
 ### Di mana saya dapat menemukan lebih banyak dokumentasi Aspose.Cells?
 Anda dapat menjelajahi dokumentasi yang luas [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

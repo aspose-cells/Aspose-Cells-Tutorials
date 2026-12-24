@@ -22,10 +22,6 @@ title: 'تصدير البيانات إلى إكسل: تعبئة قالب من م
 url: /ar/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير البيانات إلى Excel: ملء قالب من مصفوفة في C#
 
 هل احتجت يومًا إلى **تصدير البيانات إلى Excel** لكنك لم تكن متأكدًا من كيفية تحويل مصفوفة عادية إلى مصنف منسق بشكل جميل؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يحاولون مشاركة البيانات مع أصحاب المصلحة غير التقنيين لأول مرة. الخبر السار هو أنه ببضع أسطر من C# يمكنك **تحميل قالب Excel**، إضافة بياناتك، وتوليد **تقرير Excel** يبدو احترافيًا على الفور.
@@ -226,8 +222,3 @@ namespace ExcelExportDemo
 ما الخطوة التالية؟ جرّب استبدال النوع المجهول بفئة `Order` حقيقية، أضف علامات أكثر تعقيدًا مثل `${OrderDate:MM/dd/yyyy}`، أو دمج هذه المنطق في Web API يُعيد الملف عند الطلب. النمط نفسه يعمل للفواتير، جداول المخزون، أو أي مخرجات جدولة تحتاج لمشاركتها.
 
 هل لديك أسئلة أو سيناريو صعب؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

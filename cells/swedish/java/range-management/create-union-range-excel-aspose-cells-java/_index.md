@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar ett unionsområde i Excel med hjälp av Aspose.Cells i Java
 
 ## Introduktion
@@ -173,12 +166,3 @@ För mer detaljerad information, utforska dessa resurser:
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du väl rustad att använda Aspose.Cells Java för att effektivt skapa unionsområden i Excel. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

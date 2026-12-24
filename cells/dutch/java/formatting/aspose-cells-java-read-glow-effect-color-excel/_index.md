@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u een gloei-effectkleur in Excel kunt lezen met Aspose.Cells voor Java
 
 ## Invoering
@@ -158,11 +151,3 @@ Voor verdere verkenning kunt u overwegen deze functionaliteit te integreren in g
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog aan uw reis om Excel-automatisering onder de knie te krijgen met Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

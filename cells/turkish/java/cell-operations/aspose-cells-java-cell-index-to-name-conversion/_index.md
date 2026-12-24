@@ -73,10 +73,6 @@ url: /tr/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücre indekslerini adlara dönüştürme Aspose.Cells for Java
 
 ## Giriş
@@ -265,11 +261,3 @@ C: Aspose, topluluk ve personel desteği için özel bir [destek forumu](https:/
 - [Aspose.Cells for Java'da Excel Hücrelerine İndeks ile Erişim : Kapsamlı Rehber](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Aspose.Cells Java ile Excel Hücre Satır Sütun İndekslerini Dönüştürme](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java ile CSV'yi Excel'e Dönüştürme – Çalışma Kitabı ve Hücre İşlemleri Rehberi](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

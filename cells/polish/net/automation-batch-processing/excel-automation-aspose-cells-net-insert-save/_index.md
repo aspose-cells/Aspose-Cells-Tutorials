@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja wstawiania i zapisywania danych w programie Excel za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 ## Wstęp
 Ręczne zarządzanie plikami Excela może być żmudne i podatne na błędy. Zautomatyzuj zadania, takie jak wstawianie wierszy lub aktualizowanie danych, korzystając z Aspose.Cells for .NET, potężnej biblioteki, która upraszcza te procesy. Ten przewodnik pomoże Ci zautomatyzować manipulację skoroszytem, otwierając pliki, wstawiając wiersze i zapisując zmiany w wydajny sposób.
@@ -131,11 +124,3 @@ Wydajność może się różnić w zależności od rozmiaru zestawu danych; zale
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Dołącz do forum Aspose](https://forum.aspose.com/c/cells/9)
 Gotowy przejąć kontrolę nad automatyzacją Excela? Zacznij wdrażać te techniki już dziś i usprawnij swoje procesy zarządzania danymi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

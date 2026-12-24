@@ -35,10 +35,6 @@ title: Maak een Excel-werkboek in Python met voorwaardelijke opmaak
 url: /nl/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Excel-werkmap in Python met voorwaardelijke opmaak
 
 Als je **create Excel workbook python**‑scripts nodig hebt die datums automatisch markeren, laat deze gids je precies zien hoe. Je ziet hoe je **set cell background color** kunt instellen, een “Yesterday”-regel toevoegt en het bestand opslaat — allemaal met Aspose.Cells voor Python.
@@ -252,8 +248,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Beheers Excel-celopmaak en werkmapbeheer met Aspose.Cells voor .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel-automatisering met Aspose.Cells .NET: Werkmap maken & externe koppelingen instellen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hoe maak je werkmap‑specifieke benoemde bereiken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

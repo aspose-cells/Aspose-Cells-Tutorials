@@ -22,10 +22,6 @@ title: 如何在 C# 中解析日本日期 – 完整指南
 url: /zh/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中解析日语日期 – 完整指南
 
 有没有想过 **如何解析日语** 日期字符串在 .NET 应用程序中？也许你正在开发一个金融系统，收到日本客户发送的类似 “令和3年5月12日” 的日期，需要将其转换为普通的 `DateTime`。你并不孤单——本地化的麻烦随时都会出现。
@@ -306,8 +302,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

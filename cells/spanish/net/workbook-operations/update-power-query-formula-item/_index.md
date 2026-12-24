@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar el elemento de fórmula de Power Query en el libro de trabajo
 
 ## Introducción
@@ -90,12 +84,3 @@ El proceso descrito se centra en la actualización de elementos de Power Query, 
 Consulte la documentación para obtener instrucciones completas y ejemplos. Visite el [documentación](https://reference.aspose.com/cells/net/).
 ### ¿Cómo puedo informar errores o problemas con Aspose.Cells?
 Puede comunicarse con su foro de soporte para obtener ayuda sobre cualquier problema que encuentre.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

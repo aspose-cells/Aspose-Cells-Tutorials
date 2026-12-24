@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la fusión y el estilo de celdas en Aspose.Cells para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -224,11 +217,3 @@ A4: Si bien las vistas previas directas no están disponibles, puedes guardar y 
 
 **P5: ¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
 A5: Para obtener un rendimiento óptimo con grandes conjuntos de datos, considere utilizar técnicas que hagan un uso eficiente de la memoria, como el procesamiento de datos en tiempo real.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

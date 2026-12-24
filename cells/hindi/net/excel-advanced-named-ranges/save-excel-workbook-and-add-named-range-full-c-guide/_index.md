@@ -29,10 +29,6 @@ title: Excel वर्कबुक को सहेजें और नामि
 url: /hi/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक सहेजें और नामित रेंज जोड़ें – पूर्ण C# गाइड
 
 क्या आपको कभी **Excel वर्कबुक सहेजने** की ज़रूरत पड़ी है, जब आप शीट में कुछ कस्टम नाम जोड़ते हैं? आप अकेले नहीं हैं। कई रिपोर्टिंग टूल्स या डेटा‑ड्रिवन ऐप्स में हम एक नामित रेंज बनाते हैं, फिर उसे फ़ॉर्मूले में रेफ़रेंस करते हैं, और अंत में बदलावों को डिस्क पर सहेजते हैं।  
@@ -208,8 +204,3 @@ class Program
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

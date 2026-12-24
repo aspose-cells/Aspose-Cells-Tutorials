@@ -49,10 +49,6 @@ title: Excel'den Word'e Grafikleri Nasıl Dışa Aktarılır – Java Rehberi
 url: /tr/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Word'e Grafikleri Dışa Aktarma – Java Rehberi
 
 Hiç **grafikleri dışa aktarmanın** bir Excel dosyasından doğrudan bir Word belgesine nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Satış sunumu, teknik rapor ya da sınıf el kitabı hazırlıyor olun, o şık Excel grafiklerini Word'e taşımak diş çekmek gibi hissettirebilir.  
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells Java Kullanarak Excel Grafiklerini SVG Olarak Dışa Aktarma (Ölçeklenebilir Vektör Grafikleri)](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel Grafiklerini PDF'e Dışa Aktarma: Özel Sayfa Boyutları Rehberi](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

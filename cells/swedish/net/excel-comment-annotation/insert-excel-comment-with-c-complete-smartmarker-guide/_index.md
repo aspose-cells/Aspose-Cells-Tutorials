@@ -49,10 +49,6 @@ title: Infoga Excel‑kommentar med C# – Fullständig SmartMarker‑guide
 url: /sv/net/excel-comment-annotation/insert-excel-comment-with-c-complete-smartmarker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga Excel‑kommentar med C# – Komplett SmartMarker‑guide
 
 Har du någonsin funderat på hur du **infogar excel comment** utan att öppna filen manuellt? Du är inte ensam; många utvecklare stöter på samma hinder när de behöver sprida anteckningar över ett kalkylblad automatiskt. Den goda nyheten? Med Aspose.Cells SmartMarker kan du **add comment to excel**‑filer med bara några rader kod.
@@ -264,8 +260,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

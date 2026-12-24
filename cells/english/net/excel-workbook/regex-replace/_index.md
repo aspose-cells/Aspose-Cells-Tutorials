@@ -7,12 +7,6 @@ weight: 140
 url: /net/excel-workbook/regex-replace/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex Replace
 
 ## Introduction
@@ -141,11 +135,3 @@ Yes, you can craft more complex regex patterns to match multiple terms simultane
 
 ### Where can I find more examples and documentation for Aspose.Cells?  
 You can find comprehensive documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

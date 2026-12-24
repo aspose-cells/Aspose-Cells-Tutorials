@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블 데이터 새로 고침
-
 
 피벗 테이블은 복잡한 데이터 세트를 요약하고 시각화할 수 있는 강력한 데이터 분석 도구입니다. 하지만 피벗 테이블을 최대한 활용하려면 데이터를 최신 상태로 유지하는 것이 중요합니다. 이 단계별 가이드에서는 Aspose.Cells for Java를 사용하여 피벗 테이블 데이터를 새로 고치는 방법을 보여줍니다.
 
@@ -92,11 +85,3 @@ Aspose.Cells for Java에서 피벗 테이블 데이터를 새로 고치는 것�
    - 네, Aspose.Cells와 Java 스케줄링 라이브러리를 사용하여 자동 데이터 새로 고침을 예약할 수 있습니다. 이를 통해 수동 작업 없이 피벗 테이블을 최신 상태로 유지할 수 있습니다.
 
 이제 Aspose.Cells for Java에서 피벗 테이블 데이터를 새로 고치는 방법을 익혔습니다. 분석의 정확성을 유지하고 데이터 기반 의사 결정에서 앞서 나가세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

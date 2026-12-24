@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用形狀旋轉文字
 
 ## 介紹
@@ -116,11 +110,3 @@ Aspose.Cells 支援多種 Excel 格式，包括 XLS、XLSX、CSV 等。
 您可以探索全面的 [文件](https://reference.aspose.com/cells/net/) 以獲得更多見解。
 ### 如何獲得 Aspose.Cells 的支援？
 您可以透過造訪以下方式尋求支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

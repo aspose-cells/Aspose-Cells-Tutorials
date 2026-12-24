@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boyut ve Aralık Özelleştirmesi
 
 ## giriiş
@@ -62,11 +56,3 @@ Bu adım adım eğitimle Aspose.Cells for .NET'in gücünü açığa çıkarın 
 Aspose.Cells for .NET kütüphanesini kullanarak bir Excel dosyasındaki bir sütunun genişliğini nasıl ayarlayacağınızı öğrenin. Bu işlevselliği uygulamalarınıza kolayca dahil etmek için adım adım kılavuzumuzu izleyin.
 ### [.NET için Aspose.Cells ile Tüm Sütunların Genişliğini Ayarlayın](./setting-width-of-all-columns/)
 Aspose.Cells for .NET kullanarak Excel çalışma sayfasındaki tüm sütunların genişliğini nasıl ayarlayacağınızı adım adım anlatan eğitimimiz ile öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

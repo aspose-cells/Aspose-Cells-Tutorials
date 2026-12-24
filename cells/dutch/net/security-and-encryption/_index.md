@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beveiliging en encryptie
 
 ## Invoering
@@ -38,11 +32,3 @@ Leer hoe u efficiënt de bestandsindeling van versleutelde bestanden in .NET kun
 Beveilig uw Excel-bestanden met wachtwoordbeveiliging met Aspose.Cells voor .NET. Deze handleiding leidt u stapsgewijs door de encryptie.
 ### [ODS-bestanden versleutelen in .NET](./encrypting-ods-files/)
 Leer hoe u ODS-bestanden kunt versleutelen en ontsleutelen met Aspose.Cells voor .NET. Een stapsgewijze handleiding voor het beveiligen van uw gegevens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

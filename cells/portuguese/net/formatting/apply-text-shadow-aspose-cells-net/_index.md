@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como aplicar sombra de texto no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -142,11 +135,3 @@ A: Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) para 
 - **Teste grátis**: Comece com um teste gratuito para avaliar o Aspose.Cells.
 - **Licença Temporária**: Solicite um se precisar de acesso estendido.
 - **Apoiar**: Entre em contato [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

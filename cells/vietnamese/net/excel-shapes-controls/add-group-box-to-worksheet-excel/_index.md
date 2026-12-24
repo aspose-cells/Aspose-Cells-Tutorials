@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Group Box vào trang tính trong Excel
 
 ## Giới thiệu
@@ -151,11 +145,3 @@ Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn để tạo ki�
 Vâng! Bạn có thể dùng thử miễn phí bằng cách truy cập [Dùng thử miễn phí Aspose](https://releases.aspose.com/).
 ### Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Cells ở đâu?
 Các [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) là nơi tuyệt vời để tìm kiếm sự giúp đỡ và chia sẻ kiến thức với cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

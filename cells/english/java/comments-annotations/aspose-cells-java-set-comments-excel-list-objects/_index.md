@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Comments on Excel List Objects Using Aspose.Cells for Java
 
 In the realm of data management, effectively annotating spreadsheets is essential for clarity and collaboration. If you've faced challenges adding comments directly to specific objects within an Excel workbook using Java, this guide will help. We'll explore how to set comments for table or list objects in an Excel worksheet with Aspose.Cells for Java—your comprehensive solution for advanced Excel manipulations.
@@ -176,11 +169,3 @@ Congratulations! You've learned how to set comments on Excel list objects using 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources as you continue your journey with Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

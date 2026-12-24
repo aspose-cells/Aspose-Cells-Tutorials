@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här aktiverar du förhandsgranskning av sidbrytningar i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -192,11 +185,3 @@ Genom att följa den här handledningen har du lärt dig hur du aktiverar förha
 - **Gratis provperiod och tillfällig licens:** Testa funktioner med en gratis provperiod eller tillfällig licens på [den här länken](https://releases.aspose.com/cells/java/)
 
 Med den här omfattande guiden är du väl rustad att använda Aspose.Cells för Java för att effektivt aktivera förhandsgranskningar av sidbrytningar. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

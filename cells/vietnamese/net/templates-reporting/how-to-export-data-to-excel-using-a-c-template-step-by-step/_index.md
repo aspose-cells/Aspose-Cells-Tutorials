@@ -56,10 +56,6 @@ title: Cách xuất dữ liệu ra Excel bằng mẫu C# – hướng dẫn từ
 url: /vi/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất dữ liệu ra Excel bằng mẫu C# – hướng dẫn chi tiết
 
 Nếu bạn cần **xuất dữ liệu ra Excel** từ một ứng dụng .NET, hướng dẫn này cung cấp giải pháp hoàn chỉnh chạy từ đầu tới cuối. Bằng cách tải một mẫu Excel đã chứa các thẻ Smart Marker, bạn có thể **tự động tạo Excel** và tạo ra một **báo cáo nhân viên Excel** chuyên nghiệp mà không cần viết mã cho từng ô.
@@ -281,8 +277,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

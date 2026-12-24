@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatjuk meg egy Excel fájl nyelvét az Aspose.Cells .NET használatával?
 A mai globális üzleti környezetben kulcsfontosságú a dokumentumok több nyelven történő kezelése. Akár nemzetközi érdekelt felek számára készít jelentéseket, akár a helyi előírásoknak való megfelelést biztosítja, az Excel-fájlok nyelvének beállítása egyszerű, mégis elengedhetetlen feladat lehet. Ez az útmutató végigvezeti Önt az Aspose.Cells for .NET használatán, hogy könnyedén megadhassa az Excel-fájlok nyelvét.
 
@@ -141,11 +134,3 @@ Részletesebb információkért és a speciális funkciókért tekintse meg a k�
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

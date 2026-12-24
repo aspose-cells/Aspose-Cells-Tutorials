@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna směru popisků grafu v Excelu pomocí Aspose.Cells 
 
 Tento příklad ukazuje, jak upravit směr popisků zaškrtávacích políček grafu v listu aplikace Excel pomocí Aspose.Cells pro .NET. Úpravou směru textu popisků zaškrtávacích políček osy kategorií můžete zlepšit čitelnost dat grafu. Kód načte existující sešit aplikace Excel, přistupuje k prvnímu listu, načte graf, nastaví směr popisků zaškrtávacích políček na vodorovný a poté upravený sešit uloží. Tento přístup zajišťuje přesnou kontrolu nad orientací popisků grafu ve vašich aplikacích .NET. 
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-tick-label-direction" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li spustit tento příklad, postupujte takto:  
 
@@ -45,11 +34,3 @@ Pro bezplatnou zkušební verzi navštivte [Bezplatná zkušební verze Aspose](
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

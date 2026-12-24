@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man öppnar Microsoft Excel 97-2003-filer med Aspose.Cells .NET
 
 ## Introduktion
@@ -182,11 +175,3 @@ Testa att implementera den här lösningen i dina projekt och se hur det förenk
 - **Gratis provperiod**Testa funktioner med den kostnadsfria testversionen som finns tillgänglig på [Aspose.Cells för .NET-nedladdningar](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Ansök om tillfällig licens via [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För eventuella frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

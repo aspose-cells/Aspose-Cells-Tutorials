@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη ή εμφάνιση καρτελών σε φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -129,11 +123,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;
 Μπορείτε να ζητήσετε βοήθεια από το ειδικό φόρουμ υποστήριξης που βρίσκεται [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

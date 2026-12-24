@@ -25,10 +25,6 @@ title: Simpan Excel sebagai HTML – Panduan Lengkap C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai HTML – Panduan Lengkap C#
 
 Pernah perlu **menyimpan Excel sebagai HTML** tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang menatap file `.xlsx`, bertanya‑tanya bagaimana menampilkannya di web, lalu menyadari bahwa dialog “save as” biasa tidak tersedia pada layanan tanpa antarmuka.  
@@ -245,8 +241,3 @@ Anda kini memiliki resep **menyimpan Excel sebagai HTML** yang handal untuk work
 Silakan bereksperimen dengan opsi‑opsi—mungkin matikan gambar yang disematkan dan layani secara terpisah, atau sesuaikan CSS agar cocok dengan tema situs Anda. Jika Anda menemui kendala, dokumentasi Aspose.Cells dan forum komunitas adalah sumber daya yang sangat membantu.
 
 Selamat coding, dan nikmati mengubah spreadsheet menjadi halaman web yang ramping!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

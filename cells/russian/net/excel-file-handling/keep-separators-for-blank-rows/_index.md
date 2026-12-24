@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохраняйте разделители для пустых строк в Excel
 
 ## Введение
@@ -83,11 +77,3 @@ Aspose.Cells поддерживает различные форматы, вкл�
 Вы можете обратиться к всеобъемлющему [документация](https://reference.aspose.com/cells/net/) и форум поддержки сообщества [здесь](https://forum.aspose.com/c/cells/9).
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете получить временную лицензию для ознакомительных целей. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

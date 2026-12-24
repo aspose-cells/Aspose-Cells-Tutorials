@@ -23,10 +23,6 @@ title: Cách tải Markdown vào Excel – Nhập tệp Markdown bằng Aspose.C
 url: /vi/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải Markdown vào Excel – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tải markdown** vào một workbook Excel mà không cần dùng các bộ chuyển đổi bên thứ ba chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đưa một tệp `.md` trực tiếp vào bảng tính để báo cáo hoặc phân tích dữ liệu. Tin tốt là gì? Với Aspose.Cells, bạn có thể **nhập tệp markdown** chỉ bằng một lời gọi, sau đó **chuyển đổi markdown** thành một sheet Excel và giữ mọi thứ gọn gàng.
@@ -295,8 +291,3 @@ A: Hiện tại Aspose.Cells chỉ hỗ trợ nhập, không hỗ trợ xuất. 
 ## Kết luận
 
 Chúng ta đã tìm hiểu **cách tải markdown** vào một workbook Excel bằng Aspose.Cells, trình bày **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

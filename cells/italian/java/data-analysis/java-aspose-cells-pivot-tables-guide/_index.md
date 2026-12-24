@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le tabelle pivot in Java con Aspose.Cells
 
 ## Introduzione
@@ -218,11 +211,3 @@ A: Carica solo i fogli di lavoro necessari o usa le API di streaming per elabora
 
 **D: Quali sono alcuni degli errori più comuni quando si configurano tabelle pivot in Java utilizzando Aspose.Cells?
 UN:** Assicuratevi che gli indici e le posizioni siano impostati correttamente per evitare errori di calcolo. Testate sempre le vostre configurazioni con dati di esempio prima di applicarle alle cartelle di lavoro di produzione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

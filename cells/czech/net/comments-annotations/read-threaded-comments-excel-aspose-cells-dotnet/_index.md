@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Čtení komentářů ve vláknech v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -141,12 +134,3 @@ Nyní byste měli mít jasnou představu o tom, jak číst vláknové komentář
 - **Podpora:** Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro podporu komunity.
 
 S tímto komplexním průvodcem jste nyní vybaveni k vylepšení svých schopností práce s Excelem pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

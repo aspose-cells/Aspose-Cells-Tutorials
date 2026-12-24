@@ -35,10 +35,6 @@ title: วิธีคัดลอกช่วงจาก Excel และส่
 url: /th/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกช่วงจาก Excel และส่งออกไปยัง PowerPoint ด้วย Java
 
 หากคุณต้องการ **how to copy range** จากเวิร์กบุ๊ก Excel แล้ว **export excel to PowerPoint**, คู่มือนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธีคัดลอกช่วงที่มี pivot‑table, สร้าง worksheet ใหม่สำหรับการคัดลอก, และสุดท้าย **convert Excel to PPTX** ด้วยการเรียกเมธอดเดียว
@@ -227,8 +223,3 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

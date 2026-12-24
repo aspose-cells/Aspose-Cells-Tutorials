@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة سطر توقيع إلى صورة في Excel باستخدام Java و Aspose.Cells
 
 ## مقدمة
@@ -175,12 +168,3 @@ workbook.save(dataDir + "CSignatureLine_out.xlsx");
 - **التوثيق:** استكشف الأدلة التفصيلية في [مرجع Aspose](https://reference.aspose.com/cells/java/).
 - **تنزيل المكتبة:** قم بالوصول إلى أحدث الإصدارات من [صفحة الإصدارات](https://releases.aspose.com/cells/java/).
 - **رخصة الشراء:** يزور [شراء خلايا Aspose](https://purchase.aspose.com/buy) للحصول على رخصتك الدائمة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

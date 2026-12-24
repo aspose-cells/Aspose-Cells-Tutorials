@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αλλαγών σελίδας στο Excel
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ workbook.Save(dataDir + "AddingPageBreaks_out.xls");
 ### Υπάρχει κάποια κοινότητα υποστήριξης για το Aspose;
 
 Σίγουρα! Μπορείτε να έχετε πρόσβαση στο φόρουμ της κοινότητας Aspose για υποστήριξη και συζητήσεις [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

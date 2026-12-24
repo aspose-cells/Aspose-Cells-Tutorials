@@ -50,10 +50,6 @@ title: Comment répéter une feuille de calcul dans Excel avec SmartMarkerProces
 url: /fr/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment répéter une feuille de calcul dans Excel avec SmartMarkerProcessor
 
 Si vous devez **how to repeat worksheet** lors de la génération de rapports Excel, ce guide vous montre une solution complète et exécutable. À la fin du tutoriel, vous serez capable de **populate Excel with array** des données, **generate multiple worksheets**, et **populate worksheet from list** en utilisant la bibliothèque SmartMarkerProcessor.
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment répéter les feuilles de calcul – Guide complet pour l'automatisation Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Créer une feuille par élément – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Comment développer un tableau dans Excel et remplir un modèle](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

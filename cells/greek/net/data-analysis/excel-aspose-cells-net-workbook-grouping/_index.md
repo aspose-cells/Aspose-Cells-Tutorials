@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ομαδοποίηση και Σύνοψη Βιβλίου Εργασίας Κύριων Στοιχείων στο Excel με το Aspose.Cells .NET
 
 Το Excel είναι ένα απαραίτητο εργαλείο για την ανάλυση δεδομένων, αλλά η διαχείριση μεγάλων συνόλων δεδομένων μπορεί να είναι δύσκολη. Με το Aspose.Cells για .NET, μπορείτε εύκολα να αρχικοποιήσετε βιβλία εργασίας, να ομαδοποιήσετε γραμμές ή στήλες, να ορίσετε στήλες σύνοψης και να αποθηκεύσετε τα αρχεία σας αποτελεσματικά. Αυτός ο οδηγός θα σας καθοδηγήσει σε αυτές τις λειτουργίες για να βελτιώσετε τη διαχείριση αρχείων Excel.
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "/output.xls");
 ---
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε τον χειρισμό αρχείων Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

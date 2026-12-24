@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap paneljeinek felosztása
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Igen, a `Split()` A módszer XLS és XLSX formátumok esetén is működik.
 
 ### Használhatom az Aspose.Cells-t licenc nélkül?  
 Igen, de vannak korlátai. A teljes élmény érdekében a legjobb, ha egy [ideiglenes](https://purchase.aspose.com/tempvagyary-license/) or [fizetős licenc](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

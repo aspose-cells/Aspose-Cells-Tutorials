@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sécurité et cryptage
 
 ## Introduction
@@ -38,11 +32,3 @@ Découvrez comment détecter efficacement le format des fichiers chiffrés dans 
 Protégez vos fichiers Excel par mot de passe grâce à Aspose.Cells pour .NET. Ce guide vous guide pas à pas dans le chiffrement.
 ### [Chiffrement des fichiers ODS dans .NET](./encrypting-ods-files/)
 Apprenez à chiffrer et déchiffrer des fichiers ODS avec Aspose.Cells pour .NET. Un guide étape par étape pour sécuriser vos données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET 中的高级 Excel 功能
 
 如果基本的电子表格操作不够用，Aspose.Cells for .NET 还能全面支持 Excel 最复杂的功能。这些教程将探索高级功能，将标准工作簿转化为强大的业务工具，并增强交互性、数据连接性和自动化功能。学习如何实施专业级的 Excel 解决方案，充分利用 Microsoft 电子表格平台的潜力。
@@ -19,7 +12,6 @@
 您将学习使用切片器创建交互式数据仪表板、管理超链接以改进导航、处理外部连接以维护实时数据馈送、操作 VBA 宏实现自动化以及实现自定义函数以扩展计算功能的技巧。这些高级功能使您能够创建更复杂的 Excel 解决方案，以更好地满足复杂的业务需求和用户期望。
 
 无论您需要使用切片器增强数据过滤、使用超链接维护文档关系、使用 VBA 代码自动执行任务，还是使用自定义实现扩展 Excel 的功能，这些教程都提供了使用 Aspose.Cells for .NET 以编程方式掌握这些高级功能所需的指导。
-
 
 ## 高级功能教程
 
@@ -111,11 +103,3 @@ Aspose.Cells Net 代码教程
 了解如何使用 Aspose.Cells for .NET 以编程方式更新 Excel 切片器项目，并附带有关设置、实施和保存更改的分步指南。
 
 ### [如何在 C# 中从表格中删除自动筛选并处理高级工作簿任务](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ keywords:
 - Aspose.Cells Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add TextBox to Excel Chart Using Aspose.Cells Java
 
 ## Introduction
@@ -247,10 +241,3 @@ By following this guide, you can efficiently integrate Aspose.Cells into your Ja
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

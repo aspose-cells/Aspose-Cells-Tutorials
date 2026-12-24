@@ -59,10 +59,6 @@ title: C#でExcelにコメントを追加する – 完全ステップバイス�
 url: /ja/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel にコメントを追加する – 完全ステップバイステップガイド
 
 手動でファイルを開かずに **C# アプリケーションから Excel にコメントを追加** したいと思ったことはありませんか？同じ悩みを抱える開発者は多いです。**セルにコメントを書き込む** 必要がある場面は、監査ログやレビューコメント、動的レポートなど様々です。このチュートリアルでは、Aspose.Cells の Smart Marker 機能を使ったシンプルでエンドツーエンドな解決策を解説し、各ステップの「なぜ」を説明しますので、独自プロジェクトへの応用も容易です。
@@ -325,8 +321,3 @@ C# で **Excel にコメントを追加** する方法、Smart Marker を使っ�
 - [Add a Comment with Image in Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

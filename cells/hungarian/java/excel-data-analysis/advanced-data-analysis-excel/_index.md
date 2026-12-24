@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális adatelemzés Excelben
-
 
 ## Bevezetés
 
@@ -208,11 +201,3 @@ Igen, automatizálhatja az Excel-feladatokat, beleértve a makrók futtatását 
 ### Milyen formátumokba exportálhatom az elemzési eredményeimet?
 
 Az Aspose.Cells for Java támogatja az elemzési eredmények exportálását különféle formátumokba, beleértve a PDF és CSV fájlokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

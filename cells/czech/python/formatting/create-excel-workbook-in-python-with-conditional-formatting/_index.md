@@ -36,10 +36,6 @@ title: Vytvořte Excel sešit v Pythonu s podmíněným formátováním
 url: /cs/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu Excel v Pythonu s podmíněným formátováním
 
 Pokud potřebujete **create Excel workbook python** pro úkol reportování, tento průvodce vám ukáže, jak vygenerovat sešit a použít pravidlo podmíněného formátování, které zvýrazní včerejší data. Uvidíte přesný kód, proč každá řádka existuje, a jak přizpůsobit řešení pro jiné časové intervaly.
@@ -226,8 +222,6 @@ Když otevřete `TimePeriodExample.xlsx`:
 
 Pokud chcete potvrdit formátování bez otevření Excelu, můžete po uložení zkontrolovat styl buňky:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -235,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Excel Automation&#58; Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Vytvoření sešitu Excel a přidání popisků pomocí Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation: Vytvoření sešitu a přidání ListBoxu pomocí Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

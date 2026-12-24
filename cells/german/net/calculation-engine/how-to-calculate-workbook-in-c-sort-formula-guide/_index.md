@@ -24,10 +24,6 @@ title: Wie man eine Arbeitsmappe in C# berechnet – Sortier‑ und Formelleitfa
 url: /de/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Workbook in C# berechnet – Sortier‑ & Formelführer
 
 Haben Sie sich jemals gefragt, **wie man ein Workbook**‑Werte „on the fly“ berechnen kann, ohne Excel zu öffnen? Sie sind nicht allein. In vielen Automatisierungsszenarien muss man eine Excel‑Datei erzeugen, ein paar Zahlen eintragen, sie sortieren und die Ergebnisse wieder in die .NET‑App holen – alles programmgesteuert.  
@@ -214,8 +210,3 @@ Was kommt als Nächstes? Kombinieren Sie das mit anderen Funktionen wie `FILTER`
 Experimentieren Sie ruhig – tauschen Sie die Zahlen aus, ändern Sie den Bereich oder verketten Sie mehrere Formeln. Automatisierung bedeutet schnelles Iterieren, und jetzt haben Sie ein solides Fundament, auf dem Sie aufbauen können.
 
 Viel Spaß beim Coden, und mögen Ihre Workbooks immer exakt das berechnen, was Sie erwarten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

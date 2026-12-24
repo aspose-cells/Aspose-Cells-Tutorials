@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar nomenclatura segura de planilhas no .NET usando Aspose.Cells
 
 ## Introdução
@@ -146,11 +139,3 @@ A5: Implemente lógica adicional para anexar identificadores exclusivos para nom
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Implemente esta solução em seu próximo projeto e explore todo o potencial do Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

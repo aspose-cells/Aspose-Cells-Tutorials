@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí převodu odkazů na buňky v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -156,11 +149,3 @@ Další informace a nástroje související s Aspose.Cells pro .NET naleznete v 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí operací v Excelu s Aspose.Cells ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

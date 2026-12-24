@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 实现 Excel 智能标记
 
 了解如何使用 Aspose.Cells for .NET 轻松初始化新的 Excel 工作簿并处理智能标记。本教程将指导您完成设置、提供数据以及保存已处理的 Excel 文件。
@@ -182,11 +175,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - [免费试用版下载](https://releases.aspose.com/cells/net/)
 - [临时许可证信息](https://purchase.aspose.com/temporary-license/)
 - [社区支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

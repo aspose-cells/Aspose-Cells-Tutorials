@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 페이지 설정 크기 조정 계수 계산
 
 ## 소개
@@ -163,11 +156,3 @@ Console.WriteLine($"Scaling Factor: {strPageScale}");
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 릴리스](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 장기 테스트를 위한 임시 라이센스를 얻으십시오. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하여 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

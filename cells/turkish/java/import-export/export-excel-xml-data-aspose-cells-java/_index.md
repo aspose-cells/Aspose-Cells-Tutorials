@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Excel'den XML Verileri Nasıl Dışa Aktarılır
 
 ## giriiş
@@ -153,11 +146,3 @@ Aspose.Cells'i kullanarak Excel dosyalarını çeşitli formatlarda okuma, deği
 - **Satın almak**: Ticari bir lisans edinin [Aspose Satın Alma](https://purchase.aspose.com/buy) Ürünün tam erişimi için.
 - **Ücretsiz Deneme**: Özellikleri değerlendirmek için ücretsiz denemeye başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans**: Geçici bir lisans alın [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

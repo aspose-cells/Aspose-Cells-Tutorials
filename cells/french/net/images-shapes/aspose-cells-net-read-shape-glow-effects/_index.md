@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment lire les effets de lueur des formes dans Excel avec Aspose.Cells .NET : guide complet
 
 Dans un monde où les données sont omniprésentes, créer des présentations visuellement attrayantes est essentiel pour transmettre efficacement l'information. Extraire et manipuler par programmation des propriétés visuelles, comme les effets de brillance des formes, à partir de fichiers Excel peut s'avérer complexe. Ce tutoriel vous guide dans l'utilisation d'Aspose.Cells pour .NET pour lire la couleur des effets de brillance des formes en C#. À la fin de ce tutoriel, vous maîtriserez parfaitement cette puissante bibliothèque pour optimiser vos tâches d'automatisation Excel.
@@ -144,12 +137,3 @@ A5 : Oui, le forum Aspose est une excellente ressource pour rechercher de l’a
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre parcours vers la maîtrise de l'automatisation Excel avec Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

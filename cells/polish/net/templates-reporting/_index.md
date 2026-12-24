@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szablony Excela i generowanie raportów
 
 ## Wstęp
@@ -88,11 +82,3 @@ Dowiedz się, jak przekształcić zestaw danych w plik Excel i wypełnić szablo
 
 ### [Jak wypełnić szablon Excela i wygenerować wiele arkuszy przy użyciu Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Dowiedz się, jak programowo wypełnić szablon Excela i generować wiele arkuszy przy użyciu Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

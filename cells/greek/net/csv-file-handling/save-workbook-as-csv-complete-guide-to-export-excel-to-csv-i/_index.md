@@ -60,10 +60,6 @@ title: Αποθήκευση βιβλίου εργασίας ως CSV – Πλή�
 url: /el/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως CSV – Πλήρης οδηγός για εξαγωγή Excel σε CSV με C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **save workbook as CSV** χωρίς να χάσετε την ακρίβεια; Ίσως έχετε προσπαθήσει να σύρετε ένα αρχείο Excel σε έναν επεξεργαστή κειμένου και να καταλήξατε με παραμορφωμένους αριθμούς. Αυτή η απογοήτευση είναι πραγματική, ειδικά όταν χρειάζεστε τη σημειογραφία επιστημονικού τύπου να παραμείνει αμετάβλητη για τις επόμενες αναλύσεις. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για **export Excel to CSV** χρησιμοποιώντας C#, θα ρυθμίσουμε την έξοδο ώστε οι αριθμοί να διατηρούν την ακρίβεια πέντε σημαντικών ψηφίων, και θα απαντήσουμε στην ερώτηση “πώς να αποθηκεύσετε το Excel ως CSV” μια και για πάντα.
@@ -271,8 +267,3 @@ using (var ms = new MemoryStream())
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

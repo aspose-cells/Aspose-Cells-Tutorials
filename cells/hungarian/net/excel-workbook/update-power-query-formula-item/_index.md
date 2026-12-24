@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Power Query képletelemének frissítése
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Igen, letölthet egy ingyenes próbaverziót a következő címről: [Aspose Cel
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https://forum.aspose.com/c/cells/9), ahol kérdéseket tehetsz fel és válaszokat kaphatsz a közösségtől és az Aspose csapatától.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

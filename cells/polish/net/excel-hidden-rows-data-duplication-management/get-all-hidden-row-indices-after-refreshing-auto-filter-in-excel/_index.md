@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz ukryte indeksy wierszy po odświeżeniu automatycznego filtra w programie Excel
 
 ## Wstęp
@@ -138,11 +132,3 @@ Możesz szukać wsparcia w społeczności Aspose za pośrednictwem [Forum Aspose
 
 ### Gdzie mogę znaleźć dokumentację Aspose.Cells?
 Pełna dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

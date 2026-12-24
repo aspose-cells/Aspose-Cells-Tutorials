@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Implementacja inteligentnych znaczników i formuł do automatyzacji programu Excel
 
 ## Wstęp
@@ -205,11 +198,3 @@ Dzięki wdrożeniu funkcji omówionych w tym samouczku odblokowałeś potężne 
 - **Pobierać:** Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/cells/java/).
 - **Zakup:** Uzyskaj dostęp do różnych opcji licencjonowania za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Zacznij od bezpłatnego okresu próbnego lub uzyskaj tymczasową licencję na [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/java/) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

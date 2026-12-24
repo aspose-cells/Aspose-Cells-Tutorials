@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء المصنفات وتنسيقها باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -234,11 +227,3 @@ workbook.Save(outputDir + "outputCopyRangeWithStyle.xlsx");
 - **تحميل**:الوصول إلى أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/cells/net/).
 - **تراخيص الشراء والتجربة**:استكشف خيارات الشراء ورخص التجربة على [شراء Aspose](https://purchase.aspose.com/buy) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) الصفحات.
 - **منتدى الدعم**:انضم إلى المناقشات أو اطرح الأسئلة في [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

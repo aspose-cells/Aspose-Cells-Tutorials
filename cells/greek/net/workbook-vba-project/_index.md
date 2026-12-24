@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έργο VBA βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -44,11 +38,3 @@
 Μάθετε πώς να ελέγχετε την κατάσταση προστασίας ενός έργου VBA στο Excel χρησιμοποιώντας το Aspose.Cells για .NET, από τη δημιουργία έως την επαλήθευση. Εύκολος οδηγός με παραδείγματα κώδικα.
 ### [Προστατέψτε με κωδικό πρόσβασης το έργο VBA του βιβλίου εργασίας του Excel χρησιμοποιώντας το Aspose.Cells](./password-protect-vba-project/)
 Προστατέψτε εύκολα με κωδικό πρόσβασης το έργο VBA σας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Ακολουθήστε αυτόν τον αναλυτικό οδηγό για βελτιωμένη ασφάλεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

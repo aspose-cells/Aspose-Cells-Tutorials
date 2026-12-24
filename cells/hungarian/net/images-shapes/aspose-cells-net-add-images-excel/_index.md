@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek hozzáadása és elhelyezése Excelben az Aspose.Cells .NET használatával: Átfogó útmutató
 
 **Bevezetés**
@@ -148,11 +141,3 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Cells-t
    - Ellenőrizze, hogy a kimeneti könyvtár elérési útja helyes-e, és rendelkezik-e írási jogosultságokkal.
 5. **Meg tudom változtatni egy kép méretét programozottan?**
    - Igen, olyan tulajdonságokat használok, mint `picture.WidthScale` és `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: esportare fogli di lavoro in HTML
 
 ## Introduzione
@@ -178,11 +171,3 @@ Vi invitiamo a provare questa soluzione nei vostri progetti e a condividere le v
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a sfruttare Aspose.Cells per Java per esportare fogli di lavoro Excel in HTML. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

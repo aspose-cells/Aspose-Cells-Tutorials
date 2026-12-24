@@ -46,10 +46,6 @@ title: Jak použít WRAPCOLS v C# – Přetvořit pole na matice
 url: /cs/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS v C# – Přetvoření polí na matice
 
 Už jste se někdy zamysleli **jak používat WRAPCOLS**, když potřebujete převést plochý seznam čísel na přehlednou tabulku? Nejste sami—mnoho vývojářů narazí na problém, když se snaží převést jednorozměrný seznam na dvourozměrnou mřížku, aniž by psali spoustu smyčkového kódu. Dobrá zpráva? Funkce WRAPCOLS (někdy nazývaná wrap columns function) udělá těžkou práci v jediném řádku a můžete ji vložit přímo do sešitu Excelu z C#.
@@ -206,15 +202,8 @@ Nyní jste **converted 1d to 2d** pro libovolnou délku a stále získáte stejn
 
 ## Kompletní funkční příklad (připravený ke kopírování a vložení)
 
-
-
 ## Související tutoriály
 
 - [Jak používat Aspose.Cells pro .NET k zobrazení rozsahů buněk jako popisky dat v grafech](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Jak používat Aspose.Cells pro .NET k seskupování řádků a sloupců v Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Jak používat funkci Excel IF](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

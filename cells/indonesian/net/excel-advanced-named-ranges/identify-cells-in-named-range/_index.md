@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengidentifikasi Sel dalam Rentang Bernama di Excel
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Meskipun tidak wajib, memiliki pengetahuan dasar tentang C# atau .NET akan memba
 
 ### Hol találok több információt az Aspose.Cells-ről?
 Ellenőrizze a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Tillämpa Arrayformel i Excel i C# – Komplett guide
 url: /sv/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillämpa Array‑formel Excel i C# – Komplett programmeringstutorial
 
 Har du någonsin behövt **apply array formula excel** men varit osäker på hur du gör det från C#‑kod? Du är inte ensam. Många utvecklare stöter på problem när de försöker skapa ett kalkylblad som innehåller dynamiska array‑formler som `EXPAND` eller `COT`.  
@@ -252,7 +248,6 @@ Känn dig fri att experimentera—byt ut `EXPAND` mot `SEQUENCE`, prova flerkolu
 
 Lycka till med kodandet! 🚀
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -260,8 +255,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa och spara Excel‑fil Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Hur du sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Hur du skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

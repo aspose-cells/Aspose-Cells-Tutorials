@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET
 
 Excel เป็นเครื่องมือที่มีประสิทธิภาพ แต่บางครั้งคุณอาจต้องการแผ่นงานในรูปแบบรูปภาพสำหรับการนำเสนอหรือรายงาน ในคู่มือฉบับสมบูรณ์นี้ เราจะแสดงวิธีการแปลงแผ่นงาน Excel ให้เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET เมื่ออ่านบทช่วยสอนนี้จบ คุณจะทราบวิธีการใช้ Aspose.Cells เพื่อปรับปรุงความสามารถในการแสดงภาพข้อมูลของคุณ
@@ -167,11 +160,3 @@ bmp.Save(outputDir + "outputRenderWorksheetToGraphicContext.png", System.Drawing
 - **ทดลองใช้งานฟรี**- [ทดลองใช้เวอร์ชันฟรี](https://releases.aspose.com/cells/net/)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณใช้ Aspose.Cells สำหรับ .NET ได้อย่างมีประสิทธิภาพ เพื่อปรับปรุงความสามารถในการจัดการข้อมูล Excel ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Excel als txt speichern – Vollständiger C#‑Leitfaden zum Exportieren
 url: /de/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel als txt speichern – Vollständiger C#‑Leitfaden zum Exportieren von Zahlen mit signifikanten Stellen
 
 Haben Sie jemals **Excel als txt speichern** müssen, waren aber besorgt, dass die Zahlen ihre Genauigkeit verlieren? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie versuchen, Excel nach txt zu exportieren, und erhalten entweder zu viele Dezimalstellen oder ein gerundetes Durcheinander.  
@@ -248,8 +244,3 @@ Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, oder teil
 
 *Image: Ein Screenshot der erzeugten `Numbers.txt`‑Datei, die gerundete Werte zeigt.*  
 *Alt‑Text: „Numbers.txt‑Datei zeigt 12350, 0.0001235 und -98800 nach dem Speichern von Excel als txt mit 4 signifikanten Stellen.“*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

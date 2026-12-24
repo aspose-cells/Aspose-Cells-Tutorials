@@ -57,10 +57,6 @@ title: Creare un workbook Excel C# – Guida completa all'inserimento di array n
 url: /it/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Guida completa all'inserimento di array nelle celle
 
 Ti è mai capitato di **create excel workbook c#** ma non eri sicuro di come inserire un intero array in una singola cella Excel? Non sei solo. In molti scenari di reporting hai un elenco di valori — ad esempio codici prodotto o tag — e vuoi che appaiano come `A, B, C` all'interno di una singola cella invece di distribuirsi su più righe. La buona notizia è che il motore SmartMarker di Aspose.Cells rende tutto questo un gioco da ragazzi.
@@ -258,8 +254,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Creare e salvare una cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Creare e salvare una cartella di lavoro Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

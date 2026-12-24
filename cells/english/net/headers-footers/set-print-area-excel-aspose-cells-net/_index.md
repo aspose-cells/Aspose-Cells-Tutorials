@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set a Print Area in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -158,11 +151,3 @@ Ready to dive deeper? Apply these techniques in your projects, and see how they 
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for .NET, you can efficiently manage print areas in Excel workbooks and enhance your document processing workflows.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

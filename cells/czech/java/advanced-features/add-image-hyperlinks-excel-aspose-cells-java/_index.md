@@ -60,10 +60,6 @@ url: /cs/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření klikatelného obrázku v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -250,12 +246,3 @@ Nyní víte, jak přidat hypertextový odkaz k obrázkům v Excelu pomocí Aspos
 - [Jak vytvořit hypertextové odkazy v Excelu pomocí Aspose.Cells pro Java – průvodce krok za krokem](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Jak stylovat buňky v Excelu a přidávat hypertextové odkazy pomocí Aspose.Cells pro Java](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Přidání obrázku do komentáře v Excelu pomocí Aspose.Cells pro Java: kompletní průvodce](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

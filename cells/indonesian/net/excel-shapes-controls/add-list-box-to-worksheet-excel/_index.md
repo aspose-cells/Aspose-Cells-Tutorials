@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kotak Daftar ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Anda dapat mengakses dan menghapus kotak daftar dari `Shapes` koleksi menggunaka
 Ya, cukup ubah `LinkedCell` properti ke sel lain tempat Anda ingin menampilkan nilai yang dipilih.
 ### Bagaimana cara menambahkan lebih banyak item ke kotak daftar?  
 Cukup perbarui rentang input dengan memasukkan lebih banyak nilai ke dalam sel yang ditentukan, dan kotak daftar akan otomatis diperbarui.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

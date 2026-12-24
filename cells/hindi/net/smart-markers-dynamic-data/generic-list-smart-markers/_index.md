@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्करों में जेनेरिक सूची का उपयोग करें Aspose.Cells
 
 ## परिचय
@@ -170,12 +164,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो Microsoft Exc
 स्मार्ट मार्कर एक्सेल टेम्पलेट्स में प्लेसहोल्डर होते हैं जो Aspose.Cells द्वारा संसाधित होने पर वास्तविक डेटा से प्रतिस्थापित हो जाते हैं।
 ### क्या Aspose.Cells बड़े डेटासेट के लिए उपयुक्त है?
 बिल्कुल! Aspose.Cells प्रदर्शन के लिए अनुकूलित है, जिससे यह बड़े डेटासेट को कुशलतापूर्वक संभालने में सक्षम है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

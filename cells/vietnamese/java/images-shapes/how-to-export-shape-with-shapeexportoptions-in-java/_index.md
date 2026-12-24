@@ -65,10 +65,6 @@ title: Cách xuất hình dạng bằng ShapeExportOptions trong Java
 url: /vi/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất shape với ShapeExportOptions trong Java
 
 Nếu bạn cần **export shape with ShapeExportOptions** từ một workbook Excel, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ thấy cách giữ shape có thể chỉnh sửa khi chuyển đổi sang tệp PPTX, điều này rất quan trọng cho việc chỉnh sửa tiếp theo trong PowerPoint.
@@ -253,8 +249,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách điều chỉnh lề Shape trong Excel bằng Aspose.Cells cho Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [Cách áp dụng định dạng Shape 3D trong Excel bằng Aspose.Cells cho Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Hướng dẫn sao chép Shape trong Workbook Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

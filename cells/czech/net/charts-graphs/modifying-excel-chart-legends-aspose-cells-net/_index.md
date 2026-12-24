@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Úprava legend grafů v Excelu pomocí Aspose.Cells pro .NET
 ## Komplexní průvodce
 Odemkněte sílu snadné úpravy legend grafů v Excelu s Aspose.Cells pro .NET. Tato komplexní příručka vás provede načtením existujícího sešitu, přístupem ke konkrétním grafům a listům, změnou vlastností legend a uložením změn. Naučte se, jak si pomocí této robustní knihovny vylepšit dovednosti vizualizace dat v Javě.
@@ -160,11 +153,3 @@ Pro další informace a zdroje navštivte:
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Přeji vám příjemné programování a vylepšování manipulace s excelovými soubory pomocí Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Vonal-sparkline létrehozása Excelben C#-val – Teljes programozási ú
 url: /hu/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalas sparkline létrehozása Excelben C#‑vel – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre vonalas sparkline‑t** egy Excel‑fájlban C#‑vel? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Hogyan tudok sparkline‑t hozzáadni egy jelentéshez anélkül, hogy manuálisan megnyitnám az Excelt?” A jó hír, hogy néhány kódsorral közvetlenül a munkafüzetben generálhatsz egy elegáns vonalas sparkline‑t, UI nélkül.
@@ -244,8 +240,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

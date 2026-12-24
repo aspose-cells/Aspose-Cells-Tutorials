@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zezwalaj na wiodący apostrof w skoroszycie za pomocą Aspose.Cells
 
 ## Wstęp
@@ -120,11 +114,3 @@ Oczywiście! Możesz zacząć od bezpłatnego okresu próbnego dostępnego [Tuta
 A `WorkbookDesigner` jest klasą w Aspose.Cells służącą do pracy z plikami szablonów programu Excel, które zawierają inteligentne znaczniki do wiązania danych.
 ### Gdzie mogę znaleźć pomoc, jeśli mam pytania?  
 Możesz odwiedzić forum wsparcia Aspose [Tutaj](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc w razie jakichkolwiek pytań lub problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать срезы Excel в PDF с помощью Aspose.Cells для .NET
 ## Введение
 Пытаетесь эффективно экспортировать срезы Excel в формат PDF? Это руководство поможет! С библиотекой Aspose.Cells в .NET экспорт срезов Excel в PDF становится простым. В этом руководстве мы рассмотрим, как использовать Aspose.Cells для .NET для оптимизации процесса конвертации документов.
@@ -100,11 +93,3 @@ workbook.Save(OutputDir + "SampleSlicerChart.pdf", SaveFormat.Pdf);
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Cells бесплатно](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka Buku Kerja Excel dari Stream Menggunakan Aspose.Cells Java
 
 **Bevezetés**
@@ -171,11 +164,3 @@ Dalam panduan ini, kami telah membahas cara membuka buku kerja Excel dari aliran
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan komprehensif ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan Aspose.Cells untuk Java dalam proyek Anda, meningkatkan fungsionalitas dan efisiensi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

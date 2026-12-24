@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie i wygląd tabel przestawnych programowo w .NET
 
 ## Wstęp
@@ -109,11 +103,3 @@ Aspose.Cells udostępnia różne predefiniowane style, do których można uzyska
 Tabelę przestawną można utworzyć w programie Excel, korzystając z karty „Wstaw” na pasku narzędzi i wybierając z opcji polecenie „Tabela przestawna”.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Pomoc znajdziesz na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

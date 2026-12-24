@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الملفات في Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -144,11 +138,3 @@ Aspose.Cells هي مكتبة .NET تستخدم لمعالجة ملفات Excel �
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 يمكنك الحصول على المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

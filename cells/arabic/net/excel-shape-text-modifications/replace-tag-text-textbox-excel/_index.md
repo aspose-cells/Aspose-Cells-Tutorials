@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال العلامة بالنص في مربع النص في Excel
 
 ## مقدمة
@@ -128,11 +122,3 @@ public static void sheetReplace(Workbook workbook, string sFind, string sReplace
 يمكنك حفظه بتنسيقات مختلفة بما في ذلك XLSX، PDF، CSV، وما إلى ذلك.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك العثور على الدعم وطرح الأسئلة على [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

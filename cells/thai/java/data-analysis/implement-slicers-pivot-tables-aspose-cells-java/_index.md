@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Slicers ใน Pivot Table โดยใช้ Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -210,11 +203,3 @@ class FeatureAddSlicerToPivotTable {
 **คำอธิบาย:**
 - **พารามิเตอร์ & ค่าส่งคืน:** ใช้เวลา `Worksheet` และ `PivotTable` เป็นอินพุตและไม่ส่งคืนค่าใด แต่จะปรับเปลี่ยนเวิร์กชีตโดยการเพิ่มตัวแบ่ง
 - **วัตถุประสงค์:** เพิ่มตัวแบ่งส่วนเพื่อปรับปรุงการโต้ตอบของข้อมูลภายในตารางสรุปข้อมูล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

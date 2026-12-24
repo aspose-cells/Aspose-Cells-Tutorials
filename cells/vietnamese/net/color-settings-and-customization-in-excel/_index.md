@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cài đặt màu sắc và tùy chỉnh trong Excel
 
 ## Giới thiệu
@@ -28,11 +22,3 @@ Một tính năng hấp dẫn của Excel là định dạng có điều kiện.
 ## Hướng dẫn cài đặt và tùy chỉnh màu sắc trong Excel
 ### [Tính toán màu được chọn bởi MS Excel theo chương trình](./compute-color-chosen-by-ms-excel/)
 Tìm hiểu cách tính toán màu được MS Excel chọn bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để truy cập màu định dạng có điều kiện của Excel theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

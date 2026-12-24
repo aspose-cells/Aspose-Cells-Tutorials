@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat přepínač do listu v Excelu
 
 ## Zavedení
@@ -141,11 +135,3 @@ propojené buňce (např. A1) se zobrazí index vybraného přepínače. Hodnotu
 Ne, počet přepínačů, které můžete přidat, není pevně omezen. Je však dobré zachovat uživatelsky přívětivé rozhraní.
 ### Mohu používat Aspose.Cells s jinými programovacími jazyky?  
 Ano, Aspose.Cells podporuje více programovacích jazyků, včetně Javy. Tento tutoriál se však zaměřuje konkrétně na .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση με Get Style ή Set Style στο Excel
 
 ## Εισαγωγή
@@ -136,11 +130,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Μπορείτε να κάνετε επανάληψη σε συλλογές κελιών για να εφαρμόσετε στυλ σε πολλά κελιά ταυτόχρονα.
 ### Πού μπορώ να βρω περαιτέρω τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να βρείτε επιπλέον πόρους και τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

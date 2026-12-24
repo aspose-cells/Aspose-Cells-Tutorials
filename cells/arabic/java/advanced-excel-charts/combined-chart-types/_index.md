@@ -86,10 +86,6 @@ url: /ar/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المخطط إلى PNG وإضافة سلسلة بيانات للمخطط المدمج
 
 في هذا البرنامج التعليمي ستقوم **بإضافة سلسلة بيانات** إلى دفتر عمل Excel، **بدمج عناصر مخطط الخط والعمود**، وتتعلم كيفية **تصدير المخطط إلى PNG** باستخدام Aspose.Cells for Java. سنستعرض كل خطوة — من إعداد دفتر العمل، إضافة المخطط إلى ورقة عمل، تخصيص الأسطورة، إلى **حفظ دفتر العمل كـ XLSX** وإنشاء صورة PNG للمخطط. في النهاية، ستحصل على مخطط مدمج جاهز للاستخدام يمكنك تضمينه في التقارير أو لوحات المعلومات.
@@ -237,10 +233,3 @@ chart.toImage("CombinedChart.png", ImageFormat.getPng());
 - [كيفية إضافة تسميات إلى مخططات Excel باستخدام Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for Java: دليل أحجام الصفحات المخصصة](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

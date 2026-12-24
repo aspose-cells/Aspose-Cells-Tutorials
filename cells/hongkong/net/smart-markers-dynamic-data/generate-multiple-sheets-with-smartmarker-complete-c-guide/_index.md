@@ -43,10 +43,6 @@ title: 使用 SmartMarker 產生多個工作表 – 完整 C# 指南
 url: /zh-hant/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 SmartMarker 產生多個工作表 – 完整 C# 指南
 
 是否曾需要 **從單一範本產生多個工作表**，卻不確定如何讓流程真正動態化？您並不孤單——許多開發者在處理 Excel 自動化時都會碰到這個問題。幸運的是，Aspose.Cells 的 **SmartMarker** 引擎讓 **即時建立動態工作表** 變得輕而易舉，且不需要撰寫任何低階迴圈程式碼。
@@ -254,8 +250,3 @@ Generated sheets:
 - [如何使用 Aspose.Cells for .NET 合併與重新命名 Excel 工作表：逐步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 將多個 Excel 工作表合併成單一文字檔](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 將 Excel 工作表轉換為 PDF：逐步指南](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

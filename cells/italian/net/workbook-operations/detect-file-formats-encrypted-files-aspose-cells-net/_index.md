@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rilevare i formati dei file Excel crittografati utilizzando Aspose.Cells per .NET
 ## Introduzione
 Nell'attuale mondo basato sui dati, la gestione sicura dei file crittografati è una sfida comune per sviluppatori e professionisti IT. Garantire la riservatezza delle informazioni sensibili o verificare il formato di un documento crittografato per verificarne la compatibilità con altri software possono essere attività complesse. Aspose.Cells per .NET semplifica questi processi.
@@ -146,11 +139,3 @@ Abbiamo esplorato come rilevare il formato dei file Excel crittografati utilizza
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

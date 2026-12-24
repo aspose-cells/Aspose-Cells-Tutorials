@@ -24,10 +24,6 @@ title: วิธีคัดลอก Pivot Table ใน C# – แปลง Exc
 url: /th/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก Pivot Table ใน C# – คู่มือครบถ้วนจาก Excel ไปยัง PPTX
 
 การคัดลอก pivot table จากเวิร์กบุ๊กหนึ่งไปยังอีกเวิร์กบุ๊กเป็นคำถามที่พบบ่อยเมื่อคุณทำอัตโนมัติรายงานที่ขับเคลื่อนด้วย Excel ในบทแนะนำนี้เราจะพาคุณผ่านสามสถานการณ์จริงโดยใช้ **Aspose.Cells for .NET**: การคัดลอกช่วง pivot‑table, การส่งออกแผ่นงานเป็นไฟล์ PPTX พร้อมกล่องข้อความที่แก้ไขได้, และการใส่ JSON array ลงในเซลล์เดียวด้วย Smart Markers  
@@ -241,8 +237,3 @@ class SmartMarkerDemo
 
 **ถาม: ถ้า JSON array มีอ็อบเจ็กต์ซ้อนอยู่จะทำอย่างไร?**  
 ตอบ: ตั้งค่า `ArrayAsSingle = false` แล้วใช้เทมเพลตที่กำหนดให้วนลูปผ่านโครงสร้างซ้อนกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

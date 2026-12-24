@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina una colonna in Aspose.Cells .NET
 
 ## Introduzione
@@ -91,11 +85,3 @@ Non esiste una funzione di annullamento integrata, ma è possibile creare un bac
 L'eliminazione di una colonna sposta le colonne rimanenti a sinistra, il che potrebbe avere un impatto sui riferimenti o sulle formule.
 ### È possibile eliminare righe anziché colonne?  
 Assolutamente! Usa `DeleteRow()` per rimuovere righe in modo simile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

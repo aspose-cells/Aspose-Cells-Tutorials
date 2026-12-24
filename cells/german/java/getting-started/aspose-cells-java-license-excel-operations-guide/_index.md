@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren von Aspose.Cells in Java: Lizenz-Setup und Excel-Betriebshandbuch
 
 ## Einführung
@@ -217,11 +210,3 @@ Sie haben nun gelernt, wie Sie Aspose.Cells in Java einrichten, Excel-Dateien ö
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie dieser Anleitung folgen, sind Sie gut gerüstet, um Aspose.Cells in Ihren Java-Anwendungen für eine robuste Excel-Automatisierung zu nutzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

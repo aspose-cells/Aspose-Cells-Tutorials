@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Ställ in teckenfärg i Excel-celler med Aspose.Cells
   
 Den här handledningen visar hur du ställer in teckenfärgen i en Excel-cell med hjälp av Aspose.Cells för .NET. Du lär dig hur du skapar en Excel-arbetsbok, lägger till ett kalkylblad, ändrar en cells värde och stil och använder en anpassad teckenfärg. Genom att följa dessa steg kan du programmatiskt styra cellformatering i Excel-filer med hjälp av C#. Detta är särskilt användbart för att generera rapporter, markera viktig data och förbättra läsbarheten i kalkylblad.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 För att använda Aspose.Cells för .NET, följ dessa steg:  
 
@@ -50,11 +39,3 @@ För att använda Aspose.Cells för .NET, följ dessa steg:
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

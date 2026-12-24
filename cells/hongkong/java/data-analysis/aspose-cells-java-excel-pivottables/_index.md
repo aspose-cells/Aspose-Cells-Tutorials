@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells for Java 建立工作簿和資料透視表的實現
 
 ## 介紹
@@ -176,11 +169,3 @@ Aspose.Cells for Java可以整合到各種實際場景中，例如：
 ## 資源
 - **文件:** [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)
 - **下載：** 從其官方網站取得最新版本的 Aspose.Cells for Java。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

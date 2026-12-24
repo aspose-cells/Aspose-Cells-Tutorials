@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come accedere agli intervalli denominati in Excel utilizzando Aspose.Cells per .NET
 ## Introduzione
 Accedere in modo efficiente a intervalli di dati specifici è fondamentale quando si gestiscono fogli di calcolo complessi. Che si tratti di automatizzare report o di estrarre informazioni, individuare gli intervalli denominati diventa essenziale. Questa guida vi guiderà nell'utilizzo di Aspose.Cells per .NET per accedere e manipolare un intervallo denominato specifico in un file Excel utilizzando C#. Al termine di questo tutorial, sarete in grado di semplificare le vostre attività sui fogli di calcolo con facilità.
@@ -133,11 +126,3 @@ Pronti a scoprire di più? Provate a implementare questa soluzione nei vostri pr
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Immergiti nel mondo dell'automazione di Excel con Aspose.Cells e raggiungi un nuovo livello di produttività!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

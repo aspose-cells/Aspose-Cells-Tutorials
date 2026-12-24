@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une pointe de flèche à une forme dans Excel
 
 ## Introduction
@@ -127,11 +121,3 @@ Non, Aspose.Cells est une bibliothèque autonome. Assurez-vous de la référence
 Absolument ! Aspose.Cells prend en charge diverses formes, notamment les rectangles, les ellipses, etc.
 ### Où puis-je trouver de la documentation supplémentaire ?
 Vous trouverez une documentation complète sur l'utilisation d'Aspose.Cells pour .NET [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

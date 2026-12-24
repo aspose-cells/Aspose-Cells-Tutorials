@@ -71,10 +71,6 @@ title: 如何在 C# 中將樞紐分析表複製到新工作簿
 url: /zh-hant/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將樞紐分析表複製到新活頁簿
 
 如果您需要 **how to copy pivot table** 從一個 Excel 檔案複製到全新的活頁簿，本指南會向您展示具體步驟。您將學習如何 **load excel workbook c#**、定義來源範圍，並 **copy range to new workbook** 同時保持樞紐分析表完整。
@@ -280,8 +276,3 @@ A: 不行。樞紐分析表需要其快取。最可靠的方式是如示範般�
 - [在 C# 中建立新活頁簿 – 複製樞紐分析表](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [如何使用 C# 與 Aspose.Cells 複製 Excel 樞紐分析表](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [將樞紐分析表複製到新活頁簿，並匯出圖形至 PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

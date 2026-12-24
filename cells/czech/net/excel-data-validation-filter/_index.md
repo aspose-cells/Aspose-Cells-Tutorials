@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření a filtrování dat v Excelu
 
 ## Zavedení
@@ -32,11 +26,3 @@ A teď se pojďme ponořit do ověření dat. Pokud jste se někdy setkali s pro
 Naučte se, jak používat pokročilé filtry v Excelu pomocí C# a Aspose.Cells. Součástí je podrobný návod pro snadnou implementaci.
 ### [Přidání ověřovací oblasti do buněk v Excelu](./add-validation-area-to-cells-in-excel/)
 Naučte se přidávat ověřovací oblasti v Excelu pomocí Aspose.Cells pro .NET s naším podrobným návodem. Zlepšete integritu svých dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

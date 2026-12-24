@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie Schatteneffekte in Java mit Aspose.Cells an
 
 Optimieren Sie Ihre Excel-Diagramme und -Formen mit professionellen Schatteneffekten mit Aspose.Cells für Java. Diese umfassende Anleitung führt Sie Schritt für Schritt durch die Transformation Ihrer Daten in überzeugende visuelle Geschichten.
@@ -163,12 +156,3 @@ Sie wissen nun, wie Sie mit Aspose.Cells für Java Schatteneffekte anwenden und 
 - **Support-Forum**: Engagieren Sie sich mit der Community auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Leitfaden können Sie Ihre Excel-Dokumente mit Aspose.Cells für Java kreativ und effektiv optimieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

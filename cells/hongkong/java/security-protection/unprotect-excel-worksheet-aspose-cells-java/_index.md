@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 取消 Excel 工作表的保護
 
 厭倦了處理阻止修改的受保護的 Excel 文件嗎？無論您是更新共享文件還是需要調整一些數據，管理保護設定都可能很麻煩。 **Aspose.Cells for Java** 提供取消保護 Excel 工作表的無縫解決方案，並有效地整合到您的應用程式中。
@@ -186,11 +179,3 @@ workbook.save(dataDir + "USPWorksheet_out.xls");
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始實施此解決方案，以使用 Aspose.Cells for Java 簡化您的 Excel 檔案管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

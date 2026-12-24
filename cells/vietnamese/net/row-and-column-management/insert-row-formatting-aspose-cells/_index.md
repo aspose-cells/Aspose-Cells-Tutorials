@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hàng có định dạng trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -105,12 +99,3 @@ Vâng! Bạn có thể sửa đổi `InsertRows` phương pháp chèn nhiều h�
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, CSV và PDF, cùng nhiều định dạng khác.
 ### Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Cells bằng cách nào?
 Bạn có thể khám phá thêm nhiều tính năng và chức năng bằng cách truy cập [tài liệu](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für .NET Bilder ein und fügen Signaturzeilen in Excel hinzu
 
 Im digitalen Zeitalter ist die Automatisierung von Dokumenten-Workflows für Entwickler zur Produktivitätssteigerung unerlässlich. Ob Sie Rechnungen, Berichte oder Verträge erstellen – das Einbetten von Bildern und Signaturzeilen in Excel-Arbeitsmappen kann Ihre Prozesse erheblich optimieren. Dieses Tutorial führt Sie durch die Verwendung der leistungsstarken Bibliothek Aspose.Cells für .NET, um effizient ein Bild in eine Arbeitsmappe einzufügen und eine digitale Signaturzeile hinzuzufügen.
@@ -153,11 +146,3 @@ A: Es ist eine Testversion verfügbar, für die volle Funktionalität muss jedoc
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung haben Sie den ersten Schritt zur erfolgreichen Dokumentenautomatisierung mit Aspose.Cells für .NET getan. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ulepszyć swoje doświadczenie z programem Excel: Odczytywanie XML i dostosowywanie wstążek za pomocą Aspose.Cells .NET
 
 W dzisiejszym świecie opartym na danych maksymalizacja produktywności często oznacza dostosowywanie narzędzi do konkretnych przepływów pracy. To właśnie tutaj wchodzi w grę moc automatyzacji dostosowywania wstążki programu Excel za pomocą plików XML. Dzięki Aspose.Cells dla .NET możesz bez wysiłku odczytywać konfiguracje XML i stosować je w skoroszytach programu Excel, zmieniając sposób interakcji z arkuszami kalkulacyjnymi.
@@ -178,11 +171,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak czytać pliki XML i dostosowywa
 - [Fora wsparcia](https://forum.aspose.com/c/cells/9)
 
 Po wykonaniu tego samouczka jesteś teraz wyposażony w narzędzia do ulepszania swoich aplikacji Excel za pomocą Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

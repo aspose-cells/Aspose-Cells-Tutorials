@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Controleren of een VBA-project is beveiligd in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -150,11 +143,3 @@ A5: Houd het resourcegebruik nauwlettend in de gaten en optimaliseer uw code om 
 - **Gratis proefperiode**: Probeer functies uit met een gratis proefperiode beschikbaar [hier](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan via [deze link](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Hulp nodig? Neem contact op via de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

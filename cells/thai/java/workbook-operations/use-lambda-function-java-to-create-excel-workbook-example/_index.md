@@ -35,10 +35,6 @@ title: ใช้ Lambda Function ใน Java เพื่อสร้างต�
 url: /th/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ Lambda Function Java เพื่อสร้างตัวอย่าง Excel Workbook
 
 ต้องการ **use lambda function java** เพื่อสร้าง Excel workbook? ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างครบวงจรโดยใช้ Aspose.Cells ที่ไม่เพียงสร้างไฟล์เท่านั้น แต่ยังแสดงวิธี **use expand function excel**, **use reduce function excel**, และ **calculate array functions excel** ในสคริปต์เดียวที่ทำตามได้ง่าย.
@@ -180,8 +176,3 @@ public class Office365FunctionsDemo {
 - [วิธีใช้ Aspose Cells – บทแนะนำ Excel Engine สำหรับ Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [วิธีใช้ Aspose.Cells สำหรับการทำ Automation ของ Excel Slicer ใน Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: إنشاء مصنف Excel مع المخططات والبيانات
 
 ## مقدمة
@@ -214,11 +207,3 @@ workbook.Save(outputDir + "outputSetPictureBackGroundFillChart.xlsx");
 ## موارد
 - **التوثيق**: [مرجع Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **تحميل**: [احصل على أحدث إصدار](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

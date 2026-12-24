@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำสูตร Excel แบบไดนามิกและ ComboBox มาใช้กับ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -173,12 +166,3 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือนี้จะช่วยให้คุณสร้างรายงาน Excel แบบไดนามิกและโต้ตอบได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

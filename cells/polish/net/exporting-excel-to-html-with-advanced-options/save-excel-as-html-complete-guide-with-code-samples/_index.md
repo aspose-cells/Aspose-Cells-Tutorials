@@ -57,10 +57,6 @@ title: Zapisz Excel jako HTML – Kompletny przewodnik z przykładami kodu
 url: /pl/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Excel jako HTML – Kompletny przewodnik z przykładami kodu
 
 Zastanawiałeś się kiedyś **jak zapisać Excel jako HTML** bez utraty formatowania? Być może próbowałeś kopiować‑wklejać z Excela na stronę internetową i skończyło się to bałaganem ze zepsutymi tabelami. Dobra wiadomość? Kilka linijek C# pozwala wyeksportować skoroszyt *.xlsx* bezpośrednio do czystego HTML, zachowując zamrożone wiersze, style i formuły.
@@ -290,8 +286,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksportuj Excel do HTML przy użyciu Aspose.Cells dla .NET&#58; Kompletny przewodnik](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Jak wyeksportować podobne style obramowań z Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

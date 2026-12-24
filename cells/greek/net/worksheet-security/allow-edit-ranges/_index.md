@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιτρέψτε στους χρήστες να επεξεργάζονται εύρη σε φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -106,11 +100,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 Εάν δεν ορίσετε επεξεργάσιμα εύρη, ολόκληρο το φύλλο εργασίας δεν θα είναι επεξεργάσιμο μόλις προστατευτεί.
 ### Είναι η προστατευόμενη περιοχή ορατή σε άλλους χρήστες;
 Όχι, η προστασία είναι εσωτερική. Οι χρήστες θα κληθούν να εισαγάγουν έναν κωδικό πρόσβασης μόνο εάν προσπαθήσουν να επεξεργαστούν την προστατευόμενη περιοχή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 和 Aspose.Cells 将图像插入 Excel
 
 ## 介绍
@@ -235,11 +228,3 @@ A4：确保目录路径存在并具有适当的写入权限。
 
 **Q5：Aspose.Cells 可以处理不同的图像格式吗？**
 A5：是的，它支持各种格式，包括 JPEG、PNG、BMP、GIF 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

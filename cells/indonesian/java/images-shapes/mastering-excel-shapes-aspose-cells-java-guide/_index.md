@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Bentuk Excel di Java dengan Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Jelajahi lebih jauh dengan mempelajari fitur-fitur Aspose.Cells yang lebih cangg
 - **Ingyenes próbaverzió**Mulailah bereksperimen dengan uji coba gratis hari ini.
 - **Ideiglenes engedély**: Ajukan permohonan akses penuh sementara ke berbagai fitur.
 - **Támogatási fórum**: Bergabunglah dalam diskusi dan cari bantuan di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /hu/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells performance: Excel cellák adatainak lekérése Java-val
 
 ## Bevezetés
@@ -231,11 +225,3 @@ A: Használd a `LoadOptions.setLoadFilter(new LoadFilter())` beállítást, hogy
 **Utolsó frissítés:** 2026-03-07  
 **Tesztelve:** Aspose.Cells 25.3  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

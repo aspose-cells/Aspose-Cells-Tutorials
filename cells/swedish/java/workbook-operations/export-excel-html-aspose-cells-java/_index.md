@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportera Excel till HTML med Aspose.Cells i Java
 ## Arbetsboksoperationer
 
@@ -168,12 +161,3 @@ För mer information, kolla in dessa resurser:
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Nu när du har all information är det dags att omsätta dessa färdigheter i praktiken och se hur Aspose.Cells kan förändra dina datahanteringsförmågor!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování řádků a sloupců v Excelu
 
 ## Zavedení
@@ -27,7 +21,6 @@ Představte si, že pracujete s excelovým listem naplněným prodejními daty. 
 
 Teď, když vaše sloupce vypadají ostře, nezapomínejme na řádky! Formátování řádků může vdechnout život vašim datům a pomoci zvýraznit trendy nebo důležité metriky. S Aspose.Cells je programově formátování řádku v Excelu hračka – s jen několika řádky kódu můžete dosáhnout ohromujících výsledků. Náš tutoriál na [programově aplikovat formátování na řádek aplikace Excel](./applying-formatting-to-an-excel-row/) je navržen tak, aby vás tímto procesem bez problémů provedl. 
 
-
 ## Formátování řádků a sloupců v Excelu – tutoriály
 ### [Úprava nastavení formátu sloupce](./customizing-a-column/)
 Naučte se, jak přizpůsobit formát sloupce v Excelu pomocí Aspose.Cells pro .NET v tomto podrobném návodu. Ideální pro vývojáře, kteří automatizují úlohy v Excelu.
@@ -37,11 +30,3 @@ Naučte se, jak programově použít formátování řádku v Excelu pomocí Asp
 Naučte se, jak pomocí Aspose.Cells pro .NET v C# kompletně nastavit formátování sloupců v Excelu.
 ### [Jak použít wrapcols v C# k zalomení dat v Excelu](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Naučte se, jak pomocí metody wrapcols v C# automaticky zalomit text v buňkách Excelu pomocí Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

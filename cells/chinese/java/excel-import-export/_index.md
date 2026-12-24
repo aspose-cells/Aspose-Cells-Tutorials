@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 导入导出
-
 
 ## 使用 Aspose.Cells for Java 进行 Excel 导入和导出的简介：
 
@@ -284,11 +277,3 @@
 
 ### [使用 Java 将 Excel 导出为 TXT](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 学习如何使用 Aspose.Cells for Java 将 Excel 导出为 TXT 文件，包含完整代码示例，帮助实现文本导出。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

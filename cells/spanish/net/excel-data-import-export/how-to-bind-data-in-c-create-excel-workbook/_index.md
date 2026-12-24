@@ -23,10 +23,6 @@ title: Cómo vincular datos en C# – Crear libro de Excel
 url: /es/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Bind Data in C# – Create Excel Workbook
 
 ¿Alguna vez te has preguntado **cómo enlazar datos** a un gráfico en C# sin volverte loco? No eres el único. Muchos desarrolladores se quedan atascados cuando necesitan generar programáticamente archivos Excel que realmente *se vean* como los que crearían manualmente.  
@@ -189,8 +185,3 @@ Ahora tienes un ejemplo completo, de extremo a extremo, que demuestra **how to b
 ¿Listo para el siguiente paso? Prueba agregar múltiples series, experimenta con gráficos apilados o automatiza la generación de informes mensuales que se envíen por correo a los interesados. El cielo es el límite una vez que domines los fundamentos de la automatización de Excel con Aspose.Cells.
 
 Happy coding, and may your spreadsheets always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

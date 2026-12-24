@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте разрывы страниц в рабочий лист с помощью Aspose.Cells
 
 ## Введение
@@ -80,12 +74,3 @@ workbook.Save(dataDir + "AddingPageBreaks_out.xls");
 Aspose.Cells не предоставляет автоматической функции добавления разрывов страниц на основе размера контента, но вы можете программно рассчитать, где должны располагаться разрывы, на основе количества строк/столбцов.
 ### Можно ли установить разрывы страниц на основе определенного диапазона ячеек?
 Да, вы можете указать разрывы страниц для любой ячейки или диапазона, указав соответствующую ссылку на ячейку, например «A1» или «B15».
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

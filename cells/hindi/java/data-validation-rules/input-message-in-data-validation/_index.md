@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा सत्यापन में संदेश इनपुट करें
-
 
 ## डेटा सत्यापन का परिचय
 
@@ -151,11 +144,3 @@ Java के लिए Aspose.Cells डेटा सत्यापन के ल
 ### मैं Aspose.Cells for Java के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 Aspose.Cells for Java और इसकी विशेषताओं के बारे में अधिक जानकारी के लिए, आप दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

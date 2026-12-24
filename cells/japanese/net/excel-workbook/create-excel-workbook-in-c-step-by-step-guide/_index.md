@@ -20,10 +20,6 @@ title: C#でExcelワークブックを作成する – ステップバイステ�
 url: /ja/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelブックを作成する – ステップバイステップガイド
 
 レポートツール用に C# で **Excel ワークブック** を作成する必要があったことはありませんか？ しかし、どこから始めればよいか分からないこともあるでしょう。 あなたは一人ではありません—多くの開発者がスプレッドシートの自動化に初めて取り組むときに同じ壁にぶつかります。 良いニュースは、数行のコードでワークブックを作成し、数値の表示方法を制御し、セルに値を書き込み、ファイルをディスクに保存できるということです。  
@@ -193,8 +189,3 @@ Open the file in Excel to see the rounded value in A1.
 次のステップに進む準備はできましたか？ Aspose.Cells の依存関係を EPPlus に置き換えて API の違いを確認したり、スタイリング（フォント、色）を試して生成されたスプレッドシートを本番レベルに仕上げてみてください。**c# generate excel file** の世界は広大で、あなたは最初で最も重要な一歩を踏み出したばかりです。
 
 コーディングを楽しんで、スプレッドシートが常に完璧に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

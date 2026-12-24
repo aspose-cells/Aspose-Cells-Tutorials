@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Özel Statik Değer Fonksiyonu Nasıl Oluşturulur
 
 ## giriiş
@@ -179,12 +172,3 @@ Bu eğitimde, `AbstractCalculationEngine` Java için Aspose.Cells'de statik değ
 ## SSS Bölümü
 1. **Java için Aspose.Cells nedir?**
    - Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

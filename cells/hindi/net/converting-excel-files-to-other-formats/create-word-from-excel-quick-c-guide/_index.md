@@ -23,10 +23,6 @@ title: Excel से Word बनाएं – त्वरित C# गाइड
 url: /hi/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से Word बनाएं – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **create word from excel** करने की ज़रूरत पड़ी, लेकिन सही API का पता नहीं चला? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे एक स्प्रेडशीट को एक परिष्कृत Word रिपोर्ट में बदलने की कोशिश करते हैं।  
@@ -174,8 +170,3 @@ static void BatchConvert(string sourceFolder, string targetFolder)
 - DOCX स्टेप के बाद **PDF में एक्सपोर्ट** करें ताकि रीड‑ओनली वर्ज़न मिल सके (`doc.Save(pdfPath, SaveFormat.Pdf)`)।  
 
 इसे एक्सपेरिमेंट करें, और यदि कोई ऐसा परिदृश्य मिले जो यहाँ कवर नहीं हुआ हो तो टिप्पणी करने में संकोच न करें। Happy coding, और उन स्प्रेडशीट्स को परिष्कृत Word रिपोर्ट में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

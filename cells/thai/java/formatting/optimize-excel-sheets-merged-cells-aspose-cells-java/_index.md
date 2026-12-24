@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเพิ่มประสิทธิภาพแผ่นงาน Excel ด้วยเซลล์ที่ผสานกันโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -210,12 +203,3 @@ workbook.save(dataDir);
 - **ทดลองใช้งานฟรี**:ลองใช้ Aspose.Cells พร้อมทดลองใช้งานฟรีได้ที่ [ลิงค์นี้](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**:สมัครใบอนุญาตชั่วคราวเพื่อสำรวจฟีเจอร์ขั้นสูง [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: หากมีคำถามใด ๆ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

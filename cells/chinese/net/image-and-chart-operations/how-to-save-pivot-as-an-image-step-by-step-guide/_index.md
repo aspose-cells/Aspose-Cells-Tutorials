@@ -19,10 +19,6 @@ title: 如何将数据透视表保存为图片 – 步骤指南
 url: /zh/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将透视表保存为图像 – 完整 C# 教程
 
 是否曾经想过 **how to save pivot** 直接从 Excel 工作表保存而无需手动打开文件？你并不是唯一有此需求的人。在许多报告流程中，透视表是最终的可视化，而下一步——将其嵌入 PDF、通过电子邮件发送，或放置到仪表板上——都需要静态图像。好消息是？只需几次 API 调用，你就可以 **how to save pivot**，且无需任何 UI 交互。
@@ -247,8 +243,3 @@ namespace PivotExportDemo
 对边缘情况、授权或性能有疑问？在下方留言吧，祝编码愉快！ 
 
 ![how to save pivot](/images/pivot-save-example.png "how to save pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

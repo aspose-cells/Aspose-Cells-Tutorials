@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come disattivare la barra multifunzione della tabella pivot con Aspose.Cells per .NET
 
 ## Introduzione
@@ -182,11 +175,3 @@ R: La disattivazione degli elementi dell'interfaccia utente può migliorare legg
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/cells/9)
 
 Speriamo che questo tutorial ti sia stato utile. Prova a implementare queste soluzioni nei tuoi progetti e scopri di più con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

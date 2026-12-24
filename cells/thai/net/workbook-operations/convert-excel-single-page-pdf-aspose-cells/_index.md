@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง Excel เป็น PDF หน้าเดียวโดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -160,11 +153,3 @@ workbook.Save(outputDir + pdfFileName, pdfSaveOptions);
 - **ทดลองใช้งานฟรี**:ทดสอบฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [ดาวน์โหลด Aspose](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:รับหนึ่งเพื่อเข้าถึงแบบครบถ้วนได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมชุมชนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

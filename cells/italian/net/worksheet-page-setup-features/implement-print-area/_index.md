@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementa l'area di stampa del foglio di lavoro
 
 ## Introduzione
@@ -82,11 +76,3 @@ Sì, Aspose.Cells per .NET è compatibile sia con gli ambienti .NET Framework ch
 Assolutamente. Ogni foglio di lavoro ha il suo `PageSetup` proprietà, consentendo di impostare aree di stampa univoche per ciascuna.
 ### Come posso ottenere una prova gratuita di Aspose.Cells?  
 Puoi ottenere una prova gratuita [Qui](https://releases.aspose.com/) o richiedi un [licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

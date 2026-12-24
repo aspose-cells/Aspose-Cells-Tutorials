@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírovací list v Excelu
 
 ## Zavedení
@@ -134,11 +128,3 @@ Ano, abyste se vyhnuli vodoznakům a využili plný potenciál knihovny, potřeb
 
 ### Mohu spustit Aspose.Cells na .NET Core?
 Ano, Aspose.Cells je plně kompatibilní s .NET Framework i .NET Core, takže je všestranný pro multiplatformní aplikace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

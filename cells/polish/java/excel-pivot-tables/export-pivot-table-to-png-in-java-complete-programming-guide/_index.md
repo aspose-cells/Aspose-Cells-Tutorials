@@ -29,10 +29,6 @@ title: Eksport tabeli przestawnej do PNG w Javie – Kompletny przewodnik progra
 url: /pl/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport tabeli przestawnej do PNG w Javie – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **export pivot table** z skoroszytu Excel, ale nie wiedziałeś, jak uzyskać czysty plik obrazu? Nie jesteś jedyny — wielu programistów napotyka ten problem przy tworzeniu pulpitów raportowych. Dobra wiadomość jest taka, że kilkoma liniami kodu Java możesz zamienić dowolną tabelę przestawną w wyraźny **Excel pivot image** zapisany jako PNG.  
@@ -259,8 +255,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatyzacja stylizacji i zapisywania tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Manipulacja tabelą przestawną Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليق مع صورة في Excel
 
 ## مقدمة
@@ -118,11 +112,3 @@ workbook.Save(dataDir + "book1.out.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 نعم، يمكنك تخصيص الخط وحجم ولون نص التعليق، ويمكنك أيضًا تغيير شكل وحجم التعليق نفسه.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 يمكنك العثور على وثائق شاملة على Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

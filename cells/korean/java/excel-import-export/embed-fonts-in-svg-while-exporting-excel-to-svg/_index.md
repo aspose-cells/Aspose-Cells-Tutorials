@@ -51,10 +51,6 @@ title: Excel을 SVG로 내보낼 때 SVG에 글꼴 포함
 url: /ko/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 SVG로 내보내면서 SVG에 폰트 포함하기
 
 Excel을 SVG로 내보낼 때 **SVG에 폰트를 포함**해야 하는 경우, 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 정확히 수행하는 방법을 보여줍니다. 또한 **인쇄 영역 설정**, **인쇄 옵션 설정**, **WRAPCOLS 함수 사용**을 통해 레이아웃을 잃지 않고 데이터를 포맷하는 방법도 다룹니다.
@@ -223,8 +219,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [Aspose.Cells for .NET를 사용하여 Excel에서 인쇄 영역 설정 방법](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용한 Excel 인쇄 영역 설정 (독일어)](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용한 Excel 인쇄 영역 설정 (프랑스어)](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

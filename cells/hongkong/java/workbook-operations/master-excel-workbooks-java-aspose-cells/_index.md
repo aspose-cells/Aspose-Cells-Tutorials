@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：載入、儲存 Excel 工作簿和存取工作表形狀
 
 ## 介紹
@@ -196,11 +189,3 @@ Aspose.Cells Java 支援各種實際應用：
 - **支援**：加入社群並提出問題 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 
 準備好實施您的解決方案了嗎？請按照以下步驟操作，探索所提供的資源，並立即開始使用 Aspose.Cells 增強您的 Java 應用程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

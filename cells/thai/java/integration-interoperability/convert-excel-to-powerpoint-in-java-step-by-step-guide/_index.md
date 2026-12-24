@@ -51,10 +51,6 @@ title: แปลง Excel เป็น PowerPoint ด้วย Java – คู�
 url: /th/java/integration-interoperability/convert-excel-to-powerpoint-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel เป็น PowerPoint ใน Java – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **convert Excel to PowerPoint in Java** คู่มือนี้จะแสดงวิธีทำด้วย Aspose.Cells ไม่ว่าคุณจะสร้างเครื่องมือรายงานหรือทำงานอัตโนมัติของสไลด์ คุณจะได้เรียนรู้วิธี **create PowerPoint from Excel file** ด้วยโปรแกรมและส่งออกแต่ละ worksheet เป็นสไลด์ PPTX ที่แก้ไขได้
@@ -228,8 +224,3 @@ import com.aspose.slides.*;
 - [แปลง Excel เป็น PowerPoint ด้วย Aspose.Cells ใน Java](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [แปลง Excel เป็น Powerpoint ด้วย Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

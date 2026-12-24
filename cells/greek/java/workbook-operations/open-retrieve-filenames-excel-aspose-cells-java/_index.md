@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανοίξετε και να ανακτήσετε ονόματα αρχείων από αρχεία XLSX χρησιμοποιώντας το Aspose.Cells σε Java
 ## Εισαγωγή
 Η διαχείριση αρχείων Microsoft Excel σε εφαρμογές Java μπορεί να είναι δύσκολη, ειδικά όταν πρόκειται για σύνθετες μορφές όπως το XLSX. Αυτό το σεμινάριο παρουσιάζει την ισχυρή βιβλιοθήκη Aspose.Cells για Java, καθοδηγώντας σας στο άνοιγμα ενός αρχείου Excel 2007 (XLSX) και στην ανάκτηση του ονόματος αρχείου του.
@@ -133,11 +126,3 @@ String fileName = workbook4.getFileName();
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/cells/java/)
 - [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

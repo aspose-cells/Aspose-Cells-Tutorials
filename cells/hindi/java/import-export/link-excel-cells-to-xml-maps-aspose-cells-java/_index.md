@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel सेल्स को XML मैप्स से कैसे लिंक करें
 
 ## परिचय
@@ -156,11 +149,3 @@ A5: हाँ, लाइसेंस खरीदने के बाद। न�
 - **मुफ्त परीक्षण:** [निःशुल्क संस्करण डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** [अपना अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

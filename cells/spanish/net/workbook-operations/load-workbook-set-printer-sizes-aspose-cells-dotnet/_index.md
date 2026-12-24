@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cargar un libro de Excel y configurar el tamaño de la impresora usando Aspose.Cells para .NET
 ## Introducción
 ¿Desea generar informes a partir de datos de Excel y personalizarlos para requisitos de impresión específicos directamente en su aplicación .NET? Esta guía completa le guiará en el uso de la potente herramienta. **Aspose.Cells para .NET** Biblioteca. Aprenderá a cargar libros de trabajo desde flujos de memoria, configurar tamaños de impresora personalizados como A3 o A5 y exportarlos a formato PDF, todo sin salir de su entorno de desarrollo.
@@ -141,11 +134,3 @@ A: Aspose.Cells maneja eficientemente libros de trabajo grandes, pero asegúrese
 - **Foro de soporte:** [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, podrá aprovechar al máximo el potencial de Aspose.Cells para administrar e imprimir eficientemente datos de Excel con configuraciones personalizadas en sus aplicaciones .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

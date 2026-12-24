@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # العنوان: تنفيذ توطين المخطط المخصص في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -196,11 +189,3 @@ public void localizeChart(Chart chart) {
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لتوطين المخططات بشكل فعال باستخدام Aspose.Cells، مما يعزز نطاق تطبيقات Java لديك وتأثيرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

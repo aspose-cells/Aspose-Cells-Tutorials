@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar assinaturas digitais XAdES em .NET com Aspose.Cells
 
 ## Introdução
@@ -192,11 +185,3 @@ Para mais informações e recursos:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você poderá implementar assinaturas digitais XAdES com eficiência em seus aplicativos .NET usando Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

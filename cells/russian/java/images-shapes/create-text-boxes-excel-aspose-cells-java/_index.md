@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать и настроить текстовые поля в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -147,11 +140,3 @@ A: Хотя Aspose.Cells обеспечивает гибкость при соз
 - **Сообщество поддержки:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь будете полностью готовы к интеграции Aspose.Cells Java в свои проекты для расширения возможностей автоматизации и форматирования Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

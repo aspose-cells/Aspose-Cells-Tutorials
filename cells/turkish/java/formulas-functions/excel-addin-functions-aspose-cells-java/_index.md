@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Eklenti Fonksiyon Kaydında Ustalaşma
 
 ## giriiş
@@ -210,11 +203,3 @@ Aspose.Cells'in sunduğu diğer özellikleri keşfedin veya kapsamlı çözümle
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile Java'da Excel fonksiyonlarının tüm gücünden yararlanma yolculuğunuza çıkın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

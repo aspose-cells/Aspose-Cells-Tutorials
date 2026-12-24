@@ -31,10 +31,6 @@ title: C#에서 XLSX를 CSV로 변환하기 – 완전한 단계별 가이드
 url: /ko/net/converting-excel-files-to-other-formats/convert-xlsx-to-csv-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 XLSX를 CSV로 변환 – 완전 단계별 가이드
 
 COM interop을 가지고 시간을 허비하지 않고 **C#에서 XLSX를 CSV로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Excel 워크북의 데이터를 하위 처리용 순수 텍스트 CSV로 내보내야 할 때 벽에 부딪히며, 일반적인 Office 자동화 방식은 무겁게 느껴집니다.  
@@ -207,8 +203,3 @@ Got questions about edge cases or library alternatives? Drop a comment below, an
 - [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Excel CSV 로드 및 저장 Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

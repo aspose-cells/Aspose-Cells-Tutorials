@@ -37,10 +37,6 @@ title: Hoe een draaitabel te kopiëren in C# met Aspose.Cells
 url: /nl/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren in C# met Aspose.Cells
 
 Als je een **draaitabel** van het ene werkblad naar het andere moet **kopiëren**, kan het leren **hoe een draaitabel te kopiëren** in C# met Aspose.Cells je uren handmatig werk besparen. De aanpak stelt je ook in staat om **rijen met opmaak te kopiëren**, de pivot‑cache intact te houden, en zelfs **de draaitabel te exporteren naar een nieuw werkboek** wanneer je een losstaand bestand nodig hebt.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Nieuw Werkboek Maken – Hoe een Werkblad met een Draaitabel Kopiëren](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Draaitabel Kopiëren in C# – Complete Stapsgewijze Gids](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Hoe een bereik met draaitabellen in C# te kopiëren – Complete Gids](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

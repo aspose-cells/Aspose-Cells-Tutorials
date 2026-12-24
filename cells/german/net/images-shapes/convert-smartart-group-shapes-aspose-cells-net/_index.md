@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie SmartArt mit Aspose.Cells .NET in Gruppenformen in Excel
 
 ## Einführung
@@ -154,11 +147,3 @@ Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren und sehen Si
 - Kaufen: [Aspose.Cells kaufen](https://purchase.aspose.com/buy)
 - Kostenlose Testversion: [Testversion herunterladen](https://releases.aspose.com/cells/net/)
 - Temporäre Lizenz: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

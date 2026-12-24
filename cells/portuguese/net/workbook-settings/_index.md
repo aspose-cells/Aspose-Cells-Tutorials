@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurações da pasta de trabalho
 
 ## Introdução
@@ -54,11 +48,3 @@ Descubra como lidar com fórmulas de intervalos nomeados no idioma alemão usand
 Aprenda a criar uma pasta de trabalho em japonês usando C# e Aspose.Cells, com instruções detalhadas passo a passo.
 ### [Habilitar análise de era japonesa em C# com Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Aprenda a habilitar o reconhecimento de eras japonesas ao analisar datas no Aspose.Cells para .NET usando C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

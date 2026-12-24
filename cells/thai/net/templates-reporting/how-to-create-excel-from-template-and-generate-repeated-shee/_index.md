@@ -34,10 +34,6 @@ title: วิธีสร้าง Excel จากเทมเพลตและ
 url: /th/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel จากเทมเพลตและสร้างชีตซ้ำหลายแผ่น
 
 หากคุณต้องการ **สร้าง Excel จากเทมเพลต** และทำสำเนาแผ่นงานโดยอัตโนมัติสำหรับแต่ละแถวใน `DataSet` บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด ด้วย Smart Markers ของ Aspose.Cells คุณสามารถ **export dataset to sheets**, ทำซ้ำแผ่นงาน, และได้เวิร์กบุ๊กที่มี **multiple worksheets** โดยไม่ต้องเขียนโค้ดวนลูปด้วยตนเอง
@@ -228,8 +224,3 @@ namespace ExcelTemplateRepeater
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

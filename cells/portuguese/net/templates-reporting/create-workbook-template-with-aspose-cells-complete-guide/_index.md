@@ -31,10 +31,6 @@ title: Criar Modelo de Pasta de Trabalho com Aspose.Cells – Guia Completo
 url: /pt/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Modelo de Pasta de Trabalho com Aspose.Cells – Guia Completo
 
 Já se perguntou como **create workbook template** que pode expandir magicamente para cada departamento, região ou linha de produto? Você não está sozinho. Em muitos cenários de relatórios você precisa de um único arquivo Excel que repita uma planilha para cada linha de dados — pense em planilhas de vendas mensais ou listas de funcionários de RH.  
@@ -243,8 +239,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Carregar uma Pasta de Trabalho Excel Sem Nomes Definidos Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีสร้างอาเรย์ใน Excel ด้วย C#
 url: /th/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างอาร์เรย์ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **how to create array** ใน Excel ด้วย C# โดยไม่ต้องใช้เวลาหลายชั่วโมงค้นหาในเอกสารหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องการช่วง spill แบบไดนามิก, ค่าทริโกโนเมตรีอย่างรวดเร็ว, หรือเพียงไฟล์ XLSX ที่สะอาดและบันทึกลงดิสก์ ในบทแนะนำนี้เราจะแก้ปัญหานั้นทันที—โดยสร้างเวิร์กบุ๊กขนาดเล็กที่เขียนสูตรอาร์เรย์ที่ขยายได้, ใส่การคำนวณ cotangent, และบันทึกทุกอย่างเป็นไฟล์ XLSX  
@@ -190,8 +186,3 @@ Aspose.Cells เคารพโลคัลของเวิร์กบุ๊�
 4. บันทึกผลลัพธ์ด้วย `SaveFormat.Xlsx` เพื่อให้ได้ไฟล์ที่อ่านได้ทั่วโลก.
 
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเปลี่ยน `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

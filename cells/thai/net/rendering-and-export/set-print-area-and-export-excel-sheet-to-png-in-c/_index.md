@@ -34,10 +34,6 @@ title: ตั้งค่าพื้นที่พิมพ์และส่�
 url: /th/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าพื้นที่พิมพ์และส่งออกแผ่นงาน Excel เป็น PNG ใน C#
 
 หากคุณต้องการ **ตั้งค่าพื้นที่พิมพ์** ก่อนส่งออกแผ่นงาน Excel เป็น PNG คู่มือนี้จะแสดงวิธีทำ คุณจะได้เห็นตัวอย่าง C# ครบถ้วนที่กำหนดตัวเลือกการส่งออกภาพ ปรับพื้นที่พิมพ์ของแผ่นงาน และบันทึกผลลัพธ์เป็นภาพ
@@ -200,8 +196,3 @@ if (worksheet.Pictures.Count == 0)
 - [วิธีส่งออก Excel เป็น PNG – คู่มือขั้นตอนเต็ม](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [วิธีส่งออกช่วง Excel เป็นภาพด้วย C# และ Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [แผ่นงาน Excel เป็น PNG – ส่งออก Pivot Table เป็น PNG ใน C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

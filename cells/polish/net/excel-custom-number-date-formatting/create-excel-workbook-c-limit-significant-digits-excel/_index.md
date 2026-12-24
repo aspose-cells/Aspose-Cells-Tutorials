@@ -28,10 +28,6 @@ title: Utwórz skoroszyt Excel w C# – Ogranicz znaczące cyfry w Excelu
 url: /pl/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Limit Significant Digits Excel
 
 Czy kiedykolwiek potrzebowałeś **create excel workbook c#**, ale nie wiedziałeś, jak utrzymać liczby w porządku? Nie jesteś sam. Gdy wstawisz surową wartość typu double do komórki, Excel wyświetla wszystkie miejsca po przecinku — świetne dla naukowców, ale niekoniecznie dla raportów biznesowych.  
@@ -163,8 +159,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή περιθωρίων στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ workbook.Save(dataDir + "SetMargins_out.xls");
 Απολύτως! Το Aspose.Cells επιτρέπει εκτεταμένες επιλογές μορφοποίησης πέρα από τα περιθώρια, συμπεριλαμβανομένων γραμματοσειρών, χρωμάτων και περιγραμμάτων.
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Cells;  
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

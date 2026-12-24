@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perlindungan Kata Sandi Excel
-
 
 ## Pengantar tentang Perlindungan Kata Sandi Excel
 
@@ -131,11 +124,3 @@ Ya, Anda dapat mengubah kata sandi untuk file Excel yang sudah dilindungi dengan
 ### Apakah ada batasan pada perlindungan kata sandi dalam file Excel?
 
 Perlindungan kata sandi dalam file Excel merupakan tindakan keamanan yang kuat, tetapi penting untuk memilih kata sandi yang kuat dan menjaganya tetap rahasia untuk memaksimalkan keamanan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

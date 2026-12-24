@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Spinner Control hozzáadása az Excelhez az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -157,12 +150,3 @@ V5: Biztosítsa a kód megfelelő hibakezelését, hogy az alakzatok hozzáadás
 - **Támogatási fórum**: [Aspose.Cells közösség](https://forum.aspose.com/c/cells/9)
 
 Ezzel az oktatóanyaggal jó úton haladsz afelé, hogy dinamikus és interaktív Excel-alkalmazásokat hozz létre az Aspose.Cells for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

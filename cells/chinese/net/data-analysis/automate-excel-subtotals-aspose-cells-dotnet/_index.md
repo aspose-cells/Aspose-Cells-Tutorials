@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 .NET 中的 Aspose.Cells 自动执行 Excel 小计
 
 ## 介绍
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9) 
 
 通过探索这些资源，您可以加深理解并扩展 Aspose.Cells 的功能以满足更复杂的数据处理需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

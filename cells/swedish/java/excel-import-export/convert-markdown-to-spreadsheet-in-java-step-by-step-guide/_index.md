@@ -32,10 +32,6 @@ title: Konvertera markdown till kalkylblad i Java – steg‑för‑steg guide
 url: /sv/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera markdown till kalkylblad i Java – steg‑för‑steg‑guide
 
 Om du behöver **konvertera markdown till kalkylblad** programatiskt, visar den här guiden exakt hur. Du kommer att se ett komplett Java‑exempel som importerar en Markdown‑fil direkt till en Excel‑arbetsbok och sedan sparar resultatet som en `.xlsx`‑fil.
@@ -262,8 +258,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man laddar Markdown i Excel – Importera Markdown‑fil med Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [Hur man laddar och sparar Excel som Markdown med Aspose.Cells för Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

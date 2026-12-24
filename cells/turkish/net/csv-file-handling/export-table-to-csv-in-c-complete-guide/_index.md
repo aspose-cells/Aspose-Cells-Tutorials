@@ -24,10 +24,6 @@ title: C#'de Tabloyu CSV'ye Aktarma – Tam Rehber
 url: /tr/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloyu CSV'ye Aktar – Tam Programlama Rehberi
 
 Hiç Excel çalışma sayfasından **export table to CSV** yapmanız gerekti ama hangi bayrakları ayarlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz. Birçok gerçek‑dünya uygulamasında yapılandırılmış bir tablodan veri çekip sadece düz‑metin CSV dosyalarını anlayan başka bir sisteme beslemeniz gerekir.
@@ -209,8 +205,3 @@ Bu kod parçacığı tam dönüşümü gösterir: Excel → CSV → Excel, bu da
 | **File path not writable** | `UnauthorizedAccessException` hatası atılır. | Hedef klasörün var olduğunu ve işlemin yazma iznine sahip olduğunu doğrulayın. |
 
 > **Unutmayın:** **export table to csv** işlemi I/O‑ağırlıklıdır, CPU‑ağırlıklı değildir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

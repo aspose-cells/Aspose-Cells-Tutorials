@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверьте, защищен ли проект VBA и заблокирован ли он для просмотра
 
 ## Введение
@@ -72,12 +66,3 @@ Aspose.Cells поддерживает несколько языков прогр
 Вы можете купить Aspose.Cells, посетив [страница покупки](https://purchase.aspose.com/buy).
 ### Где я могу найти поддержку Aspose.Cells?
 По любым вопросам или проблемам посетите [Форумы Aspose](https://forum.aspose.com/c/cells/9) получить профессиональную помощь.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

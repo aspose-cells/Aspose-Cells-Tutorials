@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # O filtro automático começa com no Excel
 
 ## Introdução
@@ -155,11 +149,3 @@ Você pode filtrar dados por valor, condição (como começa com ou termina com)
 
 ### Onde posso encontrar mais informações sobre o Aspose.Cells para .NET?  
 Você pode verificar a documentação [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

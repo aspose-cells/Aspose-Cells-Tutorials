@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: nascondere e salvare le schede di Excel senza sforzo
 
 ## Introduzione
@@ -165,12 +158,3 @@ Pronti a fare il passo successivo? Esplorate altre funzionalità di Aspose.Cells
 - [Supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, puoi gestire e personalizzare efficacemente i tuoi file Excel utilizzando Aspose.Cells per Java. Prova a implementare queste soluzioni nei tuoi progetti oggi stesso!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

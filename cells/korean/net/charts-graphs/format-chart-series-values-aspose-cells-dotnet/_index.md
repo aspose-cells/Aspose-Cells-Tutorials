@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 차트 시리즈 값의 서식을 지정하는 방법
 
 ## 소개
@@ -183,11 +176,3 @@ A5: 자세한 가이드와 코드 샘플을 살펴보세요. [Aspose 문서](htt
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 활용하면 프로젝트에서 Aspose.Cells for .NET을 효과적으로 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

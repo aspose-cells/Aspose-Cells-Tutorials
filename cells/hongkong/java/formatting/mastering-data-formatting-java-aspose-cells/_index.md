@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的資料格式化
 
 歡迎閱讀一份全面的指南，該指南旨在幫助您利用 Aspose.Cells for Java 的強大功能，並專注於資料格式化功能。無論您是準備財務報告、產生發票或分析資料集，掌握這些技術都會簡化您的工作流程並提高工作效率。
@@ -211,11 +204,3 @@ validation.addArea("B2", "B10");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即使用 Aspose.Cells for Java 踏上精通 Excel 的旅程，徹底改變您管理資料的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

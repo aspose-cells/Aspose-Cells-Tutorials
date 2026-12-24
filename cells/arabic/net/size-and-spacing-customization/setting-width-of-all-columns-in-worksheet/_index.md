@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عرض جميع الأعمدة في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -90,12 +84,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية تسمح لك بإنش
 يمكنك شراء Aspose.Cells لـ .NET مباشرة من [موقع Aspose](https://purchase.aspose.com/buy).
 ### أين يمكنني العثور على مزيد من المعلومات والدعم لـ Aspose.Cells لـ .NET؟
 يمكنك العثور على [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) على موقع Aspose، وإذا كنت بحاجة إلى أي مساعدة إضافية، فيمكنك التواصل مع [فريق دعم Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

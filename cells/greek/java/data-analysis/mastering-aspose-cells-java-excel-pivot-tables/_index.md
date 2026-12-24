@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells για Java: Βελτιώστε τα βιβλία εργασίας του Excel σας με δυναμικούς συγκεντρωτικούς πίνακες
 
 ## Εισαγωγή
@@ -212,11 +205,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose.Cells](https://re
 - **Υποστήριξη**: [Φόρουμ Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Καλή κωδικοποίηση και μη διστάσετε να εξερευνήσετε περισσότερα με το Aspose.Cells για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

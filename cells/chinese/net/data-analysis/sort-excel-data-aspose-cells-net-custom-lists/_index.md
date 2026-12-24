@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 标题：掌握使用 Aspose.Cells .NET 通过自定义列表对 Excel 数据进行排序
 
 ## 介绍
@@ -193,11 +186,3 @@ Aspose.Cells for .NET 功能多样，使用自定义列表进行排序可应用�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始实施这些解决方案，并使用 Aspose.Cells for .NET 简化您的 Excel 数据管理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

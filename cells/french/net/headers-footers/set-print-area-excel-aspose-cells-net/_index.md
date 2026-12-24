@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir une zone d'impression dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -153,11 +146,3 @@ Prêt à approfondir vos connaissances ? Appliquez ces techniques à vos projet
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En exploitant Aspose.Cells pour .NET, vous pouvez gérer efficacement les zones d’impression dans les classeurs Excel et améliorer vos flux de travail de traitement de documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการคำเตือนการแทนที่แบบอักษรใน Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -171,11 +164,3 @@ public class FontSubstitutionHandler {
 - **เอกสารประกอบ:** สำรวจข้อมูลอ้างอิง API โดยละเอียดได้ที่ [เอกสารประกอบเกี่ยวกับเซลล์ Aspose](https://reference-aspose.com/cells/java/).
 - **ดาวน์โหลดห้องสมุด:** เข้าถึงเวอร์ชันล่าสุดของ Aspose.Cells ได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/java/).
 - **การซื้อและการออกใบอนุญาต:** รับใบอนุญาตของคุณหรือลองทดลองใช้ฟรีผ่าน [การซื้อ Aspose](https://purchase.aspose.com/buy) หรือ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 13
 url: /net/file-handling/file-saving-text-file-with-custom-separator/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving Text File with Custom Separator
 
 ## Introduction
@@ -87,11 +81,3 @@ Yes! You can create, modify, and save existing Excel files using the Aspose.Cell
 Check your file paths and ensure that your Excel files are not open in another program. If issues persist, you can seek help on the [Aspose support forum](https://forum.aspose.com/c/cells/9).
 ### Can I save in formats other than CSV?
 Absolutely! Aspose.Cells supports various formats including XLSX, XLS, and even PDF. You just need to change the file extension accordingly when saving.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

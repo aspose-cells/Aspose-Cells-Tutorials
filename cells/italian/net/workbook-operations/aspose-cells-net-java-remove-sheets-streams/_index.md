@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: gestione e streaming di file Excel in Java
 
 Nell'attuale mondo basato sui dati, gestire e manipolare in modo efficiente i file Excel è una competenza fondamentale per gli sviluppatori. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells .NET per gestire fogli Excel con Java, concentrandosi sulla rimozione dei fogli di lavoro tramite indice e sulla gestione efficace dei flussi di file.
@@ -168,11 +161,3 @@ Padroneggiando queste funzionalità di Aspose.Cells .NET con Java, puoi migliora
 - **Acquisto e prova gratuita**: Esplora le opzioni di licenza e inizia con una prova gratuita su [Acquisto Aspose](https://purchase.aspose.com/buy)
 
 Porta la gestione dei file Excel a un livello superiore sfruttando Aspose.Cells per .NET nelle tue applicazioni Java oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

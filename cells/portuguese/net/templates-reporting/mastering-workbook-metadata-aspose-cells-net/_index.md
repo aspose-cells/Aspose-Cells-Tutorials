@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando metadados de pasta de trabalho com Aspose.Cells .NET
 
 No mundo atual, impulsionado por dados, gerenciar e organizar suas planilhas é crucial para análises e relatórios de dados eficientes. Um aspecto frequentemente negligenciado do gerenciamento de planilhas é o uso de metadados — informações sobre informações — que podem aprimorar significativamente o rastreamento, a conformidade e a colaboração de dados. Este tutorial guiará você na configuração de metadados de pastas de trabalho usando o Aspose.Cells .NET, uma poderosa biblioteca para manipulação de arquivos do Excel em C#. Seja você um desenvolvedor experiente ou esteja apenas começando a usar C#, este guia passo a passo ajudará você a aproveitar todo o potencial do Aspose.Cells para gerenciar propriedades de documentos com eficácia.
@@ -177,11 +170,3 @@ Pronto para mergulhar mais fundo? Confira o [Documentação do Aspose.Cells](htt
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para aproveitar o poder do Aspose.Cells para gerenciar metadados de pastas de trabalho em seus aplicativos .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

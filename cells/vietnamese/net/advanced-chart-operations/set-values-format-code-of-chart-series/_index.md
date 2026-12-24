@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt giá trị định dạng mã của chuỗi biểu đồ
 
 ## Giới thiệu
@@ -157,11 +151,3 @@ Bạn có thể truy cập [Tài liệu Aspose.Cells](https://reference.aspose.c
 
 ### Những định dạng nào được hỗ trợ khi lưu tệp Excel?
 Aspose.Cells hỗ trợ nhiều định dạng, bao gồm XLSX, XLS, CSV, PDF, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

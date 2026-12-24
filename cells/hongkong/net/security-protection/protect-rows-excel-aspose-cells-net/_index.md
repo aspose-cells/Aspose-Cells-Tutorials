@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 保護 Excel 中的行
 
 ## 介紹
@@ -156,11 +149,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您對 Aspose.Cells for .NET 的理解和能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

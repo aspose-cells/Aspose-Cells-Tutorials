@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή δεδομένων πηγής του Συγκεντρωτικού Πίνακα μέσω προγραμματισμού στο .NET
 
 ## Εισαγωγή
@@ -113,11 +107,3 @@ fstream.Close();
 Το Aspose.Cells προσφέρει μια δωρεάν δοκιμαστική έκδοση, αλλά για πλήρη λειτουργικότητα, θα πρέπει να αγοράσετε μια άδεια χρήσης. Μπορείτε να βρείτε τις λεπτομέρειες. [εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και υποστήριξη;
 Για περισσότερα παραδείγματα και υποστήριξη, δείτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) και το φόρουμ της κοινότητάς τους [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

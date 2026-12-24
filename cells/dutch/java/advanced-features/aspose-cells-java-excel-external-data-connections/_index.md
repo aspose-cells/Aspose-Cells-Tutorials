@@ -68,10 +68,6 @@ url: /nl/java/advanced-features/aspose-cells-java-excel-external-data-connection
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-gegevensverbindingen met Aspose.Cells voor Java
 
 In moderne data‑centrische toepassingen, **create excel data connections** programmatisch zodat je live gegevens uit databases direct in werkboeken kunt halen. Het toevoegen van de Aspose.Cells Maven‑dependency geeft je een enkele, goed gedocumenteerde API die alles afhandelt, van het opsommen van bestaande verbindingen tot het extraheren van volledige verbindingsstrings — allemaal zonder Microsoft Office op de server te vereisen. Deze tutorial leidt je door de installatie, het ophalen en praktisch gebruik, zodat je Excel met je SQL‑backend vol vertrouwen kunt integreren.
@@ -262,11 +258,3 @@ A: Een geldige Aspose.Cells‑licentie verwijdert evaluatiebeperkingen en maakt 
 - [URL uit Excel extraheren met Aspose.Cells voor Java – Data‑verbindingen laden](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
 - [Aspose.Cells Java: Excel‑werkboekverbindingen beheersen voor gegevensintegratie en analyse](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Excel‑gegevensverbindingen wijzigen met Aspose.Cells voor Java – Stapsgewijze gids](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Generar miniaturas de hojas de cálculo de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -159,11 +152,3 @@ A: Revisa tu `ImageOrPrintOptions` configuraciones y asegurarse de que todos los
 - **Prueba gratuita**: [Empieza aquí](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

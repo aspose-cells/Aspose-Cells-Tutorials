@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Propojení hlavního sešitu s Aspose.Cells pro .NET: Pokročilá manipulace s daty v Excelu
 
 ## Zavedení
@@ -230,11 +223,3 @@ Nyní jste zvládli, jak načítat sešity aplikace Excel a kontrolovat jejich e
 - **Bezplatná zkušební verze**: [Testovací funkce](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

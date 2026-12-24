@@ -22,10 +22,6 @@ title: Cách tạo Pivot trong C# – Hướng dẫn đầy đủ với Aspose.C
 url: /vi/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Pivot trong C# – Hướng Dẫn Đầy Đủ Aspose.Cells
 
 Bạn đã bao giờ tự hỏi **cách tạo pivot** trong C# mà không phải vật lộn với COM interop chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng dựa trên dữ liệu, chúng ta cần một cách nhanh chóng để biến các con số bán hàng thô thành một bản tóm tắt gọn gàng, và Aspose.Cells làm điều đó trở nên dễ dàng.  
@@ -247,8 +243,3 @@ Lưu file, chạy nó, và mở **PivotRefresh.xlsx** đã tạo – bạn vừa
 ## Kết Luận
 
 Chúng ta đã tìm hiểu **cách tạo pivot** bằng mã, cách **thêm dữ liệu**, cách **bật làm mới**, và cuối cùng cách **lưu workbook dưới dạng xlsx** bằng Aspose.Cells. Đoạn mã
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

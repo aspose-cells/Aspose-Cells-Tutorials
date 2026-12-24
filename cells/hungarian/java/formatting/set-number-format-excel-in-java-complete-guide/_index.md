@@ -53,10 +53,6 @@ title: Számformátum beállítása Excelben Java-ban – Teljes útmutató
 url: /hu/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számformátum beállítása Excelben Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **állítsd be a számformátumot Excelben** egy Java programból anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Akár pénzügyi jelentéseket készítesz, akár szenzor naplókat írsz ki, a hatalmas számok szép megjelenítése egy *.xlsx* fájlban elengedhetetlen képesség.
@@ -266,7 +262,6 @@ Próbáld ki őket, és te leszel a csapatod Excel‑automatizálásának szaké
 
 *Kép a munkafolyamatot illusztrálva (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -274,8 +269,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan állíts be aktív cellát Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Aktív cella beállítása Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Aktív cella beállítása Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

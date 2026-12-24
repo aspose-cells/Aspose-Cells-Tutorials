@@ -34,10 +34,6 @@ title: 'Dinamikus tömbképletek Java-ban: Excel munkafüzet létrehozása és a
 url: /hu/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus tömbképletek Java-ban: Excel munkafüzet létrehozása és minden képlet kiszámítása
 
 Gondolkodtál már azon, hogyan működnek a **dinamikus tömbképletek**, amikor Java‑ból automatizálod az Excelt? Nem vagy egyedül — sok fejlesztő akad el, amikor kifinomult képleteket, például `EXPAND` vagy `REDUCE` kell beilleszteni egy munkafüzetbe anélkül, hogy megnyitná az Excelt.
@@ -227,7 +223,6 @@ Mindezek ugyanazokra a koncepciókra épülnek, amelyeket bemutattunk — cs
 
 Ebben az útmutatóban pontosan bemutattuk, hogyan **hozz létre Excel munkafüzetet Java‑val**,
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
@@ -235,8 +230,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

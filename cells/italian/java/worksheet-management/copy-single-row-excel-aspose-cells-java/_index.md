@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come copiare una singola riga in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -170,11 +163,3 @@ A5: File di grandi dimensioni e operazioni complesse possono aumentare l'utilizz
 - **Forum di supporto**: [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua conoscenza di Aspose.Cells per Java e sfruttare appieno il potenziale di manipolazione di Excel nelle tue applicazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

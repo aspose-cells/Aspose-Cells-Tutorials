@@ -55,10 +55,6 @@ title: Como processar um modelo de Excel e nomear planilhas automaticamente em C
 url: /pt/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como processar modelo Excel e nomear planilhas automaticamente em C#
 
 Se você precisa **processar modelo Excel** em uma aplicação .NET, este guia mostra uma maneira confiável de gerar pastas de trabalho e **nomear planilhas automaticamente**. Usando o `SmartMarkerProcessor` do GroupDocs.Parser, você pode vincular dados a um modelo, criar planilhas de detalhe dinamicamente e manter a pasta de trabalho organizada sem renomeação manual.
@@ -300,8 +296,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar Excel a partir de Modelo – Guia passo a passo para desenvolvedores .NET](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [Como mesclar e renomear planilhas Excel usando Aspose.Cells para .NET: Guia passo a passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Como vincular planilhas no Excel com SmartMarker – Guia passo a passo](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에 체크박스를 추가하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -223,11 +216,3 @@ public class Main {
 
 **질문 4: 공유 통합 문서에서 확인란을 어떻게 관리합니까?**
 - 공유 환경에서 확인란을 사용할 때 의도치 않은 변경을 방지하기 위해 적절한 권한을 보장하고 특정 셀을 잠그는 것을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

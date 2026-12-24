@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دمج .NET DataTable مع علامات Aspose.Cells الذكية: دليل خطوة بخطوة
 
 ## مقدمة
@@ -176,12 +169,3 @@ workbook.Save(System.IO.Path.Combine(outputDir, "output.xlsx"), SaveFormat.Xlsx)
 - **تحميل**: [إصدارات Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **شراء الترخيص**: [شراء Aspose.Cells](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [احصل على نسخة تجريبية مجانية](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

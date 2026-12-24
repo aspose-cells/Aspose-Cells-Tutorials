@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So sichern Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET: Ein umfassender Leitfaden
 Sichern Sie freigegebene Excel-Arbeitsmappen mühelos mit Aspose.Cells für .NET. In dieser Anleitung erfahren Sie, wie Sie Arbeitsmappen schützen und entschützen, Eigenschaften verwalten und die Leistung optimieren.
 
@@ -148,11 +141,3 @@ So erweitern Sie Ihr Fachwissen:
 - **Herunterladen:** Greifen Sie auf die neuesten Versionen von Aspose.Cells für .NET zu [Hier](https://releases.aspose.com/cells/net/).
 - **Kauflizenz:** Kaufen Sie eine Volllizenz, um alle Funktionen ohne Einschränkungen freizuschalten.
 - **Kostenlose Testversion:** Beginnen Sie mit der kostenlosen Testversion, um die Funktionen von Aspose.Cells zu bewerten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

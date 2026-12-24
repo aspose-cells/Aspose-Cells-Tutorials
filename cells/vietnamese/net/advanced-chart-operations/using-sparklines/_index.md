@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Sparklines
 
 ## Giới thiệu
@@ -175,11 +169,3 @@ Bạn có thể truy cập tài liệu chi tiết và ví dụ về Aspose.Cells
 
 ### Có bản dùng thử miễn phí không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Cells [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

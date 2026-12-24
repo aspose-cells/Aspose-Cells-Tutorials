@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd teman i diagram
 
 ## Introduktion
@@ -170,11 +164,3 @@ Absolut! Du kan loopa igenom `worksheet.Charts` och tillämpa teman efter behov.
 
 ### Var kan jag få support för Aspose.Cells?
 Du kan få support och engagera dig i en användargemenskap [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

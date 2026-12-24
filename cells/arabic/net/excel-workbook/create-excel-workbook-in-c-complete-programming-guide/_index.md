@@ -48,10 +48,6 @@ title: إنشاء مصنف إكسل في C# – دليل برمجة شامل
 url: /ar/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel في C# – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **create Excel workbook** في C# دون التعامل مع COM interop أو حيل CSV الفوضوية؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة نظيفة، أصلية لـ .NET لإنشاء ملف .xlsx، ووضع رقم في خلية، ثم تصدير تلك القيمة كسلسلة منسقة بشكل جميل.  
@@ -276,8 +272,3 @@ Formatted cell value: 12345.68
 - [إتقان عمليات دفتر العمل في Aspose.Cells .NET: تحميل ملفات Excel وتتبع سابقة الخلايا بفعالية](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [إتقان تنسيق خلايا Excel وإدارة دفتر العمل باستخدام Aspose.Cells لـ .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [إتقان Aspose.Cells لـ .NET: إدارة متقدمة لدفتر عمل Excel والخلية](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

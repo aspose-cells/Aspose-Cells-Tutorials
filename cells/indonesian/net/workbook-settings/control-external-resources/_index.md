@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső erőforrások vezérlése munkafüzet-beállításokkal
 
 ## Bevezetés
@@ -118,12 +112,3 @@ Igen! Az Aspose.Cells ingyenes próbaverzióját elérheted innen: [kiadási old
 Az Aspose.Cells számos Excel formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Az Aspose támogatási fórumát a következő címen érheted el: [Aspose Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 C# 清除 Excel 篩選使用者介面 – 移除 AutoFilter 按鈕
 url: /zh-hant/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 清除篩選 UI – 移除 AutoFilter 按鈕
 
 有沒有曾經需要在 Excel 工作表中 **清除篩選 UI**，卻不確定哪一行程式碼實際上會隱藏那個小下拉箭頭？你並不是唯一遇到這個問題的人。當你將報表發送給不需要變更檢視的最終使用者時，篩選按鈕可能會顯得突兀。  
@@ -224,8 +220,3 @@ namespace ExcelFilterCleaner
 ## 結論
 
 我們剛剛示範了如何使用 C# 在 Excel 活頁簿中 **移除 AutoFilter** 以及 **清除篩選 UI**。三行核心程式碼（`AutoFilter = null;`、`ShowHeader = true;`）負責主要工作，而周邊的樣板程式碼則讓解決方案 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

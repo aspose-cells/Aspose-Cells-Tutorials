@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматическая подгонка строк и столбцов в Excel с помощью Aspose.Cells для Java
 
 ## Как реализовать функции автоподбора для файлов Excel с помощью Aspose.Cells для Java
@@ -180,12 +173,3 @@ Aspose.Cells можно использовать в различных сцен�
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/java/)
 
 Для получения поддержки посетите [Форум Aspose](https://forum.aspose.com/c/cells/9). Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: JSON adatok Excelbe – Teljes útmutató a JSON tömb Excelbe konvertál
 url: /hu/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json data to excel – Teljes Lépésről‑Lépésre Útmutató
 
 Gondoltad már, hogyan lehet **json data to excel** anélkül, hogy egy hatalmas karakterláncot másolnál‑beillesztenél? Nem vagy egyedül. A legtöbb fejlesztő ugyanabba a helyzetbe kerül, amikor egy JSON tömböt kell közvetlenül egy munkalapra kiírni, és azt rendezettnek várja.
@@ -274,8 +270,3 @@ Ezek a témák mélyítik a JSON kezelés és az Excel automatizálás megérté
 - [JSON adatok importálása Excelbe Aspose.Cells Java‑val: Átfogó Útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [XML adatok importálása Excelbe Aspose.Cells .NET‑tel: Lépésről‑Lépésre Útmutató](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [Excel adatérvényesítési lista létrehozása Aspose.Cells Java‑val: Lépésről‑Lépésre Útmutató](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

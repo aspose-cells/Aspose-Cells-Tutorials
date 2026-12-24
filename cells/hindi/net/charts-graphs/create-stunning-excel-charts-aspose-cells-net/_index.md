@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel चार्ट निर्माण में महारत हासिल करें
 
 ## परिचय
@@ -219,11 +212,3 @@ Aspose.Cells के साथ एक Excel फ़ाइल बनाने क�
 3. **शैक्षणिक अनुसंधान**अकादमिक पत्रों या प्रस्तुतियों में अनुकूलित चार्ट का उपयोग करके शोध निष्कर्षों को प्रभावी ढंग से प्रस्तुत करें।
 
 4. **वित्तीय पूर्वानुमान**बेहतर रणनीतिक योजना के लिए भविष्य के रुझानों और परिणामों की भविष्यवाणी करने के लिए गतिशील चार्ट के साथ वित्तीय मॉडल विकसित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงข้อมูลส่วนขยายเว็บ Excel โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ Aspose.Cells เป็นไลบรารีสำหรับ .NET ที่�
 คุณสามารถสำรวจได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำและทรัพยากรโดยละเอียด
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Cells หรือไม่
 ใช่! คุณสามารถทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

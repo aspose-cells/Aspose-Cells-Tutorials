@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel データをエクスポートするときに重複する列の名前を自動的に変更する
 
 ## 導入
@@ -105,11 +99,3 @@ Asposeは無料トライアルを提供しており、 [ここ](https://releases
 Aspose コミュニティ フォーラムは、トラブルシューティングやアドバイスを得るための優れたリソースです。 [Aspose サポート](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells に利用できる一時ライセンスはありますか?
 はい！一時免許を申請できます [ここ](https://purchase.aspose.com/temporary-license/) すべての機能を制限なく試すことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

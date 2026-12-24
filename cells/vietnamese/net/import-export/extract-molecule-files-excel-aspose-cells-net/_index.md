@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất các tệp phân tử nhúng từ Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Hoàn toàn đúng! Aspose.Cells cho .NET tương thích cao với nhiều nền
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Hãy thử triển khai giải pháp và khám phá thêm để nâng cao khả năng xử lý dữ liệu của bạn bằng Aspose.Cells cho .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

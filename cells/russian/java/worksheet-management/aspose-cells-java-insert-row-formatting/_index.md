@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Вставка строки с форматированием с помощью Aspose.Cells Java
 
 ## Введение
@@ -158,11 +151,3 @@ workbook.save(dataDir + "InsertingARowWithFormatting_out.xlsx");
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/cells/9)
 
 Готовы ли вы внедрить это решение в свое приложение Java? Попробуйте и посмотрите, как Aspose.Cells может оптимизировать ваши манипуляции с файлами Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में उन्नत पीडीएफ रूपांतरण
 
 ## परिचय
@@ -138,11 +132,3 @@ Aspose.Cells .NET अनुप्रयोगों के भीतर Excel �
 
 ### क्या Aspose.Cells का कोई निःशुल्क संस्करण उपलब्ध है?
 हां, आप सुविधाओं का पता लगाने के लिए एक निःशुल्क परीक्षण संस्करण के साथ शुरुआत कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

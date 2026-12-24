@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Parola Korumalı Çalışma Sayfasının Korumasını Kaldırın
 
 ## giriiş
@@ -93,11 +87,3 @@ Kesinlikle, çalışma sayfanızı kendi şifrenizi kullanarak koruma altına al
 Tamamını keşfedebilirsiniz [Belgeler burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells'i nasıl satın alabilirim?
 Aspose.Cells'i doğrudan şu adresten satın alabilirsiniz: [bu satın alma bağlantısı](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

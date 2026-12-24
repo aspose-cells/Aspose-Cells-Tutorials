@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập độ rộng cột theo pixel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Trong hướng dẫn này, bạn đã học cách thiết lập độ rộng c�
 - **Ủng hộ**:Tham gia diễn đàn cộng đồng để được hỗ trợ và thảo luận.
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn có thể tự tin đặt chiều rộng cột theo pixel trong tệp Excel của mình bằng Aspose.Cells .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

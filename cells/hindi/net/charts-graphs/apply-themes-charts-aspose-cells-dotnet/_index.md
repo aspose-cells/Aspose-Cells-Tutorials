@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel चार्ट पर थीम कैसे लागू करें
 
 ## परिचय
@@ -154,11 +147,3 @@ Aspose.Cells के साथ काम करते समय प्रदर�
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/net/).
 - **खरीदना**: के माध्यम से निरंतर उपयोग के लिए लाइसेंस सुरक्षित करें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: Aspose.Cells को निःशुल्क परीक्षण या अस्थायी लाइसेंस के साथ आज़माएँ [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

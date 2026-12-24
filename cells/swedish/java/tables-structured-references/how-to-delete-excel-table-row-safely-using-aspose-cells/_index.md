@@ -48,10 +48,6 @@ title: Hur du säkert tar bort en rad i en Excel‑tabell med Aspose.Cells
 url: /sv/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så tar du säkert bort en rad i en Excel‑tabell med Aspose.Cells
 
 Om du behöver **hur man tar bort en rad i en Excel‑tabell** utan att bryta tabellstrukturen, visar den här guiden ett pålitligt tillvägagångssätt med Aspose.Cells för Java. Du får ett komplett, körbart exempel som fångar säkerhetsundantaget och sparar arbetsboken efter det försökte borttagandet.
@@ -286,8 +282,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

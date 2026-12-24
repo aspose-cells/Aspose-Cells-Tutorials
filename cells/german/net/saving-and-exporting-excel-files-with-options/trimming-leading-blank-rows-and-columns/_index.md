@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen führender leerer Zeilen und Spalten beim Exportieren
 
 ## Einführung
@@ -89,11 +83,3 @@ Sie können in verschiedene Formate exportieren, darunter CSV, XLSX, PDF und meh
 Sie können verschiedene Tutorials und Dokumentationen auf der [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/net/).
 ### Was soll ich tun, wenn ich Probleme mit Aspose.Cells habe?
 Unterstützung und Beratung erhalten Sie bei der [Aspose Forum](https://forum.aspose.com/c/cells/9) um Hilfe von der Community zu bekommen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

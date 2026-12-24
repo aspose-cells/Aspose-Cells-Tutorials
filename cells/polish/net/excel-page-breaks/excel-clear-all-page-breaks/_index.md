@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Wyczyść wszystkie podziały stron
 
 ## Wstęp
@@ -113,11 +107,3 @@ Możesz ubiegać się o tymczasową licencję, aby odblokować pełne funkcje As
 
 ### Jakie formaty obsługuje Aspose.Cells?
 Aspose.Cells obsługuje różne formaty arkuszy kalkulacyjnych, w tym XLS, XLSX, CSV i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: วิธีสร้างหลายแผ่นงานในไฟ�
 url: /th/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างหลายแผ่นงานในไฟล์ Excel ด้วย C#
 
 หากคุณต้องการ **สร้างหลายแผ่นงาน** ในเวิร์กบุ๊ก Excel จาก C# บทแนะนำนี้จะให้โซลูชันที่พร้อมรันทันที เมื่อทำตามจนจบ คุณจะได้โปรแกรมที่สร้างแผ่นงานหลัก, สร้างแผ่นงานรายละเอียดผ่าน Smart Markers, และบันทึกผลลัพธ์เป็นไฟล์ **XLSX** — พร้อมจัดการ **ชื่อแผ่นงานที่ซ้ำกัน** อย่างปลอดภัย
@@ -247,8 +243,3 @@ namespace ExcelMultipleSheetsDemo
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blocca i riquadri del foglio di lavoro
 
 ## Introduzione
@@ -146,11 +140,3 @@ Puoi ottenere supporto tramite [Forum di Aspose](https://forum.aspose.com/c/cell
 
 ### Posso utilizzare Aspose.Cells su piattaforme diverse?
 Aspose.Cells per .NET è progettato per funzionare con .NET Framework, .NET Core e .NET Standard, il che lo rende versatile per diverse applicazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение версий документов Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -174,11 +167,3 @@ A: Явных ограничений нет, но при настройке мн
 - **Форум поддержки**: Получите помощь и поделитесь идеями в [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 
 Благодаря этому всеобъемлющему руководству вы теперь сможете эффективно управлять версиями документов Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

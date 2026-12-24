@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルの計算フィールド
 
 ## 導入
@@ -85,11 +79,3 @@ pivotTable.calculateData();
 
 ### Aspose.Cells for Java に関するその他のリソースはどこで入手できますか?
    APIドキュメントは以下からご覧いただけます。 [Aspose.Cells for Java ドキュメント](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

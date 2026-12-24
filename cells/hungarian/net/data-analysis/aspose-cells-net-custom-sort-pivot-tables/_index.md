@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni rendezés a kimutatástáblákban az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Az Aspose.Cells-ről további részletes információkért és dokumentációér
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes licencet a teljes funkciók feloldásához értékelés céljából a következő címen: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Merülj el az Aspose.Cells .NET világában, és forradalmasítsd Excel adatkezelési készségeidet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

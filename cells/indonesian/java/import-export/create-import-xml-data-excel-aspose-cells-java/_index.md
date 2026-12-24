@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat & Mengimpor Data XML di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur tambahan Aspose.Cell
 - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 Terjunlah dalam pembuatan aplikasi Excel yang tangguh dengan **Aspose.Cells untuk Java** ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

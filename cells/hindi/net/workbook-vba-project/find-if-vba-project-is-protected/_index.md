@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके पता लगाएं कि VBA प्रोजेक्ट सुरक्षित है या नहीं
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 Aspose.Cells एक निःशुल्क परीक्षण संस्करण प्रदान करता है, लेकिन दीर्घकालिक उपयोग के लिए लाइसेंस खरीदना आवश्यक है। आप देख सकते हैं [मूल्य निर्धारण विकल्प यहाँ](https://purchase.aspose.com/buy).
 ### मुझे आगे सहायता कहां मिल सकती है?  
 आप Aspose.Cells के लिए सहायता समुदाय तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

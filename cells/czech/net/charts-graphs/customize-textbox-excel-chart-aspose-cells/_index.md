@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přizpůsobit textové pole v grafech aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -156,12 +149,3 @@ Pro další zkoumání:
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementací těchto kroků budete na dobré cestě k efektivnímu používání Aspose.Cells pro .NET k vylepšení prezentací grafů v Excelu pomocí přizpůsobených ovládacích prvků textových polí. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

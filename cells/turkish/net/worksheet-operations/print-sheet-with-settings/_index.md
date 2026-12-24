@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ek Ayarlarla Sayfayı Yazdır
 
 ## giriiş
@@ -97,11 +91,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak tüm özelliklere erişmek için bir
 Yazdırma ayarlarını ve seçeneklerini şu şekilde ayarlayabilirsiniz: `ImageOrPrintOptions` Ve `PrinterSettings` İhtiyaçlarınıza göre dersler.
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Aspose topluluğundan yardım almak için şu adresi ziyaret edebilirsiniz: [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

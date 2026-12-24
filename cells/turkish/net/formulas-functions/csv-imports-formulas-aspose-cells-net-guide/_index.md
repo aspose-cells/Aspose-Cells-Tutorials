@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Formüllerle Verimli CSV İçe Aktarımları
 
 ## giriiş
@@ -136,11 +129,3 @@ Artık, formüller içeren CSV dosyalarının Aspose.Cells for .NET kullanılara
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile veri aktarımlarınızı kolaylaştırma yolculuğunuza bugün başlayın ve Excel'deki CSV veri kümelerinizin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells でデータマーカー付きの折れ線グラフを作成する
 
 このチュートリアルでは、Aspose.Cells for .NET を使用して、Excel ブックにデータマーカー付きの折れ線グラフを作成する方法を説明します。ランダムデータを生成し、ワークシートに挿入し、カスタマイズ可能なスタイルで視覚的に魅力的なグラフを作成する方法を学習します。このガイドでは、ブックの設定から最終ファイルの保存まで、あらゆる手順を網羅しています。Excel レポートの自動化やデータ視覚化の強化など、このステップバイステップの例を参考にすれば、C# を使って簡単に折れ線グラフを実装できます。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順:  
 
 プロジェクトで Aspose.Cells for .NET を使用するには、次の手順に従います。  
@@ -54,11 +43,3 @@
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

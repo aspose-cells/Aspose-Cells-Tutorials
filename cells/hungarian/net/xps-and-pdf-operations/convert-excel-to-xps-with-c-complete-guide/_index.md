@@ -23,10 +23,6 @@ title: Excel konvertálása XPS-re C#-al – Teljes útmutató
 url: /hu/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása XPS-re C#‑vel – Teljes útmutató
 
 Valaha szükséged volt **Excel konvertálása XPS-re** konvertálásra, de nem tudtad, hol kezdj hozzá? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor nyomtatható, eszközfüggetlen formátumra van szükségük a jelentésekhez. A jó hír? Néhány C#‑sorral és a megfelelő könyvtárral egy `.xlsx` fájlt `.xps`‑re konvertálni meglehetősen egyszerű.
@@ -224,8 +220,3 @@ Próbáld ki, finomítsd az oldalbeállításokat, és esetleg láncolj be a kon
 *Készen állsz a dokumentumfolyamat automatizálására? Hagyj megjegyzést alább, oszd meg a felhasználási esetet, vagy forkold a sidebarban lévő GitHub gist‑et. Boldog kódolást!*
 
 ![Excel → XPS konvertálás diagram](placeholder-image.png "Diagram, amely az Excel → XPS konvertálási folyamatot mutatja")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

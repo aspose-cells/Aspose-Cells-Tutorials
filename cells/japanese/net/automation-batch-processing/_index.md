@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの自動化とバッチ処理
 
 ## 導入
@@ -199,11 +193,3 @@ Aspose.Cells Net のコードチュートリアル
 
 ### [Aspose.Cells .NET でディレクトリを設定し、ワークブックを作成する](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aspose.Cells Net のコードチュートリアル
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

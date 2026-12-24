@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 행 높이 설정
 
 ## 소개
@@ -95,11 +89,3 @@ Aspose.Cells는 XLSX, XLS, CSV 등 다양한 형식을 지원합니다.
 물론입니다! Aspose.Cells는 서버 측 처리를 포함한 다양한 애플리케이션을 처리하도록 설계되었습니다.
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 Aspose.Cells에 대한 자세한 설명서를 확인할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

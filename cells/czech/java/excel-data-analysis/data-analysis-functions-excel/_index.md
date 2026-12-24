@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funkce pro analýzu dat v Excelu
-
 
 ## Úvod do funkcí analýzy dat v Excelu pomocí Aspose.Cells pro Javu
 
@@ -115,11 +108,3 @@ Vzhled kontingenční tabulky si můžete přizpůsobit úpravou různých vlast
 ### Kde najdu pokročilejší příklady a zdroje?
 
 Pokročilejší příklady, návody a zdroje o Aspose.Cells pro Javu naleznete na [Dokumentace k Aspose.Cells pro Javu](https://reference.aspose.com/cells/java/)Najdete zde množství informací, které vám pomohou zvládnout analýzu dat v Excelu s Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

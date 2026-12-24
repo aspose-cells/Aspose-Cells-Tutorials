@@ -54,10 +54,6 @@ title: Εξαγωγή JSON σε Excel με Java – Πλήρης Οδηγός Β
 url: /el/java/excel-import-export/export-json-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή JSON σε Excel με Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Αναρωτηθήκατε ποτέ πώς να **export JSON to Excel** χωρίς να γράψετε χειροκίνητα έναν αναλυτή CSV; Δεν είστε ο μόνος. Σε πολλές επιχειρησιακές εφαρμογές λαμβάνουμε ένα JSON payload από μια υπηρεσία web και χρειαζόμαστε ένα καλοδιαμορφωμένο φύλλο εργασίας για αναφορές. Τα καλά νέα; Με μερικές γραμμές Java και τη λειτουργία Smart Marker του Aspose.Cells μπορείτε να μετατρέψετε έναν πίνακα JSON σε ένα πλήρως εξοπλισμένο βιβλίο εργασίας Excel σε δευτερόλεπτα.
@@ -223,8 +219,3 @@ sheet.getCells().putValue(1, 0, "{{jsonArray}}");
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

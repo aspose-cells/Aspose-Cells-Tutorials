@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man delar upp rader och kolumner i Excel med hjälp av Aspose.Cells i Java
 
 ## Introduktion
@@ -166,12 +159,3 @@ För att utforska Aspose.Cells funktioner ytterligare eller integrera mer avance
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/java/)
 
 Hör gärna av dig på [Aspose-forumet](https://forum.aspose.com/c/cells/9) Om du har ytterligare frågor eller behöver hjälp, börja implementera dessa lösningar idag och effektivisera din Excel-datahantering med Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

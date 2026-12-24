@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Skapa en arbetsbok och lägg till en listbox med Aspose.Cells för .NET
 
 ## Introduktion
@@ -207,12 +200,3 @@ Redo att dyka djupare? Försök att implementera dessa koncept i ditt nästa pro
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa för att bemästra Excel-automation med Aspose.Cells för .NET idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

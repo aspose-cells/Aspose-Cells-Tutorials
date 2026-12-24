@@ -37,10 +37,6 @@ title: Vytvořte Excel sešit s vlastními vlastnostmi v Javě – krok za kroke
 url: /cs/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu Excel s vlastními vlastnostmi v Javě – krok za krokem
 
 Pokud potřebujete **vytvořit sešit Excel** programově, tento tutoriál vám přesně ukáže, jak na to. Uvidíte, jak přidat vlastní vlastnost, například autora, uložit soubor jako sešit XLSB a ověřit, že vlastnost přetrvává.  
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření sešitu Excel a přidání popisků s Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak přidat listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

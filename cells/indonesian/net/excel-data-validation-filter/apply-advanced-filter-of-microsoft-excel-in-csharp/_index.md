@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Filter Lanjutan Microsoft Excel di C#
 
 ## Bevezetés
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Setelah Anda selesai melakukannya, Anda siap untuk memulai membuat kode.
-
 
 ## Langkah 1: Muat Buku Kerja Sumber Anda
 
@@ -112,11 +105,3 @@ Tentu saja! Anda bisa mendapatkan dukungan komunitas di [Aspose fórum](https://
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Anda dapat meminta lisensi sementara dari halaman pembelian mereka [itt](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

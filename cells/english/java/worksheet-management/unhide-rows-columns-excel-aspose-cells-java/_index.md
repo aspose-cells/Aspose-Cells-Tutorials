@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Unhide Rows & Columns in Excel Using Aspose.Cells Java: A Step-by-Step Guide
 
 ## Introduction
@@ -235,12 +228,3 @@ Next steps include exploring more features of Aspose.Cells and integrating them 
 
 **Q5: How can I troubleshoot common issues when working with Aspose.Cells?**
 - Refer to their [documentation](https://reference.aspose.com/cells/java) and community forums for support.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

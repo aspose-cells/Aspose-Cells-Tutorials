@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับคุณสมบัติชนิดเนื้อหาของเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 แน่นอน! คุณสามารถตรวจสอบรุ่นทดลองใช้งานฟรีได้จาก [ลิงค์นี้](https://releases-aspose.com/).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 หากมีคำถามเกี่ยวกับการสนับสนุนใดๆ คุณสามารถติดต่อเราได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

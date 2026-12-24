@@ -46,10 +46,6 @@ title: Hasilkan Beberapa Lembar dengan SmartMarker – Panduan Lengkap C#
 url: /id/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan Beberapa Lembar dengan SmartMarker – Panduan Lengkap C#
 
 Pernahkah Anda perlu **menghasilkan beberapa lembar** dari satu templat tetapi tidak yakin bagaimana membuat prosesnya benar‑benar dinamis? Anda tidak sendirian—banyak pengembang mengalami hal ini saat bekerja dengan otomatisasi Excel. Untungnya, mesin **SmartMarker** Aspose.Cells memudahkan **membuat lembar dinamis** secara langsung, tanpa menulis kode perulangan tingkat rendah.
@@ -255,8 +251,3 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi
 - [Cara Menggabungkan dan Mengganti Nama Lembar Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Cara Menggabungkan Lembar Excel menjadi Satu File Teks Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Mengonversi Lembar Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

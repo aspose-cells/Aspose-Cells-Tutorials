@@ -51,10 +51,6 @@ title: Εφαρμογή τύπου πίνακα Excel σε C# – Πλήρης �
 url: /el/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή Array Formula Excel σε C# – Πλήρης Προγραμματιστικό Εγχειρίδιο
 
 Έχετε ποτέ χρειαστεί να **apply array formula excel** αλλά δεν ήσασταν σίγουροι πώς να το κάνετε από κώδικα C#; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν προσπαθούν να δημιουργήσουν ένα φύλλο εργασίας που περιέχει δυναμικούς τύπους πίνακα όπως `EXPAND` ή `COT`.  
@@ -252,7 +248,6 @@ for (int i = 0; i < values.Length; i++)
 
 Καλή προγραμματιστική! 🚀
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
@@ -260,8 +255,3 @@ for (int i = 0; i < values.Length; i++)
 - [Δημιουργία και Αποθήκευση Αρχείου Excel με Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες Αρχείου Excel ως PDF Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda endast synliga ark från Excel-fil
 
 ## Introduktion
@@ -111,12 +105,3 @@ Ja, det kan du [ladda ner en gratis provperiod](https://releases.aspose.com/) f�
 De [dokumentation](https://reference.aspose.com/cells/net/) ger omfattande information om alla funktioner.
 ### Hur köper jag Aspose.Cells?
 Du kan enkelt [köp Aspose.Cells](https://purchase.aspose.com/buy) från deras köpsida.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

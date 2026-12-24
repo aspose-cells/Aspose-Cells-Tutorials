@@ -48,10 +48,6 @@ title: Cách tạo các sheet chi tiết trùng lặp trong Aspose.Cells cho Jav
 url: /vi/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo các sheet chi tiết trùng lặp trong Aspose.Cells cho Java
 
 Nếu bạn cần **tạo các sheet chi tiết trùng lặp** trong một workbook Excel, Aspose.Cells cho Java giúp thực hiện một cách đơn giản. Hướng dẫn này chỉ ra cách cho phép tên sheet trùng lặp khi tạo các sheet chi tiết bằng SmartMarkerProcessor, để bạn có thể tạo một workbook chứa nhiều sheet có cùng tên.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

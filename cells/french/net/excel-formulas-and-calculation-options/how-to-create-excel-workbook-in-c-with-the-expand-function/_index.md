@@ -38,10 +38,6 @@ title: Comment créer un classeur Excel en C# avec la fonction EXPAND
 url: /fr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel en C# avec la fonction EXPAND
 
 Si vous devez **créer un classeur Excel** de façon programmatique, ce guide vous montre une solution complète, prête à l’emploi. Vous verrez comment **remplir une colonne avec des nombres**, appliquer la fonction **EXPAND** pour déverser les données horizontalement, **forcer le calcul des formules**, et enfin **enregistrer le classeur au format XLSX**.  
@@ -204,17 +200,10 @@ Vous savez maintenant comment **créer un classeur Excel** en C#, **remplir une 
 
 N’hésitez pas à expérimenter avec différentes plages, noms de feuilles et formats de sortie. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

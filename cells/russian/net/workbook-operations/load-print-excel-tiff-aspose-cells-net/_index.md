@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как загрузить и распечатать книги Excel в формате TIFF с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -180,12 +173,3 @@ catch (Exception ex)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Если у вас возникнут дополнительные вопросы или вам понадобится помощь с Aspose.Cells для .NET, смело обращайтесь на форум!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

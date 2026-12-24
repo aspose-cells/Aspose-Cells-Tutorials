@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 사용자 정의 10진수 숫자 서식 지정 마스터하기
 Aspose.Cells를 사용하여 Java 애플리케이션에서 Excel 스타일 숫자 서식의 강력한 기능을 활용하세요. 이 포괄적인 가이드는 사용자 지정 10진수(DBNum) 서식을 구현하여 데이터를 정확하고 전문적으로 표현하는 방법을 안내합니다.
 
@@ -179,11 +172,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells로 여정을 시작하고 Java에서 Excel 데이터를 처리하는 방식을 개선해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok konvertálása JPEG képekké az Aspose.Cells for .NET használatával
 
 mai rohanó világban az Excel-táblázatok hatékony képpé konvertálása leegyszerűsítheti a munkafolyamatokat és javíthatja a prezentációk minőségét. Ez az oktatóanyag végigvezeti Önt az Excel-táblázatok JPEG képekké konvertálásában az Aspose.Cells for .NET segítségével – ez egy hatékony könyvtár, amely leegyszerűsíti a fájlkezelési feladatokat.
@@ -148,11 +141,3 @@ A következő lépések közé tartozik a különböző renderelési lehetőség
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

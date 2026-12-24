@@ -30,10 +30,6 @@ title: C# के साथ Excel में लाइन स्पार्कल
 url: /hi/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में लाइन स्पार्कलाइन बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **लाइन स्पार्कलाइन** को Excel फ़ाइल में C# का उपयोग करके कैसे बनाया जाए? आप अकेले नहीं हैं—डेवलपर्स अक्सर पूछते हैं, “मैं रिपोर्ट में स्पार्कलाइन कैसे जोड़ूँ बिना Excel को मैन्युअली खोले?” अच्छी खबर यह है कि कुछ ही लाइनों के कोड से आप वर्कबुक के अंदर ही एक स्टाइलिश लाइन स्पार्कलाइन जेनरेट कर सकते हैं, बिना किसी UI के।
@@ -243,8 +239,3 @@ namespace SparklineDemo
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

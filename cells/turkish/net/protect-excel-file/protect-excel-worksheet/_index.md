@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasını Koru
 
 ## giriiş
@@ -133,11 +127,3 @@ Tüm değişiklikler, biçimlendirme ve yapı dahil olmak üzere çeşitli öğe
 
 ### Daha fazla örneği nerede bulabilirim?
 Ayrıntılı dokümantasyonu ve örnekleri inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

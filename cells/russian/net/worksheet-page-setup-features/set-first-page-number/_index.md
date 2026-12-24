@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить номер первой страницы рабочего листа
 
 ## Введение
@@ -79,12 +73,3 @@ workbook.Save(dataDir + "SetFirstPageNumber_out.xls");
 Да, Aspose.Cells позволяет управлять различными свойствами рабочего листа, такими как верхние и нижние колонтитулы и поля.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?  
 Подробные руководства и справки по API см. на сайте [Документация Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

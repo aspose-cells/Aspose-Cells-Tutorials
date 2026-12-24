@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Sparklines
 
 ## Bevezetés
@@ -175,11 +169,3 @@ Anda dapat mengakses dokumentasi dan contoh terperinci untuk Aspose.Cells untuk 
 
 ### Van ingyenes próbaverzió?
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Cells [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

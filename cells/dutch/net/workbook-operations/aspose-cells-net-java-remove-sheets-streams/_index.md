@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: Excel-bestanden beheren en streamen in Java
 
 In de huidige datagedreven wereld is het efficiënt beheren en manipuleren van Excel-bestanden een cruciale vaardigheid voor ontwikkelaars. Deze tutorial begeleidt je bij het gebruik van Aspose.Cells .NET om Excel-sheets te beheren met Java, met de nadruk op het verwijderen van werkbladen op index en het effectief verwerken van bestandsstromen.
@@ -168,11 +161,3 @@ Door deze functies van Aspose.Cells .NET met Java onder de knie te krijgen, kunt
 - **Aankoop & gratis proefperiode**: Ontdek licentieopties en begin met een gratis proefperiode op [Aspose Aankoop](https://purchase.aspose.com/buy)
 
 Breng uw Excel-bestandsbeheer naar een hoger niveau door vandaag nog Aspose.Cells voor .NET te gebruiken in uw Java-toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

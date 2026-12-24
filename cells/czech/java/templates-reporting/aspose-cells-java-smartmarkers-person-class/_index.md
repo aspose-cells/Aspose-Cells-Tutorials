@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Implementace SmartMarkerů s třídou Person pro dynamické reporty v Excelu
 
 ## Zavedení
@@ -200,12 +193,3 @@ Připraveni na další? Prozkoumejte pokročilé funkce, jako je vytváření gr
 - [Podpora](https://forum.aspose.com/c/cells/9)
 
 Udělejte další krok a začněte implementovat Aspose.Cells ve svých projektech ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

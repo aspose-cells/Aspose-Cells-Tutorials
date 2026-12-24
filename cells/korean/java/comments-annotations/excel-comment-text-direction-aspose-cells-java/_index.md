@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 주석 텍스트 방향 마스터하기
 
 데이터 관리에서는 표현이 중요합니다. Excel 주석의 텍스트 방향을 변경하면 가독성을 높이고 다양한 언어적 배경에서 명확성을 확보할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 주석 텍스트 방향을 조정하는 방법을 안내합니다. 아랍어나 히브리어처럼 오른쪽에서 왼쪽으로 쓰는 언어를 지원합니다.
@@ -154,12 +147,3 @@ Aspose.Cells와 Java를 사용할 때 다음 팁을 고려하세요.
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for Java를 사용해 보고 애플리케이션에서 Excel 문서를 처리하는 방식을 바꿔보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

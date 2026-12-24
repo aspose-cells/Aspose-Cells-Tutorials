@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και διαμόρφωση συγκεντρωτικών πινάκων
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@
 Μάθετε πώς να δημιουργείτε και να διαχειρίζεστε κατατάξεις μορφής εμφάνισης δεδομένων Συγκεντρωτικού Πίνακα στο .NET χρησιμοποιώντας το Aspose.Cells με αυτόν τον οδηγό βήμα προς βήμα.
 ### [Πώς να δημιουργήσετε Συγκεντρωτικό Πίνακα σε C# – Πλήρης Οδηγός με Aspose.Cells](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
 Μάθετε πώς να δημιουργήσετε έναν Συγκεντρωτικό Πίνακα σε C# χρησιμοποιώντας το Aspose.Cells με πλήρη βήμα-προς-βήμα οδηγό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

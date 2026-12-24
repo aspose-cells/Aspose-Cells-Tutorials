@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pengelompokan dan Ringkasan Buku Kerja di Excel dengan Aspose.Cells .NET
 
 Excel merupakan alat yang sangat penting untuk analisis data, tetapi mengelola kumpulan data yang besar dapat menjadi tantangan. Dengan Aspose.Cells untuk .NET, Anda dapat dengan mudah menginisialisasi buku kerja, mengelompokkan baris atau kolom, mengatur kolom ringkasan, dan menyimpan file Anda secara efisien. Panduan ini akan memandu Anda melalui fitur-fitur ini untuk meningkatkan manajemen file Excel Anda.
@@ -193,11 +186,3 @@ Siap untuk meningkatkan keterampilan Excel Anda ke tingkat berikutnya? Cobalah m
 ---
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang benar untuk menguasai manipulasi file Excel menggunakan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

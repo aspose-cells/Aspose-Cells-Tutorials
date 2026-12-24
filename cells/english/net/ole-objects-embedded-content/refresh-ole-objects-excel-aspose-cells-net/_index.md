@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Refresh OLE Objects in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -175,11 +168,3 @@ Ready to put this solution into action? Try implementing it in your next project
 - **Support**: [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you'll be well-equipped to manage and refresh OLE objects in your Excel workbooks efficiently. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

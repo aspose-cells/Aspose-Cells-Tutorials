@@ -70,10 +70,6 @@ url: /ko/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 셀 인덱스를 이름으로 변환하기
 
 ## 소개
@@ -251,12 +247,3 @@ A: Aspose는 커뮤니티와 직원 지원을 위한 전용 [지원 포럼](http
 - [Aspose.Cells for Java에서 인덱스로 Excel 셀에 접근하기: 종합 가이드](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Aspose.Cells Java를 사용하여 Excel 셀 행/열 인덱스 변환](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java로 CSV를 Excel로 변환 – 워크북 및 셀 작업 가이드](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

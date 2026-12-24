@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-tábla védelmének feloldása
 
 ## Bevezetés
@@ -33,18 +27,9 @@ Néha egy egyszerű védelemmentesítés jelentős termelékenységnövekedéshe
 
 Ezekkel az oktatóanyagokkal nemcsak az Excel-táblázatok feloldását és védelmének feloldását tanulhatod meg, hanem betekintést nyerhetsz az Aspose.Cells for .NET sokoldalú képességeibe is. Akár személyes használatra, akár professzionális környezetben használod, ezek a készségek javítani fogják az Excel-élményedet. Készen állsz mélyebbre merülni? Nézd meg a fent linkelt oktatóanyagokat, és alakítsd át az Excel-fájlok kezelését még ma!
 
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
 | [Jelszóval védett Excel-munkalap feloldása](./unlock-password-protected-excel-worksheet/) | Ismerje meg, hogyan oldhat fel jelszóval védett Excel-táblázatot az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató C#-ban. |  
 | [Védett Excel-tábla feloldása](./unlock-protected-excel-sheet/) | Ismerje meg, hogyan oldhatja fel a védett Excel-táblázatokat az Aspose.Cells for .NET használatával ebben a kezdőknek szóló, lépésről lépésre szóló útmutatóban. |  
 | [Egyszerű Excel-tábla védelmének feloldása](./unprotect-simple-excel-sheet/) | Tanulja meg, hogyan oldhatja fel egyszerűen az Excel-táblázatok védelmét az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Szerezze vissza hozzáférést adataihoz pillanatok alatt. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

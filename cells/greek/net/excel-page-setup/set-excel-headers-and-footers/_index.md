@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός κεφαλίδων και υποσέλιδων Excel
 
 ## Εισαγωγή
@@ -167,11 +161,3 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

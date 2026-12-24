@@ -54,10 +54,6 @@ title: How to save Excel as PPT with editable text boxes in C#
 url: /net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Excel as PPT with editable text boxes in C#
 
 If you need to **save Excel as PPT** and keep every textbox and shape editable, this guide shows you exactly how. Using Aspose.Cells for .NET you can **convert Excel to PowerPoint** in a few lines of code, preserving the original layout so the resulting presentation can be edited in PowerPoint without losing any objects.
@@ -203,17 +199,10 @@ You now have a complete, production‑ready solution to **save Excel as PPT** wh
 
 Next, explore related topics such as **exporting Excel charts as high‑resolution images**, **batch converting multiple workbooks**, or **embedding the generated PPTX into a web application**. Each of these builds on the fundamentals covered here and expands the power of Aspose.Cells in real‑world document automation scenarios. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

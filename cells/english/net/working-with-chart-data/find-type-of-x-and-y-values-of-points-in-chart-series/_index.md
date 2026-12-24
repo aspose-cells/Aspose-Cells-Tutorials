@@ -7,12 +7,6 @@ weight: 11
 url: /net/working-with-chart-data/find-type-of-x-and-y-values-of-points-in-chart-series/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find Type of X and Y Values of Points in Chart Series
 
 ## Introduction
@@ -143,11 +137,3 @@ You can access support through the [Aspose forum](https://forum.aspose.com/c/cel
 
 ### Is there a temporary license available for Aspose.Cells?
 Yes, you can request a [temporary license](https://purchase.aspose.com/temporary-license/) to evaluate the product freely.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

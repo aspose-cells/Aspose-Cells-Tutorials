@@ -20,10 +20,6 @@ title: C#でExcelに配列を作成する方法 – ステップバイステッ�
 url: /ja/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelに配列を作成する方法 – ステップバイステップガイド
 
 ドキュメントを何時間も調べずに、C#でExcelに **how to create array** を作成したいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者は、動的なスピル範囲や、すぐに使える三角関数の値、あるいは単にディスクに保存されたクリーンなXLSXファイルが必要なときに壁にぶつかります。このチュートリアルでは、その問題をすぐに解決します—拡張可能な配列数式を書き込み、余接（cotangent）計算を組み込み、すべてをXLSXファイルとして保存する小さなブックを作成します。
@@ -188,8 +184,3 @@ Aspose.Cells はブックのロケールを尊重します。特定のカルチ�
 4. `SaveFormat.Xlsx` で結果を永続化し、どこでも読み取れるファイルを取得します。
 
 次のステップに進む準備はできましたか？ `COT(PI()/4)` を置き換えてみてください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

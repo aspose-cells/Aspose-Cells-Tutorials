@@ -33,10 +33,6 @@ title: How to expand array in Excel and populate a template
 url: /net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to expand array in Excel and populate a template
 
 If you need to **how to expand array** in Excel while filling a pre‑designed template, this guide shows you a complete, end‑to‑end solution. Using the `EXPAND` function together with Aspose.Cells’ Smart Markers, you can turn a single cell reference into a 5 × 5 range and automatically replace markers such as `{IsActive}` with live data.
@@ -187,17 +183,10 @@ Next, consider extending the solution:
 
 Feel free to experiment with different source arrays, marker names, and workbook layouts. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

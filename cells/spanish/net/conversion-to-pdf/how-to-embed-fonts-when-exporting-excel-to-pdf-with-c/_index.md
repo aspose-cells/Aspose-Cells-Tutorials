@@ -62,10 +62,6 @@ title: Cómo incrustar fuentes al exportar Excel a PDF con C#
 url: /es/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes al exportar Excel a PDF con C#
 
 Si necesitas **how to embed fonts** al exportar un libro de Excel a PDF, esta guía muestra el proceso completo. Aprenderás a **export Excel to PDF** con fuentes incrustadas para que el archivo resultante se muestre correctamente en cualquier dispositivo.
@@ -190,8 +186,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo incrustar fuentes al convertir Excel a PDF – Guía completa](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Cómo incrustar fuentes al convertir Excel a PDF – Guía paso a paso](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Cómo exportar PDF desde Excel – Guía completa para guardar libro como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

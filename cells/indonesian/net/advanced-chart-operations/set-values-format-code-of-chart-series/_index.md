@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Format Nilai Kode Seri Bagan
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Anda dapat mengakses [Aspose.Cells dokumentáció](https://reference.aspose.com/
 
 ### Format apa yang didukung saat menyimpan file Excel?
 Aspose.Cells mendukung berbagai format, termasuk XLSX, XLS, CSV, PDF, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

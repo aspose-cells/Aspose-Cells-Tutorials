@@ -35,10 +35,6 @@ title: Python ile koşullu biçimlendirme kullanarak Excel çalışma kitabı ol
 url: /tr/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da koşullu biçimlendirme kullanarak Excel çalışma kitabı oluşturma
 
 Tarihler otomatik olarak vurgulayan **create Excel workbook python** betiklerine ihtiyacınız varsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **set cell background color** nasıl yapılır, “Yesterday” kuralı nasıl eklenir ve dosya nasıl kaydedilir—hepsi Aspose.Cells for Python ile.
@@ -252,8 +248,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Çalışma Kitabı Yönetimini Öğrenin](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma & Dış Bağlantıları Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells .NET kullanarak Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

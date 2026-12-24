@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างเวิร์กบุ๊ก Excel ด้วย Aspose.Cells และ Images ใน Java
 
 ## การแนะนำ
@@ -207,12 +200,3 @@ class Person {
 ## บทสรุป
 
 หากทำตามคำแนะนำนี้ คุณจะเรียนรู้วิธีผสานรูปภาพลงในเวิร์กบุ๊ก Excel โดยใช้ Java และ Aspose.Cells เทคนิคนี้มีประโยชน์อย่างยิ่งสำหรับการปรับปรุงรายงานและการนำเสนอด้วยเนื้อหาภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

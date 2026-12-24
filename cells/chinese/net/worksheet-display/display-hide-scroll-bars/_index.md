@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中显示或隐藏滚动条
 
 ## 介绍
@@ -95,11 +89,3 @@ Aspose.Cells 提供免费试用，但要解锁所有功能，您需要购买许�
 该库支持多种功能，如读取、写入、格式化电子表格和执行复杂计算。
 ### 在哪里可以找到更多文档？  
 您可以找到有关 Aspose.Cells 所有特性和功能的综合文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

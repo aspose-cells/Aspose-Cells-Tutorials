@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء إشارة مرجعية لملف PDF لورقة الرسم البياني في Aspose.Cells
 
 ## مقدمة
@@ -126,11 +120,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية مصممة للتعامل 
 بالتأكيد! يمكنك إنشاء إشارات مرجعية لأي عدد تريده من الأوراق باتباع بنية مشابهة في الكود.
 ### أين يمكنني العثور على مزيد من المساعدة؟
 يمكنك التحقق من [منتدى دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9) لأي مشاكل أو استفسارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

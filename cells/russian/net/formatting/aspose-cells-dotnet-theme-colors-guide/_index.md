@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освойте цвета темы Aspose.Cells .NET: полное руководство по стилю Excel
 
 ## Введение
@@ -158,12 +151,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Попробуйте применить эти методы в своем следующем проекте и посмотрите, какие перемены они могут дать!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

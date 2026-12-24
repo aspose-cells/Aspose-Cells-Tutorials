@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial em C# para excluir planilha do Excel por nome
 
 ## Introdução
@@ -117,11 +111,3 @@ Depois que uma planilha é excluída e as alterações são salvas, você não p
 
 ### Onde posso encontrar mais recursos no Aspose.Cells?
 Você pode conferir o abrangente [documentação](https://reference.aspose.com/cells/net/) disponível para explorar mais recursos e funcionalidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

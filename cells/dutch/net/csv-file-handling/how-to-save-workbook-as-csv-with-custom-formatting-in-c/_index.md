@@ -34,10 +34,6 @@ title: Hoe een werkmap opslaan als CSV met aangepaste opmaak in C#
 url: /nl/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een workbook opslaan als CSV met aangepaste opmaak in C#
 
 Als je een **workbook als CSV wilt opslaan** terwijl je de decimale precisie, het aanhalen van waarden en het omgaan met Japanse‑era datums beheert, laat deze tutorial je zien hoe met Aspose.Cells voor .NET. Je leert **Excel naar CSV exporteren**, **Excel‑nummeropmaak instellen**, en **CSV‑waarden aanhalen** zodat de output overeenkomt met typische gegevens‑uitwisselingsvereisten.
@@ -193,8 +189,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

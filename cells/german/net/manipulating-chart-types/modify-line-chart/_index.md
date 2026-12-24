@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liniendiagramm ändern
 
 ## Einführung
@@ -166,11 +160,3 @@ Schauen Sie sich die Dokumentation an [Hier](https://reference.aspose.com/cells/
 
 ### Was passiert, wenn bei der Verwendung von Aspose.Cells ein Problem auftritt?
 Suchen Sie unbedingt Hilfe im Aspose-Supportforum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

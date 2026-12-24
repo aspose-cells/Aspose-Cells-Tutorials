@@ -56,10 +56,6 @@ title: إنشاء دفتر عمل إكسل باستخدام بايثون مع ا
 url: /ar/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام Python مع التنسيق الشرطي ولون خلفية الخلية
 
 إذا كنت بحاجة إلى **create Excel workbook python** بسرعة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سترى مثالًا كاملاً قابلاً للتنفيذ يضيف **excel conditional formatting python**، ويغيّر **cell background color python**، و**format cells date python** لتسليط الضوء على “Yesterday”.
@@ -289,8 +285,3 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

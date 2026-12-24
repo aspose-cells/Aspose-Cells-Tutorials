@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for .NET 中的儲存格合併與樣式：開發人員指南
 
 ## 介紹
@@ -224,11 +217,3 @@ A4：雖然無法直接預覽，但您可以在開發過程中儲存並開啟中
 
 **問題5：如何使用 Aspose.Cells 有效處理大型資料集？**
 A5：為了在處理大型資料集時獲得最佳效能，請考慮使用串流資料處理等記憶體高效的技術。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

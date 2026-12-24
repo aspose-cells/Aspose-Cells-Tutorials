@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертация JSON в CSV с помощью Aspose.Cells .NET: пошаговое руководство
 
 ## Введение
@@ -199,12 +192,3 @@ workbook.Save(outputDir + "SampleJson_out.csv");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/net/)
 
 Готовы ли вы преобразовать свои возможности обработки данных? Погрузитесь в мир **Aspose.Cells** сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

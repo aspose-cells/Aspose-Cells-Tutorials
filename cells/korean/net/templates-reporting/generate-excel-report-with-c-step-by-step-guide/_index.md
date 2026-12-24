@@ -52,10 +52,6 @@ title: C#로 엑셀 보고서 생성 – 단계별 가이드
 url: /ko/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 보고서 생성 – 완전 C# 튜토리얼
 
 주문 목록에서 **Excel 보고서 생성**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 라인‑오브‑비즈니스 애플리케이션에서 가장 큰 문제는 원시 객체를 비기술 사용자도 클릭 한 번으로 열 수 있는 깔끔하게 포맷된 스프레드시트로 변환하는 것입니다.  
@@ -326,8 +322,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Excel에서 Aspose.Cells for .NET을 사용해 체크박스 만들기 | 데이터 검증 튜토리얼](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Excel 데이터 채우기](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 내보내기 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

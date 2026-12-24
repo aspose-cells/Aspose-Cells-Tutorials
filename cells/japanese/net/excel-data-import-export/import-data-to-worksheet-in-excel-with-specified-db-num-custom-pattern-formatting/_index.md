@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム DB 数値パターン書式を使用して Excel にデータをインポートする
 
 ## 導入
@@ -170,11 +164,3 @@ Aspose.Cells は、XLSX、XLS、CSV、PDF など、さまざまな形式をサ�
 
 ### さらにサポートが必要な場合は、どこで問い合わせればよいでしょうか?  
 サポートが必要な場合は、 [サポートフォーラム](https://forum.aspose.com/c/cells/9) コミュニティと専門家からの支援を求めています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

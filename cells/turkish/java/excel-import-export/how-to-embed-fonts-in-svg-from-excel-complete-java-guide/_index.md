@@ -62,10 +62,6 @@ title: Excel'den SVG'ye Yazı Tipi Gömme – Tam Java Rehberi
 url: /tr/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den SVG'ye Yazı Tipi Gömme – Tam Java Rehberi
 
 Excel çalışma kitabından SVG'ye yazı tiplerini gömme, web için net ve ölçeklenebilir grafiklere ihtiyaç duyan geliştiriciler arasında sık sorulan bir sorudur. İster bir satış panosunu vektör illüstrasyona dönüştürüyor olun, ister Excel tabanlı grafiklerinizin tarayıcıda aynı şekilde görünmesini istiyor olun, doğru yazı tiplerini kullanmak çok önemlidir. Bu öğreticide **export Excel to SVG** işlemini adım adım gösterecek ve her bir glifin gömülü kalmasını sağlayacağız, böylece son dosya gerçekten kendi içinde bütün olacaktır.
@@ -236,8 +232,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Aspose.Cells for .NET ile Excel'i SVG'ye Dönüştürme: Adım Adım Rehber](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Aspose.Cells Java ile Excel Sayfalarını SVG'ye Dönüştürme: Kapsamlı Rehber](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET ile Excel Grafiklerini SVG'ye Dönüştürme (Adım Adım Rehber)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

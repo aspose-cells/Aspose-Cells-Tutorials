@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Leggi i commenti concatenati in Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -141,12 +134,3 @@ questo punto, dovresti aver capito come leggere i commenti in thread in Excel ut
 - **Supporto:** Visita il [Forum Aspose](https://forum.aspose.com/c/cells/9) per il sostegno della comunità.
 
 Con questa guida completa, ora sei pronto a migliorare le tue capacità di gestione di Excel utilizzando Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

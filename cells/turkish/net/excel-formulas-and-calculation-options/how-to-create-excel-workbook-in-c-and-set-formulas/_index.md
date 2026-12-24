@@ -35,10 +35,6 @@ title: C#'ta Excel çalışma kitabı nasıl oluşturulur ve formüller nasıl a
 url: /tr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel çalışma kitabı oluşturma ve formül ayarlama
 
 Eğer **C# ile Excel çalışma kitabı oluşturma** kodu yazarak bir hücreye formül eklemek istiyorsanız, bu rehber tam olarak nasıl yapılacağını gösterir. Bir çalışma sayfasına formül nasıl ayarlanır, yerleşik PI işlevi nasıl kullanılır ve bir açının kotanjantı nasıl hesaplanır—hepsi Aspose.Cells ile.
@@ -171,17 +167,10 @@ Artık **C# ile Excel çalışma kitabı oluşturma** kodunu, bir formül yazmay
 
 Farklı açılar, fonksiyonlar ve çalışma sayfası düzenleriyle denemeler yapmaktan çekinmeyin. C# içinde formül yönetimini ustalaştırmak, tamamen otomatik Excel raporlama hatlarını açar. Kodlamanın tadını çıkarın!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [C# ile Excel'de Kotanjant Hesaplama – Çalışma Kitabı Oluşturma, EXPAND Kullanma](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [C# içinde WRAPCOLS Kullanımı – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Aspose.Cells .NET ile Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

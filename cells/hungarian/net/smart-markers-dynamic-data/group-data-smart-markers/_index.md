@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok csoportosítása intelligens jelölőkkel az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -132,11 +126,3 @@ Hozzáférhet a dokumentációhoz [itt](https://reference.aspose.com/cells/net/)
 Természetesen! Letöltheted az ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Bármilyen kérdés vagy probléma esetén látogassa meg a támogatási fórumot [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

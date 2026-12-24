@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان صيغ المصفوفات في .NET باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "outputCalculationOfArrayFormula.pdf");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells واكتشف الإمكانات الكاملة لأتمتة جداول البيانات في .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

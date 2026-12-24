@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中實作文字長度驗證：逐步指南
 
 歡迎閱讀本綜合教學課程，了解如何利用 Java 中的 Aspose.Cells 函式庫在 Excel 工作簿中實作文字長度驗證。本指南將協助您有效管理資料輸入，確保使用者輸入符合指定的文字長度限制，從而增強資料完整性並減少錯誤。
@@ -193,11 +186,3 @@ workbook.save(outDir + "/TLDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 **問題 4：我可以在一個工作表中套用多種類型的驗證嗎？**
 - 是的，Aspose.Cells 支援各種資料驗證類型，讓您在整個工作簿中實施不同的規則。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

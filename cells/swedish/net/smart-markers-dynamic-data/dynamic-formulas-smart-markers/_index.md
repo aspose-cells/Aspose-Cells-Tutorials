@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd dynamiska formler i smarta markörer Aspose.Cells
 
 ## Introduktion 
@@ -82,11 +76,3 @@ Du kan läsa den omfattande dokumentationen [här](https://reference.aspose.com/
 Ja! Du kan ladda ner en gratis testversion från [Aspose.Cells nedladdningssida](https://releases.aspose.com/).
 ### Vad ska jag göra om jag stöter på problem när jag använder Aspose.Cells?  
 Du kan söka stöd via [Aspose-forumet](https://forum.aspose.com/c/cells/9) för hjälp med eventuella problem eller frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

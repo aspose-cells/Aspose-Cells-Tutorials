@@ -24,10 +24,6 @@ title: Vytvořte nový sešit a exportujte do CSV – krok za krokem průvodce C
 url: /cs/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu a export do CSV – kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit nový sešit** v C# a přemýšleli, *jak exportovat CSV* bez ztráty přesnosti? Nejste v tom sami. V mnoha projektech datových pipeline je posledním krokem čistý CSV soubor a správné nastavení formátování může být oříšek.
@@ -212,8 +208,3 @@ Probrali jsme vše, co potřebujete k **vytvoření nového sešitu**, naplněn�
 Klidně experimentujte s těmito nápady a dejte vědět v komentáři, pokud narazíte na problémy. Šťastné kódování a ať vaše CSV exporty vždy zachovají správný počet významných číslic! 
 
 ![Ilustrace C# sešitu ukládaného jako CSV soubor – vytvoření nového sešitu](/images/create-new-workbook-csv.png "ilustrace vytvoření nového sešitu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

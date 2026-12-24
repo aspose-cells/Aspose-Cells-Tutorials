@@ -23,10 +23,6 @@ title: Jak uložit XLSB – Přidat vlastní vlastnost v C#
 url: /cs/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit XLSB – Přidat vlastní vlastnost v C#
 
 Už jste se někdy zamysleli, **jak uložit xlsb** soubory a zároveň do nich vložit kousek metadat? Možná budujete reportingový engine, který potřebuje skrytý ProjectId, nebo prostě chcete označit listy pro následné zpracování. **Jak uložit xlsb** není raketová věda, ale kombinace s vlastní vlastností přidává malý zvrat, který mnoho vývojářů přehlíží.
@@ -268,8 +264,3 @@ Dále můžete zkoumat:
 Neváhejte experimentovat, měnit názvy vlastností nebo vyměnit binární formát za XLSX, pokud potřebujete širší kompatibilitu. Máte-li složitý scénář? Zanechte komentář a společně to vyřešíme. Šťastné kódování!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

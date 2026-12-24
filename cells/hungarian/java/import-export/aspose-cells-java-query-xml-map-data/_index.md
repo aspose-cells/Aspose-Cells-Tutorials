@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: XML-térképadatok lekérdezése és kezelése Excelben
 
 ## Bevezetés
@@ -149,11 +142,3 @@ Az XML-térképadatok Excelben történő lekérdezésére szolgáló Aspose.Cel
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ennek az oktatóanyagnak a követésével felkészült leszel arra, hogy kihasználd az Aspose.Cells for Java erejét XML térképadatok lekérdezésében Excel fájlokban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

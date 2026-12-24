@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Autofilter Not Contains használata Aspose.Cells .NET-tel
 
 ## Bevezetés
@@ -175,11 +168,3 @@ V: Igen, az Aspose.Cells támogatja a feltételes formázást, amely szűrés ut
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő oldalon: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 
 Az útmutató követésével most már felkészült vagy arra, hogy az Aspose.Cells segítségével fejleszd az Excel adatfeldolgozási feladataidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

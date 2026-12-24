@@ -52,10 +52,6 @@ title: Werkmap opslaan als CSV – Complete Java‑gids voor het exporteren van 
 url: /nl/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan als CSV – Complete Java-gids voor Exporteren van Excel naar CSV
 
 Heb je ooit moeten **save workbook as csv** maar bleef je struikelen over afrondingsproblemen? Je bent niet de enige. Wanneer je Excel naar CSV exporteert, kunnen die vervelende extra decimalen een nette rapportage veranderen in een rommel van cijfers.  
@@ -272,8 +268,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Werkmap opslaan als tekst‑CSV‑formaat](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

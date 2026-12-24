@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la configuración de impresión de Excel con Aspose.Cells Java
 
 ## Introducción
@@ -183,11 +176,3 @@ Al dominar estas funciones de configuración de impresión con Aspose.Cells Java
    - Verifique las configuraciones de configuración de impresión, como el tamaño de página, la orientación y los márgenes, para asegurarse de que coincidan con sus expectativas.
 4. **¿Es Aspose.Cells adecuado para el procesamiento de Excel a gran escala?**
    - ¡Por supuesto! Está diseñado para gestionar grandes conjuntos de datos de forma eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

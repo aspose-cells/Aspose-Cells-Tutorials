@@ -53,10 +53,6 @@ title: C#でExcelブックを作成 – 配列をセルに挿入する完全ガ�
 url: /ja/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを C# で作成 – 配列をセルに挿入する完全ガイド
 
 **create excel workbook c#** が必要だったけど、配列全体を 1 つの Excel セルに入れる方法が分からないことはありませんか？ あなたは一人ではありません。多くのレポートシナリオでは、製品コードやタグなどの値のリストがあり、これらを `A, B, C` のように 1 つのセルに表示したいことがあります。Aspose.Cells の SmartMarker エンジンを使えば、これが簡単に実現できます。
@@ -254,8 +250,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

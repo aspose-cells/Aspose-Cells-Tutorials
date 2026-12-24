@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečení pracovního listu
 
 ## Zavedení
@@ -77,11 +71,3 @@ Naučte se, jak uzamknout buňky v Excelu pomocí Aspose.Cells pro .NET v tomto 
 Naučte se, jak zamknout řádek záhlaví v Excelu pomocí Aspose.Cells pro .NET, aby byl chráněn před úpravami.
 ### [Zadejte autora při ochraně sešitu proti zápisu pomocí Aspose.Cells](./specify-author-write-protect-workbook/)
 V tomto podrobném tutoriálu se naučíte, jak zadat autora a zároveň chránit sešit aplikace Excel proti zápisu pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

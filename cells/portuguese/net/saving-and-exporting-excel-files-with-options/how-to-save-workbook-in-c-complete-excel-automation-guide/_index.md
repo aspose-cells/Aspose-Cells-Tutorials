@@ -26,10 +26,6 @@ title: Como salvar a pasta de trabalho em C# – Guia completo de automação do
 url: /pt/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar uma Pasta de Trabalho em C# – Guia Completo de Automação Excel
 
 Já se perguntou **como salvar uma pasta de trabalho** em C# depois de processar alguns dados? Você não está sozinho. A maioria dos desenvolvedores bate em um muro quando o relatório parece perfeito na tela, mas se recusa a gravar no disco. Neste tutorial vamos percorrer um exemplo completo que não só mostra **como salvar uma pasta de trabalho**, mas também cobre **como carregar o Excel**, **como criar planilha**, **como reutilizar planilha** e **como gerar relatório** — tudo com Aspose.Cells.
@@ -192,8 +188,3 @@ Acabamos de cobrir **como salvar uma pasta de trabalho** em C# do início ao fim
 Pronto para o próximo desafio? Tente adicionar um gráfico que visualize as quantidades de pedido, ou troque o formato de saída para CSV para processamento posterior. Os mesmos princípios — carregar, processar e salvar — ainda se aplicam, então você acabará reutilizando esse padrão em muitas tarefas de relatório.
 
 Se encontrar algum obstáculo ou tiver ideias para extensões, sinta‑se à vontade para deixar um comentário. Boa codificação, e aproveite a experiência fluida de finalmente poder **salvar a pasta de trabalho** exatamente como você precisa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

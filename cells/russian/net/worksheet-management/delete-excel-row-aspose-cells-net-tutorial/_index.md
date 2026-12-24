@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить строку Excel с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -194,11 +187,3 @@ workbook.Save(outputPath);
 - **Скачать**: Получите последнюю версию с сайта [Страница релизов](https://releases.aspose.com/cells/net/).
 - **Покупка и лицензирование**: Посещать [Страница покупки Aspose](https://purchase.aspose.com/buy) для получения более подробной информации.
 - **Бесплатная пробная версия и временная лицензия**Начните с бесплатной пробной версии или получите временную лицензию по адресу [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

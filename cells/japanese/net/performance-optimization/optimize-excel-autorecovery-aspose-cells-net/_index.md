@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET でワークブックの自動回復設定を最適化する
 
 ## 導入
@@ -139,11 +132,3 @@ A5: 訪問 [Asposeのサポートフォーラム](https://forum.aspose.com/c/cel
 - **Aspose.Cellsをダウンロード:** 最新バージョンを入手するには [Asposeのリリースページ](https://releases。aspose.com/cells/net/).
 - **購入とライセンス:** 完全なアクセスについては、 [Asposeの購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス:** 無料トライアルから始めるか、一時ライセンスを取得してください。 [Asposeのライセンスページ](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

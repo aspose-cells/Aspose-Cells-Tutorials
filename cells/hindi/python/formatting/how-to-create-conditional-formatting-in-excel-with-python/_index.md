@@ -36,10 +36,6 @@ title: Python के साथ Excel में कंडीशनल फ़ॉ�
 url: /hi/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ Excel में conditional formatting कैसे बनाएं
 
 यदि आपको Python में काम करते हुए Excel फ़ाइल में **conditional formatting** बनाना है, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। आप **create excel workbook python**‑स्टाइल में वर्कबुक बनाना, फॉर्मेटिंग रेंज निर्धारित करना, और IDE छोड़े बिना तिथियों को हाइलाइट करना सीखेंगे।
@@ -208,8 +204,3 @@ print(f"Workbook saved to {output_path}")
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

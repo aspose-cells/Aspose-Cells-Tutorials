@@ -56,10 +56,6 @@ title: Как скопировать сводную таблицу в новую
 url: /ru/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу в новую книгу Excel на Java
 
 Если вам нужно **скопировать сводную таблицу** из одного файла Excel в другой, это руководство покажет полное, готовое к запуску решение. Вы увидите, как сохранить определение сводной таблицы, сохранить всё форматирование и избежать распространённых подводных камней при копировании диапазона Excel.
@@ -189,8 +185,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [Создание новой книги в Java – Полное руководство по копированию сводной таблицы](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Копирование сводной таблицы между книгами – Пошаговое руководство на Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

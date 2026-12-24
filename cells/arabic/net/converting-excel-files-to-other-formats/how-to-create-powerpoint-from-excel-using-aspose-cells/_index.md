@@ -53,10 +53,6 @@ title: كيفية إنشاء PowerPoint من Excel باستخدام Aspose.Cells
 url: /ar/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PowerPoint من Excel باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى إنشاء PowerPoint من Excel، يوضح لك هذا الدليل حلاً مختصرًا وشاملًا. سترى كيفية نسخ جدول محوري، وتصدير نطاق مختار، وحفظ النتيجة كملف PPTX ببضع أسطر فقط من C#.
@@ -204,8 +200,3 @@ namespace ExcelToPowerPointDemo
 - [كيفية نسخ جدول محوري في C# – تحويل Excel إلى PPTX، نسخ نطاق وإنشاء مربع نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [إنشاء مصنف جديد – كيفية نسخ ورقة عمل مع جدول محوري](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

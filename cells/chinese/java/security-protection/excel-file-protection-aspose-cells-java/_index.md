@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中保护您的 Excel 文件
 
 ## 介绍
@@ -183,11 +176,3 @@ Aspose.Cells for Java 可用于：
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells 进一步探索并解锁 Java 应用程序中的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的 Excel 自动化：综合指南
 
 ## 介绍
@@ -192,12 +185,3 @@ Aspose.Cells 默认支持大量的工作表和行。然而，性能可能会因�
 - “.NET Excel 批处理”
 - “使用 .NET 自动化工作表”
 - “在 Aspose.Cells 中冻结窗格”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

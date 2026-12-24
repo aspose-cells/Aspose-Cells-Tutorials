@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して結合セルの行の自動調整をマスターする
 
 ## 導入
@@ -209,11 +202,3 @@ Aspose.Cells は、メモリ使用量と処理速度を最適化することで�
 - **無料トライアル**無料トライアルダウンロードで機能をテストしてください。
 - **一時ライセンス**拡張テスト機能を申請します。
 - **サポート**ディスカッションに参加したり、ヘルプを求めたり [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

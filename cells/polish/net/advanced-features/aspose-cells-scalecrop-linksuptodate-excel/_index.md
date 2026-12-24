@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ScaleCrop i LinksUpToDate w programie Excel z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -161,12 +154,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak używać Aspose.Cells .NET do u
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę ze znajomością Aspose.Cells .NET i zrewolucjonizuj sposób programistycznej obsługi plików Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

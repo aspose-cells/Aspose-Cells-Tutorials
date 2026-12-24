@@ -46,10 +46,6 @@ title: 如何在 Excel 中使用 SmartMarkerProcessor 重複工作表
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 SmartMarkerProcessor 在 Excel 中重複工作表
 
 如果您在產生 Excel 報表時需要 **how to repeat worksheet**，本指南將為您展示一個完整、可執行的解決方案。完成本教學後，您將能夠使用 SmartMarkerProcessor 函式庫 **populate Excel with array** 資料、**generate multiple worksheets**，以及 **populate worksheet from list**。
@@ -265,8 +261,3 @@ class Program
 - [如何重複工作表 – Excel 自動化完整指南](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [為每個項目建立工作表 – 在 C# 中如何重複工作表](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [如何在 Excel 中展開陣列並填充範本](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

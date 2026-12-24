@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة حجم الورق في Excel
 
 ## مقدمة
@@ -128,11 +122,3 @@ Aspose.Cells مكتبة تجارية، ولكنها تقدم نسخة تجريب
 
 ### أين يمكنني العثور على موارد ودعم إضافي لـ Aspose.Cells؟
 يمكنك العثور على مزيد من المعلومات في [التوثيق](https://reference.aspose.com/cells/net/) أو قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

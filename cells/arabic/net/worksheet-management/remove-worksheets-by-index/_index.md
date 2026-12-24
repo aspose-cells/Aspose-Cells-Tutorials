@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة أوراق العمل حسب الفهرس باستخدام Aspose.Cells
 
 ## مقدمة
@@ -87,12 +81,3 @@ fstream.Close();
 نعم، يمكن لـ Aspose.Cells التعامل مع تنسيقات ملفات متعددة، بما في ذلك XLSX وCSV وPDF.
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.Cells؟  
 يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للتقييم، والذي يوفر الوظائف الكاملة لفترة محدودة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

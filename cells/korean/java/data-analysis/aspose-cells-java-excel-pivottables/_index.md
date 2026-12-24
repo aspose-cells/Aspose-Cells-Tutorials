@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 통합 문서 생성 및 피벗 테이블 구현 마스터하기
 
 ## 소개
@@ -176,11 +169,3 @@ Aspose.Cells for Java를 사용하여 Excel 통합 문서를 만들고, 데이�
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)
 - **다운로드:** 공식 사이트에서 Java용 Aspose.Cells의 최신 버전을 다운로드하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

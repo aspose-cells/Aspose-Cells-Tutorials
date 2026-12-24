@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 파일 조작 마스터하기
 
 ## 소개
@@ -157,11 +150,3 @@ A5: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤�
 - **구입:** 라이센스를 구매하려면 방문하세요. [Aspose 구매 포털](https://purchase.aspose.com/buy)
 - **무료 체험:** 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허:** 임시 면허를 취득하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

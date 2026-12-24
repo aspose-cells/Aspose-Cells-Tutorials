@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تأمين ملفات Excel الخاصة بك في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -183,11 +176,3 @@ workbook.save(outDir + "ProtectingWorksheet_out.xls", SaveFormat.EXCEL_97_TO_200
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف المزيد واكتشف إمكانيات جديدة في تطبيقات Java الخاصة بك مع Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

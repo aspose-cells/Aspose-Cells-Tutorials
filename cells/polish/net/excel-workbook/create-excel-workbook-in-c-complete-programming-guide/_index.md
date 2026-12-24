@@ -50,10 +50,6 @@ title: Tworzenie skoroszytu Excel w C# – Kompletny przewodnik programistyczny
 url: /pl/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **create Excel workbook** w C# bez walki z COM interop lub niechlujnymi sztuczkami CSV? Nie jesteś sam. Wielu programistów potrzebuje czystego, natywnego dla .NET sposobu na utworzenie pliku .xlsx, wstawienie liczby do komórki i wyeksportowanie tej wartości jako ładnie sformatowanego ciągu znaków.  
@@ -274,8 +270,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Opanuj operacje na skoroszycie w Aspose.Cells .NET: ładowanie plików Excel i śledzenie precedensów komórek efektywnie](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Opanuj formatowanie komórek Excel i zarządzanie skoroszytem z Aspose.Cells dla .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Opanuj Aspose.Cells dla .NET: zaawansowane zarządzanie skoroszytem Excel i komórkami](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

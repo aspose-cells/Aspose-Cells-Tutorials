@@ -25,10 +25,6 @@ title: Πώς να φορτώσετε Markdown στο Excel – Πλήρης ο�
 url: /el/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε Markdown στο Excel – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να φορτώσετε markdown** και άμεσα να το μετατρέψετε σε φύλλο Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να μετατρέψουν πίνακες markdown τύπου τεκμηρίωσης σε υπολογιστικό φύλλο για αναφορές ή εργασίες ανάλυσης δεδομένων.  
@@ -247,8 +243,3 @@ class MarkdownToExcel
 - **Εξάγετε σε άλλες μορφές** (CSV, PDF) χρησιμοποιώντας τις ίδιες υπερφορτώσεις `Workbook.Save`.
 
 Πειραματιστείτε ελεύθερα, και αν συναντήσετε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική δουλειά και απολαύστε τη μετατροπή των απλών πινάκων κειμένου σε εντυπωσιακά dashboards Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

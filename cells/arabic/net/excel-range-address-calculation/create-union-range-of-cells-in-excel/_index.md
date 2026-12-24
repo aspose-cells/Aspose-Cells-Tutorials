@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نطاق اتحاد من الخلايا في Excel
 
 ## مقدمة
@@ -88,11 +82,3 @@ Console.WriteLine("CreateUnionRange executed successfully.");
 نعم! Aspose.Cells متاح لعدة لغات، بما في ذلك جافا وبايثون وغيرها. يمكنك العثور على دعم للغتك المفضلة في وثائق Aspose.
 ### هل هناك طريقة للحصول على ترخيص مؤقت لـ Aspose.Cells؟
 نعم يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لأغراض التقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

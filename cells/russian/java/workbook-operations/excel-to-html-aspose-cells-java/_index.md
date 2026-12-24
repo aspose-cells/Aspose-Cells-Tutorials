@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертация Excel в HTML с помощью Aspose.Cells Java: пошаговое руководство
 
 Таблицы Excel имеют решающее значение для анализа данных, но для обмена идеями часто требуется конвертировать их в более доступный формат, например HTML. Это руководство покажет вам, как использовать Aspose.Cells для Java для конвертации файла Excel в HTML, сохраняя при этом качество представления.
@@ -137,11 +130,3 @@ workbook.save(outDir + "EToHPPOption_out.html", options);
 - **Скачать**: [Релизы Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Покупка и лицензирование**: [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Бесплатная версия Aspose.Cells](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

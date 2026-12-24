@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-uppgifter med Aspose.Cells för .NET: En omfattande guide
 
 Vill du effektivisera dina Excel-operationer med C#? Oavsett om det gäller att generera rapporter eller bearbeta stora datamängder, **Aspose.Cells för .NET** erbjuder en kraftfull lösning. Den här handledningen guidar dig genom hanteringen av arbetsböcker och kalkylblad och visar hur du använder anonyma anpassade objekt i dina applikationer.
@@ -156,12 +149,3 @@ Du har lärt dig hur man manipulerar Excel-filer och använder anpassade datakä
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Nu när du är utrustad med kunskapen för att automatisera Excel-uppgifter med Aspose.Cells för .NET, börja bygga dina applikationer och se hur mycket tid du kan spara!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Desproteger y guardar libros de Excel
 
 ## Introducción
@@ -172,11 +165,3 @@ Los próximos pasos incluyen explorar funciones más avanzadas, como formatear c
 - **Licencia temporal:** Solicitar una licencia temporal para acceder a todas las funciones [aquí](https://purchase.aspose.com/temporary-license/)
 
 Con esta guía, ya estás preparado para manejar archivos de Excel con confianza usando Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

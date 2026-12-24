@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień rozmiar i pozycję wykresu
 
 ## Wstęp
@@ -139,11 +133,3 @@ Wsparcie znajdziesz w ich dedykowanych [Forum wsparcia](https://forum.aspose.com
 
 ### Czy jest dostępna licencja tymczasowa?  
 Tak, możesz nabyć tymczasową licencję, aby móc przez krótki okres testować Aspose.Cells, która jest dostępna [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

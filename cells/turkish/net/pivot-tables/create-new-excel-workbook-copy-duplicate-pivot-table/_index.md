@@ -25,10 +25,6 @@ title: Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Ço
 url: /tr/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Çoğalt
 
 Hiç **yeni bir Excel çalışma kitabı** oluşturup, mevcut bir dosyadan karmaşık bir pivot tablosunu aktarmak zorunda kaldınız mı? Tek başınıza değilsiniz—birçok geliştirici raporlama boru hatlarını otomatikleştirirken bu engelle karşılaşıyor. İyi haber şu ki, birkaç satır C# ve Aspose.Cells kütüphanesi ile **pivot nasıl kopyalanır** sorusunu hızlıca yanıtlayabilir, **pivot tabloyu çoğaltabilir** ve **çalışma kitabını yeni olarak kaydedebilirsiniz**; Excel’i manuel olarak açmanıza gerek kalmaz.
@@ -200,8 +196,3 @@ Artık **yeni Excel çalışma kitabı nasıl oluşturulur**, bir pivot nasıl k
 * Çalışma kitabını PDF veya CSV’ye dışa aktararak sonraki sistemlere gönderme.
 
 Deneyin, aralığı ayarlayın ve otomasyonun raporlama iş akışınızdaki zahmetli kısmı halletmesine izin verin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

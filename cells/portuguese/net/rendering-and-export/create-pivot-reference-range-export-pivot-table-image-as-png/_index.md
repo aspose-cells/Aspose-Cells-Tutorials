@@ -26,10 +26,6 @@ title: Criar intervalo de referência da tabela dinâmica – Exportar imagem da
 url: /pt/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Intervalo de Referência da Tabela Dinâmica – Exportar Imagem da Tabela Dinâmica como PNG
 
 Precisa **criar um intervalo de referência da tabela dinâmica** em uma planilha Excel usando C#? Você também pode **exportar a imagem da tabela dinâmica** e **salvar o intervalo do Excel como png** com apenas algumas linhas de código. Na minha experiência, transformar uma tabela dinâmica ao vivo em uma imagem estática é uma maneira prática de incorporar análises em relatórios, e‑mails ou dashboards sem precisar transportar a planilha inteira.
@@ -232,8 +228,3 @@ Você acabou de aprender como **criar intervalo de referência da tabela dinâmi
 A partir daqui, você pode explorar exportação em lote, formatos de imagem diferentes (SVG, JPEG) ou até mesmo incorporar o PNG em PDFs ou documentos Word. O céu é o limite quando você tem a pivot capturada como um gráfico estático.
 
 Tem dúvidas ou um cenário complicado? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

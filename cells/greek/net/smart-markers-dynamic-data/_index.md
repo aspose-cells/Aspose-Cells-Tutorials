@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έξυπνοι δείκτες στο Aspose.Cells για δυναμικά δεδομένα
 
 ## Εισαγωγή
@@ -57,7 +51,6 @@
 
 ## Έξυπνοι δείκτες στο Aspose.Cells για σεμινάρια δυναμικών δεδομένων
 ### [How to create excel workbook with smart markers for a dynamic excel report](./how-to-create-excel-workbook-with-smart-markers-for-a-dynami/)
-
 
 ### [Προσθήκη προσαρμοσμένων ετικετών με έξυπνους δείκτες στο Aspose.Cells](./add-custom-labels-smart-markers/)
 Ξεκλειδώστε τη δύναμη του Aspose.Cells για .NET για να προσθέσετε προσαρμοσμένες ετικέτες και έξυπνους δείκτες στα έγγραφά σας στο Excel. Ακολουθήστε αυτό το βήμα προς βήμα σεμινάριο και δημιουργήστε δυναμικές, οπτικά ελκυστικές αναφορές.
@@ -201,10 +194,3 @@ Master Aspose.Cells για .NET με Γενικές Λίστες και Έξυπ
 ### [Πώς να δημιουργήσετε Excel από δεδομένα JSON με Aspose.Cells και Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 Μάθετε πώς να δημιουργήσετε αρχείο Excel από δεδομένα JSON χρησιμοποιώντας Aspose.Cells και Smart Marker σε C#.
 ### [Εισαγωγή placeholder έξυπνου δείκτη σε Excel με C#](./insert-smart-marker-placeholder-in-excel-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

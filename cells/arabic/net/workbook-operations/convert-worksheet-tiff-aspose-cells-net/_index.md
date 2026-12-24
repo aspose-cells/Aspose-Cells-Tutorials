@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ورقة عمل Excel إلى صورة TIFF باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 يُعد تحويل أوراق عمل Excel إلى صور أمرًا ضروريًا لمشاركة البيانات عبر منصات مختلفة مع الحفاظ على تناسق التنسيق. يوضح هذا البرنامج التعليمي كيفية استخدام Aspose.Cells لـ .NET لتحويل ورقة عمل Excel إلى صورة TIFF عالية الجودة.
@@ -147,11 +140,3 @@ sr.ToImage(pageIndex, RunExamples.Get_OutputDirectory() + @"outputWorksheetToAnI
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

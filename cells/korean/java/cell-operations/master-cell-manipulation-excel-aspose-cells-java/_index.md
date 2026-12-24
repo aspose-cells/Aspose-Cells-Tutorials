@@ -11,12 +11,6 @@ url: /ko/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Aspose.Cells for Java를 사용하여 셀 자르기
 
 대용량 스프레드시트를 효율적으로 처리하는 것은 매일 데이터를 다루는 개발자에게 중요한 작업입니다. 이 가이드에서는 Aspose.Cells for Java를 사용하여 **셀을 자르는 방법**을 빠르고 안정적으로 알아보고, 수동 복사‑붙여넣기 없이 **대형 Excel** 파일을 최적화하는 데 도움이 됩니다.
@@ -155,11 +149,3 @@ A: 물론입니다. 스레드 안전한 작업, 광범위한 형식 지원, 전�
 **마지막 업데이트:** 2026-03-20  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

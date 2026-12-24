@@ -60,10 +60,6 @@ title: Exposer le port du conteneur dans Docker – Guide complet du Dockerfile
 url: /fr/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exposer le port du conteneur dans Docker – Guide complet du Dockerfile
 
 Vous vous êtes déjà demandé comment **exposer le port du conteneur** lorsque vous conteneurisez une API Python ? Vous n’êtes pas seul. La plupart des développeurs rencontrent le même problème : l’application fonctionne en local, mais une fois dans Docker, le monde extérieur ne peut pas y accéder. Dans ce tutoriel, nous passerons en revue un Dockerfile complet qui non seulement **expose le port du conteneur**, mais aussi **définit le répertoire de travail docker**, **dockerfile copy app**, et **copie la source dans le conteneur**—tous les éléments nécessaires pour **dockerize python api** sans effort.
@@ -296,8 +292,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

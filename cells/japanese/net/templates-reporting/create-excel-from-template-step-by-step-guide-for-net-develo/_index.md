@@ -21,10 +21,6 @@ title: テンプレートからExcelを作成する – .NET開発者向けス�
 url: /ja/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テンプレートから Excel を作成 – 完全 .NET チュートリアル
 
 **テンプレートから Excel を作成**したいけど、JSON データとワークシート名の扱いに悩んでいませんか？同じような経験をした人はたくさんいます。多くのレポート作成プロジェクトでは、レイアウトはテンプレートが保持し、実際の値は JSON ペイロードが駆動しますが、両者を連携させるのは頭痛の種です。  
@@ -266,8 +262,3 @@ JSON 構造やリネームパターンを変えて実験したり、複数テン
 **テンプレートから Excel を作成**、**JSON を Excel にマップ**、**JSON から Excel を埋め込む**、**動的ワークシート命名 excel**、そして **JSON で Excel を生成** するために必要なすべてを網羅しました。コードは完成形で、各行の意図も解説済みです。これで、より大規模なレポートパイプラインを構築する土台が整いました。
 
 実装上の疑問やカスタマイズしたい点があれば、下のコメント欄で教えてください。一緒に解決していきましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

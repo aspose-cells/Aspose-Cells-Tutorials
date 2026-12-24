@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать FormulaText в Aspose.Cells для Java: пошаговое руководство
 
 ## Введение
@@ -186,11 +179,3 @@ The `FormulaText` Функция позволяет извлекать текс�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя Aspose.Cells с Java, вы можете эффективно управлять и манипулировать файлами Excel в своих приложениях. Изучите дополнительные функции, чтобы максимизировать его потенциал в своих проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

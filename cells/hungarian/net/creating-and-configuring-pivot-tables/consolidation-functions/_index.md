@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konszolidációs függvények programozott módon .NET-ben
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Igen, az Aspose ingyenes próbaverziót kínál, amelyet megtalálhat [itt](http
 Természetesen! Segítséget kérhetsz náluk [támogató fórum](https://forum.aspose.com/c/cells/9).
 ### Hol vásárolhatok Aspose.Cells licencet?
 Vásárolhatsz licencet [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /zh-hant/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用自訂串流提供程式將 Excel 轉換為 PNG
 
 在現代資料驅動的應用程式中，**excel to png java** 轉換是產生網頁友好試算表快照的常見需求。無論您需要在儀表板中嵌入工作表圖像、以電子郵件發送靜態報告，或是存檔視覺紀錄，Aspose.Cells for Java 都能讓此流程變得簡單。本教學將示範如何實作自訂串流提供程式，以便從任何來源（檔案系統、資料庫或雲端儲存）解析連結圖像，同時將活頁簿匯出為高品質 PNG。
@@ -213,14 +209,6 @@ A: 可在官方文件中探索樞紐分析表、圖表渲染與資料驗證等�
 **測試環境：** Aspose.Cells 25.3 (Java)  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -284,11 +272,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java：如何初始化自訂串流提供程式以提升檔案管理效率](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java：實作自訂載入過濾器並將 Excel 工作表匯出為圖像](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [使用 Aspose.Cells 最佳化 Java Excel 載入：實作自訂工作表過濾器以提升效能](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

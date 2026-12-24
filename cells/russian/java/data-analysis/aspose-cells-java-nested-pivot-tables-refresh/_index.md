@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство по обновлению и расчету вложенных сводных таблиц с использованием Aspose.Cells для Java
 
 ## Введение
@@ -201,11 +194,3 @@ for (int idx = 0; idx < ptChildren.length; idx++) {
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы будете хорошо подготовлены к решению сложных задач управления данными Excel с помощью Aspose.Cells для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

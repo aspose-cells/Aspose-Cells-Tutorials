@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa linjediagram
 
 ## Introduktion
@@ -164,11 +158,3 @@ Absolut! Du kan hitta svar och ställa frågor på [Aspose.Cells-forumet](https:
 
 ### Hur köper jag en licens?  
 Licenser kan enkelt köpas via [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

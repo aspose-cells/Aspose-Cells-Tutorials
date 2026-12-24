@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sterowanie paskami przewijania programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -173,11 +166,3 @@ Opanowałeś już kontrolowanie widoczności paska przewijania w programie Excel
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś optymalizować swoje przepływy pracy w programie Excel dzięki Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

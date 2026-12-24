@@ -73,10 +73,6 @@ url: /hi/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में कस्टम स्ट्रीम प्रोवाइडर के साथ Excel को PNG में बदलें
 
 आधुनिक डेटा‑ड्रिवेन एप्लिकेशन्स में, **excel to png java** रूपांतरण वेब‑फ्रेंडली स्प्रेडशीट स्नैपशॉट बनाने के लिए एक सामान्य आवश्यकता है। चाहे आपको डैशबोर्ड में वर्कशीट इमेज एम्बेड करनी हो, स्थिर रिपोर्ट ईमेल करनी हो, या विज़ुअल रिकॉर्ड को आर्काइव करना हो, Aspose.Cells for Java प्रक्रिया को सरल बनाता है। यह ट्यूटोरियल दिखाता है कि कैसे एक कस्टम स्ट्रीम प्रोवाइडर लागू किया जाए ताकि लिंक्ड इमेजेज किसी भी स्रोत—फ़ाइल सिस्टम, डेटाबेस, या क्लाउड स्टोरेज—से हल हो सकें, जबकि आप वर्कबुक को उच्च‑गुणवत्ता वाले PNG के रूप में एक्सपोर्ट करते हैं।
@@ -208,14 +204,6 @@ A: आधिकारिक दस्तावेज़ में पिवट �
 **परीक्षित संस्करण:** Aspose.Cells 25.3 (Java)  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -279,11 +267,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: फ़ाइल प्रबंधन के लिए कस्टम स्ट्रीम प्रोवाइडर को कैसे इनिशियलाइज़ करें](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: कस्टम लोड फ़िल्टर लागू करना और Excel शीट्स को इमेजेज के रूप में एक्सपोर्ट करना](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Aspose.Cells के साथ जावा Excel लोडिंग को ऑप्टिमाइज़ करें: बेहतर प्रदर्शन के लिए कस्टम वर्कशीट फ़िल्टर लागू करें](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

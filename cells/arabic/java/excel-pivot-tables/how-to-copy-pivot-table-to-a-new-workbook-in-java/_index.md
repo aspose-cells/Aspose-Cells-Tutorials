@@ -54,10 +54,6 @@ title: كيفية نسخ جدول محوري إلى مصنف جديد في جا�
 url: /ar/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري إلى مصنف جديد في Java
 
 إذا كنت بحاجة إلى **copy pivot table** من ملف Excel إلى آخر، يوضح لك هذا الدليل حلاً كاملاً وقابلاً للتنفيذ. سترى كيفية الحفاظ على تعريف الجدول المحوري، والاحتفاظ بجميع التنسيقات، وتجنب المشكلات الشائعة عند نسخ نطاق Excel.
@@ -187,8 +183,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [إنشاء مصنف جديد في Java – دليل كامل لنسخ جدول محوري](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [نسخ جدول محوري بين المصنفات – دليل Java خطوة بخطوة](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [كيفية نسخ النطاق والحفاظ على جدول محوري في Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

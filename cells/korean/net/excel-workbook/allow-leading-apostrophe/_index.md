@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선행 아포스트로피 허용
 
 ## 소개
@@ -162,11 +156,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 
 ### Aspose.Cells 라이선스는 어떻게 구매하나요?
 Aspose.Cells의 라이선스는 구매 페이지에서 직접 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Java'da Excel Hücrelerini Ayırma: Adım Adım Kılavuz
 
 ## giriiş
@@ -172,11 +165,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bir so
 - **Ücretsiz Deneme:** Deneme sürümünü denemeye başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans:** Genişletilmiş test için şu adresten başvuruda bulunun: [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Toplulukla etkileşime geçin ve yardım alın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

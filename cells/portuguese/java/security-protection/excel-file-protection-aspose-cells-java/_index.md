@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Proteja seus arquivos do Excel em Java com Aspose.Cells
 
 ## Introdução
@@ -183,11 +176,3 @@ Explore recursos mais avançados, como manipulação de gráficos ou vinculaçã
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore mais e desbloqueie novas possibilidades em seus aplicativos Java com Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

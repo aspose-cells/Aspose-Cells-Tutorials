@@ -48,10 +48,6 @@ title: Cara Membuat Array di Excel dengan C# – Panduan Langkah demi Langkah
 url: /id/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Array di Excel dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara membuat array** di dalam lembar Excel tanpa membuka UI? Anda bukan satu-satunya—para pengembang terus menanyakan *bagaimana cara membuat array* secara programatis ketika mereka membutuhkan data massal, laporan templat, atau dasbor dinamis. Kabar baiknya? Dengan beberapa baris C# Anda dapat membuat workbook, menambahkan formula yang memperluas menjadi array, menghitung ulang, dan menyimpan file—semua tanpa menyentuh Excel secara manual.
@@ -224,8 +220,3 @@ Silakan bereksperimen, mengubah formula, atau mengintegrasikan potongan kode ini
 - [Cara Membuat Named Ranges yang Bersifat Workbook Scoped di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Cara Membuat dan Menata Named Ranges di Excel Menggunakan Aspose.Cells .NET | Panduan Langkah demi Langkah](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Cara Membuat dan Menggunakan Union Ranges di Excel dengan Aspose.Cells .NET (Panduan C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

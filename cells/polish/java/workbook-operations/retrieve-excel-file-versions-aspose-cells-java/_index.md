@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odzyskać wersje plików Excela za pomocą Aspose.Cells dla Java: Podręcznik programisty
 
 ## Wstęp
@@ -225,11 +218,3 @@ Gotowy, aby zacząć wdrażać to rozwiązanie w swoich projektach? Wypróbuj je
    - Tak, możesz użyć `Workbook` z `LoadOptions` Obiekt umożliwiający określenie haseł.
 3. **Jakie pułapki można często napotkać podczas pracy z różnymi wersjami programu Excel?**
    - Należy pamiętać o różnicach w specyfikacjach formatów plików pomiędzy wersjami, np. w obsłudze projektów VBA lub makr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

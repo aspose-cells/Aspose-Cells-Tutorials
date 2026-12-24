@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man läser och manipulerar glödeffekter i Excel-former med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -162,11 +155,3 @@ Försök att implementera dessa tekniker i dina projekt för att se hur de effek
 - [Få en gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

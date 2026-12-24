@@ -23,10 +23,6 @@ title: opakovat data v Excelu – vyplnit šablonu pomocí SmartMarkeru
 url: /cs/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # opakování dat v Excelu – Vyplnění šablony pomocí SmartMarker
 
 Už jste někdy potřebovali **opakovat data v Excelu**, ale nevedeli jste, jak se vyhnout ručnímu kopírování‑vkládání? Nejste v tom sami. V mnoha reportovacích scénářích máte seznam položek, který se musí automaticky rozšířit do řádků, a ruční provedení je recept na chyby.
@@ -209,8 +205,3 @@ class Program
 ## Závěr
 
 Nyní víte, jak **efektivně opakovat data v Excelu** pomocí SmartMarkerProcessor. Definováním jednoduchého datového objektu, načtením šablony sešitu a voláním `Process` můžete **vyplnit Excel šablonu**, **opakovat řádky v Excelu** a obecně **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

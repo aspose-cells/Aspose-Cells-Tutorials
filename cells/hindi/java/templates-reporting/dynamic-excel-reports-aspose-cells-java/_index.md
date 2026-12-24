@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ गतिशील Excel रिपोर्ट में महारत हासिल करें
 
 ## परिचय
@@ -179,11 +172,3 @@ range.setRefersTo(
 - **सहयता मंच:** [प्रश्न पूछें](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ गतिशील Excel रिपोर्ट्स की दुनिया में गोता लगाएँ और डेटा प्रबंधन में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

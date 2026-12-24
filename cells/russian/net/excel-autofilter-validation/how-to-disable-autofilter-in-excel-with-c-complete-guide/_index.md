@@ -46,10 +46,6 @@ title: Как отключить автофильтр в Excel с помощью
 url: /ru/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отключить автофильтр в Excel с помощью C# – полное руководство
 
 Если вам нужно **отключить автофильтр в Excel**, это руководство покажет, как сделать это из C#. Независимо от того, очищаете ли вы отчет перед публикацией или автоматизируете конвейер экспорта данных, удаление фильтра гарантирует, что лист отображает все строки. Вы также узнаете, как **удалить автофильтр из таблицы Excel** одним надёжным вызовом.
@@ -230,8 +226,3 @@ foreach (var tbl in worksheet.Tables)
 - [How to remove autofilter from Excel tables using C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

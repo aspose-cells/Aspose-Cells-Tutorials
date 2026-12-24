@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configuration du format de papier dans Aspose.Cells Java : configurer facilement les en-têtes et les pieds de page
 
 ## Comment définir la taille du papier avec Aspose.Cells Java : Guide du développeur
@@ -222,11 +215,3 @@ Ensuite, explorez davantage de fonctionnalités d’Aspose.Cells ou plongez dans
 **Lectures complémentaires :**
 - [Documentation d'Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [Principes fondamentaux de la programmation Java](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

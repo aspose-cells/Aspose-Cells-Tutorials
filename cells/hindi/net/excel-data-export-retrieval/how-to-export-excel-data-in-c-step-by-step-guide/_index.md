@@ -25,10 +25,6 @@ title: C# में Excel डेटा निर्यात कैसे कर
 url: /hi/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel डेटा निर्यात करने का तरीका – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आप कभी सोचते हैं **how to export excel** डेटा को मूल फ़ॉर्मेटिंग खोए बिना कैसे निर्यात करें? शायद आपने जल्दी‑से कॉपी‑पेस्ट किया और तिथियाँ “44728” जैसी दिखने लगीं या कॉलम हेडर गायब हो गए। यह निराशाजनक है, है ना? इस ट्यूटोरियल में आप देखेंगे एक साफ़, एंड‑टू‑एंड तरीका Excel वर्कशीट पढ़ने का, नंबर फ़ॉर्मेट बनाए रखने का, कॉलम नामों के साथ निर्यात करने का, और यहाँ तक कि केवल आवश्यक पंक्तियों को चुनने का।
@@ -275,8 +271,3 @@ namespace ExcelExportDemo
 अगली चुनौती के लिए तैयार हैं? मूल नंबर फ़ॉर्मेट को बनाए रखते हुए सीधे CSV में निर्यात करने की कोशिश करें, या `DataTable` को Entity Framework Core कॉन्टेक्स्ट में बैच डेटाबेस इन्सर्ट्स के लिए पुश करें। दोनों परिदृश्य वही मूलभूत सिद्धांतों पर आधारित हैं जो हमने यहाँ कवर किए हैं।
 
 यदि आपको यह गाइड उपयोगी लगा
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

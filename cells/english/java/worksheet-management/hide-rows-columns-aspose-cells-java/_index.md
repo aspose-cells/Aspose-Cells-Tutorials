@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Hide Rows and Columns in Excel Using Aspose.Cells for Java
 
 In the dynamic business world, efficient spreadsheet management is crucial. Whether you're generating reports or organizing data, hiding specific rows or columns can significantly improve readability and streamline processes. This comprehensive guide walks you through using the Aspose.Cells library with Java to hide rows and columns in Excel files seamlessly.
@@ -152,11 +145,3 @@ You've learned how to use Aspose.Cells with Java to hide specific rows and colum
 - [Purchase a License or Obtain a Free Trial](https://purchase.aspose.com/buy)
 
 Ready to enhance your Excel file management? Implement these solutions in your projects today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

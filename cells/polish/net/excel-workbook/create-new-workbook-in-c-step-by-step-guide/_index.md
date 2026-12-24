@@ -24,10 +24,6 @@ title: Utwórz nowy skoroszyt w C# – Przewodnik krok po kroku
 url: /pl/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzenie nowego skoroszytu w C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **create new workbook** w C#, ale nie byłeś pewien, które obiekty należy najpierw dotknąć? Nie jesteś sam; wielu programistów napotyka ten problem przy automatyzacji plików Excel. W tym samouczku przeprowadzimy Cię przez tworzenie nowego skoroszytu, wstawianie tabeli, przełączanie auto‑filtru oraz ostatecznie **save workbook as xlsx** — wszystko przy użyciu przejrzystego, działającego kodu.
@@ -196,8 +192,3 @@ Zaczęliśmy od **create new workbook**, potem nauczyliśmy się **how to add ta
 - **Odczyt istniejących skoroszytów** – zamień `new Workbook()` na `new Workbook("ExistingFile.xlsx")`, aby modyfikować pliki w locie.
 
 Śmiało eksperymentuj z tymi pomysłami i nie wahaj się zostawić komentarza, jeśli coś nie jest jasne. Szczęśliwego kodowania i miłej automatyzacji Excela w C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

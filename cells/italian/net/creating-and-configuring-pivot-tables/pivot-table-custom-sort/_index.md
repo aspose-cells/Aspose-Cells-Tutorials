@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordinamento personalizzato della tabella pivot a livello di programmazione in .NET
 
 ## Introduzione
@@ -136,11 +130,3 @@ Sì! Puoi provarlo gratuitamente visitando il [Link di prova gratuito](https://r
 Assolutamente! Puoi aggiungere e ordinare più campi in base alle tue esigenze.
 ### Dove posso trovare supporto per Aspose.Cells?
 La comunità è piuttosto attiva e puoi porre domande sul loro forum [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

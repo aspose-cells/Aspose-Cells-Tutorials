@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar caixa de combinação à planilha no Excel
 
 ## Introdução
@@ -146,11 +140,3 @@ O Aspose.Cells suporta salvar arquivos em vários formatos, como XLSX, XLS, CSV,
 Não, não há um limite estrito; você pode adicionar quantas caixas de combinação seu projeto exigir.
 ### Como obtenho suporte para o Aspose.Cells?
 Você pode obter suporte do [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 워크북에서 PDF 만들기 – 완전한 Java 가이드
 url: /ko/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북에서 PDF 만들기 – 완전한 Java 가이드
 
 Excel 워크북에서 서드‑파티 변환기를 사용하지 않고 **PDF를 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 빠른 PDF 내보내기, HTML 미리보기, 혹은 고급 배열 수식이 한 번에 필요할 때 벽에 부딪히곤 합니다.  
@@ -292,8 +288,3 @@ GridJs는 Aspose가 HTML로 렌더링할 수 있는 가벼운 JavaScript 그리�
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

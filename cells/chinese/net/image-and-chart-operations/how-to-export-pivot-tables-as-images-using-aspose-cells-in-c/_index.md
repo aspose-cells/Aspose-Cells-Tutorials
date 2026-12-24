@@ -57,10 +57,6 @@ title: 如何在 C# 中使用 Aspose.Cells 将数据透视表导出为图像
 url: /zh/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 C# 中将数据透视表导出为图片
 
 如果您需要 **将数据透视表导出** 为可携带的图片，Aspose.Cells 能让此过程变得简单直观。本教程将完整演示如何将数据透视表导出为 PNG 文件，方便您在报告、邮件或文档中嵌入，而无需在目标机器上安装 Excel。
@@ -208,8 +204,3 @@ class PivotExportDemo
 - [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

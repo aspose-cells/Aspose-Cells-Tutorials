@@ -24,10 +24,6 @@ title: Muat File Excel C# – Cara Menghapus Baris dan Menghapus Baris Tertentu
 url: /id/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat File Excel C# – Cara Menghapus Baris dan Menghapus Baris Tertentu
 
 Pernahkah Anda perlu **load Excel file C#** lalu memangkas baris‑baris yang tidak diperlukan? Mungkin Anda sedang membersihkan dump data, atau memiliki template di mana baris‑baris tertentu harus dihapus sebelum mengirimkan workbook ke klien. Bagaimanapun, masalahnya tetap sama: Anda memiliki file `.xlsx` di disk, ingin membukanya di .NET, dan perlu **menghapus baris** tanpa merusak tabel tersembunyi atau objek daftar.
@@ -215,8 +211,3 @@ Kami telah menelusuri skenario praktis **load excel file c#**, mendemonstrasikan
 Cobalah pada dataset nyata—mungkin bersihkan laporan penjualan atau buang baris uji dari template. Setelah nyaman, eksplorasi penghapusan bersyarat dan operasi yang sadar tabel. API‑nya cukup kuat untuk skrip sederhana maupun pemroses batch tingkat perusahaan.
 
 Selamat coding, dan jangan ragu tinggalkan komentar bila ada kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Aspose.Cells .NET untuk Menerapkan Filter Excel Tingkat Lanjut
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Aspose.Cells dioptimalkan untuk kinerja, tetapi selalu pertimbangkan spesifikasi
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk meningkatkan pemahaman dan penerapan Aspose.Cells dalam proyek .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cara membuat workbook Excel C# dengan rumus array dinamis
 url: /id/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat workbook Excel C# dengan formula array dinamis
 
 Jika Anda perlu **membuat workbook Excel C#** secara programatis, panduan ini menunjukkan secara tepat cara melakukannya menggunakan Aspose.Cells. Anda juga akan mendapatkan **contoh formula array dinamis** yang memperlihatkan cara terbaik untuk **menulis formula Excel C#** bagi fungsi Excel modern seperti `SORT`.
@@ -272,17 +268,10 @@ Anda kini tahu cara **membuat workbook Excel C#** menggunakan Aspose.Cells, meny
 
 Dari sini Anda dapat menjelajahi skenario yang lebih maju: menggabungkan beberapa fungsi array dinamis, menerapkan format angka khusus, atau mengintegrasikan pembuatan workbook ke dalam API web. Selalu validasi data masukan sebelum menerapkan formula, dan manfaatkan mesin perhitungan Aspose.Cells yang kaya untuk pemrosesan Excel sisi‑server yang andal. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

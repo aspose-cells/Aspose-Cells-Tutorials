@@ -48,10 +48,6 @@ title: Aspose.Cells का उपयोग करके C# में पिव�
 url: /hi/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Cells का उपयोग करके पिवट के साथ वर्कशीट कॉपी करें
 
 यदि आपको एक Excel फ़ाइल से दूसरी में **copy worksheet with pivot** कॉपी करने की आवश्यकता है, तो यह गाइड एक पूर्ण समाधान प्रदान करता है। आप देखेंगे कि **copy pivot to new workbook** कैसे किया जाता है, स्रोत फ़ाइल को लोड करें, और सभी पिवट डेटा को मैन्युअल पुनः निर्माण के बिना संरक्षित रखें।
@@ -244,8 +240,3 @@ Copy completed. Open the file to verify the pivot table.
 - [नया Excel वर्कबुक बनाएं – पिवट टेबल कॉपी और डुप्लिकेट करें](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Aspose.Cells का उपयोग करके एक वर्कबुक से दूसरे में वर्कशीट कॉपी करें](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [C# में पिवट टेबल कॉपी कैसे करें – Excel को PPTX में बदलें, रेंज कॉपी करें और टेक्स्टबॉक्स बनाएं](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

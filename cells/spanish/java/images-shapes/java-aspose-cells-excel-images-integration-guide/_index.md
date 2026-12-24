@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear un libro de Excel con Aspose.Cells e imágenes en Java
 
 ## Introducción
@@ -207,12 +200,3 @@ Al trabajar con Aspose.Cells y manejar grandes conjuntos de datos o numerosas im
 ## Conclusión
 
 Siguiendo esta guía, ha aprendido a integrar imágenes en libros de Excel mediante Java y Aspose.Cells. Esta técnica es fundamental para mejorar informes y presentaciones con contenido visual.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

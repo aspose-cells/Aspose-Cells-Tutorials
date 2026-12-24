@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trim & Save Excel Files as CSV Using Aspose.Cells in Java
 
 In today's data-driven environment, effectively managing and transforming Excel files into CSV format is essential for seamless data processing and integration. This tutorial will guide you through using the Aspose.Cells library in Java to load an Excel workbook, trim unnecessary blank rows and columns, and save it as a CSV file, all without compromising performance or accuracy.
@@ -159,11 +152,3 @@ For further exploration, consider diving into more advanced functionalities offe
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Temporary License Acquisition](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 如何在將 Excel 另存為 HTML 時使用 wrapcols 並嵌入字型
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 wrapcols 以及在將 Excel 儲存為 HTML 時嵌入字型
 
 如果您需要在 Aspose.Cells 公式中 **how to use wrapcols**，本指南將向您展示具體步驟。您還將學習如何 **在 HTML 中嵌入字型** 以及 **將 Excel 儲存為 HTML**，以確保輸出在各瀏覽器上保持一致。
@@ -141,8 +137,3 @@ class HtmlExportDemo
 - [如何在 C# 中使用 WRAPCOLS – 建立帶有換列函式的 Excel 活頁簿](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [如何在 HTML 中嵌入字型 – 使用 C# 將 Excel 轉換為 HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為 HTML：隱藏重疊內容](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

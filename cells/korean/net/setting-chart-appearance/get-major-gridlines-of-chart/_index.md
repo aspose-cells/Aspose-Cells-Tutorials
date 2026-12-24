@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트의 주요 격자선 가져오기
 
 ## 소개
@@ -173,11 +167,3 @@ Aspose.Cells for .NET은 Excel 스프레드시트를 조작하기 위한 강력�
 
 ### Aspose.Cells에 대한 무료 체험판이 있나요?
 네! 다음에서 다운로드하여 사용해 볼 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

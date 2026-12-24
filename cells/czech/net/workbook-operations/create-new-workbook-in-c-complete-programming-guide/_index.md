@@ -22,10 +22,6 @@ title: Vytvořte nový sešit v C# – Kompletní programovací průvodce
 url: /cs/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit nový sešit** v C#, ale nebyli jste si jisti, kde začít? Nejste v tom sami. Ať už automatizujete reportingový kanál nebo jen experimentujete s Excelovými vzorci v kódu, schopnost vytvořit sešit, vložit vzorce jako `EXPAND` nebo `COT` a následně **uložit sešit do souboru** je základní dovedností pro každého .NET vývojáře.
@@ -175,8 +171,3 @@ Nyní víte, **jak vytvořit nový sešit** v C#, využít sílu funkce `EXPAND`
 Klidně experimentujte: změňte hodnoty pole, upravte úhel nebo výsledek zapište do jiného listu. Možnosti jsou neomezené, když spojíte C# s moderním vzorcem Excelu.
 
 Šťastné programování a ať vaše tabulky vždy správně počítají!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

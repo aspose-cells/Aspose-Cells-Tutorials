@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här inaktiverar du pivottabellmenyfliken med Aspose.Cells för .NET
 
 ## Introduktion
@@ -182,11 +175,3 @@ A: Att inaktivera UI-element kan förbättra prestandan något genom att minska 
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här handledningen har varit till hjälp. Försök att implementera dessa lösningar i dina projekt och utforska vidare med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

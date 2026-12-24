@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบหลายแถวใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -98,11 +92,3 @@ fstream.Close();
 ใช่ คุณต้องมีใบอนุญาตที่ถูกต้องสำหรับการใช้งานเชิงพาณิชย์ คุณสามารถซื้อใบอนุญาตหรือลองใช้ใบอนุญาตอื่นได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หากคุณกำลังประเมินห้องสมุด
 ### ฉันจะเลิกทำการลบได้อย่างไรหากลบแถวที่ไม่ถูกต้องโดยไม่ได้ตั้งใจ?  
 ไม่มีฟังก์ชันยกเลิกการทำงานในตัวใน Aspose.Cells ควรสำรองไฟล์ต้นฉบับไว้ก่อนทำการแก้ไขใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

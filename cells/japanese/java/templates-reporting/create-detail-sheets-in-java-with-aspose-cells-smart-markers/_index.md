@@ -58,10 +58,6 @@ title: JavaでAspose.Cellsのスマートマーカーを使用して詳細シー
 url: /ja/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Cellsスマートマーカーを使用して詳細シートを作成する
 
 Javaアプリケーションで**詳細シートを作成**する必要がある場合、このチュートリアルではAspose.Cellsスマートマーカーを使用した方法を示します。**java create worksheets**、**sheet name from field**、**process data source** を数行のコードで実行する完全な実行可能サンプルが確認できます。
@@ -251,7 +247,6 @@ public class DuplicateDetailSheets {
             "A
 ```
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
@@ -259,8 +254,3 @@ public class DuplicateDetailSheets {
 - [Aspose.Cells for Javaでスマートマーカーを使用した動的チャートの作成 | ステップバイステップガイド](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose.Cells for JavaでExcelシートの作成とアクセス、PDFブックマークの追加](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for JavaでExcelワークブックを作成・結合する方法 | 完全ガイド](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de C# para agregar una nueva hoja en Excel
 
 ## Introducción
@@ -134,11 +128,3 @@ Sí, solo llama al `Add()` ¡Repita el método varias veces y haga referencia a 
 
 ### ¿Dónde puedo encontrar más información y apoyo?  
 Puedes explorar el [documentación](https://reference.aspose.com/cells/net/) Para obtener guías detalladas y unirse al soporte de la comunidad. [foro](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

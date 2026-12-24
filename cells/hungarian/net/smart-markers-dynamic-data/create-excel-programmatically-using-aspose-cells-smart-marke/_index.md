@@ -32,10 +32,6 @@ title: Excel programozott létrehozása az Aspose.Cells Smart Markers segítség
 url: /hu/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel programozott létrehozása Aspose.Cells Smart Markers használatával
 
 Gondolkodtál már azon, hogyan **hozhatsz létre Excel-t programozottan**, anélkül, hogy unalmas celláról‑cellára kódba fulladoznál? Nem vagy egyedül. Sok fejlesztő akad el, amikor *write Excel file* tartalmat próbál készíteni, amelynek alkalmazkodnia kell a változó adatkészletekhez. A jó hír? Az Aspose.Cells **smart markers** lehetővé teszi, hogy egyszer definiálj egy képletet, és a könyvtár kitöltse helyetted a számokat.
@@ -221,8 +217,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hogyan valósítsuk meg az Aspose.Cells Smart Markers-t C#-ban dinamikus Excel jelentéskészítéshez](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markers használatával](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

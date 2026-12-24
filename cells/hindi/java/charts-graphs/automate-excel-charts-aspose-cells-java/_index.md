@@ -49,12 +49,6 @@ url: /hi/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Aspose.Cells for Java के साथ चार्ट कैसे जोड़ें: एक व्यापक गाइड
 
 ## परिचय
@@ -231,17 +225,8 @@ System.out.println("Workbook with chart is created successfully.");
 **परीक्षित संस्करण:** Aspose.Cells for Java 25.3  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Cells for Java के साथ वर्कबुक बनाएं और चार्ट जोड़ें: एक व्यापक गाइड](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java के साथ Excel में महारत: वर्कबुक निर्माण और चार्ट कस्टमाइज़ेशन](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Aspose.Cells for Java का उपयोग करके Excel चार्ट में लेबल कैसे जोड़ें](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

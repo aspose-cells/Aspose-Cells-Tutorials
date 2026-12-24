@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvataggio della tabella pivot in formato ODS a livello di programmazione in .NET
 
 ## Introduzione
@@ -133,11 +127,3 @@ Supporta numerosi formati, tra cui XLSX, XLS, ODS, PDF e molti altri.
 Puoi trovare aiuto su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
 ### È disponibile una licenza temporanea?
 Sì, puoi richiedere una licenza temporanea tramite il sito Aspose [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

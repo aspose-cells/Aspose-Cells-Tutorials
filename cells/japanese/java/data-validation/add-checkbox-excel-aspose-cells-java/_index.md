@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel にチェックボックスを追加する方法: 包括的なガイド
 
 ## 導入
@@ -223,11 +216,3 @@ public class Main {
 
 **Q4: 共有ブック内のチェックボックスを管理するにはどうすればよいですか?**
 - 共有環境でチェックボックスを使用する場合は、適切な権限を確保し、意図しない変更を防ぐために特定のセルをロックすることを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

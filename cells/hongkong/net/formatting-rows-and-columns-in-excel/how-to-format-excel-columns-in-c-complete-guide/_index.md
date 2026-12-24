@@ -29,10 +29,6 @@ title: 如何在 C# 中格式化 Excel 欄位 – 完整指南
 url: /zh-hant/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中格式化 Excel 列 – 完整指南
 
 有沒有想過 **如何在 C# 中格式化 Excel 列** 而不讓自己抓狂？你並不是唯一有此困擾的人。無論是輸出銷售報表還是將資料庫匯出至試算表，讓這些欄位看起來整齊有序，都能讓結果從「普通」變成「驚豔」。
@@ -221,8 +217,3 @@ Console.WriteLine($"Workbook saved to: {outputPath}");
 - [如何使用 Aspose.Cells for .NET 將 DataTable 匯入 Excel（逐步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 建立與設定 Excel 活頁簿：逐步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 建立與樣式化 Excel 表格 | 逐步指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

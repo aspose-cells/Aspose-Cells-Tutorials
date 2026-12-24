@@ -26,10 +26,6 @@ title: Δημιουργία νέου βιβλίου εργασίας σε C# –
 url: /el/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Φύλλου Εργασίας σε C# – Προσθήκη Τύπου και Αποθήκευση Αρχείου Excel
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε νέα αντικείμενα workbook** από κώδικα χωρίς ποτέ να ανοίξετε το Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να δημιουργήσουν ένα υπολογιστικό φύλλο επί τόπου — ίσως για μια αναφορά, μια εξαγωγή ή μια γρήγορη αποθήκευση δεδομένων.
@@ -232,8 +228,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε τον σταθερό πίνακα με μια αναφορά περιοχής, πειραματιστείτε με διαφορετικές διαστάσεις του `EXPAND`, ή συνδέστε πολλαπλούς τύπους σε διαφορετικά φύλλα. Το ίδιο μοτίβο λειτουργεί για γραφήματα, στυλ και ακόμη και πίνακες Pivot — οπότε συνεχίστε την εξερεύνηση.
 
 Αν αντιμετωπίσατε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω. Καλό coding, και απολαύστε τη δύναμη του προγραμματιστικού Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

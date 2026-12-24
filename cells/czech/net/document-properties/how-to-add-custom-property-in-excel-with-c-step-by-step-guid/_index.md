@@ -24,10 +24,6 @@ title: Jak přidat vlastní vlastnost do Excelu pomocí C# – krok za krokem
 url: /cs/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vlastní vlastnost v Excelu pomocí C# – krok za krokem průvodce
 
 Už jste se někdy zamysleli **jak přidat vlastní vlastnost** do souboru Excel pomocí C#? V tomto tutoriálu vás provedeme načtením sešitu Excel, přístupem k vlastním vlastnostem a výpisem výsledku do konzole. Jedná se o poměrně běžný scénář, kdy potřebujete označit list metadaty jako „Department“ nebo „Budget“ aniž byste měnili viditelná data.
@@ -227,8 +223,3 @@ Právě jsme prošli **jak přidat vlastní vlastnost** do listu Excel pomocí C
 Dále můžete prozkoumat **access custom properties c#** na úrovni sešitu, nebo experimentovat s komplexnějšími datovými typy, jako jsou data a booleany. Pokud vás zajímá automatizace generování reportů, podívejte se na náš průvodce **write console output c#** pro logování velkých datových sad, nebo se ponořte do série **load excel workbook c#** pro pokročilou manipulaci s listy.
 
 Neváhejte upravit názvy vlastností, přidat vlastní metadata a integrovat tento vzor do větších datových zpracovatelských pipeline. Šťastné programování a ať vaše tabulky zůstávají bohatě anotované!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

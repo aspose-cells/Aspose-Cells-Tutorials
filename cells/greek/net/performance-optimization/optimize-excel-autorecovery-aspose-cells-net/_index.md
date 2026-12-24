@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση ρυθμίσεων αυτόματης ανάκτησης βιβλίου εργασίας με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -139,11 +132,3 @@ A5: Επίσκεψη [Φόρουμ υποστήριξης του Aspose](https:/
 - **Λήψη Aspose.Cells:** Αποκτήστε την τελευταία έκδοση από [Σελίδα έκδοσης του Aspose](https://releases.aspose.com/cells/net/).
 - **Αγορά και Άδεια Χρήσης:** Για πλήρη πρόσβαση, επισκεφθείτε [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** Ξεκινήστε με μια δωρεάν δοκιμή ή αποκτήστε μια προσωρινή άδεια χρήσης στο [Σελίδα αδειοδότησης του Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Crea fogli di lavoro da un elenco – Guida al modello Excel in C#
 url: /it/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea fogli di lavoro da un elenco – Guida al modello Excel in C#
 
 Ti è mai capitato di **creare fogli di lavoro da un elenco** senza sapere come trasformare una semplice collezione in un file Excel completo? Non sei l’unico. In molti scenari di reporting o HR si parte da un unico modello, lo si alimenta con un elenco di dipartimenti e ci si aspetta un nuovo foglio per ogni voce—tutto senza copiare manualmente i fogli.
@@ -279,8 +275,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea oggetti elenco Excel usando Aspose.Cells .NET: Guida passo‑passo](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Come unire fogli di lavoro in Excel usando Aspose.Cells per .NET: Guida completa](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [Come sbloccare e proteggere i fogli di lavoro Excel usando Aspose.Cells per .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแสดงสูตรเวิร์กชีตโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -141,11 +134,3 @@ A: แน่นอน! ใช้ฟีเจอร์อื่น ๆ เช่�
 - **เวอร์ชันทดลองใช้งานฟรี**- [ทดลองใช้ฟรี](https://releases.aspose.com/cells/java/)
 - **ขอใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

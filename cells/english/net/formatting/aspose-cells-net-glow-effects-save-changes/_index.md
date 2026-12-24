@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Glow Effects with Aspose.Cells .NET: Step-by-Step Guide
 
 ## Introduction
@@ -180,12 +173,3 @@ For further exploration, consider diving deeper into Aspose's extensive API docu
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With this guide, you're well-equipped to enhance your Excel files using Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

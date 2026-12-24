@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir un graphique à secteurs Excel en image avec Aspose.Cells .NET : guide étape par étape
 
 ## Introduction
@@ -134,12 +127,3 @@ Vous savez maintenant comment convertir des graphiques à secteurs Excel en imag
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage avec Aspose.Cells et améliorez dès aujourd'hui votre façon de gérer la visualisation des données dans les applications .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

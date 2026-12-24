@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering in Java: werkmappen laden en gedeelde formules toepassen met Aspose.Cells
 
 ## Invoering
@@ -171,12 +164,3 @@ Klaar om deze vaardigheden in de praktijk te brengen? Implementeer deze oplossin
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Ga aan de slag met het beheersen van Excel-automatisering met Aspose.Cells Java en transformeer de manier waarop u met gegevens omgaat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

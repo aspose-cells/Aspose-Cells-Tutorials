@@ -52,10 +52,6 @@ title: Aspose.Cells ile C#'ta Excel'i TXT olarak kaydetme
 url: /tr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i TXT olarak Kaydetme Aspose.Cells ile C#'ta
 
 Eğer **Excel'i TXT olarak kaydetmek** istiyorsanız, bu öğretici beş dakikadan kısa sürede tam süreci gösterir. Excel'i TXT'ye nasıl dışa aktaracağınızı, hücreye değer nasıl yazılacağını ve anlamlı basamakları nasıl ayarlayacağınızı göreceksiniz, böylece metin dosyası tam olarak beklediğiniz verileri içerir.
@@ -219,8 +215,3 @@ Kodlamanın tadını çıkarın!
 - [Excel'i Metin Olarak Kaydet – C# ile Excel'i TXT'ye Dışa Aktarma Tam Kılavuzu](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Yeni Çalışma Kitabı Oluştur ve Hassasiyetle Excel'i TXT'ye Dışa Aktar](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [Yeni çalışma kitabı oluştur – Tam Hassasiyetle Excel'i TXT'ye Dışa Aktar](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

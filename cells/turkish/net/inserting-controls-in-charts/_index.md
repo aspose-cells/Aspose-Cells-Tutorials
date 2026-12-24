@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiklere Kontrol Ekleme
 
 ## giriiş
@@ -48,11 +42,3 @@ Aspose.Cells for .NET kullanarak Excel grafiklerine kolayca resim eklemeyi öğr
 Aspose.Cells for .NET kullanarak Excel'deki grafiklere TextBox eklemeyi öğrenin. Veri görselleştirmenizi zahmetsizce geliştirin.
 ### [Grafik Sayfasına Onay Kutusu Ekle](./insert-checkbox-in-chart-sheet/)
 Bu adım adım eğitimle Aspose.Cells for .NET kullanarak Excel grafik sayfasına nasıl kolayca onay kutusu ekleyeceğinizi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

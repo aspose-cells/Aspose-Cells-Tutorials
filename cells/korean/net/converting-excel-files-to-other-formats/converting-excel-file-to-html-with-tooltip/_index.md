@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 도구 설명을 사용하여 Excel 파일을 HTML로 변환
 
 ## 소개
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### 여러 개의 시트가 있는 Excel 파일을 하나의 HTML 파일로 변환할 수 있나요?
 네! Aspose.Cells를 사용하면 변환 중에 여러 시트를 처리하는 방식을 제어할 수 있습니다. 모든 시트를 별도의 HTML 페이지로 내보내거나 하나의 파일로 통합할 수 있습니다.
 
-
 ### HTML에서 툴팁의 모양을 사용자 정의할 수 있나요?
 Aspose.Cells는 기본적인 도구 설명을 추가하지만, 변환 후 HTML 파일에서 CSS와 JavaScript를 사용하여 추가적인 스타일을 지정할 수 있습니다.
 
@@ -120,11 +113,3 @@ Aspose.Cells는 다음을 포함한 광범위한 Excel 형식을 지원합니다
 
 ### Aspose.Cells를 무료로 사용해 볼 수 있나요?
 예, Aspose는 다음을 제공합니다. [무료 체험](https://releases.aspose.com/) 모든 제품에 대해 자세한 정보를 제공하므로 구매를 결정하기 전에 모든 기능을 살펴볼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementatie van aangepaste lettertypen in Aspose.Cells voor Java: consistente weergave van werkmappen garanderen
 
 ## Invoering
@@ -200,11 +193,3 @@ We raden u aan deze oplossingen in uw projecten te implementeren. Raadpleeg voor
 
 4. **Hoe werk ik Aspose.Cells bij in Maven?**
    - Wijzig het versienummer in uw `pom.xml` bestand naar de nieuwste release en vernieuw de afhankelijkheden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

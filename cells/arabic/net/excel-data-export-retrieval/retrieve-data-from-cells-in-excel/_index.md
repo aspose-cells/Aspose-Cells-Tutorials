@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع البيانات من الخلايا في Excel
 
 ## مقدمة
@@ -46,7 +40,6 @@ using System;
 
 الخطوة الأولى هي تحديد مسار مجلد المستندات الذي يحتوي على ملف Excel. هذا الأمر بالغ الأهمية لأنه يُرشد التطبيق إلى مكان الملف الذي تريد العمل عليه.
 
-
 ```csharp
 // المسار إلى دليل المستندات.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## الخطوة 2: فتح المصنف الموجود
 
 الآن بعد أن قمت بإعداد دليل المستندات، فإن الخطوة التالية هي فتح المصنف (ملف Excel) الذي تريد العمل معه.
-
 
 ```csharp
 // فتح مصنف موجود
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 بعد فتح المصنف، ستحتاج إلى الوصول إلى ورقة العمل المحددة التي تريد استرجاع البيانات منها. في هذه الحالة، سنصل إلى ورقة العمل الأولى.
 
-
 ```csharp
 // الوصول إلى ورقة العمل الأولى
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 ## الخطوة 4: تكرار الخلايا
 
 الآن وقد حصلت على ورقة العمل، حان وقت تكرار كل خلية لاسترجاع البيانات. هنا تبدأ العملية!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 
 ### هل يوجد ترخيص مؤقت متاح؟  
 نعم، يُقدّم Aspose ترخيصًا مؤقتًا لأغراض التقييم. يُمكنك العثور على مزيد من المعلومات. [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

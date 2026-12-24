@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ تصفية بيانات Excel مع استخدام Aspose.Cells Java
 
 ## مقدمة
@@ -197,11 +190,3 @@ A4: توجد مكتبات أخرى مثل Apache POI، ولكن Aspose.Cells ت�
 - **يدعم**:احصل على المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
 
 مع هذا الدليل الشامل، أنت جاهز لتطبيق Aspose.Cells لجافا في مشاريعك بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

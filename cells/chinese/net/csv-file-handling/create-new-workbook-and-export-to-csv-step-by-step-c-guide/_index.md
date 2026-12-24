@@ -21,10 +21,6 @@ title: 创建新工作簿并导出为 CSV – 步骤详解 C# 指南
 url: /zh/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新工作簿并导出为 CSV – 完整 C# 教程
 
 是否曾经在 C# 中**创建新工作簿**后，想知道*如何导出 CSV*而不丢失精度？你并不是唯一遇到这种情况的人。在许多数据管道项目中，最终步骤是生成干净的 CSV 文件，而正确的格式化往往让人头疼。
@@ -209,8 +205,3 @@ namespace CsvExportDemo
 欢迎尝试上述思路，如遇到问题请留言讨论。祝编码愉快，愿你的 CSV 导出始终保持正确的有效数字！
 
 ![C# 工作簿保存为 CSV 文件的示意图 – 创建新工作簿](/images/create-new-workbook-csv.png "创建新工作簿示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

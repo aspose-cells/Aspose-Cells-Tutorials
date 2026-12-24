@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Lettergrootte instellen in Excel met Aspose.Cells
 
 Het instellen van de lettergrootte in een Excel-bestand is cruciaal voor een betere leesbaarheid en het benadrukken van belangrijke datapunten. Met Aspose.Cells voor .NET kunt u de lettergrootte van elke cel eenvoudig programmatisch aanpassen. Deze tutorial laat zien hoe u een nieuwe Excel-werkmap maakt, een werkblad toevoegt, een cel vult met tekst, de lettergrootte wijzigt en het bestand opslaat in Excel-indeling. Door deze stapsgewijze handleiding te volgen, krijgt u de kunst van het aanpassen van de tekstweergave in Excel-bestanden onder de knie met behulp van C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 Om aan de slag te gaan met Aspose.Cells voor .NET, volgt u deze installatiestappen:  
@@ -47,11 +36,3 @@ Om aan de slag te gaan met Aspose.Cells voor .NET, volgt u deze installatiestapp
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

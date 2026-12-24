@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Excel-Bereichsverwaltung mit Aspose.Cells für Java
 
 ## Einführung
@@ -164,12 +157,3 @@ Weitere Informationen und Ressourcen:
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dieser Leitfaden war aufschlussreich und ermutigt Sie, tiefer in die Funktionen von Aspose.Cells für Java einzutauchen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

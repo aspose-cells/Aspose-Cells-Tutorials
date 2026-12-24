@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rácsvonalak megjelenítése vagy elrejtése a munkalapon
 
 ## Bevezetés
@@ -86,12 +80,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a széleskörű használatho
 Abszolút! Az Aspose.Cells rendkívül sokoldalú, és széleskörű tulajdonságokat kínál a munkalapok kezeléséhez, például cellák formázásához, képletek hozzáadásához és sok máshoz.
 ### Hol kaphatok támogatást az Aspose.Cells használatához?
 Az Aspose.Cells-szel kapcsolatos támogatásért és kérdésekért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

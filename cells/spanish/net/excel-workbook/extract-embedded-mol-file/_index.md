@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer archivo Mol incrustado
 
 ## Introducción
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Esto inicializa el libro de trabajo utilizando el archivo Excel que contiene los archivos MOL integrados.
-
 
 Dividamos el proceso de extracción en pasos fáciles de seguir.
 
@@ -147,11 +140,3 @@ Si bien demostramos el uso de Visual Studio, puede utilizar cualquier IDE compat
 
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?  
 Puedes acceder [Foros de soporte de Aspose](https://forum.aspose.com/c/cells/9) para orientación y solución de problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

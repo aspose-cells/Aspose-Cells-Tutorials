@@ -25,10 +25,6 @@ title: Cómo insertar filas en GridJs – Añadir varias filas a la cuadrícula 
 url: /es/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Insertar Filas en GridJs – Añadir Múltiples Filas al Grid de Forma Eficiente
 
 ¿Alguna vez te has preguntado **cómo insertar filas** en una tabla enorme de GridJs sin congelar la interfaz? Tal vez te hayas topado con el problema de **añadir filas** una por una y el rendimiento se derrumba. La buena noticia es que GridJs ofrece una API por lotes que te permite **añadir múltiples filas al grid** en una sola llamada, manteniendo la velocidad incluso cuando trabajas con millones de entradas.
@@ -255,8 +251,3 @@ Hemos cubierto **cómo insertar filas** en GridJs usando la API por lotes, demos
 A continuación, podrías explorar **cómo eliminar filas**, implementar **deshacer/rehacer** para ediciones por lotes, o integrar GridJs con un servicio back‑end que transmita datos bajo demanda. Todos esos temas se basan directamente en los conceptos que acabas de aprender.
 
 Siéntete libre de experimentar: cambia el tamaño del lote, prueba insertando al principio del grid, o combina varios lotes en una sola transacción. Cuanto más juegues, más cómodo te volverás con grandes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

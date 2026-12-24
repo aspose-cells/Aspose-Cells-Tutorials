@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa slicerů v Excelu
 
 ## Zavedení
@@ -51,11 +45,3 @@ Naučte se, jak snadno odstranit slicery ze souborů aplikace Excel pomocí Aspo
 Zvládněte renderování slicerů s Aspose.Cells pro .NET. Postupujte podle našeho podrobného návodu a bez námahy vytvářejte vizuálně poutavé prezentace v Excelu.
 ### [Aktualizace sliceru v Aspose.Cells .NET](./update-slicers/)
 Naučte se, jak aktualizovat slicery v Excelu pomocí Aspose.Cells pro .NET s tímto podrobným návodem a vylepšete si své dovednosti v oblasti analýzy dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

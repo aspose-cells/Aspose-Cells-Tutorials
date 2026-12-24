@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel biztonság
 
 ## Bevezetés
@@ -35,18 +29,9 @@ munkafüzeted bizalmas információkat tartalmazhat, és teljesen ésszerű, ha 
 
 Összefoglalva, kedves Excel-rajongó társaim, az Aspose.Cells for .NET világa tele van feltárásra váró lehetőségekkel. Gondosan kidolgozott oktatóanyagaink kulcsfontosságúak ezen eszközök elsajátításához. Jó tanulást, és ne felejtsd el megnézni a linkeket a részletesebb utasításokért!
 
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
 | [Speciális védelmi beállítások Excel-munkalaphoz](./advanced-protection-settings-for-excel-worksheet/) Védje Excel-adatait speciális védelmi beállításokkal az Aspose.Cells for .NET használatával! Tanulja meg lépésről lépésre a vezérlők megvalósítását ebben az átfogó oktatóanyagban. |  
 | [Cella zárolása az Excel munkalapban](./lock-cell-in-excel-worksheet/) | Tanulja meg, hogyan zárolhatja a cellákat Excel-munkafüzetekben az Aspose.Cells for .NET használatával. Egyszerű, lépésről lépésre bemutató a biztonságos adatkezeléshez. |  
 | [Szerző megadása írásvédett Excel-munkafüzet esetén](./specify-author-while-write-protecting-excel-workbook/) | Ebben a lépésről lépésre szóló útmutatóban megtudhatja, hogyan teheti írásvédetté Excel-munkafüzetét szerző megadásakor az Aspose.Cells for .NET használatával. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

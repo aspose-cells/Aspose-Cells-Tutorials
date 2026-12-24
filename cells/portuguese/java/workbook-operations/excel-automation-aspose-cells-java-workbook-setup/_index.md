@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a configuração de páginas de planilhas e pastas de trabalho com Aspose.Cells Java
 
 ## Introdução
@@ -176,12 +169,3 @@ A5: Explore o abrangente [documentação](https://reference.aspose.com/cells/jav
 - **Apoiar**: https://forum.aspose.com/c/cells/9
 
 Agora é a sua vez de experimentar e implementar esses recursos poderosos em seus projetos Java usando Aspose.Cells. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

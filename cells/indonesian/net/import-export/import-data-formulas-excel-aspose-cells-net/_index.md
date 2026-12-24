@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengimpor Data dengan Rumus ke Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -206,12 +199,3 @@ Anda kini telah mempelajari cara mengimpor data dengan rumus ke dalam lembar ker
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan ini membekali Anda untuk menerapkan impor data dengan rumus menggunakan Aspose.Cells .NET secara efisien. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

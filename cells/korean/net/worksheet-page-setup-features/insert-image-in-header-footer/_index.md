@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 머리글 바닥글에 이미지 삽입
 
 ## 소개
@@ -106,11 +100,3 @@ Aspose.Cells의 기능과 기능에 대해 자세히 알아보려면 다음을 �
 네, .NET 런타임 환경이 있다면 .NET과 호환되는 모든 개발 환경에서 Aspose.Cells를 사용할 수 있습니다.
 ### 문제가 발생하면 어떻게 해야 하나요?
 문제가 발생하거나 지원이 필요한 경우 다음을 확인하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 개발자에게 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

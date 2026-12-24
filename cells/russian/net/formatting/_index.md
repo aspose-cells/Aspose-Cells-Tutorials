@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Форматирование Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -38,23 +31,6 @@
 - Оптимизируйте форматирование для лучшей производительности
 
 ## Популярные руководства по форматированию
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Добавление границ к диапазону в Excel с помощью Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Применение цветов и фонов в Excel с помощью Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Объединение ячеек в Excel с помощью Aspose.Cells для .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Установка цвета шрифта в ячейках Excel с помощью Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Установка имени шрифта в Excel с помощью Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Установка размера шрифта в Excel с помощью Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Горизонтальное выравнивание текста в Excel с помощью Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Перенос текста в ячейках Excel с помощью Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Все руководства по форматированию
 
@@ -273,11 +249,3 @@
 
 ### [Как переносить текст в Excel с помощью Aspose.Cells для .NET | Учебник по форматированию](./wrap-text-excel-aspose-cells-net)
 Узнайте, как переносить текст в файлах Excel с помощью Aspose.Cells для .NET, обеспечивая профессиональное форматирование и улучшенную читаемость за счет сохранения видимости содержимого ячеек без увеличения ширины столбцов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

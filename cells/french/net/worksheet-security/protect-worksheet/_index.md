@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger la feuille de calcul entière avec Aspose.Cells
 
 ## Introduction
@@ -90,11 +84,3 @@ Absolument ! Vous pouvez appliquer différents types de protection (comme désa
 Vous pouvez parcourir les feuilles de calcul de votre classeur et appliquer une protection à chacune d'elles individuellement.
 ### Comment tester si une feuille de calcul est protégée ?  
 Vous pouvez vérifier si une feuille de calcul est protégée en utilisant le `IsProtected` propriété de la `Worksheet` classe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

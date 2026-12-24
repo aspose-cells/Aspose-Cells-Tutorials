@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các sửa đổi xác thực sổ làm việc trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -164,12 +157,3 @@ Khám phá thêm với những nguồn tài nguyên có giá trị sau:
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells cho .NET, bạn có thể đạt được khả năng quản lý xác thực và thao tác tệp Excel liền mạch trong các ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

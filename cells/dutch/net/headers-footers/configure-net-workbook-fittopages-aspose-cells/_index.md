@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een .NET-werkmap configureren en opslaan voor afdrukken met Aspose.Cells: FitToPages-handleiding
 
 ## Invoering
@@ -179,11 +172,3 @@ A5: Het Aspose-ondersteuningsforum is beschikbaar op [Aspose Forum](https://foru
 - **Aankoop**: Voor volledige toegang, bezoek [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Begin met een proefperiode of vraag een tijdelijke licentie aan op [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Hulp nodig? Doe mee aan de communitydiscussie op [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

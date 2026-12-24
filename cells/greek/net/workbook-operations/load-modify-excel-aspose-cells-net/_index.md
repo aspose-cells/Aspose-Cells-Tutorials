@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φορτώσετε και να τροποποιήσετε αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -170,12 +163,3 @@ wb.Save(outputDir + "/RefreshAndCalculatePivotTable_out.pdf", SaveFormat.Pdf);
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα που είστε εξοπλισμένοι με τις γνώσεις και τα εργαλεία, προχωρήστε και δοκιμάστε να εφαρμόσετε αυτές τις λύσεις στα έργα σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir painéis da planilha
 
 ## Introdução
@@ -114,11 +108,3 @@ Sim, o `Split()` O método funciona para os formatos XLS e XLSX.
 
 ### Posso usar o Aspose.Cells sem uma licença?  
 Sim, mas tem limitações. Para uma experiência completa, é melhor usar um [temporário](https://purchase.aspose.com/tempouary-license/) or [licença paga](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

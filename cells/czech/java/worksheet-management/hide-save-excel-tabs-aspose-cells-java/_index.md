@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Snadné skrytí a uložení záložek v Excelu
 
 ## Zavedení
@@ -165,12 +158,3 @@ Jste připraveni udělat další krok? Prozkoumejte další funkce Aspose.Cells 
 - [Podpora](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu můžete efektivně spravovat a upravovat soubory aplikace Excel pomocí Aspose.Cells pro Javu. Vyzkoušejte tato řešení implementovat ve svých projektech ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

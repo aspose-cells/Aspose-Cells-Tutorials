@@ -36,10 +36,6 @@ title: Как удалить целую строку в файле Excel с по
 url: /ru/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить всю строку в файле Excel с помощью C#
 
 Если вам нужно **удалить всю строку** в рабочей книге Excel, это руководство покажет, как сделать это с помощью C#. Независимо от того, очищаете ли вы импортированные данные или создаёте инструмент отчётности, нижеописанные шаги позволяют удалить строку по её индексу и сохранить результат без потери остальных данных.
@@ -219,8 +215,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Delete an Excel Row Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

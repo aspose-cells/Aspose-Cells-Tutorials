@@ -52,10 +52,6 @@ title: DataTable을 Excel로 변환할 때 스타일 적용 방법 – 전체 Ja
 url: /ko/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataTable을 Excel로 변환할 때 스타일 적용 방법 – 전체 Java 가이드
 
 DataTable을 Excel로 변환할 때 **스타일 적용 방법**이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 내부 도구에서 우리는 데이터베이스에서 데이터를 가져와 `DataTable`에 넣고, 별다른 작업 없이 예쁜 스프레드시트를 기대합니다. 스포일러: 라이브러리에게 *정확히* “예쁨”이 무엇인지 알려줘야 합니다.
@@ -268,8 +264,3 @@ fc.getStyle().setBackgroundColor(Color.getLightGreen());
 - [Aspose.Cells for Java를 사용하여 Excel 셀에 스타일 적용하기 - 완전 가이드](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 셀 병합 및 스타일 적용 - 완전 가이드](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells for .NET를 사용하여 DataTable을 Excel로 가져오기 (단계별 가이드)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

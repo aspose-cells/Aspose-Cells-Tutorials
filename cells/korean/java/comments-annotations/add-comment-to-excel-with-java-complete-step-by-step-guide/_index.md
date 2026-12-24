@@ -26,10 +26,6 @@ title: Java로 Excel에 주석 추가 – 완전 단계별 가이드
 url: /ko/java/comments-annotations/add-comment-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에 주석 추가 – 완전 단계별 가이드
 
 Java 애플리케이션에서 **Excel에 주석을 추가**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 계속해서 “Excel을 직접 열지 않고 셀에 주석을 쓰려면 어떻게 해야 하나요?”라고 묻습니다. 좋은 소식은 Aspose.Cells for Java의 Smart Markers를 사용하면 몇 줄의 코드로 이를 자동화할 수 있다는 것입니다. 이 튜토리얼에서는 **Excel에 주석을 추가**하는 전체 실행 가능한 예제를 단계별로 살펴보고 코드 뒤에 있는 모든 미묘한 차이를 설명합니다.
@@ -253,8 +249,3 @@ System.out.println("Comment text: " + existing.getCommentText());
 - [Aspose.Cells for Java를 사용한 Excel 주석에 이미지 추가: 완전 가이드](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Excel 주석에 이미지 추가 Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Excel 주석에 이미지 추가 Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

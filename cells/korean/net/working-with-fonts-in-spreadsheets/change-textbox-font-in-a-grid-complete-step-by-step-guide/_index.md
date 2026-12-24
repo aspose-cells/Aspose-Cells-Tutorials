@@ -53,10 +53,6 @@ title: 그리드에서 텍스트박스 글꼴 변경 – 완전한 단계별 가
 url: /ko/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그리드에서 텍스트박스 폰트 변경 – 완전 단계별 가이드
 
 데이터 그리드 안에서 **텍스트박스 폰트**를 변경해야 했지만 어떤 속성을 조정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 편집 가능한 테이블이나 대시보드를 만들 때 이 문제에 부딪힙니다. 이 튜토리얼에서는 텍스트박스 폰트를 정확히 변경하는 방법, 색상을 프로그래밍 방식으로 설정하는 방법, 그리고 셀별로 폰트 크기를 조정하는 방법을 단계별로 안내합니다.
@@ -290,8 +286,3 @@ textbox.font = original; // revert
 - [Aspose.Cells for Java를 사용한 Excel에서 폰트 색상 변경: 완전 가이드](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Aspose Cells Java 튜토리얼 – 폰트 색상 변경](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Aspose Cells Java 튜토리얼 – 폰트 색상 변경](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

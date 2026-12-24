@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie sortowania danych w programie Excel z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -177,11 +170,3 @@ Po sortowaniu użyj Aspose.Cells `FormatCondition` obiekty, aby stosować style 
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony, aby wykorzystać pełen potencjał Aspose.Cells dla .NET w swoich projektach związanych z Excelem. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

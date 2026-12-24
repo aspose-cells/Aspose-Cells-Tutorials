@@ -6,12 +6,6 @@ url: /net/excel-worksheet-csharp-tutorials/
 description: Aspose.Cells C# tutorials offer step-by-step instructions for manipulating Excel spreadsheets with ease and efficiency.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Worksheet C# Tutorials
 
 ## Introduction
@@ -40,11 +34,3 @@ Accessing specific worksheets by name or index can sometimes feel like searching
 | [Get Excel Worksheet By Name C# Tutorial](./get-excel-worksheet-by-name-csharp-tutorial/) | Access Excel worksheets by name in C# with step-by-step guidance, using Aspose.Cells for .NET for better code efficiency. |  
 | [Create New Worksheet in C# – Complete Guide to Dynamic Array Formulas](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Learn how to create a new worksheet and use dynamic array formulas in C# with Aspose.Cells, step-by-step guide. |
 | [Create worksheets from list – C# Excel template guide](./create-worksheets-from-list-c-excel-template-guide/) | Learn how to create multiple worksheets from a list using an Excel template in C# with Aspose.Cells. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

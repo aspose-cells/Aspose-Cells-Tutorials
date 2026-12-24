@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte sešity Excelu s Aspose.Cells .NET
 ## Jak vytvářet a spravovat sešity aplikace Excel pomocí Aspose.Cells .NET
 ### Zavedení
@@ -147,12 +140,3 @@ Jste připraveni udělat další krok? Zkuste tato řešení implementovat do sv
    - Kromě XLSX podporuje různé formáty včetně CSV, PDF a dalších, což poskytuje flexibilitu v možnostech výstupu.
 5. **Jak řeším problémy se správným výpočtem vzorců?**
    - Ujistěte se, že všechny odkazy jsou správné, použijte `book.CalculateFormula()` vynutit přepočet a zkontrolovat chyby v syntaxi vzorců.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

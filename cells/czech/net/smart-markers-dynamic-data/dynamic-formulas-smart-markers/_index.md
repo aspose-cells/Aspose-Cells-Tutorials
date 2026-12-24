@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití dynamických vzorců v inteligentních markerech Aspose.Cells
 
 ## Zavedení 
@@ -82,11 +76,3 @@ Můžete si prohlédnout komplexní dokumentaci [zde](https://reference.aspose.c
 Ano! Zkušební verzi zdarma si můžete stáhnout z [Stránka ke stažení Aspose.Cells](https://releases.aspose.com/).
 ### Co mám dělat, když se při používání Aspose.Cells setkám s problémy?  
 Podporu můžete vyhledat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro pomoc s jakýmikoli problémy nebo dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αντιγραφή ρυθμίσεων διαμόρφωσης σελίδας μεταξύ φύλλων εργασίας στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ System.out.println("Page setup copied successfully.");
 - **Δωρεάν δοκιμή:** [Ξεκινήστε με μια δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αίτημα προσωρινά](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

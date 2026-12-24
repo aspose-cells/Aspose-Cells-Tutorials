@@ -23,10 +23,6 @@ title: Buat Workbook Baru di C# – Muat Excel dengan Kalender Jepang
 url: /id/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru di C# – Muat Excel dengan Kalender Jepang
 
 Pernah membutuhkan untuk **create new workbook** di C# tetapi tidak yakin bagaimana membuat Excel menghormati kalender Jepang? Anda tidak sendirian. Dalam banyak skenario perusahaan Anda akan menerima spreadsheet yang menyimpan tanggal dalam sistem era Jepang, dan mengekstrak tanggal tersebut dengan benar dapat terasa seperti memecahkan bahasa rahasia.
@@ -230,8 +226,3 @@ Anda sekarang tahu cara **create new workbook**, dengan benar **how to load exce
 Silakan bereksperimen—ganti `CalendarType.Japanese` dengan `CalendarType.Hijri` atau `CalendarType.Gregorian` dan lihat kode yang sama beradaptasi secara otomatis. Jika Anda menemukan kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.Cells untuk wawasan API yang lebih mendalam.
 
 Selamat coding, dan nikmati mengubah tanggal era Jepang yang misterius menjadi nilai .NET `DateTime` yang bersih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

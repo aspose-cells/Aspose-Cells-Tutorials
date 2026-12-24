@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как загружать и получать доступ к книгам Excel с помощью Aspose.Cells для .NET: полное руководство
 
 В современном мире, где все основано на данных, эффективное управление и обработка файлов Excel имеет решающее значение как для бизнеса, так и для разработчиков. Если вы хотите автоматизировать загрузку и доступ к книгам Excel в своих приложениях .NET, это руководство проведет вас через использование **Aspose.Cells для .NET** чтобы добиться именно этого. Вы узнаете, как загрузить книгу Excel из каталога, получить доступ к ее рабочим листам и получить уникальные идентификаторы.
@@ -161,11 +154,3 @@ Console.WriteLine("Unique Id: " + worksheet.UniqueId);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы на пути к освоению Aspose.Cells для .NET в своих проектах по обработке данных. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

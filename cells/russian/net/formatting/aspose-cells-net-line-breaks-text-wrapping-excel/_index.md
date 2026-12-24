@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация переносов строк и текста в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -163,11 +156,3 @@ Console.WriteLine("Workbook saved successfully.");
 - **Лицензия на покупку:** Изучите варианты лицензирования на их [страница покупки](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия:** Попробуйте функции без обязательств на [Раздел временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к форуму сообщества для поддержки и обсуждений, связанных с Aspose.Cells, на их [страница форума](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

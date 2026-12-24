@@ -71,10 +71,6 @@ title: Dấu thông minh Range để xử lý dữ liệu lồng nhau trong C# �
 url: /vi/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart marker dạng phạm vi để xử lý dữ liệu lồng nhau trong C# – Hướng dẫn đầy đủ  
 
 Bạn đã bao giờ tự hỏi làm thế nào để **range smart marker to process nested data** mà không phải viết các vòng lặp vô tận? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi mẫu Excel của họ cần phản ánh các đối tượng phân cấp như đơn hàng có các mục hàng.  
@@ -297,8 +293,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tự động hóa Workbook Excel với Aspose.Cells .NET: Sử dụng Smart Markers để Xử lý Dữ liệu Hiệu quả](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Xử lý Đối tượng Lồng nhau với Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Thành thạo Aspose.Cells .NET Smart Markers & Tích hợp DataTable để Quản lý Dữ liệu Hiệu quả trong Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

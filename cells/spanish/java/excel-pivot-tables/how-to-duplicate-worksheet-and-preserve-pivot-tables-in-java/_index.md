@@ -52,10 +52,6 @@ title: Cómo duplicar una hoja de cálculo y preservar las tablas dinámicas en 
 url: /es/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo duplicar una hoja de cálculo y preservar tablas dinámicas en Java
 
 Duplicar una hoja de cálculo manteniendo su tabla dinámica intacta es una necesidad frecuente cuando automatizas la generación de informes en Excel. Esta guía muestra cómo copiar una tabla dinámica a un nuevo libro de trabajo usando Aspose.Cells para Java, y también cubre cómo preservar la tabla dinámica al crear un libro de trabajo a partir de una hoja.
@@ -182,8 +178,6 @@ Al agregar la hoja a un `Workbook` nuevo después de que la tabla dinámica est�
 
 A continuación se muestra el programa completo que incorpora todos los pasos discutidos. Guárdalo como `CopyPivotTable.java`, ajusta las rutas de archivo y ejecútalo con tu IDE preferido o mediante `javac`/`java`.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -191,8 +185,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cómo actualizar el origen de una tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cómo implementar segmentaciones en tablas dinámicas usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

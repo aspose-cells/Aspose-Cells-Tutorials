@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で特定のシートを効率的に読み込む
 
 ## 導入
@@ -203,12 +196,3 @@ Java Excel 処理スキルを次のレベルに引き上げる準備はできま
 - **無料トライアル**： [ここから始めましょう](https://releases.aspose.com/cells/java/)
 - **一時ライセンス**： [今すぐ申し込む](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [コミュニティフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

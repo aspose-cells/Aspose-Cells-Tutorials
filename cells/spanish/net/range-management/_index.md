@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestión de rangos con Aspose.Cells para .NET
 
 ## Introducción
@@ -164,11 +157,3 @@ Administrar lo que los usuarios pueden ver:
 - **Permitir rangos de edición**:Definir áreas editables específicas en hojas de trabajo protegidas
 
 Al dominar estas técnicas avanzadas de gestión de rango, puede crear soluciones de automatización de Excel más eficientes que trabajen con grupos lógicos de datos en lugar de celdas individuales, lo que reduce la complejidad del código y mejora el rendimiento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: C# एक्सेल ऑटोमेशन में ऑटोफ़ि�
 url: /hi/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Excel ऑटोमेशन में AutoFilter का उपयोग कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी **AutoFilter का उपयोग कैसे करें** इस बारे में सोचा है जब आप C# कोड से Excel फ़ाइलें बना रहे हों? आप अकेले नहीं हैं—कई डेवलपर्स को इस समस्या का सामना करना पड़ता है जब उन्हें उन पंक्तियों को छिपाना होता है जो किसी निश्चित मानदंड से मेल नहीं खातीं।  
@@ -296,8 +292,3 @@ class Program
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopiować makra VBA i formularze użytkownika za pomocą Aspose.Cells .NET
 
 dzisiejszym świecie opartym na danych automatyzacja zadań w programie Excel za pomocą makr VBA może znacznie zwiększyć produktywność. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells .NET w celu bezproblemowego kopiowania makr VBA i formularzy użytkownika między plikami programu Excel.
@@ -201,11 +194,3 @@ Gotowy, aby przenieść swoje projekty Excel na wyższy poziom? Spróbuj wdroży
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

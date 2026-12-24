@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här hämtar du Excel-filversioner med Aspose.Cells för Java: En utvecklarguide
 
 ## Introduktion
@@ -225,11 +218,3 @@ Redo att börja implementera den här lösningen i dina projekt? Testa den idag!
    - Ja, du kan använda `Workbook` med en `LoadOptions` objekt för att ange lösenord.
 3. **Vilka är några vanliga fallgropar när man arbetar med olika Excel-versioner?**
    - Var medveten om skillnader i filformatspecifikationer mellan versioner, till exempel hantering av VBA-projekt eller makron.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

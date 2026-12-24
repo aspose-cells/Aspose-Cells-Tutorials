@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างและการจัดรูปแบบช่วงที่มีชื่อใน Excel
 
 ## การแนะนำ
@@ -44,11 +38,3 @@
 เรียนรู้วิธีการสร้างช่วงเซลล์ที่มีชื่อใน Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอนนี้ ปรับปรุงการจัดการข้อมูลของคุณให้มีประสิทธิภาพยิ่งขึ้น
 ### [การจัดรูปแบบช่วงใน Excel](./format-ranges/)
 เรียนรู้ศิลปะของการจัดรูปแบบช่วงข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนที่ครอบคลุมของเรา ยกระดับการนำเสนอข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

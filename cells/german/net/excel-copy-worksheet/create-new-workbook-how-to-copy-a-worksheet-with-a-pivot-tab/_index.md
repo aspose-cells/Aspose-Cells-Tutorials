@@ -25,10 +25,6 @@ title: Neues Arbeitsbuch erstellen – Wie man ein Arbeitsblatt mit einer Pivot�
 url: /de/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsbuch erstellen – Arbeitsblatt & Pivot‑Tabelle in C#
 
 Haben Sie jemals **neues Arbeitsbuch erstellen** müssen, das eine fertig vorbereitete Pivot‑Tabelle enthält, ohne sie von Grund auf neu zu erstellen? Sie sind nicht allein. In vielen Reporting‑Szenarien haben Sie eine Masterdatei (`src.xlsx`) mit einer komplexen Pivot, und Sie möchten eine saubere Kopie (`dest.xlsx`) an einen Kunden oder ein anderes System senden. Die gute Nachricht? Sie können das in nur zwei Zeilen C# erledigen – und dieser Leitfaden zeigt Ihnen genau, wie.
@@ -252,8 +248,3 @@ Sie wissen jetzt, wie man **ein neues Arbeitsbuch erstellt** indem man ein Arbei
 - Tauchen Sie ein in Aspose.Cells’ `WorkbookDesigner` für template‑basierte Berichtserstellung.
 
 Probieren Sie es aus, passen Sie die Pfade an und sehen Sie, wie einfach es ist, saubere, pivot‑bereite Arbeitsbücher zu versenden. Haben Sie Fragen zu Sonderfällen oder Lizenzierung? Hinterlassen Sie unten einen Kommentar und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

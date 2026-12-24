@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับแต่งป้ายชื่อข้อมูล Excel โดยใช้ Aspose.Cells .NET
 
 ปลดล็อกศักยภาพทั้งหมดของแผนภูมิ Excel ของคุณโดยเชี่ยวชาญการปรับแต่งป้ายข้อมูลด้วย Aspose.Cells สำหรับ .NET บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการโหลดเวิร์กบุ๊ก การเข้าถึงเวิร์กชีตและแผนภูมิ และปรับปรุงป้ายข้อมูลด้วยข้อความที่มีรูปแบบหลากหลายเพื่อปรับปรุงการนำเสนอข้อมูล
@@ -167,11 +160,3 @@ A5: เอกสารอย่างเป็นทางการที่ [�
 - **ทดลองใช้งานฟรี**- [Aspose.Cells ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط مخصص
 
 ## مقدمة
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 يصل هذا السطر إلى ورقة العمل الأولى (الفهرس ٠). يتيح لك Aspose.Cells استخدام أوراق عمل متعددة، ما يتيح لك الاختيار وفقًا لذلك.
 
 ## الخطوة 4: إضافة بيانات العينة إلى ورقة العمل
-
 
 بعد تجهيز ورقة العمل، حان الوقت لإضافة بعض البيانات النموذجية إلى خلاياك. ستساعدنا مجموعة بيانات بسيطة على تصوّر المخططات البيانية بشكل أكثر فعالية.
 
@@ -173,11 +166,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع ملفات Excel في تط
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 يمكنك استكشاف الوثائق الكاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

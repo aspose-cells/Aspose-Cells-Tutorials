@@ -63,10 +63,6 @@ url: /ko/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Maven 종속성을 추가하여 Java에서 Excel 수식 계산하기
 
 Java에서 Excel 수식을 계산하는 것은 특히 수천 개의 상호 의존 셀을 포함한 대형 워크북의 경우 성능 병목 현상이 될 수 있습니다. **aspose cells maven dependency**를 추가하면 Aspose.Cells의 강력한 계산 엔진에 접근할 수 있게 되며, 이를 통해 계산 체인을 활성화하고, 단일 호출로 수식을 평가하며, 종속 셀을 자동으로 새로 고칠 수 있습니다. 이 튜토리얼은 전체 설정 과정을 안내하고, 네 가지 주요 기능을 시연하며, 워크북을 빠르고 정확하게 유지하는 방법을 보여줍니다. 자세한 내용은 [official documentation](https://reference.aspose.com/cells/java/)을 참조하십시오.
@@ -263,10 +259,3 @@ A: 계산 체인을 활성화하고, 시트를 개별적으로 처리하며, 필
 - [Aspose Cells 사용 방법 – Java용 Excel 엔진 튜토리얼](/cells/java/calculation-engine/)
 - [Aspose.Cells Java 마스터하기: Excel 워크북에서 수식 계산 중단 방법](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: 사용자 정의 계산 엔진 가이드](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

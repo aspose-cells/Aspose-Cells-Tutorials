@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pasek przewijania do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -147,11 +141,3 @@ Możesz użyć podobnych metod, jak pokazano dla paska przewijania. Po prostu sp
 Aspose.Cells obsługuje przede wszystkim języki .NET, w tym C# i VB.NET.
 ### Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?
 Możesz szukać pomocy na [Forum Aspose](https://forum.aspose.com/c/cells/9) w razie jakichkolwiek pytań lub wątpliwości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

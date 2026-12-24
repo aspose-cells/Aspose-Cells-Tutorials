@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí stylování řádků a sloupců v Excelu s Aspose.Cells .NET: Komplexní průvodce pro vývojáře
 ## Zavedení
 Chcete změnit způsob formátování řádků a sloupců v souborech Excelu pomocí jazyka C#? Už vás nebaví opakované ruční formátování, které snižuje vaši produktivitu? Tato komplexní příručka řeší přesně tento problém využitím síly nástroje Aspose.Cells pro .NET. Zvládnutím tohoto nástroje můžete bez námahy automatizovat stylingové operace.
@@ -161,11 +154,3 @@ A5: Využijte možnosti zpracování dat v Aspose, jako jsou hromadné operace a
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

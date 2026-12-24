@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: ID로 사용자 정의 XML 부분 선택
 
 ## 소개
@@ -200,11 +193,3 @@ A: 물론입니다. 사용하세요. `wb.CustomXmlParts.RemoveAt(index)` 필요�
 - **지원 포럼**: 대화에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 .NET용 Aspose.Cells를 완벽하게 활용하는 여정을 시작하고 Excel 데이터 관리에서 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja Excela do HTML za pomocą Aspose.Cells Java: Przewodnik krok po kroku
 
 Arkusze kalkulacyjne programu Excel są kluczowe dla analizy danych, ale udostępnianie spostrzeżeń często wymaga ich konwersji do bardziej dostępnego formatu, takiego jak HTML. Ten przewodnik pokaże Ci, jak używać Aspose.Cells for Java do konwersji pliku Excel do HTML, zachowując jednocześnie jakość prezentacji.
@@ -137,11 +130,3 @@ Gotowy do konwersji własnych arkuszy kalkulacyjnych? Zacznij od zintegrowania o
 - **Pobierać**: [Wydania Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Zakup i licencjonowanie**: [Kup Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Aspose.Cells Wersja Bezpłatna](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

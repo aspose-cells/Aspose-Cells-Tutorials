@@ -54,10 +54,6 @@ title: Cách nhúng phông chữ vào HTML từ sổ làm việc Excel – Java
 url: /vi/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ vào HTML từ Sổ làm việc Excel – Java
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** vào HTML khi chuyển đổi một sổ làm việc Excel bằng Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi HTML được tạo ra lại sử dụng các phông chữ chung, làm mất đi thiết kế mà họ đã tỉ mỉ tạo ra trong Excel.  
@@ -194,14 +190,8 @@ Bây giờ bước **load excel workbook java** cũng đồng thời đảm bả
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách tải và trích xuất phông chữ từ tệp Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Cách xuất dữ liệu Excel sang HTML5 bằng Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

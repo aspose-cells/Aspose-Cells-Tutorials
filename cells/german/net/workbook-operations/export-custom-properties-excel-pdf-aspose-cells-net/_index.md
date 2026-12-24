@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie benutzerdefinierte Eigenschaften von Excel nach PDF mit Aspose.Cells .NET
 
 ## Einführung
@@ -207,11 +200,3 @@ Bereit, Ihre Fähigkeiten auf die nächste Stufe zu heben? Versuchen Sie noch he
 - **Herunterladen**: Zugriff auf Aspose.Cells von [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/net/)
 - **Kaufen & Testen**: Holen Sie sich eine kostenlose Testversion oder erwerben Sie Lizenzen über [Kauflink](https://purchase.aspose.com/buy)
 - **Unterstützung**: Brauchen Sie Hilfe? Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

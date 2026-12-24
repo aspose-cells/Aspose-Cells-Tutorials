@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí maticových vzorců a vlastních výpočtů s Aspose.Cells v Javě
 
 ## Zavedení
@@ -233,11 +226,3 @@ Jste připraveni udělat další krok? Ponořte se do pokročilejších témat n
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

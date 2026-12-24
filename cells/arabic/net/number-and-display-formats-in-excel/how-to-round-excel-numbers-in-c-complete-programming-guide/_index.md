@@ -67,10 +67,6 @@ title: كيفية تقريب أرقام Excel في C# – دليل برمجي ك
 url: /ar/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقريب أرقام Excel في C# – دليل برمجي كامل
 
 إذا كنت بحاجة إلى **how to round Excel numbers** في سير عمل آلي، يوضح لك هذا الدليل الخطوات الدقيقة. باستخدام Aspose.Cells for .NET يمكنك **load Excel workbook C#**، تحديد عدد **significant digits Excel** التي يجب الاحتفاظ بها، ثم **export Excel with precision** إلى ملف جديد.  
@@ -256,8 +252,3 @@ namespace ExcelRoundingDemo
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

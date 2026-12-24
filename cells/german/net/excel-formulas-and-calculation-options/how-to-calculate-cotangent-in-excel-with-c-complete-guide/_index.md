@@ -33,10 +33,6 @@ title: Wie man den Kotangens in Excel mit C# berechnet – Vollständige Anleitu
 url: /de/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Kotangens in Excel mit C# berechnet – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man den Kotangens** in einem Excel‑Blatt aus C#‑Code berechnet? Sie sind nicht allein – Entwickler, die Reporting‑Tools oder wissenschaftliche Rechner bauen, stoßen ständig auf dieses Problem. In diesem Tutorial führen wir Sie durch ein praxisnahes Beispiel, das nicht nur die Kotangens‑Berechnung zeigt, sondern auch demonstriert, wie man **ein Excel‑Arbeitsbuch erstellt**, **eine Zellformel setzt**, **eine Array‑Formel schreibt** und schließlich **den Zellenwert abruft** – alles mit Aspose.Cells.
@@ -179,17 +175,10 @@ Als Nächstes können Sie komplexere Formeln erkunden – etwa `SUMPRODUCT` mit 
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

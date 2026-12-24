@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una linea con un grafico dei marcatori dei dati
 
 ## Introduzione
@@ -204,11 +198,3 @@ Sì, puoi esportare i grafici direttamente come immagini utilizzando `Chart.ToIm
 
 ### Aspose.Cells supporta grafici 3D?  
 Sì, Aspose.Cells supporta un'ampia gamma di tipi di grafici, inclusi i grafici 3D.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

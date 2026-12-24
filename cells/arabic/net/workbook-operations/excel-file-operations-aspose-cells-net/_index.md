@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عمليات ملفات Excel باستخدام Aspose.Cells .NET: الفتح والوصول والفرز والحفظ
 
 ## مقدمة
@@ -243,11 +236,3 @@ Workbook workbook = new Workbook();
 - **منتدى الدعم:** [دعم Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 بدمج Aspose.Cells في مشاريع .NET الخاصة بك، ستحصل على مجموعة أدوات قوية لإدارة ملفات Excel، مما يُحسّن الإنتاجية وقدرات معالجة البيانات بشكل ملحوظ. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

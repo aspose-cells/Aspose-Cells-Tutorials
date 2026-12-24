@@ -23,10 +23,6 @@ title: 如何在 C# Excel 导出中嵌入字体 – 完整指南
 url: /zh/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# Excel 导出中嵌入字体 – 完整指南
 
 是否曾经想过 **如何在 Excel 导出中嵌入字体**，以便在每台机器上输出看起来完全相同？你并非唯一有此困惑的人。当你将工作表发送给没有安装相同字体的客户时，文档可能会出现乱码，尤其是包含特殊 Unicode 符号时。在本教程中，我们将手把手演示一个解决方案，不仅展示 **如何嵌入字体**，还涵盖 **export excel to svg**、**how to write unicode** 和使用 Aspose.Cells **how to export xps**。
@@ -172,8 +168,3 @@ namespace FontEmbeddingDemo
 准备好迎接下一个挑战了吗？尝试嵌入服务器上未安装的自定义 TrueType 字体，或在导出为 PDF 时保持嵌入字体。这两条路径都基于我们在本篇文章中探讨的相同原理。
 
 祝编码愉快，愿你的导出文档始终像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

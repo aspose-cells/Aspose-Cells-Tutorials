@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ صف واحد في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -170,11 +163,3 @@ A4: يدعم Aspose.Cells تنسيقات Excel متنوعة، مثل XLSX وXLS.
 - **منتدى الدعم**: [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Cells for Java وإطلاق العنان للإمكانات الكاملة للتعامل مع Excel في تطبيقاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

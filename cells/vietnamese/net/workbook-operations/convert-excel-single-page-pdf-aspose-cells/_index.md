@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang PDF một trang bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -160,11 +153,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspos
 - **Dùng thử miễn phí**Kiểm tra các tính năng với bản dùng thử miễn phí tại [Tải xuống Aspose](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Nhận một để truy cập đầy đủ tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

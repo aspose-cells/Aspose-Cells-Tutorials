@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verborgen rijen en gegevensduplicatiebeheer in Excel
 
 ## Invoering
@@ -36,11 +30,3 @@ Laten we het nu hebben over gegevensduplicatie, een veelvoorkomend maar vaak ove
 Ontdek hoe u verborgen rij-indexen kunt ophalen na het vernieuwen van Auto Filter in Excel met Aspose.Cells voor .NET. Vereenvoudig uw gegevensbeheer.
 ### [Dubbele kolommen automatisch hernoemen bij het exporteren van Excel-gegevens](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Hernoem dubbele kolommen in Excel automatisch met Aspose.Cells voor .NET! Volg onze stapsgewijze handleiding om uw gegevensexport moeiteloos te stroomlijnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

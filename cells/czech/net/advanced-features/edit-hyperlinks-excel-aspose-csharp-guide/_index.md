@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Úprava hypertextových odkazů v sešitu pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -184,12 +177,3 @@ Pro další čtení a podporu:
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells ještě dnes a zrevolucionizujte způsob, jakým pracujete se soubory Excel v aplikacích .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

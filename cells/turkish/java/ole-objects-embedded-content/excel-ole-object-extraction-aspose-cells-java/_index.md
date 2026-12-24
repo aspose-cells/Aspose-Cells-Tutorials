@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Excel'den OLE Nesnelerini Çıkarma
 
 ### giriiş
@@ -214,12 +207,3 @@ A5: Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/jav
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, OLE nesnelerini çıkarmak ve veri işleme iş akışlarınızı geliştirmek için Aspose.Cells Java'nın gücünden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

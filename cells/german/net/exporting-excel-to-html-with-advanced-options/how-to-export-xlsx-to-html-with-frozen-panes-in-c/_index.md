@@ -54,10 +54,6 @@ title: Wie man xlsx nach HTML mit fixierten Bereichen in C# exportiert
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man xlsx nach html mit eingefrorenen Bereichen in C# exportiert
 
 Wenn Sie **xlsx nach html exportieren** möchten und dabei die ursprünglichen eingefrorenen Bereiche beibehalten wollen, zeigt Ihnen diese Anleitung eine vollständige, sofort ausführbare Lösung. Sie erfahren, warum das Erhalten eingefrorener Bereiche wichtig ist, wie Sie die Speicheroptionen konfigurieren und wie das resultierende HTML aussieht.
@@ -227,17 +223,10 @@ Als Nächstes können Sie verwandte Themen erkunden, wie **xlsx nach pdf konvert
 
 Viel Spaß beim Coden!
 
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

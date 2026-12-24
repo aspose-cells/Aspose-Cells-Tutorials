@@ -60,10 +60,6 @@ title: Esporre la porta del contenitore in Docker – Guida completa al Dockerfi
 url: /it/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporre la Porta del Container in Docker – Guida Completa al Dockerfile
 
 Ti sei mai chiesto come **expose container port** quando stai containerizzando una Python API? Non sei solo. La maggior parte degli sviluppatori incontra lo stesso problema: l'app funziona in locale, ma una volta dentro Docker, il mondo esterno non riesce a raggiungerla. In questo tutorial percorreremo un Dockerfile completo che non solo **expose container port** ma anche **set working directory docker**, **dockerfile copy app**, e **copy source into container**—tutti gli elementi di cui hai bisogno per **dockerize python api** senza sforzo.
@@ -291,14 +287,8 @@ Abbiamo iniziato con una semplice app Flask, scelto un’immagine base robusta, 
 
 ## What Should You Learn Next?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche mostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

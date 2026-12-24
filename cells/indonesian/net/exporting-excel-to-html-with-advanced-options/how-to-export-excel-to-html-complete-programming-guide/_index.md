@@ -58,10 +58,6 @@ title: Cara Mengekspor Excel ke HTML – Panduan Pemrograman Lengkap
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel ke HTML – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengekspor Excel** secara langsung ke format siap web tanpa kehilangan keanehan tata letak? Anda tidak sendirian—para pengembang terus‑menerus perlu berbagi spreadsheet dengan pengguna yang mungkin tidak memiliki Excel terpasang. Kabar baiknya, dengan beberapa baris kode Anda dapat **mengonversi spreadsheet ke HTML**, mempertahankan frozen panes, dan menghasilkan file HTML bersih yang disukai browser.
@@ -271,8 +267,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Mengekspor Excel ke HTML dengan Garis Grid Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Cara Mengekspor Gaya Border Serupa dari Excel ke HTML menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells जावा ट्यूटोरियल: ODS फ़ाइलों को प्रभावी ढंग से कैसे पढ़ें और सत्यापित करें
 
 आज के तेज़-तर्रार कारोबारी माहौल में, निर्णय लेने और रिपोर्टिंग के लिए स्प्रेडशीट डेटा को कुशलतापूर्वक संभालना महत्वपूर्ण है। ओपनडॉक्यूमेंट स्प्रेडशीट (ODS) फ़ाइलों को सही टूल के बिना प्रबंधित करना जटिल हो सकता है। यह ट्यूटोरियल आपको ODS फ़ाइलों को सहजता से पढ़ने और मान्य करने के लिए Aspose.Cells for Java का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -192,11 +185,3 @@ Aspose.Cells की अधिक उन्नत सुविधाओं का
 - **मुफ्त परीक्षण:** [एस्पोज सेल्स निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

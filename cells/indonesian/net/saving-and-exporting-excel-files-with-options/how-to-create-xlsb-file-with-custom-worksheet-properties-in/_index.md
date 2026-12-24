@@ -55,10 +55,6 @@ title: Cara membuat file xlsb dengan properti lembar kerja khusus di C#
 url: /id/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat file xlsb dengan properti lembar kerja khusus di C#
 
 Jika Anda perlu **membuat file xlsb** secara programatis, panduan ini menyediakan solusi lengkap. Anda akan melihat secara tepat **cara menambahkan properti** ke lembar kerja Excel dan kemudian **menyimpan workbook sebagai xlsb** dengan Aspose.Cells. Langkah-langkah ini bekerja dengan .NET 6 dan yang lebih baru, dan tidak memerlukan instalasi Excel secara manual.
@@ -184,8 +180,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Workbook Excel C# – Tambahkan Properti Kustom & Simpan XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Cara Menyimpan XLSB dan Menambahkan Properti Dokumen Kustom di C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [Cara Menyimpan XLSB dengan Properti Kustom di C# – Panduan Langkah‑per‑Langkah](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

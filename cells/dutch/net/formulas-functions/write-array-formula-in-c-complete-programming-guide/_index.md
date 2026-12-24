@@ -47,10 +47,6 @@ title: Arrayformule schrijven in C# – Complete programmeergids
 url: /nl/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Array‑formule schrijven in C# – Complete Programmeergids
 
 Heb je ooit **array‑formule** moeten **schrijven in C#**, maar wist je niet hoe je Excel een netjes ingepakte lijst liet genereren? Je bent niet de enige. Veel ontwikkelaars lopen vast wanneer ze *Excel‑array* resultaten willen genereren zonder de UI te openen. In deze tutorial lopen we een beknopt, end‑to‑end voorbeeld door dat **een array‑formule schrijft**, **een Excel‑cel berekent**, en **de lijst in kolommen inpakt** om **een 2‑koloms array** te **creëren** die je kunt opslaan en inspecteren.
@@ -226,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

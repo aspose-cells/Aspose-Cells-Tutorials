@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 自動調整 Excel 行高
 
 ## 介紹
@@ -189,11 +182,3 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 - **購買選項**：查找許可詳細信息 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用**：免費試用 Aspose.Cells [這裡](https://releases。aspose.com/cells/java/).
 - **支援論壇**：參與討論並提問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

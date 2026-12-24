@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть и показать рабочий лист
 
 ## Введение
@@ -150,11 +144,3 @@ Aspose.Cells поддерживает множество форматов, вк�
 
 ### Как получить поддержку по Aspose.Cells?
 Вы можете получить поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9) по любым вопросам или проблемам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

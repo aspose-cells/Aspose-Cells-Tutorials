@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni l'elenco dei caratteri utilizzati nel foglio di calcolo
 
 ## Introduzione
@@ -75,12 +69,3 @@ Sì, puoi ottenere una prova gratuita da [collegamento per il download](https://
 Se hai bisogno di aiuto, il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) è una grande risorsa.
 ### Aspose.Cells è compatibile con .NET Core?
 Sì, Aspose.Cells è compatibile anche con i progetti .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

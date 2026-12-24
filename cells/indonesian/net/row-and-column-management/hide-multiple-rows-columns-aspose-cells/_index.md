@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan Beberapa Baris dan Kolom di Aspose.Cells .NET
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Tidak, menyembunyikan baris atau kolom tidak akan memengaruhi ukuran file, karen
 Aspose.Cells mendukung berbagai format file termasuk XLS, XLSX, CSV, dan banyak lagi. Periksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk daftar lengkap.
 ### Bagaimana saya bisa mencoba Aspose.Cells secara gratis?  
 Anda dapat mengunduh [ingyenes próba](https://releases.aspose.com/) atau melamar [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

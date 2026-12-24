@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các ô cụ thể trong bảng tính Excel
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Bạn có thể lưu tệp Excel của mình ở nhiều định dạng khác nh
 
 ### Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?  
 Bạn có thể khám phá thêm về Aspose.Cells cho .NET trong tài liệu [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

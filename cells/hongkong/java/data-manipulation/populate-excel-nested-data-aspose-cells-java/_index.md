@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 向 Excel 填入巢狀數據
 
 ## 介紹
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 透過遵循本指南，您將學習如何使用 Aspose.Cells for Java 有效地管理和填入包含巢狀資料的 Excel 工作簿。這種方法不僅簡化了複雜資料集的處理，而且還增強了資料管理流程的靈活性。
 
 為了進一步探索，請考慮深入研究 Aspose.Cells 的更多進階功能或嘗試不同類型的資料結構。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

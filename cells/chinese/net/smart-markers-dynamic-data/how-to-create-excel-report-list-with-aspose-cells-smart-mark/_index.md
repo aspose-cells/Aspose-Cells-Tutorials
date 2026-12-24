@@ -52,10 +52,6 @@ title: 如何使用 Aspose.Cells 智能标记创建 Excel 报表列表
 url: /zh/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 智能标记创建 Excel 报表列表
 
 如果您需要从嵌套的订单数据 **创建 excel 报表列表**，本教程为您提供一个可直接运行的解决方案。您将看到如何通过 Aspose.Cells 智能标记 **导出订单到 excel**，整个过程只需一次方法调用即可完成。
@@ -287,8 +283,3 @@ class Item
 - [使用 Aspose.Cells .NET 创建 Excel 列表对象：一步一步指南](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 表格 | 步骤指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [如何使用 Aspose.Cells for .NET 导出可见的 Excel 行：一步一步指南](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

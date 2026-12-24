@@ -67,10 +67,6 @@ title: วิธีใช้ AutoFilter ในการทำอัตโนม�
 url: /th/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ AutoFilter ในการทำอัตโนมัติ Excel ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีใช้ AutoFilter** เมื่อต้องสร้างไฟล์ Excel จากโค้ด C# หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องซ่อนแถวที่ไม่ตรงกับเงื่อนไขบางอย่าง.  
@@ -294,8 +290,3 @@ A: Absolutely. Use `worksheet.AutoFilter.Range = "A1:C5";` and then `worksheet.A
 - [วิธีทำ Implement AutoFilter ใน Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือการวิเคราะห์ข้อมูล)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [วิธีใช้ Autofilter Not Contains ใน Aspose.Cells .NET สำหรับการวิเคราะห์ข้อมูล Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [วิธีทำ Implement Excel Autofilter 'EndsWith' ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

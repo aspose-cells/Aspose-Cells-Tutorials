@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja az Excel renderelést az Aspose.Cells .NET segítségével: Szövegigazítás és -pontosság mesteri szintje
 
 ## Bevezetés
@@ -206,11 +199,3 @@ Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cell
 - **Ingyenes próbaverzió**Fedezd fel az Aspose.Cells-t ingyen egy [próbaverzió](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes engedélyt [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Lépjen kapcsolatba a közösséggel és kérjen segítséget a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

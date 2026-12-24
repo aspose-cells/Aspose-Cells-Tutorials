@@ -22,10 +22,6 @@ title: C# 中的力公式计算——Excel 自动化完整指南
 url: /zh/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中强制公式计算 – Excel 自动化完整指南
 
 是否曾经需要在 C# 生成的 Excel 文件中 **强制公式计算**，却不知从何入手？你并不孤单。许多开发者在想要 *即时计算 Excel 公式* 时会卡住，尤其是使用新版 Office‑365 函数（如 `REDUCE`）或将 Markdown 文档转换为电子表格时。
@@ -254,8 +250,3 @@ dotnet run
 ![强制公式计算示意图](force-formula-calculation.png "展示强制公式计算流程的示意图")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

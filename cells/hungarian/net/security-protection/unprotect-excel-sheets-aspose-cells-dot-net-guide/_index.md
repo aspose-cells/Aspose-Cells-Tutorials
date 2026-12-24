@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkalapok védelmének feloldása az Aspose.Cells for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Az útmutató követésével megtanultad, hogyan oldhatod fel hatékonyan az Exc
 - **Licenc vásárlása:** [Vásároljon most](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Kezdés](https://releases.aspose.com/cells/net/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** Kérdések esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Как преобразовать дату в японской эре в 
 url: /ru/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать дату японской эры в григорианскую в C#
 
 Если вам нужно **конвертировать дату японской эры** в григорианскую в C#, это руководство покажет, как это сделать. Независимо от того, обрабатываете ли вы устаревшие данные, читаете ввод пользователя или генерируете отчёты, библиотека Aspose.Cells делает преобразование простым. Кроме того, вы узнаете лучший способ **как конвертировать японский календарь** при работе с электронными таблицами.
@@ -227,8 +223,3 @@ InvalidEra 1/01/01 → conversion failed
 - [Разбор даты японской эры в C# с Aspose.Cells – Полное руководство](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Включение разбора японской эры в C# с Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [Как создать рабочую книгу и конвертировать строку в дату в C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

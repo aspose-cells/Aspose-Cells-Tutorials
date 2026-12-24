@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置图表区
 
 ## 介绍
@@ -183,11 +177,3 @@ Aspose.Cells是一个用于以编程方式管理Excel文件的.NET库。它允�
 
 ### 我如何购买许可证？
 您可以直接从 Aspose 网站购买许可证 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

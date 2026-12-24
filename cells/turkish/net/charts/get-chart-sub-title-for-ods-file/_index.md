@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak ODS Dosyasından Grafik Alt Başlığını Alın  
 Bu örnek, bir ODS dosyasını yüklemek, bir çalışma sayfasındaki belirli bir grafiğe erişmek ve alt başlığını almak için Aspose.Cells for .NET'in nasıl kullanılacağını gösterir. Bu kılavuzu izleyerek, geliştiriciler C# kullanarak ODS elektronik tablolarından grafik bilgilerini verimli bir şekilde okuyabilir ve çıkarabilir. Örnek, Excel dosyalarındaki grafiklerle çalışmak için net, adım adım bir yaklaşım sunarak .NET uygulamalarında sorunsuz uygulama sağlar.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/get-chart-sub-title-for-ods-file" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 Bu örneği kullanmak için şu adımları izleyin:  
 
@@ -40,11 +29,3 @@ Bu örneği kullanmak için şu adımları izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

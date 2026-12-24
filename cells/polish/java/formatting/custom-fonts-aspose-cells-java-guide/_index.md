@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja niestandardowych czcionek w Aspose.Cells dla Java: zapewnienie spójnego renderowania skoroszytu
 
 ## Wstęp
@@ -200,11 +193,3 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach. Jeśli masz ja
 
 4. **Jak zaktualizować Aspose.Cells w Maven?**
    - Zmień numer wersji w swoim `pom.xml` plik do najnowszej wersji i odśwież zależności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

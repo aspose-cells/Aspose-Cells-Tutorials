@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-automation med Aspose.Cells för .NET: Öppna, formatera, spara och hantera filer effektivt
 
 ## Introduktion
@@ -172,11 +165,3 @@ Vi har gått igenom hur man öppnar, modifierar och sparar Excel-filer med Aspos
 - **Gratis provperiod:** Börja med en gratis provperiod på [Asposes webbplats](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** Skaffa en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** Gå med i Aspose-communityn på deras [supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

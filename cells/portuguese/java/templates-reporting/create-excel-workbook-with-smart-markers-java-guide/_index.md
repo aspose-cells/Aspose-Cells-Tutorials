@@ -64,10 +64,6 @@ title: Criar Pasta de Trabalho do Excel com Marcadores Inteligentes – Guia Jav
 url: /pt/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel com Marcadores Inteligentes – Guia Java
 
 Já precisou **criar pasta de trabalho Excel** do zero, mas não sabia como injetar dados dinâmicos sem escrever código interminável célula por célula? Você não está sozinho. Em muitos projetos corporativos o mesmo padrão se repete: um modelo vive em uma unidade compartilhada, uma lista de objetos vem de um serviço, e o arquivo Excel final deve estar pronto para download em segundos.  
@@ -264,8 +260,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

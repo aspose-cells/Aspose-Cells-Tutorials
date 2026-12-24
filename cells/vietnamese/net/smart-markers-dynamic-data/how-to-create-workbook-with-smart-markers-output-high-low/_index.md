@@ -23,10 +23,6 @@ title: Cách tạo Workbook với Smart Markers – Xuất High Low
 url: /vi/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Workbook với Smart Markers – Output High Low
 
 Bạn đã bao giờ tự hỏi **cách tạo workbook** tự động quyết định một giá trị là “High” hay “Low” chưa? Có thể bạn đang xây dựng một bảng điều khiển tài chính và cần logic này được nhúng ngay trong file Excel. Trong tutorial này, chúng ta sẽ đi qua từng bước—sử dụng smart markers của Aspose.Cells để **output high low** giá trị, **tạo Excel một cách lập trình**, và cuối cùng **lưu workbook xlsx** để phân phối.
@@ -182,8 +178,3 @@ Bây giờ bạn có một mẫu pattern vững chắc để tạo Excel động
 - **Thêm style** – dùng đối tượng `Style` để tô màu ô “High” đỏ, ô “Low” xanh.  
 
 Hãy thoải mái thử nghiệm, phá vỡ và quay lại với câu hỏi. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak PivotTable'larda Dilimleyiciler Oluşturma
 
 ## giriiş
@@ -195,12 +188,3 @@ Daha detaylı bilgi ve ek kaynaklar için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklardan yararlanarak, Aspose.Cells'i dinamik Excel veri işleme için kullanma becerilerinizi daha da geliştirebilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

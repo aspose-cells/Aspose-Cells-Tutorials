@@ -29,10 +29,6 @@ title: जावा में पिवट टेबल को PNG में न
 url: /hi/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में पिवट टेबल को PNG में निर्यात करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी Excel वर्कबुक से **export pivot table** करने की ज़रूरत पड़ी है लेकिन साफ़ इमेज फ़ाइल कैसे प्राप्त करें, यह नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स रिपोर्टिंग डैशबोर्ड बनाते समय इस समस्या का सामना करते हैं। अच्छी खबर यह है कि कुछ ही Java कोड लाइनों से आप किसी भी पिवट टेबल को एक स्पष्ट **Excel pivot image** में बदल सकते हैं और उसे PNG के रूप में सहेज सकते हैं।  
@@ -257,8 +253,3 @@ public class PivotTableExporter {
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्रोत को अपडेट करने का तरीका: एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्टाइलिंग और सहेजने का स्वचालन: एक व्यापक गाइड](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Aspose.Cells Java के साथ Excel पिवट टेबल मैनिपुलेशन: एक व्यापक गाइड](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

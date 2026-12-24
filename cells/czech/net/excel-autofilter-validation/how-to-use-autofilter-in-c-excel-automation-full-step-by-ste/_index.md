@@ -68,10 +68,6 @@ title: Jak použít AutoFilter v automatizaci Excelu v C# – Kompletní krok‑
 url: /cs/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat AutoFilter v C# Excel automatizaci – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak používat AutoFilter**, když generujete soubory Excel z C# kódu? Nejste sami – mnoho vývojářů narazí na tento problém, když potřebují skrýt řádky, které neodpovídají určitému kritériu.  
@@ -295,8 +291,3 @@ Experimentujte, rozbíjejte věci a pak je opravujte—
 - [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (průvodce analýzou dat)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Jak použít Autofilter Not Contains v Aspose.Cells .NET pro analýzu dat v Excelu](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Jak implementovat Excel Autofilter 'EndsWith' pomocí Aspose.Cells pro .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

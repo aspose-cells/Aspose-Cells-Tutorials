@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से पिवट टेबल कस्टम सॉर्ट करें
 
 ## परिचय
@@ -136,11 +130,3 @@ Console.WriteLine("PivotTableCustomSort executed successfully.");
 बिल्कुल! आप अपनी आवश्यकताओं के आधार पर कई फ़ील्ड जोड़ और सॉर्ट कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 समुदाय काफी सक्रिय है, और आप उनके मंच पर प्रश्न पूछ सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

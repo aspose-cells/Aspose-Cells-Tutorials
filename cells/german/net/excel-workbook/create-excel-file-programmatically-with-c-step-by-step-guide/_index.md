@@ -22,10 +22,6 @@ title: Excel-Datei programmgesteuert mit C# erstellen – Schritt‑für‑Schri
 url: /de/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datei programmgesteuert mit C# erstellen – Vollständiges Tutorial
 
 Haben Sie schon einmal **eine Excel-Datei programmgesteuert erstellen** müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Egal, ob Sie eine Reporting-Engine bauen, Daten aus einer Web‑API exportieren oder einfach ein tägliches Spreadsheet automatisieren – diese Aufgabe zu beherrschen kann Ihnen Stunden manueller Arbeit ersparen.
@@ -211,8 +207,3 @@ Sie wissen jetzt, wie man **eine Excel‑Datei programmgesteuert** in C# erstell
 Probieren Sie herum – ändern Sie den String, die Zelladresse oder ein anderes Speicherformat (CSV, PDF usw.). Das zugrunde liegende Muster bleibt gleich, und mit Aspose.Cells haben Sie ein mächtiges Werkzeugset zur Hand.
 
 Viel Spaß beim Coden und mögen Ihre Tabellen stets ordentlich bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

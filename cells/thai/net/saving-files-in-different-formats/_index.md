@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกไฟล์ในรูปแบบที่แตกต่างกัน
 
 ## การแนะนำ
@@ -66,11 +60,3 @@
 ค้นพบวิธีการบันทึกไฟล์ XLSX โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้ ปรับปรุงการจัดการ Excel ของคุณได้อย่างง่ายดาย
 ### [วิธีทำ tutorial flat OPC ให้เสร็จสมบูรณ์ด้วย Aspose.Cells ใน C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 เรียนรู้วิธีบันทึกไฟล์ flat OPC ด้วย Aspose.Cells ใน C# อย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie funkcji drukowania w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -236,11 +229,3 @@ Te funkcje drukowania są szczególnie przydatne w następujących sytuacjach:
 4. **Materiały edukacyjne**:Produkcja przejrzystych materiałów drukowanych do użytku edukacyjnego.
 
 Dzięki opanowaniu tych funkcji możesz znacznie poprawić jakość i skuteczność prezentacji dokumentów w programie Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hur man använder Aspose i Java – skapa Excel-arbetsbok med nya funktio
 url: /sv/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose i Java – skapa Excel‑arbetsbok med nya funktioner
 
 Om du behöver **how to use Aspose** för Java för att generera Excel‑filer, visar den här guiden hela arbetsflödet. Du kommer att lära dig hur du **create Excel workbook Java**‑kod som infogar de senaste Excel‑funktionerna, inklusive **use lambda function java** i en `REDUCE`‑formel och **calculate cot function**.
@@ -223,17 +219,10 @@ Du vet nu **how to use Aspose** för att:
 
 Känn dig fri att modifiera formlerna, lägga till fler arbetsblad eller kombinera dessa tekniker med data‑import‑pipelines. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

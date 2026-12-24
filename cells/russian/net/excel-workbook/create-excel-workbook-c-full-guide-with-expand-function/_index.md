@@ -62,10 +62,6 @@ title: Создание рабочей книги Excel на C# – полно
 url: /ru/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook C# – Полное руководство с функцией Expand
 
 Ever wondered how to **create Excel workbook C#** without wrestling with COM interop or fiddling with XML? You're not the only one. In many .NET projects we need to spit out a spreadsheet, fill it with formulas, and hand it off to non‑technical users. The good news? With a modern library like **Aspose.Cells** the whole process is a piece of cake.
@@ -237,8 +233,3 @@ ws.AutoFitColumns(0, ws.Cells.MaxColumn);
 - [Как создать именованные диапазоны уровня книги в Excel с использованием Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Как создать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Создание Excel Workbook с диаграммами с использованием Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie Blätter innerhalb einer Arbeitsmappe mit Aspose.Cells für .NET
 ## Einführung
 Möchten Sie Excel-Operationen in C# automatisieren und optimieren? Ob bei der Verwaltung großer Datensätze oder der Automatisierung von Berichten – das Kopieren von Tabellenblättern innerhalb einer Arbeitsmappe steigert die Produktivität erheblich. Diese Funktion ist entscheidend, wenn Daten repliziert und organisiert werden müssen, ohne Tabellenkalkulationen manuell bearbeiten zu müssen. In diesem Leitfaden erfahren Sie, wie Aspose.Cells für .NET effizientes codebasiertes Kopieren von Tabellenblättern ermöglicht.
@@ -127,11 +120,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Tabelle
 - **Kauf & kostenlose Testversion**Beginnen Sie mit einer Testversion oder erwerben Sie eine Lizenz unter [Aspose Kauf](https://purchase.aspose.com/buy) Und [Kostenlose Testversionen](https://releases.aspose.com/cells/net/).
 - **Unterstützung**: Treten Sie der Community bei auf [Aspose Forum](https://forum.aspose.com/c/cells/9) für alle Fragen.
 Begeben Sie sich noch heute auf die Reise, um Excel-Vorgänge mit Aspose.Cells zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

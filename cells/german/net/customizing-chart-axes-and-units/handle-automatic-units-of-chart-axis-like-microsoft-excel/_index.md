@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behandeln Sie automatische Einheiten der Diagrammachsen wie in Microsoft Excel
 
 ## Einführung
@@ -160,11 +154,3 @@ Absolut! Aspose.Cells unterstützt verschiedene Formate wie XLSX, HTML und Bilde
 
 ### Wo finde ich Unterstützung, wenn ich auf Probleme stoße?
 Sie können Hilfe von der Aspose-Community suchen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

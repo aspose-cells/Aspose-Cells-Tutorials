@@ -27,10 +27,6 @@ title: Tạo Workbook Excel C# – Giới hạn chữ số có ý nghĩa trong E
 url: /vi/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook C# – Giới Hạn Chữ Số Đáng Chú Ý trong Excel
 
 Bạn đã bao giờ **tạo excel workbook c#** nhưng không chắc làm sao để giữ cho các số gọn gàng? Bạn không phải là người duy nhất. Khi bạn đưa một giá trị double thô vào ô, Excel thích hiển thị mọi chữ số thập phân—tuyệt vời cho các nhà khoa học, nhưng không thực sự phù hợp cho các báo cáo kinh doanh.  
@@ -155,17 +151,10 @@ Bạn có thể tùy chỉnh ví dụ, thêm biểu đồ, hoặc xuất ra CSV 
 
 Chúc lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

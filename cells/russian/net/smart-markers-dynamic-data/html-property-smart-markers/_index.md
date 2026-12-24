@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать свойство HTML в смарт-маркерах Aspose.Cells .NET
 
 ## Введение
@@ -91,11 +85,3 @@ Aspose.Cells — это библиотека .NET для управления ф
 В основном он работает с форматами Excel, такими как XLS, XLSX и CSV.
 ### Доступна ли поддержка клиентов для Aspose.Cells?
 Да, вы можете получить поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

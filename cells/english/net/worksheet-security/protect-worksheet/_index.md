@@ -7,12 +7,6 @@ weight: 17
 url: /net/worksheet-security/protect-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Entire Worksheet using Aspose.Cells
 
 ## Introduction
@@ -90,11 +84,3 @@ Absolutely! You can apply different types of protection (like disabling editing,
 You can loop through the worksheets in your workbook and apply protection to each one individually.
 ### How do I test if a worksheet is protected?  
 You can check if a worksheet is protected by using the `IsProtected` property of the `Worksheet` class.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

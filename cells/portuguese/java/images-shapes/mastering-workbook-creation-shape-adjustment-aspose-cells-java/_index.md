@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação de pastas de trabalho e o ajuste de formas com Aspose.Cells Java
 
 ## Introdução
@@ -177,12 +170,3 @@ Tente implementar esta solução em seu próximo projeto e veja como o Aspose.Ce
 - **Teste grátis**: [Comece aqui](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Obtenha sua licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

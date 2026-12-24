@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání miniaturních grafů
 
 ## Zavedení
@@ -175,11 +169,3 @@ K dispozici je podrobná dokumentace a příklady pro Aspose.Cells pro .NET. [zd
 
 ### Je k dispozici bezplatná zkušební verze?
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Cells. [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

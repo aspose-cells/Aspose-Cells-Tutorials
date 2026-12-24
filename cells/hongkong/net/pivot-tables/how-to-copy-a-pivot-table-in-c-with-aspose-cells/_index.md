@@ -33,10 +33,6 @@ title: 如何在 C# 中使用 Aspose.Cells 複製樞紐分析表
 url: /zh-hant/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Cells 複製樞紐分析表
 
 如果您需要 **copy a pivot table** 從一個工作表複製到另一個工作表，學習 **how to copy pivot table** 在 C# 中使用 Aspose.Cells 可以為您節省數小時的手動工作。此方法亦可讓您 **copy rows with formatting**，保持樞紐快取完整，甚至 **export pivot table to a new workbook**，當您需要獨立檔案時。
@@ -250,8 +246,3 @@ namespace PivotTableCopyDemo
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

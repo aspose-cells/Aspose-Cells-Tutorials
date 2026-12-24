@@ -38,10 +38,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose.Cells για τη 
 url: /el/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose.Cells για διαγραφή γραμμών σε έναν πίνακα Excel διατηρώντας την κεφαλίδα
 
 Αν χρειάζεστε **aspose cells delete rows** από έναν πίνακα αλλά θέλετε να διατηρήσετε τη γραμμή κεφαλίδας, αυτός ο οδηγός παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Θα δείτε γιατί μια άμεση κλήση στο `ListObject.DeleteRows` αποτυγχάνει όταν ο πίνακας είναι προστατευμένος, και πώς να παρακάμψετε αυτόν τον περιορισμό χωρίς να θέσετε σε κίνδυνο την ακεραιότητα των δεδομένων.
@@ -274,8 +270,3 @@ Modified workbook saved to: YOUR_DIRECTORY/TableProtection_Modified.xlsx
 - [Aspose Cells Delete Rows – Προστασία της Γραμμής Κεφαλίδας στο Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Πώς να Εισάγετε και να Διαγράψετε Γραμμές στο Excel με Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Πώς να Διαγράψετε Κενές Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Καθαρισμό Δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

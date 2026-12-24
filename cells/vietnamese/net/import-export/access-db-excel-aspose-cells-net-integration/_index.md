@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tích hợp cơ sở dữ liệu Access với Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -199,12 +192,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp ngay hôm n
 
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

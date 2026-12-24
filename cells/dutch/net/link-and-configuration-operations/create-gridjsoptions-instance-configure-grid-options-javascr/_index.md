@@ -52,10 +52,6 @@ title: Maak GridJsOptions‑instantie – Configureer Grid‑opties JavaScript
 url: /nl/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak GridJsOptions‑instantie – Configureer Grid‑opties JavaScript
 
 Heb je je ooit afgevraagd hoe je een **GridJsOptions‑instantie** kunt **maken** zonder door verspreide documentatie te hoeven zoeken? Je bent niet de enige. Wanneer je een strakke, sorteerbare tabel op een webpagina nodig hebt, is het beheersen van het configureren van grid‑opties JavaScript de eerste stap naar een gepolijste UI.
@@ -258,8 +254,3 @@ Heb je een use‑case waar je niet uitkomt? Laat een reactie achter, en we bekij
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

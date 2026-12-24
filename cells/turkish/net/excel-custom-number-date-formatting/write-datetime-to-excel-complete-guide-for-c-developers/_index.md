@@ -23,10 +23,6 @@ title: Excel'e tarih ve saat yazma – C# Geliştiricileri için Tam Kılavuz
 url: /tr/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e datetime yazma – C# Geliştiricileri için Tam Kılavuz
 
 Hiç **datetime'ı Excel'e yazmanız** gerektiğinde, hangi API çağrısının gerçek bir Excel tarihini sakladığından emin olamıyor muydunuz? Tek başınıza değilsiniz. Birçok kurumsal araçta bir C# `DateTime` değerini bir çalışma sayfasına atmamız gerekiyor ve sonuç, gerçek bir Excel tarihi gibi davranmalı — sıralanabilir, filtrelenebilir ve pivot tablolar için hazır olmalı.  
@@ -180,8 +176,3 @@ Bu dört adımla, kaynak format ne olursa olsun güvenle **çalışma sayfasına
 Denemekten çekinmeyin—Japon era'sını Gregorian takvimle değiştirin, hedef hücreyi değiştirin veya farklı bir dosya formatına (CSV, ODS) çıktı alın. Temel fikir aynı kalır: ayrıştır, dönüştür ve **datetime'ı Excel'e yaz** güvenle.
 
 Kodlamanın tadını çıkarın, ve tablolarınız her zaman doğru sıralansın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

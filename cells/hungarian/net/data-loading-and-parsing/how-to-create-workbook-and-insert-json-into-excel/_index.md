@@ -24,10 +24,6 @@ title: Hogyan hozzunk létre munkafüzetet és illesszünk be JSON-t az Excelbe
 url: /hu/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet és illesszünk be JSON-t Excelbe
 
 Gondolkodtál már azon, **hogyan hozzunk létre munkafüzetet**, amely már tartalmazza a szükséges adatokat, anélkül, hogy manuálisan másolnád a sorokat? Lehet, hogy egy JSON terhet kapsz egy webszolgáltatástól, és szeretnéd azt azonnal egy Excel munkalapon látni. Ebben az útmutatóban pontosan ezt fogjuk végigjárni — **hogyan hozzunk létre munkafüzetet**, JSON betöltése Excelbe, és még a SmartMarker beállítások finomhangolása, hogy a tömbök úgy viselkedjenek, ahogy elvárod.
@@ -210,8 +206,3 @@ Készen állsz a következő kihívásra? Próbáld meg egy élő REST végpontr
 Van kérdésed vagy egy menő felhasználási eset, amit meg szeretnél osztani? Írj egy megjegyzést alább, és tartsuk a beszélgetést. Boldog kódolást!  
 
 ![how to create workbook illustration](workbook-json.png){alt="how to create workbook example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

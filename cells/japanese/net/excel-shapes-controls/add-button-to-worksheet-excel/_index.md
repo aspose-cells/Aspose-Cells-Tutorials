@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのワークシートにボタンを追加する
 
 ## 導入
@@ -123,11 +117,3 @@ Aspose.Cells for .NETは、Excel操作の無限の可能性を提供する強力
 もちろんです！ `AddButton` 方法を複数回実行します。
 ### ボタンの外観をさらにカスタマイズできますか?
 はい、背景色、境界線のスタイルなど、多くのプロパティを変更できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

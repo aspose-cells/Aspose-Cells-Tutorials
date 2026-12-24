@@ -60,10 +60,6 @@ url: /ar/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ مخطط Excel كصورة وإنشاء مخططات فطيرة ثلاثية الأبعاد في Java
 
 ## مقدمة عن المخططات ثلاثية الأبعاد
@@ -187,13 +183,6 @@ Aspose.Cells for Java يدعم عدة أنواع من المخططات ثلاث�
 - [aspose cells java – إنشاء مخطط Excel مع تعليقات توضيحية](/cells/java/advanced-excel-charts/chart-annotations/)
 - [إضافة تسميات بيانات إلى مخطط Excel باستخدام Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -238,10 +227,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

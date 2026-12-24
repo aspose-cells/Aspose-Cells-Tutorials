@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าลำดับหน้า Excel
 
 ## การแนะนำ
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## ขั้นตอนที่ 2: สร้างสมุดงานใหม่
 
-
 ขั้นต่อไป เราต้องสร้างวัตถุเวิร์กบุ๊กใหม่ วัตถุนี้จะทำหน้าที่เป็นผืนผ้าใบสำหรับใช้งาน
 
 คุณสามารถสร้างสมุดงานได้ดังนี้:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 บรรทัดนี้จะเริ่มต้นอินสแตนซ์ใหม่ของ `Workbook` คลาสซึ่งเป็นองค์ประกอบหลักในการจัดการไฟล์ Excel ใน Aspose.Cells
 
 ## ขั้นตอนที่ 3: เข้าถึงการตั้งค่าหน้า
-
 
 ตอนนี้เราจะต้องเข้าถึง `PageSetup` คุณสมบัติของเวิร์กชีต ซึ่งจะช่วยให้คุณปรับเปลี่ยนวิธีการพิมพ์หน้าต่างๆ ได้
 
@@ -85,7 +77,6 @@ PageSetup pageSetup = workbook.Worksheets[0].PageSetup;
 
 ## ขั้นตอนที่ 4: ตั้งค่าลำดับการพิมพ์
 
-
 ด้วย `PageSetup` อ็อบเจ็กต์ ถึงเวลาที่จะบอก Excel ว่าคุณต้องการพิมพ์หน้ากระดาษอย่างไรแล้ว คุณมีตัวเลือกในการตั้งค่าลำดับเป็น "ทับแล้วลง" หรือ "ทับแล้วลง"
 
 นี่คือโค้ดสำหรับตั้งค่าลำดับการพิมพ์:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 ในตัวอย่างนี้ การเลือก `PrintOrderType.OverThenDown` หมายความว่า Excel จะพิมพ์หน้าต่างๆ โดยเริ่มจากบนลงล่างสำหรับแต่ละคอลัมน์ก่อนจะย้ายไปยังคอลัมน์ถัดไป คุณสามารถเลือกได้เช่นกัน `PrintOrderType.DownThenOver` หากคุณต้องการการจัดวางแบบอื่น
 
 ## ขั้นตอนที่ 5: บันทึกสมุดงาน
-
 
 ในที่สุด ก็ถึงเวลาบันทึกงานของคุณแล้ว ขั้นตอนนี้จะช่วยให้มั่นใจว่าการปรับแต่งทั้งหมดของคุณจะถูกเก็บไว้สำหรับการใช้งานในอนาคต
 
@@ -129,11 +119,3 @@ Aspose.Cells คือไลบรารี .NET ที่ให้คุณล�
 
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.Cells ได้ที่ไหน
 คุณสามารถสำรวจตัวอย่างและฟังก์ชันเพิ่มเติมได้ใน [เอกสารประกอบ Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

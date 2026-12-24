@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai Aspose.Cells Java: Làm chủ định dạng có điều kiện với công thức
 
 ## Giới thiệu
@@ -232,11 +225,3 @@ A: Có, việc sử dụng API phát trực tuyến giúp quản lý hiệu qu�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo các bước và tài nguyên này, bạn sẽ được trang bị đầy đủ để triển khai Aspose.Cells for Java vào các dự án của mình một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,12 +67,6 @@ url: /cs/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Javě pomocí Aspose.Cells – Kompletní průvodce
 
 ## Úvod
@@ -299,11 +293,3 @@ Nyní jste prozkoumali základní kroky k **create Excel workbook Java** pomocí
 - [Uložit Excel soubor v Javě s Aspose.Cells – Ovládání automatizace sešitu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Automatizace Excelu s Aspose.Cells pro Java: Průvodce sešitem a stylováním buněk](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Mistrovství manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: Kompletní průvodce automatizací Excelu](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

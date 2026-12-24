@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűméret módosítása az Excelben
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Természetesen! Segítséget és támogatást találhatsz a következő címen: 
 Különböző formátumokban menthetsz, például XLS, XLSX, CSV és más formátumokban.
 ### Hol vásárolhatok Aspose.Cells-t?
 A licencet megvásárolhatod a [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

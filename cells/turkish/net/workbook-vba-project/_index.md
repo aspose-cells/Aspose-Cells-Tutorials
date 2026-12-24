@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı VBA Projesi
 
 ## giriiş
@@ -44,11 +38,3 @@ Kapsamlı adım adım eğitimimiz ile Aspose.Cells for .NET'te VBA Makro Kullan�
 .NET için Aspose.Cells'i kullanarak Excel'de VBA proje koruma durumunun oluşturulmasından doğrulanmasına kadar nasıl kontrol edileceğini öğrenin. Kod örnekleriyle kolay kılavuz.
 ### [Aspose.Cells kullanarak Excel Çalışma Kitabının VBA Projesini Parola ile Koruyun](./password-protect-vba-project/)
 Aspose.Cells for .NET kullanarak Excel'deki VBA projenizi kolayca parola ile koruyun. Gelişmiş güvenlik için bu adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

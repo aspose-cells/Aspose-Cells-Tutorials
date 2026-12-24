@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # AutoFilter implementálása .NET C#-ban Aspose.Cells segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -150,11 +143,3 @@ Készen állsz, hogy próbára tedd a képességeidet? Próbáld ki ezeket a lé
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Merülj el az automatizált Excel adatkezelésben, és növeld a termelékenységedet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

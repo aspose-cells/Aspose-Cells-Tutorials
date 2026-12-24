@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان مصنفات Excel باستخدام Aspose.Cells .NET
 ## كيفية إنشاء مصنفات Excel وإدارتها باستخدام Aspose.Cells .NET
 ### مقدمة
@@ -147,12 +140,3 @@
    - بالإضافة إلى XLSX، فهو يدعم تنسيقات مختلفة بما في ذلك CSV وPDF والمزيد، مما يوفر المرونة في خيارات الإخراج.
 5. **كيف يمكنني استكشاف الأخطاء وإصلاحها مع الصيغ التي لا تحسب بشكل صحيح؟**
    - تأكد من صحة جميع المراجع، استخدم `book.CalculateFormula()` لفرض إعادة الحساب، والتحقق من وجود أخطاء في بناء الصيغة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

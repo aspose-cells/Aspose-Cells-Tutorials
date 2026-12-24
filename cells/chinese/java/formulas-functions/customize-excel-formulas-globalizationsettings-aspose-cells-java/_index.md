@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 通过 GlobalizationSettings 自定义 Excel 公式
 ## 介绍
 在当今全球化的世界，软件必须无缝适应不同的语言和地区。在使用 Aspose.Cells 处理 Java 电子表格时，您可能会遇到需要根据本地化要求匹配公式名称的情况。本教程将指导您通过实现以下代码来自定义 Excel 公式： `GlobalizationSettings` 在 Aspose.Cells for Java 中。
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 利用这些资源，进一步提升您对 Aspose.Cells for Java 的理解和实践技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

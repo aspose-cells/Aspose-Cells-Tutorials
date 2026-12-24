@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une image dans l'en-tête et le pied de page de la feuille de calcul
 
 ## Introduction
@@ -106,11 +100,3 @@ Vous pouvez approfondir les fonctionnalités et les fonctions d'Aspose.Cells en 
 Oui, tant que vous disposez de l’environnement d’exécution .NET, vous pouvez utiliser Aspose.Cells dans n’importe quel environnement de développement compatible .NET.
 ### Que dois-je faire si je rencontre des problèmes ?
 Si vous rencontrez des problèmes ou avez besoin d'assistance, consultez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et des développeurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

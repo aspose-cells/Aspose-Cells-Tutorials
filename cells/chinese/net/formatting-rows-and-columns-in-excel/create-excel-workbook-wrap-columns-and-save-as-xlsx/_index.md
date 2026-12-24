@@ -21,10 +21,6 @@ title: 创建 Excel 工作簿 – 列自动换行并保存为 XLSX
 url: /zh/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 – 包装列并保存为 XLSX
 
 是否曾经需要以编程方式 **create Excel workbook**，并想知道如何让数据整齐地适配多列布局？你并不孤单。在本教程中，我们将演示如何创建工作簿，应用 `WRAPCOLS` 公式来 **wrap columns in Excel**，强制引擎计算结果，最后 **save workbook as XLSX**，以便在任何电子表格程序中打开。
@@ -204,8 +200,3 @@ class Program
 - 将此逻辑集成到 ASP.NET Core 端点，使用户能够一键下载自定义报告。
 
 随意调整列数、源范围或输出路径，以符合你的项目需求。如果遇到任何问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

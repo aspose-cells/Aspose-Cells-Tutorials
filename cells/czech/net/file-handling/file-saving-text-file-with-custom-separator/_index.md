@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení textového souboru s vlastním oddělovačem
 
 ## Zavedení
@@ -87,11 +81,3 @@ Ano! Existující soubory aplikace Excel můžete vytvářet, upravovat a uklád
 Zkontrolujte cesty k souborům a ujistěte se, že soubory aplikace Excel nejsou otevřeny v jiném programu. Pokud problémy přetrvávají, můžete vyhledat pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Mohu ukládat v jiných formátech než CSV?
 Rozhodně! Aspose.Cells podporuje různé formáty včetně XLSX, XLS a dokonce i PDF. Při ukládání stačí pouze odpovídajícím způsobem změnit příponu souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

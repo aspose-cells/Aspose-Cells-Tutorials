@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى قيمة خصائص المستند في .NET
 
 ## مقدمة
@@ -91,11 +85,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية لإنشاء ملفات Ex
 يمكن أن تكون خصائص المستند من أنواع مختلفة، بما في ذلك السلسلة والرقم والتاريخ والقيمة المنطقية.
 ### هل هناك نسخة تجريبية مجانية لـ Aspose.Cells؟
 بالتأكيد! يمكنك العثور على خيار التجربة المجانية على [هذا الرابط](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

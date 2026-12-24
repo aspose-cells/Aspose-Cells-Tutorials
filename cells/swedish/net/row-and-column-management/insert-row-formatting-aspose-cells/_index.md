@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga rad med formatering i Aspose.Cells .NET
 
 ## Introduktion
@@ -105,12 +99,3 @@ Ja, det är viktigt att stänga filströmmen för att frigöra eventuella resurs
 Aspose.Cells stöder olika format, inklusive XLSX, CSV och PDF, bland andra.
 ### Hur kan jag lära mig mer om Aspose.Cells funktioner?
 Du kan utforska fler funktioner och funktioner genom att besöka [dokumentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

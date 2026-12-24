@@ -58,10 +58,6 @@ title: Comment exporter Excel en HTML – Guide complet de programmation
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter Excel vers HTML – Guide complet de programmation
 
 Vous vous êtes déjà demandé **how to export Excel** directement vers un format prêt pour le web sans perdre les particularités de mise en page ? Vous n'êtes pas seul—les développeurs doivent constamment partager des feuilles de calcul avec des utilisateurs qui n'ont peut‑être pas Excel installé. La bonne nouvelle, c'est qu'avec quelques lignes de code, vous pouvez **convert spreadsheet to HTML**, garder les volets figés intacts, et obtenir un fichier HTML propre que les navigateurs adorent.
@@ -271,8 +267,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment exporter Excel vers HTML avec les lignes de grille en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Comment exporter des styles de bordure similaires d'Excel vers HTML en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Exporter les propriétés du classeur et de la feuille de calcul Excel vers HTML en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter la zone d'impression de la feuille de calcul
 
 ## Introduction
@@ -82,11 +76,3 @@ Oui, Aspose.Cells pour .NET est compatible avec les environnements .NET Framewor
 Absolument. Chaque feuille de travail a ses propres `PageSetup` propriétés, vous permettant de définir des zones d'impression uniques pour chacune.
 ### Comment obtenir un essai gratuit pour Aspose.Cells ?  
 Vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/) ou demander un [permis temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

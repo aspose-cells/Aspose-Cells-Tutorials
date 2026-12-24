@@ -54,10 +54,6 @@ title: Đánh giá công thức Excel với phạm vi tổng động sử dụng
 url: /vi/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh giá công thức Excel với phạm vi tổng động sử dụng biến
 
 Nếu bạn cần **evaluate Excel formula** thích nghi với dữ liệu thay đổi, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với **dynamic sum range**. Bằng cách sử dụng **variables in the formula** bạn có thể **automate sum formula** mà không phải mã cứng địa chỉ ô, giúp bảng tính của bạn dễ bảo trì hơn và mã của bạn tái sử dụng được.
@@ -228,17 +224,10 @@ Hãy tự do thử nghiệm:
 
 * Thay đổi `StartRow` và `EndRow` để
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

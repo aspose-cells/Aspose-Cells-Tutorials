@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in zoomfaktorn för ett kalkylblad med Aspose.Cells för Java
 
 ## Introduktion
@@ -146,12 +139,3 @@ Nästa steg kan innefatta att utforska mer komplexa Excel-manipulationer eller a
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Börja förbättra din Excel-filhantering idag genom att utnyttja de kraftfulla funktionerna i Aspose.Cells för Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

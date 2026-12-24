@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man infogar bilder i sidhuvuden och sidfot med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -183,11 +176,3 @@ Nästa steg inkluderar att experimentera med olika konfigurationer för sidhuvud
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här omfattande guiden bör ge dig kunskapen för att tryggt kunna använda Aspose.Cells för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

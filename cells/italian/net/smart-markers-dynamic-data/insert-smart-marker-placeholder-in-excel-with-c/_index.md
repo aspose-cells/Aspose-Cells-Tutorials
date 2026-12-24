@@ -35,10 +35,6 @@ title: Inserisci segnaposto smart marker in Excel con C#
 url: /it/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire smart marker placeholder in Excel con C#
 
 Se hai bisogno di **insert smart marker placeholder** in un foglio di lavoro Excel, questo tutorial mostra i passaggi esatti usando C#. Che tu stia generando fatture, report o fogli di calcolo personalizzati, i smart markers ti consentono di collegare i dati alle celle senza scrivere formule manuali. Useremo **Aspose.Cells** e **SmartMarkerProcessor** per dimostrare una soluzione pulita e ripetibile.
@@ -232,8 +228,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come inserire un commento Excel usando i smart marker di Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [Come inserire immagini in Excel usando Aspose.Cells per .NET: Guida passo passo](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Creare Excel da JSON con Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

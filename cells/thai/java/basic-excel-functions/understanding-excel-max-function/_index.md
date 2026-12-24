@@ -9,12 +9,6 @@ url: /th/java/basic-excel-functions/understanding-excel-max-function/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำความเข้าใจฟังก์ชัน MAX ของ Excel
 
 ## บทนำ: การค้นหาค่าสูงสุดใน Excel
@@ -123,11 +117,3 @@ System.out.println("The maximum sales value is: " + maxSales);
 **อัปเดตล่าสุด:** 2026-03-07  
 **ทดสอบด้วย:** Aspose.Cells for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

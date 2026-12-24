@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar pasta de trabalho em formato de texto CSV
 
 ## Introdução
@@ -111,11 +105,3 @@ Aspose.Cells permite salvar em vários formatos, incluindo XLSX, PDF e muito mai
 Sim, o Aspose.Cells foi projetado para lidar com arquivos grandes de forma eficiente, mas o desempenho pode depender dos recursos do sistema.
 ### Onde posso encontrar documentação mais detalhada?
 Você pode encontrar documentação abrangente e exemplos sobre eles [site de referência](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

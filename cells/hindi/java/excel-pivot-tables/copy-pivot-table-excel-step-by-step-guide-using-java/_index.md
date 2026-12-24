@@ -50,10 +50,6 @@ title: एक्सेल पिवट टेबल कॉपी – जाव�
 url: /hi/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कॉपी पिवट टेबल एक्सेल – जावा ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **copy pivot table excel** फ़ाइलों को मूल डेटा कनेक्शन खोए बिना कैसे कॉपी किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को पिवट टेबल को एक वर्कबुक से दूसरे में ले जाने की कोशिश में समस्या आती है, और अंत में उन्हें स्थिर रेंज या टूटा हुआ रेफ़रेंस मिल जाता है।  
@@ -264,8 +260,3 @@ public class CopyPivotTableExcel {
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

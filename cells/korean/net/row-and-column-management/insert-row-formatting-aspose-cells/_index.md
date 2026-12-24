@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 서식을 적용하여 행 삽입
 
 ## 소개
@@ -105,12 +99,3 @@ Aspose.Cells for .NET은 개발자가 Microsoft Excel을 설치하지 않고도 
 Aspose.Cells는 XLSX, CSV, PDF 등 다양한 형식을 지원합니다.
 ### Aspose.Cells 기능에 대해 자세히 알아보려면 어떻게 해야 하나요?
 더 많은 기능과 기능을 알아보려면 여기를 방문하세요. [선적 서류 비치](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

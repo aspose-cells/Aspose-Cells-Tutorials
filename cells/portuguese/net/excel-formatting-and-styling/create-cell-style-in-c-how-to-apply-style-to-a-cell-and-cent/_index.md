@@ -26,10 +26,6 @@ title: Criar estilo de célula em C# – Como aplicar estilo a uma célula e cen
 url: /pt/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar estilo de célula em C# – Guia completo para aplicar estilos e centralizar texto
 
 Já precisou **criar estilo de célula** em uma planilha Excel, mas não sabia por onde começar? Você não está sozinho. Em muitos projetos de automação, a capacidade de **aplicar estilo a célula** é a diferença entre uma planilha sem graça e um relatório bem elaborado.  
@@ -248,8 +244,3 @@ Se quiser avançar, experimente:
 Lembre‑se, estilizar é tanto sobre legibilidade quanto sobre estética. Experimente, itere, e em breve suas planilhas parecerão tão profissionais quanto seu código.
 
 *Feliz codificação!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

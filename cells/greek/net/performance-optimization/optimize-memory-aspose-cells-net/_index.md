@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση χρήσης μνήμης σε βιβλία εργασίας .NET Excel με Aspose.Cells
 
 ## Εισαγωγή
@@ -160,11 +153,3 @@ Workbook wb = new Workbook();
 - **Δωρεάν δοκιμή:** Κατεβάστε μια δωρεάν δοκιμαστική έκδοση από [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια:** Αίτηση για προσωρινή άδεια μέσω [Αγορά Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Γίνετε μέλος της κοινότητας και ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

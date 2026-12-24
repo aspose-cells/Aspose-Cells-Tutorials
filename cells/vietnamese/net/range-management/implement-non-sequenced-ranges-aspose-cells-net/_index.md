@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo các phạm vi không theo trình tự bằng cách sử dụng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -195,11 +188,3 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Cells để nân
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên con đường quản lý và tận dụng hiệu quả các phạm vi không theo trình tự trong Excel bằng Aspose.Cells cho .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

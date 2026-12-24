@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำกล่องกลุ่มและปุ่มควบคุมตัวเลือกไปใช้งานใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 การสร้างแบบฟอร์มโต้ตอบใน Excel สามารถเพิ่มประสิทธิภาพการป้อนข้อมูลได้อย่างมากโดยให้ผู้ใช้ป้อนข้อมูลที่มีโครงสร้างได้ ด้วย Aspose.Cells สำหรับ .NET คุณสามารถเพิ่มตัวควบคุมกล่องกลุ่มและปุ่มตัวเลือกลงในเวิร์กชีต Excel ของคุณได้อย่างราบรื่น คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณตลอดกระบวนการโดยใช้ C#
@@ -146,11 +139,3 @@ excelbook.Save(outputDir + "/GroupedShapes.xls");
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

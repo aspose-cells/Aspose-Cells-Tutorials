@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Zellensuche mit Aspose.Cells für .NET meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -160,11 +153,3 @@ Nachdem Sie gelernt haben, wie Sie mit Aspose.Cells für .NET effektiv Zellen mi
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Leitfaden sind Sie nun in der Lage, die Leistungsfähigkeit von Aspose.Cells für .NET zum Suchen und Verwalten von Daten in Excel-Dateien zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

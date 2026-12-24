@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 來辨識 Excel 中的 SmartArt
 
 ## 介紹
@@ -156,12 +149,3 @@ using Aspose.Cells;
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 我們希望本教學對您有所幫助。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

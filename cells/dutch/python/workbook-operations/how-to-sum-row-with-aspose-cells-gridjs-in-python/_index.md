@@ -67,10 +67,6 @@ title: Hoe een rij te sommeren met Aspose.Cells GridJs in Python
 url: /nl/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rij optellen met Aspose.Cells GridJs in Python
 
 Heb je je ooit afgevraagd **hoe je een rij kunt optellen** in een enorme Excel‑sheet zonder de browser te laten haperen? Je bent niet de enige—grote datagrids kunnen in een oogwenk traag worden. Het goede nieuws? Met Aspose.Cells GridJs kun je rijen lui laden, een aangepast GridJs‑contextmenu toevoegen en direct een rij‑totaal berekenen in de browser.  
@@ -283,8 +279,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

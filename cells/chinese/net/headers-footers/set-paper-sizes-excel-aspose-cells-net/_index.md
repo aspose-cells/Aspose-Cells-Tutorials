@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中设置和自定义纸张尺寸
 
 在当今的数字环境中，定制打印布局对于专业文档（例如报告、发票或数据密集型演示文稿）至关重要。本教程将向您展示如何使用 Aspose.Cells for .NET（一个强大的电子表格管理库）在 Excel 中设置和自定义纸张大小。
@@ -202,11 +195,3 @@ Aspose.Cells 可以集成到 Web 应用程序、桌面软件和自动文档处�
 - **免费试用**： [尝试 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

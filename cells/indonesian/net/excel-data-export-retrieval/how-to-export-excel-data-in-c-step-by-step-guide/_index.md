@@ -25,10 +25,6 @@ title: Cara Mengekspor Data Excel di C# – Panduan Langkah demi Langkah
 url: /id/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Data Excel di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **how to export excel** data tanpa kehilangan format aslinya? Mungkin Anda sudah mencoba copy‑paste cepat dan berakhir dengan tanggal yang terlihat seperti “44728” atau header kolom yang hilang. Itu membuat frustrasi, bukan? Dalam tutorial ini Anda akan melihat cara bersih, end‑to‑end untuk membaca sebuah lembar kerja Excel, mempertahankan format angka, mengekspor dengan nama kolom, dan bahkan memilih hanya baris yang Anda butuhkan.
@@ -275,8 +271,3 @@ Kami baru saja membahas **how to export excel** data menggunakan Aspose.Cells, m
 Siap untuk tantangan berikutnya? Cobalah mengekspor langsung ke CSV sambil tetap mempertahankan format angka asli, atau dorong `DataTable` ke konteks Entity Framework Core untuk penyisipan basis data massal. Kedua skenario dibangun di atas dasar yang sama yang kami bahas di sini.
 
 Jika Anda menemukan panduan ini bermanfaat
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Biểu Đồ: Biểu Đồ Bong Bóng Excel với Aspose.Cells Java
 
 Nâng cao các báo cáo Excel của bạn bằng các biểu đồ bong bóng động sử dụng Aspose.Cells cho Java. Trong hướng dẫn này, bạn sẽ học **cách tạo biểu đồ** dưới dạng các đối tượng hiển thị dữ liệu dưới dạng biểu đồ bong bóng, giúp bản trình bày của bạn trở nên sâu sắc và tương tác hơn. Chúng tôi sẽ hướng dẫn từng bước — từ việc thiết lập môi trường phát triển đến cấu hình dữ liệu biểu đồ và cuối cùng là lưu workbook.
@@ -202,11 +196,3 @@ A: Truy cập [trang giấy phép tạm thời của Aspose](https://purchase.as
 **Cập nhật lần cuối:** 2026-04-02  
 **Đã kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

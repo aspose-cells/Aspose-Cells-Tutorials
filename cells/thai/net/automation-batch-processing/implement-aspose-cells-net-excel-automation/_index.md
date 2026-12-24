@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells .NET ในการสร้างและจัดการเวิร์กบุ๊ก Excel
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการสเปรดชีตอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือผสานรวมข้อมูลในแอปพลิเคชัน การสร้างและจัดการไฟล์ Excel ด้วยโปรแกรมสามารถประหยัดเวลาและลดข้อผิดพลาดได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อสร้างเวิร์กบุ๊กและเพิ่มไฮเปอร์ลิงก์ไปยังเซลล์ เมื่ออ่านบทความนี้จบ คุณจะได้รับความรู้ที่จำเป็นในการปรับปรุงงาน Excel ของคุณในสภาพแวดล้อม .NET
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "outputAddingLinkToExternalFile.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยการใช้ทรัพยากรเหล่านี้ คุณสามารถสำรวจความสามารถของ Aspose.Cells เพิ่มเติม และปรับปรุงแอปพลิเคชัน .NET ของคุณด้วยฟีเจอร์การทำงานอัตโนมัติของ Excel ที่ทรงพลัง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel feltöltése beágyazott adatokkal az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Az útmutató követésével megtanulta, hogyan kezelheti és töltheti fel hatékonyan az Excel-munkafüzeteket beágyazott adatokkal az Aspose.Cells for Java használatával. Ez a megközelítés nemcsak leegyszerűsíti az összetett adathalmazok kezelését, hanem növeli az adatkezelési folyamatok rugalmasságát is.
 
 További felfedezéshez érdemes lehet az Aspose.Cells fejlettebb funkcióinak megismerését vagy különböző adatszerkezetekkel való kísérletezést fontolóra venni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

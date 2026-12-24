@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서에서 Power Query 수식 항목 업데이트
 
 ## 소개
@@ -90,12 +84,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 계속 사용하려면 라�
 자세한 지침과 예시는 설명서를 확인하세요. [선적 서류 비치](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells의 버그나 문제점을 어떻게 보고하나요?
 문제가 발생하면 지원되는 포럼에 문의하여 도움을 받으세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

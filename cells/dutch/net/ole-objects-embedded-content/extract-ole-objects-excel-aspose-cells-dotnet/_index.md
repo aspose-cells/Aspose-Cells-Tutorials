@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # OLE-objecten uit een Excel-bestand extraheren met Aspose.Cells .NET
 
 ## Invoering
@@ -196,11 +189,3 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u experiment
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu in staat om vol vertrouwen met Aspose.Cells voor .NET met ingesloten objecten in Excel-bestanden om te gaan. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

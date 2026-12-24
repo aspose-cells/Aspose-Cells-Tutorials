@@ -51,10 +51,6 @@ title: C# का उपयोग करके डेटा को Excel मे�
 url: /hi/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Excel में डेटा आयात करते समय मुद्रा स्वरूप सेट करें
 
 यदि आपको Excel वर्कशीट में **मुद्रा स्वरूप** सेट करना है, तो यह गाइड आपको **संख्या स्वरूप** सेट करने और **excel worksheet import** करते समय कॉलम्स को स्टाइल करने का तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो `DataTable` के प्रत्येक कॉलम को सही संख्या स्वरूप असाइन करता है और वांछित स्टाइलिंग के साथ डेटा आयात करता है।
@@ -215,8 +211,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Full, runnable example
 
-
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -224,8 +218,3 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 - [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

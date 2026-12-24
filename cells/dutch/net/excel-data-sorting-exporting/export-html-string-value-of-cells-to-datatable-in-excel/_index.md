@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporteer HTML-tekenreekswaarde van cellen naar DataTable in Excel
 
 ## Invoering
@@ -142,11 +136,3 @@ Absoluut! Je kunt het aanpassen `ExportTableOptions` afgestemd op uw specifieke 
 
 ### Waar kan ik meer gedetailleerde documentatie voor Aspose.Cells vinden?  
 Uitgebreide documentatie is beschikbaar [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

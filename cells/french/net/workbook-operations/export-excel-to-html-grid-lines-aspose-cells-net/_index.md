@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment exporter Excel au format HTML avec des lignes de grille à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -181,12 +174,3 @@ Pour une exploration plus approfondie d'Aspose.Cells .NET, consultez ces ressour
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
 
 Bon codage et profitez de la puissance d'Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

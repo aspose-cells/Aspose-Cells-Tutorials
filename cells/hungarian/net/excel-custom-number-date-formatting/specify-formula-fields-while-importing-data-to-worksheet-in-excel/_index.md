@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képletmezők megadása adatok Excel-táblázatba importálásakor
 
 ## Bevezetés
@@ -186,12 +180,3 @@ További példák és dokumentáció található a következő címen: [Aspose d
 
 ### Mi van, ha problémákba ütközöm az Aspose használata során?
 Segítséget kérhetsz az Aspose támogatói fórumán [itt](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

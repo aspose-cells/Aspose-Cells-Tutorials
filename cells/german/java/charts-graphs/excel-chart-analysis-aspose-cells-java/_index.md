@@ -86,10 +86,6 @@ url: /de/java/charts-graphs/excel-chart-analysis-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel-Diagrammberichte mit Aspose.Cells für Java erstellt
 
 ## Einleitung
@@ -288,14 +284,6 @@ Für weiterführende Themen siehe die offizielle [Aspose.Cells documentation](ht
 **Tested With:** Aspose.Cells 24.11 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
@@ -326,11 +314,3 @@ for (int i = 0; i < series.getPoints().getCount(); i++) {
 - [Excel‑Diagramm in Java mit Aspose.Cells erstellen: Vollständige Anleitung](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Dynamische Excel‑Diagramme mit Aspose.Cells Java: Ein umfassender Leitfaden für Entwickler](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Pivot‑Diagramme in Java meistern: Dynamische Excel‑Visualisierungen mit Aspose.Cells erstellen](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

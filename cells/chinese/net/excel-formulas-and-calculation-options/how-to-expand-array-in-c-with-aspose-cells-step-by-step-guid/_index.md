@@ -21,10 +21,6 @@ title: 使用 Aspose.Cells 在 C# 中扩展数组 – 步骤指南
 url: /zh/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Cells 扩展数组 – 步骤指南
 
 是否曾想过 **如何在 C# 中扩展 Excel 工作表中的数组**，而不必使用繁琐的循环？你并不是唯一的遇到这个问题的人。许多开发者在需要将一个小的常量数组转换为更大的列或行以供后续计算时会卡住。好消息是？Aspose.Cells 让这变得轻而易举，只需一个 Excel 公式即可完成。
@@ -215,8 +211,3 @@ namespace ExpandArrayDemo
 祝编码愉快，玩转小数组，成就大列！
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

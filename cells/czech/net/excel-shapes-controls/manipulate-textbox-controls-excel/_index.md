@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s ovládacími prvky TextBox v Excelu
 
 ## Zavedení
@@ -100,11 +94,3 @@ Ano, Aspose.Cells umožňuje přidávat nová textová pole pomocí `AddTextBox`
 Ano, budete si muset zakoupit licenci, ale Aspose také nabízí [bezplatná zkušební verze](https://releases.aspose.com/).
 ### Mohu používat Aspose.Cells s jinými programovacími jazyky než C#?
 Ano, Aspose.Cells lze použít s jakýmkoli jazykem podporovaným .NET, například VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

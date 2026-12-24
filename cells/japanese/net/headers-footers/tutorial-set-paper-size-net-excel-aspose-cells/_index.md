@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET Excel で用紙サイズを設定する方法
 
 ## 導入
@@ -160,12 +153,3 @@ Aspose.Cells for .NET を使用して Excel ワークシートの用紙サイズ
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 より詳しい情報とサポートについては、これらのリソースをご覧ください。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

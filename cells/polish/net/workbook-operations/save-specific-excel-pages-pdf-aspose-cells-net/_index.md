@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zapisać określone strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -183,11 +176,3 @@ Gotowy, aby wykorzystać te umiejętności w praktyce? Spróbuj wdrożyć rozwi�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik przeprowadził Cię przez proces konwersji określonych stron z dokumentu Excel do pliku PDF przy użyciu Aspose.Cells dla .NET. Teraz idź i wdróż te umiejętności w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

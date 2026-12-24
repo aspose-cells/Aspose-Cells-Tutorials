@@ -35,10 +35,6 @@ title: Buộc tính toán đầy đủ và tải sổ làm việc Excel một c�
 url: /vi/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buộc tính toán đầy đủ và tải workbook Excel một cách động
 
 Nếu bạn cần **buộc tính toán đầy đủ** khi làm việc với các tệp Excel trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác với Aspose.Cells. Dù workbook của bạn chứa công thức mảng động, hàm volatile, hoặc logic tùy chỉnh kiểu VBA, một lần tính toán lại toàn bộ sẽ đảm bảo mọi ô phản ánh dữ liệu mới nhất.
@@ -196,8 +192,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Cách buộc tính toán công thức trong Java với Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Cách tải workbook Excel mà không có Defined Names bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cách buộc tính toán công thức và sử dụng lambda trong Excel với C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

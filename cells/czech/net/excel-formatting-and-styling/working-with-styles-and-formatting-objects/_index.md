@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce se styly a formátováním objektů
 
 ## Zavedení
@@ -233,11 +227,3 @@ Pro zlepšení viditelnosti dat můžete použít různé styly, včetně nastav
 
 ### Kde najdu podporu pro Aspose.Cells?  
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9) pokud narazíte na nějaké problémy nebo máte otázky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

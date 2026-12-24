@@ -43,10 +43,6 @@ title: Wypełnij szablon Excela – Wstaw dane do Excela przy użyciu SmartMarke
 url: /pl/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypełnianie szablonu Excel – Wstawianie danych do Excela przy użyciu SmartMarker
 
 Kiedykolwiek potrzebowałeś **wypełnić szablon Excel**, ale nie byłeś pewien, jak zautomatyzować ten proces? W tym samouczku pokażemy, jak **wstawić dane do Excela** przy użyciu Aspose.Cells SmartMarker — narzędzia, które zamienia statyczny skoroszyt w dynamiczny generator raportów.
@@ -219,15 +215,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Poniżej znajduje się kompletny, samodzielny program, który możesz skopiować i wkleić do aplikacji konsolowej. Zawiera wszystkie dyrektywy using, przygotowanie danych, przetwarzanie i zapisywanie.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 - [Wypełnianie Excela danymi przy użyciu Aspose.Cells i Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Jak wypełnić komórki Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Automatyzacja eksportu danych Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

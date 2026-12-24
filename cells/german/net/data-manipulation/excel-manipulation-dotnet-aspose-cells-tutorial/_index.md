@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Manipulation in .NET mit Aspose.Cells meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -180,11 +173,3 @@ Entdecken Sie erweiterte Funktionen wie Datenmanipulation, Zellenformatierung od
 Zur weiteren Erkundung und Unterstützung:
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

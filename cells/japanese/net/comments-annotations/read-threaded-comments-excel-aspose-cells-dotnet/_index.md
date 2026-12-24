@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel のスレッドコメントを読む
 
 ## 導入
@@ -141,12 +134,3 @@ Aspose.Cells のパフォーマンスを最適化するには:
 - **サポート：** 訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティのサポートのため。
 
 この包括的なガイドを活用すれば、Aspose.Cells for .NET を使って Excel 処理能力を強化できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

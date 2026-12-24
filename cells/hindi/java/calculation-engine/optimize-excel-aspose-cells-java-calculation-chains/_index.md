@@ -63,10 +63,6 @@ url: /hi/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Maven निर्भरता जोड़ें Excel सूत्रों के लिए Java में
 
 Java में Excel सूत्रों की गणना प्रदर्शन में बाधा बन सकती है, विशेष रूप से बड़े वर्कबुक्स में जिनमें हजारों परस्पर निर्भर सेल्स होते हैं। **aspose cells maven dependency** जोड़ने से आपको Aspose.Cells के शक्तिशाली गणना इंजन तक पहुंच मिलती है, जो आपको गणना चेन सक्षम करने, एकल‑कॉल सूत्र मूल्यांकन चलाने, और स्वचालित रूप से निर्भर सेल्स को रीफ़्रेश करने की अनुमति देता है। यह ट्यूटोरियल आपको पूर्ण सेटअप के माध्यम से ले जाता है, चार प्रमुख विशेषताओं को दर्शाता है, और दिखाता है कि कैसे अपने वर्कबुक को तेज़ और सटीक रखें। अधिक विवरण के लिए, देखें [official documentation](https://reference.aspose.com/cells/java/).
@@ -263,10 +259,3 @@ A: गणना चेन सक्षम करें, शीट्स को �
 - [Aspose Cells का उपयोग कैसे करें – Java के लिए Excel Engine ट्यूटोरियल](/cells/java/calculation-engine/)
 - [Aspose.Cells Java में महारत: Excel वर्कबुक्स में सूत्र गणना को बाधित कैसे करें](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: कस्टम गणना इंजन गाइड](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

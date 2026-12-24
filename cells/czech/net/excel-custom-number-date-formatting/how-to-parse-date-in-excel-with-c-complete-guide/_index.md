@@ -53,10 +53,6 @@ title: Jak parsovat datum v Excelu pomocí C# – Kompletní průvodce
 url: /cs/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak parsovat datum v Excelu pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak parsovat datum** uložené v listu Excelu, aniž byste museli ručně manipulovat s převody řetězců? Nejste v tom sami. Ať už získáváte japonské fiskální datum, evropské kombinace měsíc‑den, nebo jakýkoli řetězec specifický pro locale, získání spolehlivého `DateTime` v C# může připadat jako honění se za pohyblivým cílem.
@@ -260,8 +256,3 @@ Máte podivný formát data, který se vám nedaří rozluštit? Zanechte koment
 - [Excel vlastní číselné a datumové formátování](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mistrovství prezentace dat v Excelu: číselné a vlastní datumové formátování s Aspose.Cells pro Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel vlastní číselné datumové formátování](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

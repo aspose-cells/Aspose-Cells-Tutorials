@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportar arquivos do Excel como HTML usando Aspose.Cells para Java
 
 ## Introdução
@@ -215,12 +208,3 @@ R5: Sim, ele suporta a abertura de arquivos criptografados se você fornecer a s
 - **Fórum de suporte:** [Suporte Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Aproveite estes recursos para aprofundar seu conhecimento e aprimorar o uso do Aspose.Cells para Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

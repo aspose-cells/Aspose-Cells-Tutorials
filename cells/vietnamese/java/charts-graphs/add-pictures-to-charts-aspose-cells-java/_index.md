@@ -11,12 +11,6 @@ url: /vi/java/charts-graphs/add-pictures-to-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Hình Ảnh vào Biểu Đồ Java bằng Aspose.Cells
 
 ## Giới thiệu
@@ -171,11 +165,3 @@ A5: Có – tải hình ảnh bằng `HttpURLConnection` của Java hoặc thư 
 **Cập nhật lần cuối:** 2026-03-31  
 **Kiểm tra với:** Aspose.Cells for Java 25.3  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

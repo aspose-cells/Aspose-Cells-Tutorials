@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok optimalizálása az Aspose.Cells Java segítségével: Nem használt stílusok eltávolítása a jobb teljesítmény érdekében
 
 ## Bevezetés
@@ -192,11 +185,3 @@ A5: Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.
 - **Ingyenes próbaverzió**Tesztelje a funkciókat ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**Ideiglenes engedélyt kell kérvényezni a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösségi fórumhoz támogatásért a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

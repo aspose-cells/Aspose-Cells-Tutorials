@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Figyelmeztetések érkeznek az Excel fájl betöltésekor .NET-ben
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Az Aspose.Cells-t közvetlenül tőlük vásárolhatod meg. [vásárlási oldal]
 Különböző figyelmeztetéseket, például ismétlődő definiált neveket, képletfigyelmeztetéseket és stílusfigyelmeztetéseket kezelhet a `WarningCallback`.
 ### Hol találok dokumentációt az Aspose.Cells-ről?
 Megtekintheti az átfogó [dokumentáció itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Unprotect and Save Excel Workbooks
 
 ## Introduction
@@ -179,11 +172,3 @@ Next steps include exploring more advanced functionalities such as formatting ce
 - **Temporary License:** Request a temporary license for full-feature access [here](https://purchase.aspose.com/temporary-license/)
 
 With this guide, you're now equipped to handle Excel files with confidence using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

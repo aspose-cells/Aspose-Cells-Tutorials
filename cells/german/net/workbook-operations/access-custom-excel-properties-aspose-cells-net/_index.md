@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So greifen Sie mit Aspose.Cells für .NET auf benutzerdefinierte Dokumenteigenschaften in Excel zu
 
 ## Einführung
@@ -177,12 +170,3 @@ Versuchen Sie, diese Lösungen zu implementieren, um zu sehen, wie sie Ihre Exce
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten mit Aspose.Cells für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

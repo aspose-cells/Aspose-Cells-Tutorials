@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatérvényesítési szabályok
-
 
 ## Az adatérvényesítési szabályok megértése
 Az adatérvényesítési szabályok az Excel-táblázatok létrehozásának és kezelésének kulcsfontosságú aspektusai. Az Aspose.Cells for Java segítségével fejlesztheted Excel-készségeidet és könnyedén biztosíthatod az adatok pontosságát. Ebben az oktatóanyag-sorozatban mélyrehatóan elmerülünk az adatérvényesítési szabályok világában, és végigvezetünk a folyamat minden lépésén.
@@ -44,11 +37,3 @@ Tanulja meg az adatérvényesítést Excelben az Aspose.Cells for Java használa
 Ismerje meg, hogyan valósíthat meg feltételes adatellenőrzést az Aspose.Cells for Java használatával. Lépésről lépésre útmutató forráskóddal a pontos adatkezeléshez Excel-táblázatokban.
 ### [Beviteli üzenet az adatellenőrzés során](./input-message-in-data-validation/)
 Ismerje meg, hogyan javíthatja az adatellenőrzést Excelben az Aspose.Cells for Java használatával. Lépésről lépésre útmutató kódpéldákkal az adatok pontosságának javításához és felhasználói útmutatás.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

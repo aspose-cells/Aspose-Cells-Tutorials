@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterlijnen in werkblad weergeven of verbergen
 
 ## Invoering
@@ -86,12 +80,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor uitgebreid gebruik of 
 Absoluut! Aspose.Cells is zeer veelzijdig en biedt een breed scala aan eigenschappen voor het bewerken van werkbladen, zoals het opmaken van cellen, het toevoegen van formules en nog veel meer.
 ### Waar kan ik ondersteuning krijgen voor het gebruik van Aspose.Cells?
 Voor ondersteuning en vragen over Aspose.Cells kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

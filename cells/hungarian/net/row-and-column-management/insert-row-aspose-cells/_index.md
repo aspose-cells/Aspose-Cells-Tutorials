@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor beszúrása az Aspose.Cells .NET-be
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Az Aspose.Cells számos Excel fájlformátumot támogat, beleértve az XLS, XLSX
 Az Aspose.Cells ingyenes próbaverziót kínál, de éles használathoz licenc szükséges. Szerezhet egyet [itt](https://purchase.aspose.com/buy).
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz és kérdéseket tehetsz fel a [Aspose.Cells fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

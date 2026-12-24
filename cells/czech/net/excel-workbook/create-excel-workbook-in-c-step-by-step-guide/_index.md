@@ -22,10 +22,6 @@ title: Vytvoření Excel sešitu v C# – krok za krokem
 url: /cs/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v C# – krok za krokem průvodce
 
 Už jste někdy potřebovali **create Excel workbook** v C# pro nástroj na tvorbu reportů, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když poprvé zkouší automatizovat tabulky. Dobrou zprávou je, že s několika řádky kódu můžete vytvořit sešit, řídit, jak se čísla zobrazují, zapsat hodnotu do buňky a uložit soubor na disk.  
@@ -195,8 +191,3 @@ Nyní víte, jak **create Excel workbook** v C#, ovládat přesnost zobrazení p
 Jste připraveni na další krok? Zkuste vyměnit závislost Aspose.Cells za EPPlus a podívejte se, jak se API liší, nebo experimentujte se stylováním (písma, barvy), aby vygenerované tabulky vypadaly jako produkční. Svět **c# generate excel file** je obrovský a právě jste udělali první, nejdůležitější krok.
 
 Šťastné kódování a ať vaše tabulky vždy zůstávají naprosto přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

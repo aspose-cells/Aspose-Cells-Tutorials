@@ -30,10 +30,6 @@ title: 'ตัวอย่างฟังก์ชัน REDUCE ของ Excel:
 url: /th/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างฟังก์ชัน Excel REDUCE: คำนวณแฟกทอเรียลด้วย Python
 
 เคยสงสัยไหมว่าจะหา **Excel REDUCE function example** ที่สะอาดและง่ายดายโดยไม่ต้องต่อสู้กับ VBA macros? คุณไม่ได้เป็นคนเดียว ในคู่มือนี้เราจะอธิบายการใช้ฟังก์ชัน REDUCE ร่วมกับฟังก์ชัน SEQUENCE เพื่อคำนวณแฟกทอเรียล—ทั้งหมดจากสคริปต์ Python ที่สื่อสารกับเวิร์กบุ๊ก Excel
@@ -156,8 +152,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

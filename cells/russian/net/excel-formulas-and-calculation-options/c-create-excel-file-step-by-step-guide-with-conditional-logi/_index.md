@@ -23,10 +23,6 @@ title: c# создание Excel‑файла – пошаговое руков�
 url: /ru/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Полный учебник с условной логикой
 
 Когда‑нибудь нужно было **c# create excel file**, который автоматически помечает цены как «High» или «Low», не пиша макрос? Вы не одиноки. Во многих сценариях отчётности у вас есть список чисел, но бизнес‑правило — price > 100 → «High», иначе «Low» — должно быть встроено непосредственно в таблицу.  
@@ -196,8 +192,3 @@ Aspose предлагает бесплатную оценочную версию
 - Комбинирование Smart Markers с диаграммами для более богатых дашбордов.
 
 Попробуйте, измените условия и посмотрите, как быстро можно превратить сырые цифры в отшлифованный Excel‑отчёт. Если возникнут проблемы, оставляйте комментарий ниже — счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

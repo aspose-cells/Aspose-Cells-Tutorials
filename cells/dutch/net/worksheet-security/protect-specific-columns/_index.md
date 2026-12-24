@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke kolommen in werkbladen beveiligen met Aspose.Cells
 
 ## Invoering
@@ -109,12 +103,3 @@ Ja, u kunt bescherming toepassen op individuele cellen door de celstijl te wijzi
 Ja, u kunt door een cel- of kolombereik heen lopen en deze ontgrendelen. Dit werkt op dezelfde manier als waarop u alle kolommen in het werkblad hebt ontgrendeld.
 ### Kan ik verschillende beveiligingsinstellingen toepassen op verschillende kolommen?
 Ja, u kunt verschillende beveiligingsinstellingen toepassen op verschillende kolommen of cellen door een combinatie van stijlen en beveiligingsvlaggen te gebruiken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Bild-Hyperlinks in .NET-Arbeitsmappen mit Aspose.Cells für verbesserte Interaktivität hinzu
 
 ## Einführung
@@ -216,12 +209,3 @@ Zur weiteren Erkundung:
 - **Support-Foren:** [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 Dieser umfassende Leitfaden bietet Ihnen die notwendigen Tools für den effektiven Einsatz von Aspose.Cells für .NET in Ihren Anwendungen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

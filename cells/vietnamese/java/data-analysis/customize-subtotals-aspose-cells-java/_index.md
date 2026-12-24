@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh Tổng phụ với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Hãy thử triển khai các giải pháp này vào dự án tiếp theo của b
 - **Dùng thử miễn phí**: https://releases.aspose.com/cells/java/
 - **Giấy phép tạm thời**: https://purchase.aspose.com/temporary-license/
 - **Ủng hộ**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Tạo sổ làm việc Excel bằng Python – Hướng dẫn toàn diệ
 url: /vi/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel bằng Python – Hướng Dẫn Toàn Diện về Định Dạng & Định Dạng Có Điều Kiện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo Excel workbook Python** từ đầu mà không cần mở Excel? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo báo cáo, bảng điều khiển, hoặc thậm chí các bản ghi dữ liệu đơn giản một cách tự động, và việc làm này bằng chương trình sẽ tiết kiệm hàng giờ công việc thủ công.
@@ -343,7 +339,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -351,8 +346,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralıkları Kopyala
 
 ## giriiş
@@ -121,11 +115,3 @@ Aspose.Cells, Java ve Python da dahil olmak üzere çeşitli diller için farkl�
 Ziyaret edebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım almak veya soru sormak için.
 ### Dokümantasyonu nerede bulabilirim?
 The [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Mevcut tüm sınıflar ve yöntemler hakkında kapsamlı bilgi sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

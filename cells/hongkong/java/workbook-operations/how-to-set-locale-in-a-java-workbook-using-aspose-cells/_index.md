@@ -42,10 +42,6 @@ title: 如何在 Java 工作簿中使用 Aspose.Cells 設定語系
 url: /zh-hant/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 工作簿中使用 Aspose.Cells 設定地區設定
 
 在需要將試算表適應不同區域時，設定 Java 工作簿的地區設定是一項常見需求。在本指南中，您將學習如何設定地區、變更工作簿語言，以及使用 Aspose.Cells API 將行事曆設定為日文。
@@ -244,8 +240,3 @@ public class FullLocaleExample {
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

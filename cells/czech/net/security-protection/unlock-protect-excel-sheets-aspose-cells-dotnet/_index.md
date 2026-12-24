@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odemkněte a ochraňte excelovské listy pomocí Aspose.Cells v C#: Kompletní průvodce
 
 ## Zavedení
@@ -200,11 +193,3 @@ Jako další kroky prozkoumejte pokročilejší funkce Aspose.Cells nebo integru
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Nabídka bezplatné zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

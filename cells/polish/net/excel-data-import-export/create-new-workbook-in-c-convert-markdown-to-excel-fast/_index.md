@@ -49,10 +49,6 @@ title: Utwórz nowy skoroszyt w C# – Szybko konwertuj Markdown do Excela
 url: /pl/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Szybko konwertuj Markdown do Excela
 
 Zastanawiałeś się kiedyś, jak **create new workbook** z źródła Markdown bez tracenia włosów? Nie jesteś jedyny. Przekształcenie prostego pliku `.md` w w pełni funkcjonalny arkusz Excel jest zaskakująco powszechną potrzebą — pomyśl o cotygodniowych raportach, newsletterach opartych na danych lub nawet szybkiej tabeli budżetowej.  
@@ -294,15 +290,8 @@ class MarkdownToExcel
 
 **Expected output** (konsola):
 
-
-
 ## Powiązane samouczki
 
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Convert Excel to Markdown with Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

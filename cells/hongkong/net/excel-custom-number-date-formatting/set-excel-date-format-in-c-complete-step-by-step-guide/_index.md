@@ -20,10 +20,6 @@ title: 在 C# 中設定 Excel 日期格式 – 完整逐步指南
 url: /zh-hant/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Excel 日期格式 – 完整 C# 指南
 
 是否曾在即時產生試算表時，為 **設定 Excel 日期格式** 而苦惱？你並不孤單。許多開發者在儲存格顯示原始字串而非正確日期時會卡住，尤其是日本元號日期或自訂語系字串。  
@@ -175,8 +171,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **具時區感知的日期：** 結合 `DateTimeOffset` 與 Excel 的序號，以支援全球化應用。
 
 歡迎自行嘗試、加入條件格式，或將日期寫入資料庫。若遇到任何問題，請留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

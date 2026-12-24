@@ -64,10 +64,6 @@ title: Μετατροπή Excel σε HTML – Πλήρης Οδηγός Χρήσ
 url: /el/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Excel σε HTML – Πλήρης Οδηγός Χρήσης Aspose.Cells
 
 Αναρωτηθήκατε ποτέ πώς να **convert Excel to HTML** χωρίς να χάσετε την εμφάνιση και την αίσθηση του αρχικού φύλλου σας; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο για να μετατρέπουν τα υπολογιστικά φύλλα σε ιστοσελίδες, ειδικά όταν θέλουν να διατηρήσουν χαρακτηριστικά όπως οι παγωμένες περιοχές.
@@ -274,8 +270,3 @@ C:\Data\output\frozen.html
 - [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Μετατροπή Excel σε HTML με Tooltips Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Μετατροπή HTML σε Excel Χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

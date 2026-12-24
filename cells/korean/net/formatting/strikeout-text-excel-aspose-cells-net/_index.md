@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C#에서 Aspose.Cells.NET을 사용하여 Excel에서 취소선 텍스트를 적용하는 방법
 
 ## 소개
@@ -168,11 +161,3 @@ A: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 개발팀
 - **무료 체험**: Aspose.Cells의 무료 체험판을 사용해 보세요. [여기](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 임시 면허 신청은 다음을 통해 신청하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 질문이 있으시면 다음으로 이동하세요. [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

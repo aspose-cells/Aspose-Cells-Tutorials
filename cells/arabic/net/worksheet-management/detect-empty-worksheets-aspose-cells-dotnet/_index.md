@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية اكتشاف أوراق العمل الفارغة في .NET باستخدام Aspose.Cells
 
 أهلاً بكم في دليلنا الشامل لاكتشاف أوراق العمل الفارغة باستخدام Aspose.Cells لـ .NET. تُعد هذه الوظيفة أساسية عند التعامل مع مصنفات كبيرة، إذ إن تحديد الأوراق غير المملوءة يوفر الوقت والموارد. في هذا البرنامج التعليمي، ستتعلم كيفية تحديد أوراق العمل الفارغة في مصنف بكفاءة باستخدام C#.
@@ -173,11 +166,3 @@ else
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

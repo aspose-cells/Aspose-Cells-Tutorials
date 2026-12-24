@@ -24,10 +24,6 @@ title: إضافة تعليق Excel – كيفية تعبئة قالب Excel با
 url: /ar/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليقات إلى Excel – دليل كامل لملء قالب Excel باستخدام C#
 
 هل احتجت يومًا إلى **add comment Excel** ملفات على الفور لكنك لم تكن متأكدًا من كيفية حقن نص مخصص في ورقة عمل مصممة مسبقًا؟ لست وحدك. في العديد من عمليات التقارير أو تدفقات عمل QA، الحل الأبسط هو إضافة تعليق إلى خلية دون فتح Excel يدويًا.  
@@ -214,8 +210,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 ما الخطوة التالية؟ جرّب ربط علامات متعددة — تعليقات، قيم خلايا، صور — في قالب واحد، أو دمج هذه العملية في خدمة خلفية تُنتج تقارير QA يومية. النمط قابل للتوسع، والمبادئ نفسها تنطبق مهما تعقّب المصنف.
 
 هل لديك سيناريو غير مغطى هنا؟ اترك تعليقًا، وسنستكشفه معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

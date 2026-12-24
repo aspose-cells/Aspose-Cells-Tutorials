@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή αξόνων και μονάδων γραφήματος
 
 ## Εισαγωγή
@@ -33,11 +27,3 @@
 Μάθετε πώς να χειρίζεστε αυτόματες μονάδες άξονα γραφήματος στο Excel σαν επαγγελματίας χρησιμοποιώντας το Aspose.Cells για .NET! Περιλαμβάνεται αναλυτικό σεμινάριο.
 ### [Ανάγνωση ετικετών αξόνων μετά τον υπολογισμό του γραφήματος](./read-axis-labels-after-calculating-chart/)
 Απελευθερώστε τις δυνατότητές σας με το Aspose.Cells για .NET. Μάθετε πώς να διαβάζετε εύκολα τις ετικέτες αξόνων γραφημάτων στον λεπτομερή οδηγό μας βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

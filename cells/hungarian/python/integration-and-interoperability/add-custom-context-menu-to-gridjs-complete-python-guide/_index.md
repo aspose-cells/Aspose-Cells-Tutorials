@@ -31,10 +31,6 @@ title: Egyéni helyi menü hozzáadása a GridJs-hez – Teljes Python útmutat�
 url: /hu/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni helyi menü hozzáadása a GridJs-hez – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **adj hozzá egyéni helyi menü** elemeket egy Excel munkafüzetet használó GridJs táblához? Nem vagy egyedül. Sok adat‑intenzív alkalmazásban szükség van a jobb‑klikk menüre, hogy a felhasználók megjelöljék a sorokat, jelöljék az elemeket felülvizsgáltként, vagy elindítsanak egy szerver‑oldali műveletet – anélkül, hogy elhagynák a rácsot.
@@ -289,7 +285,6 @@ def index():
 def command(name):
 ```
 
-
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -297,8 +292,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Egyéni tartalomtípus tulajdonságok hozzáadása Excel munkafüzetekhez az Aspose.Cells Java használatával](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Egyéni XML részek hozzáadása azonosítóval a munkafüzethez](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java egyéni betöltési szűrők Excel export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

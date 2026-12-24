@@ -19,10 +19,6 @@ title: 使用 C# 將帶格式的資料匯入 Excel
 url: /zh-hant/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 將資料匯入 Excel 並保留格式
 
 是否曾經需要 **匯入帶格式的資料** 到 Excel 活頁簿，卻只得到一張平淡無奇的工作表？你並不孤單。大多數開發者在發現預設的匯入會把他們在來源資料中辛苦設定的顏色與樣式全部剝除時，都會卡在這裡。
@@ -287,8 +283,3 @@ class Program
 ## 結論
 
 現在你已掌握一套穩固、完整的方式，能在 **匯入資料並保留格式** 時，同時完成 DataTable 到 Excel 的轉換，讓報表即時具備視覺辨識度，提升使用者的閱讀效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

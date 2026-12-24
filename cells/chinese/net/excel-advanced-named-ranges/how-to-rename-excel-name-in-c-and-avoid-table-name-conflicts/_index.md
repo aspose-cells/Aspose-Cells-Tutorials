@@ -49,10 +49,6 @@ title: 如何在 C# 中重命名 Excel 名称并避免表名冲突
 url: /zh/net/excel-advanced-named-ranges/how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中重命名 Excel 名称并避免表名称冲突
 
 如果您需要 **how to rename excel name** 而不触发错误，本指南将向您展示具体步骤。您将了解为何表名称会与工作簿级别的名称冲突，以及在 **create excel workbook c#** 程序中如何安全地重命名。
@@ -298,8 +294,3 @@ namespace ExcelRenameDemo
 - [为 Excel 表格分配名称并避免命名冲突](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
 - [如何使用 C# 重命名 Excel 表格 – 步骤指南](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [在 C# 中创建 Excel 工作簿 – 添加命名范围并设置表格名称](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

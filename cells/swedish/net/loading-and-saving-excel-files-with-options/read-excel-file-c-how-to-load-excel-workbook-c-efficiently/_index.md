@@ -47,10 +47,6 @@ title: Läs Excel-fil C# – Så laddar du Excel-arbetsbok C# effektivt
 url: /sv/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs Excel-fil C# – Komplett guide för att ladda en Excel-arbetsbok
 
 Har du någonsin undrat hur man **läser Excel-fil C#** utan att kämpa med COM-interoperabilitet eller krångliga CSV‑trick? Du är inte ensam. I många projekt—oavsett om det är en finansiell rapportgenerator eller ett datamigrationsverktyg—behöver du **ladda Excel-arbetsbok C#** snabbt, säkert och med fullständig noggrannhet.  
@@ -282,8 +278,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Effektiv hantering av Excel‑filer: Ladda filer utan diagram med Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Hur man laddar en Excel‑arbetsbok & ställer in utskriftsstorlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Định dạng có điều kiện trong Excel bằng Aspose.Cells .NET
 ## Giới thiệu
 Bạn có muốn làm nổi bật trực quan các điểm dữ liệu quan trọng trong bảng tính Excel của mình bằng C# không? Hướng dẫn toàn diện này sẽ chỉ cho bạn cách áp dụng định dạng có điều kiện động một cách dễ dàng với Aspose.Cells cho .NET. Bằng cách tận dụng các khả năng mạnh mẽ của nó, bạn có thể triển khai các định dạng tùy chỉnh giúp nâng cao cả khả năng phân tích và trình bày dữ liệu.
@@ -156,11 +149,3 @@ Ghé thăm [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác toàn bộ tiềm năng của Aspose.Cells cho .NET trong các dự án Excel của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Spaltenhintergrund in Excel mit C# festlegen – Komplettanleitung
 url: /de/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spaltenhintergrund in Excel mit C# festlegen – Vollständige Anleitung
 
 Haben Sie jemals **set column background** in einem Excel-Arbeitsblatt aus C# setzen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie zum ersten Mal versuchen, Tabellenkalkulationen programmgesteuert zu formatieren. Die gute Nachricht? Mit nur wenigen Codezeilen können Sie **style specific column**, die **background color excel column** ändern und sogar **import datatable excel** in einem reibungslosen Vorgang.
@@ -274,8 +270,3 @@ Passen Sie die Farben nach Belieben an, erweitern Sie das Stil‑Array oder bind
 - [Wie man die Excel-Spaltenbreite in Pixeln mit Aspose.Cells .NET festlegt | Leitfaden für Entwickler](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Wie man die Spaltenbreite in Excel mit Aspose.Cells für .NET festlegt – Eine vollständige Anleitung](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Excel-Spaltenbreiten in Pixeln mit Aspose.Cells für .NET festlegen | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar advertencia de ordenamiento al ordenar datos en Excel
 
 ## Introducción
@@ -153,11 +147,3 @@ Puede ordenar varios tipos de datos, incluidos números, fechas y texto, utiliza
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?  
 Puede obtener ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

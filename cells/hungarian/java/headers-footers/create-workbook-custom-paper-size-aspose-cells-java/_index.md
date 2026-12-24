@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhat létre munkafüzetet és állíthat be egyéni papírméretet az Aspose.Cells for Java használatával?
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Az Aspose.Cells funkcióinak további felfedezéséhez tekintse meg a következ�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Merülj el az Aspose.Cells Java-ban, és emeld Excel automatizálási projektjeidet még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la convalida dei dati Excel in Java utilizzando Aspose.Cells
 
 ## Introduzione
@@ -195,11 +188,3 @@ A5: Usa distinti `Validation` oggetti con messaggi personalizzati adattati a reg
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sentiti libero di esplorare queste risorse e di iniziare subito a usare Aspose.Cells per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

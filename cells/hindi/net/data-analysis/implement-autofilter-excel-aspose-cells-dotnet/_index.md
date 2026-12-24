@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में ऑटोफ़िल्टर कैसे लागू करें
 
 ## परिचय
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "/outSourceSampleCountryNames.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन अवधारणाओं के साथ प्रयोग करें और अपनी परियोजनाओं में .NET के लिए Aspose.Cells की पूरी क्षमता का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

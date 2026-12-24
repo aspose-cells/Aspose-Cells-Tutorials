@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट सुरक्षा
 
 ## परिचय
@@ -78,11 +72,3 @@ Aspose.Cells का उपयोग करके .NET में Excel शीट 
 इस चरण-दर-चरण ट्यूटोरियल में .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिका को सुरक्षित करते समय लेखक को निर्दिष्ट करना सीखें।
 ### [Aspose.Cells का उपयोग करके C# में Excel हेडर पंक्ति को लॉक करें](./how-to-lock-excel-header-row-with-aspose-cells-in-c/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel शीट की हेडर पंक्ति को सुरक्षित करने का सरल तरीका सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

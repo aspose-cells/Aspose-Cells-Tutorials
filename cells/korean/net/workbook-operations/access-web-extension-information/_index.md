@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel 웹 확장 정보에 액세스
 
 ## 소개
@@ -102,11 +96,3 @@ Aspose.Cells는 Microsoft Excel이 없어도 Excel 파일을 조작할 수 있�
 당신은 탐험할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 가이드와 리소스를 확인하세요.
 ### Aspose.Cells에 대한 무료 체험판이 있나요?
 네! 무료 체험판을 받으실 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση εγγραφών προσωρινής αποθήκευσης Pivot κατά τη φόρτωση αρχείου Excel στο .NET
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("ParsingPivotCachedRecordsWhileLoadingExcelFile executed succe
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, μπορείτε να επισκεφθείτε το φόρουμ Aspose για βοήθεια [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

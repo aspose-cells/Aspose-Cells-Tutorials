@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het maken en manipuleren van werkboeken onder de knie krijgen met Aspose.Cells .NET
 
 Beheer Excel-werkmappen efficiënt binnen .NET-toepassingen met de krachtige Aspose.Cells-bibliotheek. Deze gedetailleerde handleiding begeleidt u bij het maken van een nieuwe werkmap, het openen van werkbladen, het toevoegen van gegevens aan cellen, het invoegen van afbeeldingen met celverwijzingen en het naadloos opslaan van uw werk.
@@ -168,11 +161,3 @@ Ontdek meer met behulp van deze bronnen:
 - **Gratis proefversie en licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Klaar om je .NET-applicaties naar een hoger niveau te tillen met Excel-automatisering? Begin vandaag nog met experimenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

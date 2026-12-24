@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar hojas de trabajo entre dos libros de trabajo usando Aspose.Cells
 
 ## Introducción
@@ -92,11 +86,3 @@ Sí, puede copiar una hoja de cálculo a un libro existente especificando el ín
 ¡Por supuesto! Después de copiar, usa `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` para cambiar el nombre de la hoja de trabajo.
 ### ¿Necesito una licencia para utilizar Aspose.Cells?  
 Puedes probar Aspose.Cells con un [licencia temporal gratuita](https://purchase.aspose.com/temporary-license/) o compre una licencia completa para acceso sin restricciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

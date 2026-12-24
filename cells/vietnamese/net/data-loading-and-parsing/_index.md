@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải và phân tích tệp
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Hướng dẫn chi tiết cách chuyển đổi dữ liệu JSON thành tệp Ex
 Hướng dẫn chi tiết cách tạo workbook Excel bằng C# và đọc giá trị ngày từ các ô, kèm ví dụ mã nguồn.
 ### [Phân tích ngày theo thời đại Nhật Bản trong C# – Hướng dẫn đầy đủ](./parse-japanese-era-date-in-c-complete-guide/)
 Tìm hiểu cách phân tích ngày theo thời đại Nhật Bản trong C# bằng Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

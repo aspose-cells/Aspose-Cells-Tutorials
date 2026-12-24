@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้งานไฟล์ Excel ใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ Aspose.Cells สำหรับ Java มีความหลากหลาย�
 - **เอกสารประกอบ:** สำรวจข้อมูลอ้างอิง API โดยละเอียดได้ที่ [เอกสาร Java ของ Aspose.Cells](https://reference-aspose.com/cells/java/).
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดของ Aspose.Cells สำหรับ Java จาก [หน้าเผยแพร่](https://releases-aspose.com/cells/java/).
 - **การซื้อและการออกใบอนุญาต:** สำหรับการสอบถามเกี่ยวกับการซื้อหรือการอนุญาตใช้งาน โปรดไปที่ [หน้าการซื้อ](https://purchase.aspose.com/buy) และ [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

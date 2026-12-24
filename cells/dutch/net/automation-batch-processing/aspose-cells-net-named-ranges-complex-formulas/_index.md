@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische Excel-werkmappen maken met Aspose.Cells .NET: benoemde bereiken en complexe formules
 
 ## Invoering
@@ -170,11 +163,3 @@ De volgende stappen zijn het verkennen van verdere functies van Aspose.Cells, zo
 - **Ondersteuningsforum:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je begrip en implementatie van Aspose.Cells voor .NET in je projecten te verdiepen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

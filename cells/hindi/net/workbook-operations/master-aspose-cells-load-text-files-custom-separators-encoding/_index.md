@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके कस्टम सेपरेटर के साथ टेक्स्ट फ़ाइलें लोड करें: एक व्यापक गाइड
 
 ## परिचय
@@ -173,12 +166,3 @@ Aspose.Cells for .NET में कस्टम सेपरेटर और ए
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें, और अपने अनुप्रयोगों में कुशल टेक्स्ट फ़ाइल हैंडलिंग की क्षमता को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

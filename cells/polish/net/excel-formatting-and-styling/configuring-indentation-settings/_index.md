@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurowanie ustawień wcięć w programie Excel
 
 ## Wstęp
@@ -109,11 +103,3 @@ Darmową wersję próbną można pobrać ze strony [Strona Aspose](https://relea
 Aspose.Cells obsługuje wiele formatów programu Excel, w tym starsze wersje, takie jak Excel 97-2003.
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Można znaleźć obszerną dokumentację na temat [Strona referencyjna Aspose'a](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

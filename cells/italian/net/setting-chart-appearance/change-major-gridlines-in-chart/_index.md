@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia le linee principali della griglia nel grafico
 
 ## Introduzione
@@ -199,11 +193,3 @@ Aspose.Cells supporta numerosi formati di file, tra cui XLSX, XLS, CSV e altri.
 
 ### Dove posso trovare la documentazione per Aspose.Cells?  
 È possibile fare riferimento alla documentazione dettagliata all'indirizzo [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: C#'de Tabloyu CSV'ye Aktarma – Tam Programlama Rehberi
 url: /tr/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Tabloyu CSV’ye Aktarma – Tam Programlama Rehberi
 
 Hiç **export table to CSV** yapmanız gerekti, ancak varsayılan çıktı yeterli gelmedi mi? Belki bir para birimi simgesi eklemek, ayırıcıları değiştirmek ya da belirli sütunları atlamak istediniz. Bu öğreticide, güçlü `TableExportOptions` sınıfını ve özel bir *cell export handler*'ı kullanarak **export table to CSV** işlemini tam olarak nasıl yapacağınızı göstereceğiz—harici betiklere gerek yok.
@@ -295,8 +291,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [CSV'yi Yükle & Aspose.Cells for .NET Kullanarak JSON'a Dışa Aktar: Kapsamlı Rehber](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Excel CSV Boş Satırları Dışa Aktar Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Excel CSV Boş Satırları Dışa Aktar Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

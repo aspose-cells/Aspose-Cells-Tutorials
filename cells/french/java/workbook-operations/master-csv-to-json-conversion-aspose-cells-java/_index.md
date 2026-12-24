@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Conversion efficace de fichiers CSV en JSON avec Aspose.Cells Java
 
 ## Introduction
@@ -177,11 +170,3 @@ N'hésitez pas à expérimenter et à élargir cette base pour répondre à vos 
 - [Accès d'essai gratuit](https://releases.aspose.com/cells/java/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

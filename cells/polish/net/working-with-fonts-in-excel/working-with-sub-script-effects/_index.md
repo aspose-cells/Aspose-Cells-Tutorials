@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z efektami skryptów podrzędnych w programie Excel
 
 ## Wstęp
@@ -108,11 +102,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale do dłuższego użytkowan
 Pomoc i pytania można uzyskać na stronie [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?
 O licencję tymczasową możesz się ubiegać za pośrednictwem [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

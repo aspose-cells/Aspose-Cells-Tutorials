@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เข้าถึงช่วงการแสดงผลสูงสุดในเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells Java
 ## การแนะนำ
 การนำทางเวิร์กบุ๊ก Excel ขนาดใหญ่นั้นอาจเป็นเรื่องน่ากังวล โดยเฉพาะอย่างยิ่งเมื่อจำเป็นต้องระบุช่วงการแสดงผลสูงสุดของเวิร์กชีต บทช่วยสอนนี้ใช้ประโยชน์จาก Aspose.Cells สำหรับ Java เพื่อเข้าถึงและทำความเข้าใจประเด็นสำคัญนี้ได้อย่างมีประสิทธิภาพ
@@ -118,11 +111,3 @@ System.out.println("Maximum Display Range: " + range.getRefersTo());
 - **ทดลองใช้งานฟรี:** [ดาวน์โหลดทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

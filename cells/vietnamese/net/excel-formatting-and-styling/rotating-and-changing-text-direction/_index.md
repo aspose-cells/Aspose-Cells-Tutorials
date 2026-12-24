@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay và thay đổi hướng văn bản trong Excel
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Aspose.Cells hỗ trợ nhiều định dạng như XLSX, CSV và PDF.
 Chỉ cần thêm thư viện Aspose.Cells vào dự án của bạn.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?  
 Bạn có thể kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

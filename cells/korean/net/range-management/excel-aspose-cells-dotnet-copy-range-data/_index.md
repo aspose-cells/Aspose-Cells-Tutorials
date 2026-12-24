@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 데이터 복사: 단계별 가이드
 
 ## 소개
@@ -201,12 +194,3 @@ A5: 효율적인 메모리 관리 방식을 사용하고 가능하면 더 작은
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 더 많은 정보를 탐색하고 오늘 Aspose.Cells .NET을 구현하여 Excel 데이터 조작 기능을 향상시켜 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

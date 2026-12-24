@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniky maskování dat
-
 
 ## Zavedení
 
@@ -131,11 +124,3 @@ Vliv maskování dat na výkon do značné míry závisí na složitosti vaší 
 ### Jak se mohu dozvědět více o osvědčených postupech maskování dat?
 
 Chcete-li prozkoumat osvědčené postupy pro maskování dat a zabezpečení dat, zvažte nahlédnutí do pokynů specifických pro dané odvětví a konzultaci s odborníky na zabezpečení dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

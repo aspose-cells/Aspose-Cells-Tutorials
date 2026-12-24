@@ -49,10 +49,6 @@ url: /th/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงไฮเปอร์ลิงก์จาก Excel – การจัดการขั้นสูง
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน, **วิธีดึงไฮเปอร์ลิงก์จาก Excel** อย่างรวดเร็วและเชื่อถือได้เป็นความต้องการหลักสำหรับผู้ที่ทำอัตโนมัติการรายงาน Excel ไม่ว่าคุณจะสร้างแดชบอร์ดการเงิน, เครื่องมือการย้ายข้อมูล, หรือบริการการสร้างเอกสาร, การจัดการเวิร์กบุ๊กที่เต็มไปด้วยไฮเปอร์ลิงก์อาจเป็นความท้าทายทั่วไป ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีโหลดเวิร์กบุ๊ก Excel, เข้าถึงแผ่นงานของมัน, และ **ดึงไฮเปอร์ลิงก์จาก Excel** ด้วย Aspose.Cells for Java. เมื่อจบคุณจะพร้อมผสานการประมวลผลไฮเปอร์ลิงก์เข้าสู่แอปพลิเคชันของคุณเองและแม้กระทั่ง **ประมวลผลไฟล์ Excel เป็นชุด** สำหรับสถานการณ์ขนาดใหญ่
@@ -262,10 +258,3 @@ A: ใช้ `Workbook` ตัวเดียวซ้ำเมื่อเป�
 - [วิธีเพิ่มไฮเปอร์ลิงก์ใน Excel ด้วย Aspose.Cells for Java – คู่มือขั้นตอน](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [จัดการไฟล์ Excel ขนาดใหญ่: ควบคุมไฮเปอร์ลิงก์ผ่าน Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [วิธีค้นหาไฮเปอร์ลิงก์ภายนอกที่ซ่อนอยู่ในเวิร์กบุ๊ก Excel ด้วย Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

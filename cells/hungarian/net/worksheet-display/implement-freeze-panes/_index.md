@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ablaktáblák rögzítésének megvalósítása a munkalapon
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Feltétlenül! Csak hívd fel a `FreezePanes` metódust új paraméterekkel a be
 Igen, a kifagyasztott ablaktáblák a legtöbb, az Aspose.Cells által támogatott Excel formátumban (pl. XLS, XLSX) megmaradnak.
 ### Fel tudom oldani az ablaktáblák fagyasztását?
 A kimerevített ablaktáblák eltávolításához egyszerűen hívja a következőt: `UnfreezePanes()` a munkalapon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

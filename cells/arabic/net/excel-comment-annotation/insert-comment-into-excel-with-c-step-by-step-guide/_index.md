@@ -75,10 +75,6 @@ title: إدراج تعليق في Excel باستخدام C# – دليل خطو�
 url: /ar/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج تعليق في Excel باستخدام C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **insert comment into Excel** من تطبيق C#، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. باستخدام قالب دفتر عمل قابل لإعادة الاستخدام يمكنك **populate Excel template** الخلايا، إضافة تعليق باستخدام علامة ذكية، وأخيرًا **save Excel file C#**‑style دون تحرير يدوي.
@@ -300,8 +296,3 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 - [إضافة تعليق إلى Excel – كيفية تعبئة قالب Excel باستخدام العلامات الذكية في](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [كيفية إدراج صور في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [كيفية إدراج صورة مرتبطة في Excel باستخدام Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

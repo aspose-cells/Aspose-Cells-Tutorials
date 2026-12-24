@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını 2007 xlsb Formatında Kaydet
 
 ## giriiş
@@ -75,11 +69,3 @@ Xls formatı daha eskidir ve ikili dosya yapısına dayanır, xlsb ise ikili dep
 Lisansı doğrudan şu adresten satın alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
 ### Aspose.Cells sorunlarıyla ilgili desteği nasıl alabilirim?
 Herhangi bir sorunla karşılaşırsanız veya sorularınız varsa, lütfen şu adresi ziyaret edin: [destek forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

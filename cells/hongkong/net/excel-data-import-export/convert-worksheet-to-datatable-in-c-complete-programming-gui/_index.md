@@ -28,10 +28,6 @@ title: 將工作表轉換為 C# 中的 DataTable – 完整程式設計指南
 url: /zh-hant/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Worksheet to DataTable in C# – Complete Programming Guide
 
 Ever needed to **convert worksheet to DataTable** but weren’t sure which API to call? You’re not the only one—many developers hit this roadblock when automating reports or feeding Excel data into a database. The good news? With a handful of lines of C# you can read an Excel file into a `DataTable` and be ready to run LINQ queries, bulk inserts, or whatever comes next.
@@ -225,17 +221,10 @@ What’s next? Try feeding the resulting `DataTable` into Entity Framework’s `
 
 Got questions or a tricky Excel file you can’t crack? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

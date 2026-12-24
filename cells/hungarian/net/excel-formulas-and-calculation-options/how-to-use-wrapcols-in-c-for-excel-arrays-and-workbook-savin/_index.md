@@ -50,10 +50,6 @@ title: Hogyan használjuk a WRAPCOLS-t C#-ban Excel tömbökhöz és munkafüzet
 url: /hu/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS függvényt C#‑ban – képletek hozzáadása, számítás kényszerítése és Excel mentése
 
 Ha **hogyan használjuk a WRAPCOLS‑t** egy C# projektben, ez az útmutató pontosan ezt mutatja be, és hogy miért fontos. Emellett megtanulod, hogyan **kényszerítsd a képlet számítását**, **írj Excel fájlt C#‑ban**, és **mentsd el a munkafüzetet fájlba** az Aspose.Cells könyvtár segítségével.
@@ -241,8 +237,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Új munkafüzet létrehozása C#‑ban – képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Hogyan számítsuk ki a kotangenszt Excelben C#‑val – munkafüzet létrehozása, EXPAND használata,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Hogyan mentsünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 C# 中重新計算所有公式 – 刷新 Excel
 url: /zh-hant/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中重新計算所有公式 – 重新整理 Excel
 
 有沒有想過如何在不手動開啟 Excel 工作簿的情況下 **重新計算所有公式**？你並不是唯一有此需求的人——開發人員常常需要從程式碼中保持動態陣列和其他計算的即時更新。在本教學中，我們將一步步說明：載入 Excel 檔案、強制完整公式重新整理，然後再儲存或重新開啟工作簿。  
@@ -236,8 +232,3 @@ A1 after recalculation: 12345
 <img src="placeholder.png" alt="使用 C# 重新計算 Excel 工作簿的所有公式" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

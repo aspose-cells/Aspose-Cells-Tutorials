@@ -69,12 +69,6 @@ url: /id/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menganimasikan Chart di Java
 
 Membuat visualisasi yang menarik dapat mengubah spreadsheet statis menjadi cerita yang menarik. Dalam tutorial ini Anda akan belajar **cara menganimasikan chart** dengan Aspose.Cells for Java API, dan melihat secara tepat bagaimana **menambahkan animasi Excel chart** yang membuat data Anda hidup. Kami akan membimbing Anda melalui setiap langkah, mulai dari menyiapkan proyek hingga menyimpan workbook yang beranimasi, sehingga Anda dapat mengintegrasikan chart beranimasi ke dalam laporan, dasbor, atau presentasi dengan percaya diri.
@@ -186,17 +180,8 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu cara **menganimasikan char
 **Diuji Dengan:** Aspose.Cells for Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tambahkan Label Data ke Excel Chart dengan Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Buat Chart Dinamis dengan Smart Markers di Aspose.Cells for Java | Panduan Langkah-demi-Langkah](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Buat Chart Excel Dinamis dengan Aspose.Cells Java: Panduan Komprehensif untuk Pengembang](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

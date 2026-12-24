@@ -7,12 +7,6 @@ weight: 10
 url: /net/saving-files-in-different-formats/save-excel-file-in-97-2003-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel File in 97-2003 Format
 
 ## Introduction
@@ -81,11 +75,3 @@ Yes, you can try it out with a free trial available [here](https://releases.aspo
 You can save Excel files in various formats like XLS, XLSX, CSV, PDF, and more.
 ### Where can I get support for Aspose.Cells?
 Visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) for help.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

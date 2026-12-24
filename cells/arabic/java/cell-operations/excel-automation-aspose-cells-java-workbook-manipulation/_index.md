@@ -12,12 +12,6 @@ url: /ar/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العثور على خلية حسب القيمة في Excel باستخدام Aspose.Cells Java: إنشاء دفتر عمل وتلاعب متقدم بالخلايا
 
 ## المقدمة
@@ -256,11 +250,3 @@ Cell foundCell = worksheet.getCells().find(obj, null, options);
 **آخر تحديث:** 2026-03-20  
 **تم الاختبار مع:** Aspose.Cells 25.3 (Java)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में टेक्स्ट बॉक्स कैसे जोड़ें और एक्सेस करें
 
 ## परिचय
@@ -193,11 +186,3 @@ public static void AccessNamedTextBox()
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड के साथ, आप .NET के लिए Aspose.Cells का उपयोग करके अपनी Excel कार्यपुस्तिकाओं में टेक्स्ट बॉक्स जोड़ना और प्रबंधित करना शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

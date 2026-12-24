@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มตัวแบ่งส่วนลงในตาราง Excel โดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 ปรับปรุงรายงาน Excel ของคุณโดยเพิ่มตัวกรองข้อมูลแบบไดนามิกโดยใช้ตัวแบ่งส่วน คู่มือที่ครอบคลุมนี้จะแสดงวิธีการเพิ่มตัวแบ่งส่วนลงในตาราง Excel ด้วยโปรแกรมด้วย **Aspose.Cells สำหรับ .NET**การเปลี่ยนแผ่นงานคงที่เป็นแดชบอร์ดแบบโต้ตอบ
@@ -140,11 +133,3 @@ license.SetLicense("Aspose.Total.NET.lic");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

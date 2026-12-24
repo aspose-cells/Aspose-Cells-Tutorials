@@ -44,10 +44,6 @@ title: Cách Đánh Giá Công Thức Với Smart Markers – Hướng Dẫn To�
 url: /vi/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đánh Giá Công Thức Với Smart Markers – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách đánh giá công thức** trong một mẫu Excel mà không cần mở file thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, chúng ta cần bảng tính tính toán số liệu ngay lập tức, và cách dễ nhất là để Aspose.Cells thực hiện phép tính thông qua smart markers.  
@@ -202,8 +198,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Triển Khai Aspose.Cells Smart Markers trong C# cho Báo Cáo Excel Động](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Sử Dụng Công Thức Động trong Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Đánh Giá IsBlank với Smart Markers trong Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

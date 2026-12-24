@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý phạm vi với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -164,11 +157,3 @@ Quản lý những gì người dùng có thể thấy:
 - **Cho phép chỉnh sửa phạm vi**: Xác định các khu vực có thể chỉnh sửa cụ thể trong các bảng tính được bảo vệ
 
 Bằng cách thành thạo các kỹ thuật quản lý phạm vi nâng cao này, bạn có thể tạo ra các giải pháp tự động hóa Excel hiệu quả hơn, hoạt động với các nhóm dữ liệu logic thay vì các ô riêng lẻ, giúp giảm độ phức tạp của mã và cải thiện hiệu suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

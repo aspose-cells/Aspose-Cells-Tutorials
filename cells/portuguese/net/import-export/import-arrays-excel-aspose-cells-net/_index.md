@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como importar matrizes para o Excel usando Aspose.Cells para .NET: um guia passo a passo
 
 Cansado de inserir dados manualmente em suas planilhas do Excel? Automatizar essa tarefa pode economizar tempo e reduzir erros. Este guia mostrará como usar o Aspose.Cells para .NET para importar matrizes diretamente para arquivos do Excel.
@@ -180,12 +173,3 @@ Você aprendeu a automatizar a entrada de dados no Excel usando o Aspose.Cells p
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Com este guia completo, você agora está preparado para aproveitar o Aspose.Cells para .NET em seus projetos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#-ban – Egyedi tulajdonság hozzáadá
 url: /hu/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C# – Egyéni tulajdonság hozzáadása és XLSB mentése
 
 Szükséged van **Excel munkafüzet C#‑ban** létrehozására és egyedi metaadatok beágyazására? Ebben az útmutatóban végigvezetünk a saját tulajdonság hozzáadásán, **a munkafüzet XLSB‑ként mentésén**, és később **az egyéni tulajdonság értékének lekérdezésén** – mindezt tömör, azonnal futtatható kóddal.
@@ -198,8 +194,3 @@ Most már tudod, hogyan **hozz létre Excel munkafüzetet C#‑ban**, ágyazz be
 Nyugodtan módosítsd a példát, cseréld le a numerikus azonosítót GUID‑ra, vagy kísérletezz különböző fájlformátumokkal. Az API egyszerű; a valódi erő abból származik, hogyan használod a rejtett metaadatokat az üzleti logikádban.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

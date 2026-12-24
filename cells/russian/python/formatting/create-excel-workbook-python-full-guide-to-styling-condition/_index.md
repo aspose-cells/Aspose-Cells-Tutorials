@@ -56,10 +56,6 @@ title: Создание рабочей книги Excel на Python – Полн
 url: /ru/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook Python – Полное руководство по стилизации и условному форматированию
 
 Когда‑нибудь задавались вопросом, как **create Excel workbook Python** с нуля без открытия Excel? Вы не одиноки. Многие разработчики нуждаются в генерации отчетов, панелей мониторинга или даже простых журналов данных «на лету», и выполнение этого программно экономит часы ручной работы.
@@ -290,8 +286,6 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 
 Ниже представлен **полный** скрипт, который вы можете поместить в файл `create_excel.py` и сразу запустить.
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -299,8 +293,3 @@ def apply_custom_style(cell, font_name="Calibri", font_size=11, bold=False):
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

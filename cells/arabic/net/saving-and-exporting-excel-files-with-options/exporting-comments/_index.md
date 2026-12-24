@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير التعليقات أثناء حفظ ملف Excel بصيغة HTML
 
 ## مقدمة
@@ -87,11 +81,3 @@ ExportCommentsWhileSavingExcelFileToHtml executed successfully.
 يتعامل Aspose.Cells تلقائيًا مع وضع التعليقات، مما يضمن ظهورها في المواقع المناسبة كما هو الحال في ملف Excel.
 ### هل Aspose.Cells متوافق مع كافة إصدارات Excel؟  
 نعم، تم تصميم Aspose.Cells للعمل مع جميع الإصدارات الرئيسية من Excel، مما يضمن التوافق مع ملفاتك، سواء كانت بتنسيق XLS أو XLSX أو تنسيقات Excel الأخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

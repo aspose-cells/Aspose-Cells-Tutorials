@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Définir la taille de police dans Excel avec Aspose.Cells Java : guide complet
 
 ## Introduction
@@ -189,12 +182,3 @@ Prêt à améliorer vos compétences ? Essayez d'intégrer ces solutions à vos
 - **Télécharger:** Accédez à la dernière version d'Aspose.Cells pour Java depuis le [page de sortie](https://releases.aspose.com/cells/java/).
 - **Achat:** Achetez une licence directement auprès du [page d'achat](https://purchase.aspose.com/buy) si vous avez besoin d'un accès complet.
 - **Essai gratuit :** Commencez avec un essai gratuit en téléchargeant
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie Excel Slicer-Elemente mit Aspose.Cells für .NET
 
 ## Einführung
@@ -204,12 +197,3 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden oder tiefer in seine Fähi
 - **Kostenlose Testversion**Testen Sie die Funktionen mit einer kostenlosen Testversion, indem Sie sie herunterladen von [Aspose Downloads](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz zur Evaluierung an unter [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Greifen Sie über das Aspose-Forum auf Support zu oder wenden Sie sich an den Kundendienst.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

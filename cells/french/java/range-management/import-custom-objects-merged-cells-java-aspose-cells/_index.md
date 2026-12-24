@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importation d'objets personnalisés dans des cellules Excel fusionnées avec Aspose.Cells pour Java
 ## Introduction
 Avez-vous déjà rencontré le défi d'importer efficacement des données dans des fichiers Excel, notamment avec des cellules fusionnées ? Cette tâche peut s'avérer complexe sans les outils appropriés. Heureusement, avec Aspose.Cells pour Java, vous pouvez simplifier ce processus sans effort. Ce guide complet vous guide dans l'importation d'objets personnalisés dans des zones fusionnées de feuilles Excel à l'aide d'Aspose.Cells. En maîtrisant cette fonctionnalité, vous améliorerez vos capacités de traitement des données dans les applications Java.
@@ -164,12 +157,3 @@ Prêt à aller plus loin ? Essayez d'appliquer ces techniques à vos projets !
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 Maintenant que vous êtes équipé des connaissances et des outils, plongez dans vos projets et voyez comment Aspose.Cells peut transformer vos capacités de gestion des données !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

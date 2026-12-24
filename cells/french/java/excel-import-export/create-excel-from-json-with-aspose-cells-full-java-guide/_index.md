@@ -37,10 +37,6 @@ title: Créer un fichier Excel à partir de JSON avec Aspose Cells – Guide com
 url: /fr/java/excel-import-export/create-excel-from-json-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer Excel à partir de JSON – Guide complet Java
 
 Vous avez déjà eu besoin de **créer Excel à partir de JSON** mais vous n'étiez pas sûr de la bibliothèque qui garderait le code propre et la sortie fiable ? Vous n'êtes pas seul. Dans de nombreux projets d'entreprise, nous recevons un flux de charges utiles JSON — pensez aux réponses d'API, aux vidages de configuration ou aux données générées par les utilisateurs — qui doivent être placées dans une feuille de calcul XLSX bien ordonnée pour le reporting ou le traitement en aval.  
@@ -263,8 +259,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

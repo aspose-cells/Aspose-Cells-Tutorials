@@ -7,14 +7,7 @@ weight: 17
 url: /java/excel-data-security/data-validation-for-security/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Validation for Security
-
 
 ## Introduction
 
@@ -154,11 +147,3 @@ Yes, you can create custom data validation rules using Aspose.Cells for Java.
 ### What are some advanced data validation techniques?
 
 Advanced techniques include cascading drop-down lists and using formulas for validation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

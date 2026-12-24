@@ -23,10 +23,6 @@ title: Jak tworzyć arkusze kalkulacyjne – Przewodnik krok po kroku po dynamic
 url: /pl/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć arkusze – Kompletny tutorial C#
 
 Zastanawiałeś się kiedyś **jak tworzyć arkusze** „w locie”, bez ręcznego otwierania Excela za każdym razem? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą **generować arkusze Excel** z źródeł danych i chcą, aby każdy arkusz miał znaczącą, dynamiczną nazwę. Dobra wiadomość? Dzięki Aspose.Cells możesz zautomatyzować cały proces, **przetworzyć arkusz główny** i w końcu **zapisać skoroszyt jako XLSX** w kilku linijkach kodu.
@@ -271,8 +267,3 @@ Każde z tych rozszerzeń opiera się na tym samym koncepcie **process master sh
 Omówiliśmy cały pipeline: od inicjalizacji skoroszytu, wstawienia smart‑markera, konfiguracji **dynamicznych nazw arkuszy**, przetworzenia arkusza głównego w celu **generowania arkuszy Excel**, aż po **zapis skoroszytu jako XLSX**. Przykład jest kompletny, gotowy do uruchomienia i demonstruje najlepsze praktyki pod kątem wydajności i utrzymania kodu.  
 
 Wypróbuj go, zmodyfikuj wzorzec nazewnictwa, podaj prawdziwe dane biznesowe i zobacz, jak Twoja automatyzacja Excela nabiera tempa. Jeśli napotkasz problemy, zostaw komentarz poniżej — powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

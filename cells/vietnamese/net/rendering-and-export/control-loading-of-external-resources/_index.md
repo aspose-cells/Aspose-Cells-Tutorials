@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát các tài nguyên bên ngoài trong Excel sang PDF trong Aspose.Cells
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Có! Bạn có thể dùng thử miễn phí bằng cách truy cập [Trang dùn
 Đối với bất kỳ thắc mắc nào liên quan đến hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Cells?  
 Bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

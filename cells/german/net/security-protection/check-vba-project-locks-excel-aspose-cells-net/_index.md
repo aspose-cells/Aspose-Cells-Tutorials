@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verwenden Sie Aspose.Cells für .NET zum Überprüfen von VBA-Projektsperren in Excel-Dateien
 
 ## Einführung
@@ -153,11 +146,3 @@ Für weitere Informationen:
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen, wenn Sie Ihre Reise mit Aspose.Cells für .NET beginnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

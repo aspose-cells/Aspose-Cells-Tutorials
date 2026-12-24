@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان حذف الصفوف في Excel باستخدام Aspose.Cells Java: دليل شامل
 
 ## مقدمة
@@ -180,11 +173,3 @@ dataDir + "DeleteMultipleRows_out.xls";
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يوفر هذا الدليل فهمًا شاملاً لكيفية حذف الصفوف في Excel باستخدام Aspose.Cells لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

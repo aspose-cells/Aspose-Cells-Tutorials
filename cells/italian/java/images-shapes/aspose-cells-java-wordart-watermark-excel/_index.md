@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere una filigrana WordArt a Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -235,11 +228,3 @@ Esplora ulteriori funzionalità di Aspose.Cells integrandolo con altri sistemi o
 - **Prova gratuita**: Ottieni una licenza di prova tramite [Prove gratuite di Aspose](https://releases.aspose.com/cells/java/).
 - **Licenza temporanea**: Richiedi l'accesso temporaneo tramite [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum di supporto**: Interagisci con la comunità su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

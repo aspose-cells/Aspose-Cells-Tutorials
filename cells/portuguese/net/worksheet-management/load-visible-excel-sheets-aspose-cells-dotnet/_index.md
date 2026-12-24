@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar apenas planilhas visíveis no Excel usando Aspose.Cells para .NET
 ## Introdução
 Lidar com grandes pastas de trabalho do Excel pode ser trabalhoso quando você não precisa de todos os dados. Carregar apenas planilhas visíveis melhora significativamente o desempenho e a eficiência. Este tutorial orienta você no uso **Aspose.Cells para .NET** para conseguir isso, uma biblioteca poderosa que permite interação perfeita com arquivos do Excel em ambientes .NET.
@@ -130,11 +123,3 @@ Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/t
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e formattare file Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -201,11 +194,3 @@ Pronti a iniziare? Immergetevi nel mondo dei file Excel gestiti programmaticamen
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Questa guida fornisce solide basi per creare e formattare file Excel utilizzando Aspose.Cells in .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

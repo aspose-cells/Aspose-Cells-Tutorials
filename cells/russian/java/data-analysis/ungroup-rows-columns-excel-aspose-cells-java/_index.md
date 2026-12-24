@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как разгруппировать строки и столбцы в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -166,12 +159,3 @@ workbook.save(outDir + "UngroupingColumns_out.xls"); // Для столбцов
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/java/)
 
 Не стесняйтесь обращаться к нам по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9) если у вас есть дополнительные вопросы или вам нужна помощь. Начните внедрять эти решения сегодня и оптимизируйте управление данными Excel с помощью Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

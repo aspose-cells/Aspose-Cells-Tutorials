@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记实现高效数据处理
 ## 介绍
 厌倦了手动、重复的 Excel 任务？使用 Aspose.Cells for .NET 简化您的工作流程。本指南将指导您如何使用智能标记设置和自动化工作簿，以节省时间并减少错误。
@@ -142,11 +135,3 @@ A4：参观 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮�
 - **免费试用**： [开始使用免费版本](https://releases.aspose.com/cells/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkbladvensters in Excel splitsen met Aspose.Cells .NET
 
 **Verbeter uw gegevensanalyse door werkbladvensters te splitsen met Aspose.Cells voor .NET**
@@ -181,11 +174,3 @@ Optimaliseer de prestaties door het aantal splitsingen te beperken en efficiënt
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells voor .NET en verander de manier waarop u met Excel-gegevens omgaat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

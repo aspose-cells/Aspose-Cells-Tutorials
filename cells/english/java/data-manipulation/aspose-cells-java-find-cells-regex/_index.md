@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Finding Cells Using Regular Expressions
 
 ### Introduction
@@ -164,11 +157,3 @@ Ready to take the next step? Try implementing these techniques in your projects!
 - **Free Trial:** Start your free trial by downloading from [Aspose Free Trials](https://releases.aspose.com/cells/java/).
 - **Temporary License:** Apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
 - **Support:** Join the Aspose community forum at [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

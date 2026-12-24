@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أمان Excel
 
 ## مقدمة
@@ -35,18 +29,9 @@
 
 في الختام، أيها الزملاء المتحمسون لبرنامج Excel، عالم Aspose.Cells لـ .NET مليء بالإمكانيات التي تنتظر اكتشافها. دروسنا التعليمية المُصممة بعناية هي مفتاحكم لإتقان هذه الأدوات. نتمنى لكم تجربة تعلم ممتعة، ولا تنسوا الاطلاع على الروابط لمزيد من التعليمات المفصلة!
 
-
 ## دروس تعليمية 
 | العنوان | الوصف |
 | --- | --- |
 | [إعدادات الحماية المتقدمة لورقة عمل Excel](./advanced-protection-settings-for-excel-worksheet/) أمّن بيانات Excel الخاصة بك بإعدادات حماية متقدمة باستخدام Aspose.Cells لـ .NET! تعلّم كيفية تنفيذ عناصر التحكم خطوة بخطوة في هذا البرنامج التعليمي الشامل. |  
 | [قفل الخلية في ورقة عمل Excel](./lock-cell-in-excel-worksheet/) تعلم كيفية قفل الخلايا في أوراق عمل Excel باستخدام Aspose.Cells لـ .NET. دليل تعليمي سهل خطوة بخطوة لإدارة البيانات بأمان.  
 | [تحديد المؤلف أثناء حماية مصنف Excel من الكتابة](./specify-author-while-write-protecting-excel-workbook/) |تعرف على كيفية حماية مصنف Excel الخاص بك أثناء تحديد المؤلف باستخدام Aspose.Cells لـ .NET في هذا الدليل خطوة بخطوة. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

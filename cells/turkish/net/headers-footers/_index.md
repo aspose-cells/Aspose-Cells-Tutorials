@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'de Excel Başlıkları ve Altbilgileri
 
 Profesyonel Excel belgeleri, sayfa düzeni ve yazdırma ayarlarına titizlikle dikkat edilmesini gerektirir. .NET için Aspose.Cells, belge sunumunu geliştiren başlıkları, alt bilgileri, kenar boşluklarını ve diğer sayfa kurulum seçeneklerini programatik olarak yapılandırmak için güçlü yetenekler sunar. Bu eğitimler, elektronik tablolarınızın ekranda veya basılı olarak görüntülendiğinde cilalı görünmesini sağlayan kapsamlı sayfa düzeni çözümlerini uygulamada size rehberlik eder.
@@ -19,7 +12,6 @@ Profesyonel Excel belgeleri, sayfa düzeni ve yazdırma ayarlarına titizlikle d
 Metin, resim ve dinamik alanlarla özel üstbilgiler ve altbilgiler oluşturma, en iyi içerik görüntüleme için sayfa kenar boşluklarını ayarlama, ilgili verilere odaklanmak için yazdırma alanlarını ayarlama, çeşitli çıktı gereksinimleri için kağıt boyutlarını yapılandırma ve mantıksal içerik ayrımı için sayfa sonlarını kontrol etme tekniklerini öğreneceksiniz. Bu sayfa düzeni özellikleri, farklı görüntüleme ortamlarında tutarlı bir görünüm sağlayan profesyonel raporlar, resmi belgeler ve yazdırılabilir elektronik tablolar oluşturmak için önemlidir.
 
 İster markalı başlıklarla kurumsal raporlar oluşturmanız, ister tutarlı sayfa düzenleriyle finansal tablolar hazırlamanız veya uygun yazdırma ayarlarıyla veri dışa aktarmanız gereksin, bu eğitimler Aspose.Cells for .NET ile Excel'in sayfa kurulumu yeteneklerinde programatik olarak ustalaşmak için gereken pratik rehberliği sağlar.
-
 
 ## Üstbilgiler ve Altbilgiler Eğitimleri
 
@@ -109,13 +101,3 @@ Aspose.Cells for .NET ile Excel dosyalarını yazdırırken iş adlarının nas�
 
 ### [Doğru Yazdırma İçin Aspose.Cells Kullanarak .NET Excel'de Kağıt Boyutu Nasıl Ayarlanır](./tutorial-set-paper-size-net-excel-aspose-cells)
 Aspose.Cells ile .NET Excel belgelerinde kağıt boyutu ayarlarının nasıl yapılacağını öğrenin ve A4 veya Letter gibi hassas baskı formatlarını garantileyin.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

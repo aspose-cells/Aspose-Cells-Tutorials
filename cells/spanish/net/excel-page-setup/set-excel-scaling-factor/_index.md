@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el factor de escala de Excel
 
 ## Introducción
@@ -134,11 +128,3 @@ La documentación se puede encontrar [aquí](https://reference.aspose.com/cells/
 
 ### ¿Cómo puedo obtener soporte técnico para Aspose.Cells?  
 Puede solicitar ayuda a través del [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

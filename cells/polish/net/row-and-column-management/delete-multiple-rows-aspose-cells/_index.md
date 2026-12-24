@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie wielu wierszy w Aspose.Cells .NET
 
 ## Wstęp
@@ -98,11 +92,3 @@ Tak, ale będziesz musiał je usunąć pojedynczo lub w wielu połączeniach `De
 Tak, potrzebujesz ważnej licencji do użytku komercyjnego. Możesz ją kupić lub wypróbować [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) jeśli oceniasz bibliotekę.
 ### Jak mogę cofnąć usunięcie, jeśli przypadkowo usunąłem niewłaściwe wiersze?  
 W Aspose.Cells nie ma wbudowanej funkcji cofania. Najlepiej jest zachować kopię zapasową oryginalnego pliku przed wprowadzeniem jakichkolwiek modyfikacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

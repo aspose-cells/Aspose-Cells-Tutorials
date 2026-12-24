@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη φύλλων εργασίας σε νέο αρχείο Excel χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "output.xls");
 Χρήση `worksheet.Name = "New Name";` για να δώσετε σε κάθε φύλλο εργασίας ένα προσαρμοσμένο όνομα.
 ### 5. Πού μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα;
 Για τυχόν προβλήματα, ελέγξτε το [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

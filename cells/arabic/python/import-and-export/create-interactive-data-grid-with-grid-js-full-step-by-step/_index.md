@@ -42,10 +42,6 @@ title: إنشاء شبكة بيانات تفاعلية باستخدام Grid.js 
 url: /ar/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شبكة بيانات تفاعلية باستخدام Grid.js – دليل خطوة بخطوة كامل
 
 هل تساءلت يوماً كيف **create interactive data grid** يسمح للمستخدمين بالترتيب، البحث، والتنقل بين الصفوف دون الحاجة إلى كتابة خلفية؟ لست وحدك. في العديد من لوحات التحكم، أكبر نقطة ألم هي تحويل تفريغ JSON ثابت إلى جدول أنيق وقابل للبحث—شيء يشبه جداول البيانات لكنه يعمل بالكامل في المتصفح.
@@ -271,7 +267,6 @@ fetch('grid_data.json')
 </html
 ```
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
@@ -279,8 +274,3 @@ fetch('grid_data.json')
 - [كيفية إنشاء قائمة تحقق من صحة البيانات في Excel باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells لـ .NET | دليل التحقق من صحة البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [إنشاء واستيراد بيانات XML إلى Excel باستخدام Aspose.Cells للغة Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

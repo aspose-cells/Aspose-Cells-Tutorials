@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Judul dan Sumbu Bagan di Excel Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, memvisualisasikan informasi secara efektif sangatlah penting di berbagai industri. Membuat bagan dinamis yang menyampaikan data penting dan meningkatkan pemahaman dapat menjadi hal yang sulit tanpa alat yang tepat. Panduan ini berfokus pada penggunaan Aspose.Cells for .NET untuk menyederhanakan proses ini dengan menambahkan dan menyesuaikan judul dan sumbu bagan di bagan Excel menggunakan C#. Dengan mengikuti tutorial ini, Anda akan mempelajari cara membuat bagan yang menarik secara visual yang mengomunikasikan wawasan data secara efektif.
@@ -172,12 +165,3 @@ Meskipun Aspose.Cells mendukung banyak seri, kinerjanya dapat bervariasi tergant
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan kemampuan Aspose.Cells untuk .NET, Anda dapat meningkatkan proyek visualisasi data Anda dan memastikannya informatif sekaligus menarik secara visual. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

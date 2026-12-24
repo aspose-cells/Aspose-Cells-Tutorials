@@ -33,10 +33,6 @@ title: Adicionar menu de contexto personalizado em Python – Guia completo
 url: /pt/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Menu de Contexto Personalizado em Python – Guia Completo
 
 Já se perguntou como **add custom context menu** itens em uma grade de planilha que você está servindo a partir do Python? Talvez você precise de um botão rápido “Mark as Reviewed” que aparece quando um usuário clica com o botão direito em uma célula, grava um valor na célula do Excel e, em seguida, salva a pasta de trabalho atualizada — tudo sem sair da interface web.  
@@ -263,8 +259,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preservar Prefixo de Aspas Simples do Valor da Célula ou Intervalo no Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

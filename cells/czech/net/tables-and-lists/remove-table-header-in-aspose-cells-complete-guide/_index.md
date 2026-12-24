@@ -24,10 +24,6 @@ title: odstranit záhlaví tabulky v Aspose.Cells – kompletní průvodce
 url: /cs/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # odstranění záhlaví tabulky v Aspose.Cells – Kompletní průvodce
 
 Potřebujete **odstranit záhlaví tabulky** v listu Excel pomocí Aspose.Cells? Nejste sami. Mnoho vývojářů narazí, když se snaží **jak odstranit řádky** z ListObject a skončí s `InvalidOperationException`.  
@@ -185,8 +181,3 @@ Probrali jsme vše, co potřebujete k **odstranění záhlaví tabulky** v Aspos
 Co dál? Zkuste kombinovat tyto techniky s automatizačními skripty **delete rows excel table**, které zpracovávají více listů, nebo prozkoumejte `ListObject.Clear()` pro jednorázové vymazání. Můžete se také podívat na **how to delete rows** na základě podmínky (např. smazat řádky, kde je hodnota ve sloupci null) – stejné principy platí.
 
 Máte na tento problém jiný úhel? Zanechte komentář a pojďme konverzaci dál. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 使用 Java 向 Excel 添加批注 – 完整分步指南
 url: /zh/java/comments-annotations/add-comment-to-excel-using-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 向 Excel 添加批注 – 完整分步指南
 
 是否曾经需要在 Java 应用程序中 **向 Excel 添加批注**，但不知从何入手？你并非唯一的困惑——开发者经常问：“如何在不手动打开文件的情况下以编程方式插入批注？”好消息是，使用 Aspose.Cells 只需几行代码即可实现。
@@ -222,8 +218,3 @@ public class AddCommentExample {
 - [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose Cells Java 向 Excel 批注添加图片](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose Cells Java 向 Excel 批注添加图片](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

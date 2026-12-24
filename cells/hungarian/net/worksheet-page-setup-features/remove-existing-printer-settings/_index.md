@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meglévő nyomtatóbeállítások eltávolítása a munkalapokról
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Igen! Ahogy az oktatóanyagban is bemutattuk, az egyes munkalapokon végiglépke
 Nem, a nyomtatóbeállítások eltávolítása nem befolyásolja a munkalapokon található tényleges adatokat.
 ### Hol találok segítséget az Aspose.Cells-szel kapcsolatban?
 Közösségi támogatást és forrásokat találhatsz a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

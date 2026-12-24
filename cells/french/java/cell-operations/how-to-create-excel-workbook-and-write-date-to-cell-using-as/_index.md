@@ -37,10 +37,6 @@ title: Comment créer un classeur Excel et écrire une date dans une cellule en 
 url: /fr/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel et écrire une date dans une cellule avec Aspose.Cells en Java
 
 Si vous devez **créer un classeur Excel** de façon programmatique, ce tutoriel vous montre exactement comment faire. Vous verrez un exemple complet en Java qui analyse une date d’ère japonaise et écrit la valeur `DateTime` résultante dans une cellule de feuille de calcul. À la fin du guide, vous pourrez reproduire la solution dans n’importe quel projet Java utilisant Aspose.Cells.
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

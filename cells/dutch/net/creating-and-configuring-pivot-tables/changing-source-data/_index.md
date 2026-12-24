@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Brongegevens van draaitabel programmatisch wijzigen in .NET
 
 ## Invoering
@@ -113,11 +107,3 @@ Nee! Aspose.Cells is een zelfstandige bibliotheek, wat betekent dat u geen Micro
 Aspose.Cells biedt een gratis proefversie aan, maar voor volledige functionaliteit moet u een licentie aanschaffen. Meer informatie vindt u hier. [hier](https://purchase.aspose.com/buy).
 ### Waar kan ik meer voorbeelden en ondersteuning vinden?
 Voor meer voorbeelden en ondersteuning, bekijk de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en hun communityforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 建立智慧標記集合 – 完整 C# 指南
 url: /zh-hant/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立智慧標記集合 – 完整 C# 指南
 
 有沒有曾經需要在試算表中 **create smart marker collection**，卻不知道從哪裡開始？你並不孤單；許多開發者在第一次使用 Aspose.Cells 的 SmartMarkers 功能時，都會碰到同樣的障礙。好消息是？只要掌握了模式，整個流程其實相當簡單，我會一步一步帶你完成。
@@ -232,8 +228,3 @@ Workbook saved as Result.xlsx
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "建立智慧標記集合示意圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

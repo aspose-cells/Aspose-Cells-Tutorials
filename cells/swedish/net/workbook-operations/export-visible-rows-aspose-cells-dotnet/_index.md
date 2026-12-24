@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man exporterar synliga Excel-rader med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -151,11 +144,3 @@ Du har nu en gedigen förståelse för hur du använder Aspose.Cells för .NET f
 - **Gratis provperiod**Börja med en gratis provperiod [här](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Ansök om en för att testa avancerade funktioner utan begränsningar.
 - **Stöd**För eventuella frågor, kontakta det officiella supportforumet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να καταργήσετε την ομαδοποίηση γραμμών και στηλών στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -166,12 +159,3 @@ workbook.save(outDir + "UngroupingColumns_out.xls"); // Για στήλες
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/java/)
 
 Μη διστάσετε να επικοινωνήσετε μαζί μας στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) Εάν έχετε περαιτέρω ερωτήσεις ή χρειάζεστε βοήθεια, ξεκινήστε να εφαρμόζετε αυτές τις λύσεις σήμερα και βελτιστοποιήστε τη διαχείριση δεδομένων Excel με το Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

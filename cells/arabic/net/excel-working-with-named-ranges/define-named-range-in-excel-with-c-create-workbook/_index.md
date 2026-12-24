@@ -36,10 +36,6 @@ title: تعريف نطاق مسمى في Excel باستخدام C# – إنشا�
 url: /ar/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعريف نطاق مسمى في Excel باستخدام C# – إنشاء دفتر عمل
 
 إذا كنت بحاجة إلى **define named range in Excel** من كود C#، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك. سترى أيضًا كيفية **add a table to a worksheet**، وإنشاء دفتر العمل **programmatically**، وأخيرًا **save workbook to file** دون مغادرة بيئة التطوير المتكاملة.
@@ -224,8 +220,3 @@ class Program
 - [إنشاء نطاق مسمى للخلايا في Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [كيفية تنفيذ صيغ النطاق المسمى في .NET باستخدام Aspose.Cells لأتمتة Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [كيفية إنشاء نطاقات مسماة محلية لدفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

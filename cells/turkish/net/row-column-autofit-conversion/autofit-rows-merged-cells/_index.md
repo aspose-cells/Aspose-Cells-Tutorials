@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Birleştirilmiş Hücreler için Satırları Otomatik Olarak Sığdır Aspose.Cells .NET
 
 ## giriiş
@@ -146,11 +140,3 @@ NuGet'i Visual Studio'da şu komutla kolayca kurabilirsiniz: `Install-Package As
 Esas olarak .NET için tasarlanan Aspose.Cells, C# ve VB.NET gibi diğer .NET uyumlu dillerle de kullanılabilir.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Aspose forumunda yardım ve kaynaklar bulabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

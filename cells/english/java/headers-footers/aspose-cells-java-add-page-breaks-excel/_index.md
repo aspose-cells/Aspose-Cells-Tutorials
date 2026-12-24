@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Page Breaks in Excel Using Aspose.Cells for Java: A Comprehensive Guide
 
 In the realm of data management and reporting, presenting information clearly is key. Often, long spreadsheets can become unwieldy if not formatted properly. This tutorial addresses this challenge by demonstrating how to use Aspose.Cells for Java to add both horizontal and vertical page breaks in Excel files efficiently.
@@ -186,12 +179,3 @@ By mastering Aspose.Cells for Java's page break features, you can significantly 
 - [Support](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you're well on your way to leveraging the power of Aspose.Cells for Java in your Excel-related projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

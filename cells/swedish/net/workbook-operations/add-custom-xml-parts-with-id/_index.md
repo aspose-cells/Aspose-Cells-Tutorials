@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassade XML-delar med ID i arbetsboken
 
 ## Introduktion
@@ -113,12 +107,3 @@ Absolut! Du kan lägga till så många anpassade XML-delar som du behöver, och 
 Om du inte känner till ID:na kan du gå igenom dem `CustomXmlParts` samling för att se tillgängliga delar och deras ID:n, vilket gör det enklare att identifiera och komma åt dem.
 ### Var kan jag hitta fler resurser eller support för Aspose.Cells?  
 Du kan kolla in [dokumentation](https://reference.aspose.com/cells/net/) för detaljerad vägledning, eller besök [supportforum](https://forum.aspose.com/c/cells/9) för samhällshjälp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

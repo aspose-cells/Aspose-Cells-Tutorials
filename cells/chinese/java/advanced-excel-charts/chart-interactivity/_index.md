@@ -47,12 +47,6 @@ url: /zh/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 Excel 图表添加数据标签并更改图表类型 – Aspose.Cells Java
 
 交互式图表为您的 Excel 报告提供了新的洞察层次，**how to add tooltips** 使信息瞬间可读。在本教程中，您将学习如何**add data labels to Excel chart**、**change the chart type**，以及使用 Aspose.Cells 创建交互式 Java 解决方案。我们还将向您展示如何添加工具提示以及一个简单的下钻超链接，以便观众深入探索数据。
@@ -209,12 +203,3 @@ A: 访问 [Aspose.Cells Java API Reference](https://reference.aspose.com/cells/j
 - [如何使用 Aspose.Cells for Java 修改 Excel 图表和数据标签](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [使用 Aspose.Cells Java 提取 Excel 图表轴标签：完整指南](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [使用 Aspose.Cells for Java 在 Excel 中创建气泡图：分步指南](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

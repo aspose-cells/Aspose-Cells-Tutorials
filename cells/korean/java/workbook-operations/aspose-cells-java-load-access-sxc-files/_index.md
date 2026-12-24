@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 SXC 파일을 로드하고 액세스하는 방법: 포괄적인 가이드
 ## 소개
 OpenOffice Calc에 기본으로 내장된 SXC와 같은 레거시 스프레드시트 형식을 처리하는 것은 어려울 수 있습니다. Aspose.Cells for Java를 사용하면 Java의 강력한 기능을 활용하여 이러한 파일을 효율적으로 로드하고 조작할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 SXC 파일에서 데이터를 로드하고 액세스하는 방법을 단계별로 설명합니다.
@@ -138,11 +131,3 @@ Aspose.Cells는 매크로가 활성화된 파일을 읽을 수 있지만, 매크
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 이 포괄적인 가이드를 따라 하면 이제 Aspose.Cells for Java를 사용하여 SXC 파일을 효율적으로 작업할 준비가 되었습니다. 애플리케이션 개선을 원하는 개발자든 데이터 처리 작업을 간소화하려는 조직이든, Aspose.Cells는 이러한 목표를 원활하게 달성하는 데 필요한 도구를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

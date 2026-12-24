@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 선택한 문자 서식 지정
 
 ## 소개
@@ -96,11 +90,3 @@ Aspose.Cells는 Microsoft Excel이 없어도 Excel 파일을 만들고, 조작�
 당신은 확인할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 더 자세한 예제와 튜토리얼을 보려면 여기를 클릭하세요.
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?
 이를 통해 임시면허를 취득할 수 있습니다. [임시 라이센스 링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

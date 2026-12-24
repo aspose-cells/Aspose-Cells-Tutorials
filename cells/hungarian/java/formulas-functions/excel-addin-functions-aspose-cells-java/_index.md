@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel bővítményfüggvény-regisztráció elsajátítása Aspose.Cells Java-val
 
 ## Bevezetés
@@ -210,11 +203,3 @@ Fedezze fel az Aspose.Cells által kínált további funkciókat, vagy integrál
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdj neki az Aspose.Cells segítségével az Excel függvények teljes erejének kiaknázásának útján Java nyelven. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

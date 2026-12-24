@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blokowanie komórek w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Środowisko programistyczne: Ten samouczek zakłada, że używasz środowiska programistycznego .NET (takiego jak Visual Studio). Upewnij się, że jest skonfigurowane i gotowe do uruchomienia kodu C#.
 
 3. Konfiguracja licencji (opcjonalna): Chociaż Aspose.Cells można używać z bezpłatną wersją próbną, do pełnej funkcjonalności potrzebna jest licencja. Możesz uzyskać [tymczasowa licencja tutaj](https://purchase.aspose.com/temporary-license/) jeśli chcesz przetestować pełen zestaw funkcji.
-
 
 ## Importuj pakiety
 
@@ -116,11 +109,9 @@ Ten kod:
 - Zapisuje skoroszyt z zablokowanymi komórkami do nowego pliku o nazwie `output.xlsx` w określonym katalogu.
 - Jeśli chcesz nadpisać oryginalny plik, możesz zamiast tego użyć oryginalnej nazwy pliku.
 
-
 ## Wniosek
 
 to wszystko! Udało Ci się zablokować określone komórki w arkuszu kalkulacyjnym za pomocą Aspose.Cells dla .NET. Wykonując te kroki, możesz chronić ważne dane w plikach Excel, zapewniając, że tylko wybrane komórki będą edytowalne. Aspose.Cells ułatwia dodawanie tej funkcjonalności przy użyciu minimalnej ilości kodu, dzięki czemu Twoje dokumenty będą bezpieczniejsze i bardziej profesjonalne.
-
 
 ## Najczęściej zadawane pytania
 
@@ -138,12 +129,3 @@ Możesz ustawić `IsLocked` Do `false` na styl komórki, aby ją odblokować, a 
 
 ### Czy istnieje możliwość zabezpieczenia arkusza hasłem?
 Tak, Aspose.Cells pozwala na dodanie hasła podczas zabezpieczania arkusza kalkulacyjnego, co zapewnia dodatkową warstwę bezpieczeństwa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

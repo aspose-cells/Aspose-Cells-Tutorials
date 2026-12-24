@@ -65,10 +65,6 @@ url: /hi/java/charts-graphs/excel-chart-manipulation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Aspose.Cells में Excel चार्ट मैनिपुलेशन को स्वचालित करें
 
 ## परिचय
@@ -261,10 +257,3 @@ String equationText = trendLine.getDataLabels().getText(); // Retrieve the Equat
 - [Aspose.Cells Java के साथ Excel चार्ट एक्सेस को स्वचालित करें: चरण-दर-चरण गाइड](/cells/java/charts-graphs/excel-charts-access-aspose-cells-java/)  
 - [Aspose.Cells for Java का उपयोग करके ट्रेंडलाइन के साथ Excel चार्ट बनाना और इमेज में एक्सपोर्ट करना](/cells/java/advanced-excel-charts/trendline-analysis/)  
 - [Aspose.Cells Java के साथ डायनामिक Excel चार्ट बनाना: डेवलपर्स के लिए व्यापक गाइड](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

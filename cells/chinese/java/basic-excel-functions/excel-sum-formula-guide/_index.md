@@ -51,12 +51,6 @@ url: /zh/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成 Excel 文件 Java – Excel SUM 公式指南
 
 ## 介绍
@@ -225,12 +219,3 @@ A: 您可以在 [这里](https://reference.aspose.com/cells/java/) 访问 Aspose
 - [如何使用 Aspose.Cells for Java 自动化 Excel - 综合指南](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [掌握 Java 中的 Excel 单元格样式 - Aspose.Cells 综合指南](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [掌握 Java 中的动态 Excel 工作表 - Aspose.Cells 综合指南](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

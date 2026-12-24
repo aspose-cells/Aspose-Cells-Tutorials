@@ -49,10 +49,6 @@ title: 如何在 C# 中使用 Aspose.Cells 將 Excel 儲存為 TXT
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 C# 中將 Excel 儲存為 TXT
 
 如果您需要快速 **將 Excel 儲存為 TXT**，本教學會在五分鐘內展示完整流程。您將看到如何將 Excel 匯出為 TXT、將值寫入儲存格，以及設定有效位數，使文字檔正好包含您預期的資料。
@@ -216,8 +212,3 @@ A: 使用 `txtOptions.ExportFormattedValues = true`。此設定會強制 Aspose.
 - [將 Excel 儲存為文字 – 完整 C# 教學：匯出 Excel 為 TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [建立新工作簿並以精確度匯出 Excel 為 TXT](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [建立新工作簿 – 以完整精度匯出 Excel 為 TXT](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

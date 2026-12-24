@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Cells Arbeitsblätter zu einer vorhandenen Excel-Datei hinzu
 
 ## Einführung
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 Wenn Sie mit einer lizenzierten Version arbeiten, nutzen Sie Ihre Lizenz, um das volle Potenzial der Bibliothek auszuschöpfen. Für eine temporäre Lizenzierung prüfen Sie [dieser Link](https://purchase.aspose.com/temporary-license/).
 
-
 ## Pakete importieren
 
 Bevor Sie sich in den Code vertiefen, stellen Sie sicher, dass Sie das erforderliche Aspose.Cells-Paket und System.IO für die Dateiverwaltung importiert haben.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Lassen Sie uns den Prozess in klare Schritte unterteilen, damit Sie verstehen, wie alles zusammenpasst.
-
 
 ## Schritt 1: Definieren Sie den Dateipfad
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 Dieses Verzeichnis sollte auf den Speicherort Ihrer `book1.xls` Datei wird gespeichert. Wenn Sie sich über den Pfad nicht sicher sind, verwenden Sie den absoluten Pfad (z. B. `C:\\Users\\YourName\\Documents\\`).
 
-
 ## Schritt 2: Öffnen Sie die Excel-Datei als FileStream
 
 Um mit einer vorhandenen Excel-Datei zu arbeiten, öffnen Sie sie als `FileStream`. Dadurch kann Aspose.Cells die Dateidaten lesen und bearbeiten.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 Hier, `FileMode.Open` weist das Programm an, die Datei zu öffnen, falls sie existiert. Stellen Sie sicher `book1.xls` ist richtig benannt und in Ihrem Verzeichnis platziert, um Fehler zu vermeiden.
-
 
 ## Schritt 3: Instanziieren des Arbeitsmappenobjekts
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 Jetzt, `workbook` hält Ihre Excel-Datei bereit für Änderungen.
 
-
 ## Schritt 4: Hinzufügen eines neuen Arbeitsblatts zur Arbeitsmappe
 
 Nachdem die Arbeitsmappeninstanz erstellt wurde, besteht der nächste Schritt darin, ein neues Arbeitsblatt hinzuzufügen. Hier bietet Aspose.Cells eine einfache `Add()` Methode, um dies zu handhaben.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 Der `Add()` Die Methode gibt den Index des neu hinzugefügten Arbeitsblatts zurück, über den Sie darauf zugreifen und es ändern können.
-
 
 ## Schritt 5: Zugriff auf das neu hinzugefügte Arbeitsblatt über den Index
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 Hier, `worksheet` stellt Ihr neues leeres Blatt innerhalb der Arbeitsmappe dar.
 
-
 ## Schritt 6: Benennen Sie das neue Arbeitsblatt um
 
 Die Benennung des Arbeitsblatts kann die Organisation erleichtern, insbesondere bei der Bearbeitung mehrerer Blätter. Legen Sie den Namen mit dem `Name` Eigentum.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 Sie können es gerne in einen für den Kontext Ihres Projekts aussagekräftigen Namen umbenennen.
-
 
 ## Schritt 7: Speichern Sie die geänderte Excel-Datei
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 Speichern als `output.out.xls` Die Originaldatei bleibt unverändert. Wenn Sie die vorhandene Datei überschreiben möchten, verwenden Sie einfach denselben Dateinamen wie für die Eingabedatei.
 
-
 ## Schritt 8: Schließen Sie den FileStream
 
 Schließen Sie abschließend den FileStream, um Ressourcen freizugeben.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 Das Schließen des Streams ist wichtig, um Speicherlecks zu verhindern, insbesondere wenn Sie mit großen Dateien oder mehreren Streams in einem Programm arbeiten.
-
 
 ## Abschluss
 
@@ -165,11 +149,3 @@ Ja, Sie können ein Passwort festlegen mit `workbook.Settings.Password = "yourPa
 
 ### Unterstützt Aspose.Cells andere Dateiformate wie CSV oder PDF?
 Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter CSV, PDF, HTML und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

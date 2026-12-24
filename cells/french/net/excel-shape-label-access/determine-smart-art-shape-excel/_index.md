@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déterminer si la forme est une forme intelligente dans Excel
 
 ## Introduction
@@ -96,11 +90,3 @@ Bien qu'une version d'essai soit disponible, Aspose.Cells est une bibliothèque 
 Vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?
 Une documentation complète est disponible [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

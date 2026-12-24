@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst in Excel-cellen omwikkelen met Aspose.Cells 
 
 Tekstomloop in Excel-cellen zorgt ervoor dat lange tekstitems volledig zichtbaar zijn zonder de kolombreedte te vergroten. Met Aspose.Cells voor .NET kunt u programmatisch tekstomloop toepassen op elke cel in een Excel-werkblad. Deze tutorial begeleidt u bij het maken van een nieuwe Excel-werkmap, het toevoegen van een werkblad, het invoegen van tekst in een cel en het inschakelen van tekstomloop. Door deze stappen te volgen, kunt u Excel-documenten efficiënt opmaken in uw C#-toepassingen.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies:  
 Volg deze stappen om Aspose.Cells voor .NET te gebruiken:  
 
@@ -44,11 +33,3 @@ Volg deze stappen om Aspose.Cells voor .NET te gebruiken:
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

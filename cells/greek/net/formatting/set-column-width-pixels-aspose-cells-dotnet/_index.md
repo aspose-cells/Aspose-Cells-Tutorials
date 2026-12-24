@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε το πλάτος της στήλης σε pixel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -173,11 +166,3 @@ workbook.Save(outDir + "SetColumnViewWidthInPixels_Out.xlsx");
 - **Υποστήριξη**: Γίνετε μέλος του φόρουμ της κοινότητας για υποστήριξη και συζητήσεις.
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, μπορείτε να ορίσετε με σιγουριά τα πλάτη των στηλών σε pixel μέσα στα αρχεία Excel σας χρησιμοποιώντας το Aspose.Cells .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

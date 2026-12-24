@@ -54,10 +54,6 @@ title: Zapisz skoroszyt jako CSV – Kompletny przewodnik Java po eksporcie Exce
 url: /pl/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako CSV – Kompletny przewodnik Java po eksporcie Excel do CSV
 
 Kiedykolwiek potrzebowałeś **save workbook as csv**, ale wciąż napotykałeś problemy z zaokrąglaniem? Nie jesteś jedyny. Gdy eksportujesz Excel do CSV, te uciążliwe dodatkowe miejsca po przecinku mogą zamienić czysty raport w chaos liczb.  
@@ -274,8 +270,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

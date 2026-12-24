@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная загрузка фигур с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -135,11 +128,3 @@ A: Воспользуйтесь форумом Aspose или обратитес�
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Освоив эти приемы, вы сможете значительно расширить возможности обработки файлов Excel в приложениях .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

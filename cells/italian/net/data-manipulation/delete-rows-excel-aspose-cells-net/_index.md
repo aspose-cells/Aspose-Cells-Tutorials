@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elimina più righe in Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -139,11 +132,3 @@ Per ulteriori letture e approfondimenti:
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Implementa questa soluzione oggi stesso e scopri come Aspose.Cells per .NET può migliorare le tue capacità di gestione dei dati Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

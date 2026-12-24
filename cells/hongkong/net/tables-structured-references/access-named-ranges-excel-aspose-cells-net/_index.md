@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 存取 Excel 中的命名範圍
 ## 介紹
 處理複雜的電子表格時，有效地存取特定的資料範圍至關重要。無論您是自動化報告還是提取見解，精確定位命名範圍都至關重要。本指南將引導您使用 Aspose.Cells for .NET 透過 C# 存取和操作 Excel 檔案中的特定命名範圍。在本教學結束時，您將能夠輕鬆簡化電子表格任務。
@@ -133,11 +126,3 @@ Workbook workbook = new Workbook("your-excel-file.xlsx");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過 Aspose.Cells 深入 Excel 自動化世界，開啟新的生產力水準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

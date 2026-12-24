@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení šířky sloupce v Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -77,12 +71,3 @@ Ano, můžete použít `AutoFitColumn` metoda pro automatické nastavení šíř
 Chcete-li nastavit šířku řádku, můžete použít `SetRowHeight` metoda místo `SetColumnWidth` metoda.
 ### Existuje způsob, jak skrýt sloupec v souboru aplikace Excel pomocí Aspose.Cells?
 Ano, sloupec můžete skrýt nastavením jeho šířky na 0 pomocí `SetColumnWidth` metoda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

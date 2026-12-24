@@ -25,10 +25,6 @@ title: Hogyan mentse el az XLSB-t egy egyéni tulajdonsággal – Lépésről l�
 url: /hu/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az XLSB-t egy egyéni tulajdonsággal – Teljes C# útmutató
 
 Gondolkodott már azon, **hogyan mentse el az XLSB-t**, miután metaadatot csatolt a munkalaphoz? Lehet, hogy egy pénzügyi műszerfalat épít, és minden munkalapot meg kell jelölnie a részlegével, vagy egyszerűen csak extra információt szeretne beágyazni, ami nem része a cellaadatoknak. Röviden, **meg kell nyitnia egy XLSB fájlt**, **létrehozni egy egyéni tulajdonságot**, majd **el kell menteni a munkafüzetet**, anélkül, hogy megsértené a bináris formátumot.
@@ -240,8 +236,3 @@ Készen áll a következő kihívásra? Próbálja meg felsorolni az összes meg
 Ha hasznosnak találta ezt az útmutatót, adjon egy lájkot, ossza meg a csapattagokkal, vagy hagyjon megjegyzést alább a saját felhasználási esetével. Boldog kódolást, és legyenek a táblázatai mindig jól megjegyzettek!
 
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

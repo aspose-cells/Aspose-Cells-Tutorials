@@ -51,10 +51,6 @@ title: Pivot‑Tabelle in Excel kopieren – Schritt‑für‑Schritt‑Anleitun
 url: /de/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot-Tabelle in Excel kopieren – Java‑Tutorial
 
 Haben Sie sich jemals gefragt, wie man **copy pivot table excel** Dateien kopiert, ohne die zugrunde liegenden Datenverbindungen zu verlieren? Sie sind nicht der Einzige. Viele Entwickler stoßen auf ein Problem, wenn sie versuchen, eine Pivot‑Tabelle von einer Arbeitsmappe in eine andere zu verschieben, und am Ende nur einen statischen Bereich oder eine fehlerhafte Referenz erhalten.
@@ -265,8 +261,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Datenquelle einer Excel‑Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatisieren von Excel‑Pivot‑Tabellen‑Styling und -Speicherung mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Manipulation von Excel‑Pivot‑Tabellen mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

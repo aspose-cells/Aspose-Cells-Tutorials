@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-thema's aanpassen met Aspose.Cells .NET: een uitgebreide handleiding voor programmeurs
 
 ## Invoering
@@ -156,11 +149,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je Excel-thema's kunt aanpassen
 - **Gratis proefperiode:** Begin met een proefperiode om de functies te evalueren [Aspose gratis proefperiode](https://releases.aspose.com/cells/net/)
 
 Het implementeren van aangepaste thema's in Excel met Aspose.Cells voor .NET kan uw gegevenspresentatie transformeren. Probeer het uit en zie het verschil in uw projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

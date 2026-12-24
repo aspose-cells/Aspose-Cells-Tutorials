@@ -54,10 +54,6 @@ title: Hoe de autofilter in Excel te wissen met Aspose.Cells (Java)
 url: /nl/java/worksheet-management/how-to-clear-autofilter-in-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe autofilter in Excel wissen met Aspose.Cells (Java)
 
 Hoe autofilter in Excel wissen met Aspose.Cells voor Java is een veelvoorkomende behoefte wanneer je rapporten programmatisch genereert. Deze gids laat zien hoe je autofilter van Excel-werkbladen snel en veilig verwijdert, zodat het uiteindelijke bestand er netjes uitziet voor eindgebruikers.
@@ -225,17 +221,10 @@ Je weet nu **hoe je autofilter wist** in Excel met Aspose.Cells voor Java. De tu
 
 Voel je vrij om te experimenteren met verschillende bestandsstructuren en je bevindingen te delen. Veel plezier met coderen!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el nombre de la fuente en Excel
 
 ## Introducción
@@ -124,11 +118,3 @@ Aspose.Cells es un producto comercial, pero puedes comenzar con un [prueba gratu
 ¡Por supuesto! Puedes iterar a través de `workbook.Worksheets` para acceder y modificar varias hojas de trabajo dentro del mismo libro.
 ### ¿Dónde puedo encontrar ayuda si tengo problemas?  
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda con cualquier pregunta o problema que encuentre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

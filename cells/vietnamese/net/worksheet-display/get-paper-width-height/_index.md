@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Chiều rộng và Chiều cao Giấy để In Bảng tính
 
 ## Giới thiệu
@@ -91,12 +85,3 @@ Aspose.Cells cung cấp phiên bản dùng thử, bạn có thể sử dụng đ
 Aspose.Cells hỗ trợ nhiều kích cỡ giấy khác nhau bao gồm A2, A3, A4, Letter và nhiều kích cỡ khác.
 ### Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng giúp đỡ và [tài liệu](https://reference.aspose.com/cells/net/) để có hướng dẫn và tài liệu tham khảo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

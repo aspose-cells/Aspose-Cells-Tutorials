@@ -24,10 +24,6 @@ title: Excel mentése CSV formátumba C#-ban – Teljes útmutató az Xlsx CSV-b
 url: /hu/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése CSV‑ként – Teljes C# útmutató
 
 Valaha is szükséged volt **Excel mentése CSV‑ként**, de nem tudtad, melyik API‑hívás végzi el? Nem vagy egyedül. Akár adatcsővezetéket építesz, egy örökölt rendszernek adsz adatot, vagy csak egy gyors szöveges dumpra van szükséged, egy `.xlsx` fájl `.csv`‑re konvertálása gyakori akadály sok fejlesztő számára.
@@ -231,8 +227,3 @@ Ezek mind a jelen cikkben lefektetett alapokra épülnek, megerősítve azt a go
 Egy üres C# projektből egy teljesen működő rutinra jutottunk, amely **Excel‑t CSV‑ként ment**, opcionális kerekítéssel és kultúraspecifikus formázással. Most már tudod, hogyan **betölts egy Excel munkafüzetet**, beállítsd a `TxtSaveOptions`‑t, és végül **mentse el a munkafüzetet CSV‑ként** – mindez kevesebb mint harminc sor kódban. Próbáld ki, módosítsd a `SignificantDigits`‑et vagy az elválasztót, és meglátod, mennyire rugalmas az Aspose.Cells API a mindennapi adat‑export feladatokhoz. Más nyelven vagy platformon kell **xlsx‑t csv‑be exportálni**? Ugyanazok a koncepciók érvényesek – csak cseréld le a .NET könyvtárat a Java vagy Python megfelelőjére.
 
 Boldog kódolást, és legyenek a CSV‑id mindig tiszták, helyesen formázottak, és készen álljanak a következő adatcsővezeték lépésére!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

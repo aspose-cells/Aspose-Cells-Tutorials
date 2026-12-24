@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS 파일에서 셀 유효성 검사 받기
 
 ## 소개
@@ -85,12 +79,3 @@ Aspose.Cells는 주로 C#, VB.NET 등 .NET 언어를 지원합니다.
 커뮤니티 포럼에서 도움을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### ODS 파일에 셀 유효성 검사를 적용하려면 어떻게 해야 하나요?
 다음을 사용하여 유효성 검사를 적용할 수 있습니다. `Validation` 의 재산 `Cell` Aspose.Cells 라이브러리의 클래스.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

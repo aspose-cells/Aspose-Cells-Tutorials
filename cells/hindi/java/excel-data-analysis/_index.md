@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल डेटा विश्लेषण
-
 
 ## जावा के लिए Aspose.Cells के साथ Excel डेटा विश्लेषण का परिचय
 
@@ -39,11 +32,3 @@ Java के लिए Aspose.Cells के साथ Excel में डेटा
 Java के लिए Aspose.Cells के साथ डेटा विश्लेषण उत्कृष्टता अनलॉक करें। शानदार Excel चार्ट और रिपोर्ट बनाएँ।
 ### [डेटा विश्लेषण एक्सेल फ़ार्मुले](./data-analysis-excel-formulas/)
 जावा के लिए Aspose.Cells के साथ Excel में डेटा विश्लेषण की शक्ति अनलॉक करें। आवश्यक सूत्र और तकनीक सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

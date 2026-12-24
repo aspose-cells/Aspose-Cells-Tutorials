@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE en afbeeldingsobjecten
 
 ## Invoering
@@ -46,11 +40,3 @@ Leer hoe u afbeeldingen absoluut kunt positioneren in Excel met behulp van Aspos
 Leer hoe u afbeeldingen proportioneel kunt positioneren in Excel met Aspose.Cells voor .NET. Maak uw spreadsheets visueel aantrekkelijker.
 ### [Referentie-afbeeldingcel in Excel](./reference-picture-cell-excel/)
 Leer hoe je naar een afbeeldingscel in Excel kunt verwijzen met Aspose.Cells voor .NET met deze stapsgewijze tutorial. Verbeter je spreadsheets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

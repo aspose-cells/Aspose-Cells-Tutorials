@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Metin Yönünü Döndürme ve Değiştirme
 
 ## giriiş
@@ -127,11 +121,3 @@ Aspose.Cells, XLSX, CSV ve PDF gibi çeşitli formatları destekler.
 Projenize yalnızca Aspose.Cells kütüphanesinin eklenmesi gerekiyor.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?  
 Kontrol edebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

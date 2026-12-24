@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Creation and Shape Adjustment with Aspose.Cells Java
 
 ## Introduction
@@ -182,12 +175,3 @@ Try implementing this solution in your next project and experience how Aspose.Ce
 - **Free Trial**: [Start Here](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Get Your Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

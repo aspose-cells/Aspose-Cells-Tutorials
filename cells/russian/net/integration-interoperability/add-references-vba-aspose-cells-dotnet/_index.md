@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление ссылок в проекты VBA с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -142,11 +135,3 @@ using Aspose.Cells;
 - Бесплатная пробная версия: [Начать бесплатную пробную версию](https://releases.aspose.com/cells/net/)
 - Временная лицензия: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - Форум поддержки: [Сообщество Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

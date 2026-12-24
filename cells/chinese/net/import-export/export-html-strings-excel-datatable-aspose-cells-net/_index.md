@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 HTML 字符串从 Excel 导出到 DataTable
 ## 介绍
 您是否希望将 Excel 电子表格中的数据无缝转换为适合网页的格式？ `Aspose.Cells` .NET 库简化了这一过程。本分步指南将指导您使用 Aspose.Cells for .NET 将 Excel 文件中单元格的 HTML 字符串值导出到 DataTable 中。最终，您将能够熟练地在 Excel 和 Web 兼容格式之间转换数据。
@@ -130,11 +123,3 @@ Aspose.Cells 评估公式并将结果导出为 HTML 字符串，确保导出实�
 - **免费试用**： [试用版](https://releases.aspose.com/cells/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將圖表轉換為 PDF
 
 ## 介紹
@@ -175,11 +169,3 @@ Aspose.Cells 支援各種版本的 .NET，包括 .NET Framework 和 .NET Core。
 
 ### 有免費試用版嗎？
 是的！您可以從下載免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

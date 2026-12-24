@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 병합된 셀의 행 자동 맞춤 마스터하기
 
 ## 소개
@@ -209,11 +202,3 @@ Aspose.Cells는 메모리 사용량과 처리 속도를 최적화하여 대용�
 - **무료 체험**: 무료 체험판을 다운로드하여 기능을 테스트해 보세요.
 - **임시 면허**: 확장된 테스트 기능을 신청하세요.
 - **지원하다**: 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 实现用于 HTML 导出的自定义流提供程序
 
 ## 介绍
@@ -197,12 +190,3 @@ public class HtmlExportWithCustomStreamProvider
 - **免费试用：** [开始使用 Aspose.Cells 免费试用版](https://releases.aspose.com/cells/net/)
 - **临时执照：** [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

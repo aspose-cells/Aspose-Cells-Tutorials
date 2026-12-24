@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 명명된 범위에 액세스하는 방법
 ## 소개
 복잡한 스프레드시트를 다룰 때 특정 데이터 범위에 효율적으로 접근하는 것은 매우 중요합니다. 보고서를 자동화하든 인사이트를 추출하든, 명명된 범위를 정확하게 파악하는 것은 필수적입니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 C#을 사용하여 Excel 파일에서 특정 명명된 범위에 접근하고 조작하는 방법을 안내합니다. 이 튜토리얼을 마치면 스프레드시트 작업을 쉽게 간소화할 수 있을 것입니다.
@@ -133,11 +126,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells를 사용하여 Excel 자동화의 세계로 뛰어들어 새로운 수준의 생산성을 달성해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

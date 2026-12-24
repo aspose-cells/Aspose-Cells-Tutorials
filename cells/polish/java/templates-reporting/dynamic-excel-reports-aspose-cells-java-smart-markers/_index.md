@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie dynamicznych raportów Excela przy użyciu Aspose.Cells Java i inteligentnych znaczników
 
 ## Wstęp
@@ -235,11 +228,3 @@ A: Inteligentne znaczniki pozwalają na zagnieżdżanie właściwości, dzięki 
 
 **P: Jakie są opcje licencjonowania Aspose.Cells?**
 A: Opcje obejmują bezpłatną wersję próbną, tymczasową licencję i pełny zakup. Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/buy) Aby uzyskać więcej informacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

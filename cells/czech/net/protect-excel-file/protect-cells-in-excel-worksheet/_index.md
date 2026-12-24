@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana buněk v listu aplikace Excel
 
 ## Zavedení
@@ -165,11 +159,3 @@ Dokumentaci lze nalézt [zde](https://reference.aspose.com/cells/net/).
 
 ### V jakých formátech souborů mohu ukládat soubory aplikace Excel?
 Aspose.Cells podporuje více formátů včetně XLSX, XLS, CSV a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

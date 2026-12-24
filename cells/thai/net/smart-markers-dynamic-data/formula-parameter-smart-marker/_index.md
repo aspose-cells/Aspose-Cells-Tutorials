@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้พารามิเตอร์สูตรในฟิลด์ Smart Marker Aspose.Cells
 
 ## การแนะนำ
@@ -114,12 +108,3 @@ Aspose.Cells เป็นไลบรารี .NET สำหรับการ�
 คุณสามารถสร้าง จัดการ และบันทึกไฟล์ Excel ในรูปแบบต่างๆ รวมถึง XLSX, XLS, CSV และอื่นๆ อีกมากมาย
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน  
 หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

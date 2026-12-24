@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett vagy védett megosztott munkafüzet
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Az Aspose.Cells elsősorban a .NET-et támogatja, de Java és más nyelvekhez is
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Segítséget kérhetsz a támogatói fórumukon keresztül: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

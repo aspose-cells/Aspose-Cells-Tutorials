@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázott sor beszúrása az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -105,12 +99,3 @@ Igen, fontos lezárni a fájlfolyamot, hogy felszabadítsuk a folyam által tár
 Az Aspose.Cells különféle formátumokat támogat, többek között az XLSX, CSV és PDF fájlokat.
 ### Hogyan tudhatok meg többet az Aspose.Cells funkcióiról?
 További funkciókat és funkciókat a következő helyen fedezhet fel: [dokumentáció](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

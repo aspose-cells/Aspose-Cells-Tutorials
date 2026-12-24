@@ -48,10 +48,6 @@ title: C#'ta Tek Virgülle Ayrılmış Hücre Kullanarak JSON'u Excel'e Nasıl D
 url: /tr/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON'u C#'ta Tek Virgül‑Ayırılmış Hücre ile Excel'e Dönüştürme
 
 C# projesinde **JSON'u Excel'e dönüştür**meniz gerekiyorsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. **JSON dosyasını C#'ta yükle**, **JSON dizi dizesini ayrıştır** ve **JSON'u Excel olarak kaydet** işlemlerini nasıl yapacağınızı öğreneceksiniz; burada tüm dizi **virgül ayrılmış bir Excel hücresi** olarak görünür. Yaklaşım, manuel döngüleri ortadan kaldıran ve kodu öz tutan Aspose.Cells’in Smart Marker özelliğini kullanır.
@@ -250,8 +246,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [json verisini excel'e – JSON Dizisini Excel'e Dönüştürme Tam Kılavuzu](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [C# ile JSON'u Excel'e Dönüştürme – Adım Adım Kılavuz](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Excel Çalışma Kitabı Oluşturma C# – JSON Ekle ve XLSX Olarak Kaydet](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Název: Zvládněte převod Excelu do HTML s vlastním nastavením obrázků pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -160,11 +153,3 @@ Dalšími kroky je prozkoumání dalších funkcí Aspose.Cells nebo integrace t
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 S tímto komplexním průvodcem jste nyní vybaveni k implementaci vysoce kvalitních konverzí z Excelu do HTML pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und gestalten Sie Excel-Arbeitsmappen mit Aspose.Cells Java
 ## Einführung
 Im Datenmanagement ist die Erstellung optisch ansprechender und gut strukturierter Tabellen entscheidend. Ob Sie Entwickler automatisierter Berichtssysteme sind oder Ihre Excel-Arbeitsmappen programmgesteuert optimieren möchten – Aspose.Cells für Java bietet eine effiziente Lösung. Diese Anleitung führt Sie durch die Verwendung von Aspose.Cells zum Erstellen von Arbeitsmappen, Formatieren von Zellen und Speichern von Dokumenten als PDFs mit erweiterten Anpassungsoptionen.
@@ -145,11 +138,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie noch heute, eine Lösung
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

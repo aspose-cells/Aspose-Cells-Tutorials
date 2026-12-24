@@ -26,10 +26,6 @@ title: Ustaw obszar drukowania w Excelu i wyeksportuj do PowerPoint – przewodn
 url: /pl/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw obszar wydruku w Excelu i wyeksportuj do PowerPoint – Kompletny samouczek programistyczny
 
 Czy kiedykolwiek potrzebowałeś **set print area** w arkuszu Excel i potem przekształcić ten fragment w slajd PowerPoint? Nie jesteś jedyny. W wielu przepływach raportowania te same dane, które ładnie drukują się, muszą także pojawić się w prezentacji, często z pierwszym wierszem powtarzanym jako tytuł. Dobra wiadomość? Kilkoma wierszami C# możesz **convert excel to powerpoint**, zachować wszystkie pola tekstowe edytowalne i nawet **repeat title row** automatycznie.
@@ -178,8 +174,3 @@ Omówiliśmy, jak **set print area** w arkuszu Excel, powtórzyć pierwszy wiers
 Gotowy na kolejny krok? Spróbuj zautomatyzować konwersję wsadową dziesiątek raportów lub dodać własne układy slajdów przy użyciu PowerPoint SDK po eksporcie. Nie ma ograniczeń — eksperymentuj, łam zasady i ciesz się mocą programowego generowania dokumentów.
 
 Jeśli ten samouczek okazał się przydatny, udostępnij go, zostaw komentarz z własnymi modyfikacjami lub zapoznaj się z naszymi innymi przewodnikami o **export excel to pptx** i pokrewnych tematach automatyzacji. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 標題：使用 Aspose.Cells Java 掌握 Sheet 移除：綜合指南
 
 ## 介紹
@@ -195,11 +188,3 @@ fstream.close();
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您將能夠有效地使用 Java 中的 Aspose.Cells 管理 Excel 工作表。立即開始實施並了解它如何增強您的專案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

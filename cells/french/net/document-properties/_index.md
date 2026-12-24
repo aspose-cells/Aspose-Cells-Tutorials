@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés du document
 
 ## Introduction
@@ -40,22 +36,8 @@ Apprenez à enregistrer un classeur XLSB avec des propriétés personnalisées e
 ### [Comment ajouter des propriétés personnalisées à un classeur Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Apprenez à ajouter des propriétés personnalisées à un classeur Excel avec Aspose.Cells pour .NET.
 
-
-
-
-
-
-
-
 ### [Comment enregistrer XLSB – Ajouter une propriété personnalisée en C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Apprenez à enregistrer un classeur XLSB et à y ajouter une propriété personnalisée avec Aspose.Cells pour .NET en C#.
-
-
-
-
-
-
-
 
 ### [Comment enregistrer un fichier XLSB avec une propriété personnalisée – Guide étape par étape C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Apprenez à enregistrer un classeur XLSB en ajoutant une propriété personnalisée à l’aide d’Aspose.Cells pour .NET avec un guide C# détaillé.
@@ -71,10 +53,3 @@ Apprenez à créer une propriété personnalisée dans Excel avec Aspose.Cells p
 Apprenez à enregistrer un fichier XLSB et à ajouter des propriétés de document personnalisées avec Aspose.Cells pour .NET en C#.
 ### [Comment gérer les propriétés personnalisées Excel en C# – un tutoriel étape par étape](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Apprenez à gérer les propriétés personnalisées d’un classeur Excel en C# grâce à un guide détaillé étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

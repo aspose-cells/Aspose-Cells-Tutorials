@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingvoorkeuren instellen voor HTML in .NET
 
 ## Invoering
@@ -159,11 +153,3 @@ Aspose.Cells ondersteunt meerdere afbeeldingformaten voor export, waaronder PNG,
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 
 Voor ondersteuning kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/cells/9) waar community- en ondersteuningsteams u kunnen helpen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

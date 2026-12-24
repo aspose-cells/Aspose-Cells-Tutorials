@@ -59,10 +59,6 @@ title: วิธีส่งออกแผนภูมิ Excel ไปยัง
 url: /th/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกแผนภูมิ Excel ไปยัง PowerPoint ด้วย C#
 
 หากคุณต้องการ **export Excel charts to PowerPoint** คู่มือนี้จะพาคุณผ่านโซลูชันที่สมบูรณ์และพร้อมใช้งาน ไม่ว่าคุณจะสร้างแดชบอร์ดรายงานหรือทำการอัตโนมัติของสไลด์เด็ค คุณจะได้เห็นว่าบรรทัดโค้ด C# เพียงไม่กี่บรรทัดทำให้รูปทรงแผนภูมิของคุณยังคงแก้ไขได้อย่างเต็มที่หลังการแปลง
@@ -226,8 +222,3 @@ namespace ExcelToPowerPointDemo
 - [Export Excel chart to PowerPoint with C# – complete Aspose.Cells guide](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [How to Export Excel to PowerPoint with C# – Complete Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [How to Export Shapes from Excel to PowerPoint – Complete Guide](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

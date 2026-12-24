@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Dilimleyici Öğeleri Nasıl Güncellenir
 
 ## giriiş
@@ -204,12 +197,3 @@ Aspose.Cells özelliklerini daha fazla keşfetmek veya yeteneklerini daha derinl
 - **Ücretsiz Deneme**Ücretsiz deneme sürümüyle özellikleri şu adresten indirerek deneyin: [Aspose İndirmeleri](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Değerlendirme için geçici bir lisans talep edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Aspose forumundan destek alın veya müşteri hizmetleriyle iletişime geçin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

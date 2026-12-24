@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment sélectionner des plages de cellules dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -148,11 +141,3 @@ Pour approfondir votre exploration, essayez de manipuler différents types de do
 - **Forum d'assistance :** [Prise en charge d'Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Maîtrisez la manipulation d'Excel avec Aspose.Cells pour Java et libérez tout le potentiel de vos applications basées sur les données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

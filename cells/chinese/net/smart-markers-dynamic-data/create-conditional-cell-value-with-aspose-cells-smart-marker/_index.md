@@ -52,10 +52,6 @@ title: 使用 Aspose.Cells 智能标记创建条件单元格值
 url: /zh/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Smart Marker 创建条件单元格值
 
 是否曾想过在 Excel 文件中 **创建条件单元格值** 而不必编写大量 VBA 代码？你并不孤单。许多开发者需要根据业务规则填充模板——比如 “Premium” 与 “Standard” 定价——同时保持 Excel 工作簿的整洁和可维护性。
@@ -247,14 +243,8 @@ namespace ConditionalCellDemo
 
 Run
 
-
 ## 相关教程
 
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

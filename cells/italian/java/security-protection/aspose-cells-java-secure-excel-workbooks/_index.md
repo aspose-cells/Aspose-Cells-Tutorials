@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Proteggere le cartelle di lavoro di Excel con Aspose.Cells per Java: protezione con password e crittografia
 
 ## Introduzione
@@ -157,11 +150,3 @@ In questo tutorial, hai imparato come proteggere le tue cartelle di lavoro Excel
    - Assicurati che tutti i percorsi siano specificati correttamente e di disporre delle autorizzazioni di scrittura per la directory di output.
 5. **Aspose.Cells è compatibile con diverse versioni dei file Excel?**
    - Sì, Aspose.Cells supporta un'ampia gamma di formati di file Excel, comprese le versioni precedenti come `.xls` quelli più nuovi come `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

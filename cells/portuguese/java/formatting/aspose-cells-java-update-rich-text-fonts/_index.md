@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Atualizando células de texto avançado e configurações de fonte
 
 ## Introdução
@@ -201,12 +194,3 @@ A5: Integre-o com aplicativos web baseados em Java ou scripts de processamento d
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Tente implementar esta solução em seu próximo projeto Java e experimente o poder do Aspose.Cells em primeira mão!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

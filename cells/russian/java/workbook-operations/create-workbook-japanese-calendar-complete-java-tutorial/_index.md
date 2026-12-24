@@ -31,10 +31,6 @@ title: Создание рабочей книги «Японский кален�
 url: /ru/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание рабочей книги с японским календарем – Полный Java‑урок
 
 Когда‑нибудь задумывались, как **create workbook japanese calendar** записи без проблем с локалью? Вы не одиноки. Когда нужно сохранить даты вроде *Reiwa 3/05/01* в файле Excel, обычный григорианский разбор просто не подходит.  
@@ -187,8 +183,3 @@ Happy coding!
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

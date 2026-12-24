@@ -48,10 +48,6 @@ title: Cách xóa hàng trong bảng Excel một cách an toàn bằng Aspose.Ce
 url: /vi/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa hàng bảng Excel một cách an toàn bằng Aspose.Cells
 
 Nếu bạn cần **cách xóa hàng bảng Excel** mà không làm hỏng cấu trúc bảng, hướng dẫn này trình bày một phương pháp đáng tin cậy với Aspose.Cells cho Java. Bạn sẽ thấy một ví dụ đầy đủ, có thể chạy được, bắt được ngoại lệ bảo mật và lưu workbook sau khi cố gắng xóa.
@@ -286,8 +282,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

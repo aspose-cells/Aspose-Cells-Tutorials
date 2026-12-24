@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hämta unika ID:n i kalkylbladet med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -185,12 +178,3 @@ För mer detaljerad information:
 - **Supportforum**: [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Börja använda Aspose.Cells för Java idag för att förbättra dina möjligheter att hantera Excel-data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

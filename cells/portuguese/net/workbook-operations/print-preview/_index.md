@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualização de impressão da pasta de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -93,11 +87,3 @@ Sim, você pode começar com um teste gratuito disponível [aqui](https://releas
 Não, o Aspose.Cells funciona de forma independente e não requer Excel.
 ### Onde posso encontrar suporte para o Aspose.Cells?
 O suporte está disponível em seu [fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

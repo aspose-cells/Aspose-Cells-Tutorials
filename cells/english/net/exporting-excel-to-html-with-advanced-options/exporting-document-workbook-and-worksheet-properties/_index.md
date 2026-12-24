@@ -7,12 +7,6 @@ weight: 11
 url: /net/exporting-excel-to-html-with-advanced-options/exporting-document-workbook-and-worksheet-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporting Document Workbook and Worksheet Properties in HTML
 
 ## Introduction
@@ -144,11 +138,3 @@ Aspose.Cells supports various formats including PDF, CSV, XML, and others.
 
 ### Is there a trial version available?  
 Yes, you can obtain a free trial version of Aspose.Cells from the [website](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Hoe een werkblad te hernoemen in C# – Complete gids
 url: /nl/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkblad Hernoemen in C# – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je een werkblad** programmatically kunt hernoemen zonder Excel te openen? Je bent niet de enige. Veel ontwikkelaars moeten rapporten on‑the‑fly genereren, en de eerste vraag is vaak hoe je een werkblad een betekenisvolle naam geeft, zoals “Report”. In deze gids lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien hoe je een werkblad hernoemt, plus een paar extra trucjes zoals het maken van een Excel‑werkmap, het instellen van de werkbladnaam, en zelfs het creëren van een rapport‑werkblad dat later opnieuw kan worden gebruikt.
@@ -228,8 +224,3 @@ Loop je tegen problemen aan—bijvoorbeeld een “invalid sheet name”‑fout o
 - [Hoe Werkblad Ruiten te Splitsen in Excel met Aspose.Cells .NET voor Verbeterde Data-analyse](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Werkblad Tabkleuren Instellen in Excel met Aspose.Cells .NET - Een Uitgebreide Gids](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Hoe Werkblad Wachtwoordbeveiliging te Controleren in Excel met Aspose.Cells voor .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

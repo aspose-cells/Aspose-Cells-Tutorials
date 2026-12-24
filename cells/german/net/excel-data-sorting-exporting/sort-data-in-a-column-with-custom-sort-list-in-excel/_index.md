@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortieren Sie Daten in einer Spalte mit einer benutzerdefinierten Sortierliste in Excel
 
 ## Einführung
@@ -144,11 +138,3 @@ Selbstverständlich! Sie können eine temporäre Lizenz erwerben, wenn Sie den v
 
 ### Kann ich Beispiele oder Dokumentation für Aspose.Cells herunterladen?
 Ja! Aspose bietet umfangreiche Dokumentation und Beispielprojekte, die Ihnen sehr helfen können. Schauen Sie sich die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

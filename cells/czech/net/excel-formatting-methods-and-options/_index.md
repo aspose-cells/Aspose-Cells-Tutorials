@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metody a možnosti formátování v Excelu
 
 ## Zavedení 
@@ -26,11 +20,3 @@ Jedním z vynikajících nástrojů je metoda thecopy, která je fantastická pr
 ## Výukové programy k metodám a možnostem formátování v Excelu
 ### [Programové použití metody kopírování v Excelu](./using-copy-method/)
 Naučte se, jak používat metodu kopírování v Aspose.Cells pro .NET k efektivní manipulaci s Excelovými soubory. Součástí je podrobný návod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

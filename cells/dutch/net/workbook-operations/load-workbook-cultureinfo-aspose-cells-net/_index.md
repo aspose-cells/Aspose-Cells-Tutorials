@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een werkmap laden met een specifieke CultureInfo-getalnotatie met behulp van Aspose.Cells .NET
 
 ## Invoering
@@ -167,11 +160,3 @@ Experimenteer vervolgens met verschillende culturen of verken extra functies van
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells voor .NET en ga vol vertrouwen regionale opmaakuitdagingen aan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้ารหัสไฟล์ ODS ใน .NET
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ encryptedWorkbook.Save(dataDir + "DencryptedBook1.out.ods");
 ใช่ การใช้งานเชิงพาณิชย์ต้องมีใบอนุญาต แต่คุณสามารถสำรวจตัวเลือกทดลองใช้งานฟรีที่พร้อมให้บริการได้
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับฟีเจอร์ของ Aspose.Cells ได้จากที่ใด
 คุณสามารถตรวจสอบรายละเอียดเพิ่มเติมได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) เพื่อดูข้อมูลเพิ่มเติมเกี่ยวกับคุณลักษณะและฟังก์ชันการทำงาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

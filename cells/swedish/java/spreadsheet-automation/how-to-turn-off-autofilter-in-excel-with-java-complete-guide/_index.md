@@ -47,10 +47,6 @@ title: Hur du stänger av AutoFilter i Excel med Java – Komplett guide
 url: /sv/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man stänger av AutoFilter i Excel med Java – Komplett guide
 
 Har du någonsin undrat **hur man stänger av AutoFilter i Excel** när du automatiserar kalkylblad från Java? Kanske har du importerat en arbetsbok och bara ser den irriterande filter‑rullgardinsknappen som hänger kvar på varje tabell, och du vill hellre hålla bladet snyggt för slutanvändarna. I den här handledningen går vi igenom exakt det – att ta bort filterknappen från en Excel‑tabell samtidigt som vi visar dig det bästa sättet att **ladda Excel‑arbetsbok med Java**. Inga onödiga detaljer, bara en praktisk, körbar lösning.
@@ -253,17 +249,10 @@ Har du fler frågor om Excel‑automation, eller vill du se hur man batch‑proc
 
 ![how to turn off autofilter in excel](/images/turn-off-autofilter.png "Illustration of an Excel sheet without filter buttons")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

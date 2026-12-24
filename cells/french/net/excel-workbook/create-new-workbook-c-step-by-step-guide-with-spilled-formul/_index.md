@@ -24,10 +24,6 @@ title: Créer un nouveau classeur C# – Guide étape par étape avec les formul
 url: /fr/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur C# – Guide complet de programmation
 
 Vous êtes-vous déjà demandé comment **créer un nouveau classeur C#** sans vous battre avec l’interop COM ? Vous n’êtes pas seul. Dans de nombreux projets, il faut générer un fichier Excel à la volée, y déposer une formule de tableau dynamique, et que tout se rafraîchisse automatiquement.  
@@ -190,8 +186,3 @@ Prêt pour l’étape suivante ? Essayez de remplacer le `5` statique par une 
 ---  
 
 *Si ce tutoriel vous a été utile, pensez à étoiler le dépôt, à le partager avec vos collègues, ou à laisser un commentaire ci‑dessous. Vos retours alimentent les futurs guides !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

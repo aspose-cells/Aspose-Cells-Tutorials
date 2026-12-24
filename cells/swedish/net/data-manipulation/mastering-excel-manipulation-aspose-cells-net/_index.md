@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipulation i .NET med Aspose.Cells: Låsa upp villkorsstyrd formatering
 
 ## Introduktion
@@ -204,11 +197,3 @@ Nu har du verktygen för att automatisera Excel-hantering med Aspose.Cells för 
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra .NET Excel-manipulation med Aspose.Cells och förändra hur du hanterar datavisualiseringsuppgifter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

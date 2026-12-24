@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fejlécek és láblécek oktatóanyagai Aspose.Cells Java-hoz
 
 Főoldal elrendezése és nyomtatási beállítások részletes Aspose.Cells oktatóanyagainkkal fejlécek és láblécek készítéséhez Java nyelven. Ezek a gyakorlati útmutatók bemutatják, hogyan hozhat létre professzionális, nyomtatásra kész Excel-dokumentumokat az oldal tájolásának, margóinak, méretezési beállításainak, valamint az egyéni fejlécek és láblécek konfigurálásával. Minden oktatóanyag működő Java-kódpéldákat tartalmaz, amelyek bemutatják, hogyan valósíthat meg egységes oldalszámozást és elrendezést több munkalapon, biztosítva, hogy táblázatai tökéletesen nézzenek ki mind a képernyőn, mind a nyomtatásban.
@@ -22,7 +15,6 @@ Főoldal elrendezése és nyomtatási beállítások részletes Aspose.Cells okt
 - Lépésről lépésre történő megvalósítás teljes kódpéldákkal
 - Bevált gyakorlatok és optimalizálási technikák
 - Megoldások a fejlécekben és láblécekben előforduló gyakori problémákra
-
 
 ## Elérhető oktatóanyagok
 
@@ -92,8 +84,6 @@ Ismerd meg, hogyan konfigurálhatod az Excel fájlodat A4-es papírméretre az A
 ### [Fő papírméret beállítása az Aspose.Cells Java-ban: Fejlécek és láblécek egyszerű konfigurálása](./set-paper-size-aspose-cells-java-guide/)
 Tanulja meg, hogyan állíthat be és kérhet le papírméreteket, például A4, A3, A2 és Letter formátumot az Aspose.Cells for Java segítségével. Ez az útmutató mindent lefed a beállítástól a speciális konfigurációkig.
 
-
-
 ## További források
 
 - [Aspose.Cells Java-dokumentációhoz](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Tanulja meg, hogyan állíthat be és kérhet le papírméreteket, például A4,
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

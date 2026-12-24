@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 피벗 테이블의 자동 서식 설정
 
 ## 소개
@@ -99,11 +93,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 처리
 피벗 테이블이 올바르게 참조되었는지, 자동 서식 유형이 있는지 확인하세요. 그렇지 않으면 기본 설정으로 돌아갈 수 있습니다.
 ### 예약된 작업으로 이 프로세스를 자동화할 수 있나요?
 네! 이 코드를 예약된 작업에 통합하면 정기적으로 보고서 생성 및 서식 지정을 자동화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

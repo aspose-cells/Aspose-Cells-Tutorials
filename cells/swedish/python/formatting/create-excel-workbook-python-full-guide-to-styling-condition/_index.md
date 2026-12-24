@@ -55,10 +55,6 @@ title: Skapa Excel-arbetsbok i Python – Fullständig guide till styling och vi
 url: /sv/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok med Python – Fullständig guide till formatering och villkorsstyrd formatering
 
 Har du någonsin undrat hur man **skapar Excel-arbetsbok med Python** från grunden utan att öppna Excel själv? Du är inte ensam. Många utvecklare behöver generera rapporter, instrumentpaneler eller till och med enkla dataloggar i farten, och att göra det programatiskt sparar timmar av manuellt arbete.
@@ -343,7 +339,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -351,8 +346,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Excel‑automatisering med Aspose.Cells .NET: Skapa arbetsbok & ange externa länkar](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Behärska Excel‑cellformatering och arbetsbokshantering med Aspose.Cells för .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel‑automatisering: Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

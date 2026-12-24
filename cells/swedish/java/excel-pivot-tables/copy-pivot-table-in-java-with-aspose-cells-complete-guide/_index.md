@@ -78,10 +78,6 @@ title: Kopiera pivottabell i Java med Aspose.Cells – Komplett guide
 url: /sv/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera pivottabell i Java med Aspose.Cells – Komplett guide
 
 Har du någonsin behövt **copy pivot table** från en Excel‑fil till en annan men varit osäker på var du ska börja? Du är inte ensam. I många rapporteringspipeline måste vi flytta en pivot‑driven sammanfattning från en huvudarbetsbok till en lättviktig fil för distribution, och att göra det manuellt är besvärligt.  
@@ -281,7 +277,6 @@ Prova det med dina egna filer, justera området och se hur pivottabellen migrera
 
 ![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -289,8 +284,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur du uppdaterar Excel‑pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimera laddning av pivottabeller i Java med Aspose.Cells: En omfattande guide](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Excel‑pivottabellmanipulation med Aspose.Cells Java: En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

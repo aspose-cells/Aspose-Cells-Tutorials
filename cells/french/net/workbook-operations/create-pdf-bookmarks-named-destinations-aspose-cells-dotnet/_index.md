@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des signets PDF avec des destinations nommées à l'aide d'Aspose.Cells .NET : guide étape par étape
 
 ## Introduction
@@ -183,11 +176,3 @@ A5 : Absolument ! Vous pouvez parcourir les répertoires et traiter chaque fic
 - **Achat et essai gratuit :** Commencez par un essai gratuit ou achetez des licences sur [Achat Aspose](https://purchase.aspose.com/buy) et [Essais gratuits](https://releases.aspose.com/cells/net/).
 - **Demande de permis temporaire :** Obtenez un accès temporaire à toutes les fonctionnalités en demandant une licence [ici](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance :** Engagez-vous auprès de la communauté ou demandez de l'aide sur [Forums Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

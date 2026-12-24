@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire fogli Excel in immagini utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -173,12 +166,3 @@ I prossimi passi potrebbero includere l'integrazione di queste funzionalità in 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a trasformare i tuoi dati Excel in immagini e scopri nuove possibilità per condividere e presentare le tue intuizioni!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

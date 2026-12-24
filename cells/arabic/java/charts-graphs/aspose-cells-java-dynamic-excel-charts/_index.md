@@ -13,12 +13,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين
 
 في عالم اليوم القائم على البيانات، إدارة البيانات وتصورها بكفاءة أمر حاسم، وتعلم كيفية **إنشاء مخططات Excel ديناميكية** يمكن أن يسرّع بشكل كبير إعداد التقارير والتحليل. سواء كنت تبني لوحة تحكم Excel تفاعلية للمالية، أو أداة تتبع المبيعات، أو حل تحليلات مخصص، فإن Aspose.Cells for Java يمنحك القدرة البرمجية لبناء مخططات تتفاعل مع إدخال المستخدم.
@@ -230,11 +224,3 @@ chart.getNSeries().setCategoryData("=$D$15:$I$15");
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

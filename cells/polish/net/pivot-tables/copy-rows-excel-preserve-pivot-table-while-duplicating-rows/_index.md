@@ -26,10 +26,6 @@ title: Kopiowanie wierszy w Excel – zachowanie tabeli przestawnej podczas dupl
 url: /pl/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kopiowanie wierszy excel – zachowanie tabeli przestawnej podczas duplikowania wierszy
 
 Kiedykolwiek potrzebowałeś **skopiować wiersze excel**, zachowując tabelę przestawną w nienaruszonym stanie? W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia metodę, która pokaże, **jak kopiować wiersze**, utrzyma **zachowanie preserve pivot table**, a nawet **duplikować wiersze z tabelą przestawną** pomiędzy arkuszami przy użyciu Aspose.Cells dla .NET.
@@ -220,8 +216,3 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub napisz do mnie na GitHu
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

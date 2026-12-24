@@ -34,10 +34,6 @@ title: Cara memperluas rentang di Excel dengan Java
 url: /id/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memperluas rentang di Excel dengan Java
 
 Jika Anda perlu **cara memperluas rentang** di lembar kerja Excel dari Java, panduan ini memberikan solusi lengkap yang dapat dijalankan. Anda akan melihat cara mengotomatisasi perhitungan Excel, membaca file Excel dengan Java, dan menerapkan fungsi `EXPAND` tanpa meninggalkan IDE Anda.
@@ -177,8 +173,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara menggunakan fungsi expand dalam pemrosesan Excel Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Cara Menggunakan Expand di Java – Panduan Excel Lengkap](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

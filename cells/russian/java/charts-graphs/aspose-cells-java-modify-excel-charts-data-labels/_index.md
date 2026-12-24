@@ -65,12 +65,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить подписи данных диаграммы и модифицировать диаграммы Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -272,17 +266,8 @@ A: Да, просто добавьте зависимость Maven/Gradle и в
 **Тестировано с:** Aspose.Cells 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как автоматически изменять размер подписей данных диаграммы в Excel с помощью Aspose.Cells для Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Как добавить подписи к диаграммам Excel с помощью Aspose.Cells для Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Мастер Aspose.Cells Java для настройки диаграмм Excel: Полное руководство](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

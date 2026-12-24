@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng danh sách đối tượng trong Excel với Aspose.Cells
 
 ## Giới thiệu
@@ -113,11 +107,3 @@ Aspose.Cells cung cấp nhiều loại `TableStyleType` tùy chọn để tạo 
 Chắc chắn rồi! Bạn có thể thiết lập các công thức tùy chỉnh bằng cách sử dụng `ListColumn.TotalsCalculation` thuộc tính để áp dụng các phép tính cụ thể như tổng, trung bình hoặc các công thức tùy chỉnh.
 ### Có thể tự động hóa các tệp Excel mà không cần cài đặt Excel không?
 Có, Aspose.Cells là một API độc lập không yêu cầu phải cài đặt Microsoft Excel trên máy chủ hoặc máy chạy mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

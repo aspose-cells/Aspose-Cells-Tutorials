@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างเอฟเฟกต์การขีดฆ่าข้อความใน Excel
 
 ## การแนะนำ
@@ -125,11 +119,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 ใช่ คุณจะพบตัวอย่างและตัวอย่างโค้ดมากมายใน [เอกสารประกอบ Aspose.Cells](https://reference-aspose.com/cells/net/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนและความช่วยเหลือจากชุมชนได้จาก [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

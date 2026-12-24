@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dotazování oblastí buněk mapovaných na cestu mapy XML pomocí Aspose.Cells
 
 ## Zavedení
@@ -104,11 +98,3 @@ Ano, pro plnou funkčnost je vyžadována licence. Můžete vyzkoušet [bezplatn
 Rozhodně! Dotazovaná data můžete extrahovat a zapsat do jiného souboru aplikace Excel nebo do jakéhokoli jiného formátu podporovaného službou Aspose.Cells.
 ### Je možné dotazovat mapy XML v jiných formátech než v Excelu (.xlsx)?  
 Mapování XML je podporováno v souborech .xlsx. U jiných formátů může být funkcionalita omezená nebo nepodporovaná.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

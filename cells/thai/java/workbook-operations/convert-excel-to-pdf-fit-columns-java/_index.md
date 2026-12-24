@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง Excel เป็น PDF ด้วย Fit Columns ใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -194,11 +187,3 @@ book.save(outDir + "/FAWorksheetColumns_out.pdf", saveOptions);
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e salvare una tabella pivot utilizzando Aspose.Cells Java in formato ODS
 ## Strumenti di analisi dei dati
 Nel frenetico mondo dell'analisi dei dati, disporre di strumenti affidabili per gestire e interpretare vasti set di dati è fondamentale. Che si lavori su report finanziari o si analizzino trend di marketing, la creazione di tabelle pivot efficaci può trasformare i dati grezzi in informazioni fruibili. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells per Java, una potente libreria che semplifica l'automazione di Excel nelle applicazioni Java, per creare e salvare una tabella pivot come file ODS.
@@ -155,11 +148,3 @@ Ora hai imparato a creare e salvare una tabella pivot utilizzando Aspose.Cells p
 - [Accesso di prova gratuito](https://releases.aspose.com/cells/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

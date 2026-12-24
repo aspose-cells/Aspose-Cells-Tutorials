@@ -35,10 +35,6 @@ title: Créer un classeur Excel avec mise en forme conditionnelle de date en Pyt
 url: /fr/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel Python avec mise en forme conditionnelle basée sur la date
 
 Si vous devez **create Excel workbook Python** et mettre en surbrillance automatiquement les cellules correspondant à une date spécifique, ce tutoriel vous montre exactement comment faire. Vous apprendrez à appliquer **conditional formatting based on date** afin que les dates d’hier s’affichent en rose, en utilisant la bibliothèque Aspose.Cells.
@@ -252,8 +248,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Créer un classeur Excel avec graphiques en utilisant Aspose.Cells .NET | guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Automatisation Excel : créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

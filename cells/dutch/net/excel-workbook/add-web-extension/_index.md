@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webextensie toevoegen
 
 ## Invoering
@@ -152,11 +146,3 @@ Aspose.Cells is primair bedoeld voor .NET-toepassingen, maar er zijn ook versies
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Als u problemen ondervindt of vragen heeft, bezoek dan de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

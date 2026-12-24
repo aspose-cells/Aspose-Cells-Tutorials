@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eğitim: Adlandırılmış Bir Aralıktaki Hücreleri Tanımlamak İçin Aspose.Cells Java'da Ustalaşma
 
 ## giriiş
@@ -198,11 +191,3 @@ Daha fazla keşif için Aspose.Cells'in daha gelişmiş özelliklerini incelemey
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza başlayın ve Java uygulamalarınızı yeni zirvelere taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

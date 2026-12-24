@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صفوف متعددة في Aspose.Cells .NET
 
 ## مقدمة
@@ -98,11 +92,3 @@ fstream.Close();
 نعم، تحتاج إلى ترخيص صالح للاستخدام التجاري. يمكنك شراء ترخيص أو تجربة ترخيص جديد. [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) إذا كنت تقوم بتقييم المكتبة.
 ### كيف يمكنني التراجع عن الحذف إذا قمت عن طريق الخطأ بإزالة الصفوف الخاطئة؟  
 لا توجد وظيفة تراجع مدمجة في Aspose.Cells. يُفضل الاحتفاظ بنسخة احتياطية من الملف الأصلي قبل إجراء أي تعديلات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

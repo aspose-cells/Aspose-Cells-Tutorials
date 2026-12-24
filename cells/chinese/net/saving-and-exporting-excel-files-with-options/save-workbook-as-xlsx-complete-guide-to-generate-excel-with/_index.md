@@ -28,10 +28,6 @@ title: 将工作簿保存为 XLSX – 完整的 Excel 数据生成指南
 url: /zh/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿保存为 XLSX – 生成带数据的 Excel 完整指南
 
 是否曾需要 **将工作簿保存为 XLSX**，却不清楚到底是哪段 API 调用真正把文件写入磁盘？你并不孤单。无论是构建报表仪表盘，还是实现一键导出按钮，掌握如何 **生成带数据的 Excel** 都是每个 .NET 开发者必备的技能。
@@ -187,7 +183,6 @@ worksheet.Cells["C1"].PutValue("Result");
 
 还有其他问题吗？欢迎留言，或查阅官方 Aspose.Cells 文档获取更深入的自定义选项。祝编码愉快！
 
-
 ## 接下来你可以学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -195,8 +190,3 @@ worksheet.Cells["C1"].PutValue("Result");
 - [使用 Aspose.Cells .NET 智能标记生成动态 Excel 报表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记进行高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

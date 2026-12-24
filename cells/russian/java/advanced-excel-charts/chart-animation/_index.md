@@ -69,12 +69,6 @@ url: /ru/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как анимировать диаграмму в Java
 
 Создание привлекающих внимание визуализаций может превратить статическую таблицу в захватывающую историю. В этом руководстве вы узнаете **how to animate chart** с помощью Aspose.Cells for Java API и увидите, как **add animation Excel chart** элементы, оживляющие ваши данные. Мы пройдем каждый шаг, от настройки проекта до сохранения анимированной книги, чтобы вы могли интегрировать анимированные диаграммы в отчеты, панели мониторинга или презентации с уверенностью.
@@ -187,17 +181,8 @@ A: Бесплатная временная лицензия подходит д�
 **Тестировано с:** Aspose.Cells for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Добавить подписи данных к диаграмме Excel с Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Создать динамические диаграммы со смарт‑маркерами в Aspose.Cells for Java | Пошаговое руководство](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Создать динамические диаграммы Excel с Aspose.Cells Java: Полное руководство для разработчиков](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

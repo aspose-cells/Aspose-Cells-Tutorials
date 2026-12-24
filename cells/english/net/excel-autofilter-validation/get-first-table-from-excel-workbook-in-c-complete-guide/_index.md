@@ -32,10 +32,6 @@ title: Get First Table from Excel Workbook in C# – Complete Guide
 url: /net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get First Table from Excel Workbook in C# – Complete Guide
 
 Ever needed to **get first table** from an Excel workbook in C# but weren’t sure how to strip away that pesky AutoFilter row? You’re not alone. Many developers hit the same roadblock when they import spreadsheets for reporting or data‑migration tasks.  
@@ -293,14 +289,8 @@ Ready for the next step? Try looping over all worksheets to clean every table, o
 
 If you found this guide helpful, give it a star, share it with teammates, or drop a comment with your own variations. Happy coding, and may your Excel automation be forever filter‑free!
 
-
 ## Related Tutorials
 
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

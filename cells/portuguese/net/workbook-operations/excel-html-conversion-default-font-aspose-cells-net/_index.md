@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a configuração de fonte padrão na conversão do Excel para HTML com Aspose.Cells para .NET
 
 ## Introdução
@@ -182,11 +175,3 @@ Você aprendeu a definir uma fonte padrão ao converter arquivos do Excel para H
 - **Comprar**: [Compre Aspose.Cells](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Download de teste](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitação de licença](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

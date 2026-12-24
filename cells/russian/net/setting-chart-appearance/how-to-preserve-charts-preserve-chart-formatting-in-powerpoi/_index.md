@@ -52,10 +52,6 @@ title: как сохранить диаграммы — сохранить фо�
 url: /ru/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как сохранить диаграммы – сохранить форматирование диаграмм в PowerPoint C#
 
 Когда‑нибудь задавались вопросом **how to preserve charts**, когда нужно экспортировать или программно изменять файл PowerPoint? Возможно, вы попытались быстро сохранить, и диаграмма превратилась в статическое изображение, нарушив возможность редактирования, на которую вы рассчитывали.  
@@ -200,8 +196,3 @@ A: Размер слайда хранится в метаданных презе
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Create Charts in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

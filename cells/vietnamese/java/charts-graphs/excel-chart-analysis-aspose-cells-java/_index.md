@@ -86,10 +86,6 @@ url: /vi/java/charts-graphs/excel-chart-analysis-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo báo cáo biểu đồ Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -282,14 +278,6 @@ Bằng cách làm theo tutorial này, bạn đã biết cách **tạo báo cáo 
 **Tested With:** Aspose.Cells 24.11 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
@@ -320,11 +308,3 @@ for (int i = 0; i < series.getPoints().getCount(); i++) {
 - [Tạo biểu đồ Excel Java với Aspose.Cells: Hướng dẫn đầy đủ](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Tạo biểu đồ Excel động với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Thành thạo biểu đồ Pivot trong Java: Tạo hình ảnh Excel động với Aspose.Cells](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

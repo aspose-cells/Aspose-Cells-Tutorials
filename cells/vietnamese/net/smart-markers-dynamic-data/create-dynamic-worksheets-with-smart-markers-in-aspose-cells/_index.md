@@ -19,10 +19,6 @@ title: Tạo các trang tính động bằng Smart Markers trong Aspose.Cells
 url: /vi/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bảng Tính Động với Smart Markers trong Aspose.Cells
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo các bảng tính động** mà tự mở rộng dựa trên dữ liệu của mình chưa? Có thể bạn đã nhìn chằm chằm vào một mẫu Excel tĩnh và nghĩ, “Phải có cách thông minh hơn.” Tin tốt là bạn có thể **tạo các bảng tính động** trong chớp mắt bằng cách tận dụng **smart markers aspose.cells**.  
@@ -240,8 +236,3 @@ Chạy chương trình này sẽ tạo ra tệp `Output\DynamicReport.xlsx` vớ
 Bạn đã có một công thức hoàn chỉnh, từ đầu đến cuối để **tạo các bảng tính động** với smart markers của Aspose.Cells. Bằng cách chuẩn bị nguồn dữ liệu, tải mẫu chứa marker, tinh chỉnh `SmartMarkerOptions` và gọi bộ xử lý, bạn để thư viện lo toàn bộ công việc nặng.  
 
 Từ đây
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

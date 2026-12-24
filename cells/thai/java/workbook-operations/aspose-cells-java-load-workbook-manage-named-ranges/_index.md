@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การดำเนินการเวิร์กบุ๊กด้วย Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -161,12 +154,3 @@ String refersTo = namedRange.getRefersTo();
 - [ข้อมูลการทดลองใช้ฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/java/)
 
 คู่มือฉบับสมบูรณ์นี้มุ่งหวังที่จะมอบเครื่องมือและความรู้ที่จำเป็นแก่คุณเพื่อปรับปรุงแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

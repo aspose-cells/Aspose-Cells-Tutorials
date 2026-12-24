@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل المتقدم إلى PDF في .NET
 
 ## مقدمة
@@ -138,11 +132,3 @@ Aspose.Cells عبارة عن مكتبة قوية للعمل مع تنسيقات 
 
 ### هل هناك نسخة مجانية من Aspose.Cells؟
 نعم، يمكنك البدء بإصدار تجريبي مجاني لاستكشاف الميزات [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

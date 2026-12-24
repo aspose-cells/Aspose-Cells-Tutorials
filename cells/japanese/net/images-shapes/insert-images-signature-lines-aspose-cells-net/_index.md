@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel に画像を挿入し、署名欄を追加する方法
 
 今日のデジタル時代において、生産性向上を目指す開発者にとって、ドキュメントワークフローの自動化は不可欠です。請求書、レポート、契約書などを作成する場合でも、Excelブックに画像や署名欄を埋め込むことで、プロセスを大幅に効率化できます。このチュートリアルでは、強力なライブラリであるAspose.Cells for .NETを使用して、ブックに画像を挿入し、デジタル署名欄を効率的に追加する方法を説明します。
@@ -153,11 +146,3 @@ A: 試用版は利用可能ですが、完全な機能を利用するには、�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells for .NET を使ったドキュメント自動化の習得に向けた第一歩を踏み出しました。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

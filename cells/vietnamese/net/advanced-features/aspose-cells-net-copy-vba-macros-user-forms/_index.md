@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép Macro VBA và Biểu mẫu người dùng bằng Aspose.Cells .NET
 
 Trong thế giới dữ liệu ngày nay, việc tự động hóa các tác vụ trong Excel bằng macro VBA có thể cải thiện đáng kể năng suất. Hướng dẫn này hướng dẫn bạn sử dụng Aspose.Cells .NET để sao chép Macro VBA và Biểu mẫu người dùng giữa các tệp Excel một cách dễ dàng.
@@ -201,11 +194,3 @@ Sẵn sàng đưa các dự án Excel của bạn lên tầm cao mới? Hãy th�
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk adatokat Excel-be Java-val az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -269,10 +265,3 @@ A: Az Aspose.Cells nem szab ki szigorú korlátot; a gyakorlati határok a rende
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)  
 - [Diagramok létrehozása és exportálása Java-ban az Aspose.Cells segítségével: Teljes útmutató](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)  
 - [Excel automatizálás Aspose.Cells Java-val: Munkafüzet tulajdonságok kezelése és fájlok hatékony mentése](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

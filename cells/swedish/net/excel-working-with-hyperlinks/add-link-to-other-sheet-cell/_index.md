@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till länk till annan arkcell i Excel
 
 ## Introduktion
@@ -109,11 +103,3 @@ Nej, Aspose.Cells fungerar oberoende av Microsoft Excel.
 Absolut! Du kan skapa flera hyperlänkar som pekar till olika ark med samma metod.
 ### Var kan jag få support för Aspose.Cells?  
 Du kan kontakta Aspose-communityn för support [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

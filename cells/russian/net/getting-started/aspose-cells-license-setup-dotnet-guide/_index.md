@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить и проверить лицензию Aspose.Cells в .NET
 
 ## Введение
@@ -180,11 +173,3 @@ A: Используйте пакетную обработку и оптимиз�
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Не стесняйтесь изучать эти ресурсы и начните внедрять Aspose.Cells в свои проекты уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

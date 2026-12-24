@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 가로 텍스트 정렬을 설정하는 방법
 
 ## 소개
@@ -190,11 +183,3 @@ workbook.save("TAHorizontal_out.xls");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Java 애플리케이션에서 Excel 처리 능력을 향상하는 데 도움이 되는 리소스를 탐색해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: تطبيق SmartMarker على ورقة العمل في C# – دليل ك
 url: /ar/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق SmartMarker على ورقة العمل في C# – دليل كامل
 
 هل تساءلت يومًا كيف **تطبيق SmartMarker على ورقة العمل** دون الحاجة إلى التعامل مع مراجع الخلايا منخفضة المستوى؟ لست وحدك. في العديد من سيناريوهات التقارير، لديك نموذج بيانات رئيس‑تفصيل وتحتاج إلى أن يتوسع الجدول تلقائيًا — وهذا بالضبط ما يتقنه SmartMarker.
@@ -242,8 +238,3 @@ smartMarkerOptions.PostProcess = (processor, sheet) =>
 - [Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

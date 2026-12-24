@@ -50,10 +50,6 @@ title: Utwórz skoroszyt Excel z datami japońskiego kalendarza – pełny przew
 url: /pl/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel z datami w japońskim kalendarzu – pełny przewodnik
 
 Kiedykolwiek potrzebowałeś **create Excel workbook**, które respektuje japoński kalendarz ery? Nie jesteś sam — wielu programistów napotyka problem, gdy próbują sparsować daty takie jak “令和3年5月1日” i wstawić je do arkusza kalkulacyjnego. Dobra wiadomość? To bułka z masłem, gdy znasz właściwe kroki.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

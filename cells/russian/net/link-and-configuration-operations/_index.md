@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции по связям и конфигурации
 
 ## Введение
@@ -31,11 +25,3 @@ Aspose.Cells для .NET предлагает множество функций,
 
 ### [Создание экземпляра GridJsOptions – Настройка параметров сетки JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Узнайте, как создать объект GridJsOptions и настроить параметры сетки в JavaScript с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

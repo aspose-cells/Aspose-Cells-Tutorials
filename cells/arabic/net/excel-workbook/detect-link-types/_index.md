@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف أنواع الروابط
 
 ## مقدمة
@@ -153,11 +147,3 @@ Aspose.Cells for .NET هي مكتبة قوية تتيح للمطورين الت�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 للحصول على الدعم، راجع منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

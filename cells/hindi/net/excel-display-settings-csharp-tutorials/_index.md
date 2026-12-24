@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल प्रदर्शन सेटिंग्स
 
 ## परिचय
@@ -69,11 +63,3 @@
 | [वर्कशीट का पेज ब्रेक पूर्वावलोकन](./page-break-preview-of-worksheet/) | एक सरल चरण-दर-चरण ट्यूटोरियल के माध्यम से Excel कार्यपत्रकों में पृष्ठ विराम पूर्वावलोकन सक्षम करने के लिए Aspose.Cells for .NET का उपयोग करना सीखें। |  
 | [वर्कशीट के पैन हटाएँ](./remove-panes-of-worksheet/) हमारे चरण-दर-चरण गाइड के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट से पैन को आसानी से हटाने का तरीका जानें। |  
 | [वर्कशीट के विभाजित पैन](./split-panes-of-worksheet/) | हमारे चरण-दर-चरण गाइड के साथ .NET के लिए Aspose.Cells में वर्कशीट पैन को विभाजित करना सीखें। इस आसान ट्यूटोरियल के साथ Excel फ़ाइल नेविगेशन में सुधार करें। |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

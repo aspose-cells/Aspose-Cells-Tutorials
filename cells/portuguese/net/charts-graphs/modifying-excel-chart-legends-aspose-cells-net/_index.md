@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modificar legendas de gráficos do Excel usando Aspose.Cells para .NET
 ## Um guia abrangente
 Descubra o poder de modificar legendas de gráficos do Excel sem esforço com o Aspose.Cells para .NET. Este guia completo o guiará pelo carregamento de uma pasta de trabalho existente, acessando gráficos e planilhas específicos, alterando propriedades de legendas e salvando suas alterações. Aprenda a aprimorar suas habilidades de visualização de dados em Java usando esta biblioteca robusta.
@@ -160,11 +153,3 @@ Para mais informações e recursos, visite:
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Boa codificação e divirta-se aprimorando suas manipulações de arquivos do Excel com o Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

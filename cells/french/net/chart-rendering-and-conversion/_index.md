@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu et conversion de graphiques
 
 ## Introduction
@@ -54,11 +48,3 @@ Apprenez à exporter des graphiques Excel vers PowerPoint en C# avec Aspose.Cell
 
 ### [Comment ajouter un graphique à Word avec Aspose – intégrer un graphique Excel](./how-to-add-chart-to-word-with-aspose-embed-excel-chart/)
 Apprenez à insérer un graphique Excel dans un document Word en utilisant Aspose, avec un guide pas à pas et du code exemple.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

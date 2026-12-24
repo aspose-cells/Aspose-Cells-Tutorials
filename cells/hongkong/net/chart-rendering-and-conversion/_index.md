@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖表渲染和轉換
 
 ## 介紹
@@ -52,11 +46,3 @@
 了解如何使用 Aspose.Cells 將 Excel 圖表匯出為 PNG，並將工作表轉換為 HTML 格式的完整步驟。
 ### [如何使用 C# 匯出 Excel 圖表為 PNG 圖像](./how-to-export-excel-chart-as-a-png-image-with-c/)
 ### [使用 C# 匯出 Excel 圖表至 PowerPoint – 完整 Aspose.Cells 指南](./export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

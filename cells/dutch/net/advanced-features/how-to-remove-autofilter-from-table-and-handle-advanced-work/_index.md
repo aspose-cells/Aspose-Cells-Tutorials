@@ -37,10 +37,6 @@ title: Hoe je autofilter uit een tabel verwijdert en geavanceerde werkboektaken 
 url: /nl/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe autofilter van tabel verwijderen en geavanceerde werkboektaken afhandelen in C#
 
 Als je **autofilter van tabel verwijderen** in een Excel‑bestand nodig hebt, laat deze gids de exacte stappen zien met Aspose.Cells voor .NET. Je ziet ook hoe je **range naar werkboek kopieert**, **grafieken exporteert naar Powerpoint**, en **werkboek opslaat als pptx** terwijl de vormen bewerkbaar blijven. De volledige, uitvoerbare code is inbegrepen zodat je deze in je project kunt plaatsen en direct resultaten ziet.
@@ -244,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe autofilter van tabel verwijderen in Excel met Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Hoe bereik van Excel kopiëren en exporteren naar PowerPoint met Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Hoe PPTX opslaan vanuit Excel – Complete gids om Excel‑blad naar PowerPoint te exporteren](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

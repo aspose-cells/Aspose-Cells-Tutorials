@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfasını Bir Çalışma Kitabından Başka Birine Kopyalayın
 
 ## giriiş
@@ -120,12 +114,3 @@ Kullanabilirsiniz `Cells` Herhangi bir çalışma sayfasındaki belirli hücrele
 Biçimlendirmeyi hariç tutmayı tercih ederseniz, değerleri hücre hücre kopyalamak için özel kod kullanabilirsiniz.
 ### Lisans olmadan bu özelliği test edebilir miyim?  
 Evet, Aspose bir [ücretsiz deneme](https://releases.aspose.com/) Özelliklerini sınırlama olmaksızın keşfetmek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

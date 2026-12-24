@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k vlastnostem dokumentu v .NET
 
 ## Zavedení
@@ -78,11 +72,3 @@ I když si můžete pořídit bezplatnou zkušební verzi, pro plnou verzi je vy
 Ano, máte přístup k rozsáhlým podpůrným zdrojům, včetně fór a dokumentace, které jsou k dispozici [zde](https://forum.aspose.com/c/cells/9).
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?
 O dočasnou licenci k vyhodnocení produktu můžete požádat na adrese [tento odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man Daten in C# bindet – Excel-Arbeitsmappe erstellen
 url: /de/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Daten in C# bindet – Excel‑Arbeitsmappe erstellen
 
 Haben Sie sich jemals gefragt, **wie man Daten** an ein Diagramm in C# bindet, ohne sich die Haare zu raufen? Sie sind nicht der Einzige. Viele Entwickler stoßen an ihre Grenzen, wenn sie programmatisch Excel‑Dateien erzeugen müssen, die tatsächlich *wie* die von Hand erstellten aussehen.  
@@ -190,8 +186,3 @@ Sie haben nun ein vollständiges End‑zu‑Ende‑Beispiel, das **wie man Daten
 Bereit für den nächsten Schritt? Versuchen Sie, mehrere Reihen hinzuzufügen, experimentieren Sie mit gestapelten Diagrammen oder automatisieren Sie die Erstellung monatlicher Berichte, die an Stakeholder per E‑Mail gesendet werden. Der Himmel ist die Grenze, sobald Sie die Grundlagen der Excel‑Automatisierung mit Aspose.Cells beherrschen.
 
 Viel Spaß beim Coden und möge Ihre Tabellen immer perfekt gerendert werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

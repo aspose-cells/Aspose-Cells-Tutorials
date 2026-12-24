@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рабочая тетрадь VBA Project
 
 ## Введение
@@ -44,11 +38,3 @@
 Узнайте, как проверить статус защиты проекта VBA в Excel с помощью Aspose.Cells для .NET, от создания до проверки. Простое руководство с примерами кода.
 ### [Защитите паролем проект VBA рабочей книги Excel с помощью Aspose.Cells](./password-protect-vba-project/)
 Легко защитите паролем свой проект VBA в Excel с помощью Aspose.Cells для .NET. Следуйте этому пошаговому руководству для повышения безопасности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

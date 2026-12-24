@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une zone de liste déroulante à une feuille de calcul dans Excel
 
 ## Introduction
@@ -146,11 +140,3 @@ Aspose.Cells prend en charge l'enregistrement de fichiers dans plusieurs formats
 Non, il n'y a pas de limite stricte ; vous pouvez ajouter autant de zones de liste déroulante que votre projet le nécessite.
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir du soutien auprès du [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

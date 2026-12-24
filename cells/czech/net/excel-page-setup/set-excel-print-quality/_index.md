@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení kvality tisku v Excelu
 
 ## Zavedení
@@ -117,11 +111,3 @@ Ano, vyšší kvalita tisku obvykle vede k větším velikostem souborů, ale po
 
 ### Kde najdu další zdroje o Aspose.Cells?  
 Můžete si prohlédnout dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

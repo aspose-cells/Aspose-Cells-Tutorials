@@ -46,10 +46,6 @@ title: كيفية تصدير دفتر عمل Excel إلى CSV باستخدام A
 url: /ar/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير دفتر عمل Excel إلى CSV باستخدام Aspose.Cells في C#
 
 إذا كنت تحتاج إلى **تصدير دفتر عمل Excel إلى CSV**، فإن هذا الدليل يوضح لك كيفية القيام بذلك باستخدام Aspose.Cells في C#. سترى أيضًا كيفية **تحويل ملف xlsx إلى CSV** مع التحكم في فواصل العلامات العشرية والأرقام ذات الدقة المهمة.
@@ -318,8 +314,3 @@ Sample Numbers
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

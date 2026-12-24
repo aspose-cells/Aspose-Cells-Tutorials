@@ -14,12 +14,6 @@ url: /nl/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe verborgen externe koppelingen in Excel-werkboeken te vinden met Aspose.Cells voor Java
 
 ## Inleiding
@@ -210,11 +204,3 @@ A: Laad het werkboek met het wachtwoord via `Workbook(String fileName, LoadOptio
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

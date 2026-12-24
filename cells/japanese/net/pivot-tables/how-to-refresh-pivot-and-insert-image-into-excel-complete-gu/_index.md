@@ -20,10 +20,6 @@ title: Excelでピボットテーブルを更新し画像を挿入する方法 �
 url: /ja/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルを更新し、画像をExcelに挿入する方法 – 完全ガイド
 
 ソースデータが変更されたときに **ピボットテーブルを更新** し、同じシートに新しいチャートやテーブルの画像を貼り付ける方法を考えたことはありませんか？ あなただけではありません。多くのレポートパイプラインでは、データはデータベースにあり、ピボットテーブルがそれを取得し、最終的なExcelファイルは最新の数値を画像として表示する必要があります。これにより、下流のユーザーが誤って元データを編集することを防げます。
@@ -232,8 +228,3 @@ A: `sheet.Pictures.Add(row, column, pivotImg)` を使用します。`row` と `c
 ぜひ実験してみてください。PNG を JPEG に変えたり DPI を変更したり、複数画像を追加したりしても構いません。基本的な考え方は変わりません：データを最新に保ち、画像としてキャプチャし、必要な場所に埋め込む。
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

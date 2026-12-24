@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar och formaterar celler i Excel med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -171,12 +164,3 @@ I den här guiden har vi gått igenom hur man effektivt sammanfogar och formater
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Omfamna kraften i Aspose.Cells för Java i ditt nästa Excel-projekt och förändra hur du hanterar data med lätthet!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

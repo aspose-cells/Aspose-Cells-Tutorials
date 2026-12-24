@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý bảng tính Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -157,11 +151,3 @@ Tìm hiểu cách thiết lập màu tab bảng tính trong Excel với Aspose.C
 
 ### [Cách chia ngăn bảng tính trong Excel bằng Aspose.Cells .NET để phân tích dữ liệu nâng cao](./split-worksheet-panes-excel-aspose-cells-dotnet)
 Tìm hiểu cách sử dụng Aspose.Cells cho .NET để chia các ô bảng tính trong Excel, cải thiện hiệu quả điều hướng dữ liệu và phân tích để trực quan hóa các tập dữ liệu lớn tốt hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

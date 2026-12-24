@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 스마트 마커를 사용하여 사용자 정의 레이블 추가
 
 ## 소개
@@ -91,11 +85,3 @@ Visual Studio의 NuGet 패키지 관리자를 사용하거나 다음에서 최�
 예, Aspose.Cells for .NET은 다음을 제공합니다. [무료 체험](https://releases.aspose.com/) 구매하기 전에 도서관의 기능과 성능을 평가할 수 있습니다.
 ### Aspose.Cells for .NET에 대한 자세한 정보와 지원은 어디에서 찾을 수 있나요?
 당신은 찾을 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 그리고 [포럼 지원](https://forum.aspose.com/c/cells/9) Aspose 웹사이트에서 Aspose.Cells for .NET을 다운로드할 수 있습니다. 또한, [면허증](https://purchase.aspose.com/buy) 또는 [임시 면허를 요청하다](https://purchase.aspose.com/temporary-license/) 상업적 프로젝트에서 라이브러리를 사용해야 하는 경우.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

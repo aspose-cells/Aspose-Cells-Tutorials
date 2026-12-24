@@ -24,10 +24,6 @@ title: Hogyan használjuk a WRAPCOLS-t C#-ban – Excel munkafüzet létrehozás
 url: /hu/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS-t C#-ban – Excel munkafüzet létrehozása wrap függvényekkel
 
 Gondoltad már valaha, **hogyan kell használni a WRAPCOLS-t**, amikor C#-al automatizálod az Excelt? Nem vagy egyedül – sok fejlesztő akad el, amikor egy vízszintes tartományt kell függőleges tömbbé alakítani anélkül, hogy rengeteg kódot írna. A jó hír, hogy az Aspose.Cells ezt gyerekjátékra könnyíti.
@@ -205,8 +201,3 @@ A program futtatása és a `WrapFunctions.xlsx` megnyitása után:
 * **Pro tip:** A munkafüzet létrehozását `using` blokkba tedd, ha .NET Core 3.1+ célplatformot használsz, hogy minden erőforrás gyorsan felszabaduljon.
 * **Watch out for:** Ugyanazon képlet beállítása nagy tartományban a `CalculateFormula()` hívása nélkül teljesítménybeli szűk keresztmetszetet okozhat. Amikor csak lehetséges, csoportosítsd a képletek feldolgozását.
 * **Tip:** Ha a kódban vissza kell olvasnod a kiszámított értékeket, hívd meg a `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

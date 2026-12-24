@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'e Resim Ekleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -167,12 +160,3 @@ Daha detaylı bilgi için:
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/cells/9)
 
 Bugün yolculuğunuza başlayın ve Excel belge işlemenizi yükseltmek için Aspose.Cells for .NET'in gücünden yararlanın. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

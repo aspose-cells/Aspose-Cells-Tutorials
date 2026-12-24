@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการกำหนดค่าและบันทึกเวิร์กบุ๊ก .NET สำหรับการพิมพ์โดยใช้ Aspose.Cells: คำแนะนำ FitToPages
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ A5: ฟอรัมสนับสนุน Aspose สามารถเข้�
 - **ซื้อ**:สำหรับการเข้าถึงแบบเต็ม กรุณาเยี่ยมชม [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มต้นด้วยการทดลองใช้หรือขอใบอนุญาตชั่วคราวได้ที่ [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: ต้องการความช่วยเหลือหรือไม่? เข้าร่วมการสนทนาชุมชนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

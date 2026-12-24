@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 形狀修改
 
 ## 介紹
@@ -226,11 +219,3 @@ A5：雖然沒有嚴格的限制，但是隨著大量複雜形狀操作的進行
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即使用 Aspose.Cells for .NET 開始簡化 Excel 形狀修改的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

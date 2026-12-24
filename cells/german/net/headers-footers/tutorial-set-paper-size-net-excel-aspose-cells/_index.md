@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die Papiergröße in .NET Excel mit Aspose.Cells fest
 
 ## Einführung
@@ -160,12 +153,3 @@ In Ihren nächsten Schritten sollten Sie sich eingehender mit den anderen Funkti
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen für ausführlichere Informationen und Unterstützung. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

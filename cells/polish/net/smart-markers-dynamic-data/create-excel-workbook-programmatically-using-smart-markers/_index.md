@@ -33,10 +33,6 @@ title: Tworzenie skoroszytu Excel programowo przy użyciu Smart Markers
 url: /pl/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel programowo przy użyciu Smart Markers
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel programowo**, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells .NET. Odkryjesz także **jak utworzyć wiele arkuszy szczegółowych** z jednego źródła danych i w końcu **zapisać skoroszyt jako plik xlsx** bez żadnych ręcznych kroków.  
@@ -251,8 +247,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz skoroszyt Excel C# – Dodaj komentarz i zapisz jako XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Utwórz skoroszyt Excel C# – Wstaw JSON i zapisz jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

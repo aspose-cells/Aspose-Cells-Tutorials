@@ -54,10 +54,6 @@ title: 'excel para pptx: Guia completo em Java para exportar formas editáveis'
 url: /pt/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Guia Completo em Java para Exportar Formas Editáveis
 
 Já se perguntou como **excel to pptx** sem perder a capacidade de editar caixas de texto depois? Talvez você tenha criado uma planilha de relatório no Excel, adicionado alguns gráficos, e agora precise desses visuais em uma apresentação PowerPoint que sua equipe possa ajustar rapidamente. A boa notícia? Você pode fazer isso programaticamente com Aspose Cells e Aspose Slides, e manterá caixas de texto editáveis, converterá formas de gráfico e ainda incorporará imagens pptx ao longo do caminho.
@@ -224,8 +220,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como Converter Excel para PowerPoint Usando Aspose.Cells para .NET: Um Guia Completo](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Como Adicionar e Acessar Caixas de Texto no Excel usando Aspose.Cells .NET | Guia Passo a Passo](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Como Converter Planilhas Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai nội dung HTML và tự động điều chỉnh cột trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -139,11 +132,3 @@ Bằng cách tích hợp Aspose.Cells for .NET vào các dự án của bạn, b
 - **Dùng thử miễn phí:** https://releases.aspose.com/cells/net/
 - **Giấy phép tạm thời:** https://purchase.aspose.com/giấy-phép-tạm-thời/
 - **Ủng hộ:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

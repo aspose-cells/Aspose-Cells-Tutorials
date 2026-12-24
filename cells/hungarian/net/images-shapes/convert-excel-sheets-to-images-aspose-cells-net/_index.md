@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok konvertálása képekké az Aspose.Cells .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Kísérletezzen különböző `ImageOrPrintOptions` beállításokat, vagy integ
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) 
 
 Ez az útmutató átfogó áttekintést nyújt az Excel-munkafüzetek képekké konvertálásához az Aspose.Cells használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

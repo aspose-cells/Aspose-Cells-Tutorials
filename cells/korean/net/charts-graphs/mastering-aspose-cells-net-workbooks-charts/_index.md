@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: 통합 문서 및 선형 차트 만들기 및 사용자 지정
 
 C#을 사용하여 Excel 자동화 기술을 향상시키고 싶으신가요? 비즈니스 애플리케이션 개발, 보고서 자동화, 데이터 시각화 기능 활용 등 어떤 작업을 하든 Aspose.Cells for .NET을 완벽하게 활용하면 워크플로우를 크게 간소화할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 통합 문서를 만들고 워크시트에 사용자 지정 가능한 선형 차트를 추가하는 방법을 안내합니다.
@@ -220,12 +213,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 
 5. **Aspose.Cells를 배우기 위한 추가 자료는 어디에서 찾을 수 있나요?**
    - 방문하세요 [공식 문서](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera alternativ för anpassning till sidor i kalkylbladet
 
 ## Introduktion
@@ -86,12 +80,3 @@ De [dokumentation](https://reference.aspose.com/cells/net/) ger omfattande vägl
 Absolut! Du hittar köpalternativen [här](https://purchase.aspose.com/buy).
 ### Vad ska jag göra om jag stöter på problem när jag använder Aspose.Cells?
 Om du behöver hjälp kan du posta dina frågor på Aspose [supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

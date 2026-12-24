@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 제목 인쇄
 
 ## 소개
@@ -79,11 +73,3 @@ Aspose.Cells는 무료 체험판으로 사용할 수 있지만, 장기 사용에
 지원 포럼에 접속할 수 있습니다 [여기](https://forum.aspose.com/c/cells/9) 모든 문의사항과 문제 해결에 도움을 드립니다.
 ### Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?  
 네, Aspose.Cells는 Java, Python 및 기타 언어 버전을 제공하므로 다양한 플랫폼에서 다양한 개발이 가능합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

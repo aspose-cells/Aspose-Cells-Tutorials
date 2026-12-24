@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la creación de instancias de libros de trabajo y el diseño de celdas con Aspose.Cells para Java
 
 ## Introducción
@@ -183,11 +176,3 @@ A: Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license
 - **Prueba gratuita**:Comienza con una prueba gratuita desde [Descargas de Aspose](https://releases.aspose.com/cells/java/).
 - **Licencia temporal**:Asegure su licencia temporal en [Licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**Únase a la comunidad o obtenga ayuda a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

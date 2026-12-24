@@ -50,10 +50,6 @@ title: تطبيق صيغ المصفوفة في إكسل باستخدام C# – 
 url: /ar/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق صيغة المصفوفة في Excel باستخدام C# – دليل برمجة شامل
 
 هل احتجت يومًا إلى **apply array formula excel** لكن لم تكن متأكدًا من كيفية القيام بذلك من كود C#؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون إنشاء جدول بيانات يحتوي على صيغ مصفوفية ديناميكية مثل `EXPAND` أو `COT`.
@@ -251,7 +247,6 @@ for (int i = 0; i < values.Length; i++)
 
 برمجة سعيدة! 🚀
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -259,8 +254,3 @@ for (int i = 0; i < values.Length; i++)
 - [Create Save Excel File Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

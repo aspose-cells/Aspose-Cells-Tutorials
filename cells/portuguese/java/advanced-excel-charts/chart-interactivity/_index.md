@@ -51,12 +51,6 @@ url: /pt/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar rótulos de dados ao gráfico do Excel e alterar o tipo de gráfico – Aspose.Cells Java
 
 Gráficos interativos dão aos seus relatórios do Excel um novo nível de insight, e **como adicionar tooltips** torna a informação instantaneamente legível. Neste tutorial você aprenderá como **adicionar rótulos de dados ao gráfico do Excel**, **alterar o tipo de gráfico**, e criar soluções Java interativas com Aspose.Cells. Também mostraremos como adicionar tooltips e um hyperlink simples de drill‑down para que seu público possa explorar os dados em profundidade.
@@ -213,12 +207,3 @@ Agora você sabe como **adicionar rótulos de dados ao gráfico do Excel**, **al
 - [Como modificar gráficos e rótulos de dados do Excel usando Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extrair rótulos de eixo de gráfico do Excel usando Aspose.Cells Java: Um guia abrangente](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Criar gráficos de bolha no Excel usando Aspose.Cells for Java: Um guia passo a passo](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

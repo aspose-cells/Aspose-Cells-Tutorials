@@ -54,10 +54,6 @@ title: Generar informe de Excel con C# – Guía paso a paso
 url: /es/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar informe de Excel – Tutorial completo de C# 
 
 ¿Alguna vez necesitaste **generar Excel report** a partir de una lista de pedidos pero no sabías por dónde empezar? No estás solo. En muchas aplicaciones de línea de negocio, el mayor dolor es convertir objetos sin procesar en una hoja de cálculo bien formateada que los usuarios no técnicos puedan abrir con un clic.  
@@ -328,8 +324,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear casillas de verificación en Excel usando Aspose.Cells para .NET | Tutorial de validación de datos](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET poblar datos de Excel](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

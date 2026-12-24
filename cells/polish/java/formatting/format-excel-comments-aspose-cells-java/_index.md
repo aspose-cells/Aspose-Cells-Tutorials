@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie formatowania komentarzy w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -202,12 +195,3 @@ Jeśli masz jakieś pytania lub potrzebujesz pomocy, odwiedź stronę [Forum wsp
 
 **3. Jak wydajnie obsługiwać duże pliki Excela?**
 - Zoptymalizuj wykorzystanie pamięci i struktury danych zgodnie z opisem w sekcji poświęconej zagadnieniom wydajności.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

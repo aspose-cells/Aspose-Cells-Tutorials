@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar saltos de página en una hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -80,12 +74,3 @@ Puede eliminar un salto de página utilizando el `HoizontalPageBreaks.RemoveAt()
 Aspose.Cells no proporciona una función automática para agregar saltos de página según el tamaño del contenido, pero puede calcular mediante programación dónde deben ocurrir los saltos según el recuento de filas/columnas.
 ### ¿Puedo establecer saltos de página en función de un rango específico de celdas?
 Sí, puede especificar saltos de página para cualquier celda o rango proporcionando la referencia de celda correspondiente, como "A1" o "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

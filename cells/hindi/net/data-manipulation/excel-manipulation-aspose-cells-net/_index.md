@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel फ़ाइल हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -157,11 +150,3 @@ A5: पर जाएँ [एस्पोज फोरम](https://forum.aspose.c
 - **खरीदना:** लाइसेंस खरीदने के लिए, यहां जाएं [Aspose खरीद पोर्टल](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ आरंभ करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** से अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

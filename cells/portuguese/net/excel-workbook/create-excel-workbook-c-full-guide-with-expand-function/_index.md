@@ -63,10 +63,6 @@ title: Criar Pasta de Trabalho do Excel em C# – Guia Completo com Função Exp
 url: /pt/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Guia Completo com Expand Function
 
 Já se perguntou como **create Excel workbook C#** sem lutar com COM interop ou mexer com XML? Você não é o único. Em muitos projetos .NET precisamos gerar uma planilha, preenchê‑la com fórmulas e entregá‑la a usuários não técnicos. A boa notícia? Com uma biblioteca moderna como **Aspose.Cells** todo o processo é muito fácil.
@@ -234,8 +230,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Como Criar e Usar Intervalos de União no Excel com Aspose.Cells .NET (Guia C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Criar Pasta de Trabalho Excel com Gráficos Usando Aspose.Cells .NET | Guia Passo a Passo](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

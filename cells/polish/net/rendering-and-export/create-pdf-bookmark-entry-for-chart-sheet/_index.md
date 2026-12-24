@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz zakładkę PDF dla arkusza wykresu w Aspose.Cells
 
 ## Wstęp
@@ -126,11 +120,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, jednak do korzystania z pełn
 Oczywiście! Możesz tworzyć zakładki dla dowolnej liczby arkuszy, stosując podobną strukturę w kodzie.
 ### Gdzie mogę znaleźć więcej pomocy?
 Możesz sprawdzić [Forum wsparcia społeczności Aspose](https://forum.aspose.com/c/cells/9) w przypadku jakichkolwiek problemów lub pytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

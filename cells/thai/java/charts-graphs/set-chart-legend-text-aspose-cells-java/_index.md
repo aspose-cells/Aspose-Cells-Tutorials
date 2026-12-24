@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าข้อความคำอธิบายแผนภูมิใน Aspose.Cells Java
 ## แผนภูมิและกราฟ
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **ซื้อ**:ซื้อลิขสิทธิ์ใช้งานการผลิตได้ที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ประเมินคุณสมบัติด้วยการทดลองใช้ฟรีหรือใบอนุญาตชั่วคราว
 - **สนับสนุน**:หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

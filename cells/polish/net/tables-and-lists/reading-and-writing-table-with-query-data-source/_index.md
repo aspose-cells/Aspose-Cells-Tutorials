@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt i zapis tabeli ze źródłem danych zapytania
 
 ## Wstęp
@@ -97,11 +91,3 @@ Dostępna jest tymczasowa licencja [Tutaj](https://purchase.aspose.com/temporary
 Pełną dokumentację można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?  
 W przypadku pytań lub problemów możesz odwiedzić forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

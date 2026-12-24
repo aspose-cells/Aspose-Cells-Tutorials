@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa apakah Nilai Sel dalam Format Angka Kustom Tertentu
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Aspose.Cells terutama mendukung bahasa .NET seperti C# dan VB.NET.
 
 ### Bagaimana saya dapat melaporkan masalah atau mendapatkan dukungan?
 Anda dapat mengajukan pertanyaan atau melaporkan masalah di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

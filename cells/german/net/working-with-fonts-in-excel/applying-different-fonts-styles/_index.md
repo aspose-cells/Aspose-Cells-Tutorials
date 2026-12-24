@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anwenden verschiedener Schriftarten in Excel
 
 ## Einführung
@@ -123,11 +117,3 @@ Aspose.Cells bietet eine kostenlose Testversion an. Für eine erweiterte Nutzung
 Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, XLS, CSV und mehr.
 ### Wo finde ich Unterstützung für Aspose.Cells?  
 Hilfe finden Sie auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9) für alle Fragen rund um die Bibliothek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

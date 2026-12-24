@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高度なデータ分析 Excel
-
 
 ## 導入
 
@@ -208,11 +201,3 @@ Aspose.Cells for Java をインストールするには、次の手順に従い�
 ### 分析結果をどのような形式でエクスポートできますか?
 
 Aspose.Cells for Java は、PDF や CSV などのさまざまな形式への分析結果のエクスポートをサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

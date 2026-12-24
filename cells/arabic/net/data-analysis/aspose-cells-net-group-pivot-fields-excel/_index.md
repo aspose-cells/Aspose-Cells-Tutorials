@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تجميع حقول المحور في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -183,11 +176,3 @@ wb.Save("outputGroupPivotFieldsInPivotTable.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells اليوم واكتشف الإمكانات الكاملة لبيانات Excel الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

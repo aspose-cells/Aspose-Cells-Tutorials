@@ -47,10 +47,6 @@ title: C#'ta Japon dönemi tarihini ayrıştırma – Tam Rehber
 url: /tr/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Japon Dönemi Tarihini Ayrıştırma – Tam Kılavuz
 
 Hiç .NET uygulamasında **Japon dönemi tarihini ayrıştırmanız** gerekti ve sonucun neden yanlış göründüğünü merak ettiniz mi? Yalnız değilsiniz. Birçok eski sistemde tarihler “R3‑04‑01” biçiminde gelir ve bunları API'ler veya veritabanları için temiz bir **format datetime yyyy-mm-dd** dizesine dönüştürmeniz gerekir.  
@@ -239,8 +235,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells Kullanarak .NET'te Tarih Doğrulamasını Nasıl Uygularsınız: Kapsamlı Bir Kılavuz](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Aspose.Cells .NET ile Excel Tarih Sistemini 1904'e Değiştirme](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel Yorumlarını Uygulama ve Biçimlendirme: Adım Adım Kılavuz](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

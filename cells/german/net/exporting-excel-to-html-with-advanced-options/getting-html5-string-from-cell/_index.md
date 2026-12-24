@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML5-String programmgesteuert aus einer Zelle in Excel abrufen
 
 ## Einführung
@@ -92,11 +86,3 @@ Aspose.Cells unterstützt mehrere Programmiersprachen, darunter C#, Java und Pyt
 Aspose.Cells ist auf Leistung optimiert und kann große Tabellen effizient verarbeiten, sodass es sich für Anwendungen auf Unternehmensebene eignet.
 ### Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?  
 Sie können sich auf die vollständige [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für weitere Beispiele und ausführliche Tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Create New Workbook – How to Copy a Worksheet with a Pivot Table
 url: /net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Workbook – Copy Worksheet & Pivot Table in C#
 
 Ever needed to **create new workbook** that contains a ready‑made pivot table without rebuilding it from scratch? You're not the only one. In many reporting scenarios you have a master file (`src.xlsx`) with a complex pivot, and you want to ship a clean copy (`dest.xlsx`) to a client or another system. The good news? You can do it in just two lines of C#—and this guide will show you exactly how.
@@ -253,8 +249,3 @@ You now know how to **create new workbook** by copying a worksheet that holds a 
 - Dive into Aspose.Cells’ `WorkbookDesigner` for template‑based report generation.
 
 Give it a try, tweak the paths, and see how easy it is to ship clean, pivot‑ready workbooks. Got questions about edge cases or licensing? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

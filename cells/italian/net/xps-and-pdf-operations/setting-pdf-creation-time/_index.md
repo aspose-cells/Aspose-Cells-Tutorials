@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del tempo di creazione del PDF in .NET
 
 ## Introduzione
@@ -82,11 +76,3 @@ Sì, puoi iniziare con una prova gratuita disponibile su [Sito web di Aspose](ht
 Sì, è possibile scorrere un elenco di file e applicare lo stesso processo di conversione a ciascuno di essi.
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi ottenere supporto dalla comunità Aspose su [forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

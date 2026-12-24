@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la creación de libros de trabajo y el ajuste de texto en Aspose.Cells para Java
 
 ¿Quieres aprovechar la potencia de Aspose.Cells para Java para crear libros dinámicos de Excel? Este tutorial te guiará en la creación de un libro, la configuración de hojas de cálculo, el ajuste de las dimensiones de las celdas, la adición de texto con saltos de línea explícitos, la aplicación de estilos a las celdas para el ajuste de texto y el guardado de tu trabajo, todo ello con Aspose.Cells. Al finalizar esta guía, podrás aprovechar estas funciones eficazmente en tus aplicaciones Java.
@@ -218,11 +211,3 @@ Para mayor exploración:
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estará bien preparado para implementar potentes funcionalidades de Excel con Aspose.Cells para Java en sus proyectos. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

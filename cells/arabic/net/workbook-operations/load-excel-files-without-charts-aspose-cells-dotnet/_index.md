@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل ملفات Excel بكفاءة دون الحاجة إلى رسوم بيانية باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -179,11 +172,3 @@ workbook.Save(outputDir + "outputLoadExcelFileWithoutChart.pdf", SaveFormat.Pdf)
 - **التوثيق**:استكشف الأدلة المتعمقة في [توثيق Aspose.Cells .NET](https://reference.aspose.com/cells/net/).
 - **تنزيل Aspose.Cells**:احصل على أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/cells/net/).
 - **شراء الترخيص**:شراء ترخيص للوصول الكامل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

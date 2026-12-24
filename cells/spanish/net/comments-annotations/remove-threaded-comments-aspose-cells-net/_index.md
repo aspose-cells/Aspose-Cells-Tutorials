@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar comentarios encadenados de libros de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -181,11 +174,3 @@ En este tutorial, aprendió a eliminar comentarios enlazados de libros de Excel 
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje hacia el dominio de la manipulación de archivos de Excel con Aspose.Cells para .NET y mejore su productividad hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

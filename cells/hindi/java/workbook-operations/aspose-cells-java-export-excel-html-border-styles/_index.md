@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके बॉर्डर शैलियों को संरक्षित करते हुए Excel को HTML में निर्यात करें
 
 ## परिचय
@@ -208,11 +201,3 @@ Aspose.Cells for Java बहुमुखी है और इसका उपय
 - **प्रलेखन**: विस्तृत गाइड यहां देखें [Aspose का संदर्भ साइट](https://reference.aspose.com/cells/java/).
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/).
 - **खरीदना**: लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/) दीर्घकालिक उपयोग के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

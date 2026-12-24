@@ -45,10 +45,6 @@ url: /vi/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chú thích biểu đồ
 
 ## Giới thiệu về chú thích biểu đồ sử dụng Aspose.Cells cho Java
@@ -195,11 +191,3 @@ Bạn có thể tìm thêm các hướng dẫn và tài liệu về Aspose.Cells
 - [Tạo Workbook & Thêm Biểu Đồ với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Thêm TextBox vào Biểu Đồ Excel Sử Dụng Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [Tùy Chỉnh Nhãn Dữ Liệu Biểu Đồ Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

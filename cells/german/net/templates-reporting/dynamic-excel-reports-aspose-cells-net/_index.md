@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische Excel-Berichte mit intelligenten Markierungen und Diagrammen mit Aspose.Cells für .NET meistern
 
 ## Einführung
@@ -183,11 +176,3 @@ A3: Zu den Herausforderungen zählen Speicherverbrauch und langsame Leistung. Op
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Nachdem Sie nun über dieses Wissen verfügen, implementieren Sie diese Funktionen in Ihren Projekten, um die Datenberichterstattung zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

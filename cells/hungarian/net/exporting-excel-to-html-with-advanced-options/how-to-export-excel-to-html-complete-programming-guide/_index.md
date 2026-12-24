@@ -58,10 +58,6 @@ title: Hogyan exportáljuk az Excelt HTML-be – Teljes programozási útmutató
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t HTML-be – Teljes programozási útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan exportáljunk Excel** fájlokat közvetlenül egy web‑kész formátumba anélkül, hogy elveszítenék az elrendezés sajátosságait? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van arra, hogy táblázatokat osszanak meg olyan felhasználókkal, akiknek nincs telepítve az Excel. A jó hír, hogy néhány kódsorral **convert spreadsheet to HTML**-t tudsz, megőrizheted a befagyasztott panelek állapotát, és egy tiszta HTML fájlt kapsz, amelyet a böngészők imádnak.
@@ -271,8 +267,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hogyan exportáljunk hasonló szegélystílusokat Excelből HTML-be az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Excel munkafüzet és munkalap tulajdonságok exportálása HTML-be az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

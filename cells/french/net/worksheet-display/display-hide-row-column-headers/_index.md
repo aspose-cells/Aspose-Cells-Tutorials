@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher ou masquer les en-têtes de ligne et de colonne dans la feuille de calcul
 
 ## Introduction
@@ -140,11 +134,3 @@ Vous pouvez explorer plus de détails et de méthodes liés à Aspose.Cells sur 
 
 ### Que faire si je rencontre des problèmes ou des bugs ?
 Si vous rencontrez des problèmes lors de l'utilisation d'Aspose.Cells, vous pouvez demander de l'aide dans leur espace dédié. [Forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

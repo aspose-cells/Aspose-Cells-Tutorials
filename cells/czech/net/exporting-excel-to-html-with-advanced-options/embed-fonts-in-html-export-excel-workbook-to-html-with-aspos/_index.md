@@ -29,10 +29,6 @@ title: Vložit písma do HTML – Exportovat sešit Excel do HTML pomocí Aspose
 url: /cs/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit písma do HTML – Export sešitu Excel do HTML pomocí Aspose.Cells
 
 Už jste se někdy zamýšleli, jak **vložit písma do HTML** při exportu listu Excel? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když vygenerované HTML zobrazuje obecné sans‑serif místo původního stylu v Excelu. Dobrá zpráva? Pár řádků kódu vám umožní **uložit sešit jako HTML** a zachovat všechna písma beze změny.
@@ -180,8 +176,3 @@ Následující tutoriály pokrývají úzce související témata, která navazu
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Nastavení výchozího písma při konverzi Excel do HTML s Aspose.Cells pro .NET \| Průvodce operacemi sešitu](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

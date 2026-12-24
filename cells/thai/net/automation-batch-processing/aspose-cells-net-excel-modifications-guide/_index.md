@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ทำให้การแก้ไข Excel เป็นอัตโนมัติด้วย Aspose.Cells ใน .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีปรับปรุงเวิร์กโฟลว์ของคุณโดยใช้ .NET เพื่อทำให้การปรับเปลี่ยน Excel เป็นแบบอัตโนมัติหรือไม่ ไม่ว่าคุณจะเป็นนักพัฒนาที่ทำงานในโครงการบูรณาการข้อมูลหรือเป็นผู้ที่อัปเดตสเปรดชีตบ่อยครั้ง การเรียนรู้การจัดการโปรแกรมของไฟล์ Excel จะช่วยเพิ่มประสิทธิภาพการทำงานได้อย่างมาก คู่มือที่ครอบคลุมนี้จะสาธิตวิธีการโหลดไฟล์ Excel ที่มีอยู่ แทรกคอลัมน์ และบันทึกเวิร์กบุ๊กที่อัปเดต ทั้งหมดนี้ทำได้ด้วย Aspose.Cells สำหรับ .NET
@@ -140,11 +133,3 @@ workbook.Save(outputFile);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [สนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

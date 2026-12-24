@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作簿中替换正则表达式
 
 ## 介绍
@@ -136,11 +130,3 @@ Aspose.Cells 是为 .NET 构建的；但是，您可以通过 .NET Core 或 .NET
 
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以通过访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求帮助和解答问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

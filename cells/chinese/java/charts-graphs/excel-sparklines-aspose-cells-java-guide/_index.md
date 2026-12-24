@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的 Excel 迷你图
 使用 Aspose.Cells for Java 轻松创建和管理迷你图，释放 Excel 数据的全部潜力。本指南将指导您如何读取、修改和保存工作簿，并添加动态可视化效果以增强数据洞察力。
 
@@ -164,11 +157,3 @@ workbook.save(outDir + "/CopySparkline_out.xlsx");
 - 免费试用： [尝试 Aspose Cells](https://releases.aspose.com/cells/java/)
 - 临时执照： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

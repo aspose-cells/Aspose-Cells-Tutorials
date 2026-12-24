@@ -53,12 +53,6 @@ url: /fr/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec Aspose.Cells Java – Guide complet
 
 ## Introduction
@@ -243,11 +237,3 @@ A : Vous pouvez choisir une licence d’évaluation temporaire, une licence pe
 - [Maîtriser la manipulation des cellules de classeur avec Aspose.Cells en Java : Guide complet de l’automatisation Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)  
 - [Maîtriser le style des classeurs Excel avec Aspose.Cells Java : Guide complet pour les développeurs](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)  
 - [Automatisation Excel et tutoriels de traitement par lots pour Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

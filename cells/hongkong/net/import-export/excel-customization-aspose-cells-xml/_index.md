@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何提升您的 Excel 體驗：使用 Aspose.Cells .NET 讀取 XML 和自訂功能區
 
 在當今數據驅動的世界中，最大限度地提高生產力通常意味著客製化工具以適應特定的工作流程。這就是使用 XML 檔案自動執行 Excel 功能區自訂的強大功能發揮作用的地方。使用 Aspose.Cells for .NET，您可以輕鬆讀取 XML 配置並將其套用到您的 Excel 工作簿，從而改變您與電子表格的互動方式。
@@ -178,11 +171,3 @@ wb.Save(OutputFilePath);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過學習本教學課程，您現在可以使用 Aspose.Cells for .NET 來增強您的 Excel 應用程式。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

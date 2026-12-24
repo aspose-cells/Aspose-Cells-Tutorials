@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất dữ liệu Excel bằng Aspose.Cells .NET: Hướng dẫn triển khai toàn diện
 
 **Tiêu đề:** Xuất dữ liệu Excel bằng Aspose.Cells .NET - Hướng dẫn đầy đủ để xuất dữ liệu liền mạch
@@ -175,12 +168,3 @@ DataTable dt = worksheet.Cells.ExportDataTable(0, 0, totalRows, totalColumns, op
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác toàn bộ tiềm năng của Aspose.Cells cho .NET trong các tác vụ xuất dữ liệu của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

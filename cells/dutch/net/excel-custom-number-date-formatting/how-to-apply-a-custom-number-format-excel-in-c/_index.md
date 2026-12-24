@@ -51,10 +51,6 @@ title: Hoe pas je een aangepast getalformaat toe in Excel met C#
 url: /nl/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een aangepast getalformaat in Excel toe te passen in C#
 
 Als je een **custom number format excel** nodig hebt die een specifiek aantal significante cijfers toont, laat deze gids je precies zien hoe je dit in C# doet. Je zult zien hoe je significante cijfers instelt, een Excel‑werkmap maakt en de werkmap opslaat als een XLSX‑bestand — allemaal met een paar regels code.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aangepast getalformaat Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Excel-werkmap maken C# – Limiet significante cijfers Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Hoe getalformaat Excel toe te passen met Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

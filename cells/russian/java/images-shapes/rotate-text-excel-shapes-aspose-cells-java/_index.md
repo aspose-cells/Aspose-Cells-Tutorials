@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: поворот текста с помощью фигур в Excel
 
 ## Введение
@@ -199,11 +192,3 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 - Временная лицензия: [Лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 
 Поэкспериментируйте с этими приемами и выведите работу с документами Excel на новый уровень с помощью Aspose.Cells для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

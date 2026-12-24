@@ -21,10 +21,6 @@ title: Excel에 날짜 및 시간 쓰기 – C# 개발자를 위한 완전 가�
 url: /ko/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에 날짜/시간 쓰기 – C# 개발자를 위한 완전 가이드
 
 Excel에 **날짜/시간을 쓰는** 방법을 알아야 하는데, 어떤 API 호출이 실제로 올바른 Excel 날짜를 저장하는지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 기업 도구에서 C# `DateTime`을 스프레드시트에 넣어야 하는데, 그 결과가 진정한 Excel 날짜처럼 정렬 가능하고, 필터링 가능하며, 피벗 테이블에서도 사용할 수 있어야 합니다.  
@@ -178,8 +174,3 @@ C#에서 **Excel에 날짜/시간 쓰기**를 위해 알아야 할 모든 것을
 자유롭게 실험해 보세요—일본 연호를 그레고리오 연도로 바꾸거나, 대상 셀을 변경하거나, 다른 파일 형식(CSV, ODS)으로 출력해도 됩니다. 핵심 아이디어는 동일합니다: 파싱 → 변환 → **Excel에 날짜/시간 쓰기**를 자신 있게 수행하는 것입니다.
 
 행복한 코딩 되시고, 스프레드시트가 언제나 올바르게 정렬되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

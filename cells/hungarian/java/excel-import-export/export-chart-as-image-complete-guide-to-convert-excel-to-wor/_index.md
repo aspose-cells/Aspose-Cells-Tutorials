@@ -54,10 +54,6 @@ title: Diagram exportálása képként – Teljes útmutató az Excel Word-be ko
 url: /hu/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram exportálása képként – Teljes útmutató az Excel Word-be konvertálásához
 
 Valaha is elgondolkodtál, hogyan lehet egy diagramot képként exportálni egy Excel munkafüzetből, és közvetlenül egy Word dokumentumba helyezni? Nem vagy egyedül – a fejlesztők állandóan kérdezik: „Hogyan exportálhatok diagramot XLSX‑ből, és ágyazhatom be DOCX‑be minőségromlás nélkül?”  
@@ -227,8 +223,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel diagram képként konvertálása Aspose.Cells .NET‑tel](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [Hogyan hozzunk létre Excel diagramot trendvonallal, és exportáljuk képként az Aspose.Cells for Java segítségével](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Excel kördiagram képként konvertálása Aspose.Cells .NET‑tel: lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: Jak zastosować formatowanie warunkowe okresu czasu w Excelu przy użyciu
 url: /pl/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastosować formatowanie warunkowe oparte na przedziale czasowym w Excelu przy użyciu Pythona
 
 Jeśli potrzebujesz **formatowania warunkowego opartego na przedziale czasowym** w pliku Excel, ten samouczek pokaże Ci dokładnie, jak to zrobić w Pythonie. Zobaczysz kompletny, gotowy do uruchomienia przykład, który tworzy skoroszyt, podświetla wczorajsze daty i **zapisuje skoroszyt jako XLSX** w zaledwie kilku linijkach kodu.
@@ -254,8 +250,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Mistrzowskie formatowanie warunkowe w Excelu przy użyciu Aspose.Cells .NET : Kompletny przewodnik](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Mistrz Aspose.Cells .NET : Zastosuj formatowanie warunkowe do alternatywnych wierszy w Excelu](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Mistrz formatowania warunkowego z własnymi czcionkami w Excelu przy użyciu Aspose.Cells dla .NET i C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

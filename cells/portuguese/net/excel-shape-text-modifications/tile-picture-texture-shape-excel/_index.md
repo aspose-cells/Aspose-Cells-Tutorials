@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagem de mosaico como textura em forma no Excel
 
 ## Introdução
@@ -92,11 +86,3 @@ Com certeza! Você pode repetir os passos para aplicar texturas diferentes a dif
 Você pode buscar ajuda no fórum de suporte da Aspose para resolver quaisquer problemas ou dúvidas que possa ter.
 ### Onde posso comprar uma licença para o Aspose.Cells?
 Você pode comprar uma licença diretamente do [Página de compra Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

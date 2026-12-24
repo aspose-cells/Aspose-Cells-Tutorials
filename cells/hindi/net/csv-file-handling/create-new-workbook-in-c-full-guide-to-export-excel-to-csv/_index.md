@@ -31,10 +31,6 @@ title: C# में नया वर्कबुक बनाएं – एक�
 url: /hi/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – Excel को CSV में एक्सपोर्ट करने की पूरी गाइड
 
 क्या आपको **create new workbook** C# में बनाना था लेकिन यह नहीं पता था कि एक छोटा नंबर सेल में कैसे डालें और फिर उसे साफ़ CSV के रूप में एक्सपोर्ट करें? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार Excel ऑटोमेशन और डेटा‑एक्सचेंज फ़ॉर्मेट्स को संभालते समय यही समस्या आती है।
@@ -191,8 +187,3 @@ class Program
 - [Aspose.Cells .NET का उपयोग करके चार्ट के साथ Excel वर्कबुक बनाएं | चरण‑दर‑चरण गाइड](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में बनाएं और सेव करें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

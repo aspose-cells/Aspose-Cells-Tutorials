@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में पिवट टेबल्स में महारत हासिल करना
 
 ## परिचय
@@ -185,12 +178,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप अपने डेटा प्रोसेसिंग कार्यों में Aspose.Cells for Java का प्रभावी ढंग से उपयोग करने के लिए आवश्यक कौशल प्राप्त करेंगे। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

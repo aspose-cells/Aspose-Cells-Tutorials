@@ -49,10 +49,6 @@ title: บันทึกไฟล์ XLSX เป็น PDF ใน C# – คู
 url: /th/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก XLSX เป็น PDF ใน C# – คู่มือฉบับสมบูรณ์พร้อมการปฏิบัติตาม PDF/A‑1b
 
 เคยต้อง **บันทึก XLSX เป็น PDF** แต่ไม่แน่ใจว่าจะเลือก API ไหนใช่ไหม? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงานหรือฟีเจอร์การส่งออกสำหรับแอป SaaS ความสามารถในการ **แปลง Excel เป็น PDF** อย่างเชื่อถือได้เป็นทักษะที่จำเป็นสำหรับนักพัฒนา C# ทุกคน
@@ -266,8 +262,3 @@ workbook.Save(@"C:\Data\advanced_out.pdf", advancedOptions);
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

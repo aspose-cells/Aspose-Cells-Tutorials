@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على ورقة عمل Excel حسب الاسم باستخدام برنامج تعليمي C#
 
 ## مقدمة
@@ -127,11 +121,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلالهم [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

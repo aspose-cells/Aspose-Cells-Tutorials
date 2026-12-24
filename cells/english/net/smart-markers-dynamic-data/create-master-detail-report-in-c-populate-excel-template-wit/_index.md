@@ -23,10 +23,6 @@ title: Create master detail report in C# – Populate Excel template with SmartM
 url: /net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create master detail report in C# – Populate Excel template with SmartMarker
 
 Ever needed to **create master detail report** in C# but weren’t sure how to get the data into an Excel file? You’re not alone. In this guide we’ll walk through the exact steps to **populate Excel template**, **merge data into Excel**, and **load Excel workbook C#**‑style so you end up with a polished master‑detail report ready for distribution.
@@ -265,8 +261,3 @@ Run the program, open `output.xlsx`, and you’ll see the master‑detail data b
 ## Conclusion
 
 You now know **how to create master detail report** in C# using Aspose.Cells SmartMarker, from building the data source to **loading Excel workbook C#**, **populating Excel template**, and finally
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

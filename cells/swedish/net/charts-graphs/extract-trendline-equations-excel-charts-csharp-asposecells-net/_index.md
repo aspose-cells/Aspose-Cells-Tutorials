@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar trendlinjeekvationer i diagram med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -187,11 +180,3 @@ Absolut! Du kan skripta hela arbetsflödet för att hantera flera filer och diag
 - **Stöd**För frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du väl rustad för att förbättra dina automatiseringsmöjligheter i Excel med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

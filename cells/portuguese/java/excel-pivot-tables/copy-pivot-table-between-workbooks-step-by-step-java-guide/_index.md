@@ -35,10 +35,6 @@ title: Copiar Tabela Dinâmica entre Pastas de Trabalho – Guia Java Passo a Pa
 url: /pt/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Tabela Dinâmica Entre Pastas de Trabalho – Tutorial Completo em Java
 
 Já precisou **copiar uma tabela dinâmica** de uma pasta de trabalho para outra e se perguntou por que os truques habituais de copiar‑colar acabam quebrando o layout? Você não está sozinho. Em muitos pipelines de relatórios a tabela dinâmica vive em um arquivo mestre, mas processos subsequentes exigem uma cópia leve.  
@@ -226,8 +222,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Manipulação de Tabela Dinâmica do Excel com Aspose.Cells Java&#58; Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java&#58; Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatizar Estilização e Salvamento de Tabela Dinâmica do Excel com Aspose.Cells para Java&#58; Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

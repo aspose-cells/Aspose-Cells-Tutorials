@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Изменение размера и положения диаграмм Excel с помощью Aspose.Cells для Java
 ## Как загружать, изменять размер и положение диаграмм Excel с помощью Aspose.Cells для Java
 ### Введение
@@ -148,11 +141,3 @@ Aspose.Cells для Java универсален. Вот несколько пр�
 - **Покупка**: Чтобы купить лицензию, посетите [Страница покупки](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Попробуйте Aspose.Cells, загрузив бесплатную пробную версию или получив временную лицензию по соответствующим ссылкам.
 Погрузитесь в эти ресурсы, чтобы освоить манипуляции с диаграммами в файлах Excel с помощью Aspose.Cells для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

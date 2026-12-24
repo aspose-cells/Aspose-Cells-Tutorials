@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Crie e gerencie intervalos nomeados em arquivos do Excel
 
 ## Introdução
@@ -214,12 +207,3 @@ Agora você domina a criação, cópia e remoção de intervalos nomeados usando
 
 5. **Onde posso encontrar mais recursos ou ajuda da comunidade?**
    - Visite o [Documentação do Aspose.Cells](https://docs.aspose.com/cells/java/) e junte-se a eles [fóruns da comunidade](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

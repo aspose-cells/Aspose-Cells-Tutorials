@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 통합 문서 메타데이터 관리 마스터하기
 
 ## 소개
@@ -179,11 +172,3 @@ A5: 방문 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 지역사�
 - **무료 체험:** 무료 체험판을 통해 Aspose.Cells의 기능을 테스트해 보세요.
 - **임시 면허:** 심층 평가를 위해 임시 허가를 신청하세요.
 - **지원하다:** 커뮤니티 및 전문가 지원을 통해 접근하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

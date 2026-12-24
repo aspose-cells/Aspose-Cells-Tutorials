@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Cells για οπτικά σεμινάρια .NET  
 Τα Aspose.Cells για .NET Visual Tutorials παρέχουν μια ολοκληρωμένη, βήμα προς βήμα εμπειρία εκμάθησης για προγραμματιστές που θέλουν να αυτοματοποιήσουν την επεξεργασία αρχείων Excel σε εφαρμογές .NET. Αυτά τα tutorials καλύπτουν ένα ευρύ φάσμα εργασιών, από τη βασική δημιουργία υπολογιστικών φύλλων και τον χειρισμό δεδομένων έως προηγμένες λειτουργίες όπως γραφήματα, συγκεντρωτικούς πίνακες και υπολογισμούς τύπων. Κάθε tutorial έχει σχεδιαστεί για να είναι οπτικά ελκυστικό και εύκολο στην παρακολούθηση, καθιστώντας τις σύνθετες εργασίες αυτοματοποίησης του Excel πιο προσιτές ακόμη και σε προγραμματιστές με ελάχιστη εμπειρία.  
 
 Τα εκπαιδευτικά σεμινάρια είναι οργανωμένα σε ένθετες σελίδες, καθεμία από τις οποίες εστιάζει σε συγκεκριμένες λειτουργίες για την απλοποίηση της μαθησιακής διαδικασίας. Είτε θέλετε να εισαγάγετε/εξάγετε δεδομένα, να μορφοποιήσετε κελιά δυναμικά είτε να δημιουργήσετε επαγγελματικές αναφορές, αυτοί οι οδηγοί θα σας καθοδηγήσουν στον απαραίτητο κώδικα και τις τεχνικές. Ακολουθώντας αυτά τα εκπαιδευτικά σεμινάρια, θα αποκτήσετε πρακτικές γνώσεις για τη μεγιστοποίηση των δυνατοτήτων του Aspose.Cells για .NET και τη δημιουργία αποτελεσματικών, πλούσιων σε λειτουργίες λύσεων υπολογιστικών φύλλων με ευκολία.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Κατανόηση γραφημάτων με το Aspose.Cells σε .NET](./charts/)
 Μάθετε πώς να δημιουργείτε, να προσαρμόζετε και να διαχειρίζεστε γραφήματα σε εφαρμογές .NET χρησιμοποιώντας το Aspose.Cells. Εξερευνήστε διάφορους τύπους γραφημάτων με εύκολα και αποτελεσματικά παραδείγματα.
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="Δημιουργία και μορφοποίηση γραφημάτων 3D στο Excel" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="Αλλαγή μεγέθους και θέσης γραφήματος στο Excel" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="Αλλαγή κατεύθυνσης ετικέτας τικ γραφήματος στο Excel" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="Δημιουργία PDF από διάγραμμα Excel με καθορισμένο μέγεθος σελίδας" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="Δημιουργήστε ένα γράφημα γραμμών με δείκτες δεδομένων στο Aspose.Cells" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="Εύρεση τύπου τιμών X και Y σε σημεία γραφήματος" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="Λήψη υπότιτλων γραφήματος από αρχείο ODS χρησιμοποιώντας το Aspose.Cells" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="Τροποποίηση σχήματος ετικέτας δεδομένων γραφήματος στο Excel" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="Δημιουργήστε γράφημα Excel με το Aspose.Cells για .NET" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Σχεδίαση αντικειμένων με Aspose.Cells για .NET](./drawing-objects/)
 Μάθετε πώς να δημιουργείτε, να προσαρμόζετε και να διαχειρίζεστε γραφήματα σε εφαρμογές .NET χρησιμοποιώντας το Aspose.Cells. Εξερευνήστε διάφορους τύπους γραφημάτων με εύκολα και αποτελεσματικά παραδείγματα.
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="Τροποποίηση ετικετών αντικειμένων Ole στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="Δημιουργία και αποθήκευση αρχείων Excel με το Aspose.Cells" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Τροποποίηση στοίχισης κειμένου σχήματος στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="Χειρισμός της σειράς Z των σχημάτων στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="Δημιουργία βιβλίου εργασίας Excel με γραμματοσειρές Άπω Ανατολής και Λατινικής" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="Συμπλήρωση υφής σε πλακίδια στο Excel με το Aspose.Cells" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Μορφοποίηση στο Aspose.Cells για .NET – Στυλ, χρώματα και άλλα](./formatting/)
 Μάθετε πώς να εφαρμόζετε μορφοποίηση στο Aspose.Cells για .NET, συμπεριλαμβανομένων στυλ, χρωμάτων, γραμματοσειρών, περιγραμμάτων και άλλων για επαγγελματικές αναφορές Excel.
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="Προσθήκη περιγραμμάτων σε μια περιοχή στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="Εφαρμογή χρωμάτων και φόντου στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="Συγχώνευση κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="Ορισμός χρώματος γραμματοσειράς σε κελιά του Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="Ορισμός ονόματος γραμματοσειράς στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="Ορισμός μεγέθους γραμματοσειράς στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="Οριζόντια στοίχιση κειμένου στο Excel με το Aspose.Cells" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="Αναδίπλωση κειμένου σε κελιά του Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Συγκεντρωτικοί πίνακες στο Aspose.Cells για .NET](./pivot-tables/)
 Μάθετε πώς να δημιουργείτε, να μορφοποιείτε και να διαχειρίζεστε συγκεντρωτικούς πίνακες στο Aspose.Cells για .NET. Δημιουργήστε δυναμικές αναφορές και αναλύστε δεδομένα χωρίς κόπο σε C#.
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="Δημιουργήστε έναν Συγκεντρωτικό Πίνακα στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="Αποθήκευση Συγκεντρωτικού Πίνακα ως ODS στο Aspose.Cells" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Εκπαιδευτικά σεμινάρια
 
@@ -335,11 +264,3 @@
 Εξερευνήστε το Aspose.Cells για εκπαιδευτικά σεμινάρια βιβλίων εργασίας .NET που καλύπτουν την πρόσβαση σε δεδομένα, την προσαρμογή XML, τις υπογραφές, τις επεκτάσεις ιστού και πολλά άλλα. Βελτιώστε εύκολα τις δεξιότητες αυτοματοποίησης του Excel.
 ### [Λειτουργίες χαρτογράφησης Xml](./xml-map-operations/)
 Ανακαλύψτε ολοκληρωμένα μαθήματα Aspose.Cells για .NET που καλύπτουν λειτουργίες αντιστοίχισης XML για να βελτιώσετε τις δεξιότητές σας στο Excel χωρίς κόπο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

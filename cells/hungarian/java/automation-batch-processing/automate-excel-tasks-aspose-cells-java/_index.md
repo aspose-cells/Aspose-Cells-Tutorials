@@ -66,12 +66,6 @@ url: /hu/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan automatizáljuk az Excelt az Aspose.Cells for Java-val
 
 ## Bevezetés
@@ -238,16 +232,8 @@ V: Igen. Add hozzá a Maven/Gradle függőséget, injektáld a feldolgozási log
 **Tesztelve a következővel:** Aspose.Cells for Java 25.3  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Excel automatizálás és kötegelt feldolgozás oktatóanyagok az Aspose.Cells Java számára](/cells/java/automation-batch-processing/)
 - [Mesteri Excel automatizálás az Aspose.Cells for Java-val: Munkafüzetek egyszerű létrehozása és védelme](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [Nagy Excel fájlok hatékony kezelése Java-ban az Aspose.Cells segítségével](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

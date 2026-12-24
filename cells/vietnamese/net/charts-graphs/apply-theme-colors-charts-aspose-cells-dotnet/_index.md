@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách áp dụng màu chủ đề trong Chart Series bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Việc tạo biểu đồ hấp dẫn về mặt thị giác là rất quan trọng để trình bày dữ liệu hiệu quả và việc áp dụng màu chủ đề có thể cải thiện đáng kể hình ảnh Excel của bạn. Nếu bạn từng gặp khó khăn trong việc kết hợp tính thẩm mỹ của biểu đồ với bảng màu của công ty hoặc cá nhân, hướng dẫn này sẽ giúp hợp lý hóa quy trình bằng cách sử dụng Aspose.Cells cho .NET.
@@ -131,11 +124,3 @@ A5: Đối với các cập nhật động, hãy cân nhắc làm mới sổ là
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose để được hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

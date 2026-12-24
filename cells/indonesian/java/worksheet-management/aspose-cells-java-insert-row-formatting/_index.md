@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sisipkan Baris dengan Pemformatan Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Dalam tutorial ini, kami telah mempelajari cara menyisipkan baris dengan format 
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Siap menerapkan solusi ini di aplikasi Java Anda? Cobalah dan lihat bagaimana Aspose.Cells dapat menyederhanakan manipulasi file Excel Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e configurar caixas de texto no Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -147,11 +140,3 @@ Para leitura e exploração adicionais:
 - **Comunidade de suporte:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para começar a integrar o Aspose.Cells Java aos seus projetos para aprimorar os recursos de automação e formatação do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

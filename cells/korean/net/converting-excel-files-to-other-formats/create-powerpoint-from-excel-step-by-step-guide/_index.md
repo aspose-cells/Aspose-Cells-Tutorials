@@ -23,10 +23,6 @@ title: Excel에서 PowerPoint 만들기 – 단계별 가이드
 url: /ko/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PowerPoint 만들기 – 완전 프로그래밍 가이드
 
 Excel에서 PowerPoint를 **create PowerPoint from Excel** 해야 할 때가 있었지만 어떤 API를 호출해야 할지 몰랐나요? 혼자가 아닙니다. 많은 개발자들이 스프레드시트를 슬라이드 덱으로 변환하려 할 때 수동 복사‑붙여넣기 없이 벽에 부딪히곤 합니다.  
@@ -200,8 +196,3 @@ From here you might explore:
 - 코드를 ASP.NET Core API에 통합하여 사용자가 Excel 파일을 업로드하면 즉시 PPTX를 제공.
 
 한 번 실행해 보고, 슬라이드 크기를 조정하고, 사용자 정의 제목을 넣어 보세요—출력을 여러분만의 것으로 만들 공간이 충분합니다. 질문이 있거나 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

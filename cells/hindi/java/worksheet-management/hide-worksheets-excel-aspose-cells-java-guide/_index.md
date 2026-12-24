@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel वर्कशीट छिपाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 आज के डेटा-संचालित वातावरण में स्प्रेडशीट का प्रबंधन करना आवश्यक है, चाहे आप एक कार्यालय प्रबंधक हों या सॉफ़्टवेयर डेवलपर। कई बार ऐसा होता है जब सुरक्षा या सरलता के कारणों से Excel फ़ाइल में कुछ जानकारी को छिपाना पड़ता है। यह मार्गदर्शिका आपको Aspose.Cells Java का उपयोग करके Excel फ़ाइलों में वर्कशीट छिपाने के बारे में बताएगी, और आपको शक्तिशाली टूल और तकनीकों से लैस करेगी।
@@ -145,11 +138,3 @@ Aspose.Cells को अन्य प्रणालियों, जैसे �
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

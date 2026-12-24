@@ -24,10 +24,6 @@ title: Buat Rentang Referensi Pivot – Ekspor Gambar Tabel Pivot sebagai PNG
 url: /id/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Rentang Referensi Pivot – Ekspor Gambar Tabel Pivot sebagai PNG
 
 Perlu **membuat rentang referensi pivot** dalam workbook Excel menggunakan C#? Anda juga dapat **mengekspor gambar tabel pivot** dan **menyimpan rentang Excel sebagai png** dengan hanya beberapa baris kode. Menurut pengalaman saya, mengubah pivot yang aktif menjadi gambar statis adalah cara yang praktis untuk menyisipkan analitik ke dalam laporan, email, atau dasbor tanpa harus menyertakan seluruh workbook.
@@ -230,8 +226,3 @@ Anda baru saja mempelajari cara **membuat rentang referensi pivot**, **mengekspo
 Dari sini Anda dapat mengeksplorasi ekspor batch, format gambar lain (SVG, JPEG), atau bahkan menyisipkan PNG ke PDF atau dokumen Word. Langit adalah batasnya setelah Anda memiliki pivot yang ditangkap sebagai grafik statis.
 
 Ada pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

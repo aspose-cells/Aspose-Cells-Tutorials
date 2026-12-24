@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa trang tính theo chỉ mục bằng Aspose.Cells
 
 ## Giới thiệu
@@ -87,12 +81,3 @@ Không, sau khi xóa một bảng tính, nó sẽ bị xóa vĩnh viễn khỏi 
 Có, Aspose.Cells có thể xử lý nhiều định dạng tệp, bao gồm XLSX, CSV và PDF.
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?  
 Bạn có thể nhận được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá, cung cấp đầy đủ chức năng trong thời gian có hạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

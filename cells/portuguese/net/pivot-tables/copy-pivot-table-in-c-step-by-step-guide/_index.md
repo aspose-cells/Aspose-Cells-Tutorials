@@ -24,10 +24,6 @@ title: Copiar tabela dinâmica em C# – Guia passo a passo
 url: /pt/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabela dinâmica em C# – Guia de Programação Completo
 
 Já precisou **copiar tabela dinâmica** de uma parte de uma pasta de trabalho para outra, mas não tinha certeza de como fazer isso sem perder as conexões de dados subjacentes? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao automatizar relatórios do Excel, especialmente quando a tabela dinâmica está dentro de um bloco de dados maior. A boa notícia? Com Aspose.Cells você pode copiar a tabela dinâmica **exatamente como ela aparece**, e também aprenderá como **copy excel range**, **duplicate excel pivot**, e até **copy pivot to sheet** com apenas algumas linhas de C#.
@@ -234,8 +230,3 @@ Acabamos de cobrir como **copy pivot table** em C# usando Aspose.Cells, exploram
 Sinta‑se à vontade para experimentar: altere as coordenadas de destino, copie para uma nova pasta de trabalho, ou até mesmo faça loop sobre várias planilhas para criar um relatório consolidado. As possibilidades são infinitas, e com a base que você tem agora, será capaz de adaptar o código para praticamente qualquer tarefa de automação do Excel.
 
 Feliz codificação, e que suas tabelas dinâmicas estejam sempre perfeitamente sincronizadas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De uitlijning van Excel-cellen wijzigen zonder opmaak te verliezen
 
 ## Invoering
@@ -184,11 +178,3 @@ Voor vragen of ondersteuningsproblemen kunt u terecht op de [ondersteuningsforum
 
 ### Kan ik meerdere stijlen tegelijk toepassen?
 Ja, u kunt meerdere Style-objecten maken en deze indien nodig opeenvolgend of voorwaardelijk toepassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

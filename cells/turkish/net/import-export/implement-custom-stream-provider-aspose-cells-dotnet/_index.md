@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET'te Özel Bir Akış Sağlayıcısı Nasıl Uygulanır: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,12 +163,3 @@ A5: Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) kapsa
 - **Ücretsiz Deneme:** [Aspose.Cells Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

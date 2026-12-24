@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggere o rimuovere la protezione tramite password della cartella di lavoro condivisa
 
 ## Introduzione
@@ -87,11 +81,3 @@ Sebbene questo tutorial sia incentrato su .NET, Aspose.Cells è disponibile anch
 Puoi trovare altri esempi e documentazione dettagliata su [Pagina di documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Cosa devo fare se riscontro problemi di supporto?
 Se riscontri delle difficoltà, sentiti libero di visitare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il sostegno della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

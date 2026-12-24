@@ -48,10 +48,6 @@ title: Skapa Excel-arbetsbok med C# – Komplett guide till att använda EXPAND
 url: /sv/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok med C# – Komplett guide till att använda EXPAND
 
 Har du någonsin undrat hur man **create excel workbook** från grunden med C#? I den här handledningen visar vi exakt det, samt **how to use expand** för att bygga en **dynamic array formula**. Vi går också igenom stegen för **write excel file** och **add sample data** så att du kan se resultatet omedelbart.  
@@ -195,8 +191,3 @@ Har du frågor eller vill dela ett coolt användningsfall? Lämna en kommentar n
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

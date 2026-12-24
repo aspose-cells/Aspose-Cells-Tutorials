@@ -67,10 +67,6 @@ title: 如何创建智能标记数据并填充Excel模板数据
 url: /zh/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 Smart Marker 数据并填充 Excel 模板数据
 
 如果您需要为 Excel 工作簿 **创建 Smart Marker 数据**，Aspose.Cells Smart Markers 能让这变得轻而易举。本教程展示了如何使用几行 C# 代码 **填充 Excel 模板数据**。
@@ -267,8 +263,3 @@ namespace SmartMarkerDemo
 - [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用 Smart Markers 实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [精通 Aspose.Cells .NET Smart Markers 与 DataTable 集成，实现 Excel 中的高效数据管理](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [C# 中的 Excel 数据合并 – 完整 Smart Marker 指南](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

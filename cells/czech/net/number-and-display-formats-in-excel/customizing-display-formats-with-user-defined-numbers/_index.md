@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení formátů zobrazení pomocí uživatelem definovaných čísel
 
 ## Zavedení
@@ -126,12 +120,3 @@ Aspose.Cells podporuje mnoho formátů, včetně XLSX, CSV a PDF. Jednoduše zm�
 Rozhodně! Můžete použít vlastní formáty čísel k zobrazení záporných čísel s různými barvami nebo symboly.
 ### Je Aspose.Cells pro .NET zdarma?
 Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro plnou funkčnost budete potřebovat platnou licenci. Můžete získat [dočasná licence zde](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

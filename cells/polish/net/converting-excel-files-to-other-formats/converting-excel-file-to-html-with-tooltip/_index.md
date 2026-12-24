@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja pliku Excel do HTML z etykietą podręczną w .NET
 
 ## Wstęp
@@ -111,7 +105,6 @@ Tak, możesz ręcznie ustawić niestandardowe podpowiedzi dla poszczególnych ko
 ### Czy można przekonwertować plik Excela zawierający wiele arkuszy do pojedynczego pliku HTML?
 Tak! Aspose.Cells pozwala kontrolować, jak wiele arkuszy jest obsługiwanych podczas konwersji. Możesz wyeksportować wszystkie arkusze jako oddzielne strony HTML lub połączyć je w jeden plik.
 
-
 ### Czy mogę dostosować wygląd podpowiedzi w formacie HTML?
 Aspose.Cells dodaje podstawowe podpowiedzi, ale po konwersji można je dodatkowo stylizować za pomocą stylów CSS i JavaScript w pliku HTML.
 
@@ -120,11 +113,3 @@ Aspose.Cells obsługuje szeroką gamę formatów Excela, w tym: `.xlsx`, `.xls`,
 
 ### Czy mogę wypróbować Aspose.Cells za darmo?
 Tak, Aspose oferuje [Bezpłatna wersja próbna](https://releases.aspose.com/) dla wszystkich ich produktów, dzięki czemu możesz zapoznać się ze wszystkimi możliwościami przed podjęciem decyzji o zakupie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

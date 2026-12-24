@@ -49,10 +49,6 @@ url: /sv/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man klistrar in värden med Aspose.Cells kopierings‑ och inklistringsalternativ
 
 Att automatisera Excel‑rapportering i Java innebär att du kan skapa, konsolidera och formatera arbetsböcker utan att någonsin öppna Excel manuellt. Med **Aspose.Cells** får du full kontroll över formler, dolda rader och cellvärden, så att dina rapporter förblir korrekta och lätta. I den här handledningen lär du dig hur du använder **CopyOptions.ReferToDestinationSheet** för att hålla formler korrekta och **PasteOptions** för att klistra in endast de synliga värden du behöver.
@@ -221,11 +217,3 @@ A: Ja, du kan kedja dem genom att först kopiera med `CopyOptions` och sedan til
 - [Läs Excel‑fil Java – Master Workbook Cell Manipulation med Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Lägg till data i cell i Excel med Aspose.Cells för Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Konvertera Excel‑cellrad‑kolumn‑index med Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: إنشاء PowerPoint من Excel – الدليل الكامل لـ C#
 url: /ar/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PowerPoint من Excel – دليل C# كامل
 
 هل احتجت يوماً إلى **create PowerPoint from Excel** لكن لم تكن متأكدًا أي API تستخدم؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يرغبون في تحويل ورقة عمل غنية بالبيانات إلى مجموعة شرائح مصقولة، خاصةً عندما يحتاجون إلى أن تظل مربعات النص قابلة للتحرير بعد التحويل.  
@@ -215,8 +211,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذا النهج مع **Aspose.Slides** لإضافة انتقالات، ملاحظات المتحدث، أو حتى دمج الشرائح المُولدة في عرض تقديمي أكبر. أو جرب تحويل مصنف كامل إلى مجموعة شرائح متعددة—مثالي لأنابيب التقارير الآلية.
 
 هل لديك أسئلة، أو اكتشفت تعديلًا ذكيًا؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

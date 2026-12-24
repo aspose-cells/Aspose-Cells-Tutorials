@@ -34,12 +34,6 @@ url: /it/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Aspose.Cells per bloccare i riquadri in Excel (Java)
 
 ## Introduzione
@@ -189,12 +183,3 @@ Per approfondimenti—come la creazione di grafici, la convalida dei dati o le t
 - [Padroneggiare le operazioni di cartella di lavoro in Java: caricare file Excel e gestire intervalli nominati con Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Salvare file Excel Java con Aspose.Cells – Padroneggiare l'automazione delle cartelle di lavoro](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Estrarre URL da Excel con Aspose.Cells per Java – Caricare connessioni dati](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

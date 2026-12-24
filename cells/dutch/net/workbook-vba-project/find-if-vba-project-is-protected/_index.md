@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontdek of een VBA-project is beveiligd met Aspose.Cells
 
 ## Invoering
@@ -81,11 +75,3 @@ Nee, voor het beveiligen van een VBA-project is een wachtwoord nodig. Zorg ervoo
 Aspose.Cells biedt een gratis proefversie aan, maar voor langdurig gebruik moet een licentie worden aangeschaft. U kunt de [prijsopties hier](https://purchase.aspose.com/buy).
 ### Waar kan ik verdere ondersteuning vinden?  
 U kunt contact opnemen met de ondersteuningscommunity voor Aspose.Cells [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

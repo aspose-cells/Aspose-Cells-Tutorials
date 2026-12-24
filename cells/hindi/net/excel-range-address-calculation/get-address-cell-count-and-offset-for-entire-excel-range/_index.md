@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संपूर्ण एक्सेल रेंज के लिए पता, सेल गणना और ऑफसेट प्राप्त करें
 
 ## परिचय
@@ -130,11 +124,3 @@ Aspose.Cells for .NET .NET अनुप्रयोगों में Excel फ
 आप जाँच कर सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शिका और API संदर्भ के लिए.
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?  
 सहायता और प्रश्नों के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहां आप समुदाय और सहायता टीम से सहायता पा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo crear un libro de trabajo e insertar JSON en Excel
 url: /es/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de trabajo e insertar JSON en Excel
 
 ¿Alguna vez te has preguntado **cómo crear un libro de trabajo** que ya contenga los datos que necesitas, sin tener que copiar‑pegar filas manualmente? Tal vez tengas una carga JSON proveniente de un servicio web y quieras verla dentro de una hoja de Excel al instante. En este tutorial recorreremos exactamente eso: **cómo crear un libro de trabajo**, cargar JSON en Excel y, además, ajustar las opciones de SmartMarker para que los arrays se comporten como esperas.
@@ -210,8 +206,3 @@ Ahora sabes **cómo crear un libro de trabajo**, **cargar json en excel**, **ins
 ¿Tienes preguntas o un caso de uso interesante que compartir? Deja un comentario abajo y sigamos la conversación. ¡Feliz codificación!  
 
 ![how to create workbook illustration](workbook-json.png){alt="how to create workbook example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Tạo Workbook Excel bằng Python – Hướng dẫn đầy đủ với 
 url: /vi/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook Python – Hướng Dẫn Toàn Diện với Aspose.Cells
 
 Bạn có bao giờ tự hỏi làm thế nào để **create Excel workbook python** scripts mà trông chuyên nghiệp mà không cần mở Excel thủ công? Bạn không phải là người duy nhất. Dù bạn đang xây dựng bảng điều khiển báo cáo hay tự động hoá việc xuất dữ liệu hàng ngày, khả năng tạo tệp Excel từ Python là một bước đột phá.
@@ -199,8 +195,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Tự Động Điều Chỉnh Hàng & Cột trong Excel bằng Aspose.Cells Java để Quản Lý Workbook Mượt Mà](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng Dẫn Từng Bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Tự Động Điều Chỉnh Độ Rộng Cột Excel: Auto-Fit Columns bằng Aspose.Cells cho .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

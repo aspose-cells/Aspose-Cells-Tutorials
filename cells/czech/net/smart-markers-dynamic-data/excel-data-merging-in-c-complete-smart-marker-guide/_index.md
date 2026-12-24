@@ -66,10 +66,6 @@ title: Sloučení dat v Excelu v C# – Kompletní průvodce Smart Marker
 url: /cs/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # sloučení excel dat v C# – Kompletní průvodce Smart Marker
 
 Už jste někdy potřebovali provést **excel data merging** v C# bez psaní únavných smyček? Nejste v tom jediní — vývojáři se neustále ptají, *„Jak sloučit vnořené kolekce do jedné sešitu a přitom si udržet přehledný detailní list?“* Dobrou zprávou je, že engine **Smart Marker** od Aspose.Cells se o to postará za vás a tento průvodce vás provede přesné kroky.
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

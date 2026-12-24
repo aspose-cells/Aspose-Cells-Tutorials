@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式设置模式
 
 ## 介绍
@@ -102,11 +96,3 @@ Aspose.Cells 是一个强大的 .NET 库，它使开发人员无需安装 Micros
 当然！如果您遇到任何问题，可以向 Aspose 社区寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
 ### 如何将不同的模式应用到不同的单元格范围？
 您可以定义多个 `CellArea` 对象并根据需要对每个区域应用不同的条件格式规则和样式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

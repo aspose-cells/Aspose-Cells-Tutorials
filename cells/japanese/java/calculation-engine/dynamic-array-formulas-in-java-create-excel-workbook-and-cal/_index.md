@@ -29,10 +29,6 @@ title: Javaでの動的配列数式：Excelブックを作成し、すべての�
 url: /ja/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java での動的配列数式: Excel ワークブックを作成しすべての数式を計算する
 
 **動的配列数式**が Java から Excel を自動化するときにどのように機能するか、気になったことはありませんか？ あなたは一人ではありません。多くの開発者が、Excel を開かずに `EXPAND` や `REDUCE` といった高度な数式をワークブックに組み込む際に壁にぶつかります。
@@ -229,8 +225,3 @@ public class DynamicArrayDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

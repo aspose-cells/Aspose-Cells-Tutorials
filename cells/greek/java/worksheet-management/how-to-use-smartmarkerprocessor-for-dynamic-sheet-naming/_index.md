@@ -48,10 +48,6 @@ title: Πώς να χρησιμοποιήσετε το SmartMarkerProcessor γι
 url: /el/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το SmartMarkerProcessor για Δυναμική Ονομασία Φύλλων
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το SmartMarkerProcessor** όταν χρειάζεται να δημιουργήσετε μια σειρά από φύλλα λεπτομερειών από ένα πρότυπο; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν το πρόβλημα της διατήρησης των ονομάτων των φύλλων τακτοποιημένα ενώ τα δεδομένα παράγουν δεκάδες γραμμές. Το καλό νέο; Με λίγες γραμμές Java μπορείτε να αφήσετε το SmartMarkerProcessor να κάνει το βαριά δουλειά και να δώσει σε κάθε παραγόμενο φύλλο εργασίας ένα σημασιολογικό όνομα αυτόματα.
@@ -231,8 +227,3 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

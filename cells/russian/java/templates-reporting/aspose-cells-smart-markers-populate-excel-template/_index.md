@@ -45,10 +45,6 @@ title: Aspose Cells Smart Markers – Заполнить шаблон Excel
 url: /ru/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers – Заполнение шаблона Excel
 
 Задумывались ли вы когда‑нибудь, как **populate excel template** без написания бесконечных циклов и присваиваний ячейка‑за‑ячейкой? Ответ часто заключается в **Aspose Cells Smart Markers**, декларативном способе привязать ваши Java‑объекты непосредственно к книге Excel. В этом руководстве мы пройдем процесс загрузки книги, определения шаблона master‑detail smart‑marker, передачи ему модели данных и, наконец, сохранения результата в полностью заполненный файл **generate excel report**.
@@ -222,8 +218,6 @@ processor.apply(wb.getWorksheets().get(0), dataModel);
 ### 1. Работа с большими наборами данных
 Когда необходимо создать отчет с десятками тысяч строк, включите потоковую обработку:
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -231,8 +225,3 @@ processor.apply(wb.getWorksheets().get(0), dataModel);
 - [Как автоматизировать Excel Smart Markers с помощью Aspose.Cells для Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Освоение Aspose.Cells Java: внедрение Smart Markers и формул для автоматизации Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Заполнение Excel данными с использованием Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

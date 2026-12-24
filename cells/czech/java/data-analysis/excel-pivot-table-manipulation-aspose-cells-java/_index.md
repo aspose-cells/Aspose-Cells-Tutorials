@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace se sešitem a kontingenční tabulkou pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -208,12 +201,3 @@ Jste připraveni ponořit se hlouběji? Navštivte [Dokumentace Aspose](https://
    - Rozhodně! Dobře se integruje do různých prostředí a frameworků Java.
 
 Prozkoumejte více na [Oficiální zdroje Aspose](https://releases.aspose.com/cells/java/) a pokud potřebujete pomoc, neváhejte se zeptat komunity na jejich [fórum podpory](https://forum.aspose.com/c/cells/9)Šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

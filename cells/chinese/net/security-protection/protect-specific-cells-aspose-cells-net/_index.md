@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 保护 Excel 中的特定单元格
 
 在当今数据驱动的世界中，保护 Excel 文件中的敏感信息至关重要。无论您管理的是财务记录还是个人数据，保护特定单元格免受未经授权的更改都能确保数据的机密性。本教程将指导您使用 Aspose.Cells for .NET 有效地保护工作表中的特定单元格。
@@ -170,12 +163,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 - **支持**： [社区论坛](https://forum.aspose.com/c/cells/9)
 
 我们希望本指南能够帮助您在 Excel 文件中实施强大的数据保护。立即试用，探索 Aspose.Cells for .NET 的全部潜力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

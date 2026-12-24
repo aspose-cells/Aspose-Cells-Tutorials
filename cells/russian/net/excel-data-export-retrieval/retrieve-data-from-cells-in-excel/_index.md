@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение данных из ячеек в Excel
 
 ## Введение
@@ -46,7 +40,6 @@ using System;
 
 Первый шаг — определить путь к каталогу документов, где находится ваш файл Excel. Это важно, поскольку это сообщает приложению, где найти файл, с которым вы хотите работать.
 
-
 ```csharp
 // Путь к каталогу документов.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## Шаг 2: Откройте существующую рабочую книгу.
 
 Теперь, когда вы настроили каталог документов, следующим шагом будет открытие книги (файла Excel), с которой вы хотите работать.
-
 
 ```csharp
 // Открытие существующей рабочей книги
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 После открытия рабочей книги вам нужно будет получить доступ к конкретному рабочему листу, из которого вы хотите извлечь данные. В этом случае мы получим доступ к первому рабочему листу.
 
-
 ```csharp
 // Доступ к первому рабочему листу
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ The `Worksheets` Коллекция позволяет вам получить �
 ## Шаг 4: Цикл по ячейкам
 
 Теперь, когда у вас есть рабочий лист, пришло время пройтись по каждой ячейке, чтобы получить данные. Вот где происходит волшебство!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 
 ### Есть ли временная лицензия?  
 Да, Aspose предлагает временную лицензию для ознакомительных целей. Вы можете найти больше информации [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

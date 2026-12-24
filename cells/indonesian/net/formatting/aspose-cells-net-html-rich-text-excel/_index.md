@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tambahkan Teks Kaya HTML ke Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -204,11 +197,3 @@ Untuk terus menjelajahi apa yang ditawarkan Aspose.Cells, pertimbangkan untuk me
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda kini siap untuk menyempurnakan berkas Excel Anda menggunakan Aspose.Cells for .NET. Jelajahi berbagai kemungkinan dan ciptakan dokumen yang lebih dinamis dan menarik secara visual hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

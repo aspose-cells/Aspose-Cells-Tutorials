@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법
 
 ## 소개
@@ -167,12 +160,3 @@ Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 Excel 차트를 SVG로 변환하여 데이터 시각화 기술을 한 단계 업그레이드해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

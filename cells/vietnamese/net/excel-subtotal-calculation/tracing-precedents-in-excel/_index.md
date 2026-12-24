@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi tiền lệ trong Excel
 
 ## Giới thiệu
@@ -94,12 +88,3 @@ Có, bạn có thể; chỉ cần lặp qua `ReferredAreaCollection` để truy 
 Có, Aspose.Cells hỗ trợ .NET Core, do đó bạn có thể sử dụng nó trên nhiều nền tảng .NET khác nhau.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể nhận được sự giúp đỡ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

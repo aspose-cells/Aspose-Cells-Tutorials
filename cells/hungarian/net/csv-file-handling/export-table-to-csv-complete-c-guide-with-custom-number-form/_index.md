@@ -24,10 +24,6 @@ title: Táblázat exportálása CSV-be – Teljes C# útmutató egyedi számform
 url: /hu/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat exportálása CSV‑be – Teljes C# útmutató egyéni számformátumokkal
 
 Valaha is szükséged volt **táblázat exportálására CSV‑be**, de nem tudtad, hogyan tartsd rendezettnek a számok megjelenését? Nem vagy egyedül. Sok adat‑export szituációban szeretnénk, ha a számok szépen formázottak lennének, a CSV lemezre íródna, és a munkafüzet szinkronban maradna a képletekkel. Ez a bemutató pontosan megmutatja, **hogyan exportáljunk táblázatot CSV‑be**, **hogyan állítsunk be egyéni számformátumot**, **hogyan írjuk a CSV‑t fájlba**, és **hogyan kapcsoljuk be az automatikus számítást**, hogy minden friss maradjon.
@@ -269,8 +265,3 @@ V: Nincsenek. Az Aspose.Cells 23.9+ a .NET Standard 2.0+‑t célozza, így 
 ## Összefoglalás
 
 Áttekintettük, hogyan **exportáljunk táblázatot csv‑be** miközben megőrzünk egy **egyéni számformátumot**, hogyan **írjuk a csv‑t fájlba**, és hogyan **kapcsoljuk be az automatikus számítást**, hogy a munkafüzet szinkronban maradjon. Emellett gyors bemutatót is láttunk egy japán‑korszak dátum feldolgozásáról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

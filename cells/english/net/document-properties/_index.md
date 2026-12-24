@@ -7,12 +7,6 @@ weight: 30
 url: /net/document-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Properties
 
 ## Introduction
@@ -58,10 +52,3 @@ Learn how to create custom properties in Excel using Aspose.Cells for .NET with 
 Learn how to save workbooks as XLSB and add custom document properties using Aspose.Cells for .NET in C# with this step-by-step guide.
 ### [How to manage Excel custom properties in C# – a step-by-step tutorial](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Learn how to manage Excel custom properties in C# using Aspose.Cells for .NET with this step-by-step guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

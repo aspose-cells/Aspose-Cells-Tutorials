@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt mit Aspose.Cells ausblenden und einblenden
 
 ## Einführung
@@ -93,11 +87,3 @@ Absolut! Sie können C#-Logik implementieren, um zu bestimmen, ob ein Arbeitsbla
 Sie können einfach überprüfen, `IsVisible` Eigenschaft eines Arbeitsblatts. Wenn es zurückgibt `false`, wird das Arbeitsblatt ausgeblendet.
 ### Wo erhalte ich Unterstützung bei Aspose.Cells-Problemen?
 Bei Problemen oder Fragen können Sie die [Aspose.Cells Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

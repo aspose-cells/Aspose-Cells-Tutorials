@@ -26,10 +26,6 @@ title: Créer une plage de référence de tableau croisé dynamique – Exporter
 url: /fr/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une plage de référence de tableau croisé dynamique – Exporter l’image du tableau croisé dynamique au format PNG
 
 Vous devez **créer une plage de référence de tableau croisé dynamique** dans un classeur Excel avec C# ? Vous pouvez également **exporter l’image du tableau croisé dynamique** et **enregistrer une plage Excel au format png** en quelques lignes de code seulement. D’après mon expérience, transformer un tableau croisé dynamique dynamique en image statique est un moyen pratique d’intégrer des analyses dans des rapports, des e‑mails ou des tableaux de bord sans devoir embarquer tout le classeur.
@@ -232,8 +228,3 @@ Vous venez d’apprendre comment **créer une plage de référence de tableau cr
 À partir d’ici, vous pouvez explorer l’exportation par lots, d’autres formats d’image (SVG, JPEG), ou même l’insertion du PNG dans des PDF ou des documents Word. Le ciel est la limite une fois que vous avez capturé le tableau croisé dynamique sous forme de graphique statique.
 
 Des questions ou un scénario difficile ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

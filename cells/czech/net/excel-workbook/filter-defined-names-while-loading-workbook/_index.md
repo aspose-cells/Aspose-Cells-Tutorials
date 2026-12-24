@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrování definovaných názvů při načítání sešitu
 
 ## Zavedení
@@ -115,11 +109,3 @@ Ano, můžete si před zakoupením vyzkoušet bezplatnou zkušební verzi Aspose
 
 ### Kde najdu další příklady a dokumentaci?
 Komplexní dokumentaci a další příklady naleznete na referenční stránce Aspose.Cells. [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

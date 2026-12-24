@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Warna Excel Secara Terprogram
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Tentu saja! Anda bisa mendapatkan dukungan dari forum Aspose, yang dapat Anda ak
 
 ### Kaphatok ideiglenes licencet az Aspose.Cells-hez?
 Ya, Aspose memungkinkan Anda mendapatkan lisensi sementara untuk tujuan evaluasi. Anda dapat menemukannya [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

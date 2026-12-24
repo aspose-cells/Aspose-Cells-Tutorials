@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中将文本转换为列
 
 ## 介绍
@@ -100,12 +94,3 @@ Aspose.Cells 是一个强大的 .NET 库，使开发人员无需安装 Microsoft
 当然！有了简单易懂的示例和详尽的文档，即使是初学者也能快速上手。
 ### Aspose.Cells 还提供哪些其他功能？
 除了文本操作之外，Aspose.Cells 还支持图表创建、数据验证、公式计算等等！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

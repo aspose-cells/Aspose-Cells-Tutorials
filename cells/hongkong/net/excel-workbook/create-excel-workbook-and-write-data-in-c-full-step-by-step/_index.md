@@ -49,10 +49,6 @@ title: 在 C# 中建立 Excel 工作簿並寫入資料 – 完整逐步指南
 url: /zh-hant/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 活頁簿並寫入資料（C#） – 完整步驟指南
 
 有沒有想過 **建立 Excel 活頁簿並寫入資料** 而不必自行開啟 Excel？你並不是唯一有此需求的人——開發者常常需要直接把 JSON、日誌或計算結果匯入試算表。好消息是，只要幾行 C# 程式碼，就能產生 Excel 檔案、把 JSON 陣列放入單一儲存格，並將檔案儲存到任意位置。
@@ -254,7 +250,6 @@ using (MemoryStream ms = new MemoryStream())
 
 *開心寫程式！若遇到問題或有延伸想法，歡迎在下方留言，我們一起討論。*
 
-
 ## 接下來你該學什麼？
 
 以下教學與本篇內容緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或在專案中嘗試其他實作方式。
@@ -262,8 +257,3 @@ using (MemoryStream ms = new MemoryStream())
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

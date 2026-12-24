@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 保護工作表中的行
 
 ## 介紹
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 當某一行受到保護時，Excel 將阻止對鎖定的儲存格進行任何編輯，除非您取消對工作表的保護。
 ### 我可以連續保護特定範圍嗎？  
 是的！您可以透過設定 `IsLocked` 範圍內特定單元格的屬性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

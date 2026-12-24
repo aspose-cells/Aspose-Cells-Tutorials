@@ -25,10 +25,6 @@ title: Excel-Arbeitsmappe mit C# erstellen – Schritt‑für‑Schritt‑Anleit
 url: /de/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen C# – Daten schreiben & als XLSX speichern
 
 Haben Sie jemals **Excel-Arbeitsmappe erstellen C#** von Grund auf erstellen müssen und waren sich nicht sicher, wie man einen korrekten Datumswert in eine Zelle bekommt? Sie sind nicht allein. In vielen Business‑Apps ist das Erste, was Sie tun, ein Spreadsheet auszugeben, und sobald Sie versuchen, ein japanisches Ära‑Datum einzufügen, wirft die API eine Kurve.  
@@ -236,8 +232,3 @@ Wir haben ein komplettes **create Excel workbook C#**‑Szenario durchgegangen: 
 Bereit für den nächsten Schritt? Versuchen Sie, eine komplette Datentabelle zu exportieren, Formeln hinzuzufügen oder Diagramme zu erzeugen – alles mit derselben Aspose.Cells‑API. Wenn Sie auf Eigenheiten stoßen, ist die Community rund um Aspose aktiv, und die offiziellen Dokumente bieten tiefere Einblicke in Styling, Pivot‑Tabellen und mehr.
 
 Viel Spaß beim Coden, und möge Ihre Tabellenkalkulation immer ohne die Warnung „Wir haben ein Problem gefunden“ öffnen! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

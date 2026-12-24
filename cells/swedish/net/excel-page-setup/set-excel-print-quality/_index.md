@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in utskriftskvalitet i Excel
 
 ## Introduktion
@@ -117,11 +111,3 @@ Ja, högre utskriftskvalitet resulterar vanligtvis i större filstorlekar men ge
 
 ### Var kan jag hitta fler resurser om Aspose.Cells?  
 Du kan utforska dokumentationen [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

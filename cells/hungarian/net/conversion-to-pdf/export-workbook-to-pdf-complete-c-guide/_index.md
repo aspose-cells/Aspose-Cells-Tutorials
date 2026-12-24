@@ -25,10 +25,6 @@ title: Munkafüzet exportálása PDF-be – Teljes C# útmutató
 url: /hu/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet exportálása PDF-be – Teljes C# útmutató
 
 A munkafüzet PDF-be exportálása gyakori igény, amikor jelentéseket kell megosztani az érintettekkel, akiknek esetleg nincs telepítve az Excel. Ebben az útmutatóban megmutatjuk, hogyan **exportálhat diagramokat PowerPointba**, hogyan **másolhat egy pivot tábla munkalapot**, és hogyan ágyazhat be betűtípusokat, hogy a PDF pontosan úgy nézzen ki, mint a képernyőn megjelenő tervezés.
@@ -219,8 +215,3 @@ A másolási művelet a gyorsítótárat, nem pedig a külső kapcsolatot másol
 
 - **Dinamikus adatforrások** – Ismerd meg, hogyan lehet JSON‑t vagy DataTable‑t betáplálni a Smart Markerekbe valós idejű jelentéskészítéshez.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

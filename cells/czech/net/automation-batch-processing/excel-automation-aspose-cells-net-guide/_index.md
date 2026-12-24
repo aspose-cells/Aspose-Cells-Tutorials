@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells .NET
 
 ## Zavedení
@@ -225,11 +218,3 @@ Jste připraveni zlepšit své dovednosti v automatizaci Excelu? Začněte s imp
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a vylepšili své projekty automatizace Excelu s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

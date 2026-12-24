@@ -23,10 +23,6 @@ title: Salva Excel come HTML con riquadri bloccati – Guida completa C#
 url: /it/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Excel come HTML – Guida completa C#
 
 Hai mai avuto bisogno di **salvare Excel come HTML** ma temuto che le righe o le colonne congelate scomparissero? Non sei l'unico. In questa guida vedremo **come esportare Excel HTML** mantenendo quei pratici riquadri congelati, usando la popolare libreria Aspose.Cells per .NET.
@@ -245,8 +241,3 @@ class FullExportDemo
 ```
 
 Esegui il programma (`dotnet run`) e otterrai
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Jak używać znaczników w Aspose.Cells do dynamicznego nazewnictwa arkus
 url: /pl/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać markerów w Aspose.Cells do dynamicznego nazewnictwa arkuszy w Excelu
 
 Zastanawiałeś się kiedyś **jak używać markerów**, aby zamienić statyczny szablon Excela w w pełni rozbudowany skoroszyt master‑detail? Nie jesteś sam. Wielu programistów napotyka trudności, gdy potrzebują możliwości *dynamicznego nazewnictwa arkuszy w Excelu*, szczególnie gdy nazwy arkuszy muszą odzwierciedlać wartości danych pochodzących z JSON lub bazy danych.  
@@ -284,8 +280,3 @@ Stąd możesz eksplorować bardziej zaawansowane scenariusze — dodawanie tabel
 - [Jak zaimplementować inteligentne markery Aspose.Cells w C# dla dynamicznego raportowania w Excelu](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generowanie dynamicznych raportów Excel przy użyciu inteligentnych markerów Aspose.Cells .NET](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Mistrzostwo w Aspose.Cells .NET: Implementacja inteligentnych markerów i niestandardowych etykiet dla dynamicznych raportów Excel](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

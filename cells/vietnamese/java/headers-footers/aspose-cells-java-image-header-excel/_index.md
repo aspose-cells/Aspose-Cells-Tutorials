@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tiêu đề hình ảnh vào Excel bằng Aspose.Cells cho Java (Tiêu đề & Chân trang)
 
 ## Giới thiệu
@@ -163,11 +156,3 @@ Bạn đã học cách thêm tiêu đề hình ảnh trong Excel bằng Aspose.C
 - Dùng thử miễn phí: [Tải xuống miễn phí](https://releases.aspose.com/cells/java/)
 - Giấy phép tạm thời: [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Diễn đàn hỗ trợ: [Cộng đồng Aspose Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

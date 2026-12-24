@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية مشروع VBA الخاص بـ Excel Workbook بكلمة مرور باستخدام Aspose.Cells
 
 ## مقدمة
@@ -76,12 +70,3 @@ wb.Save(dataDir + "outputPasswordProtectVBAProject.xlsm");
 نعم، يمكنك إلغاء حماية مشروع VBA باستخدام `Unprotect` الطريقة عن طريق توفير كلمة المرور الصحيحة.
 ### هل تعمل حماية كلمة المرور لجميع إصدارات Excel؟
 نعم، طالما أن ملف Excel بتنسيق مناسب (.xlsm)، فيجب أن تعمل حماية كلمة المرور عبر إصدارات Excel المختلفة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

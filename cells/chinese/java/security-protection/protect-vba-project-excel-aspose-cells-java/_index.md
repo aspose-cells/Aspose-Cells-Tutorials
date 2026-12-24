@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何实现 Aspose.Cells Java：检查 VBA 项目保护
 
 ## 介绍
@@ -175,11 +168,3 @@ public class FindoutifVBAProjectisProtected {
 - **支持：** [论坛支持](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells 之旅，释放 Java 中 Excel 处理的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

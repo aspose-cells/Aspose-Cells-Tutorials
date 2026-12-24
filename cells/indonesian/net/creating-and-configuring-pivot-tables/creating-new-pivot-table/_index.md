@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel Pivot Baru Secara Terprogram di .NET
 
 ## Bevezetés
@@ -137,11 +131,3 @@ Ellenőrizheti a [dokumentáció](https://reference.aspose.com/cells/net/) átfo
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan melalui [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

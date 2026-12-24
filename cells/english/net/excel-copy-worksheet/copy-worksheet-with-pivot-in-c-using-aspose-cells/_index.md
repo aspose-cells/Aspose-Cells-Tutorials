@@ -48,10 +48,6 @@ title: Copy worksheet with pivot in C# using Aspose.Cells
 url: /net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy worksheet with pivot in C# using Aspose.Cells
 
 If you need to **copy worksheet with pivot** from one Excel file to another, this guide provides a complete solution. You will see how to **copy pivot to new workbook**, load the source file, and preserve all pivot data without manual recreation.
@@ -237,17 +233,10 @@ These extensions let you build robust Excel automation pipelines that handle com
 
 *You now know how to copy a worksheet that contains a pivot table, how to **load excel file aspose.cells**, and why the `Copy` method preserves the pivot cache. Apply the pattern to your own projects and adapt it for multi‑sheet or cloud‑based workloads.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

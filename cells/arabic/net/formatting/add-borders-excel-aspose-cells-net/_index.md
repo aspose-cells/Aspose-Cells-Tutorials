@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة حدود إلى نطاق Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -164,12 +157,3 @@ A1: استخدم أمر .NET CLI `dotnet add package Aspose.Cells` أو أمر �
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى من إمكانات Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

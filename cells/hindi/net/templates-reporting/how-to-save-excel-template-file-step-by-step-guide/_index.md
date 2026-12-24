@@ -52,10 +52,6 @@ title: एक्सेल टेम्प्लेट फ़ाइल को क
 url: /hi/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel टेम्पलेट फ़ाइल को कैसे सहेजें – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **how to save Excel template file** ताकि आप वही लेआउट बार‑बार उपयोग कर सकें? आप अकेले नहीं हैं। कई डेवलपर्स को एक साफ़ तरीका चाहिए एक स्प्रेडशीट भेजने का, जिसे बाद में वास्तविक डेटा से भरा जाएगा, और इसका रहस्य है वर्कबुक के अंदर सीधे प्लेसहोल्डर एम्बेड करना।
@@ -260,8 +256,3 @@ class ExcelTemplateDemo
 - [Aspose.Cells for .NET के साथ Excel फ़ाइलें कैसे बनाएं और सहेजें: एक पूर्ण गाइड](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells .NET का उपयोग करके कई फ़ॉर्मैट में Excel फ़ाइलें कैसे सहेजें (2023 गाइड)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Aspose.Cells का उपयोग करके Java में Excel वर्कबुक कैसे सहेजें](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 셀 색상별로 Excel 파일을 정렬하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -180,11 +173,3 @@ Aspose.Cells는 Java 애플리케이션과 통합되어 기업 환경에서 Exce
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells로 여정을 시작하고 Java에서 Excel 파일을 처리하는 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Naplnit šablonu Excelu daty – Vytvořit Excelový report ze šablony
 url: /cs/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňte šablonu Excel daty – Vytvořte Excel report ze šablony
 
 Už jste někdy potřebovali **vyplnit šablonu Excel daty**, ale nebyli jste si jisti, která knihovna zvládne těžkou práci? Nejste v tom sami. Když vytváříte měsíční dashboardy, faktury nebo jakýkoli tabulkový výstup řízený daty, ruční práce se rychle změní v noční můru.  
@@ -303,8 +299,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

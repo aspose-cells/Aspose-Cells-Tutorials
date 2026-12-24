@@ -75,10 +75,6 @@ title: Cách sao chép bảng pivot vào một workbook mới trong C#
 url: /vi/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép pivot table vào một workbook mới trong C#
 
 Nếu bạn cần **cách sao chép pivot table** từ một tệp Excel sang một workbook mới, hướng dẫn này sẽ chỉ cho bạn các bước cụ thể. Bạn sẽ học cách **load excel workbook c#**, xác định phạm vi nguồn, và **copy range to new workbook** trong khi giữ nguyên pivot.
@@ -284,8 +280,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Workbook mới trong C# – Sao chép Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [Cách sao chép pivot table trong Excel với C# và Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Sao chép pivot table vào workbook mới, xuất shape sang PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать стиль с помощью смарт-маркера в Aspose.Cells .NET
 
 ## Введение
@@ -101,12 +95,3 @@ The `WorkbookDesigner` класс в Aspose.Cells для .NET используе
 Да, вы можете использовать блоки try-catch для обработки любых исключений, которые могут возникнуть во время процесса. Aspose.Cells для .NET предоставляет подробные сообщения об исключениях, которые могут помочь вам устранить любые проблемы.
 ### Могу ли я использовать Aspose.Cells для .NET в производственной среде?
 Да, Aspose.Cells for .NET — это коммерческий продукт, который широко используется в производственных средах. Он обеспечивает надежное и прочное решение для программной работы с файлами Excel. Вы можете приобрести [лицензия](https://purchase.aspose.com/buy) или попробуйте [бесплатная пробная версия](https://releases.aspose.com/) для оценки возможностей продукта.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

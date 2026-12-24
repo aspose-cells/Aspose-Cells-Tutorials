@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad converteren naar SVG in .NET
 
 ## Invoering
@@ -133,11 +127,3 @@ Ja, Aspose.Cells vereist een licentie voor productiegebruik. U kunt een tijdelij
 
 ### Kan ik de SVG-uitvoer aanpassen?
 Ja, je kunt de `ImageOrPrintOptions` om verschillende aspecten van de SVG-uitvoer aan te passen, zoals resolutie en schaal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

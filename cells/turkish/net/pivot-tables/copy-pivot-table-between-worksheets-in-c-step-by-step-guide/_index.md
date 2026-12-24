@@ -34,10 +34,6 @@ title: C#'ta Çalışma Sayfaları Arasında Pivot Tablo Kopyalama – Adım Ad�
 url: /tr/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfaları Arasında Pivot Tablosu Kopyalama C# – adım adım kılavuz
 
 Bir .xlsx dosyasında bir sayfadan diğerine **copy pivot table** kopyalamanız gerekiyorsa, bu kılavuz C# ile bunu tam olarak nasıl yapacağınızı gösterir. **load Excel workbook C#**, eşleşen aralıkları tanımlamayı ve **copy range to worksheet** işlemini pivotu bozmadan nasıl yapacağınızı öğreneceksiniz. Çözüm, kopyalama işlemleri sırasında pivot tanımlarını koruyan Aspose.Cells .NET kütüphanesi ile çalışır.
@@ -168,8 +164,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [Yeni Çalışma Kitabı Oluştur – Pivot Tablosu İçeren Çalışma Sayfasını Kopyalama](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [C#'ta Pivot Tabloları ile Aralık Kopyalama – Tam Kılavuz](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

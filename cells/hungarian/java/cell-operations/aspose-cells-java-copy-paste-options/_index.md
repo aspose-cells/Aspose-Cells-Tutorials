@@ -51,10 +51,6 @@ url: /hu/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan illesszünk be értékeket az Aspose.Cells másolás és beillesztés beállításaival
 
 Automating Excel reporting in Java means you can generate, consolidate, and format workbooks without ever opening Excel manually. With **Aspose.Cells** you get full control over formulas, hidden rows, and cell values, so your reports stay accurate and lightweight. In this tutorial you’ll learn how to use **CopyOptions.ReferToDestinationSheet** to keep formulas correct and **PasteOptions** to paste only the visible values you need.
@@ -223,10 +219,3 @@ A: Igen, láncolhatja őket úgy, hogy először a `CopyOptions`-szal másol, ma
 - [Excel fájl olvasása Java – Munkafüzet cellaműveletek mestersége Aspose.Cells használatával](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Adatok hozzáadása cellához Excelben Aspose.Cells for Java használatával](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Excel cella sor és oszlop indexek konvertálása Aspose.Cells Java-val](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

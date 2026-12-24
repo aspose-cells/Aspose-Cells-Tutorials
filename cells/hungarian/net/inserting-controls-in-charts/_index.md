@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vezérlők beszúrása diagramokba
 
 ## Bevezetés
@@ -48,11 +42,3 @@ Tanuld meg, hogyan adhatsz hozzá egyszerűen képeket Excel-diagramokhoz az Asp
 Tanuld meg, hogyan adhatsz hozzá szövegdobozt diagramokhoz Excelben az Aspose.Cells for .NET használatával. Fejleszd az adatvizualizációdat könnyedén.
 ### [Jelölőnégyzet beszúrása a diagramlapba](./insert-checkbox-in-chart-sheet/)
 Tanuld meg, hogyan szúrhatsz be egyszerűen jelölőnégyzetet egy Excel-diagramlapba az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

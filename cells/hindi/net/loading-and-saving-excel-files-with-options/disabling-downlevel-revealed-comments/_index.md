@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में सहेजते समय डाउनलेवल प्रकट टिप्पणियाँ अक्षम करना
 
 ## परिचय
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 नहीं, डाउनलेवल रिवील्ड कमेंट्स को अक्षम करने से HTML आउटपुट की दृश्य उपस्थिति प्रभावित नहीं होती है। यह केवल पुराने ब्राउज़रों के लिए बनाई गई अतिरिक्त जानकारी के प्रदर्शन को रोकता है।
 ### क्या मैं कार्यपुस्तिका को HTML के अतिरिक्त अन्य प्रारूप में भी सहेज सकता हूँ?
 हां, Aspose.Cells PDF, CSV और TXT जैसे कई आउटपुट फॉर्मेट को सपोर्ट करता है। आप और अधिक विकल्प देख सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

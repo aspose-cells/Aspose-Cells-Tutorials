@@ -28,10 +28,6 @@ title: テンプレートからExcelを作成 – データと画像を追加し
 url: /ja/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テンプレートから Excel を作成 – 完全 C# ガイド
 
 C# で **テンプレートから Excel を作成** したいですか？レポート、請求書、ダッシュボードの自動化で同じ壁にぶつかる開発者は多いです。このチュートリアルでは、テンプレートを読み込み、**Excel にデータを追加**し、**画像を Excel に挿入**し、最終的に **XLSX としてブックを保存** してユーザーや下流システムに配布するまでの、ハンズオンでエンドツーエンドの解決策をステップバイステップで解説します。
@@ -97,15 +93,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 メモリ上にワークブックがあるので、次は **Excel にデータを追加** します。たとえば、売上データのリストをセル `A2` から始まるテーブルに投入したいとします。以下は簡潔な実装例です：
 
-
-
 ## 関連チュートリアル
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hoe een aangepaste eigenschap toevoegen in Excel (Java) – Waarde ophale
 url: /nl/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Aangepaste Eigenschap Toevoegen in Excel (Java) – Waarde Ophalen & Opslaan als XLSB
 
 Hoe je een aangepaste eigenschap in Excel toevoegt met Java is een veelvoorkomende behoefte wanneer je werkbladen wilt taggen met metadata. In deze tutorial halen we ook de waarde van de aangepaste eigenschap op en **slaan we de werkmap op als XLSB**, zodat je een complete, end‑to‑end oplossing krijgt die je in elk project kunt gebruiken.
@@ -216,17 +212,10 @@ Open `customOut.xlsb` in Excel, ga naar **Bestand → Info → Eigenschappen →
 |---------|--------------------|----------|
 | Forgetting to call `workbook.save(...)` |
 
-
 ## Wat Moet Je Volgende Leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

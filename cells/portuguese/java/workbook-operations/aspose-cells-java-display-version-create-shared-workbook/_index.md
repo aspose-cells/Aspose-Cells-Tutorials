@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Exiba a versão e crie uma pasta de trabalho compartilhada
 
 Deseja aproveitar todo o poder dos arquivos do Excel em seus aplicativos Java? Está com dificuldades para rastrear versões de bibliotecas ou gerenciar pastas de trabalho compartilhadas com eficiência? Este tutorial o guiará pelo uso do Aspose.Cells para Java para exibir sua versão e criar uma pasta de trabalho compartilhada, garantindo que você possa aproveitar ao máximo esta poderosa ferramenta.
@@ -175,11 +168,3 @@ A: Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter assis
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 
 Seguindo este guia, você estará preparado para integrar e utilizar o Aspose.Cells para Java com eficiência em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

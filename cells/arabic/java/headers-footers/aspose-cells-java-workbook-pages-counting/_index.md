@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حساب صفحات المصنف وأوراق العمل باستخدام Aspose.Cells Java
 
 في عالمنا الرقمي سريع الخطى، تُعدّ إدارة المستندات بكفاءة أمرًا بالغ الأهمية. سواء كنت مطورًا أو محلل بيانات، فإن معرفة عدد صفحات مصنفك أو ورقة عملك أمر بالغ الأهمية. بفضل قوة Aspose.Cells لجافا، أصبح حساب عدد الصفحات أمرًا سهلًا، مما يُمكّنك من تحسين معالجة المستندات وعرضها. يرشدك هذا البرنامج التعليمي خلال تطبيق ميزة تحسب وتطبع إجمالي عدد صفحات مصنف وأوراق عمله باستخدام Aspose.Cells لجافا.
@@ -195,11 +188,3 @@ A3: يتعامل Aspose.Cells بكفاءة مع الملفات الكبيرة، 
 - **نسخة تجريبية مجانية**: [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comentários de formato - fonte, cor, alinhamento
 
 ## Introdução
@@ -137,11 +131,3 @@ Sim, o Aspose.Cells suporta vários formatos como XLSX, XLSM, CSV, ODS e muito m
 Sim, você pode percorrer um intervalo de células e adicionar comentários programaticamente usando uma abordagem semelhante à descrita neste tutorial.
 ### Onde posso obter suporte para o Aspose.Cells?
 Para obter suporte, você pode visitar o fórum Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

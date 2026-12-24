@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التحكم في أشرطة التمرير في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -173,11 +166,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتحسين سير العمل في Excel الخاص بك اليوم باستخدام Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

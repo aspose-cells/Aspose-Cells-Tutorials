@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng công thức động trong Smart Markers Aspose.Cells
 
 ## Giới thiệu 
@@ -82,11 +76,3 @@ Bạn có thể kiểm tra tài liệu toàn diện [đây](https://reference.as
 Có! Bạn có thể tải xuống phiên bản dùng thử miễn phí từ [Trang tải xuống Aspose.Cells](https://releases.aspose.com/).
 ### Tôi phải làm gì nếu gặp sự cố khi sử dụng Aspose.Cells?  
 Bạn có thể tìm kiếm sự hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được trợ giúp về bất kỳ vấn đề hoặc thắc mắc nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

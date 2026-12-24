@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้การจัดรูปแบบกับแถว Excel โดยโปรแกรม
 
 ## การแนะนำ
@@ -123,12 +117,3 @@ Aspose.Cells นำเสนอความสามารถที่หลา�
 ใช่ คล้ายกับแถว คุณสามารถเข้าถึงคอลัมน์ได้โดยใช้ `Columns` รวบรวมและปรับใช้สไตล์ให้กับพวกมัน
 ### ฉันสามารถใช้ Aspose.Cells กับแอปพลิเคชัน .NET Core ได้หรือไม่  
 ใช่ Aspose.Cells เข้ากันได้อย่างสมบูรณ์กับ .NET Core ช่วยให้คุณสามารถใช้มันบนแพลตฟอร์มต่างๆ ได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

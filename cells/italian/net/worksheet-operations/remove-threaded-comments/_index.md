@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi i commenti concatenati dal foglio di lavoro
 
 ## Introduzione
@@ -92,12 +86,3 @@ Aspose.Cells supporta commenti concatenati e commenti normali in Excel.
 Sì, Aspose.Cells è compatibile con tutte le versioni di Excel, compresi i formati più vecchi come XLS e il più recente XLSX.
 ### La libreria supporta il multi-threading?
 Aspose.Cells è progettato principalmente per l'utilizzo a thread singolo; tuttavia, se necessario, è possibile implementare il threading nella logica dell'applicazione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

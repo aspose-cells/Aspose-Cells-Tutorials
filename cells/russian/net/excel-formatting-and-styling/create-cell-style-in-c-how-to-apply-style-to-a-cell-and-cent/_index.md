@@ -24,10 +24,6 @@ title: Создание стиля ячейки в C# – Как примени
 url: /ru/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание стиля ячейки в C# – Полное руководство по применению стилей и центрированию текста
 
 Когда‑нибудь вам нужно было **create cell style** в листе Excel, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах автоматизации возможность **apply style to cell** объектов является разницей между скучной таблицей и отшлифованным отчётом.  
@@ -244,8 +240,3 @@ class Program
 Помните, стилизация важна не только для эстетики, но и для читаемости. Экспериментируйте, улучшайте, и скоро ваши таблицы будут выглядеть так же профессионально, как ваш код.
 
 *Удачной разработки!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

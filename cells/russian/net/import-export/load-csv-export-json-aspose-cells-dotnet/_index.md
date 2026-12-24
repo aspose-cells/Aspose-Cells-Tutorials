@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Загрузка CSV и экспорт в JSON с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -173,12 +166,3 @@ A: Безусловно. Aspose.Cells поддерживает множеств�
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Отправьтесь в путешествие с Aspose.Cells для .NET и откройте новые возможности в управлении данными и их преобразовании. Счастливого кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

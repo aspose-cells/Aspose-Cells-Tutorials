@@ -35,10 +35,6 @@ title: How to save workbook as CSV and export Excel to TXT with custom formattin
 url: /net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save workbook as CSV and export Excel to TXT with custom formatting in C#
 
 If you need to **save workbook as CSV** while also exporting a worksheet as plain‑text and applying a custom number format, this guide shows you a complete, ready‑to‑run solution. You’ll see how to keep numeric precision, convert every cell value to uppercase, and handle Japanese‑era dates—all with Aspose.Cells for .NET.
@@ -250,17 +246,10 @@ Feel free to adapt the code to your own data pipelines, and let the flexibility 
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

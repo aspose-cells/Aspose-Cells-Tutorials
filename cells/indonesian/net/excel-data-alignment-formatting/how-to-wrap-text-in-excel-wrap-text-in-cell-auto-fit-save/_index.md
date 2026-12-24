@@ -25,10 +25,6 @@ title: 'Cara Membungkus Teks di Excel: Membungkus Teks dalam Sel, Auto‑Fit & S
 url: /id/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membungkus Teks di Excel: Wrap Text di Sel, Auto‑Fit & Simpan
 
 Pernah bertanya-tanya **cara membungkus teks** di lembar kerja Excel tanpa harus menyesuaikan lebar kolom secara manual? Anda tidak sendirian. Dalam banyak skenario pelaporan, deskripsi panjang harus tetap berada dalam satu sel, namun Anda tetap ingin kolom memperluas cukup untuk menampilkan setiap baris dengan rapi. Kabar baiknya? Dengan Aspose.Cells Anda dapat secara programatis membungkus teks di sel, menyesuaikan lebar kolom secara otomatis sambil menghormati baris‑baris yang dibungkus, dan kemudian **menyimpan file Excel** dalam satu alur yang mulus.
@@ -195,8 +191,3 @@ Semua topik ini secara alami memperluas konsep yang dibahas di sini dan akan mem
 ---
 
 *Selamat coding! Jika Anda menemui kendala, tinggalkan komentar di bawah atau hubungi saya di Twitter @YourHandle. Mari kita jaga spreadsheet tetap rapi dan kode Anda semakin bersih.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

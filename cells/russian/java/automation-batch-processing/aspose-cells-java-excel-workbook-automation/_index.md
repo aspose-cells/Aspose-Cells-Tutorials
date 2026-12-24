@@ -66,12 +66,6 @@ url: /ru/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить надстрочный текст в ячейку Excel – Сохранить файл Excel Java с помощью Aspose.Cells
 
 ## Введение
@@ -264,17 +258,8 @@ Embrace these tools to master **create excel workbook java** projects that deliv
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Автоматизация Excel с Aspose.Cells для Java: Руководство по стилям книги и ячеек](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Мастер манипуляций ячейками книги с Aspose.Cells в Java: Полное руководство по автоматизации Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Автоматизация Excel и пакетная обработка: Руководства для Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

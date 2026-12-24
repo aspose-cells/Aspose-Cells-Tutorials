@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation med Aspose.Cells .NET: Skapa, formatera och spara arbetsböcker
 
 ## Introduktion
@@ -199,12 +192,3 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg att dyka in i d
 - **Ladda ner**Kom igång med Aspose.Cells med hjälp av [utgivningssida](https://releases.aspose.com/cells/net/)
 - **Köpa**Utforska licensalternativ på [köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Ladda ner en testversion för att testa funktioner på [Aspose-utgåvor](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

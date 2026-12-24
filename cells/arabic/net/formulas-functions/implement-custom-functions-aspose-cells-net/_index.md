@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ وظائف مخصصة في Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -192,11 +185,3 @@ public class UsingAbstractCalculationEngineFeature
 
 **س: ماذا لو احتاجت وظيفتي المخصصة إلى الوصول إلى مصادر بيانات خارجية؟**
 أ: تأكد من أن المنطق الخاص بك يأخذ في الاعتبار زمن الوصول المحتمل ومعالجة الأخطاء عند الوصول إلى هذه المصادر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

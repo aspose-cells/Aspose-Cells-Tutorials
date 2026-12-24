@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel テーブルにスライサーを追加する方法
 ## 導入
 スライサーを使って動的なデータフィルターを追加することで、Excelレポートを充実させることができます。この包括的なガイドでは、Excelのテーブルにスライサーをプログラムで追加する方法を説明します。 **Aspose.Cells .NET 版**静的なシートをインタラクティブなダッシュボードに変換します。
@@ -140,11 +133,3 @@ Aspose.Cells を他のシステムと統合すると、レポート生成を自�
 - [無料トライアル](https://releases.aspose.com/cells/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

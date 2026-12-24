@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Workbook and Worksheet Management with Aspose.Cells for Java
 ## Introduction
 Managing complex Excel workbooks can be challenging, especially when applying intricate visual effects like glow on shapes within spreadsheets. **Aspose.Cells for Java** simplifies these tasks through its robust API. Whether enhancing the presentation of your Excel files or automating workbook manipulations in Java applications, Aspose.Cells offers a seamless solution.
@@ -132,11 +125,3 @@ A3: Yes, Aspose.Cells supports various formats like CSV, ODS, and more through i
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel file manipulation with Aspose.Cells for Java and elevate your data-driven applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

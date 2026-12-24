@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で他のブックからワークシートをコピーする
 
 ## 導入
@@ -149,11 +143,3 @@ Aspose.Cells は、開発者がさまざまな形式で Excel ファイルを作
 
 ### Aspose.Cells ユーザー向けのサポートはありますか?  
 もちろんです！サポートは [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

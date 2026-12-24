@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak propojit buňky Excelu s mapami XML pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -156,11 +149,3 @@ A5: Ano, po zakoupení licence. Bezplatná zkušební verze umožňuje vyzkouše
 - **Bezplatná zkušební verze:** [Stáhněte si bezplatnou verzi](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Získejte dočasný řidičský průkaz](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

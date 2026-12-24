@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터링: 페이지 설정을 위한 Excel 통합 문서 인스턴스화 및 구성
 
 ## 소개
@@ -203,11 +196,3 @@ Aspose.Cells는 기본적인 통합 문서 조작 외에도 다양한 기능을 
 - **다운로드:** 최신 버전을 받으세요 [Aspose 다운로드 페이지](https://releases.aspose.com/cells/java/).
 - **구입:** 라이센스를 직접 획득하세요 [Aspose의 구매 포털](https://purchase.aspose.com/buy).
 - **무료 체험:** 무료 체험판을 통해 기능을 시험해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

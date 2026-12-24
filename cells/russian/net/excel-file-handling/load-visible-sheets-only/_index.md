@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить только видимые листы из файла Excel
 
 ## Введение
@@ -111,12 +105,3 @@ Aspose.Cells используется для работы с файлами Exce
 The [документация](https://reference.aspose.com/cells/net/) предоставляет исчерпывающую информацию по всем функциям.
 ### Как приобрести Aspose.Cells?
 Вы можете легко [купить Aspose.Cells](https://purchase.aspose.com/buy) со страницы покупки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

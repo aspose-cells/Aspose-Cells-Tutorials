@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi biểu đồ sang hình ảnh trong .NET
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Có, Aspose.Cells cho phép bạn kiểm soát độ phân giải hình ảnh v�
 Có, bạn có thể lặp qua nhiều biểu đồ trong một bảng tính và chuyển đổi tất cả chúng thành hình ảnh chỉ bằng vài dòng mã.
 ### Có giới hạn số lượng biểu đồ tôi có thể chuyển đổi không?
 Aspose.Cells không áp đặt bất kỳ giới hạn cố hữu nào, nhưng việc xử lý lượng dữ liệu lớn có thể phụ thuộc vào bộ nhớ và khả năng hoạt động của hệ thống bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

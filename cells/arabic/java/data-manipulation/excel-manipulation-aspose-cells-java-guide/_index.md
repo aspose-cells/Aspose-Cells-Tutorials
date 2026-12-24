@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات Excel باستخدام Aspose.Cells في Java
 ## مقدمة
 قد يكون العمل مع ملفات Excel برمجيًا أمرًا صعبًا، خاصةً عند التعامل مع مهام مثل تحميل المستندات وحفظها وإدارة الأشكال داخل أوراق العمل. مع مكتبة Aspose.Cells القوية في Java، تصبح هذه التحديات سهلة الإدارة وفعالة. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells في Java لتحميل ملفات Excel وحفظها، بالإضافة إلى التحكم في ترتيب الأشكال على شكل حرف Z داخل جداول البيانات.
@@ -161,11 +154,3 @@ sh4.toFrontOrBack(-2); // انتقل إلى الخلف عن طريق تقليل 
 - **نسخة تجريبية مجانية:** [ابدأ التجربة المجانية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم خلايا Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

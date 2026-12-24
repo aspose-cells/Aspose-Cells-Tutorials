@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger les cellules dans une feuille de calcul Excel
 
 ## Introduction
@@ -165,11 +159,3 @@ La documentation peut être trouvée [ici](https://reference.aspose.com/cells/ne
 
 ### Dans quels formats de fichiers puis-je enregistrer des fichiers Excel ?
 Aspose.Cells prend en charge plusieurs formats, notamment XLSX, XLS, CSV, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

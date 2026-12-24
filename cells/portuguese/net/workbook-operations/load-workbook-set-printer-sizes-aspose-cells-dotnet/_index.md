@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar uma pasta de trabalho do Excel e definir tamanhos de impressora usando Aspose.Cells para .NET
 ## Introdução
 Deseja gerar relatórios a partir de dados do Excel e personalizá-los para requisitos de impressão específicos diretamente no seu aplicativo .NET? Este guia completo o orientará no uso do poderoso **Aspose.Cells para .NET** biblioteca. Você aprenderá a carregar pastas de trabalho de fluxos de memória, definir tamanhos de impressora personalizados, como A3 ou A5, e exportá-los para o formato PDF — tudo isso sem sair do seu ambiente de desenvolvimento.
@@ -141,11 +134,3 @@ R: O Aspose.Cells lida eficientemente com pastas de trabalho grandes, mas certif
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você poderá aproveitar o poder do Aspose.Cells para gerenciar e imprimir dados do Excel com eficiência, com configurações personalizadas, em seus aplicativos .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

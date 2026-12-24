@@ -62,10 +62,6 @@ url: /es/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un gráfico de Excel como imagen y crear gráficos circulares 3D en Java
 
 ## Introducción a los gráficos 3D
@@ -192,13 +188,6 @@ A: Sí. Usa `chart.toImage("chart.pdf", ImageFormat.getPdf())` o guarda todo el 
 - [aspose cells java – Crear gráfico de Excel con anotaciones](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Agregar etiquetas de datos a un gráfico de Excel con Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -243,10 +232,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

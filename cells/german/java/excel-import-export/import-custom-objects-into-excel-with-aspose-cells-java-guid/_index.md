@@ -36,10 +36,6 @@ title: Importieren benutzerdefinierter Objekte in Excel mit Aspose.Cells – Jav
 url: /de/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte Objekte in Excel importieren mit Aspose.Cells – Java‑Leitfaden
 
 Wenn Sie **benutzerdefinierte Objekte** in ein Excel‑Arbeitsblatt importieren müssen, führt Sie diese Anleitung durch den gesamten Prozess mit Aspose.Cells für Java. Sie sehen, wie Sie **Daten nach Excel importieren**, einen fetten Kopfzeilenstil anwenden und eine sofort teilbare `.xlsx`‑Datei erzeugen.
@@ -193,8 +189,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Benutzerdefinierte Objekte in zusammengeführte Excel‑Zellen importieren mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [ArrayList‑Daten in Excel importieren mit Aspose.Cells für Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel‑Datenimport‑ und -export‑Tutorials für Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να χρησιμοποιήσετε τη λειτουργία Expa
 url: /el/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε τη συνάρτηση EXPAND στο Excel με Java και Aspose.Cells
 
 Αν χρειάζεται να **χρησιμοποιήσετε τη συνάρτηση EXPAND στο Excel** ενώ δημιουργείτε λογιστικά φύλλα από Java, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να δημιουργήσετε ένα βιβλίο εργασίας, να εισάγετε έναν τύπο `EXPAND` δυναμικού‑πίνακα, να εξαναγκάσετε τον υπολογισμό και να διαβάσετε το αποτέλεσμα—όλα με το Aspose.Cells για Java.
@@ -199,8 +195,3 @@ A1 = 42
 - [Επέκταση Πίνακα στο Excel με Java – Οδηγός Βήμα‑βήμα](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Δυναμικοί Τύποι Πίνακα σε Java: Δημιουργία Βιβλίου Εργασίας Excel και Υπολογισμός Όλων των Τύπων](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [Πώς να Χρησιμοποιήσετε τη SEQUENCE σε Βιβλίο Εργασίας Excel με Java – Οδηγός Βήμα‑βήμα](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

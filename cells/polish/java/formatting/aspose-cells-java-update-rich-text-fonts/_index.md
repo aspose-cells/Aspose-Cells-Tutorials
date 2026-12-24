@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: aktualizowanie komórek z tekstem sformatowanym i ustawień czcionek
 
 ## Wstęp
@@ -201,12 +194,3 @@ A5: Zintegruj go z aplikacjami internetowymi opartymi na Java lub skryptami prze
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Wypróbuj wdrożenie tego rozwiązania w swoim kolejnym projekcie Java i przekonaj się na własnej skórze o możliwościach Aspose.Cells!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

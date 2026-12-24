@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 提取图表趋势线方程
 
 ## 介绍
@@ -187,11 +180,3 @@ Console.WriteLine("Workbook loaded successfully.");
 - **支持**：如有疑问，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您将能够使用 Aspose.Cells for .NET 增强您的 Excel 自动化功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

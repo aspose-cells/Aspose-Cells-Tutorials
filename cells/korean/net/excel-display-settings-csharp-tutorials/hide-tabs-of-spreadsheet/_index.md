@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스프레드시트 탭 숨기기
 
 ## 소개
@@ -123,11 +117,3 @@ Aspose.Cells for .NET을 사용하면 탭 숨기기부터 동적 보고서, 차�
 
 ### Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 조작하는 데 가장 적합한 도구인가요?  
 Aspose.Cells는 .NET에서 Excel 파일을 조작하는 데 가장 강력한 라이브러리 중 하나입니다. 다양한 기능을 제공하며 Microsoft Excel이 컴퓨터에 설치되어 있지 않아도 작동합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

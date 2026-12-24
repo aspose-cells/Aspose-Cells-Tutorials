@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มข้อความ HTML ที่อุดมไปด้วยข้อมูลลงใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -204,11 +197,3 @@ workbook.Save("output.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะปรับปรุงไฟล์ Excel ของคุณโดยใช้ Aspose.Cells สำหรับ .NET สำรวจความเป็นไปได้ต่างๆ และสร้างเอกสารที่ไดนามิกและดึงดูดสายตามากขึ้นในวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

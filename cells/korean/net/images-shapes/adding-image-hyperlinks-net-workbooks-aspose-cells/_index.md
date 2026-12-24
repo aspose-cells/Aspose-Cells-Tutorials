@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET 통합 문서에 이미지 하이퍼링크를 추가하여 상호 작용성을 향상시키는 방법
 
 ## 소개
@@ -216,12 +209,3 @@ Aspose.Cells를 CRM 시스템, 데이터 분석 플랫폼 또는 콘텐츠 관�
 - **지원 포럼:** [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/cells/9)
 
 이 종합 가이드는 애플리케이션에서 Aspose.Cells for .NET을 효과적으로 사용하는 데 필요한 도구를 제공합니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

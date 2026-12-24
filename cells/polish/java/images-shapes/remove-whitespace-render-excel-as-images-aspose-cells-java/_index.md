@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Usuń odstępy i renderuj arkusze Excela jako obrazy za pomocą Aspose.Cells dla Java
 
 ## Wstęp
@@ -191,11 +184,3 @@ A2: Każdy arkusz jest domyślnie renderowany jako pojedynczy obraz. Połącz ob
 
 **P3: Jakie formaty obrazów są obsługiwane w Aspose.Cells dla Java?**
 A3: Obsługiwane formaty to EMF, PNG, JPEG, BMP i GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

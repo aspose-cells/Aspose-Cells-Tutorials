@@ -32,10 +32,6 @@ title: 在 Java 中將 Markdown 轉換為試算表 – 逐步指南
 url: /zh-hant/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 Markdown 轉換為試算表 – 步驟指南
 
 如果您需要以程式方式 **convert markdown to spreadsheet**，本指南會完整說明操作步驟。您將看到一個完整的 Java 範例，直接將 Markdown 檔案匯入 Excel 活頁簿，然後將結果儲存為 `.xlsx` 檔案。
@@ -264,8 +260,3 @@ class MarkdownExcelConverterTest {
 - [如何將 Markdown 載入 Excel – 使用 Aspose.Cells 匯入 Markdown 檔案](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [如何使用 Aspose.Cells for Java 將 Excel 載入並儲存為 Markdown](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [在 Java 中使用 Aspose.Cells 建立 Excel 活頁簿：步驟指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

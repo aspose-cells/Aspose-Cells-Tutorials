@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シンプルなExcelシートの保護を解除する
 
 ## 導入
@@ -128,11 +122,3 @@ workbook.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### Aspose.Cells の使用に関する詳細情報はどこで入手できますか?
 参照するには [ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

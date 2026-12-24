@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını .NET'te Programatik Olarak Markdown'a Dönüştürme
 
 ## giriiş
@@ -96,11 +90,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak tüm özellikler için ücretli bir 
 Kesinlikle. Bir dizindeki birden fazla Excel dosyasında dolaşabilir ve bunları Markdown'a veya başka bir biçime dönüştürebilirsiniz.
 ### Kütüphane eski Excel formatlarını destekliyor mu?  
 Evet, şu gibi eski formatları destekler: `.xls` ve daha yenileri gibi `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

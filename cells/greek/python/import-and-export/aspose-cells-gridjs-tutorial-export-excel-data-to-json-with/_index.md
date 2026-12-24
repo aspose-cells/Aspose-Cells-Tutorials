@@ -52,10 +52,6 @@ title: Εκπαιδευτικό σεμινάριο Aspose Cells GridJs – Εξ�
 url: /el/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs tutorial – Εξαγωγή δεδομένων Excel σε JSON με lazy loading
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε δεδομένα Excel σε JSON** από ένα τεράστιο φύλλο χωρίς να «πνίγει» το πρόγραμμα περιήγησης; Σε αυτό το tutorial Aspose Cells GridJs θα περάσουμε βήμα‑βήμα από μια πλήρη, έτοιμη προς εκτέλεση λύση που σας επιτρέπει να **εξάγετε το φύλλο εργασίας σε JSON** χρησιμοποιώντας lazy loading, ώστε να φορτώνονται μόνο οι γραμμές που χρειάζεστε κατ' απαίτηση.
@@ -265,8 +261,3 @@ grid_options.ExportFormulas = True
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

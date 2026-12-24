@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 偵測.NET中加密檔案的檔案格式
 
 ## 介紹
@@ -84,11 +78,3 @@ Console.WriteLine("File Format: " + fileFormatInfo.FileFormatType);
 是的，您可以下載免費試用版 [這裡](https://releases。aspose.com/).
 ### 在哪裡可以找到更詳細的文件？
 您可以探索 Aspose.Cells 的綜合文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

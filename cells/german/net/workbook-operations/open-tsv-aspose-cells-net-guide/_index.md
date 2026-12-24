@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So öffnen Sie TSV-Dateien in .NET mit Aspose.Cells: Eine umfassende Anleitung
 
 ## Einführung
@@ -142,12 +135,3 @@ Sind Sie bereit, Ihre Datenmanagement-Kenntnisse zu verbessern? Versuchen Sie no
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/) 
 
 Tauchen Sie mit Aspose.Cells für .NET in die Welt des effizienten Datenmanagements ein und erschließen Sie neue Möglichkeiten in Ihren Projekten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

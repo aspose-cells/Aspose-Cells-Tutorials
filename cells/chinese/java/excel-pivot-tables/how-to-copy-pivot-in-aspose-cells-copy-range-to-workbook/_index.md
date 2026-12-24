@@ -55,10 +55,6 @@ title: 如何在 Aspose.Cells 中复制数据透视表 – 将范围复制到工
 url: /zh/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中复制数据透视表 – 将范围复制到工作簿
 
 如果您需要 **how to copy pivot** 在 Excel 文件中使用 Aspose.Cells，本指南将展示完整的操作步骤。教程结束后，您将能够 **copy range to workbook** 并保留数据透视表的定义。
@@ -204,8 +200,3 @@ Aspose.Cells 会覆盖目标单元格。为避免数据丢失，请确保目标�
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

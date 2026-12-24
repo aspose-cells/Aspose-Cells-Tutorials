@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex-ersättning i arbetsbok med Aspose.Cells
 
 ## Introduktion
@@ -136,11 +130,3 @@ Aspose.Cells är byggt för .NET; du kan dock köra .NET-applikationer på macOS
 
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) för hjälp och frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

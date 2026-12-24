@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Перенос текста в ячейках Excel с помощью Aspose.Cells 
 
 Перенос текста в ячейках Excel гарантирует, что длинные текстовые записи будут полностью видны без расширения ширины столбца. Используя Aspose.Cells for .NET, вы можете программно применять перенос текста к любой ячейке на листе Excel. В этом руководстве вы узнаете, как создать новую книгу Excel, добавить лист, вставить текст в ячейку и включить перенос текста. Выполнив эти шаги, вы сможете эффективно форматировать документы Excel в своих приложениях C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:  
 Чтобы использовать Aspose.Cells для .NET, выполните следующие действия:  
 
@@ -44,11 +33,3 @@
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

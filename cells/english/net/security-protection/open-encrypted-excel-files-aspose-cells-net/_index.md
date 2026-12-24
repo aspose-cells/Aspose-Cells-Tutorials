@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Open Encrypted Excel Files Using Aspose.Cells for .NET: A Secure Guide
 
 Opening encrypted Excel files is crucial for developers handling sensitive data. With Aspose.Cells for .NET, you can securely manage this task efficiently. This guide walks you through using Aspose.Cells to open encrypted Excel files.
@@ -131,11 +124,3 @@ Explore further at [Aspose Documentation](https://reference.aspose.com/cells/net
 - **Free Trial**: Start with a free trial to test its features [here](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the discussion and get help from the community at [Aspose Support Forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

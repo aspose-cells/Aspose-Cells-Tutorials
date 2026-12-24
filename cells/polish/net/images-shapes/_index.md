@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Obrazy i kształty w programie Excel
 Elementy wizualne przekształcają dokumenty Excela ze zwykłych repozytoriów danych w atrakcyjne, informacyjne prezentacje. Aspose.Cells dla .NET zapewnia deweloperom potężne, elastyczne interfejsy API do programowego tworzenia, modyfikowania i zarządzania obrazami, wykresami, SmartArt i innymi komponentami graficznymi. Niezależnie od tego, czy generujesz raporty, tworzysz interaktywne pulpity nawigacyjne, czy ulepszasz wizualizację danych, te samouczki poprowadzą Cię przez zaawansowane techniki manipulacji obrazami i kształtami. Od dodawania niestandardowych ilustracji po stosowanie wyrafinowanych efektów stylizacji i renderowania, nauczysz się, jak wykorzystać Aspose.Cells do tworzenia profesjonalnych, wizualnie angażujących arkuszy kalkulacyjnych przy minimalnym wysiłku kodowania.
     
-
 ## Samouczki dotyczące obrazów i kształtów
 
 ### [Jak dodać kształty łuków w programie Excel za pomocą Aspose.Cells dla .NET: przewodnik krok po kroku](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Dowiedz się, jak ulepszyć swoje dokumenty Excela, kafelkując obrazy jako teks
 
 ### [Jak zautomatyzować aktualizację tekstu SmartArt w programie Excel za pomocą Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Dowiedz się, jak zautomatyzować aktualizację tekstu SmartArt w skoroszytach programu Excel za pomocą Aspose.Cells dla platformy .NET, oszczędzając czas i zmniejszając liczbę błędów.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

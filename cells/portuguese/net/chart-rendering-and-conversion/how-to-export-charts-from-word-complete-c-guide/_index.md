@@ -23,10 +23,6 @@ title: Como Exportar Gráficos do Word – Guia Completo de C#
 url: /pt/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar Gráficos do Word – Guia Completo em C#
 
 Já precisou **de como exportar gráficos** de um documento Word mas não sabia por onde começar? Você não está sozinho; muitos desenvolvedores encontram esse obstáculo ao automatizar relatórios. Neste tutorial vamos percorrer uma solução prática, de ponta a ponta, que não só mostra **como exportar gráficos**, mas também explica **como incluir gráficos** no arquivo exportado. Ao final, você será capaz de exportar gráficos do Word com apenas algumas linhas de C#.
@@ -157,8 +153,3 @@ Acabamos de cobrir **como exportar gráficos** de um documento Word usando Aspos
 Qual o próximo passo? Tente extrair apenas gráficos selecionados, convertê‑los para PNG para uso na web, ou automatizar um processo em lote que percorra uma pasta de arquivos Word e exporte seus gráficos de uma só vez. Cada uma dessas extensões se baseia na técnica central que você acabou de dominar.
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo, ou compartilhar como adaptou esse padrão nos seus próprios projetos. Boa codificação, e que seus gráficos estejam sempre renderizados perfeitamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

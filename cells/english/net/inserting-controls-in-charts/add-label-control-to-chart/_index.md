@@ -7,12 +7,6 @@ weight: 10
 url: /net/inserting-controls-in-charts/add-label-control-to-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Label Control to Chart
 
 ## Introduction
@@ -167,11 +161,3 @@ If you set the placement type to fixed, it will move with the chart data. If fre
 
 ### Where can I find more detailed Aspose.Cells documentation?
 Check out the [documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

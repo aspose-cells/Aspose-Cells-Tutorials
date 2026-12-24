@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar el manejo de eventos de objetos de dibujo en Excel con Aspose.Cells Java
 
 ## Introducción
@@ -190,12 +183,3 @@ R: Una licencia temporal permite el acceso completo a las funciones de Aspose.Ce
 - **Foro de soporte:** [Hacer las cuestiones](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a implementar estas funciones hoy mismo y vea la transformación en sus capacidades de manejo de Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

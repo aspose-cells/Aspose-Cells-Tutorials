@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importer des données MS Access dans Excel à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -190,11 +183,3 @@ Prêt à améliorer vos capacités de traitement de données ? Mettez en œuvre
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Licence d'essai gratuite](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

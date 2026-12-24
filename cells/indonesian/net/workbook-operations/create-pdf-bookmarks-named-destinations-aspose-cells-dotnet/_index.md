@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF könyvjelzők létrehozása elnevezett célhelyekkel az Aspose.Cells .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -183,11 +176,3 @@ V5: Természetesen! Végigmehetsz a könyvtárakon, és az egyes fájlokat hason
 - **Vásárlás és ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval, vagy vásároljon licenceket a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverziók](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedélykérelem:** Ideiglenes hozzáférést kaphat a teljes funkciókhoz licenc igénylésével [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** Lépj kapcsolatba a közösséggel, vagy kérj segítséget [Aspose Fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

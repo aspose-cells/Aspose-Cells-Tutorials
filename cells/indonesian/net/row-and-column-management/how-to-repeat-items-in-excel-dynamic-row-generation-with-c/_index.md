@@ -22,10 +22,6 @@ title: Cara Mengulang Item di Excel – Generasi Baris Dinamis dengan C#
 url: /id/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengulang Item di Excel – Generasi Baris Dinamis dengan C#
 
 Pernah bertanya-tanya **cara mengulang item di Excel** tanpa menyalin baris secara manual? Mungkin Anda memiliki daftar pesanan, masing‑masing dengan beberapa item baris, dan Anda membutuhkan lembar kerja yang rapi yang memperluas secara otomatis. Dalam tutorial ini Anda akan melihat tepatnya hal itu: kami akan menghasilkan baris Excel secara dinamis dan **populate an Excel template C#** menggunakan fitur Smart Marker yang kuat dari Aspose.Cells.
@@ -231,8 +227,3 @@ Apa selanjutnya? Cobalah menambahkan total, pemformatan bersyarat, atau mengeksp
 Jika Anda menemukan panduan ini membantu, beri bintang di GitHub, bagikan dengan rekan tim, atau tinggalkan komentar di bawah. Selamat coding, dan nikmati kekuatan generasi Excel otomatis! 
 
 ![Screenshot of generated Excel rows showing how to repeat items in Excel](/images/repeat-items-excel.png "how to repeat items in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

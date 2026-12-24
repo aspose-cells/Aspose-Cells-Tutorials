@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells voor Java onder de knie krijgen: werkmapversies beheren en opties laden
 
 ## Invoering
@@ -173,11 +166,3 @@ Volgende stappen zijn onder meer het experimenteren met verschillende configurat
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Cells voor Java te vergroten. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

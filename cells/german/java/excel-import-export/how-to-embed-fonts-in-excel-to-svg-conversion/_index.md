@@ -56,10 +56,6 @@ title: Wie man Schriftarten bei der Excel‑zu‑SVG‑Konvertierung einbettet
 url: /de/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in die Excel‑zu‑SVG‑Konvertierung einbettet
 
 Haben Sie sich jemals gefragt **wie man Schriftarten** einbettet, während man eine Excel‑Arbeitsmappe in ein SVG‑Bild umwandelt? Sie sind nicht allein – Entwickler stoßen häufig auf ein Problem, wenn das resultierende SVG die ursprüngliche Schriftformatierung verliert oder Variations‑Selektoren weglässt. Die gute Nachricht ist, dass Sie mit ein paar Code‑Zeilen jedes Glyph exakt so erhalten können, wie es in der Tabelle erscheint.
@@ -174,8 +170,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel in SVG konvertieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells für .NET extrahiert](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Wie man Schriftstil in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

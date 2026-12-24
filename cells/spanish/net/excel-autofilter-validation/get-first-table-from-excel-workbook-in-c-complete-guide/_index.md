@@ -33,10 +33,6 @@ title: Obtener la primera tabla del libro de Excel en C# – Guía completa
 url: /es/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener la primera tabla de un libro de Excel en C# – Guía completa
 
 ¿Alguna vez necesitaste **obtener la primera tabla** de un libro de Excel en C# pero no estabas seguro de cómo eliminar esa molesta fila de AutoFilter? No estás solo. Muchos desarrolladores se encuentran con el mismo obstáculo al importar hojas de cálculo para informes o tareas de migración de datos.  
@@ -299,8 +295,3 @@ Si encontraste útil esta guía, dale una estrella, compártela con tus compañe
 - [Cómo implementar AutoFilter en Excel usando Aspose.Cells para .NET (Guía de análisis de datos)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Cómo implementar Excel Autofilter 'EndsWith' usando Aspose.Cells para .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [Cómo usar Autofilter Not Contains en Aspose.Cells .NET para análisis de datos de Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

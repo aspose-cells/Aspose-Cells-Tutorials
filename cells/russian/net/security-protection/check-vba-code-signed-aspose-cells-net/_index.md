@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как проверить, подписан ли код VBA с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -158,11 +151,3 @@ Console.WriteLine("CheckVbaCodeIsSigned executed successfully.");
 - **Временная лицензия**: Получите временную лицензию через [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)
 
 Начните свой путь к эффективному обеспечению безопасности и управлению проектами VBA в файлах Excel с помощью Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

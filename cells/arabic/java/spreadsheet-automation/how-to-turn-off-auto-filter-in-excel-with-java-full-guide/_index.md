@@ -57,10 +57,6 @@ title: كيفية إيقاف تشغيل الفلتر التلقائي في إك�
 url: /ar/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إيقاف الفلتر التلقائي في Excel باستخدام Java – دليل كامل
 
 هل تساءلت يومًا **كيفية إيقاف الفلتر التلقائي** في مصنف Excel دون فتح الملف يدويًا؟ لست وحدك. في العديد من خطوط الأتمتة نحتاج إلى *إزالة صفوف الفلتر التلقائي في Excel*، تنظيف أسهم القوائم المنسدلة، أو ببساطة إرسال نسخة نظيفة من التقرير. الخبر السار؟ ببضع أسطر من Java يمكنك تعطيل الفلتر على أي جدول، والنتيجة هي جدول بيانات مرتب جاهز للتوزيع.
@@ -228,8 +224,3 @@ table.setShowAutoFilter(true);
 - [كيفية تصفية الخلايا الفارغة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [الحصول على مؤشرات الصفوف المخفية بعد تحديث الفلتر التلقائي في Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

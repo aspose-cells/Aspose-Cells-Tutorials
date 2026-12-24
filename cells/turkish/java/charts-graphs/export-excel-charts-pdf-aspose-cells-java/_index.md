@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel Grafiklerini PDF'ye Aktarma: Özel Sayfa Boyutları Kılavuzu
 
 Aspose.Cells for Java ile özel sayfa boyutlarını korurken Excel grafiklerini yüksek kaliteli PDF'ler olarak dışa aktarma sanatında ustalaşın. Bu eğitim, belgelerinizin hem görsel olarak çekici hem de profesyonelce biçimlendirilmiş olmasını sağlayarak sizi süreç boyunca yönlendirecektir.
@@ -176,12 +169,3 @@ A: En iyi sonuçları elde etmek için Aspose.Cells ayarları içinde çözünü
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java ile yolculuğunuza bugün başlayın ve profesyonel veya akademik projelerinizde Excel verilerini işleme şeklinizi değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

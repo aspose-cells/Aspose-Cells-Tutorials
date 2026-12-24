@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj widoczne arkusze tylko z pliku Excel
 
 ## Wstęp
@@ -111,12 +105,3 @@ Tak, możesz [pobierz bezpłatną wersję próbną](https://releases.aspose.com/
 Ten [dokumentacja](https://reference.aspose.com/cells/net/) zawiera kompleksowe informacje na temat wszystkich funkcji.
 ### Jak mogę kupić Aspose.Cells?
 Możesz łatwo [kup Aspose.Cells](https://purchase.aspose.com/buy) ze strony zakupu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

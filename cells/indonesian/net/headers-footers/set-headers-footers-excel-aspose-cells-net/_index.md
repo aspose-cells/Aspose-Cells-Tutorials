@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengatur Header & Footer di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -163,11 +156,3 @@ A: Tentu saja! Aspose.Cells mendukung .NET Standard, sehingga kompatibel dengan 
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan meningkatkan keterampilan Anda dalam otomatisasi Excel dengan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

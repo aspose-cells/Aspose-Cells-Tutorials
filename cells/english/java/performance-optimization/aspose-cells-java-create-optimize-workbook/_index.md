@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Excel Files Efficiently with Aspose.Cells for Java
 
 In today's data-driven world, efficiently managing Excel files programmatically is crucial for businesses and developers alike. With the power of Aspose.Cells for Java, you can seamlessly create, manipulate, and optimize workbooks in your applications. This tutorial will guide you through creating an instance of a Workbook using Aspose.Cells and effectively releasing unmanaged resources to ensure optimal performance.
@@ -182,12 +175,3 @@ Ready to implement these strategies in your projects? Get started today!
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start implementing these techniques in your projects today and experience the benefits of optimized workbook management with Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

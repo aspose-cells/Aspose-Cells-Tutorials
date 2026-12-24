@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta i Excel-arbetsblad
 
 ## Introduktion
@@ -136,11 +130,3 @@ Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) att st�
 
 ### Kan jag generera Excel-rapporter med Aspose.Cells?
 Ja! Aspose.Cells erbjuder kraftfulla funktioner för att skapa och generera komplexa Excel-rapporter sömlöst.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

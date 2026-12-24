@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir largura da coluna em pixels com Aspose.Cells para .NET
 
 ## Introdução
@@ -90,12 +84,3 @@ Não, alterar a largura da coluna afetará apenas a planilha específica na qual
 O Aspose.Cells foi projetado principalmente para linguagens .NET, mas também tem versões para Java, Android e outras plataformas.
 ### Existe uma maneira de reverter as alterações que fiz?
 Se você salvar as alterações em um novo arquivo, o original permanecerá inalterado. Sempre faça backups ao realizar modificações.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 列印設置
 
 ## 介紹
@@ -183,11 +176,3 @@ workbook.save(outDir + "HandlingPrintErrors_andPageOrder_out.xls");
    - 檢查您的列印設定配置，例如頁面大小、方向和邊距，以確保它們符合您的期望。
 4. **Aspose.Cells 適合大規模 Excel 處理嗎？**
    - 絕對地！它旨在有效地處理大型數據集。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

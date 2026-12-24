@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása HTML-be speciális beállításokkal
 
 ## Bevezetés
@@ -62,9 +56,7 @@ Végül beszéljünk az apró részletekről, amelyek nagy különbséget jelent
 ## Excel exportálása HTML-be speciális beállításokkal oktatóanyagok
 ### [How to use wrapcols and embed fonts saving Excel to HTML](./how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 
-
 ### [How to export Excel to HTML while preserving frozen panes](./how-to-export-excel-to-html-while-preserving-frozen-panes/)
-
 
 ### [Nem használt stílusok kizárása Excel HTML-be exportálása során](./excluding-unused-styles/)
 Ebben a részletes, lépésről lépésre szóló útmutatóban megtudhatja, hogyan zárhatja ki a nem használt stílusokat az Excel HTML-be exportálása során az Aspose.Cells for .NET használatával.
@@ -125,11 +117,3 @@ Ismerje meg, hogyan ágyazhat be betűtípusokat az Excel HTML-re konvertálása
 
 ### [Hogyan ágyazzunk be betűtípusokat HTML-be, amikor egy XLSX-et konvertálunk HTML-re az Aspose.Cells segítségével](./how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/)
 Ismerje meg, hogyan ágyazhat be betűtípusokat az Excel XLSX HTML exportálásakor az Aspose.Cells .NET könyvtárral.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

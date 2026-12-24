@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatmaszkolási technikák
-
 
 ## Bevezetés
 
@@ -131,11 +124,3 @@ Az adatmaszkolás teljesítményre gyakorolt hatása nagymértékben függ az ad
 ### Hogyan tudhatok meg többet az adatmaszkolás legjobb gyakorlatairól?
 
 Az adatmaszkolás és az adatbiztonság legjobb gyakorlatainak megismeréséhez érdemes lehet iparágspecifikus irányelveket áttekinteni, és adatbiztonsági szakértőkkel konzultálni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

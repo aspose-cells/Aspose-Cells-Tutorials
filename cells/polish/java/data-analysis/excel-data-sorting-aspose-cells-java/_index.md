@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja sortowania danych w programie Excel w języku Java za pomocą Aspose.Cells: kompleksowy przewodnik
 
 ## Wstęp
@@ -230,11 +223,3 @@ Spróbuj rozszerzyć tę funkcjonalność, integrując ją z większymi systemam
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

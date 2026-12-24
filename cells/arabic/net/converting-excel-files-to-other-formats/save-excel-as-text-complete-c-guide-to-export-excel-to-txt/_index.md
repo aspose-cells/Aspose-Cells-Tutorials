@@ -22,10 +22,6 @@ title: حفظ إكسل كنص – دليل C# الكامل لتصدير إكسل
 url: /ar/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كنص – دليل C# كامل
 
 هل احتجت يومًا إلى **حفظ Excel كنص** لكن لم تكن متأكدًا من أي استدعاء API تستخدم؟ أنت لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **تصدير Excel إلى txt** لأن مكتبات التفاعل الافتراضية غير مرنة وبطيئة.  
@@ -213,8 +209,3 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 لا تتردد في التجربة—غيّر المحدد، عدّل دقة الأرقام، أو حتى بثّ المخرجات مباشرة إلى مقبس شبكة. الـ API مرن، وبمجرد إتقان الأساسيات يصبح توسيعه سهلًا كقطعة من الكعك.
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو تواصل مع منتديات مجتمع Aspose. نحن جميعًا هنا لمساعدتك.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

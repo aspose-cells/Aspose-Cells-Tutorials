@@ -24,10 +24,6 @@ title: Aspose.Cells के साथ C# में एरे कैसे वि�
 url: /hi/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Cells के साथ Array को Expand कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **array को expand करने** के बारे में सोचा है Excel शीट में C# से बिना जटिल लूप्स के? आप अकेले नहीं हैं। कई डेवलपर्स को जब एक छोटे constant array को बड़े column या row में बदलना पड़ता है downstream calculations के लिए, तो रुकावट आती है। अच्छी खबर? Aspose.Cells इसे बहुत आसान बनाता है, और आप इसे एक ही Excel फ़ॉर्मूला से कर सकते हैं।
@@ -218,8 +214,3 @@ Aspose.Cells को अधिक जटिल परिदृश्यों म
 कोडिंग का आनंद लें, और छोटे arrays को बड़े कॉलम में बदलने का मज़ा लें!
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Aspose.Cells के साथ C# में array को expand करने का आरेख")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

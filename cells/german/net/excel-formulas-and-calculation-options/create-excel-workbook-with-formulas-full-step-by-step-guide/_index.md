@@ -49,10 +49,6 @@ title: Excel‑Arbeitsmappe mit Formeln erstellen – Vollständige Schritt‑f�
 url: /de/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Workbook mit Formeln erstellen – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **Excel-Workbook erstellen** programmgesteuert erstellt und die Formeln beim Öffnen der Datei erhalten bleiben? Sie sind nicht allein. Egal, ob Sie eine Reporting‑Engine, einen Rechnungsgenerator bauen oder einfach einen täglichen Dump automatisieren, die Möglichkeit, Zellformeln zu setzen, die Pi‑Formel zu berechnen und dann **Excel mit Formeln exportieren** zu exportieren, spart Ihnen Stunden manueller Nachbearbeitung.
@@ -237,8 +233,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Automatisierung mit Aspose.Cells .NET&#58; Workbook & Formelberechnungen meistern](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel-Automatisierung mit Aspose.Cells .NET&#58; Workbook erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Wie man ein Excel-Workbook als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

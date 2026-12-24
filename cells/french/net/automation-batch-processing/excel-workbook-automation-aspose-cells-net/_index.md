@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation des classeurs Excel avec Aspose.Cells .NET : un guide complet
 
 ## Introduction
@@ -181,11 +174,3 @@ A2 : Oui, vous pouvez appliquer des styles personnalisés et utiliser des formu
 A3 : Utilisation `FindOptions` avec le `LookInType = LookInType.OriginalValues` option permettant de localiser les valeurs en fonction de leur contenu d'origine.
 **Q4 : Quelles sont les meilleures pratiques pour optimiser les performances lorsque vous travaillez avec des fichiers Excel volumineux ?**
 A4 : Utilisez des techniques efficaces de gestion de la mémoire, minimisez les recalculs inutiles et exploitez les méthodes d'Aspose.Cells pour gérer les Big Data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

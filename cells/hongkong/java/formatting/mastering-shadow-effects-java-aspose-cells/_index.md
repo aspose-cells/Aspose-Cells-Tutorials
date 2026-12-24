@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 Java 中套用陰影效果
 
 使用 Aspose.Cells for Java 應用專業陰影效果來增強您的 Excel 圖表和形狀。本綜合指南將引導您完成將數據轉換為引人入勝的視覺故事所需的步驟。
@@ -163,12 +156,3 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 - **支援論壇**與社區互動 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 本指南可協助您使用 Aspose.Cells for Java 創意且有效地增強您的 Excel 文件。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

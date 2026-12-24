@@ -7,12 +7,6 @@ weight: 26
 url: /net/excel-shapes-controls/add-line-control-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Line Control to Worksheet in Excel
 
 ## Introduction
@@ -135,11 +129,3 @@ Aspose.Cells is a paid library, but you can start with a [free trial](https://re
 Absolutely! You can set the color properties of lines using the line's `LineColor` property.
 ### Where can I ask for technical support?
 You can get support from the [Aspose forum](https://forum.aspose.com/c/cells/9) where community members and Aspose team members assist users.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Oval vào trang tính trong Excel
 
 ## Giới thiệu
@@ -118,11 +112,3 @@ Aspose.Cells hỗ trợ nhiều định dạng như XLSX, CSV và PDF, cùng nhi
 Có, bạn có thể thay đổi màu đường viền của hình bầu dục bằng cách sử dụng `Line.Color` tài sản.
 ### Tôi có cần phải có giấy phép sử dụng Aspose.Cells không?
 Mặc dù bạn có thể dùng thử Aspose.Cells với bản dùng thử miễn phí, nhưng bạn sẽ cần [giấy phép](https://purchase.aspose.com/buy) để sử dụng lâu dài hoặc để truy cập các tính năng nâng cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

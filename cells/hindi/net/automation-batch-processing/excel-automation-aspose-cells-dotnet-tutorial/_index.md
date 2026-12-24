@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel स्वचालन में महारत हासिल करना: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -242,12 +235,3 @@ Aspose.Cells में स्मार्ट मार्कर गतिशी�
 - "Aspose.Cells के साथ एक्सेल स्वचालन"
 - "Aspose.Cells .NET"
 - "एक्सेल में स्मार्ट मार्कर प्रोसेसिंग"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 在 Java 中建立 Excel 表格 – 步驟指南
 url: /zh-hant/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立 Excel 表格 – 步驟指南
 
 如果您需要在 Java 中 **建立 Excel 表格**，本教學將逐步示範如何完成。您將學會 **定義儲存格範圍**、**關閉自動篩選**，以及 **將活頁簿另存為 xlsx**，全部透過一個可直接執行的程式完成。
@@ -216,8 +212,3 @@ public class CreateExcelTable {
 - [如何使用 Aspose.Cells for Java 建立並另存 Excel 活頁簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [建立與儲存 Excel 活頁簿（Aspose Cells Java）](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [建立與儲存 Excel 活頁簿（Aspose Cells Java）](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

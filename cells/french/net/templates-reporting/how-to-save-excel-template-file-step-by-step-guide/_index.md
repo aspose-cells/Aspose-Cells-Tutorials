@@ -52,10 +52,6 @@ title: Comment enregistrer un fichier modèle Excel – Guide étape par étape
 url: /fr/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un fichier de modèle Excel – Tutoriel complet C#
 
 Vous vous êtes déjà demandé **comment enregistrer un fichier de modèle Excel** afin de réutiliser la même mise en page à maintes reprises ? Vous n'êtes pas seul. De nombreux développeurs ont besoin d'une méthode propre pour livrer une feuille de calcul qui sera ensuite remplie avec de vraies données, et l'astuce consiste à intégrer des espaces réservés directement dans le classeur.
@@ -260,8 +256,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer et enregistrer des fichiers Excel avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Comment enregistrer des fichiers Excel dans plusieurs formats en utilisant Aspose.Cells .NET (Guide 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Comment enregistrer un classeur Excel en Java en utilisant Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

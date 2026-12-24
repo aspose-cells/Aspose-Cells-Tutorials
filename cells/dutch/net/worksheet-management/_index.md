@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkbladbeheer met Aspose.Cells voor .NET
 
 ## Invoering
@@ -157,11 +151,3 @@ Leer hoe u Aspose.Cells voor .NET kunt gebruiken om werkbladvensters in Excel te
 
 ### [Meerdere werkbladen maken in een Excel-bestand met C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 Leer hoe u met Aspose.Cells voor .NET meerdere werkbladen in één Excel-bestand kunt aanmaken via C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

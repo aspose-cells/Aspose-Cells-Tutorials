@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicers bijwerken in Aspose.Cells .NET
 
 ## Invoering
@@ -111,11 +105,3 @@ Absoluut! Je kunt door de `Slicers` verzameling en pas wijzigingen toe op meerde
 Ja, u kunt via de website ondersteuning vinden en contact leggen met de community. [Aspose-forum](https://forum.aspose.com/c/cells/9).
 ### In welke formaten kan ik mijn werkmap opslaan?
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLS, XLSX, CSV en meer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

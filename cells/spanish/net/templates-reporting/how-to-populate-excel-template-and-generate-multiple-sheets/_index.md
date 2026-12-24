@@ -50,10 +50,6 @@ title: Cómo rellenar una plantilla de Excel y generar múltiples hojas con Aspo
 url: /es/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo rellenar una plantilla de Excel y generar varias hojas con Aspose.Cells
 
 Si necesitas **rellenar una plantilla de Excel** con datos dinámicos, esta guía te muestra una solución completa y lista para ejecutar. Usando el motor Smart Marker de Aspose.Cells puedes **generar múltiples hojas**, guardar el **libro de trabajo Aspose** y producir un informe completo **maestro‑detalle** sin copiar manualmente ni usar macros VBA.
@@ -286,8 +282,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [How to generate Excel from template with C# and Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

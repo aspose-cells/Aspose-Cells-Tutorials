@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрытые строки Excel и управление дублированием данных
 
 ## Введение
@@ -36,11 +30,3 @@
 Узнайте, как получить скрытые индексы строк после обновления Автофильтра в Excel с помощью Aspose.Cells для .NET. Упростите управление данными.
 ### [Автоматически переименовывать повторяющиеся столбцы при экспорте данных Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Автоматически переименовывайте дубликаты столбцов в Excel с помощью Aspose.Cells для .NET! Следуйте нашему пошаговому руководству, чтобы упростить экспорт данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

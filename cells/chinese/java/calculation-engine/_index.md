@@ -6,12 +6,6 @@ url: /zh/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Cells – Java Excel 引擎教程
 
 如果您正在构建需要读取、写入或处理 Excel 工作簿的 Java 应用程序，**如何使用 Aspose Cells** 是您很早就会遇到的问题。Aspose.Cells for Java 提供了强大的计算引擎，能够评估复杂公式、处理自定义函数，并让您对重新计算行为进行细粒度控制。在本指南中，我们将逐步演示最常见的场景，向您展示在哪里可以找到现成的示例，并解释为何计算引擎是可靠 Excel 自动化的基石。
@@ -105,11 +99,3 @@ A: 默认情况下使用工作簿的区域设置；您可以通过 `WorkbookSett
 **最后更新：** 2026-01-27  
 **测试环境：** Aspose.Cells for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

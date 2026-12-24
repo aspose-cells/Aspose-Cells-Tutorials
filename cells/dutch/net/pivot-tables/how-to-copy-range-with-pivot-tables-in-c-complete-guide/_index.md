@@ -24,10 +24,6 @@ title: Hoe een bereik met draaitabellen te kopiëren in C# – Complete gids
 url: /nl/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bereik met draaitabellen te kopiëren in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je een bereik** dat een draaitabel bevat kunt kopiëren zonder de koppeling met de brongegevens te verbreken? Je bent niet de enige. In veel real‑world projecten ben ik op dit exacte probleem gestuit—Excel‑bestanden komen met geavanceerde draaitabellen, en de eis is om ze te verplaatsen of de gegevens ergens anders te dupliceren.  
@@ -181,8 +177,3 @@ Probeer het met je eigen bestanden, pas het doeladres aan, en experimenteer met 
 ![Diagram dat het bronbereik A1:G20 wordt gekopieerd naar A25 in hetzelfde werkblad – hoe een bereik met draaitabellen te kopiëren](/images/how-to-copy-range-diagram.png "hoe een bereik met draaitabellen te kopiëren")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

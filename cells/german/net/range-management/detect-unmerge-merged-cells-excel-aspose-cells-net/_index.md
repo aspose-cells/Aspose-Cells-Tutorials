@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erkennen und Aufheben verbundener Zellen in Excel mit Aspose.Cells für .NET
 ## Leitfaden zur Bereichsverwaltung
 
@@ -149,11 +142,3 @@ Verwenden Sie vor dem Exportieren die obige Logik, um sicherzustellen, dass alle
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
 
 Verbessern Sie Ihre Excel-Dateiverwaltung mit Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

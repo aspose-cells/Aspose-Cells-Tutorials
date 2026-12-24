@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea segnalibro PDF per il foglio grafico in Aspose.Cells
 
 ## Introduzione
@@ -126,11 +120,3 @@ Sebbene Aspose.Cells offra una prova gratuita, per usufruire di tutte le funzion
 Assolutamente! Puoi creare segnalibri per tutti i fogli che vuoi seguendo una struttura simile nel codice.
 ### Dove posso trovare ulteriore aiuto?
 Puoi controllare il [Forum di supporto della comunità Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi problema o domanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

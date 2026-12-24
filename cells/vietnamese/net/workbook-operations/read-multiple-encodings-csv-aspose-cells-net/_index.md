@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đọc tệp CSV với nhiều mã hóa bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -207,11 +200,3 @@ Bây giờ bạn đã biết cách đọc và xử lý hiệu quả các tệp C
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn xử lý các tệp CSV với nhiều mã hóa hiệu quả hơn. Nếu bạn có thêm câu hỏi, hãy liên hệ trên diễn đàn Aspose hoặc khám phá tài liệu toàn diện của chúng tôi để biết thêm thông tin chi tiết và hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

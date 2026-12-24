@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # โหลดและแก้ไขไฟล์ Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -236,11 +229,3 @@ A4: Aspose.Cells รองรับรูปแบบไฟล์ Excel มา�
 
 **คำถามที่ 5: ฉันสามารถสร้างแผนภูมิโดยใช้ Aspose.Cells สำหรับ .NET ได้หรือไม่**
 A5: ใช่ Aspose.Cells มีความสามารถในการสร้างแผนภูมิที่ครอบคลุมเพื่อแสดงภาพข้อมูลได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

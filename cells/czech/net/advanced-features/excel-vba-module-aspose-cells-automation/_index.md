@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu: Přidání modulu VBA do sešitů Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -156,11 +149,3 @@ I když je to výkonný nástroj, je nezbytné zajistit, aby byly složité skri
 - **Fórum podpory:** [Podpora buněk Aspose](https://forum.aspose.com/c/cells/9)
 
 S tímto komplexním průvodcem jste dobře vybaveni k implementaci modulů VBA v Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

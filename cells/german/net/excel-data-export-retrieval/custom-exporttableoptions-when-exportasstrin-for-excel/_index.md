@@ -38,10 +38,6 @@ title: Benutzerdefinierte ExportTableOptions beim ExportAsStrin für Excel
 url: /de/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte ExportTableOptions bei ExportAsStrin – Excel als Zeichenkette exportieren in C#
 
 Wenn Sie **Custom ExportTableOptions when ExportAsStrin** benötigen, um jeden Zellenwert als einfache Zeichenkette zu erhalten, zeigt Ihnen dieser Leitfaden genau, wie Sie das tun. Egal, ob Sie eine Daten‑Import‑Pipeline erstellen oder einen sauberen CSV‑bereiten Dump benötigen, Sie werden sehen, warum die Konfiguration der Optionen auf diese Weise Typkonvertierungs‑Überraschungen vermeidet.
@@ -138,8 +134,6 @@ Jede Zelle zeigt `String` als Typ an, was bestätigt, dass **Custom ExportTableO
 
 Wenn Ihr endgültiges Ziel eine reine Textdatei ist, können Sie das `DataTable` ganz einfach in CSV serialisieren:
 
-
-
 ## Was Sie als Nächstes lernen sollten
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -147,8 +141,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML‑Strings aus Excel in DataTable exportieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Benutzerdefinierte Eigenschaften aus Excel/PDF mit Aspose Cells .NET exportieren](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java: Benutzerdefinierte Ladefilter für den Excel‑Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление префиксов к стилям элементов таблицы с параметрами сохранения Html
 
 ## Введение
@@ -105,11 +99,3 @@ Aspose.Cells для .NET — мощная библиотека для созда
 Конечно! Вы можете взять [бесплатная пробная версия здесь](https://releases.aspose.com/) для тестирования библиотеки.
 ### Могу ли я задать вопросы об Aspose.Cells?  
 Да, вы можете получить поддержку сообщества, разместив свои вопросы на [Форумы Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

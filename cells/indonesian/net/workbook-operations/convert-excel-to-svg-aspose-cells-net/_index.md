@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkalapok SVG-vé konvertálása az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -171,12 +164,3 @@ További információért:
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdj Excel-munkafüzeteket SVG-vé konvertálni az Aspose.Cells for .NET segítségével. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

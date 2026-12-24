@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells 마스터하기: Excel 파일에서 피벗 테이블 데이터 액세스
 
 ## 소개
@@ -180,11 +173,3 @@ Aspose.Cells의 추가 기능과 성능을 자세히 살펴보세요. 즐거운 
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/java/)
 
 Aspose.Cells를 더욱 심층적으로 살펴보고, Java 기술을 확장하고, Excel 데이터와 상호 작용하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

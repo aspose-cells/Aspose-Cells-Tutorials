@@ -57,10 +57,6 @@ title: Enregistrer Excel au format HTML – Guide complet avec des exemples de c
 url: /fr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Excel en HTML – Guide complet avec exemples de code
 
 Vous êtes-vous déjà demandé **comment enregistrer Excel en HTML** sans perdre la mise en forme ? Peut‑être avez‑vous essayé de copier‑coller depuis Excel vers une page web et vous êtes retrouvé avec un fouillis de tableaux cassés. Bonne nouvelle ? En quelques lignes de C# vous pouvez exporter un classeur *.xlsx* directement en HTML propre, en conservant les lignes figées, les styles et les formules intacts.
@@ -288,8 +284,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

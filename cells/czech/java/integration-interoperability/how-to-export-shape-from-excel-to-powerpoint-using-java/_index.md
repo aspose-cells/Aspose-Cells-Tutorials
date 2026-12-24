@@ -51,10 +51,6 @@ title: Jak exportovat tvar z Excelu do PowerPointu pomocí Javy
 url: /cs/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat tvar z Excelu do PowerPointu pomocí Javy
 
 Pokud potřebujete **jak exportovat tvar** z sešitu Excel do snímku PowerPointu, tento průvodce vám ukáže přesné kroky. Uvidíte, jak **převést objekty Excel grafu**, proměnit je na **tvar pro PowerPoint** a nakonec **uložit tvar PPTX** s správnými možnostmi exportu.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat tvar pomocí ShapeExportOptions v Javě](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [Jak exportovat list Excel do PowerPointu s Aspose.Cells v Javě](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [Jak exportovat grafy z Excelu do PowerPointu – Kompletní Java průvodce](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

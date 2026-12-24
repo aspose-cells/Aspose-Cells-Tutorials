@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok kezelése
 
 ## Bevezetés
@@ -40,11 +34,3 @@ Tanuld meg, hogyan tarthatsz elválasztókat az üres soroknál az Excelben az A
 Ebben a lépésről lépésre szóló útmutatóban megtudhatja, hogyan tölthet be csak látható munkalapokat Excel-fájlokból az Aspose.Cells for .NET használatával.
 ### [Excel fájl létrehozása programozott módon C#-ban – oktatóanyag](./create-excel-file-programmatically-in-c-tutorial/)
 Ismerje meg, hogyan hozhat létre Excel fájlt C#-ban az Aspose.Cells for .NET segítségével lépésről lépésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

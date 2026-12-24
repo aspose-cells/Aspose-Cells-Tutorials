@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ξεκινώντας με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -65,12 +58,3 @@
 
 ### [Ρύθμιση καταλόγων και δημιουργία βιβλίων εργασίας με το Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Μάθετε πώς να δομείτε σωστά τους καταλόγους έργων σας και να δημιουργείτε βιβλία εργασίας Excel μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Cells για .NET. Αυτό το σεμινάριο παρουσιάζει τις βέλτιστες πρακτικές για την οργάνωση αρχείων και τη διαχείριση βιβλίων εργασίας σε εφαρμογές .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

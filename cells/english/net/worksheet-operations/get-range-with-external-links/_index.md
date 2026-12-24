@@ -7,12 +7,6 @@ weight: 17
 url: /net/worksheet-operations/get-range-with-external-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Range with External Links in Worksheet
 
 ## Introduction
@@ -103,12 +97,3 @@ It supports a wide range of file formats, including XLS, XLSX, CSV, and others.
 Yes, you can use the `GetReferredAreas` method to access external references linked to a named range.
 ### Is there a free trial for Aspose.Cells?
 Yes, you can start with a [free trial here](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

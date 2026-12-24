@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टिप्पणी या आकृति के लिए मार्जिन सेट करें
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे Microso
 बिल्कुल! Aspose.Cells .NET प्रोजेक्ट्स में आसानी से एकीकृत हो जाता है, और इसका API सरल है।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप Aspose के माध्यम से सहायता प्राप्त कर सकते हैं [मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

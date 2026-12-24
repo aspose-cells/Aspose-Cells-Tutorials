@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berekende velden in draaitabellen
 
 ## Invoering
@@ -85,11 +79,3 @@ Gefeliciteerd! Je hebt geleerd hoe je berekende velden in draaitabellen kunt mak
 
 ### Waar kan ik meer informatie vinden over Aspose.Cells voor Java?
    U kunt de API-documentatie bekijken op [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

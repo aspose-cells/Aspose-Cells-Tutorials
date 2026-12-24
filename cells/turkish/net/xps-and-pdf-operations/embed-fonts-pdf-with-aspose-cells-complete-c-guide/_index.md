@@ -31,10 +31,6 @@ title: Aspose.Cells ile PDF'ye Yazı Tipi Gömme – Tam C# Rehberi
 url: /tr/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile PDF'ye Yazı Tipi Gömme – Tam C# Kılavuzu
 
 Aspose.Cells ile bir Excel çalışma kitabını PDF'ye dönüştürürken **embed fonts PDF** nasıl yapılır hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, oluşturulan PDF'nin kaynak yazı tipleri yüklü olmayan makinelerde yanlış görünmesiyle karşılaşıyor.  
@@ -227,8 +223,6 @@ Pivotin önbelleği çalışma sayfasında bulunduğu için, satırları kopyala
 
 Her şeyi bir araya getirerek, hemen bir console uygulamasına ekleyip çalıştırabileceğiniz tam program burada:
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -236,8 +230,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Dilimleyicilerini PDF'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

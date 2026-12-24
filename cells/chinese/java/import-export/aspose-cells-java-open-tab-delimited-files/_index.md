@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java 的制表符分隔文件
 
 ## 介绍
@@ -134,11 +127,3 @@ Aspose.Cells 是一款商业产品，但您可以先免费试用以测试其功�
 - **免费试用：** 试用其提供的免费试用版功能 [发布页面](https://releases。aspose.com/cells/java/).
 - **临时执照：** 通过以下方式申请临时执照 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持：** 如有疑问，请访问 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

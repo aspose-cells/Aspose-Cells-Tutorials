@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment enregistrer des fichiers Excel dans différents formats avec Aspose.Cells Java
 
 ## Introduction
@@ -174,11 +167,3 @@ Prêt à enregistrer vos classeurs dans différents formats ? Essayez Aspose.Ce
 - **Forum d'assistance**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage avec Aspose.Cells Java et transformez la façon dont vous gérez les fichiers Excel dans différents formats !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

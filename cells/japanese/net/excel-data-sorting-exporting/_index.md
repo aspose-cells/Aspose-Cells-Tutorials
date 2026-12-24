@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelデータの並べ替えとエクスポート
 
 ## 導入
@@ -36,11 +30,3 @@ Excelをレベルアップする準備はできていますか？Aspose.Cells fo
 この包括的なチュートリアルでは、Aspose.Cells for .NET のカスタム並べ替えリストを使用して Excel でデータを並べ替える方法を学習します。
 ### [セルの HTML 文字列値を Excel の DataTable にエクスポートする](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Aspose.Cells for .NET を使用して、Excel セルから DataTable に HTML 文字列値をエクスポートする方法を、簡単なステップバイステップのチュートリアルで学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

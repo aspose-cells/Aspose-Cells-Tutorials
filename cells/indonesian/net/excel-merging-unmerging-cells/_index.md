@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan dan Memisahkan Sel di Excel
 
 ## Bevezetés
@@ -28,11 +22,3 @@ Dalam tutorial kami tentang [memisahkan sel yang digabungkan di Excel](./unmerge
 ## Menggabungkan dan Memisahkan Sel dalam Tutorial Excel
 ### [Memisahkan Sel yang Digabung di Excel](./unmerge-merged-cells/)
 Pisahkan sel yang digabungkan dengan mudah di Excel menggunakan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah kami untuk membuat spreadsheet yang lebih baik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

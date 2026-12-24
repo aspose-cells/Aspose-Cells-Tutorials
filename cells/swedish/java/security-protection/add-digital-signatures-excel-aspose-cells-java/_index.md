@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till digitala signaturer i Excel-filer med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -189,11 +182,3 @@ Du har nu lärt dig hur du lägger till digitala signaturer i Excel-arbetsböcke
 **Nästa steg:**
 - Experimentera med olika typer av certifikat
 - Utforska ytterligare funktioner som Aspose.Cells erbjuder för mer avancerad kalkylbladshantering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

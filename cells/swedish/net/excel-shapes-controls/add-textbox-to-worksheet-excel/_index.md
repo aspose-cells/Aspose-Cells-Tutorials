@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en textruta i ett kalkylblad i Excel
 
 ## Introduktion
@@ -158,11 +152,3 @@ Du kan få tillgång till omfattande dokumentation på [Aspose.Cells-dokumentati
 Absolut! Om du behöver hjälp, gå till [Aspose-forumet](https://forum.aspose.com/c/cells/9) för hjälp.
 ### Kan jag använda Aspose.Cells utan licens?
 Även om du kan använda en gratis testversion måste du köpa en licens för att få tillgång till alla funktioner. Kolla in prissättningen. [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのページの向きを設定する
 
 ## 導入
@@ -115,11 +109,3 @@ Aspose.Cells for .NET は、作成、編集、変換などの機能を使用し�
 
 ### Aspose.Cells は大きな Excel ファイルを処理できますか?
 はい、Aspose.Cells は大きなファイルの処理に最適化されており、さまざまな操作を効率的に実行できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Wie man Schriftarten beim Speichern von Excel als HTML einbettet – voll
 url: /de/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten beim Speichern von Excel als HTML einbettet – vollständige Anleitung
 
 Wenn Sie **Schriftarten einbetten** müssen, während Sie eine Excel‑Arbeitsmappe nach HTML exportieren, zeigt Ihnen dieser Leitfaden die genauen Schritte. Das Einbetten von Schriftarten stellt sicher, dass die erzeugte HTML‑Datei dieselbe Typografie wie die Original‑Arbeitsmappe anzeigt, selbst auf Systemen, die die erforderlichen Schriftarten nicht besitzen. Sie erfahren außerdem, wie Sie **Schriftart‑Einbettung aktivieren** mit Aspose.Cells für Java, einer zuverlässigen Methode, **Excel HTML zu speichern** mit voller visueller Treue.
@@ -220,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Schriftarten beim Speichern von Excel nach HTML mit Aspose.Cells für C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Wie man wrapcols verwendet und Schriftarten beim Speichern von Excel nach HTML einbettet](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Wie man Schriftarten in HTML einbettet, wenn ein Arbeitsbuch gespeichert wird](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS और XLSX प्रारूपों द्वारा समर्थित अधिकतम पंक्तियाँ और कॉलम खोजें
 
 ## परिचय
@@ -86,12 +80,3 @@ XLSX (Excel 2007 और बाद के संस्करण) प्रार�
 XLSX (एक्सेल 2007 और बाद के संस्करण) प्रारूप द्वारा समर्थित स्तंभों की अधिकतम संख्या 16,384 है।
 ### क्या मैं अन्य Excel फ़ाइल स्वरूपों के साथ काम करने के लिए Aspose.Cells for .NET लाइब्रेरी का उपयोग कर सकता हूँ?
 हां, Aspose.Cells for .NET लाइब्रेरी एक्सेल फ़ाइल स्वरूपों की एक विस्तृत श्रृंखला का समर्थन करती है, जिसमें XLS, XLSX, ODS और बहुत कुछ शामिल है। आप एक्सप्लोर कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) उपलब्ध सुविधाओं और कार्यात्मकताओं के बारे में जानने के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

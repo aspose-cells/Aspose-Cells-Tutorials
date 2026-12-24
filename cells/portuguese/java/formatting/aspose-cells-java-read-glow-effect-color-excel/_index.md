@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como ler a cor do efeito de brilho no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -158,11 +151,3 @@ Para uma exploração mais aprofundada, considere integrar essa funcionalidade e
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 
 Embarque hoje mesmo em sua jornada para dominar a automação do Excel com o Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

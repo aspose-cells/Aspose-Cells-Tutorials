@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida dei dati decimali in Excel
 
 ## Introduzione
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Considera una cartella di lavoro come una tela bianca su cui scrivere i tuoi dati. A questo punto, non ha più alcun contenuto, ma è pronta per essere dipinta.
 
 ## Passaggio 4: creare e accedere al foglio di lavoro
-
 
 Ora creiamo un foglio di lavoro e accediamo al primo foglio della cartella di lavoro:
 
@@ -218,11 +211,3 @@ Con Aspose.Cells puoi convalidare vari tipi di dati, tra cui numeri interi, deci
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Puoi esplorare la vasta documentazione [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

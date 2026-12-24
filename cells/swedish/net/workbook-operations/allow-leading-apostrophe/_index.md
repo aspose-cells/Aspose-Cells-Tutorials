@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillåt inledande apostrof i arbetsboken med Aspose.Cells
 
 ## Introduktion
@@ -120,11 +114,3 @@ Absolut! Du kan börja med en gratis provperiod. [här](https://releases.aspose.
 En `WorkbookDesigner` är en klass i Aspose.Cells som används för att arbeta med Excel-mallfiler som innehåller smarta markörer för databindning.
 ### Var kan jag hitta stöd om jag har frågor?  
 Du kan besöka Asposes supportforum [här](https://forum.aspose.com/c/cells/9) för hjälp med eventuella frågor eller problem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

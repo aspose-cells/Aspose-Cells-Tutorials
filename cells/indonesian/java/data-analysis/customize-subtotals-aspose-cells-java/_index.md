@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sesuaikan Subtotal dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk melihat bagaima
 - **Ingyenes próbaverzió**: https://releases.aspose.com/sel/java/
 - **Ideiglenes engedély**: https://purchase.aspose.com/lisensi-sementara/
 - **Támogatás**: https://forum.aspose.com/c/sel/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

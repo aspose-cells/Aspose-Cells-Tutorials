@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kształty i kontrolki programu Excel
 
 ## Wstęp
@@ -50,7 +44,6 @@ Wyobraź sobie typowy arkusz kalkulacyjny programu Excel. Jest funkcjonalny, ale
 Dzięki Aspose.Cells możesz zrobić znacznie więcej niż tylko podstawowe wprowadzanie danych. Chcesz dodać [Pole grupy](./add-group-box-to-worksheet-excel/) aby zachować powiązane elementy sterujące razem lub [Pole wyboru](./add-checkbox-to-worksheet-excel/) aby oznaczyć zadania jako wykonane? Wszystko to jest tylko kilka linijek kodu dalej. A jeśli musisz utworzyć interaktywne formularze, [Przycisk radiowy](./add-radio-button-to-worksheet-excel/) Ten samouczek pokaże Ci, jak bezproblemowo dodawać opcje pojedynczego wyboru.
 
 ## Uproszczenie złożonej interakcji danych
-
 
 Ten [Pasek przewijania](./add-scroll-bar-to-worksheet-excel/) funkcja jest idealna dla dużych zestawów danych, w których użytkownicy muszą szybko nawigować, nie tracąc przy tym orientacji. I ze szczegółowymi samouczkami na temat każdego elementu sterującego, od podstawowych kształtów, takich jak [Strzałki](./add-arrow-head-to-shape-excel/) do złożonych obiektów, takich jak [Kontrolki prostokątne](./add-rectangle-control-to-worksheet-excel/)dowiesz się, jak udoskonalić każdy aspekt swoich plików Excel.
 
@@ -97,11 +90,3 @@ Dowiedz się, jak dodać kontrolkę prostokąta do arkusza kalkulacyjnego progra
 W tym kompleksowym samouczku dowiesz się, jak dodawać i dostosowywać kontrolki wierszy w arkuszach kalkulacyjnych programu Excel za pomocą Aspose.Cells for .NET.
 ### [Dodaj kontrolę łuku za pomocą punktów połączeń](./add-arc-control-with-connection-points/)
 W tym szczegółowym przewodniku dowiesz się, jak dodawać kontrolki łuku z punktami połączenia za pomocą Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

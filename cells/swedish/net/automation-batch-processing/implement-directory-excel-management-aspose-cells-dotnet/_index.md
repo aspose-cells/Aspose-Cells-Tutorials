@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra katalog- och Excel-hantering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -180,11 +173,3 @@ Utforska avancerade funktioner i Aspose.Cells, som att skapa diagram, importera/
 - **Ladda ner:** [Hämta Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)
 - **Köp och prova:** Utforska köpalternativ eller ladda ner en gratis provperiod på [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Tillfällig licens:** Ansök om ett tillfälligt körkort på [Asposes webbplats](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

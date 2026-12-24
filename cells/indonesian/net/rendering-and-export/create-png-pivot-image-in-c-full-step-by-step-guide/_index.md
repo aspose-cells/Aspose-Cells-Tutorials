@@ -54,10 +54,6 @@ title: Buat Gambar Pivot PNG di C# – Panduan Langkah demi Langkah Lengkap
 url: /id/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar Pivot PNG di C# – Panduan Langkah‑per‑Langkah Lengkap
 
 Ingin **create PNG pivot image** langsung dari workbook Excel menggunakan C#? Dalam tutorial ini kami akan menunjukkan cara **export pivot table image**, merender **pivot table to PNG**, dan **save pivot image** hanya dalam tiga baris kode.  
@@ -253,8 +249,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Buat Slicer untuk Pivot Table di Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Buat Pivot Table Baru Secara Programatis di .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

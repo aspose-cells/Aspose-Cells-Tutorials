@@ -22,10 +22,6 @@ title: Crea una nuova cartella di lavoro in C# – Guida completa alla programma
 url: /it/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo workbook in C# – Guida completa di programmazione
 
 Hai mai avuto bisogno di **creare un nuovo workbook** in C# ma non sapevi da dove cominciare? Non sei l'unico. Che tu stia automatizzando una pipeline di reporting o semplicemente sperimentando con le formule di Excel nel codice, la capacità di generare un workbook, inserire formule come `EXPAND` o `COT`, e poi **salvare il workbook su file** è una competenza fondamentale per qualsiasi sviluppatore .NET.
@@ -175,8 +171,3 @@ Ora sai **come creare nuovi oggetti workbook** in C#, sfruttare la potenza della
 Sentiti libero di sperimentare: cambia i valori dell'array, modifica l'angolo o scrivi il risultato in un foglio diverso. Il cielo è il limite quando combini C# con il moderno motore di formule di Excel.
 
 Buona programmazione, e che i tuoi fogli di calcolo calcolino sempre correttamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

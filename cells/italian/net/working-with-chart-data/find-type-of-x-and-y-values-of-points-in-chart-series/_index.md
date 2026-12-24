@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trova il tipo di valori X e Y dei punti nella serie del grafico
 
 ## Introduzione
@@ -143,11 +137,3 @@ Puoi accedere al supporto tramite [Forum di Aspose](https://forum.aspose.com/c/c
 
 ### È disponibile una licenza temporanea per Aspose.Cells?
 Sì, puoi richiederne uno [licenza temporanea](https://purchase.aspose.com/temporary-license/) per valutare liberamente il prodotto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

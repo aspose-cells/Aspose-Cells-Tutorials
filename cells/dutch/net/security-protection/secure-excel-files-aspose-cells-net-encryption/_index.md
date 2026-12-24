@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden beveiligen met sterke encryptie met Aspose.Cells voor .NET
 
 ## Invoering
@@ -166,12 +159,3 @@ Ontdek vervolgens meer functies van Aspose.Cells of integreer het verder in uw t
 - [Gratis proefversie](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में एक पंक्ति हटाएँ
 
 ## परिचय
@@ -87,12 +81,3 @@ fstream.Close();
 बिल्कुल। आप विशिष्ट कक्षों में डेटा या मानों के आधार पर पंक्तियों की पहचान करने और उन्हें हटाने के लिए सशर्त कथनों का उपयोग कर सकते हैं।
 ### मैं Aspose.Cells निःशुल्क कैसे प्राप्त कर सकता हूँ?  
 आप Aspose.Cells को निःशुल्क आज़मा सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) या डाउनलोड करना [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

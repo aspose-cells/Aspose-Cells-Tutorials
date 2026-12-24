@@ -23,10 +23,6 @@ title: Ställ in Excel-datumformat i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # sätt excel datumformat – Komplett C#‑guide
 
 Har du någonsin haft problem med att **sätta excel datumformat** när du genererar kalkylblad i farten? Du är inte ensam. Många utvecklare stöter på hinder när cellen visar en rå sträng istället för ett riktigt datum, särskilt med japanska erasträngar eller anpassade lokala strängar.  
@@ -178,8 +174,3 @@ Vi har gått igenom allt du behöver för att **sätta excel datumformat**, **l�
 - **Tidszonsmedvetna datum:** Kombinera `DateTimeOffset` med Excels serienummer för globala applikationer.
 
 Känn dig fri att experimentera, lägga till villkorlig formatering, eller föra in datumen i en databas. Om du stöter på problem, lämna en kommentar – lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

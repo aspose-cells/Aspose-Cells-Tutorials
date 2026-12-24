@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة صورة إلى تعليق Excel باستخدام Aspose.Cells لـ Java: دليل كامل
 
 ## مقدمة
@@ -173,11 +166,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/APToExcelComment_out.xlsx");
 - [شراء أو ترخيص تجريبي](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

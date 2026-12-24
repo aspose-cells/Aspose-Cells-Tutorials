@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap Oldalbeállítási funkciók
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Ismerje meg, hogyan állíthatja be a nyomtatási területet egy Excel-munkafüz
 Tanuld meg, hogyan valósíthatsz meg nyomtatási minőséget a munkalapokon az Aspose.Cells for .NET-ben ebben a könnyen követhető útmutatóban. Tökéletes az Excel-dokumentumok hatékony kezeléséhez.
 ### [Cím nyomtatásának megvalósítása a munkalapon](./implement-print-title/)
 Tanuld meg, hogyan implementálhatsz nyomtatási címeket Excel-munkafüzetekben az Aspose.Cells for .NET segítségével ezzel az egyszerű, lépésről lépésre haladó útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

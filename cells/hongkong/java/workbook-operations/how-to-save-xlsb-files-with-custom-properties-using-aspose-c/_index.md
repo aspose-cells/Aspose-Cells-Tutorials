@@ -53,10 +53,6 @@ title: 如何使用 Aspose.Cells for Java 儲存帶有自訂屬性的 xlsb 檔�
 url: /zh-hant/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 儲存含自訂屬性的 xlsb 檔案
 
 如果您想了解 **如何儲存 xlsb** 同時保留額外的中繼資料，本教學提供完整、可直接執行的解決方案。您將學會建立工作簿、加入自訂屬性，並寫入該屬性以確保在 XLSB 轉換過程中不會遺失。
@@ -261,7 +257,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 * **如何將屬性加入圖表或已命名範圍**
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的運用與不同實作方式的了解，每篇皆提供完整可執行的程式碼範例與逐步說明。
@@ -269,8 +264,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

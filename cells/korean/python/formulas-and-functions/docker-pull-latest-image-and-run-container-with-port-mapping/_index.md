@@ -30,10 +30,6 @@ title: Docker 최신 이미지 풀 및 포트 매핑으로 컨테이너 실행
 url: /ko/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image와 포트 매핑으로 컨테이너 실행
 
 머신에서 즉시 서비스를 청취하도록 **docker pull latest image** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—많은 개발자들이 컨테이너를 처음 실행할 때 이 문제에 부딪힙니다. 좋은 소식은? 정확한 명령만 알면 식은 죽 먹기입니다.
@@ -189,8 +185,3 @@ fi
 - [Aspose.Cells for .NET로 차트에 이미지 추가하기: 단계별 가이드](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Java에서 Excel을 이미지로 변환하기: Aspose.Cells 사용 단계별 가이드](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 워크북을 이미지로 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

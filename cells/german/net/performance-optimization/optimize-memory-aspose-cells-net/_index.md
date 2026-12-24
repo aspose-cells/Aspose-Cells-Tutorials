@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie die Speichernutzung in .NET Excel-Arbeitsmappen mit Aspose.Cells
 
 ## Einführung
@@ -160,11 +153,3 @@ In diesem Tutorial wurde die Speicheroptimierung in .NET-Arbeitsmappen und -Arbe
 - **Kostenlose Testversion:** Laden Sie eine kostenlose Testversion herunter von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz:** Beantragen Sie eine vorläufige Lizenz über [Aspose Kauf](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Treten Sie der Community bei und suchen Sie Hilfe unter [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

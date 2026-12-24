@@ -57,10 +57,6 @@ title: Jak wyeksportować arkusz do CSV z precyzją w Javie
 url: /pl/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie arkusza do CSV z precyzją w Javie
 
 Jeśli potrzebujesz **export worksheet to CSV** przy jednoczesnym kontrolowaniu liczby cyfr znaczących, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells for Java. Nauczysz się, jak wczytać plik Excel, ustawić żądaną precyzję i **save workbook as CSV** w kilku prostych krokach.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Jak wyeksportować CSV w Javie – Ustaw cyfry znaczące i zakres eksportu do CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Przytnij i zapisz pliki Excel jako CSV przy użyciu Aspose.Cells w Javie](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

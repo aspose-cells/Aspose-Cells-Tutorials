@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rendera kalkylblad med anpassade teckensnitt med Aspose.Cells .NET: En komplett guide
 
 ## Introduktion
@@ -157,11 +150,3 @@ Den här guiden hjälper dig att rendera kalkylblad med anpassade standardtecken
 - **Gratis provperiod**: [Aspose Gratis Nedladdningar](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

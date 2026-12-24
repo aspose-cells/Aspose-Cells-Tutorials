@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中插入帶格式的行
 
 ## 介紹
@@ -105,12 +99,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員在 
 Aspose.Cells 支援各種格式，包括 XLSX、CSV 和 PDF 等。
 ### 我如何了解有關 Aspose.Cells 功能的更多資訊？
 您可以透過訪問 [文件](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отслеживание прецедентов в Excel
 
 ## Введение
@@ -94,12 +88,3 @@ Aspose.Cells — это библиотека .NET, используемая дл
 Да, Aspose.Cells поддерживает .NET Core, поэтому вы можете использовать его в различных фреймворках .NET.
 ### Где я могу найти поддержку Aspose.Cells?  
 Вы можете получить помощь по [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

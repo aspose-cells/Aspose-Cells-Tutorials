@@ -47,10 +47,6 @@ title: เพิ่มตารางใน Excel ด้วย C# – ล้า�
 url: /th/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Table to Excel with C# – Clear Autofilter and Save File
 
 เคยสงสัยไหมว่า **how to add table to Excel** ด้วย C# โดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อพยายามสร้างตารางที่มีโครงสร้าง, ใส่ AutoFilter ลงไป, แล้วภายหลังพบว่าต้องลบฟิลเตอร์นั้นให้สะอาดก่อนบันทึก ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—การเพิ่มตารางใน Excel, การใช้ **excel autofilter example c#**, การลบฟิลเตอร์นั้น, และสุดท้าย **save excel file c#** โดยไม่มีส่วนเหลือใด ๆ
@@ -264,8 +260,3 @@ namespace ExcelTableDemo
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

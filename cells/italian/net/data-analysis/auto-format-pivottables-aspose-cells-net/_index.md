@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formattazione automatica delle tabelle pivot in Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -130,11 +123,3 @@ Padroneggiando le funzionalità di formattazione automatica delle tabelle pivot 
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sperimenta queste risorse per approfondire la tua comprensione e le tue capacità nella gestione dei file Excel a livello di programmazione utilizzando Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将微调控件添加到工作表
 
 ## 介绍
@@ -128,11 +122,3 @@ Aspose.Cells 提供免费试用，但生产使用需要付费许可证。查看 
 如需支持，请访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 您可以在这里提出问题并找到答案。
 ### 是否可以将多个 Spinners 添加到同一张工作表？
 当然！您可以根据需要添加任意数量的 Spinner，只需按照相同的步骤为每个控件添加即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

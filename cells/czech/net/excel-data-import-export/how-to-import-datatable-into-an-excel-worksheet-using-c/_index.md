@@ -36,10 +36,6 @@ title: Jak importovat DataTable do listu Excelu pomocí C#
 url: /cs/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak importovat DataTable do listu Excelu pomocí C#
 
 Pokud potřebujete **how to import datatable** do listu Excel, tento průvodce ukazuje přesné kroky v C#. Ať už vytváříte reportingový engine nebo exportujete data z gridu, uvidíte, jak zachovat záhlaví sloupců a styly buněk pomocí Aspose.Cells. Řešení funguje s .NET 6+ a vyžaduje jen několik řádků kódu.
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET&#58; průvodce krok za krokem](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [Jak importovat XML data do Excelu s Aspose.Cells pro .NET&#58; průvodce krok za krokem](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [Jak importovat HTML‑formátované DataTables do Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

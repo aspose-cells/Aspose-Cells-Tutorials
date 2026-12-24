@@ -21,10 +21,6 @@ title: C# 스프레드시트 내보내기에서 사용자 정의 숫자 형식 �
 url: /ko/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 스프레드시트 내보내기에서 사용자 정의 숫자 형식 적용 – 전체 튜토리얼
 
 셀에 **사용자 정의 숫자 형식**을 적용하고 그 형식이 적용된 문자열을 스프레드시트에서 추출해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 원시 값이 반환되어 보기 좋은 로케일에 맞는 문자열이 나오지 않을 때 난관에 부딪히곤 합니다. 이 가이드에서는 스프레드시트 셀에서 숫자를 형식화하는 방법과 인기 있는 C# 스프레드시트 라이브러리를 사용해 셀 값을 형식이 적용된 문자열로 내보내는 방법을 정확히 보여드립니다.
@@ -205,8 +201,3 @@ worksheet.Calculate();   // forces evaluation
 다음 도전에 준비가 되었나요? 이 기법을 날짜, 통화 기호, 조건부 서식 등 **숫자 셀 형식 지정**과 결합해 보세요. 혹은 여러 셀을 CSV로 내보내면서 각 셀의 사용자 정의 형식을 유지하는 방법을 탐구해 보세요. 가능성은 무한하며, 이 기본기를 통해 견고한 기반을 마련했습니다.
 
 코딩을 즐기세요, 그리고 실험을 잊지 마세요—때로는 형식 문자열을 약간만 조정해도 최고의 해답이 떠오릅니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將Excel檔案轉換為其他格式
 
 ## 介紹
@@ -135,10 +129,3 @@ Aspose.Cells for .NET 簡化了文件轉換，讓開發人員可以自動化流�
 說明如何在將 Excel 轉換為 SVG 或 PowerPoint 時嵌入字型，以確保正確顯示。
 
 ### [在 C# 中將字型嵌入 SVG 並匯出 Excel 為 PowerPoint](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

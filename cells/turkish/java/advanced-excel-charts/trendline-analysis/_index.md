@@ -75,10 +75,6 @@ url: /tr/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiğe eğri çizgisi ekleyin ve görüntü olarak dışa aktarın
 
 Bu öğreticide, **grafiğe eğri çizgisi ekleme**, R‑kare değerini göstermeyi ve Aspose.Cells for Java kullanarak görseli PNG veya JPEG dosyası olarak dışa aktarmayı öğreneceksiniz. Eğri çizgilerinin neden önemli olduğunu, çalışma kitabını nasıl hazırlayacağınızı ve raporlar, e‑postalar veya web sayfalarına yerleştirilebilecek yüksek çözünürlüklü bir görüntü oluşturmak için kesin adımları göreceksiniz.
@@ -201,11 +197,3 @@ C: Evet. `chart.toImage()` çağırırken DPI'yi belirtebilir ve kaydetmeden ön
 - [Aspose.Cells Java ile Excel Grafiğine Veri Etiketleri Ekle](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells Java kullanarak Excel Grafiklerini SVG Olarak Dışa Aktarma (Ölçeklenebilir Vektör Grafikleri)](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Grafiklerini PDF Olarak Dışa Aktarma: Özel Sayfa Boyutları Rehberi](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportar mapas XML do Excel usando Aspose.Cells para .NET
 ## Como exportar mapas XML do Excel com eficiência com Aspose.Cells para .NET
 
@@ -124,12 +117,3 @@ R: Não há um limite específico imposto pelo Aspose.Cells, mas o desempenho po
 - **Fórum de suporte:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial ajude você a aproveitar o poder do Aspose.Cells para .NET em seus projetos. Sinta-se à vontade para entrar em contato conosco se tiver alguma dúvida ou precisar de mais ajuda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

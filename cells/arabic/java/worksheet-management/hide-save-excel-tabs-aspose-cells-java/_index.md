@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: إخفاء علامات تبويب Excel وحفظها بسهولة
 
 ## مقدمة
@@ -165,12 +158,3 @@ workbook.save(outDir + "HideTabs_out.xls");
 - [يدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، يمكنك إدارة ملفات Excel وتخصيصها بفعالية باستخدام Aspose.Cells لجافا. جرّب تطبيق هذه الحلول في مشاريعك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

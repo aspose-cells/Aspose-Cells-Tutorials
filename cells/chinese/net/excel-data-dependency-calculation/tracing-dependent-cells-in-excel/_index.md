@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中追踪依赖单元格
 
 ## 介绍
@@ -148,11 +142,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中处理 
 
 ### 我可以购买 Aspose.Cells 吗？
 是的！您可以通过他们的 [购买页面](https://purchase.aspose.com/buy) 提供灵活的许可选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

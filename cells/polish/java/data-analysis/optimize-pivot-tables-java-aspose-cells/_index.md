@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja tabel przestawnych w Javie przy użyciu Aspose.Cells: kompleksowy przewodnik
 ## Wstęp
 Czy chcesz zwiększyć swoje możliwości analizy danych, optymalizując tabele przestawne w plikach Excela przy użyciu Javy? Jeśli tak, ten samouczek został zaprojektowany, aby rozwiązać ten problem, pokazując, jak wykorzystać potężne funkcje Aspose.Cells dla Javy. W dzisiejszym świecie zorientowanym na dane, efektywne zarządzanie i aktualizowanie tabel przestawnych może znacznie usprawnić Twój przepływ pracy.
@@ -167,11 +160,3 @@ Teraz masz wszechstronne zrozumienie optymalizacji tabel przestawnych w Javie pr
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/) (link do najnowszej wersji próbnej)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

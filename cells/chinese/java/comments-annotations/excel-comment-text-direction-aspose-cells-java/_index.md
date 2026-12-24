@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 注释文本方向
 
 在数据管理中，呈现至关重要。更改 Excel 注释中的文本方向可以增强可读性，并确保在不同语言背景下也能清晰地理解。本教程将指导您使用 Aspose.Cells for Java 调整注释文本方向，并支持阿拉伯语或希伯来语等从右到左书写的语言。
@@ -154,12 +147,3 @@ wb.save(dataDir + "CTDOfComment_out.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始尝试使用 Aspose.Cells for Java 并改变您在应用程序中处理 Excel 文档的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

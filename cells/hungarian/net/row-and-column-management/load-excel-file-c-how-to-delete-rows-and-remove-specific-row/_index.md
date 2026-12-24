@@ -24,10 +24,6 @@ title: Excel fájl betöltése C# – Sorok törlése és meghatározott sorok e
 url: /hu/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl betöltése C# – Sorok törlése és adott sorok eltávolítása
 
 Valaha szükséged volt **load Excel file C#**-ra, majd eltávolítani a felesleges sorokat? Lehet, hogy egy adat dumpot takarítasz ki, vagy egy sablonod van, ahol bizonyos soroknak el kell tűnniük, mielőtt a munkafüzetet az ügyfélnek küldenéd. Bármelyik esetben is, a probléma ugyanaz: van egy `.xlsx` fájl a lemezen, meg akarod nyitni .NET-ben, és **sorok törlése** anélkül, hogy bármilyen rejtett táblát vagy listaobjektumot tönkretennél.
@@ -213,8 +209,3 @@ A konzol kimenetben látnod kell a törlés megerősítését és a mentett fáj
 Próbáld ki egy valós adathalmazon – például tisztítsd meg egy értékesítési jelentést, vagy távolítsd el a tesztsorokat egy sablonból. Ha már magabiztos vagy, kísérletezz feltételes törlésekkel és táblákra szabott műveletekkel. Az API elég robusztus egyszerű szkriptekhez és vállalati szintű kötegelt feldolgozókhoz egyaránt.
 
 Jó kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

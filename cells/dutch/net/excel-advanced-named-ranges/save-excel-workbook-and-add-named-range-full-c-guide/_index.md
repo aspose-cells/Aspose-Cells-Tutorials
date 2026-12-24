@@ -29,10 +29,6 @@ title: Excel-werkmap opslaan en een benoemd bereik toevoegen – volledige C#-gi
 url: /nl/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap opslaan en benoemd bereik toevoegen – Volledige C#-gids
 
 Heb je ooit **een Excel-werkmap moeten opslaan** nadat je een paar aangepaste namen door het blad had verspreid? Je bent niet de enige. In veel rapportagetools of data‑gedreven apps maken we een benoemd bereik, verwijzen we ernaar in formules, en slaan we tenslotte de wijzigingen op naar de schijf.  
@@ -208,8 +204,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Excel-werkmap opslaan Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Maak Excel-werkmap opslaan PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

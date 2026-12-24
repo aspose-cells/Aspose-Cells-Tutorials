@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa ett bubbeldiagram i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -182,12 +175,3 @@ Vi har gått igenom det viktigaste för att skapa ett bubbeldiagram med Aspose.C
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden bör du nu vara väl rustad för att skapa och manipulera bubbeldiagram i Excel med hjälp av Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

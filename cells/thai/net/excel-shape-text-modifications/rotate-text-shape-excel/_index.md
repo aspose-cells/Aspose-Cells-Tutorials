@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนข้อความด้วยรูปร่างใน Excel
 
 ## การแนะนำ
@@ -116,11 +110,3 @@ Aspose.Cells รองรับรูปแบบ Excel หลากหลาย
 คุณสามารถสำรวจแบบครอบคลุม [เอกสารประกอบ](https://reference.aspose.com/cells/net/) เพื่อรับข้อมูลเชิงลึกเพิ่มเติม
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถขอรับการสนับสนุนได้โดยเข้าไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

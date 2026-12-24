@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení automatického formátu kontingenční tabulky programově v .NET
 
 ## Zavedení
@@ -99,11 +93,3 @@ Rozhodně! Můžete začít s bezplatnou zkušební verzí, která je k dispozic
 Ujistěte se, že je na kontingenční tabulku správně odkazováno a že existuje typ automatického formátování – jinak se může vrátit k výchozímu nastavení.
 ### Mohu tento proces automatizovat pomocí naplánovaných úloh?
 Ano! Začleněním tohoto kódu do naplánované úlohy můžete pravidelně automatizovat generování a formátování sestav.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri Analizi Excel Grafikleri
-
 
 ## giriiş
 
@@ -121,11 +114,3 @@ Java için Aspose.Cells, çubuk grafikler, çizgi grafikler, pasta grafikler ve 
 ### Java için Aspose.Cells hakkında daha fazla kaynak ve öğreticiyi nerede bulabilirim?
 
 Java için Aspose.Cells hakkında daha fazla kaynak ve eğitim için şu adresteki belgeleri ziyaret edin: [Burada](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

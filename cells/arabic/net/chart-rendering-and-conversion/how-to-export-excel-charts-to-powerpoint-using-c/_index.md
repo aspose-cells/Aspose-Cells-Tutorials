@@ -59,10 +59,6 @@ title: كيفية تصدير مخططات إكسل إلى باوربوينت ب�
 url: /ar/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير مخططات Excel إلى PowerPoint باستخدام C#
 
 إذا كنت بحاجة إلى **تصدير مخططات Excel إلى PowerPoint**، فإن هذا الدليل يشرح لك حلاً كاملاً جاهزًا للتنفيذ. سواءً كنت تبني لوحة تقارير أو تقوم بأتمتة عروض الشرائح، سترى كيف أن بضع أسطر من كود C# تحافظ على قابلية تحرير أشكال المخطط بالكامل بعد التحويل.
@@ -226,8 +222,3 @@ namespace ExcelToPowerPointDemo
 - [تصدير مخطط Excel إلى PowerPoint باستخدام C# – دليل كامل لـ Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [كيفية تصدير Excel إلى PowerPoint باستخدام C# – دليل كامل](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [كيفية تصدير الأشكال من Excel إلى PowerPoint – دليل كامل](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

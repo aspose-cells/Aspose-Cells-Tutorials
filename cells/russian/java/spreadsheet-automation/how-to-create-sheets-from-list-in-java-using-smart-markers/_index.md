@@ -57,10 +57,6 @@ title: Как создать листы из списка в Java с помощ�
 url: /ru/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать листы из списка в Java с помощью Smart Markers
 
 Если вам нужно **создавать листы из списка** в Java‑приложении, это руководство покажет готовое решение, которое можно сразу запустить. С помощью Aspose.Cells Smart Markers вы сможете **повторять шаблоны листов** для каждого объекта в коллекции, **автоматизировать создание листов** и **заполнять книгу Excel** без ручных циклов.
@@ -289,8 +285,3 @@ Smart Markers поддерживают вложенные повторы. Есл
 - [Создание детальных листов в Java с помощью Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Создание нескольких листов в Excel с Java – Полное руководство на основе шаблонов](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Создание книги Excel с помощью Smart Markers – Руководство для Java](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link hozzáadása URL-hez az Excelben
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Az Aspose.Cells robusztus funkciókat kínál Excel fájlok létrehozásához, k
 Természetesen! Az Aspose.Cells könyvtár segítségével beállíthatod a cellaformázási tulajdonságokat a betűtípus, a szín vagy a stílusok módosításához.
 ### Van közösségi támogatás az Aspose.Cells-hez?  
 Igen! Nézd meg őket [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért és közösségi tanácsért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

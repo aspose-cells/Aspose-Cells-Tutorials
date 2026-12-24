@@ -69,12 +69,6 @@ url: /cs/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak automatizovat chytré značky v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -231,17 +225,8 @@ A: Přestože Aspose.Cells efektivně pracuje s velkými soubory, měli byste zp
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Mistrovství Aspose.Cells pro Java: Efektivní načítání a ukládání Excel souborů](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Mistrovství Aspose.Cells Java: Implementace chytrých značek a vzorců pro automatizaci Excelu](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Vytváření dynamických Excel reportů pomocí Aspose.Cells Java a chytrých značek](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

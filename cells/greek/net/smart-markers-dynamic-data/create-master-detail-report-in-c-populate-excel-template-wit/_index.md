@@ -25,10 +25,6 @@ title: Δημιουργία αναφοράς master‑detail σε C# – Συμ�
 url: /el/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναφοράς master‑detail σε C# – Συμπλήρωση προτύπου Excel με SmartMarker
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναφορά master‑detail** σε C# αλλά δεν ήσασταν σίγουροι πώς να μεταφέρετε τα δεδομένα σε ένα αρχείο Excel; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για να **συμπληρώσετε πρότυπο Excel**, **συγχωνεύσετε δεδομένα στο Excel**, και **φορτώσετε βιβλίο εργασίας Excel σε C#**‑στυλ ώστε να καταλήξετε με μια επαγγελματική αναφορά master‑detail έτοιμη για διανομή.
@@ -271,8 +267,3 @@ namespace MasterDetailReportDemo
 ## Συμπέρασμα
 
 Τώρα ξέρετε **πώς να δημιουργήσετε αναφορά master‑detail** σε C# χρησιμοποιώντας το Aspose.Cells SmartMarker, από τη δημιουργία της πηγής δεδομένων μέχρι το **φόρτωμα βιβλίου εργασίας Excel σε C#**, **συμπλήρωση προτύπου Excel**, και τέλος
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

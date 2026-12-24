@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 창을 제거하는 방법(C# 가이드)
 
 ## 소개
@@ -173,12 +166,3 @@ book.Save(dataDir + "output.xls");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET의 기능을 활용하면 Excel 파일 처리 능력을 한 단계 더 높일 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

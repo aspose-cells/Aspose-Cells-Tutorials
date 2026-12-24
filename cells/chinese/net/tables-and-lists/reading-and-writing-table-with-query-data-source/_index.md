@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用查询数据源读写表
 
 ## 介绍
@@ -97,11 +91,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，旨在创建、读取和操作 
 您可以找到完整的文档 [这里](https://reference。aspose.com/cells/net/).
 ### 我如何寻求 Aspose.Cells 的支持？  
 如有任何疑问或问题，您可以访问 Aspose 支持论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

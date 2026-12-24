@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sparar specifika sidor i en Excel-fil som PDF med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -183,11 +176,3 @@ Redo att omsätta dessa färdigheter i praktiken? Testa att implementera lösnin
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här omfattande guiden har guidat dig genom processen att konvertera specifika sidor från ett Excel-dokument till en PDF med hjälp av Aspose.Cells för .NET. Nu kan du implementera dessa färdigheter i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

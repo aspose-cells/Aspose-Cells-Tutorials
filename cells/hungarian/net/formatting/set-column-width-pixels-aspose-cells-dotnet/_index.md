@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oszlopszélesség beállítása pixelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Ebben az útmutatóban megtanultad, hogyan állíthatod be az oszlopszélessége
 - **Támogatás**Csatlakozz a közösségi fórumhoz támogatásért és beszélgetésekért.
 
 Ezt az átfogó útmutatót követve magabiztosan állíthatod be az oszlopszélességeket pixelben az Excel-fájljaidban az Aspose.Cells .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

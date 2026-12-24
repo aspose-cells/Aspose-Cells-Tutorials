@@ -22,10 +22,6 @@ title: Vytvořte sbírku chytrých značek – Kompletní průvodce C#
 url: /cs/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření kolekce inteligentních značek – Kompletní průvodce C#
 
 Už jste někdy potřebovali **create smart marker collection** v tabulce, ale nebyli jste si jisti, kde začít? Nejste sami; mnoho vývojářů narazí na stejnou překážku, když poprvé pracují s funkcí SmartMarkers v Aspose.Cells. Dobrá zpráva? Je to celkem jednoduché, jakmile pochopíte vzor, a já vás provedu krok za krokem.
@@ -216,8 +212,3 @@ Nyní víte, jak **create smart marker collection** v C# pomocí Aspose.Cells, p
 Neváhejte zanechat komentář, pokud narazíte na potíže, nebo se podělit, jak jste využili smart markers ve svých projektech. Šťastné programování!  
 
 ![Diagram ukazující, jak vytvořit kolekci inteligentních značek v Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Diagram vytvoření kolekce inteligentních značek")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat vložený soubor Mol
 
 ## Zavedení
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Tím se inicializuje sešit pomocí souboru aplikace Excel, který obsahuje vložené soubory MOL.
-
 
 Rozdělme si proces extrakce na snadno sledovatelné kroky.
 
@@ -147,11 +140,3 @@ když jsme demonstrovali použití Visual Studia, pro spuštění projektu můž
 
 ### Kde najdu podporu pro Aspose.Cells?  
 Můžete přistupovat [Fóra podpory Aspose](https://forum.aspose.com/c/cells/9) pro pokyny a řešení problémů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar qualidade de impressão da planilha
 
 ## Introdução
@@ -78,12 +72,3 @@ Você pode obter uma avaliação gratuita do Aspose.Cells [aqui](https://release
 Sim! Para perguntas e suporte, você pode visitar o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Como obtenho uma licença temporária?
 Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

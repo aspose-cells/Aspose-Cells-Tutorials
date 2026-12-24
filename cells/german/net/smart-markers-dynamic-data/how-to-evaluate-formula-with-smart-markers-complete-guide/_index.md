@@ -44,10 +44,6 @@ title: Wie man Formeln mit Smart‑Markern auswertet – Vollständiger Leitfade
 url: /de/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formeln mit Smart Markers auswertet – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Formeln** in einer Excel-Vorlage auswertet, ohne die Datei manuell zu öffnen? Sie sind nicht allein. In vielen Reporting‑Szenarien muss die Tabelle Zahlen sofort berechnen, und der einfachste Weg ist, Aspose.Cells die Berechnung über Smart Markers übernehmen zu lassen.  
@@ -204,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Aspose.Cells Smart Markers in C# für dynamisches Excel‑Reporting implementiert](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Dynamische Formeln in Smart Markers Aspose.Cells verwenden](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [IsBlank mit Smart Markers in Aspose.Cells auswerten](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

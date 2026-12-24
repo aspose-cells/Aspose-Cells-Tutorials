@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć sortowanie według koloru komórki za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -165,11 +158,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach już dz
 - **Licencja tymczasowa:** Zapewnij sobie tymczasową licencję na potrzeby rozszerzonego testowania i rozwoju.
 
 Wykorzystując te zasoby, będziesz mieć wszystko, czego potrzebujesz, aby rozpocząć pracę z Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

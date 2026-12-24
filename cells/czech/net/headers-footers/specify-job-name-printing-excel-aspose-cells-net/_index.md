@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zadat název úlohy při tisku souborů aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -167,11 +160,3 @@ A5: Zvažte čtení a tisk po částech nebo použití paměťově efektivních 
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Zvládnutím těchto technik budete dobře vybaveni pro zvládání složitých tiskových úloh ve vašich .NET aplikacích pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

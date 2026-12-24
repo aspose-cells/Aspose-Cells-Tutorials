@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดตำแหน่งข้อความในแนวตั้งในเซลล์ Excel
 
 ## การแนะนำ
@@ -120,11 +114,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 แน่นอน! Aspose.Cells สามารถใช้ได้ในแอปพลิเคชัน .NET ต่าง ๆ รวมถึงแอปพลิเคชันเว็บ แอปพลิเคชันเดสก์ท็อป และบริการต่าง ๆ
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร  
 หากคุณมีคำถามหรือต้องการความช่วยเหลือ คุณสามารถติดต่อฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

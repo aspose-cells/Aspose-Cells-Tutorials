@@ -44,10 +44,6 @@ title: Hoe Excel-metadata toe te voegen – Complete C#-werkboekgids
 url: /nl/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel‑metadata toe te voegen – Complete C# Werkboekgids
 
 Heb je je ooit afgevraagd **hoe je Excel‑metadata** aan een bestand kunt toevoegen zonder het spreadsheet handmatig te openen? Je bent niet de enige die zich hierover buigt. In veel zakelijke apps moet je een werkboek taggen met zaken als een project‑ID, eigenaarsnaam of versienummer, en dit programmeermatig doen bespaart uren repetitief werk.
@@ -222,17 +218,10 @@ Happy coding, en moge je spreadsheets altijd de juiste metadata dragen!
 
 ![Schermafbeelding die Excel-bestandseigenschappen met aangepaste metadata toont – hoe Excel-metadata toe te voegen](/images/excel-metadata-screenshot.png "hoe excel metadata toe te voegen")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Excel‑werkblad toevoegen aan bestaand werkboek C#‑tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Hoe een Excel‑werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hoe een Excel‑werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

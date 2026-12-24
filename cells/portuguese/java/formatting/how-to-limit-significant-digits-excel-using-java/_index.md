@@ -35,10 +35,6 @@ title: Como limitar dígitos significativos no Excel usando Java
 url: /pt/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como limitar dígitos significativos no Excel usando Java
 
 Se você precisa **limitar dígitos significativos no Excel** para um grande conjunto de dados, este guia mostra uma solução completa. Você verá como arredondar números para um número fixo de dígitos significativos, manter suas planilhas organizadas e evitar erros de cálculo posteriores.
@@ -237,8 +233,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como abrir um arquivo Excel usando Aspose.Cells para Java: Um guia completo](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Como adicionar planilhas no Excel usando Aspose.Cells para Java: Um guia completo](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Como carregar e salvar Excel como CSV usando Aspose.Cells para Java: Um guia abrangente](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel सेल नामों को पंक्ति और स्तंभ सूचकांक में बदलें
 
 ## परिचय
@@ -158,12 +151,3 @@ A5: परीक्षण संस्करण में सभी सुवि
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपनी यात्रा शुरू करें और आज ही अपने .NET अनुप्रयोगों को बढ़ाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

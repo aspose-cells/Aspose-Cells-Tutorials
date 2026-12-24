@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φορτώσετε ένα βιβλίο εργασίας με συγκεκριμένη μορφή αριθμού CultureInfo χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -167,11 +160,3 @@ using (var workbook = new Workbook(inputStream, options))
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για .NET σήμερα και αντιμετωπίστε τις προκλήσεις μορφοποίησης σε τοπικό επίπεδο με σιγουριά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

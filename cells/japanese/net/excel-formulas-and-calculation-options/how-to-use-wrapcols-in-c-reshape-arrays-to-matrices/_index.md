@@ -45,10 +45,6 @@ title: C#でWRAPCOLSを使用する方法 – 配列を行列に変形する
 url: /ja/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で WRAPCOLS を使用する方法 – 配列を行列に変形する
 
 フラットな数値リストをきれいな表に変換する必要があるとき、**WRAPCOLS の使い方**を疑問に思ったことはありませんか？ あなたは一人ではありません—多くの開発者が、1 次元リストを 2 次元グリッドに変換しようとして、たくさんのループコードを書かずに壁にぶつかります。 良いニュースは、WRAPCOLS 関数（時には wrap columns 関数と呼ばれる）は、1 行で重い処理を行い、C# から直接 Excel ワークブックに組み込むことができる、ということです。
@@ -203,15 +199,8 @@ workbook.CalculateFormula();
 
 ## 完全な動作例（コピー＆ペースト可能）
 
-
-
 ## 関連チュートリアル
 
 - [Aspose.Cells for .NET を使用してセル範囲をチャートのデータ ラベルとして表示する方法](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Aspose.Cells for .NET を使用して Excel で行と列をグループ化する方法](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Excel の IF 関数の使い方](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

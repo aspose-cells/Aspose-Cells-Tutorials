@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'deki SmartArt'tan Metin Nasıl Çıkarılır
 
 Veri yönetimi ve sunumu alanında, Microsoft Excel'in SmartArt'ı gibi karmaşık şekillerden metin çıkarmak zor olabilir. Bu eğitim, .NET için Aspose.Cells'i kullanarak süreçte size rehberlik edecek ve Excel dosyalarındaki SmartArt şekil metnine erişimi ve düzenlemeyi basitleştirecektir.
@@ -167,11 +160,3 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak bir Excel dosyasını nasıl yük
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Artık bu bilgiye sahip olduğunuza göre, Excel veri yönetimini kolaylaştırmak için projelerinizde Aspose.Cells for .NET'i uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

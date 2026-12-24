@@ -71,10 +71,6 @@ title: 如何在 Java 中複製範圍並保留樞紐分析表
 url: /zh-hant/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中複製範圍並保留樞紐分析表
 
 如果您需要 **how to copy range** 包含樞紐分析表的範圍，本指南將向您展示一種可靠的方法來保持樞紐分析表完整。許多開發人員在匯出資料時會失去樞紐分析表，但以下方法可讓您 **copy pivot table** 資料而不破壞其功能。完成本教學後，您將能夠 **preserve pivot table** 結構、**export pivot table** 檔案，並了解在不同情境下 **how to preserve pivot** 的做法。
@@ -265,8 +261,3 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

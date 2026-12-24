@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padronanza delle opzioni di stampa di Excel con Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -215,11 +208,3 @@ R: Sì, basta accedere al foglio di lavoro desiderato e applicare le impostazion
 
 **D: Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
 A: Suddividere le attività di elaborazione o aumentare le risorse di sistema per gestire efficacemente i file di grandi dimensioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

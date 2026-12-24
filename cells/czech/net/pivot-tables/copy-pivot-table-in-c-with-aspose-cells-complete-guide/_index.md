@@ -51,10 +51,6 @@ title: Kopírování kontingenční tabulky v C# pomocí Aspose.Cells – komple
 url: /cs/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování kontingenční tabulky v C# s Aspose.Cells – kompletní průvodce
 
 Pokud potřebujete **copy pivot table** z jednoho místa na jiné v sešitu Excel pomocí C#, tento tutoriál vám ukáže, jak na to. Uvidíte stručné, komplexní řešení, které načte sešit, duplikuje kontingenční tabulku a zachová každý detail formátování.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový Excel sešit – Kopírovat a duplikovat kontingenční tabulku](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Efektivně měnit rozvržení kontingenční tabulky v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

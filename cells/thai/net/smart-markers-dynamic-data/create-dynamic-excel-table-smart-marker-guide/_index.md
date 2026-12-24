@@ -30,10 +30,6 @@ title: สร้างตาราง Excel แบบไดนามิก – �
 url: /th/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตาราง Excel แบบไดนามิก – คู่มือ Smart Marker
 
 เคยต้องการ **create dynamic excel table** ที่ขยายอัตโนมัติสำหรับแต่ละบันทึกในชุดข้อมูลของคุณหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างแดชบอร์ดการขายรายเดือนหรือชุดใบแจ้งหนี้ตามลูกค้า ความสามารถในการ **populate excel from json** โดยไม่ต้องเขียนลูปที่ไม่มีที่สิ้นสุดสามารถประหยัดเวลาหลายชั่วโมงได้
@@ -224,8 +220,3 @@ namespace DynamicExcelDemo
 - [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [สร้าง Dynamic Line Charts ใน Excel ด้วย Aspose.Cells for .NET&#58; คู่มือขั้นตอน](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [วิธีสร้าง Checkboxes ใน Excel ด้วย Aspose.Cells for .NET | บทแนะนำ Data Validation](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Vložení komentáře do Excelu pomocí C# – průvodce krok za krokem
 url: /cs/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení komentáře do Excelu pomocí C# – krok za krokem
 
 Pokud potřebujete **vložit komentář do Excelu** z aplikace v C#, tento průvodce vám ukáže kompletní, připravené řešení. Pomocí znovupoužitelné šablony sešitu můžete **naplnit buňky šablony Excel**, přidat komentář pomocí chytrého markeru a nakonec **uložit soubor Excel v C# stylu** bez ruční úpravy.
@@ -300,8 +296,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání komentáře do Excelu – Jak naplnit šablonu Excelu pomocí chytrých markerů](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Jak vložit obrázky do Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Jak vložit propojený obrázek do Excelu pomocí Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

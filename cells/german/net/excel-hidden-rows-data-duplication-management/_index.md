@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwaltung ausgeblendeter Zeilen und Datenduplizierung in Excel
 
 ## Einführung
@@ -36,11 +30,3 @@ Als Nächstes sprechen wir über Datenduplizierung, ein häufiges, aber oft übe
 Entdecken Sie, wie Sie ausgeblendete Zeilenindizes abrufen, nachdem Sie den Autofilter in Excel mit Aspose.Cells für .NET aktualisiert haben. Vereinfachen Sie Ihre Datenverwaltung.
 ### [Doppelte Spalten beim Exportieren von Excel-Daten automatisch umbenennen](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Benennen Sie doppelte Spalten in Excel automatisch um – mit Aspose.Cells für .NET! Folgen Sie unserer Schritt-für-Schritt-Anleitung, um Ihre Datenexporte mühelos zu optimieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

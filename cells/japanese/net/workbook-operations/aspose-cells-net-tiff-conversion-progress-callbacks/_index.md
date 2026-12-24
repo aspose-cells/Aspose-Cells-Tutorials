@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET と Progress Callbacks を使用して Excel から TIFF への変換を最適化
 ## 導入
 Excelファイルを高品質のTIFF画像に効率的に変換し、その進行状況を監視したいとお考えですか？このガイドはまさにそんなあなたにぴったりです！今日のデータドリブンな世界では、ドキュメント変換の管理は容易ではありません。しかし、適切なツールとテクニックを使えば、シームレスかつ効率的に変換できます。
@@ -136,11 +129,3 @@ Aspose.Cells for .NET を活用して、Excel ドキュメントを TIFF 画像�
 - **ダウンロード**最新バージョンを入手する [リリース](https://releases.aspose.com/cells/net/)
 - **購入**購入オプションについて学ぶ [ここ](https://purchase.aspose.com/buy)
 - **無料トライアルとライセンス**Aspose.Cellsを無料トライアルで試すか、一時ライセンスをリクエストしてください。 [Aspose 購入](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

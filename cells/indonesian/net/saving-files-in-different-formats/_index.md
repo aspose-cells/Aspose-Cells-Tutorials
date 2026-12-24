@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan File dalam Format Berbeda
 
 ## Bevezetés
@@ -66,11 +60,3 @@ Pelajari cara menyimpan file XLS dengan mudah menggunakan Aspose.Cells for .NET.
 Temukan cara menyimpan file XLSX menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah ini. Sederhanakan pengelolaan Excel Anda dengan mudah.
 ### [Cara Menyelesaikan Tutorial Flat OPC dengan Aspose.Cells di C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Pelajari cara menyelesaikan tutorial Flat OPC menggunakan Aspose.Cells di C# dengan langkah‑langkah praktis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 셀에서 텍스트를 세로로 정렬
 
 ## 소개
@@ -120,11 +114,3 @@ Aspose.Cells는 .NET에서 Excel 파일을 조작하기 위한 강력한 라이�
 물론입니다! Aspose.Cells는 웹 애플리케이션, 데스크톱 애플리케이션, 서비스 등 다양한 .NET 애플리케이션에서 사용할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?  
 질문이 있거나 도움이 필요하면 Aspose 지원 포럼에 문의하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

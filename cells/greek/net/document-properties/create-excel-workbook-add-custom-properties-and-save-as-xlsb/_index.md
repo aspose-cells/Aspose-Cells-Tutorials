@@ -26,10 +26,6 @@ title: Δημιουργία βιβλίου εργασίας Excel – Προσθ
 url: /el/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel – Προσθήκη προσαρμοσμένων ιδιοτήτων και αποθήκευση ως XLSB
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε βιβλίο εργασίας Excel** προγραμματιστικά αλλά και να διατηρήσετε κάποια μεταδεδομένα συνημμένα; Ίσως να χτίζετε μια μηχανή αναφορών που επισημαίνει κάθε αρχείο με ένα αναγνωριστικό αναφοράς, όνομα συγγραφέα ή αριθμό έκδοσης. Σε αυτήν την περίπτωση, η εκμάθηση του πώς να **προσθέσετε προσαρμοσμένες ιδιότητες** ενώ **ορίζετε το όνομα του φύλλου εργασίας** και τελικά **αποθηκεύετε ως XLSB** θα σας εξοικονομήσει πολύ χειροκίνητη επεξεργασία.
@@ -242,8 +238,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Δημιουργία βιβλίου εργασίας Excel με προσαρμοσμένες ιδιότητες"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

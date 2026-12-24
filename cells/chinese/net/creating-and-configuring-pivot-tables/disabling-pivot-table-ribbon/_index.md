@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式禁用数据透视表功能区
 
 ## 介绍
@@ -93,11 +87,3 @@ Aspose.Cells 是一个用于管理 Excel 文件的 .NET 库，并提供多种 Ex
 Aspose.Cells 支持多种格式，包括 XLS、XLSX、ODS 等。
 ### 如何获得 Aspose.Cells 的临时许可证？
 您可以通过访问以下网址获取临时许可证 [临时执照页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

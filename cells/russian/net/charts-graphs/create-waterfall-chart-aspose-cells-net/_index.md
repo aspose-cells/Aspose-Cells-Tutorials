@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать каскадную диаграмму в .NET с помощью Aspose.Cells: пошаговое руководство
 
 ## Введение
@@ -174,11 +167,3 @@ A: Убедитесь, что вы правильно добавили данн�
 
 **В: Могу ли я использовать Aspose.Cells для .NET в веб-приложении?**
 A: Да, Aspose.Cells for .NET можно интегрировать в различные типы приложений, включая веб-приложения. Убедитесь, что у вас есть необходимые разрешения и настроенные конфигурации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

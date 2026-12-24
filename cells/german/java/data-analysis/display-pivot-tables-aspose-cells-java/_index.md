@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot-Tabellen mit Aspose.Cells Java anzeigen: Kompakt-, Gliederungs- und Tabellenformulare
 
 ## Einführung
@@ -185,12 +178,3 @@ Entdecken Sie erweiterte Funktionen von Aspose.Cells, indem Sie in die umfassend
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/) 
 
 Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren und entdecken Sie die leistungsstarken Funktionen von Aspose.Cells Java. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

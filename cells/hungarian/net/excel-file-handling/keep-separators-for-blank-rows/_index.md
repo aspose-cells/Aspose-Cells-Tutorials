@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartsa meg az elválasztókat az üres sorokhoz az Excelben
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Az Aspose.Cells különféle formátumokat támogat, beleértve a CSV, XLSX, PDF
 Az átfogó [dokumentáció](https://reference.aspose.com/cells/net/) és közösségi támogató fórum [itt](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes engedélyt szerezhet értékelési célokra. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

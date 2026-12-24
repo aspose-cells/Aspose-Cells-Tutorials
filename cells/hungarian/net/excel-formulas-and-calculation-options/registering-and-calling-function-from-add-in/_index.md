@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Függvények regisztrálása és hívása bővítményből az Excelben
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Meglátogathatod őket [ideiglenes licencoldal](https://purchase.aspose.com/temp
 Igen! Több függvényt is regisztrálhat ugyanabból a bővítményfájlból a `RegisterAddInFunction` módszer.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?  
 Átfogó dokumentációjukat megtekintheti a weboldalon [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

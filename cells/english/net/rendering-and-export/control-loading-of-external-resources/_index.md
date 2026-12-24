@@ -7,12 +7,6 @@ weight: 12
 url: /net/rendering-and-export/control-loading-of-external-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control External Resources in Excel to PDF in Aspose.Cells
 
 ## Introduction
@@ -115,11 +109,3 @@ Yes! You can get a free trial by visiting the [Free trial page](https://releases
 For any support-related queries, you can visit the [Aspose Support forum](https://forum.aspose.com/c/cells/9).
 ### How can I obtain a temporary license for Aspose.Cells?  
 You can apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

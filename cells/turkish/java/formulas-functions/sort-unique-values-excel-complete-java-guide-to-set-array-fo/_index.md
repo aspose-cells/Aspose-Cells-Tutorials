@@ -63,10 +63,6 @@ title: Excel'de Tekil Değerleri Sırala – Dizi Formüllerini Ayarlamak için 
 url: /tr/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel’de Tekil Değerleri Sıralama – Dizi Formüllerini Ayarlama İçin Tam Java Rehberi
 
 Hiç **Excel’de tekil değerleri sıralama**yı formülleri sürüklemeden nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda temiz, alfabetik olarak sıralanmış benzersiz girişler listesine ihtiyaç duyarsınız ve bunu manuel olarak yapmak çok zahmetlidir.  
@@ -325,8 +321,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

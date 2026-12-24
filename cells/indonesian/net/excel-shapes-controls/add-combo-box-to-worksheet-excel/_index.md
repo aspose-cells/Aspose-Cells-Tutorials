@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kotak Kombo ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Aspose.Cells mendukung penyimpanan file dalam berbagai format seperti XLSX, XLS,
 Tidak, tidak ada batasan yang ketat; Anda dapat menambahkan kotak kombo sebanyak yang dibutuhkan proyek Anda.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan dari [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

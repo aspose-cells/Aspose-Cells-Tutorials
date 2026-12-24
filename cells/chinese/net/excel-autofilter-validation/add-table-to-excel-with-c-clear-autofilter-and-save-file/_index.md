@@ -45,10 +45,6 @@ title: 使用 C# 向 Excel 添加表格 – 清除自动筛选并保存文件
 url: /zh/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 向 Excel 添加表格 – 清除自动筛选并保存文件
 
 有没有想过 **如何使用 C# 向 Excel 添加表格** 而不抓狂？你并不是唯一的。大多数开发者在尝试创建结构化表格、为其添加 AutoFilter 后，往往会发现需要在保存前清除该筛选。在本教程中，我们将完整演示整个过程——向 Excel 添加表格、应用 **excel autofilter example c#**、清除该筛选，最后 **save excel file c#**，确保没有残留。
@@ -258,8 +254,3 @@ namespace ExcelTableDemo
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

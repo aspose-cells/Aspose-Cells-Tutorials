@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz Rysuj granice obiektów za pomocą Aspose.Cells
-
 
 ## Wstęp
 
@@ -162,11 +155,3 @@ Więcej przykładów i szczegółową dokumentację można znaleźć na ich stro
 
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz zadać pytania i uzyskać pomoc od społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

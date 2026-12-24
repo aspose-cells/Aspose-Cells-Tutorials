@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نطاقات خلايا مسماة في Excel
 
 ## مقدمة
@@ -153,11 +147,3 @@ Console.WriteLine("CreateNamedRangeofCells executed successfully.");
 
 ### أين يمكنني العثور على وثائق إضافية لـ Aspose.Cells؟
 يمكنك العثور على وثائق وأمثلة موسعة على [صفحة توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

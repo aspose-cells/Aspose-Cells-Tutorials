@@ -54,10 +54,6 @@ title: C# के साथ Excel में फ़ॉर्मूला की �
 url: /hi/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ फ़ॉर्मूला गणना को मजबूर करने और लैम्ब्डा का उपयोग कैसे करें
 
 यदि आपको C# से Excel वर्कबुक में **फ़ॉर्मूला गणना को मजबूर** करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। ट्यूटोरियल के अंत तक आप यह भी जानेंगे कि **स्पिल रेंज Excel उत्पन्न करना**, **Excel में लैम्ब्डा का उपयोग** और Aspose.Cells लाइब्रेरी का उपयोग करके **डायनामिक एरे फ़ंक्शन C#** के साथ कैसे काम किया जाता है।
@@ -216,8 +212,3 @@ Happy coding!
 - [C# में फ़ॉर्मूला गणना को मजबूर करें – Excel ऑटोमेशन के लिए पूर्ण गाइड](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Aspose.Cells for .NET का उपयोग करके कस्टम कैलकुलेशन इंजन लागू करें | Excel फ़ॉर्मूला सुधार](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Aspose.Cells for .NET में मैनुअल फ़ॉर्मूला गणना सेट करके Excel वर्कबुक को ऑप्टिमाइज़ करें](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

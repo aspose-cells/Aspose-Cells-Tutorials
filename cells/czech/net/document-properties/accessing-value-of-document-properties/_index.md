@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k hodnotám vlastností dokumentu v .NET
 
 ## Zavedení
@@ -91,11 +85,3 @@ Ano, k vlastním i vloženým vlastnostem můžete přistupovat pomocí kolekce 
 Vlastnosti dokumentu mohou být různých typů, včetně řetězců, čísel, dat a booleovských hodnot.
 ### Existuje bezplatná zkušební verze pro Aspose.Cells?
 Rozhodně! Možnost bezplatné zkušební verze najdete na [tento odkaz](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

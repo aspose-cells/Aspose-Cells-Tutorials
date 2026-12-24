@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как загрузить и извлечь шрифты из Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -164,12 +157,3 @@ for (int i = 0; i < fnts.length; i++) {
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и улучшить свои реализации. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

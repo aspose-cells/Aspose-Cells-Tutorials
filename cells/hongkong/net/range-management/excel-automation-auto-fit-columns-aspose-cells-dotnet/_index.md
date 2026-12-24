@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 自動化 Excel 列寬：使用 Aspose.Cells for .NET 自動調整列寬
 
 ## 介紹
@@ -187,11 +180,3 @@ Aspose.Cells for .NET 功能多元。以下是一些實際應用：
 - [免費試用版](https://releases.aspose.com/cells/net/)
 - [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

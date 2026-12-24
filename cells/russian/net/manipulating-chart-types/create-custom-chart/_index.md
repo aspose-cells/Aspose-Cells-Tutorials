@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пользовательскую диаграмму
 
 ## Введение
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Эта строка обращается к первому рабочему листу (индекс 0). Aspose.Cells позволяет вам иметь несколько рабочих листов, поэтому вы можете выбирать соответственно.
 
 ## Шаг 4: Добавление образца данных на рабочий лист
-
 
 Когда рабочий лист готов, теперь пришло время добавить некоторые образцы данных в ваши ячейки. Простой набор данных поможет нам визуализировать через диаграммы более эффективно.
 
@@ -173,11 +166,3 @@ Aspose.Cells — мощная библиотека для работы с фай
 
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Вы можете изучить полную документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

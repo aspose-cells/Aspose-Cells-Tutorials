@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte tutoriál bohatý na SEO: Úprava barev sešitu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -226,11 +219,3 @@ Zkuste implementovat tato přizpůsobení ve svých projektech a uvidíte, jak v
 - [Fórum podpory](https://forum.aspose.com/c/cells/9) 
 
 Vydejte se na cestu s Aspose.Cells ještě dnes a transformujte způsob, jakým pracujete s tabulkovými daty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

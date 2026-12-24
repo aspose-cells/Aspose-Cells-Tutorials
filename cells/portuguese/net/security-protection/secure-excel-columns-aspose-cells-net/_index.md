@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como proteger colunas específicas em uma planilha do Excel usando Aspose.Cells .NET
 
 Libere o poder do gerenciamento seguro de dados em seus arquivos do Excel aprendendo a proteger colunas específicas de planilhas usando o Aspose.Cells para .NET. Esta biblioteca robusta é perfeita para manipulação de planilhas.
@@ -156,11 +149,3 @@ Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net
 - **Teste grátis**: [Experimente grátis](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

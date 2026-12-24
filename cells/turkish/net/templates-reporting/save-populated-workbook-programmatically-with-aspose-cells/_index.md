@@ -52,10 +52,6 @@ title: Aspose.Cells ile doldurulmuş çalışma kitabını programlı olarak kay
 url: /tr/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # doldurulmuş çalışma kitabını programlı olarak kaydet – Tam C# Rehberi
 
 Excel’i manuel olarak açmadan **doldurulmuş çalışma kitabını programlı olarak kaydet**menin nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, faturalar, gösterge tabloları veya denetim günlükleri için **şablondan Excel raporu oluşturma** konusunda güvenilir bir yol arıyor.  
@@ -270,17 +266,10 @@ Bundan sonra şunları yapabilirsiniz:
 
 Deneyin, şablonu özelleştirin ve Excel otomasyonunuzun ne kadar kolay hale geldiğini izleyin. Sorularınız mı var ya da ilginç bir varyasyon paylaşmak mı istiyorsunuz? Aşağıya yorum bırakın—mutlu kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

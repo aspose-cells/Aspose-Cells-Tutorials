@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображение мозаики как текстура в форме в Excel
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Cells — это библиотека .NET, используемая дл
 Вы можете обратиться за помощью на форум поддержки Aspose для решения любых проблем или вопросов, которые могут у вас возникнуть.
 ### Где я могу приобрести лицензию на Aspose.Cells?
 Вы можете купить лицензию напрямую у [Страница покупки Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

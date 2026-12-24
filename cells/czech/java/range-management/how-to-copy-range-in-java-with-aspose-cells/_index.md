@@ -60,10 +60,6 @@ title: Jak zkopírovat rozsah v Javě pomocí Aspose.Cells
 url: /cs/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat oblast v Javě s Aspose.Cells
 
 Pokud potřebujete **jak zkopírovat oblast** v Javě, Aspose.Cells úkol zjednodušuje. Ať už přesouváte běžný blok buněk nebo plnohodnotnou kontingenční tabulku, knihovna provádí operaci kopírování a zachovává vzorce, styly i mezipaměť kontingenční tabulky. V tomto průvodci se naučíte **kopírovat kontingenční tabulku**, **duplikovat kontingenční tabulku** a dokonce **exportovat kontingenční tabulku** do nového sešitu s kompletním formátováním.
@@ -270,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimalizace načítání kontingenční tabulky v Javě pomocí Aspose.Cells – komplexní průvodce](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Jak zkopírovat kontingenční tabulku v C# – převod Excelu na PPTX, kopírování oblasti a vytvoření textového pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

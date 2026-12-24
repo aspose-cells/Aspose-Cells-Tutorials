@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके एक कार्यपुस्तिका से दूसरी कार्यपुस्तिका में कार्यपत्रक की प्रतिलिपि बनाएँ
 
 ## परिचय
@@ -120,12 +114,3 @@ The `Save` विधि बचाता है `excelWorkbook1` आपके न
 यदि आप फ़ॉर्मेटिंग को बाहर रखना चाहते हैं तो आप सेल-दर-सेल मानों की प्रतिलिपि बनाने के लिए कस्टम कोड का उपयोग कर सकते हैं।
 ### क्या मैं बिना लाइसेंस के इस सुविधा का परीक्षण कर सकता हूँ?  
 हाँ, Aspose एक प्रदान करता है [मुफ्त परीक्षण](https://releases.aspose.com/) बिना किसी सीमा के इसकी विशेषताओं का पता लगाने के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

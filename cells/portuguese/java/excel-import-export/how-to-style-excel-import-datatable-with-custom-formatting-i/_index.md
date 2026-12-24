@@ -33,10 +33,6 @@ title: Como estilizar o Excel – Importar DataTable com formatação personaliz
 url: /pt/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Estilizar Excel – Importar DataTable com Formatação Personalizada em Java
 
 Já se perguntou **como estilizar planilhas Excel** programaticamente sem abrir o arquivo manualmente? Você não está sozinho. Muitos desenvolvedores precisam gerar relatórios onde a primeira coluna está em negrito, a segunda exibe datas e o restante segue um layout limpo. Neste guia vamos percorrer um exemplo completo e executável que **importa um DataTable para o Excel**, aplica um cabeçalho em negrito, formata uma coluna de data e, finalmente, **exporta DataTable para XLSX**.  
@@ -217,7 +213,6 @@ Experimente: ajuste o array de estilos, adicione mais colunas ou conecte a uma c
 
 *Texto alternativo da imagem: “Planilha Excel estilizada criada com Java e Aspose.Cells, mostrando cabeçalho em negrito e coluna de data formatada.”*
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -225,8 +220,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

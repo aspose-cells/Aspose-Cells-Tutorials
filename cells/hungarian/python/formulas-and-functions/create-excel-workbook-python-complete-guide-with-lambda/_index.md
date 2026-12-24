@@ -29,10 +29,6 @@ title: Excel munkafüzet létrehozása Pythonban – Teljes útmutató Lambda-va
 url: /hu/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban – Teljes útmutató Lambda-val
 
 Gondolkodtál már azon, hogyan lehet **create Excel workbook Python** szkripteket írni, amelyek automatizálják az unalmas számolást? Nem vagy egyedül – sok fejlesztő akad el, amikor egy munkalapot kell létrehozni, egy képletet beilleszteni, és az eredményeket visszaolvasni a kódból.  
@@ -212,17 +208,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel munkafüzet létrehozása Aspose.Cells Java-val – Teljes útmutató](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Excel munkafüzet létrehozása és jelentések automatizálása Aspose.Cells-szel](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Hogyan hozzunk létre és mentsünk el egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

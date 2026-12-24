@@ -51,10 +51,6 @@ title: Copy pivot table in Java – step‑by‑step guide using Aspose.Cells
 url: /java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy pivot table in Java – step‑by‑step guide using Aspose.Cells
 
 If you need to **copy a pivot table** from one worksheet to another in Java, this guide shows you exactly how to do it with Aspose.Cells. Whether you’re generating reports programmatically or building a data‑migration tool, you’ll see a complete, runnable example that preserves the pivot table’s definition and data.
@@ -194,17 +190,10 @@ If you open `FullCopy.xlsx`, you’ll see a complete replica of the original wor
 
 Feel free to adapt the code to your own project structure, experiment with different range sizes, or integrate it into a larger data‑processing pipeline. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table Manipulation Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Tạo Workbook Excel bằng Python – Hướng dẫn đầy đủ với 
 url: /vi/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook Python – Hướng Dẫn Toàn Diện với Định Dạng Có Điều Kiện
 
 Bạn đã bao giờ tự hỏi làm sao để **create excel workbook python** script trông chuyên nghiệp mà không cần mở Excel thủ công? Bạn không phải là người duy nhất. Trong nhiều dự án dựa trên dữ liệu, chúng ta cần tạo bảng tính, tô màu các ô, và thậm chí đánh dấu các ngày nằm trong một khoảng nhất định — tất cả chỉ bằng mã Python thuần.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

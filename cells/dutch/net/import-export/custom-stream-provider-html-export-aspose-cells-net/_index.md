@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een aangepaste streamprovider implementeren voor HTML-export met Aspose.Cells .NET
 
 ## Invoering
@@ -197,12 +190,3 @@ We raden u aan deze oplossing in uw projecten te implementeren. Raadpleeg bij pr
 - **Gratis proefperiode:** [Aan de slag met Aspose.Cells Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

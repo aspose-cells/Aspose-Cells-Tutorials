@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta kalkylblad inom arbetsboken med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -91,11 +85,3 @@ Ja, du kan flytta ett kalkylblad till vilken position som helst i arbetsboken ge
 Aspose.Cells stöder olika Excel-format, inklusive XLS, XLSX, CSV och många fler.
 ### Finns det en gratisversion av Aspose.Cells?  
 Ja, Aspose.Cells erbjuder en gratis testversion som du kan utforska innan du köper. Kontrollera [Länk för gratis provperiod](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Excel-werkmap maken in C# – Aangepast getalformaat toepassen
 url: /nl/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken in C# – Aangepast getalformaat toepassen
 
 Een Excel-werkmap maken in C# is makkelijker dan je misschien denkt. In deze gids lopen we je stap voor stap door het toepassen van een aangepast getalformaat, het formatteren van een cel in wetenschappelijke notatie, het programmatically instellen van de celstijl, en uiteindelijk het opslaan van de werkmap naar een xlsx‑bestand.
@@ -227,14 +223,8 @@ We hebben zojuist **een Excel-werkmap gemaakt** vanaf nul, **een aangepast getal
 - **Meerdere werkbladen:** Gebruik `workbook.Worksheets.Add("Summary")` om dashboards te bouwen.  
 - **Geavanceerde styling:** Randen, voorwaardelijke opmaak en gegevensvalidatie
 
-
 ## Gerelateerde tutorials
 
 - [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel-werkmap maken en opslaan Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Excel-werkmap maken en opslaan als PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

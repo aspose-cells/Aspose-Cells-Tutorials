@@ -25,10 +25,6 @@ title: Xuất Workbook sang PDF – Hướng dẫn C# đầy đủ
 url: /vi/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Workbook sang PDF – Hướng Dẫn Toàn Diện C#
 
 Xuất workbook sang PDF là một yêu cầu phổ biến khi bạn cần chia sẻ báo cáo với các bên liên quan có thể không cài đặt Excel. Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **xuất biểu đồ sang PowerPoint**, sao chép **worksheet PivotTable**, và nhúng phông chữ để PDF trông giống hệt thiết kế trên màn hình của bạn.  
@@ -223,8 +219,3 @@ Hoạt động sao chép bao gồm cache, không bao gồm kết nối bên ngo�
 
 - **Dynamic Data Sources** – Tìm hiểu cách cung cấp JSON hoặc DataTable vào Smart Markers cho báo cáo thời gian thực.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

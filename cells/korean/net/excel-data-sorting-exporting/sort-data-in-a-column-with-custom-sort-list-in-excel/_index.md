@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 사용자 지정 정렬 목록을 사용하여 열의 데이터 정렬
 
 ## 소개
@@ -144,11 +138,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션 내에서 Excel 파일을 조�
 
 ### Aspose.Cells에 대한 예제나 문서를 다운로드할 수 있나요?
 네! Aspose는 여러분에게 큰 도움이 될 수 있는 광범위한 문서와 샘플 프로젝트를 제공합니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

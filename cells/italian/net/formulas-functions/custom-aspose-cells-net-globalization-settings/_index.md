@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizzazione delle formule delle celle con Aspose.Cells .NET
 Nell'attuale mondo basato sui dati, personalizzare e localizzare le formule dei fogli di calcolo è fondamentale per le aziende che operano in diverse aree geografiche. Questo tutorial illustra come utilizzare Aspose.Cells .NET per personalizzare le impostazioni di globalizzazione delle formule delle celle, una potente funzionalità per gli sviluppatori che lavorano su applicazioni multilingue.
 
@@ -149,11 +142,3 @@ A5: Consulta la documentazione ufficiale e i forum della community per ulteriori
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 A questo punto, dovresti avere una solida comprensione di come implementare e sfruttare le impostazioni di globalizzazione personalizzate in Aspose.Cells .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

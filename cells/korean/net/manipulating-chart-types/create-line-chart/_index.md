@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선형 차트 만들기
 
 ## 소개
@@ -164,11 +158,3 @@ Aspose.Cells for .NET은 Excel 파일을 프로그래밍 방식으로 관리하�
 
 ### 라이센스는 어떻게 구매하나요?  
 라이센스는 다음을 통해 쉽게 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

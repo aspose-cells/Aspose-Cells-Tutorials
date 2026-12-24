@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozási idejének beállítása .NET-ben
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Különböző PDF-tulajdonságokat állíthat be a segítségével `PdfSaveOptio
 Igen, végigmehetsz a fájlok listáján, és mindegyikre alkalmazhatod ugyanazt a konvertálási folyamatot.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Az Aspose közösség támogatását a következő címen kaphatod: [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

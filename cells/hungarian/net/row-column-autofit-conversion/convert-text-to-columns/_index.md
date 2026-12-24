@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg konvertálása oszlopokká az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -100,12 +94,3 @@ Bármilyen kérdés vagy probléma esetén látogassa meg a [Aspose támogatói 
 Abszolút! Az egyszerű példáknak és a kiterjedt dokumentációnak köszönhetően még a kezdők is gyorsan elsajátíthatják.
 ### Milyen egyéb funkciókat kínál az Aspose.Cells?
 A szövegmanipuláción túl az Aspose.Cells támogatja a diagramok létrehozását, az adatérvényesítést, a képletek kiszámítását és még sok minden mást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

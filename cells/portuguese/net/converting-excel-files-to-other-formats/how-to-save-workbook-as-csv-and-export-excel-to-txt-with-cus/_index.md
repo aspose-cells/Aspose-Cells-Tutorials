@@ -38,10 +38,6 @@ title: Como salvar a pasta de trabalho como CSV e exportar o Excel para TXT com 
 url: /pt/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar uma pasta de trabalho como CSV e exportar Excel para TXT com formatação personalizada em C#
 
 Se você precisa **salvar a pasta de trabalho como CSV** enquanto também exporta uma planilha como texto simples e aplica um formato numérico personalizado, este guia mostra uma solução completa e pronta‑para‑executar. Você verá como manter a precisão numérica, converter cada valor de célula para maiúsculas e lidar com datas no calendário japonês — tudo com Aspose.Cells para .NET.
@@ -253,17 +249,10 @@ Sinta‑se à vontade para adaptar o código aos seus próprios pipelines de dad
 
 ---
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

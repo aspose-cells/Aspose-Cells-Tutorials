@@ -51,10 +51,6 @@ title: تعيين تنسيق رقم مخصص في إكسل باستخدام جا
 url: /ar/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق رقم مخصص في Excel باستخدام Java – دليل شامل
 
 هل احتجت يوماً إلى **تعيين تنسيق رقم مخصص** في ورقة Excel أثناء العمل بـ Java؟ لست وحدك. سواءً كنت تبني محرك تقارير أو تحاول فقط عرض تواريخ العصور اليابانية بشكل صحيح، فإن إتقان هذه التقنية سيوفر لك ساعات لا تحصى من المعالجة اللاحقة. في هذا الدرس سنستعرض مثالًا واقعيًا **ينشئ مصنف Excel باستخدام Java**، يطبق تنسيقًا خاصًا حسب اللغة، يعيد حساب الصيغ، وأخيرًا **يحصل على DateTime من الخلية** لي **يُخرج قيمة datetime**.
@@ -242,8 +238,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 إذا كنت تفضّل ملفًا واحدًا بدون تعليقات إضافية، إليك النسخة المختصرة:
 
-
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -251,8 +245,3 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [إتقان عرض البيانات في Excel: تنسيق الأرقام والتواريخ المخصصة مع Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

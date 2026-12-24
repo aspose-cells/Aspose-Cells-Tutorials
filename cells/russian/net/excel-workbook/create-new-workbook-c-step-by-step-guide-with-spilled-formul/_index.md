@@ -24,10 +24,6 @@ title: Создание новой рабочей книги на C# – по�
 url: /ru/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги Excel C# – Полный программный walkthrough
 
 Когда‑нибудь задумывались, как **создать новую книгу Excel C#** без борьбы с COM‑interop? Вы не одиноки. Во многих проектах нужно «на лету» создать файл Excel, вставить динамическую формулу массива и обеспечить автоматическое обновление всех данных.  
@@ -190,8 +186,3 @@ namespace WorkbookDemo
 ---  
 
 *Если этот учебник оказался полезным, поставьте звёздочку репозиторию, поделитесь им с коллегами или оставьте комментарий ниже. Ваш отзыв помогает создавать новые руководства!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

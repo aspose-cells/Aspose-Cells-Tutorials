@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Segurança e proteção do Excel no Aspose.Cells para .NET
 
 Proteger dados confidenciais de planilhas é um requisito essencial para muitas aplicações empresariais. O Aspose.Cells para .NET oferece recursos robustos para implementar diversas medidas de segurança que protegem documentos do Excel contra acesso e modificações não autorizados. Estes tutoriais demonstram como aplicar programaticamente soluções de segurança abrangentes que protegem o conteúdo da sua planilha, mantendo o acesso adequado para usuários autorizados.
@@ -19,7 +12,6 @@ Proteger dados confidenciais de planilhas é um requisito essencial para muitas 
 Você aprenderá técnicas para criptografar pastas de trabalho com senhas fortes, aplicar assinaturas digitais para autenticação e verificação de integridade, implementar proteção em planilhas para impedir alterações estruturais, bloquear células específicas e permitir a edição de outras, proteger projetos VBA contra adulteração e gerenciar permissões de documentos. Esses recursos de segurança permitem que os aplicativos atendam aos requisitos de conformidade, protejam a propriedade intelectual e mantenham a confidencialidade dos dados ao compartilhar documentos do Excel.
 
 Quer você precise proteger planilhas financeiras, proteger modelos de relatórios, implementar controles de acesso baseados em funções ou garantir a autenticidade de documentos, estes tutoriais fornecem orientação prática para implementar medidas de segurança do Excel de forma eficaz em seus aplicativos .NET.
-
 
 ## Tutoriais de Segurança e Proteção
 
@@ -130,13 +122,3 @@ Um tutorial de código para Aspose.Cells Net
 
 ### [Verifique e proteja senhas de planilhas usando Aspose.Cells para .NET](./verify-password-protection-aspose-cells-net)
 Aprenda a verificar a proteção por senha de planilhas do Excel usando o Aspose.Cells para .NET. Este guia aborda configuração, implementação e solução de problemas.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

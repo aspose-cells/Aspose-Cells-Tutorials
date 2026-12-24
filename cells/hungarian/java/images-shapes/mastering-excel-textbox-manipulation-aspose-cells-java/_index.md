@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # TextBox Manipuláció Elsajátítása Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -190,12 +183,3 @@ Fontolja meg további funkciók, például a diagramkezelés vagy a pivot tábla
 
 ## Erőforrás
 - **Dokumentáció**: Részletes útmutatók és 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

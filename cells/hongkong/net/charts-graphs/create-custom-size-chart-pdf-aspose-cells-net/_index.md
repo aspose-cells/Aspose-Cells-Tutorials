@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 建立自訂尺寸圖表 PDF：逐步指南
 
 ## 介紹
@@ -138,11 +131,3 @@ Aspose.Cells 支援各種實際應用，例如：
 - **免費試用：** 從免費試用開始測試功能。
 - **臨時執照：** 申請臨時存取權以全面評估 Aspose.Cells。
 - **支持：** 如有任何疑問，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเพิ่มประสิทธิภาพเวลาการคำนวณของ Excel โดยใช้ตัวเลือกแบบเรียกซ้ำใน Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ Aspose.Cells เป็นไลบรารีสำหรับการจั�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามบทช่วยสอนนี้ คุณก็จะสามารถจัดการการคำนวณ Excel ได้อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

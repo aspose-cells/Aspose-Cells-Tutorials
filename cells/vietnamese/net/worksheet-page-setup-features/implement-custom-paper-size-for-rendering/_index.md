@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Kích thước giấy tùy chỉnh trong Bảng tính để Kết xuất
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Bạn có thể lưu bảng tính của mình ở nhiều định dạng khác n
 Aspose.Cells cung cấp bản dùng thử miễn phí; tuy nhiên, bạn cần mua giấy phép để tiếp tục sử dụng sau thời gian dùng thử. Bạn có thể khám phá thêm [đây](https://purchase.aspose.com/buy).
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 Bạn có thể nhận được sự hỗ trợ và tham gia với cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Amankan File Excel Anda di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Jelajahi fitur yang lebih canggih seperti manipulasi bagan atau pengikatan data 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi lebih jauh dan buka kemungkinan baru dalam aplikasi Java Anda dengan Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

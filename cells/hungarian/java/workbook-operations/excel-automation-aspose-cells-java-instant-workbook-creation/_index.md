@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása Aspose.Cells Java segítségével: Azonnali munkafüzet-készítés
 
 ## Bevezetés
@@ -194,12 +187,3 @@ Fedezze fel a speciális funkciókat, mint például a diagramkezelés, a képle
 - **Támogatás:** Kérdései vannak? Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel automatizálási útját még ma, és fedezze fel a hatékonyság világát az Aspose.Cells for Java segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

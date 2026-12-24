@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualisieren Sie Slicer in Aspose.Cells .NET
 
 ## Einführung
@@ -111,11 +105,3 @@ Absolut! Sie können die `Slicers` Sammlung und wenden Sie Änderungen auf mehre
 Ja, Sie können Unterstützung finden und sich mit der Community verbinden über die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
 ### In welchen Formaten kann ich meine Arbeitsmappe speichern?
 Aspose.Cells unterstützt verschiedene Formate, darunter XLS, XLSX, CSV und mehr!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

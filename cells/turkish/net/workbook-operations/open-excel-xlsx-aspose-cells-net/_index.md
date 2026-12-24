@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Microsoft Excel 2007 XLSX Dosyaları Aspose.Cells for .NET Kullanılarak Nasıl Açılır ve İşlenir
 
 **giriiş**
@@ -170,11 +163,3 @@ Daha detaylı bilgi için şu kaynaklara bakabilirsiniz:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza bugün başlayın ve uygulamalarınızda Excel dosya düzenlemenin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

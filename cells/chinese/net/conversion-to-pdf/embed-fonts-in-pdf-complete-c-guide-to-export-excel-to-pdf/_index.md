@@ -54,10 +54,6 @@ title: 在 PDF 中嵌入字体 – 完整的 C# 导出 Excel 为 PDF 指南
 url: /zh/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 中嵌入字体 – 完整的 C# Excel 导出 PDF 指南
 
 是否曾经想过在使用 C# 将 Excel 表格转换为 PDF 时 **在 PDF 中嵌入字体**？你并不孤单。许多开发者在生成的 PDF 回退到默认字体、导致布局被破坏时会卡住。
@@ -243,8 +239,3 @@ Embedded fonts:
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

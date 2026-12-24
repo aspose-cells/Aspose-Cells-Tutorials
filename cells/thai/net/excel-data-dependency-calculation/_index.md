@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การคำนวณและความสัมพันธ์ของข้อมูล Excel
-
 
 ## การแนะนำ
 สิ่งสำคัญที่สุดประการหนึ่งของการทำงานอัตโนมัติของ Excel คือการทำความเข้าใจความสัมพันธ์ของข้อมูล ซึ่งก็คือวิธีที่ค่าของเซลล์หนึ่งอาจได้รับอิทธิพลจากเซลล์อื่นๆ Aspose.Cells สำหรับ .NET มอบฟังก์ชันที่ยอดเยี่ยมสำหรับการจัดการสถานการณ์เหล่านี้ ไม่ว่าคุณจะทำงานเกี่ยวกับการคำนวณแบบง่ายๆ หรือความสัมพันธ์ที่ซับซ้อนที่ขับเคลื่อนด้วยข้อมูล บทช่วยสอนเหล่านี้จะช่วยคุณได้
@@ -26,11 +19,3 @@
 ## บทช่วยสอนเกี่ยวกับการอ้างอิงข้อมูลและการคำนวณของ Excel
 ### [การติดตามเซลล์ที่ขึ้นต่อกันใน Excel](./tracing-dependent-cells-in-excel/)
 เรียนรู้วิธีการติดตามเซลล์ที่ขึ้นอยู่กับเซลล์อื่นใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนที่ทำตามได้ง่ายนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

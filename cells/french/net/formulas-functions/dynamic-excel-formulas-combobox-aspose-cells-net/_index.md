@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation de formules et de zones de liste déroulante Excel dynamiques avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -173,12 +166,3 @@ Vous avez appris à créer des plages nommées, à ajouter des ComboBox liées �
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide vous permet de créer facilement des rapports Excel dynamiques et interactifs. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

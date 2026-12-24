@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i konfigurowanie skoroszytów za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -251,11 +244,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy masz już wszystkie narzędzia i wiedzę do dyspozycji, zacznij eksperymentować z Aspose.Cells dla Java, aby usprawnić zadania związane z Excelem w aplikacjach Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

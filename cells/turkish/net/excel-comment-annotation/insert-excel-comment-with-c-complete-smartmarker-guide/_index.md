@@ -49,10 +49,6 @@ title: C# ile Excel Yorum Ekle – Tam SmartMarker Rehberi
 url: /tr/net/excel-comment-annotation/insert-excel-comment-with-c-complete-smartmarker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel Yorum Ekleme – Tam SmartMarker Rehberi
 
 Dosyayı manuel olarak açmadan **Excel yorum ekleme** nasıl ekleyebileceğinizi hiç merak ettiniz mi? Yalnız değilsiniz; birçok geliştirici, bir elektronik tabloya otomatik olarak notlar eklemeleri gerektiğinde bu sorunla karşılaşıyor. İyi haber? Aspose.Cells SmartMarker ile sadece birkaç satır kodla **excel'e yorum ekleme** dosyalarına yorum ekleyebilirsiniz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java için Aspose.Cells ile Excel Yorumuna Resim Ekleme: Tam Rehber](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Java Aspose Cells ile Excel Yorumuna Resim Ekleme](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Java Aspose Cells ile Excel Yorumuna Resim Ekleme](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

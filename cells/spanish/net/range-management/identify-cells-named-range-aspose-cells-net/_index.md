@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo identificar celdas en un rango con nombre usando Aspose.Cells para .NET
 
 ## Introducción
@@ -173,12 +166,3 @@ Considere explorar más características de Aspose.Cells, como crear o modificar
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, estarás bien preparado para aprovechar al máximo el potencial de Aspose.Cells en tus aplicaciones .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

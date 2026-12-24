@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование и внешний вид сводных таблиц программным способом в .NET
 
 ## Введение
@@ -109,11 +103,3 @@ Aspose.Cells предоставляет различные предопреде�
 Вы можете создать сводную таблицу в Excel, используя вкладку «Вставка» на панели инструментов и выбрав «Сводная таблица» из предложенных вариантов.
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете найти помощь на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

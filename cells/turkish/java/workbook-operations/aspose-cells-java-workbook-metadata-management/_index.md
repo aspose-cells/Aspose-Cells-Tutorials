@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Çalışma Kitabı Meta Veri Yönetiminde Ustalaşma
 
 ## giriiş
@@ -179,11 +172,3 @@ A5: Ziyaret [Aspose'un destek forumu](https://forum.aspose.com/c/cells/9) Toplul
 - **Ücretsiz Deneme:** Aspose.Cells'in yeteneklerini test etmek için ücretsiz denemeye başlayın.
 - **Geçici Lisans:** Derinlemesine değerlendirme için geçici lisans başvurusunda bulunun.
 - **Destek:** Topluluk ve profesyonel desteğe erişim [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

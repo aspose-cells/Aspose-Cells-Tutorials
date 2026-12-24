@@ -31,10 +31,6 @@ title: Atur Jumlah Thread untuk Perhitungan Excel Multi‑Thread di Python
 url: /id/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Jumlah Thread untuk Perhitungan Excel Multi‑Threaded di Python
 
 Pernah bertanya‑tanya bagaimana **mengatur jumlah thread** agar rumus Excel Anda diproses lebih cepat? Anda tidak sendirian—banyak data‑engineer menemui kendala ketika workbook besar membuat CPU melambat. Kabar baiknya? Dengan beberapa baris Python saja Anda dapat **mengaktifkan perhitungan multi‑threaded** dan **meningkatkan kecepatan perhitungan Excel** secara dramatis.
@@ -237,17 +233,10 @@ Angka Anda akan berbeda, tetapi Anda seharusnya melihat penurunan yang jelas pad
 
 Kita baru saja **mengatur jumlah thread** untuk alur kerja Excel yang dijalankan lewat Python, **mengaktifkan perhitungan multi‑threaded**, dan menunjukkan bagaimana hal itu dapat **meningkatkan kecepatan perhitungan Excel**. Dengan memuat
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Optimalkan Perhitungan Excel Menggunakan Aspose.Cells Java: Menguasai Rantai Perhitungan untuk Pemrosesan Workbook yang Efisien](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Atur Nomor Halaman Pertama Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

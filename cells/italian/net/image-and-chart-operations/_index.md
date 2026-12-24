@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni su immagini e grafici
 
 ## Introduzione
@@ -49,11 +43,3 @@ Scopri come esportare un intervallo di celle Excel come immagine in .NET usando 
 
 ### [Come esportare le tabelle pivot come immagini usando Aspose.Cells in C#](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 Scopri come esportare le tabelle pivot di Excel come immagini in C# con Aspose.Cells, passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

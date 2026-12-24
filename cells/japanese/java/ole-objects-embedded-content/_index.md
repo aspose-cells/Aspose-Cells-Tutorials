@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 向け Excel OLE オブジェクトと埋め込みコンテンツのチュートリアル
 
 Aspose.CellsのOLEオブジェクトとJava埋め込みコンテンツチュートリアルで、複雑なドキュメントコンポーネントをマスターしましょう。これらの詳細なガイドでは、埋め込みオブジェクトの挿入、抽出、操作、リンクファイルの管理、複合ドキュメントをプログラムで操作する方法を解説します。各チュートリアルには、様々なソースからの埋め込みコンテンツを含むリッチなExcelドキュメントの実装方法を示すJavaコードサンプルが含まれており、マルチメディア要素やインタラクティブ要素を追加してスプレッドシートを拡張できます。
@@ -22,7 +15,6 @@ Aspose.CellsのOLEオブジェクトとJava埋め込みコンテンツチュー�
 - 完全なコード例によるステップバイステップの実装
 - ベストプラクティスと最適化手法
 - OLEオブジェクトと埋め込みコンテンツにおける一般的な課題の解決策
-
 
 ## 利用可能なチュートリアル
 
@@ -57,12 +49,3 @@ HTML、XPS、OLE エクスポート時にフォントを埋め込む手順とベ
 - [Aspose.Cells for Javaをダウンロード](https://releases.aspose.com/cells/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

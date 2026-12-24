@@ -60,10 +60,6 @@ title: Aspose.Cells ile Excel'i PowerPoint'e Aktarma – Adım Adım Rehber
 url: /tr/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'i PowerPoint'e Aktarma – Adım Adım Kılavuz
 
 PowerPoint sunumuna **Excel'i nasıl dışa aktarılır** ihtiyacınız varsa, bu öğretici eksiksiz, çalıştırmaya hazır bir çözüm gösterir. İlk iki cümlenin sonunda, bir `.xlsx` dosyasını düzenlenebilir bir `.pptx` dosyasına dönüştüren API çağrılarını tam olarak öğreneceksiniz. Bu yaklaşım, grafik, resim veya diğer şekiller içeren herhangi bir çalışma kitabı için çalışır ve yalnızca birkaç satır Java kodu gerektirir.
@@ -292,8 +288,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET ile Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel'i PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [C# ile Excel'i PowerPoint'e Dışa Aktarma – Tam Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

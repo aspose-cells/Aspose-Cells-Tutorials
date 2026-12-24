@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 确定 Excel 中的形状是否为智能艺术
 
 ## 介绍
@@ -96,11 +90,3 @@ Smart Art 是 Excel 中的一项功能，允许用户创建视觉上吸引人的
 您可以通过以下方式寻求帮助 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？
 提供全面的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

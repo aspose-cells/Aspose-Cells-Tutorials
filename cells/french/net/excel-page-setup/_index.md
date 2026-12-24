@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mise en page Excel
 
 ## Introduction
@@ -60,7 +54,6 @@ Une mise en forme correcte de vos documents Excel peut souvent faire la différe
 
 Avec autant de tutoriels à votre disposition, maîtriser Aspose.Cells pour .NET n'est plus un défi. Chaque guide est conçu pour vous apporter clarté et solutions pratiques qui vous permettront d'améliorer vos compétences en gestion de feuilles de calcul. Des paramètres d'impression aux dimensions de page, chaque tutoriel vous permettra de devenir un pro d'Excel. Alors, prêt à donner à vos feuilles de calcul la mise à niveau qu'elles méritent ? Explorez nos tutoriels dès aujourd'hui et libérez le potentiel de votre gestion de données ! 
 
-
 ## Tutoriels 
 | Titre | Description |
 | --- | --- |
@@ -82,11 +75,3 @@ Avec autant de tutoriels à votre disposition, maîtriser Aspose.Cells pour .NET
 | [Définir la qualité d'impression Excel](./set-excel-print-quality/) Découvrez comment définir la qualité d'impression d'Excel avec Aspose.Cells pour .NET grâce à notre guide étape par étape. Techniques de codage simples pour de meilleurs résultats d'impression. |  
 | [Définir le titre d'impression Excel](./set-excel-print-title/) | Apprenez à définir efficacement des titres d'impression dans Excel avec Aspose.Cells pour .NET. Simplifiez votre processus d'impression grâce à notre guide étape par étape. |  
 | [Définir le facteur d'échelle Excel](./set-excel-scaling-factor/) | Apprenez à manipuler facilement les fichiers Excel et à personnaliser le facteur d'échelle à l'aide d'Aspose.Cells pour .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

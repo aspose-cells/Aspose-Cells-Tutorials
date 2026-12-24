@@ -7,12 +7,6 @@ weight: 37
 url: /net/link-and-configuration-operations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link and Configuration Operations
 
 ## Introduction
@@ -31,11 +25,3 @@ Learn how to link document properties to content in Excel using Aspose.Cells for
 
 ### [Create GridJsOptions Instance – Configure Grid Options JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Learn how to create a GridJsOptions instance and configure grid options using JavaScript with Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

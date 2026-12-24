@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen onder de knie krijgen met Aspose.Cells .NET
 ## Excel-werkmappen maken en beheren met Aspose.Cells .NET
 ### Invoering
@@ -147,12 +140,3 @@ Klaar voor de volgende stap? Implementeer deze oplossingen vandaag nog in uw app
    - Naast XLSX ondersteunt het diverse formaten, waaronder CSV, PDF en meer, waardoor u over flexibiliteit in uitvoeropties beschikt.
 5. **Hoe los ik problemen op als formules niet correct worden berekend?**
    - Zorg ervoor dat alle referenties correct zijn, gebruik `book.CalculateFormula()` om een herberekening af te dwingen en te controleren op fouten in de formulesyntaxis.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

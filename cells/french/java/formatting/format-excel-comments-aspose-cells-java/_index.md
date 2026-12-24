@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la mise en forme des commentaires Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -202,12 +195,3 @@ Si vous avez des questions ou besoin d'aide, visitez le [Forum d'assistance Aspo
 
 **3. Comment gérer efficacement les fichiers Excel volumineux ?**
 - Optimisez l’utilisation de la mémoire et les structures de données comme décrit dans la section Considérations sur les performances.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

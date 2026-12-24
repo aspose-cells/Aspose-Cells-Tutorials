@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mesterszintű Excel megjegyzések szövegiránya az Aspose.Cells használatával Java-ban
 
 Az adatkezelésben a megjelenítés kulcsfontosságú. Az Excel-megjegyzésekben a szöveg irányának megváltoztatása javíthatja az olvashatóságot és biztosíthatja az érthetőséget a különböző nyelvi háttérrel rendelkező felhasználók számára. Ez az oktatóanyag bemutatja, hogyan használhatod az Aspose.Cells for Java programot a megjegyzések szövegirányának beállításához, támogatva a jobbról balra író nyelveket, például az arabot vagy a hébert.
@@ -154,12 +147,3 @@ Részletesebb információkért látogassa meg a hivatalos Aspose dokumentáció
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdj el kísérletezni az Aspose.Cells for Java-val még ma, és alakítsd át az Excel dokumentumok kezelésének módját az alkalmazásaidban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

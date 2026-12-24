@@ -36,10 +36,6 @@ title: Skapa Excel-arbetsbok med Python – Fullständig guide med villkorsstyrd
 url: /sv/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel Workbook Python – Fullständig guide med villkorsstyrd formatering
 
 Har du någonsin undrat hur man **create excel workbook python** skript som ser snygga ut utan att öppna Excel manuellt? Du är inte ensam. I många datadrivna projekt måste vi generera kalkylblad, färgkoda celler och till och med flagga datum som faller inom ett specifikt intervall – allt från ren Python‑kod.
@@ -209,8 +205,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

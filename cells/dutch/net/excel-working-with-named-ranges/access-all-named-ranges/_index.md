@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot alle benoemde bereiken in Excel
 
 ## Invoering
@@ -81,11 +75,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor volledig gebruik is ee
 U kunt de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor meer gedetailleerde informatie.
 ### Wat moet ik doen als ik problemen ondervind?
 Als u problemen ondervindt, kunt u ondersteuning zoeken bij de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

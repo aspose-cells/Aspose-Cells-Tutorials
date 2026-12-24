@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells Java licenc implementálása és ellenőrzése: Átfogó útmutató
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Készen állsz arra, hogy ezeket a megoldásokat megvalósítsd a projektjeidben
 - **Vásárlás**Fedezze fel a vásárlási lehetőségeket és a frissítési útvonalakat a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a megadott linkeken keresztül.
 - **Támogatás**Segítségre van szüksége? A [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) a te elsődleges forrásod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

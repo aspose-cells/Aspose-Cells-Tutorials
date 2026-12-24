@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und greifen Sie auf Excel-Tabellen zu und fügen PDF-Lesezeichen mit Aspose.Cells für Java hinzu
 
 ## Einführung
@@ -198,11 +191,3 @@ Dieses Tutorial zeigt Ihnen, wie Sie mit Aspose.Cells für Java Excel-Dateien la
 - Temporäre Lizenz: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/) 
 
 Beginnen Sie Ihre Reise mit Aspose.Cells noch heute und verändern Sie Ihre Interaktion mit Excel-Daten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

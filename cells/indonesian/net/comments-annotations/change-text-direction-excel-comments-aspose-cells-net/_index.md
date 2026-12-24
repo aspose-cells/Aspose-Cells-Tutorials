@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Arah Teks di Komentar Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Siap untuk meningkatkan keterampilan kustomisasi Excel Anda lebih jauh? Cobalah 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Pelajari Aspose.Cells untuk .NET dan ubah cara Anda bekerja dengan file Excel hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

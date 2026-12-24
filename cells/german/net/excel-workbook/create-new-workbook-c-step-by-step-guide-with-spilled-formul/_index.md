@@ -24,10 +24,6 @@ title: Neues Arbeitsbuch in C# erstellen – Schritt‑für‑Schritt‑Anleitun
 url: /de/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Workbook C# erstellen – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, wie man **create new workbook C#** ohne das Ringen mit COM-Interop erstellt? Sie sind nicht allein. In vielen Projekten muss man eine Excel‑Datei on the fly erzeugen, eine dynamische Array‑Formel einfügen und alles automatisch aktualisieren lassen.  
@@ -190,8 +186,3 @@ Sind Sie bereit für den nächsten Schritt? Ersetzen Sie das statische `5` durch
 ---  
 
 *Wenn Ihnen dieses Tutorial geholfen hat, geben Sie dem Repository einen Stern, teilen Sie es mit Kollegen oder hinterlassen Sie unten einen Kommentar. Ihr Feedback treibt zukünftige Anleitungen an!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

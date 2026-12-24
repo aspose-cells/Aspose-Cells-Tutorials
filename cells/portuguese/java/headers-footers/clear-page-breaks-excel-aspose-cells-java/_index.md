@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Limpar quebras de página no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -194,11 +187,3 @@ Ao longo deste guia, exploramos como remover quebras de página horizontais e ve
 **Próximos passos:**
 - Experimente diferentes planilhas e livros de exercícios para praticar essas técnicas.
 - Explore recursos adicionais do Aspose.Cells para Java para aprimorar ainda mais suas capacidades de manipulação de documentos do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

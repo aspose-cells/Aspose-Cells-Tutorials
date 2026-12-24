@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrieren Sie die Access-Datenbank mit Excel mithilfe von Aspose.Cells .NET
 
 ## Einführung
@@ -199,12 +192,3 @@ Bereit zum Einstieg? Testen Sie die Implementierung noch heute und erleben Sie, 
 
 - **Dokumentation**: [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: [Aspose.Cells-Versionen](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

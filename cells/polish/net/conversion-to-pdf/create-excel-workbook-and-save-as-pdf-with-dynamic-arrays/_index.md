@@ -35,10 +35,6 @@ title: Utwórz skoroszyt Excela i zapisz jako PDF z dynamicznymi tablicami
 url: /pl/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel i zapisz jako PDF z dynamicznymi tablicami
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel** programowo, a następnie **zapisać skoroszyt jako PDF**, ten przewodnik pokaże Ci kompletną, kompleksową metodę w C#. Zobaczysz także, jak **rozlać wyniki dynamicznej tablicy** przy użyciu **funkcji EXPAND**, czyli nowoczesnego sposobu generowania tablic bez VBA.  
@@ -207,17 +203,10 @@ Teraz, gdy wiesz, jak **utworzyć skoroszyt Excel**, **rozlać dynamiczną tabli
 
 **Podsumowanie** – Ten tutorial pokazał, jak **utworzyć skoroszyt Excel**, użyć **funkcji EXPAND** do **rozlania dynamicznej tablicy**, osadzić **Smart Marker** współpracujący ze zagnieżdżonym źródłem danych oraz w końcu **zapisać skoroszyt jako PDF** zachowując zaawansowane cechy czcionek. Pełny, gotowy do uruchomienia przykład możesz skopiować do dowolnego projektu C# i dostosować do własnych struktur danych. Powodzenia w kodowaniu!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

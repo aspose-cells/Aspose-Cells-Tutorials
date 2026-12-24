@@ -38,10 +38,6 @@ title: Wie man eine Excel‑Arbeitsmappe in C# mit der EXPAND‑Funktion erstell
 url: /de/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Excel‑Arbeitsmappe in C# mit der EXPAND‑Funktion erstellt
 
 Wenn Sie **eine Excel‑Arbeitsmappe** programmgesteuert **erstellen** müssen, zeigt Ihnen diese Anleitung eine vollständige, sofort ausführbare Lösung. Sie sehen, wie Sie **eine Spalte mit Zahlen füllen**, die **EXPAND**‑Funktion anwenden, um Daten horizontal zu spillen, **die Formelauswertung erzwingen** und schließlich **die Arbeitsmappe als XLSX speichern**.  
@@ -211,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man den Kotangens in Excel mit C# berechnet – Arbeitsmappe erstellen, EXPAND verwenden](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Wie man WRAPCOLS in C# verwendet – Excel‑Arbeitsmappe mit Wrap‑Funktionen erstellen](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Wie man eine Excel‑Arbeitsmappe als ODS speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

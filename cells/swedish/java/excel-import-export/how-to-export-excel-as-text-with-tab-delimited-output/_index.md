@@ -55,10 +55,6 @@ title: Hur man exporterar Excel som text med tabbavgränsad utskrift
 url: /sv/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar Excel som text med tab‑avgränsad output
 
 Om du behöver **exportera Excel som text**, går den här handledningen igenom hela processen för att skapa en tab‑avgränsad fil från en arbetsbok. Oavsett om du bygger en data‑migrationspipeline eller bara behöver en snabb CSV‑liknande dump för efterföljande bearbetning, låter stegen nedan dig **spara kalkylblads‑text** med full kontroll över avgränsare och citattecken.
@@ -206,8 +202,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [hur man exporterar excel – guide för tab‑avgränsad text](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Spara Excel som textfil med anpassad separator med Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Hur man sparar Excel som text med Aspose.Cells – steg‑för‑steg guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

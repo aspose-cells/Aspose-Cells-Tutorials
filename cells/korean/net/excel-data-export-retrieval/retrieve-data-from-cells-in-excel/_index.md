@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀에서 데이터 검색
 
 ## 소개
@@ -46,7 +40,6 @@ using System;
 
 첫 번째 단계는 Excel 파일이 있는 문서 디렉터리 경로를 정의하는 것입니다. 이 경로는 애플리케이션에서 작업하려는 파일의 위치를 알려주기 때문에 매우 중요합니다.
 
-
 ```csharp
 // 문서 디렉토리의 경로입니다.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## 2단계: 기존 통합 문서 열기
 
 이제 문서 디렉터리를 설정했으니 다음 단계는 작업하려는 통합 문서(Excel 파일)를 여는 것입니다.
-
 
 ```csharp
 // 기존 통합 문서 열기
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 통합 문서를 연 후에는 데이터를 가져올 특정 워크시트에 접근해야 합니다. 이 경우에는 첫 번째 워크시트에 접근하겠습니다.
 
-
 ```csharp
 // 첫 번째 워크시트에 접근하기
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 ## 4단계: 셀 반복
 
 이제 워크시트가 준비되었으니, 각 셀을 순회하며 데이터를 가져올 차례입니다. 바로 여기서 마법이 일어납니다!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 
 ### 임시면허가 있나요?  
 네, Aspose는 평가 목적으로 임시 라이선스를 제공합니다. 자세한 내용은 여기에서 확인하세요. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

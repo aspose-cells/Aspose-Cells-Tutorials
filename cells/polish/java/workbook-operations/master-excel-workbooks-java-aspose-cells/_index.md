@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: ładowanie, zapisywanie skoroszytów programu Excel i dostęp do kształtów arkusza kalkulacyjnego
 
 ## Wstęp
@@ -196,11 +189,3 @@ W kolejnym kroku rozważ zagłębienie się w bardziej zaawansowane funkcjonalno
 - **Wsparcie**:Dołącz do społeczności i zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Gotowy do wdrożenia swojego rozwiązania? Wykonaj poniższe kroki, zapoznaj się z udostępnionymi zasobami i zacznij ulepszać swoje aplikacje Java za pomocą Aspose.Cells już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

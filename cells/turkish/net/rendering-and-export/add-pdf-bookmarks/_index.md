@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Adlandırılmış Hedeflerle PDF Yer İşaretleri Ekleme
 
 ## giriiş
@@ -117,11 +111,3 @@ Lisansı doğrudan onlardan satın alabilirsiniz [satın alma sayfası](https://
 XLSX, XLS, CSV, PDF ve daha birçok formatla çalışabilir.
 ### Sorun yaşarsam nereden yardım alabilirim?
 Destek bulabilirsiniz [Aspose forumları](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

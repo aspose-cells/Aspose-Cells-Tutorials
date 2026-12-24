@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des sous-totaux dans Excel avec Aspose.Cells pour Java : guide complet
 
 Créer des sous-totaux dans un classeur Excel est essentiel pour synthétiser efficacement de grands ensembles de données. Grâce à la puissante bibliothèque Aspose.Cells pour Java, vous pouvez automatiser ce processus par programmation. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour créer des sous-totaux dans vos applications Java.
@@ -154,11 +147,3 @@ R : Oui, il prend en charge une large gamme de formats Excel, notamment XLS et X
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez désormais bien équipé pour intégrer les fonctionnalités de sous-total à vos applications Java avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

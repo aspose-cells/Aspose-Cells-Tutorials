@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografando arquivos ODS no .NET
 
 ## Introdução
@@ -114,11 +108,3 @@ Com certeza! Você pode configurar um script que criptografe arquivos automatica
 Sim, o uso comercial requer uma licença, mas você pode explorar as opções de teste gratuito disponíveis.
 ### Onde posso encontrar mais sobre os recursos do Aspose.Cells?
 Você pode conferir a extensa [documentação](https://reference.aspose.com/cells/net/) para mais informações sobre recursos e funcionalidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

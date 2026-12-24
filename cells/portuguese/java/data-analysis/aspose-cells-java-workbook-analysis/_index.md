@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a análise de planilhas e pastas de trabalho em Java com Aspose.Cells
 
 ## Introdução
@@ -207,11 +200,3 @@ Sim, você pode integrá-lo com serviços de nuvem como AWS S3 ou Azure Blob Sto
 
 **P2: Como lidar com pastas de trabalho grandes de forma eficiente?**
 Considere usar APIs de streaming e dividir o processamento em tarefas menores para gerenciar o uso de memória de forma eficaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

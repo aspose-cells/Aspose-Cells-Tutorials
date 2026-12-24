@@ -31,10 +31,6 @@ title: Menyematkan Font dalam XPS dengan C# – Panduan Pemrograman Lengkap
 url: /id/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyematkan Font dalam XPS dengan C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **menyematkan font dalam XPS** tetapi tidak yakin flag API mana yang harus diaktifkan? Anda bukan satu-satunya—banyak pengembang mengalami hal ini saat mengekspor PDF atau dokumen lain ke format XPS. Kabar baiknya? Dengan beberapa baris C# dan opsi yang tepat, Anda dapat mengunci font tersebut di dalam file XPS dan menjamin rendering yang konsisten di mana saja.
@@ -219,8 +215,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

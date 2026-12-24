@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 自動化：載入工作簿並擷取查詢表結果
 
 ## 介紹
@@ -186,12 +179,3 @@ system.out.println("Result Range Address: " + resultRangeAddress);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells Java 實現自動化的強大功能，並改變您在應用程式中與 Excel 檔案的互動方式。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

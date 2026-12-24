@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přečtěte si efekt záře tvaru v Excelu
 
 ## Zavedení
@@ -91,11 +85,3 @@ Podrobnější dokumentaci naleznete na [Referenční stránka Aspose](https://r
 Pomoc můžete vyhledat na fóru podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
 ### Existuje způsob, jak získat dočasnou licenci pro Aspose.Cells?  
 Ano! Můžete získat dočasný řidičský průkaz [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

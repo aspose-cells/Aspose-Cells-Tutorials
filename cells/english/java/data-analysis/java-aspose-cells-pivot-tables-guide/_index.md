@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Pivot Tables in Java with Aspose.Cells
 
 ## Introduction
@@ -223,11 +216,3 @@ A: Load only necessary worksheets or use streaming APIs for processing large dat
 
 **Q: What are some common pitfalls when configuring pivot tables in Java using Aspose.Cells?
 A:** Ensure correct indices and positions are set to avoid calculation errors. Always test your configurations with sample data before applying them to production workbooks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

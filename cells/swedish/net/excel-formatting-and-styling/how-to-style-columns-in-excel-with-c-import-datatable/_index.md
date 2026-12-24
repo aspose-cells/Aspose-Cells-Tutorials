@@ -24,10 +24,6 @@ title: Hur man formaterar kolumner i Excel med C# – Importera DataTable
 url: /sv/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man formaterar kolumner i Excel med C# – Importera DataTable
 
 Har du någonsin undrat **hur man formaterar kolumner** i ett Excel‑blad medan du hämtar data direkt från en `DataTable`? Du är inte ensam. Många utvecklare stöter på problem när de behöver ett snabbt färginslag—kanske rött för den första kolumnen, blått för den andra—utan att manuellt justera varje cell efter importen.  
@@ -260,8 +256,3 @@ Metoden skalar: lägg till fler `Style`‑objekt för ytterligare kolumner, just
 - Använd **villkorsstyrd formatering** för att dynamiskt markera värden (kopplat till “color second column excel”).  
 - Exportera flera kalkylblad från en enda `DataTable`‑uppsättning (perfekt för månatliga instrumentpaneler).  
 - Kombinera detta med **CSV → DataTable**‑konvertering för att bygga ett slut‑till‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

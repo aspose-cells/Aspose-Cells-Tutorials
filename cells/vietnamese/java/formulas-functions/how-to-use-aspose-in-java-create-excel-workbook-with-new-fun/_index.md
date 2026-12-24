@@ -34,10 +34,6 @@ title: Cách sử dụng Aspose trong Java – tạo workbook Excel với các h
 url: /vi/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose trong Java – tạo workbook Excel với các hàm mới
 
 Nếu bạn cần **how to use Aspose** cho Java để tạo tệp Excel, hướng dẫn này sẽ trình bày quy trình đầy đủ. Bạn sẽ học cách **create Excel workbook Java** code chèn các hàm Excel mới nhất, bao gồm **use lambda function java** trong công thức `REDUCE` và **calculate cot function**.
@@ -226,8 +222,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

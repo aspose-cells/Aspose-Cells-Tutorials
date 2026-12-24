@@ -67,10 +67,6 @@ title: Jak uložit PDF z Excelového sešitu pomocí Aspose.Cells
 url: /cs/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PDF z sešitu Excel pomocí Aspose.Cells
 
 Pokud potřebujete **jak uložit PDF** ze sešitu Excel, tento průvodce vám ukáže připravený pracovní postup pomocí Aspose.Cells pro .NET. Naučíte se, jak dynamicky rozšířit oblast, zachovat Unicode selektory variant písma při ukládání, importovat Markdown dokument přímo do listu a použít logiku Smart Marker s podmíněnými výrazy.
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Uložit sešit Excel jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Jak exportovat PDF z Excelu – Kompletní průvodce ukládáním sešitu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

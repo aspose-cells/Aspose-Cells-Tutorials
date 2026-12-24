@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bezpieczeństwo i ochrona programu Excel w Aspose.Cells dla platformy .NET
 
 Zabezpieczenie poufnych danych arkusza kalkulacyjnego jest krytycznym wymogiem dla wielu aplikacji biznesowych. Aspose.Cells for .NET zapewnia solidne możliwości implementacji różnych środków bezpieczeństwa, które chronią dokumenty Excela przed nieautoryzowanym dostępem i modyfikacjami. Te samouczki pokazują, jak programowo stosować kompleksowe rozwiązania bezpieczeństwa, które chronią zawartość arkusza kalkulacyjnego, jednocześnie zapewniając odpowiedni dostęp dla autoryzowanych użytkowników.
@@ -19,7 +12,6 @@ Zabezpieczenie poufnych danych arkusza kalkulacyjnego jest krytycznym wymogiem d
 Poznasz techniki szyfrowania skoroszytów za pomocą silnych haseł, stosowania podpisów cyfrowych do uwierzytelniania i weryfikacji integralności, wdrażania ochrony arkusza kalkulacyjnego w celu zapobiegania zmianom strukturalnym, blokowania określonych komórek, a jednocześnie zezwalania na edycję innych, zabezpieczania projektów VBA przed manipulacją i zarządzania uprawnieniami do dokumentów. Te funkcje bezpieczeństwa umożliwiają aplikacjom spełnianie wymagań zgodności, ochronę własności intelektualnej i zachowanie poufności danych podczas udostępniania dokumentów Excel.
 
 Niezależnie od tego, czy chcesz zabezpieczyć arkusze kalkulacyjne dotyczące finansów, chronić szablony raportów, wdrożyć kontrolę dostępu opartą na rolach czy zapewnić autentyczność dokumentów, te samouczki dostarczają praktycznych wskazówek dotyczących skutecznego wdrażania środków bezpieczeństwa programu Excel w aplikacjach .NET.
-
 
 ## Samouczki dotyczące bezpieczeństwa i ochrony
 
@@ -130,13 +122,3 @@ Samouczek dotyczący kodu dla Aspose.Cells Net
 
 ### [Weryfikuj i chroń hasła arkuszy kalkulacyjnych za pomocą Aspose.Cells dla .NET](./verify-password-protection-aspose-cells-net)
 Dowiedz się, jak zweryfikować ochronę hasłem arkuszy kalkulacyjnych programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i rozwiązywanie problemów.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

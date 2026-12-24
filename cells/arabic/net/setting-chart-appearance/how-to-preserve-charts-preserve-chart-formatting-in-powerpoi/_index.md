@@ -52,10 +52,6 @@ title: كيفية الحفاظ على المخططات – الحفاظ على �
 url: /ar/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحفاظ على المخططات – الحفاظ على تنسيق المخطط في PowerPoint C#
 
 هل تساءلت يومًا **how to preserve charts** عندما تحتاج إلى تصدير أو تعديل ملف PowerPoint برمجيًا؟ ربما جربت حفظًا سريعًا وتحول المخطط إلى صورة ثابتة، مما كسر القدرة على التحرير التي كنت تعتمد عليها.  
@@ -200,8 +196,3 @@ namespace PreserveChartsDemo
 - [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [كيفية إنشاء مخططات في Excel باستخدام Aspose.Cells for .NET: دليل المطور](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

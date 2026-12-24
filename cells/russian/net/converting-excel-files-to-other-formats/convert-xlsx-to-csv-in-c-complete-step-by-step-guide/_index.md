@@ -31,10 +31,6 @@ title: Конвертировать XLSX в CSV в C# — Полное пош�
 url: /ru/net/converting-excel-files-to-other-formats/convert-xlsx-to-csv-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация XLSX в CSV на C# – Полное пошаговое руководство
 
 Вы когда‑нибудь задумывались, как **convert XLSX to CSV in C#** без того, чтобы тратить часы на возню с COM‑interop? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно экспортировать данные из книги Excel в обычный CSV‑файл для дальнейшей обработки, а обычный подход с автоматизацией Office кажется тяжёлым.  
@@ -207,8 +203,3 @@ largeWb.Save(@"C:\Big\huge.csv", SaveFormat.Csv);
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

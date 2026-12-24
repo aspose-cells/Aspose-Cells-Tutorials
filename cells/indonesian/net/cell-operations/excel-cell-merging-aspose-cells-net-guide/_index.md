@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menggabungkan Sel Excel dengan Aspose.Cells .NET: Panduan Pengembang
 
 Excel merupakan alat yang sangat penting untuk manajemen dan analisis data. Penggabungan sel dapat meningkatkan penyajian data, membuatnya lebih mudah dibaca dan terorganisasi. Panduan ini memandu Anda menggabungkan sel dalam lembar kerja Excel menggunakan Aspose.Cells for .NET, pustaka canggih yang menyederhanakan pekerjaan dengan spreadsheet secara terprogram.
@@ -163,11 +156,3 @@ A: Aspose.Cells mendukung berbagai format termasuk XLSX, CSV, HTML, PDF, dll. Li
 - **Támogatási fórum**: Bergabunglah dalam diskusi dan dapatkan bantuan mengenai [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Siap untuk mencobanya? Unduh Aspose.Cells hari ini dan mulailah menyempurnakan berkas Excel Anda secara terprogram!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

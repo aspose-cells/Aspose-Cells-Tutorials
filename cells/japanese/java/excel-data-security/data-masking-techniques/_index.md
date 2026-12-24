@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データマスキング技術
-
 
 ## 導入
 
@@ -131,11 +124,3 @@ Aspose.Cells は主に Java を対象としていますが、Aspose は .NET、C
 ### データ マスキングのベスト プラクティスについて詳しく知るにはどうすればよいですか?
 
 データ マスキングとデータ セキュリティのベスト プラクティスを検討するには、業界固有のガイドラインを参照し、データ セキュリティの専門家に相談することを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Docker 拉取最新镜像并运行容器并映射端口
 url: /zh/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker 拉取最新镜像并运行容器并映射端口
 
 有没有想过如何 **docker pull latest image** 并立即在机器上拥有一个监听的服务？你并不孤单——很多开发者在第一次启动容器时都会遇到这个难题。好消息是？只要掌握了确切的命令，这简直小菜一碟。
@@ -186,8 +182,3 @@ fi
 - [如何在 Aspose.Cells for .NET 的图表中添加图片：一步步指南](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Java 中的 Excel 转图片转换：使用 Aspose.Cells 的一步步指南](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图片：一步步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط تنسيق حقل الصفحة برمجيًا في .NET
 
 ## مقدمة
@@ -116,11 +110,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 يمكنك الوصول إلى الدعم والمنتديات التفصيلية على [دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني الحصول على رخصة مؤقتة؟
 يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

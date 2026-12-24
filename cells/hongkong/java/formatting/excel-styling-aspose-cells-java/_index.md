@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 樣式
 
 ## 介紹
@@ -216,11 +209,3 @@ workbook.save("StyledExcelFile_out.xls");
 ## 資源
 
 - **文件:** 探索完整 [Aspose.Cells 文檔](https://docs.aspose.com/cells/java/) 獲得更多進階功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

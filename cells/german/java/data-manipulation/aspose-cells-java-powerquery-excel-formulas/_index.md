@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zugriff auf und Verarbeitung von Excel PowerQuery-Formeln mit Aspose.Cells Java
 
 Im Bereich Datenmanagement und -analyse ist das Extrahieren von Erkenntnissen aus Excel-Arbeitsmappen entscheidend. Angesichts zunehmender Komplexität der Datenquellen haben Fachleute oft Schwierigkeiten mit eingebetteten PowerQuery-Formeln in Excel-Dateien. Dieses Tutorial führt Sie durch den Zugriff auf und die Verarbeitung dieser Formeln mit Aspose.Cells für Java, einer leistungsstarken Bibliothek zur Vereinfachung solcher Aufgaben.
@@ -170,11 +163,3 @@ Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Communi
 - **Dokumentation**: Erfahren Sie mehr über die Funktionen von Aspose.Cells unter [Referenz.aspose.com](https://reference.aspose.com/cells/java/).
 - **Herunterladen**: Holen Sie sich die neueste Version von Aspose.Cells von [releases.aspose.com](https://releases.aspose.com/cells/java/).
 - **Kaufen**: Kaufen Sie eine Lizenz oder fordern Sie eine Testversion an unter [purchase.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

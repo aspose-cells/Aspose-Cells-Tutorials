@@ -22,10 +22,6 @@ title: إنشاء مجموعة علامات ذكية – دليل C# الكام�
 url: /ar/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مجموعة علامات ذكية – دليل C# الكامل
 
 هل احتجت يومًا إلى **إنشاء مجموعة علامات ذكية** في جدول بيانات لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون نفس المشكلة عندما يستخدمون ميزة SmartMarkers في Aspose.Cells للمرة الأولى. الخبر السار؟ الأمر بسيط جدًا بمجرد أن ترى النمط، وسأرشدك خلاله خطوة بخطوة.
@@ -230,8 +226,3 @@ Workbook saved as Result.xlsx
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، أو مشاركة كيف استفدت من العلامات الذكية في مشاريعك. Happy coding!  
 
 ![مخطط يوضح كيفية إنشاء مجموعة علامات ذكية في Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "مخطط إنشاء مجموعة علامات ذكية")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Simpan Excel sebagai HTML – Panduan Lengkap dengan Contoh Kode
 url: /id/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai HTML – Panduan Lengkap dengan Contoh Kode
 
 Pernah bertanya-tanya **bagaimana cara menyimpan Excel sebagai HTML** tanpa kehilangan format? Mungkin Anda pernah mencoba menyalin‑tempel dari Excel ke halaman web dan berakhir dengan kekacauan tabel yang rusak. Kabar baik? Dengan beberapa baris C# Anda dapat mengekspor workbook *.xlsx* langsung ke HTML bersih, mempertahankan baris beku, gaya, dan formula tetap.
@@ -290,8 +286,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekspor Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Cara Mengekspor Gaya Border Serupa dari Excel ke HTML menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

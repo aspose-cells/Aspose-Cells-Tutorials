@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как эффективно загружать файлы Excel без диаграмм с помощью Aspose.Cells для Java
 
 ## Введение
@@ -155,12 +148,3 @@ workbook.save(outDir + "LoadSourceExcelFile_out.pdf");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Воспользуйтесь возможностями Aspose.Cells для Java, чтобы оптимизировать задачи обработки файлов Excel уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

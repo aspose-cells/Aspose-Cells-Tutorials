@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính toán công thức một lần theo chương trình trong Excel
 
 ## Giới thiệu
@@ -97,11 +91,3 @@ Có, bạn có thể tính toán các công thức cụ thể bằng cách nhắ
 Aspose.Cells hỗ trợ nhiều định dạng tệp, bao gồm XLS, XLSX, CSV và nhiều định dạng khác.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi và nhận câu trả lời từ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

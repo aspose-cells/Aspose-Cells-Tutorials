@@ -57,10 +57,6 @@ title: C#でピボットテーブルを画像としてエクスポートする �
 url: /ja/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットテーブルを画像としてエクスポート – 完全ガイド
 
 Excel ブックからスクリーンショットを撮らずに **export pivot table as image** を直接行う方法を考えたことはありませんか？ あなただけではありません。多くのレポートシナリオ—たとえば自動化されたダッシュボードやメール添付—では、ピボットテーブルの鮮明な画像を持つ方が、生の `.xlsx` ファイルよりもはるかに便利です。  
@@ -259,8 +255,3 @@ class ExportPivotImage
 - [Aspose.Cells for .NET を使用して Excel でピボットテーブルを作成する](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Aspose.Cells for .NET を使用してピボットテーブルのソースデータを変更する方法 | データ分析ガイド](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Aspose.Cells を使用した .NET のピボットテーブル書式設定マスター](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

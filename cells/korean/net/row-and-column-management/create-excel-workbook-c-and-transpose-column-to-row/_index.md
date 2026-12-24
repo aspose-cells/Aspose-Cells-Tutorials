@@ -34,10 +34,6 @@ title: C#로 Excel 워크북 만들기 및 열을 행으로 전환
 url: /ko/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 워크북 생성 및 열을 행으로 전환
 
 If you need to **create excel workbook c#** and instantly turn a vertical list into a horizontal row, this tutorial shows you exactly how. You’ll see a complete, ready‑to‑run example that uses Aspose.Cells, forces the formula to calculate, and leaves the workbook set to auto‑calculate future changes.
@@ -231,8 +227,3 @@ namespace ExcelTransposeDemo
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Mastering Row and Column Styling in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

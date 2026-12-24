@@ -56,10 +56,6 @@ title: Como incorporar fontes na conversão de Excel para SVG
 url: /pt/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar fontes na conversão de Excel para SVG
 
 Já se perguntou **como incorporar fontes** ao transformar uma pasta de trabalho do Excel em uma imagem SVG? Você não está sozinho—desenvolvedores frequentemente se deparam com o problema de o SVG resultante perder a formatação original da fonte ou descartar seletores de variação. A boa notícia é que, com algumas linhas de código, você pode preservar cada glifo exatamente como aparece na planilha.
@@ -174,8 +170,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Convert Excel to SVG Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

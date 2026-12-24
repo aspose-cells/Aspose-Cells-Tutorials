@@ -25,10 +25,6 @@ title: Buat Buku Kerja Excel Baru – Salin & Gandakan Tabel Pivot
 url: /id/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel Baru – Salin & Gandakan Tabel Pivot
 
 Pernah membutuhkan **create new Excel workbook** yang membawa tabel pivot kompleks dari file yang ada? Anda bukan satu-satunya—banyak pengembang mengalami kendala ini saat mengotomatiskan pipeline pelaporan. Kabar baiknya, dengan beberapa baris C# dan perpustakaan Aspose.Cells Anda dapat **how to copy pivot** dengan cepat, **duplicate pivot table**, dan **save workbook as new** tanpa membuka Excel secara manual.
@@ -200,8 +196,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 * Mengekspor workbook ke PDF atau CSV untuk sistem hilir.
 
 Cobalah, sesuaikan rentangnya, dan biarkan otomatisasi mengurangi pekerjaan berat dalam alur kerja pelaporan Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

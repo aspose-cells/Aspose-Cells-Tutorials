@@ -41,10 +41,6 @@ title: Получить дату и время из ячейки в Java Excel�
 url: /ru/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить datetime из ячейки в Java Excel – Полное руководство
 
 Когда‑нибудь вам нужно было **get datetime from cell**, но значение выглядит как строка японской эры? Вы не одиноки. Во многих устаревших таблицах даты хранятся как «Reiwa 3/04/01», и извлечение корректного `java.time.LocalDateTime` из этого может ощущаться как расшифровка секретного сообщения.  
@@ -270,8 +266,3 @@ settings.setUseJapaneseEraCalendar(false);
 - [Освойте систему дат 1904 в Excel с помощью Aspose.Cells Java для эффективных операций с ячейками](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Как реализовать рекурсивные вычисления ячеек в Aspose.Cells Java для расширенной автоматизации Excel](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
 - [Как преобразовать имена ячеек Excel в индексы с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

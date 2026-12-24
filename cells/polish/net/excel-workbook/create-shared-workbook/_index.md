@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz współdzielony skoroszyt
 
 ## Wstęp
@@ -125,11 +119,3 @@ Wsparcie i zadawanie pytań można znaleźć na stronie [Forum wsparcia Aspose.C
 
 ### Jak zacząć korzystać z Aspose.Cells?
 Zacznij od pobrania biblioteki ze strony [Pobieranie Aspose.Cells](https://releases.aspose.com/cells/net/) i postępuj zgodnie z instrukcjami instalacji zawartymi w tym przewodniku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

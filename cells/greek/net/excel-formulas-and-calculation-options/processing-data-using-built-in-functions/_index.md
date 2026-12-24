@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία δεδομένων χρησιμοποιώντας ενσωματωμένες συναρτήσεις στο Excel
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 Όχι, το Aspose.Cells λειτουργεί ανεξάρτητα από το Microsoft Excel.
 ### Πώς μπορώ να υποστηρίξω ένα ερώτημα σχετικά με το Aspose.Cells;
 Μπορείτε να δημοσιεύσετε τις ερωτήσεις σας στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

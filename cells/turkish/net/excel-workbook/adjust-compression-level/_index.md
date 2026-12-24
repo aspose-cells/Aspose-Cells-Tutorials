@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sıkıştırma Seviyesini Ayarla
 
 ## giriiş
@@ -155,11 +149,3 @@ Aspose.Cells, Seviye 1'den (en az sıkıştırma) Seviye 9'a (maksimum sıkışt
 
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek alabilir ve sorularınızı sorabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

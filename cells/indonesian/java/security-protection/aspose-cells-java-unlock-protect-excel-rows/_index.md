@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka Kunci dan Melindungi Baris Lembar Kerja di Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -180,11 +173,3 @@ A5: Uji coba gratis memungkinkan akses penuh tetapi menambahkan tanda air. Minta
 - **Letöltés**: Versi terbaru dari [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/).
 - **Vásárlás**: Beli lisensi langsung melalui [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy) untuk akses tanpa gangguan.
 - **Támogatás**Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) bármilyen kérdés esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

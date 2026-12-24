@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren dynamischer Excel-Formeln und ComboBoxen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -173,12 +166,3 @@ Sie haben gelernt, wie Sie benannte Bereiche erstellen, mit diesen Bereichen ver
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Leitfaden erstellen Sie mühelos dynamische und interaktive Excel-Berichte. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

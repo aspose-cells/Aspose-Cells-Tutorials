@@ -47,10 +47,6 @@ title: Jak wyeksportować zakres Excela jako obraz przy użyciu C# i Aspose.Cell
 url: /pl/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować zakres Excela jako obraz przy użyciu C# i Aspose.Cells
 
 Jeśli potrzebujesz **export excel range as image** w aplikacji .NET, ten przewodnik pokazuje kompletną, gotową do uruchomienia rozwiązanie. Niezależnie od tego, czy publikujesz pulpit nawigacyjny, osadzasz tabelę przestawną na stronie internetowej, czy generujesz miniaturkę raportu, możesz przekształcić dowolny obszar arkusza w PNG (lub JPEG) przy użyciu kilku linii kodu C#.
@@ -268,8 +264,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksportowanie komórek Excel do obrazu przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Eksportowanie skoroszytu Excel jako obrazu przy użyciu Aspose.Cells dla Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

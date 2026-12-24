@@ -57,10 +57,6 @@ title: Aspose.Cells를 사용하여 Java에서 Excel 워크북 새로 고침하�
 url: /ko/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Cells를 사용한 Excel 워크북 새로 고침 방법
 
 프로그램matically **Excel 파일을 새로 고치는 방법**이 필요하다면, 이 가이드는 Java와 Aspose.Cells를 사용하여 정확히 수행하는 방법을 보여줍니다. 튜토리얼을 마치면 Excel 워크북을 로드하고, 전체 수식 재계산을 트리거한 뒤, 새로 고친 결과를 저장하는 과정을 몇 단계만에 이해하게 됩니다.
@@ -221,8 +217,3 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 - [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

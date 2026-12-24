@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definindo dados de categoria
 
 ## Introdução
@@ -190,11 +184,3 @@ Você pode adicionar gráficos criando um novo objeto de gráfico e vinculando-o
 
 ### Onde posso encontrar mais exemplos de uso do Aspose.Cells?
 Você pode explorar mais exemplos e documentação detalhada em [Página de documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

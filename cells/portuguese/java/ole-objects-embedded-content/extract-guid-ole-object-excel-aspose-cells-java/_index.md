@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como extrair um GUID de um objeto OLE no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -192,12 +185,3 @@ A5: Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para a
 - **Comprar**: [Página de compra da Aspose](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Downloads de teste grátis do Aspose](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

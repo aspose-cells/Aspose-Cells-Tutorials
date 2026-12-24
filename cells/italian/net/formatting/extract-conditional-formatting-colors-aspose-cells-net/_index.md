@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre i colori di formattazione condizionale con Aspose.Cells per .NET
 
 ## Introduzione
@@ -186,12 +179,3 @@ Hai imparato come estrarre i colori di formattazione condizionale utilizzando As
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Scopri di più e inizia subito a implementare Aspose.Cells nei tuoi progetti!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

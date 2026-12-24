@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells.NET 工作簿中的自定义属性
 
 在当今数据驱动的世界中，自定义和高效管理 Excel 工作簿的能力对于企业和开发人员都至关重要。无论您是想增强数据组织，还是在电子表格中添加特定元数据，掌握使用 Aspose.Cells 在 .NET 工作簿中自定义属性都能带来显著的改变。在本教程中，我们将指导您使用 Aspose.Cells for .NET 向 Excel 工作簿添加简单和日期时间自定义属性。
@@ -186,11 +179,3 @@ workbook.Save(outputPath);
 - **支持**： [加入 Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 欢迎随意探索这些资源，了解更多高级主题和社区支持。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

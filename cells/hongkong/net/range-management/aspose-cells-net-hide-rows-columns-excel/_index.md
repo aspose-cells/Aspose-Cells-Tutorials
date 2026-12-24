@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 隱藏 Excel 中的行和列
 
 歡迎閱讀本綜合指南，了解如何使用 Aspose.Cells for .NET 管理 Excel 工作表中行和列的可見性。如果您需要精確控制電子表格的顯示，本教學非常適合您。我們將示範如何使用 Aspose.Cells 有效地操作 Excel 檔案。
@@ -172,11 +165,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakázání odhalených komentářů nižší úrovně při ukládání do HTML
 
 ## Zavedení
@@ -87,11 +81,3 @@ O dočasnou licenci si můžete snadno požádat na adrese [Webové stránky Asp
 Ne, zakázání odhalených komentářů nižší úrovně neovlivní vizuální vzhled HTML výstupu. Pouze zabrání zobrazení dodatečných informací určených pro starší prohlížeče.
 ### Mohu sešit uložit i v jiných formátech než HTML?
 Ano, Aspose.Cells podporuje různé výstupní formáty, jako například PDF, CSV a TXT. Další možnosti si můžete prohlédnout v [dokumentace](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

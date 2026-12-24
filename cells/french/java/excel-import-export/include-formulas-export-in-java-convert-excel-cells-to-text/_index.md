@@ -66,10 +66,6 @@ title: Inclure l'exportation des formules en Java – Convertir les cellules Exc
 url: /fr/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inclure l'exportation des formules en Java – Convertir les cellules Excel en texte
 
 Vous avez déjà eu besoin d'**inclure l'exportation des formules** lors de l'extraction de données d'un classeur Excel ? Peut-être construisez‑vous un service de reporting qui doit préserver les formules originales tout en fournissant un bloc de texte propre. Dans ce cas, vous êtes au bon endroit. Ce guide vous montre comment convertir les cellules Excel en texte brut—*y compris* les formules intégrées—en utilisant Aspose.Cells for Java.
@@ -278,8 +274,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Comment convertir Excel en PDF en Java avec Aspose.Cells&#58; Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Exporter un classeur Excel en image avec Aspose.Cells for Java&#58; Guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

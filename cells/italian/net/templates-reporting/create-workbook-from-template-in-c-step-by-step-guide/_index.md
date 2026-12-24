@@ -24,10 +24,6 @@ title: Crea una cartella di lavoro da modello in C# – Guida passo passo
 url: /it/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro da modello in C# – Guida completa di programmazione
 
 Hai mai dovuto **creare una cartella di lavoro da modello** ma non sapevi da dove cominciare? Forse hai un foglio di calcolo vuoto, una fattura pre‑formattata o un dump di dati che vuoi riutilizzare più e più volte. In questo tutorial vedremo esattamente come generare un nuovo file Excel da un modello esistente, copiare un intervallo in stile Excel, salvare il risultato come file XLSX e persino esportarlo in PDF — tutto con Aspose.Cells in C#.
@@ -195,8 +191,3 @@ Prossimi passi consigliati:
 - **Streaming di cartelle di lavoro grandi** per evitare un consumo eccessivo di memoria (`Workbook.LoadOptions` con `MemoryOptimization`)
 
 Sperimenta con queste idee e condividi con la community come funziona per te. Buon coding, e che i tuoi fogli di calcolo rimangano sempre ordinati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Biçimlendirme Yöntemleri ve Seçenekleri
 
 ## giriiş 
@@ -26,11 +20,3 @@ Excel biçimlendirmede ustalaşmak, araçların nerede olduğunu bilmekten daha 
 ## Excel Biçimlendirme Yöntemleri ve Seçenekleri Eğitimleri
 ### [Excel'de Kopyalama Yöntemini Programlı Olarak Kullanma](./using-copy-method/)
 Excel dosyalarını etkili bir şekilde düzenlemek için Aspose.Cells for .NET'te kopyalama yönteminin nasıl kullanılacağını öğrenin. Adım adım kılavuz dahildir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Skapa och hantera formler med Aspose.Cells .NET
 
 ## Introduktion
@@ -203,11 +196,3 @@ Redo att omsätta dina nya kunskaper i praktiken? Försök att implementera en l
 - **Stöd:** Behöver du hjälp? Kolla in [Aspose Supportforum](https://forum.aspose.com/c/cells/9). 
 
 Ge dig ut på din automatiseringsresa inom Excel idag med Aspose.Cells och omvandla hur du hanterar data effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

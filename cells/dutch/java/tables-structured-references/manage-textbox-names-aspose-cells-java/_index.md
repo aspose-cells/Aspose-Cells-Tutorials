@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer en benoem tekstvakken in Excel met Aspose.Cells voor Java
 
 Effectief beheer van tekstvakken in uw Excel-werkmappen kan de gegevenspresentatie stroomlijnen en de gebruikersinteractie verbeteren. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor Java voor het beheren en benoemen van tekstvakken, een krachtige tool voor het automatiseren van Excel-bestandsbewerking.
@@ -193,11 +186,3 @@ Overweeg als volgende stap om andere functies van Aspose.Cells te verkennen of z
 
 **5. Hoe los ik runtime-fouten op die verband houden met ontbrekende afhankelijkheden?**
    - Controleer de buildconfiguratie van uw project (Maven/Gradle) nogmaals om er zeker van te zijn dat alle noodzakelijke Aspose.Cells-afhankelijkheden correct zijn opgenomen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

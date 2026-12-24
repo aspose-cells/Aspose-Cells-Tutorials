@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behåll avgränsare för tomma rader i Excel
 
 ## Introduktion
@@ -83,11 +77,3 @@ Aspose.Cells stöder olika format, inklusive CSV, XLSX, PDF och mer.
 Du kan hänvisa till den omfattande [dokumentation](https://reference.aspose.com/cells/net/) och ett stödforum för samhället [här](https://forum.aspose.com/c/cells/9).
 ### Hur får jag en tillfällig licens för Aspose.Cells?
 Du kan få en tillfällig licens för utvärderingsändamål [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter une plage nommée avec une portée de classeur à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -149,11 +142,3 @@ A4 : Utilisez des outils de gestion des dépendances comme Maven ou Gradle comm
 A5 : Assurez-vous que les noms de plage sont uniques et valides dans l’ensemble du classeur pour éviter les conflits.
 
 Pour plus d'informations, explorez les ressources disponibles sur [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/) et envisagez d'obtenir une licence temporaire pour un accès complet aux fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Cara Mengekspor PDF dari Excel – Panduan Lengkap untuk Menyimpan Workbo
 url: /id/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor PDF dari Excel – Panduan Lengkap untuk Menyimpan Workbook sebagai PDF
 
 Pernah bertanya-tanya **cara mengekspor PDF** langsung dari sebuah workbook Excel tanpa harus menggunakan alat online pihak ketiga? Anda tidak sendirian. Dalam banyak aplikasi korporat Anda perlu mengubah spreadsheet menjadi PDF yang tampak profesional secara langsung, dan melakukannya secara programatik menghemat banyak usaha manual.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditu
 - [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Cara Mengoptimalkan Ukuran File Excel ke PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

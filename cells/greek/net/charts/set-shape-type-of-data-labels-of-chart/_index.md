@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση σχήματος ετικέτας δεδομένων γραφήματος στο Excel χρησιμοποιώντας το Aspose.Cells
 Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να τροποποιήσετε τον τύπο σχήματος των ετικετών δεδομένων σε ένα γράφημα Excel χρησιμοποιώντας το Aspose.Cells για .NET. Οι ετικέτες δεδομένων στα γραφήματα βοηθούν στην καλύτερη οπτικοποίηση και η αλλαγή του σχήματός τους μπορεί να βελτιώσει την αναγνωσιμότητα. Αυτό το παράδειγμα δείχνει πώς να αποκτήσετε πρόσβαση σε ένα υπάρχον γράφημα Excel, να ανακτήσετε τις ετικέτες δεδομένων σειράς και να αλλάξετε τον τύπο σχήματός τους σε Οβάλ Φυσαλίδα Ομιλίας (Επεξήγηση Έλλειψης Σφηνοειδούς). Με λίγες γραμμές κώδικα C#, μπορείτε να βελτιώσετε αποτελεσματικά την οπτική ελκυστικότητα των γραφημάτων Excel σας.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης:  
 
 Για να χρησιμοποιήσετε το Aspose.Cells για .NET στο έργο σας, ακολουθήστε τα εξής βήματα:  
@@ -51,11 +40,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

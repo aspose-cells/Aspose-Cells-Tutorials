@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-szűrés automatizálása az Aspose.Cells segítségével Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -154,11 +147,3 @@ Elsajátítottad az Excel szűrési feladatok automatizálását az Aspose.Cells
 - **Letöltés**: Szerezd meg a legújabb kiadást innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás és próba**Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) engedélyekért és [Ingyenes próbaverziók](https://releases.aspose.com/cells/java/) hogy elkezdhessük.
 - **Támogatás**Csatlakozz a közösségi fórumhoz a következő címen: [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

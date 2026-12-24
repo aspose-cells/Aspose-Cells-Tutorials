@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni betűtípusok használata Excel szövegdobozokban az Aspose.Cells for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -183,12 +176,3 @@ További vizsgálathoz és hibaelhárításhoz:
 - **Támogatási fórum**: Lépjen kapcsolatba a közösséggel a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az oktatóanyag hasznosnak bizonyult, és lehetővé tette az Aspose.Cells hatékony használatát a projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일을 HTML로 변환하는 방법: 오버레이된 콘텐츠 숨기기
 
 오늘날 데이터 중심 세상에서 복잡한 Excel 파일을 HTML과 같은 웹 친화적인 형식으로 변환하는 것은 필수적입니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 파일을 로드하고 HTML로 저장하는 동시에 특정 요소를 숨겨 오버레이된 콘텐츠를 관리하는 방법을 중점적으로 다룹니다. `HtmlSaveOptions` 이 기능을 구현하려면 변환된 파일이 시각적으로 매력적이고 기능적이어야 합니다.
@@ -140,11 +133,3 @@ A: 네, 무료 평가판을 다운로드할 수 있습니다. [Aspose의 릴리�
 - **무료 체험:** [Aspose Cells 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

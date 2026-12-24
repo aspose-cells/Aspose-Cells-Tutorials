@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでURLにリンクを追加する
 
 ## 導入
@@ -107,11 +101,3 @@ Aspose.Cells は、Excel ファイルの作成、操作、変換のための強�
 もちろんです！Aspose.Cells ライブラリを使用して、セルの書式設定プロパティを設定し、フォント、色、スタイルを変更できます。
 ### Aspose.Cells にはコミュニティ サポートがありますか?  
 はい！彼らの [サポートフォーラム](https://forum.aspose.com/c/cells/9) ヘルプとコミュニティのアドバイスについては、こちらをクリックしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

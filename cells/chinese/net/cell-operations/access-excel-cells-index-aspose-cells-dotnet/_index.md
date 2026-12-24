@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 通过索引访问 Excel 单元格
 
 欢迎阅读本指南，了解如何使用 Aspose.Cells for .NET 通过行和列索引访问 Excel 单元格。如果您希望以编程方式操作或提取 Excel 文件的数据，本教程将为您提供必要的工具和技巧。
@@ -131,11 +124,3 @@ Console.WriteLine("Cell Name: " + cell.Name + " Value: " + cell.StringValue);
 - **支持论坛：** 如有任何疑问，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 
 立即踏上 Aspose.Cells for .NET 之旅，彻底改变您在应用程序中处理 Excel 文件的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

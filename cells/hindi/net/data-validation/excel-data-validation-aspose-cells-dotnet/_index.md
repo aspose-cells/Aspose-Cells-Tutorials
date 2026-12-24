@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में डेटा सत्यापन
 
 ## परिचय
@@ -239,11 +232,3 @@ workbook.Save(outputDir + "/output.out.xlsx");
 
 2. **क्या डेटा परिवर्तनों के आधार पर सत्यापन को गतिशील रूप से लागू किया जा सकता है?**
    हां, गतिशील डेटा परिवर्तन प्रबंधन के लिए इवेंट हैंडलर्स का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

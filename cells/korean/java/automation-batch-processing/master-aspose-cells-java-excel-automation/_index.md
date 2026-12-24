@@ -73,10 +73,6 @@ url: /ko/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells와 Java를 사용하여 Excel 파일을 일괄 처리하는 방법
 
 현대 데이터 파이프라인에서 **Excel 파일을 일괄 처리**는 일반적인 요구 사항입니다—월간 보고서를 생성하거나 레거시 워크북을 마이그레이션하거나 수천 개의 스프레드시트에 동일한 VBA 매크로를 적용해야 할 때 말이죠. Aspose.Cells for Java를 사용하면 Microsoft Office를 설치하지 않고도 모든 단계를 자동화할 수 있어, 간단한 콘솔 앱부터 클라우드‑네이티브 마이크로서비스까지 완전한 제어가 가능합니다. 이 튜토리얼에서는 라이브러리 버전을 표시하고, 처음부터 워크북을 생성하고, VBA 매크로와 사용자 폼이 포함된 파일을 로드하고, 워크시트를 복사하고, VBA 프로젝트 요소를 복사하고, VBA 모듈을 전송한 뒤 최종적으로 업데이트된 파일을 저장하는 방법을 보여드립니다. 모든 작업은 Java 8+를 지원하는 모든 OS에서 실행됩니다.
@@ -321,11 +317,3 @@ A: 단일 라이선스로 라이브러리를 사용하는 모든 환경을 커�
 - [여러 Excel 파일 처리 – Aspose.Cells Java로 하이퍼링크 편집](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 자동화 마스터: 완전 가이드](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Aspose.Cells Java로 Excel 워크북 최적화 마스터: 성능 및 VBA 향상](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

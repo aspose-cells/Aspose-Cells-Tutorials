@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中自動建立和轉換圖表
 ## 圖表和圖形
 目前 SEO URL：automate-chart-creation-conversion-aspose-cells-dotnet
@@ -150,11 +143,3 @@ chart.ToImage(outputPath, ImageFormat.Emf);
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 開始使用 Aspose.Cells 簡化 .NET 應用程式中的圖表建立和轉換的旅程。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

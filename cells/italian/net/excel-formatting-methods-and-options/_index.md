@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metodi e opzioni di formattazione di Excel
 
 ## Introduzione 
@@ -26,11 +20,3 @@ Uno degli strumenti più importanti è il metodo Copia, fantastico per duplicare
 ## Tutorial sui metodi e le opzioni di formattazione di Excel
 ### [Utilizzo del metodo Copia a livello di programmazione in Excel](./using-copy-method/)
 Scopri come utilizzare il metodo copy in Aspose.Cells per .NET per manipolare i file Excel in modo efficiente. Guida passo passo inclusa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

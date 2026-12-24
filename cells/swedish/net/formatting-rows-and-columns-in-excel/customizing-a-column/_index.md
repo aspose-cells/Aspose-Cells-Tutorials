@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa en kolumns formatinställningar
 
 ## Introduktion
@@ -127,11 +121,3 @@ Du kan ladda ner den senaste versionen från [här](https://releases.aspose.com/
 Ja, Aspose.Cells för .NET stöder både .NET Framework och .NET Core.
 ### Kan jag prova Aspose.Cells innan jag köper?  
 Ja, du kan få en [gratis provperiod](https://releases.aspose.com/) eller begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Excel에서 유니코드 삽입 및 PDF로 저장하는 방법
 url: /ko/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 유니코드 삽입 및 PDF 저장 방법
 
 Excel 워크시트에 **유니코드 삽입 방법**을 사용해도 텍스트가 깨지지 않을까 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 이모지나 역사적 글리프와 같은 희귀 문자를 저장해야 할 때 종종 난관에 봉착합니다. 좋은 소식은 몇 줄의 C# 코드만으로 **유니코드 삽입 방법**과 **Excel을 PDF로 저장**을 한 번에 깔끔하게 처리할 수 있다는 것입니다.
@@ -215,8 +211,3 @@ A: `PdfSaveOptions` 를 다시 사용하고 `PdfSaveOptions.Password = "yourPass
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

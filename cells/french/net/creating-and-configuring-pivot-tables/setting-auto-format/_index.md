@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du format automatique du tableau croisé dynamique par programmation dans .NET
 
 ## Introduction
@@ -99,11 +93,3 @@ Absolument ! Vous pouvez commencer avec une version d'essai gratuite. [ici](htt
 Assurez-vous que le tableau croisé dynamique est correctement référencé et que le type de formatage automatique existe, sinon il risque de revenir aux paramètres par défaut.
 ### Puis-je automatiser ce processus avec des tâches planifiées ?
 Oui ! En intégrant ce code à une tâche planifiée, vous pouvez automatiser la génération et la mise en forme régulières des rapports.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

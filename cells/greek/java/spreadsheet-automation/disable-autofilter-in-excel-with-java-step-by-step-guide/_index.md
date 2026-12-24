@@ -46,10 +46,6 @@ title: Απενεργοποίηση του Autofilter στο Excel με Java –
 url: /el/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απενεργοποίηση Autofilter στο Excel με Java – Οδηγός Βήμα‑βήμα
 
 Αν χρειάζεστε **απενεργοποίηση autofilter στο Excel** χρησιμοποιώντας Java, βρίσκεστε στο σωστό μέρος. Είτε καθαρίζετε μια αναφορά για διανομή είτε απλώς θέλετε ένα πιο καθαρό UI για τους τελικούς χρήστες, η απενεργοποίηση των πτυσσόμενων λιστών φίλτρου είναι μια μικρή ρύθμιση που κάνει μεγάλη διαφορά. Σε αυτό το tutorial θα δείξουμε επίσης πώς να **load excel workbook java** και **remove autofilter from excel table** χωρίς να σπάσετε κάτι άλλο στο αρχείο.
@@ -240,8 +236,3 @@ table.setShowAutoFilter(true);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

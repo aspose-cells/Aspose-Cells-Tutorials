@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Динамические раскрывающиеся списки в Excel
-
 
 ## Введение в динамические раскрывающиеся списки в Excel
 
@@ -113,11 +106,3 @@ workbook.save("DynamicDropdownExample.xlsx");
 ### Существуют ли ограничения на количество элементов в раскрывающемся списке?
 
 Количество элементов в раскрывающемся списке ограничено максимальным размером листа Excel. Тем не менее, хорошей практикой является сохранение краткости и соответствия контексту списка для улучшения пользовательского опыта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

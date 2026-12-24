@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak załadować skoroszyt ze specyficznym formatem liczb CultureInfo przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -167,11 +160,3 @@ W kolejnych krokach eksperymentuj z różnymi kulturami lub eksploruj dodatkowe 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for .NET już dziś i pewnie staw czoła wyzwaniom związanym z formatowaniem regionalnym!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

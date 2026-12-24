@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 여러 열 복사
 
 ## 소개
@@ -166,12 +159,3 @@ Aspose.Cells가 제공하는 셀 서식 지정이나 복잡한 보고서 자동�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET에 대한 이해를 높이고 애플리케이션을 더욱 강화할 수 있는 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

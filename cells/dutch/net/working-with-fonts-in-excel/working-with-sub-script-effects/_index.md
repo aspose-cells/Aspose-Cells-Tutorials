@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met subscript-effecten in Excel
 
 ## Invoering
@@ -108,11 +102,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor langdurig gebruik moet
 U kunt op de website terecht voor hulp en het stellen van vragen. [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Cells?
 U kunt een tijdelijke vergunning aanvragen via de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

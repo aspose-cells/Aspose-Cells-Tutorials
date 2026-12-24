@@ -22,10 +22,6 @@ title: حفظ Excel كملف HTML مع تجميد الألواح – دليل C#
 url: /ar/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كـ HTML – دليل C# كامل
 
 هل احتجت يومًا إلى **حفظ Excel كـ HTML** لكنك كنت قلقًا من اختفاء الصفوف أو الأعمدة المجمدة؟ لست وحدك. في هذا الدليل سنستعرض **كيفية تصدير Excel إلى HTML** مع الحفاظ على تلك الألواح المجمدة المفيدة، باستخدام مكتبة Aspose.Cells الشهيرة لـ .NET.
@@ -244,8 +240,3 @@ class FullExportDemo
 ```
 
 شغّل البرنامج (`dotnet run`) وستحصل على
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

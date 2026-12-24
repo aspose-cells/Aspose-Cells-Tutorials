@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में पिवट टेबल के लिए स्लाइसर बनाएं
 
 ## परिचय
@@ -107,11 +101,3 @@ Aspose.Cells एक सशुल्क लाइब्रेरी है, ल�
 आप जाँच कर सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) अधिक जानकारी के लिए.
 ### क्या Aspose.Cells के लिए समर्थन पाने का कोई तरीका है?
 बिल्कुल! आप सहायता के लिए यहाँ संपर्क कर सकते हैं [Aspose का मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

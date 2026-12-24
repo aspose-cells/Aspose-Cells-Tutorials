@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement d'un classeur au format de feuille de calcul Open XML strict dans .NET
 
 ## Introduction
@@ -94,11 +88,3 @@ Vous pouvez consulter la documentation pour des guides détaillés et des réfé
 Si vous avez des questions ou besoin d'aide, vous pouvez visiter le forum d'assistance [ici](https://forum.aspose.com/c/cells/9).
 ### Puis-je enregistrer le classeur dans différents formats ?
 Absolument ! Aspose.Cells vous permet d'enregistrer votre classeur dans différents formats, comme PDF, CSV, etc., selon vos besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

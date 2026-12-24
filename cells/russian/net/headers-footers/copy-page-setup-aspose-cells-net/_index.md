@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как скопировать параметры страницы из исходного листа в целевой с помощью Aspose.Cells .NET
 
 ## Введение
@@ -201,12 +194,3 @@ Console.WriteLine($"After Paper Size: {TestSheet2.PageSetup.PaperSize}");
 - **Приобрести лицензию:** [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начать](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** [Подать заявку здесь](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: नया वर्कबुक जावा बनाएं – पू�
 url: /hi/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कबुक जावा – पूर्ण गाइड
 
 क्या आपको कभी **create new workbook java** की आवश्यकता पड़ी है किसी रिपोर्टिंग मॉड्यूल के लिए, लेकिन शुरू करने का तरीका नहीं पता था? इस ट्यूटोरियल में हम आपको बिल्कुल वही दिखाएंगे कि नया वर्कबुक जावा कैसे बनाएं और फिर **save workbook as xlsb** का उपयोग करके शक्तिशाली Aspose.Cells लाइब्रेरी से फ़ाइल को कैसे सहेजें। अंत तक आप यह भी समझ जाएंगे कि **save Excel binary format** को भरोसेमंद तरीके से कैसे सहेजा जाए, भले ही आप कस्टम वर्कशीट प्रॉपर्टीज़ जोड़ें।
@@ -278,8 +274,3 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में बनाना और सहेजना](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

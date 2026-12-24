@@ -34,10 +34,6 @@ title: C# ve Aspose.Cells ile şablondan Excel nasıl oluşturulur
 url: /tr/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Şablondan Excel Oluşturma – tam adım adım rehber
 
 Bir .NET projesinde **şablondan Excel oluşturmanız** gerekiyorsa, bu öğretici size çalıştırmaya hazır bir çözüm gösterir. Aspose.Cells Smart Markers kullanarak önceden tasarlanmış bir çalışma kitabını master‑detail verileriyle doldurabilir ve herhangi bir Excel‑özel formülü yazmadan şık bir rapor üretebilirsiniz.
@@ -296,8 +292,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Smart Marker'larla bir Excel şablonunu birleştirerek Excel raporu nasıl oluşturulur](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [C#’ta Excel Raporu Nasıl Oluşturulur – SmartMarker Kullanarak Tam Kılavuz](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Modelden C#’ta Excel Oluşturma](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

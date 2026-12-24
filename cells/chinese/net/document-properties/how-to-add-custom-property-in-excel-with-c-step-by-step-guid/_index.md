@@ -22,10 +22,6 @@ title: 如何使用 C# 在 Excel 中添加自定义属性 – 步骤指南
 url: /zh/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 添加自定义属性 – 步骤指南
 
 是否曾想过 **如何向 Excel 文件添加自定义属性** 并使用 C# 实现？在本教程中，我们将演示如何加载 Excel 工作簿、访问自定义属性并将结果打印到控制台。这在需要为工作表添加诸如 “Department” 或 “Budget” 等元数据而不改变可见数据时非常常见。
@@ -245,8 +241,3 @@ worksheet.CustomProperties.Remove("Department");
 接下来，你可以探索 **access custom properties c#** 在工作簿层面的用法，或尝试更复杂的数据类型（如日期、布尔值）。如果想了解如何自动化报告生成，可参考我们的 **write console output c#** 指南，或深入 **load excel workbook c#** 系列，掌握高级工作表操作技巧。
 
 随意修改属性名称、添加自己的元数据，并将此模式集成到更大的数据处理流水线中。祝编码愉快，愿你的电子表格始终拥有丰富的注释！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

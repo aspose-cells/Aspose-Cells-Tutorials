@@ -24,10 +24,6 @@ title: Αποθήκευση βιβλίου εργασίας ως PDF σε C# –
 url: /el/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως PDF σε C# – Εξαγωγή Excel σε PDF/A‑3b
 
 Χρειάζεστε **αποθήκευση βιβλίου εργασίας ως PDF** από μια εφαρμογή C#; Βρίσκεστε στο σωστό μέρος. Είτε δημιουργείτε μια μηχανή αναφορών, ένα σύστημα τιμολόγησης, είτε απλώς χρειάζεστε έναν γρήγορο τρόπο να μετατρέψετε ένα αρχείο `.xlsx` σε ένα επαγγελματικό PDF, αυτό το tutorial σας καθοδηγεί βήμα‑βήμα σε όλη τη διαδικασία.
@@ -234,8 +230,3 @@ class PdfAExportDemo
 ## Conclusion
 
 Δείξαμε πώς να **save workbook as PDF** χρησιμοποιώντας C#, καλύπτοντας όλα—from τη βασική ροή **convert xlsx to pdf** μέχρι το πιο προχωρημένο σενάριο **embed XMP metadata pdf** για συμμόρφωση με PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Crear un nuevo libro de trabajo C# – Guía paso a paso con fórmulas de
 url: /es/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de trabajo C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **crear nuevo libro de trabajo C#** sin luchar con COM interop? No estás solo. En muchos proyectos necesitas generar un archivo de Excel al vuelo, insertar una fórmula de matriz dinámica y que todo se actualice automáticamente.  
@@ -190,8 +186,3 @@ Hemos recorrido todo el proceso de **crear nuevo libro de trabajo C#**, desde in
 ---  
 
 *Si encontraste útil este tutorial, considera dar una estrella al repositorio, compartirlo con compañeros, o dejar un comentario abajo. ¡Tu feedback alimenta futuras guías!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

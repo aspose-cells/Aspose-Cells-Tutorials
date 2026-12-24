@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funkce nastavení stránky pracovního listu
 
 ## Zavedení
@@ -82,11 +76,3 @@ Naučte se, jak nastavit oblast tisku v listu aplikace Excel pomocí Aspose.Cell
 Naučte se v tomto snadno srozumitelném průvodci, jak implementovat kvalitu tisku pro pracovní listy v Aspose.Cells pro .NET. Ideální pro efektivní správu dokumentů aplikace Excel.
 ### [Implementace tiskového názvu v pracovním listu](./implement-print-title/)
 Naučte se, jak implementovat titulky pro tisk v listech aplikace Excel pomocí Aspose.Cells pro .NET pomocí tohoto jednoduchého podrobného tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中顯示公式
 ## 介紹
 手動檢查 Excel 中的公式是否很困難？無論您是數據分析師、財務經理還是開發人員，準確的電子表格計算都至關重要。在查看單元格值及其底層公式之間切換對於準確性和透明度至關重要。
@@ -175,12 +168,3 @@ Aspose.Cells .NET 可以在各種實際場景中使用：
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您的理解並提高使用 Aspose.Cells .NET 處理 Excel 檔案的技能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

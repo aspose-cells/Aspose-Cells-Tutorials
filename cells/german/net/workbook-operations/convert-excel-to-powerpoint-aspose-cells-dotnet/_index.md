@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Excel mit Aspose.Cells für .NET in PowerPoint
 
 ## Einführung
@@ -187,12 +180,3 @@ Zum Weiterlesen und Herunterladen:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen, um ein tieferes Verständnis von Aspose.Cells und seinen Funktionen zu erlangen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

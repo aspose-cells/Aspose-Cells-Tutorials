@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pemulihan Otomatis Buku Kerja Java: Mengelola File Excel dengan Aspose.Cells
 
 **Bevezetés**
@@ -180,11 +173,3 @@ Siap untuk mengendalikan berkas Excel Anda? Coba terapkan solusi ini pada proyek
 - **Ingyenes próbaverzió**: Mulailah dengan uji coba fitur lengkap selama 30 hari melalui [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**:Dapatkan satu untuk evaluasi [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Bergabunglah dalam diskusi dan cari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Excel 中插入特殊字元的逐步指南
 url: /zh-hant/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中插入特殊字符 – 完整 C# 教程
 
 有沒有想過 **如何在 Excel 中插入特殊字符**，卻不想從網頁複製貼上？你並不是唯一有此需求的人。在許多報告情境下，你可能需要在儲存格內插入音符、商標符號，甚至變體選擇符，並且想將工作表以向量圖形分享。
@@ -253,7 +249,6 @@ Exported SVG: C:\Temp\Variations.svg
 
 ![在 Excel 中插入特殊字符範例](https://example.com/images/unicode-excel.png "在 Excel 中插入特殊字符範例")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧密切相關，提供完整的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索其他實作方式。
@@ -261,8 +256,3 @@ Exported SVG: C:\Temp\Variations.svg
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 工作簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 匯出 Excel 圖表為 SVG（可縮放向量圖形）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 將 Excel 圖表轉換為 SVG](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

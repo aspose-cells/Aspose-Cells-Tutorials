@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้รายการทั่วไปใน Smart Markers Aspose.Cells
 
 ## การแนะนำ
@@ -170,12 +164,3 @@ Aspose.Cells เป็นไลบรารี .NET สำหรับการ�
 Smart Markers เป็นตัวแทนในเทมเพลต Excel ที่จะถูกแทนที่ด้วยข้อมูลจริงเมื่อประมวลผลโดย Aspose.Cells
 ### Aspose.Cells เหมาะกับชุดข้อมูลขนาดใหญ่หรือไม่
 แน่นอน! Aspose.Cells ได้รับการปรับปรุงประสิทธิภาพการทำงาน ทำให้สามารถจัดการชุดข้อมูลขนาดใหญ่ได้อย่างมีประสิทธิภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

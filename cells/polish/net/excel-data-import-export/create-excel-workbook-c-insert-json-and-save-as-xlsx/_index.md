@@ -24,10 +24,6 @@ title: Utwórz skoroszyt Excel w C# – wstaw JSON i zapisz jako XLSX
 url: /pl/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w C# – Wstaw JSON i zapisz jako XLSX
 
 Czy kiedykolwiek potrzebowałeś **create Excel workbook C#** i wrzucić jakiś JSON prosto do komórki? Nie jesteś jedyny — programiści często napotykają ten sam problem, gdy mają ładunki API lub pliki konfiguracyjne, które muszą trafić do arkusza kalkulacyjnego w celu raportowania lub udostępniania.  
@@ -246,8 +242,3 @@ Teraz wiesz, jak **create excel workbook c#**, osadzić ładunek JSON i **save w
 Gotowy na kolejny krok? Spróbuj przekonwertować tablicę JSON na właściwą tabelę (ustaw `ArrayAsSingle = false`) lub zbadaj stylizację arkusza po wstawieniu. To samo podejście działa dla CSV, XML lub nawet własnych obiektów — wystarczy dostosować typ Smart Marker.  
 
 Miłego kodowania i śmiało eksperymentuj! Jeśli napotkasz problemy, zostaw komentarz poniżej lub zajrzyj do oficjalnej dokumentacji Aspose, aby głębiej zagłębić się w Smart Markery.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

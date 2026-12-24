@@ -11,12 +11,6 @@ url: /zh-hant/java/automation-batch-processing/aspose-cells-java-excel-automatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Cells Java 建立命名範圍 Excel
 
 ## Introduction
@@ -238,11 +232,3 @@ A: Yes, it is pure Java and runs on Windows, Linux, and macOS with any JDK 8+.
 **Last Updated:** 2026-03-04  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

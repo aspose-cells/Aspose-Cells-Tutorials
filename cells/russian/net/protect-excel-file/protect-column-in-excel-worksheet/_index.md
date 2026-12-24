@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитить столбец на листе Excel
 
 ## Введение
@@ -181,11 +175,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Вы можете найти подробную документацию по Aspose.Cells для .NET [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

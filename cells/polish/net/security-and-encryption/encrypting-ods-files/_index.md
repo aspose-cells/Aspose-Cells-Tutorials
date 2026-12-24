@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szyfrowanie plików ODS w .NET
 
 ## Wstęp
@@ -114,11 +108,3 @@ Oczywiście! Możesz skonfigurować skrypt, który automatycznie szyfruje pliki 
 Tak, do użytku komercyjnego wymagana jest licencja, ale możesz zapoznać się z dostępnymi opcjami bezpłatnego okresu próbnego.
 ### Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Cells?
 Możesz sprawdzić obszerne [dokumentacja](https://reference.aspose.com/cells/net/) Aby uzyskać więcej informacji na temat funkcji i funkcjonalności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

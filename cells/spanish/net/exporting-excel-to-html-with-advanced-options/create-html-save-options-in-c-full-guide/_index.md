@@ -56,10 +56,6 @@ title: Crear opciones de guardado HTML en C# – Guía completa
 url: /es/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear opciones de guardado HTML en C# – Tutorial completo
 
 ¿Alguna vez te has preguntado cómo **crear opciones de guardado HTML** que mantengan cada fuente exactamente como aparece en Excel? No estás solo. Muchos desarrolladores se topan con el problema de que el HTML exportado pierde las fuentes personalizadas, dejando la página sin estilo. ¿La buena noticia? Con un par de líneas de C# puedes **incrustar todas las fuentes en HTML** y **guardar el libro de trabajo como HTML** sin inconvenientes.
@@ -232,8 +228,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Prefijar estilos de elementos de tabla con Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Establecer fuente predeterminada en la conversión de Excel a HTML con Aspose.Cells para .NET | Guía de operaciones de libro](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Exportar propiedades de libro y hoja de cálculo a HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

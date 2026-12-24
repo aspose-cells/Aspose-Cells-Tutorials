@@ -84,10 +84,6 @@ url: /ko/java/charts-graphs/excel-chart-analysis-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 Excel 차트 보고서 만들기
 
 ## 소개
@@ -314,11 +310,3 @@ for (int i = 0; i < series.getPoints().getCount(); i++) {
 - [Aspose.Cells를 사용한 Java Excel 차트 만들기: 전체 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Aspose.Cells Java로 동적 Excel 차트 만들기: 개발자를 위한 포괄적인 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Java에서 피벗 차트 마스터하기: Aspose.Cells로 동적 Excel 시각화 만들기](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

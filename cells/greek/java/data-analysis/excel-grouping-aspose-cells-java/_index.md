@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική ομαδοποίηση γραμμών και στηλών Excel σε Java χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -181,12 +174,3 @@ license.setLicense("path_to_license_file");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για Java και μεταμορφώστε τον τρόπο που διαχειρίζεστε δεδομένα Excel στις εφαρμογές σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

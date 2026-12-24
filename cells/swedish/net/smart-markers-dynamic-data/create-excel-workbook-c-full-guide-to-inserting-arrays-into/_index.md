@@ -56,10 +56,6 @@ title: Skapa Excel-arbetsbok C# – Fullständig guide för att infoga arrayer i
 url: /sv/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Fullständig guide för att infoga arrayer i celler
 
 Har du någonsin behövt **create excel workbook c#** men varit osäker på hur du får en hel array in i en enda Excel‑cell? Du är inte ensam. I många rapporteringsscenarier har du en lista med värden—t.ex. produktkoder eller taggar—och du vill att de ska visas som `A, B, C` i en cell istället för att spridas över rader. Den goda nyheten är att Aspose.Cells' SmartMarker‑motor gör detta enkelt.
@@ -257,8 +253,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Skapa och spara Excel-arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Skapa spara Excel-arbetsbok Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

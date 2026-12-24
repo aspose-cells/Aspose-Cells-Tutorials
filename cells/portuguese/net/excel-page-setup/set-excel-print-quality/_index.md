@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir qualidade de impressão do Excel
 
 ## Introdução
@@ -117,11 +111,3 @@ Sim, uma qualidade de impressão maior geralmente resulta em tamanhos de arquivo
 
 ### Onde posso encontrar mais recursos no Aspose.Cells?  
 Você pode explorar a documentação [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

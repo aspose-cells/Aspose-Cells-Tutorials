@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การกำหนดค่าหน้าเวิร์กบุ๊กและเวิร์กชีตด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -176,12 +169,3 @@ A5: สำรวจความครอบคลุม [เอกสารป�
 - **สนับสนุน**: https://forum.aspose.com/c/cells/9
 
 ตอนนี้ถึงคราวของคุณที่จะทดลองและนำฟีเจอร์อันทรงพลังเหล่านี้ไปใช้ในโครงการ Java ของคุณโดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

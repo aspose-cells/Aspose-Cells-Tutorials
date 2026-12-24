@@ -54,10 +54,6 @@ title: สร้างตัวเลือกการบันทึก HTML �
 url: /th/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตัวเลือกการบันทึก HTML ใน C# – บทเรียนเต็ม
 
 เคยสงสัยไหมว่าจะแนวทาง **create HTML save options** อย่างไรให้ฟอนต์ทุกตัวดูเหมือนเดิมใน Excel? คุณไม่ได้เป็นคนเดียวที่เจออุปสรรค นักพัฒนาหลายคนเจอปัญหาเมื่อ HTML ที่ส่งออกมาลบฟอนต์ที่กำหนดเอง ทำให้หน้าเว็บดูจืดชืด ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **embed all fonts in HTML** และ **save workbook as HTML** ได้โดยไม่มีปัญหา
@@ -230,8 +226,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [การเพิ่มคำนำหน้าสไตล์ขององค์ประกอบตารางด้วย Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [ตั้งค่า Default Font ในการแปลง Excel เป็น HTML ด้วย Aspose.Cells for .NET | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [ส่งออกคุณสมบัติของ Excel Workbook และ Worksheet ไปเป็น HTML ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

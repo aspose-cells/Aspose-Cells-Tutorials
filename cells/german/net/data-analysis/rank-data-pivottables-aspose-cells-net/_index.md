@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ordnen Sie Daten in .NET-PivotTables mit Aspose.Cells
 
 ## Einführung
@@ -194,11 +187,3 @@ Ja, Aspose.Cells können in Webanwendungen integriert werden, die in C# oder and
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implementieren Sie diese Vorgehensweisen, um Aspose.Cells in Ihren .NET-Anwendungen voll auszunutzen und Ihre Excel-Datenverwaltungsfunktionen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

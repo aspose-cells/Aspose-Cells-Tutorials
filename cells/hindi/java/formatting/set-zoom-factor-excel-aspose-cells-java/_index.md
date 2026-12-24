@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके वर्कशीट का ज़ूम फैक्टर कैसे सेट करें
 
 ## परिचय
@@ -146,12 +139,3 @@ Aspose.Cells का उपयोग करते समय:
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java की शक्तिशाली सुविधाओं का लाभ उठाकर आज ही अपनी Excel फ़ाइल हैंडलिंग को बेहतर बनाना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

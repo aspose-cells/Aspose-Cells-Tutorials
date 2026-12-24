@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल्स की यूनियन रेंज बनाएं
 
 ## परिचय
@@ -88,11 +82,3 @@ Excel में सेल की यूनियन रेंज बनाना
 हाँ! Aspose.Cells कई भाषाओं के लिए उपलब्ध है, जिसमें Java, Python और अन्य शामिल हैं। आप Aspose दस्तावेज़ में अपनी पसंद की भाषा के लिए समर्थन पा सकते हैं।
 ### क्या Aspose.Cells के लिए अस्थायी लाइसेंस प्राप्त करने का कोई तरीका है?
 हां, आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) मूल्यांकन प्रयोजनों के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

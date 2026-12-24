@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات المصنف
 
 ## مقدمة
@@ -54,11 +48,3 @@
 تعلم كيفية إنشاء مصنف Excel يدعم اللغة اليابانية باستخدام Aspose.Cells لـ .NET في دليل شامل خطوة بخطوة.
 ### [تمكين تحليل العصور اليابانية في C# باستخدام Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 اكتشف كيفية تمكين تحليل تواريخ العصور اليابانية في C# باستخدام مكتبة Aspose.Cells لمعالجة ملفات Excel بدقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

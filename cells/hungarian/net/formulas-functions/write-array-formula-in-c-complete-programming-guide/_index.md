@@ -47,10 +47,6 @@ title: Tömbképlet írása C#-ban – Teljes programozási útmutató
 url: /hu/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömbképlet írása C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **array formula** írására C#‑ban, de nem tudtad, hogyan tudja az Excel egy szépen formázott listát előállítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor *Excel array* eredményeket próbál előállítani a felhasználói felület megnyitása nélkül. Ebben az útmutatóban egy tömör, vég‑től‑végig példán keresztül mutatjuk be, hogyan **írunk egy tömbképletet**, **számoljuk ki az Excel cellát**, és **oszlopokba csomagoljuk a listát**, hogy **létrehozzunk egy 2‑oszlopos tömböt**, amelyet elmenthetsz és megvizsgálhatsz.
@@ -224,8 +220,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel tömbképletek mestersége Aspose.Cells Java-val: számítások és formázás optimalizálása](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Excel listaobjektumok létrehozása Aspose.Cells .NET használatával: lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Többdimenziós tömb importálása Excelbe Aspose Cells Java-val](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

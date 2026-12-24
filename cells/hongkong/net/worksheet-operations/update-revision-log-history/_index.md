@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新共享工作簿中的修訂日誌歷史記錄
 
 ## 介紹
@@ -95,12 +89,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，旨在在 .NET 應用�
 如果您需要協助，請訪問 [Aspose.Cells論壇](https://forum。aspose.com/c/cells/9).
 ### 如何購買 Aspose.Cells？
 您可以放心購買 [這裡](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

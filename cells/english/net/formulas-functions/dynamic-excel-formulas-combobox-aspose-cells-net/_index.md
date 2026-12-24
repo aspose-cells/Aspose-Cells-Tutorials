@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Dynamic Excel Formulas & ComboBoxes with Aspose.Cells for .NET
 
 ## Introduction
@@ -178,12 +171,3 @@ You've learned how to create named ranges, add ComboBoxes linked to these ranges
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This guide empowers you to create dynamic and interactive Excel reports with ease. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

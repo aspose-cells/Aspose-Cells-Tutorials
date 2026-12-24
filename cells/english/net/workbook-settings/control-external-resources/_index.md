@@ -7,12 +7,6 @@ weight: 10
 url: /net/workbook-settings/control-external-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control External Resources using Workbook Setting
 
 ## Introduction
@@ -118,12 +112,3 @@ Yes! You can access a free trial of Aspose.Cells from their [release page](https
 Aspose.Cells supports various Excel formats, including XLS, XLSX, CSV, and more.
 ### Where can I find support for Aspose.Cells?
 You can visit the Aspose support forum at [Aspose Forum](https://forum.aspose.com/c/cells/9) for assistance.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

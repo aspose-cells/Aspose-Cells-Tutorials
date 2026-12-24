@@ -23,10 +23,6 @@ title: फ़्रोजन पेन के साथ एक्सेल क�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML के रूप में सहेजें – पूर्ण C# गाइड
 
 क्या आपको कभी **Excel को HTML के रूप में सहेजना** पड़ा और आप फ्रीज़्ड रो या कॉलम के गायब हो जाने को लेकर चिंतित रहे? आप अकेले नहीं हैं। इस गाइड में हम **Excel HTML को एक्सपोर्ट** करने के दौरान फ्रीज़ पेन को बनाए रखने की प्रक्रिया को Aspose.Cells लाइब्रेरी ( .NET के लिए) का उपयोग करके समझेंगे।
@@ -247,8 +243,3 @@ class FullExportDemo
 ```
 
 प्रोग्राम चलाएँ (`dotnet run`) और आपको मिलेगा
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

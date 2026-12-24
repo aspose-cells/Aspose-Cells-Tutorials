@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrate .NET DataTable with Aspose.Cells Smart Markers: Step-by-Step Guide
 
 ## Introduction
@@ -181,12 +174,3 @@ For further exploration, consider experimenting with more complex templates or i
 - **Download**: [Aspose.Cells Releases](https://releases.aspose.com/cells/net/)
 - **Purchase License**: [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial**: [Get Free Trial](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

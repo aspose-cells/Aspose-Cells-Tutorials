@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: отображение версии и создание общей рабочей книги
 
 Хотите ли вы использовать всю мощь файлов Excel в своих приложениях Java? Пытаетесь отслеживать версии библиотек или эффективно управлять общими книгами? Это руководство проведет вас через использование Aspose.Cells для Java для отображения ее версии и создания общей книги, гарантируя, что вы сможете в полной мере использовать этот мощный инструмент.
@@ -175,11 +168,3 @@ A: Убедитесь, что ваша кодовая база обновлен�
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому руководству, вы теперь готовы эффективно интегрировать и использовать Aspose.Cells для Java в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

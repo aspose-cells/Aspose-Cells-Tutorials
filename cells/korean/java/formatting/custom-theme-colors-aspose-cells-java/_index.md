@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java에서 사용자 정의 테마 색상 마스터하기: 포괄적인 튜토리얼
 ## 소개
 사용자 지정 테마 색상을 구현하여 Excel 보고서의 시각적인 매력을 높이고 싶으신가요? Aspose.Cells for Java를 사용하면 개인화된 색 구성표를 간단하고 효과적으로 만들 수 있습니다. 이 튜토리얼에서는 Java를 사용하여 프로그래밍 방식으로 사용자 지정 테마 색상을 설정하고 적용하는 방법을 안내합니다. 이 단계별 과정을 따라 하면 스프레드시트의 미적 품질을 손쉽게 향상시키는 방법을 배울 수 있습니다.
@@ -133,11 +126,3 @@ Java에서 Aspose.Cells를 사용할 때 최적의 성능을 위해 다음 사�
 - 라이센스 구매: [구매 페이지](https://purchase.aspose.com/buy)
 - 무료 체험: [Aspose를 무료로 사용해 보세요](https://releases.aspose.com/cells/java/)
 - 임시 면허: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

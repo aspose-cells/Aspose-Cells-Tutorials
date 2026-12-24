@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Data Extraction: Using Aspose.Cells for .NET to Retrieve Data from Excel Cells
 
 ## Introduction
@@ -195,12 +188,3 @@ A: Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) and the
 - **Free Trial**: [Aspose.Cells Free Trials](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

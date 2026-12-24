@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طرق تشفير المصنفات
-
 
 ## مقدمة إلى أساليب تشفير المصنفات
 
@@ -104,11 +97,3 @@ workbook.save("path/to/encrypted/workbook.xlsx");
 ### هل يدعم Aspose.Cells for Java تشفير تنسيقات الملفات الأخرى؟
 
 يُركّز Aspose.Cells لـ Java بشكل أساسي على مصنفات Excel، ولكنه قد يُتيح أيضًا تشفير تنسيقات ملفات أخرى. للمزيد من التفاصيل، يُرجى مراجعة الوثائق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

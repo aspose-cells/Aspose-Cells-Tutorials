@@ -13,12 +13,6 @@ url: /nl/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel‑bestand opslaan met Java & slicers bijwerken met Aspose.Cells voor Java
 
 ## Introductie
@@ -250,11 +244,3 @@ Het optimaliseren van de prestaties is cruciaal bij het omgaan met grote bestand
 **Laatst bijgewerkt:** 2026-02-27  
 **Getest met:** Aspose.Cells for Java 25.3  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

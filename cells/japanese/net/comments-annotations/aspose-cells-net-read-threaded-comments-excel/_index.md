@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel ワークシートのスレッド化されたコメントを読み取るための Aspose.Cells .NET の実装方法
 
 ## 導入
@@ -131,11 +124,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **購入**ライセンスオプションについては、 [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル**試用版から始める [Aspose 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**一時ライセンスを申請する [ライセンスページ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

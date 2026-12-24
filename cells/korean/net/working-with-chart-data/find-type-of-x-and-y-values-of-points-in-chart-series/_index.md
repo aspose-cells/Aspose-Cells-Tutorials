@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 시리즈에서 점의 X 및 Y 값 유형 찾기
 
 ## 소개
@@ -143,11 +137,3 @@ Aspose.Cells는 세로 막대형, 막대형, 선형, 원형 등 다양한 유형
 
 ### Aspose.Cells에 사용할 수 있는 임시 라이센스가 있나요?
 네, 요청할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 자유롭게 제품을 평가하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar e exibir planilha usando Aspose.Cells
 
 ## Introdução
@@ -93,11 +87,3 @@ Com certeza! Você pode implementar a lógica C# para determinar se uma planilha
 Você pode simplesmente verificar o `IsVisible` propriedade de uma planilha. Se retornar `false`, a planilha está oculta.
 ### Onde posso obter suporte para problemas do Aspose.Cells?
 Para quaisquer questões ou dúvidas, você pode visitar o [Fórum de Suporte Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

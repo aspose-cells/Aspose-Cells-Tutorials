@@ -14,12 +14,6 @@ url: /hi/java/cell-operations/populate-excel-aspose-cells-smart-markers/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा को Access DB से कनेक्ट करें और Aspose.Cells के साथ Excel भरें
 
 **परिचय**
@@ -200,11 +194,3 @@ A: चयनात्मक SQL क्वेरीज़ का उपयोग 
 **अंतिम अपडेट:** 2026-03-23  
 **परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

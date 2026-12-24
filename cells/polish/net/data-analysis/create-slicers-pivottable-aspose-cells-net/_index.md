@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie fragmentatorów w tabelach przestawnych przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -195,12 +188,3 @@ Więcej szczegółowych informacji i dodatkowe zasoby:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując te zasoby, możesz dalej rozwijać swoje umiejętności w używaniu Aspose.Cells do dynamicznej manipulacji danymi w Excelu. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

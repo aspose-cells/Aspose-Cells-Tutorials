@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Đọc và chuyển đổi tệp CSV hiệu quả với Aspose.Cells Java
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời để thử nghiệm mở rộng thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Nhận trợ giúp và hỗ trợ cộng đồng tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

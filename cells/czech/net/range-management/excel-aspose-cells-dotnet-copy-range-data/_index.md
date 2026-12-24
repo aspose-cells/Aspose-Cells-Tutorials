@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopírování dat v Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -201,12 +194,3 @@ A5: Používejte efektivní postupy správy paměti a zpracovávejte data v men�
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte více a začněte implementovat Aspose.Cells .NET ještě dnes, abyste vylepšili své možnosti manipulace s daty v Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

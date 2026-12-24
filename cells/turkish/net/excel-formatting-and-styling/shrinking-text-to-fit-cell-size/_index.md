@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Metni Hücre Boyutuna Uyacak Şekilde Küçültmek
 
 ## giriiş
@@ -112,11 +106,3 @@ Aspose.Cells öncelikle C# ve VB.NET gibi .NET dillerini destekler.
 Desteğe şu şekilde erişebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisans satın alabilir miyim?  
 Evet, bir tane alabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) eğer deneme süresinden sonra da kullanmak istiyorsanız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

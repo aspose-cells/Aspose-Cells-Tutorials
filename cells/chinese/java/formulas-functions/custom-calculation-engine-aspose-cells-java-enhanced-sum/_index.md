@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 标题：在 Aspose.Cells Java 中实现自定义计算引擎：增强您的 SUM 功能
 
 ## 介绍
@@ -219,11 +212,3 @@ public class CustomCalculationEngineDemo {
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了在 Aspose.Cells Java 中实现自定义计算引擎，请测试您的技能并开始以前所未有的方式优化您的电子表格！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

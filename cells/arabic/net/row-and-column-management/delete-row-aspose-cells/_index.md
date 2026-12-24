@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صف في Aspose.Cells .NET
 
 ## مقدمة
@@ -87,12 +81,3 @@ fstream.Close();
 بالتأكيد. يمكنك استخدام العبارات الشرطية لتحديد وحذف الصفوف بناءً على بيانات أو قيم في خلايا محددة.
 ### كيف يمكنني الحصول على Aspose.Cells مجانًا؟  
 يمكنك تجربة Aspose.Cells مجانًا عن طريق الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) أو تنزيل [نسخة تجريبية مجانية](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

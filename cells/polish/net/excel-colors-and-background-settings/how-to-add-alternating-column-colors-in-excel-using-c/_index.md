@@ -37,10 +37,6 @@ title: Jak dodać naprzemienne kolory kolumn w Excelu przy użyciu C#
 url: /pl/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać naprzemienne kolory kolumn w Excelu przy użyciu C#
 
 Jeśli potrzebujesz **alternating column colors excel** w raporcie generowanym z Twojej aplikacji, ten przewodnik pokaże Ci kompletne rozwiązanie. Zobaczysz, jak utworzyć plik Excel z `DataTable`, ustawić kolor tła komórki w stylu C#, oraz zaimportować datatable do Excela, stosując odrębny styl dla każdej kolumny.
@@ -248,17 +244,10 @@ Teraz wiesz, jak **alternating column colors excel** poprzez stworzenie pliku Ex
 
 Śmiało dostosowuj kolory, format pliku lub źródło danych do potrzeb swojego projektu. Powodzenia w kodowaniu!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

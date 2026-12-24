@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in sidorientering i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -184,11 +177,3 @@ För mer information om hur du använder Aspose.Cells för .NET:
 - [Köpalternativ](https://purchase.aspose.com/buy)
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

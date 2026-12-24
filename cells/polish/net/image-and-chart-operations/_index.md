@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje na obrazach i wykresach
 
 ## Wstęp
@@ -48,11 +42,3 @@ Dowiedz się, jak przy użyciu Aspose.Cells wyeksportować arkusz Excel do pliku
 Dowiedz się, jak wyeksportować wybrany zakres arkusza programu Excel jako obraz w C# przy użyciu Aspose.Cells.
 ### [Jak wyeksportować tabele przestawne jako obrazy – przewodnik krok po kroku](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 Dowiedz się, jak wyeksportować tabele przestawne jako obrazy w C# przy użyciu Aspose.Cells w kilku prostych krokach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

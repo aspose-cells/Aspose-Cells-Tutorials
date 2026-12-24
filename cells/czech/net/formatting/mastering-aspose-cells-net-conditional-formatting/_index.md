@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte podmíněné formátování v Excelu pomocí Aspose.Cells .NET
 ## Zavedení
 Chcete vizuálně zvýraznit kritické datové body v tabulkách Excelu pomocí jazyka C#? Tato komplexní příručka vám ukáže, jak snadno aplikovat dynamické podmíněné formátování s Aspose.Cells pro .NET. Využitím jeho výkonných funkcí můžete implementovat přizpůsobitelné formáty, které vylepší analýzu i prezentaci dat.
@@ -156,11 +149,3 @@ Navštivte [Repozitář Aspose.Cells na GitHubu](https://github.com/aspose-cells
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 Dodržováním tohoto návodu budete dobře vybaveni k tomu, abyste ve svých projektech v Excelu využili plný potenciál Aspose.Cells pro .NET. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

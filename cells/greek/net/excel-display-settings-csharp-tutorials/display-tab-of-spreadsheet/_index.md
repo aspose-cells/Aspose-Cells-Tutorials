@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση καρτέλας υπολογιστικού φύλλου
 
 ## Εισαγωγή
@@ -101,11 +95,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Υπάρχει δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;
 Ναι, μπορείτε να κατεβάσετε ένα [δωρεάν δοκιμή εδώ](https://releases.aspose.com/) για να εξερευνήσετε όλες τις δυνατότητες του Aspose.Cells πριν από την αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

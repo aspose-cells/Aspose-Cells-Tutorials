@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Menerapkan Penanda Cerdas & Rumus untuk Otomatisasi Excel
 
 ## Bevezetés
@@ -205,11 +198,3 @@ Dengan menerapkan fitur-fitur yang dibahas dalam tutorial ini, Anda telah membuk
 - **Letöltés:** Dapatkan versi terbaru dari [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás:** Akses berbagai pilihan lisensi melalui [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Mulailah dengan uji coba gratis atau dapatkan lisensi sementara di [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

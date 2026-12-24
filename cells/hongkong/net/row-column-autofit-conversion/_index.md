@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列和列自動調整
 
 ## 介紹
@@ -50,11 +44,3 @@
 了解如何有效地使用 Aspose.Cells for .NET 自動調整合併儲存格的行並增強您的 Excel 自動化技能。
 ### [在 Aspose.Cells .NET 中將文字轉換為列](./convert-text-to-columns/)
 透過本詳細的逐步教學，了解如何使用 Aspose.Cells for .NET 輕鬆地將文字轉換為列。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

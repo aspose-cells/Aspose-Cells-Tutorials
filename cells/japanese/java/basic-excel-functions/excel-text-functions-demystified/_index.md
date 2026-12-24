@@ -70,12 +70,6 @@ url: /ja/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のテキスト関数を使用した Java におけるセルの結合方法
 
 このチュートリアルでは、Aspose.Cells for Java API を使用して **セルの結合方法** を学び、その他の重要な Excel テキスト関数を操作する方法を紹介します。名前を結合したり、動的な URL を作成したり、インポートされたデータをクリーンアップしたりする必要がある場合、これらの関数をマスターすれば、スプレッドシートがはるかに強力になり、Java コードもよりクリーンになります。
@@ -273,12 +267,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Aspose.Cells for Java を使用した Excel でテキストを数値に変換する方法](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Aspose.Cells for Java でのワークブックセル操作のマスターガイド：Excel 自動化の完全ガイド](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells for Java で Excel アドイン関数をマスターする](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างและจัดการสมุดงานด้วย Aspose.Cells .NET
 
 การสร้างและจัดการเวิร์กบุ๊ก Excel ด้วยโปรแกรมเป็นความต้องการทั่วไปสำหรับนักพัฒนาจำนวนมากที่ต้องการทำให้การประมวลผลข้อมูลเป็นอัตโนมัติหรือสร้างระบบรายงานแบบไดนามิก ด้วย Aspose.Cells สำหรับ .NET คุณสามารถสร้าง แก้ไข และบันทึกไฟล์ Excel ได้โดยตรงภายในแอปพลิเคชันของคุณได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการสร้างเวิร์กบุ๊กใหม่ การเพิ่มเวิร์กชีต และการบันทึกไฟล์โดยใช้ Aspose.Cells
@@ -174,11 +167,3 @@ A: ใช่แล้ว รองรับสูตร Excel หลากหล
 - **ฟอรั่มการสนับสนุน:** [ถามคำถาม](https://forum.aspose.com/c/cells/9)
 
 การดำเนินการตามขั้นตอนข้างต้นจะช่วยให้คุณสามารถสร้างและจัดการเวิร์กบุ๊ก Excel ได้อย่างมีประสิทธิภาพภายในแอปพลิเคชัน .NET โดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

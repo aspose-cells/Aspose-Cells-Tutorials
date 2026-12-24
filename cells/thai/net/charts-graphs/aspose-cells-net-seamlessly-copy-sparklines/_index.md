@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการคัดลอก Sparklines ใน Excel โดยใช้ Aspose.Cells .NET: คู่มือครอบคลุมสำหรับนักพัฒนา C#
 ### แผนภูมิและกราฟ
 
@@ -160,11 +153,3 @@ workbook.Save(outputDir + "outputCopySparkline.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells .NET วันนี้ และยกระดับความสามารถในการจัดการไฟล์ Excel ของคุณไปสู่อีกระดับ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

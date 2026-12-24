@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Penyortiran Kustom dalam PivotTable dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Untuk informasi dan dokumentasi yang lebih rinci tentang Aspose.Cells:
 - **Ideiglenes engedély**: Dapatkan lisensi sementara untuk membuka fitur lengkap untuk evaluasi dari [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Pelajari Aspose.Cells .NET dan revolusikan keterampilan manipulasi data Excel Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

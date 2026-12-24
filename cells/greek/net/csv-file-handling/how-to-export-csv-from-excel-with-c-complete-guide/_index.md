@@ -58,10 +58,6 @@ title: Πώς να εξάγετε CSV από το Excel με C# – Πλήρης
 url: /el/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε CSV από το Excel με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε csv** απευθείας από ένα βιβλίο εργασίας του Excel χωρίς να ανοίξετε το Excel; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αγωγών δεδομένων χρειάζεται να **αποθηκεύσετε το βιβλίο εργασίας ως csv** γρήγορα, να διατηρήσετε την αριθμητική ακρίβεια και να διατηρήσετε τη διαδικασία πλήρως αυτοματοποιημένη. Αυτό το tutorial σας δείχνει ακριβώς αυτό—πώς να εξάγετε CSV χρησιμοποιώντας C#, να ρυθμίσετε την εξαγωγή ώστε **να ορίσετε σημαντικά ψηφία**, και να αντιμετωπίσετε τις ιδιαιτερότητες της μετατροπής XLSX σε CSV.
@@ -272,8 +268,3 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 - [Εξαγωγή Excel σε CSV με Κενές Γραμμές Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Πώς να Ανοίξετε και να Καθαρίσετε Αρχεία CSV Χρησιμοποιώντας Aspose.Cells for .NET (Tutorial Επεξεργασίας Δεδομένων)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Φόρτωση CSV & Εξαγωγή σε JSON Χρησιμοποιώντας Aspose.Cells for .NET: Αναλυτικός Οδηγός](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

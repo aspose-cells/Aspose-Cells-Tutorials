@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como personalizar nomes de consolidação em Aspose.Cells Java
 
 ## Introdução
@@ -188,11 +181,3 @@ Experimente e veja como nomes de consolidação personalizados podem melhorar se
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para obter orientação e suporte adicionais sobre o uso do Aspose.Cells Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

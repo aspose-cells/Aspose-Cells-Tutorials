@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός αριθμού πρώτης σελίδας στο Excel
 
 ## Εισαγωγή
@@ -125,11 +119,3 @@ workbook.Save(dataDir + "SetFirstPageNumber_out.xls");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells σε περιβάλλον cloud;
 Ναι, το Aspose.Cells μπορεί να ενσωματωθεί σε οποιαδήποτε εφαρμογή .NET, συμπεριλαμβανομένων των ρυθμίσεων που βασίζονται στο cloud, εφόσον υποστηρίζεται το .NET runtime.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

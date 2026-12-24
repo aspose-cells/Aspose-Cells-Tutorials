@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Birleştirilmiş Hücrelerle Excel Sayfa Optimizasyonunda Ustalaşma
 
 ## giriiş
@@ -210,12 +203,3 @@ Aspose.Cells'in kapsamlı dokümanlarını inceleyerek ve farklı özellikleri d
 - **Ücretsiz Deneme**: Aspose.Cells'i ücretsiz deneme sürümüyle deneyin [bu bağlantı](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**Gelişmiş özellikleri keşfetmek için geçici bir lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

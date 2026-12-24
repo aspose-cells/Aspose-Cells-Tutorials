@@ -39,10 +39,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά την εξαγωγή του Excel σε HTML με C#
 
 Αν χρειάζεστε **how to embed fonts** σε ένα αρχείο HTML που δημιουργείται από ένα βιβλίο εργασίας Excel, αυτό το tutorial δείχνει τα ακριβή βήματα. Η εξαγωγή του Excel σε HTML συχνά αφαιρεί τις προσαρμοσμένες γραμματοσειρές, κάτι που διασπά την οπτική πιστότητα του αρχικού φύλλου. Με τη σωστή διαμόρφωση των επιλογών μπορείτε να διατηρήσετε κάθε γραμματοσειρά απευθείας στην έξοδο HTML.
@@ -222,8 +218,3 @@ class Program
 - [Πώς να εξάγετε το Excel σε HTML – Πλήρης Οδηγός Προγραμματισμού](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Πώς να εξάγετε το Excel σε HTML – Οδηγός βήμα‑βήμα](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή του Excel σε PDF – Πλήρης Οδηγός](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

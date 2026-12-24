@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल सूत्र और गणना विकल्प
 
 ## परिचय
@@ -91,11 +85,3 @@ C# का उपयोग करके Excel में फ़ॉर्मूल�
 ### [C# के साथ डायनामिक एरे फ़ॉर्मूला वाला Excel वर्कबुक बनाना](./how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 ### [C# में Excel वर्कबुक बनाना और फ़ॉर्मूले सेट करना](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 ### [चर का उपयोग करके गतिशील योग सीमा के साथ Excel फ़ॉर्मूला का मूल्यांकन](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

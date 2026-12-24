@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: het afdrukgebied van Excel laden en exporteren naar HTML
 
 ## Invoering
@@ -228,11 +221,3 @@ Klaar om deze oplossingen te implementeren? Duik in de documentatie van [Aspose]
 - **Gratis proefperiode:** Krijg toegang tot proeflicenties om functies te testen op [Aspose gratis proefversies](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan voor uitgebreide evaluatie op [Licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Krijg hulp van de community of het Aspose-ondersteuningsteam op hun [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

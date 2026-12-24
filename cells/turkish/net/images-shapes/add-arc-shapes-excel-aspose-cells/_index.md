@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'e Yay Şekilleri Nasıl Eklenir
 
 ## giriiş
@@ -193,12 +186,3 @@ Daha detaylı araştırma için bu işlevselliği daha büyük uygulamalara ente
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu güçlü özellikleri deneyerek Excel otomasyonunuzu bir üst seviyeye taşıyın `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

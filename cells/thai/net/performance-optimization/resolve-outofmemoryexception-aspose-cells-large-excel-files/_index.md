@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแก้ไข OutOfMemoryException เมื่อโหลดไฟล์ Excel ขนาดใหญ่โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -165,12 +158,3 @@ Console.WriteLine("File has been loaded successfully");
 - **ใบอนุญาตชั่วคราว**:สมัครขอเวลาประเมินเพิ่มเติมได้ที่ [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ด้วยคู่มือนี้ คุณจะพร้อมรับมือกับไฟล์ Excel ขนาดใหญ่ใน .NET ด้วยความมั่นใจแล้ว!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

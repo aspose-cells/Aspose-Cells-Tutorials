@@ -24,10 +24,6 @@ title: Create Excel from Template – Step‑by‑Step Guide for .NET Developers
 url: /net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel from Template – Complete .NET Tutorial
 
 Ever needed to **create Excel from template** but felt stuck juggling JSON data and worksheet names? You're not the only one. In many reporting projects the template holds the layout while the JSON payload drives the actual values, and getting them to talk to each other can be a headache.  
@@ -269,8 +265,3 @@ Feel free to experiment with different JSON structures, rename patterns, or even
 We’ve covered everything you need to **create Excel from template**, **map JSON to Excel**, **populate Excel from JSON**, use **dynamic worksheet naming excel**, and finally **generate Excel using JSON**. The code is complete, the explanations tell you *why* each line matters, and you now have a solid foundation to build larger reporting pipelines.
 
 Got a twist you’re trying to implement? Drop a comment below, and let’s troubleshoot together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

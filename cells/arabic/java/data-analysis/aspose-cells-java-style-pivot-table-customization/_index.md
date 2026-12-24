@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells لـ Java: تخصيص الأنماط والجداول المحورية
 ## مقدمة
 عند العمل مع البيانات في جداول بيانات Excel باستخدام Java، يُمكن لتصميم وتخصيص جداول البيانات المحورية أن يُحوّل تقاريرك من عادية إلى جذابة بصريًا. سيُرشدك هذا الدليل إلى كيفية الاستفادة من Aspose.Cells لـ Java لإنشاء أنماط مخصصة وتطبيقها على جداول البيانات المحورية، مما يُحسّن سهولة القراءة والمظهر الاحترافي.
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## موارد
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e configurare grafici pivot in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -188,11 +181,3 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementare una soluzi
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Sentiti libero di esplorare queste risorse per informazioni più dettagliate e supporto nel tuo percorso con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

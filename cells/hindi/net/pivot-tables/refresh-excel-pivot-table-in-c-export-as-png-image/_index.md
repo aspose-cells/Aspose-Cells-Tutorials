@@ -23,10 +23,6 @@ title: C# में Excel पिवट टेबल को रिफ्रेश
 url: /hi/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel पिवट टेबल को रिफ्रेश करें – PNG इमेज के रूप में निर्यात करें
 
 क्या आपको कभी C# एप्लिकेशन से **Excel पिवट टेबल को रिफ्रेश** करने और फिर उसे एक चित्र में बदलने की ज़रूरत पड़ी है? आप अकेले नहीं हैं जो इस पर सिर खुजा रहे हैं। इस ट्यूटोरियल में हम बिल्कुल बताएँगे कि कैसे **Excel पिवट टेबल को रिफ्रेश** किया जाए, **C# में Excel वर्कबुक लोड** किया जाए, और अंत में **पिवट को इमेज के रूप में निर्यात** किया जाए—सब कुछ एक साफ़, चलाने योग्य स्निपेट में।
@@ -227,8 +223,3 @@ A: यदि फ़ाइल में एम्बेडेड हैं तो
 बिना झिझक प्रयोग करें, चीज़ें तोड़ें, और टिप्पणियों में प्रश्न पूछें—हैप्पी कोडिंग! 
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

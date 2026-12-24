@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detect and Unmerge Merged Cells in Excel with Aspose.Cells for .NET
 ## Range Management Guide
 
@@ -154,11 +147,3 @@ Before export, use the logic above to ensure all necessary cells are unmerged, m
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Elevate your Excel file management with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

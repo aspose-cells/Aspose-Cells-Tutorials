@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a otimização de tabelas dinâmicas com Aspose.Cells .NET
 
 ## Introdução
@@ -158,11 +151,3 @@ Pronto para aprimorar seus recursos de análise de dados? Implemente a solução
 - **Comprar**: Obtenha sua licença através de [Portal de Compras Aspose](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária**: Comece com um teste gratuito ou solicite uma licença temporária nos respectivos links.
 - **Apoiar**:Para qualquer dúvida, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

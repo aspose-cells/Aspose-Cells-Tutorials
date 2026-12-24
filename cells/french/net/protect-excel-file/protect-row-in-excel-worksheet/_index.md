@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger une ligne dans une feuille de calcul Excel
 
 ## Introduction
@@ -142,11 +136,3 @@ Absolument ! Aspose.Cells permet de convertir et d'enregistrer des classeurs da
 
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et des conseils communautaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

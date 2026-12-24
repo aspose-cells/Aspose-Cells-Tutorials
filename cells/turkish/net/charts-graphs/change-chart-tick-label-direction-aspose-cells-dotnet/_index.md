@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'de Grafik İşaret Etiketi Yönü Nasıl Değiştirilir
 
 ## giriiş
@@ -181,11 +174,3 @@ Daha detaylı araştırma için Aspose.Cells tarafından sunulan diğer grafik �
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu eğitimi takip ederek artık grafiklerinizi Aspose.Cells for .NET ile geliştirmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

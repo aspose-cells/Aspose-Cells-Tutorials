@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyłączyć skrypty ramek i właściwości dokumentu podczas eksportu HTML za pomocą Aspose.Cells dla Java
 
 ## Wstęp
@@ -156,11 +149,3 @@ Odkryj więcej funkcji Aspose.Cells, sprawdzając [oficjalna dokumentacja](https
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells już dziś i udoskonal swoje aplikacje Java, płynnie obsługując dane z programu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

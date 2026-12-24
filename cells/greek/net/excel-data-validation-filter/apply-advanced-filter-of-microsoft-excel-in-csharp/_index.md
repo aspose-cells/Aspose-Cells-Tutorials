@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή προηγμένου φίλτρου του Microsoft Excel σε C#
 
 ## Εισαγωγή
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Μόλις το κάνετε αυτό, είστε έτοιμοι να ξεκινήσετε τον προγραμματισμό.
-
 
 ## Βήμα 1: Φόρτωση του βιβλίου εργασίας πηγαίου κώδικα
 
@@ -112,11 +105,3 @@ wb.Save(outputDir + "outputAdvancedFilter.xlsx", SaveFormat.Xlsx);
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να ζητήσετε μια προσωρινή άδεια χρήσης από τη σελίδα αγοράς τους [εδώ](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

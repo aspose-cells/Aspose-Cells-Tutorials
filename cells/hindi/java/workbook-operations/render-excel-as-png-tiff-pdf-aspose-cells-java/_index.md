@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों को PNG, TIFF और PDF में बदलें
 
 आज के डेटा-संचालित व्यावसायिक माहौल में, एक्सेल फ़ाइलों को छवियों या पीडीएफ जैसे विभिन्न प्रारूपों में परिवर्तित करना हितधारकों के साथ साझा की गई रिपोर्ट की गुणवत्ता में सुधार करने के लिए आवश्यक है। यह व्यापक ट्यूटोरियल आपको अपनी एक्सेल स्प्रेडशीट को PNG और TIFF जैसे छवि प्रारूपों में आसानी से बदलने या जावा के लिए Aspose.Cells का उपयोग करके उन्हें PDF के रूप में सहेजने में मार्गदर्शन करेगा।
@@ -185,11 +178,3 @@ Workbook workbook = new Workbook(dataDir + "/sample.xlsx");
 - **सहयता मंच:** [एस्पोज सेल्स सपोर्ट](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, अब आप Java के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों को PNG, TIFF और PDF फ़ॉर्मेट में बदलने में सक्षम हैं। इन बहुमुखी रूपांतरण तकनीकों के साथ अपनी डेटा साझा करने की क्षमताओं को बढ़ाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

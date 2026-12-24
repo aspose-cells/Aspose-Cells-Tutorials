@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のワークシートにスピナー コントロールを追加する
 
 ## 導入
@@ -128,11 +122,3 @@ Aspose.Cellsは無料トライアルを提供していますが、本番環境�
 サポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 質問をしたり、答えを見つけたりできる場所です。
 ### 同じワークシートに複数のスピナーを追加することは可能ですか?
 もちろんです！コントロールごとに同じ手順を実行することで、必要な数のスピナーを追加できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

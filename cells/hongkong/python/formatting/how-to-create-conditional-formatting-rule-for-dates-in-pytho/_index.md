@@ -33,10 +33,6 @@ title: 如何在 Python 中為日期建立條件格式化規則
 url: /zh-hant/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中建立日期的條件格式規則
 
 如果您需要**建立條件格式規則**以回應日期，本指南將向您展示如何使用 Aspose.Cells for Python 完成。無論您是在構建報告儀表板或自動化試算表，您都會看到如何突出顯示昨天的日期、套用自訂背景顏色，以及**自動調整欄寬**，使結果看起來更精緻。
@@ -223,8 +219,3 @@ print(f"Workbook saved to {output_path}")
 - [精通 Aspose.Cells .NET 在 Excel 中的條件格式：完整指南](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [如何使用 Aspose.Cells for .NET 提取條件格式顏色](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [精通 Aspose.Cells for .NET 與 C# 在 Excel 中使用自訂字型的條件格式](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

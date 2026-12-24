@@ -34,10 +34,6 @@ title: How to expand range in Excel with Java
 url: /java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to expand range in Excel with Java
 
 If you need to **how to expand range** in an Excel worksheet from Java, this guide gives you a complete, runnable solution. You’ll see how to automate Excel calculations, read an Excel file Java, and apply the `EXPAND` function without leaving your IDE.
@@ -173,16 +169,9 @@ You now know **how to expand range** in Excel with Java by using the `EXPAND` fu
 
 Feel free to experiment with different source ranges, column counts, or even multi‑sheet workbooks. The same pattern applies: set a formula, call `calculateFormula()`, and save. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

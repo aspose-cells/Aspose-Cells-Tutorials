@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera celler i namngivet område i Excel
 
 ## Introduktion
@@ -135,11 +129,3 @@ För att skapa ett namngivet område, markera de celler du vill inkludera, gå t
 
 ### Var kan jag hitta mer information om Aspose.Cells?
 Kontrollera [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

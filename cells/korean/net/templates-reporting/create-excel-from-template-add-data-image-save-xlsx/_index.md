@@ -29,10 +29,6 @@ title: 템플릿으로 엑셀 만들기 – 데이터와 이미지 추가, XLSX 
 url: /ko/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 템플릿으로 Excel 만들기 – 완전한 C# 가이드
 
 C#에서 **템플릿으로 Excel 만들기**가 필요하신가요? 보고서, 인보이스, 대시보드를 자동화할 때 많은 개발자들이 바로 이 문제에 부딪힙니다. 이번 튜토리얼에서는 템플릿을 로드하고, **Excel에 데이터 추가**, **이미지를 Excel에 삽입**, 마지막으로 **워크북을 XLSX로 저장**하는 전체 과정을 직접 실습해 보겠습니다.  
@@ -98,15 +94,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 워크북이 메모리에 로드됐으니 이제 **Excel에 데이터 추가** 단계로 넘어갑니다. 예를 들어 `A2` 셀부터 시작하는 표에 매출 데이터를 넣고 싶다고 가정해 보세요. 간결하게 구현하는 방법은 다음과 같습니다:
 
-
-
 ## Related Tutorials
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

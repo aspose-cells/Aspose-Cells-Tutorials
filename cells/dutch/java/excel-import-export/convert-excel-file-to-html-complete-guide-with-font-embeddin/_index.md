@@ -57,10 +57,6 @@ title: Excel-bestand converteren naar HTML – Complete gids met lettertype-embe
 url: /nl/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand naar HTML converteren – Complete gids met lettertype‑inbedding
 
 Heb je ooit een **Excel‑bestand naar HTML moeten converteren** en maak je je zorgen dat de lettertypen er in de browser verkeerd uitzien? Je bent niet de enige. In veel rapportagescenario’s is de lay-out perfect in Excel, maar de HTML‑output eindigt met generieke lettertypen, waardoor het ontwerp kapot gaat.  
@@ -264,7 +260,6 @@ Heb je een lastig Excel‑bestand waar je tegenaan loopt? Laat een reactie achte
 
 ![Voorbeeldoutput van Excel-bestand naar HTML](https://example.com/images/convert-excel-to-html.png "excel-bestand naar html converteren")
 
-
 ## Wat je hierna moet leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -272,8 +267,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel naar HTML converteren met Aspose.Cells Java: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Excel naar HTML converteren met tooltips met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Commentaren exporteren bij het opslaan van een Excel‑bestand als HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

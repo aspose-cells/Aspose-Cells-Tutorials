@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamiska pivottabeller
-
 
 Pivottabeller är ett kraftfullt verktyg inom dataanalys, som låter dig sammanfatta och manipulera data i ett kalkylblad. I den här handledningen kommer vi att utforska hur man skapar dynamiska pivottabeller med hjälp av Aspose.Cells för Java API.
 
@@ -109,11 +102,3 @@ Ja, du kan använda filter på pivottabeller för att visa specifika datadelmän
 ### F5: Stöder Aspose.Cells Excels avancerade pivottabellfunktioner?
 
 Ja, Aspose.Cells erbjuder omfattande stöd för Excels avancerade pivottabellfunktioner, vilket gör att du kan skapa komplexa pivottabeller.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

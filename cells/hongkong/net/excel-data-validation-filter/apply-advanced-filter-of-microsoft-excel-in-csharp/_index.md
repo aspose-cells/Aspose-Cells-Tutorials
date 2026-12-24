@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中套用 Microsoft Excel 的進階篩選器
 
 ## 介紹
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 一旦完成，您就可以開始編碼了。
-
 
 ## 步驟 1：載入來源工作簿
 
@@ -112,11 +105,3 @@ Aspose.Cells 是一個功能強大的函式庫，用於在 .NET 應用程式中�
 
 ### 如何取得 Aspose.Cells 的臨時授權？
 您可以從他們的購買頁面申請臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

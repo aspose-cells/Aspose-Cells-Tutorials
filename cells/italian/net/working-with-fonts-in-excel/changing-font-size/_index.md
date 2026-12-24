@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificare la dimensione del carattere in Excel
 
 ## Introduzione
@@ -123,11 +117,3 @@ Assolutamente! Puoi trovare aiuto e supporto su [Forum di Aspose](https://forum.
 Puoi salvare in vari formati, tra cui XLS, XLSX, CSV e altri.
 ### Dove posso acquistare Aspose.Cells?
 Puoi acquistare la licenza da [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

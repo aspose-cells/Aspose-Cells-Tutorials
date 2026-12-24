@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorera fel i Excel till PDF-rendering med Aspose.Cells
 
 ## Introduktion
@@ -83,11 +77,3 @@ Om du ignorerar fel kan konverteringen fortsätta, men tänk på att problematis
 Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta fler exempel på hur man använder Aspose.Cells?
 Kolla in [dokumentation](https://reference.aspose.com/cells/net/) för fler handledningar och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

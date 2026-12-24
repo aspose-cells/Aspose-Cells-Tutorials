@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: samouczek dotyczący ładowania i modyfikowania skoroszytów programu Excel
 
 ## Wstęp
@@ -173,12 +166,3 @@ O: Tak, można uzyskać dostęp i modyfikować wiele arkuszy kalkulacyjnych w sk
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij automatyzować zadania w programie Excel już dziś dzięki Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

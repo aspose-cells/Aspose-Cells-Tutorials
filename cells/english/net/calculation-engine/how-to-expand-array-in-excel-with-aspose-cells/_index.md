@@ -46,10 +46,6 @@ title: Generate and expand array in Excel using Aspose.Cells
 url: /net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to expand array in Excel with Aspose.Cells
 
 If you need to **how to expand array** in an Excel worksheet from C#, this tutorial shows the exact steps. You’ll create an Excel workbook, use dynamic array functions like `EXPAND` and `REDUCE`, apply a **lambda** accumulator, and finally **write Excel file** to disk. The approach works with Aspose.Cells 23.10 or later and requires no manual Excel installation.
@@ -185,17 +181,10 @@ You now know **how to expand array** in Excel using Aspose.Cells, leverage **dyn
 - Combine multiple `LAMBDA` expressions to build reusable user‑defined functions.  
 - Integrate the workbook generation into ASP.NET Core APIs for on‑the‑fly report creation.
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

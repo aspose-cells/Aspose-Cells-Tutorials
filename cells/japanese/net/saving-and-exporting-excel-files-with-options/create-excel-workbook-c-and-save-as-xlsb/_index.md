@@ -48,10 +48,6 @@ title: C#でExcelブックを作成し、XLSBとして保存
 url: /ja/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブック C# を作成し XLSB として保存
 
 レポート用のルーチンで **create Excel workbook C#** が必要な場合、ファイルにレポート所有者などの追加メタデータを保持させたいことが多いでしょう。このチュートリアルでは、**worksheet custom property** を設定し、**save workbook as XLSB** する一連の再現可能なワークフローをご紹介します。
@@ -219,8 +215,3 @@ namespace ExcelAutomation
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

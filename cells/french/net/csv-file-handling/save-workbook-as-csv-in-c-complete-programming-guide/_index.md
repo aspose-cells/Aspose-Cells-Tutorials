@@ -31,10 +31,6 @@ title: Enregistrer le classeur au format CSV en C# – Guide complet de programm
 url: /fr/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur au format CSV en C# – Guide complet de programmation
 
 Vous êtes‑vous déjà demandé comment **save workbook as CSV** sans perdre la précieuse précision numérique ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, le besoin de **export worksheet to CSV** apparaît quotidiennement, et les développeurs se débrouillent souvent pour conserver les décimales.  
@@ -288,7 +284,6 @@ Total,9876.54
 
 ## Conclusion
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -296,8 +291,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

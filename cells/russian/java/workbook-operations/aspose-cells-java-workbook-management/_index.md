@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство по управлению рабочими книгами с помощью Aspose.Cells Java
 
 ## Введение
@@ -150,12 +143,3 @@ A5: Проверьте журналы ошибок на предмет искл�
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Надеемся, это руководство оказалось для вас полезным. Погрузитесь в мир автоматизации Excel с Aspose.Cells для Java и раскройте весь его потенциал!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

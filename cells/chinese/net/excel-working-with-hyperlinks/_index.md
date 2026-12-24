@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用超链接
 
 ## 介绍
@@ -35,11 +29,3 @@
 学习如何使用 Aspose.Cells for .NET 在 Excel 工作表的单元格中添加内部链接。轻松增强电子表格的导航功能。
 ### [在 Excel 中添加 URL 链接](./add-link-to-url/)
 通过本详细教程，了解如何使用 Aspose.Cells for .NET 在 Excel 中轻松添加 URL 超链接。简化您的电子表格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление водяных знаков WordArt в диаграммы Excel с помощью Aspose.Cells .NET: пошаговое руководство
 
 ## Введение
@@ -191,11 +184,3 @@ using Aspose.Cells.Drawing;
 - [Информация о бесплатной пробной версии и временной лицензии](https://releases.aspose.com/cells/net/)
 
 Следуя этому руководству, вы теперь должны иметь четкое представление о том, как использовать Aspose.Cells для добавления водяных знаков WordArt в диаграммы Excel с помощью .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Преобразование рабочего листа в DataTable в 
 url: /ru/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование листа Excel в DataTable в C# – Полное руководство по программированию
 
 Когда‑то вам нужно было **преобразовать лист в DataTable**, но вы не знали, какой API вызвать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации отчетов или загрузке данных Excel в базу данных. Хорошая новость: всего несколькими строками C# можно считать файл Excel в `DataTable` и быть готовым к выполнению LINQ‑запросов, массовой вставки или чему‑то ещё.
@@ -234,8 +230,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 - [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Экспорт данных Excel в DataTable с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Экспорт HTML‑строк из Excel в DataTable с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan számítsuk ki a kotangenset Excelben C#‑val – Lépésről‑l
 url: /hu/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a kotangenset Excelben C#‑vel – Teljes útmutató
 
 Gondolkodtál már **arról, hogyan számítsuk ki a kotangenset** közvetlenül egy Excel‑lapban egy C# alkalmazásból? Lehet, hogy pénzügyi modellt, tudományos számológépet építesz, vagy egyszerűen csak automatizálsz egy jelentést, és szükséged van egy szög kotangensére anélkül, hogy adatokat egy külön eszközbe kellene áthelyezned. A jó hír? Néhány sor kóddal **létrehozhatsz egy Excel munkafüzetet**, beírhatsz egy `COT` képletet egy cellába, és hagyhatod, hogy az Excel elvégezze a számítást.
@@ -237,8 +233,3 @@ Ezek a témák mind **excel munkafüzet létrehozását**, **cellaképlet beáll
 Mindent áttekintettünk, ami a **kotangens számításához Excelben C#‑val** szükséges. A **excel munkafüzet létrehozásától** a **expand használatáig**, a **cellaképlet beállításától** a **excel mentéséig**, a teljes, futtatható példakód most a kezedben van. Nyisd meg a fájlt, módosítsd a képleteket, és hagyd, hogy az Excel végezze a nehéz számításokat.
 
 Ha elakadsz, írj kommentet alul, vagy nézd meg az Aspose.Cells dokumentációját a részletes API‑leírásért. Jó kódolást, és legyenek a táblázataid mindig a helyes értékeket adóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

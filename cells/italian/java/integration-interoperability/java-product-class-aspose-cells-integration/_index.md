@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare una classe di prodotto Java con l'integrazione di Aspose.Cells
 
 ## Introduzione
@@ -209,11 +202,3 @@ Pronti a migliorare le vostre competenze di integrazione tra Java ed Excel? Prov
 
 **D4:** Come posso personalizzare l'output dei dati in Excel utilizzando Aspose.Cells?
 - **A4:** Utilizza le opzioni di stile delle celle fornite da Aspose.Cells per formattare numeri, testo e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

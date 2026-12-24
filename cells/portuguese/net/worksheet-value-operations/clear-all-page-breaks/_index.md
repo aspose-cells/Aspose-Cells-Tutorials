@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limpar todas as quebras de página da planilha usando Aspose.Cells
 
 ## Introdução
@@ -75,12 +69,3 @@ Para funcionalidade completa sem limitações, você precisará de uma licença.
 Com certeza! O Aspose.Cells permite que você adicione quebras de página sempre que necessário usando métodos como `AddHorizontalPageBreak` e `AddVerticalPageBreak`.
 ### O Aspose.Cells suporta outras alterações de formatação?  
 Sim, o Aspose.Cells fornece uma API robusta para manipular arquivos do Excel, incluindo estilo, formatação e trabalho com fórmulas complexas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

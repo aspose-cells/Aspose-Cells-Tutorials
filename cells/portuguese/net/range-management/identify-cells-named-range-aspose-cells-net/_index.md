@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como identificar células em um intervalo nomeado usando Aspose.Cells para .NET
 
 ## Introdução
@@ -173,12 +166,3 @@ Considere explorar mais recursos do Aspose.Cells, como criar ou modificar interv
 - **Fórum de suporte:** [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Com este guia, você estará bem equipado para aproveitar o poder do Aspose.Cells em seus aplicativos .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

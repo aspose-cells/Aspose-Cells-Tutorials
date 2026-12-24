@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中的文本框中用文本替换标签
 
 ## 介绍
@@ -128,11 +122,3 @@ Aspose.Cells 主要处理文本。但是，您可以根据需要单独处理图�
 您可以将其保存为各种格式，包括 XLSX、PDF、CSV 等。
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

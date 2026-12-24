@@ -51,10 +51,6 @@ title: जावा के साथ एक्सेल में कस्ट�
 url: /hi/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Java के साथ कस्टम नंबर फ़ॉर्मेट सेट करें – पूर्ण गाइड
 
 क्या आपको Java में काम करते हुए Excel शीट में **कस्टम नंबर फ़ॉर्मेट सेट** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग इंजन बना रहे हों या सिर्फ़ जापानी युग की तिथियों को सही ढंग से दिखाना चाहते हों, इस ट्रिक में महारत हासिल करने से पोस्ट‑प्रोसेसिंग में अनगिनत घंटे बचते हैं। इस ट्यूटोरियल में हम एक वास्तविक उदाहरण के माध्यम से चलेंगे जिसमें **Excel workbook Java बनाता है**, एक लोकैल‑विशिष्ट फ़ॉर्मेट लागू करता है, फ़ॉर्मूले पुनः गणना करता है, और अंत में **सेल से DateTime प्राप्त करता है** ताकि **datetime मान आउटपुट किया जा सके**।
@@ -242,8 +238,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 यदि आप अतिरिक्त टिप्पणियों के बिना एकल फ़ाइल पसंद करते हैं, तो यहाँ न्यूनतम संस्करण है:
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -251,8 +245,3 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 - [Aspose.Cells का उपयोग करके जावा में Excel वर्कबुक बनाना&#58; चरण‑दर‑चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel में डेटा प्रस्तुति में महारत&#58; संख्या और कस्टम डेट फ़ॉर्मेटिंग Aspose.Cells for Java के साथ](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Aspose.Cells for Java के साथ Excel सेल्स बनाना और फ़ॉर्मेट करना&#58; चरण‑दर‑चरण गाइड](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

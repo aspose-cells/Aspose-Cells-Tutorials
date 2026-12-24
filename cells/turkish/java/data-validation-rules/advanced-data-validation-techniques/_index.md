@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelişmiş Veri Doğrulama Teknikleri
-
 
 ## giriiş
 
@@ -111,11 +104,3 @@ Evet, liste verilerinin doğrulanması için önceden tanımlanmış seçenekler
 ### Java için Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 
 Ayrıntılı dokümanları ve referansları şu adreste bulabilirsiniz: [Java API Referansları için Aspose.Cells](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

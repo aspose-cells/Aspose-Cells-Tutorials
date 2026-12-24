@@ -61,12 +61,6 @@ url: /sv/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför vlookup med Aspose.Cells för Java
 
 ## Introduktion
@@ -194,17 +188,8 @@ A: Även om VLOOKUP returnerar den första matchningen, kan du kombinera `CellsH
 **Testad med:** Aspose.Cells for Java 23.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man hämtar data från Excel‑celler med Aspose.Cells Java: En omfattande guide](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Automatisera sortering av Excel‑data i Java med Aspose.Cells: En omfattande guide](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Extrahera URL från Excel med Aspose.Cells för Java – Ladda datakopplingar](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -49,10 +49,6 @@ title: Tạo Sổ làm việc Excel với Ngày tháng Lịch Nhật – Hướn
 url: /vi/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ làm việc Excel với Ngày Lịch Nhật Bản – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **tạo sổ làm việc Excel** mà tuân theo lịch đại biểu Nhật Bản chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cố gắng phân tích các ngày như “令和3年5月1日” và đưa chúng vào bảng tính. Tin tốt? Khi biết các bước đúng, việc này trở nên dễ dàng.
@@ -244,14 +240,8 @@ Chúc lập trình vui vẻ, và hy vọng bảng tính của bạn luôn hiển
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

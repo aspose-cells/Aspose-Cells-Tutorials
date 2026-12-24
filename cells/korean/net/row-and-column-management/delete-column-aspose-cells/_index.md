@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 열 삭제
 
 ## 소개
@@ -91,11 +85,3 @@ fstream.Close();
 열을 삭제하면 나머지 열이 왼쪽으로 이동하므로 참조나 수식에 영향을 줄 수 있습니다.
 ### 열 대신 행을 삭제할 수 있나요?  
 물론입니다! 사용하세요 `DeleteRow()` 비슷한 방식으로 행을 제거합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

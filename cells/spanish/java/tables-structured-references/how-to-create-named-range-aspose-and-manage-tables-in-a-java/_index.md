@@ -37,10 +37,6 @@ title: Cómo crear un rango nombrado con Aspose y gestionar tablas en un libro d
 url: /es/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un rango nombrado aspose y gestionar tablas en un libro de trabajo Java
 
 Si necesitas **crear un rango nombrado aspose** mientras trabajas con archivos Excel en Java, este tutorial te muestra una solución lista‑para‑ejecutar. Verás cómo añadir una tabla, asignarle un nombre para mostrar, definir un rango nombrado separado, manejar un conflicto de nombres y, finalmente, **guardar el libro de trabajo xlsx**. Al terminar, tendrás un **ejemplo de libro de trabajo aspose** funcional que podrás copiar en tu proyecto.
@@ -194,8 +190,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo implementar un rango nombrado con alcance del libro de trabajo en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Crear estilo de rango nombrado en Excel con Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Cómo crear y guardar un libro de trabajo Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

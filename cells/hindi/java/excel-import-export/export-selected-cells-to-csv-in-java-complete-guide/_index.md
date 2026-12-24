@@ -36,10 +36,6 @@ title: जावा में चयनित कोशिकाओं को CS
 url: /hi/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में चयनित सेल्स को CSV में निर्यात करें – पूर्ण गाइड
 
 यदि आपको Excel वर्कबुक से **export selected cells to CSV** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान दिखाता है। गाइड के अंत तक आप **export Excel range to CSV** को कस्टम अंक सटीकता के साथ कर सकेंगे, जिससे आउटपुट डाउनस्ट्रीम प्रोसेसिंग के लिए साफ़ रहेगा।
@@ -201,8 +197,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

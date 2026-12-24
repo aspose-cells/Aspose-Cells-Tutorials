@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट के डेटा लेबल का आकार प्रकार सेट करें
 
 ## परिचय
@@ -162,11 +156,3 @@ Aspose.Cells एक वाणिज्यिक उत्पाद है, ल�
 
 ### यदि मुझे Aspose.Cells के साथ कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?  
 यदि आपको कोई समस्या आती है, तो उनके [सहयता मंच](https://forum.aspose.com/c/cells/9) विशेषज्ञों से सहायता प्राप्त करने के लिए एक बढ़िया संसाधन है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

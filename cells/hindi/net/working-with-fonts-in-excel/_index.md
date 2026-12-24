@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में फ़ॉन्ट्स के साथ काम करना
 
 ## परिचय
@@ -75,11 +69,3 @@
 Aspose.Cells for .NET का उपयोग करके C# में Excel निर्यात में फ़ॉन्ट एम्बेड करने के चरण-दर-स्टेप निर्देश।
 ### [Excel सेल से फ़ॉन्ट को TextBox में कॉपी करने का चरण‑दर‑चरण गाइड](./how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/)
 Aspose.Cells for .NET का उपयोग करके Excel सेल से फ़ॉन्ट को TextBox में कॉपी करने की प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

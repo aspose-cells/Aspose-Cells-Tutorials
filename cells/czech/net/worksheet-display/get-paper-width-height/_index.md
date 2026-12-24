@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte šířku a výšku papíru pro tisk pracovního listu
 
 ## Zavedení
@@ -91,12 +85,3 @@ Aspose.Cells nabízí zkušební verzi, kterou můžete využít k prozkoumání
 Aspose.Cells podporuje různé velikosti papíru včetně A2, A3, A4, Letter a mnoha dalších.
 ### Kde najdu další zdroje nebo podporu pro Aspose.Cells?
 Můžete zkontrolovat [Fórum Aspose](https://forum.aspose.com/c/cells/9) za pomoc komunitě a [dokumentace](https://reference.aspose.com/cells/net/) pro tutoriály a referenční materiály.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

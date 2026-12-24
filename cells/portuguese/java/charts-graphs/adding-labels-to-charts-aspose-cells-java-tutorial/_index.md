@@ -11,12 +11,6 @@ url: /pt/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Abrangente: Adicionando Rótulos a Gráficos do Excel com Aspose Cells para Java
 
 ## Introdução
@@ -178,11 +172,3 @@ Explore mais sobre Aspose Cells para Java:
 **Última Atualização:** 2026-03-31  
 **Testado com:** Aspose Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Zahrnout export vzorců v Javě – Převést buňky Excelu na text
 url: /cs/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zahrnout export vzorců v Javě – Převést buňky Excelu na text
 
 Už jste někdy potřebovali **include formulas export** při získávání dat z sešitu Excel? Možná vytváříte reportingovou službu, která musí zachovat původní vzorce a zároveň dodat úhledný textový blok. V takovém případě jste na správném místě. Tento průvodce vás provede převodem buněk Excelu na prostý text—*včetně* vložených vzorců—pomocí Aspose.Cells pro Java.
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak převést Excel do PDF v Javě pomocí Aspose.Cells&#58; krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Exportovat Excel sešit jako obrázek pomocí Aspose.Cells pro Java&#58; krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

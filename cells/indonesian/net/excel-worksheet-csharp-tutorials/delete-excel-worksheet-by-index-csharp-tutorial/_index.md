@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Menghapus Lembar Kerja Excel Berdasarkan Indeks C#
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Jika Anda belum menyimpan buku kerja setelah menghapusnya, Anda dapat membuka ke
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Cells?
 Ellenőrizheti a dokumentációt [itt](https://reference.aspose.com/cells/net/) untuk panduan lengkap dan fitur tambahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

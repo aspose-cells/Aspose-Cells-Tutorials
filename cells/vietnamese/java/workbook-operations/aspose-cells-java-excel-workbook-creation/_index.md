@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các thao tác trên sổ làm việc Excel với Aspose.Cells Java: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ Aspose.Cells Java cung cấp tính linh hoạt trên nhiều miền khác nhau. 
 3. **Hệ thống quản lý tài liệu**: Triển khai các tính năng để tạo và quản lý các tài liệu dựa trên Excel trong hệ thống doanh nghiệp một cách liền mạch.
 4. **Công cụ giáo dục**: Phát triển các ứng dụng cho phép nhà giáo dục tự động chấm điểm hoặc tạo tài liệu học tập tùy chỉnh.
 5. **Quản lý hàng tồn kho**: Sử dụng sổ làm việc để duy trì và cập nhật hồ sơ kiểm kê một cách linh hoạt, tích hợp với cơ sở dữ liệu hiện có.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 인쇄할 내용이 없는 경우 빈 페이지 출력
 
 ## 소개
@@ -87,11 +81,3 @@ Aspose.Cells를 다음에서 구매할 수 있습니다. [구매 페이지](http
 네, Aspose.Cells에 대한 임시 라이센스를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### 문제가 발생하면 어떻게 해야 하나요?  
 확인하세요 [지원 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티 도움이 필요하면 Aspose 지원팀에 문의하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

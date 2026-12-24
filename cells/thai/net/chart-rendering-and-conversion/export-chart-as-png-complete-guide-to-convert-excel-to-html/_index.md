@@ -54,10 +54,6 @@ title: ส่งออกแผนภูมิเป็น PNG – คู่ม�
 url: /th/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกแผนภูมิเป็น PNG – คู่มือครบวงจรในการแปลง Excel เป็น HTML ด้วย Aspose.Cells
 
 เคยสงสัยไหมว่า **ส่งออกแผนภูมิเป็น PNG** โดยตรงจากไฟล์ Excel พร้อมกับแปลงแผ่นงานทั้งหมดเป็น HTML ที่สะอาดและตอบสนองต่ออุปกรณ์? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการรายงานพร้อมใช้งานบนเว็บที่แสดงแผนภูมิโดยไม่ต้องจัดการไฟล์รูปภาพแยกต่างหาก ข่าวดีคือ Aspose.Cells ทำให้เรื่องนี้ง่ายดาย
@@ -308,8 +304,3 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

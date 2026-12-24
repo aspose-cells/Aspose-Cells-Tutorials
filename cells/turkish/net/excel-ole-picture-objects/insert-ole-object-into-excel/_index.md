@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE Nesnesini Excel'e Ekle
 
 ## giriiş
@@ -132,11 +126,3 @@ Uygulamanıza bağlı olarak resimler (JPEG, PNG), Word belgeleri, PDF'ler ve da
 Aspose.Cells for .NET, öncelikle .NET platformu için tasarlanmıştır. Ancak, işlevsellik farklı Windows, Mac veya bulut ortamlarında farklılık gösterebilir.
 ### Sorunlarla karşılaşırsam nasıl yardım alabilirim?
 Desteğe şu şekilde erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9) Geliştiricilerin içgörülerini ve çözümlerini paylaştığı yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

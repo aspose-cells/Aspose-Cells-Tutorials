@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operações eficientes do Excel em Java: carregamento de pastas de trabalho e contagem de células com Aspose.Cells
 
 ## Introdução
@@ -153,12 +146,3 @@ Para explorar mais, considere explorar recursos avançados, como manipulação d
 - **Compra e Licenciamento**: Explore as opções de licenciamento por meio do [página de compra](https://purchase.aspose.com/buy).
 
 Embarque em sua jornada para dominar a manipulação de planilhas com o Aspose.Cells e aprimore seus aplicativos Java hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

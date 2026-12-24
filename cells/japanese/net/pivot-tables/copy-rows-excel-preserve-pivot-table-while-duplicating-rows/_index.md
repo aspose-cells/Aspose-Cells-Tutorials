@@ -20,10 +20,6 @@ title: Excelで行をコピー – 行を複製する際にピボットテーブ
 url: /ja/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – 行のコピー時にピボットテーブルを保持する方法
 
 ピボットテーブルをそのままに **copy rows excel** したいことはありませんか？このチュートリアルでは、Aspose.Cells for .NET を使用して、**行のコピー方法** を示す完全な実行可能サンプルをステップバイステップで解説し、**ピボットテーブルを保持** したまま、シート間で **ピボット付きで行を複製** する方法も紹介します。
@@ -214,8 +210,3 @@ A: Not directly with `CopyRows`. Loop over each range or build a temporary works
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

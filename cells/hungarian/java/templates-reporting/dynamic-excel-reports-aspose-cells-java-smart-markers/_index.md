@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus Excel-jelentések létrehozása Aspose.Cells Java és intelligens jelölők használatával
 
 ## Bevezetés
@@ -235,11 +228,3 @@ A: Az intelligens jelölők lehetővé teszik a beágyazott tulajdonságok haszn
 
 **K: Milyen licencelési lehetőségek vannak az Aspose.Cells esetében?**
 V: A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc és a teljes vásárlás. Látogassa meg a következőt: [Aspose weboldala](https://purchase.aspose.com/buy) további információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

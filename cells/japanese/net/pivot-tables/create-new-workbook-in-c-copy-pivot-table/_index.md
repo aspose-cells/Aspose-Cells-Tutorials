@@ -43,10 +43,6 @@ title: C#で新しいワークブックを作成 – ピボットテーブルを
 url: /ja/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいブックを作成 – ピボットテーブルをコピー
 
 ピボットテーブルを含むデータの一部を移動するだけで、C# で **create new workbook** が必要だったことはありませんか？ あなただけではありません。多くのレポートパイプラインでは、数行や数列を取得し、ピボットがまったく同じ状態であること、参照が壊れず、計算が欠落しないことを期待します。  
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta docx'i xps'ye dönüştür – Tam rehber
 url: /tr/net/xps-and-pdf-operations/convert-docx-to-xps-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i C# ile xps'e dönüştür – Tam Kılavuz
 
 Hiç **docx'i xps'e dönüştürmek** gerektiğinde hangi API çağrısını kullanacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici rapor oluşturmayı otomatikleştirirken veya Word dosyalarını sabit‑düzen formatında arşivlerken bu engelle karşılaşıyor. İyi haber? Birkaç C# satırı ve doğru seçeneklerle Word'ü XPS'e dış araçlar olmadan dışa aktarabilir, kod içinde docx'i yükleyebilir ve belgeyi XPS olarak kaydedebilirsiniz.
@@ -187,8 +183,3 @@ Bu, **convert docx to xps** tarifinin tamamıdır—başka bir şey eklenmemiş,
 Eğer adımları izlediyseniz, artık **exporting Word to XPS**, **loading docx in code** ve **saving the document as XPS** konularında rahat olmalısınız. Seçenekleri istediğiniz gibi ayarlayabilir, toplu işleme deneyebilir veya bu işlemi diğer Aspose kütüphaneleriyle birleştirerek uçtan uca belge iş akışları oluşturabilirsiniz.
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

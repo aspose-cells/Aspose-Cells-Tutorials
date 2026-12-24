@@ -36,10 +36,6 @@ title: Cara membatasi digit signifikan di Excel menggunakan Java
 url: /id/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membatasi digit signifikan di Excel menggunakan Java
 
 Jika Anda perlu **membatasi digit signifikan di Excel** untuk kumpulan data yang besar, panduan ini menunjukkan solusi lengkap. Anda akan melihat cara membulatkan angka ke jumlah digit signifikan yang tetap, menjaga lembar kerja tetap rapi, dan menghindari kesalahan perhitungan di tahap selanjutnya.
@@ -233,14 +229,8 @@ Menjelajahi ide‑ide ini akan memperdalam penguasaan **Java Excel API** Anda da
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Cara Menambahkan Worksheet di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

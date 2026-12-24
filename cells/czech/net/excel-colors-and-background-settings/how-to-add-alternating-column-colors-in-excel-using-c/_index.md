@@ -36,10 +36,6 @@ title: Jak přidat střídavé barvy sloupců v Excelu pomocí C#
 url: /cs/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat střídavé barvy sloupců v Excelu pomocí C#
 
 Pokud potřebujete **alternating column colors excel** v reportu generovaném z vaší aplikace, tento průvodce vám ukáže kompletní řešení. Uvidíte, jak vytvořit soubor Excel z `DataTable`, nastavit barvu pozadí buňky ve stylu C#, a importovat datatable do Excelu při aplikaci odlišného stylu na každý sloupec.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

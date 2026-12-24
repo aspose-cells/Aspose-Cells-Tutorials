@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendeteksi Referensi Sirkular di Excel Secara Terprogram
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Anda perlu menginstal Visual Studio, .NET Framework, dan pustaka Aspose.Cells.
 Ya, Aspose.Cells menawarkan uji coba gratis yang dapat Anda gunakan untuk menjelajahi fitur-fiturnya.
 ### Hol találok több információt az Aspose.Cells-ről?
 Meglátogathatod a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) untuk informasi dan contoh terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

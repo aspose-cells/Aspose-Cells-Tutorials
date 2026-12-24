@@ -37,10 +37,6 @@ title: Jak vytvořit Excel sešit v C# s vlastním formátováním a uložit jak
 url: /cs/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit v C# s vlastním formátováním a uložit jako XLSX
 
 Pokud potřebujete **vytvořit Excel sešit v C#**, který importuje data, použije vlastní číselný formát a změní barvu písma buňky, tento tutoriál vám přesně ukáže, jak na to. Získáte připravený příklad, který během několika sekund vytvoří stylovaný soubor `StyleArrayImport.xlsx`.
@@ -301,8 +297,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit v C# – Použít vlastní číselný formát](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Vytvořit Excel sešit s vlastním formátem – Průvodce pro C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Vytvořit Excel sešit v C# – Krok‑za‑krokem průvodce pro zápis dat a uložení jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Đặt màu chữ trong ô Excel bằng Aspose.Cells
   
 Hướng dẫn này trình bày cách thiết lập màu phông chữ trong ô Excel bằng Aspose.Cells cho .NET. Bạn sẽ học cách tạo sổ làm việc Excel, thêm trang tính, sửa đổi giá trị và kiểu của ô và áp dụng màu phông chữ tùy chỉnh. Bằng cách làm theo các bước này, bạn có thể lập trình kiểm soát định dạng ô trong tệp Excel bằng C#. Điều này đặc biệt hữu ích để tạo báo cáo, làm nổi bật dữ liệu quan trọng và tăng khả năng đọc bảng tính.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 Để sử dụng Aspose.Cells cho .NET, hãy làm theo các bước sau:  
 
@@ -50,11 +39,3 @@ Hướng dẫn này trình bày cách thiết lập màu phông chữ trong ô E
 Để mua giấy phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).  
 Để có tài liệu đầy đủ, hãy truy cập [Tài liệu Aspose.Cells cho .NET](https://docs.aspose.com/cells/net/).  
 Để khám phá tài liệu tham khảo API đầy đủ, hãy xem [Tài liệu tham khảo API Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

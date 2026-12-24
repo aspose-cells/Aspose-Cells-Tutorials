@@ -62,10 +62,6 @@ title: إنشاء مصنف إكسل باستخدام العلامات الذكي
 url: /ar/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام العلامات الذكية – دليل Java
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل Excel** من الصفر لكنك لم تكن متأكدًا من كيفية إدخال البيانات الديناميكية دون كتابة كود خلية‑بخلية لا نهائي؟ لست وحدك. في العديد من مشاريع المؤسسات يتكرر النمط نفسه: قالب موجود على محرك مشترك، قائمة من الكائنات تأتي من خدمة، والملف النهائي يجب أن يكون جاهزًا للتنزيل في ثوانٍ.  
@@ -268,8 +264,3 @@ public class Main {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

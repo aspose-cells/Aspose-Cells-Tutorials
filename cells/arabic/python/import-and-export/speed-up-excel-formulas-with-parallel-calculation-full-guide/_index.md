@@ -54,10 +54,6 @@ title: سرّع صيغ إكسل باستخدام الحساب المتوازي �
 url: /ar/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسريع صيغ Excel باستخدام الحساب المتوازي – دليل كامل
 
 **تسريع صيغ Excel** عن طريق تفعيل الحساب المتوازي في Aspose.Cells. في هذا الدرس ستتعرف بالضبط **على كيفية تمكين المعالجة المتوازية**، **إعادة حساب جميع الصيغ**، وفي النهاية **تحسين سرعة حساب Excel** للدفاتر الضخمة.  
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

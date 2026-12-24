@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المخصصة في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة البيانات الجدولية وعرضها بكفاءة في التطبيقات أمرًا بالغ الأهمية. سواء كنت مطورًا تعمل على أدوات ذكاء الأعمال أو تبني نماذج مالية، فإن إتقان التعامل مع ملفات Excel برمجيًا يُحسّن الإنتاجية بشكل كبير. سيرشدك هذا البرنامج التعليمي خلال تنفيذ جداول بيانات مخصصة باستخدام Aspose.Cells لـ .NET، مما يُمكّنك من دمج هذه الوظيفة بسلاسة في مشاريعك.
@@ -229,12 +222,3 @@ wb.Save(OutputDir + "/outputImportTableOptionsShiftFirstRowDown-False.xlsx");
 لمزيد من الاستكشاف والدعم:
 
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

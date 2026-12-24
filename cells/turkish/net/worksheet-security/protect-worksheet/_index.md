@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak tüm çalışma sayfasını koruyun
 
 ## giriiş
@@ -90,11 +84,3 @@ Kesinlikle! İhtiyaçlarınıza bağlı olarak farklı koruma türleri (düzenle
 Çalışma kitabınızdaki çalışma sayfaları arasında dolaşabilir ve her birine ayrı ayrı koruma uygulayabilirsiniz.
 ### Bir çalışma sayfasının korumalı olup olmadığını nasıl test edebilirim?  
 Bir çalışma sayfasının korunup korunmadığını şu şekilde kontrol edebilirsiniz: `IsProtected` mülkiyeti `Worksheet` sınıf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: C#でExcelチャートをPowerPointにエクスポート – 完全なAsp
 url: /ja/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel チャートを PowerPoint にエクスポート – 完全な Aspose.Cells ガイド
 
 **Excel チャートを PowerPoint にエクスポート** が必要な場合、このチュートリアルでは C# で Aspose.Cells と Aspose.Slides を使用してその方法を示します。チャートデータとシェイプを保持した完全に編集可能な PPTX が取得でき、変換後すぐにデザイン作業を続けられます。
@@ -272,8 +268,3 @@ license.SetLicense("Aspose.Cells.lic");
 - [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET を使用して Excel チャートを PDF にエクスポートする方法：ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells .NET を使用して Excel セルを画像にエクスポートする方法：ステップバイステップガイド](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

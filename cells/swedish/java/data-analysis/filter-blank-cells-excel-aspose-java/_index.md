@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här filtrerar du tomma celler i Excel med Aspose.Cells för Java: En komplett guide
 
 ## Introduktion
@@ -192,12 +185,3 @@ Vi uppmuntrar dig att [försök att implementera den här lösningen](https://re
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kan du tryggt implementera filtrering av tomma celler i dina Java-applikationer med hjälp av Aspose.Cells. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

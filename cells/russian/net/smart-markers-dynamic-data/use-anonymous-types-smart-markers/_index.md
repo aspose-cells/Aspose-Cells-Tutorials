@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Используйте анонимные типы с интеллектуальными маркерами Aspose.Cells
 
 ## Введение
@@ -120,12 +114,3 @@ Aspose.Cells — платный продукт, но вы можете нача�
 Поддерживает широкий спектр форматов файлов, включая XLS, XLSX, CSV и другие.
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 Для получения более подробной информации посетите [документация](https://reference.aspose.com/cells/net/) или посетите [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

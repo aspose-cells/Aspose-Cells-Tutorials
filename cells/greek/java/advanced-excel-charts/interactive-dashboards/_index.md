@@ -50,12 +50,6 @@ url: /el/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διαδραστικό πίνακα ελέγχου Excel με κουμπί
 
 Στον γρήγορα εξελισσόμενο κόσμο της λήψης αποφάσεων βάσει δεδομένων, **creating an interactive dashboard excel** σας επιτρέπει να μετατρέψετε ένα στατικό φύλλο εργασίας σε ένα κέντρο αναφορών αυτοεξυπηρέτησης. Προσθέτοντας ένα κουμπί στο φύλλο, δίνετε στους τελικούς χρήστες έναν οικείο έλεγχο κλικ‑για‑εκτέλεση που ανανεώνει άμεσα τα γραφήματα ή εκτελεί προσαρμοσμένη λογική Java — χωρίς να φύγετε από το Excel. Αυτό το βήμα‑βήμα tutorial σας δείχνει πώς να δημιουργήσετε ένα κενό βιβλίο εργασίας, να εισάγετε δεδομένα, να δημιουργήσετε ένα διάγραμμα στήλης, να προσθέσετε ένα κουμπί ανανέωσης γραφήματος και, τέλος, να εξάγετε τον πίνακα ελέγχου σε PDF χρησιμοποιώντας το Aspose.Cells for Java.
@@ -199,11 +193,3 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 - [Δημιουργία βιβλίου εργασίας Excel με κουμπί χρησιμοποιώντας Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Δημιουργία διαδραστικών γραφημάτων στο Excel με πλαίσια ελέγχου χρησιμοποιώντας Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Δημιουργία δυναμικών γραφημάτων Excel με Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός για προγραμματιστές](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar columnas usando Aspose.Cells para .NET
 
 ## Introducción
@@ -86,11 +80,3 @@ No, Aspose.Cells funciona independientemente de Excel, por lo que no es necesari
 Sí, al cargar libros de trabajo separados, puede copiar fácilmente datos de la hoja de cálculo de un libro de trabajo a otro.
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?  
 Puedes visitar el [Foro de soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9) para obtener ayuda y orientación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

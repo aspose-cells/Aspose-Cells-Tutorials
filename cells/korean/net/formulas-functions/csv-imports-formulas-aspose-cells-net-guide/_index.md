@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 수식을 포함한 효율적인 CSV 가져오기
 
 ## 소개
@@ -136,11 +129,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/outputImportCSVWithFormulas.xlsx");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells for .NET을 사용하여 데이터 가져오기를 간소화하는 여정을 시작하고 Excel에서 CSV 데이터 세트의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

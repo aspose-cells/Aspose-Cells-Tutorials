@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 PDF 格式儲存文件
 
 ## 介紹
@@ -90,11 +84,3 @@ Aspose.Cells 提供免費試用，但要解鎖所有功能，您必須購買許�
 您可以透過他們的 [支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
 ### 在哪裡可以找到更多使用 Aspose.Cells 的範例？
 這 [Aspose 文檔](https://reference.aspose.com/cells/net/) 是各種程式碼範例和教學的極佳資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

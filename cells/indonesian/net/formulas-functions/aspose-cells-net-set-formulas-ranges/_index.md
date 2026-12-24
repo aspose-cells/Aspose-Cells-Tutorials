@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Excel dengan Aspose.Cells .NET: Mengatur Rumus dalam Rentang
 
 ## Bevezetés
@@ -181,12 +174,3 @@ A5: Ya, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk dukun
 - **Támogatás**:Dapatkan bantuan di forum Aspose
 
 Terapkan solusi ini dan temukan bagaimana Aspose.Cells dapat mengubah tugas manipulasi data Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

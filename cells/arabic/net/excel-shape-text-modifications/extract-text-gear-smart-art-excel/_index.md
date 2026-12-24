@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من Gear Type Smart Art في Excel
 
 ## مقدمة
@@ -121,11 +115,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 بالتأكيد! يمكنك الحصول على دعم المجتمع من خلال [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني استخراج أنواع أخرى من SmartArt باستخدام هذه الطريقة؟
 نعم، مع إجراء تعديلات طفيفة، يمكنك استخراج النص من أشكال SmartArt المختلفة عن طريق تغيير الشروط في الكود الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /th/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพคลิกได้ใน Excel ด้วย Aspose.Cells for Java
 
 ## บทนำ
@@ -242,12 +238,3 @@ workbook.save("AIHyperlinks_out.xls");
 - [วิธีสร้างไฮเปอร์ลิงก์ใน Excel ด้วย Aspose.Cells for Java - คู่มือขั้นตอน](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [วิธีจัดรูปแบบเซลล์ Excel และเพิ่มไฮเปอร์ลิงก์ด้วย Aspose.Cells for Java](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [เพิ่มรูปภาพในคอมเมนต์ Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

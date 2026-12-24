@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में लाइन कंट्रोल जोड़ें
 
 ## परिचय
@@ -135,11 +129,3 @@ Aspose.Cells एक सशुल्क लाइब्रेरी है, ल�
 बिल्कुल! आप लाइन के रंग गुणों को लाइन के रंग गुणों का उपयोग करके सेट कर सकते हैं `LineColor` संपत्ति।
 ### मैं तकनीकी सहायता कहां मांग सकता हूं?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहां समुदाय के सदस्य और एस्पोज टीम के सदस्य उपयोगकर्ताओं की सहायता करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 13
 url: /net/workbook-vba-project/password-protect-vba-project/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Password Protect the VBA Project of Excel Workbook using Aspose.Cells
 
 ## Introduction
@@ -76,12 +70,3 @@ If you forget the password, you won’t be able to access the VBA project withou
 Yes, you can unprotect the VBA project using the `Unprotect` method by providing the correct password.
 ### Does password protection work for all Excel versions?
 Yes, as long as the Excel file is in a suitable format (.xlsm), the password protection should work across different Excel versions.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Hoe WRAPCOLS te gebruiken: Maak een tweekolomsindeling in C#'
 url: /nl/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe WRAPCOLS te gebruiken: Maak een tweekolomsindeling in C#
 
 Heb je je ooit afgevraagd **hoe je WRAPCOLS kunt gebruiken** wanneer je een snelle tweekolomsweergave nodig hebt in een Excel‑achtige werkblad? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen een gegenereerde lijst in nette kolommen te splitsen zonder voor elke cel een lus te schrijven. Het goede nieuws? Met de `WRAPCOLS`‑functie kun je een enkele formule in `A1` plaatsen en Excel (of een compatibele engine) het zware werk laten doen.
@@ -230,8 +226,3 @@ Vervolgens kun je verkennen:
 - **Exporteren naar CSV** nadat de indeling is opgebouwd, voor downstream verwerking.
 
 Probeer het, pas het kolomaantal aan, en zie hoe snel je complexe spreadsheets kunt prototypen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

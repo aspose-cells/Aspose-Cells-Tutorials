@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az első sor eltolása lefelé az adattábla sorainak beszúrásakor Excelben
 
 ## Bevezetés
@@ -182,11 +176,3 @@ Számos Excel fájlformátumot hozhat létre, többek között XLSX, XLS, CSV é
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Kérdéseket tehet fel vagy segítséget kérhet a [Aspose fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

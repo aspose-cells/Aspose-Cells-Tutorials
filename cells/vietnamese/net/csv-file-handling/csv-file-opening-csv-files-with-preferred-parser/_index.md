@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tệp CSV bằng Preferred Parser
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Bạn có thể thiết lập `Encoding` tài sản của `TxtLoadOptions` với
 Bạn có thể xác định định dạng ngày cụ thể bằng trình phân tích cú pháp tùy chỉnh, đảm bảo phân tích cú pháp giá trị ngày chính xác.
 ### Tôi có thể lưu bảng tính ở định dạng khác không?
 Có, Aspose.Cells cho phép bạn lưu bảng tính ở nhiều định dạng khác nhau như XLSX, CSV, PDF, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

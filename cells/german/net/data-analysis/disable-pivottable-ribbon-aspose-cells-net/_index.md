@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So deaktivieren Sie das PivotTable-Menüband mit Aspose.Cells für .NET
 
 ## Einführung
@@ -182,11 +175,3 @@ A: Durch das Deaktivieren von UI-Elementen kann die Leistung durch Reduzierung d
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dieses Tutorial war hilfreich. Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren und erkunden Sie Aspose.Cells für .NET weiter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

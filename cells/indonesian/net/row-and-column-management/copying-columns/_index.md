@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Kolom menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Tidak, Aspose.Cells beroperasi secara independen dari Excel, jadi Anda tidak per
 Ya, dengan memuat buku kerja terpisah, Anda dapat dengan mudah menyalin data dari satu lembar kerja buku kerja ke lembar kerja lainnya.
 ### Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?  
 Meglátogathatod a [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan panduan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

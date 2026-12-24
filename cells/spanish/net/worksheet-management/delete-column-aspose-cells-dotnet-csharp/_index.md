@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar una columna usando Aspose.Cells .NET en C#
 
 En la gestión de datos, actualizar y manipular archivos de Excel mediante programación suele ser esencial. Eliminar columnas de las hojas de cálculo según los requisitos cambiantes o entradas erróneas es una tarea común. Esta guía le ayudará a eliminar columnas sin problemas con Aspose.Cells para .NET en sus aplicaciones de C#.
@@ -173,12 +166,3 @@ Eliminar una columna de una hoja de cálculo de Excel con Aspose.Cells en C# es 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al aprovechar Aspose.Cells para .NET, puede administrar archivos de Excel en sus aplicaciones de C# de forma eficiente y precisa. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

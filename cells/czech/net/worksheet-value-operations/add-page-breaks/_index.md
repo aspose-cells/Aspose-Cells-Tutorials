@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zalomení stránek do pracovního listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -80,12 +74,3 @@ Zalomení stránky můžete odstranit pomocí `HneboizontalPageBreaks.RemoveAt()
 Aspose.Cells neposkytuje automatickou funkci pro přidání zalomení stránek na základě velikosti obsahu, ale můžete programově vypočítat, kde by se zalomení mělo objevit na základě počtu řádků/sloupců.
 ### Mohu nastavit zalomení stránek na základě určitého rozsahu buněk?
 Ano, můžete zadat zalomení stránek pro libovolnou buňku nebo oblast zadáním odpovídajícího odkazu na buňku, například „A1“ nebo „B15“.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

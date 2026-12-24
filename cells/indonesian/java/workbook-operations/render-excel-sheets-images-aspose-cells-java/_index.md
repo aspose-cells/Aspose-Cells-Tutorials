@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Lembar Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java
 ## Bevezetés
 Apakah Anda kesulitan memvisualisasikan data Excel dalam aplikasi Java Anda? Panduan ini akan mengajarkan Anda cara merender lembar Excel menjadi gambar menggunakan pustaka Aspose.Cells for Java yang canggih. Apakah Anda seorang pengembang yang ingin meningkatkan fungsionalitas pelaporan atau ingin mengintegrasikan visual Excel dengan lancar, tutorial ini akan memandu Anda melalui setiap langkah.
@@ -145,11 +138,3 @@ Anda telah mempelajari cara merender lembar Excel sebagai gambar menggunakan Asp
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 Dengan berbagai alat dan kiat ini, Anda sudah berada di jalur yang tepat untuk menguasai pembuatan lembar Excel di Java dengan Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

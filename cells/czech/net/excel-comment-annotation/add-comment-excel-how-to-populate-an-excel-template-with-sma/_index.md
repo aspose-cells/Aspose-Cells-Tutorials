@@ -27,10 +27,6 @@ title: Přidat komentář v Excelu – Jak naplnit šablonu Excelu pomocí intel
 url: /cs/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání komentáře v Excelu – Kompletní průvodce vyplněním šablony Excel pomocí C#
 
 Už jste někdy potřebovali **add comment Excel** soubory za běhu, ale nebyli jste si jisti, jak vložit vlastní text do předem navrženého listu? Nejste v tom sami. V mnoha reportovacích nebo QA pracovních postupech je nejjednodušší řešení vložit komentář do buňky, aniž byste museli ručně otevírat Excel.  
@@ -215,8 +211,3 @@ Právě jsme prošli konkrétní způsob, jak programově **add comment Excel** 
 Co dál? Zkuste propojit více markerů – komentáře, hodnoty buněk, obrázky – do jedné šablony, nebo integrujte tuto rutinu do background služby, která generuje denní QA reporty. Vzor je škálovatelný a stejné principy platí bez ohledu na složitost vašeho sešitu.
 
 Máte scénář, který zde není pokryt? Zanechte komentář a společně ho prozkoumáme. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

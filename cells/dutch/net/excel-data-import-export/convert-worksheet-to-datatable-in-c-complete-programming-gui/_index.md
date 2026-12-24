@@ -29,10 +29,6 @@ title: Werkblad converteren naar DataTable in C# – Complete programmeergids
 url: /nl/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad naar DataTable converteren in C# – Complete programmeergids
 
 Heb je ooit **convert worksheet to DataTable** moeten doen maar wist je niet welke API je moest aanroepen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan bij het automatiseren van rapporten of het invoeren van Excel-gegevens in een database. Het goede nieuws? Met een handvol regels C# kun je een Excel‑bestand lezen in een `DataTable` en ben je klaar om LINQ‑queries uit te voeren, bulk‑inserts te doen, of wat er daarna ook komt.
@@ -231,8 +227,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DataTable te importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Excel‑gegevens exporteren naar DataTable met Aspose.Cells voor .NET: Een complete gids](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [HTML‑strings exporteren van Excel naar DataTable met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

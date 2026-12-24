@@ -21,10 +21,6 @@ title: C#でExcelのフィルター矢印を非表示にする – 完全ガイ�
 url: /ja/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – 完全ガイド
 
 **hide filter arrows excel** を手動で各列をクリックせずに非表示にしたいと思ったことはありませんか？ あなただけではありません—レポートにワークシートを埋め込んだり、非技術的なユーザーとファイルを共有したりすると、あの小さなドロップダウン矢印がうるさく感じられます。 良いニュースは、数行の C# コードでプログラム的にオフにできることです。
@@ -258,8 +254,3 @@ package.SaveAs(new FileInfo(outputPath));
 Happy coding, and may your spreadsheets stay tidy! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

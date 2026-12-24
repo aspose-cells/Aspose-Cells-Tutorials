@@ -24,10 +24,6 @@ title: Come associare i dati in C# – Creare una cartella di lavoro Excel
 url: /it/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come collegare i dati in C# – Creare una cartella di lavoro Excel
 
 Ti sei mai chiesto **come collegare i dati** a un grafico in C# senza impazzire? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono generare programmaticamente file Excel che *sembrino* quelli creati manualmente.  
@@ -190,8 +186,3 @@ Ora disponi di un esempio completo, end‑to‑end, che dimostra **how to bind d
 Pronto per il passo successivo? Prova ad aggiungere più serie, sperimenta con grafici impilati o automatizza la generazione di report mensili da inviare via email ai stakeholder. Il cielo è il limite una volta che avrai padroneggiato le basi dell’automazione Excel con Aspose.Cells.
 
 Buona programmazione, e che i tuoi fogli di calcolo vengano sempre renderizzati perfettamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

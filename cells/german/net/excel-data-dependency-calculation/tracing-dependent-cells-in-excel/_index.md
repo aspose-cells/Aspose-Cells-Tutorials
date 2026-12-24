@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verfolgen abhängiger Zellen in Excel
 
 ## Einführung
@@ -148,11 +142,3 @@ Absolut! Aspose.Cells ist für die effiziente Arbeit mit großen Excel-Dateien k
 
 ### Kann ich Aspose.Cells kaufen?
 Ja! Sie können Aspose.Cells über deren [Kaufseite](https://purchase.aspose.com/buy) für flexible Lizenzierungsoptionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

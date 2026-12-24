@@ -34,10 +34,6 @@ title: Hoe een array in Excel uit te breiden en een sjabloon te vullen
 url: /nl/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een array uit te breiden in Excel en een sjabloon te vullen
 
 Als je **hoe een array uit te breiden** in Excel moet uitvoeren terwijl je een vooraf ontworpen sjabloon invult, laat deze gids je een complete, end‑to‑end oplossing zien. Met de `EXPAND`‑functie samen met de Smart Markers van Aspose.Cells kun je een enkele celreferentie omzetten in een 5 × 5 bereik en automatisch markers zoals `{IsActive}` vervangen door live gegevens.
@@ -195,8 +191,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Hoe een array te maken in Excel met C# – Stapsgewijze handleiding](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Gegevens verwerken met de Array‑functie in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

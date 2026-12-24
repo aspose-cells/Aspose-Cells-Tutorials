@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelas e Listas
 
 ## Introdução
@@ -70,10 +64,3 @@ Aprenda a excluir múltiplas linhas de tabelas no Word usando Aspose.Words para 
 Aprenda a excluir linhas de tabelas do Excel e renomeá‑las usando Aspose.Cells para .NET em C#.
 ### [Como excluir tabela do Excel usando C# – guia passo a passo](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 Aprenda a excluir uma tabela do Excel usando C# com Aspose.Cells neste guia passo a passo fácil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

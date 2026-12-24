@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα βιβλίο εργασίας ως CSV με ακριβή αριθμητική μορφοποίηση σε Java
 
 Αν χρειάζεται να **αποθηκεύσετε ένα βιβλίο εργασίας ως CSV** και να διατηρήσετε τις αριθμητικές τιμές υπό έλεγχο, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Είτε εξάγετε Excel σε CSV για downstream pipelines δεδομένων είτε μετατρέπετε ένα βιβλίο εργασίας σε CSV για αναφορές, τα παρακάτω βήματα σας παρέχουν μια πλήρη, έτοιμη προς εκτέλεση λύση.
@@ -219,8 +215,3 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 - [Αποθήκευση βιβλίου εργασίας ως CSV – Πλήρης οδηγός Java για εξαγωγή Excel σε CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Αποθήκευση βιβλίου εργασίας ως CSV χρησιμοποιώντας Aspose.Cells for Java – οδηγός βήμα‑βήμα](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

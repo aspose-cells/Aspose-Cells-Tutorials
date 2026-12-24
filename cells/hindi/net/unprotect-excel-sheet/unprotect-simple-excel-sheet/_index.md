@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सरल एक्सेल शीट को असुरक्षित करें
 
 ## परिचय
@@ -128,11 +122,3 @@ workbook.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### मैं Aspose.Cells का उपयोग करने के बारे में अधिक जानकारी कहां पा सकता हूं?
 आप इसका संदर्भ ले सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शिका और API संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

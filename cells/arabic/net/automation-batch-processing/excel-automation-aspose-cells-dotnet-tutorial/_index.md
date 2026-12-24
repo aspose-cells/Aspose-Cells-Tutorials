@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -242,12 +235,3 @@ Workbook workbook = new Workbook();
 - أتمتة Excel باستخدام Aspose.Cells
 - "Aspose.Cells .NET"
 - "معالجة العلامات الذكية في Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

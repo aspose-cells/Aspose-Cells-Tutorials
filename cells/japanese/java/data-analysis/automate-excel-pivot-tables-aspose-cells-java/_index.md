@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel ピボットテーブルを自動化し、データ分析を行う
 
 ## 導入
@@ -176,12 +169,3 @@ Aspose.Cells は、次のようなアプリケーションでデータ管理に�
 - **購入：** ライセンスを購入する [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル:** 機能をテストする [無料試用ライセンス](https://releases.aspose.com/cells/java/)
 - **一時ライセンス:** 一時アクセスを申請するには、 [一時ライセンスページ](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide
 
 ## Introduction
@@ -159,11 +152,3 @@ By following this guide, you've learned how to load an Excel file into a `Workbo
 - [Support](https://forum.aspose.com/c/cells/9)
 
 Take the next step in your development journey by experimenting with Aspose.Cells for Java, and elevate your Excel to PDF conversion processes today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

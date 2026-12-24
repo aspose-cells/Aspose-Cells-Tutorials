@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione delle impostazioni di rientro in Excel
 
 ## Introduzione
@@ -109,11 +103,3 @@ Puoi scaricare la versione di prova gratuita da [Sito di Aspose](https://release
 Aspose.Cells supporta vari formati Excel, comprese le versioni precedenti come Excel 97-2003.
 ### Dove posso trovare ulteriore documentazione?
 Puoi trovare una documentazione completa su [Pagina di riferimento di Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

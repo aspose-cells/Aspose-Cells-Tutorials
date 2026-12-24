@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le graphique à secteurs
 
 ## Introduction
@@ -183,11 +177,3 @@ Vous pouvez trouver de l'aide dans les forums Aspose, où les membres de la comm
 
 ### Dois-je avoir Microsoft Excel installé pour utiliser Aspose.Cells ?  
 Non, Aspose.Cells fonctionne indépendamment de Microsoft Excel. Son installation n'est pas nécessaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

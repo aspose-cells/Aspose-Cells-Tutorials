@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ouvrir des fichiers délimités par des tabulations avec Aspose.Cells pour .NET
 
 Ouvrir efficacement des fichiers délimités par des tabulations peut s'avérer complexe, notamment lorsqu'il s'agit de jeux de données volumineux ou de configurations spécifiques. Ce guide complet vous explique comment utiliser Aspose.Cells pour .NET pour ouvrir facilement ces fichiers dans vos applications C#.
@@ -147,12 +140,3 @@ Pour des informations plus approfondies, consultez les ressources suivantes :
 - **Essai gratuit et licence temporaire**: [Essayez Aspose gratuitement](https://releases.aspose.com/cells/net/) | [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Nous espérons que ce tutoriel vous a été utile pour démarrer avec Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

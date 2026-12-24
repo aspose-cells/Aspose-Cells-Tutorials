@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # القوائم المنسدلة الديناميكية في Excel
-
 
 ## مقدمة إلى القوائم المنسدلة الديناميكية في Excel
 
@@ -113,11 +106,3 @@ workbook.save("DynamicDropdownExample.xlsx");
 ### هل هناك أي قيود على عدد العناصر في القائمة المنسدلة؟
 
 عدد العناصر في القائمة المنسدلة محدود بالحد الأقصى لحجم ورقة عمل Excel. مع ذلك، يُنصح بإيجاز القائمة وربطها بالسياق لتحسين تجربة المستخدم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

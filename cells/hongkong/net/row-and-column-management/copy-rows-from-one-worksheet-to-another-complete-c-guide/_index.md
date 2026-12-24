@@ -48,10 +48,6 @@ title: 將工作表中的行複製到另一個工作表 – 完整 C# 指南
 url: /zh-hant/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從一個工作表複製列到另一個工作表 – 完整 C# 指南
 
 是否曾經需要 **從一個工作表複製列到另一個工作表**，卻不確定如何保持公式和樞紐分析表完整？你並不孤單。在許多報告流程中，我們必須從主工作表中抽取一部分資料，並將其放入全新的活頁簿以供後續處理。好消息是？使用 Aspose.Cells 可以以程式方式完成，而且整個操作只需要幾行程式碼。
@@ -222,8 +218,3 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

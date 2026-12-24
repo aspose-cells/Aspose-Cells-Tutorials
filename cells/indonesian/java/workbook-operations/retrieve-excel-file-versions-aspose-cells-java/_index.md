@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengambil Versi File Excel Menggunakan Aspose.Cells untuk Java: Panduan Pengembang
 
 ## Bevezetés
@@ -225,11 +218,3 @@ Siap untuk mulai menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
    - Igen, használhatod `Workbook` dengan `LoadOptions` objek untuk menentukan kata sandi.
 3. **Apa saja kendala umum saat bekerja dengan versi Excel yang berbeda?**
    - Waspadai perbedaan spesifikasi format file antar versi, seperti penanganan proyek VBA atau makro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

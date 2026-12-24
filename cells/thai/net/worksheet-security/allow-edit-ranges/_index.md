@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อนุญาตให้ผู้ใช้แก้ไขช่วงในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -106,11 +100,3 @@ Aspose.Cells สำหรับ .NET เป็นวิธีที่ยอด�
 หากคุณไม่กำหนดช่วงที่สามารถแก้ไขได้ เวิร์กชีตทั้งหมดจะไม่สามารถแก้ไขได้เมื่อได้รับการป้องกันแล้ว
 ### ช่วงที่ได้รับการป้องกันนั้นสามารถมองเห็นได้โดยผู้ใช้รายอื่นหรือไม่
 ไม่ การป้องกันเป็นแบบภายใน ผู้ใช้จะได้รับแจ้งให้ป้อนรหัสผ่านเฉพาะเมื่อพยายามแก้ไขพื้นที่ที่ได้รับการป้องกันเท่านั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

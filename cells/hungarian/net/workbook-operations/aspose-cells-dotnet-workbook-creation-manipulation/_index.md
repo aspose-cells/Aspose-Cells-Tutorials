@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-készítés és -szerkesztés elsajátítása Aspose.Cells .NET használatával
 
 Hatékonyan kezelheti az Excel-munkafüzeteket .NET alkalmazásokon belül a hatékony Aspose.Cells könyvtárral. Ez a részletes útmutató végigvezeti Önt új munkafüzetek létrehozásán, munkalapok elérésén, adatok cellákba való hozzáadásának, cellahivatkozásokkal ellátott képek beszúrásán és a munka zökkenőmentes mentésén.
@@ -168,11 +161,3 @@ Fedezze fel további információit ezekkel az erőforrásokkal:
 - **Ingyenes próbaverzió és licenc:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Készen állsz arra, hogy .NET alkalmazásaidat a következő szintre emeld az Excel automatizálásával? Kezdj el kísérletezni még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

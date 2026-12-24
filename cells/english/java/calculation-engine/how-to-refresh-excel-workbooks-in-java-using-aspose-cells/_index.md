@@ -57,10 +57,6 @@ title: How to refresh Excel workbooks in Java using Aspose.Cells
 url: /java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to refresh Excel workbooks in Java using Aspose.Cells
 
 If you need to **how to refresh Excel** files programmatically, this guide shows you exactly that using Java and Aspose.Cells. By the end of the tutorial you’ll know how to load an Excel workbook, trigger a full formula recalculation, and save the refreshed result—all in a few concise steps.
@@ -214,17 +210,10 @@ You now know **how to refresh Excel** workbooks in Java using Aspose.Cells. The 
 
 From here you can explore more advanced scenarios—such as batch processing multiple files, integrating with a web service, or customizing calculation options for high‑performance environments. Experiment with the tips above, and you’ll have a robust solution for keeping Excel data up‑to‑date in any Java application.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

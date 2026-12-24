@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit koláčový graf
 
 ## Zavedení
@@ -183,11 +177,3 @@ Podporu najdete na fórech Aspose, kde vám mohou pomoci členové komunity a za
 
 ### Musím mít nainstalovaný Microsoft Excel, abych mohl používat Aspose.Cells?  
 Ne, Aspose.Cells funguje nezávisle na Microsoft Excelu. Nemusíte ho mít nainstalovaný ve svém systému.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

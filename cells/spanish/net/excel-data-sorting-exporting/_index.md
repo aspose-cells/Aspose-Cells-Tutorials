@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordenación y exportación de datos de Excel
 
 ## Introducción
@@ -36,11 +30,3 @@ Con el [Tutorial sobre cómo exportar el valor de una cadena HTML de celdas a un
 Aprenda a ordenar datos en Excel utilizando una lista de ordenación personalizada con Aspose.Cells para .NET en este completo tutorial.
 ### [Exportar el valor de la cadena HTML de celdas a DataTable en Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Aprenda a exportar valores de cadena HTML desde celdas de Excel a una DataTable usando Aspose.Cells para .NET en un sencillo tutorial paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

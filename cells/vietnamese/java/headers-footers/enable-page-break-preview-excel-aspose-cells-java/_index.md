@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bật chế độ xem trước ngắt trang trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách bật chế 
 - **Dùng thử miễn phí và Giấy phép tạm thời:** Kiểm tra các tính năng với bản dùng thử miễn phí hoặc giấy phép tạm thời tại [liên kết này](https://releases.aspose.com/cells/java/)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để sử dụng Aspose.Cells for Java để bật chế độ xem trước ngắt trang hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

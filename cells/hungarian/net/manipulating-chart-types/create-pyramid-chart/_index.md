@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Piramisdiagram létrehozása
 
 ## Bevezetés
@@ -178,11 +172,3 @@ Győződjön meg arról, hogy a gépén telepítve vannak olyan .NET fejlesztőe
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a következőt: [Aspose.Cells támogatási fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

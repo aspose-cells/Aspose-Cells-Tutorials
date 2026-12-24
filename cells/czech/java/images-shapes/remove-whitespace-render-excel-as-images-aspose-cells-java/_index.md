@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odstranění mezer a vykreslení excelových listů jako obrázků pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -191,11 +184,3 @@ A2: Každý list se ve výchozím nastavení vykresluje jako samostatný obráze
 
 **Q3: Jaké jsou podporované formáty obrázků v Aspose.Cells pro Javu?**
 A3: Mezi podporované formáty patří EMF, PNG, JPEG, BMP a GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

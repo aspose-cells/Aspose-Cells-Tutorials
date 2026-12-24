@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja i renderowanie
 
 ## Wstęp
@@ -55,13 +51,6 @@ Dowiedz się, jak przekształcić dokumenty Word (docx) na format SVG przy użyc
 ### [Osadzanie czcionek w HTML – Pełny przewodnik dla programistów .NET](./embed-fonts-in-html-complete-guide-for-net-developers/)
 Poznaj, jak osadzić czcionki w dokumentach HTML przy pomocy Aspose.Cells w .NET, aby zapewnić spójny wygląd na wszystkich platformach.
 
-
-
-
-
-
-
-
 ### [Arkusz Excel do PNG – Eksport tabeli przestawnej jako PNG w C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Dowiedz się, jak wyeksportować tabelę przestawną z Excela jako obraz PNG przy użyciu Aspose.Cells w C#.
 
@@ -91,10 +80,3 @@ Dowiedz się, jak w C# przekształcić plik Markdown w arkusz Excel przy użyciu
 
 ### [Jak przekonwertować markdown do Excela i użyć funkcji Expand](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
 Dowiedz się, jak zamienić plik markdown na arkusz Excel i wykorzystać funkcję Expand w Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan készítsünk XLSB munkafüzetet Java-ban – lépésről lépésr
 url: /hu/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre XLSB munkafüzetet Java‑ban – lépésről‑lépésre útmutató
 
 Ha **XLSB munkafüzetet kell létrehoznod Java‑ban**, ez az útmutató pontos lépéseket mutat be, hogyan teheted ezt meg az Aspose.Cells segítségével. Emellett megtanulod, hogyan **mentsd a munkafüzetet XLSB formátumban**, miközben egyéni munkalap‑tulajdonságokat adsz hozzá, így a fájl készen áll a további feldolgozásra vagy jelentéskészítésre.
@@ -190,8 +186,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentsünk xlsb fájlokat egyéni tulajdonságokkal az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Új munkafüzet létrehozása Aspose‑val – egyéni tulajdonság hozzáadása Excelhez és mentés XLSB‑ként](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Excel munkafüzet létrehozása Java‑ban az Aspose.Cells segítségével – Teljes útmutató](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

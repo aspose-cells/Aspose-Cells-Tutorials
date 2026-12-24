@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обновить элементы среза Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -204,12 +197,3 @@ wb.Save(outputDir + "outputUpdatingSlicer.xlsx", SaveFormat.Xlsx);
 - **Бесплатная пробная версия**протестируйте функции с помощью бесплатной пробной версии, загрузив ее с сайта [Загрузки Aspose](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Запросите временную лицензию для оценки на [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Получите поддержку через форум Aspose или свяжитесь со службой поддержки клиентов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

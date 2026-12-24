@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'istanziazione delle cartelle di lavoro e la gestione dei collegamenti ipertestuali con Aspose.Cells .NET
 
 Nell'attuale mondo basato sui dati, gestire e manipolare in modo efficiente i file Excel a livello di programmazione rappresenta una svolta sia per le aziende che per gli sviluppatori. Grazie alla potenza di Aspose.Cells per .NET, è possibile semplificare queste attività senza sforzo. Questa guida completa vi guiderà nella creazione di cartelle di lavoro, nell'ottenimento di riferimenti ai fogli di lavoro, nell'aggiunta di collegamenti ipertestuali e nel salvataggio del lavoro utilizzando Aspose.Cells. Al termine di questo tutorial, avrete acquisito le funzionalità essenziali che migliorano le vostre capacità di gestione dei file Excel.
@@ -167,11 +160,3 @@ Esplora funzionalità più avanzate in [Documentazione di Aspose.Cells](https://
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells per .NET e scopri tutto il potenziale dell'automazione dei file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

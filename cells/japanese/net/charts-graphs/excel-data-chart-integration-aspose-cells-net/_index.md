@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel でのデータとグラフの統合をマスターする
 
 ## 導入
@@ -209,12 +202,3 @@ Aspose.Cells を使用する場合:
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を導入して、今すぐ Excel ワークフローの変革を始めましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

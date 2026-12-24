@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용한 .NET에서 피벗 테이블 마스터하기: 포괄적인 가이드
 
 ## 소개
@@ -193,12 +186,3 @@ A: 더 이상 필요하지 않은 객체를 삭제하는 등 효율적인 메모
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells .NET 참조](https://reference.aspose.com/cells/net/)
 - **다운로드:** [.NET용 Aspose.Cells](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

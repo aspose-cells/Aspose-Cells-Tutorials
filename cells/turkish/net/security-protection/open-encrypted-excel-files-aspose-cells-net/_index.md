@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Şifrelenmiş Excel Dosyaları Nasıl Açılır: Güvenli Bir Kılavuz
 
 Şifrelenmiş Excel dosyalarını açmak hassas verileri işleyen geliştiriciler için çok önemlidir. Aspose.Cells for .NET ile bu görevi güvenli bir şekilde ve verimli bir şekilde yönetebilirsiniz. Bu kılavuz, şifrelenmiş Excel dosyalarını açmak için Aspose.Cells'i kullanma konusunda size yol gösterir.
@@ -126,11 +119,3 @@ Daha fazlasını keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells
 - **Ücretsiz Deneme**: Özelliklerini test etmek için ücretsiz denemeye başlayın [Burada](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Geçici lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmaya katılın ve topluluktan yardım alın [Aspose Destek Forumları](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

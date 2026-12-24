@@ -49,12 +49,6 @@ url: /pt/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Gráfico no Excel com Aspose.Cells para Java: Um Guia Abrangente
 
 ## Introdução
@@ -223,16 +217,8 @@ A: O [Aspose Forum](https://forum.aspose.com/c/cells/9) é uma comunidade ativa 
 **Testado com:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar uma Pasta de Trabalho e Adicionar Gráficos com Aspose.Cells para Java: Um Guia Abrangente](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Domine o Excel com Aspose.Cells Java: Criação de Pasta de Trabalho e Personalização de Gráficos](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Como Adicionar Rótulos a Gráficos Excel Usando Aspose.Cells para Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

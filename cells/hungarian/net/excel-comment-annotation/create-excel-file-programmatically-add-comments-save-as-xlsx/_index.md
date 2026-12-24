@@ -25,10 +25,6 @@ title: Excel-fájl programozott létrehozása – Megjegyzések hozzáadása és
 url: /hu/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-fájl programozott létrehozása – Teljes útmutató
 
 Valaha szükséged volt **excel fájl programozott létrehozására**, de nem tudtad, hol kezdj? Lehet, hogy egy üres munkalapra bámultál, és azt gondoltad: *„Hogyan tudok megjegyzést tenni a B2 cellába anélkül, hogy megnyitnám az Excelt?”* Nem vagy egyedül. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan hozhatsz létre egy `.xlsx` fájlt, hogyan szórhatsz megjegyzést egy cellára a Smart Markers segítségével, és végül hogyan mentheted az eredményt lemezre.
@@ -174,8 +170,3 @@ Ezek mind ugyanazon koncepciókra épülnek, amelyeket már bemutattunk – munk
 Áttekintettük a **excel fájl programozott létrehozásának** teljes életciklusát, a sablon betöltésétől, **megjegyzés hozzáadásáig egy cellához**, a **Smart Markers** használatáig, és végül a **workbook mentéséig XLSX‑ként**. A kód rövid, a koncepciók világosak, és bármilyen automatizálási szituációra adaptálható – legyen szó QA jelentésekről, pénzügyi összefoglalókról vagy napi műszerfalakról.
 
 Próbáld ki, módosítsd a megjegyzés szövegét, próbálj ki egy marker gyűjteményt, és figyeld, milyen gyorsan tudsz kifinomult Excel fájlokat generálni anélkül, hogy megnyitnád a felhasználói felületet. Ha elakadsz, hagyj egy megjegyzést alább; jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Save Excel as txt – Complete C# Guide to Export Numbers with Significan
 url: /net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits
 
 Ever needed to **save Excel as txt** but worried the numbers would lose their precision? You're not alone. Many developers hit a wall when they try to export Excel to txt and end up with either too many decimal places or a rounded mess.  
@@ -259,8 +255,3 @@ Feel free to drop a comment if you hit any snags, or share how you’ve customiz
 
 *Image: A screenshot of the generated `Numbers.txt` file showing rounded values.*  
 *Alt text: “Numbers.txt file displaying 12350, 0.0001235, and -98800 after saving Excel as txt with 4 significant digits.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

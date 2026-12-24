@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 Excel의 외부 리소스를 PDF로 제어
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose.Cells의 최신 버전을 다음에서 다운로드할 수 있습니다. 
 지원 관련 문의사항은 다음 웹사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?  
 임시면허를 신청할 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

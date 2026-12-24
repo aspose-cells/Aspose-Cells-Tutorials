@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja do PDF
 
 ## Wstęp
@@ -79,11 +73,3 @@ Dowiedz się, jak prawidłowo zapisywać pliki PDF z użyciem selektorów warian
 Dowiedz się, jak tworzyć skoroszyt Excel i zapisywać go jako PDF, wykorzystując dynamiczne tablice w Aspose.Cells dla .NET.
 ### [Jak zapisać PDF z skoroszytu Excel przy użyciu Aspose.Cells](./how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/)
 Dowiedz się, jak zapisać skoroszyt Excel jako PDF przy użyciu Aspose.Cells w kilku prostych krokach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

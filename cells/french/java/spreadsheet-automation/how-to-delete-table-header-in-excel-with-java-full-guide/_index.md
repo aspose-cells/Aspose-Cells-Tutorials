@@ -43,10 +43,6 @@ title: Comment supprimer l’en‑tête de tableau dans Excel avec Java – Guid
 url: /fr/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer l’en-tête d’un tableau dans Excel avec Java – Guide complet
 
 **Comment supprimer l’en‑tête d’un tableau dans Excel avec Java** est une question qui revient souvent lorsque vous commencez à automatiser les feuilles de calcul. Peut‑être générez‑vous un rapport et l’en‑tête par défaut est du bruit, ou bien vous devez **supprimer plusieurs lignes Excel** pour éliminer des données obsolètes. Quoi qu’il en soit, vous trouverez ici une solution claire, et nous vous montrerons même comment **supprimer la première ligne de données** sans casser la structure du tableau.
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Gestion efficace des lignes dans Excel avec Aspose.Cells pour Java : insertion et suppression de lignes](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Comment supprimer les lignes vides des fichiers Excel avec Aspose.Cells pour Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

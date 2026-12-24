@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial em C# para adicionar uma planilha do Excel a uma pasta de trabalho existente
 
 ## Introdução
@@ -152,11 +146,3 @@ Você pode encontrar suporte e fazer perguntas sobre eles [fórum de suporte](ht
 
 ### Como obtenho uma licença temporária para o Aspose.Cells?
 Você pode solicitar uma licença temporária no site da Aspose [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

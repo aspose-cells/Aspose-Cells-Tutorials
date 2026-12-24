@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de tipos de gráficos
 
 ## Introducción
@@ -55,11 +49,3 @@ Aprenda a aplicar los colores del tema de Microsoft en series de gráficos con A
 Aprenda a modificar gráficos de líneas en Excel usando Aspose.Cells para .NET con esta guía detallada paso a paso.
 ### [Modificar gráfico circular](./modify-pie-chart/)
 Desbloquea el poder de Aspose.Cells para .NET y modifica tus gráficos circulares de Excel sin esfuerzo. Sigue este tutorial para obtener instrucciones paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dátumérvényesítés implementálása .NET-ben az Aspose.Cells segítségével
 ## Adatérvényesítés .NET alkalmazásokban Aspose.Cells használatával
 
@@ -172,11 +165,3 @@ V5: Igen, integrálja a háttérrendszer logikájába a dinamikus felhasználói
 - **Ingyenes próbaverzió:** Kezdj el kísérletezni egy ingyenes próbaverzióval [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély:** Igényeljen ideiglenes licencet a teljes funkciók felfedezéséhez [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** További kérdésekért csatlakozzon a közösségi beszélgetésekhez [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

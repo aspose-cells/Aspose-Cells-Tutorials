@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése a Gear Type Smart Artból Excelben
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a hosszabb használathoz vá
 Természetesen! Közösségi támogatást találhatsz a következő helyen: [Aspose.Cells fórum](https://forum.aspose.com/c/cells/9).
 ### Ki tudok más SmartArt-típusokat is kinyerni ezzel a módszerrel?
 Igen, apró módosításokkal kinyerhet szöveget különféle SmartArt-alakzatokból a kód feltételeinek módosításával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

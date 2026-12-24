@@ -49,10 +49,6 @@ title: Hogyan ágyazzunk be betűtípusokat Excel HTML-re konvertálásakor – 
 url: /hu/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat Excel HTML‑re konvertálásakor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat**, hogy az Excel‑ből származó HTML pontosan úgy nézzen ki, mint az eredeti táblázat? Nem vagy egyedül. Amikor egy Excel‑fájlt HTML‑re konvertálsz, az alapértelmezett viselkedés gyakran elhagyja az egyedi betűkészleteket, így az oldal unalmas és nem egyező lesz. A jó hír? Néhány Java‑sorral megőrizheted ezeket a betűtípusokat, és a HTML kimenet pixel‑pontos lesz.
@@ -202,17 +198,10 @@ Készen állsz kipróbálni? Szerezz be egy stílusos Excel‑fájlt, állítsd 
 
 Boldog kódolást, és legyenek a web‑alapú táblázataid mindig olyan kifinomultak, mint az eredetiek!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

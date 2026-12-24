@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhận xét và chú thích Excel trong Aspose.Cells cho .NET
 
 Bình luận và chú thích rất quan trọng đối với công việc cộng tác trên các tài liệu Excel, cung cấp ngữ cảnh, phản hồi và giải thích trong bảng tính. Aspose.Cells for .NET cung cấp các khả năng toàn diện để thêm, chỉnh sửa và quản lý bình luận theo chương trình, cho phép các nhà phát triển triển khai các tính năng xem xét tài liệu và chú thích trong ứng dụng của họ. Các hướng dẫn này hướng dẫn bạn cách làm việc với các bình luận và thảo luận theo luồng trong các tệp Excel.
@@ -19,7 +12,6 @@ Bình luận và chú thích rất quan trọng đối với công việc cộng
 Bạn sẽ học cách tạo và định dạng chú thích ô với văn bản tùy chỉnh, thông tin tác giả và cài đặt hiển thị, làm việc với chú thích luồng hiện đại cho các cuộc thảo luận nhiều người, chỉnh sửa các chú thích hiện có để cập nhật phản hồi và trích xuất thông tin chú thích để theo dõi đánh giá. Các khả năng chú thích này cho phép các ứng dụng triển khai quy trình đánh giá tài liệu, theo dõi các thay đổi, cung cấp trợ giúp theo ngữ cảnh và tạo điều kiện cho sự cộng tác của nhóm trong các tệp Excel.
 
 Cho dù bạn đang xây dựng hệ thống tài liệu cộng tác, triển khai quy trình đánh giá hay thêm hướng dẫn theo ngữ cảnh vào bảng tính, các hướng dẫn này đều cung cấp các ví dụ thực tế để quản lý chú thích và bình luận Excel hiệu quả trong các ứng dụng .NET của bạn mà không cần đến Microsoft Excel.
-
 
 ## Hướng dẫn về Bình luận & Chú thích
 ### [Thêm chú thích vào bảng Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Tìm hiểu cách đọc hiệu quả các chú thích theo luồng từ các t�
 
 ### [Xóa chú thích có luồng khỏi tệp Excel bằng Aspose.Cells cho .NET](./remove-threaded-comments-aspose-cells-net)
 Tìm hiểu cách xóa hiệu quả các chú thích có luồng khỏi sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và hiệu suất.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

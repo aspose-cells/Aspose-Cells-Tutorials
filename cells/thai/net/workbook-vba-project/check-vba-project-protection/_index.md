@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบว่าโครงการ VBA ได้รับการป้องกันและล็อคสำหรับการดูหรือไม่
 
 ## การแนะนำ
@@ -72,12 +66,3 @@ Aspose.Cells รองรับภาษาการเขียนโปรแ�
 คุณสามารถซื้อ Aspose.Cells ได้โดยไปที่ [หน้าการซื้อ](https://purchase-aspose.com/buy).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 หากมีข้อสงสัยหรือปัญหาใด ๆ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อรับความช่วยเหลือจากมืออาชีพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

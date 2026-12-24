@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa một cột trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Không có chức năng hoàn tác tích hợp, nhưng bạn có thể tạo b�
 Việc xóa một cột sẽ dịch chuyển các cột còn lại sang bên trái, điều này có thể ảnh hưởng đến các tham chiếu hoặc công thức.
 ### Có thể xóa hàng thay vì cột không?  
 Chắc chắn rồi! Sử dụng `DeleteRow()` để xóa các hàng theo cách tương tự.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

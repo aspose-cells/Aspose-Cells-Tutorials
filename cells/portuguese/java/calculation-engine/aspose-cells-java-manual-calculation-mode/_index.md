@@ -63,12 +63,6 @@ url: /pt/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando Aspose.Cells Java: definir modo de cálculo de fórmula para manual
 
 ## Introdução
@@ -216,16 +210,8 @@ A: Explore a documentação oficial em [Aspose Documentation](https://reference.
 **Testado com:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Aspose.Cells Java: Guia do Motor de Cálculo Personalizado](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Dominando Aspose.Cells Java: Como Interromper o Cálculo de Fórmulas em Pastas de Trabalho Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Como Implementar Cálculo Recursivo de Células no Aspose.Cells Java para Automação Avançada do Excel](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

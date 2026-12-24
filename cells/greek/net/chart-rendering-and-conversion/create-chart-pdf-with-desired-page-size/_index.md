@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα PDF γραφήματος με το επιθυμητό μέγεθος σελίδας
 
 ## Εισαγωγή
@@ -147,11 +141,3 @@ Console.WriteLine("CreateChartPDFWithDesiredPageSize executed successfully.");
 
 ### Πώς μπορώ να αγοράσω το Aspose.Cells;  
 Μπορείτε να αγοράσετε το Aspose.Cells από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

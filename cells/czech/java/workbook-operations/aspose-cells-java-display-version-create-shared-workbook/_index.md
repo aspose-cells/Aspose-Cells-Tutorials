@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Zobrazení verze a vytvoření sdíleného sešitu
 
 Chcete využít plný potenciál souborů Excel ve svých aplikacích Java? Máte potíže se sledováním verzí knihoven nebo efektivní správou sdílených sešitů? Tento tutoriál vás provede používáním nástroje Aspose.Cells pro Javu k zobrazení jeho verze a vytvoření sdíleného sešitu, což vám zajistí, že budete moci tento výkonný nástroj plně využít.
@@ -175,11 +168,3 @@ A: Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro pomoc komu
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto návodu jste nyní vybaveni k efektivní integraci a využití Aspose.Cells pro Javu ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

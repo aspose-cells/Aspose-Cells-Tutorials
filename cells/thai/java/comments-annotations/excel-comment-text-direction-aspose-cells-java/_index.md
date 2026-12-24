@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ทิศทางข้อความแสดงความคิดเห็นใน Excel อย่างละเอียดโดยใช้ Aspose.Cells สำหรับ Java
 
 ในการจัดการข้อมูล การนำเสนอถือเป็นปัจจัยสำคัญ การเปลี่ยนทิศทางของข้อความในคอมเมนต์ของ Excel สามารถเพิ่มความสามารถในการอ่านและช่วยให้แน่ใจถึงความชัดเจนในพื้นหลังภาษาที่แตกต่างกัน บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อปรับทิศทางของข้อความในคอมเมนต์ โดยรองรับภาษาที่อ่านจากขวาไปซ้าย เช่น อาหรับหรือฮีบรู
@@ -154,12 +147,3 @@ wb.save(dataDir + "CTDOfComment_out.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มทดลองใช้ Aspose.Cells สำหรับ Java วันนี้ และเปลี่ยนแปลงวิธีการจัดการเอกสาร Excel ในแอปพลิเคชันของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

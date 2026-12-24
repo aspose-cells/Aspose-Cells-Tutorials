@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie das gesamte Arbeitsblatt mit einem Kennwort mithilfe von Aspose.Cells
 
 ## Einführung
@@ -112,11 +106,3 @@ Sie können Aktionen wie das Ändern der Struktur, das Formatieren von Zellen od
 Absolut! Sie können ganz einfach anrufen `Unprotect` Methode auf dem Arbeitsblatt, wenn Sie den Schutz aufheben möchten.
 ### Kann ich Aspose.Cells vor dem Kauf testen?
 Ja! Aspose.Cells bietet eine [kostenlose Testversion](https://releases.aspose.com/) damit Sie seine Möglichkeiten erkunden können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

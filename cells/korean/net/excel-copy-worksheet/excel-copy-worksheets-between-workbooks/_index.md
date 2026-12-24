@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 통합 문서 간 워크시트 복사
 
 ## 소개
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 이 간단한 코드 줄은 Aspose.Cells 라이브러리를 가져옵니다. 이 라이브러리는 우리가 곧 작업할 모든 Excel 기능을 위한 게이트웨이입니다.
-
 
 이제 모든 설정이 완료되었으니 Excel 통합 문서 간에 워크시트를 복사하는 과정을 살펴보겠습니다. 각 단계는 이해하기 쉽도록 자세히 설명되어 있습니다. 따라서 Aspose.Cells를 처음 사용하는 분도 쉽게 따라 할 수 있습니다.
 
@@ -127,11 +120,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 ### 새 통합 문서의 특정 위치에 워크시트를 복사하려면 어떻게 해야 하나요?
 
 복사된 워크시트를 배치할 인덱스를 지정할 수 있습니다. `Worksheets.AddCopy` 이 방법을 사용하면 시트가 어디로 가는지 더 잘 제어할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

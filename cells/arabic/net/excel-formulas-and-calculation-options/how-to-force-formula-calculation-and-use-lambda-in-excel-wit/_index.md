@@ -53,10 +53,6 @@ title: كيفية إجبار حساب الصيغ واستخدام لامدا ف�
 url: /ar/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجبار حساب الصيغ واستخدام lambda في Excel باستخدام C#
 
 إذا كنت بحاجة إلى **إجبار حساب الصيغ** في مصنف Excel من C#، فإن هذا الدليل يوضح لك حلاً كاملاً قابلاً للتنفيذ. بنهاية البرنامج التعليمي ستعرف أيضاً كيفية **إنشاء نطاق spill في Excel**، **استخدام lambda في Excel**، والعمل مع **دوال المصفوفة الديناميكية C#** باستخدام مكتبة Aspose.Cells.
@@ -208,7 +204,6 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 
 برمجة سعيدة!
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -216,8 +211,3 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

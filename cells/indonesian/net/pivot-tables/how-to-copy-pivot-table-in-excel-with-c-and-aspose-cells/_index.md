@@ -37,10 +37,6 @@ title: Cara menyalin tabel pivot di Excel dengan C# dan Aspose.Cells
 url: /id/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin tabel pivot di Excel dengan C# dan Aspose.Cells
 
 Jika Anda perlu **menyalin tabel pivot** dari satu workbook ke workbook lain, tutorial ini menunjukkan solusi lengkap yang dapat dijalankan. Anda akan melihat secara tepat cara memuat file sumber, mendefinisikan rentang yang berisi pivot, menyalin baris (termasuk definisi pivot), dan menyimpan hasilnya. Baik Anda mengotomatisasi pipeline pelaporan maupun membangun alat migrasi, langkah‑langkah di bawah ini memungkinkan Anda menduplikasi tabel pivot hanya dengan beberapa baris C#.
@@ -248,17 +244,10 @@ Siap untuk langkah berikutnya? Cobalah menambahkan kode untuk memperbarui pivot 
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

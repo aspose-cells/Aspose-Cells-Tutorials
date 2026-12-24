@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter la dénomination sécurisée des feuilles dans .NET à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -146,11 +139,3 @@ A5 : Implémenter une logique supplémentaire pour ajouter des identifiants uni
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Implémentez cette solution dans votre prochain projet et explorez tout le potentiel d'Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

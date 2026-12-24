@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie eine Excel-Zeile mit Aspose.Cells .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -194,11 +187,3 @@ Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie in die um
 - **Herunterladen**: Holen Sie sich die neueste Version von [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/net/).
 - **Kauf und Lizenzierung**: Besuchen [Aspose-Kaufseite](https://purchase.aspose.com/buy) für weitere Informationen.
 - **Kostenlose Testversion und temporäre Lizenz**Beginnen Sie mit einer kostenlosen Testversion oder holen Sie sich eine temporäre Lizenz unter [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

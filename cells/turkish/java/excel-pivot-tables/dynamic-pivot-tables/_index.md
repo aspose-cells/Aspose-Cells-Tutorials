@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamik Pivot Tablolar
-
 
 Pivot tablolar, bir elektronik tabloda verileri özetlemenize ve düzenlemenize olanak tanıyan, veri analizinde güçlü bir araçtır. Bu eğitimde, Aspose.Cells for Java API'sini kullanarak dinamik pivot tabloların nasıl oluşturulacağını inceleyeceğiz.
 
@@ -109,11 +102,3 @@ Evet, belirli veri alt kümelerini görüntülemek için pivot tablolara filtrel
 ### S5: Aspose.Cells, Excel'in gelişmiş pivot tablo özelliklerini destekliyor mu?
 
 Evet, Aspose.Cells Excel'in gelişmiş pivot tablo özelliklerine kapsamlı destek sağlayarak karmaşık pivot tablolar oluşturmanıza olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

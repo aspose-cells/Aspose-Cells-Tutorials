@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET을 사용하여 픽셀 단위로 열 너비 설정
 
 ## 소개
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 Aspose.Cells는 주로 .NET 언어용으로 설계되었지만 Java, Android 및 기타 플랫폼용 버전도 있습니다.
 ### 내가 변경한 내용을 되돌릴 수 있는 방법이 있나요?
 새 파일에 변경 사항을 저장해도 원본은 변경되지 않습니다. 수정 작업을 수행할 때는 항상 백업을 보관하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tích hợp dữ liệu và biểu đồ trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -209,12 +202,3 @@ Hãy cân nhắc khám phá sâu hơn bằng cách tìm hiểu các tính năng 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy khám phá Aspose.Cells dành cho .NET và bắt đầu chuyển đổi quy trình làm việc Excel của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

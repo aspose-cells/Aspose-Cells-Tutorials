@@ -32,10 +32,6 @@ title: Berikan nama pada tabel Excel dan hindari konflik penamaan
 url: /id/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menetapkan nama ke tabel Excel dan menghindari konflik penamaan
 
 Jika Anda perlu **assign name to Excel table** dalam proyek C#, panduan ini menunjukkan langkah-langkah tepatnya. Anda juga akan melihat **how to define named range** dengan benar dan memahami dampaknya ketika Anda **add table to worksheet**.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah‑per‑Langkah](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Mengonversi Tabel menjadi Range di Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [Cara Menyalin Pivot Table di C# – Mengonversi Excel ke PPTX, Menyalin Range & Membuat Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

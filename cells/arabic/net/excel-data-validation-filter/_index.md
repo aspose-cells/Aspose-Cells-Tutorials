@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة البيانات وتصفيتها في Excel
 
 ## مقدمة
@@ -32,11 +26,3 @@
 تعرّف على كيفية تطبيق المرشحات المتقدمة في Excel باستخدام C# وAspose.Cells. مرفق دليل خطوة بخطوة لتسهيل التنفيذ.
 ### [إضافة منطقة التحقق إلى الخلايا في Excel](./add-validation-area-to-cells-in-excel/)
 تعلّم كيفية إضافة مناطق التحقق في Excel باستخدام Aspose.Cells لـ .NET من خلال دليلنا المفصل. عزّز سلامة بياناتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

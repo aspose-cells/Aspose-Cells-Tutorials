@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用下标效果
 
 ## 介绍
@@ -108,11 +102,3 @@ Aspose.Cells 提供免费试用，但如需长期使用，则需要购买许可�
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 如何获得 Aspose.Cells 的临时许可证？
 您可以通过 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

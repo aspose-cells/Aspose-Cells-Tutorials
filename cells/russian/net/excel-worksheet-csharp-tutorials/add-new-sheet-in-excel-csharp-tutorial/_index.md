@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить новый лист в Excel C# Tutorial
 
 ## Введение
@@ -134,11 +128,3 @@ Aspose.Cells для .NET — мощная библиотека для созда
 
 ### Где я могу найти дополнительную информацию и поддержку?  
 Вы можете исследовать [документация](https://reference.aspose.com/cells/net/) для получения подробных руководств и присоединяйтесь к сообществу поддержки [форум](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

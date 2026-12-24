@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách loại trừ Macro VBA khỏi sổ làm việc Excel bằng Aspose.Cells cho Java: Hướng dẫn bảo mật
 
 ## Giới thiệu
@@ -198,11 +191,3 @@ Sẵn sàng triển khai giải pháp này? Hãy bắt đầu dùng thử miễn
 
 3. **Nếu bảng tính của tôi vẫn chứa VBA sau khi lọc thì sao?**
    - Đảm bảo đường dẫn tệp chính xác và xác minh rằng `LoadOptions` được cấu hình đúng cách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

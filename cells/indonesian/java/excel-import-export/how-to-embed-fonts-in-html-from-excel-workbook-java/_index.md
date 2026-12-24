@@ -54,10 +54,6 @@ title: Cara Menyematkan Font di HTML dari Workbook Excel – Java
 url: /id/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font di HTML dari Workbook Excel – Java
 
 Pernah bertanya‑tanya **cara menyematkan font** di HTML saat Anda mengonversi workbook Excel dengan Java? Anda tidak sendirian—banyak pengembang mengalami masalah ketika HTML yang dihasilkan kembali ke font generik, merusak desain yang telah mereka susun dengan teliti di Excel.  
@@ -196,8 +192,6 @@ Sekarang langkah **load excel workbook java** juga berfungsi sebagai jaminan bah
 
 Berikut adalah kelas Java lengkap yang dapat Anda kompilasi dan jalankan. Contoh ini memperlihatkan **cara menyematkan font**, **enable font embedding**, **embed fonts html**, **convert workbook html**, dan **load excel workbook java**—semuanya dalam satu tempat.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -205,8 +199,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java&#58; Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Cara Mengekspor Data Excel ke HTML5 Menggunakan Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

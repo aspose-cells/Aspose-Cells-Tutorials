@@ -22,10 +22,6 @@ title: Hur man uppdaterar Pivot i C# – Exportera och infoga som bild
 url: /sv/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man uppdaterar en pivottabell i C# – Exportera och infoga som bild
 
 Att uppdatera en pivottabell i C# är ett vanligt hinder när du automatiserar Excel‑rapporter. I den här guiden kommer du att se exakt **hur du uppdaterar en pivottabell**, exportera den som en PNG och placera den bilden i en arbetsblads‑platshållare – allt med ett enda körbart program.
@@ -254,8 +250,3 @@ Du vet nu **how to refresh pivot** i C#, exportera den uppdaterade vyn som en bi
 Redo för nästa utmaning? Prova att kombinera **how to export pivot** med batch‑bearbetning av flera filer, eller utforska **refresh pivot table code** för dynamiska datakällor som databaser eller CSV‑flöden. Samma mönster gäller: ladda, uppdatera, exportera, infoga, spara.
 
 Lycka till med kodningen, och må dina Excel‑automatiseringar förbli fräscha och bildperfekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

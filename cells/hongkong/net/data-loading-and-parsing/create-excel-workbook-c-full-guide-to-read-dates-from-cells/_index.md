@@ -45,10 +45,6 @@ title: 使用 C# 建立 Excel 工作簿 – 完整指南：從儲存格讀取日
 url: /zh-hant/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 完整指南：從儲存格讀取日期
 
 是否曾需要 **create Excel workbook C#** 但不確定如何從儲存格中取回日期？你並非唯一遇到這個問題的人。無論是匯入舊有資料、建立報表工具，或只是自動化試算表，正確處理日期都可能是個大麻煩——尤其當來源使用非公曆時。
@@ -272,8 +268,3 @@ namespace ExcelDateDemo
 - [精通 Aspose.Cells for Java 的 Excel 操作：工作簿操作與儲存格樣式教學](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel 操作 Aspose Cells Java 工作簿儲存格遍歷](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel 操作 Aspose Cells Java 工作簿載入與儲存格計數](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

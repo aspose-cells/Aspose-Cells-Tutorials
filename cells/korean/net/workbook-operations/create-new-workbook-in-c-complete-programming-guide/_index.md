@@ -20,10 +20,6 @@ title: C#에서 새 워크북 만들기 – 완전 프로그래밍 가이드
 url: /ko/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – 완전 프로그래밍 가이드
 
 새 **워크북을 만들**어야 하는데 어디서 시작해야 할지 몰랐던 적 있나요? 당신만 그런 것이 아닙니다. 보고서 파이프라인을 자동화하든, 코드에서 Excel 수식을 가지고 놀든, 워크북을 생성하고 `EXPAND`나 `COT` 같은 수식을 삽입한 뒤 **워크북을 파일로 저장**하는 능력은 모든 .NET 개발자에게 필수적인 스킬입니다.
@@ -173,8 +169,3 @@ Excel이 삼각 함수 변환을 이미 처리하므로 `1 / TAN(angle)`처럼 �
 값을 바꾸거나 각도를 조정하거나 다른 시트에 결과를 쓰는 등 자유롭게 실험해 보세요. C#과 최신 Excel 수식 엔진을 결합하면 가능성은 무한합니다.
 
 Happy coding, and may your spreadsheets always calculate correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

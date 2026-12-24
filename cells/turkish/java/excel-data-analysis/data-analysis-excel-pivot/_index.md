@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri Analizi Excel Pivot
-
 
 ## Java için Aspose.Cells'e Giriş
 
@@ -118,11 +111,3 @@ Kesinlikle! Java için Aspose.Cells, Excel dosyalarını işlemek için Java kod
 ### Java için Aspose.Cells için herhangi bir lisanslama gereksinimi var mı?
 
 Evet, Aspose.Cells for Java ticari bir kütüphanedir ve projelerinizde kullanmak için geçerli bir lisansa ihtiyacınız olacak. Lisanslama ayrıntıları ve fiyatlandırma bilgileri için Aspose web sitesini ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

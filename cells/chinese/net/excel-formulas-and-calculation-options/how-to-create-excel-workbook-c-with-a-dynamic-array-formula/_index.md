@@ -47,10 +47,6 @@ title: 如何使用 C# 创建带有动态数组公式的 Excel 工作簿
 url: /zh/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 创建带动态数组公式的 Excel 工作簿
 
 如果您需要 **使用 C# 创建 Excel 工作簿**，本指南将手把手教您如何使用 Aspose.Cells 实现。您还将获得一个 **动态数组公式示例**，演示在现代 Excel 函数（如 `SORT`）中 **使用 C# 编写 Excel 公式** 的最佳实践。
@@ -276,8 +272,3 @@ workbook.Calculate(); // call once when ready
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

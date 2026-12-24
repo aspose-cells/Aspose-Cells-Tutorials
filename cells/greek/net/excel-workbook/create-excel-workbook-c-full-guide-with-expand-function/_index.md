@@ -64,10 +64,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Πλή�
 url: /el/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Πλήρης Οδηγός με τη Λειτουργία Expand
 
 Έχετε αναρωτηθεί ποτέ πώς να **create Excel workbook C#** χωρίς να παλεύετε με το COM interop ή να παίζετε με XML; Δεν είστε μόνοι. Σε πολλά .NET projects χρειάζεται να δημιουργούμε ένα spreadsheet, να το γεμίζουμε με τύπους και να το παραδίδουμε σε μη‑τεχνικούς χρήστες. Τα καλά νέα; Με μια σύγχρονη βιβλιοθήκη όπως η **Aspose.Cells** όλη η διαδικασία είναι παιχνιδάκι.
@@ -237,8 +233,3 @@ A: Ναι—το `workbook.Save(stream, SaveFormat.Xlsx);` είναι χρήσι
 - [Πώς να Δημιουργήσετε Named Ranges Εντός Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε και να Χρησιμοποιήσετε Union Ranges στο Excel με Aspose.Cells .NET (Οδηγός C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Δημιουργία Excel Workbook με Διαγράμματα Χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα-Βήμα](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

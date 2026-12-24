@@ -56,10 +56,6 @@ title: Hoe een werkblad exporteren naar CSV met precisie in Java
 url: /nl/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad exporteren naar CSV met precisie in Java
 
 Als je **werkblad naar CSV wilt exporteren** terwijl je het aantal significante cijfers controleert, laat deze gids je precies zien hoe je dit doet met Aspose.Cells for Java. Je leert hoe je een Excel‑bestand laadt, de gewenste precisie instelt, en **werkmap opslaan als CSV** in een paar eenvoudige stappen.
@@ -223,8 +219,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Hoe CSV te exporteren met Java – Significante cijfers instellen & bereik exporteren naar CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Trimmen & Excel‑bestanden opslaan als CSV met Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

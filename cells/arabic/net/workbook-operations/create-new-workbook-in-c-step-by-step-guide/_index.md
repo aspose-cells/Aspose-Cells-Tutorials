@@ -22,10 +22,6 @@ title: إنشاء دفتر عمل جديد في C# – دليل خطوة بخط�
 url: /ar/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في C# – دليل خطوة بخطوة
 
 هل تريد **إنشاء دفتر عمل جديد في C#** دون أن تشد شعرك؟ في هذا الدرس سنستعرض العملية بالكامل، من **إضافة صف رأس** إلى **تسجيل رسالة خطأ** عندما يحدث شيء خاطئ. سواءً كنت تقوم بأتمتة خط أنابيب تقارير أو تحتاج فقط إلى جدول بيانات سريع لمهمة لمرة واحدة، فإن الخطوات أدناه ستوصلك إلى الهدف بسرعة.
@@ -188,8 +184,3 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 جرّب الكود، عدّل أسماء الرؤوس، أو أضف المزيد من الأوراق—حسب ما يناسب حالتك. قد تستكشف لاحقًا تنسيق الخلايا، إدراج الصيغ، أو التصدير إلى CSV. هذه المواضيع تتوسع طبيعيًا من ما غطيناه هنا، فلا تتردد في الغوص أعمق.
 
 هل لديك أسئلة حول مكتبة معينة أو تحتاج مساعدة في تكييف هذا مع .NET 6؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

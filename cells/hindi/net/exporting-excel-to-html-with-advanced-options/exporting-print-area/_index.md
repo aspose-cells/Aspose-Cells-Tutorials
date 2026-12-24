@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में प्रिंट क्षेत्र को प्रोग्रामेटिक रूप से HTML में निर्यात करना
 
 ## परिचय
@@ -104,11 +98,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 बिल्कुल! Aspose.Cells विभिन्न Excel संचालनों के लिए मजबूत स्वचालन संभावनाओं को सक्षम बनाता है।
 ### मुझे अधिक सहायता या दस्तावेज़ कहां मिल सकते हैं?
 इसकी जाँच पड़ताल करो [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) या जाएँ [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

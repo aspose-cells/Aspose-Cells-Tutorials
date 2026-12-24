@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀이나 도형에 주석 추가
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 방문하시면 지원을 받으실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 임시 면허는 다음에서 얻을 수 있습니다. [Aspose 라이선스 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

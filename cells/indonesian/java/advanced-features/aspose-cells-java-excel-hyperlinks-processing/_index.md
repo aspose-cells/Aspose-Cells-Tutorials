@@ -51,10 +51,6 @@ url: /id/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengekstrak hyperlink dari excel – manajemen lanjutan
 
 In dunia yang didorong data saat ini, **cara mengekstrak hyperlink dari Excel** dengan cepat dan dapat diandalkan merupakan kebutuhan utama bagi siapa saja yang mengotomatisasi pelaporan Excel. Baik Anda membangun dasbor keuangan, alat migrasi data, atau layanan pembuatan dokumen, menangani workbook yang penuh dengan hyperlink dapat menjadi tantangan umum. Dalam tutorial ini Anda akan belajar cara memuat workbook Excel, mengakses lembar kerjanya, dan **mengambil hyperlink dari Excel** menggunakan Aspose.Cells for Java. Pada akhirnya, Anda akan siap mengintegrasikan pemrosesan hyperlink ke dalam aplikasi Anda sendiri dan bahkan **memproses batch file Excel** untuk skenario berskala besar.
@@ -274,10 +270,3 @@ Jika Anda memiliki pertanyaan lebih lanjut, silakan kunjungi [forum dukungan Asp
 - [Cara Menambahkan Hyperlink Excel Menggunakan Aspose.Cells untuk Java – Panduan Langkah‑per‑Langkah](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Proses File Excel Besar: Kelola Hyperlink melalui Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Cara Menemukan Tautan Eksternal Tersembunyi di Workbook Excel Menggunakan Aspose.Cells untuk Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

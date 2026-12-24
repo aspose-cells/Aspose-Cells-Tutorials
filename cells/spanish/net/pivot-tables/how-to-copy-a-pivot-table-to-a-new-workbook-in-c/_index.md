@@ -76,10 +76,6 @@ title: Cómo copiar una tabla dinámica a un nuevo libro de trabajo en C#
 url: /es/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar una tabla dinámica a un nuevo libro de trabajo en C#
 
 Si necesitas **how to copy pivot table** de un archivo Excel a un nuevo libro de trabajo, esta guía te muestra los pasos exactos. Aprenderás cómo **load excel workbook c#**, definir el rango de origen y **copy range to new workbook** manteniendo la tabla dinámica intacta.
@@ -285,8 +281,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear nuevo libro de trabajo en C# – Copiar tabla dinámica](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [Cómo copiar tabla dinámica en Excel con C# y Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copiar tabla dinámica a nuevo libro de trabajo, exportar forma a PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

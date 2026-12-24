@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET Excel automatizálás elsajátítása: Hiperhivatkozások hozzáadása az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Fedezze fel az Aspose.Cells további funkcióit, vagy integrálja ezt a megoldá
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy mélyebben belemerülj az Excel automatizálásába az Aspose.Cells segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

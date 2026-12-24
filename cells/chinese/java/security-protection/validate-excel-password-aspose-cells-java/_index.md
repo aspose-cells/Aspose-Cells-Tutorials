@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 中的 Aspose.Cells 验证 Excel 密码
 
 **释放 Excel 安全性的强大力量：掌握 Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5：访问 [Aspose.Cells 文档](https://reference.aspose.com/cells/java/) 以�
 - **支持**：https://forum.aspose.com/c/cells/9
 
 探索这些资源，加深您的理解，并增强您在 Java 项目中对 Aspose.Cells 的实现。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

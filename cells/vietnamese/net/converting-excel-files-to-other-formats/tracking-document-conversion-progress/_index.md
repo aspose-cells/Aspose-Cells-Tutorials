@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi tiến trình chuyển đổi tài liệu theo chương trình trong .NET
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Có, khi sử dụng lệnh gọi lại, bạn có thể tùy chỉnh cách xử
 Hoàn toàn được! Bạn có thể chỉ định bất kỳ tên nào cho tệp đầu ra khi lưu sổ làm việc.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestand opslaan in ODS-formaat
 
 ## Invoering
@@ -77,11 +71,3 @@ Voor ondersteuning kunt u terecht op de [Aspose-forum](https://forum.aspose.com/
 Ja, u kunt een gratis proefversie van Aspose.Cells krijgen van de [site](https://releases.aspose.com/).
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?  
 U kunt een tijdelijke licentie verkrijgen bij de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

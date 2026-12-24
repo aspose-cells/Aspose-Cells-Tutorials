@@ -49,10 +49,6 @@ title: Come incorporare i font durante la conversione di Excel in HTML – Guida
 url: /it/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font durante la conversione da Excel a HTML – Guida completa
 
 Ti sei mai chiesto **come incorporare i font** affinché l'HTML derivato da Excel abbia esattamente lo stesso aspetto del foglio di calcolo originale? Non sei l'unico. Quando converti un file Excel in HTML, il comportamento predefinito spesso elimina i caratteri personalizzati, lasciando la tua pagina dall'aspetto piatto e non corrispondente. La buona notizia? Con poche righe di Java puoi preservare quei font, facendo sì che l'output HTML sia pixel‑perfect.
@@ -204,14 +200,8 @@ Buona programmazione, e che i tuoi fogli di calcolo generati per il web siano se
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

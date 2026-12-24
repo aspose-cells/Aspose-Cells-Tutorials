@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إلغاء دمج خلايا Excel في Java باستخدام Aspose.Cells: دليل خطوة بخطوة
 
 ## مقدمة
@@ -172,11 +165,3 @@ workbook.save("path/to/your/output/file.xlsx");
 - **نسخة تجريبية مجانية:** ابدأ بالتجربة باستخدام الإصدار التجريبي من [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة:** التقدم بطلب للحصول على اختبار موسع عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** تواصل مع المجتمع واحصل على المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

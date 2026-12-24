@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells
 
 Membuat Tabel Pivot di Excel secara terprogram tidak pernah semudah ini! Dengan Aspose.Cells untuk .NET, Anda dapat membuat buku kerja Excel, menambahkan data terstruktur, dan membuat Tabel Pivot untuk analisis data dinamis. Tutorial ini memandu Anda dalam menginisialisasi buku kerja, mengisi data, menyisipkan Tabel Pivot, dan mengonfigurasi strukturnya—semuanya dalam C#. Baik Anda mengotomatiskan laporan atau menganalisis data penjualan, contoh ini akan membantu Anda menyederhanakan proses secara efisien.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 Untuk menggunakan Aspose.Cells for .NET di proyek Anda, ikuti langkah-langkah berikut:  
 
@@ -52,11 +41,3 @@ Untuk menggunakan Aspose.Cells for .NET di proyek Anda, ikuti langkah-langkah be
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

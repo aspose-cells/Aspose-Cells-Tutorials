@@ -53,12 +53,6 @@ url: /hu/java/basic-excel-functions/average-function-in-excel/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átlag számítása Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés az AVERAGE függvénybe Excelben
@@ -212,12 +206,3 @@ A: A funkciók és a fejlett lehetőségek átfogó listájáért tekintse meg a
 - [Excel automatizálás és kötegelt feldolgozás oktatóanyagok az Aspose.Cells Java-hoz](/cells/java/automation-batch-processing/)
 - [Mesteri munkafüzet cella manipuláció Aspose.Cells Java-val: Teljes útmutató az Excel automatizáláshoz](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Hatékony kettős rendezésű adatok Excelben az Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

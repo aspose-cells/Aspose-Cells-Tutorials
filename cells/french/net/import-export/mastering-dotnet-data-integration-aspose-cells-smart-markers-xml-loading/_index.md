@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'intégration de données .NET avec Aspose.Cells : marqueurs intelligents et techniques de chargement XML
 
 ## Introduction
@@ -209,11 +202,3 @@ Envisagez de traiter les données par lots, d’optimiser l’utilisation de la 
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)
 - [Options d'achat de licence](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

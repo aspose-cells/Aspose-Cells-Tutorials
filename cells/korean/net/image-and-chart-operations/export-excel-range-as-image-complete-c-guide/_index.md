@@ -55,10 +55,6 @@ title: Excel 범위를 이미지로 내보내기 – 완전한 C# 가이드
 url: /ko/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 범위를 이미지로 내보내기 – 완전한 C# 가이드
 
 **export Excel range as image** 해야 할 때가 있었지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 보고서 대시보드를 만들거나 피벗 테이블의 스냅샷을 PowerPoint 슬라이드에 넣어야 할 때, 셀 블록을 PNG로 변환하는 것은 유용한 트릭입니다.
@@ -306,8 +302,3 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 - [Aspose.Cells .NET을 사용한 Excel 셀 이미지 내보내기: 단계별 가이드](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Aspose.Cells for Java를 사용한 Excel 워크북 이미지 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose Cells for Java를 사용한 Excel 워크북 이미지 내보내기](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

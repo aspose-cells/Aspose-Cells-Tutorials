@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare gli sparkline di Excel in Java con Aspose.Cells
 Sfrutta appieno il potenziale dei tuoi dati Excel creando e gestendo facilmente grafici sparkline con Aspose.Cells per Java. Questa guida completa ti guiderà nella lettura, modifica e salvataggio delle cartelle di lavoro, aggiungendo visualizzazioni dinamiche per migliorare l'analisi dei dati.
 
@@ -164,11 +157,3 @@ Seguendo questa guida, hai imparato a sfruttare la potenza di Aspose.Cells per J
 - Prova gratuita: [Prova Aspose Cells](https://releases.aspose.com/cells/java/)
 - Licenza temporanea: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

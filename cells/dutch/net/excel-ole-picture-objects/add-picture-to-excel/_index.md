@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen aan Excel-werkblad
 
 ## Invoering
@@ -94,11 +88,3 @@ Ja! Je kunt Aspose.Cells gratis uitproberen voordat je een aankoop doet. Control
 Controleer of het pad naar de afbeelding juist is en of het afbeeldingsbestand zich in de opgegeven map bevindt.
 ### Kan ik afbeeldingen over meerdere cellen plaatsen?
 Ja! U kunt afbeeldingen zo positioneren dat ze meerdere cellen bedekken door de gewenste rij- en kolomindexen op te geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

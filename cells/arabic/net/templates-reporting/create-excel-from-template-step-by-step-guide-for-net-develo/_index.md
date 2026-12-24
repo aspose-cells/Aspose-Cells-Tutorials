@@ -24,10 +24,6 @@ title: إنشاء ملف إكسل من القالب – دليل خطوة بخط
 url: /ar/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Excel من القالب – دليل .NET كامل
 
 هل احتجت يومًا إلى **إنشاء Excel من القالب** لكن شعرت بالتعقيد عند التعامل مع بيانات JSON وأسماء الأوراق؟ لست وحدك. في العديد من مشاريع التقارير يكون القالب هو الذي يحدد التخطيط بينما تدفع حزمة JSON القيم الفعلية، وربطهما معًا قد يكون صداعًا.
@@ -269,8 +265,3 @@ namespace ExcelTemplateDemo
 لقد غطينا كل ما تحتاجه لت **إنشاء Excel من القالب**، **ربط JSON بـ Excel**، **ملء Excel من JSON**، استخدام **تسمية أوراق العمل الديناميكية في Excel**، وأخيرًا **إنشاء Excel باستخدام JSON**. الشيفرة مكتملة، والشرح يوضح *لماذا* كل سطر مهم، والآن لديك أساس قوي لبناء خطوط تقارير أكبر.
 
 هل لديك تعديل تريد تجربته؟ اترك تعليقًا أدناه، ولنساعدك على حل المشكلة معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

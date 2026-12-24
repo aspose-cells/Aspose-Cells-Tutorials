@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementacja formuły komórki lokalnej podobnej do formuły zakresu lokalnej
 
 ## Wstęp
@@ -89,12 +83,3 @@ Tak, możesz zresetować nazwy funkcji, usuwając niestandardowe `GlobalizationS
 Nie, `GlobalizationSettings` Klasa jest zaprojektowana do nadpisywania zachowania wbudowanych funkcji programu Excel, a nie do tworzenia funkcji niestandardowych. Jeśli musisz utworzyć funkcje niestandardowe, możesz użyć `UserDefinedFunction` Klasa w Aspose.Cells.
 ### Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.Cells dla .NET?
 Tak, `GlobalizationSettings` Klasa i możliwość dostosowywania nazw funkcji są dostępne we wszystkich wersjach Aspose.Cells dla platformy .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

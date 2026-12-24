@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء علامات تبويب جدول البيانات
 
 ## مقدمة
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### هل يعد Aspose.Cells أفضل أداة للتعامل مع ملفات Excel برمجيًا؟  
 Aspose.Cells هي إحدى أقوى المكتبات لمعالجة ملفات Excel في .NET. توفر مجموعة واسعة من الميزات وتعمل دون الحاجة إلى تثبيت Microsoft Excel على الجهاز.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

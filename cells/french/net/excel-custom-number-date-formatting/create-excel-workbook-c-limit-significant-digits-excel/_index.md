@@ -29,10 +29,6 @@ title: Créer un classeur Excel C# – Limiter les chiffres significatifs Excel
 url: /fr/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Limiter les chiffres significatifs Excel
 
 Vous avez déjà eu besoin de **create excel workbook c#** mais vous n'étiez pas sûr de comment garder les nombres propres ? Vous n'êtes pas le seul. Lorsque vous placez un double brut dans une cellule, Excel adore afficher chaque décimale — idéal pour les scientifiques, moins pour les rapports d'affaires.  
@@ -164,8 +160,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

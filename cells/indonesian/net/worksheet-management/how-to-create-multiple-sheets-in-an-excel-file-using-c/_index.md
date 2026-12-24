@@ -53,10 +53,6 @@ title: Cara membuat beberapa lembar dalam file Excel menggunakan C#
 url: /id/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat beberapa lembar dalam file Excel menggunakan C#
 
 Jika Anda perlu **create multiple sheets** dalam sebuah workbook Excel dari C#, tutorial ini memberi Anda solusi siap‑jalankan. Pada akhir panduan Anda akan memiliki program yang menghasilkan lembar master, membuat lembar detail melalui smart markers, dan menyimpan hasilnya sebagai file **XLSX**—sambil menangani **duplicate sheet names** dengan aman.
@@ -247,8 +243,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah untuk Menulis Tanggal & Menyimpan sebagai XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Buat Workbook Baru di C# – Tambahkan Rumus dan Simpan File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Buat workbook excel dan simpan ke file di C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

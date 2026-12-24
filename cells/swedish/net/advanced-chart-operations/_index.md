@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade diagramoperationer
 
 ## Introduktion
@@ -75,11 +69,3 @@ Lär dig hur du ställer in diagramdata med Aspose.Cells för .NET genom en deta
 Lär dig hur du ställer in värden och formaterar kod för diagramserier i Aspose.Cells för .NET med den här detaljerade steg-för-steg-handledningen. Perfekt för nybörjare.
 ### [Använda miniatyrdiagram](./using-sparklines/)
 Lär dig hur du effektivt använder miniatyrdiagram i Excel med Aspose.Cells för .NET. Steg-för-steg-guide ingår för en smidig upplevelse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

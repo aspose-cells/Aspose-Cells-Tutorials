@@ -24,10 +24,6 @@ title: Excel-werkboek opslaan vanuit JSON – Complete gids
 url: /nl/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel Workbook from JSON – Complete Guide
 
 Heb je ooit moeten **save Excel workbook** die wordt aangedreven door dynamische JSON-gegevens? Je bent niet de enige. In veel rapportagescenario's bevinden de gegevens zich in een webservice, maar de zakelijke gebruikers willen toch een gepolijst Excel‑bestand—volledig met een sjabloonlay-out en een apart detailblad voor elk record.
@@ -211,8 +207,3 @@ Wat is het volgende? Probeer de JSON‑bron te vervangen door een live‑API, vo
 Heb je vragen of wil je je eigen variaties delen? Laat een reactie achter—veel plezier met coderen! 
 
 ![Diagram van de SmartMarker-werkstroom die JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook voorbeeld"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

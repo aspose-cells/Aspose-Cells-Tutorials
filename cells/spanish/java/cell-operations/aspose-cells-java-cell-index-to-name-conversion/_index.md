@@ -73,10 +73,6 @@ url: /es/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir índices de celdas a nombres usando Aspose.Cells para Java
 
 ## Introducción
@@ -263,11 +259,3 @@ R: Aspose ofrece un [foro de soporte](https://forum.aspose.com/c/cells/9) dedica
 - [Acceder a celdas de Excel por índice en Aspose.Cells para Java : Guía completa](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Convertir índices de fila y columna de celdas de Excel con Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Convertir CSV a Excel con Aspose.Cells para Java – Guía de operaciones de libro y celdas](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

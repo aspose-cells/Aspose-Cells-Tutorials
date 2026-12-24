@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export map z Excelu do XML pomocí Aspose.Cells pro .NET
 ## Jak efektivně exportovat mapy Excelu XML pomocí Aspose.Cells pro .NET
 
@@ -124,12 +117,3 @@ A: Aspose.Cells nemá žádné konkrétní omezení, ale výkon se může lišit
 - **Fórum podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento tutoriál pomůže využít sílu Aspose.Cells pro .NET ve vašich projektech. Neváhejte se na nás obrátit, pokud máte jakékoli dotazy nebo potřebujete další pomoc!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

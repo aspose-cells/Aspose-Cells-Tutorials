@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda rad i Excel-arbetsblad
 
 ## Introduktion
@@ -142,11 +136,3 @@ Absolut! Aspose.Cells kan konvertera och spara arbetsböcker i olika format, ink
 
 ### Var kan jag få support för Aspose.Cells?
 Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp och samhällsvägledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

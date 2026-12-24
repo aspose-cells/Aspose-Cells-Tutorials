@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SXC फ़ाइलें खोलना
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Cells एक प्रीमियम उत्पाद है, और �
 हाँ! एक बार जब आप SXC फ़ाइल को वर्कबुक ऑब्जेक्ट में लोड कर लेते हैं, तो आप आसानी से इसके सेल के भीतर डेटा में हेरफेर कर सकते हैं।
 ### मैं Aspose.Cells पर अधिक जानकारी कहां पा सकता हूं?
 अधिक जानकारी और उन्नत कार्यक्षमताओं के लिए, देखें [प्रलेखन](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

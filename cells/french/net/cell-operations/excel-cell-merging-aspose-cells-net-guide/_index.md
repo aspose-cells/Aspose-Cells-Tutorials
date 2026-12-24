@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment fusionner des cellules Excel avec Aspose.Cells .NET : Guide du développeur
 
 Excel est un outil indispensable pour la gestion et l'analyse des données. La fusion de cellules améliore la présentation des données, les rendant plus lisibles et mieux organisées. Ce guide vous explique comment fusionner des cellules dans une feuille de calcul Excel à l'aide d'Aspose.Cells pour .NET, une puissante bibliothèque qui simplifie l'utilisation des feuilles de calcul par programmation.
@@ -163,11 +156,3 @@ R : Aspose.Cells prend en charge divers formats, notamment XLSX, CSV, HTML, PDF,
 - **Forum d'assistance**:Rejoignez les discussions et obtenez de l'aide sur le [Forums Aspose](https://forum.aspose.com/c/cells/9)
 
 Prêt à l'essayer ? Téléchargez Aspose.Cells dès aujourd'hui et commencez à améliorer vos fichiers Excel par programmation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

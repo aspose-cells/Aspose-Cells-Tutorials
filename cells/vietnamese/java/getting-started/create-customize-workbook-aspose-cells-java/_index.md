@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo và tùy chỉnh sổ làm việc chính trong Java bằng Aspose.Cells
 
 ## Giới thiệu
@@ -166,12 +159,3 @@ Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) 
 - **Diễn đàn hỗ trợ:** [Cộng đồng Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tạo và tùy chỉnh sổ làm việc Excel bằng Aspose.Cells for Java. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

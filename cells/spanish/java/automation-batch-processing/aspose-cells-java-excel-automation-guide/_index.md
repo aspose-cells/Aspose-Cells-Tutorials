@@ -12,12 +12,6 @@ url: /es/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear rango con nombre en Excel con Aspose Cells Java
 
 ## Introducción
@@ -239,11 +233,3 @@ R: Sí, es puramente Java y se ejecuta en Windows, Linux y macOS con cualquier J
 **Last Updated:** 2026-03-04  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

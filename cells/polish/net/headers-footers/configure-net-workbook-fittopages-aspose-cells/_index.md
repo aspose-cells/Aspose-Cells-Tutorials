@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skonfigurować i zapisać skoroszyt .NET do wydruku przy użyciu Aspose.Cells: przewodnik FitToPages
 
 ## Wstęp
@@ -179,11 +172,3 @@ A5: Forum wsparcia Aspose jest dostępne pod adresem [Forum Aspose](https://foru
 - **Zakup**:Aby uzyskać pełny dostęp, odwiedź [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Rozpocznij od wersji próbnej lub poproś o tymczasową licencję na [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**: Potrzebujesz pomocy? Dołącz do dyskusji społeczności na temat [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

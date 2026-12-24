@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la stampa Excel con Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -171,11 +164,3 @@ Ora hai le competenze per stampare pagine specifiche da cartelle di lavoro e fog
 - **Acquistare**: Acquisire una licenza tramite [Portale di acquisto di Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Prova le funzionalità con una prova gratuita disponibile sul loro sito [pagina di download](https://releases.aspose.com/cells/net/).
 - **Licenza temporanea**: Richiedine uno tramite il [pagina delle licenze temporanee](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

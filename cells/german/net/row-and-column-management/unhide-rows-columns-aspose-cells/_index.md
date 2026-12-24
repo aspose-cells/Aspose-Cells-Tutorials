@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen und Spalten in Aspose.Cells .NET einblenden
 
 ## Einführung
@@ -108,11 +102,3 @@ Absolut! Sie können eine kostenlose Testversion herunterladen von der [Aspose-W
 Sie können mehrere Zeilen in einer Schleife einblenden und dabei je nach Bedarf unterschiedliche Höhen angeben. Denken Sie daran, die Zeilenindizes in Ihrer Schleife anzupassen.
 ### Was soll ich tun, wenn beim Arbeiten mit Excel-Dateien ein Fehler auftritt?  
 Wenn Probleme auftreten, überprüfen Sie die Fehlermeldung auf Hinweise. Sie können sich auch an das Aspose-Supportforum wenden, um Hilfe bei der Fehlerbehebung zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

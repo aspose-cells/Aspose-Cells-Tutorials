@@ -34,10 +34,6 @@ title: Đặt vùng in và xuất bảng Excel sang PNG trong C#
 url: /vi/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt vùng in và xuất sheet Excel ra PNG trong C#
 
 Nếu bạn cần **đặt vùng in** trước khi xuất một sheet Excel ra PNG, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh bằng C# cấu hình các tùy chọn xuất ảnh, điều chỉnh vùng in của worksheet và lưu kết quả dưới dạng hình ảnh.
@@ -200,8 +196,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to export Excel to PNG – full step‑by‑step guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [How to export excel range as image with C# and Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

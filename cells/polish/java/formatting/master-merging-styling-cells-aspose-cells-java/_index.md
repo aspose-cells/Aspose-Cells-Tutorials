@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak scalać i stylizować komórki w programie Excel za pomocą Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -171,12 +164,3 @@ W tym przewodniku omówiliśmy, jak skutecznie scalać i stylizować komórki za
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystaj potencjał pakietu Aspose.Cells for Java w swoim kolejnym projekcie w programie Excel i z łatwością zmień sposób obsługi danych!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

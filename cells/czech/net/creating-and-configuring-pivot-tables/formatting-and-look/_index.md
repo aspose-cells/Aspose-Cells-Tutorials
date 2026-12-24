@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové formátování a vzhled kontingenčních tabulek v .NET
 
 ## Zavedení
@@ -109,11 +103,3 @@ Aspose.Cells nabízí různé předdefinované styly, ke kterým lze přistupova
 Kontingenční tabulku v Excelu můžete vytvořit pomocí karty „Vložit“ na panelu nástrojů a výběrem možnosti „Kontrolní tabulka“.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Pomoc můžete najít na fóru Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

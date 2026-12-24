@@ -61,10 +61,6 @@ url: /ko/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 로드 java 및 차트 자동화
 
 ## 소개
@@ -227,11 +223,3 @@ A: 풍부한 코드 샘플과 API 레퍼런스는 [공식 문서](https://refere
 - [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기&#58; 단계별 가이드](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java로 동적 Excel 차트 만들기&#58; 개발자를 위한 포괄적인 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells for Java를 사용하여 Excel 차트 데이터 레이블 사용자 지정&#58; 단계별 가이드](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

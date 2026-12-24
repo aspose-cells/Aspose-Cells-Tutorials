@@ -47,10 +47,6 @@ title: CSV aus Excel‑Zellen exportieren – Komplettanleitung
 url: /de/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man CSV aus Excel‑Zellen exportiert – Vollständige Anleitung
 
 Wie man CSV aus einem Excel‑Arbeitsblatt exportiert, ist eine Frage, die jedes Mal auftaucht, wenn eine Daten‑Pipeline eine Flachdatei benötigt. In diesem Tutorial gehen wir Schritt für Schritt darauf ein, **wie man CSV exportiert** mit Aspose.Cells für Java, und wir zeigen außerdem, **wie man Ziffern festlegt**, damit Ihre Zahlen die gewünschte Präzision behalten. Egal, ob Sie **excel data csv exportieren**, **excel cells csv exportieren** oder **selected cells csv exportieren** möchten – die nachfolgenden Schritte bringen Sie ohne Probleme ans Ziel.
@@ -192,17 +188,10 @@ Experimentieren Sie ruhig – ändern Sie die Ziffernanzahl, tauschen Sie Trennz
 
 Viel Spaß beim Coden, und mögen Ihre CSV‑Dateien stets perfekt formatiert sein!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

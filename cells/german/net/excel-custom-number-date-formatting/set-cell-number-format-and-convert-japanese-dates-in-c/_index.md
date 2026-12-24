@@ -62,10 +62,6 @@ title: Zellenzahlformat festlegen und japanische Datumsangaben in C# konvertiere
 url: /de/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellformat festlegen und japanische Daten in C# konvertieren
 
 Wenn Sie in einem C# Excel‑Automatisierungsprojekt **Zellformat festlegen** müssen, zeigt Ihnen dieser Leitfaden, wie Sie **Excel‑Datumsformat anwenden** und **C# Excel‑Datumsumwandlung** für japanische Ära‑Daten durchführen. Sie erhalten ein vollständiges, ausführbares Beispiel, das einen Reiwa‑Ära‑String (z. B. `R3/04/01`) in das gregorianische Datum `2021‑04‑01` konvertiert.
@@ -237,17 +233,10 @@ Sie wissen jetzt, wie man mit Aspose.Cells in C# **Zellformat festlegt**, wie ma
 
 * Weitere integrierte Format‑IDs erkunden
 
-
 ## Was Sie als Nächstes lernen sollten?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel‑Datumsformat in C# festlegen – Komplett‑Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Wie man Zahlenformat in Excel mit Aspose.Cells anwendet](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Wie man ein benutzerdefiniertes Zahlenformat in Excel in C# anwendet](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

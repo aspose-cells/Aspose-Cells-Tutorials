@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralıktaki Hücreleri Birleştirme
 
 ## giriiş
@@ -185,11 +179,3 @@ Hayır, birleştirilmiş aralık tek bir hücre gibi davranır, bu nedenle için
 
 ### Birleştirmeden sonra birleştirilmiş hücreye nasıl erişebilirim?  
 Birleştirme işleminden sonra, birleştirilmiş hücreye sol üst köşesinin koordinatlarını kullanarak erişebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

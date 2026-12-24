@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel C# : Ajouter une feuille de calcul Excel à un classeur existant
 
 ## Introduction
@@ -152,11 +146,3 @@ Vous pouvez trouver du soutien et poser des questions sur leur [forum d'assistan
 
 ### Comment obtenir une licence temporaire pour Aspose.Cells ?
 Vous pouvez demander une licence temporaire sur le site Web d'Aspose [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

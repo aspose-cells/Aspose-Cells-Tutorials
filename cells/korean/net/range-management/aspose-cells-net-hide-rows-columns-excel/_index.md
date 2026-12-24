@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 행과 열을 숨기는 방법
 
 Aspose.Cells for .NET을 사용하여 Excel 워크시트의 행과 열 표시 여부를 관리하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 스프레드시트 표시 방식을 정밀하게 제어해야 하는 경우 이 튜토리얼이 적합합니다. Aspose.Cells를 사용하여 Excel 파일을 효율적으로 조작하는 방법을 보여드리겠습니다.
@@ -172,11 +165,3 @@ Aspose.Cells for .NET을 사용하여 행과 열을 숨겨 Excel 파일을 조�
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

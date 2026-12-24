@@ -22,10 +22,6 @@ title: كيفية تضمين الخطوط في PDF – حفظ المصنف كم�
 url: /ar/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في PDF – حفظ دفتر العمل كملف PDF في C#
 
 هل تساءلت يومًا **كيف يتم تضمين الخطوط** عند تصدير جدول بيانات Excel إلى PDF؟ أنت لست وحدك. يواجه العديد من المطورين تحذير "الخط مفقود" المخيف بعد حفظ دفتر العمل كملف PDF، فقط ليكتشفوا أن الملف النهائي يبدو غير صحيح على جهاز آخر.  
@@ -219,8 +215,3 @@ namespace PdfExportDemo
 لقد غطينا **كيفية تضمين الخطوط** عند **حفظ دفتر العمل كملف PDF** باستخدام Aspose.Cells، استعرضنا كل سطر من الكود، وشرحنا لماذا يعتبر التضمين مهمًا لسير عمل **convert excel to pdf** موثوق. الآن تعرف كيف **تصدير جدول بيانات إلى PDF**، وتتحقق من التضمين، وتتعامل مع الحالات الشائعة مثل الخطوط المخصصة أو دفاتر العمل الكبيرة.  
 
 بعد ذلك، قد ترغب في استكشاف إضافة رؤوس/تذييلات، حماية PDF بكلمة مرور، أو معالجة دفاتر عمل متعددة في تشغيل واحد. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

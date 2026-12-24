@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Kolom Kosong di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Untuk informasi lebih rinci, kunjungi sumber daya berikut:
 - **Uji Coba Gratis dan Lisensi Sementara**: [Dapatkan Uji Coba Gratis atau Lisensi Sementara](https://releases.aspose.com/cells/net/)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang Aspose.Cells for .NET dan manfaatkan sepenuhnya kemampuannya. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

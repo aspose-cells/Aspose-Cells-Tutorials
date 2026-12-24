@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaとAspose.Cellsを使用してExcelの画像に署名欄を追加する方法
 
 ## 導入
@@ -175,12 +168,3 @@ Aspose.Cells の使用中に最適なパフォーマンスを確保するには:
 - **ドキュメント:** 詳細なガイドをご覧ください [Aspose リファレンス](https://reference。aspose.com/cells/java/).
 - **ライブラリをダウンロード:** 最新バージョンにアクセスするには [リリースページ](https://releases。aspose.com/cells/java/).
 - **ライセンスを購入:** 訪問 [Aspose Cellsを購入する](https://purchase.aspose.com/buy) 永久ライセンスを取得します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,12 +64,6 @@ url: /zh-hant/java/automation-batch-processing/aspose-cells-java-excel-manipulat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 讀取 Excel 檔案（Java） – 完整指南
 
 ## 介紹
@@ -245,17 +239,8 @@ A: 利用批次更新、避免不必要的樣式變更，並視需求增加 JVM 
 **測試環境：** Aspose.Cells for Java 25.3（或更新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Cells 在 Java 中建立 Excel 活頁簿：逐步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java Excel 自動化：活頁簿操作完整指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 活頁簿操作指南](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में सूची बॉक्स जोड़ें
 
 ## परिचय
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 हाँ, बस बदलो `LinkedCell` प्रॉपर्टी को किसी अन्य सेल में ले जाएँ जहाँ आप चयनित मान प्रदर्शित करना चाहते हैं।
 ### मैं सूची बॉक्स में और आइटम कैसे जोड़ूं?  
 बस निर्दिष्ट कक्षों में अधिक मान डालकर इनपुट रेंज को अपडेट करें, और सूची बॉक्स स्वचालित रूप से अपडेट हो जाएगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

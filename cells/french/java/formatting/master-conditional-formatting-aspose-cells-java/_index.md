@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation d'Aspose.Cells Java : maîtriser la mise en forme conditionnelle avec des formules
 
 ## Introduction
@@ -232,11 +225,3 @@ R : Oui, l’utilisation de son API de streaming permet de gérer efficacement l
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ces étapes et ressources, vous serez bien équipé pour implémenter efficacement Aspose.Cells pour Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

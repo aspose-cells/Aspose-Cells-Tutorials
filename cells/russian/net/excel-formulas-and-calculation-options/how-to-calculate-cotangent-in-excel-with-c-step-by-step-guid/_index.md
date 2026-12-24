@@ -25,10 +25,6 @@ title: Как вычислить котангенс в Excel с помощью C
 url: /ru/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить котангенс в Excel с помощью C# – Полный учебник
 
 Вы когда‑нибудь задумывались **как вычислить котангенс** непосредственно в листе Excel из C#‑приложения? Возможно, вы создаёте финансовую модель, научный калькулятор или просто автоматизируете отчёт, и вам нужен котангенс угла без переноса данных в отдельный инструмент. Хорошая новость? С несколькими строками кода вы можете **создать книгу Excel**, поместить формулу `COT` в ячейку и наблюдать, как Excel выполняет вычисления.
@@ -217,8 +213,3 @@ double cotValue = worksheet.Cells["B1"].DoubleValue; // should be 1.0
 Мы рассмотрели всё, что нужно знать о **how to calculate cotangent** в Excel с помощью C#. От **create excel workbook** до **how to use expand**, от **set cell formula** до **how to save excel** – теперь у вас есть полностью готовый, исполняемый пример. Откройте файл, подправьте формулы и наблюдайте, как Excel берёт на себя тяжёлые вычисления.
 
 Если возникнут проблемы, оставьте комментарий ниже или обратитесь к документации Aspose.Cells для более глубокого изучения API. Приятного кодинга, и пусть ваши таблицы всегда возвращают правильные значения!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

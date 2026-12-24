@@ -24,10 +24,6 @@ title: Beräkning av kraftformel i C# – Komplett guide till Excel‑automatise
 url: /sv/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tvinga formelberäkning i C# – Komplett guide till Excel‑automatisering
 
 Har du någonsin behövt **force formula calculation** i en Excel‑fil som genererats från C# men inte vetat var du ska börja? Du är inte ensam. Många utvecklare stöter på problem när de vill *calculate Excel formulas* i realtid, särskilt med nyare Office‑365‑funktioner som `REDUCE` eller när de omvandlar ett Markdown‑dokument till ett kalkylblad.  
@@ -228,8 +224,3 @@ Vi har gått igenom en komplett C#‑lösning som **forces formula calculation**
 Prova det, justera formlerna, byt ut Markdown‑källan, så har du en mångsidig automatiseringsmotor redo för produktion. Lycka till med kodandet!
 
 ![diagram för tvingad formelberäkning](force-formula-calculation.png "Diagram som illustrerar processen för tvingad formelberäkning")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

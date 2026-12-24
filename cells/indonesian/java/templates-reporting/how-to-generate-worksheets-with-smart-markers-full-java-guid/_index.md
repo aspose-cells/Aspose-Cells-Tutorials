@@ -52,10 +52,6 @@ title: Cara membuat lembar kerja dengan Smart Markers – Panduan Java Lengkap
 url: /id/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan lembar kerja dengan Smart Markers – Panduan Lengkap Java
 
 Pernah bertanya-tanya **bagaimana cara menghasilkan lembar kerja** secara otomatis dari satu templat Excel? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan lembar terpisah untuk setiap item dalam sebuah daftar—misalnya laporan karyawan, pernyataan bulanan, atau katalog produk. Kabar baik? Smart markers memungkinkan Anda melakukannya dengan hanya beberapa baris kode.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Mengotomatisasi Excel Smart Markers dengan Aspose.Cells untuk Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Cara Menambahkan Worksheet di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

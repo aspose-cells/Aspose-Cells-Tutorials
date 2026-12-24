@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Rimuovi interruzione di pagina specifica
 
 ## Introduzione
@@ -126,11 +120,3 @@ Assolutamente! Basta cambiare il numero di indice in `workbook.Worksheets[index]
 
 ### Aspose.Cells è uno strumento gratuito?  
 Aspose.Cells offre una prova gratuita, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza. Puoi provarla. [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

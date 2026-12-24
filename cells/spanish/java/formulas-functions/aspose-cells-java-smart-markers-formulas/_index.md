@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells en Java: Implementando marcadores y fórmulas inteligentes para la automatización de Excel
 
 ## Introducción
@@ -205,11 +198,3 @@ Al implementar las funciones de este tutorial, ha descubierto las potentes funci
 - **Descargar:** Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/cells/java/).
 - **Compra:** Acceda a diferentes opciones de licencia a través de [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal:** Comience con una prueba gratuita u obtenga una licencia temporal en [Prueba gratuita de Aspose](https://releases.aspose.com/cells/java/) y [Licencia temporal](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

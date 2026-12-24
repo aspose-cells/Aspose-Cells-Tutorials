@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So führen Sie Excel-Tabellen mit Aspose.Cells für .NET zusammen und benennen sie um: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -176,11 +169,3 @@ Bereit zum Einstieg? Implementieren Sie diese Lösung in Ihrem nächsten Projekt
 - **Kostenlose Testversion und temporäre Lizenz**: Greifen Sie auf den jeweiligen Seiten auf kostenlose Testversionen zu und fordern Sie temporäre Lizenzen zum Testen an.
 
 Mit diesem Tutorial sind Sie nun in der Lage, komplexe Excel-Dateioperationen mit Aspose.Cells für .NET problemlos durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

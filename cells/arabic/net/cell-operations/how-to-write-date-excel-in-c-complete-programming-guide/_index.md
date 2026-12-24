@@ -31,10 +31,6 @@ title: كيفية كتابة تاريخ إكسل في C# – دليل برمجة
 url: /ar/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية كتابة تاريخ إكسل في C# – دليل برمجي كامل
 
 هل تساءلت يومًا **how to write date Excel** الخلايا من C# دون معاناة مع تنسيقات السلاسل؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يتسلل تقويم إمبراطور اليابان أو تواريخ محلية أخرى إلى جداول البيانات الخاصة بهم. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك **set cell value date** بشكل صحيح، ويمكن إنشاء المصنف بالكامل، تحميله، وحفظه من داخل مشروع .NET الخاص بك.
@@ -270,8 +266,3 @@ namespace ExcelDateDemo
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

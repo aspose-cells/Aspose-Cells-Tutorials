@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammdarstellung und -konvertierung
 
 ## Einführung
@@ -58,11 +52,3 @@ Erfahren Sie, wie Sie Diagramme aus Excel als PNG exportieren und in HTML umwand
 Erfahren Sie, wie Sie Excel‑Diagramme mithilfe von Aspose.Cells und C# als PNG‑Bilder exportieren.
 ### [Excel‑Diagramm nach PowerPoint exportieren mit C# – vollständige Aspose.Cells-Anleitung](./export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 Erfahren Sie, wie Sie Excel‑Diagramme mit Aspose.Cells in PowerPoint‑Präsentationen exportieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

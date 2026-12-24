@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa linje med datamarkördiagram
 
 ## Introduktion
@@ -204,11 +198,3 @@ Ja, du kan exportera diagram direkt som bilder med hjälp av `Chart.ToImage` met
 
 ### Stöder Aspose.Cells 3D-diagram?  
 Ja, Aspose.Cells stöder ett brett utbud av diagramtyper, inklusive 3D-diagram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

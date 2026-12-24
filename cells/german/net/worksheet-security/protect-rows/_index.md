@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie Zeilen im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -112,11 +106,3 @@ Ja! Anstatt Spalten zu entsperren, können Sie einzelne Zellen entsperren, indem
 Wenn eine Zeile geschützt ist, verhindert Excel, dass Änderungen an den gesperrten Zellen vorgenommen werden, es sei denn, Sie heben den Schutz des Blatts auf.
 ### Kann ich bestimmte Bereiche hintereinander schützen?  
 Ja! Sie können einzelne Bereiche in einer Reihe sperren, indem Sie die `IsLocked` Eigenschaft für bestimmte Zellen innerhalb des Bereichs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

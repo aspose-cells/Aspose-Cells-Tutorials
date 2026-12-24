@@ -38,10 +38,6 @@ title: Options ExportTable personnalisées lors de ExportAsStrin pour Excel
 url: /fr/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Options d'ExportTableOptions personnalisées lorsqu'ExportAsStrin – exporter Excel en tant que chaîne en C#
 
 Si vous avez besoin de **Custom ExportTableOptions when ExportAsStrin** pour obtenir chaque valeur de cellule sous forme de chaîne simple, ce guide vous montre exactement comment le faire. Que vous construisiez un pipeline d'importation de données ou que vous ayez besoin d'un dump prêt pour CSV, vous verrez pourquoi configurer les options de cette manière évite les surprises de conversion de type.
@@ -140,8 +136,6 @@ Chaque cellule indique `String` comme type, confirmant que **Custom ExportTableO
 
 Si votre objectif final est un fichier texte simple, vous pouvez facilement sérialiser le `DataTable` en CSV :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d'autres fonctionnalités de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -149,8 +143,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

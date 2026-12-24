@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres de couleur et personnalisation dans Excel
 
 ## Introduction
@@ -28,11 +22,3 @@ La mise en forme conditionnelle est une fonctionnalité fascinante d'Excel. Exce
 ## Tutoriels sur les paramètres et la personnalisation des couleurs dans Excel
 ### [Calculer la couleur choisie par MS Excel par programmation](./compute-color-chosen-by-ms-excel/)
 Apprenez à calculer la couleur choisie par MS Excel avec Aspose.Cells pour .NET. Suivez ce guide étape par étape pour accéder à la couleur de mise en forme conditionnelle d'Excel par programmation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

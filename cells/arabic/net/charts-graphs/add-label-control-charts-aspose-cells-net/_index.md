@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة عنصر التحكم بالتسمية إلى المخططات باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -164,12 +157,3 @@ A4: نعم، يمكنك تعيين أنماط الخطوط وأحجامها وأ
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك نحو إتقان تصور البيانات باستخدام Aspose.Cells، وارتقِ بطريقة عرضك وتحليلك للبيانات!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

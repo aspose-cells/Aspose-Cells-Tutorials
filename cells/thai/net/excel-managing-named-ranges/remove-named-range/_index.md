@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบช่วงที่ตั้งชื่อใน Excel
 
 ## การแนะนำ
@@ -222,11 +216,3 @@ Aspose.Cells คือไลบรารี .NET ที่ออกแบบม�
 
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือสำหรับคำถามใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

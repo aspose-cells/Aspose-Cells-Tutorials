@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tùy chọn hình ảnh cho HTML trong .NET
 
 ## Giới thiệu
@@ -159,11 +153,3 @@ Aspose.Cells hỗ trợ nhiều định dạng hình ảnh để xuất, bao g�
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi cộng đồng và nhóm hỗ trợ có thể hỗ trợ bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

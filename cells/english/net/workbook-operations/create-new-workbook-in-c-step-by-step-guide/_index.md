@@ -22,10 +22,6 @@ title: Create new workbook in C# – Step‑by‑Step Guide
 url: /net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create new workbook in C# – Step‑by‑Step Guide
 
 Want to **create new workbook in C#** without pulling your hair out? In this tutorial we’ll walk through the whole process, from **adding a header row** to **logging an error message** when something goes wrong. Whether you’re automating a reporting pipeline or just need a quick spreadsheet for a one‑off task, the steps below will get you there fast.
@@ -188,8 +184,3 @@ We’ve just shown you how to **create new workbook** in C#, **add header row**,
 Give the code a spin, tweak the header names, or add more sheets—whatever fits your scenario. Next you might explore formatting cells, inserting formulas, or exporting to CSV. Those topics naturally extend from what we covered here, so feel free to dive deeper.
 
 Got questions about a specific library or need help adapting this to .NET 6? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

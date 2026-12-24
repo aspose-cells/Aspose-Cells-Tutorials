@@ -71,10 +71,6 @@ title: Python으로 Excel 워크북 만들기 – 전체 가이드
 url: /ko/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Python 생성 – 전체 가이드
 
 Excel을 직접 열지 않고 **create excel workbook python**‑스타일로 만들고 싶으셨나요? 예를 들어 섭씨 온도 리스트를 섭씨에서 화씨로 즉시 변환하고 싶지만 수식을 복사‑붙여넣기 하고 싶지 않을 때가 있죠. 이번 튜토리얼에서는 바로 그 문제를 해결합니다: Excel 파일을 생성하고, 섭씨 데이터 열을 넣은 뒤 **MAP 함수**와 **lambda**를 사용해 **convert celsius to fahrenheit**를 한 줄의 우아한 수식으로 수행하는 방법을 보여드립니다.
@@ -212,8 +208,3 @@ print(fahrenheit)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

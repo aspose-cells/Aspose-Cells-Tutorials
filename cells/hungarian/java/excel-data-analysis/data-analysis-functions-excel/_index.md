@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatelemző függvények Excelben
-
 
 ## Bevezetés az Excel adatelemző függvényeibe az Aspose.Cells for Java használatával
 
@@ -115,11 +108,3 @@ A kimutatástábla megjelenését testreszabhatja különféle tulajdonságok é
 ### Hol találok haladóbb példákat és forrásokat?
 
 További haladó példákért, oktatóanyagokért és forrásokért az Aspose.Cells for Java-val kapcsolatban látogassa meg a következőt: [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)Rengeteg információt találsz, amelyek segítenek elsajátítani az Excel adatelemzését az Aspose.Cells segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

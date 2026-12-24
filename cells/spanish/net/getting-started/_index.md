@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Introducción a Aspose.Cells para .NET
 
 ## Introducción
@@ -65,12 +58,3 @@ Descubra técnicas especializadas para inicializar libros de Excel y aplicar est
 
 ### [Configurar directorios y crear libros de trabajo con Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aprenda a estructurar correctamente los directorios de sus proyectos y a crear libros de Excel mediante programación con Aspose.Cells para .NET. Este tutorial muestra las prácticas recomendadas para la organización de archivos y la gestión de libros en aplicaciones .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

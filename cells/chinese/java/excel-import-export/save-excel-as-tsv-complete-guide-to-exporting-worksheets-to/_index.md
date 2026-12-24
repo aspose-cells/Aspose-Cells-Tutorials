@@ -40,10 +40,6 @@ title: 将 Excel 保存为 TSV——导出工作表为文本的完整指南
 url: /zh/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 保存为 TSV – 完整的工作表导出为文本指南
 
 Ever needed to **save Excel as TSV** but weren't sure which API call to use? You're not alone. Many developers hit a wall when they try to turn a spreadsheet into a tab‑delimited file for downstream processing. The good news? With a few lines of Java and Aspose.Cells you can export a worksheet to text, export sheet plain text, and even export Excel data string without breaking a sweat.
@@ -248,8 +244,3 @@ public class ExcelToTsv {
 - [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [使用 Aspose.Cells for Java 轻松导出 Excel 数据](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して HTML で Excel テーブルにスタイルを設定する方法
 
 ## 導入
@@ -133,11 +126,3 @@ Excel テーブルを Web 用にスタイル設定すると、次のような利
 - 無料トライアル: [Aspose Cells を試す](https://releases.aspose.com/cells/net/)
 - 一時ライセンス: [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - サポート： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

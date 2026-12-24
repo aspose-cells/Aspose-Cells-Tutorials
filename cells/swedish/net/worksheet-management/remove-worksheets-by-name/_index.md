@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort kalkylblad efter namn med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -85,11 +79,3 @@ När ett kalkylblad har raderats och sparats kan du inte återställa det från 
 ### Hur får jag en tillfällig licens för Aspose.Cells?
 Du kan få en tillfällig licens från [Aspose köpsida](https://purchase.aspose.com/temporary-license/).
 Med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

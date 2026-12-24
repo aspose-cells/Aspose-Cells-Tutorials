@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 옵션을 사용하여 표를 범위로 변환
 
 ## 소개
@@ -86,11 +80,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 프로그래밍 �
 물론입니다! 풍부한 문서와 수많은 예제 덕분에 초보자도 라이브러리 사용에 빠르게 익숙해질 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 커뮤니티에서 풍부한 지식을 얻고, 질문하고, 상호 작용할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

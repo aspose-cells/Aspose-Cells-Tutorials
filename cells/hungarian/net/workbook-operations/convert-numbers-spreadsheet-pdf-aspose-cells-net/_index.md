@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertálhatunk Numbers táblázatokat PDF-be az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Készen állsz arra, hogy ezt a megoldást a következő projektedben is megval�
 - **Ingyenes próbaverzió:** [Aspose kiadások](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

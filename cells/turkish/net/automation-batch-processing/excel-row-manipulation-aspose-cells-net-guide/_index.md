@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Satır Kopyalamayı Otomatikleştirin: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -157,12 +150,3 @@ C5: Performans genel olarak benzerdir, ancak kendi ortamınızda test yapmanız 
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Artık tüm bilgiler elinizin altında olduğuna göre, neden bu teknikleri bir sonraki projenizde uygulamayasınız? İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中设置表格或列表的注释
 
 ## 介绍
@@ -86,12 +80,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于从 .NET 应用程序�
 当然！你可以在他们的支持论坛上寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
 ### 在哪里可以找到有关 Aspose.Cells 功能的更多详细信息？  
 如需完整的文档，请访问 [Aspose.Cells文档页面](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

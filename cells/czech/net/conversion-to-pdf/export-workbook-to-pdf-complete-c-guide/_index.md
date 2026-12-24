@@ -25,10 +25,6 @@ title: Export sešitu do PDF – kompletní průvodce C#
 url: /cs/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export sešitu do PDF – Kompletní průvodce v C#
 
 Export sešitu do PDF je běžná potřeba, když potřebujete sdílet zprávy se zainteresovanými stranami, které nemusí mít nainstalovaný Excel. V tomto tutoriálu vám také ukážeme, jak **exportovat grafy do PowerPointu**, zkopírovat **list s kontingenční tabulkou** a vložit písma, aby PDF vypadalo přesně jako váš návrh na obrazovce.  
@@ -223,8 +219,3 @@ Operace kopírování zahrnuje cache, nikoli externí připojení. Kontingenčn�
 
 - **Dynamic Data Sources** – Naučte se, jak napájet JSON nebo DataTable do Smart Markers pro reporting v reálném čase.  
 - **Advanced PDF Styling** – Prozkoumejte `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

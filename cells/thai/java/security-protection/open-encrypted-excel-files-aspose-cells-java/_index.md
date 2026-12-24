@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปลดล็อกไฟล์ Excel ที่เข้ารหัสด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -169,11 +162,3 @@ System.out.println("Encrypted workbook has been opened successfully.");
 - **ซื้อ:** หากต้องการเข้าถึงแบบเต็มรูปแบบ โปรดซื้อใบอนุญาตที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจคุณสมบัติต่างๆ โดยไม่มีข้อผูกมัด
 - **สนับสนุน:** เข้าร่วมชุมชน Aspose บนฟอรัมสนับสนุนเพื่อขอความช่วยเหลือและการสนทนา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

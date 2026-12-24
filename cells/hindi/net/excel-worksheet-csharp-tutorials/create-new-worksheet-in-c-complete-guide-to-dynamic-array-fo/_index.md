@@ -46,10 +46,6 @@ title: C# में नया वर्कशीट बनाएं – डा�
 url: /hi/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कशीट बनाएं – डायनेमिक एरे फ़ॉर्मूले की पूरी गाइड
 
 क्या आपने कभी सोचा है कि **create new worksheet** को C# में Excel को मैन्युअली खोले बिना कैसे बनाया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को रिपोर्ट जेनरेट करनी होती है, डेटा को तुरंत सॉर्ट करना होता है, और परिणाम को .xlsx फ़ाइल के रूप में भेजना होता है—सभी कोड से।  
@@ -250,8 +246,3 @@ A: वर्कबुक सहेजने के बाद, उसे फि�
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में कैसे बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells का उपयोग करके ASP.NET में Excel वर्कबुक को PDF के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET का उपयोग करके Excel टेबल्स कैसे बनाएं और स्टाइल करें | चरण-दर-चरण गाइड](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

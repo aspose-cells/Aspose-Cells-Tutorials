@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML-gegevens exporteren uit Excel met Aspose.Cells in Java
 
 ## Invoering
@@ -153,11 +146,3 @@ Overweeg om aanvullende functionaliteiten te verkennen, zoals het lezen, wijzige
 - **Aankoop**: Verwerf een commerciële licentie via [Aspose Aankoop](https://purchase.aspose.com/buy) voor volledige toegang tot het product.
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de functies te evalueren [Aspose gratis proefversies](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [Aspose Tijdelijke Licenties](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de Java-licentie van Aspose.Cells implementeert en verifieert: een uitgebreide handleiding
 
 ## Invoering
@@ -196,11 +189,3 @@ Klaar om deze oplossingen in uw projecten te implementeren? Ga naar de [Aspose-d
 - **Aankoop**Ontdek aankoopopties en upgrademogelijkheden op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Begin met een gratis proefperiode of vraag een tijdelijke licentie aan via de onderstaande links.
 - **Steun**: Hulp nodig? De [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) is uw go-to-bron.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

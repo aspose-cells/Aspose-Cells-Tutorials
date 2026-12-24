@@ -7,12 +7,6 @@ weight: 23
 url: /net/excel-formatting-and-styling/wrapping-long-text-within-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wrapping Long Text within Cells in Excel
 
 ## Introduction
@@ -109,11 +103,3 @@ Absolutely! You can loop through the desired range of cells and apply the text w
 Aspose.Cells supports various formats, including XLSX, CSV, and PDF, among others.
 ### Where can I find detailed documentation on Aspose.Cells?  
 Check out the [documentation](https://reference.aspose.com/cells/net/) for more information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

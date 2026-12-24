@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κοινόχρηστου βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -125,11 +119,3 @@ Console.WriteLine("CreateSharedWorkbook executed successfully.\r\n");
 
 ### Πώς μπορώ να ξεκινήσω να χρησιμοποιώ το Aspose.Cells;
 Ξεκινήστε κατεβάζοντας τη βιβλιοθήκη από το [Λήψεις Aspose.Cells](https://releases.aspose.com/cells/net/) σελίδα και ακολουθήστε τα βήματα εγκατάστασης που αναφέρονται σε αυτόν τον οδηγό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

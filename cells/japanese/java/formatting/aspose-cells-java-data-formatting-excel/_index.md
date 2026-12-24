@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel でのデータ表示をマスターする: Aspose.Cells for Java で数値とカスタム日付形式を適用する
 
 ## 導入
@@ -174,11 +167,3 @@ Aspose.Cells for Javaを使って数値やカスタム日付書式を適用す�
 - [無料トライアルアクセス](https://releases.aspose.com/cells/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

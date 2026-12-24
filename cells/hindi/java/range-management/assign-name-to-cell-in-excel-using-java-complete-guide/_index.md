@@ -45,10 +45,6 @@ title: जावा का उपयोग करके एक्सेल म�
 url: /hi/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Java का उपयोग करके सेल को नाम असाइन करना – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Excel वर्कशीट में UI खोले बिना **सेल को नाम असाइन** कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को एक प्रोग्रामेटिक तरीका चाहिए जिससे वे एकल सेल को टैग कर सकें ताकि फ़ॉर्मूले और अन्य कोड इसे एक मित्रवत पहचानकर्ता से संदर्भित कर सकें। इस ट्यूटोरियल में हम एक साफ़ Java समाधान के माध्यम से चलेंगे जो न केवल सेल को नाम असाइन करता है बल्कि आपको दिखाता है कि **named range Excel जोड़ें**, **named cell बनाएं**, और अंत में **वर्कबुक को XLSX के रूप में सहेजें**।
@@ -216,8 +212,3 @@ public class NamedCellDemo {
 - [Aspose.Cells for Java का उपयोग करके Excel सेल नामों को इंडेक्स में बदलने का तरीका: चरण‑दर‑चरण गाइड](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells in Java के साथ वर्कबुक सेल मैनिपुलेशन में महारत: Excel ऑटोमेशन के लिए पूर्ण गाइड](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells Java के साथ Excel वर्कबुक और सेल इटरेशन: डेवलपर गाइड](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

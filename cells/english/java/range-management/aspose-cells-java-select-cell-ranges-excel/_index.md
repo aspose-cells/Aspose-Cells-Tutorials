@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Select Cell Ranges in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -153,11 +146,3 @@ For further exploration, try manipulating different data types or integrating yo
 - **Support Forum:** [Aspose.Cells Support](https://forum.aspose.com/c/cells/9)
 
 Master Excel manipulation with Aspose.Cells for Java and unlock the full potential of your data-driven applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

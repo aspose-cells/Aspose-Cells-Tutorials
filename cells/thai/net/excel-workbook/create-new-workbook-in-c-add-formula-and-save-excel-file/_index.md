@@ -22,10 +22,6 @@ title: สร้างเวิร์กบุ๊กใหม่ใน C# – �
 url: /th/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel
 
 เคยสงสัยไหมว่า **create new workbook** จากโค้ดโดยไม่ต้องเปิด Excel? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนมักเจออุปสรรคเมื่อจำเป็นต้องสร้างสเปรดชีตแบบทันที—อาจเป็นเพื่อรายงาน การส่งออก หรือการดัมพ์ข้อมูลอย่างรวดเร็ว  
@@ -216,8 +212,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยนอาเรย์คงที่เป็นการอ้างอิงช่วง, ทดลองกับมิติ `EXPAND` ต่าง ๆ, หรือเชื่อมสูตรหลายสูตรข้ามชีต รูปแบบเดียวกันนี้ยังใช้ได้กับแผนภูมิ, การจัดรูปแบบ, และแม้กระทั่ง pivot table—อย่าหยุดสำรวจ
 
 หากคุณเจอปัญหาใด ๆ คอมเมนต์ด้านล่างได้เลย ขอให้เขียนโค้ดสนุกและเพลิดเพลินกับพลังของ Excel แบบโปรแกรมเมติก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से एक बार फ़ार्मुलों की गणना करना
 
 ## परिचय
@@ -97,11 +91,3 @@ Aspose.Cells for .NET एक लाइब्रेरी है जो डेव
 Aspose.Cells फ़ाइल स्वरूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जिसमें XLS, XLSX, CSV और कई अन्य शामिल हैं।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप इसके माध्यम से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहाँ आप प्रश्न पूछ सकते हैं और समुदाय से उत्तर पा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alleen zichtbare bladen laden vanuit Excel-bestand
 
 ## Invoering
@@ -111,12 +105,3 @@ Ja, dat kan. [download een gratis proefversie](https://releases.aspose.com/) om 
 De [documentatie](https://reference.aspose.com/cells/net/) biedt uitgebreide informatie over alle functies.
 ### Hoe kan ik Aspose.Cells kopen?
 Je kunt gemakkelijk [koop Aspose.Cells](https://purchase.aspose.com/buy) vanaf hun aankooppagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

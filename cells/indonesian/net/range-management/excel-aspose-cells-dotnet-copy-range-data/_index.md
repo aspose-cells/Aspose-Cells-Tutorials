@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyalin Data di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -201,12 +194,3 @@ A5: Gunakan praktik manajemen memori yang efisien dan proses data dalam potongan
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Jelajahi lebih lanjut dan mulai terapkan Aspose.Cells .NET hari ini untuk meningkatkan kemampuan manipulasi data Excel Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

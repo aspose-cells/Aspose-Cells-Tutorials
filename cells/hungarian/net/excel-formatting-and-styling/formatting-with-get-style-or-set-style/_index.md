@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázás a Stílus lekérése vagy a Stílus beállítása funkcióval Excelben
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Az Aspose.Cells elsősorban a .NET, a Java és számos más programozási nyelve
 A cellagyűjtemények között ciklikusan mozogva stílusokat alkalmazhat több cellára egyszerre.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 További források és dokumentációk találhatók [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

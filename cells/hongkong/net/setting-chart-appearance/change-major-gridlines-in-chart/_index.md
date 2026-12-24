@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改圖表中的主要網格線
 
 ## 介紹
@@ -199,11 +193,3 @@ Aspose.Cells 支援多種檔案格式，包括 XLSX、XLS、CSV 等。
 
 ### 在哪裡可以找到 Aspose.Cells 的文件？  
 您可以參考以下詳細文檔 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

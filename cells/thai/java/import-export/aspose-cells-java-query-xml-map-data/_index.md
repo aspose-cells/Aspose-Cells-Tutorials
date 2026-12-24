@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: ค้นหาและจัดการข้อมูลแผนที่ XML ใน Excel
 
 ## การแนะนำ
@@ -149,11 +142,3 @@ for (Object obj : ret) {
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามบทช่วยสอนนี้ คุณจะสามารถใช้ความสามารถของ Aspose.Cells สำหรับ Java ในการค้นหาข้อมูลแผนที่ XML ในไฟล์ Excel ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

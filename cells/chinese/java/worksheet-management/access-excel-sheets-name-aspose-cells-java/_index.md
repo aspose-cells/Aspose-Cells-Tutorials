@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 通过名称高效访问 Excel 工作表
 
 ## 介绍
@@ -151,11 +144,3 @@ Cell cell = worksheet.getCells().get(0, 0); // 访问第一个单元格（A1）�
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 在您继续使用 Aspose.Cells 和 Java 的过程中，欢迎随意探索这些资源。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Pivot Tablosunun Otomatik Biçimini Programlamayla Ayarlama
 
 ## giriiş
@@ -99,11 +93,3 @@ Kesinlikle! Ücretsiz deneme sürümüyle başlayabilirsiniz [Burada](https://re
 Pivot tablonun doğru şekilde referanslandığından ve otomatik biçimlendirme türünün mevcut olduğundan emin olun; aksi takdirde varsayılan ayarlara geri dönülebilir.
 ### Bu süreci zamanlanmış görevlerle otomatikleştirebilir miyim?
 Evet! Bu kodu zamanlanmış bir göreve dahil ederek rapor oluşturma ve biçimlendirmeyi düzenli olarak otomatikleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

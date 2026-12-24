@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando relatórios dinâmicos do Excel com Aspose.Cells Java
 
 ## Introdução
@@ -179,11 +172,3 @@ Pronto para implementar o que aprendeu? Comece a criar relatórios dinâmicos ho
 - **Fórum de suporte:** [Fazer perguntas](https://forum.aspose.com/c/cells/9)
 
 Mergulhe no mundo dos relatórios dinâmicos do Excel com o Aspose.Cells para Java e libere novos potenciais no gerenciamento de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

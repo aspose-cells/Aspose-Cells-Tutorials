@@ -84,10 +84,6 @@ title: Aspose.Cells에서 WRAPCOLS 사용 방법 – 전체 Java 예제
 url: /ko/java/formatting/how-to-use-wrapcols-in-aspose-cells-complete-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 WRAPCOLS 사용 방법 – 완전한 Java 예제
 
 평평한 리스트를 Excel에서 깔끔한 열 레이아웃으로 재배열해야 할 때 **WRAPCOLS를 어떻게 사용하는지** 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 Aspose.Cells로 보고서를 생성할 때 바로 이 문제에 부딪힙니다. 좋은 소식은? 해결 방법은 몇 줄의 코드이며, 여기서 **Excel WRAPCOLS 예제**와 함께 **WRAPROWS** 기법, 수식 계산, **워크북을 XLSX로 저장**하는 방법을 모두 확인할 수 있습니다.
@@ -277,17 +273,10 @@ A: 네. Aspose.Cells는 500개가 넘는 함수를 지원하며, `FILTER`, `SORT
 
 다음 단계에 도전해 보세요. 실제 데이터 컬렉션을 배열 리터럴에 넣어 보거나, 조건부 서식을 실험하거나, 한 번에 여러 시트를 생성해 보세요. 동일한 패턴이 적용됩니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

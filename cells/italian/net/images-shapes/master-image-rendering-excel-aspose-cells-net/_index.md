@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rendering delle immagini master in Excel utilizzando Aspose.Cells per .NET
 
 ## Come impostare il formato pixel e il rendering delle immagini utilizzando Aspose.Cells per .NET
@@ -161,12 +154,3 @@ Ora hai imparato a configurare Aspose.Cells per .NET per controllare il renderin
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Sentiti libero di sperimentare con il codice e le configurazioni in base alle tue esigenze specifiche e non esitare a contattarci sui forum di Aspose in caso di problemi. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

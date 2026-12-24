@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عنوان الطباعة في Excel
 
 ## مقدمة
@@ -141,11 +135,3 @@ Aspose.Cells for .NET هي مكتبة .NET لإدارة ملفات Excel دون 
 
 ### أين يمكنني العثور على مزيد من المعلومات؟
 يمكنك استكشاف الوثائق [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

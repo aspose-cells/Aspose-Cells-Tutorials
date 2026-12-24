@@ -45,10 +45,6 @@ url: /hi/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट एनोटेशन
 
 ## Aspose.Cells for Java का उपयोग करके चार्ट एनोटेशन का परिचय
@@ -180,10 +176,3 @@ textFrame.getText().getCharacters().setColor(Color.getRed());
 - [Aspose.Cells for Java के साथ वर्कबुक बनाएं और चार्ट जोड़ें: एक व्यापक गाइड](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel चार्ट में टेक्स्टबॉक्स जोड़ें](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel चार्ट डेटा लेबल कस्टमाइज़ करें: चरण-दर-चरण गाइड](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

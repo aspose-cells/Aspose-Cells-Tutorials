@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taglio delle righe e delle colonne vuote iniziali durante l'esportazione
 
 ## Introduzione
@@ -89,11 +83,3 @@ Sì, Aspose.Cells offre una prova gratuita, che puoi utilizzare per valutare la 
 Puoi esplorare vari tutorial e documentazione su [Sito di documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Cosa devo fare se riscontro problemi con Aspose.Cells?
 Puoi cercare supporto e consiglio da [Forum Aspose](https://forum.aspose.com/c/cells/9) per ottenere aiuto dalla comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

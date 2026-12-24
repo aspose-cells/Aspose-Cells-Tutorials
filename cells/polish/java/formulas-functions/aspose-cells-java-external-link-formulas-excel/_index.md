@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie formuł łączy zewnętrznych w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -185,11 +178,3 @@ A5: Limit zależy od wersji programu Excel i zasobów systemowych. W przypadku d
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Informacje o bezpłatnej wersji próbnej i licencji tymczasowej](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

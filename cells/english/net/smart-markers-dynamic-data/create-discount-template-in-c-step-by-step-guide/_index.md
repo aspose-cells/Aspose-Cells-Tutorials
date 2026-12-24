@@ -21,10 +21,6 @@ title: Create Discount Template in C# – Step‑by‑Step Guide
 url: /net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Discount Template – Full C# Walkthrough
 
 Ever needed to **create discount template** for a sales report but weren’t sure how to feed the numbers into a spreadsheet automatically? You’re not alone. In this tutorial we’ll show you exactly how to **create discount template**, then **apply discount in spreadsheet** cells, **inject data into template**, and even **define variable prefix** for your smart markers—all with clean C# code.
@@ -230,8 +226,3 @@ Ready for the next level? Try:
 Those extensions keep the core idea intact while expanding the utility of your discount template.
 
 Got questions or a cool use‑case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Hur man tar bort rader från Excel‑tabell med C#
 url: /sv/net/row-and-column-management/how-to-delete-rows-from-excel-table-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort rader från Excel-tabell med C#
 
 Om du behöver ta bort rader från en Excel-tabell med C#, visar den här guiden exakt hur du gör det. Du kommer också att se hur du tar bort flera rader från ett Excel-ark utan att påverka annan data.
@@ -225,8 +221,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [hur man tar bort rader i Excel med C# – skydda tabellrubrik](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Hur man använder Aspose.Cells för att ta bort rader i en Excel-tabell samtidigt som man behåller](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Ladda Excel-fil C# – Hur man tar bort rader och tar bort specifika rader](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 21
 url: /net/creating-and-configuring-pivot-tables/setting-page-field-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Page Field Format Programmatically in .NET
 
 ## Introduction
@@ -116,11 +110,3 @@ Yes, Aspose.Cells is a standalone library that does not require Microsoft Excel 
 You can access detailed support and forums at [Aspose Support](https://forum.aspose.com/c/cells/9).
 ### How can I get a temporary license?
 You can acquire a temporary license from [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

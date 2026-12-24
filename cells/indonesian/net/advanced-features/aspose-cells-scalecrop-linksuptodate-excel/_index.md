@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai ScaleCrop & LinksUpToDate di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -161,12 +154,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Cel
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Cells .NET hari ini dan merevolusi cara Anda menangani file Excel secara terprogram!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hur man begränsar signifikanta siffror i Excel med Java
 url: /sv/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man begränsar signifikanta siffror i Excel med Java
 
 Om du behöver **begränsa signifikanta siffror i Excel** för en stor datamängd, visar den här guiden en komplett lösning. Du kommer att se hur du avrundar tal till ett fast antal signifikanta siffror, håller dina kalkylblad organiserade och undviker fel i efterföljande beräkningar.
@@ -238,8 +234,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

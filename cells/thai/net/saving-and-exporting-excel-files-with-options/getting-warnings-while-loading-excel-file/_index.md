@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ได้รับคำเตือนขณะโหลดไฟล์ Excel ใน .NET
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 คุณสามารถจัดการคำเตือนต่างๆ เช่น ชื่อที่กำหนดซ้ำ คำเตือนสูตร และคำเตือนรูปแบบโดยใช้ `WarningCallback`-
 ### ฉันสามารถหาเอกสารเกี่ยวกับ Aspose.Cells ได้ที่ไหน
 คุณสามารถตรวจสอบแบบครอบคลุมได้ [เอกสารประกอบอยู่ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Как встраивать шрифты при конвертации Ex
 url: /ru/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты при конвертации Excel в PDF – Полное руководство
 
 Когда‑то задумывались **как встраивать шрифты**, чтобы ваша конверсия Excel‑в‑PDF выглядела одинаково на любом компьютере? Вы не одиноки. Отсутствующие шрифты – тихие виновники, превращающие идеально оформленную таблицу в неразборчивый беспорядок в PDF‑просмотрщике.  
@@ -221,8 +217,3 @@ pdfOptions.FontConfigs = fontConfigs;
 - Ознакомьтесь с **соответствием PDF/A**, если нужны архивные PDF.  
 
 Есть дополнительные вопросы или сложный кейс? Оставьте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

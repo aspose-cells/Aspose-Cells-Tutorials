@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegang krijgen tot benoemde bereiken in Excel met Aspose.Cells voor .NET
 ## Invoering
 Efficiënte toegang tot specifieke gegevensbereiken is cruciaal bij het werken met complexe spreadsheets. Of u nu rapporten automatiseert of inzichten extraheert, het vaststellen van benoemde bereiken is essentieel. Deze handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om een specifiek benoemd bereik in een Excel-bestand te openen en te bewerken met behulp van C#. Aan het einde van deze tutorial kunt u uw spreadsheettaken eenvoudig stroomlijnen.
@@ -133,11 +126,3 @@ Klaar om meer te ontdekken? Probeer deze oplossing vandaag nog in uw projecten!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Duik in de wereld van Excel-automatisering met Aspose.Cells en bereik een nieuw productiviteitsniveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

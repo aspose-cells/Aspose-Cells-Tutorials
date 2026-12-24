@@ -23,10 +23,6 @@ title: Simpan Excel sebagai Docx dengan C# – Panduan Lengkap Langkah demi Lang
 url: /id/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai Docx dengan C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **menyimpan Excel sebagai Docx** tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika ingin *mengonversi Excel ke Word* sambil mempertahankan grafik. Dalam tutorial ini kami akan menelusuri kode yang tepat, menjelaskan mengapa setiap baris penting, dan menunjukkan cara menyematkan grafik Excel tanpa kehilangan kualitas.
@@ -243,8 +239,3 @@ Siap untuk tantangan berikutnya? Cobalah mengotomatisasi konversi batch, integra
 Punya pertanyaan atau workbook rumit yang menolak untuk dikonversi? Tinggalkan komentar, dan kami akan membantu memecahkan masalah bersama. Selamat coding!  
 
 ![Diagram yang menunjukkan alur dari workbook Excel ke file Word DOCX – ilustrasi proses save excel as docx](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 读写 Excel C# – Excel 单元格读取与写入完整指南
 url: /zh/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取写入 Excel C# – 完整指南：读取和写入 Excel 单元格
 
 是否曾尝试 **read write Excel C#**，却遇到晦涩的异常或日期不匹配？你并不孤单。许多开发者在需要从工作表中提取日本元号日期并将正确的 `DateTime` 再写回同一单元格时都会卡壳。
@@ -236,8 +232,3 @@ Conversion complete – saved as EraDates_Converted.xlsx
 接下来可以尝试将脚本扩展为处理整列元号日期，或探索 Aspose.Cells 丰富的格式化功能为输出单元格添加样式。你也可以尝试 EPPlus、ClosedXML 等其他库——大部分逻辑保持不变，仅 API 调用不同。
 
 有问题或遇到棘手的 Excel 场景？欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

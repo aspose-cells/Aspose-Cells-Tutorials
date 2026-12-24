@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Excel-Dateien mit Aspose.Cells für .NET in HTML: Überlagerten Inhalt ausblenden
 
 In der heutigen datengetriebenen Welt ist die Konvertierung komplexer Excel-Dateien in webfreundliche Formate wie HTML unerlässlich. Dieses Tutorial konzentriert sich auf die Verwendung von Aspose.Cells für .NET zum Laden und Speichern einer Excel-Datei als HTML. Gleichzeitig werden überlagerte Inhalte durch das Ausblenden bestimmter Elemente verwaltet. Sie lernen, wie Sie Folgendes konfigurieren: `HtmlSaveOptions` Um diese Funktionalität zu erreichen, stellen Sie sicher, dass Ihre konvertierten Dateien sowohl optisch ansprechend als auch funktional sind.
@@ -140,11 +133,3 @@ A: Befolgen Sie die Anweisungen, die Sie mit Ihrem Kauf erhalten haben, um die A
 - **Kostenlose Testversion:** [Kostenlose Testversion von Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo & Lưu Sổ làm việc Excel với Aspose.Cells cho .NET
 
 Việc tạo và quản lý sổ làm việc Excel theo chương trình là rất quan trọng đối với các nhà phát triển xử lý các tác vụ quản lý dữ liệu. **Aspose.Cells cho .NET** hợp lý hóa quy trình này, cho phép bạn tự động hóa việc tạo và thao tác sổ làm việc một cách dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells để tạo sổ làm việc mới, thêm điều khiển nhãn, cấu hình thuộc tính và lưu tài liệu của bạn một cách hiệu quả.
@@ -161,11 +154,3 @@ Bây giờ bạn đã biết cách tạo, tùy chỉnh và lưu sổ làm việc
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

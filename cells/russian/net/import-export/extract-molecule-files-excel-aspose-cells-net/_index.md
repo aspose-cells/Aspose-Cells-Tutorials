@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь встроенные файлы молекул из Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -171,12 +164,3 @@ Aspose предлагает исчерпывающую документацию 
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Надеемся, это руководство было полезным. Попробуйте реализовать решение и изучите его дальше, чтобы улучшить свои возможности обработки данных с помощью Aspose.Cells для .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

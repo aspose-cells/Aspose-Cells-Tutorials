@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 的示例代码实现高级保护设置
 
 ## 介绍
@@ -137,12 +131,3 @@ Aspose.Cells 是一个功能强大的 .NET 组件，用于管理和操作 Excel 
 Aspose.Cells 支持多种格式，包括 XLS、XLSX、CSV 等。
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以通过以下方式获得社区支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

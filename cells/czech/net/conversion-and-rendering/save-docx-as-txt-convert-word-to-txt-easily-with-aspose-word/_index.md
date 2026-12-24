@@ -24,10 +24,6 @@ title: Uložit docx jako txt – Převést Word na txt snadno s Aspose.Words
 url: /cs/net/conversion-and-rendering/save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložení docx jako txt – Kompletní průvodce převodem Wordu na txt v C#
 
 Už jste někdy potřebovali **save docx as txt**, ale nebyli jste si jisti, kterou API volání použít? Nejste v tom sami. V mnoha projektech musíme převést bohatý dokument Word na prostý textový soubor pro indexování, logování nebo jednoduché zobrazení a udělat to správně šetří čas i starosti.  
@@ -242,8 +238,3 @@ Nyní máte solidní, end‑to‑end řešení, jak **save docx as txt** pomocí
 Ať už potřebujete vědecké formátování čísel, podporu Unicode nebo dávkové zpracování, výše uvedené vzory pokrývají nejčastější scénáře. Dále můžete zkoumat převod do dalších prostých formátů (např. CSV) nebo integrovat tuto logiku do webového API, které poskytuje textové verze nahraných DOCX souborů.
 
 Máte nějaký netradiční případ, který byste chtěli sdílet? Možná jste narazili na podivnou funkci Wordu, která se do txt nepřevádí — zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

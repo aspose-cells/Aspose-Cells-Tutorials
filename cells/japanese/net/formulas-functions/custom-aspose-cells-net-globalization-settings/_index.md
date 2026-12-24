@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET でセルの数式をカスタマイズする
 今日のデータドリブンな世界では、スプレッドシートの数式のカスタマイズとローカライズは、複数の地域で事業を展開する企業にとって不可欠です。このチュートリアルでは、Aspose.Cells .NET を利用してセルの数式のグローバリゼーション設定をカスタマイズする方法を説明します。これは、多言語アプリケーションを開発する開発者にとって非常に役立つ機能です。
 
@@ -149,11 +142,3 @@ A5: 追加の情報やコード サンプルについては、公式ドキュメ
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
 
 これで、Aspose.Cells .NET でカスタムグローバリゼーション設定を実装し、活用する方法をしっかりと理解できたはずです。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhập dữ liệu từ ArrayList vào Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Bây giờ bạn đã học được cách nhập một `ArrayList` vào Excel b
 - **Giấy phép tạm thời:** Nộp đơn xin đánh giá mở rộng thông qua [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn này sẽ giúp bạn sử dụng Aspose.Cells for Java hiệu quả trong các dự án của mình, nâng cao khả năng xử lý dữ liệu và năng suất. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,12 +50,6 @@ url: /el/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου excel java – χρήση της συνάρτησης COUNTIF στο Excel
 
 ## Εισαγωγή στη συνάρτηση COUNTIF στο Excel χρησιμοποιώντας το Aspose.Cells για Java
@@ -222,11 +216,3 @@ A: Μπορείτε να βρείτε προχωρημένα tutorials και τ
 - [Aspose.Cells for Java&#58; Πώς να δημιουργήσετε και να μορφοποιήσετε βιβλία εργασίας Excel αποδοτικά](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Πώς να δημιουργήσετε υπερσυνδέσμους στο Excel χρησιμοποιώντας το Aspose.Cells για Java - Οδηγός βήμα‑βήμα](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Mastering Aspose.Cells for Java&#58; Δημιουργία βιβλίων εργασίας Excel & PivotTables αποδοτικά](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση προσαρμοσμένων ιδιοτήτων βιβλίου εργασίας Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -174,11 +167,3 @@ A5: Το Aspose.Cells υποστηρίζει απρόσκοπτα τόσο τι�
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.Cells με δωρεάν δοκιμαστική περίοδο μέσω [αυτός ο σύνδεσμος](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**Αποκτήστε μια προσωρινή άδεια για πλήρη πρόσβαση από [Σελίδα Προσωρινής Άδειας Χρήσης της Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Γίνετε μέλος της κοινότητας και ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

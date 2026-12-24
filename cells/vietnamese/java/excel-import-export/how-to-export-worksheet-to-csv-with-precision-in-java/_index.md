@@ -56,10 +56,6 @@ title: Cách xuất bảng tính sang CSV với độ chính xác trong Java
 url: /vi/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất worksheet sang CSV với độ chính xác trong Java
 
 Nếu bạn cần **export worksheet to CSV** trong khi kiểm soát số chữ số có nghĩa, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.Cells for Java. Bạn sẽ học cách tải tệp Excel, đặt độ chính xác mong muốn, và **save workbook as CSV** trong vài bước đơn giản.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Export CSV with Java – Set Significant Digits & Export Range to CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

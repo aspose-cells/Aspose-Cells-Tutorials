@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar planilhas no Excel usando Aspose.Cells para Java: um guia completo
 
 No mundo atual, movido a dados, gerenciar planilhas do Excel programaticamente pode ser crucial para desenvolvedores. Seja para automatizar relatórios ou integrar funcionalidades de planilhas aos seus aplicativos, lidar com arquivos do Excel de forma eficaz é fundamental. Este tutorial guiará você pelo uso do Aspose.Cells para Java para adicionar planilhas a uma planilha existente sem problemas.
@@ -191,11 +184,3 @@ A5: Verifique o [Documentação Aspose](https://reference.aspose.com/cells/java/
 - **Teste grátis**: Comece com um teste gratuito disponível em [Lançamentos da Aspose](https://releases.aspose.com/cells/java/).
 - **Licença Temporária**: Obtenha acesso temporário de [aqui](https://purchase.aspose.com/temporary-license/).
 - **Fórum de Suporte**: Participe de discussões e obtenha ajuda sobre [fórum de suporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

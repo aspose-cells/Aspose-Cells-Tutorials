@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 내보내는 동안 선행 빈 행과 열 자르기
 
 ## 소개
@@ -89,11 +83,3 @@ CSV, XLSX, PDF 등 다양한 형식으로 내보낼 수 있습니다.
 다양한 튜토리얼과 문서를 탐색할 수 있습니다. [Aspose.Cells 문서 사이트](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells에서 문제가 발생하면 어떻게 해야 하나요?
 당신은 지원과 조언을 구할 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회로부터 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

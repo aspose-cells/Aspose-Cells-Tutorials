@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire fogli Excel in immagini TIFF utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -187,11 +180,3 @@ Pronti ad approfondire? Provate a implementare la soluzione nei vostri progetti 
 
 ## Risorse
 - **Documentazione**: Esplora guide complete su [Documentazione di Aspose.Cells](https://docs.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

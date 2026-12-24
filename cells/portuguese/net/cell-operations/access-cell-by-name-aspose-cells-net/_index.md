@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como acessar uma célula do Excel pelo nome usando Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -167,12 +160,3 @@ Explore recursos mais avançados do Aspose.Cells ou integre a biblioteca em proj
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para implementar o Aspose.Cells para .NET em seus projetos, aprimorando a maneira como você interage com arquivos do Excel programaticamente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

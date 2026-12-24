@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートの列を保護する
 
 ## 導入
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 はい、パスワードをパラメータとして渡すことができます `sheet.Protect("yourPassword")` 承認されたユーザーのみがシートの保護を解除できるようにします。
 ### 列全体ではなく個々のセルを保護することは可能ですか?  
 はい、各セルのスタイルにアクセスし、ロック プロパティを適用することで、個々のセルをロックできます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

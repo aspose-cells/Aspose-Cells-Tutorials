@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel с помощью Aspose.Cells .NET: добавление текста, комментариев и изображений в ячейки Excel
 
 В современном мире, где все основано на данных, автоматизация задач в Microsoft Excel может сэкономить драгоценное время и повысить производительность. Независимо от того, являетесь ли вы разработчиком, стремящимся оптимизировать обработку данных, или офисным специалистом, стремящимся к эффективности, овладение автоматизацией Excel имеет решающее значение. Это руководство проведет вас через использование Aspose.Cells для .NET для легкого добавления текста, комментариев и изображений в ячейки Excel.
@@ -199,11 +192,3 @@ workbook.Save(outputDir + "outputAddPictureToExcelComment.xlsx", Aspose.Cells.Sa
 - **Поддерживать**: Присоединяйтесь к форуму сообщества для поддержки и обсуждений. [Посетите форум поддержки](https://forum.aspose.com/c/cells/9)
 
 С этим руководством вы хорошо подготовлены к улучшению задач автоматизации Excel с помощью Aspose.Cells для .NET. Начните внедрять эти функции сегодня, чтобы увидеть значительный рост производительности!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

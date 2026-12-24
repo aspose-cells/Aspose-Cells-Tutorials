@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में वर्कशीट से छवि रूपांतरण
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Cells विभिन्न छवि प्रारूपों का 
 आप Aspose.Cells के लिए सहायता फ़ोरम तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 उनके यहां जाकर अस्थायी लाइसेंस प्राप्त किया जा सकता है। [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

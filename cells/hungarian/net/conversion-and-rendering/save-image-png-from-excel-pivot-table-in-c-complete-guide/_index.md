@@ -45,10 +45,6 @@ title: PNG kép mentése Excel pivot tábla C#-ban – Teljes útmutató
 url: /hu/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG kép mentése Excel pivot tábla alapján C#-ban – Teljes útmutató
 
 Elgondolkodtál már azon, hogyan **save image PNG** közvetlenül egy Excel pivot táblából menthető C#-ban? Nem vagy egyedül – a fejlesztők folyamatosan azt kérdezik, *how to export pivot* adatokat hordozható képformátumba. Ebben az útmutatóban végigvezetünk egy XLSX fájl beolvasásán, az első pivot megtalálásán, annak renderelésén, és végül a **save image PNG** lemezre mentésén. Felesleges részletek nélkül, csak egy tiszta, futtatható megoldás.
@@ -247,8 +243,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan kezeljük az Excel pivot tábla kompatibilitását az Aspose.Cells for .NET‑el | Adat elemzési útmutató](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Hogyan mentsünk le egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel konvertálása PNG‑re az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

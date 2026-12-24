@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o gerenciamento de pastas de trabalho do Excel com Aspose.Cells para .NET
 
 ## Introdução
@@ -153,12 +146,3 @@ Neste tutorial, você aprendeu a gerenciar diretórios e criar, manipular e salv
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para explorar esses recursos para aprofundar seu conhecimento do Aspose.Cells para .NET e boa codificação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

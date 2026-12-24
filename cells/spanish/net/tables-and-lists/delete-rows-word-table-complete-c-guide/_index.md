@@ -56,10 +56,6 @@ title: Eliminar filas de tabla Word – Guía completa de C#
 url: /es/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar filas de tabla Word – Guía completa en C#
 
 ¿Alguna vez necesitaste **eliminar filas de tabla Word** pero no sabías por dónde empezar? No estás solo; muchos desarrolladores se topan con este obstáculo al limpiar informes generados o al recortar tablas basadas en datos. ¿La buena noticia? Con unas pocas líneas de C# y Aspose.Words puedes eliminar fácilmente filas no deseadas, ya sea una sola línea o un lote de ellas. En esta guía veremos *cómo eliminar filas* y también cubriremos el caso más complejo de **eliminar varias filas Word** de una sola vez.
@@ -235,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

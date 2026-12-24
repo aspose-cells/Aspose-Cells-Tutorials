@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengisi Excel dengan Data Bertingkat Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola dan mengisi buku kerja Excel secara efisien dengan data bertingkat menggunakan Aspose.Cells untuk Java. Pendekatan ini tidak hanya menyederhanakan penanganan kumpulan data yang kompleks tetapi juga meningkatkan fleksibilitas proses manajemen data Anda.
 
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur Aspose.Cells yang lebih canggih atau bereksperimen dengan berbagai jenis struktur data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

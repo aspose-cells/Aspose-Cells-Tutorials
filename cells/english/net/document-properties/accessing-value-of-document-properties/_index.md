@@ -7,12 +7,6 @@ weight: 11
 url: /net/document-properties/accessing-value-of-document-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accessing Value of Document Properties in .NET
 
 ## Introduction
@@ -91,11 +85,3 @@ Yes, you can access both custom and embedded properties using the document prope
 Document properties can be of various types, including string, number, date, and boolean.
 ### Is there a free trial for Aspose.Cells?
 Absolutely! You can find the free trial option at [this link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

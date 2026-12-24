@@ -38,10 +38,6 @@ title: Definir intervalo nomeado no Excel com C# – criar pasta de trabalho
 url: /pt/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir intervalo nomeado no Excel com C# – criar pasta de trabalho
 
 Se você precisar **definir intervalo nomeado no Excel** a partir de código C#, este tutorial mostra exatamente como fazer isso. Você também verá como **adicionar uma tabela a uma planilha**, criar a pasta de trabalho **programaticamente** e, finalmente, **salvar a pasta de trabalho em um arquivo** sem sair da IDE.
@@ -226,8 +222,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar intervalo nomeado de células no Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Como implementar fórmulas de intervalo nomeado em .NET usando Aspose.Cells para automação Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Como criar intervalos nomeados com escopo de pasta de trabalho no Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

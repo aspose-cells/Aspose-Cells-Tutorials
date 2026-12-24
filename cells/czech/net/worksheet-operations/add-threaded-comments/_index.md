@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání komentářů ve vláknech do pracovního listu
 
 ## Zavedení
@@ -79,11 +73,3 @@ I když si můžete Aspose.Cells vyzkoušet s bezplatnou zkušební verzí, pro 
 Po přidání komentářů si je můžete zobrazit tak, že najedete myší na buňku, ve které je komentář umístěn, nebo v podokně komentářů.
 ### Kde najdu více informací o Aspose.Cells?  
 Můžete se odvolat na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro více informací a podrobné příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

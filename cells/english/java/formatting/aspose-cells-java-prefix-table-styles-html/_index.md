@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Prefix Table Styles in HTML with Aspose.Cells for Java
 
 ## Introduction
@@ -185,12 +178,3 @@ This tutorial demonstrated how to use Aspose.Cells for Java to format workbook c
 - **Free Trial:** [Start with a free trial](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Request a temporary license](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Join the Aspose forum for help](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

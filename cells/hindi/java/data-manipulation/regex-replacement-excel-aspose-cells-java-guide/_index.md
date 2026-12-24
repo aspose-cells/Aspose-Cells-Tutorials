@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में Regex प्रतिस्थापन कैसे करें: एक व्यापक गाइड
 
 ## परिचय
@@ -171,11 +164,3 @@ Aspose.Cells की मजबूत API क्षमताओं का उप�
 - मुफ्त परीक्षण: [नि: शुल्क आज़माइश करें](https://releases.aspose.com/cells/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@ url: /zh/java/cell-operations/
 weight: 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文本转数字 Excel – Aspose.Cells Java 单元格操作教程
 
 我们的单元格操作教程为您提供在 Java 中使用 Excel 电子表格的实用、动手指导。无论您需要 **convert text to numbers Excel**、retrieve Excel data Java、insert multiple rows java、set column width java，或 translate a cell index to name，您都能找到一步步的示例，准确展示如何使用 Aspose.Cells for Java 完成每项任务。每篇指南均包含可直接运行的 Java 代码、最佳实践提示以及真实场景示例，帮助您快速构建稳健的电子表格解决方案。
@@ -43,7 +37,6 @@ weight: 4
 ### [在 Java 中解析 Excel 的日本纪元日期 – 完整指南](./parse-japanese-era-date-from-excel-in-java-full-guide/)
 学习如何使用 Aspose.Cells for Java 读取并解析 Excel 中的日本纪元日期，将其转换为标准日期格式。
 
-
 ### [如何使用 Aspose.Cells Java&#58; 综合指南从 Excel 单元格检索数据](./aspose-cells-java-data-retrieval-excel/)
 
 ### [如何使用 Aspose.Cells for Java 在 Excel 中设置活动单元格&#58; 完整指南](./aspose-cells-java-set-active-cell-excel/)
@@ -51,7 +44,6 @@ weight: 4
 ### [使用 Aspose.Cells Java 将名称拆分到列](./aspose-cells-java-split-names-columns/)
 ### [在 Aspose.Cells for Java 中从单元格获取日期时间 – 完整指南](./get-datetime-from-cell-in-java-excel-complete-guide/)
 学习如何使用 Aspose.Cells for Java 从 Excel 单元格中提取日期时间值，并进行正确的解析和格式化。
-
 
 Aspose.Words Java 代码教程
 
@@ -101,11 +93,3 @@ Aspose.Words Java 代码教程
 **最后更新：** 2026-02-19  
 **测试环境：** Aspose.Cells for Java (latest release)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

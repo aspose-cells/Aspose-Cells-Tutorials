@@ -24,10 +24,6 @@ title: Formátování čísel s oddělovačem v C# – Kompletní průvodce Aspo
 url: /cs/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování čísel s oddělovačem v C# – Kompletní průvodce Aspose.Cells
 
 Už jste někdy potřebovali **formátovat číslo s oddělovačem** v tabulce, ale nebyli jste si jisti, kterou API metodu použít? Nejste v tom sami – vývojáři neustále bojují s tisícovými oddělovači, desetinnými místy a vlastními vzory při exportu dat.  
@@ -244,8 +240,3 @@ Dále můžete zkusit:
 * Integrovat formátované řetězce do PDF reportů pomocí Aspose.Words.
 
 Vyzkoušejte to a rychle se stanete osobou, na kterou se tým obrací ohledně formátování tabulek. Šťastné kódování!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formátované číslo s oddělovačem zobrazené v Aspose.Cells výstupu"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

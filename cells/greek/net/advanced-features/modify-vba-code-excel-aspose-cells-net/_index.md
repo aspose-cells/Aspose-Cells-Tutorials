@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να τροποποιήσετε τον κώδικα VBA στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -180,12 +173,3 @@ Console.WriteLine("Is reloaded VBA signed: " + isReloadedSignatureValid);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να ξεκινήσετε να αξιοποιείτε τη δύναμη του Aspose.Cells στις εφαρμογές .NET σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurar opções de tabela dinâmica com Aspose.Cells para Java: um guia completo
 
 ## Introdução
@@ -167,11 +160,3 @@ Os próximos passos podem incluir explorar outros recursos, como integração de
 - **Teste grátis**: Teste recursos com um [versão de teste gratuita](https://releases.aspose.com/cells/java/)
 
 Este guia deve capacitá-lo a aproveitar todo o potencial do Aspose.Cells para Java na configuração eficaz de Tabelas Dinâmicas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

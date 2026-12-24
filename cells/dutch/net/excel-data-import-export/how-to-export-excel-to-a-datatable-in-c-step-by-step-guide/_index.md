@@ -25,10 +25,6 @@ title: Hoe Excel naar een DataTable exporteren in C# – Stapsgewijze handleidin
 url: /nl/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel naar een DataTable exporteren in C# – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je Excel**‑gegevens kunt exporteren naar een `DataTable` zonder opmaak te verliezen? Je bent niet de enige—ontwikkelaars moeten voortdurend een deel van een spreadsheet in het geheugen laden voor rapportage, validatie of bulk‑insert‑operaties. Het goede nieuws? Met een paar regels C# kun je een precies bereik (bijvoorbeeld *A1:F11*) exporteren, elke cel als een string behandelen en zelfs een aangepast getalformaat toepassen.
@@ -291,8 +287,3 @@ Voel je vrij om te experimenteren: wijzig het bereik, schakel `ExportAsString` u
 - **Cellen opmaken bij export** – verken `ExportTableOptions` verder voor datumformaten, aangepaste cultuursinstellingen, en meer.
 
 Heb je vragen of een ander gebruiksgeval? Laat een reactie achter, en laten we het gesprek voortzetten. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

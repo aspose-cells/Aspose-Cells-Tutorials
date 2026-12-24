@@ -65,10 +65,6 @@ title: Πώς να προσθέσετε γράφημα στο Word με το Asp
 url: /el/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε γράφημα στο Word με το Aspose – ενσωμάτωση γραφήματος Excel
 
 Αν χρειάζεστε να **add chart to Word** γρήγορα, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να ενσωματώσετε ένα γράφημα Excel σε ένα αρχείο Word, να εξάγετε το γράφημα από το Excel στο Word, και τελικά **save chart Word document** με μόνο μερικές γραμμές C#.
@@ -268,8 +264,3 @@ class AddChartToWord
 - [Πώς να αποθηκεύσετε DOCX από Excel – Πλήρης οδηγός εξαγωγής γραφημάτων σε Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Δημιουργία βιβλίου εργασίας Excel με γράφημα πίτας χρησιμοποιώντας Aspose.Cells .NET - Αναλυτικός οδηγός](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Δημιουργία γραφήματος φυσαλίδας σε Excel χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

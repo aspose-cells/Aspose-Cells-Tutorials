@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Almanca Yerelinde Adlandırılmış Aralık Formüllerini Destekleyin
 
 ## giriiş
@@ -81,11 +75,3 @@ Evet, Aspose.Cells for .NET, formülleri farklı yerel ayarlar arasında dönü�
 Evet, Aspose.Cells for .NET, Excel dosyalarını programatik olarak oluşturmanıza, okumanıza ve değiştirmenize olanak tanıyan güçlü bir kütüphanedir. Çalışma sayfaları oluşturma, hücreleri biçimlendirme ve formüller ve işlevler uygulama gibi çok çeşitli işlemler gerçekleştirebilirsiniz.
 ### Aspose.Cells for .NET için daha fazla kaynak ve desteği nerede bulabilirim?
 .NET için Aspose.Cells belgelerini şu adreste bulabilirsiniz: [Aspose dokümantasyon web sitesi](https://reference.aspose.com/cells/net/)Ayrıca, kütüphanenin en son sürümünü şu adresten indirebilirsiniz: [Aspose.Cells for .NET indirme sayfası](https://releases.aspose.com/cells/net/)Daha fazla yardıma ihtiyacınız varsa veya herhangi bir sorunuz varsa, Aspose destek ekibine şu adresten ulaşabilirsiniz: [Aspose.Cells forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

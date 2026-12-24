@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握動態 Excel 報告
 
 ## 介紹
@@ -179,11 +172,3 @@ range.setRefersTo(
 - **支援論壇：** [提出問題](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for Java 深入動態 Excel 報告的世界並釋放資料管理的新潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Új Excel munkafüzet létrehozása – Unicode és XPS exportálási út
 url: /hu/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Excel munkafüzet létrehozása – Unicode és XPS exportálási útmutató
 
 Valaha is elgondolkodtál, hogyan **új Excel munkafüzetet hozhatsz létre**, amely képes a különleges karakterek kezelésére, és még XPS fájlként is nyomtatható? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy Unicode szimbólumot – például egy japán kanjit variációs szelektorral – kell egy Excel cellába helyezni, majd magas minőségű XPS dokumentumként továbbadni.  
@@ -241,14 +237,8 @@ Van kérdésed vagy egy izgalmas felhasználási eseted? Írj egy megjegyzést a
 
 ![Screenshot of the XPS output showing the special Unicode character – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

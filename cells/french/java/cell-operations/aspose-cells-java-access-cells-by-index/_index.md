@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accès aux cellules Excel par index avec Aspose.Cells pour Java
 
 Dans le domaine de la manipulation de données, l'accès programmatique à des cellules spécifiques d'un fichier Excel est essentiel pour des tâches telles que l'automatisation de rapports ou l'intégration de données provenant de sources diverses. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour Java afin d'accéder efficacement aux cellules par leurs indices de ligne et de colonne. À la fin de ce tutoriel, vous maîtriserez l'utilisation d'Aspose.Cells dans vos applications Java.
@@ -176,12 +169,3 @@ Vous savez maintenant comment accéder aux cellules par leurs indices de ligne e
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce tutoriel, vous serez sur la bonne voie pour maîtriser Aspose.Cells pour Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

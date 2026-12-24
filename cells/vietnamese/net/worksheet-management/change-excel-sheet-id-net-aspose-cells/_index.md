@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay đổi ID trang tính Excel trong .NET bằng Aspose.Cells
 
 Quản lý các tệp Excel theo chương trình là rất quan trọng trong môi trường tập trung vào dữ liệu ngày nay. Việc thay đổi ID trang tính Excel có thể tăng cường tính nhất quán trên các hệ thống, khiến hướng dẫn này trở nên cần thiết đối với các nhà phát triển tích hợp chức năng Excel vào các ứng dụng hoặc tự động hóa báo cáo. Tại đây, chúng ta sẽ khám phá cách thay đổi ID trang tính Excel hiệu quả bằng Aspose.Cells cho .NET.
@@ -138,12 +131,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các kỹ thu�
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể tự tin quản lý ID trang tính Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

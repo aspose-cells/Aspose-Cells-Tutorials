@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中创建单元格的联合区域
 
 ## 介绍
@@ -88,11 +82,3 @@ Excel 中的联合区域允许您合并不连续的单元格区域，使您能�
 是的！Aspose.Cells 支持多种语言，包括 Java、Python 等。您可以在 Aspose 文档中找到您所选择语言的支持。
 ### 有没有办法获得 Aspose.Cells 的临时许可证？
 是的，您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 用于评估目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

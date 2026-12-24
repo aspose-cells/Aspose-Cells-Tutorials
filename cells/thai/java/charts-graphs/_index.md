@@ -7,13 +7,6 @@ url: /th/java/charts-graphs/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างแผนภูมิ Excel ด้วย Java และ Aspose.Cells
 
 เรียนรู้วิธี **สร้างแผนภูมิ Excel ด้วย Java** และการสร้างภาพข้อมูลที่น่าสนใจด้วยบทแนะนำการใช้แผนภูมิของ Aspose.Cells สำหรับ Java คำแนะนำโดยละเอียดเหล่านี้จะพาคุณผ่านขั้นตอนการสร้างแผนภูมิหลายประเภท การปรับแต่งองค์ประกอบของแผนภูมิ การจัดรูปแบบส่วนที่มองเห็นได้ และการทำงานกับแหล่งข้อมูลแบบไดนามิก แต่ละบทแนะนำมาพร้อมกับตัวอย่างโค้ด Java ที่แสดงวิธีการสร้างแผนภูมิระดับมืออาชีพที่ช่วยให้คุณแสดงข้อมูลในสเปรดชีตได้อย่างมีประสิทธิภาพ เพิ่มศักยภาพการวิเคราะห์ของแอปพลิเคชัน Java ที่ใช้ Excel เป็นฐานข้อมูล
@@ -207,8 +200,6 @@ weight: 9
 ### [วิธีตั้งค่าข้อความ Legend ของแผนภูมิใน Aspose.Cells Java: คู่มือฉบับสมบูรณ์](./set-chart-legend-text-aspose-cells-java/)
 เรียนรู้วิธีปรับแต่ง Legend ของแผนภูมิด้วย Aspose.Cells for Java คู่มือนี้ครอบคลุมการตั้งค่าข้อความ Legend การผสานไลบรารี และการเพิ่มประสิทธิภาพการแสดงผลข้อมูลของคุณ
 
-
-
 ## แหล่งข้อมูลเพิ่มเติม
 
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)
@@ -216,15 +207,6 @@ weight: 9
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## คำถามที่พบบ่อย
 

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งรูปร่างด้านหน้าหรือด้านหลังใน Excel
 
 ## การแนะนำ
@@ -117,11 +111,3 @@ Console.WriteLine("SendShapeFrontOrBackInWorksheet executed successfully.\r\n");
 คุณสามารถเยี่ยมชมฟอรัมชุมชนของพวกเขาสำหรับการสนับสนุนหรือคำถามใด ๆ [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### มีใบอนุญาตชั่วคราวสำหรับ Aspose.Cells หรือไม่  
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

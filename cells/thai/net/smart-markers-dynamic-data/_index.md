@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # มาร์กเกอร์อัจฉริยะใน Aspose.Cells สำหรับข้อมูลไดนามิก
 
 ## การแนะนำ
@@ -224,10 +220,3 @@
 
 ### [วิธีทำซ้ำ Worksheet ใน Excel ด้วย SmartMarkerProcessor](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
 เรียนรู้วิธีทำซ้ำ Worksheet ใน Excel โดยใช้ SmartMarkerProcessor เพื่อสร้างรายงานหลายชีตโดยอัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

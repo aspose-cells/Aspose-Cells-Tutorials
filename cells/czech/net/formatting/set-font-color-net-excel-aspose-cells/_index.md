@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit barvu písma v souborech .NET Excel pomocí Aspose.Cells
 
 ## Zavedení
@@ -182,11 +175,3 @@ Podrobnější informace a zdroje o Aspose.Cells pro .NET:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete výrazně vylepšit funkčnost a vzhled vašich souborů aplikace Excel. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

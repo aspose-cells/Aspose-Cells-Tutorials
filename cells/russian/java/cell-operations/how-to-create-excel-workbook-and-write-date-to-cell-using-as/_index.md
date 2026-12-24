@@ -36,10 +36,6 @@ title: Как создать книгу Excel и записать дату в я
 url: /ru/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать excel workbook и записать дату в ячейку с помощью Aspose.Cells в Java
 
 Если вам нужно **create excel workbook** программно, этот учебник покажет вам, как это сделать. Вы увидите полный пример на Java, который разбирает дату в японской эре и записывает полученное значение `DateTime` в ячейку листа. К концу руководства вы сможете воспроизвести решение в любом Java‑проекте, использующем Aspose.Cells.
@@ -212,8 +208,3 @@ public class JapaneseEraParse {
 - [Создание Excel Workbook с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Как создать Excel workbook с датами японской эры в Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [Как создавать и форматировать ячейки Excel с помощью Aspose.Cells для Java: пошаговое руководство](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

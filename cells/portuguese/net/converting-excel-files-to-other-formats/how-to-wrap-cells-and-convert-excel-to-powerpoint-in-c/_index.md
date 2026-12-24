@@ -36,10 +36,6 @@ title: Como envolver células e converter Excel para PowerPoint em C#
 url: /pt/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como envolver células e converter Excel para PowerPoint em C#
 
 Se você precisa **como envolver células** em uma planilha Excel e depois transformar essa planilha em uma apresentação PowerPoint, este guia mostra uma solução completa, pronta‑para‑executar. Ao final das duas primeiras frases, você saberá exatamente quais chamadas de API realizam o wrap e qual método salva o arquivo como PPTX.
@@ -196,8 +192,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Converter Excel para PowerPoint Usando Aspose.Cells para .NET: Um Guia Completo](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Como Envolver Texto no Excel Usando Aspose.Cells para .NET | Tutorial de Formatação](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Exportar Propriedades de Workbook e Worksheet do Excel para HTML Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

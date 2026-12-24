@@ -51,10 +51,6 @@ title: Αντιγραφή βιβλίου εργασίας σε C# – Εξαγω
 url: /el/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Workbook in C# – Export Table to Another Worksheet
 
 Έχετε αναρωτηθεί ποτέ πώς να **copy workbook in C#** ενώ μετακινείτε επίσης μια συγκεκριμένη περιοχή δεδομένων σε νέο φύλλο; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αυτοματοποιούν αναφορές, τιμολόγια ή μεταφορές δεδομένων. Τα καλά νέα; Με μερικές γραμμές κώδικα Aspose.Cells μπορείτε τόσο να αντιγράψετε το βιβλίο εργασίας όσο και να **export table to another worksheet** σε μια ενιαία, καθαρή ροή εργασίας.
@@ -201,8 +197,3 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 - [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο Εργασίας σε Άλλο χρησιμοποιώντας Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Αντιγραφή Φύλλων Εντός Βιβλίου Εργασίας Χρησιμοποιώντας Aspose.Cells για .NET - Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Αντιγραφή Δεδομένων Εντός Βιβλίου Εργασίας χρησιμοποιώντας Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

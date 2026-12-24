@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando o tipo de fonte sublinhada no Excel
 
 ## Introdução
@@ -124,11 +118,3 @@ Sim! O Aspose oferece um teste gratuito e uma licença temporária para fins de 
 O Aspose.Cells suporta vários formatos, incluindo XLS, XLSX, CSV e muitos outros.
 ### Onde posso encontrar ajuda ou suporte para o Aspose.Cells?
 Você pode acessar o suporte da comunidade e os fóruns no site da Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

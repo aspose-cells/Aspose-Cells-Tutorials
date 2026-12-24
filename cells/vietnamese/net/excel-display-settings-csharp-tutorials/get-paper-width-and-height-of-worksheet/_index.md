@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Chiều Rộng Và Chiều Cao Của Trang Tính
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Kiến thức lập trình cơ bản sẽ hữu ích, nhưng bạn có thể là
 
 ### Tôi có thể tìm thêm ví dụ ở đâu?
 Các [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) cung cấp nhiều ví dụ và hướng dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الصفوف والأعمدة في Excel
 
 ## مقدمة
@@ -27,7 +21,6 @@
 
 الآن وقد أصبحت أعمدتك واضحة، دعونا لا ننسى الصفوف! تنسيق الصفوف يُضفي حيوية على بياناتك، ويساعد في إبراز الاتجاهات أو المقاييس المهمة. مع Aspose.Cells، أصبح تطبيق التنسيق على صف Excel برمجيًا سهلاً للغاية - فببضعة أسطر فقط من التعليمات البرمجية، يمكنك تحقيق نتائج مذهلة. درسنا التعليمي حول [تطبيق التنسيق على صف Excel برمجيًا](./applying-formatting-to-an-excel-row/) تم تصميمه لإرشادك خلال هذه العملية بسلاسة. 
 
-
 ## دروس تنسيق الصفوف والأعمدة في Excel
 ### [تخصيص إعدادات تنسيق العمود](./customizing-a-column/)
 تعرّف على كيفية تخصيص تنسيق عمود في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا الدليل المفصل. مثالي للمطورين الذين يعملون على أتمتة مهام Excel.
@@ -37,11 +30,3 @@
 تعرّف على كيفية تنسيق أعمدة Excel باستخدام C# مع Aspose.Cells لـ .NET في هذا الدليل الشامل.
 ### [كيفية استخدام wrapcols في C# لتغليف البيانات في Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 تعرف على كيفية استخدام خاصية wrapcols في C# لتغليف البيانات داخل خلايا Excel باستخدام Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

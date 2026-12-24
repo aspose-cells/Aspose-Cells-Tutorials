@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kolombreedte in pixels instellen met Aspose.Cells .NET
 
 ## Invoering
@@ -173,11 +166,3 @@ In deze handleiding hebt u geleerd hoe u kolombreedtes in pixels instelt met beh
 - **Steun**: Sluit u aan bij het communityforum voor ondersteuning en discussies.
 
 Door deze uitgebreide handleiding te volgen, kunt u met Aspose.Cells .NET met vertrouwen de kolombreedte in pixels instellen in uw Excel-bestanden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Rentang Bernama Tertentu di Excel
 
 ## Bevezetés
@@ -67,11 +61,3 @@ Ya, Anda dapat mengakses beberapa rentang bernama dengan memanggil `GetRangeByNa
 Ya, Aspose.Cells mendukung berbagai format termasuk .xls, .xlsx, dan banyak lagi.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Anda dapat menemukan dukungan untuk Aspose.Cells di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

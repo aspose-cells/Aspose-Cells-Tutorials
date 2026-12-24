@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurar o espaçamento entre linhas da caixa de texto com Aspose.Cells .NET: um guia passo a passo
 
 ## Introdução
@@ -157,11 +150,3 @@ Os próximos passos podem incluir a integração dessas técnicas em fluxos de t
 
 5. **Como formato texto dentro de uma forma?**
    - Acesse o `TextBody` propriedade da forma para modificar propriedades de texto, como espaçamento de linha, conforme demonstrado neste tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

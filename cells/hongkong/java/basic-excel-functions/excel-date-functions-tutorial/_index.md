@@ -69,12 +69,6 @@ url: /zh-hant/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 日期函數教學
 
 在本綜合教學中，**calculate date difference java** 是我們的主要焦點。我們將逐步說明如何使用 Aspose.Cells for Java 來處理 Excel 日期函數，從建構日期、取得當前日期、計算差異，到尋找月份結尾。無論您是要優化報告引擎或自動化試算表，這些技巧都能為您節省時間並減少錯誤。讓我們開始吧！
@@ -252,19 +246,11 @@ A: 所有功能自 **Aspose.Cells 23.9** 版起即提供；最新發行版（截
 **作者：** Aspose  
 **相關資源：** API Reference [此處](https://reference.aspose.com/cells/java/) | Download Free Trial [此處](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Excel 中的 1904 日期系統：使用 Aspose.Cells Java 進行有效的儲存格操作](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [精通 Excel 資料呈現：使用 Aspose.Cells for Java 進行數字與自訂日期格式化](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Aspose.Cells Java 的 Excel 公式與函數教學](/cells/java/formulas-functions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

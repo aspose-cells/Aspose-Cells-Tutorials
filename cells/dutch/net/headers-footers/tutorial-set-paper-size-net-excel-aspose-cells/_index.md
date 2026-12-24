@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u het papierformaat in .NET Excel instelt met behulp van Aspose.Cells
 
 ## Invoering
@@ -160,12 +153,3 @@ Overweeg voor uw volgende stappen om u verder te verdiepen in andere functionali
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen voor meer diepgaande informatie en ondersteuning. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

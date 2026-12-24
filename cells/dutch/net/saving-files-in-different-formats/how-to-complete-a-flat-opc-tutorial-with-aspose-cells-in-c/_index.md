@@ -53,10 +53,6 @@ title: Hoe een flat OPC-tutorial te voltooien met Aspose.Cells in C#
 url: /nl/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC‑tutorial – een Excel‑werkmap opslaan als Flat OPC met Aspose.Cells
 
 Als je op zoek bent naar een **flat OPC tutorial**, laat deze gids je precies zien hoe je een **Excel‑werkmap** laadt en exporteert naar het Flat OPC‑bestandsformaat met Aspose.Cells voor C#. Of je nu een lichtgewicht, XML‑gebaseerde weergave van een XLSX‑bestand nodig hebt voor versiebeheer of aangepaste verwerking, de onderstaande stappen bieden een volledige, uitvoerbare oplossing.
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hoe een Excel‑werkmap te maken en op te slaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑bestanden laden zonder VBA‑macro's met Aspose.Cells voor .NET | Workbook Operations‑gids](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

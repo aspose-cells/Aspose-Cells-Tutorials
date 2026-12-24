@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείου μόνο με δεδομένα
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ Console.WriteLine("File data imported successfully!");
 Μπορείτε να βρείτε επιπλέον παραδείγματα και εκπαιδευτικά βοηθήματα στην τεκμηρίωση του Aspose.Cells.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για να λάβετε βοήθεια από την κοινότητα ή τα κανάλια υποστήριξης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengontrol Komentar dalam Ekspor HTML .NET Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Jelajahi fitur Aspose.Cells lainnya untuk lebih menyempurnakan aplikasi Anda.
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

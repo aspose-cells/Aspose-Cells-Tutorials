@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد تحذير الفرز أثناء فرز البيانات في Excel
 
 ## مقدمة
@@ -153,11 +147,3 @@ Aspose.Cells هي مكتبة .NET تتيح للمطورين إنشاء ملفا�
 
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك الحصول على المساعدة بشأن [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

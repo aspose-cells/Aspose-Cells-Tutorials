@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-opmerkingen implementeren en formatteren met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 Het programmatisch beheren van Excel-bestanden kan een uitdaging zijn, vooral als het gaat om het toevoegen van opmerkingen die zowel functioneel als visueel aantrekkelijk zijn. Met Aspose.Cells voor .NET kunt u eenvoudig werkmappen maken, werkbladen toevoegen en opmerkingen nauwkeurig beheren. Deze tutorial begeleidt u bij het implementeren en opmaken van Excel-opmerkingen met Aspose.Cells voor .NET.
@@ -165,11 +158,3 @@ Voor meer informatie, zie:
 - **Download**: [Nieuwste releases](https://releases.aspose.com/cells/net/)
 - **Aankoop en proefperiode**: Ontdek de opties op [Aankooppagina](https://purchase.aspose.com/buy) En [Gratis proefversie downloaden](https://releases.aspose.com/cells/net/).
 - **Licentiebeheer**: Vraag een tijdelijke vergunning aan bij de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

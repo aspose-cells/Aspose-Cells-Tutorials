@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti a umístění grafu
 
 ## Zavedení
@@ -139,11 +133,3 @@ Podporu můžete najít v jejich specializovaných [Fórum podpory](https://foru
 
 ### Je k dispozici dočasná licence?  
 Ano, můžete si pořídit dočasnou licenci k vyzkoušení Aspose.Cells na krátkou dobu, která je k dispozici [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

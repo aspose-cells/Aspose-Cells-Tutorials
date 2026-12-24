@@ -24,10 +24,6 @@ title: Jak stylovat sloupce v Excelu pomocí C# – Import DataTable
 url: /cs/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stylovat sloupce v Excelu pomocí C# – Import DataTable
 
 Už jste se někdy zamysleli **jak stylovat sloupce** v listu Excelu při načítání dat přímo z `DataTable`? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když potřebují rychle přidat barvu – třeba červenou pro první sloupec, modrou pro druhý – aniž by po importu ručně upravovali každou buňku.
@@ -257,8 +253,3 @@ Tento přístup je škálovatelný: přidejte další objekty `Style` pro dalš�
 - Použijte **podmíněné formátování** k dynamickému zvýraznění hodnot (souvisí s „color second column excel“).  
 - Exportujte více listů z jedné sady `DataTable` (skvělé pro měsíční dashboardy).  
 - Kombinujte to s **CSV → DataTable** konverzí pro vytvoření end‑to‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Félkövér betűtípus alkalmazása egy szövegdobozra – Lépésről l
 url: /hu/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Félkövér betűtípus alkalmazása szövegmezőben – Teljes C# útmutató
 
 Valaha szükséged volt **félkövér betűtípus** alkalmazására egy szövegmezőben, de nem tudtad, hol kezdj hozzá? Nem vagy egyedül. Sok UI keretrendszerben az API kissé széttagolt, és a „félkövér” szó elrejthető olyan tulajdonságok mögött, mint a `Bold`, `Weight`, vagy akár egy külön `FontStyle` enum.  
@@ -233,8 +229,3 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a techni
 Kísérletezz, iterálj, és hagyd, hogy UI-d hangosabban szóljon félkövér szöveggel, ahol számít. Boldog kódolást!  
 
 ![Képernyőkép egy ablakról, amely félkövér „Note” szövegmezőt jelenít meg – félkövér betűtípus alkalmazása példa](https://example.com/images/bold-font-textbox.png "félkövér betűtípus alkalmazása példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

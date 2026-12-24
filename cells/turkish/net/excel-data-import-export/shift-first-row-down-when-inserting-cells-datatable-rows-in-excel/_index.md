@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de DataTable Satırları Eklendiğinde İlk Satırı Aşağı Kaydır
 
 ## giriiş
@@ -182,11 +176,3 @@ XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli Excel dosya biçiml
 
 ### Aspose.Cells için desteği nereden alabilirim?
 Sorularınızı sorabilir veya yardım alabilirsiniz. [Aspose forumları](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

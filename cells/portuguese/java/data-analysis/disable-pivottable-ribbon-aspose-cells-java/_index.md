@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como desabilitar a faixa de opções da tabela dinâmica no Excel com Aspose.Cells para Java
 
 No ambiente atual, baseado em dados, gerenciar e analisar grandes conjuntos de dados é essencial. Muitas vezes, isso envolve trabalhar com arquivos do Excel que incluem Tabelas Dinâmicas — uma ferramenta poderosa para resumir informações complexas. No entanto, há momentos em que você pode querer otimizar a interface do Excel desativando a Faixa de Opções da Tabela Dinâmica usando o Aspose.Cells para Java. Este tutorial guiará você pelo processo para conseguir exatamente isso.
@@ -163,12 +156,3 @@ A5: Visita [Documentação oficial da Aspose](https://reference.aspose.com/cells
 - **Teste gratuito:** [Teste grátis do Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Obter licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fóruns de suporte:** [Faça perguntas no Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

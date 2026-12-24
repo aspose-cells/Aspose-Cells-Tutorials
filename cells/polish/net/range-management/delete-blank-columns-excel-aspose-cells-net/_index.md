@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć puste kolumny w programie Excel za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -168,12 +161,3 @@ Aby uzyskać bardziej szczegółowe informacje, odwiedź następujące źródła
 - **Bezpłatna wersja próbna i licencje tymczasowe**: [Uzyskaj bezpłatną wersję próbną lub licencję tymczasową](https://releases.aspose.com/cells/net/)
 
 Przeglądaj te zasoby, aby pogłębić zrozumienie Aspose.Cells dla .NET i w pełni wykorzystać jego możliwości. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

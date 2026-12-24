@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 高效加载特定工作表
 
 ## 介绍
@@ -203,12 +196,3 @@ Workbook workbook = new Workbook("path/to/your/excel/file.xlsx", loadOptions);
 - **免费试用**： [从这里开始](https://releases.aspose.com/cells/java/)
 - **临时执照**： [立即申请](https://purchase.aspose.com/temporary-license/)
 - **支持**： [社区论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

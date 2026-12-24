@@ -37,10 +37,6 @@ title: 'जावा में एक्सेल वर्कबुक बन�
 url: /hi/java/workbook-operations/create-excel-workbook-java-handle-japanese-era-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create excel workbook java: जापानी युग तिथियों को संभालें
 
 यदि आपको **create excel workbook java** की आवश्यकता है और जापानी युग तिथियों के साथ काम करना है, तो यह ट्यूटोरियल आपको ठीक-ठीक दिखाएगा। आप “R3/05/01” जैसी तिथि इनपुट करना, Aspose.Cells को इसे ग्रेगोरियन तिथि के रूप में व्याख्या करने देना, और फिर **save workbook as xlsx** सीखेंगे।
@@ -179,8 +175,3 @@ java -cp ".:path/to/aspose-cells-23.10.jar" JapaneseEraExample
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

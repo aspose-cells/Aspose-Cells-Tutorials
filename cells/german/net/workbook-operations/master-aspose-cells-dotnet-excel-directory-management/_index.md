@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET für Excel-Arbeitsmappen und Verzeichnisverwaltung beherrschen
 
 ## Einführung
@@ -194,12 +187,3 @@ A5: Erhalten Sie Ihre Lizenz über eine kostenlose Testversion oder einen Kauf u
 Weitere Informationen finden Sie im [Aspose.Cells-Ressourcen](https://reference.aspose.com/cells/net/). 
 
 Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

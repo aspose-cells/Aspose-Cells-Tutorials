@@ -56,10 +56,6 @@ title: Jak vložit písma při konverzi Excelu do SVG
 url: /cs/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při konverzi Excel do SVG
 
 Už jste se někdy zamýšleli **jak vložit písma** při převodu sešitu Excelu na SVG obrázek? Nejste jediní — vývojáři často narazí na problém, kdy výsledné SVG ztratí původní styl písma nebo vynechá selektory variant. Dobrou zprávou je, že s několika řádky kódu můžete zachovat každý glyf přesně tak, jak se zobrazuje v tabulce.
@@ -174,8 +170,3 @@ Další tutoriály pokrývají úzce související témata, která staví na tec
 - [Převod Excel do SVG pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Jak extrahovat písma ze souborů Excel pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

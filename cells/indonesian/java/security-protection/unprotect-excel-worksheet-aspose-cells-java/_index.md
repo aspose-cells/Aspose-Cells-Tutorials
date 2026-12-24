@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka Proteksi Lembar Kerja Excel Menggunakan Aspose.Cells untuk Java
 
 Bosan berurusan dengan file Excel yang dilindungi dan menghalangi modifikasi? Baik Anda memperbarui file bersama atau perlu mengubah beberapa data, mengelola pengaturan perlindungan bisa jadi merepotkan. **Aspose.Cells untuk Java** menawarkan solusi yang mudah untuk membuka proteksi lembar kerja Excel dan terintegrasi secara efisien ke dalam aplikasi Anda.
@@ -186,11 +179,3 @@ A: Meskipun Aspose.Cells dioptimalkan untuk efisiensi, pertimbangkan untuk mengo
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan solusi ini hari ini untuk menyederhanakan manajemen berkas Excel Anda dengan Aspose.Cells untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

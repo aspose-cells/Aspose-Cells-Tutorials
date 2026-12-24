@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีจัดรูปแบบค่าชุดแผนภูมิใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ A5: สำรวจคำแนะนำโดยละเอียดและ�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วที่จะเริ่มใช้ Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

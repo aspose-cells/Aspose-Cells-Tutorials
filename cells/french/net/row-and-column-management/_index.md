@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des lignes et des colonnes
 
 ## Introduction
@@ -96,10 +90,3 @@ Apprenez à transformer une ligne en plusieurs colonnes avec WRAPCOLS dans Excel
 Découvrez comment appliquer wrapcols et wraprows dans Excel avec Aspose.Cells, et recalculer les formules efficacement.
 ### [Comment utiliser WRAPCOLS en C# et enregistrer le classeur au format XLSX](./how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/)
 Apprenez à appliquer WRAPCOLS en C# et à enregistrer votre classeur Excel au format XLSX avec Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

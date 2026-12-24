@@ -49,10 +49,6 @@ title: Hur man fyller i en Excel-mall och genererar flera blad med Aspose.Cells
 url: /sv/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man fyller i Excel‑mall och genererar flera blad med Aspose.Cells
 
 Om du behöver **populate Excel template** med dynamiska data, visar den här guiden en komplett, färdig‑att‑köra lösning. Med Aspose.Cells Smart Marker‑motor kan du **generate multiple sheets**, spara **Aspose workbook**, och skapa en fullständig **master‑detail report** utan manuell kopiering eller VBA‑makron.
@@ -283,8 +279,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa master‑detail‑rapport i C# – Populate Excel template med SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Hur man genererar Excel från mall med C# och Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

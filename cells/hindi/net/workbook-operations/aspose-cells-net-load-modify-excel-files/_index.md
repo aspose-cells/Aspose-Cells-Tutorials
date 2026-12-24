@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel फ़ाइलों को कुशलतापूर्वक लोड और संशोधित करें
 
 ## परिचय
@@ -236,11 +229,3 @@ A4: Aspose.Cells विभिन्न Excel फ़ाइल स्वरूप�
 
 **प्रश्न 5: क्या मैं .NET के लिए Aspose.Cells का उपयोग करके चार्ट तैयार कर सकता हूँ?**
 A5: हां, Aspose.Cells डेटा को प्रभावी ढंग से विज़ुअलाइज़ करने के लिए व्यापक चार्टिंग क्षमताएं प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

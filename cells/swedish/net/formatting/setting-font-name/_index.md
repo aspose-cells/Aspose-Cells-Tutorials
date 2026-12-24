@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in teckensnittsnamn i Excel med Aspose.Cells
 
 Att ange teckensnittsnamnet i en Excel-fil är viktigt för att upprätthålla ett professionellt och konsekvent dokumentformat. Med Aspose.Cells för .NET kan du enkelt skapa en Excel-arbetsbok, lägga till ett kalkylblad och ändra cellstilar. Den här handledningen guidar dig genom processen att ange ett anpassat teckensnittsnamn för en specifik cell i C#. Följ steg-för-steg-guiden och förbättra formateringen av ditt Excel-dokument med lätthet.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 För att använda Aspose.Cells för .NET, följ dessa steg:  
@@ -49,11 +38,3 @@ För att använda Aspose.Cells för .NET, följ dessa steg:
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

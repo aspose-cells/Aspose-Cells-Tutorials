@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج ملف Mol المضمن
 
 ## مقدمة
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 يؤدي هذا إلى تهيئة المصنف باستخدام ملف Excel الذي يحتوي على ملفات MOL المضمنة.
-
 
 دعونا نقسم عملية الاستخراج إلى خطوات سهلة المتابعة.
 
@@ -147,11 +140,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة للتعامل مع م
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 يمكنك الوصول [منتديات دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على الإرشادات واستكشاف الأخطاء وإصلاحها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

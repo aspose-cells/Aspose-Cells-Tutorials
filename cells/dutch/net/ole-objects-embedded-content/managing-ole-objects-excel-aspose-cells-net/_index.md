@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handleiding voor het beheren van OLE-objecten in Excel met Aspose.Cells voor .NET
 
 ## De klasse-ID van ingebedde OLE-objecten ophalen en instellen met Aspose.Cells voor .NET
@@ -158,11 +151,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u ingesloten OLE-objecten in
 - **Gratis proefperiode**: Download proefversies om de functies van Aspose.Cells te testen [hier](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan voor evaluatiedoeleinden [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor verdere hulp, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

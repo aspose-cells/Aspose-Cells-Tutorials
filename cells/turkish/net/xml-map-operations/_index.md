@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xml Harita İşlemleri
 
 ## giriiş
@@ -38,11 +32,3 @@ Bu adım adım eğitimle Aspose.Cells for .NET'i kullanarak Excel'de bir XML har
 Aspose.Cells for .NET kullanarak Excel'deki Liste Nesnesi Tablosundan XML yolunun nasıl alınacağını öğrenin. .NET geliştiricileri için adım adım kılavuz.
 ### [Aspose.Cells kullanılarak Xml Harita Yoluna Eşlenen Hücre Alanlarını Sorgulama](./query-cell-areas-mapped-to-xml-map-path/)
 Aspose.Cells for .NET kullanarak Excel'de XML eşlenmiş hücre alanlarını nasıl sorgulayacağınızı öğrenin. Bu adım adım kılavuz, yapılandırılmış XML verilerini sorunsuz bir şekilde çıkarmanıza yardımcı olur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

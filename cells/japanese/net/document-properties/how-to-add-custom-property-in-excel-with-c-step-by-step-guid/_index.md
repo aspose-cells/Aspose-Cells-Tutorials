@@ -21,10 +21,6 @@ title: C#でExcelにカスタムプロパティを追加する方法 – ステ�
 url: /ja/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでC#を使用してカスタムプロパティを追加する方法 – ステップバイステップガイド
 
 C#でExcelファイルに**how to add custom property**を追加する方法を疑問に思ったことはありませんか？このチュートリアルでは、Excelブックの読み込み、カスタムプロパティへのアクセス、結果をコンソールに出力する手順を解説します。シートに「Department」や「Budget」のようなメタデータを付与し、表示データを変更しないというケースは非常に一般的です。
@@ -224,8 +220,3 @@ C# を使用して Excel ワークシートに **how to add custom property** �
 次に、ブックレベルで **access custom properties c#** を調査したり、日付やブール値などのより複雑なデータ型を試したりできます。レポート自動生成に興味がある場合は、大量データのログ出力に関する **write console output c#** ガイドを確認するか、高度なシート操作のための **load excel workbook c#** シリーズに取り組んでみてください。
 
 プロパティ名を自由に変更し、独自のメタデータを追加して、このパターンを大規模なデータ処理パイプラインに組み込んでください。コーディングを楽しんで、スプレッドシートが豊富に注釈付けされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Как добавить пользовательское свойство
 url: /ru/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательское свойство в Excel (Java) – Получить значение и сохранить как XLSB
 
 Как добавить пользовательское свойство в Excel с помощью Java — это частая необходимость, когда нужно пометить листы метаданными. В этом руководстве мы также получим значение пользовательского свойства и **сохраним книгу в формате XLSB**, чтобы вы получили полное решение «от начала до конца», которое можно внедрить в любой проект.
@@ -228,8 +224,3 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

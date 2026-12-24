@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica l'allineamento delle celle di Excel senza perdere la formattazione
 
 ## Introduzione
@@ -184,11 +178,3 @@ Per qualsiasi domanda o problema relativo al supporto, visitare il [forum di sup
 
 ### Posso applicare più stili contemporaneamente?
 Sì, puoi creare più oggetti Stile e applicarli in sequenza o in modo condizionale, a seconda delle necessità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

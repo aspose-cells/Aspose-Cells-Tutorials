@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Batas pada Rentang Sel di Excel
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Anda dapat menemukan dokumentasinya [itt](https://reference.aspose.com/cells/net
 Aspose.Cells dapat bekerja dengan berbagai format Excel, termasuk XLS, XLSX, ODS, dan banyak lagi.
 ### Bagaimana saya bisa mendapatkan dukungan untuk masalah Aspose.Cells?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में थ्रेडेड टिप्पणियाँ संपादित करें
 
 ## परिचय
@@ -103,12 +97,3 @@ Console.WriteLine("EditThreadedComments executed successfully.");
 आप सम्पूर्ण दस्तावेज़ तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
 ### यदि मुझे Aspose.Cells का उपयोग करते समय कोई समस्या आती है तो क्या होगा?
 किसी भी प्रश्न या सहायता के लिए, कृपया सहायता फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพลงในแผนภูมิ
 
 ## การแนะนำ
@@ -166,11 +160,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับตัวอย่างและฟังก์ชันที่มีรายละเอียดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

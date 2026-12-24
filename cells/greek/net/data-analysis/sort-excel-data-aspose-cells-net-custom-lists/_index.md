@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Τίτλος: Κύρια ταξινόμηση δεδομένων Excel με προσαρμοσμένες λίστες χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -193,11 +186,3 @@ wb.Save(outputDir + "/outputSortData_CustomSortList.xlsx");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λύσεις σήμερα και βελτιστοποιήστε τις εργασίες διαχείρισης δεδομένων του Excel με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

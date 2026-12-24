@@ -56,10 +56,6 @@ title: Применение чередования цветов строк в Ex
 url: /ru/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение чередования цветов строк в Excel с C# – Полное руководство
 
 Когда‑ли вам когда‑нибудь нужно было **применять чередование цветов строк** при экспорте `DataTable` из C# в Excel? Вы не одиноки — разработчики постоянно спрашивают, как сделать таблицы более аккуратными без ручного вмешательства в Excel после экспорта. Хорошая новость? Это можно сделать программно всего в несколько строк кода.
@@ -301,8 +297,3 @@ class Program
 - [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Применение цветов и фонов в Excel с помощью Aspose.Cells для .NET](/cells/english/net/formatting/colors-and-background/)
 - [Автоматизация цветов темы Excel с использованием Aspose.Cells .NET для эффективного форматирования](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

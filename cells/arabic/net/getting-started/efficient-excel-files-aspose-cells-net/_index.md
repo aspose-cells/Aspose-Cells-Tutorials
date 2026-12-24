@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات Excel بكفاءة باستخدام Aspose.Cells .NET
 
 قد يبدو إنشاء ملفات Excel متعددة برمجيًا أمرًا شاقًا، خاصةً عند التعامل مع مجموعات بيانات ضخمة وتتطلب أداءً عاليًا. سيرشدك هذا البرنامج التعليمي خلال عملية استخدام Aspose.Cells لـ .NET لإنشاء ملفات Excel بكفاءة. سنستكشف كيفية إعداد بيئتك، وتطبيق حل، وتحسين الأداء.
@@ -173,12 +166,3 @@ workbook.Save(filePath);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 سيزودك هذا الدليل الشامل بالمعرفة والأدوات اللازمة لإنشاء ملفات Excel بكفاءة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

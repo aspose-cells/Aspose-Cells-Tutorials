@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Datensortierung mit Aspose.Cells Java meistern
 
 ## Einführung
@@ -212,11 +205,3 @@ Wir empfehlen Ihnen, die hier besprochene Lösung in Ihren Projekten zu implemen
 - **Support-Forum**: [Aspose.Cells-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie dieser umfassenden Anleitung folgen, können Sie die Excel-Datensortierung in Ihren Java-Anwendungen mit Aspose.Cells sicher implementieren und optimieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

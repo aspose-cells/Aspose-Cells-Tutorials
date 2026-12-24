@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Messaggio di input nella convalida dei dati
-
 
 ## Introduzione alla convalida dei dati
 
@@ -151,11 +144,3 @@ Sì, è possibile impostare messaggi di errore diversi per diverse regole di con
 ### Dove posso trovare maggiori informazioni su Aspose.Cells per Java?
 
 Per ulteriori informazioni su Aspose.Cells per Java e le sue funzionalità, puoi visitare la documentazione all'indirizzo [Qui](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

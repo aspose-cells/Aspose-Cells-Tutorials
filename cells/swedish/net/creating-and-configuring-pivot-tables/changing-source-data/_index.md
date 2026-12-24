@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra källdata för pivottabell programmatiskt i .NET
 
 ## Introduktion
@@ -113,11 +107,3 @@ Nej! Aspose.Cells är ett fristående bibliotek, vilket innebär att du inte beh
 Aspose.Cells erbjuder en gratis testversion, men för full funktionalitet måste du köpa en licens. Du hittar detaljerna [här](https://purchase.aspose.com/buy).
 ### Var kan jag hitta fler exempel och stöd?
 För fler exempel och stöd, se [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och deras communityforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

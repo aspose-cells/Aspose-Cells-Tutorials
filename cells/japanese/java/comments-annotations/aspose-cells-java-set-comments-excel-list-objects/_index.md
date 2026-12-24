@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel リスト オブジェクトにコメントを設定する方法
 
 データ管理において、スプレッドシートに効果的に注釈を付けることは、明瞭性と共同作業の実現に不可欠です。Javaを使用してExcelブック内の特定のオブジェクトに直接コメントを追加するのが難しい場合は、このガイドが役立ちます。高度なExcel操作のための包括的なソリューションであるAspose.Cells for Javaを使用して、Excelワークシート内のテーブルまたはリストオブジェクトにコメントを設定する方法を説明します。
@@ -171,11 +164,3 @@ Aspose.Cells を使用する際に最適なパフォーマンスを確保する�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java を使い続けるには、これらのリソースを調べてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

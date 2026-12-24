@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Excel Grafikleri Oluşturma ve Biçimlendirme
 
 ## giriiş
@@ -243,11 +236,3 @@ Excel becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 
 - **Belgeleme**: [Java için Aspose.Cells Referansı](https://reference.aspose.com/cells/java/)
 - **İndirmek**: [Java için Aspose.Cells İndirme Sayfası](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブック
 
 ## 導入
@@ -63,7 +59,6 @@ Excelシート内で定義名を使用すると、データ管理に便利です
 
 Excelスキルを向上させるチャンスをぜひ活用してください。各チュートリアルは、操作方法を説明するだけでなく、学習プロセスへの参加を促すように作られています。これらのツールを活用すれば、どんな課題にも立ち向かう準備が整います。 
 
-
 ## チュートリアル 
 タイトル | 説明 |
 | --- | --- |
@@ -94,13 +89,6 @@ Excelスキルを向上させるチャンスをぜひ活用してください。
 |   |   |
 | [C# で Excel ワークブックを作成し、ファイルに保存する](./create-excel-workbook-and-save-it-to-file-in-c/) このステップバイステップ ガイドでは、Aspose.Cells for .NET を使用して C# で Excel ワークブックを作成し、ファイルに保存する方法を学びます。 |  
 
-
-
-
-
-
-
-
 | [C# で新しいワークブックを作成 – 数式を追加して Excel ファイルを保存する](./create-new-workbook-in-c-add-formula-and-save-excel-file/) ステップバイステップ ガイドで、Aspose.Cells for .NET を使用して C# で新しいワークブックを作成し、数式を追加して Excel ファイルを保存する方法を学びます。 |  
 | [C# で Excel ワークブックを作成 – JSON から XLSX を生成](./create-excel-workbook-c-generate-xlsx-from-json/) このチュートリアルでは、JSON データから XLSX ファイルを生成する手順を詳しく解説します。 |  
 | [C# で Excel ワークブックを作成 – 日付を書き込んで XLSX として保存するステップバイステップ ガイド](./create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/) C# と Aspose.Cells for .NET を使い、日付を書き込んで XLSX ファイルとして保存する手順を詳しく解説します。 |  
@@ -112,10 +100,3 @@ Excelスキルを向上させるチャンスをぜひ活用してください。
 | [Aspose.Cells で Excel ワークブックを作成する - 完全ガイド](./create-excel-workbook-with-aspose-cells-full-guide/) Aspose.Cells for .NET を使用して、最初から Excel ワークブックを作成する手順をステップバイステップで解説します。 |  
 | [C#でExcelワークブックを作成しデータを書き込む – 完全ステップバイステップガイド](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) Aspose.Cells for .NET を使用して、C# で新しい Excel ワークブックを作成し、データを書き込む方法を段階的に解説します。 |  
 | [C# で Excel ワークブックを作成し、ワークシートに日付を追加する](./create-excel-workbook-and-add-date-to-worksheet-in-c/) C# を使用して Excel ワークブックを作成し、シートに日付を書き込む方法をステップバイステップで解説します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

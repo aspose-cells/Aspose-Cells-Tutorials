@@ -56,10 +56,6 @@ title: Xuất dữ liệu sang Excel bằng Smart Marker – Hướng dẫn đ�
 url: /vi/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất dữ liệu ra Excel với Smart Marker – Hướng dẫn đầy đủ bằng C#
 
 Bạn đã bao giờ tự hỏi làm sao **xuất dữ liệu ra Excel** mà không phải vật lộn với COM interop hay vô số vòng lặp? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, vấn đề khó khăn nhất là biến một tập hợp các đối tượng thành một bảng tính hoàn chỉnh—như hoá đơn, danh sách tồn kho, hay bảng điều khiển bán hàng.  
@@ -209,8 +205,3 @@ Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn k
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step-by-Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Retrieve Data from Excel Cells Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

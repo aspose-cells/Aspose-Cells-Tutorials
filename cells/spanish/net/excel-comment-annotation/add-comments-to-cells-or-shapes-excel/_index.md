@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar comentarios a celdas o formas en Excel
 
 ## Introducción
@@ -114,11 +108,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para obtener todas las funciones e
 Puede obtener ayuda visitando el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Cells?
 Se puede obtener una licencia temporal en la [Página de licencia de Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

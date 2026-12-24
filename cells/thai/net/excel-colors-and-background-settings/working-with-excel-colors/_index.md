@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับโปรแกรม Excel Colors
 
 ## การแนะนำ
@@ -158,11 +152,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้หรือไม่
 ใช่ Aspose อนุญาตให้คุณรับใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์ในการประเมินผล คุณสามารถค้นหาได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

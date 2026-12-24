@@ -53,10 +53,6 @@ title: บันทึก Excel เป็น HTML – คู่มือเต�
 url: /th/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel เป็น HTML – คู่มือเต็มสำหรับการส่งออก Excel พร้อมรูปแบบ
 
 เคยสงสัยไหมว่า **บันทึก Excel เป็น HTML** อย่างไรโดยไม่สูญเสียสี, เส้นขอบ หรือรูปแบบตัวเลข? คุณไม่ได้เป็นคนเดียวที่สงสัย ในหลายสถานการณ์การรายงานคุณต้องการมุมมองที่พร้อมใช้งานบนเว็บของ workbook, และวิธีที่เร็วที่สุดคือการส่งออกไฟล์โดยตรงเป็น HTML  
@@ -273,8 +269,3 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 - [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [ส่งออก Excel เป็น HTML รักษารูปแบบเส้นขอบโดยใช้ Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [แปลง HTML เป็น Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

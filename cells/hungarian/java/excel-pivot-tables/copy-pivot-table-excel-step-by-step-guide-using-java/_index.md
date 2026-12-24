@@ -51,10 +51,6 @@ title: Pivot tábla másolása Excelben – Lépésről lépésre útmutató Jav
 url: /hu/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása Excelben – Java útmutató
 
 Gondolkodtál már azon, hogyan **copy pivot table excel** fájlokat másolj adatkapcsolatok elvesztése nélkül? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbál egy pivot táblát egyik munkafüzetből a másikba áthelyezni, és csak egy statikus tartományt vagy törött hivatkozást kap.
@@ -265,8 +261,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel pivot tábla stílusának és mentésének automatizálása az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel pivot tábla manipuláció az Aspose.Cells Java-val: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

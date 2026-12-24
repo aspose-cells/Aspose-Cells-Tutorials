@@ -50,10 +50,6 @@ title: Aspose.Cells का उपयोग करके डेटा से Exce
 url: /hi/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel टेम्पलेट को डेटा से भरें
 
 यदि आपको **Excel टेम्पलेट को डेटा से भरना** है, तो यह गाइड आपको ठीक‑ठीक दिखाएगा कि कैसे करना है। आप यह भी देखेंगे कि **टेम्पलेट से Excel रिपोर्ट कैसे जनरेट करें** जब मार्कर हल हो जाएँ, ताकि आप तैयार वर्कबुक को उपयोगकर्ताओं या डाउनस्ट्रीम सिस्टम को दे सकें।
@@ -266,8 +262,3 @@ for (int i = 0; i < customerGroups.size(); i++) {
 - [Template Data Binding in Excel: Populate Templates with C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [repeat data in excel – Populate template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

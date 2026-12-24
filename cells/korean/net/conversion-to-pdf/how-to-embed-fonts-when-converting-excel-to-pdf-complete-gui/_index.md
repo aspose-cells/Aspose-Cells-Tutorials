@@ -23,10 +23,6 @@ title: Excel을 PDF로 변환할 때 글꼴을 포함하는 방법 – 완전 �
 url: /ko/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PDF로 변환할 때 글꼴을 포함하는 방법 – 완전 가이드
 
 Ever wondered **how to embed fonts** so that your Excel‑to‑PDF conversion looks exactly the same on every machine? You’re not the only one. Missing fonts are the silent culprits that turn a perfectly styled spreadsheet into a garbled mess once it lands in a PDF viewer.  
@@ -219,8 +215,3 @@ Give it a spin: try embedding a custom corporate font, experiment with subset em
 - 보관용 PDF가 필요하면 **PDF/A 준수**를 검토합니다.  
 
 Got more questions or a tricky edge case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

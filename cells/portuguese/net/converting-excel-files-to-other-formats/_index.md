@@ -7,10 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertendo arquivos do Excel para outros formatos
 
 ## Introdução
@@ -46,7 +42,6 @@ O Aspose.Cells para .NET simplifica as transformações de documentos, permitind
 ### [Convert Excel to PowerPoint and set print area](./convert-excel-to-powerpoint-and-set-print-area/)
 ### [How to wrap cells and convert Excel to PowerPoint in C#](./how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 ### [Create PowerPoint from Excel with Aspose.Cells – step‑by‑step guide](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
-
 
 ### [Convertendo CSV para JSON programaticamente no .NET](./converting-csv-to-json/)
 Aprenda a converter CSV para JSON no .NET usando Aspose.Cells. Guia passo a passo para transformação de dados com exemplos de código fáceis de seguir.
@@ -93,13 +88,6 @@ Aprenda a definir a área de impressão no Excel e exportar para PowerPoint usan
 
 ### [Exportar Excel para PowerPoint – Guia Completo em C#](./export-excel-to-powerpoint-complete-c-guide/)
 Aprenda a exportar planilhas do Excel para PowerPoint usando Aspose.Cells para .NET com este guia passo a passo em C#.
-
-
-
-
-
-
-
 
 ### [Salvar Excel como Docx com C# – Guia Completo Passo a Passo](./save-excel-as-docx-with-c-complete-step-by-step-guide/)
 Aprenda a salvar arquivos Excel como DOCX usando C# com o Aspose.Cells, seguindo um guia passo a passo completo.
@@ -156,10 +144,3 @@ Aprenda a incorporar fontes ao gerar SVGs e exportar planilhas Excel para PowerP
 
 ### [Como salvar Excel como PowerPoint com Aspose.Cells em C#](./how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/)
 Aprenda a salvar arquivos Excel como apresentações PowerPoint usando Aspose.Cells em C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

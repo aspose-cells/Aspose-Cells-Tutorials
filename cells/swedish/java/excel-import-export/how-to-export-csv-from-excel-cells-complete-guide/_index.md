@@ -47,10 +47,6 @@ title: Hur man exporterar CSV från Excel-celler – Komplett guide
 url: /sv/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så exporterar du CSV från Excel-celler – Komplett guide
 
 Hur man exporterar CSV från ett Excel‑ark är en fråga som dyker upp varje gång en datapipeline behöver en platt fil. I den här handledningen går vi igenom **how to export CSV** med Aspose.Cells för Java, och vi visar också **how to set digits** så att dina siffror behåller den precision du kräver. Oavsett om du vill **export excel data csv**, **export excel cells csv**, eller **export selected cells csv**, så får du stegen nedan att fungera utan problem.
@@ -199,8 +195,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hur man exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση συγχώνευσης συγχωνευμένων κελιών στο Excel
 
 ## Εισαγωγή
@@ -151,11 +145,3 @@ Console.WriteLine("UnMerging the Cells executed successfully.");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;  
 Μπορείτε να εξερευνήσετε την πλήρη τεκμηρίωση στο [Σελίδα αναφοράς Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

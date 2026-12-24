@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में फ़्रीज़ पैन लागू करें
 
 ## परिचय
@@ -102,11 +96,3 @@ Aspose.Cells एक अपवाद उत्पन्न करेगा, इ�
 हां, फ्रीज़ पैन को Aspose.Cells द्वारा समर्थित अधिकांश Excel प्रारूपों (जैसे, XLS, XLSX) में संरक्षित किया जाएगा।
 ### क्या मैं शीशे को खोल सकता हूँ?
 फ़्रीज़ पैन हटाने के लिए, बस कॉल करें `UnfreezePanes()` कार्यपत्रक पर.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

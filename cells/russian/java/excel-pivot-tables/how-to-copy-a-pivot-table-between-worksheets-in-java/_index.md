@@ -54,10 +54,6 @@ title: Как скопировать сводную таблицу между л
 url: /ru/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу между листами в Java
 
 Если вам нужно **скопировать сводную таблицу** с одного листа на другой в той же книге, это руководство предоставляет полное, готовое к запуску решение. Вы увидите, как скопировать исходный диапазон, содержащий сводную таблицу, сохранить её функциональность и проверить результат — всё с помощью Aspose.Cells for Java.
@@ -239,8 +235,3 @@ Pivot table copied successfully.
 - [Как скопировать диапазон в Java – копировать сводную таблицу с Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Как скопировать сводную таблицу в Java – полное руководство по Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Копирование сводной таблицы Excel – пошаговое руководство с использованием Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

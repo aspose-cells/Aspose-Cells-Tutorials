@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Named Ranges in Excel with Aspose.Cells for Java
 
 Unlock the power of named ranges in Excel using Aspose.Cells for Java to streamline your data management tasks.
@@ -199,11 +192,3 @@ You've now mastered creating and using named ranges with Aspose.Cells for Java, 
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you are well-equipped to harness the power of named ranges with Aspose.Cells for Java in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

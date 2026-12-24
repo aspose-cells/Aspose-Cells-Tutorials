@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение обработки ODS-диаграмм с помощью Aspose.Cells для .NET
 
 Проблемы с файлами ODS и их диаграммами в .NET? Это подробное руководство проведет вас через загрузку файла ODS, доступ к его диаграммам и извлечение подзаголовков диаграмм с помощью Aspose.Cells для .NET. К концу вы будете опытными в управлении диаграммами ODS для улучшения ваших проектов визуализации данных.
@@ -177,11 +170,3 @@ Console.WriteLine("Chart Subtitle: " + chartSubtitle);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы еще больше расширить свои знания и возможности с Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

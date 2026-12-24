@@ -23,10 +23,6 @@ title: Nieuw werkboek maken – Hoe een werkblad met een draaitabel kopiëren
 url: /nl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe Werkmap Maken – Werkblad & Pivottabel Kopiëren in C#
 
 Heb je ooit moeten **create new workbook** die een kant‑klare pivottabel bevat zonder deze vanaf nul op te bouwen? Je bent niet de enige. In veel rapportagescenario's heb je een masterbestand (`src.xlsx`) met een complexe pivottabel, en wil je een schone kopie (`dest.xlsx`) naar een klant of een ander systeem sturen. Het goede nieuws? Je kunt het in slechts twee regels C# doen — en deze gids laat je precies zien hoe.
@@ -252,8 +248,3 @@ Je weet nu hoe je **create new workbook** kunt maken door een werkblad met een p
 - Duik in Aspose.Cells’ `WorkbookDesigner` voor sjabloon‑gebaseerde rapportgeneratie.
 
 Probeer het, pas de paden aan, en zie hoe eenvoudig het is om schone, pivottabel‑klare werkmappen te verzenden. Heb je vragen over randgevallen of licenties? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: C# kullanarak Excel grafiklerini PowerPoint'e nasıl aktarılır
 url: /tr/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel grafiklerini PowerPoint'e C# ile nasıl dışa aktarılır
 
 Eğer **Excel grafiklerini PowerPoint'e dışa aktarmanız** gerekiyorsa, bu kılavuz size tamamen çalışır bir çözümü adım adım gösterir. Raporlama panosu oluşturuyor ya da slayt destelerini otomatikleştiriyor olun, birkaç satır C# kodu ile grafik şekillerinizin dönüşüm sonrası tamamen düzenlenebilir kalmasını sağlayacaksınız.
@@ -219,17 +215,10 @@ Artık **Excel grafiklerini PowerPoint'e C# ile dışa aktarırken** grafiklerin
 
 Yukarıda gösterilen isteğe bağlı ayarlarla deneyler yapın ve bu deseni raporlama hatlarınızda hızlı, güvenilir PowerPoint üretimi için entegre edin.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı olarak ele alan tam çalışan kod örnekleri içerir. Her biri adım adım açıklamalarla API özelliklerini daha iyi kavramanızı ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenizi sağlar.
 
 - [Export Excel chart to PowerPoint with C# – complete Aspose.Cells guide](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [How to Export Excel to PowerPoint with C# – Complete Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [How to Export Shapes from Excel to PowerPoint – Complete Guide](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

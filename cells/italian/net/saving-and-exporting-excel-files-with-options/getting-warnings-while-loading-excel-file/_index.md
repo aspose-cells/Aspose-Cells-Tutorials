@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ricezione di avvisi durante il caricamento del file Excel in .NET
 
 ## Introduzione
@@ -92,11 +86,3 @@ Puoi acquistare Aspose.Cells direttamente dal loro [pagina di acquisto](https://
 È possibile gestire vari avvisi come nomi definiti duplicati, avvisi di formule e avvisi di stile utilizzando `WarningCallback`.
 ### Dove posso trovare la documentazione su Aspose.Cells?
 Puoi consultare la versione completa [documentazione qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

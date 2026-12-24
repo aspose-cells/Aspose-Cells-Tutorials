@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中操作文字方塊控制項
 
 ## 介紹
@@ -100,11 +94,3 @@ workbook.Save(dataDir + "output.out.xls");
 是的，您需要購買許可證，但 Aspose 也提供 [免費試用](https://releases。aspose.com/).
 ### 除了 C# 之外，我還可以將 Aspose.Cells 與其他程式語言一起使用嗎？
 是的，Aspose.Cells 可以與任何 .NET 支援的語言一起使用，例如 VB.NET。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

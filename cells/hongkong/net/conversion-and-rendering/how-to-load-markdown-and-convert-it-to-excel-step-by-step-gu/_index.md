@@ -22,10 +22,6 @@ title: 如何載入 Markdown 並轉換為 Excel – 步驟教學
 url: /zh-hant/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何載入 Markdown 並轉換為 Excel – 步驟指南
 
 有沒有想過 **如何載入 markdown** 並立即取得 Excel 檔案？你並不是唯一有此疑問的人。許多開發人員在需要將以 Markdown 撰寫的文件、報告，甚至簡單筆記，轉換成業務使用者可以操作的試算表時，常會卡關。  
@@ -224,8 +220,3 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 歡迎自行實驗、分享心得，或在留言區提出問題。祝開發順利，盡情將你的 markdown 轉化為強大的試算表吧！
 
 ![示意圖：markdown 檔案經過 MarkdownLoadOptions 進入 Workbook，最終產生 Excel 檔案 – 說明如何載入 markdown 並轉換為 Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

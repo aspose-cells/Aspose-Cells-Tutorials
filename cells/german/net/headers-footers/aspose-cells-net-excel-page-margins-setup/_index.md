@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seitenränder in Excel mit Aspose.Cells für .NET festlegen: Eine umfassende Anleitung
 
 ## Einführung
@@ -173,12 +166,3 @@ Probieren Sie es doch einfach mal aus! Implementieren Sie diese Lösungen noch h
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Verwendung von Aspose.Cells für .NET und verbessern Sie Ihre Möglichkeiten zur Excel-Dokumentenverarbeitung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

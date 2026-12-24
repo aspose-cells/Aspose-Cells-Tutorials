@@ -32,10 +32,6 @@ title: 'Hoe Excel te exporteren: Stapsgewijze gids voor CSV-conversie'
 url: /nl/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel te Exporteren: Complete CSV‑conversietutorial
 
 Heb je je ooit afgevraagd **hoe je Excel**‑gegevens kunt exporteren zonder het spreadsheet handmatig te openen? Je bent niet de enige—veel ontwikkelaars hebben een snelle, programmeerbare manier nodig om een *.xlsx*‑werkmap om te zetten naar een platte‑tekst CSV‑bestand. In deze gids lopen we door het converteren van een Excel‑werkmap naar CSV, het exporteren van een specifiek bereik, en uiteindelijk het schrijven van die CSV‑string naar een bestand. Aan het einde heb je een zelfstandige Java‑snippet die precies dat doet.
@@ -194,8 +190,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

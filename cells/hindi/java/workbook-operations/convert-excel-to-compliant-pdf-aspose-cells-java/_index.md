@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells का उपयोग करके Excel को संगत PDF में बदलें
 
 ## परिचय
@@ -197,11 +190,3 @@ Aspose.Cells और बड़ी Excel फ़ाइलों के साथ �
 
 5. **मैं विभिन्न PDF/A मानकों पर अधिक जानकारी कहां पा सकता हूं?**
    - आप अन्वेषण कर सकते हैं [अंतर्राष्ट्रीय मानकीकरण संगठन (आईएसओ)](https://www.iso.org/standards.html) विभिन्न पीडीएफ/ए अनुपालन स्तरों पर विस्तृत दस्तावेज़ीकरण के लिए वेबसाइट देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel वर्कशीट में एकाधिक कॉलम की प्रतिलिपि कैसे बनाएँ
 ## परिचय
 जावा के लिए Aspose.Cells के साथ Excel में डेटा को कुशलतापूर्वक पुनर्व्यवस्थित करें। यह व्यापक गाइड आपको दिखाता है कि वर्कशीट के भीतर कई कॉलम की प्रतिलिपि कैसे स्वचालित करें, समय की बचत करें और त्रुटियों को कम करें।
@@ -126,11 +119,3 @@ Aspose.Cells Java का उपयोग करते समय इष्टत�
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

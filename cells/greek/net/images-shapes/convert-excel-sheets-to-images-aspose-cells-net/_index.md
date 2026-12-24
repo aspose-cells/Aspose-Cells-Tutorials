@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλων Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ bitmap.Save(outputDir + "outputConvertWorksheettoImageFile.jpg");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) 
 
 Αυτός ο οδηγός παρέχει μια ολοκληρωμένη επεξήγηση σχετικά με τη μετατροπή φύλλων εργασίας του Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

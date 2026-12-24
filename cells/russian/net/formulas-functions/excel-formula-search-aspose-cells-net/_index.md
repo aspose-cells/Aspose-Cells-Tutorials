@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация поиска по формулам в файлах Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -152,11 +145,3 @@ The `cell` переменная теперь ссылается на перво�
 - **Форум поддержки**: [Сообщество Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 С этими ресурсами вы хорошо подготовлены к улучшению возможностей обработки Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

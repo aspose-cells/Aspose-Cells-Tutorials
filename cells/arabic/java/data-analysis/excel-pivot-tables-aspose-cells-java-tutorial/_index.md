@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المحورية في Excel باستخدام Aspose.Cells لـ Java: دليل شامل لتحليل البيانات
 
 ## كيفية تحميل وحفظ وتعديل جداول البيانات المحورية في Excel باستخدام Aspose.Cells لـ Java
@@ -175,12 +168,3 @@ pivotTable.calculateData();
 
 ## موارد
 - [توثيق Aspose.Cells لـ Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

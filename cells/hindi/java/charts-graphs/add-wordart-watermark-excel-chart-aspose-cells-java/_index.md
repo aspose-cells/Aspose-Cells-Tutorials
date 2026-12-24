@@ -11,12 +11,6 @@ url: /hi/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java का उपयोग करके Excel चार्ट में गोपनीय वॉटरमार्क कैसे जोड़ें
 
 ## परिचय
@@ -186,11 +180,3 @@ A: वृद्धि न्यूनतम है, क्योंकि के
 **अंतिम अपडेट:** 2026-03-28  
 **परीक्षण किया गया:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

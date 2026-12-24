@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace validace celočíselných dat v Excelu s Aspose.Cells pro Javu
 
 ## Zavedení
@@ -187,11 +180,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších typů ověřování dat
 - **Bezplatná zkušební verze:** https://releases.aspose.com/cells/java/
 - **Dočasná licence:** https://purchase.aspose.com/temporary-license/
 - **Podpora:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

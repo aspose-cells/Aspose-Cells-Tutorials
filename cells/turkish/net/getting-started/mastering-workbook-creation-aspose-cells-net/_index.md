@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Çalışma Kitabı Oluşturma ve Stilini Geliştirme
 
 ## giriiş
@@ -234,11 +227,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün uygulamaya 
 - **İndirmek**: En son sürüme şu adresten erişin: [Aspose Sürümleri](https://releases.aspose.com/cells/net/).
 - **Satın Alma ve Deneme Lisansları**: Satın alma seçeneklerini ve deneme lisanslarını keşfedin [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfalar.
 - **Destek Forumu**: Tartışmalara katılın veya sorular sorun [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

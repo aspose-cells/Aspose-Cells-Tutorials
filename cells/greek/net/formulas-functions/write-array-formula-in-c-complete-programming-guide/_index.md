@@ -47,10 +47,6 @@ title: Γράψτε τύπο πίνακα σε C# – Πλήρης Οδηγός 
 url: /el/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράψτε τύπο πίνακα σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Κάποτε χρειάστηκε να **γράψετε τύπο πίνακα** σε C# αλλά δεν ήξερες πώς να κάνεις το Excel να εμφανίσει μια ωραία μορφοποιημένη λίστα; Δεν είσαι μόνος/η. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν προσπαθούν να *δημιουργήσουν αποτελέσματα τύπου πίνακα Excel* χωρίς να ανοίξουν το UI. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα σύντομο, ολοκληρωμένο παράδειγμα που **γράφει έναν τύπο πίνακα**, **υπολογίζει το κελί του Excel**, και **ομαδοποιεί τη λίστα σε στήλες** για **δημιουργία πίνακα 2‑στηλών** που μπορείτε να αποθηκεύσετε και να ελέγξετε.
@@ -226,8 +222,3 @@ range.Calculate();
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

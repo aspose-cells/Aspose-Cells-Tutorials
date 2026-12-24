@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Regex-ersättning i Excel med Aspose.Cells .NET
 
 ## Introduktion
@@ -162,12 +155,3 @@ Implementera try-catch-block runt din kod för att fånga och hantera undantag p
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att utnyttja kraften i Aspose.Cells för .NET i dina Excel-automationsprojekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

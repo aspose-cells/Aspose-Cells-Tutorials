@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 통합 문서 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용
 ## 소개
 반복적인 수작업 Excel 작업에 지치셨나요? Aspose.Cells for .NET으로 워크플로를 간소화하세요. 이 가이드에서는 스마트 마커를 사용하여 통합 문서를 설정하고 자동화하여 시간을 절약하고 오류를 줄이는 방법을 안내합니다.
@@ -142,11 +135,3 @@ A5: 다재다능하지만 Excel 버전 호환성에 따라 제약이 있을 수 
 - **무료 체험**: [무료 버전으로 시작하세요](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: C#でカスタムワークシートプロパティを持つxlsbファイ�
 url: /ja/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタム ワークシート プロパティを持つ xlsb ファイルを作成する方法
 
 プログラムから **xlsb ファイルを作成** したい場合、本ガイドは完全なソリューションを提供します。Excel ワークシートに **プロパティを追加する方法** と、Aspose.Cells を使用して **ブックを xlsb として保存** する手順が示されています。手順は .NET 6 以降で動作し、Excel の手動インストールは不要です。
@@ -174,7 +170,6 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 
 *本稿では C# で *.xlsb* ブックを作成し、カスタム ワークシート プロパティを追加し、Aspose.Cells を使用して保存する方法を学びました。上記パターンを自分のデータ駆動レポート、ダッシュボード、データ交換サービスに適用してください。*
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -182,8 +177,3 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

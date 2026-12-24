@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение или скрытие линий сетки на рабочем листе
 
 ## Введение
@@ -86,12 +80,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Конечно! Aspose.Cells очень универсален и предоставляет широкий спектр свойств для работы с рабочими листами, таких как форматирование ячеек, добавление формул и многое другое.
 ### Где я могу получить поддержку по использованию Aspose.Cells?
 Для получения поддержки и вопросов относительно Aspose.Cells вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Tạo Workbook Excel bằng C# – Hướng Dẫn Đầy Đủ Đọc Ng�
 url: /vi/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook C# – Hướng Dẫn Toàn Diện Đọc Ngày Từ Ô
 
 Bạn đã bao giờ cần **create Excel workbook C#** nhưng không chắc cách lấy lại ngày từ một ô? Bạn không phải là người duy nhất. Cho dù bạn đang nhập dữ liệu legacy, xây dựng công cụ báo cáo, hay chỉ tự động hoá bảng tính, việc xử lý ngày tháng đúng cách có thể là một cơn đau đầu thực sự—đặc biệt khi nguồn dữ liệu sử dụng lịch không Gregorian.
@@ -274,8 +270,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中分割工作表窗格
 
 **使用 Aspose.Cells for .NET 分割工作表窗格來增強資料分析**
@@ -181,11 +174,3 @@ Aspose.Cells 不需要安裝 Microsoft Office，這使其成為伺服器端應�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells for .NET 之旅，徹底改變您處理 Excel 資料的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar oval à planilha no Excel
 
 ## Introdução
@@ -118,11 +112,3 @@ O Aspose.Cells suporta vários formatos como XLSX, CSV e PDF, entre outros.
 Sim, você pode alterar a cor da linha oval usando o `Line.Color` propriedade.
 ### É necessário ter uma licença para o Aspose.Cells?
 Embora você possa experimentar o Aspose.Cells com uma avaliação gratuita, você precisará de um [licença](https://purchase.aspose.com/buy) para uso de longo prazo ou para acessar recursos avançados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

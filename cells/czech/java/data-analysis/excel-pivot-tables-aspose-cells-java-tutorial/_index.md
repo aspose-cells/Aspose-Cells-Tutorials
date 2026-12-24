@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí kontingenčních tabulek v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce analýzou dat
 
 ## Jak načíst, uložit a upravit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Javu
@@ -175,12 +168,3 @@ Jako další krok zvažte prozkoumání dalších funkcí Aspose.Cells, jako je 
 
 ## Zdroje
 - [Dokumentace k Aspose.Cells pro Javu](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

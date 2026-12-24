@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione dei dati di categoria
 
 ## Introduzione
@@ -190,11 +184,3 @@ Assolutamente! Aspose.Cells è progettato per gestire in modo efficiente grandi 
 
 ### Dove posso trovare altri esempi di utilizzo di Aspose.Cells?
 Puoi esplorare altri esempi e documentazione dettagliata su [Pagina di documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

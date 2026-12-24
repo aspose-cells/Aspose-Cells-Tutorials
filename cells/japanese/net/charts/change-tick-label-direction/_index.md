@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel のグラフの目盛りラベルの方向を変更する 
 
 この例では、Aspose.Cells for .NET を使用して、Excel ワークシート内のグラフの目盛りラベルの方向を変更する方法を示します。カテゴリ軸の目盛りラベルのテキスト方向を調整することで、グラフデータの読みやすさを向上させることができます。このコードは、既存の Excel ワークブックを読み込み、最初のワークシートにアクセスしてグラフを取得し、目盛りラベルの方向を水平に設定し、変更後のワークブックを保存します。このアプローチにより、.NET アプリケーションでグラフラベルの方向を正確に制御できます。 
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-tick-label-direction" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 この例を実行するには、次の手順に従います。  
 
@@ -45,11 +34,3 @@
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

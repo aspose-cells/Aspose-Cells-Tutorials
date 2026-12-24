@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurare le opzioni della tabella pivot con Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -167,11 +160,3 @@ I prossimi passi potrebbero includere l'esplorazione di altre funzionalità, com
 - **Prova gratuita**: Testare le funzionalità con un [versione di prova gratuita](https://releases.aspose.com/cells/java/)
 
 Questa guida ti aiuterà a sfruttare appieno il potenziale di Aspose.Cells per Java nella configurazione efficace delle tabelle pivot. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

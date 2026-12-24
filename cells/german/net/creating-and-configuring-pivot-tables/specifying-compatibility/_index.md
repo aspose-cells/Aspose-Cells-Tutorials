@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompatibilität von Excel-Dateien programmgesteuert in .NET angeben
 
 ## Einführung
@@ -248,11 +242,3 @@ Sie können die `StringValue` Eigentum eines `Cell` Objekt, um den Inhalt der Ze
 
 ### Kann ich die Zellenformatierung über Zeilenhöhe und -breite hinaus anpassen?  
 Absolut! Aspose.Cells ermöglicht umfangreiche Zellformatierungen. Sie können Schriftarten, Farben, Rahmen, Zahlenformate und vieles mehr über die `Style` Klasse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

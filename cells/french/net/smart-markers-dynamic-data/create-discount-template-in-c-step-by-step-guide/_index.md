@@ -23,10 +23,6 @@ title: Créer un modèle de remise en C# – Guide étape par étape
 url: /fr/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un modèle de remise – Guide complet en C#
 
 Vous avez déjà eu besoin de **créer un modèle de remise** pour un rapport de ventes mais vous ne saviez pas comment alimenter automatiquement les chiffres dans une feuille de calcul ? Vous n'êtes pas seul. Dans ce tutoriel, nous vous montrerons exactement comment **créer un modèle de remise**, puis **appliquer la remise dans les cellules de la feuille de calcul**, **injecter des données dans le modèle**, et même **définir le préfixe de variable** pour vos smart markers—le tout avec du code C# propre.
@@ -232,8 +228,3 @@ Prêt pour le niveau suivant ? Essayez :
 Ces extensions conservent l’idée de base tout en augmentant l’utilité de votre modèle de remise.
 
 Des questions ou un cas d’utilisation intéressant ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

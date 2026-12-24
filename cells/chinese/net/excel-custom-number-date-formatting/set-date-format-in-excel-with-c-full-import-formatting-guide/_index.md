@@ -60,10 +60,6 @@ title: 使用 C# 在 Excel 中设置日期格式 – 完整导入格式指南
 url: /zh/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 设置日期格式 – 完整导入格式化指南
 
 是否曾经需要在由 C# 代码生成的 Excel 工作表中 **设置日期格式**，同时又想为列设置自定义的背景或文字颜色？你并不是唯一的需求者。在许多报表场景中，你会从数据库中获取一个 `DataTable`，将其放入工作表，然后忙于让日期显示正确、列颜色醒目。
@@ -269,8 +265,6 @@ foreach (DataRow row in dataTable.Rows)
 
 下面是完整的、可直接复制粘贴的程序。将其作为控制台应用运行，即可得到格式化良好的 Excel 文件。
 
-
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 的其他功能，并探索在项目中实现的替代方案。每篇资源都包含完整的可运行代码示例和逐步解释。
@@ -278,8 +272,3 @@ foreach (DataRow row in dataTable.Rows)
 - [使用 Aspose.Cells for .NET 设置 Excel 单元格字体颜色](/cells/english/net/formatting/setting-font-color/)
 - [在 .NET Excel 中使用 Aspose.Cells 设置字体颜色](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [使用 Aspose.Cells for .NET 按像素设置 Excel 列宽 | 步骤指南](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

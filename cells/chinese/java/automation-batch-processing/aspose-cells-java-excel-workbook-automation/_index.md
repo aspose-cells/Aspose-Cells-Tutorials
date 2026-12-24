@@ -65,12 +65,6 @@ url: /zh/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 Excel 单元格添加上标 – 使用 Aspose.Cells 保存 Excel 文件（Java）
 
 ## 简介
@@ -263,16 +257,8 @@ A: 官方的 [Aspose Support Forum](https://forum.aspose.com/c/cells/9) 提供�
 **测试环境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Cells for Java 的 Excel 自动化：工作簿与单元格样式指南](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [掌握 Aspose.Cells 在 Java 中的工作簿单元格操作：Excel 自动化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells Java 的 Excel 自动化与批处理教程](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

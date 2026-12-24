@@ -23,10 +23,6 @@ title: Excel पढ़ें और लिखें C# – Excel कोशिक
 url: /hi/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Excel सेल पढ़ने और लिखने की पूरी गाइड
 
 क्या आपने कभी **read write Excel C#** करने की कोशिश की है और एक रहस्यमय अपवाद या गलत तारीख का सामना किया है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें वर्कशीट से जापानी युग की तारीख निकालनी होती है और फिर उसी सेल में सही `DateTime` वापस स्टोर करना होता है।
@@ -238,8 +234,3 @@ Conversion complete – saved as EraDates_Converted.xlsx
 अब आगे क्या? स्क्रिप्ट को पूरी कॉलम के युग डेट्स प्रोसेस करने के लिए विस्तारित करें, या Aspose.Cells की समृद्ध फ़ॉर्मेटिंग विकल्पों को एक्सप्लोर करें ताकि आउटपुट सेल्स को स्टाइल किया जा सके। आप EPPlus या ClosedXML जैसी अन्य लाइब्रेरीज़ को भी आज़मा सकते हैं—ज्यादातर लॉजिक समान रहता है, केवल API कॉल्स बदलते हैं।
 
 कोई सवाल या जटिल Excel परिदृश्य है? नीचे कमेंट करें, और खुश कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

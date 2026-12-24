@@ -61,10 +61,6 @@ title: Hogyan használjuk a wrapcols‑t C#‑ban – Teljes útmutató az Excel
 url: /hu/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk a wrapcols-ot C#‑ban – Teljes útmutató az Excel WRAPROWS‑szal és a képletek újraszámolásával
 
 Valaha is elgondolkodtál **hogyan használjuk a wrapcols-ot**, amikor egy hosszú listát szeretnél rendezett rácssá alakítani? Lehet, hogy már kipróbáltad a kézi másol‑beillesztés trükköt, de az lassú, hibára hajlamos, és őszintén szólva fárasztó. A jó hír? Az Excel `WRAPCOLS` (és testvére, a `WRAPROWS`) elvégzi a nehéz munkát — *és* C#‑ból is vezérelheted őket.
@@ -285,7 +281,6 @@ Nyugodtan módosítsd a példát, adj hozzá formázást, vagy integráld egy na
 
 ![Diagram showing how wrapcols and wraprows transform a single column into a grid – how to use wrapcols example](wrapcols-wraprows-diagram.png "how to use wrapcols example")
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -293,8 +288,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az Aspose.Cells for .NET-et sorok és oszlopok csoportosításához Excelben](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Hogyan rejtsünk el sorokat és oszlopokat Excelben az Aspose.Cells .NET használatával: Átfogó útmutató](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

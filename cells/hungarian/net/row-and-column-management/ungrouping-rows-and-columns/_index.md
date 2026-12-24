@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok és oszlopok csoportosításának szétválasztása Excelben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Miután mentett egy Excel-fájlt, az előző állapot nem állítható vissza, k
 Támogatást találhatsz, ha ellátogatsz a következő oldalra: [Aspose támogatási fórum](https://forum.aspose.com/c/cells/9), ahol kérdéseket tehet fel és megoldásokat találhat.
 ### Használhatom az Aspose.Cells-t licenc nélkül?
 Igen, bizonyos korlátozásokkal ingyenesen használhatod az Aspose.Cells-t, és elkezdheted egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a teljes funkcionalitásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

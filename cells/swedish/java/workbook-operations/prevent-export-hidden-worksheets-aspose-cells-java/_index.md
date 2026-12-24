@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man förhindrar export av dolda kalkylblad med hjälp av Aspose.Cells Java
 
 I dagens datadrivna värld är det avgörande för företag och utvecklare att effektivt hantera Excel-filer programmatiskt. Den här handledningen guidar dig genom att använda Aspose.Cells för Java för att förhindra export av dolda kalkylblad från en Excel-fil, vilket säkerställer rena resultat.
@@ -177,11 +170,3 @@ A5: Absolut. Aspose.Cells hanterar och exporterar effektivt ark med invecklade f
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 - **Ladda ner**Hämta den senaste versionen av Aspose.Cells från [Utgåvor](https://releases.aspose.com/cells/java/).
 - **Köpa**För fullständig åtkomst, överväg att köpa en licens via [Aspose-köp](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

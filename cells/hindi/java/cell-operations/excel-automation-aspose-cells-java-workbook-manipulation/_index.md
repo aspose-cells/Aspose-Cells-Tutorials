@@ -12,12 +12,6 @@ url: /hi/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में मान द्वारा सेल खोजें Aspose.Cells Java के साथ: वर्कबुक निर्माण और उन्नत सेल हेरफेर
 
 ## परिचय
@@ -252,11 +246,3 @@ Cell foundCell = worksheet.getCells().find(obj, null, options);
 **अंतिम अपडेट:** 2026-03-20  
 **टेस्टेड विथ:** Aspose.Cells 25.3 (Java)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

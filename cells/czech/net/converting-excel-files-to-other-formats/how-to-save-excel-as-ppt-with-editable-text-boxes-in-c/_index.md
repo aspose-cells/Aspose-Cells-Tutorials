@@ -54,10 +54,6 @@ title: Jak uložit Excel jako PPT s editovatelnými textovými poli v C#
 url: /cs/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Excel jako PPT s editovatelnými textovými poli v C#
 
 Pokud potřebujete **save Excel as PPT** a zachovat každé textové pole a tvar editovatelný, tento průvodce vám přesně ukáže, jak na to. Pomocí Aspose.Cells pro .NET můžete **convert Excel to PowerPoint** během několika řádků kódu, přičemž zachováte původní rozvržení, takže výsledná prezentace může být upravována v PowerPointu bez ztráty jakýchkoli objektů.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Jak přidat a přistupovat k textovým polím v Excelu pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

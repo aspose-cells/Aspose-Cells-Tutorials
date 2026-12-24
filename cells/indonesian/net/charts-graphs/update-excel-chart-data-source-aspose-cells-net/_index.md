@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Sumber Data Bagan Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -175,11 +168,3 @@ Siap menerapkan apa yang telah Anda pelajari? Terapkan solusi ini dalam proyek A
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk meningkatkan pemahaman dan penerapan Aspose.Cells dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

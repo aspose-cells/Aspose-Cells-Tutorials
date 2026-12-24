@@ -22,10 +22,6 @@ title: Jak napisać szablon z inteligentnymi znacznikami – przewodnik krok po 
 url: /pl/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak napisać szablon z użyciem Smart Markers – Pełny poradnik  
 
 Zastanawiałeś się kiedyś **jak napisać szablon**, który automatycznie rozszerza się w zależności od twoich danych? Nie jesteś sam — wielu programistów napotyka trudności, gdy potrzebują dynamicznego raportu Excel, ale nie wiedzą, której funkcji API użyć. Dobra wiadomość? Dzięki Aspose.Cells Smart Markers możesz stworzyć szablon w jednej komórce, powiązać dane hierarchiczne i pozwolić bibliotece powielać wiersze za Ciebie. W tym przewodniku omówimy także **jak powielać wiersze**, **jak powiązać dane** oraz **jak generować raport** bez ręcznego iterowania po arkuszach.
@@ -288,8 +284,3 @@ Odpowiedzieliśmy na **jak napisać szablon** przy użyciu Aspose.Cells Smart 
 Śmiało eksperymentuj — zamień źródło danych, dodaj więcej zagnieżdżonych poziomów lub połącz z formułami. Elastyczność Smart Markers oznacza, że spędzasz mniej czasu na kodowaniu pętli, a więcej na dostarczaniu wartości.
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub napisz do mnie na Stack Overflow z tagiem `aspose-cells`. Kontynuujmy dyskusję.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

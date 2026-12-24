@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter l'aperçu des sauts de page dans la feuille de calcul
 
 ## Introduction
@@ -97,11 +91,3 @@ Oui, c'est possible ! Il suffit de modifier l'index de la feuille de calcul ou 
 Oui, Aspose.Cells est compatible avec .NET Framework et .NET Core, ce qui le rend polyvalent pour diverses applications .NET.
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?  
 Aspose fournit [forums d'assistance](https://forum.aspose.com/c/cells/9) où vous pouvez obtenir de l'aide pour tout problème ou question.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

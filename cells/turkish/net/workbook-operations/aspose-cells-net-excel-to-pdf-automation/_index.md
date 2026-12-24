@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'den PDF'e Dönüştürmeyi Otomatikleştirin
 
 ## giriiş
@@ -176,12 +169,3 @@ Artık Aspose.Cells for .NET kullanarak Excel görevlerini otomatikleştirme bec
 - **Destek:** Topluluğa katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'in gücünü kucaklayın ve Excel verilerini işleme biçiminizi bugün değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何从 Excel 保存 DOCX – 导出图表到 Word 的完整指南
 url: /zh/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Excel 保存 DOCX – 完整的图表导出到 Word 指南
 
 有没有想过 **如何直接从 Excel 工作簿保存 DOCX** 而无需手动复制粘贴？也许你正在构建报告引擎，需要图表自动出现在 Word 文档中。好消息是？只要使用合适的库，这非常简单。在本教程中，我们将演示如何将 `.xlsx` 文件转换为 `.docx`，将整个工作簿 **以及** 其图表导出到 Word——只需几行 C# 代码。
@@ -240,8 +236,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 现在你已经了解了如何使用 Aspose.Cells for .NET **从 Excel 工作簿保存 DOCX**、**将 Excel 转换为 DOCX**，以及 **将图表导出到 Word**。核心步骤——加载、配置、保存——既简单又足够灵活，可用于生成面向客户的报告或自动化文档流水线等实际场景。
 
 还有其他问题吗？也许你需要使用自定义标题 **export Excel workbook word**，或想了解导出后合并多个 DOCX 文件的方式。欢迎查阅 Aspose 文档或在下方留言。祝编码愉快，尽情将电子表格转化为可编辑的 Word 文档，无需任何手动操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

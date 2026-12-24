@@ -51,10 +51,6 @@ title: Jak włączyć czcionki przy konwertowaniu Excela do XPS – Kompletny pr
 url: /pl/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć czcionki podczas konwertowania Excela do XPS – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak włączyć czcionki**, aby konwersja z Excel‑do‑XPS wyglądała dokładnie tak jak oryginalny skoroszyt? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy wynikowy plik XPS traci niestandardowe warianty czcionek, co sprawia, że dokument wygląda nijako.  
@@ -194,8 +190,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić style czcionek w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Jak wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells dla .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Jak konwertować arkusze Excel na obrazy przy użyciu Aspose.Cells .NET (przewodnik krok po kroku)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

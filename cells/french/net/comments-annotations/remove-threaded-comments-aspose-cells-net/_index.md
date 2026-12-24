@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer les commentaires en fil de discussion des classeurs Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -181,11 +174,3 @@ Prêt à l'essayer ? Implémentez la solution dans vos projets et découvrez co
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage vers la maîtrise de la manipulation de fichiers Excel avec Aspose.Cells pour .NET et augmentez votre productivité dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

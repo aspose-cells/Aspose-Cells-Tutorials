@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells voor Java onder de knie krijgen: verbeter uw Excel-werkmappen met dynamische draaitabellen
 
 ## Invoering
@@ -212,11 +205,3 @@ A5: Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/jav
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/cells/9)
 
 Veel plezier met coderen en ontdek gerust meer met Aspose.Cells voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: ประเมินสูตร Excel ด้วยช่วงผลร
 url: /th/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ประเมินสูตร Excel ด้วยช่วงผลรวมแบบไดนามิกโดยใช้ตัวแปร
 
 หากคุณต้องการ **evaluate Excel formula** ที่ปรับให้เข้ากับข้อมูลที่เปลี่ยนแปลงได้ คู่มือนี้จะแสดงวิธีทำด้วย **dynamic sum range** โดยการใช้ **variables in the formula** คุณสามารถ **automate sum formula** ได้โดยไม่ต้องกำหนดที่อยู่เซลล์แบบคงที่ ทำให้สเปรดชีตของคุณดูแลรักษาได้ง่ายขึ้นและโค้ดของคุณนำกลับมาใช้ใหม่ได้มากขึ้น.
@@ -222,8 +218,3 @@ The dynamic sum of B2:B10 is 54
 - [สร้างไฟล์ Excel Java – คู่มือสูตร Excel SUM](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [วิธีสร้าง Excel workbook C# ด้วยสูตรอาร์เรย์แบบไดนามิก](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [สร้าง Excel Workbook ด้วยสูตร EXPAND – คู่มือฉบับเต็ม](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Ondalık Veri Doğrulaması
 
 ## giriiş
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Bir çalışma kitabını verileriniz için boş bir tuval olarak düşünün. Bu noktada, içeriği yoktur ancak boyanmaya hazırdır.
 
 ## Adım 4: Çalışma Sayfasını Oluşturun ve Erişim Sağlayın
-
 
 Şimdi bir çalışma sayfası oluşturalım ve çalışma kitabındaki ilk sayfaya erişelim:
 
@@ -218,11 +211,3 @@ Aspose.Cells ile tam sayılar, ondalıklar, tarihler, listeler ve özel formüll
 
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Kapsamlı belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

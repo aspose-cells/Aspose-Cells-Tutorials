@@ -50,10 +50,6 @@ title: Excel에서 WRAPCOLS 사용 방법 – 완전한 C# 예제
 url: /ko/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 WRAPCOLS 사용 방법 – 완전한 C# 예제
 
 한 차원 배열을 셀 그리드에 퍼뜨리기 위해 **WRAPCOLS 사용 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 각 셀마다 루프를 작성하지 않고 **배열에서 행 생성**이 필요할 때 벽에 부딪히곤 합니다.  
@@ -184,8 +180,3 @@ C2 = 6
 - [Aspose.Cells Java 마스터하기: Excel 워크북에서 수식 계산 중단 방법](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells for .NET을 사용하여 보이는 Excel 행 내보내기: 단계별 가이드](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells .NET으로 Excel에서 유니온 범위 만들고 사용하기 (C# 가이드)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

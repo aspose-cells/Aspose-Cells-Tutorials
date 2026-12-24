@@ -44,10 +44,6 @@ title: Převod Excelu do PPTX pomocí Javy – Kompletní programovací průvodc
 url: /cs/java/integration-interoperability/convert-excel-to-pptx-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do PPTX pomocí Javy – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **převést Excel do PPTX**, ale nebyli jste si jisti, která knihovna to zvládne bez desítek obcházek? Nejste v tom sami. V mnoha podnikových projektech se objevuje potřeba **uložit sešit jako PowerPoint**, když je nutné sdílet přehledové panely s uživateli, kteří nepoužívají Excel.  
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést grafy z Excelu do SVG pomocí Aspose.Cells v Javě](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Jak vytvořit a konfigurovat textová pole v Excelu pomocí Aspose.Cells Java pro vylepšenou prezentaci dat](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Javu](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

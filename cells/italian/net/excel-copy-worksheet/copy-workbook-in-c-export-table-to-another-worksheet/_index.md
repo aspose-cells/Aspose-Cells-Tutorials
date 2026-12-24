@@ -50,10 +50,6 @@ title: Copia Cartella di Lavoro in C# – Esporta Tabella in un Altro Foglio
 url: /it/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia Cartella di Lavoro in C# – Esporta Tabella in un Altro Foglio
 
 Ti sei mai chiesto come **copiare una cartella di lavoro in C#** spostando al contempo un intervallo specifico di dati in un nuovo foglio? Non sei solo. Molti sviluppatori incontrano questo ostacolo quando automatizzano report, fatture o migrazioni di dati. La buona notizia? Con poche righe di codice Aspose.Cells puoi sia duplicare la cartella di lavoro sia **esportare una tabella in un altro foglio** in un unico flusso di lavoro ordinato.
@@ -195,7 +191,6 @@ Provalo, modifica l’intervallo e osserva come questa tecnica semplifica le tue
 
 ![Diagramma di esempio per copiare cartella di lavoro in C#](https://example.com/images/copy-workbook-diagram.png "Diagramma di esempio per copiare cartella di lavoro in C# che mostra i passaggi di sorgente, esportazione e destinazione")
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -203,8 +198,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

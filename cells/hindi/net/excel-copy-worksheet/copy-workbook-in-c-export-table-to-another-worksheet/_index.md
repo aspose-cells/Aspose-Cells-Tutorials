@@ -51,10 +51,6 @@ title: C# में वर्कबुक कॉपी करें – टे�
 url: /hi/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक कॉपी करें – टेबल को दूसरे वर्कशीट में निर्यात करें
 
 क्या आपने कभी सोचा है कि **copy workbook in C#** कैसे किया जाए जबकि एक विशिष्ट डेटा रेंज को नई शीट में भी ले जाया जाए? आप अकेले नहीं हैं। कई डेवलपर्स रिपोर्ट, इनवॉइस या डेटा माइग्रेशन को ऑटोमेट करते समय इस समस्या का सामना करते हैं। अच्छी खबर? Aspose.Cells कोड की कुछ लाइनों से आप वर्कबुक को डुप्लिकेट कर सकते हैं और **export table to another worksheet** को एक ही साफ़ वर्कफ़्लो में कर सकते हैं।
@@ -201,8 +197,3 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 - [Aspose.Cells का उपयोग करके एक वर्कबुक से दूसरे वर्कबुक में वर्कशीट कॉपी करें](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Aspose.Cells for .NET का उपयोग करके वर्कबुक के भीतर शीट्स कॉपी करें - चरण‑दर‑चरण गाइड](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Aspose.Cells का उपयोग करके वर्कबुक के भीतर डेटा कॉपी करें](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

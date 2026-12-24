@@ -60,10 +60,6 @@ title: C#에서 SEQUENCE 사용 방법 – Excel 워크북 만들기
 url: /ko/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SEQUENCE를 C#에서 사용하는 방법 – Excel 워크북 만들기
 
 C#에서 Excel 시트에 숫자 목록을 출력하기 위해 **SEQUENCE를 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 보고서 대시보드를 만들든, 데이터 그리드에 데이터를 공급하든, 혹은 빠르게 ID를 생성해야 하든, 이 트릭을 마스터하면 루프를 일일이 작성하는 수고를 덜 수 있습니다.
@@ -254,8 +250,3 @@ for (int i = 0; i < 5; i++)
 - [Aspose.Cells .NET으로 Excel 워크북 만들고 구성하는 방법: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells for .NET으로 Excel 파일 만들고 저장하는 방법: 완전 가이드](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북 만들고 스타일링하는 방법 (2023 가이드)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: ExcelをPNGにエクスポートする方法 – 完全ステップバイ
 url: /ja/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PNG にエクスポートする方法 – 完全ステップバイステップガイド
 
 Excel を PNG にエクスポートする方法が必要な場合、このガイドでは Aspose.Cells for .NET を使用した全プロセスを順を追って説明します。**Excel の範囲を画像として保存**したい場合や、レポートにワークシートの画像を埋め込みたい場合、またはダッシュボード用に **ピボットテーブルの画像をエクスポート**したい場合でも、以下の手順で即座に実行できるソリューションが得られます。
@@ -224,8 +220,3 @@ Pivot table image saved to: YOUR_DIRECTORY\PivotImage.png
 - [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを画像としてエクスポートする方法：ステップバイステップガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java を使用して Excel のセルを画像としてエクスポートする方法](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

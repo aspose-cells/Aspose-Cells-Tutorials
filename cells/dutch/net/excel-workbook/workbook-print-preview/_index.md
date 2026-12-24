@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboek Afdrukvoorbeeld
 
 ## Invoering
@@ -149,11 +143,3 @@ U kunt uitgebreide documentatie bekijken op [Aspose.Cells-documentatie](https://
 
 ### Wat moet ik doen als ik problemen ondervind bij het gebruik van Aspose.Cells?
 Als u problemen ondervindt of vragen heeft, kunt u ondersteuning krijgen via het Aspose-forum: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

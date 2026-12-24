@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'i PDF'ye Dönüştürme: PDFA-1a İçin Bir Uyumluluk Kılavuzu
 
 ## giriiş
@@ -146,11 +139,3 @@ A5: Evet, uygun bir lisans satın alımı veya deneme ile. Ticari kullanım içi
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuz, Aspose.Cells for Java'yı etkili bir şekilde kullanmanız ve belge işleme yeteneklerinizi geliştirmeniz için gereken araçları ve bilgileri sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

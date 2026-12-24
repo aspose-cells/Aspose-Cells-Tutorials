@@ -51,10 +51,6 @@ title: Comment lier des feuilles dans Excel avec SmartMarker – Guide étape pa
 url: /fr/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lier des feuilles dans Excel avec SmartMarker – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment lier des feuilles** dans Excel sans copier manuellement des lignes ou écrire d'innombrables boucles VBA ? Vous n'êtes pas seul. La plupart des développeurs se heurtent à un mur lorsqu'ils ont besoin d'un rapport maître‑détail propre qui reste synchronisé au fur et à mesure que les données changent. Bonne nouvelle ? SmartMarkerProcessor fait le travail lourd pour vous, transformant quelques lignes de C# en un classeur maître‑détail complet.
@@ -218,8 +214,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 En réunissant tous les éléments, voici un programme complet, prêt à copier‑coller, que vous pouvez exécuter immédiatement.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -227,8 +221,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Formules de liens externes maîtres dans Excel avec Aspose.Cells pour Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Feuilles Excel dynamiques maîtres en Java avec Aspose.Cells&#58; Guide complet](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Rapports Excel dynamiques maîtres avec Aspose.Cells Java&#58; Plages nommées & Formules complexes](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

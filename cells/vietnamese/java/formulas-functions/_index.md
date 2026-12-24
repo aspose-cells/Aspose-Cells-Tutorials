@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn công thức và hàm Excel cho Aspose.Cells Java
 
 Làm chủ khả năng tính toán của Excel với hướng dẫn công thức Aspose.Cells toàn diện của chúng tôi dành cho các nhà phát triển Java. Những hướng dẫn thực tế này chỉ cho bạn cách tạo và quản lý các biểu thức tính toán, triển khai các hàm Excel tích hợp, xử lý các tham chiếu công thức và kiểm soát hành vi tính toán lại. Mỗi hướng dẫn cung cấp các ví dụ mã Java chi tiết để làm việc với các loại công thức khác nhau, từ số học đơn giản đến các hàm tài chính, thống kê và logic phức tạp, giúp bạn xây dựng các tính năng xử lý dữ liệu mạnh mẽ trong các ứng dụng của mình.
@@ -23,11 +16,9 @@ Làm chủ khả năng tính toán của Excel với hướng dẫn công thức
 - Thực hành tốt nhất và kỹ thuật tối ưu hóa
 - Giải pháp cho những thách thức thường gặp trong công thức và hàm
 
-
 ## Hướng dẫn có sẵn
 
 ### [How to use expand function in Excel with Java and Aspose.Cells](./how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-
 
 ### [Làm chủ công thức mảng Excel với Aspose.Cells Java: Tối ưu hóa tính toán và định dạng](./aspose-cells-java-array-formulas-custom-calculations/)
 Học cách thiết lập công thức mảng, áp dụng kiểu số, tùy chỉnh phép tính và lưu sổ làm việc hiệu quả bằng Aspose.Cells cho Java.
@@ -112,12 +103,3 @@ Hướng dẫn chi tiết cách sử dụng hàm EXPAND trong công thức Aspos
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

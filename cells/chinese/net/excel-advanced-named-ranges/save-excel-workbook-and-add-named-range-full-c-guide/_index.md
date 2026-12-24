@@ -27,10 +27,6 @@ title: 保存 Excel 工作簿并添加命名范围 – 完整 C# 指南
 url: /zh/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存 Excel 工作簿并添加命名范围 – 完整 C# 指南
 
 是否曾经在工作表中随意添加了一些自定义名称后，需要 **保存 Excel 工作簿**？你并不孤单。在许多报表工具或数据驱动的应用中，我们会创建命名范围，然后在公式中引用它，最后将更改持久化到磁盘。
@@ -206,8 +202,3 @@ class Program
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

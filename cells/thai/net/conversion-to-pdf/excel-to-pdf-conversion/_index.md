@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลง Excel เป็น PDF ใน .NET
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Cells รองรับ .NET Framework 4.0 ขึ้นไป
 นอกจาก PDF คุณยังสามารถบันทึกในรูปแบบเช่น XLSX, CSV และอื่นๆ ได้อีกด้วย!
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 คุณสามารถอ้างอิงได้ที่ [เอกสารประกอบอยู่ที่นี่](https://reference.aspose.com/cells/net/) เพื่อข้อมูลเชิงลึกเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

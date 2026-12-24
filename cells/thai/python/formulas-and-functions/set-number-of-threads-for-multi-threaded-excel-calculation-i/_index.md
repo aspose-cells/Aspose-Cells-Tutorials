@@ -30,10 +30,6 @@ title: ตั้งค่าจำนวนเธรดสำหรับกา�
 url: /th/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าจำนวนเธรดสำหรับการคำนวณ Excel แบบหลายเธรดใน Python
 
 เคยสงสัยไหมว่า **ตั้งค่าจำนวนเธรด** อย่างไรเพื่อให้สูตร Excel ของคุณคำนวณได้เร็วขึ้น? คุณไม่ได้เป็นคนเดียว—วิศวกรข้อมูลหลายคนเจออุปสรรคเมื่อเวิร์กบุ๊กขนาดใหญ่ทำให้ CPU หยุดทำงาน ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของ Python คุณสามารถ **เปิดใช้งานการคำนวณแบบหลายเธรด** และ **เพิ่มความเร็วการคำนวณของ Excel** อย่างมาก
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 - [เพิ่มประสิทธิภาพการคำนวณ Excel ด้วย Aspose.Cells Java: การควบคุม Chain การคำนวณเพื่อการประมวลผลเวิร์กบุ๊กที่มีประสิทธิภาพ](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [วิธีโหลดเวิร์กบุ๊ก Excel และตั้งค่าขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [ตั้งค่าหมายเลขหน้าแรกของ Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

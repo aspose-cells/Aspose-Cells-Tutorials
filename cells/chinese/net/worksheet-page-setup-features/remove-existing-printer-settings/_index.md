@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从工作表中删除现有的打印机设置
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.Cells 是一个 .NET 库，使开发人员无需安装 Microsoft Excel �
 不会，删除打印机设置不会影响工作表中的实际数据。
 ### 在哪里可以找到有关 Aspose.Cells 的帮助？
 您可以在以下位置找到社区支持和资源 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

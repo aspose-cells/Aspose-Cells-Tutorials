@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les classeurs partagés en Java avec Aspose.Cells
 
 ## Introduction
@@ -148,11 +141,3 @@ A5 : Oui, il s’intègre bien avec des frameworks populaires comme Spring et H
 - **Essai gratuit**: [Essai gratuit d'Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

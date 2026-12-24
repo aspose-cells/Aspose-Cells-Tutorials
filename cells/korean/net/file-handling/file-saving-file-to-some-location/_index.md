@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 특정 위치에 파일 저장
 
 ## 소개
@@ -111,12 +105,3 @@ Aspose.Cells는 .NET 애플리케이션 내에서 Excel 파일을 만들고, 조
 물론입니다! 다음에서 도움을 받으실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells는 어디에서 구매할 수 있나요?
 Aspose.Cells 라이센스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

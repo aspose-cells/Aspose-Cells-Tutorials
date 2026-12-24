@@ -62,12 +62,6 @@ url: /vi/java/advanced-features/excel-master-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Tệp Excel Java và Định Dạng Nó với Aspose.Cells
 
 Việc tạo tệp Excel bằng lập trình có thể cảm thấy khó khăn, đặc biệt khi bạn cần **create excel file java** cho báo cáo, nhập dữ liệu, hoặc tự động hoá tài liệu. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách tạo một workbook, đặt giá trị cho ô, áp dụng kiểu chữ phong phú, và cuối cùng **save excel workbook java**—tất cả đều sử dụng Aspose.Cells cho Java. Khi hoàn thành, bạn sẽ có một mẫu có thể tái sử dụng và mở rộng cho bất kỳ kịch bản báo cáo kinh doanh quan trọng nào.
@@ -241,17 +235,8 @@ A: Giới hạn thực tế phụ thuộc vào bộ nhớ hệ thống; các ứ
 **Kiểm tra với:** Aspose.Cells 25.3 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng Dẫn Liên Quan
 
 - [Thao Tác Excel Nâng Cao với Aspose.Cells cho Java: Hướng Dẫn Vận Hành Workbook và Định Dạng Ô](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Làm Chủ Aspose.Cells cho Java: Hướng Dẫn Quản Lý Kiểu Excel Nâng Cao & Font](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [Lưu Tệp Excel Java với Aspose.Cells – Làm Chủ Tự Động Hóa Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

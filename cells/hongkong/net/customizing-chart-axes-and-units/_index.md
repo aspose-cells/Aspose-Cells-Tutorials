@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂圖表軸和單位
 
 ## 介紹
@@ -33,11 +27,3 @@
 了解如何使用 Aspose.Cells for .NET 像專業人士一樣處理 Excel 中的圖表軸的自動單位！包含逐步教程。
 ### [計算圖表後讀取軸標籤](./read-axis-labels-after-calculating-chart/)
 使用 Aspose.Cells for .NET 釋放您的潛力。在我們詳細的逐步指南中了解如何輕鬆讀取圖表軸標籤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

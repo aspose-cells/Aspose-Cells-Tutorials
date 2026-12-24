@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять и стилизовать фигуры в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -176,11 +169,3 @@ excelBook.save(outDir + "/StyledRectangle_out.xls");
 - **Скачать:** Доступ к релизам Aspose.Cells из [здесь](https://releases.aspose.com/cells/java/).
 - **Покупка:** Для получения полного набора функций рассмотрите возможность приобретения лицензии. [здесь](https://purchase.aspose.com/buy).
 - **Поддерживать:** Обратитесь за помощью по [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

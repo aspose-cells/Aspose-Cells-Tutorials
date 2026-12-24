@@ -31,10 +31,6 @@ title: Skapa ny arbetsbok i C# – Fullständig guide för att exportera Excel t
 url: /sv/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i C# – Fullständig guide för att exportera Excel till CSV
 
 Har du någonsin behövt **create new workbook** i C# men var osäker på hur du får ett litet tal i en cell och sedan exporterar det som en ren CSV? Du är inte ensam—många utvecklare stöter på den muren när de första gången hanterar Excel‑automation och datautbytesformat.
@@ -189,8 +185,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET \| Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Skapa och spara Excel‑arbetsbok Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

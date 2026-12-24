@@ -49,10 +49,6 @@ title: Excel munkafüzet létrehozása Python – Feltételes formázás útmuta
 url: /hu/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook Python – Feltételes formázás útmutató
 
 Gondolkodtál már azon, hogyan **create Excel workbook Python**-t hozhatsz létre a semmiből, és teheted azt kifinomulttá anélkül, hogy megnyitnád a felhasználói felületet? Nem vagy egyedül. Sok fejlesztő akad el, amikor **set cell background color**-t kell beállítania, vagy programozottan dátum‑alapú stílusokat kell alkalmaznia.  
@@ -266,8 +262,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

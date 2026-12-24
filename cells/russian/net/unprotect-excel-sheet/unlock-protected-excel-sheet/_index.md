@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разблокировать защищенную таблицу Excel
 
 ## Введение
@@ -134,11 +128,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Где я могу найти больше руководств по Aspose.Cells?
 Вы можете проверить [Документация Aspose](https://reference.aspose.com/cells/net/) для получения подробных руководств и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporting Hidden Worksheets to HTML with Aspose.Cells for .NET
 
 ## Introduction
@@ -169,11 +162,3 @@ A5: Ensure your licensing setup is correct and that you've applied a valid licen
 - **Free Trial:** [Try Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Apply Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

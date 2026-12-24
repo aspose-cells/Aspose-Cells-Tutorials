@@ -25,10 +25,6 @@ title: Créer un classeur Excel en C# – Guide étape par étape pour écrire d
 url: /fr/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Écrire des dates et enregistrer en XLSX
 
 Vous avez déjà eu besoin de **créer un classeur Excel C#** à partir de zéro et vous ne saviez pas comment insérer une valeur de date correcte dans une cellule ? Vous n'êtes pas seul. Dans de nombreuses applications métier, la première chose que vous faites est de générer une feuille de calcul, et dès que vous essayez d’insérer une date d’ère japonaise, l’API vous lance une exception inattendue.  
@@ -236,8 +232,3 @@ Nous avons parcouru un scénario complet de **créer un classeur Excel C#** : 
 Prêt pour l’étape suivante ? Essayez d’exporter tout un tableau de données, d’ajouter des formules ou de générer des graphiques—tout cela avec la même API Aspose.Cells. Si vous rencontrez des particularités, la communauté autour d’Aspose est active, et la documentation officielle propose des approfondissements sur le style, les tableaux croisés dynamiques, et bien plus.
 
 Bon codage, et que vos classeurs s’ouvrent toujours sans le moindre avertissement « We found a problem » ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier une feuille de calcul d'un classeur à un autre à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -120,12 +114,3 @@ Vous pouvez utiliser le `Cells` propriété permettant d'accéder et de manipule
 Vous pouvez utiliser du code personnalisé pour copier les valeurs cellule par cellule si vous préférez exclure la mise en forme.
 ### Puis-je tester cette fonctionnalité sans licence ?  
 Oui, Aspose propose un [essai gratuit](https://releases.aspose.com/) pour explorer ses fonctionnalités sans limites.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

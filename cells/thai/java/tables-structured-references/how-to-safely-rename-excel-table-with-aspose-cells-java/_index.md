@@ -50,10 +50,6 @@ title: วิธีเปลี่ยนชื่อตาราง Excel อย
 url: /th/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนชื่อตาราง Excel อย่างปลอดภัยด้วย Aspose.Cells Java
 
 หากคุณต้องการ **เปลี่ยนชื่อ excel table** โดยไม่ทำให้เกิดความขัดแย้งของชื่อระดับ workbook คำแนะนำนี้จะแสดงวิธีทำใน Java อย่างละเอียด Aspose.Cells สามารถตรวจจับการชนกันของชื่อและโยนข้อยกเว้นออกมา ดังนั้นคุณต้องจัดการสถานการณ์นี้เพื่อให้ workbook คงความเสถียร
@@ -234,8 +230,3 @@ Rename prevented: Name 'SalesData' already exists in the workbook.
 - [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

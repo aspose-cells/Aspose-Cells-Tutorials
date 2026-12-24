@@ -38,10 +38,6 @@ title: Como criar uma pasta de trabalho do Excel em C# com a função EXPAND
 url: /pt/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel em C# com a função EXPAND
 
 Se você precisa **criar uma pasta de trabalho Excel** programaticamente, este guia mostra uma solução completa, pronta‑para‑executar. Você verá como **preencher uma coluna com números**, aplicar a função **EXPAND** para espalhar dados horizontalmente, **forçar o cálculo da fórmula** e, finalmente, **salvar a pasta de trabalho como XLSX**.  
@@ -204,17 +200,10 @@ Agora você sabe como **criar uma pasta de trabalho Excel** em C#, **preencher c
 
 Sinta‑se à vontade para experimentar diferentes intervalos, nomes de planilhas e formatos de saída. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

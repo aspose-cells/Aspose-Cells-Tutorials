@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt kopieren
 
 ## Einführung
@@ -47,11 +41,3 @@ Aspose.Cells für .NET bietet leistungsstarke Funktionen zur Bearbeitung von Exc
 | [Wie man ein Arbeitsblatt in C# mit Aspose.Cells kopiert – Komplettanleitung](./how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/) | Erfahren Sie in dieser umfassenden Schritt-für-Schritt-Anleitung, wie Sie ein Arbeitsblatt in C# mit Aspose.Cells vollständig kopieren. |  
 | [Arbeitsmappe in C# kopieren – Tabelle in ein anderes Arbeitsblatt exportieren](./copy-workbook-in-c-export-table-to-another-worksheet/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Arbeitsmappe kopieren und eine Tabelle in ein anderes Arbeitsblatt exportieren. |  
 | [Duplizierte Detailblätter in Excel mit C# erstellen](./create-duplicated-detail-sheets-in-excel-using-c/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET in C# Detailblätter duplizieren und automatisieren. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

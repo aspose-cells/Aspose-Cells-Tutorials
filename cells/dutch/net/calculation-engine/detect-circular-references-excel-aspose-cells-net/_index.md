@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Circulaire verwijzingen detecteren in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -196,11 +189,3 @@ De `CircularMonitor` klasse kan circulaire verwijzingen over verschillende werkb
 
 **V4: Wat zijn iteratieve berekeningen in Aspose.Cells?**
 Met iteratieve berekeningen kunnen formules die afhankelijk zijn van andere berekende cellen, herhaaldelijk worden geëvalueerd totdat een resultaat stabiel is of totdat een maximaal aantal iteraties is bereikt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extração automatizada de dados
-
-
 
 # Automatize a extração de dados com Aspose.Cells para Java
 
@@ -113,11 +105,3 @@ Automatizar a extração de dados com o Aspose.Cells para Java simplifica o proc
    Explore a documentação da API em [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) para obter informações e exemplos mais detalhados.
 
 Comece a automatizar suas tarefas de extração de dados hoje mesmo com o Aspose.Cells para Java e simplifique seus processos de recuperação de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

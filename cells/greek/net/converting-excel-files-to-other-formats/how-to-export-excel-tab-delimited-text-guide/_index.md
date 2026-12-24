@@ -24,10 +24,6 @@ title: πώς να εξάγετε το Excel – Οδηγός για κείμε�
 url: /el/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να εξάγετε excel – Πλήρης Εκμάθηση C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε δεδομένα excel** σε ένα αρχείο απλού κειμένου χωρίς να χάσετε τη μορφοποίηση; Ίσως χρειάζεστε ένα γρήγορο TSV (τιμές διαχωρισμένες με καρτέλα) για μια γραμμή δεδομένων, ή τροφοδοτείτε ένα παλιό σύστημα που διαβάζει μόνο `.txt`. Σε κάθε περίπτωση, δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν αυτό το εμπόδιο όταν μεταφέρουν δεδομένα έξω από τα φύλλα εργασίας.
@@ -223,8 +219,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="παράδειγμα εξαγωγής excel" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

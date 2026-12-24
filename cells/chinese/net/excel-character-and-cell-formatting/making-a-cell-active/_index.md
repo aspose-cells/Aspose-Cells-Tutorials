@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式激活单元格
 
 ## 介绍
@@ -115,12 +109,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于以编程方式操作 
 不是，Aspose.Cells 独立于 Microsoft Excel 运行，允许您在任何服务器或环境中创建和操作 Excel 文件。
 ### 我如何获得 Aspose.Cells 的支持？
 您可以通过以下方式获取 Aspose.Cells 的支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9)，您可以在这里提问并与其他用户分享经验。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

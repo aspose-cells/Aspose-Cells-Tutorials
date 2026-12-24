@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση φύλλων Excel με συγχωνευμένα κελιά χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -210,12 +203,3 @@ workbook.save(dataDir);
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.Cells με δωρεάν δοκιμαστική περίοδο διαθέσιμη στη διεύθυνση [αυτός ο σύνδεσμος](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**Υποβάλετε αίτηση για προσωρινή άδεια χρήσης για να εξερευνήσετε προηγμένες λειτουργίες [εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Για οποιεσδήποτε ερωτήσεις, επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

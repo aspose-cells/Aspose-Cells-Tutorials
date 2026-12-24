@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 글꼴 스타일을 설정하는 방법
 
 ## 소개
@@ -173,11 +166,3 @@ Excel 파일을 더욱 풍성하게 만들 준비가 되셨나요? 지금 바로
 - **무료 체험**: 제한 없이 기능을 테스트해 보세요. [여기서 시작하세요](https://releases.aspose.com/cells/net/)
 - **임시 면허**: 임시 라이선스로 평가 기간을 연장하세요. [지금 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 질문과 토론을 위해 커뮤니티에 가입하세요. [포럼 방문](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

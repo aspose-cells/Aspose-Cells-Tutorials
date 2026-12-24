@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv sökning och ersättning i Excel med Aspose.Cells för .NET: En utvecklarguide
 
 ## Introduktion
@@ -193,12 +186,3 @@ A5: Utnyttja Aspose.Cells funktioner för att skapa, manipulera och spara Excel-
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse och få ut det mesta av Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

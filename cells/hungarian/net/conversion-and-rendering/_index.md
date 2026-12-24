@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverzió és renderelés
 
 ## Bevezetés
@@ -54,13 +50,6 @@ Tanuld meg, hogyan konvertálhatsz DOCX fájlokat SVG formátumba az Aspose.Word
 Ismerd meg, hogyan ágyazhatod be a betűtípusokat HTML-fájlokba az Aspose.Cells segítségével .NET környezetben, lépésről lépésre útmutató.
 ### [Excel SVG‑vé konvertálása Aspose.Cells‑szel – lépésről‑lépésre útmutató](./how-to-convert-excel-to-svg-with-aspose-cells-step-by-step-g/)
 
-
-
-
-
-
-
-
 ### [Excel munkalap PNG-be – Pivot tábla exportálása PNG-ként C#-ban](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Tanuld meg, hogyan exportálhatsz Pivot táblákat PNG képként C#-ban az Aspose.Cells for .NET használatával.
 
@@ -89,10 +78,3 @@ Tanuld meg, hogyan ágyazhatod be a betűtípusokat HTML-be a DOCX konvertálás
 Tanuld meg, hogyan ágyazhatod be a DOCX dokumentumban használt betűtípusokat HTML-be az Aspose.Words segítségével .NET-ben.
 
 ### [JSON konvertálása Excelbe C#-ban egyetlen vesszővel elválasztott cellával](./how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

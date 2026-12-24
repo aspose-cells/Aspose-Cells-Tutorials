@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy danh sách các phông chữ được sử dụng trong bảng tính
 
 ## Giới thiệu
@@ -75,12 +69,3 @@ Vâng, bạn có thể lấy bản dùng thử miễn phí từ [liên kết t�
 Nếu bạn cần giúp đỡ, [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) là một nguồn tài nguyên tuyệt vời.
 ### Aspose.Cells có tương thích với .NET Core không?
 Có, Aspose.Cells cũng tương thích với các dự án .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

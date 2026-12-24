@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握工作簿实例化和超链接管理
 
 在当今数据驱动的世界中，以编程方式高效地管理和操作 Excel 文件对企业和开发人员来说都具有颠覆性的意义。借助 Aspose.Cells for .NET 的强大功能，您可以轻松简化这些任务。本指南将指导您如何使用 Aspose.Cells 创建工作簿、获取工作表引用、添加超链接以及保存工作。完成本教程后，您将掌握增强 Excel 文件处理能力的基本功能。
@@ -167,11 +160,3 @@ Aspose.Cells for .NET 功能多样，可用于各种场景：
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 
 立即踏上 Aspose.Cells for .NET 之旅，释放 Excel 文件自动化的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

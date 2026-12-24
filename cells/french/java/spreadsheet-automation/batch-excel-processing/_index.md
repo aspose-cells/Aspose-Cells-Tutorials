@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement par lots Excel
-
 
 La gestion manuelle de plusieurs fichiers Excel par lots peut être chronophage et source d'erreurs. Dans ce tutoriel, nous découvrirons comment simplifier le traitement par lots de fichiers Excel grâce à Aspose.Cells pour Java, une puissante API Java dédiée à la gestion des fichiers Excel.
 
@@ -111,11 +104,3 @@ L'automatisation du traitement par lots d'Excel avec Aspose.Cells pour Java simp
    Explorez la documentation de l'API sur [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) pour des informations détaillées et des exemples.
 
 Optimisez vos tâches de traitement par lots Excel et augmentez votre productivité à l'aide d'Aspose.Cells pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

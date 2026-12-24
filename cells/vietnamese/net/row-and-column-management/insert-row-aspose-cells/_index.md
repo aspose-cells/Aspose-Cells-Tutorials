@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn một hàng vào Aspose.Cells .NET
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm XLS, XLSX,
 Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để sử dụng sản xuất, cần có giấy phép. Bạn có thể lấy một [đây](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ và đặt câu hỏi trong [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

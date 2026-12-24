@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление и расчет элементов в сводной таблице в .NET
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Cells для .NET — это надежная библиотека, ко�
 Aspose.Cells поддерживает различные форматы, включая XLSX, XLS, CSV, PDF и другие.
 ### Как получить поддержку по Aspose.Cells?
 Вы можете обратиться за помощью на форумы сообщества, доступные для Aspose.Cells. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Ekspor Tabel ke CSV dalam C# – Panduan Lengkap
 url: /id/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Tabel ke CSV – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **export table to CSV** dari lembar kerja Excel tetapi tidak yakin flag mana yang harus diubah? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata Anda akan menemukan diri Anda menarik data dari tabel terstruktur dan memberikannya ke sistem lain yang hanya memahami file CSV teks biasa.
@@ -208,8 +204,3 @@ Cuplikan itu menunjukkan perjalanan lengkap: Excel → CSV → Excel, yang dapat
 | **Jalur file tidak dapat ditulis** | `UnauthorizedAccessException` dilempar. | Verifikasi folder target ada dan proses memiliki izin menulis. |
 
 > **Remember:** Operasi **export table to csv** bersifat I/O‑bound, bukan CPU‑bound.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

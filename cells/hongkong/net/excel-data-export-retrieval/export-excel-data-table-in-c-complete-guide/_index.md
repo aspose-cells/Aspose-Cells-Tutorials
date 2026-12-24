@@ -21,10 +21,6 @@ title: 在 C# 中匯出 Excel 資料表 – 完整指南
 url: /zh-hant/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 資料表 – 完整 C# 教學
 
 需要 **將 Excel 資料表** 從活頁簿匯出成 .NET `DataTable` 嗎？您來對地方了——本指南會一步步說明如何完成，保留欄位標題、限制小數位數，並僅取得前 100 筆資料。  
@@ -204,8 +200,3 @@ class ExportExcelDemo
 |----------|--------|
 | **如果工作表有合併儲存格怎麼辦？** | `ExportDataTable` 會以左上角儲存格的值展平合併儲存格。若需要自訂處理，請先取消合併或直接讀取原始 `Cell` 物件。 |
 | **可以匯出到 `DataSet` 嗎？** | 可以——使用 `ExportDataTable` 後再將結果加入 `DataSet` 即可。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

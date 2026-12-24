@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du nom de la police dans Excel à l'aide d'Aspose.Cells
 
 Définir le nom de la police dans un fichier Excel est essentiel pour conserver un format de document professionnel et cohérent. Avec Aspose.Cells pour .NET, vous pouvez facilement créer un classeur Excel, ajouter une feuille de calcul et modifier les styles de cellule. Ce tutoriel vous guide pas à pas pour définir un nom de police personnalisé pour une cellule spécifique en C#. Suivez ce guide étape par étape et améliorez facilement la mise en forme de vos documents Excel.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 
 Pour utiliser Aspose.Cells pour .NET, suivez ces étapes :  
@@ -49,11 +38,3 @@ Pour utiliser Aspose.Cells pour .NET, suivez ces étapes :
 Pour acheter une licence, rendez-vous sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).  
 Pour une documentation complète, visitez [Documentation d'Aspose.Cells pour .NET](https://docs.aspose.com/cells/net/).  
 Pour explorer la référence complète de l'API, consultez [Référence de l'API Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

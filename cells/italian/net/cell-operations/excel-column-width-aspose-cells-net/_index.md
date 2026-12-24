@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titolo: Padroneggiare la larghezza delle colonne in Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -184,11 +177,3 @@ Pronti a implementare questi cambiamenti? Provate a configurare il vostro ambien
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare al meglio Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

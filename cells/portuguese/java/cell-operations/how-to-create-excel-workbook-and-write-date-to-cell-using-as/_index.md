@@ -37,10 +37,6 @@ title: Como criar uma pasta de trabalho Excel e escrever data em uma célula usa
 url: /pt/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel e gravar data em uma célula usando Aspose.Cells em Java
 
 Se você precisa **criar uma pasta de trabalho Excel** programaticamente, este tutorial mostra exatamente como fazer. Você verá um exemplo completo em Java que analisa uma data de era japonesa e grava o valor resultante `DateTime` em uma célula da planilha. Ao final do guia, você será capaz de reproduzir a solução em qualquer projeto Java que use Aspose.Cells.
@@ -215,8 +211,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

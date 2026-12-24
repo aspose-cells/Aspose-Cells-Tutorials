@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carregamento eficiente de arquivos do Excel sem gráficos com Aspose.Cells .NET
 
 ## Introdução
@@ -179,11 +172,3 @@ Pronto para começar a otimizar seu processamento no Excel? Experimente implemen
 - **Documentação**: Explore guias detalhados em [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/).
 - **Baixar Aspose.Cells**: Obtenha a versão mais recente em [Página de Lançamentos](https://releases.aspose.com/cells/net/).
 - **Licença de compra**: Compre uma licença para acesso total em [Página de compras da Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

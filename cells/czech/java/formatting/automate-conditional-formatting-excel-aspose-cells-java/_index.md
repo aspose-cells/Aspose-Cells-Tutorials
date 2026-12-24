@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte podmíněné formátování v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -182,11 +175,3 @@ Další kroky zahrnují experimentování s různými typy podmínek a prozkoum�
 - Bezplatná zkušební verze: [Vyzkoušejte Aspose zdarma](https://releases.aspose.com/cells/java/)
 - Dočasná licence: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

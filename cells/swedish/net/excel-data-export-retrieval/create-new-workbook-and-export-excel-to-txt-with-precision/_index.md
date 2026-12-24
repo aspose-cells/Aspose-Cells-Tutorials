@@ -23,10 +23,6 @@ title: Skapa ny arbetsbok och exportera Excel till TXT med precision
 url: /sv/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok – Exportera Excel till TXT med exakt numerisk formatering
 
 Har du någonsin funderat på hur man **skapar ny arbetsbok**‑objekt i C# och omedelbart sparar dem till en ren textfil? Du är inte ensam. I många datapipeline‑scenarier behöver vi **exportera Excel till TXT** samtidigt som siffrorna förblir läsbara, vilket innebär att begränsa antalet siffror efter decimaltecknet.  
@@ -217,8 +213,3 @@ Känn dig fri att experimentera—ändra värdet på `SignificantDigits`, lägg 
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

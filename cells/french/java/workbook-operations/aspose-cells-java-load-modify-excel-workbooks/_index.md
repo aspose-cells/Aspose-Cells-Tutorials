@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les classeurs Excel avec Aspose.Cells pour Java : chargez, accédez et enregistrez efficacement !
 
 ## Introduction
@@ -203,11 +196,3 @@ Pour une exploration plus approfondie, explorez les fonctionnalités avancées d
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet vous permet d'exploiter tout le potentiel d'Aspose.Cells pour Java et d'optimiser la gestion de vos fichiers Excel dans vos applications Java. Commencez dès aujourd'hui et atteignez des niveaux de productivité inédits !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

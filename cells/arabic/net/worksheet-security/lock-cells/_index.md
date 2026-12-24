@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قفل الخلايا في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. بيئة التطوير: يفترض هذا البرنامج التعليمي أنك تستخدم بيئة تطوير .NET (مثل Visual Studio). تأكد من إعدادها وتجهيزها لتشغيل أكواد C#.
 
 3. إعداد الترخيص (اختياري): على الرغم من إمكانية استخدام Aspose.Cells بفترة تجريبية مجانية، ستحتاج إلى ترخيص للاستفادة من جميع وظائفه. يمكنك الحصول على [رخصة مؤقتة هنا](https://purchase.aspose.com/temporary-license/) إذا كنت تريد اختبار مجموعة الميزات الكاملة.
-
 
 ## استيراد الحزم
 
@@ -116,11 +109,9 @@ workbook.Save(dataDir + "output.xlsx");
 - يحفظ المصنف، مع الخلايا المقفلة، في ملف جديد يسمى `output.xlsx` في الدليل المحدد.
 - إذا كنت تريد استبدال الملف الأصلي، فيمكنك استخدام اسم الملف الأصلي بدلاً من ذلك.
 
-
 ## خاتمة
 
 وهذا كل شيء! لقد نجحت في قفل خلايا محددة في ورقة عمل باستخدام Aspose.Cells لـ .NET. باتباع هذه الخطوات، يمكنك حماية البيانات المهمة في ملفات Excel، مع ضمان إمكانية تعديل الخلايا التي تختارها فقط. يُسهّل Aspose.Cells إضافة هذه الوظيفة بأقل قدر من التعليمات البرمجية، مما يجعل مستنداتك أكثر أمانًا واحترافية.
-
 
 ## الأسئلة الشائعة
 
@@ -138,12 +129,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### هل من الممكن حماية ورقة العمل بكلمة مرور؟
 نعم، يسمح لك Aspose.Cells بإضافة كلمة مرور عند حماية ورقة العمل، مما يضيف طبقة إضافية من الأمان.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

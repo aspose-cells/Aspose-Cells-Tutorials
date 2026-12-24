@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 優先パーサーでCSVファイルを開く
 
 ## 導入
@@ -134,11 +128,3 @@ Aspose.Cells for .NET で好みのパーサーを使ってCSVファイルを開�
 カスタム パーサーを使用して特定の日付形式を定義し、日付値が正しく解析されるようにすることができます。
 ### ワークブックを他の形式で保存できますか?
 はい、Aspose.Cells を使用すると、XLSX、CSV、PDF などのさまざまな形式でワークブックを保存できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول محوري في Excel باستخدام Aspose.Cells
 
 إنشاء جداول محورية في Excel برمجيًا لم يكن أسهل من أي وقت مضى! مع Aspose.Cells لـ .NET، يمكنك إنشاء مصنف Excel، وإضافة بيانات مُهيكلة، وإنشاء جدول محوري لتحليل البيانات ديناميكيًا. يرشدك هذا البرنامج التعليمي خلال خطوات تهيئة مصنف، وملء البيانات، وإدراج جدول محوري، وتكوين هيكله - كل ذلك باستخدام لغة C#. سواء كنت تُؤتمت التقارير أو تُحلل بيانات المبيعات، سيساعدك هذا المثال على تبسيط العملية بكفاءة.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 لاستخدام Aspose.Cells لـ .NET في مشروعك، اتبع الخطوات التالية:  
 
@@ -52,11 +41,3 @@
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

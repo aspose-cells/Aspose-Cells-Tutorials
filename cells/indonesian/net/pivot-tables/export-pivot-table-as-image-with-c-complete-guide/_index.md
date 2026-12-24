@@ -60,10 +60,6 @@ title: Mengekspor Pivot Table sebagai Gambar dengan C# – Panduan Lengkap
 url: /id/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Pivot Table sebagai Gambar dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **export pivot table as image** langsung dari workbook Excel tanpa mengambil screenshot? Anda tidak sendirian. Dalam banyak skenario pelaporan—pikirkan dasbor otomatis atau lampiran email—memiliki gambar yang tajam dari pivot table jauh lebih nyaman daripada file `.xlsx` mentah.  
@@ -262,8 +258,3 @@ Ada pertanyaan lebih lanjut atau skenario rumit? Tinggalkan komentar di bawah, d
 - [Buat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Cara Mengubah Sumber Data Pivot Table Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Menguasai Pemformatan Pivot Table di .NET Menggunakan Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

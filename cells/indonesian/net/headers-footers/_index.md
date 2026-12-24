@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Header & Footer Excel di Aspose.Cells untuk .NET
 
 Dokumen Excel profesional memerlukan perhatian cermat pada tata letak halaman dan pengaturan cetak. Aspose.Cells untuk .NET menyediakan kemampuan canggih untuk mengonfigurasi header, footer, margin, dan opsi pengaturan halaman lainnya secara terprogram yang menyempurnakan presentasi dokumen. Tutorial ini memandu Anda dalam menerapkan solusi tata letak halaman komprehensif yang memastikan lembar kerja Anda terlihat bagus baik saat dilihat di layar maupun dicetak.
@@ -19,7 +12,6 @@ Dokumen Excel profesional memerlukan perhatian cermat pada tata letak halaman da
 Anda akan mempelajari teknik untuk membuat header dan footer khusus dengan teks, gambar, dan bidang dinamis, menyesuaikan margin halaman untuk tampilan konten yang optimal, mengatur area cetak untuk fokus pada data yang relevan, mengonfigurasi ukuran kertas untuk berbagai persyaratan keluaran, dan mengendalikan pemisah halaman untuk pemisahan konten yang logis. Fitur pengaturan halaman ini penting untuk menghasilkan laporan profesional, dokumen resmi, dan lembar kerja yang dapat dicetak yang mempertahankan tampilan yang konsisten di berbagai lingkungan tampilan.
 
 Apakah Anda perlu membuat laporan perusahaan dengan header bermerek, menyiapkan laporan keuangan dengan tata letak halaman yang konsisten, atau menghasilkan ekspor data dengan pengaturan cetak yang tepat, tutorial ini menyediakan panduan praktis yang diperlukan untuk menguasai kemampuan pengaturan halaman Excel secara terprogram dengan Aspose.Cells untuk .NET.
-
 
 ## Tutorial Header dan Footer
 
@@ -109,13 +101,3 @@ Pelajari cara menentukan nama pekerjaan saat mencetak file Excel dengan Aspose.C
 
 ### [Cara Mengatur Ukuran Kertas di .NET Excel Menggunakan Aspose.Cells untuk Pencetakan yang Akurat](./tutorial-set-paper-size-net-excel-aspose-cells)
 Pelajari cara menyesuaikan pengaturan ukuran kertas dalam dokumen .NET Excel dengan Aspose.Cells, memastikan format cetak yang tepat seperti A4 atau Letter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

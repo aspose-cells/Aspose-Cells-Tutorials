@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Excel Dosyalarını .NET'e Nasıl Dışa Aktarırsınız: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -162,11 +155,3 @@ Uygulamanızın yeteneklerini geliştirmek için Aspose.Cells'in veri içe aktar
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

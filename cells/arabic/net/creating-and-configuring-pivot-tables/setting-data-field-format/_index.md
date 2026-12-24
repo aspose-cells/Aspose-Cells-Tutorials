@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط تنسيق حقل البيانات برمجيًا في .NET
 
 ## مقدمة
@@ -119,11 +113,3 @@ workbook.Save(dataDir + "output.xls");
 لديك خياران! يمكنك شراء ترخيص من [صفحة الشراء](https://purchase.aspose.com/buy). وبدلا من ذلك، أ [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) متاح أيضًا.
 ### أين يمكنني العثور على الدعم إذا واجهت مشاكل؟
 يمكنك العثور على الدعم على [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Baskı Kalitesini Ayarla
 
 ## giriiş
@@ -117,11 +111,3 @@ Evet, daha yüksek baskı kalitesi genellikle daha büyük dosya boyutlarıyla s
 
 ### Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?  
 Belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Ładowanie i identyfikacja typów arkuszy kalkulacyjnych programu Excel
 
 ## Wstęp
@@ -192,11 +185,3 @@ A: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i ce
 - **Bezpłatna wersja próbna**: [Aspose Cells Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

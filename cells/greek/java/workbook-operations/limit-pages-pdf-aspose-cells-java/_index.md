@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να περιορίσετε σελίδες PDF σε Java χρησιμοποιώντας το Aspose.Cells: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -140,11 +133,3 @@ wb.save(dataDir + "LNOfPagesGenerated_out.pdf", options);
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose για Κύτταρα](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

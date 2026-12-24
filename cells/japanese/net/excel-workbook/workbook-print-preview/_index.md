@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックの印刷プレビュー
 
 ## 導入
@@ -149,11 +143,3 @@ Aspose.Cells は、Excel ファイル形式を処理するための強力なラ�
 
 ### Aspose.Cells の使用中に問題が発生した場合はどうすればよいですか?
 問題が発生した場合や質問がある場合は、Aspose フォーラムからサポートを受けることができます。 [Aspose サポート](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

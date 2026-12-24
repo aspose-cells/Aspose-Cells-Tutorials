@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como salvar uma pasta de trabalho .NET como formato Open XML estrito usando Aspose.Cells
 
 ## Introdução
@@ -174,11 +167,3 @@ Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte 
 - **Teste grátis**: [Experimente a versão gratuita](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Adquirir Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

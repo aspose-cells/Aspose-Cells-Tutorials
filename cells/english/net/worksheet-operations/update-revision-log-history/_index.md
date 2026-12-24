@@ -7,12 +7,6 @@ weight: 26
 url: /net/worksheet-operations/update-revision-log-history/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Revision Log History in Shared Workbook
 
 ## Introduction
@@ -95,12 +89,3 @@ Yes! You can get a free trial version to test its features. Check it out [here](
 If you need help, visit the [Aspose.Cells forum](https://forum.aspose.com/c/cells/9).
 ### How do I buy Aspose.Cells?
 You can purchase it securely [here](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

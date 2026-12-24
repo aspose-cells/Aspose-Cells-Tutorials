@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập giá trị của thuộc tính tài liệu trong .NET
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Có, bạn có thể truy cập cả thuộc tính tùy chỉnh và thuộc tín
 Thuộc tính tài liệu có thể có nhiều loại khác nhau, bao gồm chuỗi, số, ngày tháng và boolean.
 ### Có bản dùng thử miễn phí Aspose.Cells không?
 Chắc chắn rồi! Bạn có thể tìm thấy tùy chọn dùng thử miễn phí tại [liên kết này](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

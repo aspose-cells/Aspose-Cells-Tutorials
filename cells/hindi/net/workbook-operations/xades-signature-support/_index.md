@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके कार्यपुस्तिका में XAdESSignature समर्थन
 
 ## परिचय
@@ -106,11 +100,3 @@ XAdES (XML एडवांस्ड इलेक्ट्रॉनिक सि�
 बिलकुल! आप निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं और अधिक उदाहरण और ट्यूटोरियल कहां पा सकता हूं?
 आप अधिक उदाहरण और विस्तृत दस्तावेज़ देख सकते हैं [Aspose.Cells वेबसाइट](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

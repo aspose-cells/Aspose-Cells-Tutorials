@@ -44,10 +44,6 @@ title: Excel‑Arbeitsmappe in Java erstellen – Vollständige Schritt‑für�
 url: /de/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in Java erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie schon einmal **eine Excel‑Arbeitsmappe** von Grund auf in Java erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn die erste Anforderung „Zellwert ausgeben“ nach Anwendung einer komplexen Formel lautet. In diesem Tutorial gehen wir ein reales Beispiel durch, das Ihnen genau zeigt, wie Sie **Excel‑Formel setzen**, ein **Array in einen Excel‑Bereich umwandeln** und schließlich **Zellwert ausgeben** mithilfe der leistungsstarken `WRAPROWS`‑Funktion.
@@ -225,17 +221,10 @@ Probieren Sie es aus, ändern Sie das Array und beobachten Sie, wie die Zellen s
 
 Viel Spaß beim Coden, und hinterlassen Sie gern einen Kommentar, falls etwas unklar ist – Sie haben gerade ein zentrales Element der Excel‑Automatisierung in Java gemeistert!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

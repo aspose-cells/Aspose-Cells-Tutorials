@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में पिवट टेबल कैसे बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -173,12 +166,3 @@ PivotTables बनाने के लिए Aspose.Cells का उपयोग
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/cells/9) 
 
 अपनी समझ को गहरा करने और Aspose.Cells का उपयोग करके अपने अनुप्रयोगों को बेहतर बनाने के लिए इन संसाधनों का लाभ उठाएँ। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

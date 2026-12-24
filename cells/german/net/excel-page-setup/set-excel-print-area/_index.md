@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Druckbereich festlegen
 
 ## Einführung
@@ -123,11 +117,3 @@ Eine umfassende Dokumentation finden Sie auf der [Aspose.Cells-Dokumentationssei
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Bei Fragen oder Problemen erreichen Sie uns unter [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

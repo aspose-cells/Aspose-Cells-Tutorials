@@ -36,10 +36,6 @@ title: How to import DataTable into an Excel worksheet using C#
 url: /net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to import DataTable into an Excel worksheet using C#
 
 If you need to **how to import datatable** into an Excel worksheet, this guide shows the exact steps in C#. Whether you are building a reporting engine or exporting grid data, you’ll see how to keep column headers and cell styles intact with Aspose.Cells. The solution works with .NET 6+ and requires only a few lines of code.
@@ -234,17 +230,10 @@ You now have a complete, production‑ready answer to **how to import datatable*
 
 Ready to automate your reporting workflow? Try swapping the sample `DataTable` with a real database query, experiment with custom cell styles, and integrate the method into your existing service layer. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

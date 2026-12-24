@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unikaj pustych stron w wyjściowym pliku PDF w Aspose.Cells
 
 ## Wstęp
@@ -90,11 +84,3 @@ Tak, Aspose.Cells jest zaprojektowany do wydajnej obsługi dużych skoroszytów 
 Można go pobrać ze strony [strona internetowa](https://releases.aspose.com/cells/net/).
 ### Jak używać Aspose.Cells w moim projekcie?
 Po pobraniu możesz uwzględnić Aspose.Cells w swoim projekcie za pomocą Menedżera pakietów NuGet lub dodając odwołania bezpośrednio do bibliotek DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ořízněte nadbytečné mezery z HTML pomocí Aspose.Cells pro .NET
 
 ## Jak vyčistit import HTML dat do Excelu pomocí Aspose.Cells pro .NET
@@ -173,12 +166,3 @@ A: Rozhodně! Aspose.Cells podporuje různé formáty včetně CSV, PDF a dalš�
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji jste dobře vybaveni k zvládnutí importu a manipulace s daty pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Diagram Lingkaran
 
 ## Bevezetés
@@ -205,11 +199,3 @@ Ya, Anda dapat menerapkan warna yang berbeda pada setiap irisan dengan mengatur 
 
 ### Bisakah saya mengotomatiskan pembuatan beberapa bagan dalam satu buku kerja?
 Ya, Anda dapat membuat dan menyesuaikan bagan sebanyak yang diperlukan dalam satu file Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

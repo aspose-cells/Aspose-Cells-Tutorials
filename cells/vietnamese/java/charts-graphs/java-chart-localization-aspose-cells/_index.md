@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tiêu đề: Triển khai bản địa hóa biểu đồ tùy chỉnh trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Khám phá thêm các tùy chọn tùy chỉnh và cân nhắc tích hợp các 
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình bản địa hóa biểu đồ hiệu quả với Aspose.Cells, nâng cao phạm vi tiếp cận và tác động của ứng dụng Java của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

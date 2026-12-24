@@ -62,10 +62,6 @@ title: Jak zapisać skoroszyt jako CSV i sformatować komórki
 url: /pl/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako CSV i formatować komórki
 
 Jeśli potrzebujesz **zapisać skoroszyt jako CSV** zachowując precyzję numeryczną, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Pokażemy również, jak **dodać apostrof przed wartością komórki** oraz **ustawić CultureInfo ja-JP** dla japońskich dat z okresem, wszystko przy użyciu Aspose.Cells .NET.
@@ -268,8 +264,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Jak wyeksportować skoroszyt Excel do CSV przy użyciu Aspose.Cells w C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

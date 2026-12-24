@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Komentar - Font, Warna, Penjajaran
 
 ## Bevezetés
@@ -137,11 +131,3 @@ Ya, Aspose.Cells mendukung berbagai format seperti XLSX, XLSM, CSV, ODS, dan ban
 Ya, Anda dapat melakukan pengulangan melalui serangkaian sel dan menambahkan komentar secara terprogram menggunakan pendekatan serupa yang diuraikan dalam tutorial ini.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Untuk dukungan, Anda dapat mengunjungi forum Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Crear libro de Excel – Añadir propiedades personalizadas y guardar com
 url: /es/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel – Añadir propiedades personalizadas y guardar como XLSB
 
 ¿Alguna vez necesitaste **crear un libro de Excel** programáticamente pero también mantener algunos metadatos adjuntos? Tal vez estés construyendo un motor de informes que etiqueta cada archivo con un ID de informe, el nombre del autor o el número de versión. En ese caso, aprender a **añadir propiedades personalizadas** mientras **estableces el nombre de la hoja** y finalmente **guardas como XLSB** te ahorrará mucho procesamiento manual posterior.
@@ -239,8 +235,3 @@ Ahora sabes exactamente cómo **crear un libro de Excel**, darle a su hoja un cl
 ---  
 
 ![Captura de pantalla de crear libro de Excel](image.png){alt="Crear libro de Excel con propiedades personalizadas"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Crear hoja de Excel a partir de una DataTable en C# – guía paso a paso
 url: /es/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear hoja de Excel a partir de un DataTable en C# – guía paso a paso
 
 Si necesitas **crear una hoja de Excel** a partir de un `DataTable` en C#, esta guía te muestra exactamente cómo hacerlo. Verás cómo **exportar datatable a excel**, añadir filas, manejar nombres de hoja duplicados y, finalmente, **guardar el libro como xlsx**.
@@ -239,17 +235,10 @@ Ahora sabes cómo **crear una hoja de Excel** a partir de un `DataTable` en C#, 
 
 Siéntete libre de adaptar el código a tus propias fuentes de datos—ya sea una consulta a base de datos, una respuesta de API o una colección en memoria. ¡Feliz codificación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

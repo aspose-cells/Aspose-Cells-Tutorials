@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं से VBA मैक्रोज़ को कैसे बाहर निकालें: एक सुरक्षा गाइड
 
 ## परिचय
@@ -198,11 +191,3 @@ The `save()` विधि संशोधित कार्यपुस्त�
 
 3. **यदि फ़िल्टरिंग के बाद भी मेरी कार्यपुस्तिका में VBA शामिल है तो क्या होगा?**
    - सही फ़ाइल पथ सुनिश्चित करें और सत्यापित करें कि `LoadOptions` उचित रूप से कॉन्फ़िगर किया गया है.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

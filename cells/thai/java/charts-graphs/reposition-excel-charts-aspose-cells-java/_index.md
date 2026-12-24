@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การวางตำแหน่งแผนภูมิ Excel ใหม่ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ workbook.save(outDir + "/CCPosition_out.xls");
 - **เอกสารประกอบ**:สำรวจคำแนะนำเชิงลึกได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/cells/java/).
 - **ดาวน์โหลด**:เข้าถึงเวอร์ชั่นล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/java/).
 - **สั่งซื้อและทดลองใช้ฟรี**:เริ่มต้นด้วยการทดลองใช้หรือซื้อผ่าน [เว็บไซต์ของ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

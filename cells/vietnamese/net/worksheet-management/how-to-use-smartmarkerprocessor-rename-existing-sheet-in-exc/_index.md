@@ -47,10 +47,6 @@ title: Cách Sử Dụng SmartMarkerProcessor – Đổi Tên Sheet Đã Tồn T
 url: /vi/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng SmartMarkerProcessor – Đổi Tên Sheet Đã Tồn Tại trong Excel
 
 Bạn đã bao giờ tự hỏi **cách sử dụng SmartMarkerProcessor** để đổi tên một sheet đã tồn tại khi bạn đang điền dữ liệu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi mẫu của họ đã chứa một worksheet có tên “Detail” và engine SmartMarker cố gắng tạo một sheet khác cùng tên. Tin tốt là gì? Chỉ với vài dòng code, bạn có thể **tự động đổi tên sheet trong Excel** mà không làm gián đoạn quy trình làm việc của mình.
@@ -267,8 +263,3 @@ Chúc lập trình vui vẻ, và hy vọng các tệp Excel của bạn luôn đ
 - [Cách Gộp và Đổi Tên Các Sheet Excel Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Cách Thay Đổi ID Sheet Excel trong .NET Sử Dụng Aspose.Cells: Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Cách Sử Dụng Aspose.Cells cho .NET để Nhóm Các Hàng và Cột trong Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

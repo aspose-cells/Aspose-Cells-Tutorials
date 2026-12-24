@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Nilai String HTML dari Sel ke DataTable di Excel
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Tentu saja! Anda dapat menyesuaikannya `ExportTableOptions` agar sesuai dengan k
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci untuk Aspose.Cells?  
 Bőséges dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

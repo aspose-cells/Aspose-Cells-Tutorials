@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation des signatures numériques XAdES dans Excel à l'aide d'Aspose.Cells pour Java
 
 À l'ère du numérique, garantir l'authenticité et l'intégrité des documents est crucial. Que vous soyez développeur ou organisation manipulant des données sensibles, l'ajout d'une signature numérique peut offrir une sécurité supplémentaire. Ce guide complet vous guidera dans la mise en œuvre des signatures numériques XAdES (XML Advanced Electronic Signatures) dans des fichiers Excel avec Aspose.Cells pour Java.
@@ -179,12 +172,3 @@ Prêt à améliorer la sécurité de vos documents ? Commencez dès aujourd'hui
 - Licence temporaire : [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide complet, vous disposerez des connaissances nécessaires pour améliorer la sécurité et la fiabilité de vos applications Java grâce aux signatures numériques dans les fichiers Excel. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

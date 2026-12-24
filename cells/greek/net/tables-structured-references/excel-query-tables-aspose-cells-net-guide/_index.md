@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση των πινάκων ερωτημάτων του Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -163,11 +156,3 @@ A5: Ναι, λάβετε υπόψη τη διαχείριση μνήμης κα�
 - **Δωρεάν δοκιμή:** [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

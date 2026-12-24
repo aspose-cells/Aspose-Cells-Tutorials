@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -148,11 +141,3 @@ Untuk eksplorasi lebih lanjut, cobalah memanipulasi berbagai jenis data atau men
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Kuasai manipulasi Excel dengan Aspose.Cells untuk Java dan buka potensi penuh aplikasi berbasis data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

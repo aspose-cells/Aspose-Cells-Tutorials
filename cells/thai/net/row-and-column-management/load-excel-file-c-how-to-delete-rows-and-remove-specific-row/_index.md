@@ -22,10 +22,6 @@ title: โหลดไฟล์ Excel ด้วย C# – วิธีลบแ�
 url: /th/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดไฟล์ Excel ด้วย C# – วิธีลบแถวและลบแถวที่ระบุเฉพาะ
 
 เคยต้อง **load Excel file C#** แล้วต้องตัดแถวที่ไม่ต้องการออกหรือไม่? บางครั้งคุณอาจต้องทำความสะอาดข้อมูลที่ดึงมามากมาย หรืออาจมีเทมเพลตที่ต้องลบแถวบางแถวก่อนส่งเวิร์กบุ๊กให้ลูกค้า ไม่ว่าจะเป็นกรณีใด ปัญหาก็เหมือนกัน: คุณมีไฟล์ `.xlsx` อยู่บนดิสก์ ต้องการเปิดใน .NET แล้วต้อง **delete rows** โดยไม่ทำลายตารางหรือ ListObject ที่ซ่อนอยู่
@@ -213,8 +209,3 @@ namespace ExcelRowDeletionDemo
 ลองใช้กับชุดข้อมูลจริง — อาจทำความสะอาดรายงานการขายหรือเอาแถวทดสอบออกจากเทมเพลต เมื่อคุ้นเคยแล้วลองทำการลบเชิงเงื่อนไขและการทำงานกับตาราง API ของ Aspose.Cells มีความแข็งแรงพอสำหรับสคริปต์ง่าย ๆ จนถึงตัวประมวลผลแบบแบตช์ระดับองค์กร
 
 ขอให้สนุกกับการเขียนโค้ด และหากเจออุปสรรคใด ๆ อย่าลังเลที่จะคอมเมนต์ถาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

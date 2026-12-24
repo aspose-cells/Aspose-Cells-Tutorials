@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guia Completo: Converter Excel em PDF usando Aspose.Cells .NET
 
 ## Introdução
@@ -153,12 +146,3 @@ A5: Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 
 Embarque em sua jornada com o Aspose.Cells hoje mesmo e aprimore seus recursos de gerenciamento de dados sem esforço!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

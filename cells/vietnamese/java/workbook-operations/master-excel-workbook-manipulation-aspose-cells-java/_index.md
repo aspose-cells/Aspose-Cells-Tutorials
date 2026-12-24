@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác bảng tính Excel trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -237,11 +230,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá những điều cần thi
 
 1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
    - Sử dụng Maven hoặc Gradle để đưa trực tiếp từ kho lưu trữ vào dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

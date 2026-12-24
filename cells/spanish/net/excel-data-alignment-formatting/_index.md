@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alineación y formato de datos de Excel
 
 ## Introducción
@@ -40,11 +34,3 @@ Aprenda a cambiar la alineación de celdas de Excel sin perder el formato con As
 
 ### [Cómo envolver texto en Excel: Ajustar texto en celda, auto‑ajuste y guardar](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Aprenda a envolver texto en celdas de Excel, aplicar auto‑ajuste y guardar el archivo usando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

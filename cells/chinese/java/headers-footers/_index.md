@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Excel 页眉和页脚教程
 
 使用我们详细的 Aspose.Cells Java 页眉和页脚教程，掌握页面布局和打印设置。这些实用指南演示了如何通过配置页面方向、边距、缩放选项以及自定义页眉和页脚来创建专业的可打印 Excel 文档。每个教程都包含 Java 代码示例，展示如何在多个工作表中实现一致的分页和布局，确保您的电子表格在屏幕上和打印时都呈现完美的效果。
@@ -22,7 +15,6 @@
 - 完整的代码示例逐步实现
 - 最佳实践和优化技术
 - 页眉和页脚常见问题的解决方案
-
 
 ## 可用教程
 
@@ -92,8 +84,6 @@ Aspose.Words Java 代码教程
 ### [在 Aspose.Cells Java 中掌握纸张尺寸设置：轻松配置页眉和页脚](./set-paper-size-aspose-cells-java-guide/)
 学习如何使用 Aspose.Cells for Java 设置和检索 A4、A3、A2 和 Letter 等纸张尺寸。本指南涵盖从设置到高级配置的所有内容。
 
-
-
 ## 其他资源
 
 - [Aspose.Cells for Java文档](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Aspose.Words Java 代码教程
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

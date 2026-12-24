@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل البيانات في Excel Pivot
-
 
 ## مقدمة إلى Aspose.Cells لـ Java
 
@@ -118,11 +111,3 @@ pivotTable.getField(1).setDisplayAutomaticSubtotals(false); // تعطيل الم
 ### هل هناك أي متطلبات ترخيص لـ Aspose.Cells لـ Java؟
 
 نعم، Aspose.Cells لجافا مكتبة تجارية، وستحتاج إلى ترخيص ساري المفعول لاستخدامها في مشاريعك. تفضل بزيارة موقع Aspose الإلكتروني للاطلاع على تفاصيل الترخيص ومعلومات الأسعار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

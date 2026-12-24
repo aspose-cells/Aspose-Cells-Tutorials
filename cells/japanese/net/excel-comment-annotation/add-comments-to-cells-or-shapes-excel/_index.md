@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのセルや図形にコメントを追加する
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Cells は無料試用版を提供していますが、完全な機能を�
 サポートを受けるには、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 臨時免許証は、 [Aspose ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

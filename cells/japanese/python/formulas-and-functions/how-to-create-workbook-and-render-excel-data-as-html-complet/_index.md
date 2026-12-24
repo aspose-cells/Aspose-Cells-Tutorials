@@ -68,10 +68,6 @@ title: ワークブックの作成とExcelデータをHTMLとしてレンダリ�
 url: /ja/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックの作成とExcelデータをHTMLとしてレンダリングする方法 – 完全ガイド
 
 プログラムで **how to create workbook** を作成し、重いExcelアドインなしでブラウザにスプレッドシートを表示したいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者が、特にダッシュボードやレポートポータルを構築する際に、*convert Excel to HTML* をリアルタイムで行う必要があります。このチュートリアルでは、ワークブックの作成、**populate worksheet with data**、そして最終的に lazy‑loading の GridJs レンダラーを使用して **display Excel data web**‑friendly にする手順を解説します。
@@ -258,8 +254,3 @@ A: レンダラーは数式そのものではなく、*計算済み* の値を�
 - [Aspose.Cells Java を使用して Excel を HTML に作成・エクスポートする方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells Java を使用して Excel データを HTML5 にエクスポートする方法](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Aspose.Cells for Java を使用して Excel ワークブックをロード中にデータを効率的にフィルタリングする方法](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

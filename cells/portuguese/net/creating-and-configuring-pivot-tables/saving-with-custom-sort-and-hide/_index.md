@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando tabelas dinâmicas com classificação e ocultação personalizadas no .NET
 
 ## Introdução
@@ -116,11 +110,3 @@ Você pode solicitar uma licença temporária através do [página de licença t
 Para qualquer dúvida ou problema, você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9), onde você encontrará suporte da comunidade e da equipe da Aspose.
 ### Existe um teste gratuito disponível para o Aspose.Cells?
 Sim! Você pode baixar uma versão de teste gratuita do Aspose.Cells para testar seus recursos antes de fazer uma compra. Visite o [página de teste gratuito](https://releases.aspose.com/) para começar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

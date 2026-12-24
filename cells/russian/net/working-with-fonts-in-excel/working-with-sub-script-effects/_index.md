@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с эффектами подскрипта в Excel
 
 ## Введение
@@ -108,11 +102,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Вы можете найти помощь и задать вопросы на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете подать заявление на получение временной лицензии через [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

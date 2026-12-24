@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handleiding voor het maken en opslaan van Excel-bestanden met Aspose.Cells voor .NET
 
 ## Invoering
@@ -165,11 +158,3 @@ Voor meer gedetailleerde hulp, bezoek de [Aspose-ondersteuningsforum](https://fo
 - **Aankoop:** Geïnteresseerd in een volledige licentie? Bezoek [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** Begin met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan voor uitgebreide evaluatie op [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

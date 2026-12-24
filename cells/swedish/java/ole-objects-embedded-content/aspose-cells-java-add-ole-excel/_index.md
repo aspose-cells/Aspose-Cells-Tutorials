@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till OLE-objekt i Excel med hjälp av Aspose.Cells Java: En omfattande guide
 
 ## Introduktion
@@ -198,11 +191,3 @@ För att utforska mer om vad Aspose.Cells har att erbjuda, överväg att dyka ne
 - [Gratis provlicens](https://releases.aspose.com/cells/java/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

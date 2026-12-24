@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rejtett sorindexek beszerzése az automatikus szűrő frissítése után Excelben
 
 ## Bevezetés
@@ -138,11 +132,3 @@ Az Aspose közösség támogatását a következőn keresztül kérheted: [Aspos
 
 ### Hol találom az Aspose.Cells dokumentációját?
 A teljes dokumentáció elérhető [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Esporta Excel in PowerPoint con Aspose.Cells – guida completa di progra
 url: /it/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta Excel in PowerPoint con Aspose.Cells – guida completa di programmazione
 
 Se hai bisogno di **esportare Excel in PowerPoint** in modo programmatico, questa guida ti mostra esattamente come farlo con Aspose.Cells per .NET. Imparerai anche come **calcolare le formule di Excel nel codice**, copiare le tabelle pivot senza perdere le definizioni e utilizzare la nuova funzione Office‑365 EXPAND per gli array dinamici.
@@ -218,7 +214,6 @@ Sentiti libero di sperimentare con diversi intervalli, esplorare altre funzioni 
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -226,8 +221,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Automatizza l'esportazione dei dati Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Come esportare i grafici Excel in PDF usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Esporta le celle Excel in immagine usando Aspose.Cells .NET: Guida passo‑passo](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

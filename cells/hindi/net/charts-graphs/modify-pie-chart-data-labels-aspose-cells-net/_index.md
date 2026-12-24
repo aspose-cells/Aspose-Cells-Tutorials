@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके पाई चार्ट डेटा लेबल को कैसे संशोधित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -159,11 +152,3 @@ A5: प्रत्येक के माध्यम से लूप कर�
 - **मुफ्त परीक्षण:** [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** किसी भी प्रश्न के लिए, पर जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

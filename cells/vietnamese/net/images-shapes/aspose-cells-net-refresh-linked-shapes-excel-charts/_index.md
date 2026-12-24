@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Làm mới biểu đồ Excel, hình dạng được liên kết hiệu quả bằng C#
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Sẵn sàng nâng cao kỹ năng Excel của bạn lên một tầm cao mới? �
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)
 - [Mua giấy phép Aspose.Cells](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

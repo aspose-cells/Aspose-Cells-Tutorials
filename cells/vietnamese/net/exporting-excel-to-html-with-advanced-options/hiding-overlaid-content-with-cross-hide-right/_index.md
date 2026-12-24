@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn nội dung chồng chéo bằng Cross Hide Right khi lưu vào HTML
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng Excel bao g�
 Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi và chia sẻ kinh nghiệm.
 ### Làm thế nào để tôi mua Aspose.Cells?
 Bạn có thể mua Aspose.Cells bằng cách truy cập [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

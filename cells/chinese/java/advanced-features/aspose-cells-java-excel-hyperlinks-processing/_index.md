@@ -47,10 +47,6 @@ url: /zh/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Excel 中提取超链接 – 高级管理
 
 ## 快速答案
@@ -270,11 +266,3 @@ A: 尽可能复用单个 `Workbook` 实例，及时关闭输入流，并启用 `
 - [如何使用 Aspose.Cells for Java 为 Excel 添加超链接 – 步骤指南](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [处理大型 Excel 文件：通过 Aspose.Cells 管理超链接](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 在 Excel 工作簿中查找隐藏的外部链接](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

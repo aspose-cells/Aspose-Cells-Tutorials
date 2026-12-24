@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställa in A4-pappersstorlek i Excel med Aspose.Cells Java: En omfattande guide
 
 ## Introduktion
@@ -189,11 +182,3 @@ För att ytterligare utöka dina färdigheter:
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells Java idag och lås upp den fulla potentialen av Excel-filmanipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

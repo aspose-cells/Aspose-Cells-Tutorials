@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe implementeer je een benoemd bereik met werkmapbereik met behulp van Aspose.Cells Java
 
 ## Invoering
@@ -149,11 +142,3 @@ A4: Gebruik hulpmiddelen voor afhankelijkheidsbeheer zoals Maven of Gradle, zoal
 A5: Zorg ervoor dat bereiknamen uniek en geldig zijn in de gehele werkmap om conflicten te voorkomen.
 
 Voor meer informatie kunt u de beschikbare bronnen raadplegen op [Aspose-downloads](https://releases.aspose.com/cells/java/) en overweeg een tijdelijke licentie aan te schaffen voor toegang tot alle functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

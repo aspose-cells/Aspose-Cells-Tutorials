@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les commentaires Excel avec Aspose.Cells .NET
 
 Dans le monde des affaires actuel, où tout va très vite, une collaboration efficace est essentielle. Il arrive souvent que les membres d'une équipe laissent des commentaires dans des fichiers Excel partagés pour clarifier des données ou suggérer des modifications, ce qui crée un encombrement de commentaires en fil de discussion dans des cellules cruciales. Si vous cherchez un moyen efficace de gérer et de modifier ces commentaires en fil de discussion par programmation, Aspose.Cells .NET offre une solution performante. Ce tutoriel vous guidera dans la modification de commentaires en fil de discussion dans Excel avec Aspose.Cells pour .NET.
@@ -192,11 +185,3 @@ La modification des commentaires en fil de discussion dans Excel avec Aspose.Cel
 - **Soutien:** Interagissez avec d'autres développeurs et obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 En suivant ce guide, vous serez parfaitement équipé pour exploiter Aspose.Cells .NET et améliorer vos applications Excel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

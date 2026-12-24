@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعيين الرؤوس والتذييلات في Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -163,11 +156,3 @@ excel.Save(outputDir + "SetHeadersAndFooters_out.xls");
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين مهاراتك في أتمتة Excel باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiando imagens entre planilhas no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -203,11 +196,3 @@ Para aprofundar seu conhecimento, explore mais recursos do Aspose.Cells ou integ
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Ao explorar esses recursos, você pode se aprofundar no Aspose.Cells para Java e aprimorar seus recursos de automação do Excel. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Come creare fogli di lavoro – Guida passo passo per la generazione dina
 url: /it/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare fogli di lavoro – Tutorial completo C#
 
 Ti sei mai chiesto **come creare fogli di lavoro** al volo senza aprire manualmente Excel ogni volta? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono **generare fogli Excel** da fonti di dati e vogliono che ogni foglio abbia un nome significativo e dinamico. La buona notizia? Con Aspose.Cells puoi automatizzare l'intero processo, **process master sheet**, e infine **save workbook as XLSX** in poche righe di codice.
@@ -256,8 +252,3 @@ Ciascuna di queste estensioni si basa sullo stesso concetto di **process master 
 Abbiamo coperto l'intero flusso: dall'inizializzare una cartella di lavoro, inserire uno smart‑marker, configurare **nomi di foglio dinamici**, elaborare il master sheet per **generare fogli Excel**, e infine **salvare la cartella di lavoro come XLSX**. L'esempio è completo, eseguibile e mostra le migliori pratiche sia per le prestazioni che per la manutenibilità.  
 
 Provalo, modifica il modello di denominazione, alimentalo con dati aziendali reali e guarda la tua automazione Excel decollare. Se incontri problemi, lascia un commento qui sotto—buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

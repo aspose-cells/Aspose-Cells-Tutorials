@@ -8,12 +8,6 @@ url: /hi/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़्रीज़ पेन एक्सेल जावा – उन्नत Aspose.Cells ट्यूटोरियल्स
 
 यदि आप **Aspose.Cells for Java** के साथ परिष्कृत स्प्रेडशीट समाधान बना रहे हैं, तो **freeze panes** जैसी सुविधाओं में महारत हासिल करना—और **how to freeze panes** जानना—उपयोगकर्ता अनुभव को नाटकीय रूप से सुधार सकता है। यह हब सभी उन्नत Excel ट्यूटोरियल्स को एकत्र करता है जो आपको इंटरैक्टिव, डेटा‑ड्रिवेन वर्कबुक बनाने में मदद करेंगे—स्लाइसर और हाइपरलिंक से लेकर बाहरी डेटा कनेक्शन तक, और बेशक Java का उपयोग करके Excel में पेन फ्रीज़ करना।
@@ -124,11 +118,3 @@ A: किसी भी मौजूदा फ्रीज़ कॉन्फ़�
 **अंतिम अपडेट:** 2026-02-14  
 **परीक्षण किया गया:** Aspose.Cells for Java (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

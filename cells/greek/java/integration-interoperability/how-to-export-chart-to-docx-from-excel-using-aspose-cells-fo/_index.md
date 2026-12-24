@@ -37,10 +37,6 @@ title: Πώς να εξάγετε γράφημα σε docx από το Excel χ�
 url: /el/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή γραφήματος σε docx από βιβλίο εργασίας Excel χρησιμοποιώντας Java
 
 Αν χρειάζεστε **εξαγωγή γραφήματος σε docx** απευθείας από αρχείο Excel, αυτό το tutorial σας παρουσιάζει μια έτοιμη λύση. Στο τέλος του οδηγού θα γνωρίζετε επίσης πώς να **μετατρέψετε βιβλίο εργασίας Excel σε docx** διατηρώντας ένα επεξεργάσιμο γράφημα, ώστε το παραγόμενο έγγραφο Word να μπορεί να τροποποιηθεί χωρίς απώλεια πιστότητας.
@@ -208,8 +204,3 @@ public class ExportEditableChartToDocx {
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Automate Excel Chart Access Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Customize Excel Chart Data Labels Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

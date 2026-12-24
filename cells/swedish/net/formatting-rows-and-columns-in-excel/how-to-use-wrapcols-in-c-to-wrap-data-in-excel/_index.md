@@ -35,10 +35,6 @@ title: Hur man använder wrapcols i C# för att radbryta data i Excel
 url: /sv/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder wrapcols i C# för att radbryta data i Excel
 
 Om du behöver **how to use wrapcols** för att omorganisera en vertikal lista till flera kolumner, visar den här guiden de exakta stegen. Du kommer också att lära dig hur du **calculate Excel formulas** så att resultatet lagras i filen du sparar.
@@ -194,15 +190,9 @@ Känn dig fri att experimentera med olika källområden, antal kolumner och utda
 
 *Image: ![Screenshot of wrapped data in Excel](/images/wrapcols-example.png){.align-center alt="Skärmbild som visar radbruten data i ett Excel‑arbetsblad efter att ha applicerat WRAPCOLS"}*
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man använder WRAPCOLS i C# för Excel‑arrayer och sparande av arbetsbok](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Hur man skapar Excel‑arbetsbok och delar data med WRAPCOLS i C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

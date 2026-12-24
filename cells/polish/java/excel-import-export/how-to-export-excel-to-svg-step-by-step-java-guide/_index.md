@@ -32,10 +32,6 @@ title: Jak wyeksportować Excel do SVG – Przewodnik Java krok po kroku
 url: /pl/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować Excel do SVG – Kompletny samouczek Java
 
 Zastanawiałeś się kiedyś **jak wyeksportować Excel do SVG** bez utraty tych fantazyjnych wariantów czcionek? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy wygenerowany SVG wygląda nijako, ponieważ czcionki nie zostały osadzone.  
@@ -216,8 +212,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wyeksportować wykresy Excel jako SVG przy użyciu Aspose.Cells Java dla skalowalnej grafiki wektorowej](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Eksportuj wykresy Excel SVG Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Eksportuj wykresy Excel SVG Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

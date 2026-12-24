@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 정수 데이터 유효성 검사 구현
 
 ## 소개
@@ -187,11 +180,3 @@ tWorkbook.save(dataDir + "WNDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - **무료 체험:** https://releases.aspose.com/cells/java/
 - **임시 면허:** https://purchase.aspose.com/temporary-license/
 - **지원하다:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

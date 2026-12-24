@@ -53,10 +53,6 @@ title: 在 C# 中使用 SmartMarker 將 JSON 轉換為 XLSX
 url: /zh-hant/net/smart-markers-dynamic-data/convert-json-to-xlsx-in-c-using-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 SmartMarker 在 C# 中將 JSON 轉換為 XLSX
 
 如果你需要 **在 C# 中將 JSON 轉換為 XLSX**，本指南將向你展示如何 **將 JSON 匯入 Excel** 以及 **從 JSON 填充 Excel**，只需幾行程式碼。你將看到如何 **在 C# 中建立 Excel 工作簿**、設定 SmartMarker 處理器，最後 **將 JSON 匯入工作表** 的儲存格。
@@ -201,8 +197,3 @@ SmartMarker 標記是被 `&` 包圍的純文字佔位符。將它們放在你希
 - [使用 C# 將 JSON 轉換為 Excel – 步驟指南](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [如何將 JSON 插入 Excel 範本 – 步驟說明](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
 - [建立 Excel 工作簿 C# – 插入 JSON 並儲存為 XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

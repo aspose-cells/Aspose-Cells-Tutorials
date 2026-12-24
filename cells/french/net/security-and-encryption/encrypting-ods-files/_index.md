@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiffrement des fichiers ODS dans .NET
 
 ## Introduction
@@ -114,11 +108,3 @@ Absolument ! Vous pouvez configurer un script qui chiffre automatiquement les f
 Oui, l’utilisation commerciale nécessite une licence, mais vous pouvez explorer les options d’essai gratuites disponibles.
 ### Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Cells ?
 Vous pouvez consulter le vaste [documentation](https://reference.aspose.com/cells/net/) pour plus d'informations sur les fonctionnalités et les fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

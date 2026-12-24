@@ -22,10 +22,6 @@ title: 텍스트 상자에 굵은 글꼴 적용 – 단계별 C# 가이드
 url: /ko/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 박스에 굵은 글꼴 적용 – 완전 C# 튜토리얼
 
 텍스트 박스에 **굵은 글꼴을 적용**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 UI 프레임워크에서 API가 다소 흩어져 보이며, “bold”라는 단어가 `Bold`, `Weight` 혹은 별도의 `FontStyle` 열거형 같은 속성 뒤에 숨겨져 있을 수 있습니다.  
@@ -231,8 +227,3 @@ namespace BoldFontDemo
 실험하고, 반복하며, 중요한 곳에서는 굵은 텍스트로 UI가 더 크게 말하도록 만들어 보세요. 즐거운 코딩 되세요!  
 
 ![굵은 “Note” 텍스트 박스를 표시하는 창의 스크린샷 – 굵은 글꼴 적용 예시](https://example.com/images/bold-font-textbox.png "굵은 글꼴 적용 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

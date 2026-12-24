@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Betűtípus-helyettesítési figyelmeztetések megvalósítása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -159,12 +152,3 @@ Készen állsz? Próbáld ki ezt a megoldást a következő projektedben!
 - **Ingyenes próbaverzió:** Fedezze fel a funkciókat egy [ingyenes próba](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** Szerezzen be egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** Kérjen segítséget a következőhöz: [Aspose fórum](https://forum.aspose.com/c/cells/) további segítségért és megbeszélésekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

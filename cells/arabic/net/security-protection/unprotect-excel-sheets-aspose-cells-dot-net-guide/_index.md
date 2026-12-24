@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إلغاء حماية أوراق عمل Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -172,11 +165,3 @@ tWorkbook = new Workbook(sourceDir + "/book1.xls");
 - **شراء ترخيص:** [اشتري الآن](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [البدء](https://releases.aspose.com/cells/net/) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** للاستفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

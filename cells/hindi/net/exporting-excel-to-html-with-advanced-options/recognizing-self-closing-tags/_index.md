@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से सेल्फ-क्लोजिंग टैग को पहचानना
 
 ## परिचय
@@ -83,11 +77,3 @@ Console.WriteLine("RecognizeSelfClosingTags executed successfully.\r\n");
 हां, Aspose.Cells में .NET कोर सहित कई .NET संस्करणों के साथ संगतता है।
 ### मैं Aspose.Cells के लिए लाइसेंस कैसे खरीद सकता हूं?  
 तुम कर सकते हो [यहाँ से लाइसेंस खरीदें](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

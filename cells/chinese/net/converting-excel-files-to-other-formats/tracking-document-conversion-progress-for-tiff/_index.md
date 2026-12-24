@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式跟踪 TIFF 文档转换进度
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.Cells 是一个 .NET 库，允许您以编程方式操作 Excel 文件，
 您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区和 Aspose 团队的帮助。
 ### 如何开始使用 Aspose.Cells？  
 您可以下载库并查看 [文档](https://reference.aspose.com/cells/net/) 用于教程和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

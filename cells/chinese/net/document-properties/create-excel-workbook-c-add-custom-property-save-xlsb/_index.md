@@ -19,10 +19,6 @@ title: 使用 C# 创建 Excel 工作簿 – 添加自定义属性并保存为 XL
 url: /zh/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Add Custom Property & Save XLSB
 
 需要 **在 C# 中创建 Excel 工作簿** 并嵌入一些自定义元数据吗？本指南将逐步演示如何添加自定义属性、**将工作簿保存为 XLSB**，以及随后 **检索自定义属性值**——全部使用简洁、可直接运行的代码。
@@ -194,8 +190,3 @@ A: 在保存前调用 `CustomProperties.Remove("ProjectId")` 即可。
 随意修改示例，将数值 ID 换成 GUID，或尝试不同的文件格式。API 简单直观，真正的价值在于你如何在业务逻辑中利用这些隐藏的元数据。
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

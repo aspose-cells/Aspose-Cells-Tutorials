@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用字体
 
 ## 介绍
@@ -74,11 +68,3 @@
 本分步指南展示如何使用 Aspose.Cells for .NET 将 Excel 单元格的字体属性复制到 Windows 窗体 TextBox 中。
 ### [在文本框中应用粗体字体 – 步骤详解 C# 指南](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 本教程提供使用 Aspose.Cells for .NET 在 Excel 文本框中设置粗体字体的完整 C# 示例，帮助您突出显示关键文本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

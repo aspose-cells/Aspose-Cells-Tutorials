@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleren of werkblad een dialoogblad is
 
 ## Invoering
@@ -133,12 +127,3 @@ Controleer het bestandspad dat is opgegeven in uw code nogmaals en zorg ervoor d
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?  
 U kunt hulp krijgen op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

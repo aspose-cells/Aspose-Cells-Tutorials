@@ -50,10 +50,6 @@ title: كيفية تمكين الخطوط عند تحويل Excel إلى XPS –
 url: /ar/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين الخطوط عند تحويل Excel إلى XPS – دليل كامل
 
 هل تساءلت يومًا **كيف يتم تمكين الخطوط** حتى يبدو تحويل Excel‑to‑XPS مطابقة تمامًا للدفتر الأصلي؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يزيل ملف XPS الناتج تنوعات الخطوط المخصصة، مما يجعل المستند يبدو باهتًا.  
@@ -195,8 +191,3 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

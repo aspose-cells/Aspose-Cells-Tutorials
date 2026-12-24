@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 간단한 시트 보호 해제
 
 ## 소개
@@ -75,12 +69,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 체험 기간 이후에도 
 네, Aspose.Cells는 XLS, XLSX 등 다양한 Excel 형식을 지원합니다. 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

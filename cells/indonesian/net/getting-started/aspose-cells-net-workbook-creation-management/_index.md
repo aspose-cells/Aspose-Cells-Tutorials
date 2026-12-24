@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan dan Pengelolaan Buku Kerja Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -191,11 +184,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur lanjutan seperti pen
 - **Ingyenes próbaverzió**: Uji fitur dengan uji coba gratis di [Próbaverzió letöltése](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Dapatkan lisensi sementara dari [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Bergabunglah dalam diskusi dan cari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accesso a un intervallo denominato specifico in Excel
 
 ## Introduzione
@@ -67,11 +61,3 @@ Sì, puoi accedere a più intervalli denominati chiamando `GetRangeByName` più 
 Sì, Aspose.Cells supporta diversi formati, tra cui .xls, .xlsx e altri.
 ### Dove posso ottenere supporto per Aspose.Cells?  
 Puoi trovare supporto per Aspose.Cells in [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

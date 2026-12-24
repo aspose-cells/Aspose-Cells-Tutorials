@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -218,11 +211,3 @@ A: Laad alleen de benodigde werkbladen of gebruik streaming API's voor het staps
 
 **V: Wat zijn enkele veelvoorkomende valkuilen bij het configureren van draaitabellen in Java met behulp van Aspose.Cells?
 A:** Zorg ervoor dat de juiste indices en posities zijn ingesteld om rekenfouten te voorkomen. Test uw configuraties altijd met voorbeeldgegevens voordat u ze toepast op productiewerkmappen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

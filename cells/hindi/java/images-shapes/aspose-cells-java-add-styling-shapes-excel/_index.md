@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में आकृतियाँ कैसे जोड़ें और स्टाइल करें
 
 ## परिचय
@@ -176,11 +169,3 @@ excelBook.save(outDir + "/StyledRectangle_out.xls");
 - **डाउनलोड करना:** Aspose.Cells रिलीज़ तक पहुँचें [यहाँ](https://releases.aspose.com/cells/java/).
 - **खरीदना:** पूर्ण सुविधाओं के लिए, लाइसेंस खरीदने पर विचार करें [यहाँ](https://purchase.aspose.com/buy).
 - **सहायता:** पर सहायता लें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

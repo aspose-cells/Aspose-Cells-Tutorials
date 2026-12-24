@@ -45,10 +45,6 @@ title: Generera flera ark med SmartMarker – Komplett C#‑guide
 url: /sv/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera flera blad med SmartMarker – Komplett C#-guide
 
 Har du någonsin behövt **generera flera blad** från en enda mall men varit osäker på hur du gör processen riktigt dynamisk? Du är inte ensam – många utvecklare stöter på detta hinder när de arbetar med Excel‑automatisering. Lyckligtvis gör Aspose.Cells **SmartMarker**‑motor det enkelt att **skapa dynamiska blad** i farten, utan att skriva någon låg‑nivå loop‑kod.
@@ -249,17 +245,10 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla den officiella 
 
 ![Diagram showing the flow from data array → SmartMarker processing → multiple worksheets](/images/generate-multiple-sheets-diagram.png "generate multiple sheets using SmartMarker")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

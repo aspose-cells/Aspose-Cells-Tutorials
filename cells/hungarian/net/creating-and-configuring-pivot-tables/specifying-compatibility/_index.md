@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok kompatibilitásának programozott megadása .NET-ben
 
 ## Bevezetés
@@ -248,11 +242,3 @@ Használhatod a `StringValue` egy tulajdona `Cell` objektumot a cella tartalmán
 
 ### Testreszabhatom a cellaformázást a sormagasságon és -szélességen túl is?  
 Abszolút! Az Aspose.Cells kiterjedt cellaformázási lehetőségeket kínál. Módosíthatod a betűtípust, színeket, szegélyeket, számformátumokat és sok mást a... `Style` osztály.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

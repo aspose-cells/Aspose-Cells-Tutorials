@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi Lembar Excel ke SVG dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Cobalah menerapkan langkah-langkah ini dengan contoh buku kerja dari proyek Anda
    - Selain SVG, ia mendukung berbagai format gambar lain seperti PNG, JPEG, dan PDF.
 5. **Bagaimana cara menangani file Excel berukuran besar dalam penggunaan Java?**
    - Optimalkan manajemen memori dan pertimbangkan pemrosesan batch untuk menangani file besar secara efisien.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

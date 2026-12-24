@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memisahkan Sel Excel di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 - **Ingyenes próbaverzió:** Mulailah bereksperimen dengan versi uji coba dari [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Ajukan permohonan pengujian lanjutan melalui [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Berinteraksi dengan komunitas dan dapatkan bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

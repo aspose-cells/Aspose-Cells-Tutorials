@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 公式和计算选项
 
 ## 介绍
@@ -117,11 +111,3 @@ Excel 内置了大量函数，可用于执行各种计算和数据操作。了�
 
 ### [使用变量评估具有动态求和范围的 Excel 公式](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 通过 Aspose.Cells for .NET 使用变量动态设置求和范围并评估 Excel 公式的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

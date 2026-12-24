@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel で列挙型を文字列に変換する方法
 ## 導入
 Excelファイルをプログラムで処理するのは、特にデータ表現を正確に制御する必要がある場合は複雑になりがちです。このチュートリアルでは、Aspose.Cells for Javaを使用してライブラリのバージョンを表示し、HTMLのクロスタイプの列挙値を文字列に変換する方法を説明します。これらの機能により、Excelファイルの管理における精度と柔軟性が向上します。
@@ -151,11 +144,3 @@ Aspose.Cells for Javaのバージョンを表示し、列挙値を文字列に�
 - [無料トライアルダウンロード](https://releases.aspose.com/cells/java/)
 - [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

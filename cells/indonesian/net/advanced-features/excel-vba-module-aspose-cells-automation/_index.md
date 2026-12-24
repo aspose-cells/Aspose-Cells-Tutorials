@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel: Menambahkan Modul VBA ke Buku Kerja Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Meskipun hebat, penting untuk memastikan bahwa skrip VBA yang rumit diuji secara
 - **Támogatási fórum:** [Dukungan Sel Aspose](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan lengkap ini, Anda akan siap mengimplementasikan modul VBA di Excel menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

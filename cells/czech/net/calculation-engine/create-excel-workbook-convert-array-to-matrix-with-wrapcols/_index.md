@@ -22,10 +22,6 @@ title: Vytvořit sešit Excel – Převést pole na matici pomocí WRAPCOLS
 url: /cs/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu – Převod pole na matici pomocí WRAPCOLS
 
 Už jste někdy potřebovali **vytvořit Excel sešit** od nuly a najednou narazili na problém při pokusu o přetvoření dat? Nejste v tom sami. Mnoho vývojářů sáhne po jednoduchém poli, jen aby zjistili, že Excel očekává správný 2‑D rozsah.  
@@ -190,8 +186,3 @@ Tato rozšíření zachovávají hlavní myšlenku — **vytvořit Excel sešit*
 ---
 
 **Závěr:** Nyní máte stručný, plně funkční způsob, jak vytvořit Excel soubor, přetvořit plochá data pomocí `WRAPCOLS`, zajistit výpočet hodnot a zapsat výsledek na disk. Vezměte kód, upravte pole a nechte svůj další úkol exportu dat být hračkou. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

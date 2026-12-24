@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Group Pivot Fields in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -188,11 +181,3 @@ Ready to take the next step? Explore more features of Aspose.Cells or start inte
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells today and unlock the full potential of your Excel data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: 在 C# 中將資料表匯出為 CSV – 完整程式設計指南
 url: /zh-hant/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出表格為 CSV（C#） – 完整程式指南
 
 有沒有曾經需要 **export table to CSV**，但預設輸出不符合需求？也許你想在前面加上貨幣符號、變更分隔符，或是略過某些欄位。在本教學中，我們將示範如何使用強大的 `TableExportOptions` 類別與自訂 *cell export handler* 來 **export table to CSV**——不需要任何外部腳本。
@@ -304,8 +300,3 @@ class Program
 - [載入 CSV 並匯出為 JSON（使用 Aspose.Cells for .NET：完整指南）](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [匯出 Excel CSV 空白列（Aspose Cells .NET）](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [匯出 Excel CSV 空白列（Aspose Cells .NET）](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

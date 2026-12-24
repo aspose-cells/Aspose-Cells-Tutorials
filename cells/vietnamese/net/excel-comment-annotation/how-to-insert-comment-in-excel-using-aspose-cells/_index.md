@@ -51,10 +51,6 @@ title: Cách chèn bình luận trong Excel bằng Aspose.Cells
 url: /vi/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn bình luận trong Excel bằng Aspose.Cells
 
 Bạn đã bao giờ tự hỏi **cách chèn bình luận** vào một bảng tính Excel mà không cần mở file thủ công chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo Excel từ các file mẫu, thêm chú thích, và gửi kết quả cho người dùng cuối—tất cả đều bằng code. Trong tutorial này, chúng ta sẽ đi qua một ví dụ thực tế không chỉ cho thấy **cách chèn bình luận** mà còn minh họa cách tạo Excel từ mẫu, tạo mẫu workbook Excel, và điền dữ liệu mẫu Excel bằng smart markers của Aspose.Cells.
@@ -270,8 +266,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

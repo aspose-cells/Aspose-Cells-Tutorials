@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: XML-kaartgegevens in Excel opvragen en manipuleren
 
 ## Invoering
@@ -149,11 +142,3 @@ Door de Aspose.Cells-bibliotheek voor het opvragen van XML-kaartgegevens in Exce
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze tutorial te volgen, bent u goed toegerust om de kracht van Aspose.Cells voor Java te benutten bij het opvragen van XML-kaartgegevens in Excel-bestanden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

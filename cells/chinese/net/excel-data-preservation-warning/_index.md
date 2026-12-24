@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据保存与警告
 
 ## 介绍
@@ -40,11 +34,3 @@ Aspose.Cells for .NET 是一款功能强大的工具，用于在 .NET 应用程�
 通过这个简单的分步教程学习如何使用 Aspose.Cells for .NET 在 Excel 单元格中保留单引号前缀。
 ### [在 Excel 中对数据进行排序时指定排序警告](./specify-sort-warning-while-sorting-data-in-excel/)
 使用 Aspose.Cells for .NET 轻松排序 Excel 数据。在本教程中，您将逐步学习有效管理 Excel 数据的策略。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

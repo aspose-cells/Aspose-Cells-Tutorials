@@ -26,10 +26,6 @@ title: Excel'i HTML'ye Dışa Aktar – C#'da Dondurulmuş Satırları Koru
 url: /tr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'ye Dışa Aktar – Dondurulmuş Satırları C#'ta Koru
 
 Ever needed to **export Excel to HTML** and wondered whether the frozen rows you spent hours setting up would survive the conversion? You're not alone. In many reporting dashboards the top‑most rows stay pinned while users scroll, and losing that layout in the HTML view is a real pain point.  
@@ -205,8 +201,3 @@ Unutmayın, temel adımlar şunlardır:
 Buradan itibaren daha fazlasını keşfedebilirsiniz—belki bir klasörü toplu işleyebilir, kendi CSS'nizi ekleyebilir veya HTML'yi daha büyük bir raporlama portalına gömebilirsiniz. Aynı desen, bir masaüstü aracı ya da bulut hizmeti hedefleseniz de, herhangi bir .NET projesinde **save workbook as html** için çalışır.
 
 Dışa aktarım sırasında grafikler, görseller veya hassas verileri koruma konularında sorularınız mı var? Yorum bırakın ya da çoklu sayfalı çalışma kitapları için özel stil ile **convert xlsx to html** ve **export excel with freeze** üzerine ilgili eğitimlerimize göz atın. Kodlamanın keyfini çıkarın ve Excel'den web'e sorunsuz geçişin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

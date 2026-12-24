@@ -59,10 +59,6 @@ title: Πώς να ανανεώσετε τα βιβλία εργασίας Excel
 url: /el/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανανεώσετε βιβλία εργασίας Excel σε Java χρησιμοποιώντας Aspose.Cells
 
 Αν χρειάζεστε **πώς να ανανεώσετε Excel** αρχεία προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς αυτό χρησιμοποιώντας Java και Aspose.Cells. Στο τέλος του σεμινάριου θα γνωρίζετε πώς να φορτώσετε ένα βιβλίο εργασίας Excel, να ενεργοποιήσετε μια πλήρη επανυπολογισμό τύπων και να αποθηκεύσετε το ανανεωμένο αποτέλεσμα—όλα σε λίγα σύντομα βήματα.
@@ -223,8 +219,3 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 - [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

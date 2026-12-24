@@ -51,10 +51,6 @@ title: 如何在 Java 中於工作表之間複製樞紐分析表
 url: /zh-hant/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中於工作表之間複製樞紐分析表
 
 如果您需要在同一本工作簿中將 **how to copy pivot table** 從一個工作表複製到另一個工作表，本指南提供完整、可直接執行的解決方案。您將看到如何複製包含樞紐分析表的來源範圍、保留其功能，並驗證結果——全部使用 Aspose.Cells for Java。
@@ -236,8 +232,3 @@ Pivot table copied successfully.
 - [如何在 Java 中複製範圍 – 使用 Aspose.Cells 複製樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [如何在 Java 中複製樞紐分析表 – 完整 Aspose.Cells 指南](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [複製 Excel 樞紐分析表 – 使用 Java 的逐步指南](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

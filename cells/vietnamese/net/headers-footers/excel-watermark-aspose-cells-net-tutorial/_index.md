@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Hình Mờ Trong Excel Sử Dụng Aspose.Cells .NET
 
 Trong thế giới kỹ thuật số ngày nay, việc bảo vệ dữ liệu nhạy cảm của bạn là rất quan trọng khi chia sẻ các tài liệu như bảng tính. Thêm hình mờ—một tín hiệu trực quan tinh tế nhưng mạnh mẽ—có thể chỉ ra tính bảo mật hoặc quyền sở hữu. Hướng dẫn toàn diện này hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để thêm và tùy chỉnh hiệu ứng văn bản hình mờ trong các trang tính Excel.
@@ -171,12 +164,3 @@ Khám phá thêm các tùy chọn tùy chỉnh trong [Tài liệu Aspose.Cells](
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có kiến thức, đã đến lúc áp dụng những kỹ thuật này vào thực tế và bảo mật tài liệu Excel của bạn một cách hiệu quả!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

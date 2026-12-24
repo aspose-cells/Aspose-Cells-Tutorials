@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen samenvoegen in Excel met Aspose.Cells voor .NET
   
 Aspose.Cells voor .NET is een krachtige bibliotheek voor programmatisch werken met Excel-bestanden. In deze tutorial leer je hoe je cellen in een Excel-werkblad samenvoegt met C#. We beginnen met het maken van een nieuwe werkmap, het openen van een werkblad en het samenvoegen van specifieke cellen om het document efficiënt op te maken. Deze stapsgewijze handleiding helpt je bij het stroomlijnen van je spreadsheetbewerking met Aspose.Cells voor .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om Aspose.Cells voor .NET in uw project te gebruiken:  
 
@@ -49,11 +38,3 @@ Volg deze stappen om Aspose.Cells voor .NET in uw project te gebruiken:
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

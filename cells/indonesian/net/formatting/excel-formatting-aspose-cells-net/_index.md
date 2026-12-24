@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemformatan Sel Excel dan Manajemen Buku Kerja dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -199,12 +192,3 @@ A5: Anda dapat mengakses [támogató fórum](https://forum.aspose.com/c/cells/9)
 - **Támogatás**:Untuk pertanyaan dan dukungan komunitas, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan lebih siap untuk menangani data Excel secara lebih efisien menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

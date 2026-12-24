@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare tabelle pivot in .NET utilizzando Aspose.Cells: una guida completa
 
 ## Introduzione
@@ -173,12 +166,3 @@ Per ulteriori approfondimenti e supporto:
 - [Forum di supporto della comunità](https://forum.aspose.com/c/cells/9) 
 
 Sfrutta queste risorse per approfondire la tua conoscenza e migliorare le tue applicazioni con Aspose.Cells. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

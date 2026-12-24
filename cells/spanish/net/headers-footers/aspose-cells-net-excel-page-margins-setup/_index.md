@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Establecer márgenes de página en Excel con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -173,12 +166,3 @@ En este tutorial, hemos explorado cómo configurar los márgenes de página con 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Comience a utilizar Aspose.Cells para .NET hoy mismo y mejore sus capacidades de manejo de documentos de Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός γραμματοσειρών για την απόδοση του βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -99,11 +93,3 @@ Console.WriteLine("SpecifyIndividualOrPrivateSetOfFontsForWorkbookRendering exec
 Εάν δεν καθορίσετε τον φάκελο γραμματοσειρών ή εάν ο φάκελος είναι λανθασμένος, το PDF εξόδου ενδέχεται να μην αποδίδει σωστά τις επιθυμητές γραμματοσειρές.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να αποκτήσετε πρόσβαση στην υποστήριξη ή να κάνετε ερωτήσεις στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

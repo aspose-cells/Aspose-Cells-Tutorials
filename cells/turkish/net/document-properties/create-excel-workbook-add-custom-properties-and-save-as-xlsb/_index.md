@@ -22,10 +22,6 @@ title: Excel Çalışma Kitabı Oluştur – Özel Özellikler Ekle ve XLSB Olar
 url: /tr/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluştur – Özel Özellikler Ekle ve XLSB Olarak Kaydet
 
 Programmatically **Excel çalışma kitabı oluşturma** ihtiyacınız oldu mu ama aynı zamanda bazı meta verileri ekli tutmak istediniz? Belki her dosyayı bir rapor kimliği, yazar adı veya sürüm numarasıyla etiketleyen bir raporlama motoru geliştiriyorsunuzdur. Bu durumda, **özel özellikler ekleme**, **çalışma sayfası adını ayarlama** ve sonunda **XLSB olarak kaydetme** öğrenmek, size çok fazla manuel son‑işlemden tasarruf sağlayacaktır.
@@ -238,8 +234,3 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin ya da b
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Create Excel workbook with custom properties"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

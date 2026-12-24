@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल को HTML प्रारूप में सहेजें
 
 ## परिचय
@@ -85,11 +79,3 @@ Aspose.Cells के साथ, आप फ़ाइलों को विभि�
 बिल्कुल! आप यहाँ सहायता पा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### मैं अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूँ?
 आप इस लिंक के माध्यम से अस्थायी लाइसेंस का अनुरोध कर सकते हैं: [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

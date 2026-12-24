@@ -35,10 +35,6 @@ title: Buat workbook Excel C# dan transpos kolom ke baris
 url: /id/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Excel workbook C# dan transpose kolom ke baris
 
 Jika Anda perlu **create excel workbook c#** dan langsung mengubah daftar vertikal menjadi baris horizontal, tutorial ini menunjukkan cara tepatnya. Anda akan melihat contoh lengkap yang siap‑jalan yang menggunakan Aspose.Cells, memaksa formula dihitung, dan membiarkan workbook diatur untuk auto‑calculate perubahan di masa depan.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Workbook Baru di C# – Tambahkan Formula dan Simpan File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Menguasai Styling Baris dan Kolom di Excel dengan Aspose.Cells .NET&#58; Panduan Komprehensif untuk Pengembang](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Buat Workbook Excel dengan Diagram Pie Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

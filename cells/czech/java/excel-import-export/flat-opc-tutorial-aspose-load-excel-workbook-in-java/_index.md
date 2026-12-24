@@ -46,10 +46,6 @@ title: 'Flat OPC tutoriál Aspose: Načtení Excel sešitu v Javě'
 url: /cs/java/excel-import-export/flat-opc-tutorial-aspose-load-excel-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC tutoriál Aspose – Načtení Excel sešitu v Javě
 
 Už jste se někdy zamýšleli, jak **flat opc tutorial aspose** své Excel soubory bez boje se zip archivy? Nejste v tom jediní. Mnoho vývojářů v Javě potřebuje čistou, pouze XML reprezentaci tabulky pro správu verzí nebo automatické porovnávání a Aspose Cells to umožňuje snadno.
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem průvodce](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

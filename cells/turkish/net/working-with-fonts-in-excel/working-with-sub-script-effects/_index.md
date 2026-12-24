@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Alt Komut Efektleriyle Çalışma
 
 ## giriiş
@@ -108,11 +102,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak uzun süreli kullanım için bir lis
 Yardım alabilir ve soru sorabilirsiniz. [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Geçici lisans için başvuruda bulunabilirsiniz. [Geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

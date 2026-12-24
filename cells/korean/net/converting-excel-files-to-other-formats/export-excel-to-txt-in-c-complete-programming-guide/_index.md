@@ -50,10 +50,6 @@ title: C#에서 Excel을 txt로 내보내기 – 완전한 프로그래밍 가�
 url: /ko/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 txt로 내보내기 – 완전 프로그래밍 가이드
 
 Excel을 **txt로 내보내야** 할 경우 몇 줄의 C# 코드만으로 결과를 얻을 수 있습니다. 이 가이드는 `.xlsx` 워크북을 데이터 형식을 정의하면서 일반 텍스트 파일로 변환하는 방법을 보여줍니다.
@@ -243,8 +239,3 @@ class Program
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

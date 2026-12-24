@@ -29,10 +29,6 @@ title: C#로 Excel에 날짜 쓰는 방법 – 완전 프로그래밍 가이드
 url: /ko/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 날짜 쓰기 – 완전 프로그래밍 가이드
 
 C#에서 문자열 형식에 얽매이지 않고 **Excel 날짜 쓰는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 일본 연호 달력이나 다른 로케일‑특정 날짜가 스프레드시트에 섞일 때 난관에 부딪힙니다. 좋은 소식은? 몇 줄의 코드만으로 **셀 값 날짜 설정**을 올바르게 할 수 있으며, 전체 워크북을 .NET 프로젝트 내에서 생성, 로드 및 저장할 수 있다는 것입니다.
@@ -270,8 +266,3 @@ C#에서 **Excel 날짜 쓰는 방법**을 처음부터 끝까지 다루었습�
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북 로드 및 프린터 크기 설정 방법](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET에서 워크북 작업 마스터: Excel 파일 로드 및 셀 선행 관계 추적 효과적으로](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

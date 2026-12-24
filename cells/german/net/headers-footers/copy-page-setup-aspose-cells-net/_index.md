@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie Seiteneinrichtungseinstellungen vom Quell- in das Zielarbeitsblatt mit Aspose.Cells .NET
 
 ## Einführung
@@ -201,12 +194,3 @@ Wir empfehlen Ihnen, diese Lösung in Ihren eigenen Projekten zu implementieren.
 - **Kaufen Sie eine Lizenz:** [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Erste Schritte](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Hier bewerben](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

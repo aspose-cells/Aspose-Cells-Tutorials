@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hentian Halaman Excel
 
 ## Bevezetés
@@ -35,11 +29,3 @@ Bagaimana jika Anda hanya ingin menghapus jeda halaman tertentu? Di sinilah tuto
 | [Excel Menambahkan Hentian Halaman](./excel-add-page-breaks/) | Pelajari cara mudah menambahkan pemisah halaman di Excel menggunakan Aspose.Cells for .NET dalam panduan langkah demi langkah ini. Sederhanakan lembar kerja Anda. |  
 | [Hapus Semua Hentian Halaman di Excel](./excel-clear-all-page-breaks/) | Temukan panduan sederhana untuk menghapus semua pemisah halaman di Excel menggunakan Aspose.Cells untuk .NET. Ikuti tutorial langkah demi langkah kami untuk hasil yang cepat. |  
 | [Excel Hapus Hentian Halaman Tertentu](./excel-remove-specific-page-break/) | Pelajari dengan mudah cara menghapus jeda halaman tertentu dari file Excel menggunakan Aspose.Cells untuk .NET dalam panduan langkah demi langkah yang komprehensif ini. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

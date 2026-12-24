@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 간단한 Excel 시트 보호 해제
 
 ## 소개
@@ -128,11 +122,3 @@ workbook.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### Aspose.Cells 사용에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 참조할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

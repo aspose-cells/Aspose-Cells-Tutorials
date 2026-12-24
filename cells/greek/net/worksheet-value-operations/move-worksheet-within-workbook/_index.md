@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση φύλλου εργασίας μέσα στο βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ wb.Save(dataDir + "MoveWorksheet_out.xls");
 Το Aspose.Cells υποστηρίζει διάφορες μορφές Excel, όπως XLS, XLSX, CSV και πολλές άλλες.
 ### Υπάρχει δωρεάν έκδοση του Aspose.Cells;  
 Ναι, το Aspose.Cells προσφέρει μια δωρεάν δοκιμαστική έκδοση που μπορείτε να εξερευνήσετε πριν από την αγορά. Ελέγξτε το [Σύνδεσμος δωρεάν δοκιμής](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

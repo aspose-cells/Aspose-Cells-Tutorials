@@ -25,10 +25,6 @@ title: Esporta cartella di lavoro in PDF – Guida completa C#
 url: /it/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta Cartella di Lavoro in PDF – Guida Completa C#
 
 L'esportazione di una cartella di lavoro in PDF è una necessità comune quando devi condividere report con stakeholder che potrebbero non avere Excel installato. In questo tutorial mostreremo anche come **esportare i grafici in PowerPoint**, copiare un **foglio di tabella pivot** e incorporare i font in modo che il PDF abbia esattamente lo stesso aspetto del design sullo schermo.  
@@ -223,8 +219,3 @@ L'operazione di copia include la cache, non la connessione esterna. La pivot fun
 
 - **Fonti Dati Dinamiche** – Scopri come alimentare Smart Markers con JSON o DataTable per report in tempo reale.  
 - **Stilizzazione Avanzata PDF** – Esplora `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

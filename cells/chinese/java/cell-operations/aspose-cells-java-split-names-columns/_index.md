@@ -12,12 +12,6 @@ url: /zh/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 **aspose cells java**：将姓名拆分为列
 
 欢迎阅读我们的 **aspose cells java** 综合教程。在本指南中，您将学习如何使用强大的文本分列功能，将存储在单个 Excel 列中的姓名拆分为两个独立的列——名和姓。无论是清理联系人列表、为 CRM 导入准备数据，还是仅仅需要快速重构电子表格，本教程都将向您展示如何在转换后 **save workbook xlsx**。
@@ -170,14 +164,6 @@ A: 支持多种 Excel 文件格式，包括 XLSX、XLS、CSV 等。
 - **Temporary License**： [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 祝编码愉快，尽情在项目中发挥 **aspose cells java** 的全部威力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

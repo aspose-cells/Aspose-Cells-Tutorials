@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Büyük Excel Dosyalarını Verimli Şekilde Nasıl Okursunuz?
 
 ## giriiş
@@ -150,12 +143,3 @@ Bu çözümü projelerinize uygulamaktan çekinmeyin ve Aspose.Cells'in tüm pot
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9) Sorularınız ve tartışmalarınız için
 
 Bu kılavuz, Aspose.Cells ile büyük Excel dosyalarının okunmasına ilişkin kapsamlı bir anlayış sunarak, .NET uygulamalarınızda verimli çözümler sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

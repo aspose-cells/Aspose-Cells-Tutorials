@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ธีมและการจัดรูปแบบของ Excel
 
 ## การแนะนำ
@@ -38,11 +32,3 @@
 เรียนรู้วิธีรับและตั้งค่าสีธีมใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนที่ทำตามได้ง่ายนี้ มีคำแนะนำทีละขั้นตอนฉบับสมบูรณ์และตัวอย่างโค้ดรวมอยู่ด้วย
 ### [การใช้สีธีมในโปรแกรม Excel](./utilizing-theme-colors/)
 เรียนรู้วิธีการใช้สีธีมในโปรแกรม Excel โดยใช้ Aspose.Cells สำหรับ .NET ทำตามคำแนะนำโดยละเอียดของเราซึ่งมีตัวอย่างโค้ดและคำแนะนำทีละขั้นตอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Crea una cartella di lavoro Excel in Python e imposta lo sfondo della cel
 url: /it/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cartella di lavoro Excel in Python e imposta lo sfondo della cella
 
 Crea una cartella di lavoro Excel in Python e applica la formattazione condizionale con poche righe di codice. Questo tutorial ti mostra **come creare excel** programmaticamente, impostare il colore di sfondo della cella, adattare automaticamente le colonne di Excel e inserire date in Excel usando la libreria Aspose.Cells.
@@ -235,8 +231,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea cartella di lavoro Excel Python – Guida completa](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Crea cartella di lavoro Excel Python – Guida completa passo‑passo](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Crea cartella di lavoro Excel Python – Guida completa con Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

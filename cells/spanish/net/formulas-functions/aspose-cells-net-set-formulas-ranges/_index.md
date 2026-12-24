@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatización de Excel con Aspose.Cells .NET: Configuración de fórmulas en rangos
 
 ## Introducción
@@ -181,12 +174,3 @@ A5: Sí, visita [Foro de Aspose](https://forum.aspose.com/c/cells/9) para recibi
 - **Apoyo**: Obtenga ayuda en el foro de Aspose
 
 ¡Implemente esta solución y descubra cómo Aspose.Cells puede transformar sus tareas de manipulación de datos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

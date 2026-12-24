@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ovális alakzatok hozzáadása és testreszabása Excelben az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -179,11 +172,3 @@ A: Tekintse át a memóriahasználati mintákat, és optimalizálja a kódját a
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már felkészült vagy arra, hogy az Aspose.Cells for Java segítségével egyéni alakzatokkal bővítsd Excel-táblázataidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

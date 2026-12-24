@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi hình dạng và văn bản trong Excel
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Học cách truy cập các hình dạng không nguyên thủy trong Excel bằn
 Tìm hiểu cách làm mới các đối tượng OLE trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước, nâng cao kỹ năng tự động hóa Excel của bạn một cách liền mạch.
 ### [Làm cho văn bản TextBox in đậm trong Excel bằng C# – Hướng dẫn từng bước](./make-textbox-text-bold-in-excel-with-c-step-by-step-guide/)
 Tìm hiểu cách làm chữ trong TextBox Excel in đậm bằng Aspose.Cells cho .NET và C#. Hướng dẫn chi tiết từng bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

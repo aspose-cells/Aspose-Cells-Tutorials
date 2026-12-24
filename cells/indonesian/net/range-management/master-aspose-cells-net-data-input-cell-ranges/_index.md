@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entri Data Efisien di Excel dengan Aspose.Cells .NET
 ## Bevezetés
 Apakah Anda kesulitan memasukkan data secara manual ke dalam spreadsheet besar? Baik itu mengimpor daftar kontak, memproses catatan keuangan, atau mengelola inventaris, entri data yang efisien adalah kunci untuk produktivitas. Dengan Aspose.Cells .NET, otomatisasi dan sederhanakan proses ini dengan mudah. Tutorial ini akan memandu Anda menggunakan Aspose.Cells untuk memasukkan data dalam rentang sel dan membuat rentang bernama, menghemat waktu dan mengurangi kesalahan.
@@ -128,11 +121,3 @@ Siap untuk mencobanya? Terapkan teknik ini hari ini, dan rasakan kekuatan otomat
 - Ingyenes próbaverzió: [Aspose.Cells letöltések](https://releases.aspose.com/cells/net/)
 - Ideiglenes engedély: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 Dengan mengikuti panduan lengkap ini, Anda akan siap memanfaatkan fungsionalitas Aspose.Cells for .NET yang tangguh dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

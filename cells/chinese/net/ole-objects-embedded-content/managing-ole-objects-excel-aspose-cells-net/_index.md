@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中管理 OLE 对象的指南
 
 ## 如何使用 Aspose.Cells for .NET 获取和设置嵌入式 OLE 对象的类标识符
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **免费试用**：下载试用版以测试 Aspose.Cells 功能 [这里](https://releases。aspose.com/cells/net/).
 - **临时执照**：申请临时许可证以进行评估 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：如需进一步帮助，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorgu Veri Kaynağı ile Tabloyu Oku ve Yaz
 
 ## giriiş
@@ -97,11 +91,3 @@ Geçici bir lisans mevcuttur [Burada](https://purchase.aspose.com/temporary-lice
 Tam dokümantasyonu burada bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells için nasıl destek alabilirim?  
 Herhangi bir soru veya sorun için Aspose destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 优化 Java Excel 加载：实现自定义工作表过滤器以增强性能
 
 ## 介绍
@@ -190,11 +183,3 @@ public class ExcelLoader {
 - **免费试用：** 从免费试用开始 [Aspose 的发布页面](https://releases。aspose.com/cells/java/).
 - **临时执照：** 获取临时测试许可证 [Aspose 临时许可证门户](https://purchase。aspose.com/temporary-license/).
 - **支持：** 获取帮助并讨论问题 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

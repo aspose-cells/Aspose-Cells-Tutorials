@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mencetak Komentar Excel dalam PDF Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -145,12 +138,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mencetak komentar dari
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengintegrasikan Aspose.Cells ke dalam proyek .NET Anda, Anda dapat membuka kemampuan hebat untuk pemrosesan Excel dan pembuatan PDF. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

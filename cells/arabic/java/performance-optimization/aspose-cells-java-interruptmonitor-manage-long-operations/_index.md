@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة العمليات الطويلة في Java باستخدام Aspose.Cells InterruptMonitor
 
 ## مقدمة
@@ -169,12 +162,3 @@ A5: يتم دمجه بسلاسة عبر واجهة برمجة التطبيقات
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 مع هذا الدليل، ستتمكن من إدارة العمليات الطويلة في جافا باستخدام Aspose.Cells بفعالية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

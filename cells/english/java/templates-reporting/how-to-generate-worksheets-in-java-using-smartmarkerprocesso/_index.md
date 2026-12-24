@@ -56,10 +56,6 @@ title: How to generate worksheets in Java using SmartMarkerProcessor
 url: /java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate worksheets in Java using SmartMarkerProcessor
 
 If you need to **how to generate worksheets** in an Excel file, this guide shows you a complete, ready‑to‑run solution. By the end of the first two sentences you’ll understand how to generate worksheets and dynamic excel sheets from a collection of objects, and you’ll have a working code sample that automates excel creation with a single method call.
@@ -241,17 +237,10 @@ The placeholder `${department}` is taken from each `Employee` object, producing 
 
 The same
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to generate dynamic sheet names in Excel with Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [How to create Excel from template and generate repeated sheets](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [How to Generate Report with Excel Smart Markers – Full Java Guide](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

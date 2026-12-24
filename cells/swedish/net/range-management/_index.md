@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Områdeshantering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -164,11 +157,3 @@ Hantera vad användarna kan se:
 - **Tillåt redigeringsområden**Definiera specifika redigerbara områden i skyddade kalkylblad
 
 Genom att bemästra dessa avancerade tekniker för områdeshantering kan du skapa effektivare Excel-automationslösningar som arbetar med logiska datagrupper snarare än enskilda celler, vilket minskar kodens komplexitet och förbättrar prestandan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

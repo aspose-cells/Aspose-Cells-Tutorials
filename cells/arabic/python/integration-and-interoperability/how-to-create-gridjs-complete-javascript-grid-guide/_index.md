@@ -52,10 +52,6 @@ title: كيفية إنشاء Gridjs – دليل شامل لشبكة JavaScript
 url: /ar/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء Gridjs – دليل كامل لشبكة JavaScript
 
 هل تساءلت يومًا **how to create gridjs** ورأيت جدول بيانات أنيق على صفحتك فورًا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون إعداد Gridjs لأول مرة، خاصةً حول كائن التكوين واستدعاء render. الخبر السار؟ الأمر سهل جدًا بمجرد معرفة الخطوات الصحيحة.
@@ -269,8 +265,6 @@ const config = {
 
 فيما يلي ملف HTML كامل يمكنك حفظه باسم `gridjs-demo.html` وفتحه مباشرةً في المتصفح.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -278,8 +272,3 @@ const config = {
 - [Aspose.Cells for Java&#58; كيفية إنشاء وتنسيق دفاتر Excel بكفاءة](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [كيفية إنشاء ودمج دفاتر Excel باستخدام Aspose.Cells for Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

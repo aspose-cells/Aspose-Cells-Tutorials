@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 优化 .NET 资源管理：综合指南
 
 ## 介绍
@@ -150,12 +143,3 @@ using (Workbook wb2 = new Workbook())
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 今天在您的 .NET 项目中实施这些资源管理技术，看看它对您的应用程序的效率和稳定性产生的影响！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

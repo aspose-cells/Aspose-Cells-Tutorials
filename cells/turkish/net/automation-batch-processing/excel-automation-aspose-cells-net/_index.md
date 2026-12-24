@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Harici Bağlantılar Ayarlama
 
 ## giriiş
@@ -232,12 +225,3 @@ Tüm yolların ve sayfa adlarının doğru olduğundan emin olun ve formül söz
 Aspose.Cells yeteneklerine ilişkin anlayışınızı derinleştirmek için bu kaynakları keşfedin. Daha fazla yardım için katılın [Aspose Forum](https://forum.aspose.com/c/cells/9) ve diğer kullanıcılar ve uzmanlarla bağlantı kurun.
 
 Bu kapsamlı kılavuzla, Excel otomasyon projelerinizde Aspose.Cells for .NET'i kullanmak için gereken donanıma sahip olacaksınız!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

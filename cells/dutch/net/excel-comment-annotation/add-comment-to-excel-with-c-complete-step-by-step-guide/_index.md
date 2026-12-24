@@ -62,10 +62,6 @@ title: Commentaar toevoegen aan Excel met C# – Complete stap‑voor‑stap gid
 url: /nl/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment toevoegen aan Excel met C# – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **comment toevoegen aan Excel** vanuit een C#-applicatie kunt doen zonder het bestand handmatig te openen? Je bent niet de enige. Veel ontwikkelaars moeten **commentaar naar cel schrijven** programmatically—of het nu gaat om audit trails, reviewer notities, of dynamische rapporten. In deze tutorial lopen we een schone, end‑to‑end oplossing door die gebruikmaakt van de Smart Marker‑functie van Aspose.Cells, en we behandelen ook het “waarom” achter elke stap zodat je het patroon kunt aanpassen aan je eigen projecten.
@@ -310,8 +306,3 @@ We hebben behandeld hoe je **comment toevoegen aan Excel** met C# kunt doen, de 
 - [Add a Comment with Image in Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

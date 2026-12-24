@@ -34,10 +34,6 @@ title: ワークブックをCSVとして保存 – 桁数を制御したExcelか
 url: /ja/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックをCSVとして保存 – ExcelをCSVにエクスポートし、桁数を制御する完全ガイド
 
 Excel ワークブックをエクスポートするときに **CSV の出力を制限する方法** を考えたことはありませんか？ もしかしたら **セルに数値を書き込む** ことは試したものの、生成された CSV が不要な小数点以下で埋め尽くされていて見にくいと感じたことがあるかもしれません。 良いニュースは、Aspose.Cells を使えば **ワークブックを CSV として保存** しながら、有意桁数を正確にコントロールできることです。このチュートリアルでは、ワークブックの作成から `CsvSaveOptions` の設定まで、必要なデータだけがファイルに含まれるようにする手順をすべて解説します。
@@ -206,8 +202,3 @@ Aspose.Cells、CSV フォーマット、データエクスポート戦略につ�
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

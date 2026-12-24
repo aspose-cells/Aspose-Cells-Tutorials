@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai chất lượng in của bảng tính
 
 ## Giới thiệu
@@ -78,12 +72,3 @@ Bạn có thể dùng thử Aspose.Cells miễn phí [đây](https://releases.as
 Có! Để được giải đáp thắc mắc và hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để tôi có thể xin được giấy phép tạm thời?
 Bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

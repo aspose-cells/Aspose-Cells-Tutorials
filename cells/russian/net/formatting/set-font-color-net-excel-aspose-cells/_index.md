@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить цвет шрифта в файлах Excel .NET с помощью Aspose.Cells
 
 ## Введение
@@ -182,11 +175,3 @@ A5: Убедитесь, что вы правильно применяете ст
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя Aspose.Cells для .NET, вы можете значительно улучшить функциональность и внешний вид ваших файлов Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

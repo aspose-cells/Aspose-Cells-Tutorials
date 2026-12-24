@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Shape Loading with Aspose.Cells for .NET
 
 ## Introduction
@@ -140,11 +133,3 @@ A: Utilize the Aspose forum or contact their customer service for assistance.
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By mastering these techniques, you can significantly enhance your Excel file handling capabilities in .NET applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

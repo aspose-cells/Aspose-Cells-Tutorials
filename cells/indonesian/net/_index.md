@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Visual Aspose.Cells untuk .NET  
 Tutorial Visual Aspose.Cells untuk .NET menyediakan pengalaman belajar langkah demi langkah yang komprehensif bagi para pengembang yang ingin mengotomatiskan pemrosesan file Excel dalam aplikasi .NET. Tutorial ini mencakup berbagai macam tugas, mulai dari pembuatan spreadsheet dasar dan manipulasi data hingga fitur-fitur tingkat lanjut seperti bagan, tabel pivot, dan kalkulasi rumus. Setiap tutorial dirancang agar menarik secara visual dan mudah diikuti, sehingga tugas-tugas otomatisasi Excel yang rumit lebih mudah diakses bahkan oleh para pengembang dengan pengalaman minimal.  
 
 Tutorial disusun dalam beberapa halaman bertingkat, masing-masing berfokus pada fungsi tertentu untuk memperlancar proses pembelajaran. Baik Anda ingin mengimpor/mengekspor data, memformat sel secara dinamis, atau membuat laporan profesional, panduan ini akan memandu Anda melalui kode dan teknik yang diperlukan. Dengan mengikuti tutorial ini, Anda akan memperoleh wawasan praktis untuk memaksimalkan kemampuan Aspose.Cells untuk .NET dan membangun solusi spreadsheet yang efisien dan kaya fitur dengan mudah.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Menguasai Grafik dengan Aspose.Cells di .NET](./charts/)
 Pelajari cara membuat, menyesuaikan, dan mengelola bagan dalam aplikasi .NET menggunakan Aspose.Cells. Jelajahi berbagai jenis bagan dengan contoh yang mudah dan efisien.
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="Membuat dan Memformat Bagan 3D di Excel" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="Mengubah Ukuran dan Memposisikan Ulang Bagan di Excel" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="Ubah Arah Label Centang Grafik di Excel" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="Buat PDF dari Bagan Excel dengan Ukuran Halaman Tertentu" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="Membuat Bagan Garis dengan Penanda Data di Aspose.Cells" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="Temukan Jenis Nilai X dan Y di Titik Grafik" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="Dapatkan Subjudul Bagan dari File ODS menggunakan Aspose.Cells" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="Memodifikasi Bentuk Label Data Bagan di Excel" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="Buat Bagan Excel dengan Aspose.Cells untuk .NET" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Menggambar Objek dengan Aspose.Cells untuk .NET](./drawing-objects/)
 Pelajari cara membuat, menyesuaikan, dan mengelola bagan dalam aplikasi .NET menggunakan Aspose.Cells. Jelajahi berbagai jenis bagan dengan contoh yang mudah dan efisien.
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="Memodifikasi Label Objek Ole di Excel Menggunakan Aspose.Cells" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="Membuat dan Menyimpan File Excel dengan Aspose.Cells" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Memodifikasi Penyelarasan Teks Bentuk di Excel Menggunakan Aspose.Cells" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="Memanipulasi Urutan Bentuk Z di Excel menggunakan Aspose.Cells" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="Buat Buku Kerja Excel dengan Font Timur Jauh & Latin" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="Mengisi Tekstur Ubin di Excel dengan Aspose.Cells" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Pemformatan di Aspose.Cells untuk .NET – Gaya, Warna & Lainnya](./formatting/)
 Pelajari cara menerapkan pemformatan di Aspose.Cells untuk .NET, termasuk gaya, warna, font, batas, dan lainnya untuk laporan Excel profesional.
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="Menambahkan Batas ke Rentang di Excel menggunakan Aspose.Cells" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="Terapkan Warna & Latar Belakang di Excel menggunakan Aspose.Cells" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="Menggabungkan Sel di Excel menggunakan Aspose.Cells untuk .NET" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="Mengatur Warna Font di Sel Excel menggunakan Aspose.Cells" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="Mengatur Nama Font di Excel menggunakan Aspose.Cells" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="Mengatur Ukuran Font di Excel Menggunakan Aspose.Cells" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="Penyelarasan Teks Horizontal di Excel dengan Aspose.Cells" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="Membungkus Teks dalam Sel Excel Menggunakan Aspose.Cells" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tabel Pivot di Aspose.Cells untuk .NET](./pivot-tables/)
 Pelajari cara membuat, memformat, dan mengelola tabel pivot di Aspose.Cells untuk .NET. Hasilkan laporan dinamis dan analisis data dengan mudah di C#.
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="Simpan Tabel Pivot sebagai ODS di Aspose.Cells" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Oktatóanyagok
 
@@ -335,11 +264,3 @@ Fedezze fel az Aspose.Cells for .NET alapvető oktatóanyagait, amelyek a munkal
 Ismerkedjen meg az Aspose.Cells for .NET munkafüzet oktatóanyagaival, amelyek az adathozzáférést, az XML testreszabását, az aláírásokat, a webbővítményeket és egyebeket tárgyalják. Könnyen fejlesztheti Excel automatizálási készségeit.
 ### [XML térképműveletek](./xml-map-operations/)
 Fedezz fel átfogó Aspose.Cells for .NET oktatóanyagokat, amelyek XML map műveleteket ismertetnek, hogy könnyedén fejleszthesd Excel-készségeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

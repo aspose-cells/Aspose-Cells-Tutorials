@@ -35,10 +35,6 @@ title: C#'ta çalışma kitabını özel biçimlendirme ile CSV olarak nasıl ka
 url: /tr/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Özel Biçimlendirme ile Çalışma Kitabını CSV Olarak Kaydetme
 
 Eğer ondalık hassasiyetini kontrol ederken, değerleri tırnak içine alırken ve Japon‑dönemi tarihlerini işlerken **çalışma kitabını CSV olarak kaydetmeniz** gerekiyorsa, bu öğretici Aspose.Cells for .NET ile nasıl yapılacağını gösterir. **Excel'i CSV'ye dışa aktarmayı**, **Excel sayı formatını ayarlamayı** ve **CSV değerlerini tırnak içine almayı** öğrenecek ve çıktı tipik veri değişim gereksinimlerine uygun olacak.
@@ -194,8 +190,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Çalışma Kitabını CSV Olarak Kaydet – Excel'i Kontrol Ederek CSV'ye Dışa Aktarma Tam Kılavuzu](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [C#'ta Çalışma Kitabını CSV Olarak Kaydet – Excel'i CSV'ye Dışa Aktarma](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

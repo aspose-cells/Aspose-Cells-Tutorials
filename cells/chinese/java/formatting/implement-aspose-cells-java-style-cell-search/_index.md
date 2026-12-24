@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 实现 Aspose.Cells for Java：掌握 Excel 中基于样式的单元格搜索
 
 ## 介绍
@@ -191,12 +184,3 @@ A4：确保单元格样式完全匹配，并且工作表已正确加载。检查
 A5：使用 `save()` 方法 `Workbook` 对象，指定输出路径。
 
 如需更多资源，您可以访问 [Aspose的官方文档](https://reference.aspose.com/cells/java/)或者如果你有具体问题，请联系他们的 [支持论坛](https://forum.aspose.com/c/cells/9).祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách phát hiện các bảng macro quốc tế bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -184,12 +177,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 - [Diễn đàn hỗ trợ và cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để triển khai phát hiện bảng macro quốc tế trong các ứng dụng .NET của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

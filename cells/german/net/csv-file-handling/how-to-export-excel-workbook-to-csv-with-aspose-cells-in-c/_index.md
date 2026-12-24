@@ -47,10 +47,6 @@ title: Wie man eine Excel‑Arbeitsmappe mit Aspose.Cells in C# nach CSV exporti
 url: /de/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe nach CSV exportieren mit Aspose.Cells in C#
 
 Wenn Sie **eine Excel‑Arbeitsmappe nach CSV exportieren** müssen, zeigt Ihnen dieser Leitfaden, wie Sie dies mit Aspose.Cells in C# erledigen. Außerdem sehen Sie, wie Sie **eine xlsx‑Datei nach CSV konvertieren** können, wobei Sie Dezimaltrennzeichen und signifikante Stellen steuern.
@@ -319,8 +315,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

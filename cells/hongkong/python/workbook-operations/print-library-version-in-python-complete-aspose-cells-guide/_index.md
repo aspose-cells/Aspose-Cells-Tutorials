@@ -26,10 +26,6 @@ title: 在 Python 中列印函式庫版本 – 完整 Aspose.Cells 指南
 url: /zh-hant/python/workbook-operations/print-library-version-in-python-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中列印函式庫版本 – 完整 Aspose.Cells 指南
 
 有沒有想過 **如何在不翻閱文件的情況下列印第三方套件的版本**？你並非唯一有此需求的人。在許多專案中，你需要確認已安裝正確的 Aspose.Cells 版本，特別是當 CI 流程或多個環境同時使用時。本教學將一步步示範 **如何列印 Aspose.Cells 在 Python 中的函式庫版本**，同時也會涵蓋 **如何取得套件版本**、**retrieve version info python**，以及正確的 **import aspose.cells python** 方法。
@@ -222,8 +218,3 @@ Aspose.Cells version: 23.8.0
 - [How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
 - [How to Implement a Version Checker for Aspose.Cells in C# - Performance Optimization Guide](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

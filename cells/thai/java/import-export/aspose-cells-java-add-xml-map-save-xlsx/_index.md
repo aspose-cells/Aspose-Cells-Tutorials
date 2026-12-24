@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: เพิ่มแผนที่ XML และบันทึกเป็น XLSX
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการและแปลงข้อมูลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจทุกขนาด ไม่ว่าคุณจะเป็นองค์กรที่ต้องการปรับปรุงการดำเนินงานหรือเป็นนักพัฒนาที่ทำงานในโครงการบูรณาการข้อมูลที่ซับซ้อน การเชี่ยวชาญศิลปะในการจัดการไฟล์ Excel ด้วยโปรแกรมสามารถเพิ่มประสิทธิภาพการทำงานได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells Java เพื่อเพิ่มแผนที่ XML ลงในเวิร์กบุ๊กและบันทึกเป็นไฟล์ XLSX ซึ่งจะช่วยปลดล็อกความสามารถในการประมวลผลข้อมูลอันทรงพลัง
@@ -139,11 +132,3 @@ Workbook wb = new Workbook();
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

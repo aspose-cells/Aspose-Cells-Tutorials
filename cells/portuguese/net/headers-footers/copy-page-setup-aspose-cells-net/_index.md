@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar as configurações de configuração de página da planilha de origem para a de destino usando Aspose.Cells .NET
 
 ## Introdução
@@ -201,12 +194,3 @@ Incentivamos você a tentar implementar esta solução em seus próprios projeto
 - **Comprar uma licença:** [Comprar agora](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Começar](https://releases.aspose.com/cells/net/)
 - **Licença temporária:** [Inscreva-se aqui](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

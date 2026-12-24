@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'espacement des caractères dans les formes Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -180,11 +173,3 @@ Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Passez à l’étape suivante dans la maîtrise d’Aspose.Cells pour Java et débloquez de nouveaux potentiels dans la manipulation de fichiers Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

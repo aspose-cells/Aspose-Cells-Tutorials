@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit vlastní velikost papíru v Aspose.Cells .NET pro vykreslování PDF
 ## Zavedení
 Máte potíže s výchozími velikostmi papíru při vykreslování pracovních listů do PDF pomocí knihoven .NET? S Aspose.Cells pro .NET si můžete přizpůsobit rozměry papíru tak, aby splňovaly specifické obchodní nebo tiskové požadavky. Tento tutoriál vás provede nastavením vlastní velikosti papíru pro vykreslování pracovních listů.
@@ -144,11 +137,3 @@ Jste připraveni to sami vyzkoušet? Začněte implementovat vlastní nastavení
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 Převezměte kontrolu nad vykreslováním dokumentů s Aspose.Cells a začněte optimalizovat svůj pracovní postup ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

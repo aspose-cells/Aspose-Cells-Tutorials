@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπισκόπηση εκτύπωσης βιβλίου εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ Console.WriteLine("PrintPreview executed successfully.");
 Όχι, το Aspose.Cells λειτουργεί ανεξάρτητα και δεν απαιτεί το Excel.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Η υποστήριξη είναι διαθέσιμη στο [δικαστήριο](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

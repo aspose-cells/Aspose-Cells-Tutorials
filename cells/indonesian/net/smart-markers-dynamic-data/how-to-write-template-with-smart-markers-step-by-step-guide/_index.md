@@ -22,10 +22,6 @@ title: Cara Menulis Template dengan Penanda Pintar – Panduan Langkah demi Lang
 url: /id/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menulis Template dengan Smart Markers – Tutorial Lengkap  
 
 Pernah bertanya-tanya **how to write template** yang secara otomatis memperluas diri berdasarkan data Anda? Anda tidak sendirian—banyak pengembang menemui kebuntuan ketika mereka membutuhkan laporan Excel dinamis tetapi tidak tahu fitur API mana yang harus digunakan. Kabar baik? Dengan Aspose.Cells Smart Markers Anda dapat membuat template satu sel, mengikat data hierarkis, dan membiarkan perpustakaan mengulang baris untuk Anda. Dalam panduan ini kami juga akan membahas **how to repeat rows**, **how to bind data**, dan bahkan **how to generate report** file tanpa harus melakukan loop manual pada lembar kerja.
@@ -290,8 +286,3 @@ Silakan bereksperimen—ganti sumber data, tambahkan tingkat bersarang lebih ban
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau hubungi saya di Stack Overflow dengan tag `aspose-cells`. Mari teruskan diskusi.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop automatikus illesztése adott tartományba Aspose.Cells .NET
 
 ## Bevezetés
@@ -105,12 +99,3 @@ Az Aspose.Cells próbaidőszak alatt ingyenesen használható, de éles használ
 Ajánlott a kódot try-catch blokkokba csomagolni, hogy kezelni lehessen a fájlfolyamokkal vagy Excel-műveletekkel való munka során felmerülő kivételeket.
 ### Hol kérhetek segítséget, ha problémákba ütközöm?
 Az Aspose kiterjedt támogatási fórummal rendelkezik. Hibaelhárítással és kérdésekkel kapcsolatban felkeresheted. [itt](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

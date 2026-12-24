@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ toàn bộ bảng tính bằng mật khẩu sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Bạn có thể hạn chế các hành động như sửa đổi cấu trúc, đ
 Chắc chắn rồi! Bạn có thể dễ dàng gọi `Unprotect` phương pháp trên bảng tính khi bạn muốn hủy bỏ chế độ bảo vệ.
 ### Tôi có thể dùng thử Aspose.Cells trước khi mua không?
 Có! Aspose.Cells cung cấp một [dùng thử miễn phí](https://releases.aspose.com/) để bạn có thể khám phá khả năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作簿内移动工作表
 
 ## 介绍
@@ -91,11 +85,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，专为读取、写入和操作 
 Aspose.Cells 支持各种 Excel 格式，包括 XLS、XLSX、CSV 等。
 ### Aspose.Cells 有免费版本吗？  
 是的，Aspose.Cells 提供免费试用版，您可以在购买前进行了解。请查看 [免费试用链接](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

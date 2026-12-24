@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opties voor aanpassen aan Excel-pagina's
 
 ## Invoering
@@ -115,11 +109,3 @@ Aspose biedt een forum waar je ondersteuning kunt krijgen en problemen kunt besp
 
 ### Kan ik een tijdelijke licentie voor Aspose.Cells krijgen?
 Ja, Aspose biedt een optie voor een tijdelijke licentie, die u kunt aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

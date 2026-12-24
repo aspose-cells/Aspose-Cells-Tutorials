@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové přizpůsobení motivů aplikace Excel
 
 ## Zavedení
@@ -96,11 +90,3 @@ Ne! Můžete si vytvořit libovolný počet vlastních motivů. Jen se ujistěte
 Můžete jej uložit v různých formátech, jako XLSX, XLS, CSV a dalších!
 ### Kde najdu dokumentaci k Aspose.Cells?  
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

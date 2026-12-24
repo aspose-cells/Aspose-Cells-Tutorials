@@ -49,12 +49,6 @@ url: /ar/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة مخطط في Excel باستخدام Aspose.Cells for Java: دليل شامل
 
 ## مقدمة
@@ -215,16 +209,8 @@ System.out.println("Workbook with chart is created successfully.");
 **تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مصنف وإضافة مخططات باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [إتقان Excel مع Aspose.Cells Java: إنشاء المصنف وتخصيص المخططات](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [كيفية إضافة تسميات إلى مخططات Excel باستخدام Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

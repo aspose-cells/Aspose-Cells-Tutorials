@@ -47,10 +47,6 @@ title: Расширение умных маркеров листа в C# для 
 url: /ru/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширение умных маркеров листа в C# для шаблонов Excel
 
 Если вам нужно **expand worksheet smart markers** в C# приложении, это руководство покажет вам точно, как это сделать. Вы узнаете, как **loop sheets Excel** коллекции и **fill Excel template C#** проекты без написания ручных циклов или кода по ячейкам.
@@ -248,8 +244,3 @@ Then pass a list of `SheetInfo` objects. Strong typing gives compile‑time safe
 - [Автоматизация книг Excel с помощью Aspose.Cells .NET: использование умных маркеров для эффективной обработки данных](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Создание шаблона Excel с умными маркерами в C# – Полное руководство](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Как создать данные умного маркера и заполнить шаблон Excel данными](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

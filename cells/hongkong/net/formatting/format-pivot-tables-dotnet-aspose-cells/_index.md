@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的資料透視表格式
 
 ## 介紹
@@ -161,12 +154,3 @@ workbook.Save(dataDir + "output.xls");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells，您可以將 .NET 應用程式的 Excel 操作功能提升到新的水平。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

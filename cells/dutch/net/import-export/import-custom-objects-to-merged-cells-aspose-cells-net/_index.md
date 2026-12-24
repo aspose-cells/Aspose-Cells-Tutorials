@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: aangepaste objecten importeren naar samengevoegde cellen
 
 ## Invoering
@@ -187,11 +180,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u effectief aangepaste objec
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Veel plezier met coderen en ontdek het volledige potentieel van Aspose.Cells voor uw .NET-toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

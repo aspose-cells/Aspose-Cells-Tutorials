@@ -23,10 +23,6 @@ title: Cómo incrustar fuentes en exportaciones de Excel con C# – Guía comple
 url: /es/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en exportaciones de Excel con C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes** en una exportación de Excel para que el resultado se vea exactamente igual en cualquier máquina? No eres el único. Cuando envías una hoja de cálculo a un cliente que no tiene instaladas las mismas tipografías, el documento puede terminar viéndose desordenado, especialmente si contiene símbolos Unicode especiales. En este tutorial recorreremos una solución práctica que no solo muestra **cómo incrustar fuentes**, sino que también cubre **export excel to svg**, **how to write unicode**, y **how to export xps** usando Aspose.Cells.  
@@ -172,8 +168,3 @@ Hemos cubierto **how to embed fonts** tanto en exportaciones XPS como SVG, demos
 ¿Listo para el próximo desafío? Intenta incrustar una fuente TrueType personalizada que no esté instalada en el servidor, o experimenta exportando a PDF mientras preservas las fuentes incrustadas. Ambos caminos se basan en los mismos principios que exploramos aquí.
 
 ¡Feliz codificación, y que tus documentos exportados siempre se vean pixel‑perfectos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Thêm menu ngữ cảnh tùy chỉnh vào GridJs – Hướng dẫn Pytho
 url: /vi/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Menu Ngữ Cảnh Tùy Chỉnh vào GridJs – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thêm mục menu ngữ cảnh tùy chỉnh** vào một bảng GridJs được hỗ trợ bởi một workbook Excel chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng dữ liệu nặng, bạn cần menu chuột phải để cho phép người dùng đánh dấu hàng, đánh dấu mục là đã xem xét, hoặc khởi động một hành động phía máy chủ—mà không rời khỏi lưới.  
@@ -287,7 +283,6 @@ def index():
 def command(name):
 ```
 
-
 ## What Should You Learn Next?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -295,8 +290,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Thêm Thuộc Tính Loại Nội Dung Tùy Chỉnh vào Workbook Excel bằng Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Thêm Phần XML Tùy Chỉnh với ID vào Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

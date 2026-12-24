@@ -67,10 +67,6 @@ title: كيفية استخدام AutoFilter في أتمتة Excel باستخدا
 url: /ar/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام AutoFilter في أتمتة Excel باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيف تستخدم AutoFilter** عندما تقوم بإنشاء ملفات Excel من كود C#؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى إخفاء الصفوف التي لا تطابق معيارًا معينًا.  
@@ -294,8 +290,3 @@ class Program
 - [كيفية تنفيذ AutoFilter في Excel باستخدام Aspose.Cells لـ .NET (دليل تحليل البيانات)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [كيفية استخدام Autofilter Not Contains في Aspose.Cells .NET لتحليل بيانات Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [كيفية تنفيذ Excel Autofilter 'EndsWith' باستخدام Aspose.Cells لـ .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

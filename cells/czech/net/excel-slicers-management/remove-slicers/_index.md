@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání sliceru v Aspose.Cells .NET
 
 ## Zavedení
@@ -101,11 +95,3 @@ Rozhodně! Aspose.Cells umožňuje pracovat s různými formáty aplikace Excel,
 Aspose.Cells nabízí [bezplatná zkušební verze](https://releases.aspose.com/) verze, ale pro plnou funkčnost budete potřebovat placenou licenci.
 ### Mohu používat Aspose.Cells s aplikacemi .NET Core?
 Ano, Aspose.Cells podporuje .NET Core, takže jej můžete použít se svými .NET Core projekty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

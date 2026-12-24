@@ -67,10 +67,6 @@ url: /ko/java/charts-graphs/create-sparklines-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Aspose.Cells for Java를 사용하여 스파크라인 만들기
 
 ## 소개
@@ -280,10 +276,3 @@ A: 공식 지원 포럼을 방문하거나 아래 링크된 포괄적인 문서�
 - [Aspose.Cells for Java로 Excel 워크북 및 차트 만들기: 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Aspose.Cells Java로 Excel 차트 사용자 지정 마스터하기: 완전 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Aspose.Cells Java로 동적 Excel 차트 만들기: 개발자를 위한 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

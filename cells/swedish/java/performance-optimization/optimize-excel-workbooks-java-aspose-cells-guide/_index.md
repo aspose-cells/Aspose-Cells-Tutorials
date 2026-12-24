@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera Excel-arbetsböcker i Java med Aspose.Cells: En prestandaguide
 
 ## Introduktion
@@ -199,12 +192,3 @@ Redo att komma igång? Implementera den här lösningen i ditt nästa projekt oc
 3. **Kan jag använda Aspose.Cells gratis?**
    - Ja, du kan ladda ner en tillfällig licens för utvärderingsändamål eller köpa en fullständig licens för kommersiellt bruk.
 4. **Vilka är de viktigaste fördelarna
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

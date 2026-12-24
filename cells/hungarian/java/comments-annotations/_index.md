@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel megjegyzések és jegyzetek oktatóanyagok Aspose.Cells Java-hoz
 
 Megjegyzésekkel és jegyzetekkel kapcsolatos oktatóanyagaink bemutatják, hogyan valósíthat meg együttműködési funkciókat Excel-dokumentumokban az Aspose.Cells for Java használatával. Ezek a lépésről lépésre szóló útmutatók a cellamegjegyzések létrehozását és formázását, a beszélgetésszálak kezelését, a megjegyzések láthatóságának szabályozását és az ellenőrzőeszközök programozott használatát ismertetik. Minden oktatóanyag gyakorlati Java kódpéldákat tartalmaz, amelyek bemutatják, hogyan bővítheti táblázatait magyarázó jegyzetekkel és visszajelzési mechanizmusokkal a csapatmunka támogatása érdekében.
@@ -22,7 +15,6 @@ Megjegyzésekkel és jegyzetekkel kapcsolatos oktatóanyagaink bemutatják, hogy
 - Lépésről lépésre történő megvalósítás teljes kódpéldákkal
 - Bevált gyakorlatok és optimalizálási technikák
 - Megoldások a megjegyzésekben és jegyzetekben előforduló gyakori problémákra
-
 
 ## Elérhető oktatóanyagok
 
@@ -67,12 +59,3 @@ Tanulja meg, hogyan adjon hozzá megjegyzést egy Excel-fájlhoz Java használat
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

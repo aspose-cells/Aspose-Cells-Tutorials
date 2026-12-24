@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्करों के साथ अनाम प्रकारों का उपयोग करें Aspose.Cells
 
 ## परिचय
@@ -120,12 +114,3 @@ Aspose.Cells एक सशुल्क उत्पाद है, लेकि�
 यह XLS, XLSX, CSV आदि सहित अनेक फ़ाइल स्वरूपों का समर्थन करता है।
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?
 अधिक जानकारी के लिए देखें [प्रलेखन](https://reference.aspose.com/cells/net/) या जाएँ [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

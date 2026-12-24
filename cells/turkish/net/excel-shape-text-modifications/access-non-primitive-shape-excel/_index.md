@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de İlkel Olmayan Şekle Erişim
 
 ## giriiş
@@ -128,11 +122,3 @@ Evet, özelliklerini keşfetmek için web sitelerinden ücretsiz deneme sürüm�
 Aspose.Cells, makinenizde Excel'in yüklü olmasına gerek kalmadan Excel elektronik tablolarını program aracılığıyla düzenlemeniz için güçlü özellikler sunar.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Aspose topluluk forumundan yardım ve destek alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

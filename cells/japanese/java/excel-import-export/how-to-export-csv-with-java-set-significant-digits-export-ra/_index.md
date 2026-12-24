@@ -21,10 +21,6 @@ title: JavaでCSVをエクスポートする方法 – 有効数字の設定と�
 url: /ja/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で CSV をエクスポートする方法 – 有効数字の設定と範囲エクスポート
 
 Java のワークブックから **CSV をエクスポート** する際に数値の精度が失われたことはありませんか？ `toString()` で手軽に変換しようとして、丸め誤差の混乱に陥ったことがあるかもしれません。特に金融データや科学的結果で **有効数字を設定** する必要がある場合、これはよくある問題です。  
@@ -258,8 +254,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **シートの数値ロケールが別の文化圏の場合は？**  
   エクスポート前に `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` を設定すれば、数値の区切り文字や小数点表記がフランス式に変わります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

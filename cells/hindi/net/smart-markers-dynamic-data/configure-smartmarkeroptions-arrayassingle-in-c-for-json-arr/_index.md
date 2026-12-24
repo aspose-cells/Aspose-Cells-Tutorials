@@ -34,10 +34,6 @@ title: C# में JSON एरेज़ के लिए SmartMarkerOptions Arr
 url: /hi/net/smart-markers-dynamic-data/configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में JSON एरेज़ के लिए SmartMarkerOptions ArrayAsSingle को कॉन्फ़िगर करें
 
 यदि आपको Aspose.Cells के साथ Excel फ़ाइलें जनरेट करते समय **SmartMarkerOptions ArrayAsSingle** को कॉन्फ़िगर करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे करें। आप देखेंगे कि कैसे एक JSON एरे को एक ही सेल में अपरिवर्तित रखा जा सकता है, बजाय इसके कि उसके तत्व कई पंक्तियों में बिखर जाएँ।
@@ -216,8 +212,3 @@ namespace SmartMarkerDemo
 - [JSON से Excel वर्कबुक बनाएं – पूर्ण Aspose.Cells गाइड](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Excel वर्कबुक बनाएं और कॉन्फ़िगर करें Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Excel वर्कबुक बनाएं और कॉन्फ़िगर करें Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in teckenfärg i Excel
 
 ## Introduktion
@@ -122,11 +116,3 @@ Absolut! Aspose.Cells är kompatibelt med olika ramverk, inklusive .NET Core.
 Dokumentationen innehåller en mängd exempel och guider. Du kan kolla in den [här](https://reference.aspose.com/cells/net/).
 ### Vad händer om jag behöver stöd?  
 Om du stöter på problem kan du besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

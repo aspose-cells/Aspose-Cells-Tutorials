@@ -36,10 +36,6 @@ title: Πώς να χρησιμοποιήσετε τη συνάρτηση expa
 url: /el/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε τη λειτουργία EXPAND στην επεξεργασία Excel με Java
 
 Αν χρειάζεστε **πώς να χρησιμοποιήσετε τη λειτουργία EXPAND** όταν εργάζεστε με αρχεία Excel σε Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Στο τέλος του tutorial θα μπορείτε να διαβάζετε και να γράφετε έργα Java που επεξεργάζονται αρχεία Excel και επεκτείνουν δυναμικά περιοχές κελιών με τον τύπο `EXPAND`.
@@ -228,8 +224,3 @@ public class ExpandFunctionDemo {
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

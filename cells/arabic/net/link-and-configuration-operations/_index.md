@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات الربط والتكوين
 
 ## مقدمة
@@ -30,11 +24,3 @@
 تعرّف على كيفية ربط خصائص المستند بالمحتوى في Excel باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة للمطورين.
 ### [إنشاء كائن GridJsOptions – تكوين خيارات الشبكة JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 تعلم كيفية إنشاء كائن GridJsOptions وتكوين خيارات الشبكة في JavaScript باستخدام Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

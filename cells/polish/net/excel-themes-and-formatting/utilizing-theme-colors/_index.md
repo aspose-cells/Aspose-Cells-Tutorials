@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowe wykorzystanie kolorów motywu w programie Excel
 
 ## Wstęp
@@ -125,11 +119,3 @@ Nie, Aspose.Cells działa niezależnie od programu Excel, co pozwala na pracę z
 Tak, możesz także ustawić własne kolory RGB lub HEX, ale użycie kolorów motywu gwarantuje zgodność ze wstępnie zdefiniowanymi motywami programu Excel.
 ### Jak mogę otrzymać bezpłatną wersję próbną Aspose.Cells?
 Możesz otrzymać bezpłatną wersję próbną [Strona bezpłatnej wersji próbnej Aspose.Cells](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Buat workbook baru di C# – Konversi Markdown ke Excel dengan Cepat
 url: /id/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook baru di C# – Konversi Markdown ke Excel dengan Cepat
 
 Pernah bertanya-tanya bagaimana cara **create new workbook** dari sumber Markdown tanpa membuat kepala Anda pusing? Anda bukan satu-satunya. Mengubah file `.md` sederhana menjadi lembar Excel yang lengkap adalah kebutuhan yang cukup umum—pikirkan laporan mingguan, buletin berbasis data, atau bahkan pelacak anggaran cepat.  
@@ -294,15 +290,8 @@ class MarkdownToExcel
 
 **Expected output** (console):
 
-
-
 ## Tutorial Terkait
 
 - [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Konversi Excel ke Markdown dengan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Cara Mengimpor Array ke Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

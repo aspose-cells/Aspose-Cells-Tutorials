@@ -18,12 +18,6 @@ weight: 1
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java ile Excel Raporlarını Otomatikleştirin
 
 ## Giriş
@@ -233,11 +227,3 @@ Daha ayrıntılı bilgi için:
 **Son Güncelleme:** 2026-03-09  
 **Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

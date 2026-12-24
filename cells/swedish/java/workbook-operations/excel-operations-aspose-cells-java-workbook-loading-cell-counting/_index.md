@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiva Excel-operationer i Java: Arbetsboksinläsning och cellräkning med Aspose.Cells
 
 ## Introduktion
@@ -153,12 +146,3 @@ För att utforska ytterligare, överväg att fördjupa dig i avancerade funktion
 - **Köp och licensiering**Utforska licensalternativ via [köpsida](https://purchase.aspose.com/buy).
 
 Ge dig ut på din resa för att bemästra kalkylbladshantering med Aspose.Cells och förbättra dina Java-applikationer idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

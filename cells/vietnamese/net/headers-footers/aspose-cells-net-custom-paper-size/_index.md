@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập kích thước giấy tùy chỉnh trong Aspose.Cells .NET để kết xuất PDF
 ## Giới thiệu
 Bạn có đang gặp khó khăn với kích thước giấy mặc định khi kết xuất bảng tính thành PDF bằng thư viện .NET không? Với Aspose.Cells for .NET, bạn có thể tùy chỉnh kích thước giấy để đáp ứng các yêu cầu cụ thể về kinh doanh hoặc in ấn. Hướng dẫn này hướng dẫn bạn cách thiết lập kích thước giấy tùy chỉnh để kết xuất bảng tính.
@@ -144,11 +137,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thực hiện cài đặt 
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 Kiểm soát việc hiển thị tài liệu của bạn bằng Aspose.Cells và bắt đầu tối ưu hóa quy trình làm việc ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

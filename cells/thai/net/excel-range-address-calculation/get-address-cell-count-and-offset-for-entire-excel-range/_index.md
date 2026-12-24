@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับที่อยู่ จำนวนเซลล์ และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด
 
 ## การแนะนำ
@@ -130,11 +124,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำโดยละเอียดและเอกสารอ้างอิง API
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?  
 สำหรับการสนับสนุนและข้อสงสัย โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) ซึ่งคุณสามารถหาความช่วยเหลือจากชุมชนและทีมงานสนับสนุนได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

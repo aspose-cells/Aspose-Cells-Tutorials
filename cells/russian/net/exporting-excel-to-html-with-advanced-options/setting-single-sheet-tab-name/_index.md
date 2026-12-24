@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка имени вкладки отдельного листа в экспорте HTML
 
 ## Введение
@@ -115,11 +109,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 The [Форумы Aspose](https://forum.aspose.com/c/cells/9) оказывайте поддержку сообществу, где вы можете задавать вопросы и находить решения.
 ### Можно ли управлять скрытыми листами при экспорте в HTML?  
 Конечно! Устанавливая `options.ExportHiddenWorksheet = true;`, скрытые листы включены в экспорт.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

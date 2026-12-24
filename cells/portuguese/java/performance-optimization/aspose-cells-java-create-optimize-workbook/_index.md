@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize arquivos do Excel de forma eficiente com Aspose.Cells para Java
 
 No mundo atual, orientado por dados, gerenciar arquivos do Excel de forma eficiente e programática é crucial para empresas e desenvolvedores. Com o poder do Aspose.Cells para Java, você pode criar, manipular e otimizar pastas de trabalho em seus aplicativos com facilidade. Este tutorial o guiará pela criação de uma instância de uma pasta de trabalho usando o Aspose.Cells e pela liberação eficaz de recursos não gerenciados para garantir o desempenho ideal.
@@ -177,12 +170,3 @@ Pronto para implementar essas estratégias em seus projetos? Comece hoje mesmo!
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a implementar essas técnicas em seus projetos hoje mesmo e experimente os benefícios do gerenciamento otimizado de pastas de trabalho com o Aspose.Cells para Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

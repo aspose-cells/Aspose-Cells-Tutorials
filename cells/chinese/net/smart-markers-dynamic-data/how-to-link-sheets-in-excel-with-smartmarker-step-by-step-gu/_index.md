@@ -47,10 +47,6 @@ title: 如何在 Excel 中使用 SmartMarker 链接工作表——一步一步�
 url: /zh/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 SmartMarker 在 Excel 中链接工作表 – 步骤指南
 
 是否曾经想过 **如何链接工作表** 在 Excel 中而无需手动复制行或编写无尽的 VBA 循环？你并不孤单。当开发者需要一个在数据变化时保持同步的干净的主从报告时，往往会遇到瓶颈。好消息是？SmartMarkerProcessor 为你完成繁重的工作，只需几行 C# 代码即可生成完整的主从工作簿。
@@ -192,7 +188,6 @@ wb.Save("MasterDetailReport.xlsx");
 processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 ```
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
@@ -200,8 +195,3 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 - [使用 Aspose.Cells for Java 在 Excel 中的外部链接公式](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [使用 Aspose.Cells 的 Java 动态 Excel 工作表：综合指南](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [使用 Aspose.Cells Java 的动态 Excel 报告：命名范围与复杂公式](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

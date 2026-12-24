@@ -7,12 +7,6 @@ url: /th/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook Java – การประมวลผลด้วย Aspose.Cells
 
 ในคอลเลกชันนี้คุณจะได้เรียนรู้วิธีการ **สร้าง Excel workbook Java** ด้วย Aspose.Cells for Java ซึ่งช่วยให้คุณ **สร้างรายงาน Excel Java** และทำการประมวลผลแบบแบตช์ได้ในระดับใหญ่ คู่มือเชิงปฏิบัติเหล่านี้จะพาคุณผ่านสถานการณ์จริง—การประมวลผลแบตช์หลายสิบสเปรดชีต, การเชื่อมต่อการทำงานอัตโนมัติของ workflow, และการกำหนดเวลาการดำเนินการ Excel อย่างต่อเนื่อง—เพื่อให้คุณสร้างโซลูชันที่แข็งแรงและบำรุงรักษาต่ำ
@@ -96,11 +90,3 @@ weight: 24
 **อัปเดตล่าสุด:** 2026-03-01  
 **ทดสอบด้วย:** Aspose.Cells for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

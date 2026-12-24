@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Üres oszlopok törlése Excelben az Aspose.Cells Java használatával
 
 mai adatvezérelt környezetben a táblázatok hatékony kezelése kulcsfontosságú a vállalkozások és a fejlesztők számára egyaránt. Az adatok megtisztítása a felesleges üres oszlopok eltávolításával jelentősen javíthatja az Excel-fájlok rendszerezését. Ez az átfogó útmutató bemutatja, hogyan használhatod az Aspose.Cells-t Java-val, hogy zökkenőmentesen megszüntesd ezeket a nem használt területeket.
@@ -161,12 +154,3 @@ Mostanra már alaposan ismernie kell az Aspose.Cells for Java használatát az E
 - **Vásárlás és licencelés:** Tudjon meg többet a vásárlási lehetőségekről a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) vagy szerezzen ideiglenes engedélyt [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval, hogy kipróbálhassa a következő funkciókat: [Kiadások oldala](https://releases.aspose.com/cells/java/)
 - **Támogatás:** Vegyen részt a közösségi támogatás igénybevételében a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

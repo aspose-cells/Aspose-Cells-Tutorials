@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger una columna específica en una hoja de cálculo de Excel
 
 ## Introducción
@@ -163,11 +157,3 @@ Aspose.Cells admite una variedad de formatos, incluidos XLSX, XLS, CSV y más.
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede encontrar asistencia y apoyo comunitario en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

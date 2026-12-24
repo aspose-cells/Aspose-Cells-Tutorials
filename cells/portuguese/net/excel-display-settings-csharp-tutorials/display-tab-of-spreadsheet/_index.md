@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir guia da planilha
 
 ## Introdução
@@ -101,11 +95,3 @@ Sim, o Aspose.Cells suporta a conversão de arquivos do Excel para vários forma
 
 ### Existe um teste gratuito do Aspose.Cells?
 Sim, você pode baixar um [teste gratuito aqui](https://releases.aspose.com/) para explorar todos os recursos do Aspose.Cells antes de comprar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

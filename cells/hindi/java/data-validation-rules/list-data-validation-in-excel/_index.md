@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सूची डेटा सत्यापन
-
 
 ## एक्सेल में सूची डेटा सत्यापन का परिचय
 
@@ -136,11 +129,3 @@ Aspose.Cells for Java विभिन्न डेटा सत्यापन �
 ### क्या मैं एक्सेल में त्रुटि संदेशों के स्वरूप को अनुकूलित कर सकता हूँ?
 
 हां, आप उपयोगकर्ताओं द्वारा अमान्य डेटा दर्ज किए जाने पर प्रदर्शित त्रुटि संदेशों को कस्टमाइज़ कर सकते हैं। Aspose.Cells for Java आपको उपयोगकर्ताओं को स्पष्ट निर्देश प्रदान करने के लिए कस्टम त्रुटि संदेश सेट करने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

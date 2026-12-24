@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的 Excel 列印：從載入到渲染
 
 在當今數據驅動的世界中，有效地管理和列印 Excel 工作簿是開發人員面臨的共同挑戰。使用 Aspose.Cells for .NET，可以輕鬆自動執行這些任務，確保高品質的列印輸出。本綜合指南將指導您載入 Excel 工作簿、配置工作表渲染選項以及將其發送到印表機 - 所有這些都使用 .NET 中的 Aspose.Cells 完成。
@@ -167,12 +160,3 @@ sheetRender.ToPrinter(printerSettings); // 使用指定設定列印工作表
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始嘗試使用 Aspose.Cells for .NET 來增強您的 Excel 處理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

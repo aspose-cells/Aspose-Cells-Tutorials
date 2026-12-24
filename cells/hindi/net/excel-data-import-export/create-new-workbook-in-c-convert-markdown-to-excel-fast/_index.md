@@ -49,10 +49,6 @@ title: C# में नया वर्कबुक बनाएं – मा�
 url: /hi/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – मार्कडाउन को एक्सेल में तेज़ी से बदलें
 
 क्या आप कभी सोचते रहे हैं कि **create new workbook** को एक Markdown स्रोत से बिना सिर दर्द किए कैसे बनाया जाए? आप अकेले नहीं हैं। एक साधारण `.md` फ़ाइल को पूरी तरह से तैयार Excel शीट में बदलना एक आश्चर्यजनक रूप से सामान्य आवश्यकता है—जैसे साप्ताहिक रिपोर्ट, डेटा‑ड्रिवेन न्यूज़लेटर, या यहाँ तक कि एक त्वरित बजट ट्रैकर।  
@@ -294,15 +290,8 @@ class MarkdownToExcel
 
 **Expected output** (कंसोल):
 
-
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Cells .NET के साथ Excel वर्कबुक बनाना और कॉन्फ़िगर करना: चरण‑दर‑चरण गाइड](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET के साथ Excel को Markdown में बदलना: एक व्यापक गाइड](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में एरेज़ इम्पोर्ट करना: चरण‑दर‑चरण गाइड](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

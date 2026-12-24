@@ -44,10 +44,6 @@ title: Skapa platt OPC-fil med C# – Komplett guide
 url: /sv/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa flat OPC-fil med C# – Komplett guide
 
 Har du någonsin undrat hur man **create flat OPC file** utan att kämpa med XML manuellt? Du är inte ensam. Oavsett om du behöver en lättviktig representation av en Excel-arbetsbok för versionskontroll, automatiserade tester eller bara av ren nyfikenhet, är Flat OPC-formatet ett praktiskt verktyg.  
@@ -243,8 +239,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa och spara Excel-fil Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Skapa och spara Excel-fil Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Skapa och spara Excel-fil Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

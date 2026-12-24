@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lettergrootte instellen in Excel met Aspose.Cells Java: een uitgebreide handleiding
 
 ## Invoering
@@ -189,12 +182,3 @@ Klaar om je vaardigheden naar een hoger niveau te tillen? Probeer deze oplossing
 - **Downloaden:** Krijg toegang tot de nieuwste versie van Aspose.Cells voor Java via de [releasepagina](https://releases.aspose.com/cells/java/).
 - **Aankoop:** Koop een licentie rechtstreeks bij de [aankooppagina](https://purchase.aspose.com/buy) als u volledige toegang nodig hebt.
 - **Gratis proefperiode:** Begin met een gratis proefperiode door te downloaden
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : intégration de marqueurs intelligents et de tables de données
 
 ## Introduction
@@ -211,11 +204,3 @@ A : Visite [Page de licence d'Aspose](https://purchase.aspose.com/temporary-lice
 - **Télécharger**: Obtenez la dernière version d'Aspose.Cells à partir de [ce lien](https://releases.aspose.com/cells/net/).
 - **Achat**: Explorez les options de licence sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Commencez par un essai gratuit pour explorer les fonctionnalités [ici](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

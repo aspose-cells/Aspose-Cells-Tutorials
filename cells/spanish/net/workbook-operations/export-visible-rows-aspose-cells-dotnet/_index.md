@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar filas visibles de Excel con Aspose.Cells para .NET: guía paso a paso
 
 ## Introducción
@@ -151,11 +144,3 @@ Ahora comprende a fondo cómo usar Aspose.Cells para .NET para cargar libros de 
 - **Prueba gratuita**:Empieza con una prueba gratuita [aquí](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Solicita uno para probar capacidades avanzadas sin restricciones.
 - **Apoyo**Para cualquier consulta, comuníquese a través del foro de soporte oficial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

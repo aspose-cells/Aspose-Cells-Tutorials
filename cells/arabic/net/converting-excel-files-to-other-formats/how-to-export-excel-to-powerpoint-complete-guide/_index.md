@@ -40,10 +40,6 @@ title: كيفية تصدير إكسل إلى باوربوينت – دليل ش�
 url: /ar/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel إلى PowerPoint – دليل شامل
 
 هل تساءلت يومًا **كيف تصدر بيانات Excel** مباشرةً إلى عرض PowerPoint دون فقدان قابلية التعديل؟ لست وحدك. في هذا الدرس سنوضح لك طريقة عملية **لإنشاء PowerPoint من Excel** مع الحفاظ على مربعات النص والأشكال قابلة للتعديل بالكامل.
@@ -221,8 +217,3 @@ File saved as PowerPoint: C:\Data\output.pptx
 - [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [كيفية إضافة والوصول إلى مربعات النص في Excel باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [كيفية تصدير ملفات Excel في .NET باستخدام Aspose.Cells: دليل شامل](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

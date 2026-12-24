@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ustawień domyślnej czcionki w konwersji programu Excel na HTML za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -182,11 +175,3 @@ Nauczyłeś się, jak ustawić domyślną czcionkę podczas konwersji plików Ex
 - **Zakup**: [Kup Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Pobierz wersję próbną](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Prośba o licencję](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

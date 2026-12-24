@@ -16,12 +16,6 @@ url: /pl/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie połączeniami Excel DB dla dynamicznego pulpitu Excel przy użyciu Aspose.Cells dla Java
 
 W dzisiejszych aplikacjach opartych na danych **zarządzanie połączeniami Excel DB** jest kluczową umiejętnością, szczególnie gdy chcesz stworzyć **dynamiczny pulpit Excel**, który automatycznie odświeża się z baz danych na żywo. Ten samouczek przeprowadzi Cię przez użycie Aspose.Cells dla Java do **wyświetlania połączeń danych Excel**, pobierania **szczegółów połączenia DB** oraz **modyfikowania parametrów połączenia Excel DB**, aby Twoje pulpity były zawsze aktualne bez ręcznej interwencji.
@@ -206,11 +200,3 @@ O: Użyj `dbConn.setCommand("NEW SQL QUERY")`, a następnie zapisz skoroszyt, ab
 **Ostatnia aktualizacja:** 2026-03-17  
 **Testowano z:** Aspose.Cells dla Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

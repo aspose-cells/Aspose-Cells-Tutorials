@@ -37,10 +37,6 @@ title: Hogyan exportáljunk Excel munkalapot PowerPointba az Aspose.Cells Java h
 url: /hu/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel munkalapot PowerPointba az Aspose.Cells használatával Java-ban
 
 Ha **hogyan exportáljunk Excel munkalapot PowerPointba**, ez a tutorial egy teljes, azonnal futtatható megoldást nyújt. Pontosan megmutatja, hogyan **konvertáljunk Excel munkafüzetet PowerPoint prezentációvá**, miközben megőrzi a szerkeszthető szövegdobozokat és az alapvető formázást.
@@ -187,8 +183,3 @@ Most már tudja, **hogyan exportáljunk Excel munkalapot PowerPointba** az Aspos
 * [Fedezze fel az **Aspose.Slides for Java**-t, hogy animációkat, diagramokat vagy egyedi dia mastereket adjon hozzá a konverzió után.](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)  
 * [Próbálja meg konvertálni a diagramokat tartalmazó munkafüzeteket; az Aspose.Cells a diagramokat natív PowerPoint diagramobjektumokként jeleníti meg.](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)  
 * [Vizsgálja meg a kötegelt feldolgozást úgy, hogy egy könyvtár Excel fájljait olvassa be, és minden fájlhoz egy PowerPointot generál.](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

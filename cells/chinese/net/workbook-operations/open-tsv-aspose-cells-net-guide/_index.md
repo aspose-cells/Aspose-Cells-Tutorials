@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中打开 TSV 文件：综合指南
 
 ## 介绍
@@ -142,12 +135,3 @@ string cellValue = cell.StringValue;
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/) 
 
 使用 Aspose.Cells for .NET 深入高效数据管理的世界，为您的项目开启新的可能性！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

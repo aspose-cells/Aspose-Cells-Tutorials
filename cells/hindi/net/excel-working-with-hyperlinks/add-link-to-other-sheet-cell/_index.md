@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में अन्य शीट सेल में लिंक जोड़ें
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Cells माइक्रोसॉफ्ट एक्सेल का उ�
 बिल्कुल! आप एक ही दृष्टिकोण का उपयोग करके अलग-अलग शीट्स की ओर इशारा करते हुए कई हाइपरलिंक बना सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?  
 आप सहायता के लिए Aspose समुदाय से संपर्क कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

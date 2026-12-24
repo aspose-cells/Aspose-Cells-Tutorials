@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un lien vers une autre cellule de feuille dans Excel
 
 ## Introduction
@@ -109,11 +103,3 @@ Non, Aspose.Cells fonctionne indépendamment de Microsoft Excel.
 Absolument ! Vous pouvez créer plusieurs hyperliens pointant vers différentes feuilles en utilisant la même approche.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?  
 Vous pouvez contacter la communauté Aspose pour obtenir de l'aide. [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

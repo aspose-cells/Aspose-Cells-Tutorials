@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet és pivot tábla kezelésének elsajátítása Aspose.Cells Java-ban
 
 ## Bevezetés
@@ -208,12 +201,3 @@ Készen állsz mélyebbre merülni? Látogass el a [Aspose dokumentáció](https
    - Abszolút! Jól integrálható különféle Java környezetekbe és keretrendszerekbe.
 
 Fedezzen fel többet itt: [Az Aspose hivatalos forrásai](https://releases.aspose.com/cells/java/) és ha segítségre van szükséged, ne habozz megkérdezni a közösséget az [támogató fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

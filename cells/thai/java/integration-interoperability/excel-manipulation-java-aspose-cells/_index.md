@@ -6,12 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างระบบอัตโนมัติของ Excel ด้วย Java - สร้างตารางและแผนภูมิแบบโต้ตอบโดยใช้ Aspose.Cells
 
 **ปลดล็อคพลังของ Java เพื่อทำให้งาน Excel เป็นอัตโนมัติ!** บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อสร้างตาราง Excel ระดับมืออาชีพและสร้างแผนภูมิโต้ตอบแบบไดนามิกจากข้อมูลของคุณ เรียนรู้วิธีปรับปรุงเวิร์กโฟลว์ของคุณและปรับปรุงความสามารถในการแสดงภาพข้อมูลของคุณ
@@ -286,12 +280,3 @@ public class CreatingExcelTables {
 * **เอกสารประกอบ Aspose.Cells สำหรับ Java:** [https://docs.aspose.com/เซลล์/จาวา/](https://docs.aspose.com/cells/java/)
 * **เอกสารอ้างอิง API ของ Aspose.Cells สำหรับ Java:** [https://reference.aspose.com/เซลล์/จาวา](https://reference.aspose.com/cells/java)
 * **ตัวอย่าง Aspose.Cells สำหรับ Java GitHub:** [https://github.com/aspose-cells/Aspose.Cells สำหรับ Java](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

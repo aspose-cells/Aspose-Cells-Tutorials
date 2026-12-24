@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات XPS وPDF
 
 ## مقدمة
@@ -54,11 +48,3 @@
 تعلم كيفية تمكين الخطوط أثناء تحويل ملفات Excel إلى XPS باستخدام Aspose.Cells لضمان مظهر المستندات الصحيح.
 ### [كيفية تحويل Excel إلى XPS باستخدام C# و Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 تعلم كيفية تحويل ملفات Excel إلى XPS باستخدام C# و Aspose.Cells خطوة بخطوة مع أمثلة عملية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

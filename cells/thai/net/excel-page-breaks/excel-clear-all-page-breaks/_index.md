@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ล้างตัวแบ่งหน้าทั้งหมด
 
 ## การแนะนำ
@@ -113,11 +107,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### Aspose.Cells รองรับรูปแบบใดบ้าง
 Aspose.Cells รองรับรูปแบบสเปรดชีตต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

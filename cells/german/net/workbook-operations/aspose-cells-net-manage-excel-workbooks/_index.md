@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Leitfaden zum Verwalten von Excel-Arbeitsmappen mit Aspose.Cells für .NET
 ## Einführung
 In der heutigen datengetriebenen Welt ist die effiziente Verwaltung von Excel-Arbeitsmappen für Unternehmen und Entwickler gleichermaßen entscheidend. Ob Sie Berichte erstellen, Aufgaben automatisieren oder Systeme integrieren – ein leistungsstarkes Tool wie Aspose.Cells für .NET spart Zeit und reduziert Fehler. Dieses umfassende Tutorial führt Sie durch die Erstellung und Verwaltung von Excel-Arbeitsmappen mit Aspose.Cells für .NET – einer vielseitigen Bibliothek, die diese Prozesse vereinfacht. Am Ende dieses Tutorials sind Sie in der Lage, neue Arbeitsmappen zu erstellen, Tabellenblätter und Zellenwerte zu verwalten, Formeln einzubinden und Referenzen effizient zu aktualisieren.
@@ -155,11 +148,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cel
 - **Kostenlose Testversion**: Beginnen Sie mit einer Testversion unter [Veröffentlichungen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: Fordern Sie eines zur erweiterten Evaluierung an unter [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Treten Sie der Community bei und erhalten Sie Unterstützung auf [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

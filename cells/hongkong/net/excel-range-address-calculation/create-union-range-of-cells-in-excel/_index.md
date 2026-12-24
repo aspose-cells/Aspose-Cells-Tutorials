@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中建立儲存格的聯合區域
 
 ## 介紹
@@ -88,11 +82,3 @@ Excel 中的聯合區域可讓您合併不連續的儲存格區域，讓您能�
 是的！ Aspose.Cells 適用於多種語言，包括 Java、Python 等。您可以在 Aspose 文件中找到您選擇的語言的支援。
 ### 有沒有辦法取得 Aspose.Cells 的臨時授權？
 是的，您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 用於評估目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

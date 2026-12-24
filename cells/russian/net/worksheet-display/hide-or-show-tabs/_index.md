@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть или показать вкладки на листе с помощью Aspose.Cells
 
 ## Введение
@@ -129,11 +123,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Как я могу получить поддержку, если у меня возникнут проблемы?
 Вы можете обратиться за помощью на специальный форум поддержки, расположенный по адресу [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

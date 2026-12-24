@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove Excel Worksheets by Name Using Aspose.Cells in .NET
 
 ## Introduction
@@ -165,11 +158,3 @@ A5: Common issues include incorrect file paths and mismatched sheet names—alwa
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for .NET, you can efficiently manage Excel files and streamline your data operations. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

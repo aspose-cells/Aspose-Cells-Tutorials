@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avskydda Skydda ark med Aspose.Cells
 
 ## Introduktion
@@ -96,12 +90,3 @@ Absolut! Aspose.Cells är kompatibelt med VB.NET, F# och andra .NET-språk. Impo
 Om lösenordet är felaktigt utlöses ett undantag som förhindrar obehörig åtkomst. Se till att det angivna lösenordet matchar det som används för att skydda arket.
 ### Är Aspose.Cells kompatibelt med olika Excel-filformat?  
 Ja, Aspose.Cells stöder olika Excel-format, inklusive XLSX, XLS och XLSM, vilket ger dig flexibilitet att arbeta med olika filtyper.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

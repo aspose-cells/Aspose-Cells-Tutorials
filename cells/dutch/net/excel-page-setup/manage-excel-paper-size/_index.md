@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer Excel-papierformaat
 
 ## Invoering
@@ -128,11 +122,3 @@ U kunt uw code in een try-catch-blok verpakken om eventuele uitzonderingen af te
 
 ### Waar kan ik aanvullende bronnen en ondersteuning voor Aspose.Cells vinden?
 Meer informatie vindt u in de [documentatie](https://reference.aspose.com/cells/net/) of bezoek de [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

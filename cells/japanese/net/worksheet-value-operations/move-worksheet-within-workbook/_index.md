@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークブック内でワークシートを移動する
 
 ## 導入
@@ -91,11 +85,3 @@ Aspose.Cells は、Microsoft Excel を必要とせずに Excel ファイルの�
 Aspose.Cells は、XLS、XLSX、CSV など、さまざまな Excel 形式をサポートしています。
 ### Aspose.Cells の無料版はありますか?  
 はい、Aspose.Cellsはご購入前にお試しいただける無料トライアル版をご用意しております。 [無料トライアルリンク](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

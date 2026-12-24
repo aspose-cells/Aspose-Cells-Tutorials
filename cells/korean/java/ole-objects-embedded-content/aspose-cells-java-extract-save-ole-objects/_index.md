@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 OLE 개체 추출 및 저장: 완전한 가이드
 
 ## 소개
@@ -196,11 +189,3 @@ Java 애플리케이션을 더욱 확장하려면 차트 조작이나 고급 Exc
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

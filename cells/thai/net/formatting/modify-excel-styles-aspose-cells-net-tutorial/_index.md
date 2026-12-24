@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการปรับเปลี่ยนรูปแบบ Excel ในเชิงโปรแกรมโดยใช้ Aspose.Cells สำหรับ .NET - บทช่วยสอน C#
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ Aspose.Cells รองรับ .NET Framework หลายเวอร์ชั
 - **ทดลองใช้งานฟรี:** [ทดลองใช้เวอร์ชันฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

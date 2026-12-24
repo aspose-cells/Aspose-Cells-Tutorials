@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất sổ làm việc Excel sang SpreadsheetML bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -143,11 +136,3 @@ Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng v
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái liên hệ trên diễn đàn hỗ trợ nếu bạn gặp bất kỳ vấn đề nào hoặc có thêm câu hỏi. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

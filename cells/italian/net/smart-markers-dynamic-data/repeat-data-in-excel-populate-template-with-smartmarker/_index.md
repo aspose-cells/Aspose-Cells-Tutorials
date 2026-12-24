@@ -23,10 +23,6 @@ title: Ripeti i dati in Excel – Popola il modello con SmartMarker
 url: /it/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ripetere dati in excel – Popolare il modello con SmartMarker
 
 Ti è mai capitato di dover **ripetere dati in Excel** ma non sapevi come evitare il copia‑incolla manuale? Non sei il solo. In molti scenari di reporting hai un elenco di elementi che deve espandersi automaticamente in righe, e farlo a mano è una ricetta per errori.
@@ -209,8 +205,3 @@ class Program
 ## Conclusione
 
 Ora sai come **ripetere dati in excel** in modo efficiente sfruttando lo SmartMarkerProcessor. Definendo un semplice oggetto dati, caricando un modello di cartella di lavoro e chiamando `Process`, puoi **popolare il modello excel**, **ripetere righe in excel**, e in generale **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

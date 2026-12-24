@@ -56,10 +56,6 @@ title: Como copiar tabela dinâmica para uma nova pasta de trabalho em Java
 url: /pt/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar tabela dinâmica para uma nova pasta de trabalho em Java
 
 Se você precisar **copy pivot table** de um arquivo Excel para outro, este guia mostra uma solução completa e executável. Você verá como preservar a definição da tabela dinâmica, manter toda a formatação e evitar armadilhas comuns ao copiar um intervalo do Excel.
@@ -189,8 +185,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar nova pasta de trabalho em Java – Guia completo para copiar tabela dinâmica](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copiar tabela dinâmica entre pastas de trabalho – Guia passo a passo em Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Como copiar intervalo e preservar uma tabela dinâmica em Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

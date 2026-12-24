@@ -44,10 +44,6 @@ title: Nhập JSON vào Excel với Aspose.Cells – Hướng dẫn lập trình
 url: /vi/net/excel-data-import-export/import-json-to-excel-with-aspose-cells-complete-programming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập JSON vào Excel – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách nhập JSON vào Excel** mà không cần viết trình phân tích tùy chỉnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chuyển một payload JSON thành một bảng tính gọn gàng để báo cáo hoặc phân tích dữ liệu. Tin tốt là gì? Với Aspose.Cells, bạn có thể **chuyển đổi JSON sang XLSX** chỉ trong vài dòng code, và toàn bộ quá trình đều nhanh và an toàn về kiểu dữ liệu.
@@ -294,8 +290,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Nhập JSON vào Excel một cách Hiệu Quả bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Nhập Dữ Liệu JSON vào Excel bằng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Nhập JSON vào Excel một cách Dễ Dàng bằng Aspose.Cells cho .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

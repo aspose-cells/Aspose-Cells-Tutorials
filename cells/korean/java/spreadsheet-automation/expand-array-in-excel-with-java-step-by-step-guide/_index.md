@@ -49,10 +49,6 @@ title: Java를 사용하여 Excel에서 배열 확장 – 단계별 가이드
 url: /ko/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에서 배열 확장 – 완전 프로그래밍 가이드
 
 셀을 직접 드래그하지 않고 **Excel에서 배열을 확장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 동적 범위를 프로그래밍 방식으로 생성해야 할 때 벽에 부딪히곤 합니다—특히 새로운 Excel `EXPAND` 함수가 아직 최신일 때는 더욱 그렇습니다. 이 가이드에서는 **EXPAND 사용 방법**, 워크시트에 수식을 삽입하고 결과를 원하는 행에 자동으로 채우는 방법을 정확히 보여드립니다. 끝까지 읽으면 Java 코드 한 줄로 **배열을 행으로 확장**할 수 있게 됩니다.
@@ -271,7 +267,6 @@ public class ExpandArrayDemo {
 
 질문이 있거나 멋진 활용 사례를 공유하고 싶다면 댓글을 남겨 주세요.
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -279,8 +274,3 @@ public class ExpandArrayDemo {
 - [Aspose.Cells for Java를 사용하여 Excel 워크북에 행 삽입하기](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Aspose.Cells for Java를 사용하여 Excel에 열 삽입하기 - 종합 가이드](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Aspose.Cells for Java를 사용하여 Excel에서 셀 범위 선택하기 (2023 가이드)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel वेब एक्सटेंशन जानकारी तक पहुँचें
 
 ## परिचय
@@ -102,11 +96,3 @@ Aspose.Cells .NET के लिए एक लाइब्रेरी है ज
 आप अन्वेषण कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शन और संसाधनों के लिए.
 ### क्या Aspose.Cells के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
 हाँ! आप निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

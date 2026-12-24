@@ -32,10 +32,6 @@ title: Excel वर्कशीट को PNG में बदलें – Exce
 url: /hi/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel worksheet to PNG – Complete C# Guide for Saving Excel as Image
 
 क्या आपने कभी सोचा है कि **excel worksheet to png** को स्क्रीनशॉट लिए बिना कैसे बदलें? आप अकेले नहीं हैं। कई डेवलपर्स को रिपोर्ट, ई‑मेल अटैचमेंट या API रिस्पॉन्स के लिए **save excel as image** की जरूरत होती है, और इसे C# में प्रोग्रामेटिकली करना क्लिपबोर्ड के साथ झंझट करने से कहीं साफ़-सुथरा होता है।
@@ -233,8 +229,3 @@ for (int i = 0; i < pageCount; i++)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

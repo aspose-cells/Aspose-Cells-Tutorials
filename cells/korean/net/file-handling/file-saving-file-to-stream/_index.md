@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림에 파일 저장
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose.Cells for .NET은 개발자가 .NET 애플리케이션에서 Excel 문서
 당신은 도움을 구할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 당신은 신청할 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 평가 목적으로 필요한 경우.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

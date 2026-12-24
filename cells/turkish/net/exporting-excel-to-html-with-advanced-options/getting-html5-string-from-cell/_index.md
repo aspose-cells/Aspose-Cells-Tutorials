@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücreden Programlı Olarak HTML5 Dizesini Alma
 
 ## giriiş
@@ -92,11 +86,3 @@ Aspose.Cells, C#, Java ve Python dahil olmak üzere birden fazla programlama dil
 Aspose.Cells, performans için optimize edilmiştir ve büyük elektronik tabloları verimli bir şekilde işleyebilir; bu da onu kurumsal düzeydeki uygulamalar için uygun hale getirir.
 ### Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?  
 Tamamına başvurabilirsiniz [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Daha fazla örnek ve detaylı eğitimler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить панели рабочего листа
 
 ## Введение
@@ -128,11 +122,3 @@ Aspose.Cells — это надежная библиотека для прогр�
 
 ### Как получить поддержку по Aspose.Cells?
 Для получения поддержки вы можете посетить форум Aspose по адресу [связь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

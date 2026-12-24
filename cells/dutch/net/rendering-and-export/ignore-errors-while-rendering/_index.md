@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Negeer fouten bij het renderen van Excel naar PDF met Aspose.Cells
 
 ## Invoering
@@ -83,11 +77,3 @@ Als u de fouten negeert, kan de conversie worden voortgezet. Houd er echter reke
 U kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?
 Bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor meer tutorials en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: Excel में दस्तावेज़ गुण लिंक करें
 
 **परिचय**
@@ -197,11 +190,3 @@ Aspose.Cells की क्षमताओं को और अधिक जा�
 - **सहायता फ़ोरम**: अन्य उपयोगकर्ताओं और विशेषज्ञों के साथ जुड़ें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आगे अन्वेषण करें, रचनात्मक रूप से कार्यान्वित करें, और Aspose.Cells for .NET के साथ अपने Excel-आधारित अनुप्रयोगों को बेहतर बनाना जारी रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

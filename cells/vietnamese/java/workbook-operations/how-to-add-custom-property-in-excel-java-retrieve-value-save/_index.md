@@ -31,10 +31,6 @@ title: Cách Thêm Thuộc Tính Tùy Chỉnh trong Excel (Java) – Lấy Giá 
 url: /vi/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Thuộc Tính Tùy Chỉnh trong Excel (Java) – Lấy Giá Trị & Lưu dưới dạng XLSB
 
 Cách thêm thuộc tính tùy chỉnh trong Excel bằng Java là một nhu cầu phổ biến khi bạn muốn gắn thẻ các worksheet bằng siêu dữ liệu. Trong tutorial này chúng ta sẽ **lấy giá trị thuộc tính tùy chỉnh** và **lưu workbook dưới dạng XLSB**, vì vậy bạn sẽ có một giải pháp toàn diện, đầu‑từ‑cuối mà có thể đưa vào bất kỳ dự án nào.
@@ -216,14 +212,8 @@ Mở `customOut.xlsb` trong Excel, vào **File → Info → Properties → Advan
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

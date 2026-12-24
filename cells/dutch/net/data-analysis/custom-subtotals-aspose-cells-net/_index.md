@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste subtotalen implementeren in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -166,12 +159,3 @@ In deze tutorial hebben we uitgelegd hoe je aangepaste subtotalen kunt implement
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu klaar om de kracht van Aspose.Cells voor .NET te benutten bij het maken van aangepaste subtotalen en meer. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

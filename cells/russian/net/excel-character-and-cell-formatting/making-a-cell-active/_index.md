@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное активирование ячейки в Excel
 
 ## Введение
@@ -115,12 +109,3 @@ Aspose.Cells для .NET — это мощная библиотека для п�
 Нет, Aspose.Cells работает независимо от Microsoft Excel, позволяя вам создавать и обрабатывать файлы Excel на любом сервере или в любой среде.
 ### Как я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку Aspose.Cells через [Форум Aspose](https://forum.aspose.com/c/cells/9), где вы можете задавать вопросы и делиться опытом с другими пользователями.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

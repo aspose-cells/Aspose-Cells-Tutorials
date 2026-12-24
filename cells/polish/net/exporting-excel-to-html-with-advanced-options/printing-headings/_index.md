@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drukowanie nagłówków programowo w programie Excel
 
 ## Wstęp
@@ -79,11 +73,3 @@ Chociaż możesz używać Aspose.Cells z bezpłatną wersją próbną, do długo
 Możesz uzyskać dostęp do forum wsparcia [Tutaj](https://forum.aspose.com/c/cells/9) na wszystkie pytania i potrzeby związane z rozwiązywaniem problemów.
 ### Czy Aspose.Cells można używać z innymi językami programowania?  
 Tak, Aspose.Cells oferuje wersje dla języków Java, Python i innych, co pozwala na wszechstronny rozwój na wielu platformach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

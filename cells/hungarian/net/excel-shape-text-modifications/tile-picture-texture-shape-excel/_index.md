@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csempézett kép textúraként alakban Excelben
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Természetesen! A lépéseket megismételheti, hogy különböző textúrákat a
 Az Aspose támogatási fórumán segítséget kérhetsz a felmerülő problémák vagy kérdések megoldásához.
 ### Hol vásárolhatok Aspose.Cells licencet?
 Licenc vásárlása közvetlenül a következő címen lehetséges: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

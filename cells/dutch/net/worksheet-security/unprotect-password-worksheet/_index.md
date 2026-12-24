@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad met wachtwoordbeveiliging opheffen met Aspose.Cells
 
 ## Invoering
@@ -93,11 +87,3 @@ Het is absoluut veilig om de beveiliging van uw werkblad op te heffen met uw eig
 U kunt de volledige [Documentatie hier](https://reference.aspose.com/cells/net/).
 ### Hoe kan ik Aspose.Cells kopen?
 U kunt Aspose.Cells rechtstreeks kopen bij [deze aankooplink](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

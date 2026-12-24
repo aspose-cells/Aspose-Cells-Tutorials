@@ -24,10 +24,6 @@ title: Comment enregistrer un tableau croisé dynamique en image – Guide étap
 url: /fr/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un tableau croisé dynamique en image – Tutoriel complet C#
 
 Vous vous êtes déjà demandé **how to save pivot** directement depuis une feuille Excel sans ouvrir le fichier manuellement ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, le tableau croisé dynamique est le visuel final, et l'étape suivante — l'intégrer dans un PDF, l'envoyer par e‑mail, ou le placer sur un tableau de bord — nécessite une image statique. Bonne nouvelle ? En quelques appels d'API vous pouvez **how to save pivot** sans aucune interaction UI.
@@ -252,8 +248,3 @@ Prochaines étapes ? Essayez d'intégrer le PNG généré dans un PDF avec Asp
 Des questions sur des cas limites, la licence ou les performances ? Laissez un commentaire ci‑dessous, et bon codage !
 
 ![how to save pivot](/images/pivot-save-example.png "how to save pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

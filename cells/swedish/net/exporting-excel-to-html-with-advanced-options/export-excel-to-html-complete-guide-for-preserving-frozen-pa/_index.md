@@ -72,10 +72,6 @@ title: Exportera Excel till HTML – Komplett guide för att bevara frysta rutor
 url: /sv/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till HTML – Komplett guide för att bevara frysta rutor
 
 Har du någonsin behövt **exportera Excel till HTML** men oroat dig för att dina frysta rader skulle försvinna i webbläsaren? Du är inte ensam. I många rapporteringsdashboards förblir de översta rubrikraderna synliga när du scrollar, och att förlora det beteendet får UI:t att kännas trasigt. De goda nyheterna? Med några rader C# kan du **konvertera xlsx till HTML**, behålla de frysta rutorna och få en ren, webbläsar‑klar fil.
@@ -321,8 +317,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

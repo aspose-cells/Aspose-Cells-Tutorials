@@ -43,10 +43,6 @@ title: 在 C# 中将工作簿保存为 XPS – 步骤指南
 url: /zh/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿保存为 XPS（C#）— 完整编程指南
 
 是否曾尝试 **将工作簿保存为 XPS**，却因为文档模糊而卡住？你并不是唯一的遇到这种情况的人。无论是需要可打印的财务报告 XPS 版本，还是仅仅在尝试基于矢量的格式，将 Excel 工作簿转换为 XPS 文档其实相当简单——只要掌握正确的 API 调用。
@@ -254,8 +250,3 @@ class Program
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

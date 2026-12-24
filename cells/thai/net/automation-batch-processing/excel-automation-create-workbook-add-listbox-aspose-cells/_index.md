@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel: สร้างเวิร์กบุ๊กและเพิ่มรายการกล่องโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -207,12 +200,3 @@ workbook.save(outputFilePath);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET วันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

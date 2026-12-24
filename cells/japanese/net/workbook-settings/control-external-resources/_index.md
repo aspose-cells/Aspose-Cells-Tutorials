@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブック設定を使用して外部リソースを制御する
 
 ## 導入
@@ -118,12 +112,3 @@ Aspose.Cells は、C# および .NET 開発者が Microsoft Excel をインス�
 Aspose.Cells は、XLS、XLSX、CSV など、さまざまな Excel 形式をサポートしています。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 Asposeサポートフォーラムは以下からご覧いただけます。 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 援助をお願いします。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

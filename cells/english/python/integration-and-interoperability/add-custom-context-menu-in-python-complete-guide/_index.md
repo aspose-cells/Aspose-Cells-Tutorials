@@ -33,10 +33,6 @@ title: Add Custom Context Menu in Python – Complete Guide
 url: /python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Custom Context Menu in Python – Complete Guide
 
 Ever wondered how to **add custom context menu** items to a spreadsheet grid you’re serving from Python? Maybe you need a quick “Mark as Reviewed” button that pops up when a user right‑clicks a cell, writes a value to the Excel cell, and then saves the updated workbook—all without leaving the web UI.  
@@ -266,17 +262,10 @@ if __name__ == "__main__":
 | *How do I style the menu icon?* | Provide any Material‑Icons name (`"icon": "edit"`). The front‑end automatically loads the icon font. |
 | *What about large workbooks?* | Load only the required sheet, and consider streaming rows with `openpyxl.iter_rows()` to keep memory usage
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

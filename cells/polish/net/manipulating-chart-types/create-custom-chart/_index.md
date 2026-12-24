@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz niestandardowy wykres
 
 ## Wstęp
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Ten wiersz uzyskuje dostęp do pierwszego arkusza kalkulacyjnego (indeks 0). Aspose.Cells pozwala na posiadanie wielu arkuszy kalkulacyjnych, dzięki czemu możesz wybierać odpowiednio.
 
 ## Krok 4: Dodawanie przykładowych danych do arkusza kalkulacyjnego
-
 
 Mając gotowy arkusz kalkulacyjny, nadszedł czas, aby dodać przykładowe dane do komórek. Prosty zestaw danych pomoże nam skuteczniej wizualizować za pomocą wykresów.
 
@@ -173,11 +166,3 @@ Tak, możesz uzyskać tymczasową licencję od [ten link](https://purchase.aspos
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?
 Możesz zapoznać się z pełną dokumentacją [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

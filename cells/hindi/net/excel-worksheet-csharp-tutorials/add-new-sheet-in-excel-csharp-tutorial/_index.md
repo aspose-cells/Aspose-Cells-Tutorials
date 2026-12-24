@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल C# ट्यूटोरियल में नई शीट जोड़ें
 
 ## परिचय
@@ -134,11 +128,3 @@ Aspose.Cells for .NET, Microsoft Excel को स्थापित किए �
 
 ### मुझे अधिक जानकारी और सहायता कहां मिल सकती है?  
 आप अन्वेषण कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शन के लिए और समुदाय समर्थन में शामिल हों [मंच](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

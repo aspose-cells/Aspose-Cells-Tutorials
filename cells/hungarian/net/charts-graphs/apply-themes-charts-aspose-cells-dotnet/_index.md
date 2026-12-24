@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Témák alkalmazása Excel-diagramokra az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -154,11 +147,3 @@ Kezdje el alkalmazni ezeket a technikákat még ma!
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Vásárlás**: Biztosítson licencet a folyamatos használatra a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbálja ki az Aspose.Cells programot ingyenes próbaverzióval vagy ideiglenes licenccel a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Πώς να δημιουργήσετε φύλλα εργασίας σε J
 url: /el/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε φύλλα εργασίας σε Java χρησιμοποιώντας SmartMarkerProcessor
 
 Αν χρειάζεστε **πώς να δημιουργήσετε φύλλα εργασίας** σε ένα αρχείο Excel, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Μέχρι το τέλος των πρώτων δύο προτάσεων θα καταλάβετε πώς να δημιουργήσετε φύλλα εργασίας και δυναμικά φύλλα Excel από μια συλλογή αντικειμένων, και θα έχετε ένα λειτουργικό δείγμα κώδικα που αυτοματοποιεί τη δημιουργία Excel με μία κλήση μεθόδου.
@@ -245,8 +241,3 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 - [Πώς να δημιουργήσετε δυναμικά ονόματα φύλλων σε Excel με Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Πώς να δημιουργήσετε Excel από πρότυπο και να δημιουργήσετε επαναλαμβανόμενα φύλλα](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Πώς να δημιουργήσετε αναφορά με Excel Smart Markers – Πλήρης οδηγός Java](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

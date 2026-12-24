@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование рабочих листов между двумя рабочими книгами с помощью Aspose.Cells
 
 ## Введение
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 Конечно! После копирования используйте `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` чтобы переименовать рабочий лист.
 ### Нужна ли мне лицензия для использования Aspose.Cells?  
 Вы можете попробовать Aspose.Cells с [бесплатная временная лицензия](https://purchase.aspose.com/temporary-license/) или приобретите полную лицензию для неограниченного доступа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

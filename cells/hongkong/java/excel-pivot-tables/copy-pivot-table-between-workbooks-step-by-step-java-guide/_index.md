@@ -31,10 +31,6 @@ title: 在工作簿之間複製樞紐分析表 – Java 逐步指南
 url: /zh-hant/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作簿之間複製樞紐分析表 – 完整 Java 教學
 
 是否曾經需要 **copy pivot table** 從一個工作簿複製到另一個工作簿，卻發現常用的複製‑貼上技巧會破壞版面配置？你並不孤單。在許多報告流程中，樞紐分析表位於主檔案中，但下游流程需要輕量的副本。  
@@ -222,8 +218,3 @@ public class CopyPivotTableExample {
 - [Excel 樞紐分析表操作（使用 Aspose.Cells Java）：完整指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 樞紐分析表來源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自動化 Excel 樞紐分析表樣式與儲存：完整指南](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

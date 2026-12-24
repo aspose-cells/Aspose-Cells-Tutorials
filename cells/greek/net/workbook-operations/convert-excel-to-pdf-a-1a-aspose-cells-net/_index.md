@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή Excel σε PDF/A-1a με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -168,11 +161,3 @@ A5: Ναι, το Aspose.Cells προσφέρει εκτεταμένες επιλ
 - **Δωρεάν δοκιμή**: Ξεκινήστε με ένα [δωρεάν δοκιμαστική άδεια](https://releases.aspose.com/cells/net/) για να δοκιμάσετε χαρακτηριστικά.
 - **Προσωρινή Άδεια**: Κάντε αίτηση για περισσότερο χρόνο με ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και κάντε ερωτήσεις σχετικά με το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

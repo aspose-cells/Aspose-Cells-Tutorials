@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment exporter des lignes Excel visibles avec Aspose.Cells pour .NET : guide étape par étape
 
 ## Introduction
@@ -151,11 +144,3 @@ Vous maîtrisez désormais parfaitement l'utilisation d'Aspose.Cells pour .NET p
 - **Essai gratuit**: Commencez par un essai gratuit [ici](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**:Postulez-en un pour tester des capacités avancées sans restrictions.
 - **Soutien**:Pour toute question, contactez-nous via le forum d'assistance officiel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

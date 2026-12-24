@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblattanzeige
 
 ## Einführung
@@ -80,11 +74,3 @@ Erfahren Sie in diesem umfassenden Schritt-für-Schritt-Tutorial, wie Sie mit As
 Erfahren Sie in einer Schritt-für-Schritt-Anleitung, wie Sie Arbeitsblattbereiche mit Aspose.Cells für .NET teilen. Perfekt für verbesserte Datenanalyse und Ansichtsanpassung.
 ### [Zoomfaktor auf Arbeitsblatt anwenden](./apply-zoom-factor/)
 Erfahren Sie, wie Sie den Zoomfaktor von Excel-Arbeitsblättern mit Aspose.Cells für .NET anpassen. Schritt-für-Schritt-Anleitung für verbesserte Lesbarkeit und Datenpräsentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

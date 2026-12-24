@@ -51,10 +51,6 @@ title: Applicare le formule matriciali di Excel in C# – Guida completa
 url: /it/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica Formula di Array in Excel con C# – Tutorial di Programmazione Completo
 
 Ti è mai capitato di dover **applicare formula di array excel** ma non sapevi come farlo dal codice C#? Non sei solo. Molti sviluppatori si trovano in difficoltà quando cercano di generare un foglio di calcolo che contenga formule di array dinamiche come `EXPAND` o `COT`.  
@@ -252,7 +248,6 @@ Sentiti libero di sperimentare—sostituisci `EXPAND` con `SEQUENCE`, prova vers
 
 Buon coding! 🚀
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
@@ -260,8 +255,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [Crea e Salva File Excel con Aspose Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Come Salvare Pagine Specifiche di un File Excel come PDF Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Come Creare e Salvare un Workbook Excel come ODS Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

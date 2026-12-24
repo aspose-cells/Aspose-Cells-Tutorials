@@ -57,12 +57,6 @@ url: /hi/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java के साथ वर्कबुक निर्माण और चार्ट अनुकूलन में महारत हासिल करना
 
 ## परिचय
@@ -234,17 +228,8 @@ A: बिल्कुल—चार्ट ऑब्जेक्ट्स प्
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Cells for Java का उपयोग करके बटन के साथ Excel वर्कबुक बनाना: एक व्यापक गाइड](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Aspose.Cells के साथ Excel फ़ाइल Java में सहेजें – वर्कबुक ऑटोमेशन में महारत](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells for Java के साथ Excel वर्कबुक और चार्ट बनाना: एक व्यापक गाइड](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

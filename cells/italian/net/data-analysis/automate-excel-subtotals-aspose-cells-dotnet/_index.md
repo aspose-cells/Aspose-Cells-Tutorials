@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizzare i subtotali di Excel utilizzando Aspose.Cells in .NET
 
 ## Introduzione
@@ -172,11 +165,3 @@ Prova a implementare questa soluzione oggi stesso e scopri quanto tempo puoi ris
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9) 
 
 Esplorando queste risorse, puoi approfondire la tua comprensione ed estendere le funzionalità di Aspose.Cells per soddisfare esigenze di elaborazione dati ancora più complesse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

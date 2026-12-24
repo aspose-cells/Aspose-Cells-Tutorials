@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать и форматировать сводные таблицы с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -214,12 +207,3 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 - «Создание сводных таблиц с помощью Aspose.Cells»
 - «Форматирование данных Excel с помощью Aspose.Cells»
 - «Анализ данных в приложениях .NET с помощью Aspose.Cells»
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

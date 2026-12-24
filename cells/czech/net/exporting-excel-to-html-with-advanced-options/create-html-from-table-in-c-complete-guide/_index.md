@@ -49,10 +49,6 @@ title: Vytvořte HTML z tabulky v C# – Kompletní průvodce
 url: /cs/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML z tabulky v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **create HTML from table** data, která jsou uložena v sešitu Excel? Možná potřebujete vložit tabulku ve stylu tabulky kalkulačního listu na webovou stránku, nebo jen rychle sdílet pouze‑ke‑čtení pohled bez těžkého souboru Excel. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které **exports excel table html**, **converts excel table html**, a nakonec **saves excel table html** jako soubor na disku — vše jen s několika řádky C#.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Jak exportovat podobné styly ohraničení z Excelu do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

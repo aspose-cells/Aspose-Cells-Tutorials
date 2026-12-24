@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق الخلايا ومحاذاتها في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -197,11 +190,3 @@ Aspose.Cells Java متعدد الاستخدامات ويمكن استخدامه 
 - **نسخة تجريبية مجانية**: [جرب Aspose مجانًا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتديات الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

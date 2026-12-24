@@ -24,10 +24,6 @@ title: Добавить пароль в Excel – Полное руководс�
 url: /ru/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить пароль в Excel – Полное руководство по защите листа
 
 Когда‑нибудь задумывались, как **add password to Excel** файлы без потери волос? Вы не один — многие разработчики сталкиваются с проблемой, когда нужно защитить конфиденциальные данные в таблицах. Хорошая новость? С несколькими строками C# и Aspose.Cells вы можете включить защиту листа, выбрать нужные параметры защиты листа Excel и даже разрешить выбор разблокированных ячеек для более удобного взаимодействия.
@@ -214,8 +210,3 @@ class ProtectSheetDemo
 ---
 
 *Счастливого кодинга! Если это руководство помогло вам добавить пароль в Excel, дайте знать в комментариях или поделитесь своими доработками. Чем больше мы учимся вместе, тем безопаснее становятся наши таблицы.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

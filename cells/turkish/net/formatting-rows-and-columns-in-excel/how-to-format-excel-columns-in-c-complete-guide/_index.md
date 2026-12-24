@@ -31,10 +31,6 @@ title: C#'ta Excel Sütunlarını Nasıl Biçimlendirirsiniz – Tam Kılavuz
 url: /tr/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Excel Sütunlarını Biçimlendirme – Tam Kılavuz
 
 C#'ta **Excel sütunlarını nasıl biçimlendireceğinizi** hiç merak ettiniz mi, saçınızı çekmeden? Tek başınıza değilsiniz. İster bir satış raporu üretin, ister bir veritabanı dökümünü bir tabloya aktarın, bu sütunların düzenli görünmesi “eh” ile “vay” arasındaki farkı yaratabilir.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells ile .NET'te DataTable'ı Excel'e Aktarma (Adım Adım Kılavuz)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma (Adım Adım Kılavuz)](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells ile .NET'te Excel Tabloları Oluşturma ve Stil Verme (Adım Adım Kılavuz)](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

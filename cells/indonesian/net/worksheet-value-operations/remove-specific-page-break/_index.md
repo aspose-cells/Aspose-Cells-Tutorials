@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltörés eltávolítása a munkalapról az Aspose.Cells használatával
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Az Aspose.Cells jelenleg .NET, Java és számos más nyelven érhető el, így m
 Igen! Letölthet egy ingyenes próbaverziót innen: [Aspose.Cells kiadási oldal](https://releases.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást, ha problémába ütközöm?
 Kapcsolatba léphet a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért bármilyen kérdéssel vagy problémával kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

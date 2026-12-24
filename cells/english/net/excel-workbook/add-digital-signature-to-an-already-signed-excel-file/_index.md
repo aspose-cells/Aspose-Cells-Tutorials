@@ -7,12 +7,6 @@ weight: 30
 url: /net/excel-workbook/add-digital-signature-to-an-already-signed-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Digital Signature To An Already Signed Excel File
 
 ## Introduction
@@ -158,11 +152,3 @@ Check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) 
 
 ### How can I get a temporary license for Aspose.Cells?
 You can request a temporary license from [Aspose's purchase page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

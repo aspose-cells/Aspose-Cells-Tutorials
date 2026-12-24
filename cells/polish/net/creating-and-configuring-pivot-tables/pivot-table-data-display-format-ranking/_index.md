@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ranking formatów wyświetlania danych w tabeli przestawnej w .NET
 
 ## Wstęp
@@ -107,11 +101,3 @@ Tak, Aspose.Cells oferuje rozbudowane funkcje umożliwiające programowe tworzen
 Możesz zapoznać się z kompleksowym [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe wskazówki i odniesienia do API.
 ### Co zrobić, jeśli wystąpią problemy?
 Jeśli napotkasz jakiekolwiek problemy, możesz skontaktować się ze społecznością i uzyskać wsparcie na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

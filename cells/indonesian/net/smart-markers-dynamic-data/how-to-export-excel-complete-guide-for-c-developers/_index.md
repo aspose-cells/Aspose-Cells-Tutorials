@@ -24,10 +24,6 @@ title: Cara Mengekspor Excel – Panduan Lengkap untuk Pengembang C#
 url: /id/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel – Panduan Lengkap untuk Pengembang C#
 
 Pernah bertanya-tanya **cara mengekspor Excel** dari aplikasi C# tanpa harus berurusan dengan COM interop atau hack CSV yang berantakan? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka perlu menghasilkan spreadsheet yang rapi secara langsung, terutama ketika output harus sesuai dengan templat yang telah dirancang sebelumnya.  
@@ -262,8 +258,3 @@ Selamat coding, semoga laporan Anda selalu bebas error!
 --- 
 
 ![contoh cara mengekspor excel](excel-export.png){alt="contoh cara mengekspor excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

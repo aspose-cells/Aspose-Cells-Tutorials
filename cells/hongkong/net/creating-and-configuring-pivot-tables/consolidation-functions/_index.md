@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式實作合併函數
 
 ## 介紹
@@ -99,11 +93,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員在其應用程式中�
 絕對地！您可以向他們的 [支援論壇](https://forum。aspose.com/c/cells/9).
 ### 我可以在哪裡購買 Aspose.Cells 的許可證？
 您可以購買許可證 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Java'da XLSX Dosyasını Aç – Çalışma Kitabını Yükleme ve Formü
 url: /tr/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da XLSX Dosyası Açma – Çalışma Kitabını Yükleme ve Formülleri Yeniden Hesaplama İçin Tam Kılavuz
 
 Java’da **open XLSX file** ihtiyacınız oldu mu ama hangi kütüphaneyi seçeceğinizden veya formüllerin otomatik olarak güncellenmesini nasıl sağlayacağınızdan emin değildiniz mi? Yalnız değilsiniz. Birçok geliştirici, raporlama veya veri‑göçü görevleri için *read Excel file in Java* yapmaya çalışırken bu duvara çarpıyor.
@@ -244,8 +240,3 @@ Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsa
 - [Java için Aspose.Cells ile Excel Dosyası Manipülasyonu Ustalığı | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Kullanarak Java’da Excel Dosyası İşlemlerinde Ustalık](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [Aspose.Cells ile Java’da Excel XLSB Dosya Yönetimi: DB Bağlantılarını Yükleme ve Değiştirme](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

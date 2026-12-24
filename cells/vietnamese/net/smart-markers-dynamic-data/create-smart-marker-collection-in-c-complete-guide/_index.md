@@ -22,10 +22,6 @@ title: Tạo Bộ Sưu Tập Smart Marker trong C# – Hướng Dẫn Toàn Di�
 url: /vi/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bộ Sưu Tập Smart Marker – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ cần **create smart marker collection** trong một bảng tính nhưng không chắc bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một rào cản khi họ cố gắng chèn các biến và công thức vào một worksheet Excel một cách lập trình.  
@@ -249,8 +245,3 @@ Bây giờ bạn đã biết cách **create smart marker collection** trong C# v
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm định dạng có điều kiện dựa trên giá đã giảm, hoặc lấy tỷ lệ giảm giá từ một file cấu hình JSON. Khám phá những biến thể này sẽ nâng cao khả năng sử dụng smart markers của Aspose.Cells và làm cho việc tự động hóa Excel của bạn thực sự linh hoạt.
 
 Chúc lập trình vui vẻ, và hãy thoải mái thử nghiệm—không có giới hạn gì cho những gì bạn có thể tự động hóa với smart markers!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

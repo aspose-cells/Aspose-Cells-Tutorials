@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo excluir macros de VBA de libros de Excel con Aspose.Cells para Java: una guía de seguridad
 
 ## Introducción
@@ -198,11 +191,3 @@ En esta guía, aprendió a excluir macros de VBA de libros de Excel con Aspose.C
 
 3. **¿Qué pasa si mi libro de trabajo todavía incluye VBA después del filtrado?**
    - Asegúrese de que la ruta del archivo sea correcta y verifique que `LoadOptions` están configurados correctamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер многострочной обработки в Excel с использованием Aspose.Cells Java
 
 ## Введение
@@ -195,11 +188,3 @@ A5: Сохраните и откройте книгу в Excel, чтобы ви�
 - **Поддерживать**: По любым вопросам обращайтесь через [Форум Aspose](https://forum.aspose.com/c/cells/9).
 
 Изучите эти ресурсы, чтобы углубить свои знания и возможности с Aspose.Cells для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

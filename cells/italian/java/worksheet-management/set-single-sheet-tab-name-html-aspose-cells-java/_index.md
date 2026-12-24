@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare un nome di scheda di un singolo foglio in HTML utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -176,11 +169,3 @@ Prova questa soluzione per scoprire come semplificare i tuoi flussi di lavoro da
 - **Acquista licenza:** Ottieni una licenza completa da [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea:** Inizia con una prova gratuita o richiedi una licenza temporanea su [Licenze Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** Partecipa alle discussioni e ricevi aiuto su [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

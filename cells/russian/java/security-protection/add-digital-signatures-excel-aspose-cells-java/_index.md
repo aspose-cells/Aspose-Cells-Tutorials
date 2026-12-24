@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить цифровые подписи в файлы Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -189,11 +182,3 @@ workbook.dispose();
 **Следующие шаги:**
 - Экспериментируйте с различными типами сертификатов
 - Изучите дополнительные функции, предоставляемые Aspose.Cells, для более сложных манипуляций с электронными таблицами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

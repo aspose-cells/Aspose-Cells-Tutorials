@@ -73,10 +73,6 @@ title: สีคอลัมน์สลับใน Excel – นำเข้�
 url: /th/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสลับสีคอลัมน์ใน Excel – นำเข้า DataTable พร้อมการจัดรูปแบบ
 
 เคยสงสัยไหมว่าจะแต่งสีให้การส่งออก Excel ของคุณดูสวยงามโดยไม่ต้องออกจากโค้ด? **การสลับสีคอลัมน์** เป็นวิธีเร็ว ๆ ที่ทำให้ตารางขนาดใหญ่อ่านง่ายขึ้น และคุณสามารถทำได้ขณะ **import datatable to excel** ในบทเรียนนี้เราจะเดินผ่านโซลูชัน Java ครบชุดที่ไม่เพียงแค่นำข้อมูลของคุณเข้าสู่ worksheet แต่ยังใส่รูปแบบฟอนต์สีน้ำเงิน‑เขียวให้แต่ละคอลัมน์ด้วย
@@ -270,8 +266,3 @@ public class ExcelAlternatingColorsExport {
 - [วิธีจัดเรียงข้อมูล Excel ตามสีคอลัมน์โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [เชี่ยวชาญการป้องกันคอลัมน์ Excel ด้วย Aspose.Cells for Java: คู่มือฉบับครอบคลุม](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [วิธีแทรกคอลัมน์ใน Excel โดยใช้ Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hoe lettertypen inschakelen bij het converteren van Excel naar XPS – Co
 url: /nl/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in te schakelen bij het converteren van Excel naar XPS – Complete gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inschakelen** zodat je Excel‑naar‑XPS-conversie er precies uitziet als het originele werkboek? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer het resulterende XPS‑bestand aangepaste lettertypevariaties weglaat, waardoor het document er saai uitziet.  
@@ -198,8 +194,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe letterstijlen in Excel instellen met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Hoe lettertypen uit Excel‑bestanden extraheren met Aspose.Cells voor .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Hoe Excel‑bladen naar afbeeldingen converteren met Aspose.Cells .NET (Stap‑voor‑stap gids)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

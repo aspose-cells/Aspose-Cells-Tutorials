@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Çizgilerini Ayarla
 
 ## giriiş
@@ -203,11 +197,3 @@ Evet, Aspose çizgi, pasta ve alan grafikleri de dahil olmak üzere çeşitli gr
 
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?  
 Başvuruda bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Aspose web sitesi aracılığıyla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

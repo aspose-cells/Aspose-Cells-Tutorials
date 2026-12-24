@@ -21,10 +21,6 @@ title: Excelワークブックの作成 – テーブルの追加と命名規則
 url: /ja/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成 – テーブルと命名に関する完全 C# ガイド
 
 プログラムで **Excel ワークブックを作成** したいときに、テーブル名が名前付き範囲と衝突してしまうことに悩んだことはありませんか？ あなたは一人ではありません。多くの自動化プロジェクトで、テーブルにフレンドリーな識別子を付けようとした瞬間に、Excel が *名前付き範囲エラー* を投げてプロセス全体が停止してしまいます。
@@ -184,8 +180,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *Happy coding, and may your workbooks never clash again!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

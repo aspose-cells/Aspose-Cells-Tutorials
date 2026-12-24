@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers teksteffecten en schaduwen in Excel met Aspose.Cells Java
 
 ## Excel-presentaties opmaken: dynamische schaduwen toevoegen aan vormen en tekstvakken
@@ -201,11 +194,3 @@ A5: Ja, door het geheugen efficiënt te beheren en effecten alleen toe te passen
 - [Gratis proefperiode](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

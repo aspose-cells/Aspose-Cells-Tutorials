@@ -52,10 +52,6 @@ url: /it/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come estrarre collegamenti ipertestuali da Excel – gestione avanzata
 
 Nel mondo odierno guidato dai dati, **come estrarre collegamenti ipertestuali da Excel** rapidamente e in modo affidabile è un requisito fondamentale per chi automatizza i report Excel. Che tu stia costruendo un cruscotto finanziario, uno strumento di migrazione dei dati o un servizio di generazione di documenti, gestire cartelle di lavoro ricche di collegamenti ipertestuali può rappresentare una sfida comune. In questo tutorial imparerai a caricare una cartella di lavoro Excel, accedere ai suoi fogli di lavoro e **recuperare collegamenti ipertestuali da Excel** usando Aspose.Cells per Java. Alla fine, sarai pronto a integrare l'elaborazione dei collegamenti ipertestuali nelle tue applicazioni e persino a **elaborare in batch file Excel** per scenari su larga scala.
@@ -268,10 +264,3 @@ Se hai altre domande, sentiti libero di visitare il [Forum di supporto Aspose](h
 - [Come aggiungere un collegamento ipertestuale in Excel usando Aspose.Cells per Java – Guida passo‑passo](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Elaborare file Excel di grandi dimensioni: gestire i collegamenti ipertestuali tramite Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Come trovare collegamenti esterni nascosti nei workbook Excel usando Aspose.Cells per Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

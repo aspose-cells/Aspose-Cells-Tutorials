@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ cách trình bày dữ liệu trong Excel: Áp dụng định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ Bây giờ bạn đã học cách áp dụng định dạng số và ngày tùy 
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

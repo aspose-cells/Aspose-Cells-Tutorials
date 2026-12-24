@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đóng băng các ô của bảng tính
 
 ## Giới thiệu
@@ -146,11 +140,3 @@ Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn Aspose](http
 
 ### Tôi có thể sử dụng Aspose.Cells trên các nền tảng khác nhau không?
 Aspose.Cells for .NET được thiết kế để hoạt động với .NET Framework, .NET Core và .NET Standard, giúp nó trở nên linh hoạt cho nhiều ứng dụng khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

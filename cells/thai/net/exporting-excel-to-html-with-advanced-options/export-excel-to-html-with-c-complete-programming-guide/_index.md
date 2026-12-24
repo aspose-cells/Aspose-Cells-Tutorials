@@ -52,10 +52,6 @@ title: ส่งออก Excel เป็น HTML ด้วย C# – คู่�
 url: /th/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel เป็น HTML ด้วย C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัยไหมว่า **การส่งออก Excel เป็น HTML** จะทำอย่างไรโดยไม่ต้องเสียเวลาแก้ไขรูปแบบที่หายไป? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างพอร์ทัลรายงานหรือเพียงต้องการวิธีเร็ว ๆ เพื่อฝังข้อมูลสเปรดชีตลงในหน้าเว็บ การแปลงไฟล์ `.xlsx` ให้เป็น HTML ที่สะอาดสามารถประหยัดเวลาได้จริง
@@ -250,7 +246,6 @@ HTML จะรวมคลาส CSS ที่ขึ้นต้นด้วย 
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -258,8 +253,3 @@ HTML จะรวมคลาส CSS ที่ขึ้นต้นด้วย 
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

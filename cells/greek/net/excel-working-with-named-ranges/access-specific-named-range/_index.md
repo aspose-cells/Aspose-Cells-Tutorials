@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε συγκεκριμένη ονομασμένη περιοχή στο Excel
 
 ## Εισαγωγή
@@ -67,11 +61,3 @@ else
 Ναι, το Aspose.Cells υποστηρίζει διαφορετικές μορφές, όπως .xls, .xlsx και άλλες.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να βρείτε υποστήριξη για το Aspose.Cells στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

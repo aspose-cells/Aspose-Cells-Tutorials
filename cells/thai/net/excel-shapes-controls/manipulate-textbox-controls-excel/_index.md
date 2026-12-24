@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการตัวควบคุม TextBox ใน Excel
 
 ## การแนะนำ
@@ -100,11 +94,3 @@ workbook.Save(dataDir + "output.out.xls");
 ใช่ คุณจะต้องซื้อใบอนุญาต แต่ Aspose ยังเสนอ [ทดลองใช้งานฟรี](https://releases-aspose.com/).
 ### ฉันสามารถใช้ Aspose.Cells กับภาษาการเขียนโปรแกรมอื่นนอกเหนือจาก C# ได้หรือไม่
 ใช่ Aspose.Cells สามารถใช้ร่วมกับภาษาใดๆ ที่รองรับ .NET เช่น VB.NET ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace Aspose.Cells pro Javu: Správa sešitů a stylů
 
 ## Zavedení
@@ -270,11 +263,3 @@ A5: Objekt HtmlSaveOptions konfiguruje způsob ukládání souborů aplikace Exc
 - **Podpora:** [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto tutoriálu budete dobře vybaveni k využití Aspose.Cells pro Javu ve svých projektech, což zvýší produktivitu a efektivitu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

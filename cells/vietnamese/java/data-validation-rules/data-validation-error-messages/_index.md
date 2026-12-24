@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thông báo lỗi xác thực dữ liệu
-
 
 ## Giới thiệu về thông báo lỗi xác thực dữ liệu: Hướng dẫn toàn diện
 
@@ -109,11 +102,3 @@ Có, bạn có thể tự động hóa quy trình tạo thông báo lỗi dựa 
 ### Làm thế nào tôi có thể xử lý lỗi xác thực một cách khéo léo trong ứng dụng của mình?
 
 Bạn có thể phát hiện lỗi xác thực và hiển thị thông báo lỗi tùy chỉnh cho người dùng, hướng dẫn họ sửa lỗi nhập liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

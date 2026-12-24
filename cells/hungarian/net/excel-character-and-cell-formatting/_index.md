@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Karakter- és cellaformázás Excelben
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Képzelje el, hogy egy értékesítési jelentésen dolgozik, és azt szeretné,
 Tanuld meg, hogyan formázhatod a kijelölt karaktereket Excelben az Aspose.Cells for .NET használatával lépésről lépésre bemutatónkkal.
 ### [Cella programozott aktiválása Excelben](./making-a-cell-active/)
 Tanuld meg, hogyan állíthatsz be programozottan aktív cellát az Excelben az Aspose.Cells for .NET használatával ebből az átfogó útmutatóból.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

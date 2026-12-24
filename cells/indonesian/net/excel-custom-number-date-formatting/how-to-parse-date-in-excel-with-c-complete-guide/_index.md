@@ -53,10 +53,6 @@ title: Cara Mengurai Tanggal di Excel dengan C# – Panduan Lengkap
 url: /id/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengurai Tanggal di Excel dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengurai tanggal** yang disimpan dalam lembar kerja Excel tanpa harus mengutak‑atik konversi string secara manual? Anda bukan satu‑satunya. Baik Anda mengambil tanggal fiskal Jepang, kombinasi bulan‑hari Eropa, atau string spesifik lokal apa pun, mendapatkan `DateTime` yang dapat diandalkan di C# bisa terasa seperti mengejar target yang terus bergerak.  
@@ -260,8 +256,3 @@ Punya format tanggal aneh yang tidak dapat Anda pecahkan? Tinggalkan komentar, d
 - [Pemformatan Angka dan Tanggal Kustom di Excel](/cells/english/net/excel-custom-number-date-formatting/)
 - [Menguasai Penyajian Data di Excel: Pemformatan Angka dan Tanggal Kustom dengan Aspose.Cells untuk Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Pemformatan Angka dan Tanggal Kustom di Excel](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

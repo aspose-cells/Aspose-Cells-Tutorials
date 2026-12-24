@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar una fila de Excel con Aspose.Cells .NET: una guía completa
 
 ## Introducción
@@ -194,11 +187,3 @@ Para explorar más a fondo las capacidades de Aspose.Cells, considere profundiza
 - **Descargar**: Obtenga la última versión de [Página de lanzamientos](https://releases.aspose.com/cells/net/).
 - **Compra y Licencias**: Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) Para más información.
 - **Prueba gratuita y licencia temporal**:Comience con una prueba gratuita u obtenga una licencia temporal en [Página de licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

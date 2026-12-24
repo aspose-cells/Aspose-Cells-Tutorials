@@ -56,12 +56,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان إنشاء دفتر العمل وتخصيص المخططات باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -220,16 +214,8 @@ workbook.save(outDir + "SCellRAsTheDataLabels_out.xlsx");
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء دفتر عمل Excel مع زر باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [حفظ ملف Excel Java باستخدام Aspose.Cells – إتقان أتمتة دفتر العمل](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [إنشاء دفاتر عمل Excel ومخططات باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

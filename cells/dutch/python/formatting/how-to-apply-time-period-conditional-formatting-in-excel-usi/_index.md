@@ -77,10 +77,6 @@ title: Hoe voorwaardelijke opmaak voor tijdsperioden toe te passen in Excel met 
 url: /nl/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tijdsperiode voorwaardelijke opmaak toe te passen in Excel met Python
 
 Als je **time period conditional formatting** in een Excel‑bestand nodig hebt, laat deze tutorial je precies zien hoe je dit doet met Python. Je ziet een compleet, uitvoerbaar voorbeeld dat een werkmap maakt, de datums van gisteren markeert, en **save workbook as XLSX** in slechts een paar regels code.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

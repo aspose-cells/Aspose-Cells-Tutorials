@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Guide: Opanowanie manipulacji skoroszytem programu Excel
 
 ## Wstęp
@@ -225,11 +218,3 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Cells:
 Dzięki temu przewodnikowi poznałeś podstawowe techniki manipulacji plikami Excela przy użyciu Aspose.Cells w Javie. Te umiejętności pozwalają Ci skutecznie automatyzować i usprawniać procesy zarządzania danymi.
 
 Aby dalej zgłębiać możliwości pakietu Aspose.Cells, rozważ zapoznanie się z zaawansowanymi funkcjami, takimi jak tworzenie wykresów, sprawdzanie poprawności danych i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

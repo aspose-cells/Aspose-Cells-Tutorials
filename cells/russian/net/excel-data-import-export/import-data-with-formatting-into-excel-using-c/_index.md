@@ -22,10 +22,6 @@ title: Импорт данных с форматированием в Excel с �
 url: /ru/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Импорт данных с форматированием в Excel с помощью C#
 
 Когда‑нибудь вам нужно было **импортировать данные с форматированием** в книгу Excel, но вы получали обычный, скучный лист? Вы не одиноки. Большинство разработчиков сталкиваются с этой проблемой, когда обнаруживают, что импорт по умолчанию удаляет все цвета и стили, которые они тщательно настроили в исходных данных.
@@ -282,8 +278,3 @@ class Program
 ## Заключение
 
 Теперь у вас есть надёжный, конец
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

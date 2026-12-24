@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for .NET：輕鬆實現 Excel 操作
 
 ## Aspose.Cells for .NET入門
@@ -200,12 +193,3 @@ else
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 
 立即嘗試實施這些解決方案，看看它們如何在 .NET 中簡化與 Excel 相關的任務！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

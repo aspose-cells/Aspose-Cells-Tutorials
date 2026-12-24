@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie Excel-Arbeitsmappen mit RadioButtons mithilfe von Aspose.Cells .NET
 
 ## Einführung
@@ -199,11 +192,3 @@ A: Ja. Verwenden Sie je nach Bedarf Dropdown-Listen oder Kontrollkästchen. Aspo
 Weitere Informationen und Ressourcen finden Sie unter den folgenden Links:
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API-Referenz](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

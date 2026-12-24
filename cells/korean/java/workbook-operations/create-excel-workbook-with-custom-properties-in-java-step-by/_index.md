@@ -36,10 +36,6 @@ title: Java에서 사용자 정의 속성이 포함된 Excel 워크북 만들기
 url: /ko/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사용자 정의 속성으로 Excel 워크북 만들기 – 단계별 가이드
 
 프로그래밍 방식으로 **Excel 워크북을 만들** 필요가 있다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 저자와 같은 사용자 정의 속성을 추가하고, 파일을 XLSB 워크북으로 저장하며, 해당 속성이 유지되는지 확인하는 방법을 확인할 수 있습니다.  
@@ -240,8 +236,3 @@ Loaded Author: Alice
 - [Aspose.Cells for Java로 Excel 워크북 만들고 레이블 추가하기](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java를 사용해 Excel에 워크시트 추가하기: 완전 가이드](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

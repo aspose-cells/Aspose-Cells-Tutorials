@@ -45,10 +45,6 @@ title: स्मार्टमार्कर के साथ कई शीट
 url: /hi/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker के साथ कई शीट्स जेनरेट करें – पूर्ण C# गाइड
 
 क्या आपको कभी **एक ही टेम्पलेट से कई शीट्स** जेनरेट करनी पड़ी लेकिन आप नहीं जानते थे कि इसे पूरी तरह डायनेमिक कैसे बनाएं? आप अकेले नहीं हैं—बहुत से डेवलपर्स एक्सेल ऑटोमेशन करते समय इस समस्या का सामना करते हैं। सौभाग्य से, Aspose.Cells का **SmartMarker** इंजन बिना कोई लो‑लेवल लूपिंग कोड लिखे **डायनेमिक शीट्स** को आसानी से बनाना संभव बनाता है।
@@ -249,7 +245,6 @@ Generated sheets:
 
 ![डेटा एरे → SmartMarker प्रोसेसिंग → कई वर्कशीट्स के फ्लो को दिखाता डायग्राम](/images/generate-multiple-sheets-diagram.png "generate multiple sheets using SmartMarker")
 
-
 ## आगे आप क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लैनेशन होते हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -257,8 +252,3 @@ Generated sheets:
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

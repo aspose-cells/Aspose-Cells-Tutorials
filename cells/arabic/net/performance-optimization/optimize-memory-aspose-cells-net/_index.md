@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين استخدام الذاكرة في مصنفات Excel .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -160,11 +153,3 @@ Workbook wb = new Workbook();
 - **نسخة تجريبية مجانية:** تنزيل نسخة تجريبية مجانية من [إصدارات Aspose](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة:** التقدم بطلب للحصول على ترخيص مؤقت عبر [شراء Aspose](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** انضم إلى المجتمع واطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

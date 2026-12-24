@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa thao tác biểu đồ Excel với Aspose.Cells cho .NET
 
 Trong lĩnh vực phân tích dữ liệu, việc trực quan hóa hiệu quả các tập dữ liệu phức tạp là rất quan trọng. Việc sao chép hoặc sửa đổi biểu đồ thủ công trong Excel có thể rất tẻ nhạt và tốn thời gian. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để tự động hóa các tác vụ này một cách dễ dàng, tiết kiệm thời gian quý báu và nâng cao năng suất.
@@ -159,11 +152,3 @@ A: Tối ưu hóa bằng cách chỉ truy cập dữ liệu cần thiết và c�
 - **Dùng thử miễn phí**: Kiểm tra khả năng sử dụng của họ [dùng thử miễn phí](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời từ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Nhận trợ giúp về bất kỳ vấn đề nào tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

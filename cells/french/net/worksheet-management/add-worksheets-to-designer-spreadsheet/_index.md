@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des feuilles de calcul à la feuille de calcul Designer à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -103,12 +97,3 @@ Oui, vous pouvez spécifier la position en utilisant le `Insert` méthode plutô
 Absolument ! Il suffit de régler le `Name` propriété de la `Worksheet` s'opposer au nouveau nom.
 ### 5. Aspose.Cells nécessite-t-il l'installation de Microsoft Excel ?
 Non, Aspose.Cells est une bibliothèque autonome, il n'est donc pas nécessaire d'avoir Excel installé sur votre machine.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

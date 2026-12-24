@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với màu Excel theo chương trình
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Chắc chắn rồi! Bạn có thể nhận được sự hỗ trợ từ diễn
 
 ### Tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells không?
 Có, Aspose cho phép bạn nhận được giấy phép tạm thời cho mục đích đánh giá. Bạn có thể tìm thấy nó [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

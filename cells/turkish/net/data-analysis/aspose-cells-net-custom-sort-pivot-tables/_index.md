@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile PivotTable'larda Özel Sıralama
 
 ## giriiş
@@ -165,11 +158,3 @@ Aspose.Cells hakkında daha detaylı bilgi ve dokümantasyon için:
 - **Geçici Lisans**: Değerlendirme için tüm özelliklerin kilidini açmak üzere geçici bir lisans edinin [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET'e dalın ve Excel veri işleme becerilerinizi bugünden devrim niteliğinde değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Создание экземпляра GridJs – Полное руков
 url: /ru/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание экземпляра GridJs – Полное руководство по Python
 
 Задумывались ли вы когда‑нибудь, как **create gridjs instance** из Python, не теряя волосы? Вы не одиноки. Независимо от того, создаёте ли вы административную панель, каталог продуктов или быстрое представление таблицы, запуск GridJs — первая преграда.  
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 - [Как создавать и настраивать Excel‑книги с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Создание PDF‑диаграммы пользовательского размера с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

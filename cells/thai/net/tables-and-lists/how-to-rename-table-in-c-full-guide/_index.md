@@ -47,10 +47,6 @@ title: วิธีเปลี่ยนชื่อตารางใน C# –
 url: /th/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนชื่อ Table ใน C# – คู่มือเต็ม
 
 เคยสงสัย **วิธีเปลี่ยนชื่อ table** ในเอกสาร Word ขณะเขียนโค้ดอัตโนมัติด้วย C# หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหาที่ table มีชื่ออยู่แล้วและ API โยนข้อยกเว้นออกมา ในบทแนะนำนี้เราจะพาคุณผ่านวิธีที่สะอาดและปลอดภัยในการเปลี่ยนชื่อ table, **ตั้งชื่อ table c#** อย่างปลอดภัย, และแม้กระทั่ง **กำหนดชื่อที่ไม่ซ้ำให้กับ table** เมื่อเกิดการชนกันของชื่อ
@@ -298,8 +294,3 @@ Document saved successfully.
 - [วิธีรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [วิธีลบแผ่นงาน Excel ตามชื่อด้วย Aspose.Cells ใน .NET เพื่อการจัดการไฟล์ที่มีประสิทธิภาพ](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [วิธีกำหนดชื่อแท็บแผ่นงานเดียวใน HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

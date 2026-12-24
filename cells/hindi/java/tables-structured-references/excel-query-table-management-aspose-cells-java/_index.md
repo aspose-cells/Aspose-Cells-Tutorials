@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ Excel क्वेरी तालिका प्रबंधन में महारत हासिल करना
 
 एक्सेल फ़ाइलों के भीतर क्वेरी टेबल को कुशलतापूर्वक प्रबंधित करना गतिशील डेटा स्रोतों के साथ काम करने वाले या रिपोर्ट जनरेशन को स्वचालित करने वाले डेवलपर्स के लिए महत्वपूर्ण है। यह ट्यूटोरियल आपको जावा के लिए Aspose.Cells का उपयोग करके एक्सेल क्वेरी टेबल को पढ़ने और लिखने की प्रक्रिया के माध्यम से मार्गदर्शन करता है, जिससे आपके डेटा प्रबंधन कौशल में वृद्धि होती है।
@@ -199,11 +192,3 @@ Aspose.Cells के साथ कुशलतापूर्वक कार्�
 - **अस्थायी लाइसेंस:** इसे प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 कोडिंग का आनंद लें, और Aspose.Cells for Java के साथ एक्सेल डेटा को प्रो की तरह प्रबंधित करने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

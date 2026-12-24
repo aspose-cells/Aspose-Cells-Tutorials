@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Instanciando, Configurando Pastas de Trabalho e Usando Marcadores Inteligentes
 Libere todo o potencial do processamento de dados do Excel com o Aspose.Cells para Java. Este guia abrangente orienta você na configuração de um objeto Workbook para lidar com prefixos de aspas e utilizar marcadores inteligentes para inserção dinâmica de dados. Perfeito para desenvolvedores que buscam otimizar suas tarefas de manipulação de dados em Java.
 
@@ -162,11 +155,3 @@ Pronto para levar suas habilidades de gerenciamento do Excel para o próximo ní
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar suas tarefas de processamento no Excel usando o Aspose.Cells para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

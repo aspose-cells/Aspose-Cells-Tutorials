@@ -55,10 +55,6 @@ title: Cómo usar marcadores en Aspose.Cells para nombrar hojas de forma dinámi
 url: /es/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar marcadores en Aspose.Cells para nombrado dinámico de hojas en Excel
 
 ¿Alguna vez te has preguntado **cómo usar marcadores** para convertir una plantilla estática de Excel en un libro maestro‑detalle completamente funcional? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan capacidades de *dynamic sheet naming excel*, especialmente cuando los nombres de las hojas deben reflejar valores de datos provenientes de JSON o una base de datos.  
@@ -283,8 +279,3 @@ A partir de aquí puedes explorar escenarios más avanzados—agregar tablas, da
 - [Cómo implementar Smart Markers de Aspose.Cells en C# para informes dinámicos de Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generar informes dinámicos de Excel usando Smart Markers de Aspose.Cells .NET](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Dominar Aspose.Cells .NET: Implementar Smart Markers y etiquetas personalizadas para informes dinámicos de Excel](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

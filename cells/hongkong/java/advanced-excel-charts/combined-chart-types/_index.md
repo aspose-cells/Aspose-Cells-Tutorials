@@ -85,10 +85,6 @@ url: /zh-hant/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出圖表為 PNG 並為合併圖表新增資料系列
 
 在本教學中，您將 **新增資料系列** 到 Excel 活頁簿，**結合折線圖與長條圖** 元素，並學習如何使用 Aspose.Cells for Java **將圖表匯出為 PNG**。我們將逐步說明——從設定活頁簿、將圖表加入工作表、客製化圖例，到 **將活頁簿另存為 XLSX** 並產生圖表的 PNG 圖像。完成後，您將擁有可直接嵌入報告或儀表板的合併圖表。
@@ -236,10 +232,3 @@ chart.toImage("CombinedChart.png", ImageFormat.getPng());
 - [如何使用 Aspose.Cells for Java 為 Excel 圖表新增標籤](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [如何使用 Aspose.Cells for Java 建立帶趨勢線的 Excel 圖表並匯出為圖像](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [使用 Aspose.Cells for Java 將 Excel 圖表匯出為 PDF：自訂頁面尺寸指南](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

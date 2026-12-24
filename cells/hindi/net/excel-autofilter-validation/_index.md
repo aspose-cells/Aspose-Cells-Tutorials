@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल ऑटोफ़िल्टर और सत्यापन
 
 ## परिचय
@@ -43,13 +39,6 @@ C# के साथ Aspose.Cells का उपयोग करके Excel व�
 ### [C# Excel ऑटोफ़िल्टर का उपयोग कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](./how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
 Aspose.Cells के साथ C# में Excel ऑटोफ़िल्टर लागू करने के सभी चरणों को सीखें और डेटा फ़िल्टरिंग को आसान बनाएं।
 
-
-
-
-
-
-
-
 ### [C# में Excel से ऑटोफ़िल्टर हटाएँ – पूर्ण चरण‑दर‑चरण गाइड](./remove-autofilter-excel-in-c-complete-step-by-step-guide/)
 Aspose.Cells for .NET का उपयोग करके C# में Excel से ऑटोफ़िल्टर हटाने की पूरी चरण‑दर‑चरण गाइड।
 ### [C# के साथ Excel में ऑटोफ़िल्टर हटाएँ – चरण‑दर‑चरण गाइड](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
@@ -65,10 +54,3 @@ C# का उपयोग करके Excel में फ़िल्टर ए
 Aspose.Cells का उपयोग करके तालिका बनाएं, ऑटोफ़िल्टर हटाएं और फ़ाइल को सुरक्षित रूप से सहेजें।
 ### [C# में Excel से ऑटोफ़िल्टर हटाना – पूर्ण मार्गदर्शिका](./remove-autofilter-from-excel-in-c-complete-guide/)
 C# और Aspose.Cells का उपयोग करके Excel फ़ाइल से ऑटोफ़िल्टर को पूरी तरह हटाने की विस्तृत प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

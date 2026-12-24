@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolorowe tło w pliku ODS
 
 ## Wstęp
@@ -105,11 +99,3 @@ Można go pobrać ze strony [Strona pobierania Aspose.Cells](https://releases.as
 Oczywiście! Możesz otrzymać bezpłatną wersję próbną Aspose.Cells od [Strona testowa Aspose.Cells](https://releases.aspose.com/).
 ### Jakie typy plików mogę tworzyć za pomocą Aspose.Cells?
 Możesz tworzyć arkusze kalkulacyjne w różnych formatach, w tym XLSX, XLS, ODS i wiele innych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

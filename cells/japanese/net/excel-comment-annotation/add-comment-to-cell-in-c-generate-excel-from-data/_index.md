@@ -27,10 +27,6 @@ title: C#でセルにコメントを追加 – データからExcelを生成
 url: /ja/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でセルにコメントを追加 – データから Excel を生成
 
 Ever needed to **add comment to cell** while automatically building an Excel file in C#? You’re not the only one juggling data‑driven reports and want those little notes to pop up right where they belong. The good news is that with a few lines of code you can both **generate Excel from data** and **save workbook as xlsx** without breaking a sweat.
@@ -211,8 +207,3 @@ The following tutorials cover closely related topics that build on the technique
 - [既存のワークブックに Excel ワークシートを追加する C# チュートリアル](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Aspose.Cells .NET を使用したチャート付き Excel ワークブックの作成 | ステップバイステップガイド](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Aspose.Cells を使用した ASP.NET での Excel ワークブックの PDF への作成と保存](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

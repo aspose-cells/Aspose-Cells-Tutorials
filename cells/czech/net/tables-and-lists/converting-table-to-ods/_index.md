@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod tabulky na ODS pomocí Aspose.Cells
 
 ## Zavedení
@@ -124,11 +118,3 @@ Trvalou licenci si můžete zakoupit přímo na nákupní stránce Aspose, ktero
 
 ### Jaké typy formátů souborů mohu převést pomocí Aspose.Cells?
 S Aspose.Cells můžete převádět mezi různými formáty včetně XLSX, XLS, ODS, CSV a mnoha dalších!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

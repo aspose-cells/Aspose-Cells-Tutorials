@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 編輯工作簿超連結：綜合指南
 
 ## 介紹
@@ -184,12 +177,3 @@ tworkbook.Save("outputEditingHyperlinksOfWorksheet.xlsx");
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，徹底改變您在 .NET 應用程式中處理 Excel 檔案的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

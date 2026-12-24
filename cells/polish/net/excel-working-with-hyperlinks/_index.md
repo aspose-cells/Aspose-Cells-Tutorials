@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z hiperlinkami w programie Excel
 
 ## Wstęp
@@ -35,11 +29,3 @@ Dowiedz się, jak dodawać zewnętrzne łącza do plików w programie Excel za p
 Naucz się dodawać linki wewnętrzne do komórek w arkuszach programu Excel za pomocą Aspose.Cells dla platformy .NET. Ulepsz nawigację w arkuszach kalkulacyjnych bez wysiłku.
 ### [Dodaj łącze do adresu URL w programie Excel](./add-link-to-url/)
 Dowiedz się, jak łatwo dodać hiperłącze URL w programie Excel za pomocą Aspose.Cells dla .NET dzięki temu szczegółowemu samouczkowi. Uprość swoje arkusze kalkulacyjne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

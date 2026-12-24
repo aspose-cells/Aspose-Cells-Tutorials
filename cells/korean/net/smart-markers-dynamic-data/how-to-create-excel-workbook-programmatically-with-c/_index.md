@@ -33,10 +33,6 @@ title: C#로 Excel 워크북을 프로그래밍 방식으로 만드는 방법
 url: /ko/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel 워크북을 프로그래밍 방식으로 만드는 방법
 
 Excel 워크북을 **프로그래밍 방식으로 생성**해야 하는 경우, 이 튜토리얼에서는 Aspose.Cells 스마트 마커와 JSON‑스타일 데이터 객체를 활용한 완전한 솔루션을 보여줍니다. 마커 삽입, JSON 배열 바인딩, 마커 처리 및 결과 저장까지 모든 과정을 단일 실행 가능한 C# 콘솔 앱에서 확인할 수 있습니다.
@@ -229,7 +225,6 @@ namespace ExcelSmartMarkerDemo
 
 다음으로 **C# Excel 자동화와 수식**, **PDF로 내보내기**, **데이터 테이블을 활용한 풍부한 서식** 등 관련 주제를 살펴보세요. 이들 모두 동일한 스마트 마커 기반 위에 구축되며, 완전 자동화된 보고서 솔루션 구현에 큰 도움이 됩니다.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -237,8 +232,3 @@ namespace ExcelSmartMarkerDemo
 - [스마트 마커를 사용하여 Excel 워크북을 프로그래밍 방식으로 만들기](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [JSON에서 Excel 워크북 만들기 – Aspose.Cells 완전 가이드](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [스마트 마커로 워크북 만들기 – Aspose.Cells 가이드](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

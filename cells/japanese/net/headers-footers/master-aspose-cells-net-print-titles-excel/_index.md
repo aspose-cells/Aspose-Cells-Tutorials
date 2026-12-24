@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: Excel ワークシートの印刷タイトルを自動化する
 
 ## 導入
@@ -168,12 +161,3 @@ Aspose.Cells for .NET を使用して Excel ワークシートに印刷タイト
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 知識が身についたので、この機能を実装して、Excel ドキュメント管理がどのように変わるか試してみませんか? コーディングを楽しんでください!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

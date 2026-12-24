@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diviser les volets de la feuille de calcul
 
 ## Introduction
@@ -114,11 +108,3 @@ Oui, le `Split()` la méthode fonctionne pour les formats XLS et XLSX.
 
 ### Puis-je utiliser Aspose.Cells sans licence ?  
 Oui, mais cela comporte des limites. Pour une expérience complète, il est préférable d'utiliser un [temporaire](https://purchase.aspose.com/tempouary-license/) or [licence payante](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

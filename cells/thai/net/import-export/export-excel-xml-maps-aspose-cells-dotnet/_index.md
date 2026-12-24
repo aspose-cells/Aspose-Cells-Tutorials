@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออกแผนที่ Excel XML โดยใช้ Aspose.Cells สำหรับ .NET
 ## วิธีการส่งออกแผนที่ Excel XML อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET
 
@@ -124,12 +117,3 @@ global for (int i = 0; i < workbook.Worksheets.XmlMaps.Count; i++) {
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณได้อย่างเต็มที่ อย่าลังเลที่จะติดต่อเราหากคุณมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติม!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

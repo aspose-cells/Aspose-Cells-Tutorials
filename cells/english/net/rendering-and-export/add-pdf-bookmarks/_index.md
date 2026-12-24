@@ -7,12 +7,6 @@ weight: 10
 url: /net/rendering-and-export/add-pdf-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add PDF Bookmarks with Named Destinations in Aspose.Cells
 
 ## Introduction
@@ -117,11 +111,3 @@ You can buy a license directly from their [purchase page](https://purchase.aspos
 It can work with various formats, including XLSX, XLS, CSV, PDF, and many others.
 ### Where can I get help if I run into issues?
 You can find support in the [Aspose forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

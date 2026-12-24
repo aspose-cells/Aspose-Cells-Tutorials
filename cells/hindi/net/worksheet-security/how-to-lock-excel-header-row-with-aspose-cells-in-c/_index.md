@@ -49,10 +49,6 @@ title: Aspose.Cells का उपयोग करके C# में Excel ह�
 url: /hi/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to lock Excel header row with Aspose.Cells in C#
 
 यदि आपको **Excel हेडर पंक्ति को लॉक** करना है ताकि उपयोगकर्ता कॉलम शीर्षक संपादित न कर सकें, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि तालिका के हेडर को कैसे सुरक्षित करें, सुरक्षा की पुष्टि कैसे करें, और **सुरक्षित वर्कबुक को सहेजें** बिना अतिरिक्त कॉन्फ़िगरेशन के।
@@ -198,17 +194,10 @@ foreach (Table tbl in ws.Tables)
 
 *और अधिक Excel कार्यों को स्वचालित करने के लिए तैयार हैं? हमारे ट्यूटोरियल देखें **how to lock header** सेल्स, डेटा वैलिडेशन लागू करने, और C# से सीधे चार्ट जनरेट करने के बारे में।*
 
-
 ## What Should You Learn Next?
-
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

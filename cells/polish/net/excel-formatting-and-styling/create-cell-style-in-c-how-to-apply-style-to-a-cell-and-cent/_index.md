@@ -24,10 +24,6 @@ title: Utwórz styl komórki w C# – Jak zastosować styl do komórki i wyśrod
 url: /pl/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie stylu komórki w C# – Kompletny przewodnik po stosowaniu stylów i wyśrodkowywaniu tekstu
 
 Czy kiedykolwiek potrzebowałeś **create cell style** w arkuszu Excel, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. W wielu projektach automatyzacji możliwość **apply style to cell** obiektów jest różnicą między nijaką tabelą a dopracowanym raportem.  
@@ -246,8 +242,3 @@ Jeśli chcesz iść dalej, wypróbuj:
 Pamiętaj, że stylowanie to nie tylko estetyka, ale i czytelność. Eksperymentuj, iteruj i wkrótce Twoje arkusze będą wyglądały tak profesjonalnie, jak Twój kod.
 
 *Miłego kodowania!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

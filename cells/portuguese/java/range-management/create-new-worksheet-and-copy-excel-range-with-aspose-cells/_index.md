@@ -51,10 +51,6 @@ title: Criar nova planilha e copiar intervalo do Excel com Aspose.Cells
 url: /pt/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova planilha e copiar intervalo do Excel com Aspose.Cells
 
 Se você precisa **criar nova planilha** e mover dados dentro de um arquivo Excel, o Aspose.Cells torna isso simples. Este guia mostra exatamente como copiar um intervalo do Excel de uma planilha para outra, preservando quaisquer tabelas dinâmicas dentro do intervalo.
@@ -215,17 +211,10 @@ Agora você sabe como **criar nova planilha** e **copiar intervalo do Excel** en
 
 Em seguida, explore tópicos relacionados como **copy range aspose.cells** para operações entre workbooks, automação de atualização de tabelas dinâmicas ou exportação da planilha copiada para PDF. Experimente diferentes intervalos de origem e nomes de planilhas para adequar à sua situação de automação específica. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

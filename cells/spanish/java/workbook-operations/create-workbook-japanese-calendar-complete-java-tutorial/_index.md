@@ -31,10 +31,6 @@ title: Crear libro de trabajo del calendario japonés – Tutorial completo de J
 url: /es/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Workbook Japanese Calendar – Tutorial Completo de Java
 
 ¿Alguna vez te has preguntado cómo **create workbook japanese calendar** entradas sin tropezar con peculiaridades de la configuración regional? No eres el único. Cuando necesitas almacenar fechas como *Reiwa 3/05/01* dentro de un archivo Excel, el análisis gregoriano habitual simplemente no sirve.  
@@ -187,8 +183,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Mostrar versión – Crear libro de trabajo compartido](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Crear un libro de Excel con un botón usando Aspose.Cells para Java: Guía completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

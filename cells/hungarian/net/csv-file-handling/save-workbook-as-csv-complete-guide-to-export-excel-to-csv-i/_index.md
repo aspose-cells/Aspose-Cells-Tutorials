@@ -60,10 +60,6 @@ title: Munkafüzet mentése CSV-ként – Teljes útmutató az Excel CSV-be expo
 url: /hu/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentsd a munkafüzetet CSV‑ként – Teljes útmutató az Excel CSV‑be exportálásához C#‑ban
 
 Gondolkodtál már azon, hogyan **save workbook as CSV** anélkül, hogy pontosságot veszítenél? Lehet, hogy megpróbáltad egy Excel fájlt egy szövegszerkesztőbe húzni, és torz számokkal végeztél. Ez a frusztráció valós, különösen, ha a tudományos jelölésnek meg kell őriznie a pontosságát a további elemzésekhez. Ebben az útmutatóban lépésről lépésre végigvezetünk a **export Excel to CSV** folyamaton C#‑ban, beállítjuk a kimenetet úgy, hogy a számok öt jelentős számjegy pontosságát megtartsák, és végre megválaszoljuk a „hogyan mentsük az Excelt CSV‑ként” kérdést.
@@ -265,8 +261,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel CSV betöltése és mentése Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Excel CSV betöltése és mentése](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim CSV mentése](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

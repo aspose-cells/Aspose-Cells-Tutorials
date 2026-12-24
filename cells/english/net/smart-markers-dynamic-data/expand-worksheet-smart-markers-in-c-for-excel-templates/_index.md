@@ -47,10 +47,6 @@ title: Expand worksheet smart markers in C# for Excel templates
 url: /net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expand worksheet smart markers in C# for Excel templates
 
 If you need to **expand worksheet smart markers** in a C# application, this guide shows you exactly how to do it. You’ll learn to **loop sheets Excel** collections and **fill Excel template C#** projects without writing manual loops or cell‑by‑cell code.
@@ -241,17 +237,10 @@ Then pass a list of `SheetInfo` objects. Strong typing gives compile‑time safe
 * **Avoid merging cells across the repeat row.** Merged cells can cause unexpected layout issues after expansion.
 * **Keep the template simple.** Complex formulas that reference the repeat row should use relative references
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

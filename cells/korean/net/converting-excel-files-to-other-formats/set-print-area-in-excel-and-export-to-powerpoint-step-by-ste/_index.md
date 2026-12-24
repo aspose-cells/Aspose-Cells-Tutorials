@@ -23,10 +23,6 @@ title: Excel에서 인쇄 영역 설정 및 PowerPoint로 내보내기 – 단�
 url: /ko/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 인쇄 영역 설정하고 PowerPoint로 내보내기 – 완전 프로그래밍 튜토리얼
 
 Excel 워크시트에서 **인쇄 영역을 설정**하고 그 영역을 PowerPoint 슬라이드로 바꾸고 싶었던 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 깔끔하게 인쇄되는 데이터가 프레젠테이션에도 나타나야 하는 경우가 많으며, 보통 첫 번째 행을 제목으로 반복해서 표시합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **excel to powerpoint 변환**이 가능하고, 모든 텍스트 상자를 편집 가능하게 유지하며 **제목 행 반복**도 자동으로 할 수 있다는 것입니다.
@@ -177,8 +173,3 @@ namespace ExcelToPowerPointDemo
 다음 단계가 준비되셨나요? 수십 개의 보고서를 일괄 변환하도록 자동화하거나, 내보낸 후 PowerPoint SDK를 사용해 맞춤 슬라이드 레이아웃을 추가해 보세요. 가능성은 무한합니다—실험하고, 깨고, 프로그래밍 문서 생성의 힘을 즐기세요.
 
 이 튜토리얼이 도움이 되었다면 공유하고, 여러분만의 팁을 댓글로 남기거나 **excel을 pptx로 내보내기**와 관련된 다른 가이드를 살펴보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la ordenación de datos de Excel con Aspose.Cells Java
 
 ## Introducción
@@ -212,11 +205,3 @@ Los animamos a que intenten implementar la solución que se describe aquí en su
 - **Foro de soporte**: [Soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Si sigue esta guía completa, podrá implementar y optimizar con confianza la ordenación de datos de Excel dentro de sus aplicaciones Java utilizando Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

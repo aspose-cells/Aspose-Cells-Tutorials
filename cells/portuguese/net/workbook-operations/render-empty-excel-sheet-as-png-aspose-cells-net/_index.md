@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como renderizar uma planilha vazia como uma imagem PNG usando Aspose.Cells para .NET
 
 ## Introdução
@@ -160,12 +153,3 @@ Pronto para tentar implementar a solução? Explore mais recursos do Aspose.Cell
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Aproveite estes recursos para aprofundar seu conhecimento e aplicação do Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

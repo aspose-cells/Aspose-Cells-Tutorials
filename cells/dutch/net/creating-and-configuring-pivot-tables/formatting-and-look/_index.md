@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaak en uiterlijk van draaitabellen programmatisch in .NET
 
 ## Invoering
@@ -109,11 +103,3 @@ Aspose.Cells biedt verschillende vooraf gedefinieerde stijlen, die toegankelijk 
 kunt een draaitabel in Excel maken door op het tabblad 'Invoegen' op de werkbalk te klikken en 'Draaitabel' te selecteren uit de opties.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt hulp vinden op het Aspose-forum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas de mascaramento de dados
-
 
 ## Introdução
 
@@ -131,11 +124,3 @@ impacto do mascaramento de dados no desempenho depende em grande parte da comple
 ### Como posso aprender mais sobre as práticas recomendadas de mascaramento de dados?
 
 Para explorar as melhores práticas de mascaramento e segurança de dados, considere consultar diretrizes específicas do setor e consultar especialistas em segurança de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

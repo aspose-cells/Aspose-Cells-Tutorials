@@ -50,10 +50,6 @@ title: 如何使用 Java 将 Excel 中的形状导出到 PowerPoint
 url: /zh/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 将形状从 Excel 导出到 PowerPoint
 
 如果您需要 **将形状导出** 从 Excel 工作簿到 PowerPoint 幻灯片，本指南将为您展示完整步骤。您将看到如何 **转换 Excel 图表** 对象，将其 **形状导入 PowerPoint**，并最终 **保存形状为 PPTX**，并使用正确的导出选项。
@@ -218,7 +214,6 @@ Export completed. File saved as shape.pptx
 
 欢迎根据实际需求对代码进行批量处理或集成到更大的报告服务中。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索其他实现方式，每篇均提供完整可运行的代码示例和逐步说明。
@@ -226,8 +221,3 @@ Export completed. File saved as shape.pptx
 - [How to export shape with ShapeExportOptions in Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [How to Export Charts from Excel to PowerPoint – Full Java Guide](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

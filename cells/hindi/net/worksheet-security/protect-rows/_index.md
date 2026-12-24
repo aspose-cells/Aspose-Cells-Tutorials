@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में पंक्तियों को सुरक्षित करें
 
 ## परिचय
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 जब कोई पंक्ति सुरक्षित होती है, तो Excel लॉक किए गए कक्षों में कोई भी संपादन करने से रोक देगा, जब तक कि आप शीट को असुरक्षित न कर दें।
 ### क्या मैं लगातार विशिष्ट रेंज की सुरक्षा कर सकता हूँ?  
 हाँ! आप एक पंक्ति में अलग-अलग रेंज को सेट करके लॉक कर सकते हैं `IsLocked` सीमा के भीतर विशिष्ट कोशिकाओं के लिए संपत्ति।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'Cómo usar WRAPCOLS: crear un diseño de dos columnas en C#'
 url: /es/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar WRAPCOLS: Crear un diseño de dos columnas en C#
 
 ¿Alguna vez te has preguntado **cómo usar WRAPCOLS** cuando necesitas una vista rápida de dos columnas dentro de una hoja de cálculo al estilo Excel? No estás solo. Muchos desarrolladores se topan con un obstáculo al intentar dividir una lista generada en columnas ordenadas sin escribir un bucle para cada celda. ¿La buena noticia? Con la función `WRAPCOLS` puedes colocar una única fórmula en `A1` y dejar que Excel (o un motor compatible) haga el trabajo pesado.
@@ -229,8 +225,3 @@ A continuación, podrías explorar:
 - **Exportar a CSV** después de que el diseño esté construido, para procesamiento posterior.
 
 Pruébalo, ajusta el recuento de columnas y observa qué rápido puedes crear prototipos de hojas de cálculo complejas. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

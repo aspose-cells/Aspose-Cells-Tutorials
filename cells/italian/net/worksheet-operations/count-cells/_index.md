@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contare il numero di celle nel foglio di lavoro
 
 ## Introduzione
@@ -83,12 +77,3 @@ Puoi utilizzare il `CountLarge` proprietà per le cartelle di lavoro con un nume
 Puoi esplorare di più su [Pagina di documentazione di Aspose](https://reference.aspose.com/cells/net/).
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi trovare assistenza su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

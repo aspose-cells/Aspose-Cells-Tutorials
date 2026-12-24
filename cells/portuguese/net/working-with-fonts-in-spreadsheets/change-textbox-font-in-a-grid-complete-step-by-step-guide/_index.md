@@ -55,10 +55,6 @@ title: Alterar a Fonte da Caixa de Texto em uma Grade – Guia Completo Passo a 
 url: /pt/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar a Fonte da Caixa de Texto em uma Grade – Guia Completo Passo a Passo
 
 Já precisou **alterar a fonte da caixa de texto** dentro de uma grade de dados, mas não sabia qual propriedade ajustar? Você não está sozinho—a maioria dos desenvolvedores encontra esse obstáculo ao criar tabelas editáveis ou dashboards. Neste tutorial vamos percorrer exatamente como mudar a fonte da caixa de texto, definir sua cor programaticamente e ainda ajustar o tamanho da fonte célula por célula.
@@ -292,8 +288,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Alterar a Cor da Fonte no Excel Usando Aspose.Cells para Java: Um Guia Completo](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Alterar Cor da Fonte Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Alterar Cor da Fonte Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

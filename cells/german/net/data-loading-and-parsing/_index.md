@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laden und Analysieren von Dateien
 
 ## Einführung
@@ -75,11 +69,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel-Dateien aus JSON-Daten in
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel-Arbeitsmappen erstellen und Datumswerte aus Zellen auslesen.
 ### [Japanisches Ära-Datum in C# parsen – Komplettanleitung](./parse-japanese-era-date-in-c-complete-guide/)
 Erfahren Sie, wie Sie japanische Ära-Daten in C# mit Aspose.Cells für .NET korrekt parsen und verarbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

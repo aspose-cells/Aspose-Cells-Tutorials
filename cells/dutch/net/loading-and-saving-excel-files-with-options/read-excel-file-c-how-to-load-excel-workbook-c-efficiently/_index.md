@@ -47,10 +47,6 @@ title: Excel-bestand lezen C# – Hoe een Excel-werkmap efficiënt te laden in C
 url: /nl/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand lezen C# – Complete gids voor het laden van een Excel-werkmap
 
 Ever wondered how to **read Excel file C#** without wrestling with COM interop or messy CSV tricks? You're not alone. In many projects—whether it's a financial report generator or a data‑migration tool—you’ll need to **load Excel workbook C#** quickly, safely, and with full fidelity.  
@@ -282,8 +278,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Efficiënte Excel‑bestandverwerking: bestanden laden zonder grafieken met Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Hoe een Excel‑werkmap te laden & afdrukformaten in te stellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

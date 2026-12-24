@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci tag con testo nella casella di testo in Excel
 
 ## Introduzione
@@ -128,11 +122,3 @@ Aspose.Cells gestisce principalmente il testo. Tuttavia, è possibile manipolare
 Puoi salvarlo in vari formati, tra cui XLSX, PDF, CSV, ecc.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi trovare supporto e porre domande su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial de Aspose.Cells .NET: Cómo crear y modificar libros de Excel
 
 ## Introducción
@@ -175,11 +168,3 @@ Al dominar las funciones y técnicas descritas en esta guía, podrá usar Aspose
 - [Opciones de prueba gratuita y licencia temporal](https://releases.aspose.com/cells/net/)
 
 Con esta guía, dominarás la manipulación de archivos de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

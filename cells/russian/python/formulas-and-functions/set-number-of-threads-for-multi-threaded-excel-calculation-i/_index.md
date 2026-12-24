@@ -31,10 +31,6 @@ title: Задать количество потоков для многопот�
 url: /ru/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка количества потоков для многопоточного расчёта Excel в Python
 
 Когда‑то задумывались, как **установить количество потоков**, чтобы формулы Excel вычислялись быстрее? Вы не одиноки — многие инженеры‑данных сталкиваются с тем, что большие книги останавливают процессор. Хорошая новость: всего несколькими строками Python вы можете **включить многопоточный расчёт** и **значительно увеличить скорость расчёта в Excel**.
@@ -237,17 +233,10 @@ if __name__ == "__main__":
 
 Мы только что **установили количество потоков** для рабочего процесса Excel в Python, **включили многопоточный расчёт** и продемонстрировали, как это может **увеличить скорость расчёта в Excel**. Загрузив
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Оптимизация расчётов Excel с помощью Aspose.Cells Java: мастерство цепочек расчётов для эффективной обработки книг](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Как загрузить книгу Excel и задать размеры печати с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Установка номера первой страницы в Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

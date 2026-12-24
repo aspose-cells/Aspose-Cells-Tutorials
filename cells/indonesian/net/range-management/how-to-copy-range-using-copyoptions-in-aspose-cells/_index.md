@@ -58,10 +58,6 @@ title: Cara menyalin rentang menggunakan CopyOptions di Aspose.Cells
 url: /id/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin rentang menggunakan CopyOptions di Aspose.Cells
 
 Jika Anda perlu **copy range using CopyOptions** di Aspose.Cells, panduan ini menunjukkan secara tepat cara menduplikasi blok sel sambil mempertahankan semua pemformatan dan tabel pivot yang tertanam. Banyak pengembang mengalami kesulitan dalam mempertahankan gaya saat memindahkan data antar lembar kerja, dan kelas `CopyOptions` menyelesaikan masalah tersebut tanpa langkah manual tambahan.
@@ -267,8 +263,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

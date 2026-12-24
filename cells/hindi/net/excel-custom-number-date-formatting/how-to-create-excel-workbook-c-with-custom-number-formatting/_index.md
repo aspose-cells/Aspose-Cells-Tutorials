@@ -53,10 +53,6 @@ title: कस्टम नंबर फ़ॉर्मेटिंग के स
 url: /hi/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook C# with custom number formatting
 
 यदि आपको **create excel workbook c#** बनाना है जो संख्याओं को बिल्कुल उसी तरह दिखाए जैसा आप चाहते हैं, तो यह गाइड आपको कुछ स्पष्ट चरणों में यह करने का तरीका दिखाता है। आप कस्टम नंबर फ़ॉर्मेट लागू करना, सेल दशमलव स्थान सेट करना, और अंत में **save workbook as xlsx** करना सीखेंगे।
@@ -284,8 +280,3 @@ namespace ExcelDemo
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

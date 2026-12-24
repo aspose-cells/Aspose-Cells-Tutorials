@@ -23,10 +23,6 @@ title: 使用 C# 将 JSON 导出为 Excel：完整编程指南
 url: /zh/net/excel-data-import-export/export-json-to-excel-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 JSON 导出为 Excel：完整编程指南
 
 是否曾想过 **将 JSON 导出为 Excel** 而不必自己编写 CSV 解析器？你并不是唯一有此需求的开发者——大家经常需要把 API 响应转换成整齐的电子表格。好消息是，只需几行 C# 代码，加上功能强大的 Aspose.Cells 库，你就可以 **将工作簿保存为 xlsx**、**将 JSON 数组转换为行**，以及 **从 JSON 填充 Excel**，轻松搞定。
@@ -201,8 +197,3 @@ sheet.SmartMarkersProcessor.Process(jsonData);
 接下来可以尝试添加公式、图表，甚至在同一文件中创建多个工作表。深入探索 Aspose.Cells 丰富的格式化 API，把原始数据转化为精美报告。如果你是从实时 API 获取 JSON，只需将 `HttpClient` 调用的响应直接喂给处理器即可。
 
 有疑问或遇到棘手的 JSON 结构无法处理？欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

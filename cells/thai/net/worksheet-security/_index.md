@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใบงานความปลอดภัย
 
 ## การแนะนำ
@@ -78,11 +72,3 @@
 
 ### [เพิ่มรหัสผ่านให้กับ Excel – คู่มือการป้องกันแผ่นงานอย่างสมบูรณ์](./add-password-to-excel-complete-sheet-protection-guide/)
 เรียนรู้วิธีเพิ่มรหัสผ่านเพื่อป้องกันแผ่นงาน Excel อย่างเต็มรูปแบบด้วย Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

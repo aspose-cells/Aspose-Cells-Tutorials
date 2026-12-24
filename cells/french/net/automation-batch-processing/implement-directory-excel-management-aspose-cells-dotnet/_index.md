@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des répertoires et d'Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ Explorez les fonctionnalités avancées d'Aspose.Cells telles que la création d
 - **Télécharger:** [Obtenez Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)
 - **Achat et essai :** Explorez les options d'achat ou téléchargez un essai gratuit sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Licence temporaire :** Demander un permis temporaire sur [Le site d'Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

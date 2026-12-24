@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel với Aspose.Cells .NET: Thêm văn bản, bình luận và hình ảnh vào ô Excel
 
 Trong thế giới dữ liệu ngày nay, việc tự động hóa các tác vụ trong Microsoft Excel có thể tiết kiệm thời gian quý báu và tăng năng suất. Cho dù bạn là nhà phát triển muốn hợp lý hóa quá trình xử lý dữ liệu hay chuyên gia văn phòng hướng đến hiệu quả, thì việc thành thạo tự động hóa Excel là rất quan trọng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để dễ dàng thêm văn bản, bình luận và hình ảnh vào các ô Excel.
@@ -199,11 +192,3 @@ Bằng cách tích hợp Aspose.Cells for .NET vào quy trình làm việc của
 - **Ủng hộ**:Tham gia diễn đàn cộng đồng để được hỗ trợ và thảo luận. [Truy cập Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để nâng cao các tác vụ tự động hóa Excel của mình bằng Aspose.Cells cho .NET. Hãy bắt đầu triển khai các tính năng này ngay hôm nay để thấy năng suất tăng đáng kể!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

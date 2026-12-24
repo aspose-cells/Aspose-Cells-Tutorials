@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj, visa kalkylblad med Aspose.Cells
 
 ## Introduktion
@@ -93,11 +87,3 @@ Absolut! Du kan implementera C#-logik för att avgöra om ett kalkylblad ska dö
 Du kan helt enkelt kontrollera `IsVisible` egenskapen för ett kalkylblad. Om den returnerar `false`, kalkylbladet är dolt.
 ### Var kan jag få support för Aspose.Cells-problem?
 Vid eventuella problem eller frågor kan du besöka [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagrammanpassung mit Aspose.Cells meistern: Zellbereiche als Datenbeschriftungen anzeigen
 
 ## Einführung
@@ -164,11 +157,3 @@ Versuchen Sie, diese Techniken zu implementieren, und sehen Sie, wie sie Ihre Ex
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Tauchen Sie ein in die bereitgestellte Dokumentation und die Ressourcen, um Ihre Kenntnisse mit Aspose.Cells für .NET weiter zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

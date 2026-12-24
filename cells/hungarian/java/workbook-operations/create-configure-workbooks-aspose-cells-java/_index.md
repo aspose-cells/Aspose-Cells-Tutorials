@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzetek létrehozása és konfigurálása Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -251,11 +244,3 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells által kínál
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy minden eszköz és tudás a rendelkezésedre áll, kezdj el kísérletezni az Aspose.Cells for Java-val, hogy egyszerűsítsd az Excellel kapcsolatos feladataidat Java alkalmazásokban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

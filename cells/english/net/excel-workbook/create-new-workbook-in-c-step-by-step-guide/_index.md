@@ -22,10 +22,6 @@ title: Create New Workbook in C# – Step‑by‑Step Guide
 url: /net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Workbook in C# – Complete Programming Guide
 
 Ever needed to **create new workbook** in C# but weren't sure which objects to touch first? You're not alone; many developers hit that wall when automating Excel files. In this tutorial we’ll walk through creating a fresh workbook, inserting a table, toggling the auto‑filter, and finally **save workbook as xlsx**—all with clear, runnable code.
@@ -196,8 +192,3 @@ We started by **create new workbook**, then we learned **how to add table**, tog
 - **Read existing workbooks** – replace `new Workbook()` with `new Workbook("ExistingFile.xlsx")` to modify files on the fly.
 
 Feel free to experiment with these ideas, and don’t hesitate to drop a comment if something isn’t clear. Happy coding, and enjoy automating Excel with C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

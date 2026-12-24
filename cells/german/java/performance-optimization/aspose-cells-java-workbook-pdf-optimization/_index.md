@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie Excel-Arbeitsmappen und PDFs mit Aspose.Cells Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -184,11 +177,3 @@ Durch die Integration dieser Funktionen verbessern Sie die Fähigkeit Ihrer Java
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells für Java auf Ihre Reise und schöpfen Sie das volle Potenzial der Excel-Dateiverwaltung aus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

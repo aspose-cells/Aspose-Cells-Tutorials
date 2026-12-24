@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Grafikler Nasıl Oluşturulur: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -236,11 +229,3 @@ Bu teknikleri bir sonraki projenizde uygulayın ve iş akışınızı nasıl kol
    - Evet, sütun, çizgi, pasta ve daha fazlası dahil olmak üzere çok çeşitli grafik türlerini destekler.
 4. **Aspose.Cells ile hangi programlama dilleri kullanılabilir?**
    - Öncelikle C# ve VB.NET'i destekliyor ancak Java, Python ve diğer diller için de API'ler sunuyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

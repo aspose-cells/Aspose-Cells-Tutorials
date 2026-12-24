@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File XLSX
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Tentu saja! Anda dapat memuat file XLSX yang ada dengan meneruskan jalur file ke
 Jika Anda tidak berada dalam lingkungan web, Anda cukup menyimpan buku kerja ke jalur file tanpa menggunakan `HttpResponse`.
 ### Hol találok további támogatást?
 Anda dapat mengakses [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk pertanyaan atau masalah apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

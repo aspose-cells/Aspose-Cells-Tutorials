@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interroga le aree delle celle mappate sul percorso della mappa XML utilizzando Aspose.Cells
 
 ## Introduzione
@@ -104,11 +98,3 @@ Sì, è richiesta una licenza per la piena funzionalità. Puoi provare un [prova
 Assolutamente! Puoi estrarre i dati interrogati e scriverli in un altro file Excel o in qualsiasi altro formato supportato da Aspose.Cells.
 ### È possibile interrogare mappe XML in formati diversi da Excel (.xlsx)?  
 Il mapping XML è supportato nei file .xlsx. Per altri formati, la funzionalità potrebbe essere limitata o non supportata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

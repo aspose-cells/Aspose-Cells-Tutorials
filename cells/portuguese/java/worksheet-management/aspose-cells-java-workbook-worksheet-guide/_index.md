@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: um guia abrangente de gerenciamento de planilhas e pastas de trabalho
 
 ## Introdução
@@ -213,12 +206,3 @@ Explore mais a fundo mergulhando na extensa Aspose.Cells [documentação](https:
    - Relatórios financeiros, exportação de dados e geração de modelos dinâmicos são aplicativos populares.
 5. **Como posso solucionar problemas com o Aspose.Cells?**
    - Consulte o [documentação oficial](https://reference.aspose.com/cells/java/) ou busque suporte nos fóruns da comunidade.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

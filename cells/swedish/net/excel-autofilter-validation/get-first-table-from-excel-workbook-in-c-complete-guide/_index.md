@@ -33,10 +33,6 @@ title: Hämta första tabellen från Excel‑arbetsbok i C# – Komplett guide
 url: /sv/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta första tabellen från Excel‑arbetsbok i C# – Komplett guide
 
 Har du någonsin behövt **hämta första tabellen** från en Excel‑arbetsbok i C# men varit osäker på hur du tar bort den irriterande AutoFilter‑raden? Du är inte ensam. Många utvecklare stöter på samma hinder när de importerar kalkylblad för rapportering eller datamigrationsuppgifter.  
@@ -283,8 +279,3 @@ Om du fann den här guiden hjälpsam, ge den ett stjärnmärke, dela den med kol
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

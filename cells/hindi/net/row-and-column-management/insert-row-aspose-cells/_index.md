@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में एक पंक्ति डालें
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Cells विभिन्न Excel फ़ाइल स्वरूपो�
 Aspose.Cells निःशुल्क परीक्षण प्रदान करता है, लेकिन उत्पादन उपयोग के लिए लाइसेंस की आवश्यकता होती है। आप इसे प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/buy).
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप सहायता प्राप्त कर सकते हैं और प्रश्न पूछ सकते हैं [Aspose.Cells फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

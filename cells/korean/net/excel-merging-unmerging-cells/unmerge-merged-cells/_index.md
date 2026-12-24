@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 병합된 셀 병합 해제
 
 ## 소개
@@ -151,11 +145,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 정식 버전을 사용하�
 
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?  
 전체 문서는 다음에서 탐색할 수 있습니다. [Aspose.Cells 참조 페이지](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

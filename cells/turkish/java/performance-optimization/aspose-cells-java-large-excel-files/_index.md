@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Büyük Excel Dosyalarını Verimli Şekilde Yönetme
 
 ## giriiş
@@ -152,11 +145,3 @@ Bu becerileri bir sonraki projenizde uygulamaya hazır mısınız? Bunları uygu
 - Destek: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzla artık Aspose.Cells for Java'yı kullanarak büyük Excel dosyalarını bir profesyonel gibi yönetebileceksiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

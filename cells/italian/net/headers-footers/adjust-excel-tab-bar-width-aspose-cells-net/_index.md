@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come regolare la larghezza della barra delle schede di Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -186,11 +179,3 @@ Vi invitiamo a implementare queste soluzioni nei vostri progetti e a sperimentar
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ci auguriamo che questa guida vi sia stata utile per regolare la larghezza della barra delle schede di Excel utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

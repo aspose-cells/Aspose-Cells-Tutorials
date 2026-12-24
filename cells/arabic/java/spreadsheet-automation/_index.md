@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة جداول البيانات
-
 
 اكتشف قوة Aspose.Cells لجافا في دروسنا التعليمية لأتمتة جداول البيانات. تعلم كيفية تبسيط مهام البيانات، ومعالجة جداول البيانات، وإنشاء التقارير بسهولة.
 
@@ -76,11 +69,3 @@
 ### [كيفية استخدام Aspose.Cells: إضافة خاصية مخصصة وحفظ بصيغة XLSB](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 
 ### [كيفية إنشاء أوراق من قائمة في جافا باستخدام Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

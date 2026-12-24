@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegély programozott beállítása Excelben
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Természetesen! Hozzáférhetsz a teljes dokumentációhoz [itt](https://referen
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?  
 Bármilyen kérdéssel vagy problémával kapcsolatban felkeresheted az Aspose támogatási fórumát: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

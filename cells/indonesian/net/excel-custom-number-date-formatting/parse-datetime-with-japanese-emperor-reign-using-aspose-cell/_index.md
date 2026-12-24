@@ -58,10 +58,6 @@ title: Mengurai DateTime dengan Masa Pemerintahan Kaisar Jepang menggunakan Aspo
 url: /id/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai DateTime dengan Masa Pemerintahan Kaisar Jepang menggunakan Aspose.Cells
 
 Jika Anda perlu **mengurai DateTime dengan Masa Pemerintahan Kaisar Jepang** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Cells. Dengan mengaktifkan kalender era Jepang, menulis string berbasis era, dan membaca nilai `DateTime` yang dihasilkan, Anda mendapatkan tanggal yang andal dan sensitif budaya tanpa manipulasi string manual.
@@ -255,8 +251,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

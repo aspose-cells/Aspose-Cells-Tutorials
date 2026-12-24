@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल आकार और लेबल एक्सेस
 
 ## परिचय
@@ -36,11 +30,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके Excel में OLE ऑब्जेक्ट लेबल तक पहुँचने और उन्हें संशोधित करने का तरीका जानें। कोड उदाहरणों सहित सरल गाइड।
 ### [निर्धारित करें कि Excel में आकृति स्मार्ट आर्ट है या नहीं](./determine-smart-art-shape-excel/)
 इस चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में कोई आकृति स्मार्ट आर्ट है या नहीं, यह आसानी से जाँचना सीखें। Excel कार्यों को स्वचालित करने के लिए बिल्कुल सही।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

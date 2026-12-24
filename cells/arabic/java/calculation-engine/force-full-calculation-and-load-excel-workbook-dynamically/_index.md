@@ -33,10 +33,6 @@ title: إجبار الحساب الكامل وتحميل دفتر عمل Excel �
 url: /ar/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجبار حساب كامل وتحميل دفتر عمل Excel ديناميكياً
 
 إذا كنت بحاجة إلى **إجبار حساب كامل** عند العمل مع ملفات Excel في C#، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells. سواء كان دفتر العمل يحتوي على صيغ مصفوفة ديناميكية، أو دوال متقلبة، أو منطق مخصص يشبه VBA، فإن إعادة الحساب الكاملة تضمن أن كل خلية تعكس أحدث البيانات.
@@ -194,8 +190,3 @@ A1 after calculation: 42
 - [كيفية إجبار حساب الصيغ في Java باستخدام Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [كيفية تحميل دفتر عمل Excel بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [كيفية إجبار حساب الصيغ واستخدام lambda في Excel مع C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

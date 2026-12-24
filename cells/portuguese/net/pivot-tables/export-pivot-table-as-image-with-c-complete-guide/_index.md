@@ -59,10 +59,6 @@ title: Exportar Tabela Dinâmica como Imagem com C# – Guia Completo
 url: /pt/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Tabela Dinâmica como Imagem com C# – Guia Completo
 
 Já se perguntou como **exportar tabela dinâmica como imagem** diretamente de uma pasta de trabalho do Excel sem tirar uma captura de tela? Você não está sozinho. Em muitos cenários de relatórios—pense em dashboards automatizados ou anexos de e‑mail—ter uma imagem nítida de uma tabela dinâmica é muito mais conveniente do que um arquivo `.xlsx` bruto.  
@@ -261,8 +257,3 @@ Tem mais perguntas ou um cenário complicado? Deixe um comentário abaixo, e fel
 - [Criar uma Tabela Dinâmica no Excel Usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Como Alterar os Dados de Origem da Tabela Dinâmica Usando Aspose.Cells para .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Dominar a Formatação de Tabelas Dinâmicas em .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

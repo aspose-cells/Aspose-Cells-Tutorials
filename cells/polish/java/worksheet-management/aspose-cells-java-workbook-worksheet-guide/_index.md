@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: kompleksowy przewodnik po zarządzaniu skoroszytami i arkuszami kalkulacyjnymi
 
 ## Wstęp
@@ -213,12 +206,3 @@ Odkryj więcej, zagłębiając się w rozbudowaną wersję Aspose.Cells [dokumen
    - Popularnymi aplikacjami są sprawozdawczość finansowa, eksportowanie danych i dynamiczne generowanie szablonów.
 5. **Jak rozwiązywać problemy z Aspose.Cells?**
    - Skonsultuj się z [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) lub poszukaj wsparcia na forach społecznościowych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

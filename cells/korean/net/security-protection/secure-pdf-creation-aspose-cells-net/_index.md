@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 보안 PDF 문서 만들기
 ## 소개
 디지털 시대에 민감한 정보 보호는 무엇보다 중요합니다. 많은 기업은 무단 접근 및 데이터 유출을 방지하기 위해 문서를 안전하게 배포해야 합니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 암호로 보호되는 안전한 PDF 문서를 만드는 방법을 안내합니다. 이를 통해 문서를 열람, 수정 또는 인쇄할 수 있는 권한을 제어할 수 있습니다.
@@ -144,11 +137,3 @@ CRM 소프트웨어와 같은 시스템과 Aspose.Cells를 통합하면 보안 �
 - **구입:** [Aspose.Cells 구독 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose.Cells 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

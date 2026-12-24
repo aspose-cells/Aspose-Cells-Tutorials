@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение итераций в рабочей книге Excel и ячейках с помощью Aspose.Cells Java: руководство разработчика
 
 ## Введение
@@ -191,11 +184,3 @@ Aspose.Cells Java предлагает несколько реальных пр�
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/java/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

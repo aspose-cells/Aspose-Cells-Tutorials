@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover planilhas do Excel pelo nome usando Aspose.Cells no .NET
 
 ## Introdução
@@ -160,11 +153,3 @@ R5: Problemas comuns incluem caminhos de arquivo incorretos e nomes de planilhas
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Utilizando o Aspose.Cells para .NET, você pode gerenciar arquivos do Excel com eficiência e otimizar suas operações de dados. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

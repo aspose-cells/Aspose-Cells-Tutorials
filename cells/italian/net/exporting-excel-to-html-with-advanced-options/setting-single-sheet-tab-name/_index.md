@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del nome della scheda di un singolo foglio nell'esportazione HTML
 
 ## Introduzione
@@ -115,11 +109,3 @@ Per una documentazione più ampia, visitare il sito [Documentazione di Aspose.Ce
 IL [Forum di Aspose](https://forum.aspose.com/c/cells/9) fornire supporto alla comunità dove è possibile porre domande e trovare soluzioni.
 ### È possibile gestire i fogli nascosti nell'esportazione HTML?  
 Assolutamente! Impostando `options.ExportHiddenWorksheet = true;`, i fogli nascosti vengono inclusi nell'esportazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

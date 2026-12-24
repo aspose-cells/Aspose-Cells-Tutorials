@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopszélesség beállítása pixelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -90,12 +84,3 @@ Nem, az oszlopszélesség módosítása csak azt a konkrét munkalapot érinti, 
 Az Aspose.Cells elsősorban .NET nyelvekhez készült, de Java, Android és más platformokra is létezik verziója.
 ### Van mód a végrehajtott módosítások visszavonására?
 Ha új fájlba menti a módosításokat, az eredeti változatlan marad. Módosítások végrehajtásakor mindig készítsen biztonsági másolatot.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

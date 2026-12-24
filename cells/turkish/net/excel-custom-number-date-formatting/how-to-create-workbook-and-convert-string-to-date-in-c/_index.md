@@ -24,10 +24,6 @@ title: C#'ta çalışma kitabı oluşturma ve dizeyi tarihe dönüştürme
 url: /tr/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta workbook nasıl oluşturulur ve string tarih olarak nasıl dönüştürülür
 
 Hiç **workbook nasıl oluşturulur** ve `"R3-04-01"` gibi düz bir metni gerçek bir `DateTime` değerine dönüştürür diye merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, eski sistemlerden veya kullanıcı girişlerinden veri çekerken bu soruna takılıyor. İyi haber? Birkaç satır C# ve Aspose.Cells ile bunu anında yapabilirsiniz, manuel ayrıştırma gerekmez.
@@ -187,8 +183,3 @@ From here you can extend the logic to entire columns, import CSV data, or even g
 Ready to level up? Try applying a custom number format (`Number = 22`) to display dates as `yyyy-mm-dd`, or explore Aspose.Cells’ `DateTimeConversion` utilities for more complex scenarios.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

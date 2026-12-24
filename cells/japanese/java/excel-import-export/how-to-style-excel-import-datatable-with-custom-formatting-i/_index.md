@@ -29,10 +29,6 @@ title: Excelのスタイル設定方法 – Javaでカスタム書式を使用�
 url: /ja/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのスタイル設定方法 – カスタム書式でDataTableをインポートする (Java)
 
 手動でファイルを開かずに **how to style Excel** シートをプログラムで装飾できたらと思ったことはありませんか？ あなただけではありません。多くの開発者は、1列目を太字にし、2列目に日付を表示し、残りはすっきりとしたレイアウトにしたレポートを生成する必要があります。このガイドでは、**DataTable を Excel にインポート**し、ヘッダーを太字にし、日付列をフォーマットし、最終的に **DataTable を XLSX にエクスポート**する、完全に実行可能なサンプルを順を追って解説します。
@@ -213,7 +209,6 @@ System.out.println("Header bold? " + isBold);
 
 *Image alt text: 「Java と Aspose.Cells を使用して作成された、太字ヘッダーと日付列が書式設定されたスタイル済み Excel ワークシート」*
 
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、関連トピックを詳しく解説しています。すべて実装コードとステップバイステップの説明が含まれているので、API の追加機能を習得したり、別の実装アプローチを探求したりする際に役立ちます。
@@ -221,8 +216,3 @@ System.out.println("Header bold? " + isBold);
 - [Aspose.Cells for Java を使って Excel セルを作成・書式設定するステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java で Excel セルにスタイルとハイパーリンクを追加する方法](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java：Excel ワークブックを効率的に作成・書式設定する方法](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

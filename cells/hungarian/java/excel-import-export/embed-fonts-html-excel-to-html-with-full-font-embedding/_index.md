@@ -61,10 +61,6 @@ title: Betűtípusok beágyazása HTML – Excelből HTML-be teljes betűtípus 
 url: /hu/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása HTML‑ben – Teljes útmutató Excel munkafüzetek HTML‑re konvertálásához
 
 Gondolkodtál már azon, hogyan **embed fonts HTML**‑t használva a Excel táblázatod pontosan ugyanúgy nézzen ki a böngészőben? Nem vagy egyedül. Ha HTML‑t generálsz Excelből anélkül, hogy a betűtípusokat beágyaznád, az eredmény gyakran szaggatott lesz, különösen, ha az eredeti munkafüzet egyedi vagy nem‑rendszer betűtípusokat használ.  
@@ -258,7 +254,6 @@ Mindent áttekintettünk, ami ahhoz szükséges, hogy **embed fonts HTML**‑t h
 
 Próbáld ki a saját Excel fájljaiddal, kísérletezz a szelektív betűtípus beágyazással, és élvezd, hogy a weboldalaid pontosan megőrzik az eredeti megjelenést.
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
@@ -266,8 +261,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

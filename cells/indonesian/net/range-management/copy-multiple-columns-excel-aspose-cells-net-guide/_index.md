@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Pertimbangkan untuk menjelajahi fungsionalitas tambahan yang ditawarkan oleh Asp
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan menyempurnakan aplikasi Anda dengan Aspose.Cells for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

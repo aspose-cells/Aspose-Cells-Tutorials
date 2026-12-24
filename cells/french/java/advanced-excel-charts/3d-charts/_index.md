@@ -62,10 +62,6 @@ url: /fr/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un graphique Excel en image et créer des graphiques circulaires 3D en Java
 
 ## Introduction aux graphiques 3D
@@ -189,13 +185,6 @@ R : Oui. Utilisez `chart.toImage("chart.pdf", ImageFormat.getPdf())` ou enregi
 - [aspose cells java – Créer un graphique Excel avec des annotations](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Ajouter des étiquettes de données à un graphique Excel avec Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -240,10 +229,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

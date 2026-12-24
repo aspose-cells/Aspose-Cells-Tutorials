@@ -45,10 +45,6 @@ title: Smazání řádků z tabulky Excel – kompletní průvodce C#
 url: /cs/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete rows from Excel table – complete C# guide
 
 Pokud potřebujete **delete rows from Excel table** v .NET projektu, tento tutoriál vám ukáže spolehlivý způsob, jak to provést. Ať už čistíte importovaná data nebo zkracujete zprávu, uvidíte, jak odstranit řádky dat v Excelu, zatímco API automaticky **protect header row excel** před neúmyslným smazáním.
@@ -212,8 +208,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Odstranění více řádků v Excelu pomocí Aspose.Cells .NET: Kompletní průvodce pro manipulaci s daty](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Jak vkládat a mazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Jak odstranit prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

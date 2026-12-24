@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak przenieść zakres komórek w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -196,11 +189,3 @@ Poznaj inne funkcje pakietu Aspose.Cells, takie jak obliczenia formuł, wykresy 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz wyposażony, aby skutecznie używać Aspose.Cells dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

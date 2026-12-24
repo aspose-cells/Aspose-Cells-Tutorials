@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment lire des fichiers CSV avec plusieurs encodages avec Aspose.Cells .NET
 
 ## Introduction
@@ -207,11 +200,3 @@ Pour aller plus loin, envisagez d’explorer d’autres fonctionnalités d’Asp
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce tutoriel vous permettra de gérer plus efficacement les fichiers CSV avec différents encodages. Si vous avez d'autres questions, n'hésitez pas à nous contacter sur le forum Aspose ou à consulter notre documentation complète pour plus d'informations et d'assistance. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

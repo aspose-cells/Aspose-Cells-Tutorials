@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गतिशील एक्सेल रिपोर्ट
-
 
 डायनेमिक एक्सेल रिपोर्ट डेटा प्रस्तुत करने का एक शक्तिशाली तरीका है जो आपके डेटा में परिवर्तन के अनुसार अनुकूलित और अपडेट हो सकता है। इस गाइड में, हम Aspose.Cells for Java API का उपयोग करके डायनेमिक एक्सेल रिपोर्ट बनाने का तरीका जानेंगे। 
 
@@ -88,7 +81,6 @@ worksheet.calculateFormula(true);
 
 अब, आपके पास अपनी विशिष्ट आवश्यकताओं के अनुरूप गतिशील रिपोर्ट बनाने का आधार है। विभिन्न सुविधाओं के साथ प्रयोग करें, और आप शक्तिशाली, डेटा-संचालित एक्सेल रिपोर्ट बनाने की राह पर होंगे।
 
-
 ## पूछे जाने वाले प्रश्न
 
 ### 1. Java के लिए Aspose.Cells का उपयोग करने का क्या लाभ है?
@@ -110,12 +102,3 @@ worksheet.calculateFormula(true);
 ### 5. क्या मैं गतिशील रिपोर्ट को अन्य प्रारूपों में निर्यात कर सकता हूँ?
 
 हां, Java के लिए Aspose.Cells आपको आसान साझाकरण और वितरण के लिए अपनी गतिशील एक्सेल रिपोर्ट को पीडीएफ, HTML, और अधिक सहित विभिन्न प्रारूपों में निर्यात करने की अनुमति देता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

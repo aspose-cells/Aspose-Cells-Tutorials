@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excelt HTML-be skálázható oszlopokkal az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -209,11 +202,3 @@ További információkért és dokumentációért látogassa meg a [Aspose.Cells
 - **Támogatás**https://forum.aspose.com/c/cells/9
 
 Kezdje el az Excel fájlkezelés elsajátításának útját az Aspose.Cells for Java segítségével, és fejlessze adatprezentációját még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj rader och kolumner i Aspose.Cells .NET
 
 ## Introduktion
@@ -102,11 +96,3 @@ Nej, att dölja rader eller kolumner gör dem bara osynliga. Informationen förb
 Ja, genom att loopa igenom `Worksheets` samling i arbetsboken kan du tillämpa åtgärder för att dölja och visa dem på flera blad.
 ### Behöver jag en licens för att använda Aspose.Cells för .NET?  
 Aspose erbjuder ett tillfälligt licensalternativ [här](https://purchase.aspose.com/temporary-license/) om du vill prova det. För en fullständig licens, kolla [prisuppgifter](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

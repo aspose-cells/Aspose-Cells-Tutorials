@@ -58,10 +58,6 @@ title: Comment exporter une feuille de calcul au format CSV avec précision en J
 url: /fr/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter une feuille de calcul vers CSV avec précision en Java
 
 Si vous devez **exporter une feuille de calcul vers CSV** tout en contrôlant le nombre de chiffres significatifs, ce guide vous montre exactement comment le faire avec Aspose.Cells for Java. Vous apprendrez comment charger un fichier Excel, définir la précision souhaitée, et **enregistrer le classeur au format CSV** en quelques étapes simples.
@@ -227,8 +223,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java&#58; guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Comment exporter CSV avec Java – définir les chiffres significatifs & exporter une plage vers CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Rogner & enregistrer des fichiers Excel au format CSV avec Aspose.Cells en Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

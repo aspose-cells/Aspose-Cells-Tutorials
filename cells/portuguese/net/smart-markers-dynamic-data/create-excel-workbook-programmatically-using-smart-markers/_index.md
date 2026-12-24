@@ -33,10 +33,6 @@ title: Criar pasta de trabalho do Excel programaticamente usando Smart Markers
 url: /pt/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pasta de trabalho Excel programaticamente usando Smart Markers
 
 Se você precisa **criar pasta de trabalho Excel programaticamente**, este guia mostra exatamente como fazer isso com Aspose.Cells .NET. Você também descobrirá **como criar várias planilhas de detalhe** a partir de uma única fonte de dados e, finalmente, **salvar a pasta de trabalho como arquivo xlsx** sem nenhuma etapa manual.  
@@ -251,8 +247,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar Pasta de Trabalho Excel C# – Adicionar Comentário e Salvar como XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Criar Pasta de Trabalho Excel C# – Inserir JSON e Salvar como XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

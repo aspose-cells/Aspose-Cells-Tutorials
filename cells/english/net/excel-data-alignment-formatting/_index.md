@@ -7,12 +7,6 @@ weight: 36
 url: /net/excel-data-alignment-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Data Alignment and Formatting
 
 ## Introduction
@@ -40,11 +34,3 @@ Learn how to change Excel cells alignment without losing formatting using Aspose
 
 ### [How to Wrap Text in Excel: Wrap Text in Cell, Auto‑Fit & Save](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Learn how to wrap text in Excel cells, auto‑fit rows/columns, and save your workbook using Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

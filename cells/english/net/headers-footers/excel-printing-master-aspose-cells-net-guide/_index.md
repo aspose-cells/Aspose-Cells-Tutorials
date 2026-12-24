@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Printing with Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -176,11 +169,3 @@ You now have the skills to print specific pages from Excel workbooks and workshe
 - **Purchase**: Acquire a license through [Aspose's purchase portal](https://purchase.aspose.com/buy).
 - **Free Trial**: Test features with a free trial available on their [download page](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Apply for one via the [temporary licenses page](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

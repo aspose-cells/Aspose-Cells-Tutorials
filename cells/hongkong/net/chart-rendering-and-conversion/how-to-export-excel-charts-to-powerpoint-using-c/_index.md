@@ -58,10 +58,6 @@ title: 如何使用 C# 將 Excel 圖表匯出至 PowerPoint
 url: /zh-hant/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 將 Excel 圖表匯出至 PowerPoint
 
 如果您需要 **將 Excel 圖表匯出至 PowerPoint**，本指南將帶您完成一個完整、可直接執行的解決方案。無論您是在建立報告儀表板或自動化投影片組合，您都會看到僅需幾行 C# 程式碼即可在轉換後保持圖表形狀完全可編輯。
@@ -225,8 +221,3 @@ namespace ExcelToPowerPointDemo
 - [Export Excel chart to PowerPoint with C# – complete Aspose.Cells guide](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [How to Export Excel to PowerPoint with C# – Complete Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [How to Export Shapes from Excel to PowerPoint – Complete Guide](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

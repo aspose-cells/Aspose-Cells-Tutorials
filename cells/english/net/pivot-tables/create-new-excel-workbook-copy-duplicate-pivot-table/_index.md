@@ -24,10 +24,6 @@ title: Create New Excel Workbook – Copy & Duplicate Pivot Table
 url: /net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Excel Workbook – Copy & Duplicate Pivot Table
 
 Ever needed to **create new Excel workbook** that carries over a complex pivot table from an existing file? You're not the only one—many developers hit this roadblock when automating reporting pipelines. The good news is that with a few lines of C# and the Aspose.Cells library you can **how to copy pivot** quickly, **duplicate pivot table**, and **save workbook as new** without opening Excel manually.
@@ -199,8 +195,3 @@ Next up, you might explore:
 * Exporting the workbook to PDF or CSV for downstream systems.
 
 Give it a spin, tweak the range, and let the automation take the grunt work out of your reporting workflow. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -77,12 +77,6 @@ url: /fr/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser Aspose.Cells pour Java : implémentation d’un moteur de calcul personnalisé
 
 ## Introduction
@@ -295,17 +289,8 @@ R : Insérez des instructions de journalisation (par ex., avec `java.util.logg
 **Testé avec :** Aspose.Cells pour Java 25.3  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Fonction SUM personnalisée dans Excel avec Aspose.Cells Java : améliorez vos calculs](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : guide étape par étape](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Implémentation de polices personnalisées dans Aspose.Cells pour Java : guide complet pour un rendu cohérent des classeurs](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

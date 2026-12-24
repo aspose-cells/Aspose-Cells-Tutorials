@@ -42,10 +42,6 @@ title: एक्सेल को पावरपॉइंट में निर
 url: /hi/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में निर्यात करने का तरीका – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **how to export excel** डेटा को सीधे PowerPoint डेक में बिना संपादन क्षमता खोए निर्यात किया जाए? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम आपको एक व्यावहारिक तरीका दिखाएंगे जिससे आप **create PowerPoint from Excel** कर सकें जबकि टेक्स्ट बॉक्स और शैप्स पूरी तरह से संपादन योग्य रहें।
@@ -219,8 +215,3 @@ File saved as PowerPoint: C:\Data\output.pptx
 - [Aspose.Cells for .NET का उपयोग करके Excel को PowerPoint में कैसे कनवर्ट करें: एक पूर्ण गाइड](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells .NET का उपयोग करके Excel में टेक्स्ट बॉक्स जोड़ना और एक्सेस करना | चरण-दर-चरण गाइड](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Aspose.Cells का उपयोग करके .NET में Excel फ़ाइलें निर्यात करना: एक व्यापक गाइड](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

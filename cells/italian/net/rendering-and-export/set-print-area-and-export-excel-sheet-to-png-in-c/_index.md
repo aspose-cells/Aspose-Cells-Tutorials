@@ -36,10 +36,6 @@ title: Imposta l'area di stampa ed esporta il foglio Excel in PNG in C#
 url: /it/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'area di stampa ed esporta il foglio Excel in PNG con C#
 
 Se hai bisogno di **impostare l'area di stampa** prima di esportare un foglio Excel in PNG, questa guida ti mostra come fare. Vedrai un esempio completo in C# che configura le opzioni di esportazione dell'immagine, regola l'area di stampa del foglio di lavoro e salva il risultato come immagine.
@@ -195,7 +191,6 @@ if (worksheet.Pictures.Count == 0)
 
 Ora sai come **impostare l'area di stampa** ed esportare un Excel
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -203,8 +198,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to export Excel to PNG – full step‑by‑step guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [How to export excel range as image with C# and Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

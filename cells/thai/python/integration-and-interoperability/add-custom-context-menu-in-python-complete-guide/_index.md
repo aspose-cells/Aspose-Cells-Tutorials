@@ -32,10 +32,6 @@ title: เพิ่มเมนูบริบทแบบกำหนดเอ�
 url: /th/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเมนูบริบทแบบกำหนดเองใน Python – คู่มือเต็ม
 
 เคยสงสัยไหมว่าจะแนบรายการ **add custom context menu** ไปยังกริดสเปรดชีตที่คุณให้บริการจาก Python อย่างไร? บางทีคุณอาจต้องการปุ่ม “Mark as Reviewed” ที่ปรากฏเมื่อผู้ใช้คลิกขวาที่เซลล์, เขียนค่าลงในเซลล์ Excel, แล้วบันทึกเวิร์กบุ๊กที่อัปเดต—ทั้งหมดโดยไม่ต้องออกจาก web UI.  
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

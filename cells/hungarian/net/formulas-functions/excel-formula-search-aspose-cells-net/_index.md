@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képletkeresés megvalósítása Excel fájlokban az Aspose.Cells for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -152,11 +145,3 @@ A következő lépések közé tartozik a bonyolultabb keresési lekérdezésekk
 - **Támogatási fórum**: [Aspose.Cells közösség](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal minden szükséges eszközzel fejlesztheted Excel-kezelési képességeidet az Aspose.Cells for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

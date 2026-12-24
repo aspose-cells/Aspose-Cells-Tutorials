@@ -52,10 +52,6 @@ title: Aspose.Cells kullanarak Excel'de Yorum Ekleme
 url: /tr/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yorum Ekleme: Aspose.Cells Kullanarak
 
 Hiç **yorum eklemenin** Excel sayfasını manuel olarak açmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, şablon dosyalarından Excel oluşturmak, açıklamalar eklemek ve sonucu son‑kullanıcılara kod içinde göndermek zorunda. Bu öğreticide, sadece **yorum eklemenin** nasıl yapılacağını göstermekle kalmayıp, aynı zamanda şablondan Excel oluşturma, Excel çalışma kitabı şablonu oluşturma ve Aspose.Cells akıllı işaretçileri (smart markers) kullanarak Excel şablonu verilerini doldurma konularını da ele alacağız.
@@ -262,17 +258,10 @@ Deneyler yapmaktan, şablon düzenini ayarlamaktan veya bu mantığı talep üze
 
 *Image: ![how to insert comment in Excel using Aspose.Cells
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Aspose.Cells ve Smart Markers Kullanarak Excel’i Veriyle Doldurma](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Aspose.Cells for Java ile Excel Smart Markers Otomasyonu](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Dinamik Excel Raporlaması için C#’ta Aspose.Cells Smart Markers Uygulama](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

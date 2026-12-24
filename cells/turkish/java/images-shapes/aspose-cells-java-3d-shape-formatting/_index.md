@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'de 3B Şekil Biçimlendirme Nasıl Uygulanır
 
 ## giriiş
@@ -170,12 +163,3 @@ Sonraki adımlar olarak, daha karmaşık belge düzenlemeleri için Aspose.Cells
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) 
 
 Excel veri sunumunuzu dönüştürmek için Aspose.Cells Java'nın gücünden yararlanın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

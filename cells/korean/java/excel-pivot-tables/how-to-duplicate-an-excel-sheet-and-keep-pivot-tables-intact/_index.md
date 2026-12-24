@@ -57,10 +57,6 @@ title: Java에서 Excel 시트를 복제하고 피벗 테이블을 그대로 유
 url: /ko/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel 시트를 복제하고 피벗 테이블을 유지하는 방법
 
 모든 피벗 테이블을 유지하면서 **Excel 시트를 복제**해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 시트를 복사하고, 특정 범위를 복사하며, 피벗 테이블을 다른 워크북으로 복사하는 간결한 솔루션을 순수 Java와 Aspose.Cells를 사용해 확인할 수 있습니다.
@@ -213,8 +209,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建饼图
 
 ## 介绍
@@ -205,11 +199,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 ### 我可以在单个工作簿中自动生成多个图表吗？
 是的，您可以在单个 Excel 文件中创建和自定义所需数量的图表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

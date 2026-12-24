@@ -65,10 +65,6 @@ title: 如何將 Excel 匯出至 PowerPoint – 完整 C# 教學
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Excel 匯出至 PowerPoint – 完整 C# 指南
 
 有沒有想過 **如何將 Excel** 資料直接匯入 PowerPoint 投影片而不失去格式？你並非唯一有此需求的人。在許多報告流程中，瓶頸往往是將 Excel 活頁簿中的圖表與表格搬移到精美的投影片中。好消息是，只要幾行 C# 程式碼，你就可以 **將 Excel 轉換為 PowerPoint**，產生可完全編輯的 PPTX，甚至保留圖表的精細度。
@@ -276,8 +272,3 @@ A: 像 EPPlus 這類開源函式庫可以讀取 Excel，但不提供直接的 Ex
 - [如何使用 Aspose.Cells for .NET&#58; 將 Excel 轉換為 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET&#58; 將 Excel 圖表匯出為 PDF：逐步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET&#58; 將 Excel 匯出為含格線的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

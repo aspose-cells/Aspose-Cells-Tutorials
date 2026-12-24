@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak konwertować wykresy Excela do formatu SVG za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -167,12 +160,3 @@ Nauczyłeś się, jak konwertować wykres Excela na SVG za pomocą Aspose.Cells 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś konwertować wykresy programu Excel do formatu SVG i przenieś swoje umiejętności wizualizacji danych na wyższy poziom!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

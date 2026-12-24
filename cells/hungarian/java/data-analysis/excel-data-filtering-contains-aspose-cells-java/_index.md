@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan valósítsunk meg Excel adatszűrést tartalmaz funkcióval Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -197,11 +190,3 @@ A5: Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com
 - **Támogatás**Segítség kérése a következőhöz: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 Ezzel az átfogó útmutatóval hatékonyan megvalósíthatod az Aspose.Cells for Java-t a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

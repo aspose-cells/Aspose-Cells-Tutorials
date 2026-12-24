@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar el orden de páginas en la hoja de trabajo
 
 ## Introducción
@@ -75,12 +69,3 @@ Algunas funciones pueden estar limitadas sin licencia. Puedes probar [Aspose.Cel
 Si bien Aspose.Cells permite configurar la impresión, necesitará abrir el archivo guardado en Excel para obtener una vista previa, ya que no hay una vista previa directa en Aspose.
 ### ¿Esta configuración de orden de páginas es compatible con otros formatos como PDF?
 Sí, una vez configurado, el orden de páginas se aplicará a las exportaciones de PDF u otros formatos compatibles, lo que garantiza un flujo de páginas uniforme.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

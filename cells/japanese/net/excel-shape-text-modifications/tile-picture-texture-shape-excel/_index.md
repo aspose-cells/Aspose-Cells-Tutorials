@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で図形にテクスチャとして画像を並べて表示する
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Cells は、Microsoft Excel を必要とせずに Excel ファイルを�
 問題や疑問を解決するには、Aspose のサポート フォーラムで支援を求めることができます。
 ### Aspose.Cells のライセンスはどこで購入できますか?
 ライセンスは直接購入することができます [Aspose 購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

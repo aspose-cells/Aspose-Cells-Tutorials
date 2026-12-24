@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تخصيص حجم الخط في خلايا Excel باستخدام Aspose.Cells .NET | دليل شامل
 ## مقدمة
 هل ترغب في تحسين قابلية قراءة ملفات Excel وتحسين مظهرها من خلال تخصيص أحجام الخطوط برمجيًا؟ سواء كنت مطورًا أو محترفًا في مجال الأعمال المكتبية، فإن تعلم كيفية تحديد أحجام خطوط محددة داخل خلايا Excel باستخدام Aspose.Cells لـ .NET يُبسط سير عملك. يتناول هذا البرنامج التعليمي التحدي الشائع المتمثل في إدارة جماليات المستندات مباشرةً من خلال الكود. 
@@ -131,11 +124,3 @@ if (!IsExists)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 باتباع هذا الدليل، ستتمكن من تحسين ملفات Excel لديك باستخدام Aspose.Cells لـ .NET بكفاءة وفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

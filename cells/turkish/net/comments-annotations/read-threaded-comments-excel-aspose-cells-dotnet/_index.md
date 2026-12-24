@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'de Konulu Yorumları Okuyun
 
 ## giriiş
@@ -141,12 +134,3 @@ Artık, Aspose.Cells for .NET kullanarak Excel'de iş parçacıklı yorumları n
 - **Destek:** Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/cells/9) Toplum desteği için.
 
 Bu kapsamlı kılavuzla artık Aspose.Cells for .NET'i kullanarak Excel işleme yeteneklerinizi geliştirmek için donanımlısınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

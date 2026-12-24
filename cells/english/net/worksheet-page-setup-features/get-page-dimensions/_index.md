@@ -7,12 +7,6 @@ weight: 13
 url: /net/worksheet-page-setup-features/get-page-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Page Dimensions of Worksheet
 
 ## Introduction
@@ -85,11 +79,3 @@ The default paper size is typically A4. However, this may depend on regional set
 While Aspose.Cells does not offer a graphical preview, you can programmatically set up layouts and use print previews in Excel.
 ### How do I install Aspose.Cells for .NET?  
 You can install Aspose.Cells using NuGet Package Manager in Visual Studio or download the DLL from the [Aspose.Cells download page](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

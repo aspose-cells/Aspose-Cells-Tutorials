@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग कैसे करें: Excel से HTML में समान बॉर्डर शैलियाँ निर्यात करें
 
 ## परिचय
@@ -140,11 +133,3 @@ Console.WriteLine("ExportSimilarBorderStyle executed successfully.");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें, और Excel डेटा निर्यात को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

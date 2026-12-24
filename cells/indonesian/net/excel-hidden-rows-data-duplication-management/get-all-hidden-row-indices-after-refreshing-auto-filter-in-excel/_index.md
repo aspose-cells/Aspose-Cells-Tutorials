@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Indeks Baris Tersembunyi Setelah Menyegarkan Filter Otomatis di Excel
 
 ## Bevezetés
@@ -138,11 +132,3 @@ Anda dapat mencari dukungan dari komunitas Aspose melalui [Aspose fórum](https:
 
 ### Hol találom az Aspose.Cells dokumentációját?
 Dokumentasi lengkap tersedia [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

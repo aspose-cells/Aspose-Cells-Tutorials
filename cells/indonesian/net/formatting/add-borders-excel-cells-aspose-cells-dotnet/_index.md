@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Batas pada Sel Excel Menggunakan Aspose.Cells untuk .NET
 Dalam dunia yang digerakkan oleh data saat ini, menyajikan informasi dengan jelas dan efektif sangatlah penting. Baik Anda membuat dasbor, laporan keuangan, atau rencana proyek, menambahkan batas dapat meningkatkan daya tarik visual dokumen Anda secara signifikan. Tutorial ini memandu Anda menggunakan Aspose.Cells for .NET untuk menambahkan batas bergaya ke sel Excel dengan C#.
 
@@ -148,11 +141,3 @@ Menambahkan batas ke sel menggunakan Aspose.Cells untuk .NET adalah proses mudah
 - **Ingyenes próbaverzió**: Uji coba perpustakaan dengan uji coba gratis yang tersedia [itt](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: Minta lisensi sementara untuk akses penuh ke semua fitur [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Bergabunglah dalam diskusi atau ajukan pertanyaan di [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

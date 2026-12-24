@@ -35,10 +35,6 @@ title: Wie man die Berechnung von Formeln in Java mit Aspose.Cells erzwingt
 url: /de/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Formelberechnung in Java mit Aspose.Cells erzwingt
 
 Wenn Sie die **Formelberechnung** in einer Java‑Arbeitsmappe **erzwingen** müssen, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie lernen, **Zellformel setzen**, die **EXPAND**‑Funktion aufzurufen und **Excel‑Datei in Java schreiben** mit Aspose.Cells in nur wenigen Schritten.
@@ -178,8 +174,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Master Aspose Cells Java Unterbrechung Formelberechnung Arbeitsmappe](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Formelberechnung in C# erzwingen – Vollständiger Leitfaden zur Excel‑Automatisierung](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implementieren einer benutzerdefinierten Berechnungsengine mit Aspose.Cells für .NET \| Excel‑Formel‑Erweiterung](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ tùy chỉnh
 
 ## Giới thiệu
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Dòng này truy cập vào trang tính đầu tiên (chỉ mục 0). Aspose.Cells cho phép bạn có nhiều trang tính, do đó bạn có thể lựa chọn cho phù hợp.
 
 ## Bước 4: Thêm dữ liệu mẫu vào bảng tính
-
 
 Khi đã có bảng tính, giờ là lúc thêm một số dữ liệu mẫu vào ô của bạn. Một tập dữ liệu đơn giản sẽ giúp chúng ta trực quan hóa biểu đồ hiệu quả hơn.
 
@@ -173,11 +166,3 @@ Có, bạn có thể xin giấy phép tạm thời từ [liên kết này](https
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể khám phá tài liệu đầy đủ [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

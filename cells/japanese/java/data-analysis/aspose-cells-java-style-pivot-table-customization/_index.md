@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java のマスター: スタイルとピボットテーブルのカスタマイズ
 ## 導入
 Javaを使ってExcelスプレッドシートのデータを扱う際、ピボットテーブルのスタイル設定やカスタマイズを行うことで、ありきたりなレポートを視覚的に魅力的なものへと変えることができます。このガイドでは、Aspose.Cells for Javaを活用してカスタムスタイルを作成し、ピボットテーブルに適用することで、読みやすさとプロフェッショナルな外観を向上させる方法を解説します。
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells for Javaをダウンロード](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

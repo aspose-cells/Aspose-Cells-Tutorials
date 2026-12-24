@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение границ к диапазону ячеек в Excel
 
 ## Введение
@@ -96,11 +90,3 @@ Aspose.Cells — мощная библиотека для создания и о
 Aspose.Cells может работать с различными форматами Excel, включая XLS, XLSX, ODS и другие.
 ### Как я могу получить поддержку по вопросам Aspose.Cells?
 Вы можете получить поддержку, посетив [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

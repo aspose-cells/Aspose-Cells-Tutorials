@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung mit Aspose.Cells Java meistern: Arbeitsmappen laden und Abfragetabellenergebnisse abrufen
 
 ## Einführung
@@ -186,12 +179,3 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen in 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie die Möglichkeiten der Automatisierung mit Aspose.Cells Java und transformieren Sie die Interaktion mit Excel-Dateien in Ihren Anwendungen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

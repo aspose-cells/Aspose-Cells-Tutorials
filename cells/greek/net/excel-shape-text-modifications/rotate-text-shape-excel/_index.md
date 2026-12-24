@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή κειμένου με σχήμα στο Excel
 
 ## Εισαγωγή
@@ -116,11 +110,3 @@ Console.WriteLine("RotateTextWithShapeInsideWorksheet executed successfully.");
 Μπορείτε να εξερευνήσετε την ολοκληρωμένη [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για περισσότερες πληροφορίες.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να ζητήσετε υποστήριξη επισκεπτόμενοι την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 마스터 이미지 렌더링
 
 ## Aspose.Cells for .NET을 사용하여 픽셀 형식을 설정하고 이미지를 렌더링하는 방법
@@ -161,12 +154,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 다음 사항�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 여러분의 특정 요구 사항에 맞춰 코드와 구성을 자유롭게 실험해 보세요. 문제가 발생하면 Aspose 포럼에 문의해 주세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

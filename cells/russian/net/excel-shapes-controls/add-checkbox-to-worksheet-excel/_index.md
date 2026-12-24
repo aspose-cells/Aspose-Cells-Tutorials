@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить флажок на лист в Excel
 
 ## Введение
@@ -109,11 +103,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Полная документация доступна [здесь](https://reference.aspose.com/cells/net/).
 ### Как я могу получить поддержку по Aspose.Cells?
 Если у вас есть вопросы или вам нужна помощь, вы можете посетить форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

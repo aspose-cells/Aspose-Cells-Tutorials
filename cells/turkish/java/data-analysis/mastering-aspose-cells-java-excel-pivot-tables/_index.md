@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'te Ustalaşma: Excel Çalışma Kitaplarınızı Dinamik Pivot Tablolarla Geliştirin
 
 ## giriiş
@@ -212,11 +205,3 @@ A5: Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/jav
 - **Destek**: [Topluluk Forumu](https://forum.aspose.com/c/cells/9)
 
 Keyifli kodlamalar ve Aspose.Cells for Java ile daha fazlasını keşfetmekten çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

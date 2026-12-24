@@ -37,10 +37,6 @@ title: Criar pasta de trabalho Excel em Python com formatação condicional
 url: /pt/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pasta de trabalho Excel em Python com formatação condicional
 
 Se você precisar **create Excel workbook python** para uma tarefa de relatório, este guia mostra como gerar uma pasta de trabalho e aplicar uma regra de formatação condicional que destaca as datas de ontem. Você verá o código exato, por que cada linha existe e como adaptar a solução para outros intervalos de datas.
@@ -227,8 +223,6 @@ Ao abrir `TimePeriodExample.xlsx`:
 
 Se você quiser confirmar a formatação sem abrir o Excel, pode inspecionar o estilo de uma célula após salvar:
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -236,8 +230,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Criar Pasta de Trabalho Excel e Adicionar Rótulos com Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě pro webové dotazy v Excelu
 
 ## Zavedení
@@ -177,11 +170,3 @@ Jste připraveni ponořit se hlouběji? Implementujte toto řešení ve svém da
 - **Bezplatná zkušební verze:** [Vyzkoušejte to](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Připojte se ke komunitě](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

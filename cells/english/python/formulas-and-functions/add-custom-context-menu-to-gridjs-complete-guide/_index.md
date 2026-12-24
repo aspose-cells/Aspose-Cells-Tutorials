@@ -30,10 +30,6 @@ title: Add Custom Context Menu to GridJs – Complete Guide
 url: /python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Custom Context Menu to GridJs – Complete Guide
 
 Want to **add custom context menu** to a GridJs component? In this tutorial we'll walk you through exactly that, and show you how to **export grid to CSV** using a **download CSV file blob**. Whether you’re building a quick admin panel or a full‑blown reporting dashboard, a right‑click menu that lets users pull data out as CSV can be a real productivity boost.
@@ -276,17 +272,10 @@ def index():
     <head>
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load Csv Files Custom Parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv Export Java Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la manipulación de archivos de Excel con Aspose.Cells .NET: Agrupación de filas y columnas
 
 ## Introducción
@@ -194,11 +187,3 @@ Al dominar la agrupación de filas y columnas en Aspose.Cells, podrá mejorar si
 - **Apoyo**Únase al foro de la comunidad Aspose para obtener ayuda.
 
 ¿Listo para llevar tus habilidades de gestión de archivos de Excel al siguiente nivel? ¡Empieza a implementar estas potentes funciones con Aspose.Cells hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

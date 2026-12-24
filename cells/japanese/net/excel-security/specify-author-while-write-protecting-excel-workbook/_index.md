@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ブックの書き込み保護時に作成者を指定する
 
 ## 導入
@@ -119,11 +113,3 @@ Aspose.Cellsは以下から購入できます。 [購入ページ](https://purch
 
 ### サポートが必要な場合はどうすればいいですか?  
 質問やトラブルシューティングについては、Asposeコミュニティが非常に役立ちます。 [サポートフォーラム](https://forum.aspose.com/c/cells/9) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

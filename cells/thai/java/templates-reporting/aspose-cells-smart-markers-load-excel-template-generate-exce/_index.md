@@ -30,10 +30,6 @@ title: 'Aspose Cells Smart Markers: โหลดเทมเพลต Excel แ�
 url: /th/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: โหลดเทมเพลต Excel & สร้าง Excel จากเทมเพลต
 
 เคยสงสัยไหมว่า **โหลดเทมเพลต excel** แล้วเติมข้อมูลลงไปโดยไม่ต้องเขียนลูปซับซ้อน? คุณไม่ได้เป็นคนเดียว กับ **Aspose Cells Smart Markers** คุณสามารถนำเวิร์กบุ๊กแบบคงที่มาผูกกับแหล่งข้อมูล แล้วให้ไลบรารีขยายแถว, คำนวณสูตรใหม่, และสร้างไฟล์ใหม่ทั้งหมดในไม่กี่บรรทัดโค้ด
@@ -212,8 +208,3 @@ class DataFactory {
 - [Mastering Aspose.Cells Java&#58; Implement Smart Markers & Formulas for Excel Automation](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Creating Dynamic Excel Reports Using Aspose.Cells Java and Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

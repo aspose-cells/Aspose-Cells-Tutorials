@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt tiêu đề và trục trong biểu đồ
 
 ## Giới thiệu
@@ -221,11 +215,3 @@ Bạn có thể tìm thấy tài liệu toàn diện tại [Trang tham khảo As
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể nhận được sự hỗ trợ của cộng đồng tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

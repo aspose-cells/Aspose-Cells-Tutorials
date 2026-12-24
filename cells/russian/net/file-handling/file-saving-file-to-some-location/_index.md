@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение файла в определенном месте
 
 ## Введение
@@ -111,12 +105,3 @@ Aspose.Cells — мощная библиотека, позволяющая со�
 Конечно! Вы можете найти помощь на [Форум Aspose](https://forum.aspose.com/c/cells/9).
 ### Где я могу купить Aspose.Cells?
 Вы можете купить лицензии Aspose.Cells [здесь](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

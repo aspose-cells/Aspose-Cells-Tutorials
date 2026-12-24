@@ -19,10 +19,6 @@ title: 在 C# 中建立折扣範本 – 逐步指南
 url: /zh-hant/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立折扣範本 – 完整 C# 教學
 
 是否曾經需要為銷售報告 **create discount template**，但不確定如何自動將數字輸入試算表？你並不孤單。在本教學中，我們將會完整示範如何 **create discount template**，接著 **apply discount in spreadsheet** 單元格，**inject data into template**，甚至 **define variable prefix** 於你的智慧標記——全部使用簡潔的 C# 程式碼。
@@ -228,8 +224,3 @@ class Program
 這些延伸功能不會改變核心概念，同時提升折扣範本的實用性。
 
 有任何問題或酷炫的使用案例嗎？在下方留言，我們一起快樂寫程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

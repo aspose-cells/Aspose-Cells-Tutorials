@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Visa pivottabeller med Aspose.Cells Java: Kompakta, dispositions- och tabellformulär
 
 ## Introduktion
@@ -185,12 +178,3 @@ Utforska mer avancerade funktioner i Aspose.Cells genom att dyka in i dess omfat
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/) 
 
 Försök att implementera dessa lösningar i dina projekt och utforska de kraftfulla funktionerna i Aspose.Cells Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

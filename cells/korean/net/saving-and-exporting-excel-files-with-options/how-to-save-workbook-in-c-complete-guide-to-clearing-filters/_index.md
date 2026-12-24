@@ -23,10 +23,6 @@ title: C#에서 워크북 저장하는 방법 – 필터 제거 및 Excel 내보
 url: /ko/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북 저장하기 – 필터 제거 및 Excel 내보내기 완전 가이드
 
 필터 화살표를 정리한 후 **워크북을 저장하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 필터를 프로그래밍 방식으로 제거하고, C#에서 Excel 파일을 읽은 뒤 데이터를 잃지 않고 변경 사항을 저장해야 할 때 난관에 부딪히곤 합니다. 좋은 소식은? 올바른 절차만 알면 꽤 간단합니다.
@@ -223,8 +219,3 @@ namespace ExcelFilterDemo
 궁금한 점이나 복잡한 Excel 상황이 있나요? 아래 댓글로 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!  
 
 ![워크북 로드, 필터 제거 및 저장 프로세스를 보여주는 다이어그램 – 워크북 저장 방법](/images/save-workbook-flow.png "워크북 저장 방법")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

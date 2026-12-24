@@ -51,10 +51,6 @@ title: Währungsformat beim Importieren von Daten in Excel mit C# festlegen
 url: /de/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Währungsformat festlegen beim Importieren von Daten in Excel mit C#
 
 Wenn Sie **Währungsformat festlegen** in einem Excel-Arbeitsblatt benötigen, zeigt Ihnen dieser Leitfaden, wie Sie **Zahlenformat festlegen** und die Spalten formatieren, während Sie einen **excel worksheet import** durchführen. Sie sehen ein vollständiges, ausführbares Beispiel, das das korrekte Zahlenformat jeder Spalte einer `DataTable` zuweist und die Daten mit dem gewünschten Styling importiert.
@@ -213,8 +209,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Vollständiges, ausführbares Beispiel
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -222,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Datei mit C# erstellen – Zellen formatieren und Währungsformat festlegen](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [Wie man Excel‑Spalten in C# formatiert – Vollständiger Leitfaden](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Excel‑Arbeitsmappe mit C# erstellen – Währungsformat anwenden und DataTable importieren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

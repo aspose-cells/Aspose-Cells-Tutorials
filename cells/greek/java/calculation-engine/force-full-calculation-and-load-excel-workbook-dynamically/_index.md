@@ -36,10 +36,6 @@ title: Αναγκάστε πλήρη υπολογισμό και φορτώστ�
 url: /el/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαναγκάστε πλήρη υπολογισμό και φορτώστε το βιβλίο εργασίας Excel δυναμικά
 
 Αν χρειάζεται να **εξαναγκάσετε πλήρη υπολογισμό** όταν εργάζεστε με αρχεία Excel σε C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells. Είτε το βιβλίο εργασίας σας περιέχει τύπους δυναμικών πινάκων, μεταβλητές συναρτήσεις, είτε προσαρμοσμένη λογική τύπου VBA, ένας πλήρης επανυπολογισμός εγγυάται ότι κάθε κελί αντικατοπτρίζει τα πιο πρόσφατα δεδομένα.
@@ -197,8 +193,3 @@ A1 after calculation: 42
 - [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

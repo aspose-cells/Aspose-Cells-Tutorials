@@ -21,10 +21,6 @@ title: C#를 사용하여 Excel에서 텍스트 상자 텍스트를 굵게 만�
 url: /ko/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 C#으로 TextBox 텍스트를 굵게 만들기 – 단계별 가이드
 
 C#을 사용해 Excel 파일에서 **TextBox 텍스트를 굵게 만들**고 싶으신가요? 이 튜토리얼에서는 *Excel 워크북을 로드하고*, **TextBox 폰트 크기를 변경**하며, Aspose.Cells를 이용해 도형 텍스트를 포맷하는 방법을 정확히 보여드립니다.  
@@ -210,8 +206,3 @@ class MakeTextboxBoldDemo
 궁금한 점이나 예상치 못한 오류가 발생했나요? 댓글로 알려 주세요. 함께 이야기를 이어가요. 즐거운 코딩 되세요! 
 
 ![Excel에서 C#으로 TextBox 텍스트를 굵게 만들기](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

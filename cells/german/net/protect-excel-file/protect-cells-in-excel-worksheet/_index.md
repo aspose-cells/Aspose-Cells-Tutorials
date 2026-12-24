@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie Zellen im Excel-Arbeitsblatt
 
 ## Einführung
@@ -165,11 +159,3 @@ Die Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
 
 ### In welchen Dateiformaten kann ich Excel-Dateien speichern?
 Aspose.Cells unterstützt mehrere Formate, darunter XLSX, XLS, CSV und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

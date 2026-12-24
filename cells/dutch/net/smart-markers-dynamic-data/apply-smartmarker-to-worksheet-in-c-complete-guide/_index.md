@@ -44,10 +44,6 @@ title: SmartMarker toepassen op werkblad in C# – Complete gids
 url: /nl/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker toepassen op werkblad in C# – Complete gids
 
 Heb je je ooit afgevraagd hoe je **SmartMarker op een werkblad** kunt **toepassen** zonder te worstelen met laag‑niveau celreferenties? Je bent niet de enige. In veel rapportagescenario's heb je een master‑detail datamodel en moet het spreadsheet automatisch uitbreiden — precies waar SmartMarker in uitblinkt.
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel‑automatisering in .NET: Aspose.Cells gebruiken voor FileStream‑creatie en werkbladbeveiliging](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Hoe werkblad‑vensters splitsen in Excel met Aspose.Cells .NET voor verbeterde data‑analyse](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Excel‑werkblad‑miniaturen genereren met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

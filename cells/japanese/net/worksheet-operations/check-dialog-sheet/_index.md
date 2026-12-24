@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートがダイアログシートであるかどうかを確認する
 
 ## 導入
@@ -133,12 +127,3 @@ Aspose.Cells for .NET は、.NET アプリケーションで Excel ファイル�
 
 ### Aspose.Cells のサポートはどこで受けられますか?  
 ヘルプが必要な場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

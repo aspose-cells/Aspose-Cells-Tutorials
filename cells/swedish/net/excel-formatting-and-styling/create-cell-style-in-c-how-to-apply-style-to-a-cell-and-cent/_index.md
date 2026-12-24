@@ -22,10 +22,6 @@ title: Skapa cellstil i C# – Hur du tillämpar stil på en cell och centrerar 
 url: /sv/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa cellstil i C# – Komplett guide för att tillämpa stilar och centrera text
 
 Har du någonsin behövt **create cell style** i ett Excel‑ark men varit osäker på var du ska börja? Du är inte ensam. I många automationsprojekt är förmågan att **apply style to cell**‑objekt skillnaden mellan ett tråkigt kalkylblad och en polerad rapport.  
@@ -241,8 +237,3 @@ Om du är nyfiken på nästa steg, prova:
 Kom ihåg, styling handlar lika mycket om läsbarhet som om estetik. Experimentera, iterera, och snart kommer dina kalkylblad att se lika professionella ut som din kod.
 
 *Lycka till med kodningen!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

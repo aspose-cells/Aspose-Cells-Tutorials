@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Regex helyettesítés elsajátítása Excelben az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -162,12 +155,3 @@ Implementálj try-catch blokkokat a kódod köré a kivételek szabályos elkap�
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felkészült leszel arra, hogy kihasználd az Aspose.Cells for .NET erejét Excel automatizálási projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

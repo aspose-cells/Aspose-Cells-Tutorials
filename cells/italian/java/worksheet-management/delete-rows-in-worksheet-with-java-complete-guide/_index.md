@@ -51,10 +51,6 @@ title: Elimina righe nel foglio di lavoro con Java – Guida completa
 url: /it/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminare righe in un foglio di lavoro – Tutorial Java completo
 
 Ti è mai capitato di dover **eliminare righe in un foglio di lavoro** ma di scontrarti con una testata di tabella che non vuole muoversi? Non sei l'unico. In molti scenari di automazione di Excel la prima riga appartiene a una tabella strutturata, e una chiamata ingenua a `deleteRows` genera un'eccezione o semplicemente lascia intatta la testata.  
@@ -276,8 +272,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Gestione efficiente delle righe in Excel usando Aspose.Cells per Java: Inserimento ed eliminazione di righe](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Come rimuovere righe vuote da file Excel usando Aspose.Cells per Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Come eliminare righe in Excel usando Aspose.Cells per Java | Guida e tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

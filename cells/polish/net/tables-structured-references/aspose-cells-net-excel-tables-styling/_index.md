@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i stylizować tabele w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -202,12 +195,3 @@ Gotowy, aby to wypróbować? Zacznij wdrażać te rozwiązania w swoich projekta
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, wykonałeś znaczący krok w kierunku opanowania Aspose.Cells dla .NET. Poznaj go dalej, aby odkryć jego pełny potencjał!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

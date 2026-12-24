@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells elsajátítása Java-ban: Excel fájlok hatékony betöltése és mentése
 
 ## Bevezetés
@@ -224,13 +217,3 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes áttanulmány
    - JDK 8 vagy újabb verzió ajánlott.
 2. **Menthetek egy Excel fájlt különböző formátumokban az Aspose.Cells segítségével?**
    - Igen, az Aspose.Cells több kimeneti formátumot is támogat, beleértve az XLSX-et, PDF-et, CSV-t és egyebeket.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

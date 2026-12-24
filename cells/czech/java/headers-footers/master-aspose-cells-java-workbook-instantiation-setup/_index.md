@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Vytváření instancí a konfigurace sešitů aplikace Excel pro nastavení stránky
 
 ## Zavedení
@@ -203,11 +196,3 @@ Pro další rozšíření svých dovedností zvažte prozkoumání dalších fun
 - **Stáhnout:** Získejte nejnovější verzi z [Stránka pro stahování od Aspose](https://releases.aspose.com/cells/java/).
 - **Nákup:** Získejte licence přímo prostřednictvím [Nákupní portál Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Vyzkoušejte si funkce s bezplatnou zkušební verzí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

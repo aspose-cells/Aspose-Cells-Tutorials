@@ -24,10 +24,6 @@ title: Export Excel do PowerPointu – Kompletní průvodce C#
 url: /cs/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to PowerPoint – Kompletní průvodce v C#
 
 Potřebujete **exportovat Excel do PowerPointu**? Jste na správném místě. Ať už vytváříte týdenní prezentační sadu nebo automatizujete reportingový kanál, převod listu Excelu na sadu snímků PowerPointu vám může ušetřit hodiny ručního kopírování‑vkládání.  
@@ -241,8 +237,3 @@ Od semene můžete dále zkoumat:
 Vyzkoušejte kód, upravte oblast tisku a sledujte, jak se vaše data z Excelu magicky objeví v PowerPointu — žádné ruční kopírování‑vkládání není potřeba. Pokud narazíte na potíže, podívejte se do dokumentace Aspose.Cells nebo zanechte komentář níže. Šťastné kódování!  
 
 ![Diagram ukazující workflow exportu excel do powerpointu](/images/export-excel-to-powerpoint.png "workflow exportu excel do powerpointu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

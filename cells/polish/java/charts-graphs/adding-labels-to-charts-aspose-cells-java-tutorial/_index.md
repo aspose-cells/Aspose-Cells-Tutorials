@@ -11,12 +11,6 @@ url: /pl/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompletny samouczek: Dodawanie etykiet do wykresów Excel przy użyciu Aspose Cells dla Javy
 
 ## Wprowadzenie
@@ -177,11 +171,3 @@ A: Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu dysku
 **Ostatnia aktualizacja:** 2026-03-31  
 **Testowano z:** Aspose Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

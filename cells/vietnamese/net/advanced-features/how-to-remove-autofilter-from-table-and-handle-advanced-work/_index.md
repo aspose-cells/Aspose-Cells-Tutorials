@@ -37,10 +37,6 @@ title: Cách loại bỏ autofilter khỏi bảng và xử lý các tác vụ wo
 url: /vi/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa autofilter khỏi bảng và thực hiện các tác vụ workbook nâng cao trong C#
 
 Nếu bạn cần **xóa autofilter khỏi bảng** trong một tệp Excel, hướng dẫn này sẽ chỉ cho bạn các bước chính xác bằng cách sử dụng Aspose.Cells cho .NET. Bạn cũng sẽ thấy cách **sao chép vùng dữ liệu sang workbook**, **xuất biểu đồ ra PowerPoint**, và **lưu workbook dưới dạng pptx** trong khi giữ cho các hình dạng có thể chỉnh sửa. Mã hoàn chỉnh, có thể chạy ngay được bao gồm để bạn có thể chèn vào dự án và xem kết quả ngay lập tức.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

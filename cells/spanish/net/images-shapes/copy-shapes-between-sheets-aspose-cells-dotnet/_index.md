@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiar formas entre hojas de Excel con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -146,11 +139,3 @@ Ya aprendió a automatizar el proceso de copia de formas entre hojas de cálculo
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 ¡Explore estos recursos para obtener funcionalidades y soporte más avanzados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

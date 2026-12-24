@@ -24,10 +24,6 @@ title: टेबल को CSV में निर्यात करें – 
 url: /hi/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Table to CSV – कस्टम नंबर फ़ॉर्मैट के साथ पूर्ण C# गाइड
 
 क्या आपको कभी **export table to CSV** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि नंबरों को साफ़-सुथरा कैसे रखें? आप अकेले नहीं हैं। कई डेटा‑एक्सपोर्ट परिदृश्यों में आप चाहते हैं कि नंबर सुंदर ढंग से फ़ॉर्मैट हों, CSV डिस्क पर लिखा जाए, और वर्कबुक किसी भी फ़ॉर्मूले के साथ सिंक में रहे। यह ट्यूटोरियल आपको बिल्कुल दिखाता है **how to export table to CSV**, **set custom number format**, **write CSV to file**, और **enable automatic calculation** ताकि सब कुछ ताज़ा रहे।
@@ -269,8 +265,3 @@ class Program
 ## Recap
 
 हमने **export table to csv** को कस्टम नंबर फ़ॉर्मैट के साथ कैसे बनाए रखा, **write csv to file** कैसे किया, और **enable automatic calculation** को कैसे सक्रिय किया ताकि आपका वर्कबुक सिंक में रहे, यह कवर किया। हमने साथ ही एक जापानी‑एरा डेट को पार्स करने का छोटा डेमो भी दिखाया।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

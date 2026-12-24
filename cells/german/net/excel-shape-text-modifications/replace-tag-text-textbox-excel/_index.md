@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersetzen Sie das Tag durch Text im Textfeld in Excel
 
 ## Einführung
@@ -128,11 +122,3 @@ Aspose.Cells verarbeitet hauptsächlich Text. Bilder können jedoch bei Bedarf s
 Sie können es in verschiedenen Formaten speichern, einschließlich XLSX, PDF, CSV usw.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie finden Unterstützung und können Fragen stellen auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

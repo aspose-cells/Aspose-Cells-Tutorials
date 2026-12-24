@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Thuộc tính Kiểu Nội dung
 
 ## Giới thiệu
@@ -129,11 +123,3 @@ Hoàn toàn có thể! Bạn có thể thêm các đối tượng phức tạp v
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Để biết hướng dẫn chi tiết hơn, hãy tham khảo [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

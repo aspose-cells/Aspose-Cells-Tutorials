@@ -49,10 +49,6 @@ title: C# में Excel को HTML में बदलें – पूर्
 url: /hi/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में C# के साथ बदलें – पूर्ण गाइड
 
 क्या आपको कभी .NET एप्लिकेशन में **Excel को HTML में बदलने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब वे स्प्रेडशीट डेटा को वेब पेज पर दिखाना चाहते हैं बिना भारी क्लाइंट‑साइड लाइब्रेरीज़ को शामिल किए।  
@@ -248,8 +244,3 @@ Workbook successfully converted to HTML at: YOUR_DIRECTORY\output.html
 - [Aspose.Cells for .NET के साथ Excel फ़ाइलों को HTML में बदलने का तरीका : ओवरले कंटेंट को छिपाना](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Aspose.Cells for .NET के साथ टूलटिप्स के साथ Excel को HTML में बदलें : चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Aspose.Cells .NET के साथ HTML को Excel में बदलें : व्यापक गाइड](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

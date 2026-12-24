@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi casella combinata al foglio di lavoro in Excel
 
 ## Introduzione
@@ -146,11 +140,3 @@ Aspose.Cells supporta il salvataggio di file in numerosi formati, come XLSX, XLS
 No, non esiste un limite preciso: puoi aggiungere tutte le caselle combinate di cui ha bisogno il tuo progetto.
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi ottenere supporto da [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

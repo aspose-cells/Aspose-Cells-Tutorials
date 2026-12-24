@@ -76,10 +76,6 @@ title: Jak uložit list Excelu jako obrázek – Kompletní průvodce C#
 url: /cs/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit list Excelu jako obrázek – Kompletní průvodce v C#
 
 Pokud jste se někdy ptali **jak uložit list excelu jako obrázek**, jste na správném místě. Ať už potřebujete rychlý snímek pro zprávu nebo chcete vložit graf do webové stránky, převod listu Excelu na PNG je překvapivě jednoduchý s vhodnou knihovnou. V tomto tutoriálu také pokryjeme, jak **exportovat kontingenční tabulku jako obrázek**, jak **uložit sešit jako png**, a dokonce jak **převést rozsah excelu na obrázek** pro ty okrajové scénáře.
@@ -291,8 +287,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

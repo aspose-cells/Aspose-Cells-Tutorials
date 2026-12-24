@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie ein Excel-Kreisdiagramm mit Aspose.Cells .NET in ein Bild: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -134,12 +127,3 @@ Sie haben nun gelernt, wie Sie Kreisdiagramme aus Excel-Dateien mit Aspose.Cells
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells und verbessern Sie Ihre Datenvisualisierung in .NET-Anwendungen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

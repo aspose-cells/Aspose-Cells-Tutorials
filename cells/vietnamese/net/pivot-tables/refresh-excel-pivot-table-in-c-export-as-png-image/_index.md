@@ -22,10 +22,6 @@ title: Làm mới Pivot Table trong Excel bằng C# – Xuất dưới dạng �
 url: /vi/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Refresh Excel Pivot Table in C# – Export as PNG Image
 
 Bạn đã bao giờ cần **làm mới một bảng pivot Excel** từ một ứng dụng C# và sau đó chuyển nó thành hình ảnh chưa? Bạn không phải là người duy nhất bối rối về vấn đề này. Trong hướng dẫn này, chúng tôi sẽ chỉ bạn cách **làm mới bảng pivot Excel**, **tải workbook Excel bằng C#**, và cuối cùng **xuất pivot dưới dạng ảnh**—tất cả trong một đoạn mã sạch sẽ, có thể chạy được.
@@ -212,8 +208,3 @@ Tiếp theo, bạn có thể khám phá **export pivot as image** ở các đị
 Hãy thoải mái thử nghiệm, phá vỡ và đặt câu hỏi trong phần bình luận—chúc bạn lập trình vui vẻ! 
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

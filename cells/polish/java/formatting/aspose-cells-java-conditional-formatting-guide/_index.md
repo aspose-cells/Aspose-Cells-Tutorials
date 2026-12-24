@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie formatowania warunkowego w Aspose.Cells Java: kompletny przewodnik
 Odblokuj moc prezentacji danych, opanowując formatowanie warunkowe w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik przeprowadzi Cię przez podstawy, umożliwiając Ci wzbogacenie arkuszy kalkulacyjnych o dynamiczne i atrakcyjne wizualnie formaty.
 
@@ -216,11 +209,3 @@ public class SetBorderStyle {
 - **Panele wydajności**:Wyświetlaj kluczowe wskaźniki efektywności w czasie rzeczywistym.
 
 Zintegrowanie Aspose.Cells z innymi systemami, takimi jak bazy danych lub usługi w chmurze, może jeszcze bardziej zwiększyć jego funkcjonalność, umożliwiając tworzenie bardziej kompleksowych i zautomatyzowanych rozwiązań danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

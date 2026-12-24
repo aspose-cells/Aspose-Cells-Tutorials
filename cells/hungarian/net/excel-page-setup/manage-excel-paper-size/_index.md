@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel papírméret kezelése
 
 ## Bevezetés
@@ -128,11 +122,3 @@ A kódot egy try-catch blokkba csomagolhatja, hogy kezelje a munkafüzet-manipul
 
 ### Hol találok további forrásokat és támogatást az Aspose.Cells-hez?
 További információkat a következő helyen talál: [dokumentáció](https://reference.aspose.com/cells/net/) vagy látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

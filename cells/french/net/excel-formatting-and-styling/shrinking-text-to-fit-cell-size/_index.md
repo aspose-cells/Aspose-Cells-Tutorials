@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réduire le texte pour l'adapter à la taille de la cellule dans Excel
 
 ## Introduction
@@ -112,11 +106,3 @@ Principalement, Aspose.Cells prend en charge les langages .NET comme C# et VB.NE
 Vous pouvez accéder au support via le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Puis-je acheter une licence temporaire pour Aspose.Cells ?  
 Oui, vous pouvez obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/) si vous souhaitez l'utiliser au-delà de la période d'essai.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

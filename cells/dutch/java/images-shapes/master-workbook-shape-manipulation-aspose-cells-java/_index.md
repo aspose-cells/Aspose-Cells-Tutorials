@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboek- en vormmanipulatie in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -203,11 +196,3 @@ Klaar om je Java-gebaseerde Excel-automatiseringsvaardigheden naar een hoger niv
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/java/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

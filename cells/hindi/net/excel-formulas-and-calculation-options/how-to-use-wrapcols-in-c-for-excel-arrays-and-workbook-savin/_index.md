@@ -48,10 +48,6 @@ title: C# में Excel एरेज़ और वर्कबुक सहे
 url: /hi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में WRAPCOLS का उपयोग कैसे करें – फ़ॉर्मूले जोड़ें, गणना को बाध्य करें, और Excel सहेजें
 
 यदि आपको C# प्रोजेक्ट में **how to use WRAPCOLS** की आवश्यकता है, तो यह गाइड आपको ठीक वही दिखाता है और यह क्यों महत्वपूर्ण है। आप यह भी सीखेंगे कि **force formula calculation**, **write Excel file C#**, और **save workbook to file** को Aspose.Cells लाइब्रेरी का उपयोग करके कैसे किया जाता है।
@@ -238,8 +234,3 @@ class Program
 - [C# में नया वर्कबुक बनाएं – फ़ॉर्मूला जोड़ें और Excel फ़ाइल सहेजें](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [C# के साथ Excel में कॉटैन्जेंट कैसे गणना करें – वर्कबुक बनाएं, EXPAND उपयोग करें,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Aspose.Cells for .NET का उपयोग करके Excel फ़ाइल के विशिष्ट पृष्ठों को PDF के रूप में कैसे सहेजें](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

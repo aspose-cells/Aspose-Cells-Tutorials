@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ελέγξτε εάν το έργο VBA είναι προστατευμένο και κλειδωμένο για προβολή
 
 ## Εισαγωγή
@@ -72,12 +66,3 @@ Console.WriteLine("Is VBA Project Locked for Viewing: " + vbaProject.IslockedFor
 Μπορείτε να αγοράσετε το Aspose.Cells μεταβαίνοντας στο [σελίδα αγοράς](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Για οποιαδήποτε απορία ή πρόβλημα, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για να λάβετε επαγγελματική βοήθεια.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

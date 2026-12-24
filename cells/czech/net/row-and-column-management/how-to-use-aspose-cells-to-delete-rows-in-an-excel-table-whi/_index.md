@@ -36,10 +36,6 @@ title: Jak použít Aspose.Cells k odstranění řádků v tabulce Excel při za
 url: /cs/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose.Cells k mazání řádků v tabulce Excel při zachování hlavičky
 
 Pokud potřebujete **aspose cells delete rows** z tabulky, ale zachovat řádek s hlavičkou, tento průvodce ukazuje kompletní, spustitelné řešení. Uvidíte, proč přímé volání `ListObject.DeleteRows` selže, když je tabulka chráněna, a jak obejít toto omezení, aniž byste ohrozili integritu dat.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose Cells Delete Rows – Ochrana řádku hlavičky v Excelu](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Jak vkládat a mazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

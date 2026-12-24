@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen des Namens einer einzelnen Blattregisterkarte im HTML-Export
 
 ## Einführung
@@ -115,11 +109,3 @@ Ausführliche Dokumentation finden Sie unter [Aspose.Cells-Dokumentation](https:
 Der [Aspose-Foren](https://forum.aspose.com/c/cells/9) Bieten Sie Community-Support, wo Sie Fragen stellen und Lösungen finden können.
 ### Ist es möglich, versteckte Blätter im HTML-Export zu verwalten?  
 Absolut! Durch die Einstellung `options.ExportHiddenWorksheet = true;`, ausgeblendete Blätter werden in den Export einbezogen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

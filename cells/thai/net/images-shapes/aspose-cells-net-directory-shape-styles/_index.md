@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างไดเรกทอรีและการกำหนดรูปแบบรูปร่างใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -222,11 +215,3 @@ com.aspose.cells.Workbook.save(workbook, outputDir + "/book1.out.xls"); // ก�
 
 3. **ฉันสามารถปรับแต่งรูปแบบเส้นประนอกเหนือจากตัวเลือกที่กำหนดไว้ล่วงหน้าใน Aspose.Cells ได้หรือไม่**
    - แม้จะมีรูปแบบมาตรฐานเช่นสีทึบหรือเส้นประ การปรับแต่งอาจต้องใช้ตรรกะเพิ่มเติมนอกเหนือจากวิธีการในตัว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

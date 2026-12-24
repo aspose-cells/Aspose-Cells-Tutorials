@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 XLSX 파일에서 파일 이름을 열고 검색하는 방법
 ## 소개
 Java 애플리케이션에서 Microsoft Excel 파일을 처리하는 것은 어려울 수 있으며, 특히 XLSX와 같은 복잡한 형식을 다룰 때는 더욱 그렇습니다. 이 튜토리얼에서는 Java용 강력한 Aspose.Cells 라이브러리를 소개하고 Excel 2007(XLSX) 파일을 열고 파일 이름을 가져오는 방법을 안내합니다.
@@ -133,11 +126,3 @@ Aspose.Cells for Java를 사용하여 Excel 2007 XLSX 파일을 열고 파일 �
 - [무료 체험판](https://releases.aspose.com/cells/java/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

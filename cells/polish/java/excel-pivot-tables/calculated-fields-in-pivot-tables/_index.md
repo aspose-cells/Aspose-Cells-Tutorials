@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pola obliczeniowe w tabelach przestawnych
 
 ## Wstęp
@@ -85,11 +79,3 @@ Gratulacje! Nauczyłeś się, jak tworzyć pola obliczeniowe w tabelach przestaw
 
 ### Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?
    Dokumentację API można przejrzeć pod adresem [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

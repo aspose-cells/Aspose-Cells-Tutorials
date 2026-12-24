@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells: 버전 및 Excel 제한 확인
 
 ## 소개
@@ -185,12 +178,3 @@ XLS 파일은 최대 65,536개의 행과 256개의 열을 지원하는 반면, X
 ## 자원
 - **선적 서류 비치**: [Java 참조를 위한 Aspose Cells](https://reference.aspose.com/cells/java/)
 - **다운로드**: [Aspose Cells 출시](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

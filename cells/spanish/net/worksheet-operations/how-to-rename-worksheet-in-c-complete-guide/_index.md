@@ -32,10 +32,6 @@ title: Cómo renombrar una hoja de cálculo en C# – Guía completa
 url: /es/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo renombrar una hoja de cálculo en C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo renombrar una hoja de cálculo** programáticamente sin abrir Excel? No eres el único. Muchos desarrolladores necesitan generar informes al vuelo, y lo primero que preguntan es cómo renombrar una hoja de cálculo a algo significativo como “Report”. En esta guía recorreremos un ejemplo completo y ejecutable que muestra cómo renombrar una hoja de cálculo, además de algunos trucos adicionales como crear un libro de Excel, establecer el nombre de la hoja y hasta crear una hoja de informe que pueda reutilizarse más adelante.
@@ -229,8 +225,3 @@ Si encontraste algún problema—quizá un error de “nombre de hoja inválido�
 - [Cómo dividir paneles de hoja de cálculo en Excel usando Aspose.Cells .NET para un análisis de datos mejorado](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Establecer colores de pestaña de hoja de cálculo en Excel usando Aspose.Cells .NET - Guía completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Cómo comprobar la protección con contraseña de una hoja de cálculo en Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

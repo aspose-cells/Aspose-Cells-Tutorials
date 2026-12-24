@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج جداول بيانات Excel وإعادة تسميتها باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -176,11 +169,3 @@ workbook.Save(YOUR_OUTPUT_DIRECTORY + "/outputMergeFiles.xls");
 - **نسخة تجريبية مجانية وترخيص مؤقت**:يمكنك الوصول إلى الإصدارات التجريبية المجانية وطلب التراخيص المؤقتة للاختبار على الصفحات المخصصة لها.
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا للتعامل مع عمليات ملفات Excel المعقدة بسهولة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výšky řádku v listu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -85,11 +79,3 @@ Ano, Aspose.Cells vyžaduje licenci pro komerční použití. Můžete si prohl�
 Rozhodně! Výšku můžete vypočítat na základě obsahu buněk a poté ji nastavit pomocí smyčky, abyste podle potřeby upravili každý řádek.
 ### Kde najdu další dokumentaci?
 Rozsáhlou dokumentaci najdete [zde](https://reference.aspose.com/cells/net/) aby vám pomohl s dalšími manipulacemi v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

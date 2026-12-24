@@ -8,12 +8,6 @@ url: /nl/java/cell-operations/
 weight: 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst naar Getallen Excel – Celmanipulatie Handleidingen voor Aspose.Cells Java
 
 Onze cel‑operaties handleidingen bieden praktische, hands‑on begeleiding voor het werken met Excel‑spreadsheets in Java. Of je nu **convert text to numbers Excel**, retrieve Excel data Java, insert multiple rows java, set column width java, of een cel‑index naar naam wilt vertalen, je vindt stap‑voor‑stap voorbeelden die precies laten zien hoe je elke taak kunt uitvoeren met Aspose.Cells voor Java. Elke gids bevat kant‑klaar Java‑code, best‑practice tips, en real‑world scenario's zodat je snel robuuste spreadsheet‑oplossingen kunt bouwen.
@@ -97,11 +91,3 @@ Leer hoe u een celwaarde naar een tekenreeks converteert en exporteert met Aspos
 **Laatst bijgewerkt:** 2026-02-19  
 **Getest met:** Aspose.Cells for Java (latest release)  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

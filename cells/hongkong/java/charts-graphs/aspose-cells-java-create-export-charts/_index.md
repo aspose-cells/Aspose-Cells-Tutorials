@@ -13,12 +13,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-create-export-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 使用 Aspose.Cells 建立圖表並匯出為影像 – 完整指南
 
 ## 介紹
@@ -207,11 +201,3 @@ A: 當然可以。`Chart` 類別提供 `setTitle()`、`setLegend()`、`setSeries
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

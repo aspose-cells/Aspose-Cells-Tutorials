@@ -34,10 +34,6 @@ title: como excluir linhas no Excel com C# – proteger o cabeçalho da tabela
 url: /pt/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como excluir linhas no Excel com C# – proteger cabeçalho da tabela
 
 Se você precisa saber **como excluir linhas** em uma planilha do Excel usando C#, este guia mostra uma abordagem segura que protege o cabeçalho da tabela. Você também verá como **read excel file c#** sem trazer o cabeçalho para o seu conjunto de dados, efetivamente **skip header rows** ao processar a planilha.
@@ -179,8 +175,6 @@ Após a exclusão, você pode querer exportar os dados restantes para um `DataTa
 
 ## Exemplo completo, executável  
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -188,8 +182,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Inserir e Excluir Linhas no Excel com Aspose.Cells para .NET: Um Guia Abrangente](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Como Proteger Linhas no Excel Usando Aspose.Cells para .NET: Um Guia Completo](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Como Excluir Linhas em Branco no Excel Usando Aspose.Cells .NET para Limpeza de Dados](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

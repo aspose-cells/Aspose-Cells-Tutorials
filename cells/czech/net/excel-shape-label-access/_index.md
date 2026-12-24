@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k tvarům a popiskům v Excelu
 
 ## Zavedení
@@ -36,11 +30,3 @@ Mechanismus je přímočarý. Se správnými úryvky kódu se naučíte, jak tot
 Naučte se, jak přistupovat k popiskům objektů OLE a jak je upravovat v Excelu pomocí Aspose.Cells pro .NET. Jednoduchý návod s příklady kódu.
 ### [Zjistěte, zda je tvar Smart Art v Excelu](./determine-smart-art-shape-excel/)
 Naučte se snadno a krok za krokem zkontrolovat, zda je tvar v Excelu objekt Smart Art, pomocí Aspose.Cells pro .NET. Ideální pro automatizaci úloh v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

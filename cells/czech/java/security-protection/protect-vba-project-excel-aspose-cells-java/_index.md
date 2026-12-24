@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat Aspose.Cells v Javě: Kontrola ochrany projektu VBA
 
 ## Zavedení
@@ -175,11 +168,3 @@ Začněte hned teď a zkuste toto řešení implementovat do svých projektů!
 - **Podpora:** [Podpora fóra](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells a odemkněte plný potenciál zpracování Excelu v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

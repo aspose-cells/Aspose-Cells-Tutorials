@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中將複選框新增至工作表
 
 ## 介紹
@@ -109,11 +103,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓開發人員以程�
 完整文件可供查閱 [這裡](https://reference。aspose.com/cells/net/).
 ### 我如何獲得 Aspose.Cells 的支援？
 如果您有任何疑問或需要協助，可以造訪 Aspose 支援論壇 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

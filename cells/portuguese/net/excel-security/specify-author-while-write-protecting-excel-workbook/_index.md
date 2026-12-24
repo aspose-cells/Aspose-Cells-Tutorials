@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar autor ao proteger pasta de trabalho do Excel
 
 ## Introdução
@@ -119,11 +113,3 @@ Com certeza! O Aspose.Cells funciona perfeitamente em aplicativos desktop e web 
 
 ### O que devo fazer se precisar de suporte?  
 Para dúvidas e solução de problemas, a comunidade Aspose é muito útil. Você pode visitar a comunidade deles [fórum de suporte](https://forum.aspose.com/c/cells/9) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

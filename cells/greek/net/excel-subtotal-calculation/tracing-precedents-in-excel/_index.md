@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανίχνευση προηγούμενων στο Excel
 
 ## Εισαγωγή
@@ -94,12 +88,3 @@ foreach (ReferredArea area in ret)
 Ναι, το Aspose.Cells υποστηρίζει το .NET Core, επομένως μπορείτε να το χρησιμοποιήσετε σε διάφορα .NET frameworks.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να λάβετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

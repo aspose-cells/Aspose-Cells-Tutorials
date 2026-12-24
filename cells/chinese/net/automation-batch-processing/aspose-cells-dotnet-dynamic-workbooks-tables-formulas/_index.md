@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 的动态 Excel 工作簿
 
 ## 介绍
@@ -182,11 +175,3 @@ Aspose.Cells for .NET 可用于各种实际场景：
    - 一个强大的库，使开发人员能够在 .NET 环境中使用 Excel 电子表格，提供工作簿创建、数据操作和公式计算等功能。
 2. **如何安装 Aspose.Cells for .NET？**
    - 使用上面提供的 .NET CLI 或包管理器控制台命令。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

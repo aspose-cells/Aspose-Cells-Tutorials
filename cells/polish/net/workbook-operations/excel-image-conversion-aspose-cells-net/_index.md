@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie konwersji Excela na obraz za pomocą Aspose.Cells .NET
 
 Szukasz wydajnego sposobu na konwersję określonych stron arkusza Excela na obrazy? Dowiedz się, jak **Aspose.Cells .NET** może bezproblemowo przekształcić Twój przepływ pracy wizualizacji danych! Ten przewodnik przeprowadzi Cię przez implementację solidnego rozwiązania do renderowania arkuszy Excela jako obrazów z precyzją.
@@ -153,12 +146,3 @@ Poznaj inne funkcje pakietu Aspose.Cells, takie jak manipulowanie wykresami i ob
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i wykorzystać pełny potencjał Aspose.Cells w swoich aplikacjach .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

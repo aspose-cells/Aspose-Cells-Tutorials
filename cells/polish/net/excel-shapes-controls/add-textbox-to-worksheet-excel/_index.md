@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie pola tekstowego do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -158,11 +152,3 @@ Pełną dokumentację można uzyskać pod adresem [Dokumentacja Aspose.Cells](ht
 Oczywiście! Jeśli potrzebujesz pomocy, udaj się do [Forum Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
 ### Czy mogę używać Aspose.Cells bez licencji?
 Chociaż możesz użyć bezpłatnej wersji próbnej, aby uzyskać dostęp do pełnej funkcjonalności, musisz kupić licencję. Sprawdź ceny [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

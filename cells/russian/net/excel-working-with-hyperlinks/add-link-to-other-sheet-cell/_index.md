@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить ссылку на другую ячейку листа в Excel
 
 ## Введение
@@ -109,11 +103,3 @@ Aspose.Cells — мощная библиотека .NET для создания 
 Конечно! Вы можете создать несколько гиперссылок, указывающих на разные листы, используя тот же подход.
 ### Где я могу получить поддержку по Aspose.Cells?  
 Вы можете обратиться за поддержкой к сообществу Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

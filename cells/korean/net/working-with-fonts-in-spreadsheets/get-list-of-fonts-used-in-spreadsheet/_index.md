@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스프레드시트에 사용된 글꼴 목록 가져오기
 
 ## 소개
@@ -75,12 +69,3 @@ for (int i = 0; i < fnts.Length; i++)
 도움이 필요하면 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 매우 유용한 자료입니다.
 ### Aspose.Cells는 .NET Core와 호환됩니까?
 네, Aspose.Cells는 .NET Core 프로젝트와도 호환됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

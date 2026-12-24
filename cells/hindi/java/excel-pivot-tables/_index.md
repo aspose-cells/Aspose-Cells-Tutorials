@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पिवट टेबल्स
 
 एक्सेल पिवट टेबल डेटा विश्लेषण और रिपोर्टिंग के लिए शक्तिशाली उपकरण हैं। Aspose.Cells for Java के साथ, आप उनकी पूरी क्षमता को अनलॉक कर सकते हैं और पिवट टेबल विशेषज्ञ बन सकते हैं। इस ट्यूटोरियल में, हम आपको आवश्यक अवधारणाओं और संचालन के बारे में मार्गदर्शन करेंगे।
@@ -98,11 +92,3 @@ Aspose.Cells for Java का उपयोग करके विभिन्न 
 
 ### [Aspose.Cells Java का उपयोग करके पिवट टेबल्स को डुप्लिकेट कैसे करें](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Aspose.Cells for Java के साथ पिवट टेबल्स को डुप्लिकेट करने की पूरी प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

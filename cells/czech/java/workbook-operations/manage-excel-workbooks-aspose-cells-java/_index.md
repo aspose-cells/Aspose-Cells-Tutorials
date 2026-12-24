@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa sešitů a slicerů v Excelu pomocí Aspose.Cells pro Javu
 ## Zavedení
 Už vás nebaví ručně spravovat složité excelové sešity plné slicerů? Ať už jste datový analytik, obchodní profesionál nebo softwarový vývojář, automatizace těchto úkolů vám může ušetřit nespočet hodin. Tato komplexní příručka vám ukáže, jak používat výkonnou knihovnu Aspose.Cells pro Javu k programové správě excelovských souborů.
@@ -185,11 +178,3 @@ Další kroky: Implementujte malý projekt s využitím těchto funkcí, abyste 
    - Průřez poskytuje interaktivní způsob filtrování dat a jejich vizualizace v kontingenčních tabulkách.
 3. **Mohu používat Aspose.Cells bez licence?**
    - Ano, ale s omezeními. Zvažte žádost o dočasnou nebo trvalou licenci pro všechny funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C# 워크북 만들기 – DataTable을 서식과 함께 Excel로 내보�
 url: /ko/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북 만들기 C# – 서식이 적용된 DataTable을 Excel로 내보내기
 
 맞춤 스타일로 `DataTable`을 Excel에 내보내는 **create workbook C#**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 라인‑오브‑비즈니스 애플리케이션에서 요구되는 것은 비기술 사용자가 즉시 열어보고 이해할 수 있는 깔끔하게 서식이 지정된 스프레드시트를 출력하는 것입니다.  
@@ -285,8 +281,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

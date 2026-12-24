@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie efektu przekreślenia w tekście w programie Excel
 
 ## Wstęp
@@ -125,11 +119,3 @@ Licencję na Aspose.Cells można zakupić za pośrednictwem ich strony interneto
 Tak, w tym miejscu znajdziesz mnóstwo przykładów i fragmentów kodu. [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie i pomoc społeczności [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

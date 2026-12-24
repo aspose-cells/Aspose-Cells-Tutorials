@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment filtrer les graphiques des classeurs Excel à l'aide d'Aspose.Cells .NET pour un traitement amélioré des données
 
 ## Introduction
@@ -165,11 +158,3 @@ Visitez régulièrement le [Documentation Aspose](https://reference.aspose.com/c
 - **Documentation:** Explorez les guides sur [Documentation Aspose](https://reference.aspose.com/cells/net/).
 - **Télécharger:** Obtenez la dernière version d'Aspose.Cells à partir de [Sorties d'Aspose](https://releases.aspose.com/cells/net/).
 - **Achat et essai :** Envisagez un achat ou un essai gratuit via [Achat Aspose](https://purchase.aspose.com/buy) et [Essai gratuit](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

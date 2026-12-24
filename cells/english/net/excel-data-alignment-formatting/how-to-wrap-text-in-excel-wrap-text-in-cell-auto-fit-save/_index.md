@@ -24,10 +24,6 @@ title: 'How to Wrap Text in Excel: Wrap Text in Cell, Auto‑Fit & Save'
 url: /net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Wrap Text in Excel: Wrap Text in Cell, Auto‑Fit & Save
 
 Ever wondered **how to wrap text** in an Excel worksheet without manually adjusting column widths? You're not the only one. In many reporting scenarios a long description needs to stay in a single cell, yet you still want the column to expand just enough to show every line neatly. The good news? With Aspose.Cells you can programmatically wrap text in a cell, auto‑fit the column while respecting those wrapped lines, and then **save the Excel file** in one smooth flow.
@@ -194,8 +190,3 @@ All of these topics naturally extend the concepts covered here and will help you
 ---
 
 *Happy coding! If you run into any hiccups, drop a comment below or ping me on Twitter @YourHandle. Let’s keep those spreadsheets tidy and your code even tidier.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

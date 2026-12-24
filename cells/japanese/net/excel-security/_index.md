@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel セキュリティ
 
 ## 導入
@@ -35,18 +29,9 @@ Excelデータのセキュリティを確保する場合、Aspose.Cells for .NET
 
 最後に、Excel愛好家の皆さん、Aspose.Cells for .NETの世界は、解き放たれるのを待っている可能性に満ちています。丁寧に作成されたチュートリアルは、これらのツールをマスターするための鍵となるでしょう。楽しい学習を！詳しい手順については、リンク先もぜひご覧ください！
 
-
 ## チュートリアル 
 タイトル | 説明 |
 | --- | --- |
 | [Excel ワークシートの高度な保護設定](./advanced-protection-settings-for-excel-worksheet/) Aspose.Cells for .NET の高度な保護設定で Excel データを保護しましょう。この包括的なチュートリアルで、コントロールの実装方法をステップごとに学習しましょう。 |  
 | [Excel ワークシートのセルをロックする](./lock-cell-in-excel-worksheet/) Aspose.Cells for .NET を使用して、Excel ワークシートのセルをロックする方法を学びましょう。安全なデータ管理のための簡単なステップバイステップのチュートリアルです。 |  
 | [Excel ブックの書き込み保護時に作成者を指定する](./specify-author-while-write-protecting-excel-workbook/) このステップバイステップ ガイドでは、Aspose.Cells for .NET を使用して作成者を指定しながら Excel ブックを書き込み保護する方法を学習します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

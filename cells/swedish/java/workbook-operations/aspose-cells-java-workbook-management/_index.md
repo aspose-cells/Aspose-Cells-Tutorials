@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omfattande guide till arbetsbokshantering med Aspose.Cells Java
 
 ## Introduktion
@@ -150,12 +143,3 @@ A5: Kontrollera felloggarna för eventuella undantag, se till att du har den sen
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att du tyckte att den här guiden var hjälpsam. Dyk ner i Excel-automatiseringens värld med Aspose.Cells för Java och släpp lös dess fulla potential!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

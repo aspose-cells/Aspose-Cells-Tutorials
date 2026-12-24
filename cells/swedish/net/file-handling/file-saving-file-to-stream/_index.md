@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sparar fil till ström
 
 ## Introduktion
@@ -93,11 +87,3 @@ Ja, du kan använda det med begränsningar genom att registrera dig för en [gra
 Du kan söka hjälp från [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?
 Du kan ansöka om en [tillfällig licens](https://purchase.aspose.com/temporary-license/) om du behöver det för utvärderingsändamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

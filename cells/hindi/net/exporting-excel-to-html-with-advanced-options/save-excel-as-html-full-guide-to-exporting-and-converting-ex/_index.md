@@ -33,10 +33,6 @@ title: एक्सेल को HTML के रूप में सहेजे
 url: /hi/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML के रूप में सहेजें – पूर्ण C# निर्यात ट्यूटोरियल
 
 क्या आपने कभी **Excel को HTML के रूप में सहेजने** की कोशिश की है और अंत में इनलाइन स्टाइल्स से भरपूर एक गड़बड़ पेज मिला है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे रिपोर्टिंग डैशबोर्ड या वेब‑आधारित डेटा व्यूअर्स—**Excel को HTML में निर्यात** करना एक रोज़मर्रा की समस्या है। अच्छी खबर? कुछ ही C# लाइनों और सही लाइब्रेरी के साथ आप **Excel को HTML में साफ़-सुथरे ढंग से बदल** सकते हैं, लेआउट, फ्रोज़न पेन और यहाँ तक कि फ़ॉर्मूले भी संरक्षित रखते हुए।
@@ -239,7 +235,6 @@ class Program
 
 कोई समस्या आए तो टिप्पणी छोड़ें, या अपने खुद के ट्यूनिंग साझा करें। कोडिंग का आनंद लें, और स्प्रेडशीट्स को सुडौल वेब पेज में बदलने का मज़ा उठाएँ!
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -247,8 +242,3 @@ class Program
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

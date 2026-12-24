@@ -34,10 +34,6 @@ title: Hur man skapar en Excel‑arbetsbok med japanska era‑datum i Java
 url: /sv/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en Excel-arbetsbok med japanska era‑datum i Java
 
 Om du behöver **skapa en Excel-arbetsbok** som lagrar japanska era‑datum, visar den här guiden de exakta stegen. Du kommer att se hur du formaterar cellen som General, applicerar stil på Excel-cellen och slutligen **sparar arbetsboken som XLSX** så att datumet tolkas korrekt.
@@ -198,8 +194,3 @@ De följande tutorialerna täcker närbesläktade ämnen som bygger vidare på t
 - [Excel-arbetsbokinitialisering och cellformatering med Aspose.Cells Java: En omfattande guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [Hur man skapar och sparar en Excel-arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのワークシートに楕円を追加する
 
 ## 導入
@@ -118,11 +112,3 @@ Aspose.Cells は、XLSX、CSV、PDF などの複数の形式をサポートし�
 はい、楕円の線の色は、 `Line.Color` 財産。
 ### Aspose.Cells のライセンスは必要ですか?
 Aspose.Cellsは無料トライアルで試すことができますが、 [ライセンス](https://purchase.aspose.com/buy) 長期使用や高度な機能へのアクセスに。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

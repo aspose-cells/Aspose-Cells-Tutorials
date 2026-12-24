@@ -75,10 +75,6 @@ url: /cs/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat trendovou čáru do grafu a exportovat ji jako obrázek
 
 V tomto tutoriálu se naučíte, jak **přidat trendovou čáru do grafu**, zobrazit hodnotu R‑čtverce a exportovat vizualizaci do souboru PNG nebo JPEG pomocí Aspose.Cells pro Java. Uvidíte, proč jsou trendové čáry důležité, jak připravit sešit a přesné kroky k vytvoření vysoce rozlišeného obrázku, který lze vložit do zpráv, e‑mailů nebo webových stránek.
@@ -201,11 +197,3 @@ A: Ano. Můžete při volání `chart.toImage()` zadat DPI a poté před uložen
 - [Přidat popisky dat do Excel grafu s Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Jak exportovat Excel grafy jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel grafů do PDF pomocí Aspose.Cells for Java&#58; Průvodce vlastními velikostmi stránek](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger les cellules et les plages d'une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -104,11 +98,3 @@ Pour protéger l'intégralité de la feuille, il suffit d'utiliser le `Protect()
 Absolument ! Vous pouvez ajouter autant de plages modifiables que nécessaire en appelant `allowRanges.Add()` plusieurs fois.
 ### Quelles autres fonctionnalités de sécurité Aspose.Cells offre-t-il ?
 Aspose.Cells prend en charge diverses fonctionnalités de sécurité telles que le cryptage des classeurs, la définition de mots de passe de fichiers et la protection des cellules et des feuilles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

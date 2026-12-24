@@ -23,10 +23,6 @@ title: Převod Excelu do PowerPointu – krok za krokem průvodce v C#
 url: /cs/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do PowerPointu – krok za krokem průvodce v C#
 
 Už jste někdy potřebovali **převést Excel do PowerPointu**, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když se snaží převést datově bohaté tabulky na prezentace připravené k předvedení.  
@@ -252,8 +248,3 @@ Spusťte program a získáte zcela nový soubor `.pptx`, připravený pro dalš�
 ## Závěr
 
 Nyní víte **jak převést Excel do PowerPointu** pomocí C# a Aspose.Cells. Základní kroky — načtení sešitu, nastavení `PresentationSaveOptions` a volání `Save` — jsou jednoduché, přičemž tutoriál také pokrýval nuance **vytvoření PowerPointu z Excelu** jako například správu paměti,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

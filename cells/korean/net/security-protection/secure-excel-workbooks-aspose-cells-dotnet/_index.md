@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 보호하는 방법: 포괄적인 가이드
 Aspose.Cells for .NET을 사용하여 공유 Excel 통합 문서를 손쉽게 보호하세요. 이 가이드에서는 통합 문서를 보호 및 보호 해제하고, 속성을 관리하고, 성능을 최적화하는 방법을 알아봅니다.
 
@@ -148,11 +141,3 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - **다운로드:** .NET용 Aspose.Cells의 최신 릴리스에 액세스하세요 [여기](https://releases.aspose.com/cells/net/).
 - **라이센스 구매:** 제한 없이 모든 기능을 사용하려면 전체 라이선스를 구매하세요.
 - **무료 체험:** 무료 체험판을 통해 Aspose.Cells의 기능을 평가해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

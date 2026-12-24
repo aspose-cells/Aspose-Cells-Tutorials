@@ -22,10 +22,6 @@ title: C#에서 피벗 테이블 복사 – 단계별 가이드
 url: /ko/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 테이블 복사 – 완전 프로그래밍 가이드
 
 워크북의 한 부분에서 다른 부분으로 **copy pivot table**을 복사해야 했지만, 기본 데이터 연결을 잃지 않고 어떻게 해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Excel 보고서를 자동화할 때, 특히 피벗이 더 큰 데이터 블록 안에 있을 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose.Cells를 사용하면 피벗 테이블을 **exactly as it appears** 그대로 복사할 수 있으며, **copy excel range**, **duplicate excel pivot**, 그리고 **copy pivot to sheet**을 몇 줄의 C# 코드만으로 수행하는 방법도 배울 수 있습니다.
@@ -234,8 +230,3 @@ worksheet.Cells.CopyRange(
 대상 좌표를 바꾸거나, 완전히 새로운 워크북에 복사하거나, 여러 워크시트를 순회해 통합 보고서를 만드는 등 자유롭게 실험해 보세요. 이제 갖춘 기반을 바탕으로 거의 모든 Excel 자동화 작업에 코드를 적용할 수 있습니다.
 
 Happy coding, and may your pivots always stay perfectly in sync!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

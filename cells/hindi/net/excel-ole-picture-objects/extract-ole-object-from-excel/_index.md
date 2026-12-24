@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से OLE ऑब्जेक्ट निकालें
 
 ## परिचय
@@ -120,11 +114,3 @@ OLE ऑब्जेक्ट्स को निकालने से आप �
 आप Aspose.Cells को उनके यहां से डाउनलोड करके इंस्टॉल कर सकते हैं [रिलीज़ पेज](https://releases.aspose.com/cells/net/).
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप उनके यहां Aspose.Cells के लिए समर्थन प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

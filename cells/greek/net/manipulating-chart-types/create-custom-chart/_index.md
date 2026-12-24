@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσαρμοσμένου γραφήματος
 
 ## Εισαγωγή
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Αυτή η γραμμή έχει πρόσβαση στο πρώτο φύλλο εργασίας (ευρετήριο 0). Το Aspose.Cells σάς επιτρέπει να έχετε πολλά φύλλα εργασίας, ώστε να μπορείτε να επιλέξετε ανάλογα.
 
 ## Βήμα 4: Προσθήκη Δειγμάτων Δεδομένων στο Φύλλο Εργασίας
-
 
 Έχοντας έτοιμο το φύλλο εργασίας, ήρθε η ώρα να προσθέσετε μερικά δείγματα δεδομένων στα κελιά σας. Ένα απλό σύνολο δεδομένων θα μας βοηθήσει να απεικονίσουμε τα δεδομένα μέσω γραφημάτων πιο αποτελεσματικά.
 
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "outputHowToCreateCustomChart.xlsx");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να εξερευνήσετε την πλήρη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Créer un fichier Excel à partir de JSON – Guide complet étape par é
 url: /fr/java/excel-import-export/create-excel-from-json-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un Excel à partir de JSON – Guide complet étape par étape
 
 Vous êtes‑vous déjà demandé comment **créer un Excel à partir de JSON** sans écrire vous‑même un analyseur CSV ? Vous n'êtes pas le seul. Dans de nombreuses applications basées sur les données, vous recevez une charge utile JSON d'un service web et avez besoin d'une feuille de calcul propre pour le reporting ou une analyse plus approfondie.  
@@ -272,7 +268,6 @@ Chacune de ces thématiques s’appuie sur les mêmes concepts de base, vous êt
 *Image illustrant le flux de JSON → SmartMarkerProcessor → fichier Excel*  
 ![diagramme création excel à partir de json](https://example.com/diagram.png
 
-
 ## Ce que vous devriez apprendre ensuite
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -280,8 +275,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Importer des données JSON dans Excel avec Aspose.Cells Java : guide complet](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importer des données Json Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importer des données Json Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

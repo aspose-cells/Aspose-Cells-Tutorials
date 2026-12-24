@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamiska Excel-arbetsböcker med Aspose.Cells .NET
 
 ## Introduktion
@@ -182,11 +175,3 @@ Den här handledningen gav en omfattande guide till hur du skapar dynamiska arbe
    - Ett kraftfullt bibliotek som gör det möjligt för utvecklare att arbeta med Excel-kalkylblad i en .NET-miljö, med funktioner som skapande av arbetsböcker, datamanipulation och formelberäkningar.
 2. **Hur installerar jag Aspose.Cells för .NET?**
    - Använd .NET CLI- eller Package Manager-konsolkommandona som anges ovan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

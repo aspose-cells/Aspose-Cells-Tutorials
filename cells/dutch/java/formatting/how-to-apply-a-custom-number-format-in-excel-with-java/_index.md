@@ -35,10 +35,6 @@ title: Hoe een aangepast getalformaat in Excel toepassen met Java
 url: /nl/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een custom number format toe te passen in Excel met Java
 
 Als je een **custom number format** moet toepassen op een kolom in een Excel-werkblad, laat deze gids je precies zien hoe je dat doet met Java. Of je nu financiële rapporten genereert of boekhoudgegevens exporteert, het formatteren van de eerste kolom als valuta maakt de output direct leesbaar.
@@ -272,8 +268,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Getalopmaak instellen in Excel met Java – Complete gids](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Getalopmaak toepassen in Excel met Java – Complete Aspose.Cells gids](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Hoe een Excel-werkmap te maken met valutavormaat en vet lettertype in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

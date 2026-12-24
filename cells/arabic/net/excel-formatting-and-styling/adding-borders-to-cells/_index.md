@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حدود إلى الخلايا في Excel
 
 ## مقدمة
@@ -118,11 +112,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بإد
 نعم يمكنك طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 ### هل يمكنني تخصيص أكثر من مجرد الحدود باستخدام Aspose.Cells؟
 بالتأكيد! يمكنك تغيير ألوان الخلايا والخطوط والصيغ وغير ذلك الكثير. الإمكانيات لا حصر لها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

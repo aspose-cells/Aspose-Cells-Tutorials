@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportation et récupération de données Excel
 
 ## Introduction
@@ -37,13 +33,6 @@ Apprenez à exporter des données Excel avec Aspose.Cells pour .NET grâce à ce
 ### [Exporter une plage de feuilles de calcul en C# – Guide complet de programmation](./export-worksheet-range-in-c-complete-programming-guide/)
 Apprenez à exporter une plage de feuilles de calcul en C# avec Aspose.Cells pour .NET dans ce guide complet, adapté aux débutants et aux développeurs avancés.
 
-
-
-
-
-
-
-
 ### [Créer un classeur C# – Exporter DataTable vers Excel avec mise en forme](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 Apprenez à créer un classeur C#, exporter un DataTable vers Excel et appliquer une mise en forme grâce à Aspose.Cells pour .NET.
 
@@ -58,10 +47,3 @@ Apprenez à exporter un tableau Excel avec Aspose.Cells pour .NET grâce à ce g
 
 ### [ExportTableOptions personnalisés lors d'ExportAsString pour Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Apprenez à utiliser ExportTableOptions personnalisés avec ExportAsString pour générer des fichiers Excel via Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

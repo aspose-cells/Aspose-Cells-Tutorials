@@ -31,10 +31,6 @@ title: Comment utiliser WRAPCOLS en Java – Guide complet pour la conversion de
 url: /fr/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser WRAPCOLS en Java – Guide complet pour la conversion de matrices
 
 Vous vous êtes déjà demandé **comment utiliser WRAPCOLS** lorsque vous devez transformer une liste plate de valeurs en un tableau bien ordonné ? Peut‑être avez‑vous essayé d’écrire la formule à la main et vous êtes bloqué par la redoutable erreur « #VALUE! ». Dans ce tutoriel, nous parcourrons les étapes exactes pour écrire la formule dans une cellule, forcer le calcul de la formule, et enfin lire le résultat sous forme de chaîne — le tout en utilisant Aspose.Cells pour Java.
@@ -178,8 +174,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

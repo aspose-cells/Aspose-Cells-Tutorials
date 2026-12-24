@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách định dạng ô Excel và thêm siêu liên kết bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ A: Có, Aspose.Cells hỗ trợ nhiều hàm Excel, cho phép bạn tạo các b
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có đầy đủ thông tin và tài nguyên, hãy bắt đầu tạo các tệp Excel động bằng Aspose.Cells trong Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

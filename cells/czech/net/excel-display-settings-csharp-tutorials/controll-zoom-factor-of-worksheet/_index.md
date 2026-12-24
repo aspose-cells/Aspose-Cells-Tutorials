@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Faktor přiblížení ovládacího prvku pracovního listu
 
 ## Zavedení
@@ -160,11 +154,3 @@ Můžete si ho stáhnout z [tento odkaz](https://releases.aspose.com/cells/net/)
 
 ### Jak získám podporu pro Aspose.Cells?
 Podpora je k dispozici na komunitním fóru [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

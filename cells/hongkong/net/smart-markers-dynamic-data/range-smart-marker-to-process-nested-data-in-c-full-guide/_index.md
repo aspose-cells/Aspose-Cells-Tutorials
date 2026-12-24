@@ -67,10 +67,6 @@ title: Range 智能標記：在 C# 中處理巢狀資料的完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用範圍智慧標記處理 C# 中的巢狀資料 – 完整教學  
 
 有沒有想過如何在不寫無盡迴圈的情況下 **使用範圍智慧標記處理巢狀資料**？你並不孤單。許多開發者在 Excel 範本需要呈現像訂單與明細項目這樣的階層物件時，常會卡住。  
@@ -293,8 +289,3 @@ class Program
 - [使用 Aspose.Cells .NET 自動化 Excel 活頁簿：利用智慧標記提升資料處理效率](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [使用智慧標記處理巢狀物件 – Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [精通 Aspose.Cells .NET 智慧標記與 DataTable 整合，實現高效 Excel 資料管理](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

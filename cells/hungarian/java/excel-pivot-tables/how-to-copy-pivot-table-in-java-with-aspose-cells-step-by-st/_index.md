@@ -50,10 +50,6 @@ title: Hogyan másoljuk a pivot táblát Java-ban az Aspose.Cells segítségéve
 url: /hu/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljuk a pivot táblát Java‑ban az Aspose.Cells‑szel – lépésről‑lépésre útmutató
 
 Ha **hogyan másoljuk a pivot táblát** egy Java alkalmazásban, ez az útmutató pontosan végigvezet a szükséges lépéseken. Akár jelentéskészítő motorral dolgozol, akár adatátvitelt automatizálsz, megmutatjuk, hogyan másolhatod a tartományt egy új munkalapra, miközben megőrzöd a pivot tábla definícióját és adatait.
@@ -230,17 +226,10 @@ Kísérletezz ezekkel a variációkkal, hogy a mintát a saját jelentéscsővez
 
 *Boldog kódolást! Ha ez a tutorial segített megérteni, **hogyan másoljuk a pivot táblát**, oszd meg a csapattal vagy járulj hozzá fejlesztésekhez.*
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

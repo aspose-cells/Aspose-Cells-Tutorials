@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 工作表操作：在工作簿內和工作簿之間複製和移動工作表
 
 ## 介紹
@@ -196,12 +189,3 @@ excelWorkbook6.Save(outputDir + "outputCopyMoveWorksheets_MoveWorksheetsBetweenW
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)
 - [下載](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

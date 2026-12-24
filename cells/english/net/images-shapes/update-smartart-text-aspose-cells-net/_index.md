@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Automate Updating SmartArt Text in Excel Workbooks using Aspose.Cells .NET
 
 ## Introduction
@@ -170,12 +163,3 @@ Next steps include exploring more features of Aspose.Cells and integrating them 
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and implementation of Aspose.Cells for .NET in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

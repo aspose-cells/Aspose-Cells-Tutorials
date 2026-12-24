@@ -24,10 +24,6 @@ title: Ocultar flechas de filtro en Excel con C# – Guía completa
 url: /es/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocultar flechas de filtro excel – Guía completa
 
 ¿Alguna vez te has preguntado cómo **ocultar flechas de filtro excel** sin tener que hacer clic manualmente en cada columna? No eres el único: esas pequeñas flechas desplegables pueden resultar molestas cuando incrustas una hoja de cálculo en un informe o compartes un archivo con usuarios no técnicos. La buena noticia es que puedes desactivarlas programáticamente con solo unas pocas líneas de C#.
@@ -261,8 +257,3 @@ A partir de aquí puedes explorar temas relacionados como **cargar archivo excel
 ¡Feliz codificación, y que tus hojas de cálculo se mantengan ordenadas! 
 
 ![ejemplo de ocultar flechas de filtro en Excel](https://example.com/images/hide-filter-arrows-excel.png "ocultar flechas de filtro excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

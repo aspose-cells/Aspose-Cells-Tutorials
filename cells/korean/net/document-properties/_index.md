@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 속성
 
 ## 소개
@@ -39,22 +35,8 @@ Aspose.Cells for .NET을 사용해 Excel 통합 문서를 만들고, 사용자 �
 XLSB 파일에 사용자 지정 속성을 추가하고 저장하는 방법을 단계별로 안내합니다.
 ### [Excel 워크북에 사용자 지정 속성 추가하기](./how-to-add-custom-properties-to-an-excel-workbook/)
 
-
-
-
-
-
-
-
 ### [.NET에서 XLSB 저장 – 사용자 지정 속성 추가](./how-to-save-xlsb-add-custom-property-in-c/)
 C#를 사용해 XLSB 파일을 저장하고 사용자 지정 속성을 추가하는 방법을 단계별로 안내합니다.
-
-
-
-
-
-
-
 
 ### [XLSB 파일을 사용자 지정 속성과 함께 저장하는 방법 – 단계별 C# 가이드](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Aspose.Cells for .NET을 사용하여 사용자 지정 속성을 포함한 XLSB 파일을 저장하는 방법을 단계별로 안내합니다.
@@ -70,10 +52,3 @@ Aspose.Cells를 사용해 Excel 파일에 사용자 지정 속성을 추가하�
 Aspose.Cells for .NET을 사용해 XLSB 파일을 저장하고, C#에서 사용자 지정 문서 속성을 추가하는 단계별 가이드를 제공합니다.
 ### [C#로 Excel 사용자 지정 속성 관리하기 – 단계별 튜토리얼](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 C#를 사용해 Excel 파일의 사용자 지정 속성을 추가, 수정, 삭제하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

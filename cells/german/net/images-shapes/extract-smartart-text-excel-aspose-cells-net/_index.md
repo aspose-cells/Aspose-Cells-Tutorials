@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Text aus SmartArt in Excel mit Aspose.Cells für .NET
 
 Im Bereich Datenverwaltung und -präsentation kann das Extrahieren von Text aus komplexen Formen wie SmartArt in Microsoft Excel eine Herausforderung sein. Dieses Tutorial führt Sie mithilfe von Aspose.Cells für .NET durch den Prozess und vereinfacht den Zugriff und die Bearbeitung von SmartArt-Formtext in Excel-Dateien.
@@ -167,11 +160,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET eine Ex
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Nachdem Sie nun über dieses Wissen verfügen, können Sie mit der Implementierung von Aspose.Cells für .NET in Ihren Projekten beginnen, um die Excel-Datenverwaltung zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

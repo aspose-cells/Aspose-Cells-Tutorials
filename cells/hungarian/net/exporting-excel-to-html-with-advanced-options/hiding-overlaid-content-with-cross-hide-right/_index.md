@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átfedésben lévő tartalom elrejtése jobb oldali kereszt elrejtéssel HTML-be mentés közben
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Abszolút! Az Aspose.Cells számos Excel formátumot támogat, beleértve az XLS
 Támogatást találhatsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehettek fel és megoszthatjátok a tapasztalataitokat.
 ### Hogyan vásárolhatok Aspose.Cells-t?
 Az Aspose.Cells megvásárolható a következő címen: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázza a lista objektumot Excelben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Az Aspose.Cells számos lehetőséget kínál `TableStyleType` táblázatok form
 Természetesen! Egyéni képleteket is beállíthat a `ListColumn.TotalsCalculation` tulajdonságot adott számítások, például összegzés, átlagolás vagy egyéni képletek alkalmazásához.
 ### Lehetséges az Excel fájlok automatizálása Excel telepítése nélkül?
 Igen, az Aspose.Cells egy önálló API, amelyhez nem szükséges a Microsoft Excel telepítése a kódot futtató szerverre vagy gépre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

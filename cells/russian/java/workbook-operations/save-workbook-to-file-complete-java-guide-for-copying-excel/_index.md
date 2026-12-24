@@ -32,10 +32,6 @@ title: Сохранение книги в файл – Полное руков�
 url: /ru/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить рабочую книгу в файл – Полное руководство на Java по копированию диапазонов Excel
 
 Когда‑нибудь задавались вопросом, как **save workbook to file** после перемещения данных в Excel с помощью Java? Вы не одиноки — разработчикам постоянно нужно дублировать листы, перемещать сводные таблицы или просто вырезать блок ячеек из одного файла в другой.  
@@ -243,8 +239,3 @@ designer.process();
 - [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

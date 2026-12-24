@@ -75,10 +75,6 @@ title: एक्सेल में वैकल्पिक कॉलम रं
 url: /hi/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में वैकल्पिक कॉलम रंग – फ़ॉर्मेटिंग के साथ DataTable आयात करें
 
 क्या आपने कभी सोचा है कि कोड से बाहर निकले बिना अपने Excel निर्यात को दृश्य रूप से आकर्षक कैसे बनाएं? **Alternating column colors** बड़े तालिकाओं को पढ़ने योग्य बनाने का एक तेज़ तरीका है, और आप इसे **import datatable to excel** करते समय कर सकते हैं। इस ट्यूटोरियल में हम एक पूर्ण Java समाधान के माध्यम से चलेंगे जो न केवल आपके डेटा को एक वर्कशीट में लाता है बल्कि प्रत्येक कॉलम पर नीले‑हरे फ़ॉन्ट पैटर्न को भी लागू करता है।
@@ -266,8 +262,3 @@ public class ExcelAlternatingColorsExport {
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

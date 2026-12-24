@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat vlastní IStreamProvider v Aspose.Cells .NET pro převod Excelu do PDF
 
 ## Zavedení
@@ -212,11 +205,3 @@ Nyní, když máte solidní základ, proč nezkusit implementovat toto řešení
 - **Podpora**Zapojte se do komunity a podpůrného týmu na [Fórum Aspose](https://forum.aspose.com/c/cells/9). 
 
 Dodržováním tohoto návodu jste nyní vybaveni k implementaci vlastních poskytovatelů streamů pro efektivní správu zdrojů při převodech z Excelu do PDF pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

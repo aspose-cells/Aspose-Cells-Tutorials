@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مصنفات Excel ديناميكية باستخدام Aspose.Cells .NET: النطاقات المسماة والصيغ المعقدة
 
 ## مقدمة
@@ -170,11 +163,3 @@ book.Save(@"YOUR_OUTPUT_DIRECTORY\outputSettingComplexFormulaOfRange.xlsx");
 - **منتدى الدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Cells وتطبيقها على .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

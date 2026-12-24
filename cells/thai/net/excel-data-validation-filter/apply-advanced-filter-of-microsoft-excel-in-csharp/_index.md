@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ตัวกรองขั้นสูงของ Microsoft Excel ใน C#
 
 ## การแนะนำ
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 เมื่อคุณทำสิ่งนั้นเสร็จแล้ว คุณก็พร้อมที่จะเริ่มเขียนโค้ดได้
-
 
 ## ขั้นตอนที่ 1: โหลดสมุดงานต้นฉบับของคุณ
 
@@ -112,11 +105,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 
 ### ฉันจะขอใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถขอใบอนุญาตชั่วคราวจากหน้าการซื้อได้ [ที่นี่](https://purchase-aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

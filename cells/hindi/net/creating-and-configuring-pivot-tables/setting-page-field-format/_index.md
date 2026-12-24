@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से पेज फ़ील्ड प्रारूप सेट करना
 
 ## परिचय
@@ -116,11 +110,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 आप विस्तृत सहायता और फ़ोरम तक यहां पहुंच सकते हैं [Aspose समर्थन](https://forum.aspose.com/c/cells/9).
 ### मैं अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

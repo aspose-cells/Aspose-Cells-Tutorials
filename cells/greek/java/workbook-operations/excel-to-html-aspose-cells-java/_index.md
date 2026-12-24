@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή Excel σε HTML χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα προς βήμα
 
 Τα υπολογιστικά φύλλα του Excel είναι ζωτικής σημασίας για την ανάλυση δεδομένων, αλλά η κοινή χρήση πληροφοριών συχνά απαιτεί τη μετατροπή τους σε μια πιο προσβάσιμη μορφή όπως η HTML. Αυτός ο οδηγός θα σας δείξει πώς να χρησιμοποιήσετε το Aspose.Cells για Java για να μετατρέψετε ένα αρχείο Excel σε HTML διατηρώντας παράλληλα την ποιότητα παρουσίασής του.
@@ -137,11 +130,3 @@ workbook.save(outDir + "EToHPPOption_out.html", options);
 - **Λήψη**: [Εκδόσεις Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Αγορά και Άδεια Χρήσης**: [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Aspose.Cells Ελεύθερη Απελευθέρωση](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

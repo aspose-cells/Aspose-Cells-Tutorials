@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Styling und HTML-Export mit Aspose.Cells für .NET meistern
 
 ## Einführung
@@ -182,11 +175,3 @@ Sind Sie bereit, Ihre Excel-Bearbeitungs- und Exportfähigkeiten auf die nächst
 - [Kostenloser Testdownload](https://releases.aspose.com/cells/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

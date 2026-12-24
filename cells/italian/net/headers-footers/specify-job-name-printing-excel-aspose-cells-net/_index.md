@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come specificare un nome di processo durante la stampa di file Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -167,11 +160,3 @@ A5: Valutare la possibilità di leggere e stampare in blocchi o di utilizzare st
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Padroneggiando queste tecniche, sarai pronto a gestire complesse attività di stampa nelle tue applicazioni .NET utilizzando Aspose.Cells. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

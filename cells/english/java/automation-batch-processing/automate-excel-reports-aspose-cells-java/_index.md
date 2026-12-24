@@ -10,12 +10,6 @@ keywords:
 - generate financial report excel  
 ---  
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Build KPI Dashboard Excel – Traffic Light Icons with Aspose.Cells Java  
 
 Excel remains the go‑to tool for KPI dashboards, but manually adding traffic‑light icons, adjusting column widths, and keeping the file performant is a headache. In this tutorial you’ll **build KPI dashboard Excel** from the ground up with Aspose.Cells for Java, learning how to configure column widths dynamically, apply conditional formatting icons, and handle large Excel files efficiently. By the end, you’ll have a production‑ready workbook that can be saved with a single line of Java code.  
@@ -222,11 +216,3 @@ A5: Iterate through each column’s cells, calculate the maximum character lengt
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

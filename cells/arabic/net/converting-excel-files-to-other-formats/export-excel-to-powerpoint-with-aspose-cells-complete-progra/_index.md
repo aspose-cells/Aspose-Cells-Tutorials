@@ -66,10 +66,6 @@ title: تصدير Excel إلى PowerPoint باستخدام Aspose.Cells – دل
 url: /ar/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Excel إلى PowerPoint باستخدام Aspose.Cells – دليل برمجة كامل
 
 إذا كنت بحاجة إلى **تصدير Excel إلى PowerPoint** برمجياً، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells for .NET. ستتعلم أيضًا كيفية **حساب صيغ Excel في الكود**، نسخ جداول Pivot دون فقدان التعريفات، واستخدام الدالة الجديدة Office‑365 EXPAND للمصفوفات الديناميكية.
@@ -224,8 +220,3 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 - [أتمتة تصدير بيانات Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des signets PDF avec des destinations nommées dans Aspose.Cells
 
 ## Introduction
@@ -117,11 +111,3 @@ Vous pouvez acheter une licence directement auprès de leur [page d'achat](https
 Il peut fonctionner avec différents formats, notamment XLSX, XLS, CSV, PDF et bien d'autres.
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez trouver du soutien dans le [Forums Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

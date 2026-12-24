@@ -25,10 +25,6 @@ title: Maak een Excel‑werkmap van JSON – Stapsgewijze handleiding
 url: /nl/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap van JSON – Complete C# Tutorial
 
 Heb je ooit een **create excel workbook** moeten maken vanuit een JSON‑payload, maar wist je niet waar te beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen die muur aan wanneer ze API‑gegevens willen omzetten naar een nette spreadsheet. Het goede nieuws? Met een paar regels C# en Aspose.Cells kun je **export json to xlsx**, **generate excel from json**, en **populate excel from json** zonder third‑party converters te gebruiken.
@@ -238,8 +234,3 @@ Je weet nu **how to create excel workbook** vanuit een JSON‑string, **export j
 Volgende stappen? Probeer de statische JSON te vervangen door een API‑call, voeg voorwaardelijke opmaak toe op basis van scores, of genereer meerdere bladen voor verschillende datadomeinen. Hetzelfde patroon werkt voor CSV, XML, of zelfs database‑resultaten—verander gewoon de bron‑string en pas het SmartMarker‑token aan.
 
 Veel plezier met coderen, en moge je spreadsheets altijd netjes zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

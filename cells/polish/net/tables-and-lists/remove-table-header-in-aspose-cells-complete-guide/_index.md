@@ -25,10 +25,6 @@ title: Usuwanie nagłówka tabeli w Aspose.Cells – Kompletny przewodnik
 url: /pl/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # usuwanie nagłówka tabeli w Aspose.Cells – Kompletny przewodnik
 
 Potrzebujesz **usunąć nagłówek tabeli** w arkuszu Excel przy użyciu Aspose.Cells? Nie jesteś sam. Wielu programistów napotyka problemy, gdy próbują **jak usunąć wiersze** z ListObject i kończą z `InvalidOperationException`.  
@@ -186,8 +182,3 @@ Omówiliśmy wszystko, co potrzebne, aby **usunąć nagłówek tabeli** w Aspose
 Co dalej? Spróbuj połączyć te techniki z automatycznymi skryptami **delete rows excel table**, które przetwarzają wiele arkuszy, lub zbadaj `ListObject.Clear()` jako jednowierszową operację czyszczenia. Możesz także przyjrzeć się **jak usunąć wiersze** na podstawie warunku (np. usuwać wiersze, w których wartość w kolumnie jest null) — te same zasady mają zastosowanie.
 
 Masz własne podejście do tego problemu? Dodaj komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

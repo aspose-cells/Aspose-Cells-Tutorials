@@ -67,12 +67,6 @@ url: /pl/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Javie przy użyciu Aspose.Cells – Kompletny przewodnik
 
 ## Wprowadzenie
@@ -319,11 +313,3 @@ Poznałeś teraz podstawowe kroki **create Excel workbook Java** przy użyciu As
 - [Zapisz plik Excel w Javie przy użyciu Aspose.Cells – Mistrzostwo automatyzacji skoroszytu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Automatyzacja Excel z Aspose.Cells for Java: Przewodnik po skoroszycie i stylizacji komórek](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Mistrzowska manipulacja komórkami skoroszytu z Aspose.Cells w Javie: Kompletny przewodnik po automatyzacji Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

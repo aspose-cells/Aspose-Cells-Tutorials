@@ -34,10 +34,6 @@ title: C#를 사용하여 Excel 파일에서 전체 행을 삭제하는 방법
 url: /ko/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel 파일에서 전체 행 삭제
 
 If you need to **delete entire row** in an Excel workbook, this guide shows you exactly how to do it with C#. Whether you are cleaning up imported data or building a reporting tool, the steps below let you remove a row by its index and save the result without losing other data.
@@ -251,8 +247,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Delete an Excel Row Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

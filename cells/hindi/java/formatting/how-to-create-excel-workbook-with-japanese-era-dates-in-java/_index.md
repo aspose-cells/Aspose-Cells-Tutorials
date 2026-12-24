@@ -35,10 +35,6 @@ title: जावा में जापानी युग तिथियों
 url: /hi/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में जापानी युग तिथियों के साथ Excel वर्कबुक कैसे बनाएं
 
 यदि आपको जापानी युग तिथियों को संग्रहीत करने वाली **Excel workbook** बनानी है, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि कैसे सेल को General के रूप में फॉर्मेट करें, Excel सेल पर स्टाइल लागू करें, और अंत में **save workbook XLSX** करें ताकि तिथि को सही ढंग से समझा जा सके।
@@ -199,8 +195,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Excel वर्कबुक इनिशियलाइज़ेशन और सेल स्टाइलिंग Aspose.Cells Java का उपयोग करके: एक व्यापक गाइड](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में कैसे बनाएं और सहेजें](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में कैसे बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

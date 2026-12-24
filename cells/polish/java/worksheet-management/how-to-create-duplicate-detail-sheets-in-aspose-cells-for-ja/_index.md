@@ -48,10 +48,6 @@ title: Jak utworzyć zduplikowane arkusze szczegółowe w Aspose.Cells dla Javy
 url: /pl/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć duplikaty arkuszy szczegółowych w Aspose.Cells dla Javy
 
 Jeśli potrzebujesz **tworzyć duplikaty arkuszy szczegółowych** w skoroszycie Excel, Aspose.Cells dla Javy umożliwia to w prosty sposób. Ten tutorial pokazuje dokładnie, jak zezwolić na duplikaty nazw arkuszy podczas generowania arkuszy szczegółowych przy użyciu SmartMarkerProcessor, abyś mógł uzyskać skoroszyt zawierający kilka arkuszy o tej samej nazwie.
@@ -209,8 +205,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

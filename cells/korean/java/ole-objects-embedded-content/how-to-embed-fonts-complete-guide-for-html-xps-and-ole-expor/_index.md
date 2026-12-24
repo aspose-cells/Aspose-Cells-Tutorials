@@ -22,10 +22,6 @@ title: 글꼴 삽입 방법 – HTML, XPS 및 OLE 내보내기를 위한 완전 
 url: /ko/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML, XPS 및 OLE 내보내기를 위한 폰트 삽입 완전 가이드
 
 Excel 워크북을 웹 페이지나 인쇄 가능한 문서로 변환할 때 **폰트를 삽입하는 방법**이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 출력은 자신의 머신에서는 정상인데 다른 환경에서는 필요한 폰트가 없어 깨지는 문제에 부딪히곤 합니다.
@@ -223,8 +219,3 @@ public class EmbedFontsDemo {
 1. Chrome/Firefox에서 `embeddedFonts.html`을 엽니다. 해당 폰트가 머신에 설치되지 않았더라도 테이블이 삽입된 폰트(예: Arial)로 표시되어야 합니다.  
 2. Windows XPS Viewer에서 `withVariations.xps`를 엽니다. 👍와 같은 이모지가 올바르게 렌더링되어야 합니다.  
 3. PowerPoint에서 `oleEditable.pptx`를 엽니다. OLE 도형을 두 번 클릭합니다;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

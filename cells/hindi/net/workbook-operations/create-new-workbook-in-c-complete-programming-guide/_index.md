@@ -22,10 +22,6 @@ title: C# में नया वर्कबुक बनाएं – पू�
 url: /hi/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको C# में **create new workbook** बनाने की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग पाइपलाइन को ऑटोमेट कर रहे हों या सिर्फ कोड में Excel फ़ॉर्मूले के साथ खेल रहे हों, एक वर्कबुक बनाना, `EXPAND` या `COT` जैसे फ़ॉर्मूले डालना, और फिर **save workbook to file** करना, यह किसी भी .NET डेवलपर के लिए एक मूलभूत कौशल है।
@@ -175,8 +171,3 @@ Excel पहले से ही त्रिकोणमितीय रूप�
 बिना झिझक प्रयोग करें: एरे वैल्यू बदलें, कोण को ट्यून करें, या परिणाम को किसी अलग शीट में लिखें। जब आप C# को Excel के आधुनिक फ़ॉर्मूला इंजन के साथ मिलाते हैं, तो संभावनाएँ अनंत हैं।
 
 Happy coding, and may your spreadsheets always calculate correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

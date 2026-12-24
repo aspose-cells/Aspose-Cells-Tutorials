@@ -37,10 +37,6 @@ title: Python के साथ Excel वर्कबुक बनाएं – �
 url: /hi/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook Python बनाना – कंडीशनल फॉर्मेटिंग के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **create excel workbook python** स्क्रिप्ट्स को बिना Excel मैन्युअली खोले भी परिष्कृत कैसे दिखाया जाए? आप अकेले नहीं हैं। कई डेटा‑ड्रिवन प्रोजेक्ट्स में हमें स्प्रेडशीट्स जेनरेट करने, सेल्स को रंग‑कोड करने, और यहाँ तक कि किसी विशेष रेंज में आने वाली तिथियों को फ़्लैग करने की जरूरत होती है—सभी शुद्ध Python कोड से।
@@ -210,8 +206,3 @@ print(f"Workbook saved to: {output_path}")
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन: वर्कबुक बनाएं और एक्सटर्नल लिंक सेट करें](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Excel वर्कबुक बनाएं और सेव करें Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel वर्कबुक बनाएं और सेव करें Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

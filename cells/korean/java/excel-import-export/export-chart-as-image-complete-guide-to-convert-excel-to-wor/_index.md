@@ -52,10 +52,6 @@ title: 차트를 이미지로 내보내기 – Excel을 Word로 변환하는 완
 url: /ko/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트를 이미지로 내보내기 – Excel을 Word로 변환하는 완전 가이드
 
 Excel 워크북에서 차트를 이미지로 내보내어 바로 Word 문서에 삽입하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 끊임없이 “XLSX에서 차트를 내보내고 품질 손실 없이 DOCX에 삽입하려면 어떻게 해야 하나요?” 라고 묻습니다.  
@@ -241,8 +237,3 @@ Excel 파일 변환, 이미지 삽입, 성능 최적화 등에 대해 추가 질
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

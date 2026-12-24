@@ -60,10 +60,6 @@ title: Πώς να εξάγετε διαγράμματα Excel στο PowerPoint
 url: /el/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε διαγράμματα Excel σε PowerPoint χρησιμοποιώντας C#
 
 Αν χρειάζεστε **εξαγωγή διαγραμμάτων Excel σε PowerPoint**, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα μέσα από μια πλήρη, έτοιμη προς εκτέλεση λύση. Είτε δημιουργείτε έναν πίνακα αναφορών είτε αυτοματοποιείτε παρουσιάσεις, θα δείτε πώς με λίγες γραμμές κώδικα C# τα σχήματα των διαγραμμάτων παραμένουν πλήρως επεξεργάσιμα μετά τη μετατροπή.
@@ -227,8 +223,3 @@ namespace ExcelToPowerPointDemo
 - [Export Excel chart to PowerPoint with C# – complete Aspose.Cells guide](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [How to Export Excel to PowerPoint with C# – Complete Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [How to Export Shapes from Excel to PowerPoint – Complete Guide](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

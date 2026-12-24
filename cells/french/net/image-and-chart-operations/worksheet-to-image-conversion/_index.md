@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de feuilles de calcul en images dans .NET
 
 ## Introduction
@@ -114,11 +108,3 @@ Aspose.Cells prend en charge divers formats d'image, notamment JPEG, PNG, BMP et
 Vous pouvez accéder au forum d'assistance pour Aspose.Cells [ici](https://forum.aspose.com/c/cells/9).
 ### Comment obtenir une licence temporaire pour Aspose.Cells ?
 Une licence temporaire peut être obtenue en visitant leur [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

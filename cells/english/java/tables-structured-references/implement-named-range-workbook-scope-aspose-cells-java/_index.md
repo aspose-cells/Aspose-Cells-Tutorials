@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement a Named Range with Workbook Scope Using Aspose.Cells Java
 
 ## Introduction
@@ -154,11 +147,3 @@ A4: Use dependency management tools like Maven or Gradle as shown above.
 A5: Ensure that range names are unique and valid across the entire workbook to avoid conflicts.
 
 For more information, explore resources available at [Aspose Downloads](https://releases.aspose.com/cells/java/) and consider obtaining a temporary license for full-featured access.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 활용한 Excel 범위 관리 마스터하기
 
 ## 소개
@@ -164,12 +157,3 @@ A: 물론입니다. 다양한 Java 프레임워크와 호환되며 대규모 애
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드가 여러분께 유익한 정보가 되기를 바라며, Aspose.Cells for Java의 기능을 더욱 깊이 있게 살펴보는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

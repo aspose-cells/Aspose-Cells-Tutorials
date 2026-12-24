@@ -54,10 +54,6 @@ title: Hogyan töröljük az automatikus szűrőt Excelben az Aspose.Cells (Java
 url: /hu/java/worksheet-management/how-to-clear-autofilter-in-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljük az autofiltert Excelben az Aspose.Cells (Java) segítségével
 
 Az, hogy hogyan töröljük az autofiltert Excelben az Aspose.Cells for Java használatával, gyakori igény, amikor programozottan generálunk jelentéseket. Ez az útmutató megmutatja, hogyan távolítható el az autofilter az Excel munkalapokról gyorsan és biztonságosan, hogy a végleges fájl tiszta legyen a végfelhasználók számára.
@@ -232,8 +228,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel szűrés automatizálása Aspose.Cells‑szel Java‑ban: Átfogó útmutató az AutoFilter megvalósításához](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [AutoFilter „Kezdődik ezzel” implementálása Excelben Aspose.Cells Java‑val](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [„Végződik ezzel” AutoFilter implementálása Excelben Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

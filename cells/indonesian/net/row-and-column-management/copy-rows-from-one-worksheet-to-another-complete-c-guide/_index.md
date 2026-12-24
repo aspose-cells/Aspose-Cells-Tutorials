@@ -53,10 +53,6 @@ title: Salin baris dari satu lembar kerja ke lembar kerja lain – Panduan Lengk
 url: /id/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin baris dari satu lembar kerja ke lembar kerja lain – Panduan Lengkap C#
 
 Pernah perlu **menyalin baris dari satu lembar kerja ke lembar kerja lain** tetapi tidak yakin bagaimana cara menjaga formula dan pivot table tetap utuh? Anda tidak sendirian. Dalam banyak pipeline pelaporan kami harus mengambil potongan data dari lembar master dan menaruhnya ke workbook baru untuk proses selanjutnya. Kabar baiknya? Dengan Aspose.Cells Anda dapat melakukannya secara programatis, dan seluruh operasi hanya membutuhkan beberapa baris kode.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

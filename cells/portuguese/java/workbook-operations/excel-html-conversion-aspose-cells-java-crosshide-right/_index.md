@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Conversão de Excel para HTML usando Aspose.Cells Java: Dominando o Método CrossHideRight
 
 No mundo atual, movido a dados, converter arquivos do Excel para o formato HTML é uma habilidade inestimável. Seja você um desenvolvedor que busca aprimorar aplicativos web ou um profissional de negócios que busca compartilhar insights entre plataformas, dominar essa conversão garante uma distribuição perfeita de informações. Este tutorial explora como o Aspose.Cells para Java pode transformar planilhas do Excel em arquivos HTML otimizados, abordando conteúdo sobreposto usando o método CrossHideRight.
@@ -151,11 +144,3 @@ Explore recursos adicionais do Aspose.Cells, como conversão de gráficos ou for
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Este tutorial serve como um guia abrangente para converter arquivos do Excel em HTML usando o Aspose.Cells para Java, garantindo clareza e funcionalidade em suas apresentações na web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

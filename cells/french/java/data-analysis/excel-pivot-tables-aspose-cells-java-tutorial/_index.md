@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : un guide complet pour l'analyse des données
 
 ## Comment charger, enregistrer et modifier des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java
@@ -175,12 +168,3 @@ Dans une prochaine étape, envisagez d’explorer des fonctionnalités suppléme
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

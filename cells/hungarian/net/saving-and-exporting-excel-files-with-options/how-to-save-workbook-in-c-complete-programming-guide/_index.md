@@ -60,10 +60,6 @@ title: Munkafüzet mentése C#-ban – Teljes programozási útmutató
 url: /hu/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menteni a munkafüzetet C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan menteni a munkafüzetet** a változtatások programozott módon történő elvégzése után? Lehet, hogy betöltöttél egy Excel‑lapot, módosítottál néhány cellát, és most vissza kellene helyezned a fájlt a lemezre—*anélkül*, hogy elveszítenéd a legfrissebb képlet eredményeket. A jó hír? Elég egyszerű, különösen egy olyan erős könyvtárral, mint az Aspose.Cells.
@@ -201,8 +197,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan menthetünk Excel‑fájlokat több formátumban az Aspose.Cells .NET használatával (2023‑os útmutató)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Hogyan töltsünk be egy Excel‑munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hogyan menthetünk egy Excel‑fájl adott oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

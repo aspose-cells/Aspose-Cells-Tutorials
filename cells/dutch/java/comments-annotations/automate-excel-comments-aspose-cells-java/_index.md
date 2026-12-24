@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-opmerkingen met Aspose.Cells Java
 
 ## Invoering
@@ -194,11 +187,3 @@ De volgende stappen omvatten het verkennen van meer geavanceerde functies van As
 - **Steun**: [Aspose Forums voor hulp](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het onder de knie krijgen van Aspose.Cells voor Java en stroomlijn uw Excel-workflows met gemak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel com Aspose.Cells .NET: Crie, formate e salve pastas de trabalho
 
 ## Introdução
@@ -199,12 +192,3 @@ Para explorar mais os recursos do Aspose.Cells, considere mergulhar em seu abran
 - **Download**: Comece com Aspose.Cells usando o [página de lançamentos](https://releases.aspose.com/cells/net/)
 - **Comprar**: Explore as opções de licenciamento no [página de compra](https://purchase.aspose.com/buy)
 - **Teste grátis**: Baixe uma versão de teste para testar os recursos em [Lançamentos Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# ile Excel'de Özel Özellik Eklemek – Adım Adım Rehber
 url: /tr/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de C# ile Özel Özellik Ekleme – Adım Adım Kılavuz
 
 C# kullanarak bir Excel dosyasına **özel özellik eklemenin** nasıl olduğunu hiç merak ettiniz mi? Bu öğreticide bir Excel çalışma kitabını yüklemeyi, özel özelliklere erişmeyi ve sonucu konsola yazdırmayı adım adım göstereceğiz. Görünür verileri değiştirmeden bir sayfayı “Department” (Bölüm) veya “Budget” (Bütçe) gibi meta verilerle etiketlemeniz gerektiğinde oldukça yaygın bir senaryodur.
@@ -227,8 +223,3 @@ C# kullanarak bir Excel çalışma sayfasına **özel özellik eklemenin** nası
 Sonraki adımda, çalışma kitabı seviyesinde **access custom properties c#** keşfedebilir veya tarih ve boolean gibi daha karmaşık veri tipleriyle deney yapabilirsiniz. Rapor oluşturmayı otomatikleştirmekle ilgileniyorsanız, büyük veri setlerini kaydetmek için **write console output c#** rehberimize göz atın veya gelişmiş sayfa manipülasyonu için **load excel workbook c#** serisine dalın.
 
 Özellik adlarını istediğiniz gibi değiştirmekten, kendi meta verilerinizi eklemekten ve bu deseni daha büyük veri işleme akışlarına entegre etmekten çekinmeyin. Kodlamaktan keyif alın ve elektronik tablolarınız zengin bir şekilde açıklanmış olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

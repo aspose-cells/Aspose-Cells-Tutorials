@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementa i riquadri bloccati nel foglio di lavoro
 
 ## Introduzione
@@ -102,11 +96,3 @@ Assolutamente! Basta chiamare il `FreezePanes` metodo nuovamente con nuovi param
 Sì, i riquadri bloccati verranno conservati nella maggior parte dei formati Excel (ad esempio, XLS, XLSX) supportati da Aspose.Cells.
 ### Posso sbloccare i riquadri?
 Per rimuovere i vetri bloccati, basta chiamare `UnfreezePanes()` sul foglio di lavoro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

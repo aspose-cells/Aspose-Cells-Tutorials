@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher l'onglet dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -80,11 +74,3 @@ Vous pouvez acheter une licence directement auprès de [Page d'achat d'Aspose](h
 Non, Aspose.Cells est conçu pour fonctionner indépendamment de Microsoft Excel.
 ### Où puis-je trouver une assistance supplémentaire pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide ou poser des questions dans le [Forums Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

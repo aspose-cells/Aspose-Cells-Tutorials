@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Datenvalidierung in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -239,11 +232,3 @@ Wir ermutigen Sie, diese Techniken in Ihren Projekten auszuprobieren!
 
 2. **Können Validierungen dynamisch basierend auf Datenänderungen angewendet werden?**
    Ja, verwenden Sie Ereignishandler für die dynamische Datenänderungsverarbeitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

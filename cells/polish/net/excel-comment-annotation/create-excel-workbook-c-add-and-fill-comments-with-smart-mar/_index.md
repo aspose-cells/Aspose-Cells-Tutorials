@@ -24,10 +24,6 @@ title: Tworzenie skoroszytu Excel w C# – Dodawanie i wypełnianie komentarzy p
 url: /pl/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel C# – Dodaj i wypełnij komentarze przy użyciu Smart Markers
 
 Czy kiedykolwiek potrzebowałeś **create Excel workbook C#** i zastanawiałeś się, jak osadzić komentarz, który aktualizuje się automatycznie? Nie jesteś jedyny. W wielu scenariuszach raportowania chcesz komentarz komórki, który mówi *„Created by Alice on 2024‑07‑15”* bez ręcznego kodowania nazwy lub daty za każdym razem.  
@@ -244,8 +240,3 @@ Eksperymentuj z fragmentami kodu, wymieniaj źródło danych i szybko opanujesz 
 Właśnie przeszliśmy cały proces **create excel workbook c#**, **add comment to excel** i **fill excel comment** przy użyciu Smart Markers. Rozwiązanie jest zwarte, wielokrotnego użytku i gotowe do produkcji.  
 
 Wypróbuj je, zmodyfikuj placeholdery i pozwól bibliotece wykonać ciężką pracę. Jeśli napotkasz problemy, zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

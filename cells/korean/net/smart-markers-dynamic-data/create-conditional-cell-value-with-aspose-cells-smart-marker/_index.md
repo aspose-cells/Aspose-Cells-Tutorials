@@ -54,10 +54,6 @@ title: Aspose.Cells 스마트 마커로 조건부 셀 값 만들기
 url: /ko/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Smart Marker를 사용한 조건부 셀 값 만들기
 
 수백 줄의 VBA 코드를 작성하지 않고도 Excel 파일에서 **조건부 셀 값 생성** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 비즈니스 규칙에 따라 템플릿을 채워야 합니다—예를 들어 “Premium”과 “Standard” 가격을 구분하는 경우—Excel 워크북을 깔끔하고 유지 보수하기 쉽게 유지하려고 합니다.
@@ -254,8 +250,3 @@ Run
 - [Aspose.Cells .NET Smart Markers를 사용한 동적 Excel 보고서 생성](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells와 Smart Markers를 사용하여 데이터로 Excel 채우기](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Aspose.Cells for .NET를 사용하여 이름으로 Excel 셀에 접근하는 방법: 단계별 가이드](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

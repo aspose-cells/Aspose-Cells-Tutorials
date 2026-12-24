@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen: een werkmap maken en een keuzelijst toevoegen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -207,12 +200,3 @@ Klaar om er dieper in te duiken? Probeer deze concepten eens in je volgende proj
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog aan uw reis om Excel-automatisering onder de knie te krijgen met Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grupowanie wierszy i kolumn w programie Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -106,12 +100,3 @@ Zdecydowanie. Zadzwoń `GroupRows` Lub `GroupColumns` metodę w każdym zakresie
 Tak, chociaż dostępna jest wersja próbna, do odblokowania pełnej funkcjonalności potrzebna będzie licencja. Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Czy mogę grupować wiersze i kolumny za pomocą logiki warunkowej?  
 Tak! Możesz utworzyć grupowanie warunkowe, włączając logikę do kodu przed grupowaniem, w zależności od danych w każdym wierszu lub kolumnie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

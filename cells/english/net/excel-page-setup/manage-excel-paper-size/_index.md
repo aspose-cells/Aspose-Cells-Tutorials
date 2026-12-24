@@ -7,12 +7,6 @@ weight: 70
 url: /net/excel-page-setup/manage-excel-paper-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Excel Paper Size
 
 ## Introduction
@@ -128,11 +122,3 @@ You can wrap your code in a try-catch block to handle any exceptions that may oc
 
 ### Where can I find additional resources and support for Aspose.Cells?
 You can find more information in the [documentation](https://reference.aspose.com/cells/net/) or visit the [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Excel 日期列格式化 – 完整的 C# 导出 DataTable 指南
 url: /zh/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 日期列格式化 – 完整的 C# 导出 DataTable 指南
 
 是否曾在从数据库提取数据时需要 **format date column Excel**，但单元格一直显示原始时间戳？你并不是唯一遇到这种情况的人。在许多业务应用中，默认导出会把 `DateTime` 值如 `2024‑03‑15 00:00:00` 直接导出，没人想要这种杂乱。  
@@ -309,8 +305,3 @@ public class ExcelExporter
 - [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 数据导出到 DataTable：完整指南](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 中的 HTML 字符串导出到 DataTable：分步指南](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

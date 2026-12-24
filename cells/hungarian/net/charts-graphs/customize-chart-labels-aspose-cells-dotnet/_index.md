@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-diagramcímkék testreszabása az Aspose.Cells for .NET segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -152,12 +145,3 @@ Következő lépések? Fedezze fel az Aspose.Cells további kínálatát az átf
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/net/)
 
 Merülj el az automatizált Excel-megoldások világában az Aspose.Cells segítségével, és fejleszd adatprezentációs képességeidet még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

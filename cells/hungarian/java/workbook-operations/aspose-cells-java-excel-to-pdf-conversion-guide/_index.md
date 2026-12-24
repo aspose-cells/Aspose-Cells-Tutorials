@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Excel munkafüzetek betöltése és PDF-be konvertálása
 
 ## Bevezetés
@@ -172,11 +165,3 @@ V: Természetesen! Könnyedén végigmehetsz Excel-fájlok egy gyűjteményén, 
 
 **K: Hogyan kezelhetem a különböző területi beállításokat vagy számformátumokat PDF-be konvertáláskor?**
 A: Az Aspose.Cells különféle területi beállításokat támogat, amelyeket a mentési művelet során konfigurálhat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

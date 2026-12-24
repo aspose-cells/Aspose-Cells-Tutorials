@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisk återställning av Java-arbetsbok: Hantera Excel-filer med Aspose.Cells
 
 **Introduktion**
@@ -180,11 +173,3 @@ Redo att ta kontroll över dina Excel-filer? Testa att implementera den här lö
 - **Gratis provperiod**Börja med en 30-dagars provperiod med alla funktioner via [Aspose Gratis Provperiod](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens**Skaffa en för utvärdering [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussionen och sök hjälp i [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

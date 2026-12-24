@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in sidorientering i Excel
 
 ## Introduktion
@@ -115,11 +109,3 @@ Du kan ansöka om en tillfällig licens från [här](https://purchase.aspose.com
 
 ### Kan Aspose.Cells hantera stora Excel-filer?
 Ja, Aspose.Cells är optimerad för att hantera stora filer och kan utföra olika operationer effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

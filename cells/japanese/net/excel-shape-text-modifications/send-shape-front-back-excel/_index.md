@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で図形を前面または背面に移動
 
 ## 導入
@@ -117,11 +111,3 @@ Aspose.Cells を操作するには、C# または .NET でサポートされて�
 サポートや質問がある場合はコミュニティフォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells に利用できる一時ライセンスはありますか?  
 はい、一時ライセンスを申請できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odata विवरण प्राप्त करें
 
 ## परिचय
@@ -135,11 +129,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 
 ### मैं Aspose.Cells कहां से खरीद सकता हूं?
 आप उनके यहां से Aspose.Cells खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

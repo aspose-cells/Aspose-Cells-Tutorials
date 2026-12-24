@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar orientação de página na planilha
 
 ## Introdução
@@ -83,12 +77,3 @@ O Aspose.Cells oferece suporte a várias versões do .NET, incluindo .NET Framew
 Para obter suporte, você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) onde a comunidade e a equipe podem ajudar você.
 ### Onde posso encontrar a documentação completa?
 Você pode encontrar documentação abrangente para Aspose.Cells [aqui](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

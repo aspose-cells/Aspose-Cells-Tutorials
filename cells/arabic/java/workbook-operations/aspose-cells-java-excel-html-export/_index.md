@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات Excel وتصديرها إلى HTML باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -172,11 +165,3 @@ wb.save(outDir + "/ExcelToHTML_out.html", opts);
 - **التوثيق:** تعرف على المزيد في [موقع توثيق Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **تنزيل المكتبة:** احصل على أحدث إصدار من [صفحة تنزيلات Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة الشراء:** استكشف خيارات الترخيص في [صفحة شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

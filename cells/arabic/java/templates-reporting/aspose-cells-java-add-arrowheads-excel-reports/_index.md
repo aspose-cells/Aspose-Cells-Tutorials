@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تقارير Excel: إضافة رؤوس الأسهم في Aspose.Cells لـ Java
 
 ## مقدمة
@@ -218,11 +211,3 @@ workbook.save(outDir + "/AddinganArrowHead_out.xlsx");
 
 **س: هل هناك اعتبارات تتعلق بالأداء عند معالجة المصنفات الكبيرة؟**
 ج: نعم، حسّن الكود بتقليل إنشاء الكائنات داخل الحلقات، وراقب استخدام الذاكرة لمنع التسريبات. استخدم هياكل البيانات الفعّالة التي توفرها Aspose.Cells لتحسين الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

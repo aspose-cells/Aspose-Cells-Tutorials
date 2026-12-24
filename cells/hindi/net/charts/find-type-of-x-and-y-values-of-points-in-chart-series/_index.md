@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके चार्ट बिंदुओं में X और Y मानों के प्रकार का पता लगाएं  
 
 इस ट्यूटोरियल में, आप सीखेंगे कि .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल में चार्ट बिंदुओं के लिए X और Y मानों के प्रकार कैसे निर्धारित करें। यह .NET एप्लिकेशन के भीतर गतिशील रूप से चार्ट डेटा का विश्लेषण करते समय उपयोगी है। हम एक चार्ट युक्त Excel फ़ाइल लोड करके शुरू करेंगे, वर्कशीट और चार्ट तक पहुँचेंगे, चार्ट डेटा की गणना करेंगे, और एक विशिष्ट डेटा बिंदु से मान प्रकार निकालेंगे। अंत में, हम सत्यापन के लिए इन मानों को कंसोल पर प्रिंट करेंगे।  
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश  
 
 अपने प्रोजेक्ट में .NET के लिए Aspose.Cells का उपयोग करने के लिए, इन चरणों का पालन करें:  
@@ -58,11 +47,3 @@ using Aspose.Cells.Charts;
 लाइसेंस खरीदने के लिए यहां जाएं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).  
 सम्पूर्ण दस्तावेज़ीकरण के लिए, यहां जाएं [.NET के लिए Aspose.Cells दस्तावेज़ीकरण](https://docs.aspose.com/cells/net/).  
 संपूर्ण API संदर्भ जानने के लिए, देखें [.NET API संदर्भ के लिए Aspose.Cells](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

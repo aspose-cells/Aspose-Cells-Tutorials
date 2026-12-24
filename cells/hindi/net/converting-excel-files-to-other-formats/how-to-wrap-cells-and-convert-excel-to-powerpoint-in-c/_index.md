@@ -36,10 +36,6 @@ title: C# में सेल्स को रैप करना और Excel �
 url: /hi/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सेल को रैप करने और Excel को PowerPoint में बदलने का तरीका
 
 यदि आपको Excel शीट में **सेल को रैप कैसे करें** करने की आवश्यकता है और फिर उस शीट को PowerPoint प्रस्तुति में बदलना है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। पहले दो वाक्यों के अंत तक आप ठीक‑ठीक जान जाएंगे कि कौन से API कॉल रैप को निष्पादित करते हैं और कौन सी विधि फ़ाइल को PPTX के रूप में सहेजती है।
@@ -196,8 +192,3 @@ dotnet run
 - [Aspose.Cells for .NET का उपयोग करके Excel को PowerPoint में कैसे बदलें: एक पूर्ण गाइड](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में टेक्स्ट को रैप कैसे करें | फ़ॉर्मेटिंग ट्यूटोरियल](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक और वर्कशीट प्रॉपर्टीज़ को HTML में एक्सपोर्ट करें](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

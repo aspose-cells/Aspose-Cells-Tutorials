@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη δημιουργία στιγμιαίων βιβλίων εργασίας και τη διαμόρφωση κελιών με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ workbook.save(dataDir); // Αποθήκευση βιβλίου εργασίας 
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμή από [Λήψεις Aspose](https://releases.aspose.com/cells/java/).
 - **Προσωρινή Άδεια**Εξασφαλίστε την προσωρινή σας άδεια στο [Προσωρινές Άδειες Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Γίνετε μέλος της κοινότητας ή λάβετε βοήθεια μέσω [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

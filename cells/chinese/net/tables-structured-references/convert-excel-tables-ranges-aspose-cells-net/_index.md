@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 表格：使用 Aspose.Cells .NET 转换为范围
 
 在数据管理领域，当您需要更大的灵活性或标准表格功能无法提供的特定功能时，将 Excel 表格转换为区域可能会带来翻天覆地的变化。本指南将指导您使用 Aspose.Cells for .NET 将 Excel 表格无缝转换为区域。无论您是要自动化报表、与其他系统集成，还是只是想提升您在 C# 中的数据操作技能，本教程都是为您量身定制的。
@@ -160,11 +153,3 @@ workbook.Save(dataDir + "output.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells for .NET 之旅，释放 Excel 数据处理的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

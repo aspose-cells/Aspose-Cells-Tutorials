@@ -47,10 +47,6 @@ title: Neues Arbeitsblatt in C# erstellen – Vollständiger Leitfaden für dyna
 url: /de/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsblatt in C# erstellen – Vollständiger Leitfaden zu dynamischen Array‑Formeln
 
 Haben Sie sich jemals gefragt, wie man in C# **ein neues Arbeitsblatt** erstellt, ohne Excel manuell zu öffnen? Sie sind nicht der Einzige. Viele Entwickler müssen Berichte generieren, Daten unterwegs sortieren und das Ergebnis als .xlsx-Datei bereitstellen – alles aus dem Code heraus.  
@@ -249,8 +245,3 @@ Viel Spaß beim Coden und möge Ihre Tabellen immer sortiert bleiben!
 - [Wie man ein Excel‑Workbook als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑Workbook als PDF erstellen und speichern in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Wie man Excel‑Tabellen erstellt und formatiert mit Aspose.Cells für .NET | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

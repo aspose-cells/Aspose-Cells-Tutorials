@@ -42,10 +42,6 @@ title: Jak smazat záhlaví tabulky v Excelu pomocí Javy – Kompletní průvod
 url: /cs/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit záhlaví tabulky v Excelu pomocí Javy – Kompletní průvodce
 
 **Jak odstranit záhlaví tabulky v Excelu pomocí Javy** je otázka, která se často objevuje, když začnete automatizovat tabulky. Možná generujete zprávu a výchozí záhlaví je jen šum, nebo potřebujete **odstranit více řádků v Excelu**, abyste vyčistili zastaralá data. Ať už je to jakkoli, najdete zde jasnou cestu vpřed a dokonce vám ukážeme, jak **odstranit první datový řádek** bez narušení struktury tabulky.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen eines Beschriftungssteuerelements zu Diagrammen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -164,12 +157,3 @@ A5: Absolut. Verwenden Sie bedingte Logik in Ihrem C#-Code, um Beschriftungen dy
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells auf Ihre Reise zur Beherrschung der Datenvisualisierung und verbessern Sie die Art und Weise, wie Sie Daten präsentieren und analysieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng với Get Style hoặc Set Style trong Excel
 
 ## Giới thiệu
@@ -136,11 +130,3 @@ Aspose.Cells chủ yếu hỗ trợ .NET, Java và một số ngôn ngữ lập 
 Bạn có thể lặp qua các tập hợp ô để áp dụng kiểu cho nhiều ô cùng lúc.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Có thể tìm thấy các tài nguyên và tài liệu bổ sung [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

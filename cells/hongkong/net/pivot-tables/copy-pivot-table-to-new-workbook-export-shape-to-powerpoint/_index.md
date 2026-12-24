@@ -66,10 +66,6 @@ title: 將樞紐分析表複製到新工作簿，匯出形狀至 PowerPoint
 url: /zh-hant/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複製樞紐分析表至新活頁簿，將圖形匯出至 PowerPoint
 
 如果您需要在保留功能的前提下 **copy pivot table to new workbook**，本指南將向您展示如何使用 Aspose.Cells 完成。您還會看到將 **export an editable shape to PowerPoint** 的最快方法，讓文字方塊在轉換後仍可編輯。
@@ -232,8 +228,3 @@ workbook.Save("YOUR_DIRECTORY/Presentation.pptx", SaveFormat.Pptx);
 - [建立新活頁簿 – 複製含樞紐分析表的工作表](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [複製樞紐分析表並將 Excel 匯出為 PPTX（使用 Aspose.Cells）](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [C# 建立新活頁簿 – 複製樞紐分析表](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

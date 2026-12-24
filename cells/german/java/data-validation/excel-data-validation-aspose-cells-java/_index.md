@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie eine Excel-Datenvalidierungsliste mit Aspose.Cells für Java
 
 ## Einführung
@@ -203,11 +196,3 @@ Diese Anleitung hat Ihnen geholfen, mit Aspose.Cells für Java eine Datenvalidie
 - **Kaufen:** Erhalten Sie eine Lizenz über [Aspose Einkaufsportal](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Testen Sie die Funktionen mit einer kostenlosen Testversion auf der Aspose-Site.
 - **Temporäre Lizenz:** Fordern Sie eine temporäre Lizenz zur erweiterten Evaluierung an unter [Lizenzseite](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

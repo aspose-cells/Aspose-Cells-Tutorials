@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-sheets beveiligen met Aspose.Cells voor Java
 
 ## Invoering
@@ -173,12 +166,3 @@ Klaar om je Excel-sheets te beschermen? Probeer de meegeleverde codefragmenten e
 Voor extra ondersteuning kunt u zich aansluiten bij de [Aspose Community Forum](https://forum.aspose.com/c/cells/9) om in contact te komen met andere gebruikers en experts.
 
 Begin vandaag nog met het beveiligen van uw Excel-werkmappen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

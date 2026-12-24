@@ -62,10 +62,6 @@ title: Skapa Excel‑arbetsbok i C# – Fullständig guide med expand‑funktion
 url: /sv/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Fullständig guide med EXPAND-funktionen
 
 Har du någonsin undrat hur man **skapar Excel-arbetsbok C#** utan att kämpa med COM-interoperabilitet eller trassla med XML? Du är inte ensam. I många .NET‑projekt behöver vi generera ett kalkylblad, fylla det med formler och överlämna det till icke‑tekniska användare. De goda nyheterna? Med ett modernt bibliotek som **Aspose.Cells** är hela processen en barnlek.
@@ -235,8 +231,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar arbetsboks‑specifika namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Hur man skapar och använder union‑områden i Excel med Aspose.Cells .NET (C#‑guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

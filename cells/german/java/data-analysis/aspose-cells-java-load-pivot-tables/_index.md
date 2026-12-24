@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Pivot-Tabellen in Excel effizient laden und aufrufen
 
 ## Einführung
@@ -199,11 +192,3 @@ A1: Erwägen Sie bei großen Dateien eine Optimierung der Speichernutzung, indem
 
 **F2: Kann ich Aspose.Cells für Java mit Cloud-Diensten verwenden?**
 A2: Ja, Aspose.Cells können in Anwendungen integriert werden, die auf verschiedenen Cloud-Plattformen gehostet werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

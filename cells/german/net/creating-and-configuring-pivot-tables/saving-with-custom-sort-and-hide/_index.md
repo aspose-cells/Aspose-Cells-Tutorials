@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern von Pivot-Tabellen mit benutzerdefiniertem Sortieren und Ausblenden in .NET
 
 ## Einführung
@@ -116,11 +110,3 @@ Sie können eine vorläufige Lizenz beantragen über die [Seite mit temporärer 
 Bei Fragen oder Problemen können Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9), wo Sie Unterstützung von der Community und dem Aspose-Team finden.
 ### Gibt es eine kostenlose Testversion für Aspose.Cells?
 Ja! Sie können eine kostenlose Testversion von Aspose.Cells herunterladen, um die Funktionen vor dem Kauf zu testen. Besuchen Sie die [Seite zur kostenlosen Testversion](https://releases.aspose.com/) um loszulegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

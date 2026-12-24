@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak ActiveX ComboBox Denetimi Nasıl Güncellenir
 Excel dosyalarındaki ActiveX denetimlerini programatik olarak güncellemekte zorlanıyor musunuz? Bu adım adım kılavuz, .NET için Aspose.Cells kullanarak bir ComboBox denetimini nasıl güncelleyeceğinizi gösterecek ve uygulamanızın dinamik verileri verimli bir şekilde işleyebilmesini sağlayacaktır.
 
@@ -172,11 +165,3 @@ C5: Çok yönlü olmasına rağmen, kullandığınız sürümün kullanmayı pla
 - **Ücretsiz Deneme Sürümü**: [Aspose Ücretsiz Sürüm](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans Talebi**: [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

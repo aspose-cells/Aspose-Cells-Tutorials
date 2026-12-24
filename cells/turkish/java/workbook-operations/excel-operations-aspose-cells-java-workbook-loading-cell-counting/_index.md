@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Verimli Excel İşlemleri: Aspose.Cells ile Çalışma Kitabı Yükleme ve Hücre Sayımı
 
 ## giriiş
@@ -153,12 +146,3 @@ Daha fazla keşfetmek için, veri işleme ve yeni Excel dosyaları oluşturma gi
 - **Satın Alma ve Lisanslama**: Lisanslama seçeneklerini keşfedin [satın alma sayfası](https://purchase.aspose.com/buy).
 
 Aspose.Cells ile elektronik tablo düzenlemede ustalaşma yolculuğunuza başlayın ve Java uygulamalarınızı bugün geliştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

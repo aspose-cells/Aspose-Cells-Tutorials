@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ładowanie i iterowanie wierszy programu Excel za pomocą Aspose.Cells w języku Java
 
 ## Wstęp
@@ -172,12 +165,3 @@ Udało Ci się nauczyć, jak ładować i iterować wiersze w pliku Excela przy u
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Eksplorując te zasoby, możesz pogłębić swoją wiedzę na temat Aspose.Cells i jego możliwości. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

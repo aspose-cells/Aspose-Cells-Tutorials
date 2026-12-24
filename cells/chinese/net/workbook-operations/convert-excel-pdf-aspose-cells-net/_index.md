@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 综合指南：使用 Aspose.Cells .NET 将 Excel 转换为 PDF
 
 ## 介绍
@@ -153,12 +146,3 @@ A5：访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 向社区�
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 
 立即踏上 Aspose.Cells 之旅，轻松增强您的数据管理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

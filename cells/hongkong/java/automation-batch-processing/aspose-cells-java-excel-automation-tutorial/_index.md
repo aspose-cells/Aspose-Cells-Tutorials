@@ -57,12 +57,6 @@ url: /zh-hant/java/automation-batch-processing/aspose-cells-java-excel-automatio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 Java – 如何使用 Aspose.Cells for Java 自動化 Excel
 
 **簡介**
@@ -285,16 +279,8 @@ A: 前往 [Aspose.Cells for Java 文件說明](https://reference.aspose.com/cell
 **測試版本：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Cells for Java 建立與格式化 Excel 儲存格：逐步指南](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells for Java 刪除 Excel 列 | 教學與指南](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

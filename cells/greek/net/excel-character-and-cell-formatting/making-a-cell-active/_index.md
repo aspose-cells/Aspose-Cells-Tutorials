@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση ενός κελιού μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -115,12 +109,3 @@ workbook.Save(dataDir + "output.xls");
 Όχι, το Aspose.Cells λειτουργεί ανεξάρτητα από το Microsoft Excel, επιτρέποντάς σας να δημιουργείτε και να χειρίζεστε αρχεία Excel σε οποιονδήποτε διακομιστή ή περιβάλλον.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να αποκτήσετε πρόσβαση στην υποστήριξη για το Aspose.Cells μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9), όπου μπορείτε να κάνετε ερωτήσεις και να μοιραστείτε εμπειρίες με άλλους χρήστες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

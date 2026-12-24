@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroll av flikransbredd i kalkylblad med Aspose.Cells
 
 ## Introduktion
@@ -86,12 +80,3 @@ Aspose.Cells riktar sig främst mot .NET-språk men har liknande bibliotek tillg
 Miljö `ShowTabs` till falskt döljer det alla arkflikar i arbetsboken, vilket kan förbättra den visuella layouten om du inte behöver dem.
 ### Hur får jag teknisk support för Aspose.Cells?
 Du kan söka stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

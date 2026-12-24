@@ -7,12 +7,6 @@ weight: 20
 url: /net/worksheet-security/unprotect-simply-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unprotect Simply Protected Worksheet using Aspose.Cells
 
 ## Introduction
@@ -82,12 +76,3 @@ No, Aspose.Cells operates independently of Microsoft Excel, so you don’t need 
 Yes, you can. Aspose.Cells supports multiple formats, including `XLSX`. Just change the save format accordingly in the `Save` method.
 ### Is Aspose.Cells available for platforms other than .NET?
 Yes, Aspose.Cells has versions for Java and other platforms, allowing similar functionality across different programming environments.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ الأوراق داخل المصنف باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 هل ترغب في أتمتة وتبسيط عمليات Excel باستخدام C#؟ سواءً كنت تدير مجموعات بيانات كبيرة أو تُؤتمت التقارير، فإن إمكانية نسخ الأوراق داخل مصنف تُحسّن الإنتاجية بشكل كبير. تُعد هذه الميزة بالغة الأهمية عند الحاجة إلى تكرار البيانات وتنظيمها دون الحاجة إلى تحرير جداول البيانات يدويًا. في هذا الدليل، سنستكشف كيف يُمكّن Aspose.Cells لـ .NET من نسخ الأوراق بكفاءة استنادًا إلى التعليمات البرمجية.
@@ -127,11 +120,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 - **الشراء والتجربة المجانية**:ابدأ بإصدار تجريبي أو قم بشراء ترخيص من [شراء Aspose](https://purchase.aspose.com/buy) و [التجارب المجانية](https://releases.aspose.com/cells/net/).
 - **يدعم**:انضم إلى المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) لأي استفسار.
 ابدأ رحلتك لتبسيط عمليات Excel باستخدام Aspose.Cells اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

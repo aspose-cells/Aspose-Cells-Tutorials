@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة شرائح Excel
 
 ## مقدمة
@@ -51,11 +45,3 @@
 أتقن تقطيع العرض التقديمي باستخدام Aspose.Cells لـ .NET. اتبع دليلنا المفصل وأنشئ عروض تقديمية جذابة بصريًا في Excel بسهولة.
 ### [تحديث الشرائح في Aspose.Cells .NET](./update-slicers/)
 تعرف على كيفية تحديث الشرائح في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا الدليل خطوة بخطوة وتعزيز مهارات تحليل البيانات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

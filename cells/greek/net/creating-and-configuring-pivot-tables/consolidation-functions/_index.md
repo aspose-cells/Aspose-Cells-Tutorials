@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συναρτήσεις ενοποίησης μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -99,11 +93,3 @@ workbook.Save(dataDir + "output.xlsx");
 Απολύτως! Μπορείτε να ζητήσετε βοήθεια σχετικά με το [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να αγοράσετε μια άδεια [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

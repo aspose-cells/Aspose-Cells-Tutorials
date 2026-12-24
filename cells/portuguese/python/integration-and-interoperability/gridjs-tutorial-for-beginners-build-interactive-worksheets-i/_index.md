@@ -33,10 +33,6 @@ title: Tutorial de gridjs para iniciantes – Crie planilhas interativas em Pyth
 url: /pt/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial gridjs para iniciantes – Crie Planilhas Interativas em Python
 
 Já se perguntou como transformar uma planilha simples no estilo Excel em uma grade elegante, pronta para a web, sem escrever uma única linha de JavaScript? **gridjs tutorial for beginners** tem a solução. Neste guia vamos criar uma instância `GridJs`, conectar uma planilha, ativar o recurso de explicação de fórmulas, ajustar o atraso do tooltip e, por fim, obter o JSON de configuração do lado do cliente para depuração ou incorporação.
@@ -246,8 +242,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Exibir Fórmula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Como Excluir Linhas no Excel Usando Aspose.Cells para Java | Guia & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Como Criar Caixas de Seleção no Excel usando Aspose.Cells para .NET | Tutorial de Validação de Dados](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlkezelés
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Manfaatkan kekuatan penyimpanan file dalam format .NET menggunakan Aspose.Cells.
 Pelajari cara menyimpan file Excel ke aliran menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah yang dilengkapi dengan contoh.
 ### [Menyimpan File Teks dengan Pemisah Kustom](./file-saving-text-file-with-custom-separator/)
 Pelajari cara menyimpan file teks dengan pemisah khusus menggunakan Aspose.Cells untuk .NET. Panduan langkah demi langkah dan kiat disertakan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

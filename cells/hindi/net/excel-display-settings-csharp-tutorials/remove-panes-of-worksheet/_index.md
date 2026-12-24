@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट के पैन हटाएँ
 
 ## परिचय
@@ -128,11 +122,3 @@ C# में बुनियादी प्रोग्रामिंग ज�
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 सहायता के लिए, आप इस लिंक पर Aspose फोरम पर जा सकते हैं: [जोड़ना](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

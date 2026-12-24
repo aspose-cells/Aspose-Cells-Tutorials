@@ -14,12 +14,6 @@ url: /hi/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Excel फ़ाइल कैसे सहेजें और Aspose.Cells for Java का उपयोग करके स्लाइसर अपडेट करें
 
 ## Introduction
@@ -255,11 +249,3 @@ A: मेमोरी उपयोग को अनुकूलित करन�
 **Last Updated:** 2026-02-27  
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

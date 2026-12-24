@@ -55,10 +55,6 @@ title: Osadzanie czcionek w HTML – Kompletny przewodnik dla programistów .NET
 url: /pl/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # osadzanie czcionek w html – Kompletny przewodnik dla programistów .NET
 
 Zastanawiałeś się kiedyś, jak **embed fonts in html**, aby Twoje strony internetowe wyglądały dokładnie tak jak oryginalny dokument Word? Nie jesteś jedyny. Gdy musisz **convert docx to html** dla portalu klienta lub platformy e‑learningowej, brakujące czcionki są cichymi zabójcami wierności projektu.  
@@ -238,8 +234,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Efektywne konwertowanie Excela do HTML przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Konwertowanie Excela do HTML z ulepszoną prezentacją przy użyciu Aspose.Cells w .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Konwertowanie Excela do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

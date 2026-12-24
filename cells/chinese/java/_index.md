@@ -48,10 +48,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 合并 Excel 文件
 
 Aspose.Cells for Java 让您能够快速且可靠地 **如何合并 Excel** 工作簿，无需安装 Microsoft Excel。在本指南中，您将学习如何设置库、创建新工作簿、添加数据、应用格式，并使用内置的 `Workbook.merge` API 将多个文件合并为单个可发布的电子表格。
@@ -244,10 +240,3 @@ Aspose.Cells for Java 让您能够快速且可靠地 **如何合并 Excel** 工�
 - [创建与访问 Excel 表格，使用 Aspose.Cells for Java 添加 PDF 书签](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [精通 Aspose.Cells 在 Java 中的工作簿单元格操作：Excel 自动化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [精通 Aspose.Cells Java：实例化工作簿并利用智能标记进行数据操作](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

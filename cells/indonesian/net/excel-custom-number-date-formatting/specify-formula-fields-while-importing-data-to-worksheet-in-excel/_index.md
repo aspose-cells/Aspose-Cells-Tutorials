@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Bidang Rumus Saat Mengimpor Data ke Lembar Excel
 
 ## Bevezetés
@@ -186,12 +180,3 @@ Contoh dan dokumentasi tambahan dapat ditemukan di [Halaman dokumentasi Aspose](
 
 ### Bagaimana jika saya mengalami masalah saat menggunakan Aspose?
 Anda dapat mencari bantuan dari forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

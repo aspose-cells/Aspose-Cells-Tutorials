@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Bảng thành Phạm vi trong Excel
 
 ## Giới thiệu
@@ -75,12 +69,3 @@ Hoàn toàn được! Bạn có thể tạo bảng mới trong tệp Excel ngay 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên [Trang tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Tôi phải làm sao nếu gặp sự cố khi sử dụng Aspose.Cells?
 Bạn có thể tìm kiếm sự hỗ trợ bằng cách truy cập diễn đàn Aspose để được trợ giúp và hiểu biết sâu sắc [đây](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

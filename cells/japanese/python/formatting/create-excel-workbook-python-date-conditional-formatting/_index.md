@@ -32,10 +32,6 @@ title: PythonでExcelブックを作成し、日付の条件付き書式を設�
 url: /ja/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでExcelブックを作成し、日付に基づく条件付き書式を適用する
 
 If you need to **create Excel workbook Python** and automatically highlight cells that match a specific date, this tutorial shows you exactly how. You’ll learn to apply **conditional formatting based on date** so that yesterday’s dates light up in pink, using the Aspose.Cells library.
@@ -277,8 +273,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # उन्नत एक्सेल फ़िल्टर लागू करने के लिए Aspose.Cells .NET को कैसे लागू करें
 
 ## परिचय
@@ -173,11 +166,3 @@ Aspose.Cells प्रदर्शन के लिए अनुकूलित 
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 .NET प्रोजेक्ट्स में Aspose.Cells की अपनी समझ और अनुप्रयोग को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

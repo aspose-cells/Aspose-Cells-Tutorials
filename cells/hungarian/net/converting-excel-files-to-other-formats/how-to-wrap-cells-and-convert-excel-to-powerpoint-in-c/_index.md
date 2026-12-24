@@ -38,10 +38,6 @@ title: Hogyan lehet a cellákat sortöréssel ellátni és az Excelt PowerPointb
 url: /hu/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet cellákat sortörni és Excel‑t PowerPoint‑ba konvertálni C#‑ban
 
 Ha **cellákat sortörni** szeretne egy Excel‑lapban, majd azt a lapot PowerPoint‑prezentációvá alakítani, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az első két mondat végére pontosan tudni fogja, mely API‑hívások végzik a sortörést és melyik metódus menti a fájlt PPTX‑ként.
@@ -198,8 +194,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

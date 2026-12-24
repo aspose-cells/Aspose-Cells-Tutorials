@@ -55,10 +55,6 @@ title: Excel'i HTML olarak kaydet – Biçimlendirmeli Excel dışa aktarma içi
 url: /tr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML olarak Kaydet – Biçimlendirmeli Excel'i Dışa Aktarma Tam Kılavuzu
 
 Hiç **Excel'i HTML olarak kaydetmenin** renkleri, kenarlıkları veya sayı biçimlerini kaybetmeden nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda bir çalışma kitabının web‑hazır görünümüne ihtiyacınız olur ve en hızlı yol dosyayı doğrudan HTML olarak dışa aktarmaktır.  
@@ -275,8 +271,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Cells for .NET ile Grid Çizgileri Kullanarak Excel'i HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for Java ile Kenar Stillerini Koruyarak Excel'i HTML'e Dışa Aktarma](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Aspose.Cells .NET ile HTML'yi Excel'e Dönüştürme: Kapsamlı Kılavuz](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 C# 中複製樞紐分析表 – 完整逐步指南
 url: /zh-hant/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中複製樞紐分析表 – 完整步驟指南
 
 是否曾需要將 **複製樞紐分析表** 從一個工作簿複製到另一個工作簿，並且想知道樞紐分析的邏輯是否會保留？你並不是唯一有此需求的人。在許多報告流程中，我們會產生一個主工作簿，然後發送一個輕量版的副本，仍然讓最終使用者能切片資料。好消息是？只要幾行 C# 程式碼搭配 Aspose.Cells，就能做到這點——無需手動操作。
@@ -228,8 +224,3 @@ foreach (PivotTable pt in sourceSheet.PivotTables)
 既然你已掌握 *how to copy pivot* 的程式寫法，就能自動化報告分發、建立範本產生器，或將 Excel 分析整合至更大的 .NET 服務。接下來，你可以探索將 **export pivot table file** 轉換為其他格式（PDF、CSV），或將工作簿嵌入 Web API 以即時分析。
 
 有任何想法想分享嗎？例如在不同 Excel 版本間複製樞紐分析表或處理 PowerPivot 模型？歡迎留言，我們一起討論。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

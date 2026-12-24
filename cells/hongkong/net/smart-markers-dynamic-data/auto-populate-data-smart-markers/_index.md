@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中自動填入跨表數據
 
 ## 介紹
@@ -125,11 +119,3 @@ Aspose.Cells 提供了多種格式化選項，您可以將其套用至自動填�
 絕對地！ Aspose.Cells 可以與各種資料來源（包括資料庫）一起使用。您可以使用 `DataTableReader` 或 `DataReader` 類別連接到您的資料庫並使用資料進行自動填充。
 ### 有沒有辦法實現跨表自動填充資料的整個過程的自動化？
 是的，您可以建立一個可重複使用的元件或方法來封裝我們在本教學中介紹的步驟。這樣，您可以輕鬆地將自動填充邏輯整合到您的應用程式或腳本中，使其成為一個無縫且自動化的過程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

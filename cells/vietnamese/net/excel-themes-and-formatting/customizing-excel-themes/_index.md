@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh chủ đề Excel theo chương trình
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Không! Bạn có thể tạo nhiều chủ đề tùy chỉnh tùy theo nhu c�
 Bạn có thể lưu ở nhiều định dạng khác nhau như XLSX, XLS, CSV, v.v.!
 ### Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?  
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Comment activer les polices lors de la conversion d'Excel en XPS – Guid
 url: /fr/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer les polices lors de la conversion d'Excel en XPS – Guide complet
 
 Vous vous êtes déjà demandé **comment activer les polices** afin que votre conversion d'Excel‑vers‑XPS ressemble exactement au classeur original ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent un problème lorsque le fichier XPS résultant supprime les variations de polices personnalisées, laissant le document terne.  
@@ -198,8 +194,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (Guide pas à pas)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Comment extraire les polices des fichiers Excel avec Aspose.Cells pour .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Comment convertir des feuilles Excel en images avec Aspose.Cells .NET (Guide pas à pas)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

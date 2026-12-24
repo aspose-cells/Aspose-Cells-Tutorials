@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen voor tab-gescheiden bestanden
 
 ## Invoering
@@ -134,11 +127,3 @@ De volgende stappen zijn het verkennen van geavanceerdere functies van Aspose.Ce
 - **Gratis proefperiode:** Probeer functies uit met een gratis proefversie die beschikbaar is op hun [releasepagina](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan via [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

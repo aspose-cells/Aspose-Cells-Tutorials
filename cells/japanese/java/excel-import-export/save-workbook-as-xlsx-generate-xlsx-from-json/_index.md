@@ -64,10 +64,6 @@ title: ワークブックをXLSXとして保存 – JSONからXLSXを生成
 url: /ja/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook as XLSX – Generate XLSX from JSON
 
 JSON データしか手元にないのに **save workbook as xlsx** が必要だったことはありませんか？ 同じ壁にぶつかっている人は多いです。API のレスポンスを取得したり、設定ファイルを読み込んだり、データ駆動型の Excel レポートを試したりする際に、JSON をきれいなスプレッドシートに変換する要求は頻繁にあります。
@@ -231,17 +227,10 @@ Next, try extending the template with formulas, styling, or multiple worksheets�
 
 Happy coding, and may your spreadsheets always be as clean as your JSON!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

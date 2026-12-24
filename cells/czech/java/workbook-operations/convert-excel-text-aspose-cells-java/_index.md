@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových tabulek na text pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -240,12 +233,3 @@ A5: Zkontrolujte běžné problémy, jako jsou chyby v cestě k souborům, nedos
 - **Bezplatná zkušební verze**: [Vyhodnoťte funkce](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Crear libro de Excel con Python – Guía de formato condicional
 url: /es/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel con Python – Guía de Formato Condicional
 
 ¿Alguna vez te has preguntado cómo **crear libro de Excel con Python** desde cero y lograr que se vea pulido sin abrir la UI? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan **establecer color de fondo de celda** o aplicar estilos basados en fechas de forma programática.  
@@ -266,8 +262,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Domina el Formato de Celdas de Excel y la Gestión de Libros con Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cómo crear rangos con nombre con alcance de libro en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

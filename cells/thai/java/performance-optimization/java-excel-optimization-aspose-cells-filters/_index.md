@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการโหลด Java Excel ด้วย Aspose.Cells: ใช้งานตัวกรองเวิร์กชีตแบบกำหนดเองเพื่อประสิทธิภาพการทำงานที่ดีขึ้น
 
 ## การแนะนำ
@@ -190,11 +183,3 @@ public class ExcelLoader {
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีจาก [หน้าการเปิดตัวของ Aspose](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อการทดลองได้ที่ [พอร์ทัลใบอนุญาตชั่วคราวของ Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** รับความช่วยเหลือและหารือเกี่ยวกับปัญหาต่างๆ บน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

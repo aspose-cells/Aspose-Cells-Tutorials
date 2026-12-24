@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 解锁和保护 Excel 中的工作表行
 
 ## 介绍
@@ -180,11 +173,3 @@ A5：免费试用版允许完全访问，但会添加水印。申请临时许可
 - **下载**：最新版本来自 [Aspose的下载页面](https://releases。aspose.com/cells/java/).
 - **购买**：直接通过购买许可证 [Aspose 的购买门户](https://purchase.aspose.com/buy) 以实现不间断的访问。
 - **支持**：访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 如有任何疑问。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

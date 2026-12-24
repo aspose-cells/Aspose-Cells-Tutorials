@@ -35,10 +35,6 @@ title: Zmrazit první dva řádky v Excelu pomocí Javy – kompletní průvodce
 url: /cs/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze First Two Rows in Excel with Java – Complete Guide
 
 Už jste někdy potřebovali **freeze first two rows** v listu Excelu při programovém generování reportů? Nejste sami – nic není frustrujícíjší než posouvat se pod řádek záhlaví a ztratit kontext. Dobrou zprávou je, že s Aspose.Cells for Java můžete tyto horní řádky uzamknout na místě a dokonce **save workbook as HTML**, takže zmrazený stav přežije ve webovém zobrazení.
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak zmrazit panely v Excelu pomocí Javy – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Převod Excelu do HTML pomocí Aspose.Cells Java&#58; krok za krokem průvodce](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

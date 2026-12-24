@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Foutmeldingen bij gegevensvalidatie
-
 
 ## Inleiding tot foutmeldingen bij gegevensvalidatie: een uitgebreide handleiding
 
@@ -109,11 +102,3 @@ Ja, u kunt het proces voor het genereren van foutmeldingen op basis van specifie
 ### Hoe kan ik op een elegante manier omgaan met validatiefouten in mijn applicatie?
 
 U kunt validatiefouten detecteren en aangepaste foutmeldingen aan gebruikers weergeven, zodat ze hun invoer kunnen corrigeren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

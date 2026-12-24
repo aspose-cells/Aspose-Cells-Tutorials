@@ -57,10 +57,6 @@ title: Så här bäddar du in typsnitt i HTML från en DOCX – Komplett guide
 url: /sv/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bäddar du in typsnitt i HTML från en DOCX – Komplett guide
 
 Har du någonsin funderat **hur man bäddar in typsnitt** när du konverterar en DOCX‑fil till HTML? Du är inte ensam. Många utvecklare stöter på problemet att den resulterande HTML‑koden ser bra ut på deras maskin men går sönder på en annan eftersom de nödvändiga typsnitten saknas. Den goda nyheten? Med några få kodrader kan du bädda in varje typsnitt direkt i HTML så att det renderas exakt som det ursprungliga Word‑dokumentet—utan externa typsnittsfiler.
@@ -264,8 +260,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Hur man laddar och extraherar typsnitt från Excel‑filer med Aspose.Cells Java: En komplett guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hur man extraherar typsnitt från Excel‑filer med Aspose.Cells för .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

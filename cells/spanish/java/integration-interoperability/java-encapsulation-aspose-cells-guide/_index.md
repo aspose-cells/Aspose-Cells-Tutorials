@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementación de objetos de datos encapsulados en Java con Aspose.Cells
 
 ## Introducción
@@ -219,11 +212,3 @@ Siguiendo esta guía, ha aprendido a crear objetos de datos encapsulados en Java
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siéntase libre de explorar estos recursos para obtener más información y apoyo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie formuł tablicowych w .NET z Aspose.Cells: kompleksowy przewodnik
 
 ## Wstęp
@@ -149,11 +142,3 @@ Gotowy, aby przenieść swoje umiejętności na wyższy poziom? Spróbuj wdroży
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells i odkryj pełen potencjał automatyzacji arkuszy kalkulacyjnych w środowisku .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

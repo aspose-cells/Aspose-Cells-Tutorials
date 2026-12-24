@@ -42,10 +42,6 @@ title: 如何在 Java Excel 工作簿中使用 SEQUENCE – 逐步指南
 url: /zh-hant/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java Excel 工作簿中使用 SEQUENCE – 步驟指南
 
 有沒有想過 **如何使用 sequence** 在不寫迴圈的情況下填滿一系列儲存格？你並不是唯一有此疑問的人。在現代 Excel 中，`SEQUENCE` 函數會產生一個溢位範圍（spill‑range）的數字列，而透過 Java，你可以直接把這股力量寫入工作簿。
@@ -217,8 +213,3 @@ public class SequenceDemo {
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: загрузка и преобразование книг Excel в PDF
 
 ## Введение
@@ -172,11 +165,3 @@ A: Конечно! Вы можете легко перебирать колле�
 
 **В: Как обрабатывать различные локали или числовые форматы при конвертации в PDF?**
 A: Aspose.Cells поддерживает различные параметры локали, которые можно настроить во время операции сохранения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

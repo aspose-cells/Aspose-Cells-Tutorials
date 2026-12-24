@@ -73,10 +73,6 @@ title: 使用 C# 在 Excel 中插入註解 – 步驟指南
 url: /zh-hant/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中向 Excel 插入註解 – 步驟指南
 
 If you need to **insert comment into Excel** from a C# application, this guide shows you a complete, ready‑to‑run solution. By using a reusable workbook template you can **populate Excel template** cells, add a comment with a smart marker, and finally **save Excel file C#**‑style without manual editing.
@@ -298,8 +294,3 @@ The following tutorials cover closely related topics that build on the technique
 - [新增 Excel 註解 – 如何使用 Smart Markers 填充 Excel 範本](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中插入圖片：逐步指南](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [如何在 Excel 中插入連結圖片（使用 Aspose.Cells .NET）](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

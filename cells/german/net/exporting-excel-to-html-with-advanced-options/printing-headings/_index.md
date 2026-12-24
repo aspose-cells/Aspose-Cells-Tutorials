@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überschriften programmgesteuert in Excel drucken
 
 ## Einführung
@@ -79,11 +73,3 @@ Während Sie Aspose.Cells mit einer kostenlosen Testversion nutzen können, ist 
 Sie können auf das Support-Forum zugreifen [Hier](https://forum.aspose.com/c/cells/9) für alle Ihre Fragen und Fehlerbehebungsbedürfnisse.
 ### Kann Aspose.Cells mit anderen Programmiersprachen verwendet werden?  
 Ja, Aspose.Cells bietet Versionen für Java, Python und andere Sprachen, was eine vielseitige plattformübergreifende Entwicklung ermöglicht.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

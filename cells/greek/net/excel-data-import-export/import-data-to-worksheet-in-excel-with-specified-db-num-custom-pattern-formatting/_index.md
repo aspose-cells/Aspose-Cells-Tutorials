@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή δεδομένων στο Excel με προσαρμοσμένη μορφοποίηση μοτίβου αριθμών βάσης δεδομένων
 
 ## Εισαγωγή
@@ -170,11 +164,3 @@ wb.Save(dataDir + "outputDBNumCustomFormatting.pdf", SaveFormat.Pdf);
 
 ### Πού μπορώ να βρω περισσότερη υποστήριξη;  
 Αν χρειάζεστε βοήθεια, επισκεφθείτε τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητα και τους ειδικούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

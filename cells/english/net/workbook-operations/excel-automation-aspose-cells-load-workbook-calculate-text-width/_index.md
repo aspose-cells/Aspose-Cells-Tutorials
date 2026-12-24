@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells for .NET
 
 In today's data-driven world, automating Excel tasks can save you countless hours of manual effort. Whether it's generating reports or managing large datasets, having the right tools at your disposal is crucial. This comprehensive guide will help you harness the power of Aspose.Cells for .NET to load an existing workbook and calculate text width in Excel cells efficiently.
@@ -173,11 +166,3 @@ Ready to dive deeper? Check out the resources below to expand your knowledge:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With Aspose.Cells for .NET, automating Excel tasks is easier than ever. Try implementing these features in your next project and experience the efficiency it brings!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

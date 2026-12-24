@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-zelfstudie voor het verwijderen van een Excel-werkblad op basis van de index
 
 ## Invoering
@@ -135,11 +129,3 @@ Als u de werkmap na het verwijderen niet hebt opgeslagen, kunt u het originele b
 
 ### Waar kan ik meer gedetailleerde documentatie over Aspose.Cells vinden?
 U kunt de documentatie raadplegen [hier](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en extra functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Δημιουργία και ρύθμιση παραμέτρων βιβλίων εργασίας Excel για διαμόρφωση σελίδας
 
 ## Εισαγωγή
@@ -203,11 +196,3 @@ workbook.save(outDir + "ModifiedPageSetupOptions_out.xls");
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση από [Σελίδα λήψης του Aspose](https://releases.aspose.com/cells/java/).
 - **Αγορά:** Αποκτήστε άδειες χρήσης απευθείας μέσω [Πύλη αγορών της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή:** Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

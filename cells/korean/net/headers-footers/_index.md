@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET에서 Excel 머리글 및 바닥글 사용하기
 
 전문적인 Excel 문서는 페이지 레이아웃과 인쇄 설정에 세심한 주의를 기울여야 합니다. Aspose.Cells for .NET은 머리글, 바닥글, 여백 및 기타 페이지 설정 옵션을 프로그래밍 방식으로 구성하여 문서 표현을 향상시키는 강력한 기능을 제공합니다. 이 튜토리얼은 화면에서 보든 인쇄하든 스프레드시트가 깔끔하게 보이도록 하는 포괄적인 페이지 레이아웃 솔루션을 구현하는 방법을 안내합니다.
@@ -19,7 +12,6 @@
 텍스트, 이미지, 동적 필드를 사용하여 사용자 지정 머리글과 바닥글을 만들고, 최적의 콘텐츠 표시를 위해 페이지 여백을 조정하고, 관련 데이터에 초점을 맞춘 인쇄 영역을 설정하고, 다양한 출력 요구 사항에 맞게 용지 크기를 구성하고, 논리적인 콘텐츠 구분을 위해 페이지 나누기를 제어하는 방법을 배웁니다. 이러한 페이지 설정 기능은 다양한 보기 환경에서 일관된 모양을 유지하는 전문적인 보고서, 공식 문서, 인쇄 가능한 스프레드시트를 생성하는 데 필수적입니다.
 
 브랜드 헤더로 기업 보고서를 작성해야 하거나, 일관된 페이지 레이아웃으로 재무제표를 준비해야 하거나, 적절한 인쇄 설정으로 데이터를 내보내야 하는 경우, 이러한 튜토리얼은 Aspose.Cells for .NET을 사용하여 Excel의 페이지 설정 기능을 프로그래밍 방식으로 마스터하는 데 필요한 실질적인 지침을 제공합니다.
-
 
 ## 헤더 및 푸터 튜토리얼
 
@@ -109,13 +101,3 @@ Aspose.Cells for .NET을 사용하여 Excel 파일을 인쇄할 때 작업 이�
 
 ### [Aspose.Cells를 사용하여 .NET Excel에서 정확한 인쇄를 위한 용지 크기 설정 방법](./tutorial-set-paper-size-net-excel-aspose-cells)
 Aspose.Cells를 사용하여 .NET Excel 문서의 용지 크기 설정을 조정하고 A4나 Letter와 같은 정밀한 인쇄 형식을 보장하는 방법을 알아보세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

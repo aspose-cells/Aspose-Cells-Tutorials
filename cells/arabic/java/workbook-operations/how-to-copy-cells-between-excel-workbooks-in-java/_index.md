@@ -58,10 +58,6 @@ title: كيفية نسخ الخلايا بين دفاتر Excel في Java
 url: /ar/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ الخلايا بين دفاتر Excel في Java
 
 إذا كنت بحاجة إلى **نسخ الخلايا** من دفتر Excel إلى آخر باستخدام Java، فإن هذا الدليل يوضح لك طريقة موثوقة للقيام بذلك. ستتعلم كيفية **تحميل دفتر Excel في Java**، نسخ نطاق قد يحتوي على جدول محوري، وأخيرًا **حفظ ملف الدفتر** بالبيانات المنسوخة.
@@ -274,8 +270,3 @@ destWb.save("dest.pdf");
 - [حفظ دفتر جديد في Java – دليل نسخ النطاق بين دفاتر العمل](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [كيفية نسخ الجداول المحورية بين دفاتر Excel في Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [كيفية نسخ النطاق في Java – نسخ جدول محوري باستخدام Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ξεκλειδώστε κρυπτογραφημένα αρχεία Excel με το Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -169,11 +162,3 @@ System.out.println("Encrypted workbook has been opened successfully.");
 - **Αγορά:** Για πλήρη πρόσβαση, αγοράστε μια άδεια χρήσης στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή για να εξερευνήσετε τις λειτουργίες χωρίς δέσμευση.
 - **Υποστήριξη:** Γίνετε μέλος της κοινότητας Aspose στα φόρουμ υποστήριξής τους για βοήθεια και συζητήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

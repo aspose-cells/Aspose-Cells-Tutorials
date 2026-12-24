@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić pojedynczą nazwę karty arkusza w HTML za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -176,11 +169,3 @@ Rozważ wypróbowanie tego rozwiązania i zobacz, jak może ono usprawnić Twoje
 - **Kup licencję:** Uzyskaj pełną licencję od [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję na [Licencje Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** Dołącz do dyskusji i uzyskaj pomoc na temat [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

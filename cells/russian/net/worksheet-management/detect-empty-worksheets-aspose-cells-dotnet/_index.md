@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обнаружить пустые рабочие листы в .NET с помощью Aspose.Cells
 
 Добро пожаловать в наше полное руководство по обнаружению пустых листов с помощью Aspose.Cells для .NET. Эта функция необходима при работе с большими книгами, поскольку обнаружение незаполненных листов может сэкономить время и ресурсы. В этом руководстве вы узнаете, как эффективно обнаруживать пустые листы в книге с помощью C#.
@@ -173,11 +166,3 @@ else
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

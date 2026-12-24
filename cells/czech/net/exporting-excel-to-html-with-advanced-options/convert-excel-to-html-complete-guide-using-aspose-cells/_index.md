@@ -62,10 +62,6 @@ title: Převod Excelu do HTML – Kompletní průvodce s Aspose.Cells
 url: /cs/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do HTML – Kompletní průvodce s využitím Aspose.Cells
 
 Už jste se někdy zamýšleli, jak **převést Excel do HTML** bez ztráty vzhledu a pocitu vašeho původního listu? Nejste v tom sami. Mnoho vývojářů potřebuje spolehlivý způsob, jak převést tabulky na webové stránky, zejména když chtějí zachovat funkce jako zmrazené panely.
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Převod HTML do Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

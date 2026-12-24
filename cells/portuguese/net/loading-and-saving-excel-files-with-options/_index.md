@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregando e salvando arquivos do Excel com opções
 
 ## Introdução
@@ -35,11 +29,3 @@ Aprenda a ajustar colunas e linhas automaticamente ao carregar HTML no Excel usa
 Aprenda a criar uma nova pasta de trabalho em C# e carregar um arquivo Excel usando o calendário japonês com Aspose.Cells para .NET.
 ### [Ler Arquivo Excel C# – Como Carregar a Pasta de Trabalho Excel C# de Forma Eficiente](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Aprenda a carregar rapidamente uma pasta de trabalho Excel em C# usando Aspose.Cells, otimizando desempenho e recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

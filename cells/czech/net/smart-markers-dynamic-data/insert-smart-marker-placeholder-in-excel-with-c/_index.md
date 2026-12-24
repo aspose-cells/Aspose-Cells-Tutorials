@@ -35,10 +35,6 @@ title: Vložte zástupný znak chytrého markeru v Excelu pomocí C#
 url: /cs/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení zástupce inteligentního markeru do Excelu pomocí C#
 
 Pokud potřebujete **vložit zástupce inteligentního markeru** do listu Excelu, tento tutoriál ukazuje přesné kroky pomocí C#. Ať už generujete faktury, zprávy nebo personalizované tabulky, inteligentní markery vám umožňují svázat data s buňkami bez psaní ručních vzorců. Použijeme **Aspose.Cells** a **SmartMarkerProcessor**, abychom demonstrovali čisté, opakovatelné řešení.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit komentář do Excelu pomocí Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [Jak vložit obrázky do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Vytvoření Excelu z JSON pomocí Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

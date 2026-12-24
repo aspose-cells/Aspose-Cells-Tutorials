@@ -29,10 +29,6 @@ title: 使用智慧標記程式化建立 Excel 活頁簿
 url: /zh-hant/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Smart Markers 程式化建立 Excel 活頁簿
 
 如果您需要 **程式化建立 Excel 活頁簿**，本指南將會精確示範如何使用 Aspose.Cells .NET 完成。您亦會了解如何 **從單一資料來源建立多個明細工作表**，以及最終 **將活頁簿儲存為 xlsx 檔案**，全程無需手動操作。  
@@ -247,8 +243,3 @@ namespace ExcelSmartMarkerDemo
 - [建立 Excel 活頁簿 C# – 新增註解並儲存為 XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [在 C# 中建立新活頁簿 – 新增公式並儲存 Excel 檔案](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [建立 Excel 活頁簿 C# – 插入 JSON 並儲存為 XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

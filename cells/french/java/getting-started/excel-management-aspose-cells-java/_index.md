@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des classeurs avec Aspose.Cells pour Java : instanciez et enregistrez des fichiers Excel sans effort
 
 ## Introduction
@@ -201,11 +194,3 @@ Essayez d’implémenter la solution dès aujourd’hui et découvrez davantage 
 - **Essai gratuit :** [Essai gratuit d'Aspose](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

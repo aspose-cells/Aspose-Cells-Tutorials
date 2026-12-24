@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт пользовательских свойств в PDF из Excel
 
 ## Введение
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 Вы можете найти поддержку сообщества и задать вопросы на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9).
 ### Могу ли я настроить сохраненный PDF-файл?
 Конечно! `PdfSaveOptions` Класс предоставляет различные свойства, которые позволяют детально настраивать вывод PDF-файла.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizza la compressione dei file XLSB in Java con Aspose.Cells
 
 Nell'attuale ambiente basato sui dati, gestire in modo efficiente file Excel di grandi dimensioni è fondamentale sia per le aziende che per gli sviluppatori. Che si tratti di gestire report finanziari o set di dati estesi, ottimizzare le dimensioni dei file senza compromettere le prestazioni può rivelarsi un'esperienza rivoluzionaria. Questa guida completa vi guiderà nell'utilizzo di **Aspose.Cells per Java** per regolare il livello di compressione dei file XLSB (Excel Binary Workbook), garantendo un'elaborazione più rapida e minori esigenze di archiviazione.
@@ -193,11 +186,3 @@ Pronti a provarlo? Andate su [Documentazione ufficiale di Aspose](https://refere
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

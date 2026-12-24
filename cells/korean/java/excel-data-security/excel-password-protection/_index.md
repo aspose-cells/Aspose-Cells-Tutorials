@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 암호 보호
-
 
 ## Excel 암호 보호 소개
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### Excel 파일의 암호 보호에는 제한이 있습니까?
 
 Excel 파일의 암호 보호는 강력한 보안 조치이지만, 보안을 극대화하려면 강력한 암호를 선택하고 기밀로 유지하는 것이 중요합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

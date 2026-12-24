@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Lebar Kertas Dan Tinggi Lembar Kerja
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Pengetahuan pengkodean dasar membantu, tetapi Anda dapat mengikuti tutorial agar
 
 ### Hol találok további példákat?
 A [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) menawarkan banyak contoh dan tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

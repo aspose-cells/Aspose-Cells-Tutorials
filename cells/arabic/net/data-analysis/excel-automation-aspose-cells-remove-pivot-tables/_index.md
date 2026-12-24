@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel: إزالة جداول البيانات المحورية باستخدام Aspose.Cells .NET
 
 في بيئة الأعمال سريعة التطور اليوم، تُعدّ إدارة البيانات بكفاءة أمرًا بالغ الأهمية. ويظل برنامج Excel الأداة المفضلة للعديد من المحترفين، خاصةً عند تلخيص وتحليل مجموعات البيانات الكبيرة باستخدام جداول البيانات المحورية. ومع ذلك، قد تكون إدارة هذه الجداول - سواءً بتحديثها أو حذف جداولها القديمة - مرهقة. سيوضح لك هذا الدليل كيفية أتمتة عملية الوصول إلى جداول البيانات المحورية وإزالتها في ملف Excel باستخدام Aspose.Cells لـ .NET من خلال كلٍّ من مرجع الكائن وفهرس الموضع.
@@ -164,11 +157,3 @@ workbook.Save(outputDir + "/outputRemovePivotTableByPosition.xlsx");
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بتطبيق هذه الخطوات، يمكنك إدارة جداول البيانات المحورية بكفاءة في Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

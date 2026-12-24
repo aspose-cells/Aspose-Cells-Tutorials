@@ -45,10 +45,6 @@ title: C#에서 Excel을 XPS로 변환하고 Excel 파일 로드
 url: /ko/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-and-load-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 XPS로 변환하고 Excel 파일 로드하기
 
 .NET 환경에서 **Excel을 XPS로 변환**해야 할 경우, 이 가이드는 정확한 방법을 보여줍니다. C#에서 Excel 워크북을 로드하고 XPS 문서로 저장하는 완전한 실행 가능한 예제를 확인할 수 있어, 변환을 모든 자동화 파이프라인에 통합할 수 있습니다.
@@ -249,8 +245,3 @@ class Program
 - [C#로 Excel을 XPS로 변환 - 완전 가이드](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
 - [Aspose.Cells Java를 사용하여 Excel 시트를 XPS 형식으로 변환하는 방법](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel을 XPS로 변환: 단계별 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

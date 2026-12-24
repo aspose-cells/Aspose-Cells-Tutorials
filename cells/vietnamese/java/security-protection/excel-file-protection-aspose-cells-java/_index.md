@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bảo mật các tệp Excel của bạn trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Khám phá các tính năng nâng cao hơn như thao tác biểu đồ hoặc li
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá sâu hơn và mở khóa những khả năng mới trong ứng dụng Java của bạn với Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

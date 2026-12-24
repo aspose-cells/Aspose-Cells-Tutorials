@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover controles ActiveX de pastas de trabalho do Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -190,11 +183,3 @@ Por que esperar? Comece a implementar essas técnicas em seus projetos hoje mesm
 - **Fórum de suporte:** [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells Java hoje mesmo e libere todo o potencial da manipulação de arquivos do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la configuration des pages de classeurs et de feuilles de calcul avec Aspose.Cells Java
 
 ## Introduction
@@ -176,12 +169,3 @@ A5 : Explorez le programme complet [documentation](https://reference.aspose.com/
 - **Soutien**: https://forum.aspose.com/c/cells/9
 
 À vous maintenant d'expérimenter et d'implémenter ces puissantes fonctionnalités dans vos projets Java grâce à Aspose.Cells. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

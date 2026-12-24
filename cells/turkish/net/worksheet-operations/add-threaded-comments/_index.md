@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasına Konulu Yorumlar Ekle
 
 ## giriiş
@@ -79,11 +73,3 @@ Aspose.Cells'i ücretsiz denemeyle deneyebilirsiniz ancak üretim kullanımı i�
 Yorumları ekledikten sonra yorumun bulunduğu hücrenin üzerine gelerek veya yorumlar bölmesinden yorumlarınızı görüntüleyebilirsiniz.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?  
 Şuna başvurabilirsiniz: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Daha fazla bilgi ve detaylı örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

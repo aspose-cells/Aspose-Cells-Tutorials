@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen Sie nach der maximalen Anzahl von Zeilen und Spalten, die von den Formaten XLS und XLSX unterstützt werden
 
 ## Einführung
@@ -86,12 +80,3 @@ Die maximale Zeilenanzahl, die vom XLSX-Format (Excel 2007 und höher) unterstü
 Die maximale Anzahl der vom XLSX-Format (Excel 2007 und höher) unterstützten Spalten beträgt 16.384.
 ### Kann ich die Aspose.Cells-Bibliothek für .NET verwenden, um mit anderen Excel-Dateiformaten zu arbeiten?
 Ja, die Aspose.Cells für .NET-Bibliothek unterstützt eine Vielzahl von Excel-Dateiformaten, darunter XLS, XLSX, ODS und mehr. Sie können die [Dokumentation](https://reference.aspose.com/cells/net/) um mehr über die verfügbaren Features und Funktionen zu erfahren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

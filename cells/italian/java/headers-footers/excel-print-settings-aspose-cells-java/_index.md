@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le impostazioni di stampa di Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -183,11 +176,3 @@ Padroneggiando queste funzionalità di configurazione della stampa con Aspose.Ce
    - Controlla le configurazioni di stampa, come dimensioni della pagina, orientamento e margini, per assicurarti che corrispondano alle tue aspettative.
 4. **Aspose.Cells è adatto all'elaborazione Excel su larga scala?**
    - Assolutamente! È progettato per gestire grandi set di dati in modo efficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

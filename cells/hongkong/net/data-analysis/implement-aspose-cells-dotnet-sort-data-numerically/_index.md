@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Excel 中實作 Aspose.Cells .NET 進行數值資料排序
 
 有效地對數位資料進行排序對於增強洞察力和生產力至關重要。本指南將向您展示如何使用 Aspose.Cells for .NET 透過 C# 對 Excel 檔案中的資料進行數字排序。無論處理財務數據或其他數據集，掌握這項技能都可以節省時間並提高準確性。
@@ -170,12 +163,3 @@ workbook.Save(dataDir + "outputSortAsNumber.xlsx");
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

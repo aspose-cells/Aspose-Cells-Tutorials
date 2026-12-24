@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboek- en vormverbeteringen onder de knie krijgen met Aspose.Cells voor .NET
 
 Wilt u uw Excel-werkmappen programmatisch verbeteren? Of u nu het genereren van rapporten automatiseert of interactieve spreadsheets maakt, het beheersen van de kunst van Excel-automatisering is essentieel. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om werkmappen te maken en te configureren, vormen zoals tekstvakken toe te voegen en stijlen zoals WordArt toe te passen.
@@ -193,11 +186,3 @@ Je hebt nu geleerd hoe je Excel-werkmappen kunt maken, configureren en verbetere
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/cells/9)
 
 Nu u de kennis en tools heeft om geavanceerde Excel-werkmappen te maken, kunt u het eens proberen! Ontdek de mogelijkheden van Aspose.Cells voor .NET en zie hoe het uw workflows kan stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

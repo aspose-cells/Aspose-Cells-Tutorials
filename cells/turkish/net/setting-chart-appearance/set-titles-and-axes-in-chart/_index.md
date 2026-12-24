@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafikte Başlıkları ve Eksenleri Ayarla
 
 ## giriiş
@@ -221,11 +215,3 @@ Kapsamlı dokümanları şu adreste bulabilirsiniz: [Aspose.Cells referans sayfa
 
 ### Aspose.Cells için desteği nasıl alabilirim?
 Topluluk desteğini şu adresten alabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการป้องกัน Simple Sheet โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -75,12 +69,3 @@ Aspose.Cells เสนอการทดลองใช้ฟรี แต่ค
 ใช่ Aspose.Cells รองรับรูปแบบ Excel หลากหลาย รวมถึง XLS, XLSX และอื่นๆ อีกมากมาย 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถหาการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

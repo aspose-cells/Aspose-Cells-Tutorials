@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les graphiques Excel avec Aspose.Cells pour .NET
 
 Dans l'environnement actuel axé sur les données, une visualisation efficace de l'information est essentielle à une prise de décision éclairée. Ce guide complet vous guidera dans la création et la personnalisation de graphiques Excel avec Aspose.Cells pour .NET. Que vous soyez développeur ou analyste d'affaires, la maîtrise de ces techniques peut considérablement améliorer vos capacités de présentation des données.
@@ -206,11 +199,3 @@ Pour plus d’informations, explorez les ressources suivantes :
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Passez à l’étape suivante et commencez à expérimenter avec Aspose.Cells pour débloquer de puissantes capacités de visualisation de données dans vos applications .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

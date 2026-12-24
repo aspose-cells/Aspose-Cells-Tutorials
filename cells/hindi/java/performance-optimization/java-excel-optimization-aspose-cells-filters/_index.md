@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा एक्सेल लोडिंग को अनुकूलित करें: बेहतर प्रदर्शन के लिए कस्टम वर्कशीट फ़िल्टर लागू करें
 
 ## परिचय
@@ -190,11 +183,3 @@ Aspose.Cells के साथ कस्टम वर्कशीट फ़िल
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ आरंभ करें [एस्पोज का रिलीज़ पेज](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस:** परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [Aspose का अस्थायी लाइसेंस पोर्टल](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** सहायता प्राप्त करें और मुद्दों पर चर्चा करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

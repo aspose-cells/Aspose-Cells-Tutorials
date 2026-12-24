@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ाइल को 2007 xlsb प्रारूप में सहेजें
 
 ## परिचय
@@ -75,11 +69,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 आप सीधे लाइसेंस खरीद सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 ### मैं Aspose.Cells समस्याओं के लिए समर्थन कैसे प्राप्त कर सकता हूँ?
 यदि आपको कोई समस्या आती है या आपके कोई प्रश्न हैं, तो कृपया बेझिझक जाएँ [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

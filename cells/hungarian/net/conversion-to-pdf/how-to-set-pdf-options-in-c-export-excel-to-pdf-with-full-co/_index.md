@@ -26,10 +26,6 @@ title: Hogyan állítsuk be a PDF beállításokat C#-ban – Excel PDF-be expor
 url: /hu/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a PDF beállításokat C#-ban – Excel exportálása PDF-be
 
 Gondolkodtál már azon, **hogyan állítsuk be a PDF** paramétereket, amikor egy Excel munkafüzetet kell exportálni C#-ból? Nem vagy egyedül. Sok fejlesztő akad el, amikor az alapértelmezett PDF kimenet rendben van, de nem felel meg a megfelelőségi ellenőrzéseknek, vagy hiányoznak a formázási részletek.  
@@ -277,8 +273,3 @@ Következő lépésként érdemes lehet:
 - Kötetes konverziók automatizálása az Excel fájlok teljes mappájára
 
 Nyugodtan kísérletezz a beállításokkal, és írd meg a megjegyzésekben, melyik változat takarított meg a legtöbb időt. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

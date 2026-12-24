@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में OLE ऑब्जेक्ट डालें
 
 ## परिचय
@@ -132,11 +126,3 @@ OLE ऑब्जेक्ट एक फ़ाइल है जिसे दस�
 Aspose.Cells for .NET मुख्य रूप से .NET प्लेटफ़ॉर्म के लिए डिज़ाइन किया गया है। हालाँकि, अलग-अलग Windows, Mac या क्लाउड वातावरण में कार्यक्षमता भिन्न हो सकती है।
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 आप के माध्यम से समर्थन प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहां डेवलपर्स अंतर्दृष्टि और समाधान साझा करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

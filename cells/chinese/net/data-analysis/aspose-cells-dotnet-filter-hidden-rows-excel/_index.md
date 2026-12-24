@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：过滤和检索隐藏行索引
 
 在当今数据驱动的世界中，高效地处理 Excel 文件对企业和开发人员都至关重要。无论您是自动化报告还是分析数据集，以编程方式操作 Excel 电子表格的能力都能为您节省大量时间。本教程将指导您使用 Aspose.Cells .NET 高效地应用筛选器并检索隐藏行索引。
@@ -172,11 +165,3 @@ for (int i = 0; i < rowIndices.Length; i++)
 - **购买和试用**：如需许可，请访问 [Aspose 购买](https://purchase.aspose.com/buy) 并尝试 [免费试用许可证](https://releases.aspose.com/cells/net/)
 
 立即开始使用 Aspose.Cells for .NET 掌握 Excel 数据操作的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

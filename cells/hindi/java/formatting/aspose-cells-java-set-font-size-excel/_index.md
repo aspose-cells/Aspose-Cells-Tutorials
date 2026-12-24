@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में फ़ॉन्ट आकार सेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -189,12 +182,3 @@ Aspose.Cells को और अधिक जानने के लिए, इस
 - **डाउनलोड करना:** Aspose.Cells for Java के नवीनतम संस्करण तक पहुंचें [रिलीज़ पेज](https://releases.aspose.com/cells/java/).
 - **खरीदना:** सीधे लाइसेंस खरीदें [खरीद पृष्ठ](https://purchase.aspose.com/buy) यदि आपको पूर्ण पहुँच की आवश्यकता है।
 - **मुफ्त परीक्षण:** डाउनलोड करके निःशुल्क परीक्षण शुरू करें
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

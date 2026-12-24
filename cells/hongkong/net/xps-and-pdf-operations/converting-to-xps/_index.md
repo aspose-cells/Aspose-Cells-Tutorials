@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中轉換為 XPS
 
 ## 介紹
@@ -91,11 +85,3 @@ XPS（XML 紙張規格）是一種保留文件佈局和外觀的固定文件格�
 您可以在 `SheetRender` 物件如我們的步驟所示。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資訊？
 您可以探索 [文件](https://reference.aspose.com/cells/net/) 了解該庫提供的更多高級功能和選項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

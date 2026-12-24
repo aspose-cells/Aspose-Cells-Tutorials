@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak číst soubory CSV s více kódováními pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -207,11 +200,3 @@ Chcete-li to posunout dále, zvažte prozkoumání dalších funkcí Aspose.Cell
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento tutoriál pomůže efektivněji pracovat se soubory CSV s více kódováními. Máte-li další dotazy, neváhejte se obrátit na fórum Aspose nebo si prohlédněte naši komplexní dokumentaci, kde najdete další informace a podporu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till prefix för tabellformat i HTML med Aspose.Cells för Java
 
 ## Introduktion
@@ -180,12 +173,3 @@ Den här handledningen visade hur man använder Aspose.Cells för Java för att 
 - **Gratis provperiod:** [Börja med en gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Gå med i Aspose-forumet för hjälp](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

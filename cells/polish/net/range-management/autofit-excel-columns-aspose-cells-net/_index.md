@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak automatycznie dopasować kolumny w programie Excel za pomocą Aspose.Cells dla platformy .NET
 ## Wstęp
 Masz dość ręcznego dostosowywania szerokości kolumn w plikach Excel? Odkryj wydajne rozwiązanie wykorzystujące Aspose.Cells dla .NET, aby automatycznie dopasować kolumny do określonego zakresu. Ten samouczek usprawnia Twój przepływ pracy, niezależnie od tego, czy masz do czynienia z dużymi zestawami danych, czy potrzebujesz precyzyjnych korekt.
@@ -121,11 +114,3 @@ A5: Sprawdź typowe błędy w ścieżkach plików lub uprawnieniach. W razie pot
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 Skorzystaj z potencjału automatyzacji dzięki Aspose.Cells for .NET i przenieś zarządzanie plikami Excela na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Aspose.Cells ile C#'de Japon Dönemi Ayrıştırmayı Etkinleştir
 url: /tr/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Cells'ta Japanese Era Parsing'i Etkinleştirme
 
 Japon bir müşteri için Excel dosyaları oluştururken **enable japanese era parsing** gerektiğinde hiç oldu mu? Tek başınıza değilsiniz—birçok geliştirici, eski Japon takvimi (令和, 平成, vb.) verilerde göründüğünde bir duvara çarpıyor. İyi haber, Aspose.Cells bu dönem tarihlerini tanımasını ve standart Gregoryen değerlere dönüştürmesini çok kolay hâle getiriyor.
@@ -192,8 +188,3 @@ Bir sonraki zorluğa hazır mısınız? **set workbook culture**'i Japon Yen'i i
 - [Aspose.Cells for .NET ile Kültüre Özel Tarihler İçeren Excel Çalışma Kitaplarını Yükleme](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel Dosyalarında Çok Dilli Destek İçin Dil Nasıl Ayarlanır](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Aspose Cells Net ile Çalışma Kitabı Kültürüne Özel Tarihleri Yükleme](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

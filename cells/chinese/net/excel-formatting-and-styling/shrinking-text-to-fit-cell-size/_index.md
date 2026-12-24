@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中缩小文本以适应单元格大小
 
 ## 介绍
@@ -112,11 +106,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于以编程方式创建和�
 您可以通过以下方式获得支持 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 我可以购买 Aspose.Cells 的临时许可证吗？  
 是的，您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 如果您想在试用期结束后继续使用它。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập màu chữ trong Excel
 
 ## Giới thiệu
@@ -122,11 +116,3 @@ Hoàn toàn đúng! Aspose.Cells tương thích với nhiều nền tảng khác
 Tài liệu cung cấp rất nhiều ví dụ và hướng dẫn. Bạn có thể kiểm tra [đây](https://reference.aspose.com/cells/net/).
 ### Tôi phải làm sao nếu cần hỗ trợ?  
 Nếu bạn gặp vấn đề, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

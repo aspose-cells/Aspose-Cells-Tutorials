@@ -24,10 +24,6 @@ title: c# ile Excel dosyası oluşturma – Koşullu Mantıkla Adım Adım Rehbe
 url: /tr/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Koşullu Mantık ile Tam Kılavuz
 
 Hiç **c# create excel file**'ı makro yazmadan fiyatları otomatik olarak “High” ya da “Low” olarak etiketleyecek şekilde oluşturmanız gerekti mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda bir sayı listesine sahipsiniz, ancak iş kuralı—price > 100 → “High”, aksi takdirde “Low”—doğrudan elektronik tabloya gömülmelidir.  
@@ -195,8 +191,3 @@ Aspose, su işareti (watermark) içeren ücretsiz bir deneme sürümü sunar. Ü
 - Smart Marker'ları grafiklerle birleştirerek daha zengin panolar oluşturma.
 
 Deneyin, koşulları ayarlayın ve ham sayıları nasıl hızlı bir şekilde şık bir Excel raporuna dönüştürebileceğinizi görün. Herhangi bir sorunla karşılaşırsanız aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

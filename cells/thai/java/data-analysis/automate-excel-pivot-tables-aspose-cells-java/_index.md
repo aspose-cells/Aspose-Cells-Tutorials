@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้ Aspose.Cells Java เพื่อวิเคราะห์ข้อมูลใน Excel โดยอัตโนมัติ
 
 ## การแนะนำ
@@ -176,12 +169,3 @@ Aspose.Cells สามารถปฏิวัติการจัดการ�
 - **ซื้อ:** ซื้อใบอนุญาตได้ที่ [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** ทดสอบคุณสมบัติด้วย [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** ขอใช้สิทธิ์เข้าใช้ชั่วคราวผ่าน [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

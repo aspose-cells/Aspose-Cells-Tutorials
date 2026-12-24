@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draaitabelstijlen aanpassen
-
 
 Draaitabellen zijn krachtige tools voor het samenvatten en analyseren van gegevens in een spreadsheet. Met Aspose.Cells voor Java API kunt u niet alleen draaitabellen maken, maar ook de stijl ervan aanpassen om uw gegevenspresentatie visueel aantrekkelijk te maken. In deze stapsgewijze handleiding laten we u zien hoe u dit kunt doen met behulp van broncodevoorbeelden.
 
@@ -89,11 +82,3 @@ Het aanpassen van draaitabelstijlen in Aspose.Cells voor Java API is eenvoudig e
    U kunt de API-documentatie raadplegen op [Aspose.Cells voor Java API-referenties](https://reference.aspose.com/cells/java/) voor gedetailleerde informatie.
 
 Nu weet u hoe u draaitabelstijlen in Aspose.Cells voor Java kunt maken en aanpassen. Ontdek meer en maak uw datapresentaties echt uitzonderlijk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

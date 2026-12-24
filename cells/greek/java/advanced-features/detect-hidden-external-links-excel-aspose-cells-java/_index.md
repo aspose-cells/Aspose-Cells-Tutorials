@@ -14,12 +14,6 @@ url: /el/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βρείτε κρυμμένους εξωτερικούς συνδέσμους σε βιβλία εργασίας Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -214,11 +208,3 @@ A: Φορτώστε το βιβλίο εργασίας με τον κωδικό 
 **Τελευταία Ενημέρωση:** 2026-05-03  
 **Δοκιμάστηκε Με:** Aspose.Cells for Java 25.3  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

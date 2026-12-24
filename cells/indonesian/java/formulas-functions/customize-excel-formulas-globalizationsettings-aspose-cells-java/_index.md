@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyesuaikan Rumus Excel dengan GlobalizationSettings Menggunakan Aspose.Cells untuk Java
 ## Bevezetés
 Dalam dunia globalisasi saat ini, perangkat lunak harus beradaptasi dengan lancar di berbagai bahasa dan wilayah. Saat bekerja dengan spreadsheet di Java menggunakan Aspose.Cells, Anda mungkin menghadapi kebutuhan untuk mencocokkan nama rumus dengan persyaratan lokalisasi. Tutorial ini memandu Anda melalui penyesuaian rumus Excel dengan menerapkan `GlobalizationSettings` dalam Aspose.Cells untuk Java.
@@ -147,11 +140,3 @@ Sekarang, Anda harus memiliki pemahaman yang kuat tentang cara menyesuaikan rumu
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 Manfaatkan sumber daya ini untuk lebih meningkatkan pemahaman dan keterampilan implementasi Anda dengan Aspose.Cells untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

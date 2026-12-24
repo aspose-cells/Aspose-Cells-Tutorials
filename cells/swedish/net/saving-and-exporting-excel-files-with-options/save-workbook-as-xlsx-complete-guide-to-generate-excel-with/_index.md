@@ -30,10 +30,6 @@ title: Spara arbetsbok som XLSX – Komplett guide för att skapa Excel med data
 url: /sv/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som XLSX – Komplett guide för att generera Excel med data
 
 Har du någonsin behövt **save workbook as XLSX** men varit osäker på vilka API‑anrop som faktiskt skriver filen till disk? Du är inte ensam. Oavsett om du bygger en rapporteringsdashboard eller en ett‑klicks‑exportknapp, är det en nödvändig färdighet att behärska hur man **generate Excel with data** för alla .NET‑utvecklare.
@@ -194,8 +190,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automatisera Excel‑arbetsböcker med Aspose.Cells .NET: Använd Smart Markers för effektiv databehandling](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

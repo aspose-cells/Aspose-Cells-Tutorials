@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формула прямого расчета в Excel программным способом
 
 ## Введение
@@ -93,11 +87,3 @@ Aspose.Cells для .NET — это мощная библиотека для п�
 Вы можете найти полную документацию [здесь](https://reference.aspose.com/cells/net/).
 ### Как я могу получить поддержку по Aspose.Cells?
 Для получения поддержки, не стесняйтесь обращаться к ним [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

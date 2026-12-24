@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξαιρέσετε μακροεντολές VBA από βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας οδηγός ασφαλείας
 
 ## Εισαγωγή
@@ -198,11 +191,3 @@ public class ExcludeVbaMacros {
 
 3. **Τι γίνεται αν το βιβλίο εργασίας μου εξακολουθεί να περιλαμβάνει VBA μετά το φιλτράρισμα;**
    - Βεβαιωθείτε ότι έχετε ορίσει τη σωστή διαδρομή αρχείου και βεβαιωθείτε ότι `LoadOptions` είναι σωστά διαμορφωμένα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

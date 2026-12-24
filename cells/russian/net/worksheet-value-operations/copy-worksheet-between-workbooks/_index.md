@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование рабочего листа из одной книги в другую с помощью Aspose.Cells
 
 ## Введение
@@ -120,12 +114,3 @@ The `Save` метод сохраняет `excelWorkbook1` как файл Excel 
 Если вы предпочитаете исключить форматирование, вы можете использовать пользовательский код для копирования значений по ячейкам.
 ### Могу ли я протестировать эту функцию без лицензии?  
 Да, Aspose предлагает [бесплатная пробная версия](https://releases.aspose.com/) исследовать его возможности без ограничений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

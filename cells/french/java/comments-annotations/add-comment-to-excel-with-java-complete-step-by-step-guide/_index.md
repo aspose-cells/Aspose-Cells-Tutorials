@@ -27,10 +27,6 @@ title: Ajouter un commentaire dans Excel avec Java – Guide complet étape par 
 url: /fr/java/comments-annotations/add-comment-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un commentaire à Excel avec Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin **d’ajouter un commentaire à Excel** depuis une application Java sans savoir par où commencer ? Vous n’êtes pas seul — les développeurs demandent constamment : « Comment écrire un commentaire dans une cellule sans ouvrir Excel manuellement ? » Bonne nouvelle, avec les Smart Markers d’Aspose.Cells for Java vous pouvez automatiser cela en quelques lignes seulement. Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui **ajoute un commentaire à Excel** et explique chaque nuance du code.
@@ -249,14 +245,8 @@ N’hésitez pas à expérimenter, et si vous rencontrez un problème, laissez u
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

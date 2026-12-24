@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipular controles de caixa de texto no Excel
 
 ## Introdução
@@ -100,11 +94,3 @@ Sim, o Aspose.Cells permite que você adicione novas caixas de texto usando o `A
 Sim, você precisará comprar uma licença, mas a Aspose também oferece uma [teste gratuito](https://releases.aspose.com/).
 ### Posso usar o Aspose.Cells com outras linguagens de programação além de C#?
 Sim, o Aspose.Cells pode ser usado com qualquer linguagem suportada pelo .NET, como o VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

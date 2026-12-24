@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Streambasierte Excel-Dateimanipulation
 
 ## Einführung
@@ -166,12 +159,3 @@ Erwägen Sie als nächste Schritte, erweiterte Funktionen von Aspose.Cells zu er
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dass dieses Tutorial Ihnen geholfen hat, die Leistungsfähigkeit von Aspose.Cells für Ihre Excel-Projekte zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

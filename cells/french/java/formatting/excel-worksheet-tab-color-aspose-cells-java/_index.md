@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Définir la couleur des onglets d'une feuille de calcul Excel avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -164,12 +157,3 @@ Les prochaines étapes incluent l'expérimentation d'autres fonctionnalités d'A
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/cells/java/)
 
 Explorez ces ressources pour approfondir votre compréhension et étendre vos capacités de manipulation de fichiers Excel avec Aspose.Cells pour Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

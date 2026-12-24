@@ -29,10 +29,6 @@ title: How to Use WRAPCOLS in Java – Complete Guide for Matrix Conversion
 url: /java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use WRAPCOLS in Java – Complete Guide for Matrix Conversion
 
 Ever wondered **how to use WRAPCOLS** when you need to turn a flat list of values into a neat table? Maybe you’ve tried writing the formula by hand and got stuck with the dreaded “#VALUE!” error. In this tutorial we’ll walk through the exact steps to write the formula to a cell, force formula calculation, and finally read the string result back—all using Aspose.Cells for Java.
@@ -187,17 +183,10 @@ Ready for the next challenge? Try combining `WRAPCOLS` with `FILTER`, `SORT`, or
 
 Happy coding, and may your matrices always spill exactly where you expect them to!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

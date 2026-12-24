@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác tệp Excel với Aspose.Cells trong Java
 ## Giới thiệu
 Làm việc với các tệp Excel theo chương trình có thể là một thách thức, đặc biệt là khi nói đến các tác vụ như tải hoặc lưu tài liệu và quản lý hình dạng trong bảng tính. Với thư viện Aspose.Cells mạnh mẽ trong Java, những thách thức này trở nên dễ quản lý và hiệu quả. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho Java để tải và lưu các tệp Excel cũng như thao tác các vị trí Z-order của hình dạng trong bảng tính của bạn.
@@ -161,11 +154,3 @@ Hoàn toàn có thể! Aspose.Cells hỗ trợ xuất tệp Excel sang nhiều �
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

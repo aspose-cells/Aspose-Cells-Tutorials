@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Anpassung mit Aspose.Cells für .NET meistern: Farbverlaufsfüllungen anwenden und Zellen zusammenführen
 
 ## Einführung
@@ -226,12 +219,3 @@ Stellen Sie sicher, dass Zeilenhöhen und Spaltenbreiten an den zusammengeführt
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

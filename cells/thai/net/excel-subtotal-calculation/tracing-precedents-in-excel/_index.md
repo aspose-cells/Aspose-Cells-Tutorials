@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การติดตามบรรทัดฐานใน Excel
 
 ## การแนะนำ
@@ -94,12 +88,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ใช้ในก�
 ใช่ Aspose.Cells รองรับ .NET Core ดังนั้นคุณจึงสามารถใช้ได้กับเฟรมเวิร์ก .NET ต่างๆ ได้
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถรับความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

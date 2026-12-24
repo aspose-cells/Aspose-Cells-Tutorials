@@ -22,10 +22,6 @@ title: Como carregar Markdown em uma planilha – Decodificar imagens Base64
 url: /pt/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como carregar Markdown em uma planilha – Decodificar imagens Base64
 
 **Como carregar markdown em uma planilha** é um obstáculo comum quando você precisa transformar documentação em dados que podem ser analisados, filtrados ou compartilhados com partes interessadas não técnicas. Se o seu markdown contém imagens incorporadas armazenadas como strings Base64, você desejará decodificar imagens base64 durante a importação para que a pasta de trabalho exiba as imagens reais em vez de texto confuso.
@@ -182,8 +178,3 @@ Agora você sabe **como carregar markdown** em uma planilha, **decodificar image
 Pronto para o próximo passo? Experimente adicionar estilos personalizados às planilhas geradas, teste diferentes níveis de cabeçalho ou explore a exportação da pasta de trabalho para CSV para pipelines de dados posteriores. Os conceitos que você acabou de dominar — carregar markdown, manipular imagens Base64 e contar planilhas — são blocos de construção para muitas situações de automação.
 
 Feliz codificação, e sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

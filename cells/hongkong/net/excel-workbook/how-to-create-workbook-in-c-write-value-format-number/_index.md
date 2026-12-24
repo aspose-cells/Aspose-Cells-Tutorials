@@ -20,10 +20,6 @@ title: 如何在 C# 中建立工作簿 – 寫入值與格式化數字
 url: /zh-hant/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 Workbook – 寫入值與設定數字格式
 
 在需要即時產生 Excel 檔案時，如何在 C# 中建立 workbook 是一項常見任務。本指南將一步步說明如何將值寫入儲存格，並設定儲存格的數字格式，讓最終的工作表看起來更專業。
@@ -222,8 +218,3 @@ A: 可以。使用 `Cells["A:A"]` 取得整欄，然後呼叫 `SetStyle` 即可�
 接下來，你可以探索 **格式化日期、百分比或條件格式**——這些都建立在本篇所介紹的原則之上。深入閱讀 Aspose.Cells 文件，了解更進階的樣式選項，或嘗試在同一本 workbook 中加入多個工作表，以製作更豐富的報告。
 
 祝開發順利，記得：一份排版良好的試算表，就是
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Buat PowerPoint dari Excel dengan Aspose.Cells – panduan langkah demi l
 url: /id/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PowerPoint dari Excel dengan Aspose.Cells – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **membuat PowerPoint dari Excel**, tutorial ini menunjukkan cara melakukannya dengan Aspose.Cells untuk .NET. Anda akan belajar **mengekspor Excel ke PowerPoint**, mengonversi workbook XLSX menjadi presentasi PPTX, dan menyesuaikan slide yang dihasilkan tanpa meninggalkan proyek C# Anda.
@@ -209,14 +205,8 @@ Dengan pengetahuan ini Anda dapat mengotomatisasi pembuatan laporan, membangun p
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

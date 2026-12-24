@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc và ghi kết nối bên ngoài của tệp XLSB
 
 ## Giới thiệu
@@ -143,11 +137,3 @@ Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp khác 
 
 ### Tôi có thể tìm kiếm sự trợ giúp ở đâu nếu gặp vấn đề?  
 Bạn có thể nhận được sự hỗ trợ từ diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

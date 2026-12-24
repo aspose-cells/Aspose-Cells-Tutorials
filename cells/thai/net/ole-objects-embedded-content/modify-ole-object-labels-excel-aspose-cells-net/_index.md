@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเข้าถึงและปรับเปลี่ยนป้ายกำกับของวัตถุ OLE โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -142,12 +135,3 @@ Console.WriteLine("Ole Object Label - After: " + oleObject.Label);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มนำเทคนิคเหล่านี้ไปใช้ตั้งแต่วันนี้เพื่อปลดล็อกศักยภาพของระบบอัตโนมัติของ Excel อย่างเต็มรูปแบบด้วย Aspose.Cells สำหรับ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

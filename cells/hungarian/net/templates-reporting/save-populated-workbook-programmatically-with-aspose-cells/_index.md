@@ -51,10 +51,6 @@ title: A kitöltött munkafüzet mentése programozottan az Aspose.Cells haszná
 url: /hu/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # populált munkafüzet mentése programból – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **save populated workbook programmatically** mentheted el programból anélkül, hogy manuálisan megnyitnád az Excelt? Nem vagy egyedül – sok fejlesztőnek megbízható módra van szüksége a **generate Excel report from template** elkészítéséhez számlák, műszerfalak vagy audit naplók esetén.  
@@ -276,8 +272,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozz létre és ments egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

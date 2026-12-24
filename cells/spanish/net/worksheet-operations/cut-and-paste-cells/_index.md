@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cortar y pegar celdas dentro de la hoja de cálculo
 
 ## Introducción
@@ -94,11 +88,3 @@ Aspose.Cells ofrece una prueba gratuita. Sin embargo, para disfrutar de todas su
 Puede encontrar documentación extensa [aquí](https://reference.aspose.com/cells/net/) para funciones adicionales y ejemplos.
 ### ¿Cómo puedo obtener ayuda si tengo problemas?  
 Si necesita ayuda, siempre puede comunicarse con nosotros en [Foro de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria y de expertos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

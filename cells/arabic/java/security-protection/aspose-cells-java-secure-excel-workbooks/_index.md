@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تأمين مصنفات Excel باستخدام Aspose.Cells لـ Java: حماية كلمة المرور والتشفير
 
 ## مقدمة
@@ -157,11 +150,3 @@ workbook.save(outDir + "/AEncryption_out.xls");
    - تأكد من تحديد جميع المسارات بشكل صحيح وأن لديك أذونات الكتابة لدليل الإخراج الخاص بك.
 5. **هل Aspose.Cells متوافق مع الإصدارات المختلفة من ملفات Excel؟**
    - نعم، يدعم Aspose.Cells مجموعة واسعة من تنسيقات ملفات Excel، بما في ذلك الإصدارات القديمة مثل `.xls` وأحدث منها مثل `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

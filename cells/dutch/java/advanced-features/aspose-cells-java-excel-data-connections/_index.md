@@ -87,10 +87,6 @@ url: /nl/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe URL uit Excel extraheren met Aspose.Cells voor Java
 
 ## Hoe URL uit Excel extraheren met Aspose.Cells voor Java
@@ -298,10 +294,3 @@ Klaar om je nieuwe vaardigheden toe te passen? Begin vandaag nog met het impleme
        // Access the URL with webQuery.getUrl()
    }
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

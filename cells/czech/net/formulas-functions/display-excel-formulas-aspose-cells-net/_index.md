@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zobrazení vzorců v Excelu pomocí Aspose.Cells .NET
 ## Zavedení
 Máte potíže s ruční kontrolou vzorců v Excelu? Ať už jste datový analytik, finanční manažer nebo vývojář, přesné výpočty v tabulkách jsou klíčové. Přepínání mezi zobrazením hodnot buněk a jejich podkladových vzorců je nezbytné pro přesnost a transparentnost.
@@ -175,12 +168,3 @@ Jste připraveni posunout své dovednosti v Excelu na další úroveň? Zkuste t
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a zlepšili své dovednosti v práci s excelovými soubory pomocí Aspose.Cells .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

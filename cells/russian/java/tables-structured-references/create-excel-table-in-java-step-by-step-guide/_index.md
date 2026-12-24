@@ -52,10 +52,6 @@ title: Создание Excel‑таблицы в Java – пошаговое �
 url: /ru/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать таблицу Excel в Java – пошаговое руководство
 
 Если вам нужно **создать таблицу Excel** в Java, этот учебник покажет, как это сделать. Вы научитесь **определять диапазон ячеек**, **отключать автофильтр** и **сохранять книгу в формате xlsx** с помощью одной готовой к запуску программы.
@@ -218,8 +214,3 @@ public class CreateExcelTable {
 - [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Создать и сохранить книгу Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Создать и сохранить книгу Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

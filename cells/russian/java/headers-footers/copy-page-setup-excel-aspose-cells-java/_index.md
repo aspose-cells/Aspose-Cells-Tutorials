@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Копирование параметров страницы между рабочими листами в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -179,11 +172,3 @@ System.out.println("Page setup copied successfully.");
 - **Бесплатная пробная версия:** [Начните с бесплатной пробной версии](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** [Запросить временно](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

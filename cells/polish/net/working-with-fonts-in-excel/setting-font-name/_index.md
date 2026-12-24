@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie nazwy czcionki w programie Excel
 
 ## Wstęp
@@ -124,11 +118,3 @@ Aspose.Cells to produkt komercyjny, ale możesz zacząć od [bezpłatny okres pr
 Oczywiście! Możesz iterować `workbook.Worksheets` aby uzyskać dostęp i modyfikować wiele arkuszy kalkulacyjnych w tym samym skoroszycie.
 ### Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?  
 Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc w przypadku jakichkolwiek pytań lub problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

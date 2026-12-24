@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 控制工作表中的標籤欄寬度
 
 ## 介紹
@@ -86,12 +80,3 @@ Aspose.Cells 主要針對 .NET 語言，但也有適用於 Java、Python 和其�
 環境 `ShowTabs` 為 false 將隱藏工作簿中的所有工作表選項卡，如果您不需要它們，這可以增強視覺佈局。
 ### 如何獲得 Aspose.Cells 的技術支援？
 您可以透過造訪以下方式尋求支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

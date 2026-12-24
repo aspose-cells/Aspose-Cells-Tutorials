@@ -24,10 +24,6 @@ title: Excel'i Nasıl Dışa Aktarılır – C# Geliştiricileri için Tam Kıla
 url: /tr/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Dışa Aktarma – C# Geliştiricileri için Tam Kılavuz
 
 Hiç **Excel'i nasıl dışa aktarılır** sorusunu, COM interop ile uğraşmadan ya da dağınık CSV çözümleri kullanmadan bir C# uygulamasından merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle çıktının önceden tasarlanmış bir şablona uyması gerektiğinde, anlık olarak şık elektronik tablolar üretmek zorunda kaldığında bir duvara çarpar.  
@@ -262,8 +258,3 @@ Deneyin, veri yapılarını özelleştirin ve “Excel otomasyonu” demekle kal
 --- 
 
 ![how to export excel example](excel-export.png){alt="Excel dışa aktarma örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

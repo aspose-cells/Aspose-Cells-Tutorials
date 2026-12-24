@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить поля формы в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -209,12 +202,3 @@ public class SaveExcelFile {
 - **Документация**: Изучите подробные руководства на [Документация Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Скачать**: Получите последние версии с сайта [Релизы Aspose](https://releases.aspose.com/cells/java/)
 - **Покупка**: Чтобы купить лицензию, посетите официальный сайт Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automation med Aspose.Cells Java: Skapa huvudarbetsbok och synlighet av kolumner/rader
 
 ## Introduktion
@@ -225,12 +218,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man skapar och ma
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Nu när du har alla resurser och kunskaper kan du börja optimera dina Excel-arbetsflöden med Aspose.Cells för Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

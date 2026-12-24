@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การปรับแต่งสูตรเซลล์ด้วย Aspose.Cells .NET
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การปรับแต่งและแปลสูตรสเปรดชีตเป็นภาษาท้องถิ่นถือเป็นสิ่งสำคัญสำหรับธุรกิจที่ดำเนินการในภูมิภาคต่างๆ บทช่วยสอนนี้จะอธิบายวิธีการใช้ Aspose.Cells .NET เพื่อปรับแต่งการตั้งค่าสากลของสูตรเซลล์ ซึ่งเป็นฟีเจอร์อันทรงพลังสำหรับนักพัฒนาที่ทำงานกับแอปพลิเคชันหลายภาษา
 
@@ -149,11 +142,3 @@ A5: ตรวจสอบเอกสารอย่างเป็นทาง�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณน่าจะเข้าใจอย่างถ่องแท้แล้วว่าจะใช้และใช้ประโยชน์จากการตั้งค่าโกลบอลไลเซชันแบบกำหนดเองใน Aspose.Cells .NET ได้อย่างไร ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

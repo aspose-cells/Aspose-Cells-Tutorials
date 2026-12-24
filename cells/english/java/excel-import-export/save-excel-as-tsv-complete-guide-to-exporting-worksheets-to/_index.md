@@ -41,10 +41,6 @@ title: Save Excel as TSV – Complete Guide to Exporting Worksheets to Text
 url: /java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as TSV – Complete Guide to Exporting Worksheets to Text
 
 Ever needed to **save Excel as TSV** but weren't sure which API call to use? You're not alone. Many developers hit a wall when they try to turn a spreadsheet into a tab‑delimited file for downstream processing. The good news? With a few lines of Java and Aspose.Cells you can export a worksheet to text, export sheet plain text, and even export Excel data string without breaking a sweat.
@@ -258,17 +254,10 @@ What’s next? Try exporting multiple ranges, switching delimiters on the fly, o
 
 Got questions or run into a quirky edge case? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

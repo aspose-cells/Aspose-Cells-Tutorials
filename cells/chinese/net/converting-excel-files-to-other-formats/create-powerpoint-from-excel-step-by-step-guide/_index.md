@@ -23,10 +23,6 @@ title: 从Excel创建PowerPoint – 步骤指南
 url: /zh/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 创建 PowerPoint – 完整编程指南
 
 是否曾经需要**从 Excel 创建 PowerPoint**但不确定该调用哪个 API？你并不孤单。许多开发者在想将电子表格转换为幻灯片而不进行手动复制粘贴时会遇到瓶颈。  
@@ -200,8 +196,3 @@ namespace ExcelToPowerPointDemo
 - 将代码集成到 ASP.NET Core API 中，让用户上传 Excel 文件后即时获取 PPTX。
 
 动手试一试，调整幻灯片尺寸，加入自定义标题——输出完全可以根据你的需求进行个性化。有什么问题或遇到困难？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

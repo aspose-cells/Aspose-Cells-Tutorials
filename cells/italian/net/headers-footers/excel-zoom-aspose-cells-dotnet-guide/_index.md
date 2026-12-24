@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la regolazione dello zoom del foglio di lavoro Excel utilizzando Aspose.Cells per .NET
 
 Desideri migliorare le presentazioni dei tuoi file Excel regolando lo zoom del foglio di lavoro? Questa guida ti mostrerà come modificare facilmente il fattore di zoom dei fogli di lavoro utilizzando la potente libreria Aspose.Cells in un ambiente .NET, rendendo i tuoi dati più accessibili e visivamente accattivanti.
@@ -159,11 +152,3 @@ R5: I livelli di zoom in genere vanno dal 10% al 400%. Per una corretta applicaz
 - [Versione di prova gratuita](https://releases.aspose.com/cells/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中建立和設定命名範圍的樣式
 
 ## 介紹
@@ -177,12 +170,3 @@ workbook.Save("outputCreateNamedRangeofCells.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 我們希望本指南可以幫助您使用 Aspose.Cells .NET 有效地管理和設定 Excel 資料樣式。如果您有任何疑問，請隨時聯絡支援論壇或瀏覽 Aspose 提供的更多文件。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

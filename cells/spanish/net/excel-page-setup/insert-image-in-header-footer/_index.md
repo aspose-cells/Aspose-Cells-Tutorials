@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar imagen en el encabezado y pie de página
 
 ## Introducción
@@ -157,11 +151,3 @@ Asegúrese de que la ruta de la imagen sea correcta y que el archivo exista. Com
 
 ### ¿Dónde puedo encontrar documentación adicional para Aspose.Cells?
 Puede encontrar documentación detallada [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

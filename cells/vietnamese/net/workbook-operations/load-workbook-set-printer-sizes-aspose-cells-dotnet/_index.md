@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải sổ làm việc Excel và thiết lập kích thước máy in bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Bạn có muốn tạo báo cáo từ dữ liệu Excel và tùy chỉnh chúng cho các yêu cầu in ấn cụ thể trực tiếp trong ứng dụng .NET của mình không? Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng công cụ mạnh mẽ này **Aspose.Cells cho .NET** thư viện. Bạn sẽ học cách tải sổ làm việc từ luồng bộ nhớ, thiết lập kích thước máy in tùy chỉnh như A3 hoặc A5 và xuất chúng sang định dạng PDF—tất cả mà không cần thoát khỏi môi trường phát triển của bạn.
@@ -141,11 +134,3 @@ A: Aspose.Cells xử lý hiệu quả các bảng tính lớn, nhưng hãy đả
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể khai thác sức mạnh của Aspose.Cells để quản lý và in dữ liệu Excel hiệu quả với các thiết lập tùy chỉnh trong ứng dụng .NET của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

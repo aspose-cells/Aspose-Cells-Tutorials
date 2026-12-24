@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET'te Adlandırılmış Aralık Formülleri Nasıl Uygulanır
 
 ## giriiş
@@ -174,12 +167,3 @@ Artık Aspose.Cells for .NET kullanarak yerelleştirilmiş bir bağlamda adland�
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile adlandırılmış aralık formüllerini uygulayarak Excel otomasyonunuzu bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

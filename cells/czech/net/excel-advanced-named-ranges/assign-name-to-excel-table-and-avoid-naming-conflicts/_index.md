@@ -31,10 +31,6 @@ title: Přiřaďte název tabulce v Excelu a vyhněte se konfliktům názvů
 url: /cs/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přiřaďte název tabulce Excel a vyhněte se konfliktům názvů
 
 Pokud potřebujete **assign name to Excel table** v projektu C#, tento průvodce vám ukáže přesné kroky. Také uvidíte **how to define named range** správně a pochopíte dopad, když **add table to worksheet**.
@@ -227,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Převést tabulku na oblast v Excelu](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [Jak zkopírovat kontingenční tabulku v C# – převod Excelu na PPTX, kopírování oblasti a vytvoření textového pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

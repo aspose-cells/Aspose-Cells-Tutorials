@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 3D-vormopmaak toepassen in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -170,12 +163,3 @@ Overweeg als volgende stap de extra functies van Aspose.Cells te verkennen voor 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) 
 
 Benut de kracht van Aspose.Cells Java om uw Excel-gegevenspresentatie vandaag nog te transformeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

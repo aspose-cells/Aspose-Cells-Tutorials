@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impostare i bordi condizionali delle celle in .NET utilizzando Aspose.Cells
 
 Nell'ambito della gestione dei dati, presentare le informazioni in modo chiaro è fondamentale. La formattazione condizionale consente di distinguere visivamente dati specifici senza sforzo utilizzando Aspose.Cells per .NET. Che si tratti di preparare report o di analizzare fogli di calcolo, l'impostazione condizionale dei bordi delle celle migliora l'efficienza e l'aspetto visivo.
@@ -152,11 +145,3 @@ Hai imparato ad applicare la formattazione condizionale con bordi tratteggiati i
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, puoi utilizzare in modo efficace Aspose.Cells per potenziare i tuoi file Excel con la formattazione condizionale, migliorando sia la visibilità dei dati sia i processi decisionali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

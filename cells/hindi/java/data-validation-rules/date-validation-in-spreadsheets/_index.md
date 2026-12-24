@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्रेडशीट में दिनांक सत्यापन
-
 
 ## परिचय
 
@@ -115,11 +108,3 @@ workbook.save("updated_excel_file.xlsx");
 ### मैं Aspose.Cells for Java के लिए और अधिक संसाधन और उदाहरण कहां पा सकता हूं?
 
 आप इसका संदर्भ ले सकते हैं [Aspose.Cells for Java API संदर्भ](https://reference.aspose.com/cells/java/) विस्तृत दस्तावेज़ीकरण और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte úlohy v Excelu s Aspose.Cells pro .NET: Komplexní průvodce
 
 Hledáte způsob, jak zefektivnit operace v Excelu pomocí jazyka C#? Ať už generujete sestavy nebo zpracováváte velké datové sady, **Aspose.Cells pro .NET** poskytuje výkonné řešení. Tento tutoriál vás provede manipulací se sešity a listy a ukáže, jak používat anonymní vlastní objekty ve vašich aplikacích.
@@ -156,12 +149,3 @@ Naučili jste se, jak manipulovat s excelovými soubory a používat vlastní zd
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte znalosti pro automatizaci úloh v Excelu pomocí Aspose.Cells pro .NET, začněte vytvářet své aplikace a uvidíte, kolik času můžete ušetřit!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

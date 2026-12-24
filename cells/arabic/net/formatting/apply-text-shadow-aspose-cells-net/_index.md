@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق ظل النص في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -142,11 +135,3 @@ wb.Save(outputDir + "/outputSettingTextEffectsShadowOfShapeOrTextbox.xlsx", Save
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لتقييم Aspose.Cells.
 - **رخصة مؤقتة**:اطلب واحدًا إذا كنت بحاجة إلى وصول موسع.
 - **يدعم**:تواصل معنا [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

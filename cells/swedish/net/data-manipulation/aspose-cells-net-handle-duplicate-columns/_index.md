@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hantera duplicerade kolumner i Excel med Aspose.Cells .NET
 ## Introduktion
 Att effektivt hantera data i kalkylblad är viktigt, särskilt när man hanterar dubbletter av kolumner i Excel-filer. Att automatisera processen att skapa arbetsböcker, skriva kolumnnamn, infoga data och exportera samtidigt som man hanterar dubbletter kan vara utmanande. Lyckligtvis erbjuder Aspose.Cells för .NET en kraftfull lösning för att effektivisera dessa uppgifter. I den här handledningen utforskar vi hur man använder Aspose.Cells för att skapa arbetsböcker, hantera data sömlöst och hantera dubbletter av kolumner effektivt.
@@ -137,11 +130,3 @@ den här handledningen utforskade vi hur Aspose.Cells för .NET kan förenkla sk
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

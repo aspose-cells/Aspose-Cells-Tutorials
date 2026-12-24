@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：高效率插入和刪除 Excel 行
 
 ## 介紹
@@ -167,11 +160,3 @@ Aspose.Cells for .NET可以整合到各種應用程式中：
 - **購買許可證：** 對於商業用途，請考慮購買許可證 [這裡](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證：** 開始免費試用或申請臨時許可證 [這裡](https://releases.aspose.com/cells/net/) 和 [這裡](https://purchase.aspose.com/temporary-license/)， 分別。
 - **支持：** 如需協助，請造訪 Aspose 論壇 [Aspose 支援](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

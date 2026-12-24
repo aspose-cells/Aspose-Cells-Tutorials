@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e salvare una cartella di lavoro di Excel come ODS utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -142,11 +135,3 @@ Pronti a mettere in pratica questa soluzione? Sperimentate la creazione di diver
 - [Download di prova gratuito](https://releases.aspose.com/cells/net/)
 - [Richiedi la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

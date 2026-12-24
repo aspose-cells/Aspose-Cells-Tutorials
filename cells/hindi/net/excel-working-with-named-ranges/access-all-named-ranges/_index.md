@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में सभी नामित श्रेणियों तक पहुँचें
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 आप यहां जा सकते हैं [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) अधिक विस्तृत जानकारी के लिए.
 ### यदि मुझे कोई समस्या आए तो मुझे क्या करना चाहिए?
 यदि आप किसी परेशानी में हैं, तो आप सहायता ले सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

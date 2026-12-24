@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger des colonnes spécifiques dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -109,12 +103,3 @@ Oui, vous pouvez appliquer une protection à des cellules individuelles en modif
 Oui, vous pouvez parcourir une plage de cellules ou de colonnes et les déverrouiller de la même manière que nous avons déverrouillé toutes les colonnes de la feuille de calcul.
 ### Puis-je appliquer différents paramètres de protection à différentes colonnes ?
 Oui, vous pouvez appliquer différents paramètres de protection à différentes colonnes ou cellules en utilisant une combinaison de styles et d’indicateurs de protection.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

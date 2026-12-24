@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chiều rộng của một cột trong Excel với Aspose.Cells
 
 ## Giới thiệu
@@ -77,12 +71,3 @@ Bạn có thể đặt chiều rộng cột thành bất kỳ giá trị nào v�
 Để thiết lập chiều rộng của một hàng, bạn có thể sử dụng `SetRowHeight` phương pháp thay thế `SetColumnWidth` phương pháp.
 ### Có cách nào để ẩn một cột trong tệp Excel bằng Aspose.Cells không?
 Có, bạn có thể ẩn một cột bằng cách đặt chiều rộng của nó thành 0 bằng cách sử dụng `SetColumnWidth` phương pháp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

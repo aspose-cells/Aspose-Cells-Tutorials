@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить типы ссылок в рабочей книге
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Cells — это мощная библиотека .NET, предназн
 Убедитесь, что в вашем файле Excel есть гиперссылки и что вы указываете на правильный диапазон на листе.
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 The [документация](https://reference.aspose.com/cells/net/) — фантастический ресурс для более подробного изучения его возможностей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

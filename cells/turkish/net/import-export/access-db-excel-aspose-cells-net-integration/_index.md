@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Access Veritabanını Excel ile Entegre Edin
 
 ## giriiş
@@ -199,12 +192,3 @@ Başlamaya hazır mısınız? Çözümü bugün uygulamaya çalışın ve iş ak
 
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

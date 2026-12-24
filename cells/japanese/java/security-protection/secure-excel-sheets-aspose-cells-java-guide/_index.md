@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel シートを保護する方法
 
 ## 導入
@@ -173,12 +166,3 @@ Excel シートを保護する準備はできましたか? まずは、提供さ
 さらにサポートが必要な場合は、 [Aspose コミュニティフォーラム](https://forum.aspose.com/c/cells/9) 他のユーザーや専門家とつながることができます。
 
 今すぐ Excel ブックのセキュリティ保護の旅に出ましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中设置 HTML 的图像首选项
 
 ## 介绍
@@ -159,11 +153,3 @@ Aspose.Cells 支持多种图像格式导出，包括 PNG、JPEG 和 BMP。
 ### 如何获得 Aspose.Cells 的支持？
 
 如需支持，您可以访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 社区和支持团队可以为您提供帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

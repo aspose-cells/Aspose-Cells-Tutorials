@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: छुपे हुए पंक्ति सूचकांकों को फ़िल्टर करना और पुनः प्राप्त करना
 
 आज की डेटा-संचालित दुनिया में, एक्सेल फ़ाइलों के साथ कुशलतापूर्वक काम करना व्यवसायों और डेवलपर्स दोनों के लिए महत्वपूर्ण है। चाहे आप रिपोर्ट को स्वचालित कर रहे हों या डेटासेट का विश्लेषण कर रहे हों, एक्सेल स्प्रेडशीट को प्रोग्रामेटिक रूप से हेरफेर करने की क्षमता अनगिनत घंटे बचा सकती है। यह ट्यूटोरियल आपको फ़िल्टर लागू करने और कुशल तरीके से छिपी हुई पंक्ति सूचकांकों को पुनः प्राप्त करने के लिए Aspose.Cells .NET का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -172,11 +165,3 @@ for (int i = 0; i < rowIndices.Length; i++)
 - **खरीद और परीक्षण**: लाइसेंस के लिए, यहां जाएं [Aspose खरीद](https://purchase.aspose.com/buy) और एक के साथ प्रयास करें [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/cells/net/)
 
 आज ही Aspose.Cells for .NET का उपयोग करके Excel डेटा हेरफेर में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

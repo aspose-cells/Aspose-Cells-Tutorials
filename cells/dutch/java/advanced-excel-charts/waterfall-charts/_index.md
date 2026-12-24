@@ -74,10 +74,6 @@ url: /nl/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Watervalgrafieken
 
 ## Introductie tot watervalgrafieken met Aspose.Cells voor Java
@@ -170,14 +166,6 @@ A: Ja. Na het wijzigen van celwaarden hoef je alleen het werkboek opnieuw op te 
 **Tested with:** Aspose.Cells voor Java (latest)  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -222,11 +210,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Pas Excel‑grafiekgegevenslabels aan met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Gegevenslabels toevoegen aan Excel‑grafiek met Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Hoe grafieken te maken en exporteren in Java met Aspose.Cells: Een volledige gids](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

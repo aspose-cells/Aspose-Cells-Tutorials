@@ -70,10 +70,6 @@ title: Hoe slimme marker‑gegevens te creëren en Excel‑sjabloongegevens in t
 url: /nl/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe smart marker-gegevens te maken en Excel-sjabloongegevens in te vullen
 
 Als je **smart marker-gegevens** moet maken voor een Excel-werkmap, maken Aspose.Cells smart markers het moeiteloos. Deze tutorial laat zien hoe je **Excel-sjabloongegevens** kunt invullen met smart markers in een paar regels C#-code.
@@ -270,8 +266,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Automatiseer Excel-werkboeken met Aspose.Cells .NET: Gebruik Smart Markers voor efficiënte gegevensverwerking](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Beheers Aspose.Cells .NET Smart Markers & DataTable-integratie voor efficiënt gegevensbeheer in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Excel-gegevens samenvoegen in C# – Complete Smart Marker-gids](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

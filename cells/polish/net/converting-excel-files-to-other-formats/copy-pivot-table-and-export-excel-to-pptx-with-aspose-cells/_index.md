@@ -38,10 +38,6 @@ title: Kopiowanie tabeli przestawnej i eksportowanie Excela do PPTX przy użyciu
 url: /pl/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skopiuj tabelę przestawną i wyeksportuj Excel do PPTX przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz skopiować tabelę przestawną z jednego arkusza do drugiego, a następnie wyeksportować plik Excel do prezentacji PowerPoint, ten przewodnik pokaże Ci, jak to zrobić. Korzystając z Aspose.Cells możesz wygenerować edytowalny plik PPTX i zapisać skoroszyt jako PPTX w zaledwie kilku linijkach kodu C#.
@@ -197,8 +193,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak skopiować tabelę przestawną w C# – konwertuj Excel do PPTX, kopiuj zakres i twórz pola tekstowe](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Utwórz nowy skoroszyt Excel – kopiuj i duplikuj tabelę przestawną](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phong cách ô Excel với Aspose.Cells cho Java
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc định dạng ô Excel trong Java? Việc định dạng ô chính xác là rất quan trọng khi tạo báo cáo hoặc xử lý dữ liệu theo chương trình. Hướng dẫn này sẽ hướng dẫn bạn cách định dạng ô trong tệp Excel bằng Aspose.Cells for Java, một thư viện mạnh mẽ được thiết kế cho các tác vụ như vậy.
@@ -142,11 +135,3 @@ Bạn đã sẵn sàng bắt đầu tạo kiểu cho bảng tính Excel của m�
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/java/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

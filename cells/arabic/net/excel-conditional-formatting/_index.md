@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التنسيق الشرطي في Excel
 
 ## مقدمة
@@ -25,8 +19,6 @@
 
 هل ترغب في استكشاف المزيد من الأمثلة؟ انغمس في [تطبيق التنسيق الشرطي في وقت التشغيل في Excel](./applying-conditional-formatting-at-runtime/) دليل لإتقان هذه الميزة.
 
-
-
 ## دروس تنسيق الشرط في Excel
 ### [تطبيق التنسيق الشرطي في وقت التشغيل في Excel](./applying-conditional-formatting-at-runtime/)
 تعرف على كيفية تطبيق التنسيق الشرطي في وقت التشغيل في Excel باستخدام Aspose.Cells لـ .NET في هذا الدليل الشامل خطوة بخطوة.
@@ -35,11 +27,3 @@
 تعلم كيفية إنشاء دفتر عمل Excel باستخدام C# وإضافة التنسيق الشرطي خطوة بخطوة باستخدام Aspose.Cells .NET.
 ### [إنشاء تنسيق شرطي في Excel باستخدام Aspose.Cells – دليل خطوة بخطوة](./create-conditional-formatting-in-excel-with-aspose-cells-ste/)
 تعرف على كيفية إنشاء تنسيق شرطي في Excel باستخدام Aspose.Cells خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

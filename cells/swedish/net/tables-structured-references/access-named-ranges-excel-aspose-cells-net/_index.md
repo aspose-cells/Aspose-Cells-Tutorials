@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här får du åtkomst till namngivna områden i Excel med hjälp av Aspose.Cells för .NET
 ## Introduktion
 Att effektivt komma åt specifika dataområden är avgörande när man arbetar med komplexa kalkylblad. Oavsett om du automatiserar rapporter eller extraherar insikter blir det viktigt att identifiera namngivna områden. Den här guiden guidar dig genom hur du använder Aspose.Cells för .NET för att komma åt och manipulera ett visst namngivet område i en Excel-fil med hjälp av C#. I slutet av den här handledningen kommer du enkelt att kunna effektivisera dina kalkylbladsuppgifter.
@@ -133,11 +126,3 @@ Redo att utforska mer? Försök att implementera den här lösningen i dina proj
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Dyk ner i Excel-automationens värld med Aspose.Cells och lås upp en ny nivå av produktivitet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

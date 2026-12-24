@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แบบฝึกหัดหลักการปรับปรุงหน่วยความจำด้วย Aspose.Cells สำหรับ Java
 
 การจัดการชุดข้อมูลขนาดใหญ่ในสเปรดชีตอย่างมีประสิทธิภาพเป็นความท้าทายทั่วไปที่นักพัฒนาต้องเผชิญ ด้วย Aspose.Cells สำหรับ Java คุณสามารถปรับแต่งการใช้หน่วยความจำของเวิร์กบุ๊กเพื่อจัดการกับการดำเนินการข้อมูลจำนวนมากได้อย่างราบรื่น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและกำหนดค่าเวิร์กบุ๊กโดยใช้ Aspose.Cells Java API โดยเน้นที่การปรับการตั้งค่าหน่วยความจำให้เหมาะสม
@@ -137,11 +130,3 @@ Workbook wb = new Workbook();
 - **ทดลองใช้งานฟรี:** ทดลองใช้คุณสมบัติต่างๆ โดยใช้รุ่นทดลองใช้ฟรีจาก [การเปิดตัว Aspose](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** รับสิทธิ์เข้าถึงคุณสมบัติเต็มรูปแบบชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** มีส่วนร่วมกับชุมชนเพื่อขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

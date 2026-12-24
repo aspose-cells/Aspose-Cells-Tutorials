@@ -7,12 +7,6 @@ weight: 12
 url: /net/saving-files-in-different-formats/save-excel-file-in-2007-xlsx-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel File in 2007 xlsx Format
 
 ## Introduction
@@ -67,11 +61,3 @@ You can check the documentation for examples and detailed information about Aspo
 Yes, you can use Aspose.Cells in any .NET-compatible environment, not just Visual Studio.
 ### How do I get support for Aspose.Cells?
 You can access community support through the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

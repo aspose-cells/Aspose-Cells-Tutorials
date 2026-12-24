@@ -24,10 +24,6 @@ title: Comment rédiger un modèle avec des marqueurs intelligents – Guide ét
 url: /fr/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rédiger un modèle avec les Smart Markers – Tutoriel complet  
 
 Vous êtes-vous déjà demandé **comment rédiger un modèle** qui s’étend automatiquement en fonction de vos données ? Vous n’êtes pas seul — de nombreux développeurs se retrouvent bloqués lorsqu’ils ont besoin d’un rapport Excel dynamique mais ne savent pas quelle fonctionnalité de l’API exploiter. La bonne nouvelle ? Avec les Smart Markers d’Aspose.Cells, vous pouvez créer un modèle dans une seule cellule, lier des données hiérarchiques, et laisser la bibliothèque répéter les lignes pour vous. Dans ce guide, nous couvrirons également **comment répéter des lignes**, **comment lier des données**, et même **comment générer un rapport** sans boucler manuellement sur les feuilles de calcul.
@@ -292,8 +288,3 @@ N’hésitez pas à expérimenter—remplacez la source de données, ajoutez d�
 ---
 
 *Bon codage ! Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous ou contactez‑moi sur Stack Overflow avec le tag `aspose-cells`. Continuons la conversation.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

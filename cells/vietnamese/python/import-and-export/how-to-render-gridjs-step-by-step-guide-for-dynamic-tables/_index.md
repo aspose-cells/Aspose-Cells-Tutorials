@@ -62,10 +62,6 @@ title: Cách Render Gridjs – Hướng Dẫn Từng Bước cho Bảng Động
 url: /vi/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Từng Bước Render Gridjs – Tạo Bảng Động
 
 Bạn đã bao giờ tự hỏi **cách render Gridjs** trên một trang HTML thuần mà không cần kéo một framework nặng? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một bảng nhẹ, có thể sắp xếp được và có thể lấy dữ liệu từ tệp JSON, và Gridjs làm cho việc này trở nên cực kỳ đơn giản. Trong tutorial này, chúng ta sẽ đi qua từng dòng code cần thiết, từ việc tải CDN thư viện Gridjs, tới việc lấy cấu hình JSON một cách lười biếng và cuối cùng gọi phương thức render.
@@ -300,8 +296,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

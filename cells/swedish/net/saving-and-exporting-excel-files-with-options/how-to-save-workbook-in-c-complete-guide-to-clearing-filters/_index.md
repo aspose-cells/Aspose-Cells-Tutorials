@@ -26,10 +26,6 @@ title: Hur man sparar arbetsbok i C# – Komplett guide för att rensa filter oc
 url: /sv/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du arbetsbok i C# – Komplett guide för att rensa filter och exportera Excel
 
 Har du någonsin undrat **how to save workbook** efter att du har rensat bort de irriterande filterpilarna? Du är inte ensam. Många utvecklare stöter på problem när de behöver programatiskt ta bort ett filter, läsa en Excel‑fil i C#, och sedan spara ändringarna utan att förlora data. Den goda nyheten? Det är ganska enkelt när du känner till rätt steg.
@@ -226,8 +222,3 @@ Prova själv, justera sökvägarna och experimentera med ytterligare tabeller el
 Har du frågor eller ett knepigt Excel‑scenario? Lämna en kommentar nedan så felsöker vi tillsammans. Lycka till med kodandet!  
 
 ![Diagram som visar arbetsboksinläsning, filterradering och sparprocess – how to save workbook](/images/save-workbook-flow.png "hur man sparar arbetsbok")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

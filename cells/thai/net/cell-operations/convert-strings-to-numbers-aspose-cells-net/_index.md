@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงสตริงเป็นตัวเลขใน Excel โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -147,11 +140,3 @@ A5: Aspose.Cells รองรับตำแหน่งต่างๆ มา�
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมรับมือกับการแปลงสตริงเป็นตัวเลขอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

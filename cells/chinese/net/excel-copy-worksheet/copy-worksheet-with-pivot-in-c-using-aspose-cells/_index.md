@@ -46,10 +46,6 @@ title: 使用 Aspose.Cells 在 C# 中复制包含数据透视表的工作表
 url: /zh/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 C# 中复制包含数据透视表的工作表
 
 如果您需要 **复制工作表及数据透视表** 从一个 Excel 文件到另一个文件，本指南提供完整解决方案。您将看到如何 **将数据透视表复制到新工作簿**、加载源文件，并在不手动重新创建的情况下保留所有数据透视表数据。
@@ -235,7 +231,6 @@ Copy completed. Open the file to verify the pivot table.
 
 *现在您已经了解如何复制包含数据透视表的工作表、如何 **加载 Excel 文件 Aspose.Cells**，以及为何 `Copy` 方法能够保留数据透视缓存。将此模式应用到自己的项目中，并根据多工作表或云端工作负载进行相应调整。*
 
-
 ## 接下来应该学习什么？
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
@@ -243,8 +238,3 @@ Copy completed. Open the file to verify the pivot table.
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

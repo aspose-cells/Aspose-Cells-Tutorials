@@ -75,10 +75,6 @@ title: カスタム形式でExcelブックを作成する – C#ガイド
 url: /ja/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム形式でExcelブックを作成 – C# ガイド
 
 最初から **create excel workbook** して、セルに数値を入れ、そしてそのファイルをCSVとして配布したことがありますか？ あなただけではありません。多くのレポートパイプラインでは、Excelファイルを生成する目的はCSVしか理解できない別システムに渡すことであり、書式を正しく設定するのは面倒です。  
@@ -222,8 +218,3 @@ A: Aspose.Cells は .NET Standard 2.0 以降をサポートしているた�
 - [Aspose Cells .NET で Excel ブックを作成・保存](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Aspose Cells を使って Excel ブックを PDF に保存 (ASP.NET)](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose Cells で Excel 自動化：ブック作成と ListBox 追加](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

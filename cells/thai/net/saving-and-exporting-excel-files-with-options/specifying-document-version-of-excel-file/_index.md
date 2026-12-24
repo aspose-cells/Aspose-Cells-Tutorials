@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การระบุเวอร์ชันเอกสารของไฟล์ Excel ในโปรแกรม .NET
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ Aspose.Cells รองรับรูปแบบที่หลากหลา�
 ใช่ Aspose.Cells สามารถใช้ได้ทั้งในเดสก์ท็อปและแอปพลิเคชันบนเว็บ เนื่องจากมีความยืดหยุ่นสูงและบูรณาการกับเฟรมเวิร์กเว็บ .NET ได้ดี
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน  
 คุณสามารถเข้าถึงชุมชนและการสนับสนุนได้ผ่านทาง [ฟอรั่มสนับสนุน Aspose.Cells](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

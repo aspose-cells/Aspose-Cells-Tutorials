@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Neupositionierung von Excel-Diagrammen mit Aspose.Cells Java
 
 ## Einführung
@@ -174,11 +167,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie Diagramme in einer Excel-Arbeitsma
 - **Dokumentation**: Entdecken Sie ausführliche Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
 - **Herunterladen**: Zugriff auf die neuesten Versionen von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/).
 - **Kauf & kostenlose Testversion**: Beginnen Sie mit einer Testversion oder kaufen Sie über [Asposes Website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

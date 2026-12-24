@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení názvů a os v grafu
 
 ## Zavedení
@@ -221,11 +215,3 @@ Komplexní dokumentaci naleznete na [Referenční stránka Aspose.Cells](https:/
 
 ### Jak získám podporu pro Aspose.Cells?
 Podporu komunity můžete získat na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

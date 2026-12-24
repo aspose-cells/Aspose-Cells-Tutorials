@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment améliorer votre expérience Excel : lecture XML et personnalisation des rubans avec Aspose.Cells .NET
 
 Dans un monde axé sur les données, optimiser la productivité implique souvent de personnaliser ses outils pour s'adapter à des flux de travail spécifiques. C'est là qu'intervient la puissance de l'automatisation de la personnalisation du ruban Excel grâce aux fichiers XML. Avec Aspose.Cells pour .NET, vous pouvez facilement lire les configurations XML et les appliquer à vos classeurs Excel, transformant ainsi votre interaction avec les feuilles de calcul.
@@ -178,11 +171,3 @@ En suivant ce guide, vous avez appris à lire des fichiers XML et à personnalis
 - [Forums de soutien](https://forum.aspose.com/c/cells/9)
 
 En suivant ce tutoriel, vous serez désormais prêt à optimiser vos applications Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

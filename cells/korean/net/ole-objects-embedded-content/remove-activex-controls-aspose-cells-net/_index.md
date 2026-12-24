@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 ActiveX 컨트롤 제거
 
 ## Aspose.Cells for .NET을 사용하여 ActiveX 컨트롤을 제거하는 방법
@@ -157,11 +150,3 @@ ActiveX 컨트롤을 제거해야 할 수 있는 실제 시나리오는 다음�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 더 자세한 정보와 지원을 원하시면 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

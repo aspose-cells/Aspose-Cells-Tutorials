@@ -22,10 +22,6 @@ title: Utwórz nowy skoroszyt Excel w C# – Przewodnik krok po kroku
 url: /pl/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt Excel w C# – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **create new Excel workbook** z kodu i nie wiedziałeś, od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem przy automatyzacji raportów lub budowaniu potoków danych. W tym samouczku pokażemy dokładnie, jak **create new Excel workbook**, napisać kilka ciekawych formuł i następnie **save workbook to file** do późniejszej inspekcji.  
@@ -198,8 +194,3 @@ To wszystko jest samodzielne, działa na dowolnym nowoczesnym środowisku .NET i
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub napisz do mnie na Twitterze @YourHandle. Chętnie pomogę.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

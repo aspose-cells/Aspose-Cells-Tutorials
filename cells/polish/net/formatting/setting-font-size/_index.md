@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Ustaw rozmiar czcionki w programie Excel za pomocą Aspose.Cells
 
 Ustawienie rozmiaru czcionki w pliku Excel jest kluczowe dla zwiększenia czytelności i podkreślenia kluczowych punktów danych. Dzięki Aspose.Cells dla .NET możesz łatwo programowo modyfikować rozmiar czcionki dowolnej komórki. Ten samouczek pokazuje, jak utworzyć nowy skoroszyt programu Excel, dodać arkusz kalkulacyjny, wypełnić komórkę tekstem, zmienić jej rozmiar czcionki i zapisać plik w formacie Excel. Postępując zgodnie z tym przewodnikiem krok po kroku, opanujesz proces dostosowywania wyglądu tekstu w plikach programu Excel za pomocą języka C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 Aby rozpocząć korzystanie z pakietu Aspose.Cells dla platformy .NET, wykonaj następujące kroki instalacji:  
@@ -47,11 +36,3 @@ Aby rozpocząć korzystanie z pakietu Aspose.Cells dla platformy .NET, wykonaj n
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

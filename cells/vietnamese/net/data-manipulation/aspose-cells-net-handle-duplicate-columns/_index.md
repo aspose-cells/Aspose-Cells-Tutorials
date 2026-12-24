@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý các cột trùng lặp trong Excel bằng Aspose.Cells .NET
 ## Giới thiệu
 Quản lý dữ liệu hiệu quả trong bảng tính là điều cần thiết, đặc biệt là khi xử lý các cột trùng lặp trong tệp Excel. Tự động hóa quy trình tạo sổ làm việc, viết tên cột, chèn dữ liệu và xuất trong khi xử lý các bản sao có thể là một thách thức. May mắn thay, Aspose.Cells for .NET cung cấp một giải pháp mạnh mẽ để hợp lý hóa các tác vụ này. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng Aspose.Cells để tạo sổ làm việc, quản lý dữ liệu liền mạch và xử lý các cột trùng lặp một cách hiệu quả.
@@ -137,11 +130,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách Aspose.Cells for .N
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

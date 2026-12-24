@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des graphiques à secteurs dans Excel avec Aspose.Cells pour Java
 ## Introduction
 Créer des graphiques à secteurs attrayants et informatifs dans Excel peut transformer des données brutes en informations précieuses, vous permettant ainsi de prendre rapidement des décisions éclairées. Vous rencontrez des difficultés avec les fonctionnalités intégrées de Microsoft Excel ou recherchez une solution évolutive qui s'intègre parfaitement à vos applications Java ? Aspose.Cells pour Java est là pour vous aider.
@@ -178,11 +171,3 @@ Pour une exploration plus approfondie, envisagez d'explorer d'autres types de gr
    - Absolument ! Vous pouvez créer des graphiques à barres, des graphiques linéaires et bien plus encore en ajustant `ChartType`.
 3. **Comment gérer de grands ensembles de données dans Excel avec Java ?**
    - Utilisez des techniques de chargement de données efficaces et envisagez le streaming pour les fichiers très volumineux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

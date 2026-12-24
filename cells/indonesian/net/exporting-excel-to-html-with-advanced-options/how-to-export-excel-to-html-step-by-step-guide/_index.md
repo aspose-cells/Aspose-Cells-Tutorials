@@ -24,10 +24,6 @@ title: Cara Mengekspor Excel ke HTML – Panduan Langkah demi Langkah
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel ke HTML – Tutorial Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara mengekspor Excel** sehingga dapat dilihat di browser tanpa harus menginstal Excel? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus membagikan spreadsheet kepada pemangku kepentingan non‑teknis, dan opsi “save as HTML” biasa di Excel tidak memadai untuk workbook besar atau pane yang dibekukan.
@@ -235,8 +231,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 Cobalah, pecahkan beberapa hal, lalu kembali untuk menyesuaikan opsi. Semakin Anda bereksperimen, semakin Anda akan menghargai betapa fleksibelnya API Aspose.Cells.
 
 Selamat coding! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

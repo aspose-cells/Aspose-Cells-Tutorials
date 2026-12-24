@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hibakezelés és testreszabás az Aspose.Cells-ben
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Ha szeretné megtudni, hogyan hagyhatja figyelmen kívül az Excelből PDF-be t�
 Ismerje meg, hogyan renderelhet Office-bővítményeket Excelben PDF formátumba az Aspose.Cells for .NET használatával. Kövesse lépésről lépésre szóló útmutatónkat a hatékony dokumentumkonvertáláshoz.
 ### [Hibák figyelmen kívül hagyása az Excel PDF-be konvertálása során az Aspose.Cells segítségével](./ignore-errors-while-rendering/)
 Könnyedén konvertálhatsz Excel fájlokat PDF-be C#-ban az Aspose.Cells segítségével, figyelmen kívül hagyva a konverziós hibákat, és egyszerűsítheted a munkafolyamatodat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

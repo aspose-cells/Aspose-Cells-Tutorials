@@ -50,10 +50,6 @@ title: Comment copier un tableau croisé dynamique en Java avec Aspose.Cells –
 url: /fr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier un tableau croisé dynamique en Java avec Aspose.Cells – guide étape par étape
 
 Si vous avez besoin de **comment copier un tableau croisé dynamique** dans une application Java, ce guide vous accompagne pas à pas. Que vous construisiez un moteur de reporting ou automatisiez une migration de données, vous verrez comment copier une plage vers une nouvelle feuille tout en préservant la définition et les données du tableau croisé dynamique.
@@ -237,8 +233,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment copier une plage et préserver un tableau croisé dynamique en Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Créer un nouveau classeur en Java – Guide complet pour copier un tableau croisé dynamique](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copier un tableau croisé dynamique entre classeurs – Guide Java étape par étape](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

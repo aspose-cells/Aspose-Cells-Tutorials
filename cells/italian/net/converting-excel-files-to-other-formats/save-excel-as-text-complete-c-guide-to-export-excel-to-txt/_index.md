@@ -23,10 +23,6 @@ title: Salva Excel come testo – Guida completa C# per esportare Excel in TXT
 url: /it/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Excel come Testo – Guida Completa C#
 
 Ti è mai capitato di dover **salvare Excel come testo** ma non eri sicuro di quale chiamata API utilizzare? Non sei solo. Molti sviluppatori si trovano in difficoltà quando provano a **esportare Excel in txt** perché le librerie interop predefinite sono ingombranti e lente.  
@@ -214,8 +210,3 @@ Ora sai come **esportare Excel in txt**, **convertire foglio di calcolo in txt**
 Sentiti libero di sperimentare—cambiando il delimitatore, regolando la precisione delle cifre, o anche trasmettendo l'output direttamente a un socket di rete. L'API è flessibile, e una volta padroneggiati i concetti base, estenderla è un gioco da ragazzi.
 
 *Buon coding! Se incontri problemi, lascia un commento qui sotto o contatta i forum della community Aspose. Siamo tutti insieme in questa avventura.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

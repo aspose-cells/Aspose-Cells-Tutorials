@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie rozmiaru i odstępów
 
 ## Wstęp
@@ -62,11 +56,3 @@ Odkryj potencjał pakietu Aspose.Cells dla platformy .NET i dowiedz się, jak us
 Dowiedz się, jak ustawić szerokość kolumny w pliku Excela za pomocą biblioteki Aspose.Cells for .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby łatwo włączyć tę funkcjonalność do swoich aplikacji.
 ### [Ustaw szerokość wszystkich kolumn za pomocą Aspose.Cells dla .NET](./setting-width-of-all-columns/)
 Dowiedz się, jak ustawić szerokość wszystkich kolumn w arkuszu programu Excel za pomocą Aspose.Cells dla .NET, korzystając z naszego samouczka krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

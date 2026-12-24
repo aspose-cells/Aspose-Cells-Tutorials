@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-werkmap maken met Aspose.Cellen en afbeeldingen in Java
 
 ## Invoering
@@ -207,12 +200,3 @@ Wanneer u met Aspose.Cells werkt en grote datasets of talrijke afbeeldingen verw
 ## Conclusie
 
 Door deze handleiding te volgen, hebt u geleerd hoe u afbeeldingen kunt integreren in Excel-werkmappen met behulp van Java en Aspose.Cells. Deze techniek is van onschatbare waarde voor het verbeteren van rapporten en presentaties met visuele content.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何匯出 Excel – Tab 分隔文字指南
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 Excel – 完整 C# 教程
 
 有沒有想過 **how to export excel** 資料匯出成純文字檔而不失去格式？也許你需要快速的 TSV（以 Tab 分隔的值）供資料管線使用，或是要提供給只能讀取 `.txt` 的舊系統。無論如何，你並不孤單——開發者在將資料從試算表搬出時常會碰到這個問題。
@@ -221,8 +217,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="如何匯出 Excel 範例" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

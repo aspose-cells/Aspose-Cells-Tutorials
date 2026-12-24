@@ -33,10 +33,6 @@ title: How to use Aspose in Java – create Excel workbook with new functions
 url: /java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use Aspose in Java – create Excel workbook with new functions
 
 If you need to **how to use Aspose** for Java to generate Excel files, this guide shows the complete workflow. You’ll learn how to **create Excel workbook Java** code that inserts the latest Excel functions, including **use lambda function java** inside a `REDUCE` formula and **calculate cot function**.
@@ -222,17 +218,10 @@ You now know **how to use Aspose** to:
 
 Feel free to modify the formulas, add more worksheets, or combine these techniques with data‑import pipelines. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

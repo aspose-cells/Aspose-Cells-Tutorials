@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：將 SmartArt 轉換為群組形狀
 
 ## 介紹
@@ -222,11 +215,3 @@ Aspose.Cells for Java 提供了廣泛的功能來增強您的 Excel 自動化任
 - 在不同環境下測試效能，確保穩定性和速度。
 
 透過遵循本指南，您可以使用 Java 和 Aspose.Cells 有效地管理和轉換 Excel 中的 SmartArt 圖形。這項技能將顯著增強您在 Excel 文件中自動執行複雜任務的能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

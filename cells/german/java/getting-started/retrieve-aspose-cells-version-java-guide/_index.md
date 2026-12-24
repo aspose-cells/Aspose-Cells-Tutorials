@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rufen Sie die Aspose.Cells-Version in Java ab: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -148,12 +141,3 @@ Sie haben nun gelernt, wie Sie die Version der Aspose.Cells-Bibliothek in einer 
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dieser Leitfaden war hilfreich. Für weitere Informationen und Unterstützung stehen Ihnen die Support-Foren oder die Dokumentation auf der Aspose-Website zur Verfügung. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: 将 Excel 转换为 PPTX：完整 Java 指南
 url: /zh/java/excel-import-export/convert-excel-to-pptx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 转换为 PPTX：完整 Java 指南
 
 是否曾需要**将 Excel 转换为 PPTX**，但不确定哪个库能够保持文本框和形状可编辑？您并不孤单。在本教程中，我们将通过使用**Aspose.Cells for Java**的实战方案，既将工作簿转换为 PowerPoint 演示文稿，又保留可编辑对象，以便您后续进行微调。
@@ -228,8 +224,3 @@ for (int i = 0; i < sheetCount; i++) {
 - [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：分步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells Java 将 Excel 转换为 HTML：分步指南](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [使用 Aspose.Cells 将 Excel 工作表转换为 JPEG（Java）：分步指南](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

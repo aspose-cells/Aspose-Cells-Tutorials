@@ -24,10 +24,6 @@ title: Hogyan másoljunk tartományt pivot táblákkal C#-ban – Teljes útmuta
 url: /hu/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljuk a tartományt forgótáblákkal C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan másoljuk a tartományt**, amely forgótáblát tartalmaz, anélkül, hogy megszakítanánk a kapcsolatot a forrásadatokkal? Nem vagy egyedül. Sok valós projektben pontosan ezzel a problémával találkoztam – az Excel‑fájlok kifinomult forgótáblákkal érkeznek, és a feladat, hogy áthelyezzük őket vagy másoljuk az adatokat egy másik helyre.
@@ -197,8 +193,3 @@ Próbáld ki a saját fájljaiddal, módosítsd a célcímeket, és kísérletez
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

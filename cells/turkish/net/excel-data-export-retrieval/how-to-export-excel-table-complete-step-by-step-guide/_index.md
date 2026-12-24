@@ -32,10 +32,6 @@ title: Excel Tablosunu Nasıl Dışa Aktarılır – Tam Adım Adım Kılavuz
 url: /tr/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Tablosunu Dışa Aktarma – Tam Adım‑Adım Kılavuz
 
 Hiç **Excel tablosunu nasıl dışa aktar** tüm çalışma kitabını belleğe almadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok otomasyon işinde aşağı akış sistemi sadece basit bir `.txt` dosyasını kabul eder, bu yüzden **Excel tablosunu .txt dosyasına kaydet** için hızlı ve güvenilir bir yol gerekir.  
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Kullanarak .NET’te Excel Dosyalarını Dışa Aktarma: Kapsamlı Kılavuz](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Aspose.Cells for .NET Kullanarak Görünür Excel Satırlarını Dışa Aktarma: Adım‑Adım Kılavuz](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Tek Metin Dosyasında Birleştirme](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

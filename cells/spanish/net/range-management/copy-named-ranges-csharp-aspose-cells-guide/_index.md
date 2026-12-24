@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiar rangos con nombre en C# con Aspose.Cells: guía paso a paso
 
 ## Introducción
@@ -167,12 +160,3 @@ A5: Implemente bloques try-catch alrededor de su código para administrar las ex
 - **Foro de soporte**: [Soporte de la comunidad de Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate en tu viaje con Aspose.Cells y transforma la forma en que administras los datos de Excel dentro de las aplicaciones .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

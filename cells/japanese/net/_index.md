@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Cells for .NET ビジュアルチュートリアル  
 Aspose.Cells for .NET ビジュアルチュートリアルは、.NET アプリケーションで Excel ファイル処理を自動化したい開発者向けに、包括的なステップバイステップの学習体験を提供します。これらのチュートリアルでは、基本的なスプレッドシートの作成やデータ操作から、グラフ、ピボットテーブル、数式計算といった高度な機能まで、幅広いタスクを網羅しています。各チュートリアルは視覚的にわかりやすく設計されているため、経験の浅い開発者でも複雑な Excel 自動化タスクを容易に実行できます。  
 
 チュートリアルはネストされたページで構成されており、それぞれが特定の機能に焦点を当てているため、学習プロセスを効率化できます。データのインポート／エクスポート、セルの動的な書式設定、プロフェッショナルなレポートの生成など、必要なコードとテクニックを段階的に学習できます。これらのチュートリアルに従うことで、Aspose.Cells for .NET の機能を最大限に活用し、効率的で機能豊富なスプレッドシートソリューションを簡単に構築するための実践的な知識を習得できます。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET で Aspose.Cells を使ってチャートを作成する](./charts/)
 Aspose.Cells を使用して .NET アプリケーションでグラフを作成、カスタマイズ、管理する方法を学びます。簡単で効率的な例を使って、さまざまな種類のグラフを探索します。
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="Excel で 3D グラフを作成して書式設定する" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="Excel でグラフのサイズと位置を変更する" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="Excelでグラフの目盛りラベルの方向を変更する" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="指定したページサイズでExcelチャートからPDFを作成する" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="Aspose.Cells でデータマーカー付きの折れ線グラフを作成する" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="チャートポイントのX値とY値の種類を見つける" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="Aspose.Cells を使用して ODS ファイルからチャートのサブタイトルを取得する" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="Excelでグラフのデータラベルの形状を変更する" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="Aspose.Cells for .NET で Excel グラフを作成する" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Cells for .NET でオブジェクトを描画する](./drawing-objects/)
 Aspose.Cells を使用して .NET アプリケーションでグラフを作成、カスタマイズ、管理する方法を学びます。簡単で効率的な例を使って、さまざまな種類のグラフを探索します。
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="Aspose.Cells を使用して Excel の OLE オブジェクト ラベルを変更する" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="Aspose.Cells で Excel ファイルを作成して保存する" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Aspose.Cells を使用して Excel の図形のテキスト配置を変更する" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="Aspose.Cells を使用して Excel の図形の Z オーダーを操作する" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="極東およびラテンフォントを使用した Excel ワークブックの作成" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="Aspose.Cells を使った Excel でのタイルテクスチャ塗りつぶし" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Cells for .NET の書式設定 - スタイル、色など](./formatting/)
 プロフェッショナルな Excel レポートのスタイル、色、フォント、境界線などの書式設定を Aspose.Cells for .NET で適用する方法を学習します。
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="Aspose.Cells を使用して Excel の範囲に境界線を追加する" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="Aspose.Cells を使用して Excel に色と背景を適用する" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="Aspose.Cells for .NET を使用して Excel のセルを結合する" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="Aspose.Cells を使用して Excel セルのフォント色を設定する" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="Aspose.Cells を使用して Excel でフォント名を設定する" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="Aspose.Cells を使用して Excel のフォント サイズを設定する" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="Aspose.Cells を使用した Excel での水平方向のテキスト配置" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="Aspose.Cells を使用して Excel セル内のテキストを折り返す" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Cells for .NET のピボット テーブル](./pivot-tables/)
 Aspose.Cells for .NET でピボットテーブルを作成、書式設定、管理する方法を学びます。C# で動的なレポートを簡単に生成し、データを分析します。
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="Aspose.Cells を使用して Excel でピボット テーブルを作成する" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="Aspose.Cells でピボット テーブルを ODS として保存する" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## チュートリアル
 
@@ -335,11 +264,3 @@ Excel プロジェクトを強化するためのワークシート値の操作�
 Aspose.Cells for .NET ワークブックのチュートリアルでは、データアクセス、XML カスタマイズ、署名、Web 拡張機能などを網羅しています。Excel 自動化スキルを簡単に向上できます。
 ### [XMLマップ操作](./xml-map-operations/)
 XML マップ操作を網羅した包括的な Aspose.Cells for .NET チュートリアルを入手し、Excel スキルを簡単に向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

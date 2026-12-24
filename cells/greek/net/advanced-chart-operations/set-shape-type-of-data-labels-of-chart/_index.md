@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός τύπου σχήματος ετικετών δεδομένων γραφήματος
 
 ## Εισαγωγή
@@ -162,11 +156,3 @@ Console.WriteLine("SetShapeTypeOfDataLabelsOfChart executed successfully.");
 
 ### Πού μπορώ να βρω βοήθεια εάν αντιμετωπίσω προβλήματα με το Aspose.Cells;  
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) είναι ένας εξαιρετικός πόρος για να λάβετε βοήθεια από ειδικούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

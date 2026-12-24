@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć kontrolki ActiveX z skoroszytów programu Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -190,11 +183,3 @@ Po co czekać? Zacznij wdrażać te techniki w swoich projektach już dziś!
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells Java już dziś i odkryj pełen potencjał manipulowania plikami Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Wie man ein Arbeitsbuch als PDF speichert und Schriftarten mit Java einbe
 url: /de/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch als PDF speichert und Schriftarten mit Java einbettet
 
 Wenn Sie **ein Arbeitsbuch als PDF speichern** und sicherstellen möchten, dass die resultierende Datei auf jedem Gerät dieselben Schriftarten anzeigt, zeigt Ihnen dieses Tutorial genau, wie das geht. Das Einbetten von Schriftarten verhindert fehlende Glyphen‑Probleme, wenn das PDF auf einem System geöffnet wird, das die ursprünglichen Schriftarten nicht installiert hat. In diesem Leitfaden lernen Sie außerdem **wie man Schriftarten in PDF einbettet**, während Sie **ein Excel‑Arbeitsbuch in PDF konvertieren** – und das mit nur drei Code‑Zeilen.
@@ -246,8 +242,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Schriftarten in PDF einbettet – Arbeitsbuch als PDF speichern in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [wie man Schriftarten beim Konvertieren von Excel zu PDF mit Java einbettet](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Wie man PDF aus Excel exportiert – Vollständiger Leitfaden zum Speichern des Arbeitsbuchs als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

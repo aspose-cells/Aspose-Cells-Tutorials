@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implement Aspose.Cells for Java: Mastering Style-Based Cell Search in Excel
 
 ## Introduction
@@ -196,12 +189,3 @@ A4: Ensure that the cell styles match exactly and the worksheet is correctly loa
 A5: Use the `save()` method on a `Workbook` object, specifying the output path.
 
 For further resources, you can visit [Aspose's official documentation](https://reference.aspose.com/cells/java/), or if you have specific questions, reach out to their [support forum](https://forum.aspose.com/c/cells/9). Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

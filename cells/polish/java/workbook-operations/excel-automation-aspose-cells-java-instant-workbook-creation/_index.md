@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel z Aspose.Cells Java: natychmiastowe tworzenie skoroszytów
 
 ## Wstęp
@@ -194,12 +187,3 @@ Poznaj zaawansowane funkcje, takie jak manipulowanie wykresami, obliczanie formu
 - **Wsparcie:** Masz pytania? Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę z automatyzacją programu Excel i odkryj świat wydajności dzięki Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie Thread-Kommentare aus Excel-Arbeitsmappen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -181,11 +174,3 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihren Projekten und e
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung der Excel-Dateibearbeitung mit Aspose.Cells für .NET und steigern Sie Ihre Produktivität!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

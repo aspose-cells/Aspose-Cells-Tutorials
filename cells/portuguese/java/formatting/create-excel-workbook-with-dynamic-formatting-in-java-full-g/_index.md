@@ -29,10 +29,6 @@ title: Criar Pasta de Trabalho Excel com Formatação Dinâmica em Java – Guia
 url: /pt/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel com Formatação Dinâmica em Java – Guia Completo
 
 Já se perguntou como **create excel workbook** programaticamente enquanto aplica formatos numéricos *condicionais*? Talvez você esteja construindo um motor de relatórios que deve destacar preços acima de um determinado limite, ou simplesmente precise gerar faturas sem ajustes manuais. A boa notícia? Com algumas linhas de Java e Aspose.Cells você pode fazer exatamente isso—sem necessidade da interface do Excel.
@@ -243,8 +239,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como criar e salvar uma pasta de trabalho Excel como SVG usando Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Criar e salvar pasta de trabalho Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Criar e salvar pasta de trabalho Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

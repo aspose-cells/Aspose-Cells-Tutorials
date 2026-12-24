@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een ODS-werkmap instellen en grafische achtergronden toevoegen in Aspose.Cells voor .NET
 
 ## Invoering
@@ -174,11 +167,3 @@ A5: Gebruik de `Workbook` klassemethoden om verschillende eigenschappen in te st
 - **Gratis proefperiode**: [Aspose-releases voor .NET](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Aspose Tijdelijke Licentie Aanvraag](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Πώς να αφαιρέσετε το autofilter από τον πίνακ
 url: /el/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αφαιρέσετε το autofilter από πίνακα και να διαχειριστείτε προχωρημένες εργασίες βιβλίου εργασίας σε C#
 
 Αν χρειάζεστε **να αφαιρέσετε το autofilter από πίνακα** σε ένα αρχείο Excel, αυτός ο οδηγός δείχνει τα ακριβή βήματα χρησιμοποιώντας το Aspose.Cells for .NET. Θα δείτε επίσης πώς να **αντιγράψετε περιοχή σε βιβλίο εργασίας**, **εξάγετε διαγράμματα σε PowerPoint**, και **αποθηκεύσετε το βιβλίο εργασίας ως pptx** διατηρώντας τα σχήματα επεξεργάσιμα. Ο πλήρης, εκτελέσιμος κώδικας περιλαμβάνεται ώστε να τον ενσωματώσετε στο έργο σας και να δείτε τα αποτελέσματα αμέσως.
@@ -245,8 +241,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [Πώς να αφαιρέσετε το autofilter από πίνακα στο Excel χρησιμοποιώντας Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Πώς να αντιγράψετε περιοχή από Excel και να την εξάγετε σε PowerPoint χρησιμοποιώντας Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Πώς να αποθηκεύσετε PPTX από Excel – Πλήρης Οδηγός για Εξαγωγή Φύλλου Excel σε PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie arkusza kalkulacyjnego Excel do istniejącego skoroszytu C# Tutorial
 
 ## Wstęp
@@ -152,11 +146,3 @@ Możesz znaleźć wsparcie i zadać pytania na ich stronie [forum wsparcia](http
 
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?
 Możesz poprosić o tymczasową licencję na stronie internetowej Aspose [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

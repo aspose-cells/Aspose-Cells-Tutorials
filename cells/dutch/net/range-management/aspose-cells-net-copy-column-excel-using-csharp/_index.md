@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe kopieer je een enkele kolom in Excel met C# en Aspose.Cells .NET
 
 ## Invoering
@@ -152,12 +145,3 @@ Om uw kennis te vergroten, kunt u experimenteren met de verschillende methoden d
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen gerust terwijl je je vaardigheden met Aspose.Cells voor .NET uitbreidt. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

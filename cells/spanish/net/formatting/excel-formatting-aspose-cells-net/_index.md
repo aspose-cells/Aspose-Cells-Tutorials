@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine el formato de celdas de Excel y la gestión de libros con Aspose.Cells para .NET
 
 ## Introducción
@@ -199,12 +192,3 @@ A5: Puede acceder a una completa [foro de soporte](https://forum.aspose.com/c/ce
 - **Apoyo**:Para preguntas y soporte de la comunidad, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estarás bien preparado para gestionar datos de Excel de forma más eficiente con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

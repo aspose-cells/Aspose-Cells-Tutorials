@@ -26,10 +26,6 @@ title: Hogyan töltsük be a Markdownot Excelbe – Markdown fájl importálása
 url: /hu/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be Markdown-t Excel-be – Teljes C# útmutató
 
 Gondoltad már **hogyan töltsünk be markdown‑t** egy Excel munkafüzetbe anélkül, hogy harmadik fél konvertereit kellene használni? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy `.md` fájlt kell közvetlenül egy táblázatba betölteni jelentés vagy adat‑elemzés céljából. A jó hír? Az Aspose.Cells segítségével **importálhatod a markdown fájlt** egyetlen hívással, majd **konvertálhatod a markdown‑t** egy Excel lapra, és minden rendezett marad.
@@ -298,8 +294,3 @@ A: Az Aspose.Cells jelenleg csak importot támogat, exportot nem. Ha körkörös
 ## Következtetés
 
 Áttekintettük, **hogyan töltsünk be markdown‑t** egy Excel munkafüzetbe az Aspose.Cells segítségével, bemutattuk a **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

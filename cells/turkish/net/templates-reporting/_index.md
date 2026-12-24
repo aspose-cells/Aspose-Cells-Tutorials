@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Şablonları ve Rapor Oluşturma
 
 ## giriiş
@@ -81,11 +75,3 @@ C# ve Aspose.Cells kullanarak bir Excel şablonundan dinamik raporlar oluşturma
 
 ### [Aspose.Cells ile Excel şablonunu doldurup birden fazla sayfa oluşturma](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Aspose.Cells kullanarak bir Excel şablonunu doldurup, veriyle birden çok sayfa otomatik olarak oluşturmayı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 워크시트를 JPEG로 변환하기: 단계별 가이드
 
 ## 소개
@@ -171,12 +164,3 @@ A4: 예, JPEG 압축 수준을 조정하세요. `imgOptions.setJpegQuality(int v
 A5: 다음에서 찾을 수 있습니다. [Aspose 다운로드 페이지](https://releases.aspose.com/cells/java/)유효한 라이센스 또는 평가판이 있는지 확인하세요.
 
 이 가이드를 통해 Aspose.Cells for Java를 사용하여 Excel 데이터를 이미지로 원활하게 변환하는 방법을 익힐 수 있습니다. 이러한 기술을 살펴보고 프로젝트에 통합해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: प्रति आइटम वर्कशीट बनाएं – C#
 url: /hi/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रति आइटम वर्कशीट बनाएं – C# में वर्कशीट को दोहराने का तरीका
 
 क्या आप कभी सोचते थे कि जब आप महीनों की सूची को Excel में एक्सपोर्ट कर रहे हैं तो **create worksheet per item** कैसे किया जाए? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को एक कलेक्शन में प्रत्येक एंट्री के लिए टेम्प्लेट शीट को डुप्लिकेट करने में दिक्कत होती है, और सामान्य कॉपी‑पेस्ट लूप जल्दी ही मेंटेनेंस की समस्या बन जाता है।
@@ -243,8 +239,3 @@ foreach (var sheetInfo in data.Sheets)
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

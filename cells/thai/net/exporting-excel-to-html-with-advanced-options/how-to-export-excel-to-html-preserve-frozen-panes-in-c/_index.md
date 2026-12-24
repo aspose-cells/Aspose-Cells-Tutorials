@@ -22,10 +22,6 @@ title: วิธีส่งออก Excel เป็น HTML – คงกา�
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Excel เป็น HTML – รักษา Frozen Panes ใน C#
 
 เคยสงสัย **วิธีส่งออก Excel** ไปเป็นรูปแบบที่เหมาะกับเว็บโดยไม่ทำให้แถวหรือคอลัมน์ที่ถูกล็อกหายไปหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ เมื่อคุณต้องการแชร์สเปรดชีตบนเว็บไซต์ สิ่งที่คุณไม่ต้องการคือมุมมองที่พังพินาศโดยหัวตารางหายไปเมื่อเลื่อนหน้า
@@ -255,8 +251,3 @@ namespace ExcelToHtmlExporter
 **ขั้นตอนต่อไป:** ทดลองปรับ CSS ของคุณเอง, ลองส่งออกเฉพาะ worksheet ที่ต้องการ, หรือผสานตรรกะนี้เข้าใน ASP.NET Core API เพื่อให้ผู้ใช้อัปโหลด XLSX แล้วได้รับพรีวิว HTML ที่สวยงามทันที  
 
 มีคำถามเกี่ยวกับ *freeze panes export* หรือเรื่อง quirks ของ Excel‑to‑HTML อื่น ๆ? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

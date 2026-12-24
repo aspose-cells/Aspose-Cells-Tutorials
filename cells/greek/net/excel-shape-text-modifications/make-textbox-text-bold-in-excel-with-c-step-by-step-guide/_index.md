@@ -24,10 +24,6 @@ title: Κάντε το κείμενο του TextBox έντονο στο Excel �
 url: /el/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κάντε το κείμενο του TextBox έντονο στο Excel με C# – Οδηγός βήμα‑βήμα
 
 Θέλετε να **κάνετε το κείμενο του TextBox έντονο** σε ένα αρχείο Excel χρησιμοποιώντας C#; Σε αυτό το tutorial θα σας δείξουμε ακριβώς πώς να *φορτώσετε ένα Excel workbook*, **αλλάξετε το μέγεθος γραμματοσειράς του TextBox** και να μορφοποιήσετε το κείμενο του σχήματος με το Aspose.Cells.  
@@ -213,8 +209,3 @@ class MakeTextboxBoldDemo
 Έχετε κάποια παραλλαγή που θέλετε να μοιραστείτε, ή αντιμετωπίσατε κάποιο απρόσμενο σφάλμα; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική! 
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

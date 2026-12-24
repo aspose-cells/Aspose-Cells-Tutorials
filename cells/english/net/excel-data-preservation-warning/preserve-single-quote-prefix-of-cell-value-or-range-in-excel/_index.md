@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preserve Single Quote Prefix of Cell Value or Range in Excel
 
 ## Introduction
@@ -205,11 +199,3 @@ You can visit the [support forum](https://forum.aspose.com/c/cells/9) for assist
 
 ### Can I try Aspose.Cells without purchasing?  
 Absolutely! You can access a free trial [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

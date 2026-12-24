@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formuły i funkcje programu Excel z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -176,11 +169,3 @@ Dowiedz się, jak w C# wykorzystać funkcję WRAPCOLS do tworzenia i formatowani
 Dowiedz się, jak w C# tworzyć skoroszyty Excel wykorzystując nowe funkcje Lambda, SEQUENCE i EXPAND w Aspose.Cells.
 ### [Zapisz formułę tablicową w C# – Kompletny przewodnik programistyczny](./write-array-formula-in-c-complete-programming-guide/)
 Dowiedz się, jak programowo tworzyć i wstawiać formuły tablicowe w Excelu przy użyciu Aspose.Cells w C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

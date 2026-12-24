@@ -23,10 +23,6 @@ title: Come salvare Pivot come immagine – Guida passo passo
 url: /it/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un Pivot come immagine – Tutorial completo C#
 
 Ti sei mai chiesto **come salvare un pivot** direttamente da un foglio Excel senza aprire manualmente il file? Non sei l'unico. In molte pipeline di reporting la tabella pivot è il visual finale, e il passo successivo—incorporarla in un PDF, inviarla via email o inserirla in una dashboard—richiede un'immagine statica. La buona notizia? Con poche chiamate API puoi **come salvare un pivot** senza alcuna interazione UI.
@@ -251,8 +247,3 @@ Passi successivi? Prova a incorporare il PNG generato in un PDF usando Aspose.PD
 Hai domande su casi limite, licenze o performance? Lascia un commento qui sotto, e buon coding! 
 
 ![how to save pivot](/images/pivot-save-example.png "how to save pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

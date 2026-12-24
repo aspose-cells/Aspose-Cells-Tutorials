@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les formes Excel en Java avec Aspose.Cells : guide complet
 
 ## Introduction
@@ -192,11 +185,3 @@ Explorez davantage en vous plongeant dans des fonctionnalités plus avancées d'
 - **Essai gratuit**: Commencez à expérimenter avec un essai gratuit dès aujourd'hui.
 - **Permis temporaire**:Demandez un accès complet temporaire aux fonctionnalités.
 - **Forum d'assistance**:Rejoignez les discussions et demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

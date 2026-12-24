@@ -62,10 +62,6 @@ title: 스마트 마커를 사용한 Excel 워크북 만들기 – Java 가이�
 url: /ko/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers를 사용한 Excel 워크북 만들기 – Java 가이드
 
 Excel 워크북을 **create Excel workbook**부터 만들고 싶었지만, 셀‑단위 코드를 끝없이 작성하지 않고 동적 데이터를 주입하는 방법을 몰라 고민한 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 엔터프라이즈 프로젝트에서 동일한 패턴이 반복됩니다: 템플릿이 공유 드라이브에 존재하고, 서비스에서 객체 리스트를 받아오며, 최종 Excel 파일은 몇 초 안에 다운로드할 수 있어야 합니다.  
@@ -268,8 +264,3 @@ Smart Markers는 프로세서가 인식하고 실제 데이터로 교체하는 �
 - [Aspose.Cells를 사용한 Java Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel을 HTML로 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

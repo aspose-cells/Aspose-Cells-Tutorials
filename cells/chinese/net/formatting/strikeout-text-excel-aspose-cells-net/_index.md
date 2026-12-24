@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 和 C# 在 Excel 中应用删除线文本
 
 ## 介绍
@@ -168,11 +161,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 - **免费试用**：尝试 Aspose.Cells 的免费试用版 [这里](https://releases。aspose.com/cells/net/).
 - **临时执照**：通过申请临时驾照 [临时执照页面](https://purchase。aspose.com/temporary-license/).
 - **支持**：如有任何疑问，请访问 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

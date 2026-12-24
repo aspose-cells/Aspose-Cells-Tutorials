@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인덱스로 Excel 워크시트 삭제 C# 튜토리얼
 
 ## 소개
@@ -135,11 +129,3 @@ Aspose.Cells는 개발자에게 Excel 파일을 조작할 수 있는 광범위�
 
 ### Aspose.Cells에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?
 문서를 확인할 수 있습니다 [여기](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 추가 기능을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

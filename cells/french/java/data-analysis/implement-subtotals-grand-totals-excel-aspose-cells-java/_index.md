@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des sous-totaux et des totaux généraux dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -203,11 +196,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells, consultez le [Docum
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9) 
 
 Adoptez la puissance d'Aspose.Cells pour Java et faites passer votre automatisation Excel au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

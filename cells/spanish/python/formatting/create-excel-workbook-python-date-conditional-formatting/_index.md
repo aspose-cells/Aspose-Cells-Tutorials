@@ -34,10 +34,6 @@ title: Crear libro de Excel con formato condicional de fechas en Python
 url: /es/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con Python y formato condicional de fecha
 
 Si necesitas **create Excel workbook Python** y resaltar automáticamente celdas que coincidan con una fecha específica, este tutorial te muestra exactamente cómo. Aprenderás a aplicar **conditional formatting based on date** para que las fechas de ayer se iluminen en rosa, usando la biblioteca Aspose.Cells.
@@ -253,8 +249,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Crear libro de Excel con gráficos usando Aspose.Cells .NET \| Guía paso a paso](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Automatización de Excel: crear un libro y añadir un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

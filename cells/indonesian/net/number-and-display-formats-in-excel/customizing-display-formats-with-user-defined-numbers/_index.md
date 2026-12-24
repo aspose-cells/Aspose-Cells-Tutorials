@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Format Tampilan dengan Angka yang Ditentukan Pengguna
 
 ## Bevezetés
@@ -126,12 +120,3 @@ Aspose.Cells mendukung banyak format, termasuk XLSX, CSV, dan PDF. Cukup ubah `S
 Tentu saja! Anda dapat menggunakan format angka khusus untuk menampilkan angka negatif dengan warna atau simbol yang berbeda.
 ### Ingyenes az Aspose.Cells .NET-hez?
 Aspose.Cells menawarkan uji coba gratis, tetapi untuk fungsionalitas penuh, Anda memerlukan lisensi yang valid. Anda bisa mendapatkannya [ideiglenes jogosítvány itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να κλειδώσετε κελιά και να προστατεύσετε φύλλα στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -147,11 +140,3 @@ workbook.Save(outputDir + "/output.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Εφαρμόστε αυτές τις δυνατότητες σήμερα και βελτιώστε την ασφάλεια των βιβλίων εργασίας του Excel σας χρησιμοποιώντας το Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

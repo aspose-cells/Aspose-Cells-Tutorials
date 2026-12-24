@@ -22,10 +22,6 @@ title: 'Как использовать WRAPCOLS: создайте двухко�
 url: /ru/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS: создать двухколоночный макет в C#
 
 Когда‑нибудь задавались вопросом **как использовать WRAPCOLS**, когда нужен быстрый двухколоночный вид внутри листа в стиле Excel? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются разбить сгенерированный список на аккуратные столбцы без написания цикла для каждой ячейки. Хорошая новость? С функцией `WRAPCOLS` вы можете поместить одну формулу в `A1` и позволить Excel (или совместимому движку) выполнить тяжелую работу.
@@ -229,8 +225,3 @@ namespace WrapColsDemo
 - **Exporting to CSV** после построения макета, для последующей обработки.
 
 Попробуйте, измените количество столбцов и посмотрите, как быстро можно прототипировать сложные таблицы. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

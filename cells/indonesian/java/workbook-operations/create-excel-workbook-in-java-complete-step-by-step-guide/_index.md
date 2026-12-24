@@ -42,10 +42,6 @@ title: Membuat Workbook Excel di Java – Panduan Lengkap Langkah demi Langkah
 url: /id/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **membuat workbook Excel** dari awal di Java tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika kebutuhan pertama adalah “mengeluarkan nilai sel” setelah menerapkan formula yang kompleks. Dalam tutorial ini kami akan membahas contoh dunia nyata yang menunjukkan cara **menetapkan formula Excel**, mengubah **array menjadi rentang Excel**, dan akhirnya **mengeluarkan nilai sel** menggunakan fungsi kuat `WRAPROWS`.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

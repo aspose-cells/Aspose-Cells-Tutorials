@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать и настроить книгу Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -158,12 +151,3 @@ if (!IsExists)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти решения в свои проекты и используйте Aspose.Cells для .NET, чтобы оптимизировать задачи по управлению файлами Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

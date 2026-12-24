@@ -23,10 +23,6 @@ title: वर्कबुक बनाएं C# – फ़ॉर्मेटि�
 url: /hi/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक बनाएं C# – फ़ॉर्मेटिंग के साथ DataTable को Excel में एक्सपोर्ट करें
 
 क्या आपको कभी **create workbook C#** करने और एक `DataTable` को कस्टम स्टाइलिंग के साथ Excel में डालने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। कई लाइन‑ऑफ़‑बिज़नेस एप्लिकेशन्स में आवश्यकता होती है कि एक सुंदर‑फ़ॉर्मेटेड स्प्रेडशीट निकाली जाए जिसे गैर‑तकनीकी उपयोगकर्ता तुरंत खोल कर समझ सके।  
@@ -288,8 +284,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

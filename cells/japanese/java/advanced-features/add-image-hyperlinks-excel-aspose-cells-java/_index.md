@@ -59,10 +59,6 @@ url: /ja/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java を使用したクリック可能な画像 Excel の作成
 
 ## はじめに
@@ -249,12 +245,3 @@ Aspose.Cells for Java を使って Excel の画像にハイパーリンクを追
 - [Aspose.Cells for Java で Excel にハイパーリンクを作成するステップバイステップガイド](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)  
 - [Aspose.Cells for Java でセルを装飾しハイパーリンクを追加する方法](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)  
 - [Aspose.Cells for Java で Excel コメントに画像を追加する完全ガイド](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

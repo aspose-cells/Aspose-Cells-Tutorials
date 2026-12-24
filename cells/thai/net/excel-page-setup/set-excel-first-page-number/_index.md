@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าหมายเลขหน้าแรกของ Excel
 
 ## การแนะนำ
@@ -125,11 +119,3 @@ Aspose.Cells คือไลบรารี .NET ที่ได้รับก�
 
 ### ฉันสามารถใช้ Aspose.Cells ในสภาพแวดล้อมคลาวด์ได้หรือไม่
 ใช่ Aspose.Cells สามารถรวมเข้ากับแอปพลิเคชัน .NET ใดๆ ได้ รวมถึงการตั้งค่าบนคลาวด์ ตราบเท่าที่รองรับรันไทม์ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

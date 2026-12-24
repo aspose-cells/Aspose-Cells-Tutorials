@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une ligne dans Aspose.Cells .NET
 
 ## Introduction
@@ -87,12 +81,3 @@ Utiliser `worksheet.Cells.DeleteColumn(columnIndex)` où `columnIndex` est l'ind
 Absolument. Vous pouvez utiliser des instructions conditionnelles pour identifier et supprimer des lignes en fonction des données ou des valeurs de cellules spécifiques.
 ### Comment puis-je obtenir Aspose.Cells gratuitement ?  
 Vous pouvez essayer Aspose.Cells gratuitement en obtenant un [permis temporaire](https://purchase.aspose.com/temporary-license/) ou en téléchargeant le [version d'essai gratuite](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Αντιγραφή περιοχής μεταξύ βιβλίων εργα�
 url: /el/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή περιοχής μεταξύ βιβλίων εργασίας σε Java – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε να **αντιγράψετε περιοχή μεταξύ βιβλίων εργασίας** σε Java, το Aspose.Cells παρέχει ένα καθαρό API που διαχειρίζεται σύνθετα αντικείμενα όπως πίνακες Pivot και εικόνες. Αυτό το tutorial δείχνει πώς να **αντιγράψετε βιβλίο εργασίας πίνακα Pivot**, **εξάγετε εικόνα σε PowerPoint**, και **αφαιρέσετε AutoFilter από πίνακα Excel** διατηρώντας τον κώδικα εύκολο στην ανάγνωση και συντήρηση.
@@ -222,8 +218,3 @@ public class CopyRangeDemo {
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

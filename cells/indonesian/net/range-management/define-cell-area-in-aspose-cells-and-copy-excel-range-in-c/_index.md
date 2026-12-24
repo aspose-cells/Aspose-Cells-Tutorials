@@ -49,10 +49,6 @@ title: Mendefinisikan area sel di Aspose.Cells dan menyalin rentang Excel di C#
 url: /id/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendefinisikan area sel di Aspose.Cells dan menyalin rentang Excel di C#
 
 Jika Anda perlu **mendefinisikan area sel** untuk sebuah rentang dan kemudian menyalin rentang tersebut pada lembar kerja yang sama, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Cells untuk .NET. Baik Anda memindahkan laporan berbasis pivot atau menduplikasi blok data, Anda akan mempelajari proses lengkapnya dalam beberapa langkah saja.
@@ -215,8 +211,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

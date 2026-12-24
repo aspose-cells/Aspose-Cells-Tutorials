@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chargement de fichiers CSV multi-encodages avec Aspose.Cells Java
 ## Importation et exportation
 ### Maîtriser l'importation de données : gestion transparente des fichiers CSV multi-encodés avec Aspose.Cells pour Java
@@ -150,11 +143,3 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui et rationalisez vo
 - **Soutien**: [Assistance du forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarquez dès aujourd'hui pour votre voyage avec Aspose.Cells et maîtrisez l'art de gérer efficacement des données complexes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

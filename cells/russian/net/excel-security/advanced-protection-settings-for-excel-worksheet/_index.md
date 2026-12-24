@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные настройки защиты для листа Excel
 
 ## Введение
@@ -166,11 +160,3 @@ Aspose.Cells — мощная библиотека, позволяющая пр�
 
 ### Есть ли форум поддержки Aspose.Cells?
 Конечно! Вы можете найти поддержку сообщества и ресурсы на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

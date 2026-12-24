@@ -46,10 +46,6 @@ title: Japanese Calendar Conversion in C# – Full Guide
 url: /net/excel-custom-number-date-formatting/japanese-calendar-conversion-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japanese Calendar Conversion in C# – Full Guide
 
 Ever needed **japanese calendar conversion** while pulling data from an Excel sheet? You’re not the only one scratching your head over how to turn “Reiwa 3‑04‑01” into a proper .NET `DateTime`. In this tutorial we’ll walk through a clean, end‑to‑end solution that not only converts Japanese era dates but also shows you how to **extract datetime from excel** cells using Aspose.Cells. By the end you’ll have a ready‑to‑run console app and a solid understanding of why culture settings matter.
@@ -261,17 +257,10 @@ What’s next? Try loading a real‑world workbook, convert an entire column, or
 
 Got a twist you’d like to share? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Master HTML to Excel Conversion Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET kullanarak Excel'de Metin Kutuları Nasıl Eklenir ve Erişilir
 
 ## giriiş
@@ -193,11 +186,3 @@ Bu teknikleri projelerinize entegre ederek deneyler yapın veya Aspose.Cells'in 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzla, Aspose.Cells for .NET'i kullanarak Excel çalışma kitaplarınıza metin kutuları eklemeye ve yönetmeye başlamak için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

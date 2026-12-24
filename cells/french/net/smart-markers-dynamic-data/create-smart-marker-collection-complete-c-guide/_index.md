@@ -24,10 +24,6 @@ title: Créer une collection de marqueurs intelligents – Guide complet C#
 url: /fr/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une collection de smart markers – Guide complet C#
 
 Vous avez déjà eu besoin de **créer une collection de smart markers** dans une feuille de calcul sans savoir par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent le même obstacle lorsqu'ils découvrent la fonctionnalité SmartMarkers d’Aspose.Cells. Bonne nouvelle ? C’est assez simple une fois que l’on a compris le schéma, et je vais vous guider pas à pas.
@@ -236,8 +232,3 @@ N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, 
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

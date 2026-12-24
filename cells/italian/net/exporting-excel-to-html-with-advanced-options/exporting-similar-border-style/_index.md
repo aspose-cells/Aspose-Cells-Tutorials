@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportazione di stili di bordo simili a livello di programmazione in Excel
 
 ## Introduzione
@@ -90,11 +84,3 @@ Sì! Aspose.Cells supporta diversi formati, tra cui XLSX, CSV, PDF e altri.
 Il supporto è disponibile tramite il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza alla comunità.
 ### Come faccio a scaricare Aspose.Cells?
 Puoi scaricarlo direttamente da [Pagina delle versioni di Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中突出显示相交范围
 
 ## 介绍
@@ -166,11 +159,3 @@ workbook.Save("outputIntersectionOfRanges.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 现在，轮到您实施此解决方案并使用 Aspose.Cells 提升您的 Excel 电子表格管理了！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

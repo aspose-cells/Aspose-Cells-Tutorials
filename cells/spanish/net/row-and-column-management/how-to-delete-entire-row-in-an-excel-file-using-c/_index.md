@@ -36,10 +36,6 @@ title: Cómo eliminar una fila completa en un archivo de Excel usando C#
 url: /es/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete entire row in an Excel file using C#
 
 Si necesitas **delete entire row** en un libro de Excel, esta guía te muestra exactamente cómo hacerlo con C#. Ya sea que estés limpiando datos importados o construyendo una herramienta de informes, los pasos a continuación te permiten eliminar una fila por su índice y guardar el resultado sin perder otros datos.
@@ -217,8 +213,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo eliminar una fila de Excel usando Aspose.Cells .NET: Guía completa](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Proteger la fila de encabezado en Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Gestión eficiente de filas en Excel usando Aspose.Cells para Java: Insertar y eliminar filas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

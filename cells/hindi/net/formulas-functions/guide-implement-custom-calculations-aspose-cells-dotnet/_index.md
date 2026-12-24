@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में कस्टम गणना लागू करना: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -170,11 +163,3 @@ public class ImplementDirectCalculationOfCustomFunction
 - **डाउनलोड करना:** अपनी प्रति यहां से प्राप्त करें [इस लिंक](https://releases.aspose.com/cells/net/).
 - **खरीदना:** पूर्ण लाइसेंस के लिए, यहां जाएं [Aspose का क्रय पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** परीक्षण और अस्थायी लाइसेंसिंग विकल्पों तक पहुँच [डाउनलोड पृष्ठ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

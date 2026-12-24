@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان بيانات تعريف المصنف باستخدام Aspose.Cells .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة جداول البيانات وتنظيمها أمرًا بالغ الأهمية لتحليل البيانات وإعداد التقارير بكفاءة. ومن الجوانب التي غالبًا ما يتم إغفالها في إدارة جداول البيانات استخدام البيانات الوصفية - وهي معلومات حول المعلومات - التي تُحسّن بشكل كبير تتبع البيانات والامتثال والتعاون. سيرشدك هذا البرنامج التعليمي إلى كيفية إعداد بيانات وصفية لمصنف العمل باستخدام Aspose.Cells .NET، وهي مكتبة فعّالة لمعالجة ملفات Excel بلغة C#. سواء كنت مطورًا متمرسًا أو مبتدئًا في C#، سيساعدك هذا الدليل التفصيلي على الاستفادة الكاملة من إمكانات Aspose.Cells لإدارة خصائص المستندات بفعالية.
@@ -177,11 +170,3 @@ Console.WriteLine("Metadata Custom Property MyTest: " + w.CustomDocumentProperti
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من قوة Aspose.Cells لإدارة بيانات تعريف المصنف في تطبيقات .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

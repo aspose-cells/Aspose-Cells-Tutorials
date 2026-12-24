@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como atualizar um controle ActiveX ComboBox usando Aspose.Cells para .NET
 Você está com dificuldades para atualizar controles ActiveX em arquivos do Excel programaticamente? Este guia passo a passo mostrará como atualizar um controle ComboBox usando o Aspose.Cells para .NET, garantindo que seu aplicativo possa lidar com dados dinâmicos de forma eficiente.
 
@@ -172,11 +165,3 @@ R5: Embora seja altamente versátil, certifique-se de que sua versão seja compa
 - **Versão de teste gratuita**: [Aspose Free Release](https://releases.aspose.com/cells/net/)
 - **Solicitação de Licença Temporária**: [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

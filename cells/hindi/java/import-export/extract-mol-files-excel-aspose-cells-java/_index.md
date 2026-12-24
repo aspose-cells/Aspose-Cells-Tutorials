@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel से एम्बेडेड अणु फ़ाइलें निकालें
 
 ## परिचय
@@ -168,11 +161,3 @@ index++; // अगले OLE ऑब्जेक्ट के लिए सूच
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 अपनी समझ को गहरा करने और अपनी परियोजनाओं में Aspose.Cells for Java की क्षमता को अधिकतम करने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

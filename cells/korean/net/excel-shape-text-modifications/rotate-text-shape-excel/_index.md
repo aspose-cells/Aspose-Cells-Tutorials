@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 도형으로 텍스트 회전
 
 ## 소개
@@ -116,11 +110,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 Excel 형식을 지원합니다.
 포괄적인 내용을 탐색할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 더 자세한 정보를 얻으려면.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원을 요청하려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

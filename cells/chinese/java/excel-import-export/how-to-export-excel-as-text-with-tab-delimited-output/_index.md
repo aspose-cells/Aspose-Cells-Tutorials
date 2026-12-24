@@ -51,10 +51,6 @@ title: 如何将 Excel 导出为制表符分隔的文本
 url: /zh/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 导出为制表符分隔的文本
 
 如果您需要 **export Excel as text**，本教程将引导您完成从工作簿创建制表符分隔文件的完整过程。无论您是构建数据迁移管道，还是需要快速的 CSV 风格转储以供下游处理，下面的步骤都能让您 **save spreadsheet text**，并对分隔符和引用进行完整控制。
@@ -200,8 +196,3 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 - [如何导出 Excel – 制表符分隔文本指南](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [使用 Aspose.Cells 将 Excel 保存为自定义分隔符的文本文件](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [如何使用 Aspose.Cells 将 Excel 保存为文本 – 步骤指南](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

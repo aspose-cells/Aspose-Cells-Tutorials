@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 위한 Excel 주석 및 주석 튜토리얼
 
 저희의 주석 및 주석 튜토리얼은 Aspose.Cells for Java를 사용하여 Excel 문서에 협업 기능을 구현하는 방법을 보여줍니다. 이 단계별 가이드는 셀 주석 생성 및 서식 지정, 스레드 토론 관리, 주석 표시 여부 제어, 검토 도구 프로그래밍 방식 사용 방법을 다룹니다. 각 튜토리얼에는 팀 협업을 지원하는 설명 노트와 피드백 메커니즘을 통해 스프레드시트를 개선하는 방법을 보여주는 실용적인 Java 코드 예제가 포함되어 있습니다.
@@ -22,7 +15,6 @@
 - 완전한 코드 예제를 통한 단계별 구현
 - 모범 사례 및 최적화 기술
 - 댓글 및 주석에서 흔히 발생하는 문제에 대한 솔루션
-
 
 ## 사용 가능한 튜토리얼
 
@@ -67,12 +59,3 @@ Java와 Aspose.Cells를 활용해 Excel 파일에 주석을 프로그래밍 방�
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

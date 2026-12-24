@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में उपलब्ध रंगों के पैलेट का उपयोग करना
 
 ## परिचय
@@ -148,11 +142,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Auto);
 
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 .NET दस्तावेज़ के लिए Aspose.Cells पर जाएँ ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) विस्तृत जानकारी और कोड उदाहरणों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

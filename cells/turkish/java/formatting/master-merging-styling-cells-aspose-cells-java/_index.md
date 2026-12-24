@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'de Hücreleri Birleştirme ve Stil Verme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -171,12 +164,3 @@ Bu kılavuzda, Aspose.Cells for Java kullanarak hücreleri etkili bir şekilde b
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bir sonraki Excel projenizde Aspose.Cells for Java'nın gücünü kullanın ve verileri işleme biçiminizi kolaylıkla değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

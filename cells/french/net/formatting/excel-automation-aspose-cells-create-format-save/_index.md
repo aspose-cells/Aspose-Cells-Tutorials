@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation d'Excel avec Aspose.Cells .NET : créer, formater et enregistrer des classeurs
 
 ## Introduction
@@ -199,12 +192,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells, pensez à vous plon
 - **Télécharger**:Démarrez avec Aspose.Cells en utilisant le [page des communiqués](https://releases.aspose.com/cells/net/)
 - **Achat**: Explorez les options de licence sur le [page d'achat](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Téléchargez une version d'essai pour tester les fonctionnalités sur [Sorties d'Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

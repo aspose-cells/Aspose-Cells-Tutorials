@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi file Excel
 
 ## Introduzione
@@ -45,8 +39,6 @@ Uno dei modi migliori per comprendere qualsiasi tecnologia è immergersi e sporc
 
 In sintesi, il mondo di Aspose.Cells per .NET è ricco e variegato, ricco di possibilità per migliorare le tue attività in Excel. Con i nostri tutorial completi, troverai tutto ciò di cui hai bisogno per migliorare le tue competenze, automatizzare i processi e garantire la sicurezza dei dati. Allora, cosa aspetti? Immergiti nelle nostre risorse, esplora ogni tutorial e trasforma il tuo modo di lavorare con Excel oggi stesso! Se la curiosità ti assale, non dimenticare di... [Per saperne di più](./protect-excel-worksheet/) sulle funzionalità specifiche per ampliare ulteriormente le tue conoscenze.
 
-
-
 ## Tutorial 
 | Titolo | Descrizione |
 | --- | --- |
@@ -59,11 +51,3 @@ In sintesi, il mondo di Aspose.Cells per .NET è ricco e variegato, ricco di pos
 | [Proteggere celle specifiche in un foglio di lavoro Excel](./protect-specific-cells-in-a-excel-worksheet/) | Scopri come proteggere celle specifiche in un foglio di lavoro di Excel utilizzando Aspose.Cells per .NET con questa guida dettagliata.  
 | [Proteggi una colonna specifica nel foglio di lavoro di Excel](./protect-specific-column-in-excel-worksheet/) | Scopri come proteggere in modo efficace colonne specifiche in Excel utilizzando Aspose.Cells per .NET, assicurandoti che i tuoi dati rimangano sicuri e immodificabili. |  
 | [Proteggi riga specifica nel foglio di lavoro Excel](./protect-specific-row-in-excel-worksheet/) | Scopri come proteggere righe specifiche nei fogli di lavoro di Excel utilizzando Aspose.Cells per .NET. Una guida passo passo pensata per gli sviluppatori. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

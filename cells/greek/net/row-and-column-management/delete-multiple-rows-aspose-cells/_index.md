@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή πολλαπλών γραμμών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -98,11 +92,3 @@ fstream.Close();
 Ναι, χρειάζεστε έγκυρη άδεια για εμπορική χρήση. Μπορείτε να αγοράσετε μία ή να δοκιμάσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) αν αξιολογείτε τη βιβλιοθήκη.
 ### Πώς μπορώ να αναιρέσω μια διαγραφή εάν κατά λάθος αφαιρέσω λάθος γραμμές;  
 Δεν υπάρχει ενσωματωμένη λειτουργία αναίρεσης στο Aspose.Cells. Είναι καλύτερο να διατηρείτε ένα αντίγραφο ασφαλείας του αρχικού αρχείου πριν κάνετε οποιεσδήποτε τροποποιήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

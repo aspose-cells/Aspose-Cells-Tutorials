@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 종속 셀 추적
 
 ## 소개
@@ -148,11 +142,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 처리하는 강�
 
 ### Aspose.Cells를 구매할 수 있나요?
 네! Aspose.Cells를 통해 구매하실 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy) 유연한 라이선싱 옵션을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

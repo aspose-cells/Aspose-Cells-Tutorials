@@ -70,10 +70,6 @@ title: Cómo exportar Excel a TXT con dígitos significativos limitados usando J
 url: /es/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel a TXT con dígitos significativos limitados usando Java
 
 Si necesita **exportar Excel a TXT** mientras controla la cantidad de dígitos significativos, esta guía le proporciona una solución lista para ejecutar. Verá cómo establecer los dígitos, convertir Excel a texto y mantener la salida ordenada con un único cambio de configuración.
@@ -279,8 +275,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir texto a números en Excel usando Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

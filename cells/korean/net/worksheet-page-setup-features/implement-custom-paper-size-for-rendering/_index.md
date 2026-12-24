@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 렌더링을 위한 워크시트에 사용자 정의 용지 크기 구현
 
 ## 소개
@@ -95,11 +89,3 @@ XLSX, XLS, PDF 등 다양한 형식으로 통합 문서를 저장할 수 있습�
 Aspose.Cells는 무료 체험판을 제공합니다. 하지만 체험 기간 이후에도 계속 사용하려면 라이선스를 구매해야 합니다. 더 자세한 내용은 [여기](https://purchase.aspose.com/buy).
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 커뮤니티에서 지원을 받고 참여할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

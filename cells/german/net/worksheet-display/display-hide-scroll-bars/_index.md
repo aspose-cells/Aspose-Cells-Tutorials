@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildlaufleisten im Arbeitsblatt anzeigen oder ausblenden
 
 ## Einführung
@@ -95,11 +89,3 @@ Aspose.Cells bietet zwar eine kostenlose Testversion an, zum Freischalten aller 
 Die Bibliothek unterstützt zahlreiche Funktionen wie Lesen, Schreiben, Formatieren von Tabellen und Durchführen komplexer Berechnungen.
 ### Wo finde ich weitere Dokumentation?  
 Eine umfassende Dokumentation zu allen Features und Funktionen von Aspose.Cells finden Sie hier. [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

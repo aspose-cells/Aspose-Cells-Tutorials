@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके एक खाली वर्कशीट को PNG इमेज के रूप में कैसे प्रस्तुत करें
 
 ## परिचय
@@ -160,12 +153,3 @@ sr.ToImage(0, "YOUR_OUTPUT_DIRECTORY\OutputBlankPageWhenNothingToPrint.png");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells की अपनी समझ और अनुप्रयोग को गहरा करने के लिए इन संसाधनों का लाभ उठाएँ। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

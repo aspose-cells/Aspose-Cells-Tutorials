@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Change Pivot Table Source Data Using Aspose.Cells for .NET
 
 In today's data-driven world, managing and updating Excel files programmatically can save you countless hours that would otherwise be spent on manual updates. This tutorial guides you through changing source data in a pivot table using the Aspose.Cells library for .NET—a powerful tool for automating Excel tasks.
@@ -196,12 +189,3 @@ A: Validate your new data before applying it, ensuring no structural changes vio
 - **Free Trial**: [Get Started with a Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Cách xuất PDF từ Excel – Hướng dẫn đầy đủ để lưu s�
 url: /vi/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất PDF từ Excel – Hướng Dẫn Đầy Đủ để Lưu Workbook dưới dạng PDF
 
 Bạn đã bao giờ tự hỏi **cách xuất PDF** trực tiếp từ một workbook Excel mà không cần dùng các công cụ trực tuyến của bên thứ ba chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, bạn cần chuyển một bảng tính thành PDF chuyên nghiệp ngay lập tức, và việc thực hiện bằng mã sẽ tiết kiệm rất nhiều công sức thủ công.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

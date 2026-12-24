@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 高效加载和修改 Excel 文件
 
 ## 介绍
@@ -236,11 +229,3 @@ A4：Aspose.Cells 支持各种 Excel 文件格式，包括 .xlsb 等旧版本。
 
 **问题5：我可以使用 Aspose.Cells for .NET 生成图表吗？**
 A5：是的，Aspose.Cells 提供了全面的图表功能，可以有效地实现数据可视化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

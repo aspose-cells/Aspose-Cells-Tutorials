@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här konfigurerar du sidordning i Excel med hjälp av Aspose.Cells .NET
 
 Att konfigurera sidordningen i ett Excel-dokument är viktigt för att uppnå önskade layouter, särskilt när man förbereder rapporter eller presentationer. Aspose.Cells för .NET erbjuder kraftfulla verktyg som gör denna process sömlös i dina applikationer. Den här guiden guidar dig genom hur du konfigurerar sidordningsinställningar med Aspose.Cells för .NET för att säkerställa exakt kontroll över din arbetsboks utskriftslayout.
@@ -164,11 +157,3 @@ Försök att implementera lösningen i ditt nästa projekt och lås upp nya möj
 - **Gratis provperiod och tillfällig licens**: [Begär här](https://releases.aspose.com/cells/net/)
 
 För stöd, tveka inte att kontakta oss via [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

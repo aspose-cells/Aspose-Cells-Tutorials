@@ -23,10 +23,6 @@ title: Jak vytvořit sešit v C# – zapisovat hodnotu a formátovat číslo
 url: /cs/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit v C# – zápis hodnoty a formátování čísla
 
 Vytvoření sešitu v C# je běžný úkol, když potřebujete generovat soubory Excel za běhu. V tomto průvodci vás provedeme zápisem hodnoty do buňky a formátováním čísla v buňce, aby výsledný list vypadal profesionálně.
@@ -225,8 +221,3 @@ Nyní víte, **jak vytvořit sešit** v C#, **zapsat hodnotu do buňky** a **nas
 Dále můžete prozkoumat **formátování čísel** pro data, procenta nebo podmíněné formátování – vše staví na stejných principech, které jsme zde probírali. Prohlédněte si dokumentaci Aspose.Cells pro pokročilejší možnosti stylování nebo zkuste kombinovat více listů v jednom sešitu pro bohatší reporty.
 
 Šťastné programování a pamatujte: dobře formátovaný tabulkový list je jen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

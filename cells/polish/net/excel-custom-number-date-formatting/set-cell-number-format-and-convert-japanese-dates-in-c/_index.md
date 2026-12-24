@@ -62,10 +62,6 @@ title: Ustaw format liczby w komórce i konwertuj japońskie daty w C#
 url: /pl/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw format liczbowy komórki i konwertuj japońskie daty w C#
 
 Jeśli potrzebujesz **ustawić format liczbowy komórki** w projekcie automatyzacji Excel w C#, ten przewodnik pokaże Ci, jak **zastosować format daty Excel** i wykonać **konwersję daty Excel w C#** dla dat z japońskich er. Otrzymasz kompletny, gotowy do uruchomienia przykład, który konwertuje ciąg z ery Reiwa (np. `R3/04/01`) na datę gregoriańską `2021‑04‑01`.
@@ -244,8 +240,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [ustaw format daty Excel w C# – Kompletny przewodnik krok po kroku](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Jak zastosować format liczbowy Excel z Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Jak zastosować niestandardowy format liczbowy Excel w C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

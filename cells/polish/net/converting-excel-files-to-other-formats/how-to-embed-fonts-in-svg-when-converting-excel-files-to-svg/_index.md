@@ -50,10 +50,6 @@ title: Jak osadzić czcionki w SVG przy konwertowaniu plików Excel do SVG i Pow
 url: /pl/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w SVG podczas konwertowania plików Excel do SVG i PowerPoint  
 
 Jeśli potrzebujesz **osadzić czcionki w SVG** podczas konwertowania skoroszytu Excel, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się także, jak **wyeksportować wykres Excel do PowerPoint**, oraz jak **konwertować XLSX do SVG** i **konwertować XLSX do PPTX** z edytowalnymi wykresami.  
@@ -285,8 +281,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

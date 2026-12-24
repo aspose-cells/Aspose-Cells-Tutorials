@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image de tuile comme texture dans une forme dans Excel
 
 ## Introduction
@@ -92,11 +86,3 @@ Absolument ! Vous pouvez répéter ces étapes pour appliquer différentes text
 Vous pouvez demander de l'aide sur le forum d'assistance d'Aspose pour résoudre tout problème ou question que vous pourriez avoir.
 ### Où puis-je acheter une licence pour Aspose.Cells ?
 Vous pouvez acheter une licence directement auprès du [Page d'achat Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

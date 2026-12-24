@@ -36,10 +36,6 @@ title: Hoe Excel exporteren naar TXT met Aspose.Cells en de decimale precisie re
 url: /nl/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel naar TXT exporteren met Aspose.Cells en decimale precisie beheersen
 
 Als je **Excel naar TXT moet exporteren** en wilt dat de output een specifiek aantal decimalen respecteert, biedt deze gids een volledige oplossing. Je ziet hoe je decimalen kunt beperken, significante cijfers kunt behouden, en **werkmap opslaan als TXT** met behulp van de Aspose.Cells‑bibliotheek voor Java.
@@ -185,8 +181,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel opslaan als tekst – Complete C#‑gids voor exporteren van Excel naar TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Excel‑werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-shape-text-modifications/refresh-ole-object-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Refresh OLE Object in Excel
 
 ## Introduction
@@ -76,11 +70,3 @@ Yes, any IDE that supports C# and .NET frameworks will work fine, but Visual Stu
 Aspose.Cells isn’t free, but there’s a free trial available. You can download it [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Cells?
 The Aspose support forum is an excellent resource for any questions or troubleshooting you may need assistance with ([Support Forum](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

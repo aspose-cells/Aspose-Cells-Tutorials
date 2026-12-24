@@ -57,10 +57,6 @@ title: Java'da çalışma sayfasını hassasiyetle CSV'ye nasıl dışa aktarıl
 url: /tr/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma sayfasını CSV'ye hassasiyetle dışa aktar (Java)
 
 Eğer **export worksheet to CSV** işlemini anlamlı basamak sayısını kontrol ederek yapmak istiyorsanız, bu rehber Aspose.Cells for Java ile bunu nasıl yapacağınızı adım adım gösterir. Bir Excel dosyasını nasıl yükleyeceğinizi, istenen hassasiyeti nasıl ayarlayacağınızı ve **save workbook as CSV** işlemini birkaç basit adımda nasıl gerçekleştireceğinizi öğreneceksiniz.
@@ -219,17 +215,10 @@ Artık Java’da **export worksheet to CSV** işlemi için tam çalışan bir ç
 
 Keyifli kodlamalar ve hassasiyet kontrolüyle CSV dışa aktarmaların tadını çıkarın!
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Export CSV with Java – Set Significant Digits & Export Range to CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

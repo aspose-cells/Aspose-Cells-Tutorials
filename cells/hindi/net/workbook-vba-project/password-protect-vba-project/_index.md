@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel कार्यपुस्तिका के VBA प्रोजेक्ट को पासवर्ड से सुरक्षित करें
 
 ## परिचय
@@ -76,12 +70,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 हां, आप इसका उपयोग करके VBA प्रोजेक्ट को असुरक्षित कर सकते हैं `Unprotect` सही पासवर्ड प्रदान करके विधि का उपयोग करें।
 ### क्या पासवर्ड सुरक्षा सभी एक्सेल संस्करणों के लिए काम करती है?
 हां, जब तक एक्सेल फ़ाइल उपयुक्त प्रारूप (.xlsm) में है, पासवर्ड सुरक्षा विभिन्न एक्सेल संस्करणों में काम करेगी।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

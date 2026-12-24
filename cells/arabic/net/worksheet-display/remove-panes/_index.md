@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الأجزاء من ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "output.xls");
 يمكنك زيارة [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9) لطرح الأسئلة والحصول على المساعدة من الخبراء.
 ### هل يعمل Aspose.Cells مع .NET Core؟  
 نعم، Aspose.Cells متوافق مع .NET Core وكذلك .NET Framework، مما يجعله متعدد الاستخدامات لإعدادات المشروع المختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

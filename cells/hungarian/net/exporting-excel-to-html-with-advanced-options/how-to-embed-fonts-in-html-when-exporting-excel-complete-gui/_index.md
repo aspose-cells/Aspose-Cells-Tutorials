@@ -26,10 +26,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be Excel exportálásakor – T
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML-be Excel exportálásakor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat HTML-be**, miközben egy Excel munkafüzetet web‑kész oldalra alakítunk? Nem vagy egyedül. Sok fejlesztő akad el, amikor a generált HTML a saját gépükön rendben néz ki, de a böngészőben általános helyettesítő betűtípusokkal jelenik meg. A jó hír? Néhány C# sorral és a megfelelő mentési beállításokkal pontosan azt a tipográfiát is szállíthatod, amit az Excelben terveztél.
@@ -195,8 +191,3 @@ A: Teljesen. A képletek a HTML generálása előtt kiértékelődnek, így a me
 A: Igen. Állítsd be a `htmlOptions.ExportToSingleFile = false` értéket, és az Aspose.Cells egy mappát hoz létre külön CSS és betűtípus fájlokkal, amit egyes csapatok a verziókezeléshez kedvelnek.
 
 **Q: Mi van, ha be kell ágyaznom**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

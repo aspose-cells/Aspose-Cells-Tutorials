@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s fonty v tabulkách
 
 ## Zavedení
@@ -40,11 +34,3 @@ Naučte se, jak nastavit výchozí písma pro možnosti ukládání PDF pomocí 
 Naučte se, jak pomocí Aspose.Cells pro .NET zadat vlastní písma pro vykreslování sešitu. Podrobný návod, jak zajistit perfektní výstup do PDF.
 ### [Změna písma textového pole v mřížce – kompletní krok‑za‑krokem průvodce](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Naučte se, jak změnit písmo textového pole v mřížce pomocí Aspose.Cells pro .NET v podrobném průvodci krok za krokem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

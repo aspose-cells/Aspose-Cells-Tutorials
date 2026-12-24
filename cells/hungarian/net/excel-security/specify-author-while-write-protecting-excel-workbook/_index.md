@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerző megadása írásvédett Excel-munkafüzet esetén
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Abszolút! Az Aspose.Cells zökkenőmentesen működik mind asztali, mind webes 
 
 ### Mit tegyek, ha támogatásra van szükségem?  
 Kérdések és hibaelhárítás esetén az Aspose közösség nagyon hasznos. Látogass el a weboldalukra. [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

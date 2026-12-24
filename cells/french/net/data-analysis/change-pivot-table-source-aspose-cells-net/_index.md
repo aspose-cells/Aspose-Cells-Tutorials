@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les données sources d'un tableau croisé dynamique avec Aspose.Cells pour .NET
 
 Dans un monde où les données sont omniprésentes, gérer et mettre à jour les fichiers Excel par programmation peut vous faire gagner un temps précieux, autrement consacré aux mises à jour manuelles. Ce tutoriel vous guide dans la modification des données sources d'un tableau croisé dynamique à l'aide de la bibliothèque Aspose.Cells pour .NET, un outil puissant pour automatiser les tâches Excel.
@@ -191,12 +184,3 @@ A : Validez vos nouvelles données avant de les appliquer, en vous assurant qu�
 - **Essai gratuit**: [Commencez avec un essai gratuit](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

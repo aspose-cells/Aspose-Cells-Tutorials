@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 資料驗證錯誤訊息
-
 
 ## 資料驗證錯誤訊息簡介：綜合指南
 
@@ -109,11 +102,3 @@ validation.setErrorMessage("Please enter a number between 1 and 100.");
 ### 我如何在應用程式中優雅地處理驗證錯誤？
 
 您可以捕獲驗證錯誤並向使用者顯示自訂的錯誤訊息，指導他們更正輸入。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /ko/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 차트를 이미지로 저장하고 Java에서 3D 파이 차트 만들기
 
 ## 3D 차트 소개
@@ -184,13 +180,6 @@ A: 예. `chart.toImage("chart.pdf", ImageFormat.getPdf())`를 사용하거나 `w
 - [aspose cells java – 주석이 있는 Excel 차트 만들기](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Aspose.Cells Java로 Excel 차트에 데이터 레이블 추가](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -235,10 +224,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

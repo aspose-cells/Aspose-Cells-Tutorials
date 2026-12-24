@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells implementeren: Excel-werkmapmanipulatie in Java
 
 ## Invoering
@@ -171,12 +164,3 @@ Ontdek de extra functies van Aspose.Cells, zoals diagrammanipulatie of formulebe
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze uitgebreide gids geeft je de kennis die je nodig hebt om Excel-bestanden effectief te bewerken met Aspose.Cells voor Java. Ontdek vandaag nog de volledige mogelijkheden ervan!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

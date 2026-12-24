@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定圖表系列的值格式代碼
 
 ## 介紹
@@ -157,11 +151,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員使�
 
 ### Excel檔案儲存支援哪些格式？
 Aspose.Cells 支援多種格式，包括 XLSX、XLS、CSV、PDF 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

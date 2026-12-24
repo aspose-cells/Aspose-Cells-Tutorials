@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-advanced-named-ranges/merge-cells-in-named-range/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merge Cells in Named Range in Excel
 
 ## Introduction
@@ -185,11 +179,3 @@ No, a merged range acts as a single cell, so you cannot apply different styles t
 
 ### How do I access a merged cell after merging?  
 After merging, you can still access the merged cell using its top-left corner’s coordinates.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

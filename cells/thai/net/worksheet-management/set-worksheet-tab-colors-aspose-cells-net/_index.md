@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells .NET: การตั้งค่าสีแท็บเวิร์กชีต
 
 ## การแนะนำ
@@ -165,12 +158,3 @@ workbook.Save(outputDir + "outputSetWorksheetTabColor.xlsx");
 - **ฟอรั่มการสนับสนุน:** [เข้าร่วมการสนทนา](https://forum.aspose.com/c/cells/9)
 
 สนุกกับการเขียนโค้ด และให้ไฟล์ Excel ของคุณโดดเด่นด้วยความชัดเจนและเป็นระเบียบ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

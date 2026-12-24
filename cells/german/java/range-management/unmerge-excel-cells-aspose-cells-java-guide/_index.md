@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Zellen in Java mit Aspose.Cells trennen: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -172,11 +165,3 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung in Ihrem n�
 - **Kostenlose Testversion:** Experimentieren Sie mit einer Testversion von [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz:** Beantragen Sie die erweiterte Testung über das [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Engagieren Sie sich in der Community und erhalten Sie Hilfe unter [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

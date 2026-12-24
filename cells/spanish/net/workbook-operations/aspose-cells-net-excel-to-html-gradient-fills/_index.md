@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir rellenos degradados de Excel a HTML con Aspose.Cells para .NET
 
 ## Introducción
@@ -146,11 +139,3 @@ A5: Una prueba gratuita o una licencia temporal son suficientes para la evaluaci
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Comience hoy mismo a exportar sus archivos de Excel con rellenos degradados a HTML usando Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

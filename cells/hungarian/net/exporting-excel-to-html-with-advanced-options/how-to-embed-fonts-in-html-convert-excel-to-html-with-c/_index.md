@@ -23,10 +23,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be – Excel konvertálása HTM
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML‑be – Excel konvertálása HTML‑re C#‑tel
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat HTML‑be**, hogy az Excel‑ből‑HTML‑re konvertálás pixel‑tökéletes legyen? Nem vagy egyedül. Amikor egy munkafüzetet exportálsz HTML‑re, az alapértelmezett viselkedés a rendszer betűtípusainak hivatkozása, ami a megjelenést tönkreteheti azon gépeken, ahol ezek a betűtípusok nincsenek telepítve.  
@@ -201,8 +197,3 @@ A következő lépésként felfedezheted a **create HTML from Excel** lehetősé
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a beágyazott betűtípusok végezzék a nehéz munkát. Ha elakadsz, írj egy megjegyzést – jó kódolást!  
 
 ![Hogyan ágyazzunk be betűtípusokat HTML‑ben példa](https://example.com/images/embed-fonts.png "Hogyan ágyazzunk be betűtípusokat HTML‑ben")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

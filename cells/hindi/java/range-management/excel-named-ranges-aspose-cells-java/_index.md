@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel में नामित रेंज में महारत हासिल करना
 
 अपने डेटा प्रबंधन कार्यों को कारगर बनाने के लिए Java के लिए Aspose.Cells का उपयोग करके Excel में नामित श्रेणियों की शक्ति को अनलॉक करें।
@@ -192,11 +185,3 @@ book.save(outDir + "/SetSimpleFormulaNamedRange_out.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप अपनी परियोजनाओं में Aspose.Cells for Java के साथ नामित श्रेणियों की शक्ति का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Skriv datum och tid till Excel – Komplett guide för C#‑utvecklare
 url: /sv/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skriv datum/tid till Excel – Komplett guide för C#‑utvecklare
 
 Har du någonsin behövt **skriva datum/tid till Excel** men varit osäker på vilken API‑anrop som faktiskt lagrar ett riktigt Excel‑datum? Du är inte ensam. I många företagsverktyg måste vi släppa in ett C# `DateTime` i ett kalkylblad, och resultatet ska fungera som ett riktigt Excel‑datum—sorterbart, filtrerbart och redo för pivottabeller.  
@@ -180,8 +176,3 @@ Med dessa fyra steg kan du säkert **infoga datum i kalkylblad** oavsett källfo
 Känn dig fri att experimentera—byt ut den japanska eran mot den gregorianska kalendern, ändra mål‑cellen eller exportera till ett annat filformat (CSV, ODS). Grundidén är densamma: parsa, konvertera och **skriva datum/tid till Excel** med självförtroende.
 
 Lycka till med kodandet, och må dina kalkylblad alltid sorteras korrekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

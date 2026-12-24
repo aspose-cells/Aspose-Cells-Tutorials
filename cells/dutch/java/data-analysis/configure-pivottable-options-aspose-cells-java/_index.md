@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabelopties configureren met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -167,11 +160,3 @@ Volgende stappen kunnen zijn het verkennen van andere functies, zoals grafiekint
 - **Gratis proefperiode**: Test functies met een [gratis proefversie](https://releases.aspose.com/cells/java/)
 
 Deze handleiding stelt je in staat om het volledige potentieel van Aspose.Cells voor Java te benutten bij het effectief configureren van draaitabellen. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

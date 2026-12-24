@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Resim Ekleme ve Konumlandırma: Kapsamlı Bir Kılavuz
 
 **giriiş**
@@ -148,11 +141,3 @@ Bu kılavuzu takip ederek, Excel çalışma kitaplarına programatik olarak resi
    - Çıktı dizini yolunun doğru olduğunu ve yazma izinlerine sahip olduğunu doğrulayın.
 5. **Bir resmin boyutunu programlı olarak değiştirebilir miyim?**
    - Evet, şu gibi özellikleri kullanın: `picture.WidthScale` Ve `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

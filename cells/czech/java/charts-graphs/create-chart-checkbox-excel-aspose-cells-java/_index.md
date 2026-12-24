@@ -48,10 +48,6 @@ url: /cs/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit interaktivní graf v Excelu s zaškrtávacími políčky
 
 ## Úvod
@@ -342,11 +338,3 @@ A: Prakticky můžete přidat desítky; výkon zůstává stabilní až do 200 o
 - [Jak přidat zaškrtávací políčko v Excelu pomocí Aspose.Cells for Java: Průvodce krok za krokem](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Vytvořit dynamické grafy v Excelu s Aspose.Cells Java: Kompletní průvodce pro vývojáře](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Přidat popisky dat do grafu v Excelu s Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

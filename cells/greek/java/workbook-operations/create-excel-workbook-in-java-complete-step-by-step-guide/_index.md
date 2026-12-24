@@ -44,10 +44,6 @@ title: Δημιουργία βιβλίου εργασίας Excel σε Java – 
 url: /el/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook σε Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε Excel workbook** από το μηδέν σε Java αλλά δεν ξέρατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν η πρώτη απαίτηση είναι “εξαγωγή τιμής κελιού” μετά την εφαρμογή ενός σύνθετου τύπου. Σε αυτό το tutorial θα περάσουμε από ένα πραγματικό παράδειγμα που δείχνει ακριβώς πώς να **ορίσετε Excel formula**, να μετατρέψετε ένα **array to range Excel**, και τελικά να **εξάγετε τιμή κελιού** χρησιμοποιώντας τη δυνατή συνάρτηση `WRAPROWS`.
@@ -232,8 +228,3 @@ public class WrapDemo {
 - [Δημιουργία Excel Workbook με Aspose.Cells Java - Πλήρης Οδηγός](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Πώς να Ορίσετε ένα Ενεργό Κελί σε Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Πώς να Εφαρμόσετε μια Ονομαστική Περιοχή με Πεδίο Εργασίας Workbook στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

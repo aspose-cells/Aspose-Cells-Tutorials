@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 스타일 지정 및 저장 자동화
 
 ## 소개
@@ -207,11 +200,3 @@ workbook.save(outDir + "/FPTCells_out.xlsx");
 ## 자원
 - [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

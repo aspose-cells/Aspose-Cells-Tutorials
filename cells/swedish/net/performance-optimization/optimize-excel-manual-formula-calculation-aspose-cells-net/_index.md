@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera Excel med manuell formelberäkning med Aspose.Cells för .NET
 
 ## Introduktion
@@ -155,11 +148,3 @@ Genom att ställa in formelberäkningsläget i din Excel-arbetsbok till manuellt
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här handledningen syftar till att ge en solid grund för att optimera Excel-arbetsböcker med Aspose.Cells, vilket ger dig möjlighet att förbättra dina programs prestanda och funktionalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

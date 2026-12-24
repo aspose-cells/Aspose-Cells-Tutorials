@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में पिवट तालिका के प्रारूप विकल्प सेट करना
 
 ## परिचय
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "output.xls");
 Aspose.Cells एक सशुल्क लाइब्रेरी है, लेकिन इसका निःशुल्क परीक्षण भी उपलब्ध है।
 ### मैं और अधिक Aspose.Cells दस्तावेज़ कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) गहन मार्गदर्शन और उदाहरणों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

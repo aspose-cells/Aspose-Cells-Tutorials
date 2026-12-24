@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة التوقيع الرقمي إلى ملف Excel الموقّع
 
 ## مقدمة
@@ -111,12 +105,3 @@ Console.WriteLine("AddDigitalSignatureToAnAlreadySignedExcelFile executed succes
 إذا حاولت إضافة توقيع رقمي إلى مستند غير موقّع بالفعل، فستعمل العملية دون مشاكل، ولكن التوقيع الأصلي لن يكون موجودًا.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 يمكنك التحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) للحصول على إرشادات مفصلة ومراجع API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

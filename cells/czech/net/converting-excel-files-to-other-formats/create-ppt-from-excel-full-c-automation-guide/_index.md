@@ -23,10 +23,6 @@ title: Vytvořte PPT z Excelu – Kompletní průvodce automatizací v C#
 url: /cs/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PPT z Excelu – Kompletní průvodce automatizací v C#
 
 Už jste se někdy zamýšleli, jak **vytvořit PPT z Excelu** bez ručního otevírání PowerPointu? Nejste sami. Mnoho vývojářů potřebuje převádět tabulky do prezentací za běhu, ať už jde o týdenní zprávy, prodejní dashboardy nebo automatizované e‑mailové newslettery. Dobrá zpráva? Několik řádků C# vám umožní **převést Excel na PPT** a dokonce **automatizovat Excel do PPT** jako součást většího workflow.
@@ -268,8 +264,3 @@ Tyto úpravy dělají **excel to ppt conversion** dostatečně robustní pro pro
 
 **Otázka:** Můžu cílit na PowerPoint 97‑2003 (`.ppt`) místo `.pptx`?  
 **Odpověď:** Ano—stačí změnit enum `SaveFormat`: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

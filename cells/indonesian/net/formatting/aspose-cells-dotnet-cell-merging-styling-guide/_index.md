@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penggabungan dan Penataan Sel di Aspose.Cells untuk .NET: Panduan Pengembang
 
 ## Bevezetés
@@ -224,11 +217,3 @@ A4: Meskipun pratinjau langsung tidak tersedia, Anda dapat menyimpan dan membuka
 
 **Q5: Bagaimana cara menangani kumpulan data besar secara efisien dengan Aspose.Cells?**
 A5: Untuk kinerja optimal dengan kumpulan data besar, pertimbangkan untuk menggunakan teknik hemat memori seperti pemrosesan data streaming.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

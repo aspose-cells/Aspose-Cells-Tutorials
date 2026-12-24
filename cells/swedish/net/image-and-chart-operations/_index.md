@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild- och diagramoperationer
 
 ## Introduktion
@@ -48,11 +42,3 @@ Lär dig steg för steg hur du sparar ett Excel-ark som bild i C# med Aspose.Cel
 Lär dig hur du exporterar Excel-filer till PNG-bilder i .NET med Aspose.Cells i en komplett steg‑för‑steg‑guide.
 ### [Hur du exporterar Excel-område som bild med C# och Aspose.Cells](./how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 Lär dig att exportera ett Excel-område som bild i .NET med Aspose.Cells och C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

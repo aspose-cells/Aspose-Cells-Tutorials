@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportación y recuperación de datos de Excel
 
 ## Introducción
@@ -53,11 +47,3 @@ Aprende a generar una hoja de Excel desde un DataTable en C# usando Aspose.Cells
 Aprenda a exportar tablas de Excel usando Aspose.Cells para .NET en esta guía completa paso a paso, ideal para principiantes y usuarios avanzados.
 ### [Opciones personalizadas de ExportTable al usar ExportAsString para Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Aprende a configurar ExportTableOptions personalizadas al exportar a cadena con Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

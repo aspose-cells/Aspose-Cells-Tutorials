@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Dosyalarında Formül Aramayı Uygulama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -152,11 +145,3 @@ Sonraki adımlar arasında daha karmaşık arama sorgularıyla denemeler yapmak 
 - **Destek Forumu**: [Aspose.Cells Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklarla, Aspose.Cells for .NET'i kullanarak Excel işleme yeteneklerinizi geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

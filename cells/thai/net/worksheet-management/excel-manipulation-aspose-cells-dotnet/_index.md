@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการแผ่นงาน Excel ด้วย Aspose.Cells .NET: คัดลอกและย้ายแผ่นงานภายในและระหว่างสมุดงาน
 
 ## การแนะนำ
@@ -196,12 +189,3 @@ excelWorkbook6.Save(outputDir + "outputCopyMoveWorksheets_MoveWorksheetsBetweenW
 ## ทรัพยากร
 - [เอกสารประกอบ](https://reference.aspose.com/cells/net/)
 - [ดาวน์โหลด](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

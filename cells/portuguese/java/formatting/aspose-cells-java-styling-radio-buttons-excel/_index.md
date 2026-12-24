@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Estilizando Planilhas do Excel e Adicionando Botões de Rádio
 
 ## Introdução
@@ -200,11 +193,3 @@ Neste tutorial, exploramos como criar e estilizar uma planilha, adicionar botõe
 
 ## Recursos
 - **Documentação**: Guias abrangentes e referências de API podem ser encontrados em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

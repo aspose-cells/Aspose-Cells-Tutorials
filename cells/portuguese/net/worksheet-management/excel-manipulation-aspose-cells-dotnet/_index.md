@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de planilhas do Excel com Aspose.Cells .NET: Copiar e mover planilhas dentro e entre pastas de trabalho
 
 ## Introdução
@@ -196,12 +189,3 @@ Explore outros recursos do Aspose.Cells, como manipulação de dados e recursos 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)
 - [Transferências](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

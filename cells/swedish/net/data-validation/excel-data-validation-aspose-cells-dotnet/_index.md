@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Datavalidering i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -239,11 +232,3 @@ Vi uppmuntrar dig att prova dessa tekniker i dina projekt!
 
 2. **Kan valideringar tillämpas dynamiskt baserat på dataändringar?**
    Ja, använd händelsehanterare för dynamisk hantering av dataändringar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

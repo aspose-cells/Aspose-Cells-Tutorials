@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและบันทึก PivotTable โดยใช้ Aspose.Cells Java ในรูปแบบ ODS
 ## เครื่องมือวิเคราะห์ข้อมูล
 ในโลกของการวิเคราะห์ข้อมูลที่มีการเคลื่อนไหวอย่างรวดเร็ว การมีเครื่องมือที่มีประสิทธิภาพในการจัดการและตีความชุดข้อมูลจำนวนมากถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังทำงานกับรายงานทางการเงินหรือวิเคราะห์แนวโน้มการตลาด การสร้าง PivotTable ที่มีข้อมูลเชิงลึกสามารถเปลี่ยนข้อมูลดิบให้กลายเป็นข้อมูลเชิงลึกที่นำไปปฏิบัติได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของการทำงานอัตโนมัติของ Excel ในแอปพลิเคชัน Java เพื่อสร้างและบันทึก PivotTable เป็นไฟล์ ODS
@@ -155,11 +148,3 @@ Aspose.Cells สำหรับ Java สามารถใช้ได้ใน�
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/cells/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

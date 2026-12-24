@@ -22,10 +22,6 @@ title: كيفية إنشاء أوراق العمل – دليل خطوة بخط�
 url: /ar/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أوراق العمل – دليل C# الكامل
 
 هل تساءلت يوماً **كيف تنشئ أوراق عمل** بسرعة دون الحاجة إلى فتح Excel يدوياً في كل مرة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى **إنشاء أوراق Excel** من مصادر البيانات ويرغبون في أن تحمل كل ورقة اسمًا ديناميكيًا ومعبرًا. الخبر السار؟ مع Aspose.Cells يمكنك أتمتة العملية بالكامل، **معالجة ورقة الماستر**، وأخيرًا **حفظ المصنف كملف XLSX** ببضع أسطر من الشيفرة فقط.
@@ -270,8 +266,3 @@ namespace ExcelDynamicSheetsDemo
 غطينا كامل سير العمل: من تهيئة المصنف، إدراج علامة ذكية، ضبط **أسماء أوراق عمل ديناميكية**، معالجة ورقة الماستر لإنشاء **أوراق Excel**، وأخيرًا **حفظ المصنف كملف XLSX**. المثال كامل، قابل للتنفيذ، ويظهر أفضل الممارسات من حيث الأداء والصيانة.  
 
 جرّبه، عدّل نمط التسمية، زوّده ببيانات عمل حقيقية، وشاهد أتمتة Excel تنطلق. إذا واجهت أي صعوبات، اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

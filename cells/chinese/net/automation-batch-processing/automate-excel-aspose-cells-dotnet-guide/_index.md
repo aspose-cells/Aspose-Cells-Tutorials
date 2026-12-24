@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 创建和自定义 Excel 工作簿
 
 ## 介绍
@@ -199,11 +192,3 @@ A5：Aspose.Cells for .NET 是跨平台的，因此您可以在任何支持 .NET
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 遵循这份全面的指南，您可以使用 Aspose.Cells 在 .NET 应用程序中有效地实现 Excel 工作簿管理功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

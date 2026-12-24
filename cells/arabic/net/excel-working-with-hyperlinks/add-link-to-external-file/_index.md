@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة رابط إلى ملف خارجي في Excel
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Cells هي مكتبة .NET تستخدم لإنشاء ملفات Excel و�
 يمكنك الرجوع إلى الوثائق للحصول على أدلة وأمثلة شاملة [هنا](https://reference.aspose.com/cells/net/).
 ### هل يتوفر الدعم الفني لمستخدمي Aspose.Cells؟
 نعم، يمكنك طلب المساعدة في منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

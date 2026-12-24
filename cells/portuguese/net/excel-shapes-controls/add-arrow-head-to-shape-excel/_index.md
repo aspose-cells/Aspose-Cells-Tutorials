@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar ponta de seta à forma no Excel
 
 ## Introdução
@@ -127,11 +121,3 @@ Não, Aspose.Cells é uma biblioteca independente. Certifique-se de referenciá-
 Com certeza! O Aspose.Cells suporta vários formatos, incluindo retângulos, elipses e muito mais.
 ### Onde posso encontrar documentação adicional?
 Você pode encontrar documentação abrangente sobre o uso do Aspose.Cells para .NET [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

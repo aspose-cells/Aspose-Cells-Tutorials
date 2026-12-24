@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # WordArt-watermerken toevoegen aan Excel-grafieken met Aspose.Cells .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -191,11 +184,3 @@ In deze tutorial hebben we uitgelegd hoe je WordArt-watermerken toevoegt aan Exc
 - [Informatie over gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/net/)
 
 Door deze handleiding te volgen, hebt u nu een goed begrip van hoe u Aspose.Cells kunt gebruiken om WordArt-watermerken toe te voegen aan Excel-grafieken met behulp van .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε ψηφιακές υπογραφές XAdES σε .NET με το Aspose.Cells
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ workbook.Save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να εφαρμόσετε αποτελεσματικά τις ψηφιακές υπογραφές XAdES στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Cells. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

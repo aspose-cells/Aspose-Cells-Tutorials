@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pole wyboru do arkusza wykresu
 
 ## Wstęp
@@ -149,11 +143,3 @@ Możesz zakupić Aspose.Cells u nich [link do zakupu](https://purchase.aspose.co
 
 ### Jak mogę uzyskać pomoc, jeśli wystąpią problemy?  
 Aspose udostępnia forum wsparcia, na którym możesz zadawać pytania i znajdować rozwiązania. Sprawdź ich [strona wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

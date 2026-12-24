@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la largeur d'une colonne dans Excel avec Aspose.Cells
 
 ## Introduction
@@ -77,12 +71,3 @@ Vous pouvez définir la largeur de colonne sur n'importe quelle valeur, et l'uni
 Pour définir la largeur d'une ligne, vous pouvez utiliser le `SetRowHeight` méthode au lieu de la `SetColumnWidth` méthode.
 ### Existe-t-il un moyen de masquer une colonne dans un fichier Excel à l’aide d’Aspose.Cells ?
 Oui, vous pouvez masquer une colonne en définissant sa largeur à 0 à l'aide de la `SetColumnWidth` méthode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

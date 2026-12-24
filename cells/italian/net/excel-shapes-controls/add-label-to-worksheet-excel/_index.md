@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un'etichetta al foglio di lavoro in Excel
 
 ## Introduzione
@@ -104,11 +98,3 @@ Sì, puoi provare Aspose.Cells gratuitamente con alcune limitazioni, ma per usuf
 Sì, puoi personalizzare il carattere, la dimensione e il colore del testo dell'etichetta, nonché gli stili dello sfondo e del bordo.
 ### Come gestisco gli errori durante il salvataggio della cartella di lavoro?
 Assicurati che la directory in cui stai salvando esista e di avere i permessi di scrittura. Puoi anche gestire le eccezioni nel codice per individuare eventuali problemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

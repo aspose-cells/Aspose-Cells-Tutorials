@@ -52,10 +52,6 @@ title: Hur man infogar en kommentar i Excel med Aspose.Cells
 url: /sv/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar en kommentar i Excel med Aspose.Cells
 
 Har du någonsin undrat **how to insert comment** i ett Excel‑ark utan att öppna filen manuellt? Du är inte ensam. Många utvecklare behöver generera Excel från mallfiler, lägga till kommentarer och skicka resultatet till slutanvändare—allt i kod. I den här handledningen går vi igenom ett praktiskt exempel som inte bara visar **how to insert comment** utan också demonstrerar hur man genererar Excel från mall, skapar en Excel‑arbetsboksmall och fyller Excel‑malldata med hjälp av Aspose.Cells smart markers.
@@ -269,8 +265,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Fyll i Excel med data med Aspose.Cells och Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hur man automatiserar Excel Smart Markers med Aspose.Cells för Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Hur man implementerar Aspose.Cells Smart Markers i C# för dynamisk Excel‑rapportering](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

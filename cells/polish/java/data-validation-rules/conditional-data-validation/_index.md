@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warunkowa walidacja danych
-
 
 ## Wprowadzenie do Aspose.Cells dla Java
 
@@ -114,11 +107,3 @@ Oczywiście! Możesz dostosować komunikat o błędzie, tytuł i wygląd alertó
 ### Czy istnieją jakieś ograniczenia warunkowej walidacji danych w Aspose.Cells dla Java?
 
 Chociaż Aspose.Cells for Java oferuje rozbudowane funkcje walidacji danych, przy wdrażaniu złożonych reguł walidacji należy zapoznać się z dokumentacją w celu poznania konkretnych ograniczeń lub kwestii do rozważenia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

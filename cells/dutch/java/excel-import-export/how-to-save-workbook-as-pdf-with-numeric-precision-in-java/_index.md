@@ -34,10 +34,6 @@ title: Hoe een werkmap opslaan als PDF met numerieke precisie in Java
 url: /nl/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkmap op te slaan als PDF met numerieke precisie in Java
 
 Als je **save workbook as PDF** moet opslaan terwijl je het exacte numerieke formaat behoudt, laat deze gids je precies zien hoe. Je leert **export Excel to PDF**, het aantal significante cijfers te regelen, en ervoor te zorgen dat de resulterende PDF overeenkomt met de precisie van je spreadsheet.
@@ -159,8 +155,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Hoe PDF‑opties instellen in C# – Excel naar PDF exporteren met volledige controle](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Werkmap opslaan als PDF in C# – Excel naar PDF/A‑3b exporteren](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดไฟล์ CSV
 
 ## การแนะนำ
@@ -76,11 +70,3 @@ Aspose.Cells สามารถทำงานกับรูปแบบต่�
 คุณสามารถค้นหาได้ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือหรือติดต่อกับผู้ใช้คนอื่นๆ เป็นชุมชนที่ยอดเยี่ยมที่จะเป็นส่วนหนึ่งของมัน!
 ### ฉันสามารถซื้อ Aspose.Cells ได้ที่ไหนหากฉันตัดสินใจที่จะใช้มัน?
 หากต้องการซื้อ Aspose.Cells เพียงเข้าไปที่ [ลิงค์นี้](https://purchase.aspose.com/buy) สำหรับตัวเลือกการออกใบอนุญาตที่แตกต่างกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

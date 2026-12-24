@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 中的自定义数字分隔符
 ## 介绍
 在 Excel 文件中处理大型数据集时，保持清晰度至关重要，尤其是在格式化数字时。默认设置通常使用逗号作为小数点分隔符，使用句点作为千位分隔符，这可能会让习惯于不同格式的国际用户感到困惑。通过使用 Aspose.Cells for Java 掌握自定义数字分隔符，您可以定制 Excel 文件，使其无缝符合各种区域标准。
@@ -125,12 +118,3 @@ workbook.save("SpecifyingCustomSeparators_out.pdf");
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
 本教程将帮助您通过自定义数字格式增强 Excel 应用程序，确保数据以最清晰、最相关的方式呈现给任何受众。立即开始尝试吧！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

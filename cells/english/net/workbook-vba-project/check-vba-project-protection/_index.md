@@ -7,12 +7,6 @@ weight: 10
 url: /net/workbook-vba-project/check-vba-project-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check if VBA Project is Protected and Locked for Viewing
 
 ## Introduction
@@ -72,12 +66,3 @@ Aspose.Cells supports multiple programming languages including C#, VB.NET, and o
 You can buy Aspose.Cells by visiting the [purchase page](https://purchase.aspose.com/buy).
 ### Where can I find support for Aspose.Cells?
 For any queries or issues, visit the [Aspose forums](https://forum.aspose.com/c/cells/9) to get professional assistance.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel-munkafüzetek létrehozása és mentése – lépésről lépésre útmutató
 
 ## Bevezetés
@@ -202,11 +195,3 @@ Az Aspose.Cells képességeinek mélyebb megismeréséhez érdemes lehet olyan f
 
 2. **Használhatom az Aspose.Cells-t más build eszközökkel is a Maven/Gradle mellett?**
    - Igen, manuálisan is letölthetsz és hozzáadhatsz JAR fájlokat a projekted osztályútvonalához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

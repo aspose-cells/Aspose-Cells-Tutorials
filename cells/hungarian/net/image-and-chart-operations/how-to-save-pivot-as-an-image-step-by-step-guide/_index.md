@@ -23,10 +23,6 @@ title: Hogyan mentheted el a Pivotot képként – Lépésről lépésre útmuta
 url: /hu/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a Pivot táblát képként – Teljes C# útmutató
 
 Gondolt már arra, **hogyan mentse el a pivot** közvetlenül egy Excel munkalapról anélkül, hogy manuálisan megnyitná a fájlt? Ön sem egyedül van. Sok jelentéscsővezetékben a pivot tábla a végső vizuális elem, és a következő lépés—PDF-be ágyazása, e‑mailben küldése vagy egy irányítópulton való elhelyezése—egy statikus képet igényel. A jó hír? Néhány API hívással **hogyan mentse el a pivot** null UI interakcióval.
@@ -251,8 +247,3 @@ Következő lépések? Próbálja meg beágyazni a generált PNG-t egy PDF-be az
 Van kérdése a szélsőséges esetekkel, licenceléssel vagy teljesítménnyel kapcsolatban? Hagyjon megjegyzést alább, és jó kódolást!
 
 ![hogyan mentse el a pivot](/images/pivot-save-example.png "hogyan mentse el a pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

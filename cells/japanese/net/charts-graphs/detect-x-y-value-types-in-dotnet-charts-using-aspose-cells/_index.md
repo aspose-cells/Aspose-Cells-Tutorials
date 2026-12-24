@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET チャートの X 値と Y 値の型を検出する: 包括的なガイド
 ## 導入
 グラフのデータポイントの正確な性質を理解することは、データビジュアライゼーションにおいて非常に重要です。ビジネスアナリストであれ開発者であれ、グラフのXとYの値が日付、カテゴリ、数値のいずれであるかを把握することは、分析や意思決定プロセスに影響を与える可能性があります。このガイドでは、Aspose.Cells for .NETを使用して、Excelグラフ内のこれらの値の種類を効率的に識別する方法を説明します。
@@ -121,11 +114,3 @@ Excelファイルに有効なグラフが含まれており、必要なデータ
 - **ライセンスを購入する**ライセンスの購入や無料トライアルの取得の詳細については、 [Aspose 購入](https://purchase.aspose.com/buy)
 - **サポートとフォーラム**追加のヘルプについては、コミュニティ サポートとフォーラムにアクセスしてください。
 これらのリソースを使用すると、.NET アプリケーションで Aspose.Cells を使用してデータ視覚化機能を強化する準備が整います。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

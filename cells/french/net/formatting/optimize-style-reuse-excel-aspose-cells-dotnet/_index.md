@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment optimiser la réutilisation des styles dans les fichiers Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -168,11 +161,3 @@ Prêt à améliorer votre style Excel ? Mettez en pratique ces techniques dès 
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 La réutilisation des styles avec Aspose.Cells pour .NET simplifie considérablement la gestion de vos fichiers Excel, facilitant ainsi la cohérence et les performances. Bon style !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägga till och placera bilder i Excel med Aspose.Cells .NET: En omfattande guide
 
 **Introduktion**
@@ -148,11 +141,3 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Cells 
    - Kontrollera att sökvägen till utdatakatalogen är korrekt och har skrivbehörighet.
 5. **Kan jag ändra en bilds storlek programmatiskt?**
    - Ja, använd egenskaper som `picture.WidthScale` och `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

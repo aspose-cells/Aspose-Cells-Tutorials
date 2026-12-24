@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel to Compliant PDF Using Aspose.Cells in Java
 
 ## Introduction
@@ -202,11 +195,3 @@ Ready to put what you've learned into practice? Try implementing this solution i
 
 5. **Where can I find more information on different PDF/A standards?**
    - You can explore the [International Organization for Standardization (ISO)](https://www.iso.org/standards.html) website for detailed documentation on various PDF/A compliance levels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

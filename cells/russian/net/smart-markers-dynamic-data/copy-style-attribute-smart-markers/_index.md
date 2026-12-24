@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить атрибут стиля копирования в интеллектуальных маркерах Aspose.Cells
 
 ## Введение
@@ -96,12 +90,3 @@ Aspose.Cells предлагает обширные возможности нас
 Да, Aspose.Cells разработан для совместимости с широким спектром версий Excel, от Excel 97 до последних версий. API может читать, записывать и обрабатывать файлы Excel в различных форматах, включая XLS, XLSX, CSV и другие.
 ### Могу ли я использовать Aspose.Cells в производственной среде?
 Конечно! Aspose.Cells — это зрелый и хорошо зарекомендовавший себя API, используемый разработчиками по всему миру в производственных средах. Он известен своей надежностью, производительностью и мощным набором функций, что делает его надежным выбором для критически важных приложений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 피벗 테이블의 서식 및 모양 지정
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Cells는 다음을 통해 액세스할 수 있는 다양한 미리 정의
 Excel에서 도구 모음의 "삽입" 탭을 사용하여 피벗 테이블을 만들고 옵션에서 "피벗 테이블"을 선택할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 포럼에서 도움을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

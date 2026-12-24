@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel 행 높이 조정 자동화
 
 ## 소개
@@ -189,11 +182,3 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 - **구매 옵션**: 라이센스 세부 정보는 다음에서 확인하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험**: Aspose.Cells의 무료 체험판을 사용해 보세요. [여기](https://releases.aspose.com/cells/java/).
 - **지원 포럼**: 토론에 참여하고 질문을 하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sử dụng Aspose.Cells cho .NET để kiểm tra khóa dự án VBA trong tệp Excel
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung do Aspose.Ce
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy khám phá những tài nguyên này khi bạn bắt đầu hành trình với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

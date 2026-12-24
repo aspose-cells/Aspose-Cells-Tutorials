@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ पिवट टेबल ऑप्टिमाइजेशन में महारत हासिल करें
 
 ## परिचय
@@ -158,11 +151,3 @@ Aspose.Cells और बड़े डेटासेट के साथ का�
 - **खरीदना**: अपना लाइसेंस प्राप्त करें [Aspose खरीद पोर्टल](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण के साथ शुरुआत करें या संबंधित लिंक पर जाकर अस्थायी लाइसेंस का अनुरोध करें।
 - **सहायता**किसी भी प्रश्न के लिए, पर जाएँ [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

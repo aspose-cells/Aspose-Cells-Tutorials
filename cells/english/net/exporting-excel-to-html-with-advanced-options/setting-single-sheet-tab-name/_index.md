@@ -7,12 +7,6 @@ weight: 21
 url: /net/exporting-excel-to-html-with-advanced-options/setting-single-sheet-tab-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Single Sheet Tab Name in HTML Export
 
 ## Introduction
@@ -115,11 +109,3 @@ For extensive documentation, visit the [Aspose.Cells documentation](https://refe
 The [Aspose forums](https://forum.aspose.com/c/cells/9) provide community support where you can ask questions and find solutions.
 ### Is it possible to manage hidden sheets in HTML export?  
 Absolutely! By setting `options.ExportHiddenWorksheet = true;`, hidden sheets are included in the export.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

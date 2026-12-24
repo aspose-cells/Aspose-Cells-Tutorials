@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatické formátování kontingenčních tabulek v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -130,11 +123,3 @@ Zvládnutím funkcí automatického formátování kontingenčních tabulek s As
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Experimentujte s těmito zdroji a prohloubejte si znalosti a schopnosti programově zpracovávat soubory Excelu pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

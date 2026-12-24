@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor Properti Buku Kerja dan Lembar Kerja Dokumen dalam HTML
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Aspose.Cells mendukung berbagai format termasuk PDF, CSV, XML, dan lainnya.
 
 ### Van elérhető próbaverzió?  
 Ya, Anda bisa mendapatkan versi uji coba gratis Aspose.Cells dari [weboldal](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان توسيع فئة Java باستخدام Aspose.Cells
 ## مقدمة
 عند التعامل مع بيانات معقدة، يُعد تنظيم الهياكل بكفاءة أمرًا بالغ الأهمية. يوضح هذا البرنامج التعليمي توسيع الفئات باستخدام البرمجة كائنية التوجه (OOP) في جافا، مع التركيز على `Person` الفئة داخل التطبيقات التي تستخدم **Aspose.Cells لـ Java**من خلال الجمع بين مبادئ البرمجة الكائنية التوجه (OOP) و Aspose.Cells، يمكنك إدارة البيانات ومعالجتها بفعالية.
@@ -143,11 +136,3 @@ A3: إنها تهيئة للفئة الأصلية (`Person`) من داخل فئ�
 - **نسخة تجريبية مجانية**: [ابدأ بالتجربة المجانية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

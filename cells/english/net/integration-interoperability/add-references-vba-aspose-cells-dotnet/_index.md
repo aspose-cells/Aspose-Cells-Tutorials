@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add References in VBA Projects Using Aspose.Cells for .NET
 
 ## Introduction
@@ -147,11 +140,3 @@ In this tutorial, you’ve learned how to add registered references to a VBA pro
 - Free Trial: [Start a Free Trial](https://releases.aspose.com/cells/net/)
 - Temporary License: [Request Here](https://purchase.aspose.com/temporary-license/)
 - Support Forum: [Aspose.Cells Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

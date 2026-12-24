@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat vlastní funkce v Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -192,11 +185,3 @@ A: Vlastní funkce vytvořené pomocí Aspose.Cells jsou specifické pro zpracov
 
 **Otázka: Co když moje vlastní funkce potřebuje přístup k externím zdrojům dat?**
 A: Ujistěte se, že vaše logika zohledňuje potenciální latenci a zpracování chyb při přístupu k těmto zdrojům.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

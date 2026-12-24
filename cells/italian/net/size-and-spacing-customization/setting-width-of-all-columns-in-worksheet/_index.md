@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la larghezza di tutte le colonne nel foglio di lavoro con Aspose.Cells
 
 ## Introduzione
@@ -90,12 +84,3 @@ Sì, Aspose offre un [prova gratuita](https://releases.aspose.com/) per Aspose.C
 Puoi acquistare Aspose.Cells per .NET direttamente da [Sito web di Aspose](https://purchase.aspose.com/buy).
 ### Dove posso trovare maggiori informazioni e supporto per Aspose.Cells per .NET?
 Puoi trovare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) sul sito web di Aspose e se hai bisogno di ulteriore assistenza, puoi contattare [Team di supporto di Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

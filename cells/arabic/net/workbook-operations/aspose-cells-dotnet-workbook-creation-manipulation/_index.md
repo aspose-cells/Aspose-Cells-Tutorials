@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء المصنفات ومعالجتها باستخدام Aspose.Cells .NET
 
 أدر مصنفات Excel بكفاءة ضمن تطبيقات .NET باستخدام مكتبة Aspose.Cells القوية. سيرشدك هذا الدليل المفصل خلال عملية إنشاء مصنف جديد، والوصول إلى أوراق العمل، وإضافة البيانات إلى الخلايا، وإدراج الصور مع مراجع الخلايا، وحفظ عملك بسلاسة.
@@ -168,11 +161,3 @@ Aspose.Cells for .NET هي أداة متعددة الاستخدامات ذات �
 - **النسخة التجريبية المجانية والترخيص:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 هل أنت مستعد لتطوير تطبيقات .NET الخاصة بك إلى مستوى أعلى باستخدام أتمتة Excel؟ ابدأ التجربة اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

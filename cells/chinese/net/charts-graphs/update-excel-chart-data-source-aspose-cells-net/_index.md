@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 更改 Excel 图表数据源
 
 ## 介绍
@@ -175,11 +168,3 @@ wb.Save(outputDir + "/outputWorkbook.xlsx", SaveFormat.Xlsx);
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，增强您对 Aspose.Cells 的理解，并在您的项目中更好地应用它。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

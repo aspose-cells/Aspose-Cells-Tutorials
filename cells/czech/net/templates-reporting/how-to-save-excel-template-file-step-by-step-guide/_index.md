@@ -51,10 +51,6 @@ title: Jak uložit soubor šablony Excel – krok za krokem
 url: /cs/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit soubor šablony Excel – Kompletní C# tutoriál
 
 Už jste se někdy zamýšleli **jak uložit soubor šablony Excel**, abyste mohli opakovaně používat stejné rozvržení? Nejste v tom sami. Mnoho vývojářů potřebuje čistý způsob, jak distribuovat tabulku, která bude později naplněna skutečnými daty, a trik spočívá v tom, že vložíte zástupné symboly přímo do sešitu.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

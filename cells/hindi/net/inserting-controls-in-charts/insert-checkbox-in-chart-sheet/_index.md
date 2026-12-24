@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट शीट में चेकबॉक्स डालें
 
 ## परिचय
@@ -149,11 +143,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?  
 Aspose एक सहायता मंच प्रदान करता है जहाँ आप प्रश्न पूछ सकते हैं और समाधान पा सकते हैं। उनकी जाँच करें [सहायता पृष्ठ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

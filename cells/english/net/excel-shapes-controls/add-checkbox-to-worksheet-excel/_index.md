@@ -7,12 +7,6 @@ weight: 18
 url: /net/excel-shapes-controls/add-checkbox-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Check Box to Worksheet in Excel
 
 ## Introduction
@@ -109,11 +103,3 @@ While you can use the trial version for free, a paid license is required for con
 The complete documentation is available [here](https://reference.aspose.com/cells/net/).
 ### How can I get support for Aspose.Cells?
 If you have any questions or need assistance, you can visit the Aspose support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

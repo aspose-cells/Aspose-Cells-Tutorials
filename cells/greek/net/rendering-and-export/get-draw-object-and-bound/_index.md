@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη ορίων αντικειμένων σχεδίασης με το Aspose.Cells
-
 
 ## Εισαγωγή
 
@@ -162,11 +155,3 @@ Console.WriteLine("GetDrawObjectAndBoundUsingDrawObjectEventHandler executed suc
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου μπορείτε να κάνετε ερωτήσεις και να λάβετε βοήθεια από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

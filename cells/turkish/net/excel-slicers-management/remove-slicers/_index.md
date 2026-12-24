@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Dilimleyicileri Kaldırın
 
 ## giriiş
@@ -101,11 +95,3 @@ Kesinlikle! Aspose.Cells, XLSX, XLS ve CSV dahil olmak üzere çeşitli Excel fo
 Aspose.Cells şunları sunar: [ücretsiz deneme](https://releases.aspose.com/) sürümü mevcuttur, ancak tam işlevsellik için ücretli bir lisansa ihtiyacınız olacak.
 ### Aspose.Cells'i .NET Core uygulamalarıyla kullanabilir miyim?
 Evet, Aspose.Cells .NET Core'u destekler, dolayısıyla .NET Core projelerinizle birlikte kullanabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

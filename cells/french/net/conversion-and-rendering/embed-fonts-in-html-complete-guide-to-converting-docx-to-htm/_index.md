@@ -70,10 +70,6 @@ title: Intégrer des polices dans HTML – Guide complet pour convertir DOCX en 
 url: /fr/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer des polices dans HTML – Guide complet pour convertir DOCX en HTML avec prise en charge complète des polices
 
 Vous êtes-vous déjà demandé comment intégrer des polices dans HTML lors de la conversion d’un document Word ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque le HTML exporté semble correct sur leur machine mais se désintègre ailleurs parce que les polices sont manquantes. Bonne nouvelle ? Intégrer des polices dans HTML devient un jeu d’enfant une fois que l’on connaît les bonnes options.
@@ -306,8 +302,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment configurer les paramètres HTML Cross‑Type dans Aspose.Cells .NET pour la conversion Excel‑vers‑HTML](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [Comment contrôler les commentaires dans l’export HTML .NET en utilisant Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [Comment implémenter un fournisseur de flux personnalisé pour l’export HTML dans Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

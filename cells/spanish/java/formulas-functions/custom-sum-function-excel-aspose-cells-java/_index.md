@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Función SUMA personalizada en Excel con Aspose.Cells Java: Mejore sus cálculos
 
 ## Introducción
@@ -139,11 +132,3 @@ Para explorar más a fondo las características de Aspose.Cells, considere exper
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Empiece a experimentar con Aspose.Cells para Java hoy mismo y desbloquee nuevos potenciales en sus tareas de procesamiento de datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

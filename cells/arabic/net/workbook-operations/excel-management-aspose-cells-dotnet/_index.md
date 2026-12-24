@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة ملفات Excel في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -153,11 +146,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY" + "/output.out.xls");
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [إصدارات Aspose](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت عبر [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم والمجتمع**:انضم إلى المناقشات واحصل على الدعم في [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

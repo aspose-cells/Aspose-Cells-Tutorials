@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Müheloser Import von JSON in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -166,12 +159,3 @@ A5: Schauen Sie sich die [offizielle Dokumentation](https://reference.aspose.com
 - **Kostenlose Testversion:** [Veröffentlichungen zum kostenlosen Testen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

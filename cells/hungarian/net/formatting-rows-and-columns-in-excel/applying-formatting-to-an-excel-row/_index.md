@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázás alkalmazása egy Excel sorra programozottan
 
 ## Bevezetés
@@ -123,12 +117,3 @@ Több soron keresztül is végigmehetsz egy `for` ciklust, és ugyanazt a stílu
 Igen, a sorokhoz hasonlóan az oszlopokat is elérheti a `Columns` gyűjteményt, és stílusokat alkalmazzon rájuk.
 ### Használhatom az Aspose.Cells-t .NET Core alkalmazásokkal?  
 Igen, az Aspose.Cells teljes mértékben kompatibilis a .NET Core-ral, így különböző platformokon is használható.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 建立新 Excel 活頁簿 – 複製與重製樞紐分析表
 url: /zh-hant/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新的 Excel 活頁簿 – 複製與重製樞紐分析表
 
 是否曾需要 **create new Excel workbook**，將複雜的樞紐分析表從現有檔案帶過來？您並非唯一遇到此問題的人——許多開發者在自動化報告流程時都會卡在這裡。好消息是，只要幾行 C# 程式碼加上 Aspose.Cells 函式庫，您就能快速 **how to copy pivot**、**duplicate pivot table**，以及 **save workbook as new**，而無需手動開啟 Excel。
@@ -196,8 +192,3 @@ class Program
 * 將活頁簿匯出為 PDF 或 CSV，供下游系統使用。
 
 試著執行、調整範圍，讓自動化為您的報告工作流程減輕繁重工作。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

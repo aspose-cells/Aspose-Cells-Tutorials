@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok meglévő nyomtatóbeállításainak eltávolítása
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Meglátogathatod a [Aspose fórum](https://forum.aspose.com/c/cells/9) közöss�
 
 ### Van ideiglenes jogosítvány?  
 Természetesen! Jelentkezhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) korlátozott ideig korlátozás nélkül hozzáférhet az összes funkcióhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

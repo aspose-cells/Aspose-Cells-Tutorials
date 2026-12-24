@@ -22,10 +22,6 @@ title: C# में नया वर्कबुक बनाएं – चर�
 url: /hi/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आप **C# में नया वर्कबुक बनाना** चाहते हैं बिना सिर खुजलाए? इस ट्यूटोरियल में हम पूरी प्रक्रिया को समझेंगे, **हेडर रो जोड़ने** से लेकर **त्रुटि संदेश लॉग करने** तक जब कुछ गड़बड़ हो। चाहे आप रिपोर्टिंग पाइपलाइन को ऑटोमेट कर रहे हों या सिर्फ एक बार के कार्य के लिए शीघ्र स्प्रेडशीट चाहिए, नीचे दिए गए कदम आपको जल्दी से लक्ष्य तक पहुंचाएंगे।
@@ -172,8 +168,3 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 कोड को चलाएँ, हेडर नाम बदलें, या अधिक शीट्स जोड़ें—जो भी आपके परिदृश्य में फिट हो। अगला आप सेल फ़ॉर्मेटिंग, फ़ॉर्मूला इन्सर्ट करना, या CSV में एक्सपोर्ट करना एक्सप्लोर कर सकते हैं। ये विषय यहाँ कवर किए गए से स्वाभाविक रूप से जुड़े हैं, इसलिए आगे गहराई में जाएँ।
 
 क्या आपके पास किसी विशेष लाइब्रेरी के बारे में प्रश्न हैं या .NET 6 के लिए इसे अनुकूलित करने में मदद चाहिए? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة أشكال القوس في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -193,12 +186,3 @@ excelbook.Save(outputDir + "/book1.out.xls");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 انتقل بأتمتة Excel الخاصة بك إلى المستوى التالي من خلال تجربة هذه الميزات القوية في `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

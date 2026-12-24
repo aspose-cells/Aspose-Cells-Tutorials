@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení čísla první stránky pracovního listu
 
 ## Zavedení
@@ -79,12 +73,3 @@ Ano, pro plnou funkčnost v produkčním prostředí potřebujete licenci. Můž
 Ano, Aspose.Cells umožňuje ovládat různé vlastnosti listu, jako jsou záhlaví, zápatí a okraje.
 ### Kde najdu další dokumentaci k Aspose.Cells?  
 Podrobné návody a reference API naleznete na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

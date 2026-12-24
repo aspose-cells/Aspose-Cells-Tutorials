@@ -50,10 +50,6 @@ title: Eksportowanie Excela do txt w C# – kompletny przewodnik programistyczny
 url: /pl/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie Excela do txt w C# – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **export excel to txt** możesz uzyskać wynik przy użyciu kilku linii kodu C#. Ten przewodnik pokazuje, jak przekonwertować skoroszyt `.xlsx` na plik tekstowy, zachowując zdefiniowany format danych.
@@ -241,8 +237,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak eksportować pliki Excel w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Jak eksportować widoczne wiersze Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Jak eksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

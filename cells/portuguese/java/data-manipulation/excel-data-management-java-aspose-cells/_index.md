@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o gerenciamento de dados do Excel em Java com Aspose.Cells: um guia completo
 
 **Libere todo o potencial dos seus dados do Excel usando o Aspose.Cells para Java. Aprenda a carregar e iterar em pastas de trabalho do Excel sem esforço.**
@@ -174,11 +167,3 @@ Pronto para assumir o controle dos seus dados do Excel? Mergulhe fundo no Aspose
 - **Teste gratuito:** [Experimente Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Inscreva-se aqui](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

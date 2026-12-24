@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة استبدال النص في Excel باستخدام Aspose.Cells Java
 ## مقدمة
 هل سئمت من البحث اليدوي واستبدال النصوص في جداول البيانات الكبيرة؟ أتمتة هذه المهمة توفر لك الوقت وتقلل من الأخطاء، خاصةً عند التركيز على نطاقات خلايا محددة. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام الأداة القوية `Aspose.Cells for Java` مكتبة للبحث واستبدال النص بكفاءة ضمن مناطق محددة في ورقة عمل Excel.
@@ -124,11 +117,3 @@ workbook.save("SRDataInRange_out.xlsx");
 - [خيارات الشراء](https://purchase.aspose.com/buy)
 - [النسخة التجريبية المجانية والترخيص](https://purchase.aspose.com/temporary-license/)
 لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

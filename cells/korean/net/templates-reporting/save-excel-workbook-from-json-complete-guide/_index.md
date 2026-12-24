@@ -22,10 +22,6 @@ title: JSON에서 Excel 워크북 저장 – 완전 가이드
 url: /ko/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON에서 Excel 워크북 저장 – 완전 가이드
 
 동적인 JSON 데이터로 **Excel 워크북을 저장**해야 할 때가 있나요? 여러분만 그런 것이 아닙니다. 많은 보고 시나리오에서 데이터는 웹 서비스에 존재하지만, 비즈니스 사용자는 템플릿 레이아웃과 레코드마다 별도의 상세 시트가 포함된 깔끔한 Excel 파일을 원합니다.
@@ -227,8 +223,3 @@ class Program
 ![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook 예시"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

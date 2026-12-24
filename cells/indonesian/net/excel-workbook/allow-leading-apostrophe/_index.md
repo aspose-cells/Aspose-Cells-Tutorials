@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Izinkan Apostrof Utama
 
 ## Bevezetés
@@ -162,11 +156,3 @@ Aspose.Cells mendukung berbagai format, seperti XLS, XLSX, CSV, dan banyak lainn
 
 ### Hogyan vásárolhatok licencet az Aspose.Cells-hez?
 Anda dapat membeli lisensi untuk Aspose.Cells langsung dari halaman pembelian mereka [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

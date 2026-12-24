@@ -23,10 +23,6 @@ title: Hoe een werkmap te maken en JSON in Excel in te voegen
 url: /nl/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Workbook te Maken en JSON in Excel in te voegen
 
 Heb je je ooit afgevraagd **how to create workbook** die al de gegevens bevat die je nodig hebt, zonder handmatig rijen te kopiëren‑plakken? Misschien heb je een JSON‑payload die van een webservice komt en wil je deze direct in een Excel‑blad zien. In deze tutorial lopen we precies dat door—**how to create workbook**, JSON in Excel laden, en zelfs de SmartMarker‑opties aanpassen zodat arrays zich gedragen zoals je verwacht.
@@ -209,8 +205,3 @@ Klaar voor de volgende uitdaging? Probeer JSON op te halen van een live REST‑e
 Heb je vragen of een cool use‑case die je wilt delen? Laat een reactie achter hieronder, en laten we het gesprek voortzetten. Veel plezier met coderen!  
 
 ![how to create workbook illustration](workbook-json.png){alt="voorbeeld van hoe een workbook te maken"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

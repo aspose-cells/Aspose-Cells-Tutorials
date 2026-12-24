@@ -31,10 +31,6 @@ title: Criar sparkline de linha no Excel com C# – Guia completo de programaç�
 url: /pt/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar sparkline de linha no Excel com C# – Guia de Programação Completo
 
 Já se perguntou como **criar sparkline de linha** em um arquivo Excel usando C#? Você não é o único — os desenvolvedores perguntam constantemente: “como adiciono sparkline a um relatório sem abrir o Excel manualmente?” A boa notícia é que, com algumas linhas de código, você pode gerar uma elegante sparkline de linha diretamente na pasta de trabalho, sem necessidade de interface.
@@ -240,8 +236,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

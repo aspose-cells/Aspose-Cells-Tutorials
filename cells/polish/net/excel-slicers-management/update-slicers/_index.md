@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizacja Slicers w Aspose.Cells .NET
 
 ## Wstęp
@@ -111,11 +105,3 @@ Oczywiście! Możesz przejść przez `Slicers` kolekcję i stosować zmiany do w
 Tak, możesz znaleźć wsparcie i nawiązać kontakt ze społecznością poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9).
 ### W jakich formatach mogę zapisać skoroszyt?
 Aspose.Cells obsługuje różne formaty, w tym XLS, XLSX, CSV i inne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

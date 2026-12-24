@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rangfolge der PivotTable-Datenanzeigeformate in .NET
 
 ## Einführung
@@ -107,11 +101,3 @@ Ja, Aspose.Cells bietet robuste Funktionen zum programmgesteuerten Erstellen und
 Sie können sich auf die umfassende [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und API-Referenzen.
 ### Was ist, wenn ich auf Probleme stoße?
 Wenn Sie auf Probleme stoßen, können Sie sich jederzeit an die Community und den Support wenden. [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

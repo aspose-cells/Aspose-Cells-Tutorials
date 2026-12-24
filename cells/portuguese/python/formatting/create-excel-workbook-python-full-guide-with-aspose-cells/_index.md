@@ -39,10 +39,6 @@ title: Criar Pasta de Trabalho Excel em Python – Guia Completo com Aspose.Cell
 url: /pt/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel com Python – Guia Completo usando Aspose.Cells
 
 Já se perguntou como **criar Excel workbook python** scripts que pareçam polidos sem abrir o Excel manualmente? Você não está sozinho. Seja construindo um painel de relatórios ou automatizando exportações diárias de dados, a capacidade de gerar um arquivo Excel a partir do Python muda o jogo.
@@ -206,8 +202,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Auto-Fit Rows & Columns in Excel using Aspose.Cells Java for Seamless Workbook Management](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Column Widths&#58; Auto-Fit Columns using Aspose.Cells for .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

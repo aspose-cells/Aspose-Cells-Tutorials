@@ -36,10 +36,6 @@ title: Wie man eine Arbeitsmappe mit präziser Formatierung als CSV speichert mi
 url: /de/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Arbeitsmappe als CSV mit präziser Formatierung speichert using Aspose.Cells
 
 Wenn Sie **eine Arbeitsmappe als CSV speichern** möchten, während Sie nur eine bestimmte Anzahl signifikanter Stellen beibehalten, zeigt Ihnen dieses Handbuch genau, wie das geht. Sie lernen, **CSV-Exportoptionen** zu konfigurieren, die Anzahl **signifikanter Stellen** festzulegen und in nur wenigen Zeilen C# eine saubere numerische CSV-Datei zu erzeugen.
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Arbeitsmappe im Text‑CSV‑Format speichern](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel‑Dateien mit Aspose.Cells in Java trimmen und als CSV speichern](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

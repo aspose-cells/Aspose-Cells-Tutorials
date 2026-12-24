@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Şekilleri ve Kontrolleri
 
 ## giriiş
@@ -50,7 +44,6 @@ Tipik bir Excel elektronik tablosunu hayal edin. İşlevseldir ancak muhtemelen 
 Aspose.Cells ile temel veri girişi yapmaktan çok daha fazlasını yapabilirsiniz. Bir tane eklemek ister misiniz? [Grup Kutusu](./add-group-box-to-worksheet-excel/) ilgili kontrolleri bir arada tutmak veya [Onay Kutusu](./add-checkbox-to-worksheet-excel/) görevleri tamamlanmış olarak işaretlemek için mi? Hepsi sadece birkaç satır kod uzağınızda. Ve eğer etkileşimli formlar oluşturmanız gerekiyorsa, [Radyo Düğmesi](./add-radio-button-to-worksheet-excel/) Eğitim size tek seçenekli seçeneklerin nasıl sorunsuz bir şekilde ekleneceğini gösterecektir.
 
 ## Karmaşık Veri Etkileşimini Basitleştirme
-
 
 The [Kaydırma Çubuğu](./add-scroll-bar-to-worksheet-excel/) özellik, kullanıcıların konumlarını kaybetmeden hızlı bir şekilde gezinmeleri gereken büyük veri kümeleri için mükemmeldir. Ve temel şekillerden başlayarak her kontrol için ayrıntılı eğitimlerle [Oklar](./add-arrow-head-to-shape-excel/) gibi karmaşık nesnelere [Dikdörtgen Kontrolleri](./add-rectangle-control-to-worksheet-excel/)Excel dosyalarınızın her yönünü nasıl geliştireceğinizi öğreneceksiniz.
 
@@ -97,11 +90,3 @@ Aspose.Cells for .NET kullanarak Excel çalışma sayfasına dikdörtgen denetim
 Bu kapsamlı eğitimde Aspose.Cells for .NET kullanarak Excel çalışma sayfalarına satır denetimleri eklemeyi ve özelleştirmeyi öğrenin.
 ### [Bağlantı Noktalarıyla Ark Kontrolü Ekleyin](./add-arc-control-with-connection-points/)
 Bu ayrıntılı kılavuzda, Aspose.Cells for .NET kullanarak bağlantı noktalarıyla yay denetimlerinin nasıl ekleneceğini öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

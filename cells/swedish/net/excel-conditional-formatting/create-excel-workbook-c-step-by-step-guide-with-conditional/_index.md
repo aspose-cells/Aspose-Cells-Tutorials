@@ -23,10 +23,6 @@ title: Skapa Excel‑arbetsbok i C# – Steg‑för‑steg‑guide med villkorss
 url: /sv/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel Workbook C# – Komplett programmeringshandledning
 
 Har du någonsin behövt **create excel workbook c#** i farten men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på den muren när de först automatiserar rapporter. I den här guiden visar vi exakt hur du **create excel workbook c#** med Aspose.Cells, applicerar villkorsstyrd formatering, importerar datatabell till Excel och slutligen sparar arbetsboken som xlsx.  
@@ -217,8 +213,3 @@ Känn dig fri att experimentera med olika villkorsregler, färger eller till och
 ---
 
 *Redo att prova själv? Hämta koden, kör den och öppna den genererade `SmartMarkersConditional.xlsx`. Om du stöter på problem, lämna en kommentar nedan—lycklig kodning!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

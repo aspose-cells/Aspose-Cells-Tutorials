@@ -36,10 +36,6 @@ title: C# में प्रिंट एरिया सेट करें �
 url: /hi/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में प्रिंट एरिया सेट करें और Excel शीट को PNG में एक्सपोर्ट करें
 
 यदि आपको Excel शीट को PNG में एक्सपोर्ट करने से पहले **प्रिंट एरिया सेट** करना है, तो यह गाइड आपको दिखाएगा कैसे। आप एक पूर्ण C# उदाहरण देखेंगे जो इमेज एक्सपोर्ट विकल्पों को कॉन्फ़िगर करता है, वर्कशीट के प्रिंट एरिया को समायोजित करता है, और परिणाम को इमेज के रूप में सहेजता है।
@@ -202,8 +198,3 @@ if (worksheet.Pictures.Count == 0)
 - [Excel को PNG में एक्सपोर्ट करने की पूरी स्टेप‑बाय‑स्टेप गाइड](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [C# और Aspose.Cells के साथ Excel रेंज को इमेज के रूप में एक्सपोर्ट करना](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sheet to png – C# में पिवट टेबल को PNG के रूप में एक्सपोर्ट करना](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

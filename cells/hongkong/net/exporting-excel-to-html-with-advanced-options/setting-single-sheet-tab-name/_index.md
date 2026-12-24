@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 HTML 匯出中設定單一工作表標籤名稱
 
 ## 介紹
@@ -115,11 +109,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，它使開發人員能�
 這 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 提供社區支持，您可以在那裡提出問題並找到解決方案。
 ### 是否可以在 HTML 匯出中管理隱藏的工作表？  
 絕對地！透過設定 `options.ExportHiddenWorksheet = true;`，隱藏的工作表將包含在匯出中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

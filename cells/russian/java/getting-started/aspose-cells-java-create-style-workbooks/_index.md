@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и оформление рабочих книг Excel с помощью Aspose.Cells Java
 ## Введение
 В мире управления данными создание визуально привлекательных и хорошо структурированных электронных таблиц имеет решающее значение. Независимо от того, являетесь ли вы разработчиком, создающим автоматизированные системы отчетов, или просто хотите улучшить свои рабочие книги Excel программным путем, Aspose.Cells для Java предоставляет эффективное решение. Это руководство проведет вас через использование Aspose.Cells для создания рабочих книг, стилизации ячеек и сохранения документов в формате PDF с расширенными возможностями настройки.
@@ -145,11 +138,3 @@ workbook.save(outDir + "/CFOnSUCharacters2_out.pdf", opts);
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

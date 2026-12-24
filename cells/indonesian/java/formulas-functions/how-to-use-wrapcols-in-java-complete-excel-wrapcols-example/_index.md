@@ -52,10 +52,6 @@ title: Cara Menggunakan WRAPCOLS di Java – Contoh Lengkap WRAPCOLS Excel
 url: /id/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS di Java – Contoh Lengkap Excel WRAPCOLS
 
 Pernah bertanya‑tanya **cara menggunakan WRAPCOLS** ketika Anda perlu mengubah array sederhana menjadi tabel rapi di Excel? Anda tidak sendirian. Banyak pengembang kebingungan saat pertama kali melihat fungsi `WRAPCOLS` dan berpikir, “Bagaimana cara menulis rumus ini ke sel dari Java?” Kabar baiknya? Itu cukup mudah setelah Anda mengetahui langkah‑langkah yang tepat.
@@ -239,17 +235,10 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah atau jelajahi dokumentas
 
 ![contoh cara menggunakan wrapcols](/images/wrapcols-demo.png "cara menggunakan wrapcols di Java – tangkapan layar data yang ditumpahkan")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Cara Menetapkan Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Cara Menyisipkan Baris ke dalam Workbook Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

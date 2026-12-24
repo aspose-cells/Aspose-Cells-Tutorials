@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Połączenia skoroszytu głównego z Aspose.Cells dla .NET: Zaawansowana obsługa danych w programie Excel
 
 ## Wstęp
@@ -230,11 +223,3 @@ Opanowałeś już sposób ładowania skoroszytów programu Excel i sprawdzania i
 - **Bezpłatna wersja próbna**: [Funkcje testowe](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

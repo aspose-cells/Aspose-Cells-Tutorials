@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opmerkingen instellen op Excel-lijstobjecten met Aspose.Cells voor Java
 
 Op het gebied van gegevensbeheer is het effectief annoteren van spreadsheets essentieel voor duidelijkheid en samenwerking. Als u problemen ondervindt bij het rechtstreeks toevoegen van opmerkingen aan specifieke objecten in een Excel-werkmap met Java, is deze handleiding nuttig. We onderzoeken hoe u opmerkingen kunt instellen voor tabel- of lijstobjecten in een Excel-werkblad met Aspose.Cells voor Java – uw complete oplossing voor geavanceerde Excel-bewerkingen.
@@ -171,11 +164,3 @@ Gefeliciteerd! Je hebt geleerd hoe je opmerkingen kunt toevoegen aan Excel-lijst
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen terwijl u verdergaat met Aspose.Cells voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

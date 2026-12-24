@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial para crear un libro optimizado para SEO: Personalización de los colores del libro de trabajo con Aspose.Cells Java
 
 ## Introducción
@@ -226,11 +219,3 @@ Explore funciones adicionales de Aspose.Cells, como la creación de gráficos o 
 - [Foro de soporte](https://forum.aspose.com/c/cells/9) 
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells y transforme la forma en que maneja los datos de las hojas de cálculo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

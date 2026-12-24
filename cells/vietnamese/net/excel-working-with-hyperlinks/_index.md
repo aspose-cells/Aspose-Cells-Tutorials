@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với siêu liên kết trong Excel
 
 ## Giới thiệu
@@ -35,11 +29,3 @@ Tìm hiểu cách thêm liên kết tệp bên ngoài vào Excel bằng Aspose.C
 Học cách thêm liên kết nội bộ vào các ô trong bảng tính Excel bằng Aspose.Cells cho .NET. Cải thiện khả năng điều hướng trong bảng tính của bạn một cách dễ dàng.
 ### [Thêm liên kết vào URL trong Excel](./add-link-to-url/)
 Khám phá cách dễ dàng thêm siêu liên kết URL trong Excel bằng Aspose.Cells cho .NET với hướng dẫn chi tiết này. Tối ưu hóa bảng tính của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

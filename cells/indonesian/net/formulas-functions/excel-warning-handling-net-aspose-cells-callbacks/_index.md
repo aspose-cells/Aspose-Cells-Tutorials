@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Penanganan Peringatan Excel di .NET dengan Panggilan Balik Aspose.Cells
 
 ## Bevezetés
@@ -179,12 +172,3 @@ Siap untuk menyempurnakan aplikasi Anda? Pelajari lebih dalam dokumentasi Aspose
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan Aspose.Cells untuk .NET, Anda dapat meningkatkan kemampuan penanganan berkas Excel secara signifikan dengan manajemen peringatan yang efektif. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

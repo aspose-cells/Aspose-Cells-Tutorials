@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में पेज ऑर्डर लागू करें
 
 ## परिचय
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "SetPageOrder_out.xls");
 यद्यपि Aspose.Cells प्रिंट सेटअप की अनुमति देता है, लेकिन आपको पूर्वावलोकन करने के लिए Excel में सहेजी गई फ़ाइल को खोलना होगा, क्योंकि Aspose में कोई प्रत्यक्ष पूर्वावलोकन नहीं है।
 ### क्या यह पृष्ठ क्रम सेटिंग PDF जैसे अन्य प्रारूपों के साथ संगत है?
 हां, एक बार सेट हो जाने पर, पृष्ठ क्रम पीडीएफ निर्यात या अन्य समर्थित प्रारूपों पर लागू होगा, जिससे पृष्ठ प्रवाह सुसंगत रहेगा।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

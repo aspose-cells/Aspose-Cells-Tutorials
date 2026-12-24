@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điều chỉnh cột trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -100,11 +94,3 @@ Aspose.Cells là một thư viện trả phí, nhưng nó cung cấp phiên bả
 Bạn có thể tìm thấy tài liệu chi tiết và ví dụ trên [Trang tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?  
 Nếu bạn có thắc mắc hoặc cần hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

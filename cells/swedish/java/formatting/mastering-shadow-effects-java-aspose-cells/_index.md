@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man tillämpar skuggeffekter i Java med hjälp av Aspose.Cells
 
 Förbättra dina Excel-diagram och former genom att använda professionella skuggeffekter med Aspose.Cells för Java. Den här omfattande guiden guidar dig genom stegen som behövs för att omvandla dina data till fängslande visuella berättelser.
@@ -163,12 +156,3 @@ Nu vet du hur du använder skuggeffekter med Aspose.Cells för Java, vilket gör
 - **Supportforum**: Engagera dig i samhället på [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här guiden ger dig möjlighet att kreativt och effektivt förbättra dina Excel-dokument med hjälp av Aspose.Cells för Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

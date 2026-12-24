@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Tutorial zum Laden und Ändern von Excel-Arbeitsmappen
 
 ## Einführung
@@ -173,12 +166,3 @@ A: Ja, Sie können innerhalb einer Arbeitsmappe gleichzeitig auf mehrere Arbeits
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Automatisierung Ihrer Excel-Aufgaben mit Aspose.Cells für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

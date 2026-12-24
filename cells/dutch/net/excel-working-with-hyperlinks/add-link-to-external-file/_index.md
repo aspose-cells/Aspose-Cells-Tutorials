@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link toevoegen aan extern bestand in Excel
 
 ## Invoering
@@ -94,11 +88,3 @@ U kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/te
 U kunt de documentatie raadplegen voor uitgebreide handleidingen en voorbeelden [hier](https://reference.aspose.com/cells/net/).
 ### Is er technische ondersteuning beschikbaar voor Aspose.Cells-gebruikers?
 Ja, u kunt hulp zoeken op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /id/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menempel nilai dengan opsi salin dan tempel Aspose.Cells
 
 Automating Excel reporting in Java means you can generate, consolidate, and format workbooks without ever opening Excel manually. With **Aspose.Cells** you get full control over formulas, hidden rows, and cell values, so your reports stay accurate and lightweight. In this tutorial you’ll learn how to use **CopyOptions.ReferToDestinationSheet** to keep formulas correct and **PasteOptions** to paste only the visible values you need.
@@ -223,11 +219,3 @@ A: Ya, Anda dapat menggabungkannya dengan menyalin terlebih dahulu menggunakan `
 - [Baca File Excel Java – Manipulasi Sel Workbook dengan Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Tambah Data ke Sel di Excel Menggunakan Aspose.Cells untuk Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Konversi Indeks Baris Kolom Sel Excel dengan Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

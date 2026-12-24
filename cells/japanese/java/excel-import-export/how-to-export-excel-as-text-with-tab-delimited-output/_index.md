@@ -52,10 +52,6 @@ title: Excelをタブ区切りテキストとしてエクスポートする方�
 url: /ja/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel をテキストとしてエクスポートする方法（タブ区切り出力）
 
 If you need to **export Excel as text**, this tutorial walks you through the complete process of creating a tab‑delimited file from a workbook. Whether you are building a data‑migration pipeline or need a quick CSV‑style dump for downstream processing, the steps below let you **save spreadsheet text** with full control over delimiters and quoting.
@@ -202,8 +198,3 @@ The following tutorials cover closely related topics that build on the technique
 - [how to export excel – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

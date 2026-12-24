@@ -47,10 +47,6 @@ title: Créer une nouvelle feuille de calcul en C# – Guide complet des formule
 url: /fr/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une nouvelle feuille de calcul en C# – Guide complet des formules de tableau dynamique
 
 Vous êtes‑vous déjà demandé comment **créer une nouvelle feuille de calcul** en C# sans ouvrir Excel manuellement ? Vous n'êtes pas le seul. De nombreux développeurs doivent générer des rapports, trier des données à la volée et livrer le résultat sous forme de fichier .xlsx — tout cela depuis le code.  
@@ -271,8 +267,3 @@ Bon codage, et que vos feuilles de calcul restent toujours triées !
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Comment créer et styliser des tableaux Excel avec Aspose.Cells for .NET | Guide étape par étape](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

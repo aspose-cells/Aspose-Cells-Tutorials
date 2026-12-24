@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beépített számformátumok használata az Excelben programozottan
 
 ## Bevezetés
@@ -124,12 +118,3 @@ Természetesen! Stílusokat alkalmazhatsz teljes sorokra vagy oszlopokra a `Rows
 Használhatod a `Range` objektummal több cellát kijelölhet, és egyszerre mindegyikre stílusokat alkalmazhat.
 ### Telepítenem kell a Microsoft Excelt az Aspose.Cells használatához?
 Nem, az Aspose.Cells a Microsoft Exceltől függetlenül működik, így nincs szükség Excel telepítésére a gépeden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

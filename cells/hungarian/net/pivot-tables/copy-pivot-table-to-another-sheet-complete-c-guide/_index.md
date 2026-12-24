@@ -30,10 +30,6 @@ title: Pivot tábla másolása egy másik munkalapra – Teljes C# útmutató
 url: /hu/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása egy másik munkalapra – Teljes C# útmutató
 
 Valaha szükséged volt **pivot tábla másolására egy másik munkalapra**, de aggódtál, hogy elvesznek a szeletelők, számított mezők vagy a formázás? Nem vagy egyedül. Sok fejlesztő találkozik ezzel a problémával az Excel jelentések automatizálásakor, és a frusztráció valós. Ebben az útmutatóban egy tiszta, vég‑től‑végig megoldást mutatunk be, amely **megőrzi a pivot táblát** pontosan úgy, ahogy megjelenik.
@@ -201,8 +197,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan változtassuk meg a pivot tábla forrás adatát az Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Pivot tábla formázás mestersége .NET-ben az Aspose.Cells használatával](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Pivot tábla külső adatforrások elérése .NET-ben az Aspose.Cells használatával](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

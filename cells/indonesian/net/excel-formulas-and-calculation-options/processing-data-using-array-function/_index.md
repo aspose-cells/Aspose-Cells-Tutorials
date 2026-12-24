@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memproses Data Menggunakan Fungsi Array di Excel
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Ya, alternatifnya termasuk EPPlus dan NPOI, tetapi Aspose.Cells dikenal karena f
 Anda bisa mendapatkan dukungan dari forum Aspose [itt](https://forum.aspose.com/c/cells/9) untuk pemecahan masalah atau pertanyaan spesifik apa pun.
 ### Di mana saya dapat menemukan dokumentasi terperinci?
 Dokumentasi terperinci tersedia [itt](https://reference.aspose.com/cells/net/) untuk semua fitur dan fungsi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

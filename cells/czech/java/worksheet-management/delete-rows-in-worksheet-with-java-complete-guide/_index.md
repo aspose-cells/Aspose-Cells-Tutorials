@@ -50,10 +50,6 @@ title: Smazání řádků v listu pomocí Javy – kompletní průvodce
 url: /cs/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete rows in worksheet – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **delete rows in worksheet**, ale narazili na překážku, protože záhlaví tabulky odmítá ustoupit? Nejste jediní. V mnoha scénářích automatizace Excelu první řádek patří strukturované tabulce a naivní volání `deleteRows` vyvolá výjimku nebo jednoduše ponechá záhlaví nedotčené.  
@@ -273,8 +269,3 @@ Následující tutoriály pokrývají úzce související témata, která navazu
 - [Efektivní správa řádků v Excelu pomocí Aspose.Cells for Java: Vkládání a mazání řádků](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Jak odstranit prázdné řádky z Excel souborů pomocí Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Jak smazat řádky v Excelu pomocí Aspose.Cells for Java | Průvodce a tutoriál](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

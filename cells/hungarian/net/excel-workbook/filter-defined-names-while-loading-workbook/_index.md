@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiált nevek szűrése munkafüzet betöltése közben
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Igen, ingyenes próbaverziót kaphatsz az Aspose.Cells-ből, hogy kipróbáld a 
 
 ### Hol találok további példákat és dokumentációt?
 Átfogó dokumentációt és további példákat az Aspose.Cells referenciaoldalán talál. [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

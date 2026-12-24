@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells संस्करण कैसे प्राप्त करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -148,12 +141,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह गाइड मददगार रही होगी। अधिक जानकारी और सहायता के लिए, सहायता फ़ोरम के ज़रिए संपर्क करने या Aspose की वेबसाइट पर उपलब्ध अन्य दस्तावेज़ों को देखने में संकोच न करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

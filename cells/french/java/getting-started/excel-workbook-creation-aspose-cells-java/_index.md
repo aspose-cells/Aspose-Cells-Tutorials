@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création et le style de classeurs Excel avec Aspose.Cells pour Java
 Dans un monde où les données sont omniprésentes, gérer efficacement les feuilles de calcul est crucial. Si vous souhaitez automatiser ou optimiser vos tâches Excel avec Java, « Aspose.Cells pour Java » offre une boîte à outils performante. Ce tutoriel vous guidera dans la création et la mise en forme de classeurs Excel en ajoutant et en configurant des zones de texte avec des styles WordArt prédéfinis.
 
@@ -168,11 +161,3 @@ Pour approfondir vos recherches, envisagez d’intégrer ces techniques dans des
 - **Essai gratuit**: [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

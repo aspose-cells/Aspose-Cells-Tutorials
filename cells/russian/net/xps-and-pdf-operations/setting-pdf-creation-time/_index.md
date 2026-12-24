@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка времени создания PDF-файла в .NET
 
 ## Введение
@@ -82,11 +76,3 @@ Aspose.Cells — мощная библиотека для .NET, которая �
 Да, вы можете просмотреть список файлов и применить один и тот же процесс конвертации к каждому из них.
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку от сообщества Aspose на их сайте [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

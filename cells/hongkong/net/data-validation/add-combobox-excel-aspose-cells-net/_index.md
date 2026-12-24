@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中新增 ComboBox 控制項的綜合指南
 
 ### 介紹
@@ -183,11 +176,3 @@ workbook.Save(dataDir + "book1.out.xls");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南將為您提供使用 Aspose.Cells 在 .NET 應用程式中有效實現 ComboBox 控制項的知識和工具。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

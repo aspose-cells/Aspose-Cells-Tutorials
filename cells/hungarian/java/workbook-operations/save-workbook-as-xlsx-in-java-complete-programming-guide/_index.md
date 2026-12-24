@@ -45,10 +45,6 @@ title: Munkafüzet mentése XLSX formátumban Java-ban – Teljes programozási 
 url: /hu/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet mentése XLSX formátumban Java‑ban – Teljes programozási útmutató
 
 Volt már szükséged arra, hogy **save workbook as XLSX** egy Java alkalmazásból, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor először próbál Excel jelentéseket automatizálni.  
@@ -257,8 +253,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan mentsünk Excel munkafüzetet Java‑ban az Aspose.Cells használatával](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

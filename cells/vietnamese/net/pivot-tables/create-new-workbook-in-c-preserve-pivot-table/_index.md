@@ -23,10 +23,6 @@ title: Tạo Workbook mới trong C# – Bảo tồn Bảng Pivot
 url: /vi/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Mới trong C# – Bảo Vệ Bảng Pivot
 
 Bạn đã bao giờ cần **tạo workbook mới** trong C# chứa một bản sao chính xác của bảng pivot từ một tệp khác chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, bảng pivot là trái tim của phân tích, và việc mất định nghĩa của nó khi di chuyển dữ liệu là một cơn ác mộng.
@@ -185,8 +181,3 @@ Chúng tôi vừa trình bày cách **tạo workbook mới** trong C# và **sao 
 Bước tiếp theo? Hãy thử thay đổi phạm vi đã sao chép để bao gồm các biểu đồ tham chiếu cùng pivot, hoặc thử nghiệm với `PasteOptions` để giữ nguyên định dạng. Mẫu tương tự hoạt động cho các đối tượng Aspose.Cells khác như bảng và phạm vi đặt tên, vì vậy bạn có thể mở rộng nó.
 
 Bạn gặp một tình huống phức tạp — có thể là pivot lấy dữ liệu từ DB bên ngoài, hoặc workbook nằm trên đám mây? Hãy để lại bình luận bên dưới, và chúng tôi sẽ cùng giải quyết. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

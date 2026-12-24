@@ -71,10 +71,6 @@ title: Excel을 HTML로 내보내기 – 고정 창 보존을 위한 완전 가�
 url: /ko/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내기 – 고정 창 유지 완전 가이드
 
 Excel을 **HTML로 내보내고** 고정된 행이 브라우저에서 사라지는 것이 걱정되셨나요? 여러분만 그런 것이 아닙니다. 많은 보고 대시보드에서 가장 위에 있는 헤더 행은 스크롤할 때도 계속 보이게 되는데, 이 동작이 사라지면 UI가 깨진 느낌을 줍니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **xlsx를 HTML로 변환**하면서 고정 창을 유지하고, 깔끔한 브라우저용 파일을 만들 수 있다는 것입니다.
@@ -320,8 +316,3 @@ A: 브라우저 인쇄 스타일은 종종 `<thead>`의 스티키 동작을 무�
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 保護 Excel 中的特定儲存格
 
 在當今資料驅動的世界中，保護 Excel 文件中的敏感資訊至關重要。無論您管理的是財務記錄還是個人數據，保護特定單元免遭未經授權的更改都可以確保機密性。本教學將指導您使用 Aspose.Cells for .NET 有效保護工作表中的特定儲存格。
@@ -170,12 +163,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 - **支援**： [社群論壇](https://forum.aspose.com/c/cells/9)
 
 我們希望本指南能夠幫助您在 Excel 檔案中實施強大的資料保護。試試看並探索 Aspose.Cells for .NET 的全部潛力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desagrupar linhas e colunas no Excel com Aspose.Cells
 
 ## Introdução
@@ -102,11 +96,3 @@ Depois de salvar um arquivo do Excel, o estado anterior não pode ser restaurado
 Você pode encontrar suporte visitando o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9), onde você pode fazer perguntas e encontrar soluções.
 ### Posso usar o Aspose.Cells sem uma licença?
 Sim, você pode usar o Aspose.Cells gratuitamente com certas limitações e pode começar com um [licença temporária](https://purchase.aspose.com/temporary-license/) para funcionalidade completa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

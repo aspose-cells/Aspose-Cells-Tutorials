@@ -47,10 +47,6 @@ title: วิธีส่งออกแผนภูมิจาก Excel ไป
 url: /th/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกแผนภูมิจาก Excel ไปยัง Word – คู่มือ Java
 
 เคยสงสัย **วิธีส่งออกแผนภูมิ** จากไฟล์ Excel ไปยังเอกสาร Word โดยตรงหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังเตรียมสไลด์การขาย รายงานทางเทคนิค หรือเอกสารแจกในห้องเรียน การย้ายแผนภูมิ Excel ที่สวยงามเหล่านั้นไปยัง Word อาจรู้สึกเหมือนดึงฟัน  
@@ -218,8 +214,3 @@ Workbook workbook = new Workbook(excelPath.toString());
 - [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับ Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [ส่งออกแผนภูมิ Excel ไปยัง PDF ด้วย Aspose.Cells for Java: คู่มือขนาดหน้ากำหนดเอง](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [วิธีส่งออก Worksheet ของ Excel ไปเป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

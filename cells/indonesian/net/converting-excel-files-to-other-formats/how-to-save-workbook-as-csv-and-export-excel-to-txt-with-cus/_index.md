@@ -38,10 +38,6 @@ title: Cara menyimpan workbook sebagai CSV dan mengekspor Excel ke TXT dengan fo
 url: /id/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan workbook sebagai CSV dan mengekspor Excel ke TXT dengan format khusus di C#
 
 Jika Anda perlu **menyimpan workbook sebagai CSV** sekaligus mengekspor lembar kerja sebagai teks biasa dan menerapkan format angka khusus, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara menjaga presisi numerik, mengubah setiap nilai sel menjadi huruf besar, dan menangani tanggal era Jepang—semua dengan Aspose.Cells untuk .NET.
@@ -253,17 +249,10 @@ Silakan sesuaikan kode dengan pipeline data Anda, dan biarkan fleksibilitas Aspo
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

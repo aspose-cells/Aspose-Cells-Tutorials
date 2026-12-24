@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Ορισμός προτιμήσεων εικόνας για μετατροπή HTML
 
 ## Εισαγωγή
@@ -162,12 +155,3 @@ System.out.println("PDF Creation Time successfully.");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για Java σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε τα δεδομένα του Excel στην ψηφιακή εποχή!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: JavaでWRAPCOLSを使用する方法 – Excel配列数式の完全ガイ
 url: /ja/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWRAPCOLSを使用する方法 – Excel配列数式の完全ガイド
 
 Javaでスプレッドシートを自動化する際に **WRAPCOLS の使い方** を疑問に思ったことはありませんか？ あなたは一人ではありません。フラットな値のリストを整然とした3列のテーブルに変換したり、データをすばやく形状変更したりする必要があるとき、WRAPCOLS 関数は救世主です。  
@@ -223,8 +219,3 @@ Java で **WRAPCOLS の使い方** をカバーし、**Excel の配列数式** �
 - [Aspose.Cells for Java：Excel ワークブックの効率的な作成とフォーマット方法](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Aspose.Cells for Java を使用した Excel データ検証リストの作成方法：ステップバイステップガイド](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Aspose.Cells for Java で Excel セルにスタイルを適用する方法 - 完全ガイド](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

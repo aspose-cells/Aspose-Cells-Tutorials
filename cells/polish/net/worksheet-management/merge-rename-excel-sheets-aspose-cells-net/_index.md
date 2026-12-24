@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak scalać i zmieniać nazwy arkuszy programu Excel za pomocą Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -176,11 +169,3 @@ Gotowy do rozpoczęcia? Wdróż to rozwiązanie w swoim kolejnym projekcie i do�
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Uzyskaj dostęp do bezpłatnych wersji próbnych i poproś o licencje tymczasowe w celu testowania na odpowiednich stronach.
 
 Po wykonaniu tej czynności będziesz w stanie z łatwością obsługiwać złożone operacje na plikach programu Excel, korzystając z Aspose.Cells dla platformy .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

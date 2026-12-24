@@ -37,10 +37,6 @@ title: Как применить пользовательский числово
 url: /ru/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить пользовательский числовой формат в Excel с помощью Java
 
 Если вам нужно **пользовательски отформатировать** столбец в листе Excel, это руководство покажет, как сделать это с помощью Java. Независимо от того, создаёте ли вы финансовые отчёты или экспортируете бухгалтерские данные, форматирование первого столбца как валюты делает вывод сразу читаемым.
@@ -267,7 +263,6 @@ public class CustomNumberFormatDemo {
 
 * Использовать `setDataFormat` с шаблонами, зависящими от локали, чтобы **установить валютный формат**
 
-
 ## Что следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -275,8 +270,3 @@ public class CustomNumberFormatDemo {
 - [Установить числовой формат в Excel на Java – Полное руководство](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Применить числовой формат в Excel на Java – Полное руководство Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Как создать книгу Excel с валютным форматом и жирным шрифтом в Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

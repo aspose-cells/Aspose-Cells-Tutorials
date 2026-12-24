@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การตรวจสอบความยาวของข้อความใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ยินดีต้อนรับสู่บทช่วยสอนที่ครอบคลุมนี้เกี่ยวกับการใช้ประโยชน์จากไลบรารี Aspose.Cells ใน Java เพื่อใช้การตรวจสอบความยาวของข้อความในเวิร์กบุ๊ก Excel คำแนะนำนี้จะช่วยให้คุณจัดการการป้อนข้อมูลได้อย่างมีประสิทธิภาพโดยทำให้แน่ใจว่าข้อมูลที่ผู้ใช้ป้อนนั้นเป็นไปตามข้อจำกัดความยาวของข้อความที่ระบุไว้ จึงช่วยเพิ่มความสมบูรณ์ของข้อมูลและลดข้อผิดพลาด
@@ -193,11 +186,3 @@ workbook.save(outDir + "/TLDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 **คำถามที่ 4: ฉันสามารถใช้การตรวจสอบหลายประเภทในเวิร์กชีตเดียวได้หรือไม่**
 - ใช่ Aspose.Cells รองรับประเภทการตรวจสอบข้อมูลต่างๆ ช่วยให้คุณสามารถบังคับใช้กฎต่างๆ ทั่วทั้งเวิร์กบุ๊กของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

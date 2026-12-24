@@ -33,10 +33,6 @@ title: 전체 계산 강제 및 Excel 워크북 동적 로드
 url: /ko/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 전체 계산 강제 및 Excel 워크북 동적 로드
 
 C#에서 Excel 파일을 작업할 때 **전체 계산을 강제**해야 한다면, 이 가이드는 Aspose.Cells를 사용하여 정확히 수행하는 방법을 보여줍니다. 워크북에 동적 배열 수식, 휘발성 함수, 또는 사용자 지정 VBA와 같은 로직이 포함되어 있든, 전체 재계산은 모든 셀이 최신 데이터를 반영하도록 보장합니다.
@@ -187,17 +183,10 @@ A1 after calculation: 42
 
 다양한 계산 옵션을 실험해 보고 커뮤니티와 결과를 공유하세요. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

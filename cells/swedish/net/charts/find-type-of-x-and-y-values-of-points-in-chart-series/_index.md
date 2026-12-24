@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitta typ av X- och Y-värden i diagrampunkter med hjälp av Aspose.Cells  
 
 den här handledningen lär du dig hur du bestämmer typerna av X- och Y-värden för diagrampunkter i en Excel-fil med hjälp av Aspose.Cells för .NET. Detta är användbart när du analyserar diagramdata dynamiskt i en .NET-applikation. Vi börjar med att ladda en Excel-fil som innehåller ett diagram, öppnar kalkylbladet och diagrammet, beräknar diagramdata och extraherar värdetyper från en specifik datapunkt. Slutligen skriver vi ut dessa värden till konsolen för verifiering.  
@@ -19,11 +13,6 @@ Aspose.Cells för .NET gör det enkelt att arbeta med Excel-diagram programmatis
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 För att använda Aspose.Cells för .NET i ditt projekt, följ dessa steg:  
@@ -58,11 +47,3 @@ För en gratis provperiod, besök [Aspose Gratis Provperiod](https://releases.as
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

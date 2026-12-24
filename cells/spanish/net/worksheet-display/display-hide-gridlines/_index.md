@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar u ocultar líneas de cuadrícula en la hoja de cálculo
 
 ## Introducción
@@ -86,12 +80,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para un uso intensivo o funciones 
 ¡Por supuesto! Aspose.Cells es muy versátil y ofrece una amplia gama de propiedades para manipular hojas de cálculo, como formatear celdas, añadir fórmulas y mucho más.
 ### ¿Dónde puedo obtener ayuda para utilizar Aspose.Cells?
 Para obtener ayuda o realizar preguntas sobre Aspose.Cells, puede visitar el sitio web [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

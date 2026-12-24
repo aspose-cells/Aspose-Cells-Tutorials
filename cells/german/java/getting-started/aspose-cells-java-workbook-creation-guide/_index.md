@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassender Leitfaden zum Erstellen und Formatieren von Arbeitsmappen mit Aspose.Cells für Java
 
 ## Einführung
@@ -188,11 +181,3 @@ Um Ihr Verständnis von Aspose.Cells zu vertiefen, erkunden Sie die [offizielle 
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/) 
 
 Begeben Sie sich mit Aspose.Cells für Java auf Ihre Reise und schöpfen Sie das volle Potenzial der Excel-Automatisierung in Ihren Anwendungen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

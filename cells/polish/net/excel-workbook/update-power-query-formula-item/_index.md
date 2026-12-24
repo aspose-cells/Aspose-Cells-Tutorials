@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj element formuły Power Query
 
 ## Wstęp
@@ -131,11 +125,3 @@ Tak, możesz pobrać bezpłatną wersję próbną ze strony [Strona wydania Aspo
 
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9), gdzie możesz zadać pytania i znaleźć odpowiedzi od społeczności i zespołu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

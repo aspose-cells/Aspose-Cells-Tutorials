@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 擷取 ODS 背景影像：逐步指南
 
 ## 介紹
@@ -151,12 +144,3 @@ image.Save(outputDir + "/background.jpg");
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/net/)
 
 如需更多支持，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9)。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

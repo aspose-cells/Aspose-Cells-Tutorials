@@ -56,10 +56,6 @@ title: Jak wstawić komentarz w Excelu przy użyciu inteligentnych znaczników A
 url: /pl/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić komentarz Excel przy użyciu znaczników inteligentnych Aspose.Cells
 
 Jeśli potrzebujesz **wstawić komentarz Excel** programowo, znaczniki inteligentne Aspose.Cells zapewniają czysty, oparty na danych sposób na to. W tym samouczku zobaczysz dokładnie **jak dodać komentarz** do arkusza, umieszczając znacznik‑placeholder, budując model i przetwarzając znaczniki. Pełny, działający przykład działa z .NET 6+ i najnowszą biblioteką Aspose.Cells dla .NET.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj komórkę z komentarzem w Excelu przy użyciu Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Dodaj komentarz do komórki Excel przy użyciu Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [Jak wstawić komentarz w Excelu przy użyciu Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # En-têtes et pieds de page Excel dans Aspose.Cells pour .NET
 
 Les documents Excel professionnels nécessitent une attention particulière à la mise en page et aux paramètres d'impression. Aspose.Cells pour .NET offre de puissantes fonctionnalités permettant de configurer par programmation les en-têtes, pieds de page, marges et autres options de mise en page pour améliorer la présentation des documents. Ces tutoriels vous guident dans la mise en œuvre de solutions de mise en page complètes qui garantissent un rendu impeccable à vos feuilles de calcul, qu'elles soient affichées à l'écran ou imprimées.
@@ -19,7 +12,6 @@ Les documents Excel professionnels nécessitent une attention particulière à l
 Vous apprendrez les techniques de création d'en-têtes et de pieds de page personnalisés avec du texte, des images et des champs dynamiques, d'ajustement des marges pour un affichage optimal du contenu, de définition des zones d'impression pour mettre en valeur les données pertinentes, de configuration des formats de papier pour différents besoins d'impression et de contrôle des sauts de page pour une séparation logique du contenu. Ces fonctionnalités de mise en page sont essentielles pour générer des rapports professionnels, des documents officiels et des feuilles de calcul imprimables dont l'apparence est cohérente dans différents environnements de visualisation.
 
 Que vous ayez besoin de créer des rapports d'entreprise avec des en-têtes de marque, de préparer des états financiers avec des mises en page cohérentes ou de générer des exportations de données avec des paramètres d'impression appropriés, ces didacticiels fournissent les conseils pratiques nécessaires pour maîtriser les capacités de configuration de page d'Excel par programmation avec Aspose.Cells pour .NET.
-
 
 ## Tutoriels sur les en-têtes et les pieds de page
 
@@ -109,13 +101,3 @@ Apprenez à spécifier les noms des tâches lors de l'impression de fichiers Exc
 
 ### [Comment définir le format du papier dans Excel .NET à l'aide d'Aspose.Cells pour une impression précise](./tutorial-set-paper-size-net-excel-aspose-cells)
 Découvrez comment ajuster les paramètres de taille de papier dans les documents .NET Excel avec Aspose.Cells, garantissant des formats d'impression précis comme A4 ou Lettre.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

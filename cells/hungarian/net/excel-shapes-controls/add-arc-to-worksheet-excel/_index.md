@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ív hozzáadása a munkalaphoz Excelben
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Igen, kipróbálhatod az Aspose.Cells-t a következővel: [Ingyenes próbaverzi�
 Az Aspose.Cells több nyelvet is támogat, beleértve a C#-ot, a VB.NET-et és egyebeket.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz a következőn keresztül: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

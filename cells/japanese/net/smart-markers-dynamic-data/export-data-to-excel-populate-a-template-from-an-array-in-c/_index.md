@@ -21,10 +21,6 @@ title: データをExcelにエクスポート：C# の配列からテンプレ�
 url: /ja/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Data to Excel: Populate a Template from an Array in C#
 
 データを **Excel にエクスポート** したいけど、単なる配列をきれいに整形されたブックに変換する方法が分からない…という経験はありませんか？ 多くの開発者が、非技術的なステークホルダーとデータを共有しようとしたときにこの壁にぶつかります。朗報です。数行の C# コードさえ書けば、**Excel テンプレートを読み込み**、データを散りばめ、即座に **プロフェッショナルな Excel レポート** を生成できます。
@@ -225,8 +221,3 @@ namespace ExcelExportDemo
 次は何をしますか？ 匿名型を実際の `Order` クラスに置き換えてみたり、`${OrderDate:MM/dd/yyyy}` のような複雑なマーカーを追加したり、Web API に組み込んでリクエスト時にファイルを返すようにしたりしてください。このパターンは請求書、在庫表、その他タブular 出力全般に応用できます。
 
 質問や難しいシナリオがあれば、下のコメント欄に書き込んでください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

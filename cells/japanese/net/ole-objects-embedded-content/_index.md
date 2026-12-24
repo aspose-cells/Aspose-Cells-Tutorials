@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET における Excel OLE オブジェクトと埋め込みコンテンツ
 
 OLE（オブジェクトのリンクと埋め込み）オブジェクトと埋め込みコンテンツの操作は、リッチでインタラクティブなExcelドキュメントを作成する上で不可欠です。Aspose.Cells for .NETは、これらの要素をプログラムで正確かつ柔軟に管理するための強力な機能を提供します。これらのチュートリアルでは、Excelブック内での様々なファイル形式の埋め込み、OLEオブジェクトの抽出、カスタムXMLパーツの管理、ActiveXコントロールの操作方法を解説します。
@@ -19,7 +12,6 @@ OLE（オブジェクトのリンクと埋め込み）オブジェクトと埋�
 OLEテクノロジーにより、音声ファイル、ドキュメント、アプリケーションなど、多様なコンテンツを、元の機能を維持しながらスプレッドシートに直接組み込むことができます。これらのテクニックを習得することで、よりダイナミックでインタラクティブなExcelドキュメントを作成し、データのプレゼンテーションを強化し、ドキュメントワークフローを効率化できます。WAVファイルの埋め込み、埋め込みオブジェクトの抽出、カスタムXMLパーツの操作など、Aspose.Cells for .NETは、Microsoft Excelをインストールすることなく、これらのプロセスを自動化する包括的なソリューションを提供します。
 
 以下のステップバイステップのチュートリアルに従って、.NET アプリケーションで OLE オブジェクト、埋め込みコンテンツ、リンク ファイル、添付ファイルをシームレスに操作する方法を学習します。
-
 
 ## OLE オブジェクトと埋め込みコンテンツのチュートリアル
 
@@ -55,13 +47,3 @@ Aspose.Cells for .NET を使用して、Excel から ActiveX コントロール�
 
 ### [Aspose.Cells for .NET を使用して Excel の ActiveX コンボ ボックスを更新する - ステップバイステップ ガイド](./update-active-x-combobox-aspose-cells-dotnet)
 この包括的なガイドでは、Aspose.Cells for .NET を使用して Excel の ActiveX ComboBox コントロールを更新する方法を学びます。動的なデータソリューションを必要とする開発者に最適です。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

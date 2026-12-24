@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить веб-расширение
 
 ## Введение
@@ -152,11 +146,3 @@ Aspose.Cells в первую очередь предназначен для пр
 
 ### Где я могу найти поддержку Aspose.Cells?
 Если у вас возникли какие-либо проблемы или есть вопросы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

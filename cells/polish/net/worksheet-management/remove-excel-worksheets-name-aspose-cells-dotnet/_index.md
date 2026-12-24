@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć arkusze kalkulacyjne programu Excel według nazwy za pomocą Aspose.Cells w .NET
 
 ## Wstęp
@@ -160,11 +153,3 @@ A5: Do typowych problemów należą nieprawidłowe ścieżki plików i niezgodne
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz wydajnie zarządzać plikami Excel i usprawniać operacje na danych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

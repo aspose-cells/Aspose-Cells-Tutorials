@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel sormásolásának automatizálása az Aspose.Cells .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -157,12 +150,3 @@ A5: A teljesítmény általában hasonló, de ajánlott az adott környezetben t
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy minden információ a kezed ügyében van, miért ne alkalmaznád ezeket a technikákat a következő projektedben? Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalsorrend megvalósítása a munkalapon
 
 ## Bevezetés
@@ -75,12 +69,3 @@ Bizonyos funkciók licenc nélkül korlátozottak lehetnek. Kipróbálhatja [Asp
 Bár az Aspose.Cells lehetővé teszi a nyomtatási beállításokat, a mentett fájlt Excelben kell megnyitni az előnézethez, mivel az Aspose-ban nincs közvetlen előnézet.
 ### Ez az oldalsorrend-beállítás kompatibilis más formátumokkal, például PDF-fel?
 Igen, a beállítás után az oldalak sorrendje a PDF-exportokra vagy más támogatott formátumokra is érvényes lesz, biztosítva az oldalfolyam egységességét.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

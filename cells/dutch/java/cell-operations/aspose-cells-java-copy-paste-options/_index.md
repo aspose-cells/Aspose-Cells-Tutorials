@@ -50,10 +50,6 @@ url: /nl/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe waarden plakken met Aspose.Cells kopieer‑ en plakopties
 
 Automatiseren van Excel‑rapportage in Java betekent dat je werkboeken kunt genereren, consolideren en opmaken zonder Excel handmatig te openen. Met **Aspose.Cells** krijg je volledige controle over formules, verborgen rijen en celwaarden, zodat je rapporten nauwkeurig en lichtgewicht blijven. In deze tutorial leer je hoe je **CopyOptions.ReferToDestinationSheet** gebruikt om formules correct te houden en **PasteOptions** om alleen de zichtbare waarden die je nodig hebt te plakken.
@@ -221,11 +217,3 @@ A: Ja, je kunt ze achter elkaar uitvoeren door eerst te kopiëren met `CopyOptio
 - [Excel‑bestand lezen Java – Master Workbook celmanipulatie met Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Gegevens toevoegen aan cel in Excel met Aspose.Cells voor Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Excel‑cel rij‑kolom indexen converteren met Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

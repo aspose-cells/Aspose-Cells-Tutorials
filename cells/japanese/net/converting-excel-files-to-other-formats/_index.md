@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelファイルを他の形式に変換する
 
 ## 導入
@@ -144,10 +138,3 @@ Aspose.Cells for .NET を使い、C# で Excel ワークブックを PowerPoint 
 Aspose.Cellsを使用して、新しいワークブックを作成し、Excelデータを完全精度でTXT形式にエクスポートする方法をステップバイステップで解説します。
 ### [.NET でプログラム的に Excel を TXT として保存する (C#)](./how-to-save-excel-as-txt-using-aspose-cells-in-c/)
 Aspose.Cells for .NET を使用して、C# で Excel ファイルをテキスト (TXT) 形式に保存する手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

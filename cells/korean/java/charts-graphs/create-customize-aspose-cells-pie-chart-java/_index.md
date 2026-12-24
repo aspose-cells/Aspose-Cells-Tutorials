@@ -42,10 +42,6 @@ url: /ko/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Java에서 파이 차트 만들기
 
 ## 소개
@@ -270,12 +266,3 @@ A: 예, 유효한 라이선스를 사용하면 평가 워터마크가 제거되�
 - [Aspose.Cells for Java를 사용한 Excel 차트 데이터 레이블 사용자 정의&#58; 단계별 가이드](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java로 동적 Excel 차트 만들기&#58; 개발자를 위한 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells Java를 사용한 Excel 워크북 생성 및 사용자 정의&#58; 단계별 가이드](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Färginställningar och anpassning i Excel
 
 ## Introduktion
@@ -28,11 +22,3 @@ En fascinerande funktion i Excel är villkorlig formatering. Excel väljer autom
 ## Färginställningar och anpassning i Excel-handledningar
 ### [Beräkna färg vald av MS Excel programmatiskt](./compute-color-chosen-by-ms-excel/)
 Lär dig hur du beräknar färgen som valts av MS Excel med hjälp av Aspose.Cells för .NET. Följ den här steg-för-steg-guiden för att få åtkomst till Excels villkorsstyrda formateringsfärg programmatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

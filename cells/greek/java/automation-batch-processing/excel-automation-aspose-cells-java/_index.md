@@ -87,12 +87,6 @@ url: /el/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτώντας τον έλεγχο της αυτοματοποίησης του Excel: Δημιουργία βιβλίου εργασίας Excel και προσθήκη διαγραμμάτων με Aspose.Cells Java
 
 ## Εισαγωγή
@@ -332,12 +326,3 @@ workbook.save(outDir + "CreateChart_out.xls");
 - [Create a Workbook & Add Charts with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step‑By‑Step Guide](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Excel Automation and Batch Processing Tutorials for Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

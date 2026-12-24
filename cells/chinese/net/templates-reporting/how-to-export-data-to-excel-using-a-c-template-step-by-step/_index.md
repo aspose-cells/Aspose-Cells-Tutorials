@@ -53,10 +53,6 @@ title: 如何使用 C# 模板将数据导出到 Excel – 步骤指南
 url: /zh/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 模板导出数据到 Excel – 步骤指南
 
 如果您需要 **将数据导出到 Excel**，本指南提供了一个完整的端到端解决方案。通过加载已经包含 Smart Marker 标记的 Excel 模板，您可以 **自动生成 Excel**，并生成精美的 **employee report Excel**，无需编写逐单元格的代码。
@@ -278,8 +274,3 @@ namespace ExcelExportDemo
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中產生資料條
 
 ## 介紹
@@ -168,11 +161,3 @@ File.WriteAllBytes(outputDir + "outputGenerateDatabarImage.png", imgBytes);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 與 Aspose.Cells 一起踏上您的資料視覺化之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

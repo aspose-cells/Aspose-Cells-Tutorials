@@ -24,10 +24,6 @@ title: 'Verileri Excel''e Aktar: C#''ta Bir Diziden Şablonu Doldur'
 url: /tr/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verileri Excel'e Aktarma: C#'ta Bir Dizi ile Şablonu Doldurma
 
 Hiç **verileri Excel'e aktarmak** istediğinizde düz bir diziyi güzel biçimlendirilmiş bir çalışma kitabına nasıl dönüştüreceğinizi bilemediniz mi? Tek değilsiniz—çoğu geliştirici, verileri teknik olmayan paydaşlarla paylaşmaya çalıştığında bu engelle karşılaşır. İyi haber şu ki, birkaç satır C# kodu ile **Excel şablonunu yükleyebilir**, verilerinizi serpiştirerek anında **profesyonel görünümlü bir Excel raporu** oluşturabilirsiniz.
@@ -228,8 +224,3 @@ Programı çalıştırın, `output.xlsx` dosyasını açın ve verilerin düzgü
 Sırada ne var? Anonim tipi gerçek bir `Order` sınıfıyla değiştirin, `${OrderDate:MM/dd/yyyy}` gibi daha karmaşık işaretçiler ekleyin veya bu mantığı isteğe bağlı dosya döndüren bir Web API'ye entegre edin. Aynı desen faturalar, envanter listeleri veya paylaşmanız gereken herhangi bir tablo çıktısı için işe yarar.
 
 Sorularınız veya zor bir senaryonuz mu var? Aşağıya yorum bırakın, mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Ajouter un commentaire Excel – Comment remplir un modèle Excel avec de
 url: /fr/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Guide complet pour remplir un modèle Excel avec C#
 
 Vous avez déjà eu besoin d'ajouter des fichiers **add comment Excel** à la volée mais vous ne saviez pas comment injecter du texte personnalisé dans une feuille de calcul pré‑conçue ? Vous n'êtes pas seul. Dans de nombreux flux de travail de reporting ou d'assurance qualité, la solution la plus simple consiste à déposer un commentaire dans une cellule sans ouvrir Excel manuellement.  
@@ -197,8 +193,3 @@ Nous venons de parcourir une méthode concrète pour **add comment Excel** des f
 Et ensuite ? Essayez d'enchaîner plusieurs marqueurs — commentaires, valeurs de cellules, images — dans un seul modèle, ou intégrez cette routine dans un service en arrière‑plan qui génère des rapports QA quotidiens. Le modèle est extensible, et les mêmes principes s'appliquent quelle que soit la complexité de votre classeur.
 
 Vous avez un scénario qui n'est pas couvert ici ? Laissez un commentaire, et nous l'explorerons ensemble. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

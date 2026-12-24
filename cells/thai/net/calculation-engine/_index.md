@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เครื่องมือคำนวณ Excel สำหรับแอปพลิเคชัน .NET
 
 ## ภาพรวม
@@ -53,7 +48,6 @@ Aspose.Cells สำหรับ .NET นำเสนอกลไกการค�
 ### [วิธีคำนวณสมุดงานใน C# – คู่มือการจัดเรียงและสูตร](./how-to-calculate-workbook-in-c-sort-formula-guide/)
 เรียนรู้วิธีคำนวณสมุดงานใน C# พร้อมการจัดเรียงข้อมูลและการใช้สูตรอย่างมีประสิทธิภาพ
 
-
 ### [บังคับการคำนวณสูตรใน C# – คู่มือฉบับสมบูรณ์สำหรับการทำงานอัตโนมัติของ Excel](./force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 เรียนรู้วิธีบังคับให้สูตร Excel คำนวณใน C# อย่างเต็มที่ พร้อมเทคนิคการทำงานอัตโนมัติและตัวอย่างโค้ดที่ใช้งานได้จริง
 
@@ -77,13 +71,3 @@ Aspose.Cells สำหรับ .NET นำเสนอกลไกการค�
 - โซลูชันปัญญาทางธุรกิจที่ต้องใช้การนำสูตรที่กำหนดเองมาใช้
 
 สำรวจบทช่วยสอนของเราเพื่อเชี่ยวชาญความสามารถของเครื่องคำนวณใน Aspose.Cells สำหรับ .NET และยกระดับการทำงานอัตโนมัติของ Excel ของคุณไปสู่อีกระดับ
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ฟังก์ชันที่กำหนดเองใน Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ A: ฟังก์ชันที่กำหนดเองที่สร้�
 
 **ถาม: จะเกิดอะไรขึ้นหากฟังก์ชันที่กำหนดเองของฉันจำเป็นต้องเข้าถึงแหล่งข้อมูลภายนอก?**
 ก: ตรวจสอบให้แน่ใจว่าตรรกะของคุณคำนึงถึงความล่าช้าและการจัดการข้อผิดพลาดที่อาจเกิดขึ้นเมื่อเข้าถึงแหล่งข้อมูลเหล่านี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

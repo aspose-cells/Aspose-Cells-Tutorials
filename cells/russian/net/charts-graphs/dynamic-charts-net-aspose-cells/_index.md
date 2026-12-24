@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание динамических диаграмм в .NET с использованием Aspose.Cells
 
 ## Введение
@@ -183,11 +176,3 @@ Aspose.Cells поддерживает различные типы 3D-диагр�
 - [Загрузить Aspose.Cells для .NET](https://releases.aspose.com/cells/net/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Начните с бесплатной пробной версии](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

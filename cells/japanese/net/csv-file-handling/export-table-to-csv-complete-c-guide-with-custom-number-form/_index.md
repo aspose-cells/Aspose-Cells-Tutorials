@@ -21,10 +21,6 @@ title: テーブルをCSVにエクスポート – カスタム数値フォー�
 url: /ja/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Table to CSV – 完全な C# ガイド（カスタム数値形式）
 
 Ever needed to **export table to CSV** but weren't sure how to keep your numbers looking tidy? You're not alone. In many data‑export scenarios you want the numbers formatted nicely, the CSV written to disk, and the workbook staying in sync with any formulas. This tutorial shows you exactly **how to export table to CSV**, how to **set custom number format**, how to **write CSV to file**, and how to **enable automatic calculation** so everything stays fresh.
@@ -302,8 +298,3 @@ A: ありません。Aspose.Cells 23.9 以降は .NET Standard 2.0+ を対�
 We’ve covered how to **export table to csv** while preserving a **custom number format**, how to **write csv to file**, and how to **enable automatic calculation** so your workbook stays in sync. We also threw in a quick demo of parsing a Japanese‑
 
 テーブルを **export table to csv** しつつ **custom number format** を保持する方法、**write csv to file** の手順、そしてワークブックを同期させるための **enable automatic calculation** の方法を解説しました。また、和暦日付の解析デモも簡単に紹介しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

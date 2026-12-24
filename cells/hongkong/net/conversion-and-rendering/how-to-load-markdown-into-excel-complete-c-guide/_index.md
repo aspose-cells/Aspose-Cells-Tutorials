@@ -23,10 +23,6 @@ title: 如何將 Markdown 載入 Excel – 完整 C# 指南
 url: /zh-hant/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Markdown 載入 Excel – 完整 C# 指南
 
 有沒有想過 **如何載入 markdown** 並立即將其轉換成 Excel 工作表？你並不是唯一有此疑問的人。許多開發者在需要將文件式 markdown 表格轉換為報表或資料分析用的試算表時，常會卡關。  
@@ -245,8 +241,3 @@ class MarkdownToExcel
 - **匯出至其他格式**（CSV、PDF），使用相同的 `Workbook.Save` 重載。
 
 歡迎自行嘗試，若遇到問題，請在下方留言。祝開發愉快，盡情將純文字表格轉變為精緻的 Excel 儀表板！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

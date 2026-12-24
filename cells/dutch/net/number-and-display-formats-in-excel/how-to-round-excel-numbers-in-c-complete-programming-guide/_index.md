@@ -69,10 +69,6 @@ title: Hoe Excel‑getallen afronden in C# – volledige programmeergids
 url: /nl/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-getallen afronden in C# – volledige programmeergids
 
 Als je **hoe Excel-getallen af te ronden** nodig hebt in een geautomatiseerde workflow, laat deze gids je de exacte stappen zien. Met Aspose.Cells for .NET kun je **Excel-werkmap laden C#**, het aantal **significante cijfers Excel** dat behouden moet blijven definiëren, en vervolgens **Excel exporteren met precisie** naar een nieuw bestand.  
@@ -260,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

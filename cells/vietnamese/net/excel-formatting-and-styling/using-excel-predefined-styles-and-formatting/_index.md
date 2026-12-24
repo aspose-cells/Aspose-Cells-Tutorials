@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng các kiểu và định dạng được xác định trước của Excel
 
 ## Giới thiệu
@@ -106,11 +100,3 @@ Phiên bản dùng thử có thể giới hạn một số tính năng nhất đ
 Bạn có thể định dạng phông chữ, màu sắc, đường viền và nhiều thứ khác, cho phép tùy chỉnh rộng rãi bảng tính của mình.
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Kiểm tra toàn diện [tài liệu](https://reference.aspose.com/cells/net/) để biết thêm ví dụ và tính năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

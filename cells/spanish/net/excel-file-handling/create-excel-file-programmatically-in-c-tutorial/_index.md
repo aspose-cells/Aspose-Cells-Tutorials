@@ -35,10 +35,6 @@ title: Crear archivo de Excel programáticamente en C# – tutorial
 url: /es/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear archivo excel programáticamente en C# – tutorial
 
 Si necesitas **crear archivo excel programáticamente** puedes hacerlo en unas pocas líneas de código C#. Esta guía te muestra cómo generar un libro de Excel con Aspose.Cells, analizar una fecha de era japonesa usando un **formato personalizado DateTime.ParseExact**, escribir esa fecha en una celda de la hoja de cálculo y, finalmente, **guardar el archivo Excel al estilo C#**. Al final tendrás un archivo *.xlsx* listo para usar que contiene una fecha gregoriana convertida correctamente.
@@ -204,8 +200,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

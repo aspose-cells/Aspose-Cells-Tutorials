@@ -56,10 +56,6 @@ title: Przyspiesz formuły w Excelu dzięki równoległym obliczeniom – pełny
 url: /pl/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przyspiesz formuły Excel przy użyciu równoległego obliczania – pełny przewodnik
 
 **Przyspiesz formuły Excel** włączając równoległe obliczanie w Aspose.Cells. W tym samouczku zobaczysz dokładnie **jak włączyć równoległe** przetwarzanie, **przeliczyć wszystkie formuły**, i ostatecznie **poprawić szybkość obliczeń w Excelu** dla ogromnych skoroszytów.  
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

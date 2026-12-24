@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกข้อมูล XML จาก Excel ด้วย Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -153,11 +146,3 @@ for (int i = 0; i < wb.getWorksheets().getXmlMaps().getCount(); i++) {
 - **ซื้อ**:รับใบอนุญาตประกอบกิจการพาณิชย์ผ่านทาง [การซื้อ Aspose](https://purchase.aspose.com/buy) เพื่อการเข้าถึงผลิตภัณฑ์อย่างเต็มรูปแบบ
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมินคุณสมบัติต่างๆ ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

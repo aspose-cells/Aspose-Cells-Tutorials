@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione e configurazione di tabelle pivot
 
 ## Introduzione
@@ -93,11 +87,3 @@ Scopri come analizzare i record pivot memorizzati nella cache in .NET utilizzand
 Scopri come ordinare le tabelle pivot in .NET tramite Aspose.Cells. Una guida dettagliata che illustra l'installazione, la configurazione, l'ordinamento e il salvataggio dei risultati come file Excel e PDF.
 ### [Classificazione del formato di visualizzazione dei dati della tabella pivot in .NET](./pivot-table-data-display-format-ranking/)
 Scopri come creare e gestire le classifiche dei formati di visualizzazione dei dati delle tabelle pivot in .NET utilizzando Aspose.Cells con questa guida dettagliata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

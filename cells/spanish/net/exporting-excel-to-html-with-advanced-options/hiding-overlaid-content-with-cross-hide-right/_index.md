@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar contenido superpuesto con Ocultar a la derecha al guardar en HTML
 
 ## Introducción
@@ -88,11 +82,3 @@ Sí, Aspose.Cells ofrece una [prueba gratuita](https://releases.aspose.com/) par
 Puede encontrar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Donde podrás hacer preguntas y compartir experiencias.
 ### ¿Cómo compro Aspose.Cells?
 Puedes comprar Aspose.Cells visitando el sitio web [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

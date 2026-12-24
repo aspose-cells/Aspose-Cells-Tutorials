@@ -58,10 +58,6 @@ title: إضافة خلية التعليق في Excel باستخدام علامة
 url: /ar/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خلية تعليق في Excel باستخدام Aspose.Cells Smart Marker
 
 هل احتجت يومًا إلى إضافة محتوى **add comment cell** برمجيًا وتساءلت كيف تحافظ على مرونة نص التعليق؟ أنت لست الوحيد—فالكثير من المطورين يواجهون هذه المشكلة عند إنشاء تقارير تتطلب ملاحظات المراجعين أو سجلات التدقيق. الخبر السار هو أن ميزة **Smart Marker** في Aspose.Cells تجعل من السهل **populate Excel comment** الحقول في Excel بسرعة.
@@ -228,8 +224,3 @@ workbook.Save("dynamicComment.xlsx");
 - [إضافة صورة إلى تعليق Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

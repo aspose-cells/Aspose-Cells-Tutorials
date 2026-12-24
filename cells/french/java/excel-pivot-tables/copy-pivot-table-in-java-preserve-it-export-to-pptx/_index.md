@@ -25,10 +25,6 @@ title: Copier le tableau croisé dynamique en Java – le préserver, l’export
 url: /fr/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier un tableau croisé dynamique en Java – le préserver, l'exporter en PPTX
 
 Vous avez déjà eu besoin de **copier un tableau croisé dynamique** d’un classeur à un autre sans perdre la définition sous‑jacente du tableau croisé dynamique ? Vous n'êtes pas le seul à vous creuser la tête à ce sujet. Dans de nombreux projets réels, vous vous retrouverez à déplacer des données, et la dernière chose que vous voulez est un tableau croisé dynamique cassé qui génère des erreurs à l’exécution.  
@@ -197,8 +193,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

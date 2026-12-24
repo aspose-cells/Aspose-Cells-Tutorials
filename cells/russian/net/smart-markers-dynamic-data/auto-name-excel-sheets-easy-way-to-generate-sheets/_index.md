@@ -23,10 +23,6 @@ title: Автоматическое именование листов Excel — 
 url: /ru/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическое именование листов Excel – Полный учебник C#
 
 Когда‑нибудь задавались вопросом, как **автоматически именовать листы Excel** без написания цикла, который вручную переименовывает каждую вкладку? Вы не одиноки. Во многих проектах отчётности количество листов растёт во время выполнения, и поддержание их имён в порядке становится проблемой. Хорошая новость? С помощью **SmartMarkers** из Aspose.Cells вы можете позволить библиотеке выполнять именование за вас, и она даже позволяет вам **как генерировать листы** на лету.
@@ -255,8 +251,3 @@ class AutoNameExcelSheetsDemo
 Теперь вы знаете, **как автоматически именовать листы Excel** с помощью SmartMarkers из Aspose.Cells, и увидели надёжный шаблон для **как генерировать листы** динамически в C#. Суть проста: настройте `SmartMarkerOptions.DetailSheetNewName`, передайте коллекцию и позвольте библиотеке выполнить остальное. Такой подход устраняет лишние циклы, гарантирует уникальные имена и масштабируется без проблем.
 
 Готовы к следующему шагу? Попробуйте заменить источник данных на `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

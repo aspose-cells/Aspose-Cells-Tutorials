@@ -46,10 +46,6 @@ title: How to create duplicate detail sheets in Aspose.Cells for Java
 url: /java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create duplicate detail sheets in Aspose.Cells for Java
 
 If you need to **create duplicate detail sheets** in an Excel workbook, Aspose.Cells for Java makes it straightforward. This tutorial shows exactly how to allow duplicate sheet names while generating detail sheets with SmartMarkerProcessor, so you can produce a workbook that contains several sheets sharing the same name.
@@ -202,17 +198,10 @@ Each of these extensions builds on the same Smart Marker workflow demonstrated h
 
 *You have learned how to create duplicate detail sheets in Aspose.Cells for Java and how to allow duplicate sheet names using SmartMarkerProcessor. Apply the code, adapt the template, and integrate the technique into your reporting pipelines.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παρακολούθηση της προόδου μετατροπής εγγράφων για TIFF μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ Console.WriteLine("DocumentConversionProgressForTiff executed successfully.");
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητα και την ομάδα Aspose.
 ### Πώς μπορώ να ξεκινήσω με το Aspose.Cells;  
 Μπορείτε να κατεβάσετε τη βιβλιοθήκη και να δείτε την [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για εκπαιδευτικά βοηθήματα και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

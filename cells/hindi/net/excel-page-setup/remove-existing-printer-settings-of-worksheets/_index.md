@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट की मौजूदा प्रिंटर सेटिंग्स हटाएं
 
 ## परिचय
@@ -167,11 +161,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 
 ### क्या कोई अस्थायी लाइसेंस उपलब्ध है?  
 बिल्कुल! आप इसके लिए आवेदन कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) सीमित समय के लिए बिना किसी सीमा के सभी सुविधाओं तक पहुंच प्राप्त करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar hiperlinks de imagem em pastas de trabalho .NET usando Aspose.Cells para maior interatividade
 
 ## Introdução
@@ -216,12 +209,3 @@ Para mais exploração:
 - **Fóruns de suporte:** [Fórum da Comunidade Aspose](https://forum.aspose.com/c/cells/9)
 
 Este guia completo fornece as ferramentas necessárias para usar o Aspose.Cells para .NET com eficiência em seus aplicativos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

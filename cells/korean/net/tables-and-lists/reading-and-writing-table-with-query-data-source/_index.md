@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 쿼리 데이터 소스를 사용하여 테이블 읽기 및 쓰기
 
 ## 소개
@@ -97,11 +91,3 @@ Aspose.Cells는 Excel 파일을 전문으로 하는 반면, Aspose는 다양한 
 전체 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells에 대한 지원을 받으려면 어떻게 해야 하나요?  
 질문이나 문제가 있는 경우 Aspose 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

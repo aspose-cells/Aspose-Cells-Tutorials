@@ -23,10 +23,6 @@ title: Xuất bảng dữ liệu Excel trong C# – Hướng dẫn toàn diện
 url: /vi/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Bảng Dữ Liệu Excel – Hướng Dẫn C# Đầy Đủ
 
 Cần **xuất bảng dữ liệu excel** từ một workbook thành `DataTable` .NET? Bạn đã đến đúng nơi—hướng dẫn này sẽ chỉ cho bạn cách thực hiện, giữ lại tiêu đề cột, giới hạn số chữ số thập phân, và chỉ lấy 100 hàng đầu tiên.  
@@ -206,8 +202,3 @@ Chạy chương trình, và bạn sẽ thấy 100 hàng đầu tiên của sheet
 |----------|--------|
 | **Nếu sheet của tôi có các ô hợp nhất thì sao?** | `ExportDataTable` sẽ làm phẳng các ô hợp nhất bằng cách lấy giá trị của ô trên‑trái. Nếu bạn cần xử lý tùy chỉnh, hãy hủy hợp nhất trước hoặc đọc các đối tượng `Cell` thô. |
 | **Tôi có thể xuất sang `DataSet` thay vì không?** | Có—sử dụng `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

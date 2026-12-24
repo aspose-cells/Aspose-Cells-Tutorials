@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının İletişim Sayfası olup olmadığını kontrol edin
 
 ## giriiş
@@ -133,12 +127,3 @@ Kodunuzda belirtilen dosya yolunu iki kez kontrol edin ve dosyanın belirtilen k
 
 ### Aspose.Cells için desteği nereden alabilirim?  
 Yardım alabilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

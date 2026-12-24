@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 删除 Excel 中的窗格（C# 指南）
 
 ## 介绍
@@ -173,12 +166,3 @@ book.Save(dataDir + "output.xls");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for .NET 的功能，您可以将 Excel 文件处理提升到新的高度。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

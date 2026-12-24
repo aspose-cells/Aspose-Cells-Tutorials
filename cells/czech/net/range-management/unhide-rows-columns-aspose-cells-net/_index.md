@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zobrazení skrytých řádků a sloupců v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -124,11 +117,3 @@ A: Prozkoumejte [Repozitář Aspose.Cells na GitHubu](https://github.com/aspose-
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a odemkněte plný potenciál automatizace Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

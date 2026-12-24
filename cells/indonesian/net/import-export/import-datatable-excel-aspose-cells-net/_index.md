@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor DataTable ke Lembar Kerja Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -184,12 +177,3 @@ Untuk informasi lebih lanjut dan fitur lanjutan, lihat:
 - [Ingyenes próbaverzió és ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
 
 Jika Anda memiliki pertanyaan, hubungi kami di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

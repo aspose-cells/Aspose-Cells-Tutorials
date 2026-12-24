@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة قوس إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -121,11 +115,3 @@ Aspose.Cells هي مكتبة قوية تسمح للمطورين بإنشاء م�
 يدعم Aspose.Cells لغات متعددة، بما في ذلك C#، وVB.NET، والمزيد.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

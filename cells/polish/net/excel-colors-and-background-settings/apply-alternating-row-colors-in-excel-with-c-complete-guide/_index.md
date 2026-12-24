@@ -57,10 +57,6 @@ title: Zastosuj naprzemienne kolory wierszy w Excelu przy użyciu C# – Komplet
 url: /pl/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj naprzemienne kolory wierszy w Excelu przy użyciu C# – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **zastosować naprzemienne kolory wierszy** przy eksporcie `DataTable` z C# do Excela? Nie jesteś jedyny — programiści stale pytają, jak sprawić, by arkusze wyglądały profesjonalnie, bez ręcznego formatowania w Excelu po fakcie. Dobra wiadomość? Możesz to zrobić programowo w zaledwie kilku linijkach kodu.
@@ -302,8 +298,3 @@ Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techni
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

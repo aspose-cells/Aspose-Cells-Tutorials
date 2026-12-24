@@ -54,10 +54,6 @@ title: 'excel''den pptx''e: Düzenlenebilir Şekilleri Dışa Aktarmak için Tam
 url: /tr/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Düzenlenebilir Şekilleri Dışa Aktarmak İçin Tam Java Rehberi
 
 Daha sonra metin kutularını düzenleme yeteneğini kaybetmeden **excel to pptx** yapmanın nasıl olduğunu hiç merak ettiniz mi? Belki Excel'de bir raporlama çalışma kitabı oluşturdunuz, birkaç grafik eklediniz ve şimdi bu görselleri ekibinizin anında ayarlayabileceği bir PowerPoint sunumuna ihtiyacınız var. İyi haber? Bunu Aspose Cells ve Aspose Slides ile programlı olarak yapabilirsiniz ve düzenlenebilir metin kutularını koruyacak, grafik şekillerini dönüştürecek ve hatta pptx içinde görüntüleri gömeceksiniz.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step‑By‑Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

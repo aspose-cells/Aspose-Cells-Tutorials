@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con rangos con nombre en Excel
 
 ## Introducción
@@ -38,11 +32,3 @@ Desbloquee el poder de Excel accediendo a rangos con nombre con nuestra sencilla
 Aprenda a acceder a rangos con nombre específicos en Excel usando Aspose.Cells para .NET con este completo tutorial paso a paso y código de muestra.
 ### [Definir rango con nombre en Excel con C# – crear libro de trabajo](./define-named-range-in-excel-with-c-create-workbook/)
 Aprenda a crear y definir un rango con nombre en Excel usando C# y Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

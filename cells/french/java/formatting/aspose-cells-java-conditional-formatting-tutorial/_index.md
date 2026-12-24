@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la mise en forme conditionnelle dans Aspose.Cells Java : guide complet
 
 ## Introduction
@@ -182,11 +175,3 @@ Oui, vous pouvez référencer des cellules sur différentes feuilles à l'aide d
 
 **Q4 : Comment garantir la compatibilité avec les anciennes versions d’Excel lors de l’enregistrement de classeurs ?**
 Spécifiez le format d'enregistrement souhaité (par exemple, XLS ou XLSX) pour assurer la compatibilité avec les différentes versions d'Excel. Aspose.Cells prend en charge plusieurs formats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Excel를 HTML로 저장할 때 글꼴을 포함하는 방법 – 완전 �
 url: /ko/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 저장할 때 글꼴을 포함하는 방법 – 완전 가이드
 
 Excel 워크북을 HTML로 내보낼 때 **글꼴을 포함하는 방법**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 글꼴을 포함하면 생성된 HTML 파일이 원본 워크북과 동일한 타이포그래피를 표시하므로, 필요한 글꼴이 없는 시스템에서도 동일하게 보입니다. 또한 Aspose.Cells for Java를 사용하여 **글꼴 포함을 활성화**하는 방법과 **Excel HTML 저장**을 시각적 완전성을 유지하면서 수행하는 방법을 배울 수 있습니다.
@@ -216,8 +212,3 @@ Aspose.Cells는 JVM이 찾을 수 있는 글꼴만 포함할 수 있습니다. *
 - [Aspose.Cells for C#를 사용해 Excel을 HTML로 저장할 때 글꼴을 포함하는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [wrapcols를 사용하고 Excel을 HTML로 저장할 때 글꼴을 포함하는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [워크북을 저장할 때 HTML에 글꼴을 포함하는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

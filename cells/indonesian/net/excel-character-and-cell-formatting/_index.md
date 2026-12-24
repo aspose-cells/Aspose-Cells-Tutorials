@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan Karakter dan Sel Excel
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Bayangkan Anda sedang mengerjakan laporan penjualan, dan Anda ingin fokusnya ber
 Pelajari cara memformat karakter yang dipilih di Excel menggunakan Aspose.Cells untuk .NET dengan tutorial langkah demi langkah kami.
 ### [Membuat Sel Aktif Secara Terprogram di Excel](./making-a-cell-active/)
 Pelajari cara mengatur sel aktif secara terprogram di Excel menggunakan Aspose.Cells untuk .NET dengan panduan komprehensif ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

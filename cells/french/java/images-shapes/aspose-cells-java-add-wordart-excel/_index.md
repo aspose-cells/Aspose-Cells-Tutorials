@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des éléments WordArt aux fichiers Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -158,11 +151,3 @@ En suivant ce tutoriel, vous avez appris à ajouter du texte WordArt à vos fich
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/java/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

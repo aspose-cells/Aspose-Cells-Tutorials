@@ -24,10 +24,6 @@ title: كيفية تصدير إكسل إلى باوربوينت باستخدام
 url: /ar/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel إلى PowerPoint باستخدام C# – دليل كامل
 
 **How to export Excel** إلى عرض تقديمي PowerPoint هو طلب شائع عندما تحتاج الفرق إلى لوحات معلومات بصرية بدلاً من جداول البيانات الخام. هل سبق لك أن حدقت في ورقة ضخمة وفكرت، “أتمنى لو كان هذا مجرد شريحة؟” لست وحدك. في هذا الدرس سنستعرض حل C# نظيف ي **convert Excel to PPTX**، يتيح لك **set print area Excel**، ويظهر لك كيفية **create PowerPoint from Excel** دون مغادرة بيئة التطوير المتكاملة.
@@ -211,8 +207,3 @@ public class ExcelToPowerPoint
 ## الخلاصة
 
 أصبح لديك الآن نمط موثوق وجاهز للإنتاج لتصدير بيانات **how to export Excel** إلى شريحة PowerPoint باستخدام C#. من خلال إتقان سير عمل **convert excel to pptx**، **set print area excel**، و **create powerpoint from excel**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

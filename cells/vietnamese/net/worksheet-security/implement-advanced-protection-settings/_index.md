@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Cài đặt Bảo vệ Nâng cao trong Worksheet bằng Aspose.Cells
 
 ## Giới thiệu
@@ -105,12 +99,3 @@ Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, C
 Có, Aspose.Cells cho phép bạn khóa và mở khóa các ô một cách có chọn lọc khi cần.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng và giải đáp thắc mắc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

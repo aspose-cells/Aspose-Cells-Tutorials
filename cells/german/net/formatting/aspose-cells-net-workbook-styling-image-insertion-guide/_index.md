@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel mit Aspose.Cells: Arbeitsmappenformatierung und Bildeinfügung
 
 ## Aspose.Cells .NET meistern: Ein umfassender Leitfaden zum Gestalten von Arbeitsmappen und Einfügen von Bildern
@@ -198,11 +191,3 @@ Sie sollten nun gut gerüstet sein, um mit Aspose.Cells für .NET Arbeitsmappen 
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Jetzt können Sie Ihre Lösung mit Aspose.Cells für .NET implementieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

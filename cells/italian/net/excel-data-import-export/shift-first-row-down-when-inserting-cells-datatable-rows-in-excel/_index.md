@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta la prima riga verso il basso quando inserisci righe di DataTable in Excel
 
 ## Introduzione
@@ -182,11 +176,3 @@ Assolutamente sì! Aspose.Cells è perfetto per applicazioni desktop, web e clou
 
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi fare domande o trovare aiuto nel [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

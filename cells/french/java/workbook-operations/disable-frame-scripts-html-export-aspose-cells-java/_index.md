@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment désactiver les scripts de cadre et les propriétés de document lors de l'exportation HTML avec Aspose.Cells pour Java
 
 ## Introduction
@@ -156,11 +149,3 @@ Découvrez davantage de fonctionnalités d'Aspose.Cells en consultant le [docume
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells et améliorez vos applications Java en gérant de manière transparente les données Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

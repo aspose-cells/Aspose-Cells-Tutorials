@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET per la gestione di cartelle di lavoro e directory di Excel
 
 ## Introduzione
@@ -194,12 +187,3 @@ A5: Ottieni la tua licenza tramite una prova gratuita o un acquisto, quindi iniz
 Per ulteriori informazioni, fare riferimento al [Risorse Aspose.Cells](https://reference.aspose.com/cells/net/). 
 
 Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

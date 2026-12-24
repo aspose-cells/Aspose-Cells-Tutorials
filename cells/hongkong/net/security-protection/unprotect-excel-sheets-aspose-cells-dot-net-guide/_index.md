@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 解除 Excel 工作表保護：逐步指南
 
 ## 介紹
@@ -172,11 +165,3 @@ tWorkbook = new Workbook(sourceDir + "/book1.xls");
 - **購買許可證：** [立即購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** [開始](https://releases.aspose.com/cells/net/) 和 [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** 如有疑問，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

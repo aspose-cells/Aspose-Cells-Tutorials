@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Slicers implementeren in draaitabellen met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -210,11 +203,3 @@ Via de slicer kunt u verdere aanpassingen doorvoeren of controles uitvoeren.
 **Uitleg:**
 - **Parameters en retourwaarden:** Neemt een `Worksheet` En `PivotTable` als invoer en retourneert geen waarde, maar wijzigt het werkblad door een slicer toe te voegen.
 - **Doel:** Voegt een slicer toe om de interactie met gegevens in de draaitabel te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

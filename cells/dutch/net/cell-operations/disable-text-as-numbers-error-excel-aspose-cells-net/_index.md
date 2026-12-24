@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Schakel de foutcontrole 'Tekst als getallen' uit in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -175,12 +168,3 @@ A5: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) v
 - **Gratis proefperiode**: Probeer het eens met een [Gratis proeflicentie](https://releases.aspose.com/cells/net/)
 
 Begin vandaag nog met de implementatie van Aspose.Cells voor .NET en stroomlijn uw Excel-automatiseringstaken!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Metin için Yönlendirme Ayarlarını Özelleştirme
 
 ## giriiş
@@ -159,11 +153,3 @@ Kesinlikle! Aspose.Cells'e özel olarak ayrılmış Aspose forumundan destek ala
 
 ### Aspose.Cells için geçici lisans nasıl alınır?
 Aspose satın alma sayfasından geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

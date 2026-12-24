@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Excel Row & Column Grouping in Java Using Aspose.Cells
 
 ## Introduction
@@ -186,12 +179,3 @@ In this tutorial, we've walked through the steps of grouping and hiding rows and
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for Java and transform how you manage Excel data in your applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

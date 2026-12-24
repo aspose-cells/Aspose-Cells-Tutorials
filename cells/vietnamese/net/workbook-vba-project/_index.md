@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dự án VBA sổ làm việc
 
 ## Giới thiệu
@@ -44,11 +38,3 @@ Tìm hiểu cách sao chép VBA Macro User Form Designer hiệu quả trong Aspo
 Tìm hiểu cách kiểm tra trạng thái bảo vệ dự án VBA trong Excel bằng Aspose.Cells cho .NET, từ khi tạo đến khi xác minh. Hướng dẫn dễ dàng với các ví dụ về mã.
 ### [Bảo vệ bằng mật khẩu cho Dự án VBA của Sổ làm việc Excel bằng Aspose.Cells](./password-protect-vba-project/)
 Dễ dàng bảo vệ mật khẩu cho dự án VBA của bạn trong Excel bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để tăng cường bảo mật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

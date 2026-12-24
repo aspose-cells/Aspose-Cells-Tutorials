@@ -77,10 +77,6 @@ title: Jak opakovat listy – kompletní průvodce automatizací v Excelu
 url: /cs/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opakovat listy – Kompletní průvodce pro automatizaci Excelu
 
 Už jste se někdy zamysleli nad tím, **jak opakovat listy** v souboru Excel, aniž byste je museli ručně kopírovat jeden po druhém? Nejste v tom sami. V mnoha scénářích reportování máte šablonový list, který potřebujete duplikovat pro každý měsíc, oddělení nebo jakýkoli jiný výsek dat. Dobrá zpráva? Několika řádky C# můžete **automaticky generovat dynamické listy Excelu**, což umožní sešitu růst spolu s vašimi daty.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generovat dynamické Excelové reporty pomocí Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Jak sloučit a přejmenovat listy Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak sloučit listy v Excelu pomocí Aspose.Cells pro .NET: komplexní průvodce](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

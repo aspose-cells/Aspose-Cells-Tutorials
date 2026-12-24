@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel टिप्पणियों को HTML में कैसे निर्यात करें
 
 ## परिचय
@@ -202,11 +195,3 @@ try {
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 यह व्यापक मार्गदर्शिका आपको टिप्पणी निर्यात कार्यक्षमता को प्रभावी ढंग से क्रियान्वित करने में मदद करने के लिए डिज़ाइन की गई है, जिससे यह सुनिश्चित हो सके कि आपके अनुप्रयोग उन्नत उपयोगकर्ता अनुभव प्रदान करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

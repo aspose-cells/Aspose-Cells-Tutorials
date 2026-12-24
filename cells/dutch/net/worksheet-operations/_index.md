@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladbewerkingen
 
 ## Invoering
@@ -78,11 +72,3 @@ Leer hoe u dynamisch werkbladen maakt in Excel met een stapsgewijze handleiding 
 Leer stap voor stap hoe u een werkblad kunt hernoemen met Aspose.Cells voor .NET in C#.
 ### [Werkblad per item maken – Hoe een werkblad te herhalen in C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Leer hoe u per item een nieuw werkblad maakt en een bestaand werkblad herhaalt in C# met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

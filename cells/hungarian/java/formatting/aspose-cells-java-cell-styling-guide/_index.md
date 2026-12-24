@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel cellastílusok elsajátítása Aspose.Cells for Java segítségével
 ## Bevezetés
 Nehezen megy az Excel cellák formázása Java nyelven? A pontos cellaformázás elengedhetetlen a jelentések létrehozásakor vagy az adatok programozott feldolgozásakor. Ez az oktatóanyag végigvezeti Önt az Excel fájlok celláinak formázásán az Aspose.Cells for Java segítségével, amely egy hatékony, az ilyen feladatokra tervezett könyvtár.
@@ -142,11 +135,3 @@ Készen állsz az Excel-táblázataid formázására? Próbáld ki, és fedezd f
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/java/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

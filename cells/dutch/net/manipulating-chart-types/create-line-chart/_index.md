@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijndiagram maken
 
 ## Invoering
@@ -164,11 +158,3 @@ Absoluut! Je kunt antwoorden vinden en vragen stellen op de [Aspose.Cells forum]
 
 ### Hoe koop ik een licentie?  
 Licenties kunnen eenvoudig worden aangeschaft via de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

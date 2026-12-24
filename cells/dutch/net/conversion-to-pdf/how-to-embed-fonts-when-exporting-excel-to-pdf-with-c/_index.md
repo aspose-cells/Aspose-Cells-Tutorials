@@ -62,10 +62,6 @@ title: Hoe lettertypen insluiten bij het exporteren van Excel naar PDF met C#
 url: /nl/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het exporteren van Excel naar PDF met C#
 
 Als je **hoe lettertypen in te bedden** moet tijdens het exporteren van een Excel-werkmap naar PDF, laat deze gids het volledige proces zien. Je leert **Excel naar PDF exporteren** met ingesloten lettertypen zodat het resulterende bestand correct wordt weergegeven op elk apparaat.
@@ -190,8 +186,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Complete gids](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Stapsgewijze gids](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

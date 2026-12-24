@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram megjelenítése
 
 ## Bevezetés
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Ezek a névterek hozzáférést biztosítanak az Aspose.Cells könyvtár által kínált funkciókhoz, lehetővé téve a diagramok zökkenőmentes létrehozását és kezelését.
-
 
 Most, hogy áttekintettük az előfeltételeket és az importálásokat, nézzük meg a diagramok renderelésének részleteit! Lebontjuk világos, kezelhető lépésekre.
 
@@ -187,11 +180,3 @@ Közösségi támogatást és forrásokat találhatsz a következő címen: [Asp
 
 ### Szükségem van licencre az Aspose.Cells használatához?
 Igen, a próbaidőszakon túli további használathoz licenc szükséges, de ideiglenes licencet is kérhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

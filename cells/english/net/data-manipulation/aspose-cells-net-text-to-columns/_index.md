@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert Text to Columns in .NET Using Aspose.Cells
 
 ## Introduction
@@ -166,12 +159,3 @@ Give it a try and see how this functionality can streamline your data processing
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to reach out on the support forum if you have any further questions or need assistance with Aspose.Cells. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

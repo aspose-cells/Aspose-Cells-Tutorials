@@ -56,10 +56,6 @@ title: Конвертировать файл Excel в HTML – полное р�
 url: /ru/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать файл Excel в HTML – Полное руководство с внедрением шрифтов
 
 Когда‑то вам нужно было **конвертировать файл Excel в HTML**, но вы боялись, что шрифты будут выглядеть некорректно в браузере? Вы не одиноки. Во многих сценариях отчётности макет в Excel выглядит идеально, однако HTML‑вывод получает стандартные шрифты, нарушая дизайн.  
@@ -270,8 +266,3 @@ public class ExcelToHtml {
 - [Конвертировать Excel в HTML с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Конвертировать Excel в HTML с подсказками с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Экспорт комментариев при сохранении Excel‑файла в HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

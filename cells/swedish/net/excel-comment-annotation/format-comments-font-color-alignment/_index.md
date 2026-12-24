@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera kommentarer - Teckensnitt, färg, justering
 
 ## Introduktion
@@ -137,11 +131,3 @@ Ja, Aspose.Cells stöder olika format som XLSX, XLSM, CSV, ODS och mer!
 Ja, du kan loopa igenom ett cellområde och lägga till kommentarer programmatiskt med en liknande metod som beskrivs i den här handledningen.
 ### Var kan jag få support för Aspose.Cells?
 För support kan du besöka Aspose-forumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

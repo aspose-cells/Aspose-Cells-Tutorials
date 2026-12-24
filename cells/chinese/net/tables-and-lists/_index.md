@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表格和列表
 
 ## 介绍
@@ -78,11 +72,3 @@ Aspose.Cells for .NET 最强大的功能之一就是能够轻松读取和写入�
 
 ### [使用 C# 从 Excel 中删除表格 – 步骤指南](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 通过本分步指南，学习如何使用 C# 从 Excel 中删除表格，实现高效的数据管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

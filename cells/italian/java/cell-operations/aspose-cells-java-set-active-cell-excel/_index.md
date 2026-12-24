@@ -12,12 +12,6 @@ url: /it/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere dati a una cella in Excel usando Aspose.Cells per Java
 
 Nelle applicazioni odierne guidate dai dati, le operazioni di **add data to cell** sono una parte fondamentale dell'automazione dei flussi di lavoro di Excel. Che tu stia costruendo un modello finanziario, un importatore di dati di sondaggio o un motore di reporting, la possibilità di inserire valori programmaticamente e poi impostare la cella attiva rende l'esperienza utente molto più fluida. Questa guida ti accompagna nell'installazione di Aspose.Cells per Java, nell'aggiunta di dati a una cella e nell'uso della libreria per impostare la cella attiva, salvare la cartella di lavoro e controllare la visualizzazione iniziale.
@@ -151,11 +145,3 @@ R: Sì, puoi regolare la finestra visibile usando `setFirstVisibleRow` e `setFir
 **Ultimo aggiornamento:** 2026-03-07  
 **Testato con:** Aspose.Cells 25.3 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

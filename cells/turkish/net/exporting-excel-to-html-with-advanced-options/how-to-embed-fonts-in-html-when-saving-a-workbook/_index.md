@@ -48,10 +48,6 @@ title: Bir çalışma kitabını kaydederken HTML'de fontları nasıl gömülür
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını Kaydederken HTML'de Yazı Tiplerini Nasıl Gömülür
 
 Bir elektronik tabloyu dışa aktarırken **HTML'de yazı tiplerini nasıl gömeceğinizi** öğrenmeniz gerekiyorsa, bu öğretici size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. Raporlama portalı ya da istemci tarafı analiz görünümü oluşturuyor olsanız da, yazı tiplerini gömmek, oluşturulan HTML'nin orijinal çalışma kitabı gibi görünmesini, izleyicinin yüklü yazı tiplerinden bağımsız olarak garanti eder.
@@ -292,8 +288,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [HTML'de Yazı Tiplerini Gömme – Tam C# Kılavuzu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Excel'i HTML'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [PDF'de Yazı Tiplerini Gömme – Çalışma Kitabını PDF Olarak Kaydetme C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

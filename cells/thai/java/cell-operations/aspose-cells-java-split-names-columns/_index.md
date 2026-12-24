@@ -13,12 +13,6 @@ url: /th/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเชี่ยวชาญ **aspose cells java**: แบ่งชื่อเป็นคอลัมน์
 
 ยินดีต้อนรับสู่บทเรียน **aspose cells java** ฉบับครอบคลุมของเรา ในคู่มือนี้คุณจะได้เรียนรู้ **วิธีการแบ่งชื่อ** ที่เก็บอยู่ในคอลัมน์ Excel เดียวให้เป็นสองคอลัมน์แยกกัน—ชื่อจริงและนามสกุล—โดยใช้คุณสมบัติ text‑to‑columns ที่ทรงพลัง ไม่ว่าคุณจะทำความสะอาดรายการติดต่อ, เตรียมข้อมูลสำหรับการนำเข้า CRM, หรือแค่ต้องการวิธีเร็ว ๆ ในการจัดโครงสร้างสเปรดชีตใหม่ คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนการ **บันทึก workbook xlsx** หลังการแปลงอย่างชัดเจน
@@ -171,14 +165,6 @@ wb.save(outDir + "outputTextToColumns.xlsx");
 - **ลิขสิทธิ์ชั่วคราว**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 ขอให้สนุกกับการเขียนโค้ดและใช้พลังเต็มที่ของ **aspose cells java** ในโปรเจกต์ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-stijl en -beheer onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 **Invoering**
@@ -166,11 +159,3 @@ Ontdek meer geavanceerde functies van Aspose.Cells door in de [documentatie](htt
 - **Downloadbibliotheek:** Krijg toegang tot de nieuwste versie van Aspose.Cells [hier](https://releases.aspose.com/cells/net/).
 - **Licentie kopen:** Verkrijg een volledige licentie voor doorlopend gebruik [hier](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Evalueer functies met een gratis proefversie door te downloaden [hier](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

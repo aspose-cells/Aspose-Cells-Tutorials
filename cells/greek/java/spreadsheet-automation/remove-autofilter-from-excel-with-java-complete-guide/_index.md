@@ -31,10 +31,6 @@ title: Αφαίρεση του Autofilter από το Excel με Java – Πλή
 url: /el/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση Autofilter από το Excel με Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **αφαιρέσετε το autofilter από το Excel** χωρίς να κάνετε χειροκίνητα κλικ στη διεπαφή; Δεν είστε ο μόνος. Είτε καθαρίζετε ένα πρότυπο αναφοράς είτε προετοιμάζετε ένα βιβλίο εργασίας για διανομή, η δυνατότητα να **απενεργοποιήσετε το φίλτρο πίνακα του Excel** προγραμματιστικά εξοικονομεί χρόνο και αποτρέπει σφάλματα χρήστη.
@@ -180,8 +176,3 @@ public class RemoveTableAutoFilter {
 - [Εφαρμογή AutoFilter 'Αρχίζει Με' στο Excel χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [Εφαρμογή Autofilter 'Τελειώνει Με' στο Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Εργασίας Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listas suspensas dinâmicas no Excel
-
 
 ## Introdução às listas suspensas dinâmicas no Excel
 
@@ -113,11 +106,3 @@ Sim, você pode proteger a planilha e ainda permitir que os usuários interajam 
 ### Há alguma limitação quanto ao número de itens na lista suspensa?
 
 número de itens na lista suspensa é limitado pelo tamanho máximo de planilha do Excel. No entanto, é uma boa prática manter a lista concisa e relevante ao contexto para aprimorar a experiência do usuário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

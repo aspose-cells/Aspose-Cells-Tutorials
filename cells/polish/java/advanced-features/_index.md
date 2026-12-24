@@ -8,12 +8,6 @@ url: /pl/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamrażanie okien w Excel Java – Zaawansowane samouczki Aspose.Cells
 
 Jeśli tworzysz zaawansowane rozwiązania arkuszy kalkulacyjnych przy użyciu **Aspose.Cells for Java**, opanowanie funkcji takich jak **freeze panes** — i znajomość **how to freeze panes** — może znacząco poprawić doświadczenie końcowego użytkownika. To centrum gromadzi wszystkie zaawansowane samouczki Excel, których potrzebujesz, aby tworzyć interaktywne, oparte na danych skoroszyty — od slicerów i hiperłączy po zewnętrzne połączenia danych i, oczywiście, zamrażanie okien w Excelu przy użyciu Javy.
@@ -145,11 +139,3 @@ A: Wywołaj `worksheet.freezePanes(0, 0)`, aby usunąć istniejącą konfiguracj
 **Last Updated:** 2026-02-14  
 **Testowano z:** Aspose.Cells for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

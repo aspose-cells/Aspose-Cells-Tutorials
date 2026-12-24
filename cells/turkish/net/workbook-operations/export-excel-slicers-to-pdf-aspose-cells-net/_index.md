@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Dilimleyicileri PDF'ye Nasıl Aktarılır
 ## giriiş
 Excel dilimleyicilerini PDF formatına verimli bir şekilde aktarmakta zorluk mu çekiyorsunuz? Bu kılavuz size yardımcı olacak! .NET'teki Aspose.Cells kütüphanesiyle Excel dilimleyicilerini PDF'e aktarmak kolaydır. Bu eğitimde, belge dönüştürme sürecinizi kolaylaştırmak için .NET için Aspose.Cells'i nasıl kullanacağınızı keşfedeceğiz.
@@ -100,11 +93,3 @@ Uygulamaya başlamaya hazır mısınız? Çözümü bugün deneyin ve üretkenli
 - **Ücretsiz Deneme**: [Aspose.Cells'i Ücretsiz Deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

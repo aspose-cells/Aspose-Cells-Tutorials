@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 픽셀 단위로 열 너비를 설정하는 방법
 
 ## 소개
@@ -173,11 +166,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하세요.
 - **지원하다**: 지원과 토론을 위해 커뮤니티 포럼에 가입하세요.
 
 이 포괄적인 가이드를 따라 하면 Aspose.Cells .NET을 사용하여 Excel 파일에서 열 너비를 픽셀 단위로 자신 있게 설정할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

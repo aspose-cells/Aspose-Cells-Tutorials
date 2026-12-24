@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποδώσετε ένα κενό φύλλο εργασίας ως εικόνα PNG χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -160,12 +153,3 @@ sr.ToImage(0, "YOUR_OUTPUT_DIRECTORY\OutputBlankPageWhenNothingToPrint.png");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Επωφεληθείτε από αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και την εφαρμογή του Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

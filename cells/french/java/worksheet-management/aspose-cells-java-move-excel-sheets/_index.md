@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Déplacez facilement des feuilles Excel en Java avec Aspose.Cells : un guide complet
 ## Introduction
 Dans le monde actuel axé sur les données, gérer efficacement les classeurs Excel est essentiel pour les développeurs qui automatisent les rapports ou intègrent des fichiers Excel dans des applications. Ce tutoriel vous montre comment utiliser Aspose.Cells pour Java pour charger, accéder, déplacer et enregistrer efficacement des feuilles de calcul Excel.
@@ -129,11 +122,3 @@ A5 : Oui, vous pouvez accéder au support via le [Forum Aspose](https://forum.as
 - **Achat:** Acheter une licence [maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit :** Commencez par un essai gratuit pour explorer les fonctionnalités [ici](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** Obtenez une licence temporaire pour toutes les fonctionnalités [ici](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

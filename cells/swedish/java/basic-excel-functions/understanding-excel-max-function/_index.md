@@ -10,12 +10,6 @@ url: /sv/java/basic-excel-functions/understanding-excel-max-function/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förstå Excel MAX-funktionen
 
 ## Introduktion: hitta maxvärde i Excel
@@ -124,11 +118,3 @@ Du kan hänvisa till Aspose.Cells for Java-dokumentationen på [here](https://re
 **Senast uppdaterad:** 2026-03-07  
 **Testad med:** Aspose.Cells for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Smart Art Jenis Roda Gigi di Excel
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi untuk penggunaan lebih lama, dip
 Tentu saja! Anda dapat menemukan dukungan komunitas di [Aspose.Cells fórum](https://forum.aspose.com/c/cells/9).
 ### Bisakah saya mengekstrak tipe SmartArt lain menggunakan metode ini?
 Ya, dengan sedikit modifikasi, Anda dapat mengekstrak teks dari berbagai bentuk SmartArt dengan mengubah kondisi dalam kode Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

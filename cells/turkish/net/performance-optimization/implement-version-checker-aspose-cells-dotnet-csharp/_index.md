@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C#'ta Aspose.Cells için Sürüm Denetleyicisi Nasıl Uygulanır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -147,11 +140,3 @@ Bu eğitim, .NET için Aspose.Cells için bir sürüm denetleyicisinin kurulumun
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Cells for .NET'i projelerinize sorunsuz bir şekilde entegre edebilir ve sağlam bir sistem sürdürebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Excel 통합 문서 최적화: 사용하지 않는 스타일 제거
 
 ## 소개
@@ -162,11 +155,3 @@ Aspose.Cells를 .NET 애플리케이션에 통합하면 Excel 통합 문서 성�
 - **무료 체험**: [시작하기](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

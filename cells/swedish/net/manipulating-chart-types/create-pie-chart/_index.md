@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa cirkeldiagram
 
 ## Introduktion
@@ -205,11 +199,3 @@ Ja, du kan använda olika färger på varje skiva genom att ställa in `IsColorV
 
 ### Kan jag automatisera genereringen av flera diagram i en enda arbetsbok?
 Ja, du kan skapa och anpassa så många diagram som behövs i en enda Excel-fil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

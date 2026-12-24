@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter FormulaText dans Aspose.Cells pour Java : guide étape par étape
 
 ## Introduction
@@ -186,11 +179,3 @@ Prêt à améliorer vos compétences en automatisation de feuilles de calcul ? 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En exploitant Aspose.Cells avec Java, vous pouvez gérer et manipuler efficacement les fichiers Excel dans vos applications. Explorez d'autres fonctionnalités pour maximiser son potentiel dans vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Werkmap opslaan als PDF met Flask – Python Excel naar PDF‑gids
 url: /nl/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboek opslaan als PDF met Flask – Python Excel naar PDF Gids
 
 Moet je **werkboek opslaan als PDF** vanuit een webservice? Je bent niet de enige die zich afvraagt hoe je een geüpload Excel‑bestand direct in een nette PDF kunt omzetten. In deze gids lopen we stap voor stap door het opslaan van een werkboek als PDF met Flask en Aspose.Cells, en behandelen we ook hoe je **XLSX naar PDF converteert**, Excel‑kolommen automatisch laat passen, en tenslotte het resultaat levert met `flask send_file pdf`.
@@ -230,8 +226,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe specifieke pagina's van een Excel‑bestand opslaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel‑werkboek opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel naar PDF converteren met kolommen passend in Java met Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

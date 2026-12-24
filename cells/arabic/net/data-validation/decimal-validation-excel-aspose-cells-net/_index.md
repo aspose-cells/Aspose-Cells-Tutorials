@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ التحقق العشري في خلايا Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -172,11 +165,3 @@ bool isValidForThirty = cell.GetValidationValue(); // المتوقع: خطأ
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتنفيذ هذه التقنيات اليوم لتبسيط عمليات إدارة بيانات Excel الخاصة بك باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

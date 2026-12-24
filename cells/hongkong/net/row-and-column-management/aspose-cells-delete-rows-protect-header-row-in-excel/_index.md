@@ -19,10 +19,6 @@ title: Aspose Cells 刪除列 – 保護 Excel 中的標題列
 url: /zh-hant/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Protect Header Row in Excel
 
 有沒有試過 **aspose cells delete rows** 只想刪除表格中的資料列，結果卻把標題列也刪掉了？這是以程式方式操作 Excel 工作表時常見的陷阱。本文將示範一個完整、可直接執行的解決方案，**保護標題列**，教你如何 **retrieve first table**，以及安全地 **delete Excel table rows** 而不破壞結構。
@@ -270,8 +266,3 @@ class AsposeDeleteRowsDemo
 ---
 
 ![Aspose Cells Delete Rows 範例 – 標題列已保護](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: How to Insert Rows into Excel Workbooks
 
 ## Introduction
@@ -206,11 +199,3 @@ Congratulations! You've learned how to effectively insert rows into Excel workbo
 - **Support:** Join discussions and seek help in the [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Embark on your journey with Aspose.Cells for Java today, and revolutionize how you handle Excel data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

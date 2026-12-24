@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 셀 범위를 선택하는 방법
 
 ## 소개
@@ -148,11 +141,3 @@ Java 메모리 관리 모범 사례를 준수하면 Aspose.Cells를 사용하여
 - **지원 포럼:** [Aspose.Cells 지원](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 사용하여 Excel 조작을 완벽하게 익히고 데이터 기반 애플리케이션의 잠재력을 최대한 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

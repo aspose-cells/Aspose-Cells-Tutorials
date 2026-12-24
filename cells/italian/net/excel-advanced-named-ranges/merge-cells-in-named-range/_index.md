@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unisci celle in un intervallo denominato in Excel
 
 ## Introduzione
@@ -185,11 +179,3 @@ No, un intervallo unito funziona come una singola cella, quindi non è possibile
 
 ### Come posso accedere a una cella unita dopo averla unita?  
 Dopo l'unione, è ancora possibile accedere alla cella unita utilizzando le coordinate dell'angolo in alto a sinistra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции XPS и PDF
 
 ## Введение
@@ -54,11 +48,3 @@
 Узнайте, как включить шрифты при конвертации файлов Excel в XPS с помощью Aspose.Cells для .NET, следуя пошаговым инструкциям.
 ### [Как конвертировать Excel в XPS на C# с использованием Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Узнайте, как конвертировать файлы Excel в XPS на C# с помощью Aspose.Cells, следуя пошаговым инструкциям и примерам кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

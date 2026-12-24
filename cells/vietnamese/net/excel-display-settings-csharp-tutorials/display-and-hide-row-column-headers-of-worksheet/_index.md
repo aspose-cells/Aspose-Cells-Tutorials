@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị và ẩn tiêu đề cột hàng của trang tính
 
 ## Giới thiệu
@@ -133,11 +127,3 @@ Có, Aspose cung cấp hỗ trợ thông qua diễn đàn của họ, bạn có 
 
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?  
 Bạn có thể nộp đơn xin cấp giấy phép tạm thời cho mục đích đánh giá tại [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

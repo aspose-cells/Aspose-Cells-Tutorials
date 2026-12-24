@@ -33,10 +33,6 @@ title: Create PowerPoint from Excel with Aspose.Cells – step‑by‑step guide
 url: /net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PowerPoint from Excel with Aspose.Cells – step‑by‑step guide
 
 If you need to **create PowerPoint from Excel**, this tutorial shows you how to do it with Aspose.Cells for .NET. You will learn to **export Excel to PowerPoint**, convert an XLSX workbook into a PPTX presentation, and customize the resulting slides without leaving your C# project.
@@ -205,17 +201,10 @@ With this knowledge you can automate report generation, build presentation pipel
 
 *Ready to explore more? Check out related topics such as **convert Excel to PDF**, **embed Excel data in Word**, or **use Aspose.Slides to programmatically edit PPTX files**.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

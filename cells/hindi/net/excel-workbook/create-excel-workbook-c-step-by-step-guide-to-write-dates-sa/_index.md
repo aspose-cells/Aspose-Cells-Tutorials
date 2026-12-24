@@ -25,10 +25,6 @@ title: C# में Excel वर्कबुक बनाएं – तिथि
 url: /hi/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Write Dates & Save as XLSX
 
 क्या आपको कभी **create Excel workbook C#** शुरू से बनाना पड़ा और यह नहीं पता चला कि सेल में सही डेट वैल्यू कैसे डालें? आप अकेले नहीं हैं। कई बिजनेस एप्लिकेशन में पहली चीज़ एक स्प्रेडशीट बनाना होती है, और जब आप जापानी इरा डेट डालने की कोशिश करते हैं तो API एक एरर फेंक देती है।  
@@ -236,8 +232,3 @@ class Program
 अगला कदम तैयार है? पूरी डेटा टेबल एक्सपोर्ट करें, फ़ॉर्मूले जोड़ें, या चार्ट जेनरेट करें—सभी Aspose.Cells API के साथ। अगर कोई अजीब बात मिले, तो Aspose की कम्युनिटी सक्रिय है, और आधिकारिक डॉक्यूमेंटेशन स्टाइलिंग, पिवट टेबल्स आदि पर गहराई से जानकारी देता है।
 
 Happy coding, और आपकी स्प्रेडशीट्स हमेशा “We found a problem” वार्निंग के बिना खुले! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

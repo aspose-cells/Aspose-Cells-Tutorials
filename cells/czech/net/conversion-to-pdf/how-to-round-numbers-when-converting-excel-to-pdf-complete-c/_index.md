@@ -64,10 +64,6 @@ title: Jak zaokrouhlit čísla při převodu Excelu do PDF – Kompletní průvo
 url: /cs/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaokrouhlit čísla při převodu Excelu do PDF – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak zaokrouhlit čísla** při převodu sešitu Excel do PDF? Nejste jediní – vývojáři často potřebují udržet finanční údaje přehledné nebo vědecká data čitelná, a výchozí převod vám může zanechat spoustu nepřehledných desetinných míst.  
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel do PDF/A pomocí Aspose.Cells pro .NET (Komplexní průvodce)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

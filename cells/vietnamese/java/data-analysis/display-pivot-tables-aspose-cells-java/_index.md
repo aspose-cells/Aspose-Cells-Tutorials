@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hiển thị Bảng Pivot với Aspose.Cells Java: Biểu mẫu dạng nhỏ gọn, phác thảo và dạng bảng
 
 ## Giới thiệu
@@ -185,12 +178,3 @@ Khám phá các tính năng nâng cao hơn của Aspose.Cells bằng cách tìm 
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 
 Hãy thử triển khai các giải pháp này vào dự án của bạn và khám phá khả năng mạnh mẽ của Aspose.Cells Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

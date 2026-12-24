@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में पिवट टेबल्स में महारत हासिल करना: एक व्यापक गाइड
 
 Excel में जटिल डेटासेट और गतिशील रिपोर्टिंग आवश्यकताओं को प्रबंधित करना चुनौतीपूर्ण हो सकता है, खासकर जब पिवट टेबल के साथ काम करना हो। हालाँकि, .NET के लिए Aspose.Cells इन कार्यों को सरल बनाने के लिए मजबूत सुविधाएँ प्रदान करता है। इस व्यापक गाइड में, आप सीखेंगे कि Excel फ़ाइल को कैसे लोड किया जाए, पिवट टेबल गुणों को कैसे एक्सेस और कॉन्फ़िगर किया जाए, इंडेक्स और नाम के आधार पर रिपोर्ट फ़िल्टर पेज कैसे सेट करें, और Aspose.Cells का उपयोग करके अपने परिवर्तनों को कुशलतापूर्वक कैसे सेव करें।
@@ -151,11 +144,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

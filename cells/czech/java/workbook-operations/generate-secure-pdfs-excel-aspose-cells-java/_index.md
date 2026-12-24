@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Generování zabezpečených PDF souborů z Excelu pomocí Aspose.Cells pro Javu
 ## Zavedení
 dnešní digitální době je ochrana citlivých informací klíčová. Ať už jste majitelem firmy nebo vývojářem, který pracuje s důvěrnými daty, je zabezpečení vašich dokumentů prvořadé. Tento tutoriál se zabývá výzvou generování zabezpečených PDF souborů z Excelových souborů pomocí knihovny Aspose.Cells pro Javu. Integrací této výkonné knihovny do vašich projektů můžete své dokumenty chránit pomocí robustních bezpečnostních funkcí, jako je ochrana heslem a omezení oprávnění.
@@ -160,11 +153,3 @@ A5: Rozhodně! Tuto funkci lze bezproblémově integrovat do jakékoli aplikace 
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

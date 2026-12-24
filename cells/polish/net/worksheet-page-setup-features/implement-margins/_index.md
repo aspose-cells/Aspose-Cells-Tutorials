@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie marginesów w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -90,11 +84,3 @@ Wsparcie można znaleźć na forum Aspose poświęconym [Aspose.Komórki](https:
 Oczywiście! Aspose.Cells pozwala na rozbudowane opcje formatowania wykraczające poza marginesy, w tym czcionki, kolory i obramowania.
 ### Jak kupić licencję na Aspose.Cells?  
 Licencję można kupić bezpośrednio u [Strona zakupu Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 在 C# 中获取 Excel 工作簿的第一个表格 – 完整指南
 url: /zh/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中获取 Excel 工作簿的首个表格 – 完整指南
 
 是否曾经需要在 C# 中 **获取首个表格**，却不知如何去除恼人的 AutoFilter 行？你并不孤单。许多开发者在导入电子表格用于报表或数据迁移时都会遇到同样的难题。
@@ -292,14 +288,8 @@ package.SaveAs(new FileInfo(outputPath));
 
 如果本指南对你有帮助，请点星、分享给同事，或在评论中留下你的实现方式。祝编码愉快，愿你的 Excel 自动化永远无过滤！
 
-
 ## 相关教程
 
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

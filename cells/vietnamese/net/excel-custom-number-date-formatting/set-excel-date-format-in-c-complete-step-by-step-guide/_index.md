@@ -24,10 +24,6 @@ title: Cài đặt định dạng ngày trong Excel bằng C# – Hướng dẫn
 url: /vi/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt định dạng ngày trong Excel – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ gặp khó khăn khi **đặt định dạng ngày trong excel** khi tạo bảng tính nhanh chóng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rào cản khi ô hiển thị một chuỗi thô thay vì một ngày hợp lệ, đặc biệt với ngày theo thời kỳ Nhật Bản hoặc chuỗi khu vực tùy chỉnh.  
@@ -179,8 +175,3 @@ Chúng ta đã bao quát mọi thứ bạn cần để **đặt định dạng n
 - **Ngày có nhận thức múi giờ:** Kết hợp `DateTimeOffset` với số serial của Excel cho các ứng dụng toàn cầu.
 
 Hãy thoải mái thử nghiệm, thêm định dạng có điều kiện, hoặc đẩy các ngày vào cơ sở dữ liệu. Nếu gặp khó khăn, hãy để lại bình luận—chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

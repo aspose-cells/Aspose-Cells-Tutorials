@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용한 통합 문서 초기화 및 셀 수정 마스터링
 
 ## 소개
@@ -187,12 +180,3 @@ Aspose.Cells for Java를 사용하여 Excel 통합 문서 초기화, 워크시�
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

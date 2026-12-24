@@ -5,13 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriais de formatação e estilo do Excel para Aspose.Cells Java
 
 Aprenda a criar documentos Excel com estilo profissional com nossos tutoriais de formatação Java do Aspose.Cells. Estes guias detalhados demonstram como aplicar e gerenciar estilos de células, implementar regras de formatação condicional, trabalhar com cores e temas e controlar formatos numéricos para diferentes tipos de dados. Cada tutorial inclui exemplos práticos de código Java que mostram como criar planilhas visualmente atraentes com formatação consistente que aprimora a legibilidade e a apresentação dos dados.
@@ -22,7 +15,6 @@ Aprenda a criar documentos Excel com estilo profissional com nossos tutoriais de
 - Implementação passo a passo com exemplos de código completos
 - Melhores práticas e técnicas de otimização
 - Soluções para desafios comuns em formatação
-
 
 ## Tutoriais disponíveis
 
@@ -274,12 +266,3 @@ Aprenda a criar uma pasta de trabalho Excel em Java e aplicar formatos numérico
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

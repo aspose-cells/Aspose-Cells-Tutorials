@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή μεγέθους και απόστασης
 
 ## Εισαγωγή
@@ -62,11 +56,3 @@
 Μάθετε πώς να ορίσετε το πλάτος μιας στήλης σε ένα αρχείο Excel χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells για .NET. Ακολουθήστε τον αναλυτικό οδηγό μας για να ενσωματώσετε εύκολα αυτήν τη λειτουργικότητα στις εφαρμογές σας.
 ### [Ορισμός πλάτους όλων των στηλών με το Aspose.Cells για .NET](./setting-width-of-all-columns/)
 Μάθετε πώς να ορίσετε το πλάτος όλων των στηλών σε ένα φύλλο Excel χρησιμοποιώντας το Aspose.Cells για .NET με το βήμα προς βήμα εκπαιδευτικό μας βίντεο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

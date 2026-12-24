@@ -73,10 +73,6 @@ title: Comment créer des données de smart marker et remplir les données d’u
 url: /fr/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des données de smart marker et remplir les données du modèle Excel
 
 Si vous devez **créer des données de smart marker** pour un classeur Excel, les smart markers d'Aspose.Cells le rendent facile. Ce tutoriel montre comment **remplir les données du modèle Excel** en utilisant les smart markers en quelques lignes de code C#.
@@ -273,8 +269,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Automatiser les classeurs Excel avec Aspose.Cells .NET : Utiliser les Smart Markers pour un traitement efficace des données](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Maîtriser les Smart Markers d'Aspose.Cells .NET & l'intégration DataTable pour une gestion efficace des données dans Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Fusion de données Excel en C# – Guide complet des Smart Markers](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

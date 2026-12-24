@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Text in .NET mit Aspose.Cells in Spalten
 
 ## Einführung
@@ -161,12 +154,3 @@ Probieren Sie es aus und sehen Sie, wie diese Funktionalität Ihre Datenverarbei
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Bei weiteren Fragen oder Fragen zu Aspose.Cells können Sie sich gerne an das Support-Forum wenden. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

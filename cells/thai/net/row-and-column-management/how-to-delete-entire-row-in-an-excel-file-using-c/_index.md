@@ -34,10 +34,6 @@ title: วิธีลบแถวทั้งหมดในไฟล์ Excel 
 url: /th/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแถวทั้งหมดในไฟล์ Excel ด้วย C#
 
 หากคุณต้องการ **delete entire row** ใน workbook ของ Excel คู่มือฉบับนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าทำอย่างไรด้วย C# ไม่ว่าคุณจะทำความสะอาดข้อมูลที่นำเข้า หรือสร้างเครื่องมือรายงาน ขั้นตอนต่อไปนี้จะช่วยให้คุณลบแถวตามดัชนีและบันทึกผลลัพธ์โดยไม่สูญเสียข้อมูลอื่น
@@ -215,8 +211,3 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 - [How to Delete an Excel Row Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

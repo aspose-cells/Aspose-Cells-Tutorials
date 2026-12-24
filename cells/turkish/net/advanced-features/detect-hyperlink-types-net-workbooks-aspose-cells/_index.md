@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET Excel Çalışma Kitaplarında Köprü Bağlantısı Türlerini Algılama ve Yönetme
 
 ## giriiş
@@ -164,12 +157,3 @@ A5: Şunu kullanın: `LinkType` Her bir köprü metnini farklılaştırma ve iş
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve Excel dosyalarını .NET'te kullanma şeklinizi değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Crear estilo de celda en C# – Cómo aplicar estilo a una celda y centra
 url: /es/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear estilo de celda en C# – Guía completa para aplicar estilos y centrar texto
 
 ¿Alguna vez necesitaste **crear estilo de celda** en una hoja de Excel pero no sabías por dónde empezar? No estás solo. En muchos proyectos de automatización, la capacidad de **aplicar estilo a celda** es la diferencia entre una hoja de cálculo aburrida y un informe pulido.  
@@ -245,8 +241,3 @@ Si tienes curiosidad por los siguientes pasos, prueba:
 Recuerda, el estilo es tanto sobre legibilidad como sobre estética. Experimenta, itera, y pronto tus hojas de cálculo se verán tan profesionales como tu código.
 
 *¡Feliz codificación!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

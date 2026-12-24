@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Positionbild (absolut) i Excel
 
 ## Introduktion
@@ -95,11 +89,3 @@ Aspose.Cells är en kommersiell produkt, men du kan börja med en gratis provper
 Du kan ansöka om ett tillfälligt körkort via [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) tillhandahålls av Aspose.
 ### Var kan jag hitta fler exempel och dokumentation?
 De [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) innehåller omfattande resurser, inklusive kodexempel och mer detaljerade funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

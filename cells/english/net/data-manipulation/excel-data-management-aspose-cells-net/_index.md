@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Excel Data Management with Aspose.Cells .NET: Load, Access, and Validate Data in ODS Files
 
 ## Introduction
@@ -154,11 +147,3 @@ To further explore the features of Aspose.Cells, consider diving into their [doc
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this guide, you should be well on your way to mastering Excel data management with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

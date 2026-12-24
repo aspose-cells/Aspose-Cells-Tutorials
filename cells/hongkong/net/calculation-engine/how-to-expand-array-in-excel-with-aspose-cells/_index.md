@@ -47,10 +47,6 @@ title: 如何在 Excel 中使用 Aspose.Cells 擴展陣列
 url: /zh-hant/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Aspose.Cells 展開陣列
 
 如果您需要在 C# 中 **展開陣列** 到 Excel 工作表，本教學會示範完整步驟。您將建立 Excel 活頁簿、使用 `EXPAND` 與 `REDUCE` 等動態陣列函式、套用 **lambda** 累加器，最後 **寫入 Excel 檔案** 到磁碟。此方法適用於 Aspose.Cells 23.10 以上版本，且不需要手動安裝 Excel。
@@ -193,8 +189,3 @@ Excel 的動態陣列引擎可以直接使用文字陣列常數。我們將垂�
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

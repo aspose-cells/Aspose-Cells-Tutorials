@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memasukkan Objek OLE Menggunakan Aspose.Cells .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya untuk mel
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Tutorial ini dibuat untuk memandu Anda memahami seluk-beluk penyisipan objek OLE menggunakan Aspose.Cells for .NET, dengan memberikan pemahaman teknis dan wawasan praktis. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /pl/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie indeksów komórek na nazwy przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -259,12 +255,3 @@ A: Aspose udostępnia dedykowane [forum wsparcia](https://forum.aspose.com/c/cel
 - [Dostęp do komórek Excel według indeksu w Aspose.Cells dla Javy : Kompletny przewodnik](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Konwertowanie indeksów wiersza i kolumny komórek Excel przy użyciu Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Konwertowanie CSV na Excel przy użyciu Aspose.Cells dla Javy – Przewodnik po operacjach skoroszytu i komórek](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

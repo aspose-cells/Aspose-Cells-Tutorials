@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai và định dạng chú thích Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 Quản lý các tệp Excel theo chương trình có thể là một thách thức, đặc biệt là khi thêm các chú thích vừa có chức năng vừa hấp dẫn về mặt hình ảnh. Với Aspose.Cells for .NET, bạn có thể dễ dàng tạo sổ làm việc, thêm bảng tính và quản lý các chú thích một cách chính xác. Hướng dẫn này sẽ hướng dẫn bạn quy trình triển khai và định dạng các chú thích Excel bằng Aspose.Cells for .NET.
@@ -165,11 +158,3 @@ Bạn đã sẵn sàng dùng thử chưa? Tải xuống thư viện ngay hôm na
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/cells/net/)
 - **Mua và dùng thử**: Khám phá các tùy chọn tại [Trang mua hàng](https://purchase.aspose.com/buy) Và [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/).
 - **Quản lý giấy phép**: Xin giấy phép tạm thời từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

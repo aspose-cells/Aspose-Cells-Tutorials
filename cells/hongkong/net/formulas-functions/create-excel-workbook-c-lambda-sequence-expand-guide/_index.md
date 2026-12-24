@@ -22,10 +22,6 @@ title: 使用 C# 建立 Excel 工作簿 – Lambda、SEQUENCE 與 EXPAND 指南
 url: /zh-hant/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – Lambda、SEQUENCE 與 EXPAND 指南
 
 是否曾需要 **create Excel workbook C#** 來產生自動化報告，但不確定該使用哪個 API 呼叫？你並不孤單——許多開發者在首次接觸程式化 Excel 產生時都會遇到相同的障礙。在本指南中，你將看到一個完整、可執行的範例，涵蓋從全新的 **SEQUENCE function Excel** 到強大的 **LAMBDA function Excel**，甚至如何 **expand array Excel** 結果。
@@ -204,8 +200,3 @@ Workbook saved to: C:\Users\YourName\Desktop\NewFunctions.xlsx
 
 - **改為儲存至串流而非檔案？**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Jak odświeżyć skoroszyty Excel w Javie przy użyciu Aspose.Cells
 url: /pl/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odświeżyć skoroszyty Excel w Javie przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **jak odświeżyć Excel** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Javy i Aspose.Cells. Po zakończeniu tutorialu będziesz wiedział, jak wczytać skoroszyt Excel, uruchomić pełne przeliczenie formuł oraz zapisać odświeżony wynik — wszystko w kilku zwięzłych krokach.
@@ -216,17 +212,10 @@ Teraz wiesz **jak odświeżyć Excel** w Javie przy użyciu Aspose.Cells. Tutori
 
 Od tego momentu możesz eksplorować bardziej zaawansowane scenariusze — takie jak przetwarzanie wsadowe wielu plików, integracja z usługą webową lub dostosowywanie opcji obliczeniowych dla środowisk o wysokiej wydajności. Wypróbuj powyższe wskazówki, a będziesz mieć solidne rozwiązanie zapewniające aktualność danych Excel w każdej aplikacji Java.
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

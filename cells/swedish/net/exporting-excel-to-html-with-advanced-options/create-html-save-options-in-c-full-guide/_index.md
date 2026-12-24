@@ -56,10 +56,6 @@ title: Skapa HTML‑sparalternativ i C# – Fullständig guide
 url: /sv/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML‑sparmöjligheter i C# – Komplett handledning
 
 Har du någonsin funderat på hur du **skapar HTML‑sparmöjligheter** som behåller varje teckensnitt exakt som det ser ut i Excel? Du är inte ensam. Många utvecklare stöter på problem när den exporterade HTML‑filen tappar anpassade teckensnitt, vilket gör sidan tråkig. Den goda nyheten? Med ett par rader C# kan du **bädda in alla teckensnitt i HTML** och **spara arbetsbok som HTML** utan problem.
@@ -227,14 +223,8 @@ Redo för nästa steg? Prova att exportera en arbetsbok som innehåller diagram,
 
 ## Vad bör du lära dig härnäst?
 
-
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
 - [Prefixing Table Elements Styles with Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

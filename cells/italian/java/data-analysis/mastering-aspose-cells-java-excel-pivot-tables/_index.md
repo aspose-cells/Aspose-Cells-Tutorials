@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells per Java: migliora le tue cartelle di lavoro Excel con tabelle pivot dinamiche
 
 ## Introduzione
@@ -212,11 +205,3 @@ A5: Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cell
 - **Supporto**: [Forum della comunità](https://forum.aspose.com/c/cells/9)
 
 Buona programmazione e sentiti libero di esplorare di più con Aspose.Cells per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

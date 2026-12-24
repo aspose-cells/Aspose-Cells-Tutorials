@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar tamanho de papel personalizado para planilha para renderização
 
 ## Introdução
@@ -145,11 +139,3 @@ Você pode entrar em contato através do fórum de suporte do Aspose [aqui](http
 
 ### Posso personalizar outros aspectos da planilha com o Aspose.Cells?
 Com certeza! O Aspose.Cells oferece um conjunto robusto de recursos para personalizar planilhas, incluindo estilos, fórmulas e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

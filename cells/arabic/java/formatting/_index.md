@@ -5,13 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس تنسيق وتصميم Excel لـ Aspose.Cells Java
 
 تعلّم كيفية إنشاء مستندات إكسل بتصميم احترافي من خلال دروسنا التعليمية لتنسيق جافا باستخدام Aspose.Cells. تشرح هذه الأدلة التفصيلية كيفية تطبيق أنماط الخلايا وإدارتها، وتطبيق قواعد التنسيق الشرطي، والعمل مع الألوان والأنماط، والتحكم في تنسيقات الأرقام لأنواع البيانات المختلفة. يتضمن كل درس أمثلة عملية لأكواد جافا توضح كيفية إنشاء جداول بيانات جذابة بصريًا بتنسيق متناسق يُحسّن من سهولة قراءة البيانات وعرضها.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في التنسيق
-
 
 ## البرامج التعليمية المتاحة
 
@@ -262,12 +254,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

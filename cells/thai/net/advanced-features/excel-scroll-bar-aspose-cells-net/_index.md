@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ควบคุมแถบเลื่อนของ Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มเพิ่มประสิทธิภาพเวิร์กโฟลว์ Excel ของคุณวันนี้ด้วย Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

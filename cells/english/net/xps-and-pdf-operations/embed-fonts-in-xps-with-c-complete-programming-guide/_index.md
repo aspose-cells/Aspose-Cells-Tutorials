@@ -30,10 +30,6 @@ title: Embed Fonts in XPS with C# – Complete Programming Guide
 url: /net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts in XPS with C# – Complete Programming Guide
 
 Ever needed to **embed fonts in XPS** but weren't sure which API flags to flip? You're not the only one—many developers hit this wall when exporting PDFs or other documents to XPS format. The good news? With a few lines of C# and the right options, you can lock those fonts inside the XPS file and guarantee consistent rendering everywhere.
@@ -211,17 +207,10 @@ From setting up the project to verifying the embedded resources, you now have a 
 
 Got questions about licensing, subsetting, or performance? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

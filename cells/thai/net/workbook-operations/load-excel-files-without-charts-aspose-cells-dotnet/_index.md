@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การโหลดไฟล์ Excel อย่างมีประสิทธิภาพโดยไม่ต้องใช้แผนภูมิด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ Aspose.Cells สำหรับ .NET นำเสนอแอปพลิเค�
 - **เอกสารประกอบ**:สำรวจคำแนะนำเชิงลึกได้ที่ [เอกสารประกอบ Aspose.Cells .NET](https://reference-aspose.com/cells/net/).
 - **ดาวน์โหลด Aspose.Cells**: รับเวอร์ชันล่าสุดได้จาก [หน้าเผยแพร่](https://releases-aspose.com/cells/net/).
 - **ซื้อใบอนุญาต**:ซื้อใบอนุญาตเพื่อเข้าถึงเต็มรูปแบบบน [หน้าการซื้อของ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein Liniendiagramm mit Datenmarkierungen in Aspose.Cells
 
 Dieses Tutorial zeigt, wie Sie mit Aspose.Cells für .NET ein Liniendiagramm mit Datenmarkierungen in einer Excel-Arbeitsmappe erstellen. Sie lernen, wie Sie zufällige Daten generieren, in ein Arbeitsblatt einfügen und ein optisch ansprechendes Diagramm mit anpassbaren Stilen konfigurieren. Die Anleitung deckt alles ab, vom Einrichten Ihrer Arbeitsmappe bis zum Speichern der endgültigen Datei. Ob Sie Excel-Berichte automatisieren oder die Datenvisualisierung verbessern – dieses Schritt-für-Schritt-Beispiel hilft Ihnen, Liniendiagramme mühelos mit C# zu implementieren.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen:  
 
 Um Aspose.Cells für .NET in Ihrem Projekt zu verwenden, führen Sie die folgenden Schritte aus:  
@@ -54,11 +43,3 @@ Für eine kostenlose Testversion besuchen Sie [Kostenlose Aspose-Testversion](ht
 Um eine Lizenz zu erwerben, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).  
 Die vollständige Dokumentation finden Sie unter [Aspose.Cells für .NET-Dokumentation](https://docs.aspose.com/cells/net/).  
 Um die vollständige API-Referenz zu erkunden, schauen Sie sich an [Aspose.Cells für .NET API-Referenz](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

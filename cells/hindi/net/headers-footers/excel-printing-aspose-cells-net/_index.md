@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel मुद्रण सुविधाओं में महारत हासिल करें
 
 ## परिचय
@@ -236,11 +229,3 @@ workbook.Save(OutputDir + "/PrintCellErrorsAsNA_out.xls");
 4. **शैक्षिक सामग्री**शैक्षिक उपयोग के लिए स्पष्ट मुद्रित सामग्री का उत्पादन करना।
 
 इन सुविधाओं में निपुणता प्राप्त करके, आप अपने एक्सेल दस्तावेज़ प्रस्तुतियों की गुणवत्ता और प्रभावशीलता में महत्वपूर्ण सुधार कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

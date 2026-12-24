@@ -24,10 +24,6 @@ title: How to Create Workbook and Insert JSON into Excel
 url: /net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Workbook and Insert JSON into Excel
 
 Ever wondered **how to create workbook** that already contains the data you need, without manually copy‑pasting rows? Maybe you have a JSON payload coming from a web service and you’d like to see it inside an Excel sheet instantly. In this tutorial we’ll walk through exactly that—**how to create workbook**, load JSON into Excel, and even tweak SmartMarker options so arrays behave the way you expect.
@@ -210,8 +206,3 @@ Ready for the next challenge? Try pulling JSON from a live REST endpoint, deseri
 Got questions or a cool use‑case you’d like to share? Drop a comment below, and let’s keep the conversation going. Happy coding!  
 
 ![how to create workbook illustration](workbook-json.png){alt="how to create workbook example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

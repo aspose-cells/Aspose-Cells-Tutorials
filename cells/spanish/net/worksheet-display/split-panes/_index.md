@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir paneles en una hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -81,12 +75,3 @@ Sí, al configurar la celda activa, se determina la ubicación de la división. 
 Sí, usa el `RemoveSplit()` Método para eliminar los paneles divididos de su hoja de cálculo.
 ### ¿Necesito una licencia para utilizar Aspose.Cells?  
 Sí, aunque puede probar Aspose.Cells con una prueba gratuita, se requiere una licencia para acceder sin restricciones. Puede obtener una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

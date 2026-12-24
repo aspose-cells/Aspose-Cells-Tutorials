@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Application de bordures à une plage de cellules dans Excel
 
 ## Introduction
@@ -96,11 +90,3 @@ Vous pouvez trouver la documentation [ici](https://reference.aspose.com/cells/ne
 Aspose.Cells peut fonctionner avec différents formats Excel, notamment XLS, XLSX, ODS, etc.
 ### Comment puis-je obtenir de l'aide pour les problèmes liés à Aspose.Cells ?
 Vous pouvez obtenir de l'aide en visitant le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

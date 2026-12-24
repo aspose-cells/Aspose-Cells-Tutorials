@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Managing Excel Workbook Connections
 
 ## Introduction
@@ -210,11 +203,3 @@ When working with large workbooks or numerous connections, consider these tips:
 - Optimize memory usage by closing unused objects promptly.
 - Process data in chunks if dealing with massive datasets.
 - Regularly update Aspose.Cells for Java to benefit from performance improvements and bug fixes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

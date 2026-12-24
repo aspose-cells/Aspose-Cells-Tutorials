@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj zakładki PDF z nazwanymi miejscami docelowymi w Aspose.Cells
 
 ## Wstęp
@@ -117,11 +111,3 @@ Możesz kupić licencję bezpośrednio od nich [strona zakupu](https://purchase.
 Może obsługiwać różne formaty, w tym XLSX, XLS, CSV, PDF i wiele innych.
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Wsparcie znajdziesz w [Fora Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

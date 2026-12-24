@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση και ονομασία πλαισίων κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 Η αποτελεσματική διαχείριση πλαισίων κειμένου στα βιβλία εργασίας του Excel μπορεί να βελτιστοποιήσει την παρουσίαση δεδομένων και να βελτιώσει την αλληλεπίδραση των χρηστών. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Cells για Java για τη διαχείριση και την ονομασία πλαισίων κειμένου, ενός ισχυρού εργαλείου για την αυτοματοποίηση του χειρισμού αρχείων Excel.
@@ -193,11 +186,3 @@ public class InitializeAsposeCells {
 
 **5. Πώς μπορώ να επιλύσω σφάλματα χρόνου εκτέλεσης που σχετίζονται με ελλείπουσες εξαρτήσεις;**
    - Ελέγξτε ξανά τη διαμόρφωση δημιουργίας του έργου σας (Maven/Gradle) για να βεβαιωθείτε ότι όλες οι απαραίτητες εξαρτήσεις Aspose.Cells έχουν συμπεριληφθεί σωστά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

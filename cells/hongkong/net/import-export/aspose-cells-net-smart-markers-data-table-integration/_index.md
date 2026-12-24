@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：智慧標記與資料表集成
 
 ## 介紹
@@ -211,11 +204,3 @@ class SmartMarkerCallBack : ISmartMarkerCallBack
 - **下載**：從以下位置取得 Aspose.Cells 的最新版本 [此連結](https://releases。aspose.com/cells/net/).
 - **購買**：探索許可選項 [Aspose的購買頁面](https://purchase。aspose.com/buy).
 - **免費試用**：從免費試用開始探索功能 [這裡](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

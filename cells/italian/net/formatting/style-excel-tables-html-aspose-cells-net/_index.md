@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come formattare le tabelle di Excel in HTML utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -133,11 +126,3 @@ Questo tutorial ti ha mostrato come utilizzare Aspose.Cells per .NET per formatt
 - Prova gratuita: [Prova Aspose Cells](https://releases.aspose.com/cells/net/)
 - Licenza temporanea: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

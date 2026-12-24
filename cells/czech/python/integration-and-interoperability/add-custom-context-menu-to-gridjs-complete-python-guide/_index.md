@@ -31,10 +31,6 @@ title: Přidejte vlastní kontextové menu do GridJs – kompletní průvodce v 
 url: /cs/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastního kontextového menu do GridJs – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli, jak **přidat vlastní položky kontextového menu** do tabulky GridJs, která je napájena Excel sešitem? Nejste sami. V mnoha aplikacích s velkým objemem dat potřebujete menu po kliknutí pravým tlačítkem, aby uživatelé mohli označit řádky, označit položky jako zkontrolované nebo spustit serverovou akci — bez opuštění gridu.  
@@ -289,17 +285,10 @@ def index():
 def command(name):
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

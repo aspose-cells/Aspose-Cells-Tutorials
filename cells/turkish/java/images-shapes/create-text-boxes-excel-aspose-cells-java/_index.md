@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Metin Kutuları Nasıl Oluşturulur ve Yapılandırılır
 
 ## giriiş
@@ -147,11 +140,3 @@ Daha fazla okuma ve keşif için:
 - **Destek Topluluğu:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, artık Aspose.Cells Java'yı projelerinize entegre ederek gelişmiş Excel otomasyonu ve biçimlendirme yetenekleri için iyi bir donanıma sahip olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

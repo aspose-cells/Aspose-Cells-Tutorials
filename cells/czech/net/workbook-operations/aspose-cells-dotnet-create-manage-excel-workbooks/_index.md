@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby a správy sešitů pomocí Aspose.Cells .NET
 
 Programové vytváření a správa excelových sešitů je běžnou potřebou mnoha vývojářů, kteří se snaží automatizovat úlohy zpracování dat nebo vytvářet dynamické systémy pro tvorbu sestav. S Aspose.Cells pro .NET můžete bez námahy vytvářet, upravovat a ukládat excelové soubory přímo ve svých aplikacích. Tento tutoriál vás provede procesem vytvoření nového sešitu, přidání listů a uložením souboru pomocí Aspose.Cells.
@@ -174,11 +167,3 @@ A: Ano, nativně podporuje širokou škálu vzorců aplikace Excel.
 - **Fórum podpory:** [Ptejte se](https://forum.aspose.com/c/cells/9)
 
 Implementací výše uvedených kroků budete dobře vybaveni k efektivnímu vytváření a správě sešitů aplikace Excel ve vašich .NET aplikacích pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel でテキストの配置を設定する方法
 
 ## 導入
@@ -165,11 +158,3 @@ A: 探索する [Aspose ドキュメント](https://reference.aspose.com/cells/n
 - **サポートフォーラム:** [Aspose Cells フォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を使用して Excel でテキストを配置する知識が身についたので、これらのスキルをプロジェクトに適用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

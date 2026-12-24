@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabeloptimalisatie onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -158,11 +151,3 @@ Klaar om uw data-analysemogelijkheden te verbeteren? Implementeer de oplossing i
 - **Aankoop**: Haal je licentie via [Aspose Aankoopportaal](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: Begin met een gratis proefperiode of vraag een tijdelijke licentie aan via de desbetreffende links.
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

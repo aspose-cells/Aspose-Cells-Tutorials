@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementare l'orientamento della pagina nel foglio di lavoro
 
 ## Introduzione
@@ -83,12 +77,3 @@ Aspose.Cells supporta più versioni di .NET, tra cui .NET Framework, .NET Core e
 Per supporto, puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) dove la comunità e il team possono aiutarti.
 ### Dove posso trovare la documentazione completa?
 Puoi trovare una documentazione completa per Aspose.Cells [Qui](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

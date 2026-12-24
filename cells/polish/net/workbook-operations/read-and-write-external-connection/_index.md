@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt i zapis połączenia zewnętrznego pliku XLSB
 
 ## Wstęp
@@ -131,11 +125,3 @@ Tak! Możesz dołączyć [Forum wsparcia Aspose.Cells](https://forum.aspose.com/
 
 ### Czy mogę otrzymać tymczasową licencję na Aspose.Cells?  
 Tak, Aspose zapewnia [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) dla użytkowników chcących ocenić oprogramowanie przed zakupem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

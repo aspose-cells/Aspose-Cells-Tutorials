@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć kolumnę za pomocą Aspose.Cells .NET w C#
 
 W zarządzaniu danymi aktualizowanie i manipulowanie plikami Excela programowo jest często niezbędne. Usuwanie kolumn z arkuszy kalkulacyjnych na podstawie zmieniających się wymagań lub błędnych wpisów jest powszechnym zadaniem. Ten przewodnik pomoże Ci bezproblemowo usuwać kolumny za pomocą Aspose.Cells dla .NET w aplikacjach C#.
@@ -173,12 +166,3 @@ Usuwanie kolumny z arkusza kalkulacyjnego Excel przy użyciu Aspose.Cells w C# j
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz sprawnie i precyzyjnie zarządzać plikami Excel w swoich aplikacjach C#. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

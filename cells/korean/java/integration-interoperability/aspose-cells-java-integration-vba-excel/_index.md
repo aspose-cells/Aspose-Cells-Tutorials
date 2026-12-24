@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에 VBA 통합: 단계별 가이드
 
 ## 소개
@@ -180,12 +173,3 @@ public class AddVBAModuleAndCode {
 - **선적 서류 비치**: 포괄적인 가이드를 살펴보세요 [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/).
 - **다운로드**: Java용 Aspose.Cells의 최신 버전에 액세스하세요. [다운로드](https://releases.aspose.com/cells/java/).
 - **구입**: 지속적으로 사용하고 모든 기능에 액세스하려면 라이선스를 구매하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

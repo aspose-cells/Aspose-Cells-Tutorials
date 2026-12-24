@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Encrypt and Secure Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide to Data Protection
 
 ## Introduction
@@ -164,11 +157,3 @@ A5: Aspose.Cells supports robust passwords up to 255 characters in length.
 - **Free Trial:** [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cara menghapus baris di Excel dengan C# – melindungi header tabel
 url: /id/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menghapus baris di Excel dengan C# – melindungi header tabel
 
 Jika Anda perlu mengetahui **cara menghapus baris** dalam lembar kerja Excel menggunakan C#, panduan ini menunjukkan pendekatan aman yang melindungi header tabel. Anda juga akan melihat cara **read excel file c#** tanpa menarik header ke dalam dataset Anda, secara efektif **skip header rows** saat memproses lembar.
@@ -179,8 +175,6 @@ Setelah penghapusan, Anda mungkin ingin mengekspor data yang tersisa ke `DataTab
 
 ## Contoh lengkap yang dapat dijalankan  
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -188,8 +182,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menyisipkan dan Menghapus Baris di Excel dengan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cara Melindungi Baris di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Cara Menghapus Baris Kosong di Excel Menggunakan Aspose.Cells .NET untuk Pembersihan Data](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

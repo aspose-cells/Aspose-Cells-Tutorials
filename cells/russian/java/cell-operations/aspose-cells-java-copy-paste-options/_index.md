@@ -51,10 +51,6 @@ url: /ru/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставлять значения с помощью параметров копирования и вставки Aspose.Cells
 
 Автоматизация создания отчетов Excel на Java позволяет генерировать, консолидировать и форматировать книги без ручного открытия Excel. С **Aspose.Cells** вы получаете полный контроль над формулами, скрытыми строками и значениями ячеек, поэтому ваши отчеты остаются точными и легковесными. В этом руководстве вы узнаете, как использовать **CopyOptions.ReferToDestinationSheet**, чтобы формулы оставались корректными, и **PasteOptions**, чтобы вставлять только видимые значения, которые вам нужны.
@@ -223,11 +219,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/destination.xlsx");
 - [Read Excel File Java – Master Workbook Cell Manipulation with Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Add Data to Cell in Excel Using Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Convert Excel Cell Row Column Indices with Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

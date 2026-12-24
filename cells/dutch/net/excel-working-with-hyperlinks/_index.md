@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met hyperlinks in Excel
 
 ## Invoering
@@ -35,11 +29,3 @@ Leer hoe u externe bestandskoppelingen in Excel kunt toevoegen met Aspose.Cells 
 Leer hoe u interne koppelingen aan cellen in Excel-sheets kunt toevoegen met Aspose.Cells voor .NET. Verbeter moeiteloos de navigatie in uw spreadsheets.
 ### [Link naar URL toevoegen in Excel](./add-link-to-url/)
 Ontdek hoe je eenvoudig een URL-hyperlink in Excel kunt toevoegen met Aspose.Cells voor .NET met deze gedetailleerde tutorial. Stroomlijn je spreadsheets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

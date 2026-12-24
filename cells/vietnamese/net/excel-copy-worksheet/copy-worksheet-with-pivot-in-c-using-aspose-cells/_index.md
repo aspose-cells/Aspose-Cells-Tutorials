@@ -48,10 +48,6 @@ title: Sao chép worksheet có pivot trong C# bằng Aspose.Cells
 url: /vi/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép worksheet có pivot trong C# sử dụng Aspose.Cells
 
 Nếu bạn cần **copy worksheet with pivot** từ một tệp Excel sang tệp khác, hướng dẫn này cung cấp giải pháp hoàn chỉnh. Bạn sẽ thấy cách **copy pivot to new workbook**, tải tệp nguồn và giữ nguyên tất cả dữ liệu pivot mà không cần tạo lại thủ công.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Sao chép Worksheet từ Workbook này sang Workbook khác bằng Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Cách sao chép Pivot Table trong C# – Chuyển Excel sang PPTX, Sao chép Range & Tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

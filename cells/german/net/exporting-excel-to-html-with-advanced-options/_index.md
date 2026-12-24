@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren von Excel nach HTML mit erweiterten Optionen
 
 ## Einführung
@@ -58,7 +52,6 @@ Das Stylen tabellarischer Daten verbessert die Lesbarkeit und Ästhetik. Mit Asp
 ## Festlegen von Registerkartennamen für einzelne Blätter
 
 Kommen wir abschließend zu den kleinen Details, die den großen Unterschied machen. Die Möglichkeit, beim HTML‑Export einen einzelnen Tabellenblattnamen festzulegen, sorgt für mehr Übersichtlichkeit bei der Arbeit mit Ihren HTML‑Berichten. Diese kleine Optimierung ermöglicht eine bessere Navigation, insbesondere bei komplexen Berichten mit mehreren Tabellenblättern. Wer freut sich nicht über ein wenig Organisation? [Erfahren Sie hier, wie Sie Ihre Tabs optimieren](./setting-single-sheet-tab-name/).
-
 
 ## Tutorials zum Exportieren von Excel nach HTML mit erweiterten Optionen
 ### [Ausschließen nicht verwendeter Stile beim Exportieren von Excel nach HTML](./excluding-unused-styles/)
@@ -142,11 +135,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel‑Dateien vollständig mi
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET beim Export nach HTML eingefrorene Bereiche beibehalten und die Benutzerfreundlichkeit Ihrer Berichte steigern.
 ### [Excel nach HTML mit voller Formatierung in C# konvertieren](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel‑Dateien vollständig formatiert nach HTML in C# konvertieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

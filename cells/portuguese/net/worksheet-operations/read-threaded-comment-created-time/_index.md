@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler o horário de criação dos comentários encadeados na planilha
 
 ## Introdução
@@ -92,11 +86,3 @@ Sim, você pode experimentar o Aspose.Cells gratuitamente visitando o [página d
 Com certeza! Você pode modificar a referência da célula no `GetThreadedComments` método para acessar comentários de qualquer célula.
 ### Onde posso obter suporte para o Aspose.Cells?
 Para obter suporte, você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

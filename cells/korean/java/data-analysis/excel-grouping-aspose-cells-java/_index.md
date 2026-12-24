@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 효율적인 Excel 행 및 열 그룹화
 
 ## 소개
@@ -181,12 +174,3 @@ Aspose.Cells를 Java 애플리케이션과 통합하면 Excel 기반 보고 시�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java로 여정을 시작하고 애플리케이션에서 Excel 데이터를 관리하는 방식을 혁신해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

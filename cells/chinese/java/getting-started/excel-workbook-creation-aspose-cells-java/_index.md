@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 工作簿的创建和样式
 在当今数据驱动的世界中，高效管理电子表格至关重要。如果您希望使用 Java 自动化或增强 Excel 任务，“Aspose.Cells for Java” 提供了强大的工具包。本教程将指导您通过添加和配置具有预设艺术字样式的文本框来创建和设置 Excel 工作簿的样式。
 
@@ -168,11 +161,3 @@ tb.getFont().设置大小(44);
 - **免费试用**： [免费试用 Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

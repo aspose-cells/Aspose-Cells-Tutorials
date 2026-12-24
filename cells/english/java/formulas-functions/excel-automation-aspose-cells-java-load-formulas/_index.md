@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells
 
 ## Introduction
@@ -176,12 +169,3 @@ Ready to put these skills into practice? Implement this solution in your project
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel automation with Aspose.Cells Java and transform the way you handle data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

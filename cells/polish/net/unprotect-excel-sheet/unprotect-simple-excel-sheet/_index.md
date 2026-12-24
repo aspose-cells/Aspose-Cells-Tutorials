@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj prosty arkusz Excela
 
 ## Wstęp
@@ -128,11 +122,3 @@ Tak, możesz pobrać bezpłatną wersję próbną Aspose.Cells [Tutaj](https://r
 
 ### Gdzie mogę znaleźć więcej informacji na temat korzystania z Aspose.Cells?
 Możesz zapoznać się z [dokumentacja](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

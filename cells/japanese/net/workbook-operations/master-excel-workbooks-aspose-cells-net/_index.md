@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel ブックをマスターする
 ## Aspose.Cells .NET を使用して Excel ブックを作成および管理する方法
 ### 導入
@@ -147,12 +140,3 @@ Aspose.Cells for .NET を使った Excel ブックの作成、管理、活用方
    - XLSX 以外にも、CSV、PDF などさまざまな形式をサポートしており、柔軟な出力オプションを提供します。
 5. **数式が正しく計算されない問題をトラブルシューティングするにはどうすればよいですか?**
    - すべての参照が正しいことを確認し、 `book.CalculateFormula()` 強制的に再計算し、数式の構文にエラーがないか確認します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'optimisation des tableaux croisés dynamiques avec Aspose.Cells .NET
 
 ## Introduction
@@ -158,11 +151,3 @@ Prêt à améliorer vos capacités d'analyse de données ? Implémentez la solu
 - **Achat**: Obtenez votre permis via [Portail d'achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire**: Commencez par un essai gratuit ou demandez une licence temporaire sur leurs liens respectifs.
 - **Soutien**: Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

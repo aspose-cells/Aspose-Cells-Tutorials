@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động định dạng PivotTable trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -130,11 +123,3 @@ Bằng cách thành thạo các tính năng định dạng tự động của Pi
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thử nghiệm các tài nguyên này để hiểu sâu hơn và nâng cao khả năng xử lý các tệp Excel theo chương trình bằng Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

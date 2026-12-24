@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan valósítsunk meg egy elnevezett tartományt munkafüzet hatókörrel Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -149,11 +142,3 @@ A4: Használjon függőségkezelő eszközöket, például a Mavent vagy a Gradl
 A5: Az ütközések elkerülése érdekében győződjön meg arról, hogy a tartománynevek egyediek és érvényesek a teljes munkafüzetben.
 
 További információkért tekintse meg a következő forrásokat: [Aspose letöltések](https://releases.aspose.com/cells/java/) és fontolja meg egy ideiglenes licenc beszerzését a teljes funkcionalitású hozzáféréshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

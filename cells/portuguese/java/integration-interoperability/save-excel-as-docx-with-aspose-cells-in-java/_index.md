@@ -47,10 +47,6 @@ title: Salvar Excel como DOCX com Aspose.Cells em Java
 url: /pt/java/integration-interoperability/save-excel-as-docx-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Excel como DOCX com Aspose.Cells em Java
 
 Se você precisa **salvar Excel como DOCX** rapidamente, o Aspose.Cells torna a conversão simples. Este tutorial mostra exatamente como **converter Excel para Word** (DOCX) em Java, para que você possa incorporar planilhas em relatórios Word ou compartilhá‑las com usuários que têm apenas o Word instalado.
@@ -194,8 +190,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como Converter Arquivos Excel para DOCX Usando Aspose.Cells para .NET em C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Como Converter Excel para PDF em Java Usando Aspose.Cells: Um Guia Passo a Passo](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Como exportar gráfico para docx a partir do excel usando Aspose.Cells para Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Convert Excel to XPS in C# – Complete Step‑by‑Step Guide
 url: /net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Excel to XPS in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **convert Excel to XPS in C#** but weren’t sure where to start? You’re not alone. Whether you’re building a reporting engine, archiving spreadsheets for compliance, or just want a printable snapshot, turning an `.xlsx` into an `.xps` file is a handy trick.
@@ -208,17 +204,10 @@ Each of these builds on the same core concepts we covered, so you’ll find the 
 
 *Happy coding! If you hit any snags, drop a comment below or check the Aspose.Cells documentation for deeper dive.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

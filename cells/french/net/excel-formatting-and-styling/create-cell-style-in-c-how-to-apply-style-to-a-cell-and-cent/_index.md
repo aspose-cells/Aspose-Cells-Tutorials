@@ -26,10 +26,6 @@ title: Créer un style de cellule en C# – Comment appliquer un style à une ce
 url: /fr/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un style de cellule en C# – Guide complet pour appliquer des styles et centrer le texte
 
 Vous avez déjà eu besoin de **créer un style de cellule** dans une feuille Excel sans savoir par où commencer ? Vous n'êtes pas seul. Dans de nombreux projets d’automatisation, la capacité à **appliquer un style à une cellule** fait la différence entre une feuille banale et un rapport soigné.  
@@ -248,8 +244,3 @@ Si vous êtes curieux des étapes suivantes, essayez :
 Rappelez‑vous, le style concerne autant la lisibilité que l’esthétique. Expérimentez, itérez, et vos feuilles de calcul seront bientôt aussi professionnelles que votre code.
 
 *Bon codage !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

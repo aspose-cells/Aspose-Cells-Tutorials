@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera OLE-objekt från Excel med Aspose.Cells i Java
 
 ### Introduktion
@@ -214,12 +207,3 @@ A5: Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du väl rustad att utnyttja kraften i Aspose.Cells Java för att extrahera OLE-objekt och förbättra dina databehandlingsarbetsflöden. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

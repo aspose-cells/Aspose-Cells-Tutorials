@@ -56,10 +56,6 @@ title: Hogyan mentse el az Excelt PPT formátumba szerkeszthető szövegdobozokk
 url: /hu/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az Excelt PPT-ként szerkeszthető szövegdobozokkal C#-ban
 
 Ha **Excel-t PPT-ként** kell menteni, és minden szövegdobozt és alakzatot szerkeszthetőnek szeretne megtartani, ez az útmutató pontosan megmutatja, hogyan teheti meg. Az Aspose.Cells for .NET segítségével **Excel-t PowerPoint-ba** konvertálhat néhány kódsorral, megőrizve az eredeti elrendezést, így a létrehozott prezentáció szerkeszthető a PowerPointban anélkül, hogy bármely objektum elveszne.
@@ -212,8 +208,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertálja az Excelt PowerPointba az Aspose.Cells for .NET segítségével: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hogyan adjon hozzá és érjen el szövegdobozokat az Excelben az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Hogyan konvertálja az Excel munkalapokat képekké az Aspose.Cells .NET segítségével (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

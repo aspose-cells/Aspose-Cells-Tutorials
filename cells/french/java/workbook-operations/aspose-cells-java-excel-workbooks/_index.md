@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : Automatisation des classeurs Excel
 
 ## Introduction
@@ -214,11 +207,3 @@ Vous maîtrisez désormais la création et la gestion de classeurs Excel avec As
 
 3. **Existe-t-il un support pour d’autres formats de fichiers Excel en plus de XLSX ?**
    - Absolument ! Aspose.Cells prend en charge différents formats, notamment XLS et CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

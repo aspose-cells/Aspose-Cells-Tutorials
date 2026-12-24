@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でレポート フィルター ページ オプションを表示する
 
 ## 導入
@@ -110,11 +104,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても Excel �
 サポートを受けるには [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells はどこで購入できますか?
 ライセンスは直接購入することができます [Webサイト](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

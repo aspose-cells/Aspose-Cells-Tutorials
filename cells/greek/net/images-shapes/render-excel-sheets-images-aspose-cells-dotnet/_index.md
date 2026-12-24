@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλων Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -173,12 +166,3 @@ sr.ToImage(0, OutputDir + "/outputWorksheetToImageDesiredSize.png");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να αποδίδετε τα δεδομένα του Excel σας ως εικόνες σήμερα και ξεκλειδώστε νέες δυνατότητες για την κοινή χρήση και την παρουσίαση των πληροφοριών σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

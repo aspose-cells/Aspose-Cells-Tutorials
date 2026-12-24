@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить сведения об OData из рабочей книги с помощью Aspose.Cells
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Если вам нужна помощь, лучшее место, куда можно обратиться, это [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9), где вы можете задавать вопросы и общаться с другими пользователями.
 ### Могу ли я использовать Aspose.Cells в коммерческих целях?  
 Да, можете! Просто помните, что вам нужно будет купить лицензию. Вы можете проверить варианты цен на [купить страницу](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

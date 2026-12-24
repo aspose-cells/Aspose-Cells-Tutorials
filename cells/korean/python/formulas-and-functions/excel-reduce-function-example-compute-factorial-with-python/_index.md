@@ -30,10 +30,6 @@ title: 'Excel REDUCE 함수 예제: Python으로 팩토리얼 계산'
 url: /ko/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE 함수 예제: Python으로 팩토리얼 계산
 
 VBA 매크로와 씨름하지 않고 깔끔한 **Excel REDUCE 함수 예제**를 얻는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 이 가이드에서는 REDUCE 함수와 SEQUENCE 함수를 함께 사용하여 팩토리얼을 계산하는 과정을 Python 스크립트가 Excel 워크북과 통신하도록 진행합니다.
@@ -158,8 +154,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

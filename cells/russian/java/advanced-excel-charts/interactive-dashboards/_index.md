@@ -51,12 +51,6 @@ url: /ru/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать интерактивную панель управления Excel с кнопкой
 
 В быстро меняющемся мире принятия решений на основе данных **создание интерактивной панели управления Excel** позволяет превратить статический лист в центр самослужебной отчетности. Добавив кнопку на лист, вы предоставляете конечным пользователям знакомый элемент управления «клик‑для‑запуска», который мгновенно обновляет диаграммы или запускает пользовательскую Java‑логику — всё без выхода из Excel. Этот пошаговый учебник покажет, как создать пустую книгу, импортировать данные, построить столбчатую диаграмму, прикрепить кнопку обновления диаграммы и, наконец, экспортировать панель в PDF с помощью Aspose.Cells for Java.
@@ -206,11 +200,3 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 - [Создать книгу Excel с кнопкой, используя Aspose.Cells for Java: Полное руководство](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Создать интерактивные диаграммы в Excel с флажками, используя Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Создать динамические диаграммы Excel с Aspose.Cells Java: Полное руководство для разработчиков](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Buat Lembar Kerja Per Item – Cara Mengulang Lembar Kerja di C#
 url: /id/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Worksheet Per Item – Cara Mengulang Worksheet di C#
 
 Pernah bertanya-tanya bagaimana cara **create worksheet per item** ketika Anda mengekspor daftar bulan ke Excel? Anda tidak sendirian. Sebagian besar pengembang mengalami kebuntuan saat mencoba menduplikasi lembar templat untuk setiap entri dalam koleksi, dan loop copy‑paste biasa dengan cepat menjadi mimpi buruk dalam pemeliharaan.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

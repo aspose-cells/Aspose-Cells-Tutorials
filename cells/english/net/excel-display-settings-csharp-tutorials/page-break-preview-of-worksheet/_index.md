@@ -7,12 +7,6 @@ weight: 110
 url: /net/excel-display-settings-csharp-tutorials/page-break-preview-of-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Page Break Preview Of Worksheet
 
 ## Introduction
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Create a New C# File
 
 Open your Visual Studio or IDE and create a new C# file if you haven’t done so already. This is where we will write our implementation code.
-
 
 Now, let’s break down the code to enable page break preview in Excel files step by step.
 
@@ -135,11 +128,3 @@ Absolutely! You can get assistance through the [Aspose support forum](https://fo
 
 ### Can I apply page break previews on multiple worksheets?
 Yes, you can loop through your workbook's worksheets and apply the same property for each one individually.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

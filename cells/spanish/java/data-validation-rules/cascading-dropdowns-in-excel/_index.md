@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listas desplegables en cascada en Excel
-
 
 ## Introducción a las listas desplegables en cascada en Excel
 
@@ -128,11 +121,3 @@ Si bien es útil tener conocimientos básicos de Java, Aspose.Cells para Java of
 ### ¿Dónde puedo encontrar más recursos y documentación para Aspose.Cells para Java?
 
 Puede acceder a documentación completa y recursos para Aspose.Cells para Java en [aquí](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

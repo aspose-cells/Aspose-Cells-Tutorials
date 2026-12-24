@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: Фильтрация и извлечение скрытых индексов строк
 
 В современном мире, управляемом данными, эффективная работа с файлами Excel имеет решающее значение как для бизнеса, так и для разработчиков. Независимо от того, автоматизируете ли вы отчеты или анализируете наборы данных, возможность программно манипулировать электронными таблицами Excel может сэкономить бесчисленное количество часов. Это руководство проведет вас через использование Aspose.Cells .NET для эффективного применения фильтров и извлечения скрытых индексов строк.
@@ -172,11 +165,3 @@ for (int i = 0; i < rowIndices.Length; i++)
 - **Покупка и пробная версия**: Для получения лицензии посетите [Покупка Aspose](https://purchase.aspose.com/buy) и попробуйте с [Бесплатная пробная лицензия](https://releases.aspose.com/cells/net/)
 
 Начните свой путь к освоению обработки данных Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

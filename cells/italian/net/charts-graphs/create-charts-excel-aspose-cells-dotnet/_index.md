@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare grafici in Excel utilizzando Aspose.Cells per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -236,11 +229,3 @@ Implementa queste tecniche nel tuo prossimo progetto e scopri come possono sempl
    - Sì, supporta un'ampia gamma di tipi di grafici, tra cui grafici a colonne, a linee, a torta e altro ancora.
 4. **Quali linguaggi di programmazione possono essere utilizzati con Aspose.Cells?**
    - Supporta principalmente C# e VB.NET, ma offre anche API per Java, Python e altri linguaggi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: C#에서 워크시트 간 피벗 테이블 복사 – 단계별 가이드
 url: /ko/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크시트 간 피벗 테이블 복사 – 단계별 가이드
 
 .xlsx 파일에서 한 시트의 **copy pivot table**을 다른 시트로 복사해야 할 경우, 이 가이드는 C#을 사용하여 정확히 수행하는 방법을 보여줍니다. **load Excel workbook C#** 방법, 일치하는 범위 정의, 그리고 피벗을 그대로 유지하면서 **copy range to worksheet** 하는 방법을 배울 수 있습니다. 이 솔루션은 복사 작업 중 피벗 정의를 보존하는 Aspose.Cells .NET 라이브러리를 사용합니다.
@@ -166,8 +162,3 @@ Sheet1 (original)          Sheet2 (copy)
 - [새 워크북 만들기 – 피벗 테이블이 있는 워크시트 복사 방법](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [C#에서 피벗 테이블과 함께 범위 복사하기 – 완전 가이드](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

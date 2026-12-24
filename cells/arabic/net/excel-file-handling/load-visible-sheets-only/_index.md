@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل الأوراق المرئية فقط من ملف Excel
 
 ## مقدمة
@@ -111,12 +105,3 @@ Console.WriteLine("Sheet2: A1: {0}", loadWorkbook.Worksheets["Sheet2"].Cells["A1
 ال [التوثيق](https://reference.aspose.com/cells/net/) يقدم معلومات شاملة عن كافة الميزات.
 ### كيف يمكنني شراء Aspose.Cells؟
 يمكنك بسهولة [شراء Aspose.Cells](https://purchase.aspose.com/buy) من صفحة الشراء الخاصة بهم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

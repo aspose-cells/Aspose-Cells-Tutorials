@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Patroon programmatisch instellen in Excel
 
 ## Invoering
@@ -102,11 +96,3 @@ Met Aspose.Cells kunt u verschillende Excel-indelingen maken en bewerken, waaron
 Absoluut! Als je problemen ondervindt, kun je hulp zoeken bij de Aspose-community. [hier](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik verschillende patronen op verschillende celbereiken toepassen?
 U kunt meerdere definiëren `CellArea` objecten en pas indien nodig verschillende voorwaardelijke opmaakregels en -stijlen toe op elk gebied.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

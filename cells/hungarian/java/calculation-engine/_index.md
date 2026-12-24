@@ -8,12 +8,6 @@ url: /hu/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose Cells – Excel motor oktatóanyagok Java-hoz
 
 Ha Java alkalmazásokat fejlesztesz, amelyeknek Excel munkafüzeteket kell olvasniuk, írniuk vagy feldolgozniuk, a **how to use Aspose Cells** kérdés már korán felmerül. Az Aspose.Cells for Java egy erőteljes számítási motort biztosít, amely képes összetett képleteket kiértékelni, egyéni függvényeket kezelni, és finomhangolt vezérlést ad a újraszámítási viselkedés felett. Ebben az útmutatóban végigvezetünk a legnépszerűbb forgatókönyveken, megmutatjuk, hol találhatók kész példák, és elmagyarázzuk, miért alapvető a számítási motor a megbízható Excel automatizáláshoz.
@@ -109,11 +103,3 @@ A: Alapértelmezés szerint a munkafüzet nyelvét használja; felülírhatod a 
 **Utoljára frissítve:** 2026-01-27  
 **Tesztelve a következővel:** Aspose.Cells for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

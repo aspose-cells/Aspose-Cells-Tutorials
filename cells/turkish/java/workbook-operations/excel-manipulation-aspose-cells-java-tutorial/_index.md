@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Çalışma Kitabı Oluşturma ve Hücre Stili Konusunda Uzmanlaşma
 
 ## giriiş
@@ -183,11 +176,3 @@ A: Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-licens
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose İndirmeleri](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans**: Geçici lisansınızı güvence altına alın [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın veya şu şekilde yardım alın: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

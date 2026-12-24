@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bảo mật tài liệu Excel của bạn bằng hình mờ WordArt bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -186,11 +179,3 @@ Hãy thử triển khai giải pháp này ngay hôm nay và xem nó thay đổi 
 - [Giấy phép dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات الحماية المتقدمة لورقة عمل Excel
 
 ## مقدمة
@@ -166,11 +160,3 @@ Aspose.Cells هي مكتبة قوية تسمح لك بإنشاء ملفات Exce
 
 ### هل يوجد منتدى دعم لـ Aspose.Cells؟
 بالتأكيد! يمكنك العثور على دعم المجتمع والموارد على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

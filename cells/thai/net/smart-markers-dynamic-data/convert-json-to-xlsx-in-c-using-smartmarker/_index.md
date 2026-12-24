@@ -54,10 +54,6 @@ title: แปลง JSON เป็น XLSX ใน C# ด้วย SmartMarker
 url: /th/net/smart-markers-dynamic-data/convert-json-to-xlsx-in-c-using-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง JSON เป็น XLSX ใน C# ด้วย SmartMarker
 
 หากคุณต้องการ **แปลง JSON เป็น XLSX ใน C#** คู่มือนี้จะแสดงวิธี **นำเข้า JSON ไปยัง Excel** และ **เติมข้อมูล Excel จาก JSON** ด้วยเพียงไม่กี่บรรทัดของโค้ด คุณจะได้เห็นวิธี **สร้าง Excel workbook C#**, กำหนดค่า SmartMarker processor, และในที่สุด **นำเข้า JSON ไปยังเซลล์ของ worksheet** 
@@ -202,8 +198,3 @@ namespace JsonToXlsxDemo
 - [แปลง JSON เป็น Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [วิธีแทรก JSON ลงในเทมเพลต Excel – ขั้นตอนโดยละเอียด](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
 - [สร้าง Excel Workbook C# – แทรก JSON และบันทึกเป็น XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SpreadsheetML形式でファイルを保存する
 
 ## 導入
@@ -75,11 +69,3 @@ Aspose.CellsはVisual StudioのNuGetパッケージマネージャーを使用�
 Aspose.Cells は主に C# や VB.NET などの .NET 言語をサポートしています。
 ### さらにリソースやサポートはどこで見つかりますか?
 完全な内容にアクセスできます [ドキュメント](https://reference.aspose.com/cells/net/)、または助けを求める [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

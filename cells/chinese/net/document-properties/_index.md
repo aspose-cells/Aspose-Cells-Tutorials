@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档属性
 
 ## 介绍
@@ -40,22 +36,8 @@ Excel 中的文档属性就像文件的元数据一样。想象一下：每个 E
 ### [如何向 Excel 工作簿添加自定义属性](./how-to-add-custom-properties-to-an-excel-workbook/)
 本教程演示如何使用 Aspose.Cells for .NET 向 Excel 工作簿添加自定义属性。
 
-
-
-
-
-
-
-
 ### [如何保存 XLSB – 在 C# 中添加自定义属性](./how-to-save-xlsb-add-custom-property-in-c/)
 通过本教程了解如何在 C# 中使用 Aspose.Cells 保存 XLSB 文件并添加自定义属性。
-
-
-
-
-
-
-
 
 ### [如何使用自定义属性保存 XLSB – 步骤详解 C# 指南](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 通过本分步指南，学习如何在 C# 中使用 Aspose.Cells for .NET 将自定义属性保存到 XLSB 文件。
@@ -72,10 +54,3 @@ Excel 中的文档属性就像文件的元数据一样。想象一下：每个 E
 
 ### [如何在 C# 中管理 Excel 自定义属性 – 分步教程](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 通过本分步教程，学习如何在 C# 中管理 Excel 自定义属性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

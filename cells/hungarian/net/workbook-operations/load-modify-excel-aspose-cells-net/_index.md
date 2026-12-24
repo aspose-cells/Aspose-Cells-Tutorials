@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok betöltése és módosítása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Az Aspose.Cells for .NET elsajátítása új lehetőségeket nyit meg az Excel f
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Most, hogy felvértezve a tudással és az eszközökkel, próbáld meg alkalmazni ezeket a megoldásokat a projektjeidben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

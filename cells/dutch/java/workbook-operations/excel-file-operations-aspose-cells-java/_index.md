@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestandsbewerkingen in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -188,11 +181,3 @@ Probeer deze oplossingen in uw projecten te implementeren en zie hoe ze uw workf
 - **Documentatie:** Ontdek gedetailleerde API-referenties op [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/).
 - **Downloaden:** Download de nieuwste versie van Aspose.Cells voor Java van [Releases-pagina](https://releases.aspose.com/cells/java/).
 - **Aankoop en licentie:** Voor vragen over aankopen of licenties kunt u terecht op de [aankooppagina](https://purchase.aspose.com/buy) En [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

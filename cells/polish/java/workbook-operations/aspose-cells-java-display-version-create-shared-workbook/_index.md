@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Wyświetlanie wersji i tworzenie udostępnionego skoroszytu
 
 Czy chcesz wykorzystać pełną moc plików Excel w swoich aplikacjach Java? Masz problemy ze śledzeniem wersji bibliotek lub efektywnym zarządzaniem współdzielonymi skoroszytami? Ten samouczek przeprowadzi Cię przez używanie Aspose.Cells for Java zarówno do wyświetlania jego wersji, jak i tworzenia współdzielonego skoroszytu, zapewniając pełne wykorzystanie tego potężnego narzędzia.
@@ -175,11 +168,3 @@ A: Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania 
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony, aby skutecznie integrować i wykorzystywać Aspose.Cells for Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

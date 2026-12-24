@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tách nhóm các hàng và cột trong Excel bằng Aspose.Cells
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Sau khi lưu tệp Excel, trạng thái trước đó không thể khôi phục 
 Bạn có thể tìm thấy sự hỗ trợ bằng cách truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9), nơi bạn có thể đặt câu hỏi và tìm giải pháp.
 ### Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?
 Có, bạn có thể sử dụng Aspose.Cells miễn phí với một số hạn chế nhất định và bạn có thể bắt đầu với [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để có đầy đủ chức năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

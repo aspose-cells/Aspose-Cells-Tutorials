@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar Aspose.Cells Java för att sammanfoga data med aviseringar
 
 ## Introduktion
@@ -221,12 +214,3 @@ Här är några verkliga scenarier där sammanslagning av data med aviseringar k
 ## Slutsats
 
 Genom att följa den här guiden har du lärt dig hur du effektivt använder Aspose.Cells för Java för att sammanfoga data till Excel-mallar samtidigt som du får realtidsmeddelanden. Denna funktion är ovärderlig i scenarier som kräver dynamiska innehållsuppdateringar med överblick över varje steg.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

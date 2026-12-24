@@ -56,10 +56,6 @@ title: Πώς να εξάγετε txt από το Excel χρησιμοποιών
 url: /el/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε txt από το Excel χρησιμοποιώντας Java και Aspose.Cells
 
 Αν χρειάζεστε **πώς να εξάγετε txt** από ένα βιβλίο εργασίας Excel, αυτός ο οδηγός παρέχει μια πλήρη λύση. Θα δείτε πώς να ορίσετε σημαντικά ψηφία, να διατηρήσετε τα σημαντικά ψηφία και, τέλος, να αποθηκεύσετε το βιβλίο εργασίας ως txt με λίγες μόνο γραμμές κώδικα Java.
@@ -243,8 +239,3 @@ txtOptions.setEnableMemoryOptimization(true);
 - [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [How to export Excel to TXT with limited significant digits using Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [Set Custom Cell Separator – Export Excel Table to TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

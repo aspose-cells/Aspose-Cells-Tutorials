@@ -35,10 +35,6 @@ title: كيفية استخدام wrapcols في C# لتغليف البيانات 
 url: /ar/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام wrapcols في C# لتغليف البيانات في Excel
 
 إذا كنت بحاجة إلى **how to use wrapcols** لإعادة تنظيم قائمة عمودية إلى أعمدة متعددة، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعلم أيضًا كيفية **calculate Excel formulas** بحيث يتم تخزين النتيجة في الملف الذي تحفظه.
@@ -200,8 +196,3 @@ for (int row = 0; row < 3; row++)
 
 - [كيفية استخدام WRAPCOLS في C# لمصفوفات Excel وحفظ المصنف](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [كيفية إنشاء مصنف Excel وتقسيم البيانات باستخدام WRAPCOLS في C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

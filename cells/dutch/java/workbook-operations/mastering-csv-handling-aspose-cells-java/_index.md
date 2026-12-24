@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # CSV-bestandsverwerking onder de knie krijgen met Aspose.Cells Java
 
 ## Invoering
@@ -166,11 +159,3 @@ Klaar om er dieper in te duiken? Probeer deze oplossingen eens in je volgende pr
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om vol vertrouwen CSV-bestanden te verwerken met Aspose.Cells voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

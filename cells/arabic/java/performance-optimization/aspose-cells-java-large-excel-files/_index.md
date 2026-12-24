@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التعامل بكفاءة مع ملفات Excel الكبيرة باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -152,11 +145,3 @@ Workbook workbook = new Workbook(filePath, loadOptions);
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 بفضل هذا الدليل الشامل، أصبحت الآن قادرًا على التعامل مع ملفات Excel الكبيرة مثل المحترفين باستخدام Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

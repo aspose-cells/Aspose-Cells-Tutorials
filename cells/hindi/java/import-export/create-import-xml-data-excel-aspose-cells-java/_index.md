@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके Excel में XML डेटा बनाएँ और आयात करें
 
 ## परिचय
@@ -171,12 +164,3 @@ Aspose.Cells के साथ जावा मेमोरी प्रबंध
 - दौरा करना [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/) व्यापक गाइड और एपीआई संदर्भ के लिए.
 
 मजबूत एक्सेल एप्लिकेशन बनाने में गोता लगाएँ **जावा के लिए Aspose.Cells** आज!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

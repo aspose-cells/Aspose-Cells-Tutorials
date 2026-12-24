@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать параметры страницы из исходного листа в целевой лист
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Cells — это мощная библиотека .NET для управ
 Да, если вы хотите протестировать все возможности Aspose.Cells, вы можете подать заявку на [временная лицензия](https://purchase.aspose.com/temporary-license/) пользоваться библиотекой в течение ограниченного времени.
 ### Могу ли я настроить параметры своей страницы?
 Конечно! Aspose.Cells предлагает широкий спектр возможностей для настройки параметров страницы, включая поля, верхние и нижние колонтитулы и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir uma linha do Excel usando Aspose.Cells .NET: um guia completo
 
 ## Introdução
@@ -194,11 +187,3 @@ Para explorar mais os recursos do Aspose.Cells, considere consultar sua extensa 
 - **Download**: Obtenha a versão mais recente em [Página de Lançamentos](https://releases.aspose.com/cells/net/).
 - **Compra e Licenciamento**: Visita [Página de compra da Aspose](https://purchase.aspose.com/buy) para maiores informações.
 - **Teste gratuito e licença temporária**Comece com um teste gratuito ou obtenha uma licença temporária em [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

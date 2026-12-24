@@ -50,10 +50,6 @@ title: Exportera Excel till txt i C# – komplett programmeringsguide
 url: /sv/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till txt i C# – komplett programmeringsguide
 
 Om du behöver **exportera excel till txt** kan du uppnå resultatet med några rader C#‑kod. Denna guide visar hur du konverterar en `.xlsx`‑arbetsbok till en ren‑textfil samtidigt som du bevarar det dataformat du definierar.
@@ -241,8 +237,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man exporterar Excel‑filer i .NET med Aspose.Cells: En omfattande guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Hur man exporterar Excel‑diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

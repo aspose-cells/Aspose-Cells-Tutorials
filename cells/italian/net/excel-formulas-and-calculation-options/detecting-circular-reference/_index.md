@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rilevamento del riferimento circolare in Excel a livello di programmazione
 
 ## Introduzione
@@ -125,11 +119,3 @@ Un riferimento circolare si verifica quando una formula fa riferimento alla prop
 Sì, Aspose.Cells offre una prova gratuita che puoi utilizzare per esplorarne le funzionalità.
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?
 Puoi visitare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per informazioni dettagliate ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

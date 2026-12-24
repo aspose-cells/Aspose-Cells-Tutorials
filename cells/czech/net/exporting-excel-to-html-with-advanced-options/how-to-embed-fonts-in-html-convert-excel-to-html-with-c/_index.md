@@ -22,10 +22,6 @@ title: Jak vložit písma do HTML – Převést Excel do HTML pomocí C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit fonty do HTML – převod Excel do HTML pomocí C#
 
 Už jste se někdy zamysleli **nad tím, jak vložit fonty do HTML**, aby váš převod Excel‑to‑HTML vypadal pixel‑perfect? Nejste v tom sami. Když exportujete sešit do HTML, výchozí chování je odkazovat na systémové fonty, což může rozbít rozvržení na počítačích, které tyto fonty nemají nainstalované.  
@@ -194,8 +190,3 @@ Dále můžete zkoumat **create HTML from Excel** pro více listů, nebo se pono
 Vyzkoušejte to, upravte možnosti a nechte vložené fonty udělat těžkou práci. Pokud narazíte na problémy, zanechte komentář—šťastné programování!  
 
 ![Příklad vložení fontů do HTML](https://example.com/images/embed-fonts.png "Jak vložit fonty do HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít a načíst názvy souborů ze souborů XLSX pomocí Aspose.Cells v Javě
 ## Zavedení
 Práce se soubory Microsoft Excel v aplikacích Java může být náročná, zejména při práci se složitými formáty, jako je XLSX. Tento tutoriál představuje výkonnou knihovnu Aspose.Cells pro Javu a provede vás otevřením souboru Excel 2007 (XLSX) a načtením jeho názvu.
@@ -133,11 +126,3 @@ Jste připraveni jít ještě dál? Experimentujte s různými možnostmi Aspose
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

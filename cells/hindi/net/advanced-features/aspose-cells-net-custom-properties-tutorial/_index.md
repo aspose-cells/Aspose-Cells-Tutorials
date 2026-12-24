@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells.NET कार्यपुस्तिकाओं में कस्टम गुणों में निपुणता
 
 आज की डेटा-संचालित दुनिया में, एक्सेल वर्कबुक को कस्टमाइज़ और कुशलतापूर्वक प्रबंधित करने की क्षमता व्यवसायों और डेवलपर्स दोनों के लिए महत्वपूर्ण है। चाहे आप डेटा संगठन को बेहतर बनाना चाहते हों या अपनी स्प्रेडशीट में विशिष्ट मेटाडेटा जोड़ना चाहते हों, Aspose.Cells का उपयोग करके .NET वर्कबुक में कस्टम प्रॉपर्टीज़ को माहिर करना गेम-चेंजर हो सकता है। इस ट्यूटोरियल में, हम आपको .NET के लिए Aspose.Cells के साथ Excel वर्कबुक में सरल और DateTime कस्टम प्रॉपर्टीज़ जोड़ने के बारे में मार्गदर्शन करेंगे।
@@ -186,11 +179,3 @@ workbook.Save(outputPath);
 - **सहायता**: [एस्पोज फोरम में शामिल हों](https://forum.aspose.com/c/cells/9)
 
 अधिक उन्नत विषयों और सामुदायिक सहायता के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

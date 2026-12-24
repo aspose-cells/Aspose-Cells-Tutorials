@@ -29,10 +29,6 @@ title: Guardar libro de Excel y agregar rango nombrado – Guía completa de C#
 url: /es/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Libro de Excel y Añadir Rango Nombrado – Guía Completa en C#
 
 ¿Alguna vez necesitaste **guardar el libro de Excel** después de esparcir algunos nombres personalizados por la hoja? No estás solo. En muchas herramientas de informes o aplicaciones basadas en datos terminamos creando un rango nombrado, luego referenciándolo en fórmulas y, finalmente, guardando los cambios en el disco.  
@@ -203,14 +199,8 @@ Pruébalo, modifica la referencia o usa el nombre en una tabla dinámica—tus p
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

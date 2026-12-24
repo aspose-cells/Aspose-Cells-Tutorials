@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte jedinečné ID pracovního listu
 
 ## Zavedení
@@ -85,11 +79,3 @@ Rozhodně! Aspose.Cells funguje nezávisle a nevyžaduje instalaci Excelu na va�
 Můžete pracovat s různými formáty aplikace Excel, včetně XLSX, XLS, CSV a dalších.
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Cells?
 Ano! Můžete si to vyzkoušet zdarma před zakoupením licence. Podívejte se na bezplatnou zkušební verzi. [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

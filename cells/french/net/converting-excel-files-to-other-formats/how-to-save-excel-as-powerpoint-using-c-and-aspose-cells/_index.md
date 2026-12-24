@@ -35,10 +35,6 @@ title: Comment enregistrer un fichier Excel au format PowerPoint avec C# et Aspo
 url: /fr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer Excel en PowerPoint avec C# et Aspose.Cells
 
 Si vous devez **enregistrer Excel en PowerPoint** dans un projet .NET, ce guide vous propose une solution complète, prête à l’emploi. Vous verrez comment charger un classeur XLSX, rendre chaque zone de texte de la feuille modifiable, et exporter le résultat vers un fichier PPTX — le tout en quelques lignes de C#.
@@ -209,8 +205,3 @@ Les tutoriels suivants traitent de sujets étroitement liés qui s’appuient su
 - [Comment convertir Excel en PowerPoint avec Aspose.Cells pour .NET : guide complet](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Comment copier un tableau croisé dynamique en C# – Convertir Excel en PPTX, copier une plage et rendre la zone de texte modifiable](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Comment enregistrer des fichiers Excel dans plusieurs formats avec Aspose.Cells .NET (guide 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

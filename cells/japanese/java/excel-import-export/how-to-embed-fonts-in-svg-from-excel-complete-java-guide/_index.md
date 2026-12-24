@@ -60,10 +60,6 @@ title: ExcelからSVGにフォントを埋め込む方法 – 完全なJavaガ�
 url: /ja/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から SVG へフォントを埋め込む方法 – 完全な Java ガイド
 
 Excel ワークブックから SVG にフォントを埋め込む方法は、ウェブ向けに鮮明でスケーラブルなグラフィックが必要な開発者の間で頻繁に質問されます。販売ダッシュボードをベクターイラストに変換したい場合でも、単に Excel ベースのチャートをブラウザ上で同一に見せたい場合でも、フォントを正しく埋め込むことは極めて重要です。このチュートリアルでは **export Excel to SVG** の手順を追いながら、すべてのグリフが埋め込まれた状態になるようにし、最終的なファイルが真に自己完結型になることを確認します。
@@ -234,8 +230,3 @@ public class ExcelToSvg {
 - [Aspose.Cells for .NET を使用した Excel から SVG への変換：ステップバイステップガイド](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Aspose.Cells Java を使用した Excel シートの SVG への変換：包括的ガイド](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET を使用した Excel チャートの SVG への変換方法（ステップバイステップガイド）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

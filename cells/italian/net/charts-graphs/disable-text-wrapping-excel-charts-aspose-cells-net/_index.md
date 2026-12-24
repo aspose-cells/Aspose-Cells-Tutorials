@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come disattivare l'interruzione di testo nelle etichette dati dei grafici Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -141,11 +134,3 @@ Esplora ulteriormente con [Documentazione di Aspose.Cells](https://reference.asp
 - **Prova gratuita:** [Download gratuiti di Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

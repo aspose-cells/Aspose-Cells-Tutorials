@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire immagini con marcatori di immagine in Aspose.Cells
 
 ## Introduzione
@@ -120,12 +114,3 @@ Puoi immergerti nel [Documentazione di Aspose.Cells](https://reference.aspose.co
 Sì, per l'uso in produzione è necessaria una licenza. È possibile ottenere una licenza temporanea. [Qui](https://purchase.aspose.com/temporary-license/).
 ### Come posso ottenere supporto tecnico per Aspose.Cells?
 Per domande tecniche, puoi visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

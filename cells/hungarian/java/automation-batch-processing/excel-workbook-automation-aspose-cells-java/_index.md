@@ -55,12 +55,6 @@ url: /hu/java/automation-batch-processing/excel-workbook-automation-aspose-cells
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel PDF-re konvertálása Aspose.Cells for Java segítségével – Útmutató
 
 ## Bevezetés
@@ -267,17 +261,8 @@ A: Győződjön meg róla, hogy a fájl útvonala helyes, ellenőrizze, hogy a f
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Excel optimalizált PDF-re konvertálása Aspose.Cells Java&#58; Lépésről lépésre útmutató](/cells/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Excel PDF-re konvertálása Aspose.Cells Java&#58; PDFA-1a megfelelőségi útmutató](/cells/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/)
 - [Excel munkafüzetek optimalizálása Java-ban Aspose.Cells&#58; Teljesítmény útmutató](/cells/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

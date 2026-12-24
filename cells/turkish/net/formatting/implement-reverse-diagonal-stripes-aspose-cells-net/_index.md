@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Ters Diyagonal Çizgiler Nasıl Uygulanır
 
 ## giriiş
@@ -164,11 +157,3 @@ Bu kılavuzu takip ederek, koşullu biçimlendirme yoluyla ters diyagonal çizgi
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Sürümünü Alın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Katılın [Aspose Forumları](https://forum.aspose.com/c/cells/9) yardım ve tartışmalar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

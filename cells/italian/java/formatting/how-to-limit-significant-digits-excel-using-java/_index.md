@@ -36,10 +36,6 @@ title: Come limitare le cifre significative in Excel usando Java
 url: /it/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare le cifre significative in Excel usando Java
 
 Se hai bisogno di **limitare le cifre significative in Excel** per un grande set di dati, questa guida ti mostra una soluzione completa. Vedrai come arrotondare i numeri a un numero fisso di cifre significative, mantenere i fogli di lavoro ordinati e evitare errori di calcolo a valle.
@@ -238,8 +234,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come aprire un file Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Come aggiungere fogli di lavoro in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

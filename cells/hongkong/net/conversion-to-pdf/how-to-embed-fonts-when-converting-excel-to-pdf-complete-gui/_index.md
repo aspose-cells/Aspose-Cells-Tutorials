@@ -21,10 +21,6 @@ title: 將 Excel 轉換為 PDF 時如何嵌入字型 – 完整指南
 url: /zh-hant/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 轉 PDF 時嵌入字型 – 完整指南
 
 有沒有想過 **如何嵌入字型**，讓你的 Excel 轉 PDF 轉換在每台機器上看起來都一模一樣？你不是唯一的疑問者。缺少字型是讓原本排版完美的試算表在 PDF 檢視器中變成亂碼的隱形元兇。
@@ -219,8 +215,3 @@ A: Aspose.Cells 會盡可能嵌入，剩餘部分會退回相似字型。你也�
 - 若需保存級別的 PDF，請研究 **PDF/A 相容性**。  
 
 有更多問題或特殊案例想討論？在下方留言，我們一起解決！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

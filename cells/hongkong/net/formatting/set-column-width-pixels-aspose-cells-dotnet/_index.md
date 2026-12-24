@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 設定列寬（以像素為單位）
 
 ## 介紹
@@ -173,11 +166,3 @@ workbook.Save(outDir + "SetColumnViewWidthInPixels_Out.xlsx");
 - **支援**：加入社群論壇以獲得支持和討論。
 
 遵循本綜合指南，您可以放心地使用 Aspose.Cells .NET 在 Excel 檔案中設定以像素為單位的列寬。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

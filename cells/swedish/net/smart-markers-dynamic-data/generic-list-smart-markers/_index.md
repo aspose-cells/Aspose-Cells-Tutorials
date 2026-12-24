@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd generisk lista i smarta markörer Aspose.Cells
 
 ## Introduktion
@@ -170,12 +164,3 @@ Du kan börja med en gratis provperiod från [här](https://releases.aspose.com/
 Smarta markörer är platshållare i Excel-mallar som ersätts med faktiska data när de bearbetas av Aspose.Cells.
 ### Är Aspose.Cells lämplig för stora datamängder?
 Absolut! Aspose.Cells är optimerat för prestanda, vilket gör det kapabelt att hantera stora datamängder effektivt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

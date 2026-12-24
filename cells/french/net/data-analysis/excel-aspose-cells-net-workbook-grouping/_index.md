@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le regroupement et la synthèse des classeurs dans Excel avec Aspose.Cells .NET
 
 Excel est un outil indispensable pour l'analyse de données, mais la gestion de grands ensembles de données peut s'avérer complexe. Avec Aspose.Cells pour .NET, vous pouvez facilement initialiser des classeurs, regrouper des lignes ou des colonnes, définir des colonnes récapitulatives et enregistrer vos fichiers efficacement. Ce guide vous présente ces fonctionnalités pour optimiser la gestion de vos fichiers Excel.
@@ -193,11 +186,3 @@ Prêt à améliorer vos compétences Excel ? Essayez d'intégrer ces fonctionna
 ---
 
 En suivant ce guide, vous maîtriserez parfaitement la manipulation de fichiers Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

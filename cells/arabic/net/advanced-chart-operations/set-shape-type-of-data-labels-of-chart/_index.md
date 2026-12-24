@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نوع شكل تسميات البيانات للرسم البياني
 
 ## مقدمة
@@ -162,11 +156,3 @@ Aspose.Cells هو منتج تجاري، ولكنه يقدم نسخة تجريب�
 
 ### أين يمكنني الحصول على المساعدة إذا واجهت مشاكل مع Aspose.Cells؟  
 إذا واجهت أي مشاكل، [منتدى الدعم](https://forum.aspose.com/c/cells/9) يعد مصدرًا رائعًا للحصول على المساعدة من الخبراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

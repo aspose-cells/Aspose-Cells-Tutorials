@@ -51,10 +51,6 @@ url: /vi/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách trích xuất siêu liên kết từ excel – quản lý nâng cao
 
 Trong thế giới dựa trên dữ liệu ngày nay, **cách trích xuất siêu liên kết từ Excel** một cách nhanh chóng và đáng tin cậy là yêu cầu cốt lõi cho bất kỳ ai tự động hoá báo cáo Excel. Dù bạn đang xây dựng một bảng điều khiển tài chính, một công cụ di chuyển dữ liệu, hay một dịch vụ tạo tài liệu, việc xử lý các workbook chứa đầy siêu liên kết có thể là một thách thức phổ biến. Trong hướng dẫn này, bạn sẽ học cách tải một workbook Excel, truy cập các worksheet của nó, và **lấy siêu liên kết từ Excel** bằng Aspose.Cells cho Java. Khi kết thúc, bạn sẽ sẵn sàng tích hợp xử lý siêu liên kết vào các ứng dụng của mình và thậm chí **xử lý hàng loạt các tệp Excel** cho các kịch bản quy mô lớn.
@@ -276,11 +272,3 @@ Nếu bạn có thêm câu hỏi, hãy truy cập [diễn đàn hỗ trợ Aspos
 - [How to Add Hyperlink Excel Using Aspose.Cells for Java – Step‑By‑Step Guide](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Process Large Excel Files: Manage Hyperlinks via Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Find Hidden External Links in Excel Workbooks Using Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

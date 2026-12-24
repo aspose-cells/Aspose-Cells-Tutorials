@@ -35,10 +35,6 @@ title: Jak zalamovat buňky a převést Excel do PowerPointu v C#
 url: /cs/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zalomit buňky a převést Excel do PowerPointu v C#
 
 Pokud potřebujete **how to wrap cells** v listu Excel a poté tento list převést na prezentaci PowerPoint, tento průvodce vám ukáže kompletní, připravené řešení. Na konci prvních dvou vět budete přesně vědět, které volání API provádí zalomení a která metoda uloží soubor jako PPTX.
@@ -195,8 +191,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Jak zalomit text v Excelu pomocí Aspose.Cells pro .NET \| Formátovací tutoriál](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Export vlastností sešitu a listu Excel do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

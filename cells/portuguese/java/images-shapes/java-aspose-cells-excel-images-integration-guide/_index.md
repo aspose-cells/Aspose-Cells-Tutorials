@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar uma pasta de trabalho do Excel com Aspose.Cells e imagens em Java
 
 ## Introdução
@@ -207,12 +200,3 @@ Ao trabalhar com Aspose.Cells e manipular grandes conjuntos de dados ou inúmera
 ## Conclusão
 
 Seguindo este guia, você aprendeu a integrar imagens em pastas de trabalho do Excel usando Java e Aspose.Cells. Essa técnica é essencial para aprimorar relatórios e apresentações com conteúdo visual.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Cómo exportar Excel a PowerPoint con Aspose.Cells – guía paso a paso
 url: /es/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar Excel a PowerPoint con Aspose.Cells – guía paso a paso
 
 Si necesitas **how to export Excel** a una presentación de PowerPoint, este tutorial muestra una solución completa y lista para ejecutar. Al final de las dos primeras frases sabrás exactamente qué llamadas a la API convierten un archivo `.xlsx` en un `.pptx` editable. El enfoque funciona con cualquier libro de trabajo que contenga gráficos, imágenes u otras formas, y solo requiere unas pocas líneas de código Java.
@@ -286,8 +282,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cómo exportar Excel a PowerPoint – Guía paso a paso](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Cómo exportar Excel a PowerPoint con C# – Guía completa](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalización de temas de Excel mediante programación
 
 ## Introducción
@@ -96,11 +90,3 @@ Mientras puedas descargar una prueba gratuita [aquí](https://releases.aspose.co
 ¡Puedes guardarlo en varios formatos como XLSX, XLS, CSV y más!
 ### ¿Dónde puedo encontrar documentación sobre Aspose.Cells?  
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

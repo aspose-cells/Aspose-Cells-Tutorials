@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Tutorial: Πώς να δημιουργήσετε και να τροποποιήσετε βιβλία εργασίας του Excel
 
 ## Εισαγωγή
@@ -175,11 +168,3 @@ using Aspose.Cells;
 - [Δωρεάν Δοκιμή και Επιλογές Προσωρινής Άδειας Χρήσης](https://releases.aspose.com/cells/net/)
 
 Με αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε τον χειρισμό αρχείων Excel με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

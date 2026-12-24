@@ -52,10 +52,6 @@ title: 使用平行計算加速 Excel 公式 – 完整指南
 url: /zh-hant/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用平行計算加速 Excel 公式 – 完整指南
 
 **加速 Excel 公式** 透過在 Aspose.Cells 中開啟平行計算。在本教學中，你將會看到 **如何啟用平行** 處理、**重新計算所有公式**，以及最終 **提升 Excel 計算速度** 以因應大型活頁簿。  
@@ -255,8 +251,3 @@ if __name__ == "__main__":
 - [Excel 公式與計算選項](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel 公式與計算選項 (德文)](/cells/german/net/excel-formulas-and-calculation-options/)
 - [使用 Aspose.Cells for .NET 於 Excel 中的直接計算公式：完整指南](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

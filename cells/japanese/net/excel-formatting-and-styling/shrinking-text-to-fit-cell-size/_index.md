@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでセルサイズに合わせてテキストを縮小する
 
 ## 導入
@@ -112,11 +106,3 @@ Aspose.Cells は、Excel スプレッドシートをプログラムで作成お�
 サポートは以下からアクセスできます。 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の一時ライセンスを購入できますか?  
 はい、取得できます [一時ライセンス](https://purchase.aspose.com/temporary-license/) 試用期間を超えて使用したい場合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

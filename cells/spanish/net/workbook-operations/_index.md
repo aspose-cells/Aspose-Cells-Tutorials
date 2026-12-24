@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones del libro de trabajo Aspose.Cells
 
 ## Introducción
@@ -599,13 +593,3 @@ Un tutorial de código para Aspose.Cells Net
 
 ### [Crear nuevo libro de trabajo en C# – Guía completa de programación](./create-new-workbook-in-c-complete-programming-guide/)
 Aprenda a crear un libro de Excel desde cero usando C# y Aspose.Cells con esta guía paso a paso.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

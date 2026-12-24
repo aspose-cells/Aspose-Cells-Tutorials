@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 Aspose.Cells 擴充陣列 – 逐步指南
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 使用 Aspose.Cells 展開陣列 – 步驟指南
 
 有沒有想過 **how to expand array** 在 Excel 工作表中從 C# 進行展開，而不必費力處理繁雜的迴圈？你並不是唯一有此疑問的人。許多開發人員在需要將一個小的固定陣列轉換為較大的欄或列以供後續計算時，常會卡住。好消息是？Aspose.Cells 讓這件事變得輕而易舉，你只需要一個 Excel 公式即可完成。
@@ -215,8 +211,3 @@ namespace ExpandArrayDemo
 祝程式開發順利，盡情將小小陣列變成強大的欄位吧！
 
 ![示意圖：C# 程式建立 workbook、套用 EXPAND 公式並印出結果 – 說明如何使用 Aspose.Cells 展開陣列](https://example.com/expand-array-diagram.png "使用 Aspose.Cells 在 C# 中展開陣列的示意圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

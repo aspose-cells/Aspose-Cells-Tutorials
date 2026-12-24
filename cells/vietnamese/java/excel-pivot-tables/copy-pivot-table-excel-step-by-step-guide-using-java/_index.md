@@ -51,10 +51,6 @@ title: Sao chép Bảng Pivot trong Excel – Hướng dẫn từng bước bằ
 url: /vi/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Pivot Table Excel – Hướng dẫn Java
 
 Bạn đã bao giờ thắc mắc làm sao **copy pivot table excel** mà không mất các kết nối dữ liệu nền? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng chuyển một pivot table từ sổ làm việc này sang sổ làm việc khác, chỉ để kết quả là một phạm vi tĩnh hoặc một tham chiếu bị hỏng.  
@@ -267,8 +263,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách cập nhật nguồn dữ liệu Pivot Table Excel với Aspose.Cells for Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Tự động định dạng và lưu Pivot Table Excel với Aspose.Cells for Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Manipulation Pivot Table Excel với Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất và lấy dữ liệu Excel
 
 ## Giới thiệu
@@ -55,11 +49,3 @@ Tìm hiểu cách xuất bảng Excel bằng Aspose.Cells cho .NET trong hướn
 
 ### [Tùy chỉnh ExportTableOptions khi ExportAsString cho Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Tùy chỉnh ExportTableOptions khi xuất dữ liệu Excel dưới dạng chuỗi bằng Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

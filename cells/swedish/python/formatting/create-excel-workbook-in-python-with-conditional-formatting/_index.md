@@ -36,10 +36,6 @@ title: Skapa Excel-arbetsbok i Python med villkorsstyrd formatering
 url: /sv/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok i Python med villkorsstyrd formatering
 
 Om du behöver **create Excel workbook python** för en rapportuppgift, visar den här guiden hur du genererar en arbetsbok och tillämpar en villkorsstyrd formateringsregel som markerar gårdagens datum. Du får se den exakta koden, varför varje rad finns, och hur du anpassar lösningen för andra datumintervall.
@@ -226,8 +222,6 @@ När du öppnar `TimePeriodExample.xlsx`:
 
 Om du vill bekräfta formateringen utan att öppna Excel kan du inspektera en cells stil efter att den sparats:
 
-
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -235,8 +229,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Excel Automation&#58; Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Skapa Excel-arbetsbok och lägg till etiketter med Aspose.Cells för Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

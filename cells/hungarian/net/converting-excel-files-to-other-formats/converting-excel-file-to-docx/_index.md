@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok programozott konvertálása DOCX formátumba .NET-ben
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Igen, a kimenetet fájlként mentés helyett streambe is mentheted. Ez akkor has
 
 ### Az Excel fájl elrendezése befolyásolja a DOCX konverziót?
 Az Excel-fájl elrendezése a lehető legnagyobb mértékben megmarad a konvertálás során. Az összetett formázások azonban a konvertálás után némi manuális módosítást igényelhetnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

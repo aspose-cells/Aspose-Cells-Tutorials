@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy Page Setup Settings from Source to Destination Worksheet Using Aspose.Cells .NET
 
 ## Introduction
@@ -206,12 +199,3 @@ We encourage you to try implementing this solution in your own projects. For fur
 - **Purchase a License:** [Buy Now](https://purchase.aspose.com/buy)
 - **Free Trial:** [Get Started](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Apply Here](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

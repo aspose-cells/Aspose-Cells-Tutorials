@@ -53,10 +53,6 @@ title: كيفية نسخ جدول محوري بين أوراق العمل في �
 url: /ar/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري بين أوراق العمل في Java
 
 إذا كنت بحاجة إلى **كيفية نسخ جدول محوري** من ورقة إلى أخرى في نفس المصنف، فإن هذا الدليل يقدم حلاً كاملاً وجاهزًا للتنفيذ. سترى كيفية نسخ النطاق المصدر الذي يحتوي على الجدول المحوري، والحفاظ على وظيفته، والتحقق من النتيجة — كل ذلك باستخدام Aspose.Cells for Java.
@@ -238,8 +234,3 @@ Pivot table copied successfully.
 - [كيفية نسخ النطاق في Java – نسخ جدول محوري باستخدام Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [كيفية نسخ جدول محوري في Java – دليل Aspose.Cells الكامل](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [نسخ جدول محوري Excel – دليل خطوة بخطوة باستخدام Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wachtwoord toevoegen aan Excel – Complete gids voor werkbladbescherming
 url: /nl/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wachtwoord toevoegen aan Excel – Complete Gids voor Werkbladbeveiliging
 
 Heb je je ooit afgevraagd hoe je **wachtwoord aan Excel**‑bestanden kunt toevoegen zonder je haar uit te trekken? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze gevoelige gegevens in spreadsheets moeten beveiligen. Het goede nieuws? Met een paar regels C# en Aspose.Cells kun je werkbladbeveiliging inschakelen, precies de Excel‑werkbladbeveiligingsopties kiezen die je nodig hebt, en zelfs geselecteerde ontgrendelde cellen toestaan voor een soepelere gebruikerservaring.
@@ -214,8 +210,3 @@ Voel je vrij om te experimenteren—misschien beveilig je een volledige rapporta
 ---
 
 *Happy coding! If this guide helped you add password to Excel, let us know in the comments or share your own tweaks. The more we learn together, the more secure our spreadsheets become.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

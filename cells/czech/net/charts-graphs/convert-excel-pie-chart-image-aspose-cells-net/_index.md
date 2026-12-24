@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod koláčového grafu z Excelu na obrázek pomocí Aspose.Cells .NET: Podrobný návod
 
 ## Zavedení
@@ -134,12 +127,3 @@ Nyní jste se naučili, jak převádět koláčové grafy z excelových souborů
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells a pozvedněte způsob, jakým zvládáte vizualizaci dat v .NET aplikacích, ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

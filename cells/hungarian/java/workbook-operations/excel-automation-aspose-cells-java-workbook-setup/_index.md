@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet és munkalap oldalkonfiguráció elsajátítása Aspose.Cells Java-val
 
 ## Bevezetés
@@ -176,12 +169,3 @@ A5: Fedezze fel az átfogó [dokumentáció](https://reference.aspose.com/cells/
 - **Támogatás**https://forum.aspose.com/c/cells/9
 
 Most rajtad a sor, hogy kísérletezz és megvalósítsd ezeket a hatékony funkciókat a Java projektjeidben az Aspose.Cells segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

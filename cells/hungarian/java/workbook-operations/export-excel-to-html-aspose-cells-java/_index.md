@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok exportálása HTML formátumban az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -215,12 +208,3 @@ V5: Igen, támogatja a titkosított fájlok megnyitását, ha megadja a helyes j
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Használd ki ezeket az erőforrásokat az Aspose.Cells for Java megértésének elmélyítéséhez és használatának fejlesztéséhez. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

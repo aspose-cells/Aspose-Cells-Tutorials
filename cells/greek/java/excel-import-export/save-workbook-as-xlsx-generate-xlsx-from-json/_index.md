@@ -67,10 +67,6 @@ title: Αποθήκευση βιβλίου εργασίας ως XLSX – Δημ
 url: /el/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως XLSX – Δημιουργία XLSX από JSON
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε βιβλίο εργασίας ως xlsx** αλλά είχατε μόνο δεδομένα JSON; Δεν είστε ο μόνος που αντιμετωπίζει αυτό το πρόβλημα. Είτε λαμβάνετε απαντήσεις API, διαβάζετε ένα αρχείο ρυθμίσεων ή απλώς πειραματίζεστε με αναφορές Excel που βασίζονται σε δεδομένα, η μετατροπή JSON σε τακτικό φύλλο εργασίας είναι συχνή απαίτηση.
@@ -241,8 +237,3 @@ try (FileOutputStream out = new FileOutputStream("output.xlsx")) {
 - [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

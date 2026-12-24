@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Microsoft Excel 97/2003 파일을 여는 방법
 
 ## 소개
@@ -146,11 +139,3 @@ A: 공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 지금 당장 Aspose.Cells를 사용하여 Java로 Excel 파일을 관리해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

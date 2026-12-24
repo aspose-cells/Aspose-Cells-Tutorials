@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ورقة جديدة في برنامج تعليمي Excel C#
 
 ## مقدمة
@@ -134,11 +128,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإنشاء ملفات Excel و�
 
 ### أين يمكنني العثور على مزيد من المعلومات والدعم؟  
 يمكنك استكشاف [التوثيق](https://reference.aspose.com/cells/net/) للحصول على أدلة مفصلة والانضمام إلى دعم المجتمع [المنتدى](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

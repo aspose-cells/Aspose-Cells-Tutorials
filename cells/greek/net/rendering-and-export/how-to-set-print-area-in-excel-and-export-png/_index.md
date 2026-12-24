@@ -35,10 +35,6 @@ title: Πώς να ορίσετε την περιοχή εκτύπωσης στ�
 url: /el/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε περιοχή εκτύπωσης στο Excel και να εξάγετε PNG
 
 Αν χρειάζεστε να **set print area excel** πριν δημιουργήσετε μια εικόνα, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε επίσης **how to export png** αρχεία από συγκεκριμένο εύρος, **save range as image**, και **add picture to worksheet** σε μια ενιαία, επαναλαμβανόμενη ροή εργασίας.
@@ -192,8 +188,3 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

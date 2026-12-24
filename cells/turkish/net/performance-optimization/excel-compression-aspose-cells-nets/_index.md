@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Sıkıştırma Düzeyleriyle Excel Dosya Boyutunu Optimize Edin
 
 ## giriiş
@@ -184,12 +177,3 @@ C5: Kesinlikle, scriptleri kullanın veya mevcut otomasyon iş akışlarınıza 
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Excel dosya yönetiminizi Aspose.Cells .NET ile bir üst seviyeye taşıyın ve kusursuz, optimize edilmiş performansın tadını çıkarın. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

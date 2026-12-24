@@ -53,12 +53,6 @@ url: /vi/java/basic-excel-functions/average-function-in-excel/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính trung bình trong Excel với Aspose.Cells cho Java
 
 ## Giới thiệu về hàm AVERAGE trong Excel
@@ -212,11 +206,3 @@ A: Để có danh sách đầy đủ các tính năng và chức năng nâng cao
 - [Hướng dẫn Tự động hoá Excel và Xử lý Hàng loạt cho Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [Thành thạo thao tác ô Workbook với Aspose.Cells trong Java: Hướng dẫn đầy đủ về Tự động hoá Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Xử lý dữ liệu Đối xứng hiệu quả trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

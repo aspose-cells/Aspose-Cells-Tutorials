@@ -38,10 +38,6 @@ title: Wie man ein Arbeitsbuch als CSV speichert und Excel mit benutzerdefiniert
 url: /de/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch als CSV speichert und Excel nach TXT mit benutzerdefinierter Formatierung in C# exportiert
 
 Wenn Sie **save workbook as CSV** benötigen, während Sie gleichzeitig ein Arbeitsblatt als Klartext exportieren und ein benutzerdefiniertes Zahlenformat anwenden, zeigt Ihnen dieser Leitfaden eine vollständige, sofort ausführbare Lösung. Sie sehen, wie Sie numerische Präzision beibehalten, jeden Zellwert in Großbuchstaben umwandeln und japanische Ära‑Daten verarbeiten – alles mit Aspose.Cells für .NET.
@@ -260,8 +256,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Arbeitsbuch im Text‑CSV‑Format speichern](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

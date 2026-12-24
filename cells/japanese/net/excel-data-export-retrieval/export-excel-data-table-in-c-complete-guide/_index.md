@@ -22,10 +22,6 @@ title: C#でExcelデータテーブルをエクスポートする完全ガイド
 url: /ja/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel Data Table – Full C# Walkthrough
 
 Need to **export excel data table** from a workbook into a .NET `DataTable`? You're in the right place—this guide shows you exactly how to do it, keep the column headers, limit decimal places, and pull only the first 100 rows.  
@@ -205,8 +201,3 @@ Run the program, and you’ll see the first 100 rows of your sheet, nicely round
 |------|------|
 | **シートに結合セルがある場合はどうなりますか？** | `ExportDataTable` は結合セルを左上のセルの値で平坦化します。カスタム処理が必要な場合は、先に結合を解除するか、生の `Cell` オブジェクトを読み取ってください。 |
 | **`DataSet` にエクスポートすることはできますか？** | はい—`ExportDataTable` を使用します |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

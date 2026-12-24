@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBAMacro felhasználói űrlaptervező tároló másolása munkafüzetbe az Aspose.Cells használatával
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Bár felhasználóbarát funkciói miatt erősen ajánlott, bármelyik C# IDE me
 Felfedezheted a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) további példákért és részletesebb magyarázatokért.
 ### Hogyan oldhatom meg az Aspose.Cells használata során felmerülő problémákat?
 Meg kellene látogatnod a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és az Aspose támogató személyzetétől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

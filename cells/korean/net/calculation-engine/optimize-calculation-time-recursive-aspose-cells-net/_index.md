@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET의 재귀 옵션을 사용하여 Excel 계산 시간 최적화
 
 ## 소개
@@ -188,11 +181,3 @@ Aspose.Cells는 .NET 환경에서 Excel 파일을 프로그래밍 방식으로 �
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼을 따라 하면 Aspose.Cells for .NET을 사용하여 Excel 계산을 효율적으로 처리할 수 있게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

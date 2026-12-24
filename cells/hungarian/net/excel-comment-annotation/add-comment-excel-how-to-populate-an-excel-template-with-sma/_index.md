@@ -25,10 +25,6 @@ title: Add Comment Excel – Hogyan töltsünk fel egy Excel sablont okos jelöl
 url: /hu/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Complete Guide to Populate an Excel Template with C#
 
 Valaha is szükséged volt **add comment Excel** fájlok gyors létrehozására, de nem tudtad, hogyan illessz be egyedi szöveget egy előre megtervezett munkalapba? Nem vagy egyedül. Sok jelentéskészítési vagy QA munkafolyamatban a legegyszerűbb megoldás egy megjegyzés elhelyezése egy cellában anélkül, hogy manuálisan megnyitnád az Excelt.  
@@ -213,8 +209,3 @@ Most egy konkrét módszert mutattunk be a **add comment Excel** fájlok program
 Mi a következő? Próbáld meg több markert – megjegyzéseket, cellaértékeket, képeket – egyetlen sablonba láncolni, vagy integráld ezt a rutinot egy háttérszolgáltatásba, amely napi QA jelentéseket készít. A minta skálázható, és ugyanazok az elvek érvényesek, függetlenül attól, hogy mennyire komplex a munkafüzet.
 
 Van olyan eset, ami itt nincs lefedve? Hagyj egy megjegyzést, és együtt megvizsgáljuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

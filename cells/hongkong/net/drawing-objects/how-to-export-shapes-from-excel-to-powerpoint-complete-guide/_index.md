@@ -62,10 +62,6 @@ title: 如何將 Excel 圖形匯出至 PowerPoint – 完整指南
 url: /zh-hant/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 匯出圖形至 PowerPoint – 完整指南
 
 有沒有想過 **如何匯出圖形** 從 Excel 檔案並在 PowerPoint 投影片中保持可編輯？你並不是唯一有此需求的人。無論你是在建立報告流程，或只是需要快速將試算表轉換成簡報，能夠 **convert worksheet to PowerPoint** 而不失去圖形可編輯性的能力，都能為你節省大量手動工作時間。
@@ -271,8 +267,3 @@ Exported worksheet with editable shapes.
 - [如何使用 Aspose.Cells Java 將 Excel 工作表匯出為 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 將 Excel 儲存格匯出為圖片](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 將 Excel 圖表匯出為 SVG（可縮放向量圖形）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

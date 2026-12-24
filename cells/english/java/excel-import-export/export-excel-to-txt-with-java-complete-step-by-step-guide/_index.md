@@ -68,10 +68,6 @@ title: Export Excel to TXT with Java – Complete Step‑by‑Step Guide
 url: /java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to TXT with Java – Complete Step‑by‑Step Guide
 
 Ever wondered **how to export Excel to TXT** without losing numeric precision? Maybe you need a plain‑text dump for a legacy system, or you’re feeding data into a scientific pipeline that expects a specific number of significant digits. In this tutorial we’ll walk through a **full, runnable Java example** that shows you exactly that—plus **how to set significant digits**, **save Excel as text file**, and **save workbook as txt** using Aspose.Cells.
@@ -299,17 +295,10 @@ Ready for the next step? Try adding multiple columns, experimenting with differe
 
 Got a use‑case you’d like to share? Drop a comment, or fork the repository and open a pull request. Happy coding, and enjoy the simplicity of turning spreadsheets into plain text!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cách sử dụng WRAPCOLS để tách một hàng thành các cột tron
 url: /vi/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng WRAPCOLS để chia một hàng thành các cột trong C#
 
 Nếu bạn cần **cách sử dụng WRAPCOLS** trong dự án C#, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ thấy cách chia một hàng thành các cột, tự động hoá một workbook Excel, kích hoạt tính toán công thức Excel, và cuối cùng lưu file Excel theo phong cách C#.
@@ -243,8 +239,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

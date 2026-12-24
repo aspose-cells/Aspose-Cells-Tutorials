@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menghubungkan Sel Excel ke Data XML dengan Aspose.Cells .NET
 ## Bevezetés
 Mengintegrasikan data dinamis dari sumber XML ke dalam lembar kerja Excel Anda dapat menjadi tantangan, terutama saat pembaruan waktu nyata dibutuhkan. Dengan Aspose.Cells untuk .NET, Anda dapat dengan mudah menautkan sel Excel ke elemen peta XML, meningkatkan otomatisasi dalam alur kerja data Anda. Tutorial ini akan memandu Anda menggunakan Aspose.Cells untuk menautkan sel Excel ke data XML secara efektif.
@@ -127,11 +120,3 @@ A: Memanfaatkan praktik manajemen memori yang efisien dan menyederhanakan rutini
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Forum Aspose - Dukungan Sel](https://forum.aspose.com/c/cells/9)
 Dengan mengikuti panduan lengkap ini, Anda akan siap mengintegrasikan Aspose.Cells ke dalam aplikasi .NET Anda untuk otomatisasi Excel yang lebih baik. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

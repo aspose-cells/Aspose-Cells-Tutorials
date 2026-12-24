@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modification de la taille de la police dans Excel
 
 ## Introduction
@@ -123,11 +117,3 @@ Absolument ! Vous trouverez de l'aide et du soutien sur le [Forum Aspose](https:
 Vous pouvez enregistrer dans différents formats, notamment XLS, XLSX, CSV et autres.
 ### Où puis-je acheter Aspose.Cells ?
 Vous pouvez acheter la licence auprès du [page d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

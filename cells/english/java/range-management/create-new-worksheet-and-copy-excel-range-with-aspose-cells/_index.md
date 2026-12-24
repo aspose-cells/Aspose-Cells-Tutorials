@@ -51,10 +51,6 @@ title: Create new worksheet and copy Excel range with Aspose.Cells
 url: /java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create new worksheet and copy Excel range with Aspose.Cells
 
 If you need to **create new worksheet** and move data around in an Excel file, Aspose.Cells makes it straightforward. This guide shows exactly how to copy an Excel range from one sheet to another while preserving any pivot tables inside the range.
@@ -215,17 +211,10 @@ You now know how to **create new worksheet** and **copy excel range** between sh
 
 Next, explore related topics such as **copy range aspose.cells** for cross‑workbook operations, automating pivot‑table refreshes, or exporting the copied sheet to PDF. Experiment with different source ranges and sheet names to fit your specific automation scenario. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

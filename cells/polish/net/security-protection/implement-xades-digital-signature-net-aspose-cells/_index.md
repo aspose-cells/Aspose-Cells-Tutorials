@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć cyfrowe podpisy XAdES w .NET za pomocą Aspose.Cells
 
 ## Wstęp
@@ -192,11 +185,3 @@ Więcej informacji i zasobów:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie wdrożyć cyfrowe podpisy XAdES w swoich aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

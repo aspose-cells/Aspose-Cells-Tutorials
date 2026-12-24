@@ -21,10 +21,6 @@ title: วิธีรีเฟรช Pivot ใน C# – ส่งออกแ�
 url: /th/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรีเฟรช Pivot ใน C# – ส่งออกและแทรกเป็นรูปภาพ
 
 การรีเฟรช pivot ใน C# เป็นอุปสรรคที่พบบ่อยเมื่อคุณทำอัตโนมัติรายงาน Excel ในคู่มือนี้คุณจะได้เห็น **วิธีรีเฟรช pivot** อย่างละเอียด ส่งออกเป็น PNG แล้วใส่รูปภาพนั้นลงในตำแหน่งที่กำหนดในแผ่นงาน – ทั้งหมดด้วยโปรแกรมเดียวที่สามารถรันได้
@@ -255,8 +251,3 @@ class Program
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองผสาน **how to export pivot** กับการประมวลผลหลายไฟล์เป็นชุด, หรือสำรวจ **refresh pivot table code** สำหรับแหล่งข้อมูลแบบไดนามิก เช่น ฐานข้อมูลหรือ CSV การทำงานแบบเดียวกัน: โหลด, รีเฟรช, ส่งออก, แทรก, บันทึก
 
 ขอให้เขียนโค้ดสนุกและการทำอัตโนมัติ Excel ของคุณสดใหม่และภาพคมชัดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

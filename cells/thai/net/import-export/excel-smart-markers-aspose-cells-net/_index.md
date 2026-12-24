@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำ Excel Smart Markers มาใช้กับ Aspose.Cells สำหรับ .NET
 
 ค้นพบวิธีการเริ่มต้นเวิร์กบุ๊ก Excel ใหม่ได้อย่างง่ายดายและประมวลผลมาร์กเกอร์อัจฉริยะโดยใช้ Aspose.Cells สำหรับ .NET บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการตั้งค่า การจัดเตรียมข้อมูล และการบันทึกไฟล์ Excel ที่ได้รับการประมวลผล
@@ -182,11 +175,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

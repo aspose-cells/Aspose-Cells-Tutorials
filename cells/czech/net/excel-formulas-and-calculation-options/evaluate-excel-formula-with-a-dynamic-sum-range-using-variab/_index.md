@@ -54,10 +54,6 @@ title: Vyhodnotit Excelový vzorec s dynamickým rozsahem součtu pomocí promě
 url: /cs/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhodnocení Excel vzorce s dynamickým rozsahem součtu pomocí proměnných
 
 Pokud potřebujete **vyhodnotit Excel vzorec**, který se přizpůsobuje měnícím se datům, tento průvodce vám ukáže, jak to provést s **dynamickým rozsahem součtu**. Použitím **proměnných ve vzorci** můžete **automatizovat tvorbu součtového vzorce** bez pevného kódování adres buněk, což vaše tabulky učiní udržitelnějšími a váš kód znovu použitelnějším.
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generovat Excel soubor v Java – Průvodce Excel SUM vzorcem](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [Jak vytvořit Excel sešit v C# s dynamickým polem vzorce](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Vytvořit Excel sešit s EXPAND vzorcem – Kompletní průvodce](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

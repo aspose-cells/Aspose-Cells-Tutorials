@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Απόκρυψη γραμμών πλέγματος στο Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -151,12 +143,3 @@ using Aspose.Cells;
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να πειραματίζεστε με το Aspose.Cells σήμερα και ανεβάστε τον χειρισμό αρχείων Excel στο επόμενο επίπεδο!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Crea cartella di lavoro Excel da JSON – Guida passo‑a‑passo
 url: /it/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cartella di lavoro Excel da JSON – Tutorial completo C#
 
 Hai mai avuto bisogno di **creare una cartella di lavoro Excel** da un payload JSON ma non sapevi da dove cominciare? Non sei solo; molti sviluppatori si trovano di fronte a questo ostacolo quando cercano di trasformare i dati di un'API in un foglio di calcolo ordinato. La buona notizia? Con poche righe di C# e Aspose.Cells puoi **esportare json in xlsx**, **generare excel da json**, e **popolare excel da json** senza dover gestire convertitori di terze parti.
@@ -262,8 +258,3 @@ Ora sai **come creare una cartella di lavoro Excel** da una stringa JSON, **espo
 Quali sono i prossimi passi? Prova a sostituire il JSON statico con una chiamata API, aggiungi formattazione condizionale basata sui punteggi, o genera più fogli per diversi domini di dati. Lo stesso schema funziona per CSV, XML o anche set di risultati di database—basta cambiare la stringa di origine e adeguare il token SmartMarker.
 
 Buona programmazione, e che i tuoi fogli di calcolo siano sempre ordinati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

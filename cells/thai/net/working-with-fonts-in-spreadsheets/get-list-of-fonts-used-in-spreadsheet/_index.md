@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรายการแบบอักษรที่ใช้ในสเปรดชีต
 
 ## การแนะนำ
@@ -75,12 +69,3 @@ for (int i = 0; i < fnts.Length; i++)
 หากคุณต้องการความช่วยเหลือ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เป็นแหล่งข้อมูลที่ยอดเยี่ยม
 ### Aspose.Cells เข้ากันได้กับ .NET Core ได้หรือไม่
 ใช่ Aspose.Cells เข้ากันได้กับโปรเจ็กต์ .NET Core เช่นกัน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

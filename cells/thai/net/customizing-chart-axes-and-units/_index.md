@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งแกนและหน่วยของแผนภูมิ
 
 ## การแนะนำ
@@ -33,11 +27,3 @@
 เรียนรู้วิธีการจัดการหน่วยแกนแผนภูมิอัตโนมัติใน Excel เหมือนมืออาชีพโดยใช้ Aspose.Cells สำหรับ .NET! มีบทช่วยสอนแบบทีละขั้นตอนรวมอยู่ด้วย
 ### [อ่านป้ายแกนหลังจากคำนวณแผนภูมิ](./read-axis-labels-after-calculating-chart/)
 ปลดล็อกศักยภาพของคุณด้วย Aspose.Cells สำหรับ .NET เรียนรู้วิธีการอ่านป้ายแกนแผนภูมิได้อย่างง่ายดายในคู่มือทีละขั้นตอนโดยละเอียดของเรา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

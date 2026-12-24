@@ -24,10 +24,6 @@ title: Lembar Excel ke PNG – Ekspor Pivot Table sebagai PNG dalam C#
 url: /id/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Ekspor Pivot Table sebagai PNG di C#
 
 Pernah perlu mengubah **excel sheet to png** tetapi tidak yakin cara menangkap hanya pivot table? Anda tidak sendirian. Dalam banyak pipeline pelaporan visual pivot adalah bintang, dan mengekspornya sebagai PNG memungkinkan Anda menyematkannya dalam email, dasbor, atau dokumentasi tanpa harus mengambil seluruh workbook.
@@ -222,8 +218,3 @@ Apa selanjutnya? Coba ganti PNG dengan PDF resolusi tinggi (`ImageFormat.Pdf`), 
 Punya trik yang ingin dibagikan? Tinggalkan komentar, atau ikuti tutorial berikutnya di mana kami akan mengeksplor **export worksheet to image** untuk snapshot seluruh sheet, termasuk grafik dan pemformatan bersyarat. Selamat coding!  
 
 <img src="pivot.png" alt="contoh excel sheet to png dari ekspor pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloquear célula na planilha do Excel
 
 ## Introdução
@@ -121,11 +115,3 @@ Com certeza! Você pode desbloquear células configurando o `IsLocked` proprieda
 
 ### O Aspose.Cells é gratuito?
 O Aspose.Cells oferece um teste gratuito para os usuários. No entanto, para uso contínuo, é necessário adquirir uma licença. Visite o [Página de compra Aspose](https://purchase.aspose.com/buy) para mais detalhes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

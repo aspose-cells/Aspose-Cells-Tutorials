@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Loading Specific Sheets with Aspose.Cells for Java
 
 ## Introduction
@@ -208,12 +201,3 @@ Ready to take your Java Excel handling skills to the next level? Try implementin
 - **Free Trial**: [Start Here](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Apply Now](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Community Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Thêm bình luận vào ô trong C# – Tạo Excel từ dữ liệu
 url: /vi/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chú thích vào ô trong C# – Tạo Excel từ dữ liệu
 
 Bạn đã bao giờ cần **add comment to cell** khi tự động tạo tệp Excel trong C# chưa? Bạn không phải là người duy nhất phải xử lý các báo cáo dựa trên dữ liệu và muốn những ghi chú nhỏ xuất hiện đúng vị trí của chúng. Tin tốt là với một vài dòng mã, bạn có thể vừa **generate Excel from data** vừa **save workbook as xlsx** mà không gặp khó khăn.
@@ -181,8 +177,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thêm Worksheet Excel vào Workbook hiện có - Hướng dẫn Csharp](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Tạo Workbook Excel với Biểu đồ bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Tạo và Lưu Workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

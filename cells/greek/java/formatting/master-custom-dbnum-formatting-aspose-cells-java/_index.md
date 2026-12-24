@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την Προσαρμοσμένη Μορφοποίηση Δεκαδικών Αριθμών με το Aspose.Cells σε Java
 Ξεκλειδώστε τη δύναμη της μορφοποίησης αριθμών σε στυλ Excel στις εφαρμογές Java σας χρησιμοποιώντας το Aspose.Cells. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στην εφαρμογή προσαρμοσμένης μορφοποίησης δεκαδικών αριθμών (DBNum), κάνοντας την παρουσίαση δεδομένων σας ακριβή και επαγγελματική.
 
@@ -179,11 +172,3 @@ public class Main {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells σήμερα και βελτιώστε τον τρόπο που χειρίζεστε δεδομένα Excel σε Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

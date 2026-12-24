@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: Excel-Listenobjekte automatisieren und Summen effizient verwalten
 
 ## Einführung
@@ -177,12 +170,3 @@ Die nächsten Schritte könnten das Erkunden zusätzlicher Aspose.Cells-Funktion
 - **Kostenlose Testversion:** [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com intervalos nomeados no Excel
 
 ## Introdução
@@ -38,11 +32,3 @@ Libere o poder do Excel acessando intervalos nomeados com nosso guia fácil usan
 Aprenda como acessar intervalos nomeados específicos no Excel usando o Aspose.Cells para .NET com este tutorial abrangente passo a passo e código de exemplo.
 ### [Definir intervalo nomeado no Excel com C# – criar pasta de trabalho](./define-named-range-in-excel-with-c-create-workbook/)
 Aprenda a criar e definir um intervalo nomeado em uma nova pasta de trabalho Excel usando C# e Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

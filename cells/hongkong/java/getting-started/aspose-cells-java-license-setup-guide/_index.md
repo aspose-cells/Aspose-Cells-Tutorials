@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何實施和驗證 Aspose.Cells Java 許可證：綜合指南
 
 ## 介紹
@@ -196,11 +189,3 @@ Aspose.Cells for Java可以整合到各種實際場景：
 - **購買**：探索購買選項和升級路徑 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：從免費試用開始或透過提供的連結申請臨時許可證。
 - **支援**：需要幫助嗎？這 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 是您的首選資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

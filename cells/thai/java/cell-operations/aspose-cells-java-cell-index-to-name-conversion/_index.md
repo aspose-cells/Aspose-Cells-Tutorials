@@ -70,10 +70,6 @@ url: /th/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงดัชนีเซลล์เป็นชื่อโดยใช้ Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -260,12 +256,3 @@ public class IndexToName {
 - [เข้าถึงเซลล์ Excel โดยดัชนีใน Aspose.Cells for Java : คู่มือฉบับสมบูรณ์](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [แปลงดัชนีแถวคอลัมน์ของเซลล์ Excel ด้วย Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [แปลง CSV เป็น Excel ด้วย Aspose.Cells for Java – คู่มือการทำงานกับ Workbook & Cell](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

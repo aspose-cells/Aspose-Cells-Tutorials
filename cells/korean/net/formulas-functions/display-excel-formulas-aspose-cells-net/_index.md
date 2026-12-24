@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 수식 표시
 ## 소개
 Excel에서 수식을 직접 확인하는 데 어려움을 겪고 계신가요? 데이터 분석가, 재무 관리자, 개발자 등 누구에게나 정확한 스프레드시트 계산은 매우 중요합니다. 셀 값과 그 기반 수식을 번갈아가며 보는 것은 정확성과 투명성을 위해 필수적입니다.
@@ -175,12 +168,3 @@ Excel 관리 능력을 한 단계 업그레이드할 준비가 되셨나요? 지
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET을 사용하여 Excel 파일을 처리하는 방법에 대한 이해를 높이고 기술을 향상시켜 줄 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

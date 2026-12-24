@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS 및 XLSX 형식에서 지원하는 최대 행 및 열 찾기
 
 ## 소개
@@ -86,12 +80,3 @@ XLSX(Excel 2007 이상) 형식에서 지원하는 최대 행 수는 1,048,576입
 XLSX(Excel 2007 이상) 형식이 지원하는 최대 열 수는 16,384개입니다.
 ### Aspose.Cells for .NET 라이브러리를 사용하여 다른 Excel 파일 형식으로 작업할 수 있나요?
 네, Aspose.Cells for .NET 라이브러리는 XLS, XLSX, ODS 등 다양한 Excel 파일 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 사용 가능한 기능과 특성에 대해 알아보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

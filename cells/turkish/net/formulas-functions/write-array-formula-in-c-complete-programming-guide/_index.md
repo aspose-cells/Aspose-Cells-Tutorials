@@ -47,10 +47,6 @@ title: C#'ta Dizi Formülü Yazma – Tam Programlama Rehberi
 url: /tr/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Dizi Formülü Yazma – Tam Programlama Rehberi
 
 Hiç **dizi formülü** yazmanız gerektiğinde Excel’in güzel bir şekilde sarılmış bir liste üretmesini nasıl sağlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, UI’yı açmadan *Excel dizi* sonuçları üretmeye çalışırken bir duvara çarpar. Bu öğreticide, **dizi formülü yazan**, **Excel hücresini hesaplayan** ve **listeyi sütunlara sararak** **2‑sütunlu bir dizi** oluşturmanızı sağlayan kısa, uçtan uca bir örnek üzerinden geçeceğiz; bu dosyayı kaydedip inceleyebileceksiniz.
@@ -219,17 +215,10 @@ Bu her bir adım, temel tekniği genişleterek tamamen C# üzerinden karmaşık 
 
 Deneyin, sütun sayısını değiştirin, kendi verilerinizi ekleyin ve Excel’in ağır işleri sizin için halletmesini izleyin. İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

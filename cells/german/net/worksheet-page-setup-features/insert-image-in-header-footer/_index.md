@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in Kopf- und Fußzeile des Arbeitsblatts einfügen
 
 ## Einführung
@@ -106,11 +100,3 @@ Sie können tief in die Features und Funktionen von Aspose.Cells eintauchen, ind
 Ja, solange Sie über die .NET-Laufzeitumgebung verfügen, können Sie Aspose.Cells in jeder .NET-kompatiblen Entwicklungsumgebung verwenden.
 ### Was soll ich tun, wenn ich auf Probleme stoße?
 Wenn Sie auf Probleme stoßen oder Unterstützung benötigen, überprüfen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) für Hilfe von der Community und den Entwicklern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

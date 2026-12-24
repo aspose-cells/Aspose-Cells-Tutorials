@@ -32,10 +32,6 @@ title: Geneste bereikoptie inschakelen in Aspose.Cells SmartMarker
 url: /nl/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable Nested Range Option in Aspose.Cells SmartMarker
 
 Heb je je ooit afgevraagd hoe je de **nested range option** kunt **inschakelen** in Aspose.Cells SmartMarkerProcessor? Het inschakelen van deze functie stelt je in staat om met hiërarchische gegevens zoals bestellingen en regelitems te werken zonder problemen.  
@@ -246,8 +242,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

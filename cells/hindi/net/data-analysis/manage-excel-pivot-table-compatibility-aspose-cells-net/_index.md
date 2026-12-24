@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel पिवट टेबल संगतता का प्रबंधन कैसे करें
 ## परिचय
 एक्सेल फ़ाइलों के साथ काम करते समय अक्सर विभिन्न एक्सेल संस्करणों या प्लेटफ़ॉर्म पर पिवट टेबल को संभालते समय संगतता समस्याओं से निपटना शामिल होता है। Excel 2003 जैसे पुराने संस्करणों और नए संस्करणों के बीच डेटा हैंडलिंग में अंतर जटिलताओं का कारण बन सकता है। यह मार्गदर्शिका आपको दिखाएगी कि .NET के लिए Aspose.Cells का उपयोग करके इन चुनौतियों का प्रबंधन कैसे करें।
@@ -163,12 +156,3 @@ Excel फ़ाइल प्रबंधन में महारत हास�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for .NET के साथ Excel फ़ाइल प्रबंधन में महारत हासिल करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

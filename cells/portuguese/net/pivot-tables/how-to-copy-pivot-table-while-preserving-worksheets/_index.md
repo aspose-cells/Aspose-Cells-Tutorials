@@ -72,10 +72,6 @@ title: Como copiar tabela dinâmica preservando as planilhas
 url: /pt/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar tabela dinâmica preservando planilhas
 
 Se você precisa **como copiar tabela dinâmica** de uma pasta de trabalho para outra sem perder o cache subjacente da tabela dinâmica, este guia fornece uma solução pronta‑para‑usar. Você também verá como **copiar planilha com tabela dinâmica** e como **salvar pasta de trabalho como pptx** mantendo caixas de texto editáveis intactas. Todos os exemplos usam a versão mais recente do Aspose.Cells para .NET, para que você possa inserir o código em qualquer projeto C# e ver resultados imediatos.
@@ -328,8 +324,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自动筛选和验证
 
 ## 介绍
@@ -59,10 +55,3 @@
 本教程演示如何使用 Aspose.Cells for .NET 在 C# 中向 Excel 添加表格、清除自动筛选并保存文件，提升数据处理效率。
 ### [使用 C# 从 Excel 中移除自动筛选 – 完整指南](./remove-autofilter-from-excel-in-c-complete-guide/)
 本教程详细演示如何使用 C# 在 Excel 中移除自动筛选功能，帮助您简化工作表界面。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

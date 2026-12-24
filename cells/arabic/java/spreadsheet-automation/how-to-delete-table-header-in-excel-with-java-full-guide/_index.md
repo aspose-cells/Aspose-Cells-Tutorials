@@ -41,10 +41,6 @@ title: كيفية حذف رأس الجدول في إكسل باستخدام جا
 url: /ar/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حذف رأس الجدول في Excel باستخدام Java – دليل كامل
 
 **How to delete table header in Excel using Java** هي سؤال يظهر كثيرًا عندما تبدأ بأتمتة جداول البيانات. ربما تقوم بإنشاء تقرير والرأس الافتراضي مجرد ضوضاء، أو ربما تحتاج إلى **delete multiple rows Excel** لإزالة البيانات القديمة. مهما كان الحال، ستجد مسارًا واضحًا هنا، وسنُظهر لك أيضًا كيفية **remove first data row** دون كسر بنية الجدول.
@@ -238,8 +234,3 @@ Workbook saved as sample_modified.xlsx
 - [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليم](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [إدارة الصفوف بكفاءة في Excel باستخدام Aspose.Cells for Java: إدراج وحذف الصفوف](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [كيفية إزالة الصفوف الفارغة من ملفات Excel باستخدام Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

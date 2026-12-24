@@ -65,10 +65,6 @@ title: 如何在 C# 中複製樞紐分析表 – 完整程式設計指南
 url: /zh-hant/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中複製樞紐分析表 – 完整程式設計指南
 
 有沒有想過 **how to copy pivot table** 從一個 Excel 檔案複製到另一個而不遺失底層資料模型？你並不是唯一有此疑問的人。在許多報表流程中，你需要複製樞紐分析表、將其傳送給客戶，或存放於歸檔——基本上任何相同分析需要在不同活頁簿中呈現的情境。  
@@ -257,8 +253,3 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

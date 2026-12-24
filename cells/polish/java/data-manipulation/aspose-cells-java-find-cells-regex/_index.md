@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Znajdowanie komórek za pomocą wyrażeń regularnych
 
 ### Wstęp
@@ -159,11 +152,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te techniki w swoich projektach!
 - **Bezpłatna wersja próbna:** Rozpocznij bezpłatny okres próbny, pobierając aplikację ze strony [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Dołącz do forum społeczności Aspose na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

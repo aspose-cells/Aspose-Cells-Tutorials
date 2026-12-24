@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός ενσωματωμένων αντικειμένων με έξυπνους δείκτες Aspose.Cells
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ designer.Workbook.Save(dataDir + "output.xlsx");
 Μη διστάσετε να αποκτήσετε πρόσβαση στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για τυχόν απορίες.
 ### Μπορώ να χειριστώ πολύπλοκες ένθετες δομές δεδομένων;  
 Απολύτως! Το Aspose.Cells έχει σχεδιαστεί για να χειρίζεται αποτελεσματικά πολύπλοκα ένθετα αντικείμενα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

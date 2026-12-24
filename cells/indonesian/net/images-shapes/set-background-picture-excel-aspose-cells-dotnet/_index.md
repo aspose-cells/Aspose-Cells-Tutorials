@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Gambar Latar Belakang di Lembar Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Untuk informasi dan sumber daya lebih lanjut tentang Aspose.Cells untuk .NET:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan lengkap ini akan membantu Anda berhasil menerapkan fitur pengaturan gambar latar belakang di lembar Excel menggunakan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

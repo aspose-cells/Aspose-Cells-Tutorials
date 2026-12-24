@@ -49,10 +49,6 @@ title: JavaでExcelのシート名を動的に生成する方法
 url: /ja/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcelの動的シート名を生成する方法
 
 JavaでExcelテンプレートにデータを入力する際に**動的シート名**が必要な場合、このガイドでは全工程を順を追って説明します。データコレクションから*複数のシートを生成*する方法と、各シートが自動的に固有の名前を取得する仕組みを確認できます。最後まで実行可能なサンプルが完成し、データからシートを作成し、希望の命名規則で結果を保存できます。
@@ -214,8 +210,3 @@ public class DynamicSheetNamesExample {
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

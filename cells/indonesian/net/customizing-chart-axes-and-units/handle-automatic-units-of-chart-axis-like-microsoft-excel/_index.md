@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Unit Otomatis Sumbu Bagan seperti Microsoft Excel
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Tentu saja! Aspose.Cells mendukung berbagai format seperti XLSX, HTML, dan gamba
 
 ### Di mana saya dapat menemukan dukungan jika saya mengalami masalah?
 Anda dapat mencari bantuan dari komunitas Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

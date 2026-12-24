@@ -10,12 +10,6 @@ url: /ja/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 大規模なExcelファイルの処理 – Asposeで軸ラベルを抽出
 
 ## はじめに
@@ -186,11 +180,3 @@ A: 公式ドキュメントとサンプルプロジェクトに多数のシナ�
 **最終更新日:** 2026-04-08  
 **テスト環境:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

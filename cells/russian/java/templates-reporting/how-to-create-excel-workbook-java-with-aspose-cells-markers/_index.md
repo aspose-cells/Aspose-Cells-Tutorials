@@ -70,10 +70,6 @@ title: Как создать Excel‑рабочую книгу на Java с ма
 url: /ru/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Excel workbook Java с маркерами Aspose.Cells
 
 Если вам нужно **create Excel workbook Java** код, который записывает массив JSON в одну ячейку, этот учебник покажет, как это сделать. С помощью умных маркеров Aspose.Cells вы можете рассматривать весь массив как одно значение, избегая ручных циклов и записи ячейка‑за‑ячейкой.
@@ -233,8 +229,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Экспорт Excel‑книги как изображения с использованием Aspose.Cells for Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Как создать и сохранить Excel‑книгу в формате SVG с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

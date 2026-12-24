@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-Druckeinstellungen mit Aspose.Cells Java
 
 ## Einführung
@@ -183,11 +176,3 @@ Durch die Beherrschung dieser Druckeinrichtungsfunktionen mit Aspose.Cells Java 
    - Überprüfen Sie die Konfigurationen Ihrer Druckeinrichtung, z. B. Seitengröße, Ausrichtung und Ränder, um sicherzustellen, dass sie Ihren Erwartungen entsprechen.
 4. **Ist Aspose.Cells für die Excel-Verarbeitung im großen Maßstab geeignet?**
    - Absolut! Es ist für die effiziente Verarbeitung großer Datensätze konzipiert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

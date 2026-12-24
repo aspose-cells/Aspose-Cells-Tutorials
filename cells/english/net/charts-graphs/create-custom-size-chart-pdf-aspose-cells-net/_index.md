@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create a Custom Size Chart PDF with Aspose.Cells .NET: Step-by-Step Guide
 
 ## Introduction
@@ -144,11 +137,3 @@ Ready to dive deeper? Try implementing these techniques in your projects today!
 - **Free Trial:** Start with a free trial to test features.
 - **Temporary License:** Apply for temporary access to evaluate Aspose.Cells fully.
 - **Support:** For any questions, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

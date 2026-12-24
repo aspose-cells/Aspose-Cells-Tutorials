@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriais de imagens e formas do Excel para Aspose.Cells Java
 
 Nossos tutoriais de imagens e formas mostram como aprimorar planilhas do Excel com elementos visuais usando o Aspose.Cells em Java. Estes guias práticos explicam como inserir e formatar imagens, criar formas personalizadas, implementar diagramas e gerenciar objetos de desenho em planilhas. Cada tutorial inclui exemplos detalhados de código Java para cenários comuns de aprimoramento visual, ajudando você a criar aplicativos de planilha mais envolventes que combinam dados com elementos gráficos de forma eficaz.
@@ -22,7 +15,6 @@ Nossos tutoriais de imagens e formas mostram como aprimorar planilhas do Excel c
 - Implementação passo a passo com exemplos de código completos
 - Melhores práticas e técnicas de otimização
 - Soluções para desafios comuns em imagens e formas
-
 
 ## Tutoriais disponíveis
 
@@ -148,12 +140,3 @@ Aprenda a exportar um intervalo de planilha do Excel como imagem usando Aspose.C
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

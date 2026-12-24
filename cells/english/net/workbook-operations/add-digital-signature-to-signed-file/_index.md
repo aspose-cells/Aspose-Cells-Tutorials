@@ -7,12 +7,6 @@ weight: 12
 url: /net/workbook-operations/add-digital-signature-to-signed-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Digital Signature to Signed Excel File
 
 ## Introduction
@@ -111,12 +105,3 @@ Absolutely! You can create a self-signed certificate for development and testing
 If you attempt to add a digital signature to a document that isn’t already signed, it will work without issues, but the original signature will not be present.
 ### Where can I find more information about Aspose.Cells?
 You can check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for detailed guides and API references.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

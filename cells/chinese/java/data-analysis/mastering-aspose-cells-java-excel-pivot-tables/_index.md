@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：使用动态数据透视表增强您的 Excel 工作簿
 
 ## 介绍
@@ -212,11 +205,3 @@ A5：访问 [Aspose.Cells 文档](https://reference.aspose.com/cells/java/) 并�
 - **支持**： [社区论坛](https://forum.aspose.com/c/cells/9)
 
 祝您编码愉快，并随时使用 Aspose.Cells for Java 探索更多内容！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

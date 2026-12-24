@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الفرز المخصص في جداول البيانات المحورية باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -165,11 +158,3 @@ pivotTable.CalculateData();
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت لفتح الميزات الكاملة للتقييم من [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 
 انغمس في Aspose.Cells .NET وأحدث ثورة في مهاراتك في معالجة بيانات Excel اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 在工作簿之间复制数据透视表 – 步骤详解 Java 指南
 url: /zh/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作簿之间复制数据透视表 – 完整 Java 教程
 
 是否曾需要**复制数据透视表**从一个工作簿到另一个工作簿，并且想知道为什么常用的复制‑粘贴技巧总是破坏布局？你并不孤单。在许多报告流水线中，数据透视表位于主文件中，但下游流程需要一个轻量级的副本。
@@ -222,8 +218,3 @@ public class CopyPivotTableExample {
 - [Excel 数据透视表操作（Aspose.Cells Java）：全面指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：全面指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自动化 Excel 数据透视表样式和保存：全面指南](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

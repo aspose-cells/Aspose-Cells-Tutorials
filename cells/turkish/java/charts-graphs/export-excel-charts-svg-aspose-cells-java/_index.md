@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Grafiklerini SVG Olarak Nasıl Dışa Aktarırım
 
 ## giriiş
@@ -153,11 +146,3 @@ Bu özelliği bugün uygulamaya çalışın ve Java tabanlı veri işleme yetene
 - **Lisans Satın Al:** [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans:** [Aspose Davası](https://releases.aspose.com/cells/java/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

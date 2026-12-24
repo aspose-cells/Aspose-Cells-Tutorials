@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menampilkan dan Menyembunyikan Garis Kisi Lembar Kerja
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Anda perlu menggunakan pustaka Excel Interop, tetapi Aspose.Cells menyediakan AP
 
 ### Milyen fájlformátumokat támogat az Aspose.Cells?  
 Aspose.Cells mendukung berbagai format, termasuk `.xls`, `.xlsx`, `.csv`, `.pdf`, és még sok más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

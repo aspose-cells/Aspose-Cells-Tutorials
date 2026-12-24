@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير النطاقات في ورقة عمل Excel
 
 ## مقدمة
@@ -158,11 +152,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟  
 يمكنك استكشاف الوثائق الكاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

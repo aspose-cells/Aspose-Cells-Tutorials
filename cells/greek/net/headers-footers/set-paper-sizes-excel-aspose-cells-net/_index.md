@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε και να προσαρμόσετε μεγέθη χαρτιού στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 Στο σημερινό ψηφιακό τοπίο, η προσαρμογή των διατάξεων εκτύπωσης είναι απαραίτητη για επαγγελματικά έγγραφα, όπως αναφορές, τιμολόγια ή παρουσιάσεις με πολλά δεδομένα. Αυτό το σεμινάριο θα σας δείξει πώς να ορίσετε και να προσαρμόσετε τα μεγέθη χαρτιού στο Excel χρησιμοποιώντας το Aspose.Cells για .NET—μια ισχυρή βιβλιοθήκη για τη διαχείριση υπολογιστικών φύλλων.
@@ -202,11 +195,3 @@ Console.WriteLine("PaperLetter: " + ws.PageSetup.PaperWidth + "x" + ws.PageSetup
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

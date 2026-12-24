@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد إصدار مستند ملف Excel برمجيًا في .NET
 
 ## مقدمة
@@ -81,11 +75,3 @@ wb.Save("outputSpecifyDocumentVersionOfExcelFile.xlsx", SaveFormat.Xlsx);
 نعم، يُمكن استخدام Aspose.Cells في تطبيقات سطح المكتب والويب. يتميز بتعدد استخداماته ويتكامل بسلاسة مع أطر عمل الويب .NET.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك الوصول إلى المجتمع والدعم من خلال [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

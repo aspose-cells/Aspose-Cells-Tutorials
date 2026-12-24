@@ -21,10 +21,6 @@ title: Make TextBox Text Bold in Excel with C# – Step‑by‑Step Guide
 url: /net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Make TextBox Text Bold in Excel with C# – Step‑by‑Step Guide
 
 Need to **make TextBox text bold** in an Excel file using C#? In this tutorial we’ll show you exactly how to *load an Excel workbook*, **change TextBox font size**, and format the shape text with Aspose.Cells.  
@@ -210,8 +206,3 @@ What’s next? Try looping through every worksheet to bold all textboxes, or com
 Got a twist you’d like to share, or hit an unexpected error? Drop a comment, and let’s keep the conversation going. Happy coding! 
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

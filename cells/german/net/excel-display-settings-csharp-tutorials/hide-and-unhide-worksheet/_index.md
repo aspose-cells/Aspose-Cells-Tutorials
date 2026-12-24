@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt ausblenden und einblenden
 
 ## Einführung
@@ -150,11 +144,3 @@ Absolut! Sie können in Ihrem Code eine bedingte Logik implementieren, um zu bes
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Sie erhalten Support über die [Aspose-Forum](https://forum.aspose.com/c/cells/9) bei Fragen oder Problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

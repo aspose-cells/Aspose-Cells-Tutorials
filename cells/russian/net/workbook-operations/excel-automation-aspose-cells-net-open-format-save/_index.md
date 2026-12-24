@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel с помощью Aspose.Cells для .NET: эффективное открытие, форматирование, сохранение и управление файлами
 
 ## Введение
@@ -172,11 +165,3 @@ using Aspose.Cells;
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии [Сайт Aspose](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** Получите временную лицензию от [здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** Присоединяйтесь к сообществу Aspose на их [форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

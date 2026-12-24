@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells cho Java: Hướng dẫn toàn diện về thao tác bảng tính Excel
 
 ## Giới thiệu
@@ -194,12 +187,3 @@ Bây giờ bạn đã khám phá cách Aspose.Cells for Java có thể chuyển 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells for Java ngay hôm nay và khai thác toàn bộ tiềm năng của việc thao tác tệp Excel trong ứng dụng của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

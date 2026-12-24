@@ -54,10 +54,6 @@ title: Hoe AutoFilter in Excel te wissen met Java – Complete gids
 url: /nl/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe AutoFilter in Excel te wissen met Java – Complete gids
 
 Heb je je ooit afgevraagd **hoe je autofilter** op een spreadsheet kunt wissen wanneer je deze programmatisch verwerkt? Misschien heb je een data‑importroutine gebouwd, maar verbergt de achtergebleven filter rijen en verstoort je berekeningen. In deze tutorial lopen we een beknopte, productie‑klare oplossing door die **auto‑filter wist** in een Excel‑bestand met Java.  
@@ -284,8 +280,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Autofilter te implementeren in Aspose.Cells voor Java: Een complete gids](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [Hoe data efficiënt te filteren tijdens het laden van Excel‑workbooks met Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Hoe lege cellen te filteren in Excel met Aspose.Cells voor Java: Een complete gids](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

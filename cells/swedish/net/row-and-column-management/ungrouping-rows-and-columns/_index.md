@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela upp rader och kolumner i Excel med Aspose.Cells
 
 ## Introduktion
@@ -102,11 +96,3 @@ När du har sparat en Excel-fil kan det inte återställas till det tidigare til
 Du kan hitta stöd genom att besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9), där du kan ställa frågor och hitta lösningar.
 ### Kan jag använda Aspose.Cells utan licens?
 Ja, du kan använda Aspose.Cells gratis med vissa begränsningar, och du kan börja med en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för full funktionalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

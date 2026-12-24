@@ -55,10 +55,6 @@ title: Cách sử dụng wrapcols trong Java với Aspose.Cells
 url: /vi/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng wrapcols trong Java với Aspose.Cells
 
 Nếu bạn cần **cách sử dụng wrapcols** để định dạng lại dữ liệu trong một workbook Excel, hướng dẫn này sẽ trình bày toàn bộ quy trình. Bạn sẽ thấy công thức WRAPCOLS biến một dải dữ liệu dọc thành một tập các cột, giúp việc hiển thị danh sách cạnh nhau trở nên dễ dàng.
@@ -208,17 +204,10 @@ Hãy thử nghiệm với các số cột khác nhau, dải động, hoặc phư
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to use wrapcols to convert a list into multiple columns in Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

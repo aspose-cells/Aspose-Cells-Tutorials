@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java mesterképzés: Excel munkafüzetek betöltése, mentése és Access munkalap alakzatok
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Következő lépésként érdemes lehet mélyebben belemerülni a fejlettebb fun
 - **Támogatás**Csatlakozz a közösséghez, és tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 Készen állsz a megoldásod megvalósítására? Kövesd az alábbi lépéseket, ismerd meg a rendelkezésre álló forrásokat, és kezdd el fejleszteni Java alkalmazásaidat az Aspose.Cells segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

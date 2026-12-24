@@ -59,10 +59,6 @@ title: Πώς να αντιγράψετε περιοχή χρησιμοποιώ�
 url: /el/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε περιοχή χρησιμοποιώντας CopyOptions στο Aspose.Cells
 
 Εάν χρειάζεστε **αντιγραφή περιοχής χρησιμοποιώντας CopyOptions** στο Aspose.Cells, αυτός ο οδηγός σας δείχνει ακριβώς πώς να αντιγράψετε ένα μπλοκ κελιών διατηρώντας όλη τη μορφοποίηση και τους ενσωματωμένους πίνακες Pivot. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες στη διατήρηση του στυλ όταν μετακινούν δεδομένα μεταξύ φύλλων εργασίας, και η κλάση `CopyOptions` λύνει αυτό το πρόβλημα χωρίς επιπλέον χειροκίνητα βήματα.
@@ -268,8 +264,3 @@ target.Save("target.xlsx");
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

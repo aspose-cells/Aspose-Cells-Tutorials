@@ -22,10 +22,6 @@ title: Infoga rader i Excel med C# – Steg‑för‑steg guide
 url: /sv/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert rows in Excel with C# – Steg‑för‑steg guide
 
 Har du någonsin behövt **insert rows in Excel** men varit osäker på var du ska börja? Du är inte ensam—de flesta utvecklare stöter på den muren när de först automatiserar kalkylblad. Den goda nyheten är att med några rader C# kan du infoga rader på vilken position som helst, bulk‑infoga rader, och till och med lägga till 500 rader på en gång utan prestandaförlust.
@@ -197,8 +193,3 @@ Ge det ett försök—ändra variablerna `startRow` och `rowsToInsert`, experime
 Om du är nyfiken på relaterade ämnen, kolla in handledningar om **how to insert columns**, **apply conditional formatting via code**, eller **export Excel data to JSON**. Alla bygger på samma principer som du just har lärt dig.
 
 Lycka till med kodandet, och må dina kalkylblad förbli prydliga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

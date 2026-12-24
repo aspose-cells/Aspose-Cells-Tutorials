@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κελιών στο παράθυρο παρακολούθησης τύπων του Microsoft Excel
 
 ## Εισαγωγή
@@ -156,12 +150,3 @@ wb.Save(outputDir + "outputAddCellsToMicrosoftExcelFormulaWatchWindow.xlsx", Sav
 
 ### Πώς μπορώ να αναφέρω προβλήματα ή να ζητήσω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να λάβετε βοήθεια από την κοινότητα Aspose στο [Φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

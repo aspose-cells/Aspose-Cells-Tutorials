@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando Sparklines
 
 ## Introdução
@@ -175,11 +169,3 @@ Você pode acessar documentação detalhada e exemplos para Aspose.Cells para .N
 
 ### Existe um teste gratuito disponível?
 Sim, você pode baixar uma versão de teste gratuita do Aspose.Cells [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

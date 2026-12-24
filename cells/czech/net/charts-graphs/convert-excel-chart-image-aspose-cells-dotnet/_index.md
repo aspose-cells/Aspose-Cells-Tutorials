@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést graf aplikace Excel na obrázek pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -155,11 +148,3 @@ Jste připraveni začít s převodem grafů? Vyzkoušejte to a prozkoumejte flex
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Díky tomuto tutoriálu jste nyní vybaveni k bezproblémovému převodu excelových grafů do obrázků pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

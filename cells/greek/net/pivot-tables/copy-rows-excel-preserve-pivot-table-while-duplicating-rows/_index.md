@@ -25,10 +25,6 @@ title: Αντιγραφή γραμμών Excel – Διατήρηση του Π�
 url: /el/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Διατήρηση Πίνακα Pivot Κατά την Αντιγραφή Γραμμών
 
 Έχετε χρειαστεί ποτέ να **copy rows excel** ενώ διατηρείτε τον πίνακα pivot αμετάβλητο; Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα μια πλήρη, εκτελέσιμη λύση που σας δείχνει **πώς να αντιγράψετε γραμμές**, να διατηρήσετε τη λειτουργία **preserve pivot table**, και ακόμη **να αντιγράψετε γραμμές με pivot** σε διαφορετικά φύλλα χρησιμοποιώντας το Aspose.Cells for .NET.
@@ -201,8 +197,3 @@ A: Δεν είναι δυνατόν άμεσα με το `CopyRows`. Επανα�
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

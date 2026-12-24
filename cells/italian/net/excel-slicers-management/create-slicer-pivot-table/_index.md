@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un'affettatrice per la tabella pivot in Aspose.Cells .NET
 
 ## Introduzione
@@ -107,11 +101,3 @@ Aspose.Cells è una libreria a pagamento, ma puoi provarla gratuitamente durante
 Puoi controllare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per maggiori dettagli.
 ### Esiste un modo per ottenere supporto per Aspose.Cells?
 Assolutamente! Puoi contattare il supporto su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

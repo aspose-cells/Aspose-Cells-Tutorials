@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Read Threaded Comments in Excel with Aspose.Cells .NET
 
 ## Introduction
@@ -146,12 +139,3 @@ By now, you should have a clear understanding of how to read threaded comments i
 - **Support:** Visit the [Aspose Forum](https://forum.aspose.com/c/cells/9) for community support.
 
 With this comprehensive guide, you're now equipped to enhance your Excel handling capabilities using Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

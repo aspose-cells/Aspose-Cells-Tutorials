@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Аудит доступа к файлам
-
 
 ## Введение в аудит доступа к файлам
 
@@ -135,11 +128,3 @@ public class Main {
 ### Какие еще действия я могу регистрировать, помимо открытия и сохранения файлов?
 
 Вы можете продлить `ExcelFileManager` класс для регистрации других действий, таких как редактирование, удаление или совместное использование файлов, в зависимости от требований вашего приложения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

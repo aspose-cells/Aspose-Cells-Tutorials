@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel oldal tájolásának beállítása
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Ideiglenes engedélyt kérhetsz a [itt](https://purchase.aspose.com/temporary-li
 
 ### Képes az Aspose.Cells nagy Excel fájlokat kezelni?
 Igen, az Aspose.Cells nagy fájlok kezelésére van optimalizálva, és hatékonyan képes különféle műveleteket végrehajtani.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

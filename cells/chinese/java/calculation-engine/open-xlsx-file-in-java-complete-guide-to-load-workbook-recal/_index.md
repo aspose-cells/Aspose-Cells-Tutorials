@@ -42,10 +42,6 @@ title: 在 Java 中打开 XLSX 文件 – 完整指南：加载工作簿并重�
 url: /zh/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中打开 XLSX 文件 – 完整指南：加载工作簿并重新计算公式
 
 是否曾需要在 Java 中 **打开 XLSX 文件**，却不确定该选哪个库或如何让公式自动更新？你并不孤单。许多开发者在尝试 *在 Java 中读取 Excel 文件* 用于报表或数据迁移时都会遇到这个难题。
@@ -232,7 +228,6 @@ public class ExcelFormulaRecalc {
 
 试一试这些技巧，你很快就能像专业人士一样自动化 Excel 密集型工作流。还有其他问题吗？欢迎留言，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：
@@ -240,8 +235,3 @@ public class ExcelFormulaRecalc {
 - [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

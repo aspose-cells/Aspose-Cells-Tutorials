@@ -63,10 +63,6 @@ title: Come creare PNG da un intervallo in Java con Aspose.Cells
 url: /it/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare PNG da un intervallo in Java con Aspose.Cells
 
 Se hai bisogno di **creare PNG da un intervallo** in una cartella di lavoro Excel, questo tutorial ti mostra esattamente come farlo. Alla fine della guida sarai in grado di **esportare dati come PNG**, salvare un'immagine di un intervallo Excel e riutilizzare il file in report o pagine web.
@@ -277,8 +273,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Convertire Excel in PNG usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Creare un intervallo unito in Excel usando Aspose.Cells Java: Guida completa](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

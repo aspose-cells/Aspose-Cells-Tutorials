@@ -25,10 +25,6 @@ title: 'Cómo ajustar texto en Excel: Ajustar texto en la celda, ajuste automát
 url: /es/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo envolver texto en Excel: Ajustar texto en celda, Auto‑Ajustar y Guardar
 
 ¿Alguna vez te has preguntado **cómo envolver texto** en una hoja de Excel sin ajustar manualmente el ancho de las columnas? No eres el único. En muchos escenarios de informes una descripción larga necesita permanecer en una sola celda, pero aún así quieres que la columna se expanda lo suficiente para mostrar cada línea de forma ordenada. ¿La buena noticia? Con Aspose.Cells puedes envolver texto en una celda de forma programática, auto‑ajustar la columna respetando esas líneas envueltas y luego **guardar el archivo Excel** en un flujo continuo.
@@ -195,8 +191,3 @@ Todos estos temas amplían naturalmente los conceptos cubiertos aquí y te ayuda
 ---
 
 *¡Feliz codificación! Si encuentras algún inconveniente, deja un comentario abajo o envíame un mensaje en Twitter @YourHandle. Mantengamos esas hojas de cálculo ordenadas y tu código aún más ordenado.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

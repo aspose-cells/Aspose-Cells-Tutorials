@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить фоновый рисунок на листе Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -196,11 +189,3 @@ workbook.Save(OutputDir + "/outputBackImageSheet.html", SaveFormat.Html);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Это подробное руководство должно помочь вам успешно реализовать функцию установки фонового рисунка в таблице Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

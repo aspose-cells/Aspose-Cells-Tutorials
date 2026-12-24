@@ -23,10 +23,6 @@ title: Penamaan Otomatis Lembar Excel – Cara Mudah Membuat Lembar
 url: /id/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penamaan Otomatis Lembar Excel – Tutorial Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **auto name excel sheets** tanpa menulis loop yang secara manual mengganti nama setiap tab? Anda bukan satu-satunya. Dalam banyak proyek pelaporan, jumlah lembar bertambah saat runtime, dan menjaga nama tetap rapi menjadi masalah. Kabar baik? Dengan **SmartMarkers** Aspose.Cells Anda dapat membiarkan perpustakaan menangani penamaan untuk Anda, dan bahkan memungkinkan Anda **how to generate sheets** secara langsung.
@@ -253,8 +249,3 @@ Jalankan program, buka *AutoNamedSheets.xlsx* yang dihasilkan, dan Anda akan mel
 Anda kini tahu **how to auto name excel sheets** menggunakan Aspose.Cells SmartMarkers, dan Anda juga telah melihat pola yang solid untuk **how to generate sheets** secara dinamis di C#. Ide dasarnya sederhana: konfigurasikan `SmartMarkerOptions.DetailSheetNewName`, berikan sebuah koleksi, dan biarkan perpustakaan melakukan sisanya. Pendekatan ini menghilangkan loop boilerplate, menjamin nama unik, dan skalabel dengan baik.
 
 Siap untuk langkah selanjutnya? Cobalah mengganti sumber data dengan `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

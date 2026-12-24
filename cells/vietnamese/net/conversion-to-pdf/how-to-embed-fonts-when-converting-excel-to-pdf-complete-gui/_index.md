@@ -25,10 +25,6 @@ title: Cách Nhúng Phông Chữ Khi Chuyển Đổi Excel Sang PDF – Hướng
 url: /vi/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông Khi Chuyển Đổi Excel sang PDF – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông** để quá trình chuyển đổi Excel‑to‑PDF của bạn trông giống hệt trên mọi máy tính chưa? Bạn không phải là người duy nhất. Các phông bị thiếu là những thủ phạm âm thầm khiến một bảng tính được định dạng hoàn hảo trở nên lộn xộn khi được mở trong trình xem PDF.  
@@ -225,8 +221,3 @@ Hãy thử: nhúng một phông công ty tùy chỉnh, thử nghiệm nhúng m�
 - Tìm hiểu **tuân thủ PDF/A** nếu bạn cần PDF cấp độ lưu trữ.  
 
 Có thêm câu hỏi hoặc trường hợp khó xử? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

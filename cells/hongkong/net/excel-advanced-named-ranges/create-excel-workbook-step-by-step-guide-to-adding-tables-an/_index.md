@@ -21,10 +21,6 @@ title: 創建 Excel 活頁簿 – 添加表格與命名規則的逐步指南
 url: /zh-hant/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 活頁簿 – 完整的 C# 表格與命名指南
 
 是否曾經需要以程式方式 **create excel workbook**，卻發現表格名稱突然與已命名的範圍衝突？你並不孤單。在許多自動化專案中，當你嘗試為表格設定易讀的識別名稱時，Excel 會拋出 *named range error*，導致整個流程停頓。
@@ -184,8 +180,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *祝程式開發愉快，願你的活頁簿永不衝突！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

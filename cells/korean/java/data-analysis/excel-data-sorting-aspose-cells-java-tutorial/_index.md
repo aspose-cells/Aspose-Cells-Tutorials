@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 활용한 Excel 데이터 정렬 마스터하기
 
 ## 소개
@@ -212,11 +205,3 @@ Aspose.Cells는 데이터베이스나 웹 애플리케이션 등 다른 시스�
 - **지원 포럼**: [Aspose.Cells 지원](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따르면 Aspose.Cells를 사용하여 Java 애플리케이션에서 Excel 데이터 정렬을 자신 있게 구현하고 최적화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

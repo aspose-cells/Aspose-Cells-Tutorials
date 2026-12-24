@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรักษาความปลอดภัยแผ่นงาน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -173,12 +166,3 @@ excel.save(outDir + "/AdvancedProtection_out.xls");
 หากต้องการการสนับสนุนเพิ่มเติม โปรดเข้าร่วม [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/cells/9) เพื่อเชื่อมต่อกับผู้ใช้และผู้เชี่ยวชาญรายอื่น
 
 เริ่มต้นการเดินทางของคุณเพื่อรักษาความปลอดภัยสมุดงาน Excel ของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

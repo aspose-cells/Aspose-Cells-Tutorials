@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET PivotTable'larındaki Verilerin Sıralanması
 
 ## giriiş
@@ -194,11 +187,3 @@ Evet, Aspose.Cells, C# veya .NET framework'lerini destekleyen diğer uyumlu dill
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells'i .NET uygulamalarınızda tam olarak kullanmak ve Excel veri yönetimi yeteneklerinizi geliştirmek için bu uygulamaları uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

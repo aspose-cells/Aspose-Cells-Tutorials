@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rendern Sie Excel-Seiten als Bilder mit Aspose.Cells für .NET
 In der heutigen datengetriebenen Welt ist die visuell ansprechende Darstellung von Informationen entscheidend. Die Konvertierung von Excel-Tabellen in Bilder verbessert die Lesbarkeit und Zugänglichkeit und eignet sich ideal für die gemeinsame Nutzung von Berichten oder Präsentationen. Diese umfassende Anleitung zeigt Ihnen, wie Sie mit der leistungsstarken Aspose.Cells-Bibliothek für .NET bestimmte Seiten einer Excel-Datei als Bilder darstellen.
 
@@ -168,11 +161,3 @@ Bereit zum Einstieg? Setzen Sie diese Schritte um und sehen Sie, wie sie Ihre Da
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

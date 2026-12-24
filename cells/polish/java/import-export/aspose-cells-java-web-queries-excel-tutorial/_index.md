@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java dla zapytań internetowych w programie Excel
 
 ## Wstęp
@@ -177,11 +170,3 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoim kolejnym projekc
 - **Bezpłatna wersja próbna:** [Wypróbuj to](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Dołącz do społeczności](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

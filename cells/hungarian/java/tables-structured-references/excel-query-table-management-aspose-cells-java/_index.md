@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel lekérdezéstábla-kezelés elsajátítása Aspose.Cells segítségével Java-ban
 
 Az Excel-fájlokban található lekérdezési táblázatok hatékony kezelése kulcsfontosságú a dinamikus adatforrásokkal dolgozó vagy a jelentéskészítés automatizálását végző fejlesztők számára. Ez az oktatóanyag végigvezeti Önt az Excel-lekérdezési táblázatok Aspose.Cells for Java használatával történő olvasási és írási folyamatán, fejlesztve adatkezelési készségeit.
@@ -199,11 +192,3 @@ Most már megismerkedtél az Excel lekérdezési táblázatok olvasásával, mó
 - **Ideiglenes engedély:** Szerezd meg a következőn keresztül: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Jó programozást, és élvezd az Excel-adatok profi szintű kezelését az Aspose.Cells for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

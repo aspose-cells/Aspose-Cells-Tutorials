@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz zakres z linkami zewnętrznymi w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -103,12 +97,3 @@ Obsługuje szeroką gamę formatów plików, w tym XLS, XLSX, CSV i inne.
 Tak, możesz użyć `GetReferredAreas` metoda umożliwiająca dostęp do odniesień zewnętrznych powiązanych z nazwanym zakresem.
 ### Czy istnieje bezpłatna wersja próbna Aspose.Cells?
 Tak, możesz zacząć od [bezpłatna wersja próbna tutaj](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

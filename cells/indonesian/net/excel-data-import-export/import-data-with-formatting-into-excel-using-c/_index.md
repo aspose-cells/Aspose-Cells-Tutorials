@@ -23,10 +23,6 @@ title: Impor Data dengan Pemformatan ke Excel menggunakan C#
 url: /id/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor Data dengan Pemformatan ke Excel menggunakan C#
 
 Pernah perlu **mengimpor data dengan pemformatan** ke dalam workbook Excel tetapi selalu mendapatkan lembar yang polos dan membosankan? Anda tidak sendirian. Kebanyakan pengembang mengalami hal ini ketika mereka menemukan bahwa impor default menghapus semua warna dan gaya yang mereka susun dengan susah payah di data sumber.
@@ -291,8 +287,3 @@ Jalankan program (`dotnet run`) dan buka *Report.xlsx* yang dihasilkan untuk mel
 ## Kesimpulan
 
 Anda kini memiliki solusi yang solid, end
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

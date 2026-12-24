@@ -22,10 +22,6 @@ title: วิธีขยายอาร์เรย์ใน C# ด้วย As
 url: /th/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีขยายอาเรย์ใน C# ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีขยายอาเรย์** ภายในแผ่นงาน Excel จาก C# โดยไม่ต้องยุ่งกับลูปที่ซับซ้อนหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้องเปลี่ยนอาเรย์คงที่ขนาดเล็กให้เป็นคอลัมน์หรือแถวที่ใหญ่ขึ้นสำหรับการคำนวณต่อไป ข่าวดีคือ Aspose.Cells ทำให้เรื่องนี้ง่ายดาย และคุณสามารถทำได้ด้วยสูตร Excel เพียงสูตรเดียว
@@ -216,8 +212,3 @@ namespace ExpandArrayDemo
 ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการเปลี่ยนอาเรย์เล็ก ๆ ให้กลายเป็นคอลัมน์ที่ทรงพลัง!
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

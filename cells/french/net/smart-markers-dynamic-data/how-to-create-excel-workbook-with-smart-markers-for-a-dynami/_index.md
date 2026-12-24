@@ -33,10 +33,6 @@ title: Comment créer un classeur Excel avec des marqueurs intelligents pour un 
 url: /fr/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel avec des smart markers pour un rapport Excel dynamique
 
 Si vous devez **créer un classeur Excel** de manière programmatique, ce guide vous montre exactement comment faire. En utilisant les smart markers, vous pouvez **insérer des données dans Excel** sans écrire du code cellule par cellule, ce qui rend la génération d'un **rapport Excel dynamique** rapide et maintenable.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un classeur Excel programmatique en utilisant les Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Créer un classeur Excel C# – Guide complet pour insérer des tableaux dans les cellules](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Créer un classeur Excel et écrire des données en C# – Guide complet étape par étape](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

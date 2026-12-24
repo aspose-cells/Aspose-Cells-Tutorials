@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 載入 Excel 並將其儲存為 PDF
 
 ## 介紹
@@ -153,11 +146,3 @@ System.out.println("Workbook saved as one-page-per-sheet PDF.");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始實現這些強大的功能，並使用 Aspose.Cells for Java 增強您的 Excel 工作簿處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

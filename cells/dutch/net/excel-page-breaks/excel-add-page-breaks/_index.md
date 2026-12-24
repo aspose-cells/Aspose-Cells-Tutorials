@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Pagina-einden toevoegen
 
 ## Invoering
@@ -127,11 +121,3 @@ U kunt bestanden opslaan in formaten zoals .xls, .xlsx, .csv en diverse andere, 
 ### Bestaat er een community voor Aspose-ondersteuning?
 
 Zeker! Je kunt terecht op het Aspose communityforum voor ondersteuning en discussies. [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

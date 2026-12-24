@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar el tamaño del papel en Excel .NET usando Aspose.Cells
 
 ## Introducción
@@ -160,12 +153,3 @@ Para sus próximos pasos, considere profundizar en otras funcionalidades de Aspo
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para obtener información más detallada y soporte. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

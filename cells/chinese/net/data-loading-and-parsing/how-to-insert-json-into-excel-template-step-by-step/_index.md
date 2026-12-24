@@ -20,10 +20,6 @@ title: 如何将 JSON 插入 Excel 模板 – 步骤详解
 url: /zh/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 JSON 插入 Excel 模板 – 完整指南
 
 是否曾想过 **如何将 JSON** 插入 Excel 模板而不必编写大量凌乱的代码？你并不是唯一有此困惑的人。许多开发者在需要将动态数据（例如人员列表）写入预先设计好的工作簿时会卡住。好消息是，只需几个简单步骤，你就可以加载 Excel 模板，注入原始 JSON，并让 SmartMarker 引擎完成繁重的工作。
@@ -194,8 +190,3 @@ namespace JsonIntoExcelDemo
 我们已逐步演示了 **如何将 JSON 插入 Excel 模板**，从加载模板到保存最终工作簿。现在，你拥有一段稳健、可直接用于生产环境的代码片段，展示了 **load excel template**、**how to populate workbook** 与 **populate workbook from json** 的完整流程。
 
 动手试一试，修改 JSON 负载，观察 Aspose.Cells 为你完成的繁重工作。如果遇到任何问题，请回顾上面的 “常见陷阱与高级技巧” 表格或在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen von Änderungen an der Arbeitsmappenvalidierung in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -164,12 +157,3 @@ Erkunden Sie Ihre Erkundungen mit diesen wertvollen Ressourcen weiter:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Durch die Nutzung von Aspose.Cells für .NET erreichen Sie eine nahtlose Excel-Dateibearbeitung und Validierungsverwaltung in Ihren Anwendungen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET 中用於 Excel 文件格式化的自訂字體管理
 
 您是否正在尋找使用 Aspose.Cells .NET 產生 Excel 文件時管理字體資源的有效解決方案？本綜合指南將引導您配置自訂字型資料夾，以確保您的應用程式準確、一致地呈現文件。
@@ -173,11 +166,3 @@ FontConfigs.SetFontSubstitutes("Arial", new string[] { "Times New Roman", "Calib
 - [免費試用版下載](https://releases.aspose.com/cells/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

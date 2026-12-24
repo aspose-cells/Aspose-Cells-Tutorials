@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作簿内复制数据
 
 ## 介绍
@@ -80,11 +74,3 @@ Aspose.Cells 不支持在一次调用中复制多张工作表，但您可以循�
 这 `AddCopy` 方法保留所有内容和格式，因此您复制的工作表看起来与原始工作表完全一样。
 ### 如果我想将工作表复制到不同的工作簿该怎么办？
 您可以使用 `Copy` 方法引用另一个工作簿，例如 `sheets。Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

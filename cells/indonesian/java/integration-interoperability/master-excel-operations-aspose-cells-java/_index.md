@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel di Java Menggunakan Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -225,11 +218,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells untuk 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)
 - [Aspose.Cells untuk Repositori GitHub Java](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Stwórz stylowany skoroszyt Excel w Javie – Kompletny przewodnik
 url: /pl/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie stylowanego skoroszytu Excel w Javie – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **create styled excel workbook** z Javy, ale przytłoczyły Cię szczegóły formatowania? Nie jesteś sam. Niezależnie od tego, czy pobierasz dane z bazy danych, czy eksportujesz raport, uzyskanie odpowiedniego wyglądu — symbole walut, maski dat, pogrubione nagłówki — może przypominać żmudne zadanie.  
@@ -254,8 +250,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak utworzyć skoroszyt Excel przy użyciu Aspose.Cells dla Java – Dodawanie etykiety (Label Shape)](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells dla Java: kompleksowy przewodnik](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

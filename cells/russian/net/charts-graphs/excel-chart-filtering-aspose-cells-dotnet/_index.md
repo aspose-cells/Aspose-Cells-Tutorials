@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как фильтровать диаграммы из книг Excel с помощью Aspose.Cells .NET для улучшенной обработки данных
 
 ## Введение
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputFilteringObjects.pdf", pOptions);
 - **Документация:** Изучите руководства на [Документация Aspose](https://reference.aspose.com/cells/net/).
 - **Скачать:** Получите последнюю версию Aspose.Cells с сайта [Релизы Aspose](https://releases.aspose.com/cells/net/).
 - **Покупка и пробная версия:** Рассмотрите возможность покупки или бесплатной пробной версии через [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатная пробная версия](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

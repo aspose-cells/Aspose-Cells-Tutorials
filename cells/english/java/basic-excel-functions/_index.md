@@ -49,12 +49,6 @@ url: /java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Basic Excel Functions
 
 ## Introduction to Basic Excel Functions
@@ -109,8 +103,6 @@ Unlock the secrets of Excel text functions with Aspose.Cells for Java. Learn to 
 ### [Excel Date Functions Tutorial](./excel-date-functions-tutorial/)
 Learn Excel Date Functions using Aspose.Cells for Java. Explore step-by-step tutorials with source code.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Frequently Asked Questions
 
 **Q: Which basic excel function should I use to total a column of numbers?**  
@@ -139,10 +131,3 @@ A: No, Aspose.Cells implements its own formula engine, so all basic excel functi
 - [Efficient Excel Workbook Manipulation in Java Using Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Excel Data Manipulation Tutorials for Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Excel Automation and Batch Processing Tutorials for Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

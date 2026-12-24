@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap műveletek
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Engedd szabadjára az Excel erejét az Aspose.Cells for .NET segítségével. Ta
 Pelajari cara membuat worksheet secara dinamis dengan panduan langkah demi langkah menggunakan Aspose.Cells for .NET.
 ### [Cara Mengganti Nama Worksheet di C# – Panduan Lengkap](./how-to-rename-worksheet-in-c-complete-guide/)
 Pelajari cara mengganti nama worksheet dalam file Excel menggunakan Aspose.Cells for .NET dengan contoh kode langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

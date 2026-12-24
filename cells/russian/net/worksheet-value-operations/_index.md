@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции со значениями рабочего листа
 
 ## Введение
@@ -48,11 +42,3 @@
 Научитесь перемещать рабочие листы в книгах Excel с помощью Aspose.Cells для .NET с помощью этого пошагового руководства. Улучшите управление файлами Excel.
 ### [Удалить определенный разрыв страницы из рабочего листа с помощью Aspose.Cells](./remove-specific-page-break/)
 Узнайте, как удалить определенные разрывы страниц в рабочих листах Excel с помощью Aspose.Cells для .NET, следуя этому подробному пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

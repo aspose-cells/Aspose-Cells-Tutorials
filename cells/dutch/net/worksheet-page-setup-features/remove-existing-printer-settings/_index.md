@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestaande printerinstellingen uit werkbladen verwijderen
 
 ## Invoering
@@ -114,11 +108,3 @@ Jazeker! Zoals we in de tutorial hebben laten zien, kun je door elk werkblad hee
 Nee, het verwijderen van de printerinstellingen heeft geen invloed op de werkelijke gegevens in uw werkbladen.
 ### Waar kan ik hulp vinden met betrekking tot Aspose.Cells?
 U kunt gemeenschapsondersteuning en -bronnen vinden op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

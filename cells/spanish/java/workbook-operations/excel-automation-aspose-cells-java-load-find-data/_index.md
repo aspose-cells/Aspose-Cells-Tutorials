@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel con Aspose.Cells Java: Carga y búsqueda de datos
 
 ## Introducción
@@ -162,12 +155,3 @@ A estas alturas, deberías sentirte cómodo cargando archivos de Excel en libros
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje hacia la automatización eficiente de Excel con Aspose.Cells para Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

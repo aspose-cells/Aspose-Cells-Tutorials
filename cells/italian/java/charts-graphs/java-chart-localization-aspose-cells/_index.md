@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titolo: Implementazione della localizzazione di grafici personalizzati in Java con Aspose.Cells
 
 ## Introduzione
@@ -196,11 +189,3 @@ Esplora ulteriori opzioni di personalizzazione e valuta l'integrazione di altre 
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per localizzare efficacemente i grafici con Aspose.Cells, migliorando la portata e l'impatto delle tue applicazioni Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

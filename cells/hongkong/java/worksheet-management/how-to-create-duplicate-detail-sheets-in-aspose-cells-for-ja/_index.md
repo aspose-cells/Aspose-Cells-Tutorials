@@ -44,10 +44,6 @@ title: 如何在 Aspose.Cells for Java 中建立重複的明細工作表
 url: /zh-hant/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Cells for Java 中建立重複的明細工作表
 
 如果您需要在 Excel 活頁簿中 **建立重複的明細工作表**，Aspose.Cells for Java 讓此操作變得簡單。本教學將精確說明如何在使用 SmartMarkerProcessor 產生明細工作表時允許工作表名稱重複，從而產生包含多個同名工作表的活頁簿。
@@ -205,8 +201,3 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 - [建立與存取 Excel 工作表，使用 Aspose.Cells for Java 新增 PDF 書籤](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [建立與存取 Excel 工作表，新增 PDF 書籤（德文）](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [建立與存取 Excel 工作表，新增 PDF 書籤（法文）](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C#でExcelをPowerPointに変換する – 完全ガイド
 url: /ja/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel を PowerPoint に変換する – 完全ガイド
 
 Excel を PowerPoint に **変換したい** が、どこから始めればいいか分からないことはありませんか？ 同じ壁にぶつかる開発者は多いです。スプレッドシートを手動でコピーせずにスライドデッキに変換したいときに役立ちます。
@@ -294,8 +290,3 @@ Added custom title slide and saved final_output.pptx
 - [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換方法：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel を PowerPoint に変換する Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel を PowerPoint に変換する Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Exportar tabela dinâmica para PNG em Java – Guia completo de programa�
 url: /pt/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar tabela dinâmica para PNG em Java – Guia de Programação Completo
 
 Já precisou **exportar uma tabela dinâmica** de uma pasta de trabalho Excel, mas não sabia como obter um arquivo de imagem limpo? Você não está sozinho — muitos desenvolvedores encontram essa barreira ao criar painéis de relatórios. A boa notícia é que, com algumas linhas de código Java, você pode transformar qualquer tabela dinâmica em uma nítida **imagem de tabela dinâmica do Excel** salva como PNG.  
@@ -259,8 +255,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatizar Estilização e Salvamento de Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Manipulação de Tabela Dinâmica do Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

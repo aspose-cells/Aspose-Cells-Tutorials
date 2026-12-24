@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizovat ovládací prvek ActiveX ComboBox pomocí Aspose.Cells pro .NET
 Máte potíže s programovou aktualizací ovládacích prvků ActiveX v souborech aplikace Excel? Tato podrobná příručka vám ukáže, jak aktualizovat ovládací prvek ComboBox pomocí Aspose.Cells pro .NET a zajistit, aby vaše aplikace dokázala efektivně zpracovávat dynamická data.
 
@@ -172,11 +165,3 @@ A5: I když je vaše verze vysoce všestranná, ujistěte se, že podporuje vše
 - **Bezplatná zkušební verze**: [Aspose Free Release](https://releases.aspose.com/cells/net/)
 - **Žádost o dočasnou licenci**: [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

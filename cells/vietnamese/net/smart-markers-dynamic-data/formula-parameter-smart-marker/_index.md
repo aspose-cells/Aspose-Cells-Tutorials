@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng tham số công thức trong trường đánh dấu thông minh Aspose.Cells
 
 ## Giới thiệu
@@ -114,12 +108,3 @@ Có, bạn có thể sử dụng Aspose.Cells miễn phí bằng cách truy cậ
 Bạn có thể tạo, chỉnh sửa và lưu nhiều định dạng tệp Excel khác nhau bao gồm XLSX, XLS, CSV, v.v.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Để được hỗ trợ, hãy truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

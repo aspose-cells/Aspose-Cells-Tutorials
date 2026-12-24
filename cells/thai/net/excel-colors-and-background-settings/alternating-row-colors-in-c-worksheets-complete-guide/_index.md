@@ -53,10 +53,6 @@ title: สีแถวสลับในแผ่นงาน C# – คู่�
 url: /th/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสลับสีแถวใน Worksheet ของ C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะทำให้การส่งออก Excel ของคุณดูเป็นมืออาชีพด้วย **การสลับสีแถว**? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธี *เพิ่มสีพื้นหลัง* ให้กับแถวโดยไม่ต้องเขียนโค้ดหลายพันบรรทัด  
@@ -224,8 +220,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [ตั้งค่าความสูงของแถวใน Worksheet ด้วย Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [แปลงชื่อเซลล์ Excel เป็นดัชนีแถวและคอลัมน์โดยใช้ Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [ตั้งค่าสีแท็บ Worksheet ใน Excel ด้วย Aspose.Cells .NET - คู่มือฉบับสมบูรณ์](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт комментариев при сохранении файла Excel в HTML
 
 ## Введение
@@ -87,11 +81,3 @@ ExportCommentsWhileSavingExcelFileToHtml executed successfully.
 Aspose.Cells автоматически размещает комментарии, гарантируя, что они появятся в соответствующих местах, как в файле Excel.
 ### Совместим ли Aspose.Cells со всеми версиями Excel?  
 Да, Aspose.Cells разработан для работы со всеми основными версиями Excel, обеспечивая совместимость с вашими файлами, независимо от того, находятся ли они в XLS, XLSX или других форматах Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الجداول والقوائم
 
 ## مقدمة
@@ -59,13 +55,6 @@
 ### [حذف صفوف من جدول Excel وتغيير اسمه في C#](./how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 تعلم كيفية حذف صفوف من جدول Excel وتغيير اسمه باستخدام C# مع Aspose.Cells.
 
-
-
-
-
-
-
-
 ### [إزالة رأس الجدول في Aspose.Cells – دليل شامل](./remove-table-header-in-aspose-cells-complete-guide/)
 تعلم كيفية حذف رأس الجدول في ملفات Excel باستخدام Aspose.Cells خطوة بخطوة في هذا الدليل الكامل.
 ### [كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة](./how-to-rename-table-in-excel-with-c-step-by-step-guide/)
@@ -74,10 +63,3 @@
 تعلم كيفية حذف صفوف متعددة من جدول Word باستخدام Aspose.Words للـ .NET خطوة بخطوة.
 ### [كيفية حذف جدول من Excel باستخدام C# – دليل خطوة بخطوة](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 تعلم خطوة بخطوة كيفية حذف جدول من ملف Excel باستخدام C# مع Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

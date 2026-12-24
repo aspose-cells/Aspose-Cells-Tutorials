@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить цифровую подпись к подписанному файлу Excel
 
 ## Введение
@@ -111,12 +105,3 @@ Console.WriteLine("AddDigitalSignatureToAnAlreadySignedExcelFile executed succes
 Если вы попытаетесь добавить цифровую подпись к документу, который еще не подписан, это сработает без проблем, но исходная подпись будет отсутствовать.
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 Вы можете проверить [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения подробных руководств и ссылок на API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

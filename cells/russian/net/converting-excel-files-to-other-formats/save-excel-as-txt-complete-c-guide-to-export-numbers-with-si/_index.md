@@ -23,10 +23,6 @@ title: Сохранить Excel в txt – Полное руководство 
 url: /ru/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Excel как txt – Полное руководство C# по экспорту чисел с значимыми цифрами
 
 Когда‑то вам нужно **сохранить Excel как txt**, но вы боитесь, что числа потеряют точность? Вы не одиноки. Многие разработчики сталкиваются с проблемой при экспорте Excel в txt и получают либо слишком много знаков после запятой, либо «округлённый» беспорядок.  
@@ -260,8 +256,3 @@ class Program
 
 *Image: A screenshot of the generated `Numbers.txt` file showing rounded values.*  
 *Alt text: “Numbers.txt file displaying 12350, 0.0001235, and -98800 after saving Excel as txt with 4 significant digits.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

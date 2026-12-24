@@ -24,10 +24,6 @@ title: Maak een Excel‑tabel in C# – Stapsgewijze handleiding
 url: /nl/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑tabel maken in C# – Stapsgewijze handleiding
 
 Heb je ooit **Excel‑tabel** programmatically moeten **maken** met C#? Het maken van een Excel‑tabel kan een eitje zijn als je de juiste stappen kent. In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien **hoe je een tabel toevoegt**, **hoe je een tabelbereik definieert**, **hoe je de tabelkop verbergt**, en zelfs **hoe je het tabelfilter uitschakelt** – alles zonder je IDE te verlaten.
@@ -228,8 +224,3 @@ We hebben zojuist alles behandeld wat je nodig hebt om **Excel‑tabel** in C# t
 Vervolgens kun je onderzoeken **hoe je een tabel toevoegt** met dynamische data, aangepaste stijlen toepast, of hetzelfde werkboek naar PDF exporteert. Elk van die onderwerpen bouwt voort op de basis die je nu beheerst, dus experimenteer gerust en pas het fragment aan jouw eigen projecten aan.
 
 Heb je een eigen twist die je wilt delen? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

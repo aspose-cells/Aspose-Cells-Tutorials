@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása tabulátorral elválasztott fájlokhoz
 
 ## Bevezetés
@@ -134,11 +127,3 @@ következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak fe
 - **Ingyenes próbaverzió:** Próbálja ki a funkciókat egy ingyenes próbaverzióval, amely elérhető a weboldalukon [kiadási oldal](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Ideiglenes engedélyt igényeljen a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odblokować i chronić wiersze arkusza kalkulacyjnego w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -180,11 +173,3 @@ A5: Bezpłatna wersja próbna umożliwia pełny dostęp, ale dodaje znak wodny. 
 - **Pobierać**:Najnowsza wersja z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/).
 - **Zakup**:Kup licencję bezpośrednio przez [Portal zakupowy Aspose](https://purchase.aspose.com/buy) dla nieprzerwanego dostępu.
 - **Wsparcie**:Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w razie pytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Применение чередующихся цветов строк в 
 url: /ru/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение чередующихся цветов строк в C# – Полный учебник
 
 Когда‑нибудь вам нужно было **применить чередующиеся цвета строк** к листу, основанному на данных, но вы не знали, с чего начать? Вы не одиноки — большинство разработчиков сталкиваются с этой проблемой, когда впервые пытаются сделать таблицы более дружелюбными. Хорошая новость? Всего за несколько строк C# вы можете **установить цвет фона строки**, добавить **светло‑желтый фон**, и получить отшлифованную сетку, которая мгновенно улучшает читаемость.
@@ -244,8 +240,3 @@ class Program
 
 **В:** Что если мне нужно **окрашивать строки чередующимся образом** в таблице PDF вместо листа Excel?  
 **О:** Большинство генераторов PDF‑таблиц (например, iTextSharp, PdfSharp) позволяют задавать `BackgroundColor` для каждой строки. Тот же расчёт по модулю применяется—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-documentversies onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -174,11 +167,3 @@ A: Er zijn geen expliciete limieten, maar houd rekening met de gevolgen voor de 
 - **Ondersteuningsforum**: Krijg hulp en deel inzichten in de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 
 Met deze uitgebreide handleiding bent u nu in staat om Excel-documentversies effectief te beheren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

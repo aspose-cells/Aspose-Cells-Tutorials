@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять рабочие листы в Excel с помощью Aspose.Cells для Java: полное руководство
 
 В современном мире, где все основано на данных, программное управление таблицами Excel может иметь решающее значение для разработчиков. Независимо от того, автоматизируете ли вы отчеты или интегрируете функциональность электронных таблиц в свои приложения, эффективная обработка файлов Excel является ключом. Это руководство проведет вас через использование Aspose.Cells для Java для бесшовного добавления рабочих листов в существующую электронную таблицу.
@@ -191,11 +184,3 @@ A5: Проверьте [Документация Aspose](https://reference.aspos
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, доступной по адресу [Aspose выпускает](https://releases.aspose.com/cells/java/).
 - **Временная лицензия**: Получите временный доступ от [здесь](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки**: Присоединяйтесь к обсуждениям и получайте помощь по [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

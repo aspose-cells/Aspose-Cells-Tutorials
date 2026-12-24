@@ -22,10 +22,6 @@ title: Beräkna om alla formler i C# – Uppdatera Excel
 url: /sv/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräkna om alla formler i C# – Uppdatera Excel
 
 Har du någonsin funderat på hur man **beräknar om alla formler** i en Excel-arbetsbok utan att öppna den manuellt? Du är inte ensam – utvecklare behöver ständigt ett sätt att hålla dynamiska matriser och andra beräkningar uppdaterade från kod. I den här handledningen går vi igenom exakt det: laddar en Excel‑fil, tvingar en fullständig formeluppdatering och sparar eller öppnar sedan arbetsboken igen.  
@@ -242,8 +238,3 @@ Har du ett scenario som inte täcks här? Lämna en kommentar eller kontakta mig
 <img src="placeholder.png" alt="Beräkna om alla formler i Excel‑arbetsbok med C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

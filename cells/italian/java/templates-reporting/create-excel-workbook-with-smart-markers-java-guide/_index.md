@@ -64,10 +64,6 @@ title: Crea cartella di lavoro Excel con Smart Markers – Guida Java
 url: /it/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel con Smart Markers – Guida Java
 
 Ti è mai capitato di **creare una cartella di lavoro Excel** da zero senza sapere come inserire dati dinamici senza scrivere codice cella‑per‑cella infinito? Non sei il solo. In molti progetti aziendali lo stesso schema si ripete: un modello vive su un drive condiviso, un elenco di oggetti proviene da un servizio e il file Excel finale deve essere pronto per il download in pochi secondi.  
@@ -270,8 +266,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

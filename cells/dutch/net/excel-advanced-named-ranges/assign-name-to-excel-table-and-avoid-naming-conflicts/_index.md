@@ -33,10 +33,6 @@ title: Naam toewijzen aan Excel‑tabel en naamconflicten voorkomen
 url: /nl/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naam toewijzen aan Excel-tabel en naamconflicten voorkomen
 
 Als je in een C#-project **een naam moet toewijzen aan een Excel-tabel**, laat deze gids je de exacte stappen zien. Je ziet ook **hoe je een benoemd bereik correct definieert** en begrijpt de impact wanneer je **een tabel aan een werkblad toevoegt**.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een tabel in Excel te hernoemen met C# – Stapsgewijze gids](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Tabel omzetten naar bereik in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [Hoe een draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

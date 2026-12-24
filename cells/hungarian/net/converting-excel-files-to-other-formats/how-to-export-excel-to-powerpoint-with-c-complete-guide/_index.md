@@ -27,10 +27,6 @@ title: Hogyan exportáljunk Excel-t PowerPointba C#-vel – Teljes útmutató
 url: /hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t PowerPoint-ba C#-val – Teljes útmutató
 
 **How to export Excel** egy PowerPoint prezentációba gyakori kérés, amikor a csapatok vizuális irányítópultokra vágynak a nyers táblázatok helyett. Volt már, hogy egy hatalmas lapra nézve azt gondoltad: “Bárcsak csak egy diára válna?” Nem vagy egyedül. Ebben az útmutatóban egy tiszta C# megoldáson keresztül vezetünk végig, amely **convert Excel to PPTX**, lehetővé teszi a **set print area Excel**, és megmutatja, hogyan **create PowerPoint from Excel** anélkül, hogy elhagynád az IDE-t.
@@ -214,8 +210,3 @@ public class ExcelToPowerPoint
 ## Összegzés
 
 Most már van egy megbízható, production‑kész minta a **how to export Excel** adatok PowerPoint diára exportálásához C#-ban. A **convert excel to pptx** munkafolyamat, a **set print area excel**, és a **create powerpoint from excel** elsajátításával
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

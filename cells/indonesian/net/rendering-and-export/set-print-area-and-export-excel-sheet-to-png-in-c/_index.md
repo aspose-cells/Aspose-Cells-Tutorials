@@ -36,10 +36,6 @@ title: Atur area cetak dan ekspor lembar Excel ke PNG dalam C#
 url: /id/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur area cetak dan ekspor lembar Excel ke PNG dalam C#
 
 Jika Anda perlu **set print area** sebelum mengekspor lembar Excel ke PNG, panduan ini menunjukkan cara melakukannya. Anda akan melihat contoh lengkap C# yang mengonfigurasi opsi ekspor gambar, menyesuaikan area cetak worksheet, dan menyimpan hasilnya sebagai gambar.
@@ -195,7 +191,6 @@ if (worksheet.Pictures.Count == 0)
 
 Anda kini tahu cara **set print area** dan mengekspor sebuah Excel
 
-
 ## What Should You Learn Next?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -203,8 +198,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to export Excel to PNG – full step‑by‑step guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [How to export excel range as image with C# and Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

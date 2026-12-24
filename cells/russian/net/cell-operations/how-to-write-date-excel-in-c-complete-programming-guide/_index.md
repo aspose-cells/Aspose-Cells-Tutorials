@@ -31,10 +31,6 @@ title: Как записать дату в Excel с помощью C# – По
 url: /ru/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как записать дату в Excel из C# – Полное руководство по программированию
 
 Задумывались ли вы когда‑нибудь **как записать дату в Excel** ячейки из C# без борьбы со строковыми форматами? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда в их таблицы попадает японский императорский календарь или другие даты, зависящие от локали. Хорошая новость? С несколькими строками кода вы можете **установить значение даты в ячейке** корректно, и всю книгу можно создавать, загружать и сохранять из вашего проекта .NET.
@@ -272,8 +268,3 @@ namespace ExcelDateDemo
 - [Как загрузить Excel Workbook и установить размеры принтера с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Мастерство операций с Workbook в Aspose.Cells .NET: загрузка Excel файлов и эффективное отслеживание предшествующих ячеек](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

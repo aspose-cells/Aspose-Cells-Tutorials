@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προεπιλεγμένης γραμματοσειράς για επιλογές αποθήκευσης PDF
 
 ## Εισαγωγή
@@ -110,11 +104,3 @@ Console.WriteLine("SetDefaultFontPropertyOfPdfSaveOptionsAndImageOrPrintOptions 
 Το Aspose.Cells είναι ένα εμπορικό προϊόν, αλλά μπορείτε να το δοκιμάσετε δωρεάν με μια περιορισμένη δοκιμαστική έκδοση. Για πλήρη λειτουργικότητα, θα χρειαστεί να αγοράσετε μια άδεια χρήσης.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε υποστήριξη για το Aspose.Cells μεταβαίνοντας στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9), όπου μπορείτε να κάνετε ερωτήσεις και να μοιραστείτε πληροφορίες με άλλους χρήστες και προγραμματιστές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

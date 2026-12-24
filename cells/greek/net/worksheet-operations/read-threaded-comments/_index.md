@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση σχολίων σε νήματα στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -92,12 +86,3 @@ Console.WriteLine("ReadThreadedComments executed successfully.");
 Απολύτως! Μπορείτε να κάνετε ερωτήσεις και να βρείτε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να αγοράσω το Aspose.Cells;
 Αν αποφασίσετε να αγοράσετε το Aspose.Cells, μπορείτε να το κάνετε [εδώ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

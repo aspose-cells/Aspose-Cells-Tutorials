@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πλάτους και ύψους χαρτιού για εκτύπωση φύλλου εργασίας
 
 ## Εισαγωγή
@@ -91,12 +85,3 @@ Console.WriteLine("PaperLetter: " + ws.PageSetup.PaperWidth + "x" + ws.PageSetup
 Το Aspose.Cells υποστηρίζει διάφορα μεγέθη χαρτιού, όπως A2, A3, A4, Letter και πολλά άλλα.
 ### Πού μπορώ να βρω περισσότερους πόρους ή υποστήριξη για το Aspose.Cells;
 Μπορείτε να ελέγξετε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια στην κοινότητα και την [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για εκπαιδευτικά βοηθήματα και υλικό αναφοράς.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

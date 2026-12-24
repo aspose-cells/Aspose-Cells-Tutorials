@@ -23,10 +23,6 @@ title: Wie man Pivot‑Tabellen aktualisiert und Bilder in Excel einfügt – Ko
 url: /de/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot aktualisiert und ein Bild in Excel einfügt – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Pivot aktualisiert**, wenn sich die Quelldaten ändern, und dann ein frisches Diagramm‑ oder Tabellensymbol direkt in dasselbe Blatt einfügt? Sie sind nicht allein. In vielen Reporting‑Pipelines liegen die Daten in einer Datenbank, die Pivot‑Tabelle holt sie sich, und die endgültige Excel‑Datei muss die neuesten Zahlen als Bild zeigen – damit nachgelagerte Nutzer die Quelle nicht versehentlich bearbeiten können.  
@@ -235,8 +231,3 @@ Als Nächstes könnten Sie:
 Fühlen Sie sich frei zu experimentieren – tauschen Sie das PNG gegen ein JPEG aus, ändern Sie die DPI oder fügen Sie mehrere Bilder hinzu. Die Kernidee bleibt gleich: Daten frisch halten, als Bild erfassen und dort einbetten, wo Sie es benötigen.
 
 Viel Spaß beim Programmieren! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

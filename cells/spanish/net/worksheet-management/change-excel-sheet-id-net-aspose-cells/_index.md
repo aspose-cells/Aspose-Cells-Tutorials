@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cambiar los ID de hojas de Excel en .NET con Aspose.Cells
 
 La gestión programática de archivos de Excel es crucial en los entornos actuales centrados en datos. Cambiar los ID de las hojas de Excel puede mejorar la coherencia entre sistemas, lo que hace que este tutorial sea esencial para los desarrolladores que integran funciones de Excel en aplicaciones o automatizan informes. Aquí, exploraremos cómo cambiar eficientemente los ID de las hojas de Excel con Aspose.Cells para .NET.
@@ -138,12 +131,3 @@ En este tutorial, aprendió a usar Aspose.Cells para .NET para cambiar los ID de
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/cells/net/)
 
 Con esta guía completa, ya puede administrar los ID de las hojas de Excel con confianza usando Aspose.Cells para .NET. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

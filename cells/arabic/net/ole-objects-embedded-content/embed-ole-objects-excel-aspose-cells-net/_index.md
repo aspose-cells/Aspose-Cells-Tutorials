@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدراج كائنات OLE باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output.out.xls");
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 صُمم هذا البرنامج التعليمي لإرشادك حول تفاصيل إدراج كائنات OLE باستخدام Aspose.Cells لـ .NET، موفرًا لك فهمًا تقنيًا عميقًا ورؤى عملية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

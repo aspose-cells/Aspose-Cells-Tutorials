@@ -47,10 +47,6 @@ title: كيفية تصدير المخططات من إكسل إلى وورد – 
 url: /ar/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير المخططات من Excel إلى Word – دليل Java
 
 هل تساءلت يومًا **عن كيفية تصدير المخططات** من ملف Excel مباشرةً إلى مستند Word؟ لست وحدك. سواء كنت تُعد عرض مبيعات، تقريرًا تقنيًا، أو نشرة صفية، فإن نقل تلك المخططات الأنيقة من Excel إلى Word قد يبدو كعملية صعبة.  
@@ -208,8 +204,3 @@ Workbook workbook = new Workbook(excelPath.toString());
 - [كيفية تصدير مخططات Excel كـ SVG باستخدام Aspose.Cells Java للرسومات المتجهة القابلة للتوسيع](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for Java: دليل أحجام الصفحات المخصصة](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

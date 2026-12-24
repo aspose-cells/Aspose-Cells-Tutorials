@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excel-diagramokat SVG formátumban az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Próbálja ki ennek a funkciónak a megvalósítását még ma, és fejlessze Ja
 - **Licenc vásárlása:** [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Aspose-próba](https://releases.aspose.com/cells/java/)
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

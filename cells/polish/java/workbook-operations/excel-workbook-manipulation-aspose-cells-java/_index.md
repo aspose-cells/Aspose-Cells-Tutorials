@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja Aspose.Cells: Manipulacja skoroszytem programu Excel w języku Java
 
 ## Wstęp
@@ -171,12 +164,3 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak manipulowanie wykresami
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik wyposaża Cię w wiedzę potrzebną do efektywnego manipulowania plikami Excela przy użyciu Aspose.Cells for Java. Zacznij odkrywać jego pełny potencjał już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

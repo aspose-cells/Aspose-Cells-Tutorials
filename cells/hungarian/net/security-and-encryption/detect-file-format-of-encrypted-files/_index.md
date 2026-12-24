@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titkosított fájlok formátumának észlelése .NET-ben
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Sajnos a jelszó nélkül nem fogod tudni elérni a fájlformátumot.
 Igen, letölthet egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### Hol találok részletesebb dokumentációt?
 Átfogó dokumentációt az Aspose.Cells oldalon találsz. [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

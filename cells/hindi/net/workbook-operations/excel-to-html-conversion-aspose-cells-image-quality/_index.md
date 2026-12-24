@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # शीर्षक: Aspose.Cells .NET का उपयोग करके कस्टम छवि सेटिंग्स के साथ Excel से HTML रूपांतरण मास्टर करें
 
 ## परिचय
@@ -160,11 +153,3 @@ book.Save($"{OutputDir}/output.html", saveOptions);
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड के साथ, अब आप .NET के लिए Aspose.Cells के साथ उच्च-गुणवत्ता वाले Excel-से-HTML रूपांतरणों को लागू करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートマーカー Aspose.Cells .NET で HTML プロパティを使用する
 
 ## 導入
@@ -91,11 +85,3 @@ Aspose.Cells は、Excel ファイルを管理し、ユーザーが Excel ドキ
 主に XLS、XLSX、CSV などの Excel 形式で動作します。
 ### Aspose.Cells にはカスタマー サポートがありますか?
 はい、サポートは [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

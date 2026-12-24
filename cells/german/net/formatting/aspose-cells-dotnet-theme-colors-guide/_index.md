@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET-Designfarben: Ein umfassender Leitfaden für Excel-Styling
 
 ## Einführung
@@ -158,12 +151,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie in die umfangreiche
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Versuchen Sie, diese Techniken in Ihrem nächsten Projekt umzusetzen und sehen Sie, welchen Unterschied sie machen können!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

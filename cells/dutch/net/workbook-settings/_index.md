@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboekinstellingen
 
 ## Invoering
@@ -54,11 +48,3 @@ Ontdek hoe u formules voor benoemde bereiken in de Duitse taalinstelling kunt ve
 Leer hoe u een Japans werkboek maakt in C# met Aspose.Cells voor .NET via een volledige stap‑voor‑stap handleiding.
 ### [Japanse jaartelling parsing inschakelen in C# met Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Leer hoe u Japanse jaartelling kunt parseren in C# met Aspose.Cells, zodat datumwaarden correct worden geïnterpreteerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

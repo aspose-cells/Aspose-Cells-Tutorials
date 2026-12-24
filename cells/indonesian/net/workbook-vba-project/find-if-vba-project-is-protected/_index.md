@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-projekt védettségének ellenőrzése az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Nem, egy VBA-projekt védelme jelszót igényel. Ügyeljen arra, hogy olyan jels
 Az Aspose.Cells ingyenes próbaverziót kínál, de hosszú távú használathoz licencet kell vásárolni. Megnézheti a [árképzési lehetőségek itt](https://purchase.aspose.com/buy).
 ### Hol találok további támogatást?  
 Az Aspose.Cells támogatási közösségéhez fordulhatsz. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

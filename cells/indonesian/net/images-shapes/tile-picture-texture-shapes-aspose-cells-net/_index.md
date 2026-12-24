@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyusun Gambar sebagai Tekstur di Dalam Bentuk Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -150,11 +143,3 @@ Dalam tutorial ini, kami mengeksplorasi cara menggunakan Aspose.Cells for .NET u
 - **Licenc vásárlása:** [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Coba Gratis atau Dapatkan Lisensi Sementara](https://releases.aspose.com/cells/net/)
 - **Támogatási fórum:** [Aspose.Cells közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handledningar för Excel-formler och -funktioner för Aspose.Cells Java
 
 Bemästra Excels beräkningsfunktioner med våra omfattande Aspose.Cells-formelhandledningar för Java-utvecklare. Dessa praktiska guider visar dig hur du skapar och hanterar beräkningsuttryck, implementerar inbyggda Excel-funktioner, hanterar formelreferenser och styr omräkningsbeteendet. Varje handledning ger detaljerade Java-kodexempel för att arbeta med olika formeltyper, från enkel aritmetik till komplexa finansiella, statistiska och logiska funktioner, vilket hjälper dig att bygga kraftfulla databehandlingsfunktioner i dina applikationer.
@@ -22,7 +15,6 @@ Bemästra Excels beräkningsfunktioner med våra omfattande Aspose.Cells-formelh
 - Steg-för-steg-implementering med kompletta kodexempel
 - Bästa praxis och optimeringstekniker
 - Lösningar på vanliga utmaningar i formler och funktioner
-
 
 ## Tillgängliga handledningar
 
@@ -114,12 +106,3 @@ Lär dig hur du använder expand‑funktionen i Excel via Aspose.Cells för Java
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

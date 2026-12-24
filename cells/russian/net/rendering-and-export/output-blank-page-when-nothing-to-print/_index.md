@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вывести пустую страницу, если нечего печатать в Aspose.Cells
 
 ## Введение
@@ -87,11 +81,3 @@ Aspose.Cells — мощная библиотека .NET для работы с �
 Да, вы можете приобрести временную лицензию для Aspose.Cells. [здесь](https://purchase.aspose.com/temporary-license/).
 ### Что делать, если у меня возникнут проблемы?  
 Проверьте [форум поддержки](https://forum.aspose.com/c/cells/9) для получения помощи от сообщества или обратитесь в службу поддержки Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

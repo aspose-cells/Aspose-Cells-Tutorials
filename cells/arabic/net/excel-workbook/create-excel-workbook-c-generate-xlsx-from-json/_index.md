@@ -23,10 +23,6 @@ title: إنشاء مصنف إكسل C# – توليد ملف XLSX من JSON
 url: /ar/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel C# – إنشاء XLSX من JSON
 
 هل احتجت يوماً إلى **create excel workbook c#** من حمولة JSON وتساءلت لماذا العملية تبدو معقدة؟ لست وحدك. في هذا الدرس سنستعرض حلاً نظيفاً من البداية إلى النهاية ي **generates excel from json** ويسمح لك **save workbook as xlsx** ببضع أسطر من الشيفرة فقط.
@@ -207,8 +203,3 @@ namespace JsonToExcelDemo
 بعد ذلك، جرّب إضافة صف رأس، تطبيق أنماط الخلايا، أو تحميل قالب مُصمم مسبقًا لجعل المخرجات أكثر صقلًا. يمكنك أيضًا استكشاف تصدير عدة أوراق عمل عن طريق تزويد كائن JSON يحتوي على مصفوفات لكل ورقة—مثالي لمهام **convert json to spreadsheet** التي تتضمن علاقات رئيس‑تفصيل.
 
 لا تتردد في تعديل الكود، تجربة مجموعات بيانات أكبر، ومشاركة نتائجك. برمجة سعيدة، واستمتع بتحويل JSON إلى دفاتر عمل Excel جميلة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

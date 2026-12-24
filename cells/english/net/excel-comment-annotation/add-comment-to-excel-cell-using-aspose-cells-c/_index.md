@@ -52,10 +52,6 @@ title: Add Comment to Excel Cell using Aspose.Cells C#
 url: /net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment to Excel Cell using Aspose.Cells C#
 
 Ever wondered how to **add comment to Excel cell** without opening the file manually? You’re not alone—many developers hit this roadblock when automating report generation or quality‑check sheets. The good news? With Aspose.Cells’ Smart Marker engine you can drop a comment into any cell in a single line of C# code.
@@ -215,14 +211,8 @@ If you’re looking to expand this pattern, try combining comment insertion with
 
 Got more scenarios you’re curious about—like adding images to comments or customizing author names? Drop a comment below, and happy coding!
 
-
 ## Related Tutorials
 
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

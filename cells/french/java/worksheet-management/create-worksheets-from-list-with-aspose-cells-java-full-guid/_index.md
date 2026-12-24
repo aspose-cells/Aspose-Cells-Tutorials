@@ -57,10 +57,6 @@ title: Créer des feuilles de calcul à partir d’une liste avec Aspose.Cells J
 url: /fr/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des feuilles de calcul à partir d’une liste avec Aspose.Cells Java – Guide complet
 
 Vous vous êtes déjà demandé comment **créer des feuilles de calcul à partir d’une liste** sans écrire des centaines de lignes de code répétitif ? Vous n’êtes pas le seul. Quand vous avez besoin d’une nouvelle feuille pour chaque commande, facture ou ligne de données, le faire manuellement devient un cauchemar. La bonne nouvelle ? Aspose.Cells pour Java rend cela très simple, et vous pouvez même laisser le moteur **autoriser les noms de feuilles en double** lorsque cela convient à votre scénario.
@@ -296,8 +292,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 11
 url: /net/data-loading-and-parsing/opening-file-with-data-only/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opening File with Data Only
 
 ## Introduction
@@ -83,11 +77,3 @@ Aspose.Cells is a commercial product, but you can try it out with a free trial a
 You can find additional examples and tutorials in the Aspose.Cells documentation.
 ### How do I get support for Aspose.Cells?
 For support, you can visit the [Aspose Forum](https://forum.aspose.com/c/cells/9) to get help from the community or the support channels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

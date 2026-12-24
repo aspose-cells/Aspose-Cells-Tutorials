@@ -32,10 +32,6 @@ title: Převod markdownu na tabulku v Javě – krok za krokem
 url: /cs/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod markdownu na tabulku v Javě – krok‑za‑krokem průvodce
 
 Pokud potřebujete **převést markdown na tabulku** programově, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní příklad v Javě, který importuje soubor Markdown přímo do sešitu Excel a poté uloží výsledek jako soubor `.xlsx`.
@@ -264,8 +260,3 @@ Další tutoriály pokrývají úzce související témata, která staví na tec
 - [Jak načíst Markdown do Excelu – Import souboru Markdown pomocí Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [Jak načíst a uložit Excel jako Markdown pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Krok‑za‑krokem průvodce](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

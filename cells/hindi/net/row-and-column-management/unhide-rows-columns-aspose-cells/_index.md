@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में पंक्तियाँ और कॉलम दिखाएँ
 
 ## परिचय
@@ -108,11 +102,3 @@ Aspose.Cells XLS, XLSX, CSV और कई अन्य सहित कई प�
 आप लूप में कई पंक्तियों को अनहाइड कर सकते हैं, आवश्यकतानुसार अलग-अलग ऊँचाई निर्दिष्ट कर सकते हैं। बस अपने लूप में पंक्ति सूचकांक को समायोजित करना याद रखें।
 ### यदि एक्सेल फाइलों के साथ काम करते समय मुझे कोई त्रुटि आती है तो मुझे क्या करना चाहिए?  
 यदि आपको कोई समस्या आती है, तो सुराग के लिए त्रुटि संदेश की जाँच करें। आप समस्या निवारण के लिए Aspose सहायता फ़ोरम से भी सहायता ले सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

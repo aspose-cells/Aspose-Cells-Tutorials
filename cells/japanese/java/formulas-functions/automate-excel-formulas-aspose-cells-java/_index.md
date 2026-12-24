@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で数式を伝播して Excel の数式を自動化する
 
 ## 導入
@@ -208,11 +201,3 @@ Aspose.Cells が提供する豊富な機能をぜひお試しください。楽�
 ## FAQセクション
 1. **Excel の伝播式とは何ですか?**
    新しいデータ行が追加されると、伝播式が自動的に更新され、手動による介入なしに継続的な精度が確保されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

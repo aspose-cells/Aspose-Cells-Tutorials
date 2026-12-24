@@ -55,10 +55,6 @@ title: Jak exportovat Excel jako text s výstupem odděleným tabulátory
 url: /cs/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel jako text s výstupem odděleným tabulátory
 
 Pokud potřebujete **exportovat Excel jako text**, tento tutoriál vás provede kompletním procesem vytvoření souboru odděleného tabulátory z sešitu. Ať už budujete datovou migrační pipeline nebo potřebujete rychlý výpis ve stylu CSV pro následné zpracování, níže uvedené kroky vám umožní **uložit text tabulky** s plnou kontrolou nad oddělovači a uvozovkami.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [jak exportovat excel – průvodce textem s oddělovačem tabulátoru](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Jak uložit Excel jako text s Aspose.Cells – krok za krokem](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

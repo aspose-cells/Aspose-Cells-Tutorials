@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan távolítsuk el a menetes megjegyzéseket az Excel-munkafüzetekből az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -181,11 +174,3 @@ Készen állsz kipróbálni? Implementáld a megoldást a projektjeidbe, és né
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel fájlok kezelésének elsajátítását az Aspose.Cells for .NET segítségével, és növelje termelékenységét még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

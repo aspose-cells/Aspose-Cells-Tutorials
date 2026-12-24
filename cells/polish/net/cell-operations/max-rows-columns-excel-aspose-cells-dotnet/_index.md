@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odkryj maksymalną liczbę wierszy i kolumn w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -172,11 +165,3 @@ Choć Aspose.Cells jest rozwiązaniem bardzo wydajnym, w przypadku bardzo dużyc
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać:** [Pobierz najnowszą wersję](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

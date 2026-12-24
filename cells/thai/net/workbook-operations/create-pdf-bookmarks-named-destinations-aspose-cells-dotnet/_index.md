@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างบุ๊กมาร์ก PDF ที่มีปลายทางที่ตั้งชื่อโดยใช้ Aspose.Cells .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ A5: แน่นอน! คุณสามารถวนซ้ำผ่าน�
 - **ซื้อและทดลองใช้ฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีหรือซื้อใบอนุญาตได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/cells/net/).
 - **ใบสมัครใบอนุญาตชั่วคราว:** รับสิทธิ์เข้าถึงคุณสมบัติเต็มรูปแบบชั่วคราวโดยสมัครใบอนุญาต [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มการสนับสนุน:** มีส่วนร่วมกับชุมชนหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

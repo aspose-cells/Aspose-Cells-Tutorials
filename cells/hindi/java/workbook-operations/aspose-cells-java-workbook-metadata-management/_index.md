@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में कार्यपुस्तिका मेटाडेटा प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -179,11 +172,3 @@ A5: विजिट करें [Aspose का समर्थन मंच](ht
 - **मुफ्त परीक्षण:** Aspose.Cells क्षमताओं का परीक्षण करने के लिए एक निःशुल्क परीक्षण के साथ शुरुआत करें।
 - **अस्थायी लाइसेंस:** गहन मूल्यांकन के लिए अस्थायी लाइसेंस के लिए आवेदन करें।
 - **सहायता:** समुदाय और पेशेवर सहायता तक पहुँच प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

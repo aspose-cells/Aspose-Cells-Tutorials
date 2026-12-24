@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से Excel फ़ाइल का दस्तावेज़ संस्करण निर्दिष्ट करना
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Cells कई प्रकार के प्रारूपों का
 हां, Aspose.Cells का उपयोग डेस्कटॉप और वेब दोनों अनुप्रयोगों में किया जा सकता है। यह अत्यधिक बहुमुखी है और .NET वेब फ्रेमवर्क के साथ अच्छी तरह से एकीकृत होता है।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?  
 आप समुदाय और समर्थन तक पहुंच सकते हैं [Aspose.Cells समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

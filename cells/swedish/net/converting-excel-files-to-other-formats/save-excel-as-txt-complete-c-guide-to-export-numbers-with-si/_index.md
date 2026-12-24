@@ -23,10 +23,6 @@ title: Spara Excel som txt – Komplett C#‑guide för att exportera tal med si
 url: /sv/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel som txt – Komplett C#‑guide för att exportera tal med signifikanta siffror
 
 Har du någonsin behövt **spara Excel som txt** men oroat dig för att siffrorna skulle förlora sin precision? Du är inte ensam. Många utvecklare fastnar när de försöker exportera Excel till txt och får antingen för många decimaler eller ett avrundat kaos.  
@@ -260,8 +256,3 @@ Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur 
 
 *Bild: En skärmdump av den genererade `Numbers.txt`‑filen som visar avrundade värden.*  
 *Alt‑text: “Numbers.txt‑fil som visar 12350, 0.0001235 och -98800 efter att ha sparat Excel som txt med 4 signifikanta siffror.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

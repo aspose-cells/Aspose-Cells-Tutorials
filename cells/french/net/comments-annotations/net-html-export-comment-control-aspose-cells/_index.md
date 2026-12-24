@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment contrôler les commentaires dans l'exportation HTML .NET avec Aspose.Cells
 
 ## Introduction
@@ -174,11 +167,3 @@ Découvrez d’autres fonctionnalités d’Aspose.Cells pour améliorer davantag
 - **Essai gratuit :** [Commencer](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer objeto OLE de Excel
 
 ## Introducción
@@ -120,11 +114,3 @@ Sí, Aspose.Cells puede administrar varios objetos OLE, incluidos documentos de 
 Puedes instalar Aspose.Cells descargándolo desde su [página de lanzamiento](https://releases.aspose.com/cells/net/).
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede obtener soporte para Aspose.Cells en su [foro de soporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

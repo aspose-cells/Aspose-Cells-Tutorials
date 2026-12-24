@@ -55,10 +55,6 @@ title: Skapa Excel‑arbetsbok med Python – Komplett steg‑för‑steg‑guid
 url: /sv/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok med Python – Komplett steg‑för‑steg‑guide
 
 Behöver du **create Excel workbook python** stil? I den här handledningen går vi igenom hur du bygger en arbetsbok från grunden, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, och slutligen **read cell value python**.  
@@ -251,8 +247,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Excel‑automatisering: Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel‑automatisering Skapa arbetsbok Lägg till Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

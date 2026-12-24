@@ -45,10 +45,6 @@ title: Wie man Excel-Datumswerte aus Zellen in Java mit Aspose.Cells liest
 url: /de/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel-Daten aus Zellen in Java mit Aspose.Cells liest
 
 Wenn Sie **wie man Excel liest** Werte benötigen, die als japanische Ära‑Zeichenketten gespeichert sind, sind Sie hier richtig. Viele alte Arbeitsmappen enthalten Daten wie „Reiwa 3/04/01“, und das Extrahieren eines korrekten `java.time.LocalDateTime` kann sich anfühlen, als würde man einen Code knacken. Aspose.Cells für Java versteht diese Ära‑Notation und ermöglicht es Ihnen zudem, **Wert in Excel schreiben** Zellen zu schreiben, ohne die Formatierung zu verlieren. In diesem Leitfaden erhalten Sie eine vollständige, Schritt‑für‑Schritt‑Anleitung, die Sie heute in jedes Maven‑Projekt einfügen können.
@@ -265,11 +261,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [aspose cells performance: Excel‑Zellendaten mit Java abrufen](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Excel‑1904‑Datumsystem mit Aspose.Cells für Java ändern](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Java‑Dateiverarbeitung mit Aspose.Cells meistern: Daten effizient lesen, schreiben & verarbeiten](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

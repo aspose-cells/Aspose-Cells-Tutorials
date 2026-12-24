@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Adjust Shape Margins in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -214,12 +207,3 @@ As next steps, consider exploring more advanced features of Aspose.Cells or inte
 - **Documentation**: Explore detailed guides at [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
 - **Download**: Get the latest versions from [Aspose Releases](https://releases.aspose.com/cells/java/)
 - **Purchase**: To buy a license, visit Aspose's official website.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

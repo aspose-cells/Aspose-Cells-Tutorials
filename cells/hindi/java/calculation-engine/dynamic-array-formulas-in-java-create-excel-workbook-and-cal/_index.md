@@ -33,10 +33,6 @@ title: 'जावा में डायनामिक एरे फ़ॉर�
 url: /hi/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में डायनेमिक एरे फ़ॉर्मूले: Excel वर्कबुक बनाएं और सभी फ़ॉर्मूले गणना करें
 
 क्या आपने कभी सोचा है कि **डायनेमिक एरे फ़ॉर्मूले** जावा से Excel को ऑटोमेट करते समय कैसे काम करते हैं? आप अकेले नहीं हैं—कई डेवलपर्स को तब रुकावट आती है जब उन्हें `EXPAND` या `REDUCE` जैसे जटिल फ़ॉर्मूले वर्कबुक में डालने होते हैं बिना Excel को खोले।  
@@ -233,8 +229,3 @@ public class DynamicArrayDemo {
 - [जावा में Aspose.Cells का उपयोग करके Excel वर्कबुक बनाएं: चरण-दर-चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [जावा में Excel फ़ॉर्मूले गणना करें: Aspose.Cells के साथ अनुकूलित करें](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Aspose.Cells जावा के साथ Excel एरे फ़ॉर्मूले में महारत: गणनाओं और फ़ॉर्मेटिंग को सरल बनाएं](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

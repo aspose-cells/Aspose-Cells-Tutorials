@@ -60,10 +60,6 @@ title: Προσθήκη κελιού σχολίου στο Excel με το Aspos
 url: /el/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Κελιού Σχολίου στο Excel με το Aspose.Cells Smart Marker
 
 Κάποτε χρειάστηκε να **προσθέσετε περιεχόμενο κελιού σχολίου** προγραμματιστικά και αναρωτηθήκατε πώς να διατηρήσετε το κείμενο του σχολίου ευέλικτο; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν αναφορές που απαιτούν σημειώσεις ελεγκτών ή ίχνη ελέγχου. Το καλό νέο είναι ότι η λειτουργία **Smart Marker** του Aspose.Cells το κάνει παιχνιδάκι να **συμπληρώσετε πεδία σχολίου στο Excel** εν κινήσει.
@@ -228,8 +224,3 @@ workbook.Save("dynamicComment.xlsx");
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

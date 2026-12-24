@@ -57,10 +57,6 @@ title: Comment utiliser les marqueurs dans Aspose.Cells pour nommer dynamiquemen
 url: /fr/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser les marqueurs dans Aspose.Cells pour la nomination dynamique des feuilles dans Excel
 
 Vous vous êtes déjà demandé **comment utiliser les marqueurs** pour transformer un modèle Excel statique en un classeur maître‑détail complet ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin de *dynamic sheet naming excel*, surtout lorsque les noms des feuilles doivent refléter des valeurs provenant de JSON ou d'une base de données.  
@@ -285,8 +281,3 @@ Nous venons de couvrir **comment utiliser les marqueurs** dans Aspose.Cells pour
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Mastering Aspose.Cells .NET: Implement Smart Markers and Custom Labels for Dynamic Excel Reports](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

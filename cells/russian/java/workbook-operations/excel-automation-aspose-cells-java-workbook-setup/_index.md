@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение конфигурации страниц рабочих книг и листов с помощью Aspose.Cells Java
 
 ## Введение
@@ -176,12 +169,3 @@ A5: Изучите всестороннюю информацию [докумен
 - **Поддерживать**: https://forum.aspose.com/c/cells/9
 
 Теперь ваша очередь экспериментировать и внедрять эти мощные функции в ваши проекты Java с помощью Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

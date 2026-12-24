@@ -35,10 +35,6 @@ title: วิธีใช้ wrapcols และฝังฟอนต์เมื
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ wrapcols และฝังฟอนต์เมื่อบันทึก Excel เป็น HTML
 
 หากคุณต้องการ **วิธีใช้ wrapcols** ในสูตร Aspose.Cells คู่มือนี้จะแสดงขั้นตอนที่ชัดเจนให้คุณ นอกจากนี้คุณยังจะได้เรียนรู้วิธี **ฝังฟอนต์ใน HTML** และ **บันทึก Excel เป็น HTML** เพื่อให้ผลลัพธ์แสดงผลเหมือนกันในทุกเบราว์เซอร์  
@@ -143,8 +139,3 @@ class HtmlExportDemo
 - [วิธีใช้ WRAPCOLS ใน C# – สร้าง Excel Workbook ด้วยฟังก์ชัน Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [วิธีฝังฟอนต์ใน HTML – แปลง Excel เป็น HTML ด้วย C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [วิธีแปลงไฟล์ Excel เป็น HTML ด้วย Aspose.Cells for .NET: ซ่อนเนื้อหาที่ซ้อนทับ](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

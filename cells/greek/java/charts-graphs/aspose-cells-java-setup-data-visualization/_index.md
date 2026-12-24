@@ -62,10 +62,6 @@ url: /el/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε δεδομένα σε Excel με Java χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -271,10 +267,3 @@ A: Το Aspose.Cells δεν επιβάλλει σκληρό όριο· τα πρ
 - [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα-βήμα](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Πώς να δημιουργήσετε και να εξάγετε διαγράμματα σε Java χρησιμοποιώντας Aspose.Cells: Πλήρης οδηγός](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Αυτοματοποίηση Excel με Aspose.Cells Java: Διαχείριση ιδιοτήτων βιβλίου εργασίας και αποθήκευση αρχείων αποδοτικά](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

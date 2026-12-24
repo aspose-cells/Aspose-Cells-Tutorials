@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中创建和格式化命名区域
 
 ## 介绍
@@ -44,11 +38,3 @@
 通过本分步指南，了解如何使用 Aspose.Cells for .NET 在 Excel 中轻松创建指定单元格区域。简化您的数据管理。
 ### [Excel 中的范围格式](./format-ranges/)
 借助我们全面的分步指南，掌握使用 Aspose.Cells for .NET 在 Excel 中格式化范围的技巧。提升您的数据呈现效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích dữ liệu Excel
-
 
 ## Giới thiệu về Phân tích dữ liệu Excel với Aspose.Cells cho Java
 
@@ -39,11 +32,3 @@ Tìm hiểu Phân tích dữ liệu trong Excel với Aspose.Cells cho Java: Hư
 Mở khóa sự xuất sắc trong phân tích dữ liệu với Aspose.Cells cho Java. Tạo biểu đồ và báo cáo Excel tuyệt đẹp.
 ### [Công thức Excel Phân tích dữ liệu](./data-analysis-excel-formulas/)
 Mở khóa sức mạnh của phân tích dữ liệu trong Excel với Aspose.Cells cho Java. Tìm hiểu các công thức và kỹ thuật thiết yếu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

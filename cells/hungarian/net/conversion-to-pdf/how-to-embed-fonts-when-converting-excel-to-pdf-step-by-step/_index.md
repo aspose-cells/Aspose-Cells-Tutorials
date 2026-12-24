@@ -70,10 +70,6 @@ title: Hogyan ágyazzuk be a betűtípusokat Excel PDF-re konvertálásakor – 
 url: /hu/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzuk be a betűtípusokat Excel PDF‑re konvertálásakor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzuk be a betűtípusokat Excel PDF‑re konvertálásakor**, hogy a kimenet pontosan úgy nézzen ki, mint az eredeti táblázat? Nem vagy egyedül – a hiányzó vagy helyettesített betűtípusok gyakori fejfájást okoznak, különösen, ha PDF‑eket osztasz meg kollégákkal, akiknél nincsenek telepítve ugyanazok a betűkészletek. Ebben az útmutatóban egy tömör, teljesen működő megoldáson vezetünk végig, amely nem csak **convert Excel to PDF**, hanem garantálja, hogy a betűtípusok a fájlban maradjanak.
@@ -258,8 +254,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel munkafüzet PDF egyedi betűtípusokkal – Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel munkafüzet PDF egyedi betűtípusokkal – Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

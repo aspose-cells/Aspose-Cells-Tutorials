@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání pracovních listů podle názvu pomocí Aspose.Cells
 
 ## Zavedení
@@ -85,11 +79,3 @@ Jakmile je pracovní list smazán a uložen, nelze jej ze stejného souboru obno
 ### Jak získám dočasnou licenci pro Aspose.Cells?
 Dočasné povolení můžete získat od [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/).
 S Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

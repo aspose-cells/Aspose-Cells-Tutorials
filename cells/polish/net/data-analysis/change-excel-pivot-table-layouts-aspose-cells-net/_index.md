@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywna zmiana układów tabel przestawnych programu Excel przy użyciu Aspose.Cells dla platformy .NET
 
 dzisiejszym świecie opartym na danych skuteczne zarządzanie i prezentowanie złożonych zestawów danych ma kluczowe znaczenie. Niezależnie od tego, czy jesteś analitykiem biznesowym, czy programistą, opanowanie programowej manipulacji plikami Excela może być przełomem. Ten samouczek przeprowadzi Cię przez proces zmiany układów tabel przestawnych przy użyciu Aspose.Cells dla .NET w języku C#. Wykorzystując tę potężną bibliotekę, usprawnisz przepływy pracy analizy danych.
@@ -177,11 +170,3 @@ Dalsze informacje i zasoby:
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi możesz udoskonalić swoje prezentacje PivotTable za pomocą Aspose.Cells .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

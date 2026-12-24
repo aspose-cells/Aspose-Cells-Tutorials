@@ -22,10 +22,6 @@ title: Inserire righe in Excel con C# – Guida passo passo
 url: /it/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire righe in Excel con C# – Guida passo‑passo
 
 Hai mai dovuto **inserire righe in Excel** ma non sapevi da dove cominciare? Non sei l’unico: la maggior parte degli sviluppatori si imbatte in questo ostacolo quando automatizza per la prima volta i fogli di calcolo. La buona notizia è che, con poche righe di C#, puoi inserire righe in qualsiasi posizione, inserire in blocco righe e persino aggiungere 500 righe in un solo colpo senza penalizzare le prestazioni.
@@ -197,8 +193,3 @@ Provalo—modifica le variabili `startRow` e `rowsToInsert`, sperimenta con dive
 Se ti interessano argomenti correlati, dai un’occhiata ai tutorial su **how to insert columns**, **apply conditional formatting via code**, o **export Excel data to JSON**. Ognuno si basa sugli stessi principi che hai appena appreso.
 
 Buon coding, e che i tuoi fogli di calcolo rimangano ordinati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

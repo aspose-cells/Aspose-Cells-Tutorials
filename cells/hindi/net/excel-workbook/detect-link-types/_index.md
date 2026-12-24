@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लिंक प्रकार का पता लगाएँ
 
 ## परिचय
@@ -153,11 +147,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?  
 सहायता के लिए, Aspose फ़ोरम देखें [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

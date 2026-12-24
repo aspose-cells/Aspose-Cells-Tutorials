@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samouczki dotyczące walidacji danych w programie Excel dla Aspose.Cells Java
 
 Nasze samouczki dotyczące walidacji danych pokazują, jak zapewnić integralność danych w arkuszach kalkulacyjnych Excela przy użyciu Aspose.Cells for Java. Te przewodniki krok po kroku uczą, jak tworzyć różne reguły walidacji, dostosowywać komunikaty wejściowe, konfigurować alerty błędów i programowo kontrolować zachowanie walidacji. Każdy samouczek zawiera kompletne przykłady kodu Java dla typowych scenariuszy walidacji, pomagając w tworzeniu aplikacji, które prowadzą użytkowników do poprawnego wprowadzania danych, jednocześnie zapobiegając nieprawidłowym danym wejściowym.
@@ -22,7 +15,6 @@ Nasze samouczki dotyczące walidacji danych pokazują, jak zapewnić integralno�
 - Implementacja krok po kroku z kompletnymi przykładami kodu
 - Najlepsze praktyki i techniki optymalizacji
 - Rozwiązania typowych problemów w zakresie walidacji danych
-
 
 ## Dostępne samouczki
 
@@ -56,8 +48,6 @@ Dowiedz się, jak zarządzać opcjami sprawdzania błędów w programie Excel za
 ### [Jak sprawdzić poprawność rozwijanych list w programie Excel za pomocą Aspose.Cells dla języka Java](./validate-excel-dropdowns-aspose-cells-java/)
 Dowiedz się, jak sprawdzać poprawność list rozwijanych w komórkach Excela za pomocą Aspose.Cells for Java. Usprawnij proces sprawdzania poprawności danych dzięki naszemu kompleksowemu przewodnikowi.
 
-
-
 ## Dodatkowe zasoby
 
 - [Dokumentacja Aspose.Cells dla Java](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@ Dowiedz się, jak sprawdzać poprawność list rozwijanych w komórkach Excela z
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

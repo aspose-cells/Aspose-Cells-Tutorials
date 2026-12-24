@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Memory Usage in .NET Excel Workbooks with Aspose.Cells
 
 ## Introduction
@@ -165,11 +158,3 @@ This tutorial explored optimizing memory usage in .NET workbooks and worksheets 
 - **Free Trial:** Download a free trial from [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Temporary License:** Apply for a temporary license via [Aspose Purchase](https://purchase.aspose.com/temporary-license/).
 - **Support:** Join the community and seek help at [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

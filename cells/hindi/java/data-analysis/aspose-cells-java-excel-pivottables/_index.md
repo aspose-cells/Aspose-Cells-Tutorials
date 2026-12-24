@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके कार्यपुस्तिका निर्माण और पिवटटेबल कार्यान्वयन में निपुणता प्राप्त करना
 
 ## परिचय
@@ -176,11 +169,3 @@ Java के लिए Aspose.Cells के अपने उपयोग को �
 ## संसाधन
 - **दस्तावेज़ीकरण:** [Aspose.Cells जावा दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - **डाउनलोड:** Java के लिए Aspose.Cells का नवीनतम संस्करण उनकी आधिकारिक साइट से प्राप्त करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

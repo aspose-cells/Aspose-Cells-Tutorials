@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel のスレッドコメントを編集する方法
 
 今日のめまぐるしく変化するビジネス環境では、効果的なコラボレーションが不可欠です。チームメンバーは、データポイントの説明や変更点の提案のために、共有Excelファイル内にコメントを残すことがよくあります。その結果、重要なセルにスレッド化されたコメントが乱雑に表示されてしまいます。こうしたスレッド化されたコメントをプログラムで効率的に管理・編集したい場合は、Aspose.Cells .NETが強力なソリューションを提供します。このチュートリアルでは、Aspose.Cells for .NETを使用してExcelでスレッド化されたコメントを編集する方法を説明します。
@@ -192,11 +185,3 @@ Aspose.Cells を使って Excel のスレッドコメントを編集すると、
 - **サポート：** 他の開発者と交流し、サポートを受ける [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
 
 このガイドに従うことで、Aspose.Cells .NET を活用して Excel ベースのアプリケーションを強化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

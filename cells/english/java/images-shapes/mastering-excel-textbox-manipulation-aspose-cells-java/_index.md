@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering TextBox Manipulation in Excel with Aspose.Cells for Java
 
 ## Introduction
@@ -195,12 +188,3 @@ Consider exploring additional functionalities like chart manipulation or pivot t
 
 ## Resources
 - **Documentation**: Explore detailed guides and 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

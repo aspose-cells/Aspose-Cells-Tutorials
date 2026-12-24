@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से सेल को सक्रिय बनाना
 
 ## परिचय
@@ -115,12 +109,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 नहीं, Aspose.Cells Microsoft Excel से स्वतंत्र रूप से संचालित होता है, जिससे आप किसी भी सर्वर या वातावरण पर Excel फ़ाइलें बना और उनमें हेरफेर कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप Aspose.Cells के लिए समर्थन तक पहुँच सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9), जहां आप प्रश्न पूछ सकते हैं और अन्य उपयोगकर्ताओं के साथ अनुभव साझा कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

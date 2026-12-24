@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatelemek stílusainak előtagolása HTML mentési beállításokkal
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Igen! Hasonlóan ciklikusan lépkedhetsz a cellatartományok között, és stíl
 Természetesen! Foghatsz egyet [ingyenes próba itt](https://releases.aspose.com/) hogy kipróbáljam a könyvtárat.
 ### Feltehetek kérdéseket az Aspose.Cells-szel kapcsolatban?  
 Igen, kérhetsz közösségi támogatást, ha felteszed a kérdéseidet a [Aspose fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

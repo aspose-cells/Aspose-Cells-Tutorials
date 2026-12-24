@@ -43,10 +43,6 @@ title: Как удалить заголовок таблицы в Excel с по�
 url: /ru/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить заголовок таблицы в Excel с помощью Java – Полное руководство
 
 **How to delete table header in Excel using Java** — это вопрос, который часто возникает, когда вы начинаете автоматизировать таблицы. Возможно, вы генерируете отчет, и заголовок по умолчанию просто мешает, или вам нужно **delete multiple rows Excel** чтобы очистить устаревшие данные. В любом случае, вы найдете здесь чёткий путь вперёд, и мы даже покажем, как **remove first data row** без разрушения структуры таблицы.
@@ -242,8 +238,3 @@ Workbook saved as sample_modified.xlsx
 - [Как удалить строки в Excel с помощью Aspose.Cells for Java | Руководство и учебник](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Эффективное управление строками в Excel с использованием Aspose.Cells for Java: вставка и удаление строк](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Как удалить пустые строки из файлов Excel с помощью Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

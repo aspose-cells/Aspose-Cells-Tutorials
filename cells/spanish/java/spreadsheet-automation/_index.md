@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatización de hojas de cálculo
-
 
 Descubra el poder de Aspose.Cells para Java en nuestros tutoriales de automatización de hojas de cálculo. Aprenda a optimizar las tareas de datos, manipular hojas de cálculo y generar informes fácilmente.
 
@@ -78,11 +71,3 @@ Aprenda a eliminar el autofiltro de una tabla en Excel mediante código Java con
 Aprenda a añadir propiedades personalizadas a un libro y guardarlo en formato XLSB usando Aspose.Cells para Java.
 ### [Cómo crear hojas a partir de una lista en Java usando Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Aprenda a generar hojas de cálculo a partir de listas en Java con Smart Markers usando Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

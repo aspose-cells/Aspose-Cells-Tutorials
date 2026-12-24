@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áreas de células de consulta mapeadas para o caminho do mapa XML usando Aspose.Cells
 
 ## Introdução
@@ -104,11 +98,3 @@ Sim, é necessária uma licença para a funcionalidade completa. Você pode tent
 Com certeza! Você pode extrair os dados consultados e gravá-los em outro arquivo do Excel ou em qualquer outro formato suportado pelo Aspose.Cells.
 ### É possível consultar mapas XML em formatos diferentes do Excel (.xlsx)?  
 O mapeamento XML é suportado em arquivos .xlsx. Para outros formatos, a funcionalidade pode ser limitada ou incompatível.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

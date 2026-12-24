@@ -56,10 +56,6 @@ title: Cómo generar hojas de cálculo en Java usando SmartMarkerProcessor
 url: /es/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar hojas de cálculo en Java usando SmartMarkerProcessor
 
 Si necesitas **cómo generar hojas de cálculo** en un archivo Excel, esta guía te muestra una solución completa y lista para ejecutar. Al final de las dos primeras frases comprenderás cómo generar hojas de cálculo y hojas de Excel dinámicas a partir de una colección de objetos, y tendrás un ejemplo de código funcional que automatiza la creación de Excel con una única llamada a método.
@@ -248,8 +244,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to generate dynamic sheet names in Excel with Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [How to create Excel from template and generate repeated sheets](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [How to Generate Report with Excel Smart Markers – Full Java Guide](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i formatować tabele przestawne za pomocą Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -214,12 +207,3 @@ Udało Ci się nauczyć, jak tworzyć i formatować tabele przestawne przy użyc
 - „Utwórz tabele przestawne za pomocą Aspose.Cells”
 - „Formatowanie danych w programie Excel przy użyciu Aspose.Cells”
 - „Analiza danych w aplikacjach .NET za pomocą Aspose.Cells”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

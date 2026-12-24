@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření a formátování grafů v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -243,11 +236,3 @@ Jste připraveni posunout své znalosti Excelu na další úroveň? Zkuste tato 
 
 - **Dokumentace**: [Referenční příručka k Aspose.Cells pro Javu](https://reference.aspose.com/cells/java/)
 - **Stáhnout**: [Stránka ke stažení Aspose.Cells pro Javu](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

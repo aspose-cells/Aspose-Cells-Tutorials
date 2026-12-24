@@ -52,10 +52,6 @@ title: إنشاء ملف إكسل من JSON وتحويل JSON إلى خلية إ
 url: /ar/java/excel-import-export/create-excel-from-json-and-convert-json-to-excel-cell-with-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Excel من JSON وتحويل JSON إلى خلية Excel باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **إنشاء Excel من JSON** في تطبيق Java، فإن هذا الدليل يشرح لك العملية بالكامل. سترى كيفية **تحويل JSON إلى خلية Excel** باستخدام ميزة Smart Marker في Aspose.Cells، لينتهي بملف عمل جاهز للاستخدام.
@@ -199,8 +195,3 @@ public class JsonSmartMarker {
 - [استيراد JSON إلى Excel بفعالية باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

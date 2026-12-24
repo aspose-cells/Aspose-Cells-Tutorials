@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel sorok betöltése és iterálása Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -172,12 +165,3 @@ Sikeresen megtanultad, hogyan tölts be és iterálj végig egy Excel fájl sora
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen források felfedezésével elmélyítheted az Aspose.Cells-szel és annak képességeivel kapcsolatos ismereteidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

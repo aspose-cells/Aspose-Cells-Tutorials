@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü ve Grafik İşlemleri
 
 ## giriiş
@@ -48,11 +42,3 @@ Aspose.Cells kullanarak Excel dosyalarınızı yüksek kaliteli PNG görüntüle
 Aspose.Cells kullanarak belirli bir Excel aralığını C# ile yüksek kaliteli bir görüntü olarak dışa aktarmayı öğrenin.
 ### [C# ile Aspose.Cells kullanarak Pivot'i Görüntü Olarak Dışa Aktarma](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 Aspose.Cells ile C# kullanarak pivot tabloları yüksek kaliteli görüntülere nasıl dışa aktaracağınızı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

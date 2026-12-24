@@ -54,10 +54,6 @@ title: Copy a Pivot Table to a New Workbook in C# using Aspose.Cells
 url: /net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy a pivot table to a new workbook in C#
 
 If you need to **how to copy pivot table** from one Excel file into a fresh workbook, this guide shows you the exact steps. You’ll learn how to **load excel workbook c#**, define the source range, and **copy range to new workbook** while keeping the pivot intact.
@@ -258,17 +254,10 @@ You now know **how to copy pivot table** from one Excel file to another using C#
 
 Feel free to experiment with different ranges, add custom styling, or embed the logic in a larger data‑processing service. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

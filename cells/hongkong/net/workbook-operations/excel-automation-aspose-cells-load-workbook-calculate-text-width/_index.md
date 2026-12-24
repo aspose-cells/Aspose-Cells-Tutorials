@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 自動化
 
 在當今數據驅動的世界中，自動化 Excel 任務可以為您節省無數小時的手動工作。無論是產生報告還是管理大型資料集，擁有合適的工具都至關重要。本綜合指南將協助您利用 Aspose.Cells for .NET 的強大功能來載入現有工作簿並有效地計算 Excel 儲存格中的文字寬度。
@@ -168,11 +161,3 @@ Aspose.Cells for .NET 不僅僅是載入工作簿和計算文字寬度。以下�
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for .NET，自動執行 Excel 任務比以往更簡單。嘗試在您的下一個專案中實現這些功能並體驗它帶來的效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

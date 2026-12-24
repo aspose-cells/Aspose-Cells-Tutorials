@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على عنوان فرعي للمخطط لملف ODS
 
 ## مقدمة
@@ -143,11 +137,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمستخدمين بإن�
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يتوفر الدعم من خلال منتدى Aspose، حيث يمكنك طرح الأسئلة والعثور على الحلول الموجودة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

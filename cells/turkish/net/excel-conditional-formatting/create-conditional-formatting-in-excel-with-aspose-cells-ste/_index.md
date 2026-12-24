@@ -32,10 +32,6 @@ title: Aspose.Cells ile Excel'de Koşullu Biçimlendirme Oluşturma – Adım Ad
 url: /tr/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de Koşullu Biçimlendirme Oluşturma – Adım Adım Kılavuz
 
 Excel dosyasını UI'ı açmadan **koşullu biçimlendirme oluşturmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, **excel workbook** dosyalarını anında oluşturmak zorunda ve bunu programatik olarak yapmak saatler süren manuel işi tasarruf ettiriyor. Bu öğreticide **koşullu biçimlendirme oluşturmayı**, hücreleri stillendirmeyi ve en yüksek değerleri sıralamayı, .NET için güçlü Aspose.Cells kütüphanesiyle nasıl yapacağınızı göstereceğiz.
@@ -250,8 +246,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere yakın konuları 
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

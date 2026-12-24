@@ -12,12 +12,6 @@ url: /pl/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Tworzenie pulpitu KPI w Excel – Ikony sygnalizacji świetlnej z Aspose.Cells Java  
 
 Excel nadal jest podstawowym narzędziem do pulpitów KPI, ale ręczne dodawanie ikon sygnalizacji świetlnej, dostosowywanie szerokości kolumn i utrzymanie wydajności pliku to prawdziwy problem. W tym samouczku **zbudujesz pulpit KPI w Excel** od podstaw przy użyciu Aspose.Cells for Java, ucząc się, jak dynamicznie konfigurować szerokości kolumn, stosować ikony formatowania warunkowego oraz efektywnie obsługiwać duże pliki Excel. Po zakończeniu będziesz mieć gotowy do produkcji skoroszyt, który można zapisać jedną linią kodu Java.  
@@ -224,11 +218,3 @@ A5: Przejdź przez komórki każdej kolumny, oblicz maksymalną długość znak�
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak rozdělit panely pracovního listu v Excelu pomocí Aspose.Cells .NET
 
 **Vylepšete analýzu dat rozdělením panelů pracovního listu pomocí Aspose.Cells pro .NET**
@@ -181,11 +174,3 @@ Optimalizujte výkon omezením počtu rozdělení a použitím efektivních dato
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET a zrevolucionizujte způsob, jakým pracujete s daty v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

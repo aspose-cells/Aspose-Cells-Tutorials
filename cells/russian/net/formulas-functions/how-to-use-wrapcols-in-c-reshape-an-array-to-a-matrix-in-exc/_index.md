@@ -49,10 +49,6 @@ title: Как использовать WRAPCOLS в C# — преобразова
 url: /ru/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS в C# – Преобразовать массив в матрицу в Excel
 
 Когда‑нибудь задумывались **как использовать WRAPCOLS**, чтобы превратить плоский список чисел в аккуратную таблицу в Excel? Вы не одиноки. Независимо от того, создаёте ли вы инструмент отчётности или просто играете с данными, преобразование массива в матрицу может сэкономить вам кучу ручного копирования‑вставки.
@@ -274,17 +270,10 @@ catch (Exception ex)
 
 Далее вы можете изучить:
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Как эффективно загружать файлы Excel с помощью Aspose.Cells в .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Как загружать и изменять файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [Как задать язык в файлах Excel с помощью Aspose.Cells .NET для поддержки нескольких языков](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hur man bäddar in typsnitt i HTML vid export av Excel – Komplett guide
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bäddar du in teckensnitt i HTML vid export av Excel – Komplett guide
 
 Har du någonsin undrat **hur man bäddar in teckensnitt i HTML** när du omvandlar en Excel-arbetsbok till en web‑klar sida? Du är inte ensam. Många utvecklare fastnar när den genererade HTML‑koden ser bra ut på deras maskin men visas med generiska reservteckensnitt i webbläsaren. Den goda nyheten? Med några rader C# och rätt sparalternativ kan du leverera exakt den typografi du designade i Excel.
@@ -194,8 +190,3 @@ A: Absolut. Formler utvärderas innan HTML genereras, så de visade värdena är
 A: Ja. Sätt `htmlOptions.ExportToSingleFile = false` så skapar Aspose.Cells en mapp med separata CSS‑ och teckensnitts‑filer, vilket vissa team föredrar för versionskontroll.
 
 **Q: What if I need to embed
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

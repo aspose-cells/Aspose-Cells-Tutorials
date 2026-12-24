@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерская обработка файлов Excel с помощью Aspose.Cells .NET: группировка строк и столбцов
 
 ## Введение
@@ -194,11 +187,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - **Поддерживать**: Присоединяйтесь к форуму сообщества Aspose для получения помощи.
 
 Готовы вывести свои навыки управления файлами Excel на новый уровень? Начните внедрять эти мощные функции с Aspose.Cells уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Embedded Molecule Files from Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -176,12 +169,3 @@ Absolutely! Aspose.Cells for .NET is highly compatible with various .NET framewo
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this guide has been helpful. Try implementing the solution and explore further to enhance your data processing capabilities using Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

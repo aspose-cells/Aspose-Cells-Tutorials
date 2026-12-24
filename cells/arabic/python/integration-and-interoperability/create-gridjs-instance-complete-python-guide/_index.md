@@ -30,10 +30,6 @@ title: إنشاء مثيل GridJs – دليل بايثون الكامل
 url: /ar/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مثيل GridJs – دليل بايثون كامل
 
 هل تساءلت يومًا كيف **create gridjs instance** من بايثون دون أن تشعر بالإحباط؟ لست وحدك. سواءً كنت تبني لوحة تحكم إدارية، أو كتالوج منتجات، أو جدول بيانات سريع النظر، فإن تشغيل GridJs هو العائق الأول.  
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Create a Custom Size Chart PDF with Aspose.Cells .NET: Step‑by‑Step Guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

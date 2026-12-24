@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: 병합된 셀에 사용자 지정 개체 가져오기
 
 ## 소개
@@ -187,11 +180,3 @@ workbook.Save("outputDirectory/sampleMergedTemplate_out.xlsx", SaveFormat.Xlsx);
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 즐거운 코딩을 하고, .NET 애플리케이션에서 Aspose.Cells의 모든 잠재력을 경험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

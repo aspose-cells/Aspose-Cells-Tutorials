@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 教程：在 Excel 中添加和设置文本框的样式
 
 在数据管理领域，有效地呈现信息至关重要。无论您是要制作详细的报告还是交互式仪表板，结构良好的 Excel 文件都能发挥重要作用。本指南将指导您使用 Aspose.Cells for Java 添加和设置文本框的样式——这是一个功能强大的库，可无缝连接您的应用程序和 Microsoft Excel 文件。
@@ -189,11 +182,3 @@ Aspose.Cells for Java 提供了一个多功能平台，用于创建动态交互�
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

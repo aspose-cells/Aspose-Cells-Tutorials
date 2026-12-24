@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Judul: Menguasai Lebar Kolom di Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -184,11 +177,3 @@ Siap menerapkan perubahan ini? Coba atur lingkungan Anda hari ini!
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan mendapatkan manfaat maksimal dari Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

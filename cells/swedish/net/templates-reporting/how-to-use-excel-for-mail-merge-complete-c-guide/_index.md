@@ -32,10 +32,6 @@ title: Hur man använder Excel för kopplad utskrift – Komplett C#‑guide
 url: /sv/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du Excel för Mail Merge – Komplett C#-guide
 
 Har du någonsin undrat **hur man använder Excel för mail merge** utan att öppna Excel manuellt varje gång? Du är inte ensam. I många företagsdashboards måste vi strö data i ett förformat kalkylblad och sedan skicka resultatet till en kund eller ett rapporteringssystem. Den goda nyheten? Med några rader C# kan du förvandla en tom arbetsbok till en fullt utrustad mail‑merge‑mall och låta motorn göra det tunga arbetet.
@@ -260,8 +256,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man får åtkomst till en Excel‑cell efter namn med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Hur man lägger till kantlinjer i Excel‑celler med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Hur man lägger till sidbrytningar i Excel med Aspose.Cells för .NET – En omfattande guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,12 +60,6 @@ url: /zh/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 智能标记：使用 Java 自动化 Excel
 
 ## 介绍
@@ -277,12 +271,3 @@ A: 确保标记名称与数据源名称完全匹配，且标记语法遵循 `&=$
 - [精通 Aspose.Cells Java：实现智能标记和公式以进行 Excel 自动化](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [掌握 Aspose.Cells Java：实例化工作簿并利用智能标记进行数据操作](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
 - [使用 Aspose.Cells Java 和智能标记创建动态 Excel 报告](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

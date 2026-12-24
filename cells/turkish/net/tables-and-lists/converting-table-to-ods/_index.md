@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Tabloyu ODS'ye Dönüştür
 
 ## giriiş
@@ -124,11 +118,3 @@ Kalıcı bir lisansı doğrudan Aspose satın alma sayfasından satın alabilirs
 
 ### Aspose.Cells ile hangi dosya biçimlerini dönüştürebilirim?
 Aspose.Cells ile XLSX, XLS, ODS, CSV ve daha birçok format arasında dönüşüm yapabilirsiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

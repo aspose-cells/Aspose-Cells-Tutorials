@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni avanzate con intervalli denominati in Excel
 
 ## Introduzione
@@ -46,11 +40,3 @@ Impara a creare una cartella di lavoro Excel in C#, aggiungere un intervallo den
 Scopri come assegnare un nome unico alle tabelle Excel e gestire i conflitti di denominazione con Aspose.Cells per .NET.
 ### [Come rinominare un nome Excel in C# ed evitare conflitti di denominazione della tabella](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Impara a rinominare un nome Excel in C# e a gestire i conflitti di denominazione delle tabelle con Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

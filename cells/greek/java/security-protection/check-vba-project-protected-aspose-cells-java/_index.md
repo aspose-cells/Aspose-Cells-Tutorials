@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ελέγξετε εάν ένα έργο VBA προστατεύεται στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -150,11 +143,3 @@ A5: Παρακολουθήστε στενά τη χρήση πόρων και β
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με διαθέσιμη μια δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/cells/java/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας μέσω [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Χρειάζεστε βοήθεια; Επικοινωνήστε μέσω του [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

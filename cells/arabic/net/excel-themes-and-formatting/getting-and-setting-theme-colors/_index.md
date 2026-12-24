@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على ألوان السمة وتعيينها في Excel
 
 ## مقدمة
@@ -103,11 +97,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 نعم، إذا كنت تريد الرجوع إلى ألوان السمة الافتراضية، فيمكنك استردادها وإعادة تعيينها باستخدام نفس طريقتي GetThemeColor وSetThemeColor.
 ### هل يمكنني أتمتة هذه العملية لمجموعات عمل متعددة؟
 بالتأكيد! يتيح لك Aspose.Cells تطبيق تغييرات السمات برمجيًا على مصنفات عمل متعددة في عملية دفعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

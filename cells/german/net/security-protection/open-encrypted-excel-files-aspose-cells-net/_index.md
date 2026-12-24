@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So öffnen Sie verschlüsselte Excel-Dateien mit Aspose.Cells für .NET: Eine sichere Anleitung
 
 Das Öffnen verschlüsselter Excel-Dateien ist für Entwickler, die mit sensiblen Daten arbeiten, unerlässlich. Mit Aspose.Cells für .NET können Sie diese Aufgabe sicher und effizient erledigen. Diese Anleitung führt Sie durch die Verwendung von Aspose.Cells zum Öffnen verschlüsselter Excel-Dateien.
@@ -126,11 +119,3 @@ Weitere Informationen finden Sie unter [Aspose-Dokumentation](https://reference.
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen [Hier](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an der Diskussion teil und holen Sie sich Hilfe von der Community unter [Aspose-Supportforen](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

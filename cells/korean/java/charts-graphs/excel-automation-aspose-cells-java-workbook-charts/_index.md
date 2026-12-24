@@ -60,10 +60,6 @@ url: /ko/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 자동화 마스터하기: Aspose.Cells Java로 워크북 및 차트 만들기
 
 ## 소개
@@ -325,11 +321,3 @@ A: 커뮤니티 기반 솔루션 및 추가 코드 샘플은 [Aspose forum](http
 - [Aspose.Cells Java: Excel 워크북 만들기 및 저장 - 단계별 가이드](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Aspose.Cells for Java를 사용하여 차트 데이터 레이블 변경 및 Excel 차트 수정 방법](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Aspose.Cells Java로 Excel 자동화: 워크북 로드 및 데이터 찾기](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

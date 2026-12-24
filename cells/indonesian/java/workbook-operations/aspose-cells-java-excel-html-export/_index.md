@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat dan Mengekspor File Excel ke HTML Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Dalam tutorial ini, Anda mempelajari cara memanfaatkan kekuatan Aspose.Cells unt
 - **Dokumentáció:** Pelajari lebih lanjut di [Situs dokumentasi Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Könyvtár letöltése:** Dapatkan versi terbaru dari [Halaman unduhan Aspose](https://releases.aspose.com/cells/java/).
 - **Licenc vásárlása:** Jelajahi opsi lisensi di [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

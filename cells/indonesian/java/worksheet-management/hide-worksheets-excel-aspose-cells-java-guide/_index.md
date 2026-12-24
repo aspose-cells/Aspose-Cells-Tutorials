@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyembunyikan Lembar Kerja Excel Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah
 
 Mengelola lembar kerja sangat penting dalam lingkungan yang digerakkan oleh data saat ini, baik Anda seorang manajer kantor atau pengembang perangkat lunak. Ada kalanya informasi tertentu dalam file Excel perlu disembunyikan karena alasan keamanan atau kesederhanaan. Panduan ini akan memandu Anda menyembunyikan lembar kerja dalam file Excel menggunakan Aspose.Cells Java, membekali Anda dengan berbagai alat dan teknik yang canggih.
@@ -145,11 +138,3 @@ Anda kini telah mempelajari cara menyembunyikan lembar kerja dalam file Excel me
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

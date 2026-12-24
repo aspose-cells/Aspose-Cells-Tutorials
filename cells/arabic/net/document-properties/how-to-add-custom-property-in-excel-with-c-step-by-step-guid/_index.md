@@ -23,10 +23,6 @@ title: كيفية إضافة خاصية مخصصة في إكسل باستخدا�
 url: /ar/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة خاصية مخصصة في Excel باستخدام C# – دليل خطوة‑بخطوة
 
 هل تساءلت يومًا **كيفية إضافة خاصية مخصصة** إلى ملف Excel باستخدام C#؟ في هذا الدرس سنستعرض تحميل دفتر عمل Excel، الوصول إلى الخصائص المخصصة، وطباعة النتيجة إلى وحدة التحكم. هذا سيناريو شائع عندما تحتاج إلى وضع علامة على ورقة ببيانات وصفية مثل “Department” أو “Budget” دون تعديل البيانات الظاهرة.
@@ -226,8 +222,3 @@ worksheet.CustomProperties.Remove("Department");
 بعد ذلك، قد تستكشف **access custom properties c#** على مستوى دفتر العمل، أو تجرب أنواع بيانات أكثر تعقيدًا مثل التواريخ والبووليات. إذا كنت مهتمًا بأتمتة إنشاء التقارير، اطلع على دليلنا حول **write console output c#** لتسجيل مجموعات بيانات كبيرة، أو غص في سلسلة **load excel workbook c#** لتعامل متقدم مع الأوراق.
 
 لا تتردد في تعديل أسماء الخصائص، إضافة بياناتك الوصفية الخاصة، ودمج هذا النمط في خطوط معالجة بيانات أكبر. برمجة سعيدة، ولتظل جداولك مُعَلَّمَةً بثراء!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

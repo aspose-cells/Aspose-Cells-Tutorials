@@ -36,10 +36,6 @@ title: Cách thiết lập vùng in trong Excel và xuất sang PowerPoint
 url: /vi/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt khu vực in trong Excel và xuất sang PowerPoint
 
 Nếu bạn cần **set print area excel** trước khi chia sẻ dữ liệu trong một bộ slide, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách cấu hình khu vực in, sau đó **export excel to pptx** trong khi giữ các hộp văn bản có thể chỉnh sửa, vì vậy PowerPoint tạo ra sẵn sàng cho việc chỉnh sửa tiếp theo.
@@ -168,8 +164,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách đặt khu vực in trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Đặt khu vực in Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Đặt khu vực in Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークブックに Web 拡張機能を追加する
 
 ## 導入
@@ -98,12 +92,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても開発者
 Asposeコミュニティからサポートを受けることができます。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?
 Aspose.Cellsの完全なドキュメントにアクセスできます [ここ](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

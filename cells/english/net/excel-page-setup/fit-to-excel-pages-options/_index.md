@@ -7,12 +7,6 @@ weight: 30
 url: /net/excel-page-setup/fit-to-excel-pages-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fit To Excel Pages Options
 
 ## Introduction
@@ -115,11 +109,3 @@ Aspose offers a forum where you can get support and discuss issues with other us
 
 ### Can I obtain a temporary license for Aspose.Cells?
 Yes, Aspose provides an option for a temporary license, which you can request [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

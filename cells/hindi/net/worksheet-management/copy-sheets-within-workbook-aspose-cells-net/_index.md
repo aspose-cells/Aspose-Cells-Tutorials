@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके कार्यपुस्तिका के भीतर शीट की प्रतिलिपि कैसे बनाएँ
 ## परिचय
 क्या आप C# में Excel संचालन को स्वचालित और सुव्यवस्थित करना चाहते हैं? चाहे बड़े डेटासेट प्रबंधित करना हो या रिपोर्ट को स्वचालित करना हो, वर्कबुक के भीतर शीट कॉपी करने की क्षमता उत्पादकता को काफी हद तक बढ़ा सकती है। यह कार्यक्षमता तब महत्वपूर्ण होती है जब स्प्रेडशीट को मैन्युअल रूप से संपादित किए बिना डेटा प्रतिकृति और संगठन की आवश्यकता होती है। इस गाइड में, हम यह पता लगाएंगे कि .NET के लिए Aspose.Cells कुशल कोड-आधारित शीट कॉपी करने में कैसे सक्षम बनाता है।
@@ -127,11 +120,3 @@ Aspose.Cells का उपयोग करते समय अपने एप�
 - **खरीदें और निःशुल्क परीक्षण करें**परीक्षण के साथ शुरू करें या लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy) और [निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/).
 - **सहायता**: समुदाय में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न के लिए.
 आज ही Aspose.Cells के साथ Excel संचालन को सुव्यवस्थित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

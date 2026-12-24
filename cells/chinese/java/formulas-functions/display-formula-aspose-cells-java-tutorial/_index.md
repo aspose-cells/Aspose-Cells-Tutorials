@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 显示工作表公式
 
 ## 介绍
@@ -141,11 +134,3 @@ Aspose.Cells 功能多样，适用于各个领域。以下是一些实际应用�
 - **免费试用版**： [免费试用](https://releases.aspose.com/cells/java/)
 - **申请临时许可证**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

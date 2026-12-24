@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 페이지 크기 가져오기
 
 ## 소개
@@ -85,11 +79,3 @@ Letter 크기는 북미 지역에서 문서에 널리 사용되므로, 해당 �
 Aspose.Cells는 그래픽 미리보기를 제공하지 않지만, Excel에서 레이아웃을 프로그래밍 방식으로 설정하고 인쇄 미리보기를 사용할 수 있습니다.
 ### .NET용 Aspose.Cells를 어떻게 설치하나요?  
 Visual Studio에서 NuGet 패키지 관리자를 사용하여 Aspose.Cells를 설치하거나 다음에서 DLL을 다운로드할 수 있습니다. [Aspose.Cells 다운로드 페이지](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

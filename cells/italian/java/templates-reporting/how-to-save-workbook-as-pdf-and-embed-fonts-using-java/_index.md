@@ -39,10 +39,6 @@ title: Come salvare una cartella di lavoro come PDF e incorporare i font usando 
 url: /it/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare una cartella di lavoro come PDF e incorporare i font usando Java
 
 Se hai bisogno di **salvare una cartella di lavoro come PDF** e garantire che il file risultante mostri gli stessi font su qualsiasi dispositivo, questo tutorial ti mostra esattamente come fare. L'incorporamento dei font previene i problemi di glifi mancanti quando il PDF viene aperto su un sistema che non ha i caratteri originali installati. In questa guida imparerai anche **come incorporare i font in PDF** mentre **converti una cartella di lavoro Excel in PDF** con sole tre righe di codice.
@@ -246,8 +242,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come incorporare i font in PDF – Salva cartella di lavoro come PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [come incorporare i font durante la conversione di Excel in PDF con Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Come esportare PDF da Excel – Guida completa per salvare cartella di lavoro come PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengambil ID Unik Lembar Kerja Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Untuk informasi lebih rinci:
 - **Támogatási fórum**: [Forum Sel Aspose](https://forum.aspose.com/c/cells/9)
 
 Mulailah memanfaatkan Aspose.Cells untuk Java hari ini untuk meningkatkan kemampuan manipulasi data Excel Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

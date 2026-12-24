@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ブックからスレッド化されたコメントを削除する方法
 
 ## 導入
@@ -181,11 +174,3 @@ workbook.Save(outDir + "ThreadedCommentsSample_Out.xlsx");
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を使用して Excel ファイルの操作を習得し、今すぐ生産性を向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

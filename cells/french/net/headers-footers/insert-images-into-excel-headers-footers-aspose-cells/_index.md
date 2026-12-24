@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment insérer des images dans les en-têtes et les pieds de page avec Aspose.Cells .NET
 
 ## Introduction
@@ -183,11 +176,3 @@ Les prochaines étapes incluent l’expérimentation de différentes configurati
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet devrait vous donner les connaissances nécessaires pour utiliser Aspose.Cells pour .NET en toute confiance dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

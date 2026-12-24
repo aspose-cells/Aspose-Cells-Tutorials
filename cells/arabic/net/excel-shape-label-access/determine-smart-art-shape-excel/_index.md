@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد ما إذا كان الشكل فنًا ذكيًا في Excel
 
 ## مقدمة
@@ -96,11 +90,3 @@ Smart Art هي ميزة في Excel تتيح للمستخدمين إنشاء رس
 يمكنك التواصل للحصول على المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني العثور على مزيد من الوثائق الخاصة بـ Aspose.Cells؟
 التوثيق الشامل متاح [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

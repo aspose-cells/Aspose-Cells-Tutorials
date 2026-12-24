@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar botão de opção à planilha no Excel
 
 ## Introdução
@@ -141,11 +135,3 @@ célula vinculada (por exemplo, A1) mostrará o índice do botão de opção sel
 Não, não há um limite rígido para o número de botões de opção que você pode adicionar. No entanto, é bom manter a interface amigável.
 ### Posso usar o Aspose.Cells com outras linguagens de programação?  
 Sim, o Aspose.Cells suporta diversas linguagens de programação, incluindo Java. Mas este tutorial foca especificamente em .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

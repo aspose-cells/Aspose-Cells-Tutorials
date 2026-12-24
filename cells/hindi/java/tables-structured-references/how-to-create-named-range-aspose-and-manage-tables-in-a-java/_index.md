@@ -35,10 +35,6 @@ title: Aspose में नामित रेंज कैसे बनाए�
 url: /hi/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा वर्कबुक में Aspose के साथ नामित रेंज बनाना और टेबल्स को प्रबंधित करना
 
 यदि आपको जावा में Excel फ़ाइलों के साथ काम करते समय **create named range aspose** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान दिखाता है। आप देखेंगे कि कैसे एक टेबल जोड़ें, टेबल को एक डिस्प्ले नाम दें, एक अलग नामित रेंज परिभाषित करें, नामकरण टकराव को संभालें, और अंत में **save workbook xlsx** करें। अंत तक, आपके पास एक कार्यात्मक **aspose workbook example** होगा जिसे आप अपने प्रोजेक्ट में कॉपी कर सकते हैं।
@@ -192,8 +188,3 @@ public class DefineNameConflictDemo {
 - [Aspose.Cells Java में वर्कबुक स्कोप के साथ नामित रेंज को लागू करने का तरीका – उन्नत Excel डेटा प्रबंधन के लिए](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Excel Aspose Cells Java में स्टाइल नामित रेंज बनाना](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में बनाना और सहेजना](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

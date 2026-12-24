@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda specifik kolumn i Excel-arbetsblad
 
 ## Introduktion
@@ -163,11 +157,3 @@ Aspose.Cells stöder en mängd olika format, inklusive XLSX, XLS, CSV och mer.
 
 ### Hur får jag support för Aspose.Cells?
 Du kan få hjälp och stöd från samhället på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

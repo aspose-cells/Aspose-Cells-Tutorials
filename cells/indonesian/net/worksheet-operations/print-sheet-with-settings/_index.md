@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lap nyomtatása további beállításokkal
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de az összes funkció elérés
 A nyomtatási beállításokat és opciókat itt módosíthatja: `ImageOrPrintOptions` és `PrinterSettings` osztályok az Ön igényei szerint.
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Segítséget kérhet az Aspose közösségtől a következő weboldalon: [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

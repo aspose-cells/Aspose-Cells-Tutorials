@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Cara Memasukkan Baris ke dalam Buku Kerja Excel
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Selamat! Anda telah mempelajari cara memasukkan baris secara efektif ke dalam bu
 - **Támogatás:** Bergabunglah dalam diskusi dan cari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk Java hari ini, dan revolusikan cara Anda menangani data Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

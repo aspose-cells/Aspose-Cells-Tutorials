@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中创建饼图
 ## 介绍
 在 Excel 中创建引人入胜且信息丰富的饼图，可以将原始数据转化为强大的洞察，帮助您快速做出明智的业务决策。还在为 Microsoft Excel 的内置功能而苦恼，还是在寻找一个能够与您的 Java 应用程序无缝集成的可扩展解决方案？Aspose.Cells for Java 可以帮到您。
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - 当然！您可以通过调整 `ChartType`。
 3. **如何使用 Java 处理 Excel 中的大型数据集？**
    - 使用高效的数据加载技术并考虑对非常大的文件进行流式传输。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

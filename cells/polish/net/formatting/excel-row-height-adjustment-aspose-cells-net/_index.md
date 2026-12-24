@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosowywanie wysokości wierszy programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 Jasna prezentacja informacji w programie Excel jest niezbędna do efektywnego zarządzania danymi. Dla programistów pracujących z .NET programowe dostosowywanie wysokości wierszy w programie Excel może poprawić zarówno czytelność, jak i spójność formatowania. Ten przewodnik zawiera samouczek krok po kroku dotyczący używania Aspose.Cells dla .NET w celu wydajnego ustawiania wysokości wiersza w programie Excel.
@@ -162,12 +155,3 @@ A5: Tak, jest w pełni kompatybilny z aplikacjami ASP.NET i można go używać d
 - **Bezpłatna wersja próbna**: [Rozpoczęcie pracy z Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

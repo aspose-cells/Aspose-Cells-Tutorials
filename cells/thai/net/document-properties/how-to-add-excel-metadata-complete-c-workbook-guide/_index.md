@@ -43,10 +43,6 @@ title: วิธีเพิ่มเมตาดาต้าใน Excel – �
 url: /th/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มเมตาดาต้า Excel – คู่มือสมบูรณ์สำหรับ C# Workbook
 
 เคยสงสัย **วิธีเพิ่มเมตาดาต้า Excel** ให้ไฟล์โดยไม่ต้องเปิดสเปรดชีตด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่มึนงงกับเรื่องนี้ ในหลายแอปธุรกิจคุณต้องการแท็กเวิร์กบุ๊กด้วยข้อมูลเช่น รหัสโครงการ, ชื่อเจ้าของ, หรือหมายเลขเวอร์ชัน และการทำเช่นนั้นโดยโปรแกรมจะช่วยประหยัดเวลาการทำงานซ้ำ ๆ เป็นชั่วโมง
@@ -221,17 +217,10 @@ namespace ExcelMetadataDemo
 
 ![Screenshot showing Excel file properties with custom metadata – how to add excel metadata](/images/excel-metadata-screenshot.png "วิธีเพิ่มเมตาดาต้า Excel")
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

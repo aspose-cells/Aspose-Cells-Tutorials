@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ładowanie i analizowanie wykresów programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -169,11 +162,3 @@ Eksploruj dalej, integrując Aspose.Cells z innymi systemami lub zagłębiając 
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę ze sztuką manipulowania danymi w programie Excel dzięki Aspose.Cells for .NET i odkryj nowe możliwości w analizie danych i raportowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

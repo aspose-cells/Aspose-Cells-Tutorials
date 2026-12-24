@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή συμβολοσειρών HTML από το Excel σε DataTable χρησιμοποιώντας το Aspose.Cells για .NET
 ## Εισαγωγή
 Θέλετε να μετατρέψετε απρόσκοπτα δεδομένα από ένα υπολογιστικό φύλλο Excel σε μορφές φιλικές προς το web; `Aspose.Cells` Η βιβλιοθήκη για .NET απλοποιεί αυτήν τη διαδικασία. Αυτός ο οδηγός βήμα προς βήμα θα σας καθοδηγήσει στην εξαγωγή τιμών συμβολοσειράς HTML από κελιά σε ένα αρχείο Excel σε έναν Πίνακα Δεδομένων χρησιμοποιώντας το Aspose.Cells για .NET. Μέχρι το τέλος, θα είστε ικανοί να μετασχηματίζετε δεδομένα μεταξύ Excel και μορφών συμβατών με το web.
@@ -130,11 +123,3 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 - **Δωρεάν δοκιμή**: [Δοκιμαστική έκδοση](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

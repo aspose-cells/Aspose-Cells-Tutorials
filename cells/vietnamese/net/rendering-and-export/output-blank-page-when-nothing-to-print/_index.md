@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đầu ra trang trống nếu không có gì để in trong Aspose.Cells
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Bạn có thể mua Aspose.Cells từ [trang mua hàng](https://purchase.aspose.
 Có, bạn có thể mua giấy phép tạm thời cho Aspose.Cells [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi phải làm gì nếu gặp vấn đề?  
 Kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được cộng đồng trợ giúp hoặc liên hệ với bộ phận hỗ trợ của Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

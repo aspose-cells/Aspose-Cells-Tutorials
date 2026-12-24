@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -167,12 +160,3 @@ Bạn đã học cách chuyển đổi biểu đồ Excel thành SVG bằng Aspo
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu chuyển đổi biểu đồ Excel sang SVG ngay hôm nay và nâng cao kỹ năng trực quan hóa dữ liệu của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

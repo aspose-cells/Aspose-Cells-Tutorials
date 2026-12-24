@@ -23,10 +23,6 @@ title: Cara Menyimpan XLSB – Tambahkan Properti Kustom di C#
 url: /id/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan XLSB – Menambahkan Properti Kustom di C#
 
 Pernah bertanya-tanya **how to save xlsb** file sambil menyisipkan sepotong metadata di dalamnya? Mungkin Anda sedang membangun mesin pelaporan yang membutuhkan ProjectId tersembunyi, atau Anda hanya ingin menandai lembar kerja untuk pemrosesan selanjutnya. **How to save xlsb** bukanlah ilmu roket, tetapi menggabungkannya dengan properti kustom menambahkan sedikit twist yang sering terlewatkan oleh banyak pengembang.
@@ -268,8 +264,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 Silakan bereksperimen, mengubah nama properti, atau mengganti format biner dengan XLSX jika Anda membutuhkan kompatibilitas yang lebih luas. Memiliki skenario sulit? Tinggalkan komentar, dan kami akan membantu memecahkannya bersama. Selamat coding!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में पृष्ठ क्रम कॉन्फ़िगर कैसे करें
 
 वांछित लेआउट प्राप्त करने के लिए Excel दस्तावेज़ के पृष्ठ क्रम को कॉन्फ़िगर करना आवश्यक है, खासकर रिपोर्ट या प्रस्तुतियाँ तैयार करते समय। Aspose.Cells for .NET शक्तिशाली उपकरण प्रदान करता है जो आपके अनुप्रयोगों के भीतर इस प्रक्रिया को सहज बनाते हैं। यह मार्गदर्शिका आपको अपनी कार्यपुस्तिका के प्रिंट लेआउट पर सटीक नियंत्रण सुनिश्चित करने के लिए Aspose.Cells for .NET का उपयोग करके पृष्ठ क्रम सेटिंग कॉन्फ़िगर करने के बारे में बताएगी।
@@ -164,11 +157,3 @@ Aspose.Cells के साथ काम करते समय, इन सुझ
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://releases.aspose.com/cells/net/)
 
 सहायता के लिए, कृपया हमसे संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

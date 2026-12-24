@@ -32,10 +32,6 @@ title: 如何在 Java 中使用 Aspose.Cells 複製樞紐分析表
 url: /zh-hant/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 使用 Aspose.Cells 複製樞紐分析表
 
 如果您需要 **copy pivot table** 從一個活頁簿到另一個活頁簿，本指南將一步步說明在 Java 中的實作方式。無論是建立報表引擎或是遷移資料，您都能看到一種可靠的方法來保留樞紐分析表的快取、欄位與格式。
@@ -186,8 +182,3 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [How to copy a pivot table between worksheets in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
 - [How to copy pivot table to a new workbook in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

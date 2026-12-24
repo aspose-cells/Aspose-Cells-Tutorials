@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でピボットテーブルの書式設定オプションを設定する
 
 ## 導入
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "output.xls");
 Aspose.Cells は有料のライブラリですが、無料試用版もご利用いただけます。
 ### Aspose.Cells の詳細なドキュメントはどこで入手できますか?
 チェックしてください [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイドと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

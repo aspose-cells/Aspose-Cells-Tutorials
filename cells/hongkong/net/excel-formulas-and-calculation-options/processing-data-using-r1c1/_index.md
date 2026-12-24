@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Excel 中的 R1C1 處理數據
 
 ## 介紹 
@@ -79,11 +73,3 @@ Aspose.Cells 提供免費試用，但要延長使用時間，必須購買許可�
 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的範例和教程。
 ### 我如何獲得 Aspose.Cells 的支援？
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

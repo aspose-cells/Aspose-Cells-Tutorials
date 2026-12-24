@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания рабочих книг и переноса текста в Aspose.Cells для Java
 
 Хотите ли вы использовать возможности Aspose.Cells для Java для создания динамических рабочих книг Excel? Это руководство проведет вас через создание рабочей книги, настройку рабочих листов, настройку размеров ячеек, добавление текста с явными переносами строк, стилизацию ячеек для переноса текста и сохранение вашей работы — все с помощью Aspose.Cells. К концу этого руководства вы будете готовы эффективно использовать эти функции в своих приложениях Java.
@@ -218,11 +211,3 @@ Aspose.Cells для Java универсален и применим в:
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете хорошо подготовлены к внедрению мощных функций Excel с использованием Aspose.Cells для Java в ваши проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

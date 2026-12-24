@@ -56,10 +56,6 @@ title: Javaでwrapcolsを使ってリストを複数列に変換する方法
 url: /ja/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでwrapcolsを使用してリストを複数列に変換する方法
 
 If you need to **wrapcolsの使い方** in a Java project, this guide shows you the exact steps. You’ll learn how to set the formula, convert a list to columns, and create a multi‑column layout without manual copy‑paste.
@@ -221,8 +217,3 @@ The following tutorials cover closely related topics that build on the technique
 - [JavaでWRAPCOLSを使用する方法 – Excel配列数式の完全ガイド](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [JavaでWRAPCOLSを使用する方法 – 完全なExcel WRAPCOLS例](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [JavaでExcelのReduceを使用する方法 – ラムダ数式ガイド](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

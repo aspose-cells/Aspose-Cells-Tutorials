@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'application des sous-totaux et le contrôle des contours avec Aspose.Cells .NET
 
 ## Introduction
@@ -171,12 +164,3 @@ Explorez davantage en expérimentant différentes fonctions de consolidation ou 
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez dès aujourd'hui à implémenter Aspose.Cells dans vos projets .NET et profitez des avantages de la gestion automatisée des données Excel. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

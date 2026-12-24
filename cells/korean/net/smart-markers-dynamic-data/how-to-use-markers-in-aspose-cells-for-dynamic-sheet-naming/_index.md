@@ -53,10 +53,6 @@ title: Aspose.Cells에서 마커를 사용하여 Excel 시트 이름을 동적�
 url: /ko/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 마커를 사용하여 Excel에서 동적 시트 이름 지정하는 방법
 
 정적 Excel 템플릿을 완전한 마스터‑디테일 워크북으로 바꾸기 위해 **마커 사용 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 특히 시트 이름이 JSON이나 데이터베이스에서 오는 데이터 값과 일치해야 할 때 *dynamic sheet naming excel* 기능이 필요해 벽에 부딪히곤 합니다.  
@@ -281,8 +277,3 @@ namespace DynamicSheetNamingDemo
 - [동적 Excel 보고서를 위한 Aspose.Cells 스마트 마커 C# 구현 방법](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Aspose.Cells .NET 스마트 마커를 사용한 동적 Excel 보고서 생성](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells .NET 마스터하기: 동적 Excel 보고서를 위한 스마트 마커 및 커스텀 레이블 구현](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import i eksport do programu Excel
-
 
 ## Wprowadzenie do importu i eksportu programu Excel za pomocą Aspose.Cells dla języka Java:
 
@@ -111,11 +104,3 @@ Dowiedz się, jak wyeksportować pliki Excel do formatu SVG przy użyciu Aspose.
 Dowiedz się, jak wyeksportować dane z Excela do SVG w Javie przy użyciu Aspose.Cells. Przewodnik krok po kroku z kodem.
 ### [Jak wyeksportować Excel do HTML przy użyciu Grid.js w Javie](./how-to-export-excel-to-html-with-grid-js-in-java/)
 Dowiedz się, jak wyeksportować plik Excel do HTML przy użyciu biblioteki Grid.js w Javie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar validação de data em .NET com Aspose.Cells
 ## Validação de dados em aplicações .NET usando Aspose.Cells
 
@@ -172,11 +165,3 @@ R5: Sim, integre-o à sua lógica de backend para validação dinâmica de entra
 - **Teste gratuito:** Comece a experimentar com um teste gratuito [aqui](https://releases.aspose.com/cells/net/).
 - **Licença temporária:** Solicite uma licença temporária para explorar todos os recursos [aqui](https://purchase.aspose.com/temporary-license/).
 - **Fórum de suporte:** Para mais perguntas, participe das discussões da comunidade [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

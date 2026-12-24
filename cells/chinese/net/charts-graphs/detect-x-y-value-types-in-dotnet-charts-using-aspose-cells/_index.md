@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 检测 .NET 图表中的 X 和 Y 值类型：综合指南
 ## 介绍
 了解图表数据点的确切性质对于数据可视化至关重要。无论您是业务分析师还是开发人员，了解图表的 X 和 Y 值是日期、类别还是数字，都会影响分析和决策过程。本指南将指导您使用 Aspose.Cells for .NET 高效识别 Excel 图表中的这些值类型。
@@ -121,11 +114,3 @@ Console.WriteLine("FindTypeOfXandYValuesOfPointsInChartSeries executed successfu
 - **购买许可证**：了解有关购买许可证或获取免费试用版的更多信息，请访问 [Aspose 购买](https://purchase.aspose.com/buy)
 - **支持和论坛**：访问社区支持和论坛以获得更多帮助。
 有了这些资源，您就可以使用 .NET 应用程序中的 Aspose.Cells 增强数据可视化功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyalin Kolom Excel Secara Efisien Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Tutorial ini memandu Anda dalam mengotomatiskan penyalinan kolom di Excel menggu
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk menerapkan penyalinan kolom di Excel menggunakan Aspose.Cells untuk Java. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

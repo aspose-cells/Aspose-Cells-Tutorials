@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 取消保护简单受保护的工作表
 
 ## 介绍
@@ -82,12 +76,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 是的，可以。Aspose.Cells 支持多种格式，包括 `XLSX`。只需在 `Save` 方法。
 ### Aspose.Cells 是否适用于 .NET 以外的平台？
 是的，Aspose.Cells 有适用于 Java 和其他平台的版本，允许在不同的编程环境中实现类似的功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Java中的动态数组公式：创建Excel工作簿并计算所有公式
 url: /zh/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的动态数组公式：创建 Excel 工作簿并计算所有公式
 
 是否曾好奇在使用 Java 自动化 Excel 时，**动态数组公式**是如何工作的？你并不孤单——许多开发者在需要在不打开 Excel 的情况下向工作簿中写入诸如 `EXPAND` 或 `REDUCE` 之类的高级公式时都会卡住。
@@ -229,8 +225,3 @@ public class DynamicArrayDemo {
 - [使用 Aspose.Cells for Java 创建 Excel 工作簿：分步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Java 中的 Excel 公式计算：使用 Aspose.Cells 优化](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [使用 Aspose.Cells Java 精通 Excel 数组公式：简化计算与格式化](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

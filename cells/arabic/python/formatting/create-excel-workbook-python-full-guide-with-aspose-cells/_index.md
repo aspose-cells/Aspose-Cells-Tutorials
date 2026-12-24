@@ -37,10 +37,6 @@ title: إنشاء مصنف إكسل باستخدام بايثون – دليل �
 url: /ar/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام Python – دليل كامل مع Aspose.Cells
 
 هل تساءلت يومًا كيف تنشئ سكريبتات **create Excel workbook python** تبدو مصقولة دون فتح Excel يدويًا؟ لست وحدك. سواء كنت تبني لوحة تقارير أو تقوم بأتمتة تصدير البيانات اليومية، فإن القدرة على إنشاء ملف Excel من Python تُغيّر قواعد اللعبة.
@@ -202,8 +198,3 @@ print(f"Workbook saved to {output_file}")
 - [تعديل تلقائي للصفوف والأعمدة في Excel باستخدام Aspose.Cells Java لإدارة دفتر عمل سلس](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [أتمتة عرض أعمدة Excel: تعديل تلقائي للأعمدة باستخدام Aspose.Cells for .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan frissítsük a pivot táblát és szúrjunk be képet az Excelbe �
 url: /hu/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan frissítsünk pivotot és illesszünk képet az Excelbe – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan frissítsünk pivotot**, amikor a forrásadatok megváltoznak, majd egy friss diagram‑ vagy táblaképet helyezzünk el ugyanabban a munkalapon? Nem vagy egyedül. Sok jelentéskészítési folyamatban az adatok egy adatbázisban élnek, a pivot tábla lekéri őket, és a végső Excel‑fájlban a legújabb számok képként jelennek meg – így az utólagos felhasználók nem tudják véletlenül szerkeszteni a forrást.
@@ -236,8 +232,3 @@ A következő lépések lehetnek:
 Nyugodtan kísérletezz – cseréld ki a PNG‑t JPEG‑re, változtasd meg a DPI‑t, vagy adj hozzá több képet. A lényeg ugyanaz: tartsd frissen az adatokat, rögzítsd képként, és ágyazd be, ahol szükséges.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

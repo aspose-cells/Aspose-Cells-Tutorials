@@ -54,10 +54,6 @@ title: Wie man Schriftarten in PDF mit C# einbettet – Komplettanleitung
 url: /de/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in PDF mit C# einbettet – Komplettanleitung
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten in PDF** einbettet, wenn man ein Excel‑Arbeitsbuch aus C# exportiert? Sie sind nicht allein. Fehlende Glyphen, unerwartete Ersatzschriften und die gefürchteten „Schriftart nicht gefunden“-Warnungen können einen gepflegten Bericht in ein Chaos verwandeln.  
@@ -280,8 +276,3 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder schau
 - [Excel‑Arbeitsbuch als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET als PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel‑Arbeitsbuch PDF mit benutzerdefinierten Schriftarten speichern Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

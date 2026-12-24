@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 實作時間資料驗證
 
 ## 介紹
@@ -181,11 +174,3 @@ A5：當然。遍歷每個工作表的 `Validations` 集合根據需要設定規
 - **支援**： [社群論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南為您提供使用 Aspose.Cells for .NET 在 Excel 中實現時間資料驗證的知識和工具。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

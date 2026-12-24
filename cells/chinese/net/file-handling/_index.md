@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件处理
 
 ## 介绍
@@ -36,11 +30,3 @@
 通过包含示例的分步指南，了解如何使用 Aspose.Cells for .NET 将 Excel 文件保存到流中。
 ### [使用自定义分隔符保存文本文件](./file-saving-text-file-with-custom-separator/)
 学习如何使用 Aspose.Cells for .NET 保存带有自定义分隔符的文本文件。包含分步指南和技巧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

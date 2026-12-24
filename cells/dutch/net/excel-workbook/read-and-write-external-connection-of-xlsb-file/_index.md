@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lezen en schrijven van externe verbinding van XLSB-bestand
 
 ## Invoering
@@ -143,11 +137,3 @@ Absoluut! Aspose.Cells ondersteunt verschillende bestandsformaten, waaronder XLS
 
 ### Waar kan ik hulp krijgen als ik problemen ondervind?  
 U kunt ondersteuning krijgen via de Aspose-forums [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć puste wiersze w programie Excel za pomocą Aspose.Cells .NET do czyszczenia danych
 
 ## Wstęp
@@ -171,11 +164,3 @@ A5: Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje, korzystając z bezpłatnej wersji próbnej dostępnej na stronie internetowej.
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję, aby móc sprawdzić pełną funkcjonalność.
 - **Wsparcie**: Aby uzyskać dalszą pomoc, odwiedź forum wsparcia Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

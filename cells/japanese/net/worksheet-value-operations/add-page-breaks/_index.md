@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートに改ページを追加する
 
 ## 導入
@@ -80,12 +74,3 @@ Excelで改ページを追加することは、大規模なデータセットを
 Aspose.Cells には、コンテンツのサイズに基づいて改ページを追加する自動機能は用意されていませんが、行/列数に基づいて改ページする場所をプログラムで計算できます。
 ### 特定のセル範囲に基づいて改ページを設定できますか?
 はい、「A1」や「B15」などの対応するセル参照を指定することにより、任意のセルまたは範囲に改ページを指定できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

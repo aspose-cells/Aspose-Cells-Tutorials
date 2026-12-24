@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πάγωμα παραθύρων φύλλου εργασίας
 
 ## Εισαγωγή
@@ -146,11 +140,3 @@ fstream.Close();
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells σε διαφορετικές πλατφόρμες;
 Το Aspose.Cells για .NET έχει σχεδιαστεί για να λειτουργεί με .NET Framework, .NET Core και .NET Standard, καθιστώντας το ευέλικτο για διαφορετικές εφαρμογές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

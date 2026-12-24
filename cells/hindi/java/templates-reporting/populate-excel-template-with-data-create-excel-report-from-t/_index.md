@@ -67,10 +67,6 @@ title: डेटा के साथ एक्सेल टेम्पलेट
 url: /hi/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel टेम्प्लेट को डेटा से भरें – टेम्प्लेट से Excel रिपोर्ट बनाएं
 
 क्या आपको **Excel टेम्प्लेट को डेटा से भरने** की ज़रूरत पड़ी है लेकिन नहीं पता था कि कौन सी लाइब्रेरी इस काम को संभाल सकती है? आप अकेले नहीं हैं। जब आप मासिक डैशबोर्ड, इनवॉइस या किसी भी प्रकार की डेटा‑ड्रिवन स्प्रेडशीट बना रहे होते हैं, तो इसे हाथ से करना जल्दी ही एक दुःस्वप्न बन जाता है।  
@@ -303,8 +299,3 @@ Smart Markers सेल फॉर्मेटिंग का सम्मान
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

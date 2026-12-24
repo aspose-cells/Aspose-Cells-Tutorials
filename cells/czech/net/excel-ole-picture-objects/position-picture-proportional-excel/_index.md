@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozice obrázku (proporcionální) v Excelu
 
 ## Zavedení
@@ -111,11 +105,3 @@ Můžete získat přístup ke komplexnímu [dokumentace](https://reference.aspos
 Aspose.Cells podporuje různé formáty včetně JPEG, PNG, BMP, GIF a TIFF.
 ### Jak mohu získat podporu pro Aspose.Cells?
 V případě jakýchkoli dotazů neváhejte navštívit [fórum podpory](https://forum.aspose.com/c/cells/9) kde můžete položit své otázky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

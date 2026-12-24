@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 알림과 데이터를 병합하기 위한 Aspose.Cells Java 구현 방법
 
 ## 소개
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## 결론
 
 이 가이드를 따라 하면 Aspose.Cells for Java를 사용하여 실시간 알림을 받으면서 Excel 템플릿에 데이터를 병합하는 효과적인 방법을 배우게 됩니다. 이 기능은 각 단계의 감독을 통해 동적 콘텐츠 업데이트가 필요한 상황에서 매우 유용합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

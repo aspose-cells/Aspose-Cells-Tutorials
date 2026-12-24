@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Bỏ ẩn Hàng và Cột trong Excel bằng Aspose.Cells Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -230,12 +223,3 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng của As
 
 **Câu hỏi 5: Làm thế nào để khắc phục những sự cố thường gặp khi làm việc với Aspose.Cells?**
 - Tham khảo của họ [tài liệu](https://reference.aspose.com/cells/java) và diễn đàn cộng đồng để hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

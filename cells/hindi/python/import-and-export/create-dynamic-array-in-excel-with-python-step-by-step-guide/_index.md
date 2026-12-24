@@ -33,10 +33,6 @@ title: Python के साथ Excel में डायनेमिक एर�
 url: /hi/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ Excel में डायनामिक एरे बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Excel में बिना अपने Python स्क्रिप्ट से बाहर निकले **डायनामिक एरे** फ़ॉर्मूले कैसे बनाएं? आप अकेले नहीं हैं। चाहे आप मासिक रिपोर्ट को ऑटोमेट कर रहे हों या एक हल्का डेटा‑इंजन बना रहे हों, एक `SEQUENCE` फ़ॉर्मूला को वर्कबुक में डालना, पुनः गणना करना, और स्पिल रेंज को Python में वापस लाना एक गेम‑चेंजर है।
@@ -217,8 +213,3 @@ Matrix values:
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

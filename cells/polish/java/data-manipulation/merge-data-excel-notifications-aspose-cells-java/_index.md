@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć Aspose.Cells Java do scalania danych z powiadomieniami
 
 ## Wstęp
@@ -221,12 +214,3 @@ Oto kilka scenariuszy z życia wziętych, w których można zastosować scalanie
 ## Wniosek
 
 Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie używać Aspose.Cells for Java do scalania danych w szablonach Excela, jednocześnie otrzymując powiadomienia w czasie rzeczywistym. Ta funkcjonalność jest nieoceniona w scenariuszach wymagających dynamicznych aktualizacji treści z nadzorem nad każdym krokiem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Lọc và Truy xuất Chỉ mục Hàng Ẩn
 
 Trong thế giới dữ liệu ngày nay, làm việc hiệu quả với các tệp Excel là điều tối quan trọng đối với cả doanh nghiệp và nhà phát triển. Cho dù bạn đang tự động hóa báo cáo hay phân tích tập dữ liệu, khả năng thao tác bảng tính Excel theo chương trình có thể tiết kiệm vô số giờ. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells .NET để áp dụng bộ lọc và truy xuất chỉ mục hàng ẩn theo cách hiệu quả.
@@ -172,11 +165,3 @@ Sẵn sàng để đưa nó đi xa hơn? Khám phá thêm các tính năng của
 - **Mua & Dùng thử**: Để cấp phép, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy) và thử với một [Giấy phép dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 
 Hãy bắt đầu hành trình làm chủ khả năng xử lý dữ liệu Excel bằng Aspose.Cells cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

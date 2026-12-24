@@ -75,10 +75,6 @@ url: /fr/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graphiques en cascade
 
 ## Introduction aux graphiques en cascade avec Aspose.Cells pour Java
@@ -171,14 +167,6 @@ R : Oui. Après avoir modifié les valeurs des cellules, il suffit de ré‑en
 **Testé avec :** Aspose.Cells for Java (latest)  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -223,11 +211,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Personnaliser les étiquettes de données d'un graphique Excel avec Aspose.Cells pour Java : guide étape par étape](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Ajouter des étiquettes de données à un graphique Excel avec Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Comment créer et exporter des graphiques en Java avec Aspose.Cells : guide complet](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データ分析 Excel ピボット
-
 
 ## Aspose.Cells for Java の紹介
 
@@ -118,11 +111,3 @@ Aspose.Cells for Javaはウェブサイトからダウンロードできます�
 ### Aspose.Cells for Java にはライセンス要件がありますか?
 
 はい、Aspose.Cells for Javaは商用ライブラリです。プロジェクトで使用するには有効なライセンスが必要です。ライセンスの詳細と価格については、AsposeのWebサイトをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

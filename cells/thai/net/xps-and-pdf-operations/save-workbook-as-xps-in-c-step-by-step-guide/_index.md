@@ -45,10 +45,6 @@ title: บันทึกเวิร์กบุ๊กเป็น XPS ด้�
 url: /th/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น XPS ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยพยายาม **บันทึก workbook เป็น XPS** แล้วเจออุปสรรคเพราะเอกสารอธิบายไม่ชัดหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการเวอร์ชัน XPS ที่พิมพ์ได้ของรายงานการเงินหรือแค่ทดลองกับรูปแบบเวกเตอร์ การแปลง Excel workbook ให้เป็นเอกสาร XPS นั้นง่ายกว่าที่คิด—เมื่อคุณรู้จักการเรียก API ที่ถูกต้อง
@@ -254,8 +250,3 @@ class Program
 - [Export Excel to XPS with Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

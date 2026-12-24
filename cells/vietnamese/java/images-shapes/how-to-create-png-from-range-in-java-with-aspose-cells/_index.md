@@ -61,10 +61,6 @@ title: Cách tạo PNG từ phạm vi trong Java với Aspose.Cells
 url: /vi/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PNG từ phạm vi trong Java với Aspose.Cells
 
 Nếu bạn cần **tạo PNG từ phạm vi** trong một workbook Excel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Khi kết thúc hướng dẫn, bạn sẽ có thể **xuất dữ liệu dưới dạng PNG**, lưu hình ảnh phạm vi Excel và tái sử dụng tệp trong báo cáo hoặc trang web.
@@ -275,8 +271,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xuất một worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Chuyển đổi Excel sang PNG bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Tạo Union Range trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

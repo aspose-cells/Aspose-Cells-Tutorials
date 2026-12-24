@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में फ़ॉन्ट शैलियाँ कैसे सेट करें
 
 ## परिचय
@@ -173,11 +166,3 @@ workbook.Save(outputPath, SaveFormat.Excel97To2003);
 - **मुफ्त परीक्षण**: बिना किसी सीमा के सुविधाओं का परीक्षण करें। [यहाँ से शुरू](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के साथ अपनी परीक्षण अवधि बढ़ाएँ। [अभी अप्लाई करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: प्रश्नों और चर्चाओं के लिए समुदाय में शामिल हों। [फोरम पर जाएँ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

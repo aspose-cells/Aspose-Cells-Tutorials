@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 ODS 파일 만들기 및 저장
 
 ## Aspose.Cells for Java를 사용하여 ODS 파일을 만들고 저장하는 방법: 개발자 가이드
@@ -210,11 +203,3 @@ A5: 네, Aspose.Cells는 다양한 Java 프레임워크 및 라이브러리와 �
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for Java로 여정을 시작하고 스프레드시트 관리 작업을 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

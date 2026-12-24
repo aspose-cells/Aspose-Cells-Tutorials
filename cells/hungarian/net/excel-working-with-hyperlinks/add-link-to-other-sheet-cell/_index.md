@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link hozzáadása egy másik munkalap cellához az Excelben
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Nem, az Aspose.Cells a Microsoft Exceltől függetlenül működik.
 Természetesen! Ugyanazzal a megközelítéssel több, különböző munkalapokra mutató hiperhivatkozást is létrehozhatsz.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Az Aspose közösségéhez fordulhatsz támogatásért. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

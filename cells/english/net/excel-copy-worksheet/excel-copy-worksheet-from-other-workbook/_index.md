@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-copy-worksheet/excel-copy-worksheet-from-other-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Copy Worksheet From Other Workbook
 
 ## Introduction
@@ -149,11 +143,3 @@ You can find detailed documentation [here](https://reference.aspose.com/cells/ne
 
 ### Is there any support available for Aspose.Cells users?  
 Absolutely! You can get support through the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

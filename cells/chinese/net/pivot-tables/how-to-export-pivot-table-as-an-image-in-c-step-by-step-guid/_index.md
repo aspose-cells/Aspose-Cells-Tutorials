@@ -21,10 +21,6 @@ title: 如何在 C# 中将数据透视表导出为图片 – 步骤指南
 url: /zh/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将透视表导出为图片 – 完整指南
 
 是否曾想过 **如何在 C# 中将透视表导出为图片**，而不需要使用第三方截图工具？你并不是唯一的开发者——很多人都需要一张干净的透视图，用于嵌入 PDF、网页或电子邮件报告中。好消息是，只需几行代码，就可以直接从 Excel 文件中提取透视表并保存为 PNG。
@@ -275,8 +271,3 @@ namespace PivotExportDemo
 我们已经完整覆盖了 **如何在 C# 中将透视表导出为图片** 的所有关键步骤：加载工作簿、提取透视表范围、保存为图片文件。上面的可运行示例演示了每一步的具体实现，解释了背后的原理，并指出了常见的坑点。
 
 现在就用自己的 Excel 文件试一试，调整分辨率，或遍历多个透视表——空间无限，尽情发挥。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak XLSB'yi XLSM'ye Dönüştürme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -160,11 +153,3 @@ Daha ayrıntılı rehberlik için şu adresi ziyaret edin: [Aspose.Cells Belgele
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

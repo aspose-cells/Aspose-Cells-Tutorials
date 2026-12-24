@@ -63,10 +63,6 @@ title: Chuyển đổi Excel sang HTML – Hướng dẫn đầy đủ sử dụ
 url: /vi/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang HTML – Hướng dẫn đầy đủ bằng Aspose.Cells
 
 Bạn đã bao giờ tự hỏi làm thế nào **chuyển đổi Excel sang HTML** mà không làm mất giao diện và cảm giác của bảng tính gốc? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách đáng tin cậy để biến bảng tính thành các trang web, đặc biệt khi họ muốn giữ các tính năng như các ô cố định (frozen panes).
@@ -275,8 +271,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Convert HTML to Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

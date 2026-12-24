@@ -55,10 +55,6 @@ title: Tekstvaklettertype wijzigen in een raster – Complete stapsgewijze handl
 url: /nl/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvaklettertype wijzigen in een raster – Complete stapsgewijze gids
 
 Heb je ooit **tekstvaklettertype moeten wijzigen** binnen een dataraster en wist je niet welke eigenschap je moest aanpassen? Je bent niet de enige—de meeste ontwikkelaars lopen tegen dit probleem aan bij het bouwen van bewerkbare tabellen of dashboards. In deze tutorial lopen we precies door hoe je het tekstvaklettertype wijzigt, de kleur programmatisch instelt en zelfs de lettergrootte cel‑voor‑cel aanpast.
@@ -292,8 +288,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je letterkleur wijzigt in Excel met Aspose.Cells voor Java: Een complete gids](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Letterkleur wijzigen Aspose Cells Java‑tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Letterkleur wijzigen Aspose Cells Java‑tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

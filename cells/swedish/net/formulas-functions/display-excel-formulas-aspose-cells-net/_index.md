@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Visa formler i Excel med Aspose.Cells .NET
 ## Introduktion
 Har du svårt att manuellt kontrollera formler i Excel? Oavsett om du är dataanalytiker, ekonomichef eller utvecklare är noggranna kalkylbladsberäkningar avgörande. Att växla mellan att visa cellvärden och deras underliggande formler är avgörande för noggrannhet och transparens.
@@ -175,12 +168,3 @@ Redo att ta dina Excel-kunskaper till nästa nivå? Försök att implementera de
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra dina färdigheter i att hantera Excel-filer med Aspose.Cells .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

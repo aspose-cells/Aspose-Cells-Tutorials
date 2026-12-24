@@ -57,10 +57,6 @@ title: C#'ta Excel çalışma kitabı oluşturma ve WRAPCOLS ile verileri bölme
 url: /tr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel çalışma kitabı oluşturma ve WRAPCOLS ile veriyi bölme C#'ta
 
 Programmatically **Excel çalışma kitabı oluşturmanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapacağınızı ve `WRAPCOLS` işlevini kullanarak **dizi verisini** sütunlar arasında nasıl **bölümlendireceğinizi** gösterir. Üç sütuna dağıtılmış verilerle bir `.xlsx` dosyası üreten tam, çalıştırılabilir bir örnek elde edeceksiniz.
@@ -255,8 +251,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C#'ta WRAPCOLS Kullanımı – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Excel Çalışma Kitabı Oluştur – WRAPCOLS ile Diziyi Matrise Dönüştür](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Excel Çalışma Kitabı C# – Adım Adım Kılavuz](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

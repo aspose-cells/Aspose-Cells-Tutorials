@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके नेस्टेड पिवट टेबल को रिफ्रेश करने और गणना करने के लिए व्यापक गाइड
 
 ## परिचय
@@ -201,11 +194,3 @@ Java के साथ Aspose.Cells के इष्टतम उपयोग क
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आप Aspose.Cells for Java का उपयोग करके जटिल Excel डेटा प्रबंधन कार्यों से निपटने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

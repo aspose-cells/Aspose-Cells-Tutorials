@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εισαγωγή γραμμής με μορφοποίηση χρησιμοποιώντας Aspose.Cells Java
 
 ## Εισαγωγή
@@ -158,11 +151,3 @@ workbook.save(dataDir + "InsertingARowWithFormatting_out.xlsx");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Είστε έτοιμοι να εφαρμόσετε αυτήν τη λύση στην εφαρμογή Java που διαθέτετε; Δοκιμάστε την και δείτε πώς το Aspose.Cells μπορεί να βελτιστοποιήσει τον χειρισμό αρχείων Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

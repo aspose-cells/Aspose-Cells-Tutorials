@@ -23,10 +23,6 @@ title: Сохранить Excel в формате Docx с помощью C
 url: /ru/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Excel как Docx с C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **save Excel as Docx**, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем же, когда хотят *convert Excel to Word*, сохраняя диаграммы нетронутыми. В этом руководстве мы пройдемся по точному коду, который вам нужен, объясним, почему каждая строка важна, и покажем, как встроить диаграммы Excel без потери качества.
@@ -243,8 +239,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 Есть вопросы или проблемный файл Excel, который отказывается конвертироваться? Оставьте комментарий, и мы разберёмся вместе. Счастливого кодинга!  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

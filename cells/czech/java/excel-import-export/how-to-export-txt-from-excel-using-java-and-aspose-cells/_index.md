@@ -55,10 +55,6 @@ title: Jak exportovat txt z Excelu pomocí Javy a Aspose.Cells
 url: /cs/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat txt z Excelu pomocí Javy a Aspose.Cells
 
 Pokud potřebujete **jak exportovat txt** z Excel sešitu, tento průvodce poskytuje kompletní řešení. Ukážeme si, jak nastavit významné číslice, zachovat významné číslice a nakonec uložit sešit jako txt pomocí jen několika řádků kódu v Javě.
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit Excel jako txt – Kompletní C# průvodce exportem čísel s významnými číslicemi](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Jak exportovat Excel do TXT s omezeným počtem významných číslic pomocí Javy](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [Nastavit vlastní oddělovač buněk – Export tabulky Excel do TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

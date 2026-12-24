@@ -36,10 +36,6 @@ title: Munkafüzet mentése CSV‑ként az Aspose.Cells for Java használatával
 url: /hu/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide
 
 Ha gyorsan és megbízhatóan kell **a munkafüzet CSV‑be mentése**, ez az útmutató végigvezeti a teljes folyamaton az Aspose.Cells for Java segítségével. Akár adatcsővezeték építésén dolgozol, jelentéseket generálsz downstream rendszereknek, vagy egyszerűen csak egy hordozható szöveges reprezentációra van szükséged egy Excel fájlból, megtanulod, hogyan **exportálj Excel‑t CSV‑be**, hogyan kényszerítheted minden cellát stringként kezelni, és akár egyedi átalakításokat is alkalmazhatsz, például a szövegek nagybetűsre alakítását.
@@ -231,8 +227,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsd be és mentsd el az Excelt CSV‑ként az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

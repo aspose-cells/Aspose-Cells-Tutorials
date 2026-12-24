@@ -58,10 +58,6 @@ title: كيفية استنساخ ورقة إكسل والحفاظ على جدا�
 url: /ar/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار ورقة Excel والحفاظ على جداول Pivot دون تغيير في Java
 
 إذا كنت بحاجة إلى **duplicate Excel sheet** مع الحفاظ على كل جدول Pivot فعال، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى حلاً مختصرًا ينسخ ورقة، ينسخ نطاقًا محددًا، وحتى ينسخ جدول Pivot إلى مصنف آخر—كل ذلك باستخدام Java النقي مع Aspose.Cells.
@@ -212,8 +208,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

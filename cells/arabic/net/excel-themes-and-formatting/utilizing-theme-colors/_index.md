@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام ألوان السمات في Excel برمجيًا
 
 ## مقدمة
@@ -125,11 +119,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 نعم، يمكنك أيضًا تعيين ألوان RGB أو HEX مخصصة، ولكن استخدام ألوان السمة يضمن التوافق مع السمات المحددة مسبقًا في Excel.
 ### كيف يمكنني الحصول على نسخة تجريبية مجانية من Aspose.Cells؟
 يمكنك الحصول على نسخة تجريبية مجانية من [صفحة التجربة المجانية لـ Aspose.Cells](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

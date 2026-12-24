@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác sổ làm việc với Aspose.Cells cho .NET: Thay thế thẻ Excel và xuất PDF
 
 ## Giới thiệu
@@ -203,12 +196,3 @@ A5: Chia chuỗi thẻ và lặp qua từng thành phần để thực hiện th
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) 
 
 Hãy bắt đầu hành trình cùng Aspose.Cells cho .NET ngay hôm nay và mở khóa khả năng thao tác Excel mạnh mẽ trong ứng dụng của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

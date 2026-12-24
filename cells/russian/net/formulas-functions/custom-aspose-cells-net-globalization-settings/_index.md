@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка формул ячеек с помощью Aspose.Cells .NET
 В современном мире, управляемом данными, настройка и локализация формул электронных таблиц имеет решающее значение для компаний, работающих в разных регионах. В этом руководстве рассматривается, как использовать Aspose.Cells .NET для настройки параметров глобализации формул ячеек, мощной функции для разработчиков, работающих над многоязычными приложениями.
 
@@ -149,11 +142,3 @@ A5: Проверьте официальную документацию и фор
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 К настоящему моменту у вас должно быть четкое понимание того, как реализовать и использовать пользовательские параметры глобализации в Aspose.Cells .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

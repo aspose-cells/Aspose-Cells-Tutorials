@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Excel Automation 在 .NET 中掌握目录和工作簿管理
 
 ## 介绍
@@ -196,11 +189,3 @@ Aspose.Cells 支持多种 Excel 格式，包括 XLS、XLSX 和 CSV。
 - **支持论坛：** [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
 
 通过本指南，您现在可以使用 .NET 中的 Aspose.Cells 创建和管理目录以及自定义 Excel 工作簿。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

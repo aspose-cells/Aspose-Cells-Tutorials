@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel .NET: Thêm siêu liên kết với Aspose.Cells
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ Khám phá thêm các chức năng của Aspose.Cells hoặc tích hợp giải 
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để tìm hiểu sâu hơn về tự động hóa Excel với Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

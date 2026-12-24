@@ -24,10 +24,6 @@ title: Cara Mengekspor Excel ke HTML – Mempertahankan Pane Beku di C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel ke HTML – Mempertahankan Frozen Panes di C#
 
 Pernah bertanya-tanya **bagaimana cara mengekspor Excel** ke format yang ramah web tanpa kehilangan baris atau kolom beku yang berguna? Anda bukan satu-satunya. Ketika Anda perlu membagikan spreadsheet di situs web, hal terakhir yang Anda inginkan adalah tampilan yang rusak di mana header menghilang saat Anda menggulir.  
@@ -253,8 +249,3 @@ Sekarang Anda dapat menyematkan spreadsheet di portal intranet Anda, membagikan 
 **Langkah selanjutnya:** bereksperimen dengan CSS kustom, coba mengekspor hanya worksheet tertentu, atau integrasikan logika ini ke dalam API ASP.NET Core sehingga pengguna dapat mengunggah XLSX dan langsung menerima pratinjau HTML yang halus.  
 
 Apakah ada pertanyaan tentang *freeze panes export* atau hal‑hal lain terkait Excel‑to‑HTML? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Aspose.Cells ile C#'ta Japon Dönemi Tarihini Ayrıştırma – Tam Kıla
 url: /tr/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Cells Kullanarak Japon Dönemi Tarihini Ayrıştırma – Tam Kılavuz
 
 Excel sayfasından doğrudan **parse japanese era date** dizelerini ayrıştırmanız gerektiği oldu mu? Belki hâlâ “令和3年5月12日” kullanan eski bir sistemden veri çekiyorsunuz ve raporları çalıştırmak için temiz bir `DateTime` istiyorsunuz. Bu öğreticide, bu dönem‑biçimli dizeleri doğru C# tarihlerine dönüştüren, tamamen hazır‑çalıştırılabilir bir örnek üzerinden adım adım ilerleyeceğiz—tahmine gerek yok.
@@ -272,8 +268,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells Kullanarak .NET'te Tarih Doğrulamasını Nasıl Uygularsınız: Kapsamlı Rehber](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Aspose.Cells .NET ile Excel Tarih Sistemini 1904'e Değiştirme](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Aspose.Cells for Java Kullanarak Özel Tarih Formatlarıyla Excel'i PDF'e Verimli Şekilde Dönüştürme](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

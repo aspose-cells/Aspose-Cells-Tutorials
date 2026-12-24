@@ -36,10 +36,6 @@ title: Jak vytvořit pojmenovaný rozsah v Aspose a spravovat tabulky v Java se�
 url: /cs/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit pojmenovaný rozsah aspose a spravovat tabulky v Java sešitu
 
 Pokud potřebujete **create named range aspose** při práci se soubory Excel v Javě, tento tutoriál vám ukáže připravené řešení. Uvidíte, jak přidat tabulku, přiřadit tabulce zobrazovaný název, definovat samostatný pojmenovaný rozsah, řešit konflikt pojmenování a nakonec **save workbook xlsx**. Na konci budete mít funkční **aspose workbook example**, který můžete zkopírovat do svého projektu.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak implementovat pojmenovaný rozsah s rozsahem sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

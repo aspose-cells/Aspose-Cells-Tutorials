@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man upptäcker tomma kalkylblad i .NET med hjälp av Aspose.Cells
 
 Välkommen till vår omfattande guide om hur du identifierar tomma kalkylblad med Aspose.Cells för .NET. Denna funktion är viktig när du arbetar med stora arbetsböcker, eftersom identifiering av tomma kalkylblad kan spara tid och resurser. I den här handledningen lär du dig hur du effektivt identifierar tomma kalkylblad i en arbetsbok med hjälp av C#.
@@ -173,11 +166,3 @@ Redo att ta dig an mer? Försök att implementera dessa tekniker i ditt nästa p
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

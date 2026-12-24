@@ -12,16 +12,6 @@ url: /hi/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ वर्कबुक बनाना: सेल्स में HTML एम्बेड करना
 
 ## परिचय
@@ -216,14 +206,6 @@ A: बिल्कुल। लाइब्रेरी शुद्ध Java ह
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

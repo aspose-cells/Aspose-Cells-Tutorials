@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าสีแบบอักษรใน Excel
 
 ## การแนะนำ
@@ -122,11 +116,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ช่วยให�
 เอกสารประกอบมีตัวอย่างและคำแนะนำมากมาย คุณสามารถตรวจสอบได้ [ที่นี่](https://reference-aspose.com/cells/net/).
 ### จะเกิดอะไรขึ้นถ้าฉันต้องการการสนับสนุน?  
 หากคุณพบปัญหาคุณสามารถเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

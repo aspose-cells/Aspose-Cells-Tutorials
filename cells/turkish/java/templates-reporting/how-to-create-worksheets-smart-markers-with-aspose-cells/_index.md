@@ -70,10 +70,6 @@ title: Aspose.Cells ile çalışma sayfalarında akıllı işaretçileri nasıl 
 url: /tr/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile çalışma sayfalarında akıllı işaretçiler nasıl oluşturulur
 
 Bir Java çalışma kitabında **çalışma sayfaları akıllı işaretçileri oluşturmanız** gerekiyorsa, bu rehber Aspose.Cells ile bunu nasıl yapacağınızı adım adım gösterir. `SmartMarkerOptions` nasıl yapılandırılır, böylece her detay sayfasının benzersiz ve tahmin edilebilir bir adı olur, göreceksiniz.
@@ -256,8 +252,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java'yı Ustalaştırma: Çalışma Sayfalarında Dinamik Veri İçin Akıllı İşaretçileri Kullanma](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Aspose.Cells for Java'da Akıllı İşaretçilerle Dinamik Grafikler Oluşturma | Adım Adım Kılavuz](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Akıllı İşaretçiler Çalışma Sayfaları](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Rumus Rentang Bernama di .NET Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -174,12 +167,3 @@ Anda kini telah mempelajari cara mengimplementasikan rumus rentang bernama dalam
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Tingkatkan otomatisasi Excel Anda ke tingkat berikutnya dengan menerapkan rumus rentang bernama dengan Aspose.Cells untuk .NET hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

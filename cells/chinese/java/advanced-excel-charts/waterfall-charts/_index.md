@@ -71,10 +71,6 @@ url: /zh/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 瀑布图
 
 ## 使用 Aspose.Cells for Java 的瀑布图简介
@@ -216,10 +212,3 @@ workbook.save("WaterfallChart.xlsx");
 - [使用 Aspose.Cells for Java 自定义 Excel 图表数据标签：分步指南](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 图表添加数据标签](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [使用 Aspose.Cells 在 Java 中创建并导出图表：完整指南](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

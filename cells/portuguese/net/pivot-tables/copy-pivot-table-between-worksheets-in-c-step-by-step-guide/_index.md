@@ -34,10 +34,6 @@ title: Copiar tabela dinâmica entre planilhas em C# – guia passo a passo
 url: /pt/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabela dinâmica entre planilhas em C# – guia passo a passo
 
 Se você precisa **copiar tabela dinâmica** de uma planilha para outra em um arquivo .xlsx, este guia mostra exatamente como fazer isso com C#. Você aprenderá como **carregar pasta de trabalho Excel C#**, definir intervalos correspondentes e **copiar intervalo para planilha** mantendo a tabela dinâmica intacta. A solução funciona com Aspose.Cells .NET, uma biblioteca que preserva as definições da tabela dinâmica durante operações de cópia.
@@ -163,17 +159,10 @@ Agora você sabe como **copiar tabela dinâmica** entre planilhas em C# usando A
 
 Feliz codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

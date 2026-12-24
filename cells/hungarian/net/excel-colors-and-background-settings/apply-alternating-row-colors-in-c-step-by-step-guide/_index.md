@@ -25,10 +25,6 @@ title: Váltakozó sorok színének alkalmazása C#-ban – Lépésről lépésr
 url: /hu/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alkalmazzon váltakozó sor színeket C#‑ban – Teljes útmutató
 
 Valaha is szüksége volt **váltakozó sor színek** alkalmazására egy adat‑vezérelt munkalapon, de nem tudta, hol kezdje? Nem egyedül van ezzel – a legtöbb fejlesztő ugyanebbe a helyzetbe kerül, amikor először próbálja barátságosabbá tenni a táblázatokat. A jó hír? Néhány C#‑sorral **beállíthatja a sor háttérszínét**, hozzáadhat egy **light yellow background**‑ot, és egy kifinomult rácsot kap, amely azonnal javítja az olvashatóságot.
@@ -246,8 +242,3 @@ A: Yes. If your library supports conditional rules, you can translate the same l
 
 **Q: What if I need to **color rows alternately** in a PDF table instead of an Excel sheet?**  
 A: Most PDF table generators (e.g., iTextSharp, PdfSharp) let you set a `BackgroundColor` per row. The same modulo calculation applies—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

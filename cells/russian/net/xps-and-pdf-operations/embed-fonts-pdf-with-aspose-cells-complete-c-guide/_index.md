@@ -32,10 +32,6 @@ title: Встраивание шрифтов в PDF с помощью Aspose.Cel
 url: /ru/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов PDF с Aspose.Cells – Полное руководство на C#
 
 Когда‑нибудь задумывались, как **встраивать шрифты PDF** при конвертации рабочей книги Excel с помощью Aspose.Cells? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда сгенерированный PDF выглядит некорректно на компьютерах, где исходные шрифты не установлены.  
@@ -228,8 +224,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 Объединив всё вместе, представляем полный пример программы, который можно вставить в консольное приложение и сразу запустить:
 
-
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
@@ -237,8 +231,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [Сохранить книгу Excel как PDF с пользовательскими шрифтами с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Как экспортировать срезы Excel в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

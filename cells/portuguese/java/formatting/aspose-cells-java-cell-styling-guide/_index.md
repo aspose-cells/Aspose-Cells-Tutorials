@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o estilo de células do Excel com Aspose.Cells para Java
 ## Introdução
 Com dificuldades para formatar células do Excel em Java? A precisão na estilização de células é crucial ao gerar relatórios ou processar dados programaticamente. Este tutorial guiará você pela estilização de células em arquivos do Excel usando o Aspose.Cells para Java, uma biblioteca poderosa projetada para essas tarefas.
@@ -142,11 +135,3 @@ Pronto para começar a estilizar suas planilhas do Excel? Experimente e explore 
 - [Licença de compra](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://releases.aspose.com/cells/java/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

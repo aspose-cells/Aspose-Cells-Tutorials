@@ -45,10 +45,6 @@ title: Creare una cartella di lavoro Excel in C# – Guida completa con Aspose.C
 url: /it/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare cartella di lavoro Excel C# – Guida completa con Aspose.Cells
 
 Ti è mai capitato di dover **creare una cartella di lavoro Excel C#** da zero e chiederti come inserire formule live senza aprire Excel manualmente? Non sei il solo. Che tu stia costruendo un motore di reporting, un generatore di fatture o semplicemente automatizzando l'elaborazione dei dati, padroneggiare come **scrivere formule Excel** programmaticamente ti fa risparmiare ore di lavoro manuale.
@@ -254,8 +250,3 @@ Sentiti libero di sperimentare e non esitare a lasciare un commento se incontri 
 - [Visualizzare le formule in Excel usando Aspose.Cells .NET: Guida completa per una gestione efficiente delle cartelle di lavoro](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automazione Excel con Aspose.Cells .NET: Creare cartella di lavoro e impostare collegamenti esterni](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

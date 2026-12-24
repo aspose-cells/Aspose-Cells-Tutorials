@@ -24,10 +24,6 @@ title: Jak vytvořit sešit v C# – průvodce krok za krokem
 url: /cs/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit v C# – Kompletní programovací tutoriál
 
 Už jste se někdy zamýšleli **jak vytvořit sešit** v C# bez trávení hodin hledáním příkladů? Nejste v tom sami. V mnoha projektech— ať už vytváříte reportingový engine, generátor faktur nebo nástroj pro export dat— je schopnost během chvilky vytvořit soubor Excel skutečným zvýšením produktivity.
@@ -257,8 +253,3 @@ Ruční smyčka vyžaduje, abyste sami vytvářeli listy, kopírovali styly a sp
 * **Pro tip:** Používejte smysluplná jména listů (`Detail_${MasterId}`), aby navigace byla pro koncové uživatele jednodušší.  
 * **Dejte si pozor na:** Duplicitní názvy listů, když dva hlavní řádky sdílejí stejné ID. Ujistěte se, že váš hlavní klíč je skutečně unikátní.  
 * **Tip pro výkon:** Pokud generujete tisíce řádků, zavolejte `Workbook.BeginUpdate()` před zpracováním a `Workbook.EndUpdate`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

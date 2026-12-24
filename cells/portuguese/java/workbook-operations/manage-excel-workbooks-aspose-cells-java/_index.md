@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerencie pastas de trabalho e segmentações do Excel com Aspose.Cells para Java
 ## Introdução
 Cansado de gerenciar manualmente pastas de trabalho complexas do Excel, repletas de segmentações? Seja você um analista de dados, profissional de negócios ou desenvolvedor de software, automatizar essas tarefas pode economizar inúmeras horas. Este guia completo mostrará como usar a poderosa biblioteca Aspose.Cells para Java para gerenciar seus arquivos do Excel programaticamente.
@@ -185,11 +178,3 @@ Próximos passos: implemente um pequeno projeto usando essas funcionalidades par
    - Um segmentador fornece uma maneira interativa de filtrar dados e visualizá-los em tabelas dinâmicas.
 3. **Posso usar o Aspose.Cells sem uma licença?**
    - Sim, mas com limitações. Considere solicitar uma licença temporária ou permanente para todos os recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

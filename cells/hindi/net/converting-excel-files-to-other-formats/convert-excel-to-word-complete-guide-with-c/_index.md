@@ -57,10 +57,6 @@ title: एक्सेल को वर्ड में बदलें – C# �
 url: /hi/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को Word में बदलें – C# के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **Excel को Word में कैसे बदलें** बिना मैन्युअल कॉपी‑पेस्ट के? आप अकेले नहीं हैं। चाहे आपको रिपोर्ट भेजनी हो, प्रस्ताव में चार्ट एम्बेड करना हो, या सिर्फ एक नीरस कार्य को स्वचालित करना हो, एक स्प्रेडशीट को Word दस्तावेज़ में बदलना आपके कई घंटे बचा सकता है।
@@ -227,15 +223,8 @@ workbook.Save(saveOptions);
 
 नीचे एक पूर्ण, तैयार‑चलाने योग्य कंसोल ऐप है जो **convert excel to word**, **export excel data to word document**, **how to save excel as docx**, और **convert excel chart to word** को दर्शाता है। कॉपी, पेस्ट और संशोधित करने के लिए स्वतंत्र महसूस करें।
 
-
-
 ## आप आगे क्या सीखें?
 
 - [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

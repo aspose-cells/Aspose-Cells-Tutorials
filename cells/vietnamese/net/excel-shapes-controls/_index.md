@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình dạng và điều khiển Excel
 
 ## Giới thiệu
@@ -50,7 +44,6 @@ Hãy tưởng tượng bảng tính Excel thông thường của bạn. Nó có 
 Với Aspose.Cells, bạn có thể làm được nhiều hơn là chỉ nhập dữ liệu cơ bản. Muốn thêm [Hộp nhóm](./add-group-box-to-worksheet-excel/) để giữ các điều khiển liên quan lại với nhau hoặc một [Hộp kiểm tra](./add-checkbox-to-worksheet-excel/) để đánh dấu các tác vụ đã hoàn thành? Tất cả chỉ là một vài dòng mã. Và nếu bạn cần tạo các biểu mẫu tương tác, [Nút radio](./add-radio-button-to-worksheet-excel/) hướng dẫn sẽ chỉ cho bạn cách thêm các tùy chọn lựa chọn đơn một cách liền mạch.
 
 ## Đơn giản hóa tương tác dữ liệu phức tạp
-
 
 Các [Thanh cuộn](./add-scroll-bar-to-worksheet-excel/) tính năng này hoàn hảo cho các tập dữ liệu lớn, nơi người dùng cần điều hướng nhanh chóng mà không mất dấu vị trí của họ. Và với hướng dẫn chi tiết về mọi điều khiển, từ các hình dạng cơ bản như [Mũi tên](./add-arrow-head-to-shape-excel/) đến các đối tượng phức tạp như [Điều khiển hình chữ nhật](./add-rectangle-control-to-worksheet-excel/), bạn sẽ học cách cải thiện mọi khía cạnh của tệp Excel.
 
@@ -97,11 +90,3 @@ Tìm hiểu cách thêm điều khiển hình chữ nhật vào bảng tính Exc
 Tìm hiểu cách thêm và tùy chỉnh các điều khiển dòng trong bảng tính Excel bằng Aspose.Cells cho .NET trong hướng dẫn toàn diện này.
 ### [Thêm Arc Control với Điểm Kết Nối](./add-arc-control-with-connection-points/)
 Khám phá cách thêm điều khiển vòng cung với các điểm kết nối bằng Aspose.Cells cho .NET trong hướng dẫn chi tiết này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

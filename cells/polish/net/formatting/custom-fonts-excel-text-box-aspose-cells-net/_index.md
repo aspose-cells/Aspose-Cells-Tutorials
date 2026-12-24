@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Korzystanie z niestandardowych czcionek w polach tekstowych programu Excel za pomocą Aspose.Cells dla platformy .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -183,12 +176,3 @@ W celu dalszych badań i rozwiązywania problemów:
 - **Forum wsparcia**:Współpracuj ze społecznością na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten samouczek był pouczający i umożliwi Ci efektywne wykorzystanie Aspose.Cells w Twoich projektach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

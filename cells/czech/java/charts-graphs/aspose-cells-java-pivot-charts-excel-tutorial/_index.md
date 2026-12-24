@@ -62,12 +62,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad grafu Aspose Cells: Ovládání kontingenčních grafů v Javě
 
 V dnešním světě řízeném daty je převod surových čísel na jasné vizuální poznatky nezbytný. Tento tutoriál vám ukáže **aspose cells chart example**, který potřebujete k vytvoření dynamických kontingenčních grafů v Excelu pomocí Javy. Na konci tohoto průvodce budete schopni načíst sešit, přidat samostatný list s grafem, svázat kontingenční tabulku a exportovat výsledek – vše jen s několika řádky kódu.
@@ -302,11 +296,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Ovládání kontingenčních tabulek v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce analýzou dat](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Vytvoření sešitu a přidání grafů s Aspose.Cells pro Javu: Kompletní průvodce](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Přizpůsobení grafů v Excelu v Javě: Ovládání Aspose.Cells pro plynulou vizualizaci dat](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

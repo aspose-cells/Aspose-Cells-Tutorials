@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo biểu đồ trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -236,11 +229,3 @@ Bây giờ bạn đã biết cách tạo, cấu hình và lưu biểu đồ tron
    - Có, ứng dụng này hỗ trợ nhiều loại biểu đồ bao gồm biểu đồ cột, biểu đồ đường, biểu đồ tròn và nhiều loại khác.
 4. **Có thể sử dụng những ngôn ngữ lập trình nào với Aspose.Cells?**
    - Nó chủ yếu hỗ trợ C# và VB.NET nhưng cũng cung cấp API cho Java, Python và các ngôn ngữ khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

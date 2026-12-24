@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funkcje analizy danych Excel
-
 
 ## Wprowadzenie do funkcji analizy danych w programie Excel przy użyciu Aspose.Cells dla języka Java
 
@@ -115,11 +108,3 @@ Możesz dostosować wygląd tabeli przestawnej, modyfikując różne właściwo�
 ### Gdzie mogę znaleźć bardziej zaawansowane przykłady i materiały?
 
 Aby uzyskać bardziej zaawansowane przykłady, samouczki i zasoby dotyczące Aspose.Cells dla języka Java, odwiedź stronę [Dokumentacja Aspose.Cells dla języka Java](https://reference.aspose.com/cells/java/). Znajdziesz tu bogactwo informacji, które pomogą Ci opanować analizę danych w programie Excel za pomocą Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

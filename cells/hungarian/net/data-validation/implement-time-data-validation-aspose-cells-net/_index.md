@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan valósítsunk meg időadat-érvényesítést az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -181,11 +174,3 @@ A5: Feltétlenül. Ismételd át az egyes munkalapokon `Validations` gyűjtemén
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató felvértezi Önt azokkal a tudásokkal és eszközökkel, amelyekkel időadat-érvényesítést valósíthat meg Excelben az Aspose.Cells for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

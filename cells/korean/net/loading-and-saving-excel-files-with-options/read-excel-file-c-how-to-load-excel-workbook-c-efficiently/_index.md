@@ -47,10 +47,6 @@ title: Excel 파일 읽기 C# – Excel 워크북을 효율적으로 로드하�
 url: /ko/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Excel File C# – Complete Guide to Loading an Excel Workbook
 
 Excel 파일을 **C#으로 읽는 방법**을 COM interop이나 복잡한 CSV 트릭 없이 궁금해 본 적 있나요? 혼자가 아닙니다. 금융 보고서 생성기든 데이터 마이그레이션 도구든, **C#으로 Excel 워크북 로드**가 빠르고 안전하며 완전한 정확성을 유지해야 할 때가 많습니다.  
@@ -282,8 +278,3 @@ namespace ExcelReaderDemo
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

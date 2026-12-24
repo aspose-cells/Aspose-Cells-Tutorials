@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel の外部リンクをマスターする
 
 ## 導入
@@ -168,12 +161,3 @@ Excel ブック内の外部リンクを管理する方法を理解しておく�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドは、Aspose.Cells for .NET を使った Excel ブックの管理方法を習得するのに役立ちます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

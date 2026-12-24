@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 라디오 버튼 추가
 
 ## 소개
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 아니요, 라디오 버튼 추가 개수에는 제한이 없습니다. 하지만 사용자 친화적인 인터페이스를 유지하는 것이 좋습니다.
 ### Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?  
 네, Aspose.Cells는 Java를 포함한 여러 프로그래밍 언어를 지원합니다. 하지만 이 튜토리얼에서는 특히 .NET에 중점을 둡니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,12 +65,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit popisky dat v grafech a upravit grafy v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -261,15 +255,7 @@ Prozkoumejte tyto odkazy, abyste prohloubili své znalosti a objevili další AP
 **Testováno s:** Aspose.Cells 24.12 pro Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 - [Jak automaticky změnit velikost popisků dat v grafech v Excelu pomocí Aspose.Cells pro Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Jak přidat popisky do grafů v Excelu pomocí Aspose.Cells pro Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Mistrovství Aspose.Cells Java pro přizpůsobení grafů v Excelu: Kompletní průvodce](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

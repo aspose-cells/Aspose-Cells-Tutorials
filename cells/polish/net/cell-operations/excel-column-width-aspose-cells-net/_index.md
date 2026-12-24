@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tytuł: Opanowanie szerokości kolumn w programie Excel z Aspose.Cells .NET
 
 ## Wstęp
@@ -184,11 +177,3 @@ Gotowy na wprowadzenie tych zmian? Spróbuj skonfigurować swoje środowisko ju�
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i w pełni wykorzystać potencjał Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على قائمة الخطوط المستخدمة في جدول البيانات
 
 ## مقدمة
@@ -75,12 +69,3 @@ for (int i = 0; i < fnts.Length; i++)
 إذا كنت بحاجة إلى مساعدة، [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) يعد مصدرًا رائعًا.
 ### هل Aspose.Cells متوافق مع .NET Core؟
 نعم، Aspose.Cells متوافق مع مشاريع .NET Core أيضًا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

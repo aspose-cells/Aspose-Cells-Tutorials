@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir estilos de fonte no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -173,11 +166,3 @@ Pronto para aprimorar seus arquivos do Excel? Comece a experimentar o Aspose.Cel
 - **Teste grátis**: Teste recursos sem limitações. [Comece aqui](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: Prolongue seu período de teste com uma licença temporária. [Inscreva-se agora](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Junte-se à comunidade para perguntas e discussões. [Visite o Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

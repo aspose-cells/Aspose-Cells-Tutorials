@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Dizin ve Excel Yönetiminde Uzmanlaşma
 
 ## giriiş
@@ -180,11 +173,3 @@ Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in grafik oluşturma
 - **İndirmek:** [.NET için Aspose.Cells'i edinin](https://releases.aspose.com/cells/net/)
 - **Satın Alma ve Deneme:** Satın alma seçeneklerini keşfedin veya ücretsiz deneme sürümünü indirin [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Geçici Lisans:** Geçici lisans için başvuruda bulunun [Aspose'un sitesi](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

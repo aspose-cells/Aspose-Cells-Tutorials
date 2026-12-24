@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Excel चार्ट्स में महारत हासिल करें: Aspose.Cells के साथ एक व्यापक गाइड
 
 ## परिचय
@@ -187,12 +180,3 @@ Aspose.Cells के साथ काम करते समय, प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET के साथ Excel फ़ाइल हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और आज अपने एप्लिकेशन की डेटा प्रोसेसिंग क्षमताओं को बढ़ाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

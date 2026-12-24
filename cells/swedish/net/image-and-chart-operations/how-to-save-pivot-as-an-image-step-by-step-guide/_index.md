@@ -23,10 +23,6 @@ title: Hur man sparar en pivottabell som bild – Steg‑för‑steg‑guide
 url: /sv/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar pivot som en bild – Komplett C#-handledning
 
 Har du någonsin undrat **how to save pivot** direkt från ett Excel-ark utan att öppna filen manuellt? Du är inte ensam. I många rapporteringspipeline är pivottabellen den sista visualiseringen, och nästa steg—att bädda in den i en PDF, mejla den eller placera den på en instrumentpanel—behöver en statisk bild. De goda nyheterna? Med bara några API‑anrop kan du **how to save pivot** utan någon UI‑interaktion.
@@ -251,8 +247,3 @@ Nästa steg? Prova att bädda in den genererade PNG‑filen i en PDF med Aspose.
 Har du frågor om kantfall, licensiering eller prestanda? lämna en kommentar nedan, och lycka till med kodandet! 
 
 ![hur man sparar pivot](/images/pivot-save-example.png "hur man sparar pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

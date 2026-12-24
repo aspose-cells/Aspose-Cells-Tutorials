@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi File Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -157,11 +150,3 @@ A5: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk d
 - **Vásárlás:** Untuk membeli lisensi, kunjungi [Aspose Vásárlási Portál](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** Dapatkan lisensi sementara dari [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

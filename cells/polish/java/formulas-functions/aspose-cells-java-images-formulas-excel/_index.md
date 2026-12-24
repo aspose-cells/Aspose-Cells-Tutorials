@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Dodawanie obrazów i formuł w skoroszytach programu Excel
 
 ## Wstęp
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - Zadbaj o to, aby kod był czysty i modułowy, aby łatwo go było konserwować.
 - Regularnie aktualizuj Aspose.Cells, aby korzystać z najnowszych funkcji i ulepszeń wydajności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

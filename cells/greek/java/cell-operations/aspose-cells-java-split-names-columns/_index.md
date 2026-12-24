@@ -13,12 +13,6 @@ url: /el/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτώντας το **aspose cells java**: Διαχωρισμός Ονομάτων σε Στήλες
 
 Καλώς ήρθατε στο ολοκληρωμένο μας **aspose cells java** tutorial. Σε αυτόν τον οδηγό θα μάθετε **πώς να διαχωρίζετε ονόματα** που αποθηκεύονται σε μία στήλη του Excel σε δύο ξεχωριστές στήλες—όνομα και επώνυμο—χρησιμοποιώντας τη δυνατότητα text‑to‑columns. Είτε καθαρίζετε μια λίστα επαφών, προετοιμάζετε δεδομένα για εισαγωγή σε CRM, είτε απλώς χρειάζεστε έναν γρήγορο τρόπο για να αναδιαρθρώσετε τα φύλλα εργασίας, αυτό το tutorial σας δείχνει ακριβώς πώς να **save workbook xlsx** μετά τον μετασχηματισμό.
@@ -172,14 +166,6 @@ A: Υποστηρίζει μια ευρεία γκάμα μορφών αρχεί
 - **Προσωρινή Άδεια**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Καλή προγραμματιστική, και απολαύστε την αξιοποίηση της πλήρους δύναμης του **aspose cells java** στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

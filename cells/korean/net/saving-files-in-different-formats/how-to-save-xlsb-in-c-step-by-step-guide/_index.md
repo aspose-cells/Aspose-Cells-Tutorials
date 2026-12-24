@@ -21,10 +21,6 @@ title: C#에서 XLSB 저장 방법 – 단계별 가이드
 url: /ko/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 XLSB 저장하기 – 완전 프로그래밍 튜토리얼
 
 저수준 파일 스트림을 직접 다루지 않고 **C#에서 XLSB를 저장하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 기업용 애플리케이션에서 컴팩트한 바이너리 워크북이 필요하고, 가장 빠른 방법은 라이브러리가 무거운 작업을 대신하도록 하는 것입니다.
@@ -157,8 +153,3 @@ namespace XlsbDemo
 다음 단계로는 워크시트를 더 추가하거나 셀에 데이터를 채우고, 다른 속성 타입(날짜, 숫자, Boolean)으로 실험해 보세요. 또한 차트, 수식, 비밀번호 보호 등 **Excel C# 작성** 기술을 탐구하면 동일한 `Workbook` 객체를 활용할 수 있습니다.
 
 Excel 자동화에 대한 추가 질문이 있거나 XLSB에 이미지를 삽입하는 방법을 보고 싶다면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

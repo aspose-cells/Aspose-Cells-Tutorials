@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Gestalten von Arbeitsmappen mit Aspose.Cells für Java meistern
 
 ## Einführung
@@ -165,12 +158,3 @@ Sie beherrschen nun das Erstellen und Gestalten von Excel-Arbeitsmappen mit Aspo
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und den Nutzen von Aspose.Cells in Ihren Projekten zu maximieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

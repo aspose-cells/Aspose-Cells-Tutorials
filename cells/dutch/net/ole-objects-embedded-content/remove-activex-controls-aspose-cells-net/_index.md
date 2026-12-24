@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ActiveX-besturingselementen uit Excel verwijderen met Aspose.Cells .NET
 
 ## ActiveX-besturingselementen verwijderen met Aspose.Cells voor .NET
@@ -157,11 +150,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u effectief ActiveX-besturin
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Bekijk deze bronnen voor meer gedetailleerde informatie en ondersteuning. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

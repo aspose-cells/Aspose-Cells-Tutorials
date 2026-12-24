@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasındaki Belirli Hücreleri Koru
 
 ## giriiş
@@ -158,11 +152,3 @@ Excel dosyanızı XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli b
 
 ### Aspose.Cells hakkında daha detaylı dokümantasyonu nerede bulabilirim?  
 .NET için Aspose.Cells hakkında daha fazla bilgiyi belgelerde bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

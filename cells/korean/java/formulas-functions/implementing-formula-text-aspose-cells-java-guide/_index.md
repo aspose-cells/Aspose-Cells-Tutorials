@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells에서 FormulaText를 구현하는 방법: 단계별 가이드
 
 ## 소개
@@ -186,11 +179,3 @@ public class InitializeAspose {
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells를 Java와 함께 활용하면 애플리케이션에서 Excel 파일을 효율적으로 관리하고 조작할 수 있습니다. 프로젝트에서 Aspose.Cells의 잠재력을 최대한 발휘할 수 있도록 더 많은 기능을 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

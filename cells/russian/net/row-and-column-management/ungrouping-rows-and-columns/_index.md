@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разгруппируйте строки и столбцы в Excel с помощью Aspose.Cells
 
 ## Введение
@@ -102,11 +96,3 @@ Aspose.Cells — мощная библиотека для работы с фай
 Вы можете найти поддержку, посетив [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9), где вы можете задать вопросы и найти решения.
 ### Могу ли я использовать Aspose.Cells без лицензии?
 Да, вы можете использовать Aspose.Cells бесплатно с определенными ограничениями, и вы можете начать с [временная лицензия](https://purchase.aspose.com/temporary-license/) для полной функциональности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

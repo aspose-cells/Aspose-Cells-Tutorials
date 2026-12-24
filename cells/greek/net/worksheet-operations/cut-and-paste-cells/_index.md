@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκοπή και επικόλληση κελιών μέσα στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ Console.WriteLine("CutAndPasteCells executed successfully.");
 Μπορείτε να βρείτε εκτενή τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/) για επιπλέον χαρακτηριστικά και παραδείγματα.
 ### Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;  
 Αν χρειάζεστε βοήθεια, μπορείτε πάντα να επικοινωνήσετε στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητα και τους ειδικούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

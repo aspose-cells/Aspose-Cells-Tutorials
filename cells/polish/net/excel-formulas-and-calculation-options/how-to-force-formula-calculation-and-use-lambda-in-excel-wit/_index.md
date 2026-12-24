@@ -55,10 +55,6 @@ title: Jak wymusić obliczanie formuł i używać lambda w Excelu z C#
 url: /pl/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wymusić obliczanie formuł i używać lambda w Excelu z C#
 
 Jeśli potrzebujesz **wymusić obliczanie formuł** w skoroszycie Excel z poziomu C#, ten przewodnik pokazuje kompletną, gotową do uruchomienia rozwiązanie. Po zakończeniu samouczka będziesz także wiedział, jak **generować zakres rozlewający się w Excelu**, **używać lambda w Excelu** oraz pracować z **dynamicznymi funkcjami tablicowymi C#** przy użyciu biblioteki Aspose.Cells.
@@ -217,8 +213,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wymuszanie obliczania formuł w C# – Kompletny przewodnik po automatyzacji Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implementacja własnego silnika obliczeniowego przy użyciu Aspose.Cells dla .NET | Ulepszenie formuł Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optymalizacja skoroszytów Excel poprzez ustawienie ręcznego obliczania formuł w Aspose.Cells dla .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

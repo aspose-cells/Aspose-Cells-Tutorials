@@ -56,10 +56,6 @@ title: Excel als HTML speichern – Vollständige Anleitung zum Exportieren von 
 url: /de/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel als HTML speichern – Komplettleitfaden zum Exportieren von Excel mit Formatierung
 
 Haben Sie sich schon einmal gefragt, wie man **Excel als HTML** speichert, ohne Farben, Rahmen oder Zahlenformate zu verlieren? Sie sind nicht allein. In vielen Reporting‑Szenarien benötigen Sie eine web‑fertige Ansicht einer Arbeitsmappe, und der schnellste Weg ist, die Datei direkt nach HTML zu exportieren.  
@@ -276,8 +272,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel mit Gitternetzlinien nach HTML exportiert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Excel nach HTML exportieren und Rahmenstile beibehalten mit Aspose.Cells für Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [HTML nach Excel konvertieren mit Aspose.Cells .NET: Ein umfassender Leitfaden](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

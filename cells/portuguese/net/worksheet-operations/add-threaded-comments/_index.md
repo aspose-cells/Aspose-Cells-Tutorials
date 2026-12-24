@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar comentários encadeados na planilha
 
 ## Introdução
@@ -79,11 +73,3 @@ Embora você possa experimentar o Aspose.Cells gratuitamente, é necessária uma
 Depois de adicionar comentários, você pode visualizá-los passando o mouse sobre a célula onde o comentário está colocado ou no painel de comentários.
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?  
 Você pode consultar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para mais informações e exemplos detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

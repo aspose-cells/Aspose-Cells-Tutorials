@@ -26,10 +26,6 @@ title: Wie man XLSB mit einer benutzerdefinierten Eigenschaft speichert – Schr
 url: /de/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XLSB mit einer benutzerdefinierten Eigenschaft speichert – Vollständiges C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man XLSB speichert**, nachdem Sie ein Stück Metadaten an das Blatt angehängt haben? Vielleicht bauen Sie ein Finanz‑Dashboard und müssen jedes Arbeitsblatt mit seiner Abteilung kennzeichnen, oder Sie möchten einfach zusätzliche Informationen einbetten, die nicht zu den Zellen­daten gehören. Kurz gesagt, Sie müssen **eine XLSB‑Datei öffnen**, **eine benutzerdefinierte Eigenschaft erstellen** und dann **die Arbeitsmappe speichern**, ohne das Binärformat zu beschädigen.
@@ -242,8 +238,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, alle vorhandenen benutz
 Wenn Ihnen dieses Tutorial geholfen hat, geben Sie ihm einen Daumen hoch, teilen Sie es mit Teamkollegen oder hinterlassen Sie unten einen Kommentar mit Ihrem Anwendungsfall. Viel Spaß beim Coden und mögen Ihre Tabellen stets gut annotiert sein!  
 
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Workbook dan Pivot Table dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -208,12 +201,3 @@ Siap untuk menyelami lebih dalam? Kunjungi [Aspose dokumentáció](https://refer
    - Tentu saja! Ia terintegrasi dengan baik dalam berbagai lingkungan dan kerangka kerja Java.
 
 Jelajahi lebih lanjut di [Sumber daya resmi Aspose](https://releases.aspose.com/cells/java/) dan jika Anda membutuhkan bantuan, jangan ragu untuk bertanya kepada komunitas mereka [támogató fórum](https://forum.aspose.com/c/cells/9)Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,12 +53,6 @@ url: /tr/java/automation-batch-processing/excel-automation-aspose-cells-java-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java ile Excel'i ODS'ye Dönüştür – Tam Kılavuz
 
 Excel iş akışlarını otomatikleştirmek, birçok Java geliştiricisi için günlük bir gerçekliktir ve **Excel'i ODS'ye dönüştürmek**, çapraz platform uyumluluğuna giden ilk adımdır. Bu öğreticide Aspose.Cells sürümünü nasıl alacağınızı, bir Excel çalışma kitabından tabloları nasıl okuyacağınızı ve sonunda Aspose.Cells for Java kullanarak **Excel'i ODS'ye dönüştüreceğinizi** keşfedeceksiniz. Ayrıca lisanslama ipuçları, performans en iyi uygulamaları ve gerçek dünya senaryolarını da ele alacağız, böylece bu teknikleri üretimde güvenle uygulayabilirsiniz.
@@ -214,17 +208,8 @@ C: XLS, XLSX, CSV, ODS, HTML dahil olmak üzere 70'ten fazla format tam destekle
 - **Lisans Satın Al:** Ticari lisansınızı [Aspose Satın Alma](https://purchase.aspose.com/buy) üzerinden güvenceye alın  
 - **Ücretsiz Deneme ve Geçici Lisans:** Tam erişim için ücretsiz deneme ile başlayın veya geçici bir lisans isteyin.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Cells for Java ile Excel'i HTML'ye Verimli Dönüştürme: Kapsamlı Kılavuz](/cells/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Aspose.Cells in Java ile Excel Sayfalarını Görsellere Dönüştürme: Tam Kılavuz](/cells/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/)
 - [Kılavuz: Aspose.Cells Java Lisansı & Excel Görevleri](/cells/java/getting-started/aspose-cells-java-license-excel-operations-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

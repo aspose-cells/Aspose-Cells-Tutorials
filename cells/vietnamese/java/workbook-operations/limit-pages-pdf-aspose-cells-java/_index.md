@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách giới hạn số trang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -140,11 +133,3 @@ Trong hướng dẫn này, bạn đã học cách thiết lập Aspose.Cells cho
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose dành cho tế bào](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

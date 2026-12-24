@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตรวจจับประเภทค่า X และ Y ในแผนภูมิ .NET โดยใช้ Aspose.Cells: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 การทำความเข้าใจลักษณะที่แน่นอนของจุดข้อมูลในแผนภูมิของคุณถือเป็นสิ่งสำคัญในการแสดงภาพข้อมูล ไม่ว่าคุณจะเป็นนักวิเคราะห์ธุรกิจหรือผู้พัฒนา การทราบว่าค่า X และ Y ในแผนภูมิของคุณเป็นวันที่ หมวดหมู่ หรือตัวเลขสามารถส่งผลต่อกระบวนการวิเคราะห์และการตัดสินใจได้ คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อระบุประเภทค่าเหล่านี้ในแผนภูมิ Excel อย่างมีประสิทธิภาพ
@@ -121,11 +114,3 @@ Console.WriteLine("FindTypeOfXandYValuesOfPointsInChartSeries executed successfu
 - **การซื้อใบอนุญาต**:เรียนรู้เพิ่มเติมเกี่ยวกับการซื้อใบอนุญาตหรือรับการทดลองใช้ฟรีได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **การสนับสนุนและฟอรั่ม**: เข้าถึงการสนับสนุนชุมชนและฟอรัมเพื่อรับความช่วยเหลือเพิ่มเติม
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมที่จะปรับปรุงความสามารถในการแสดงภาพข้อมูลโดยใช้ Aspose.Cells ในแอปพลิเคชัน .NET แล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

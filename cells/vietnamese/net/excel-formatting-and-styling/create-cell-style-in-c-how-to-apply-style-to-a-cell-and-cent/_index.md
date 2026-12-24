@@ -22,10 +22,6 @@ title: Tạo kiểu ô trong C# – Cách áp dụng kiểu cho ô và căn gi�
 url: /vi/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo kiểu ô trong C# – Hướng dẫn đầy đủ về áp dụng kiểu và căn giữa văn bản
 
 Bạn đã bao giờ cần **tạo kiểu ô** trong một bảng tính Excel nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá, khả năng **áp dụng kiểu cho ô** là sự khác biệt giữa một bảng tính nhạt nhẽo và một báo cáo được hoàn thiện.  
@@ -244,8 +240,3 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy thử:
 Nhớ rằng, việc tạo kiểu không chỉ về mặt thẩm mỹ mà còn về khả năng đọc hiểu. Hãy thử nghiệm, lặp lại, và sớm thôi các bảng tính của bạn sẽ trông chuyên nghiệp như code của bạn.
 
 *Chúc lập trình vui vẻ!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

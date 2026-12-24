@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till gruppruta i kalkylblad i Excel
 
 ## Introduktion
@@ -151,11 +145,3 @@ Absolut! Aspose.Cells erbjuder omfattande alternativ för att utforma former, in
 Ja! Du kan prova det gratis genom att besöka [Aspose Gratis Provperiod](https://releases.aspose.com/).
 ### Var kan jag hitta fler resurser eller support för Aspose.Cells?
 De [Aspose Supportforum](https://forum.aspose.com/c/cells/9) är ett utmärkt ställe att söka hjälp och dela kunskap med samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

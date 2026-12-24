@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 自動化：使用 Aspose.Cells for .NET 建立工作簿並新增列錶框
 
 ## 介紹
@@ -207,12 +200,3 @@ workbook.save(outputFilePath);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells for .NET 掌握 Excel 自動化的旅程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

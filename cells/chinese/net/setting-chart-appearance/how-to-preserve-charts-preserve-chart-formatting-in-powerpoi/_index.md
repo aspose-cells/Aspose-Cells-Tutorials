@@ -49,10 +49,6 @@ title: 如何保留图表——在 PowerPoint C# 中保留图表格式
 url: /zh/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PowerPoint C# 中保留图表 – 保持图表格式
 
 是否曾经想过在需要以编程方式导出或操作 PowerPoint 文件时，**如何保留图表**？也许你尝试了快速保存，结果图表变成了静态图片，破坏了你所期望的可编辑性。  
@@ -197,8 +193,3 @@ Aspose.Slides 提供了 `PresentationExportOptions` 类。将 `ExportEditableObj
 - [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：一步步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 图表转换为 SVG（一步步指南）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中创建图表：开发者指南](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

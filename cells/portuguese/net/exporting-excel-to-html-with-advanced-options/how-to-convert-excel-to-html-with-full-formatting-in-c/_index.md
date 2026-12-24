@@ -36,10 +36,6 @@ title: Como converter Excel para HTML com formatação completa em C#
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter Excel para HTML com formatação completa em C#
 
 Se você precisa **converter Excel para HTML** mantendo estilos de células, painéis congelados e fórmulas intactas, este guia mostra uma solução completa. Você aprenderá como **salvar a pasta de trabalho como HTML** usando Aspose.Cells, uma biblioteca confiável para automação de Excel.
@@ -202,8 +198,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Exportar Excel para HTML – Preservar Painéis Congelados em C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Salvar Excel como HTML – Guia Completo para Exportar Excel com Formatação](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Exportar Propriedades da Pasta de Trabalho e da Planilha Excel para HTML Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

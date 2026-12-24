@@ -30,10 +30,6 @@ title: كيفية تصدير جدول محوري كصورة PNG – دليل ج�
 url: /ar/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير جدول محوري كصورة PNG – دليل Java كامل
 
 هل تساءلت يومًا **كيف تصدر بيانات الجدول المحوري** من مصنف Excel دون فقدان تنسيقه؟ ربما تحتاج إلى مخطط الجدول المحوري لتقرير، مرفق بريد إلكتروني، أو صورة مصغرة سريعة على لوحة تحكم. في هذا الدرس سنستعرض الخطوات الدقيقة **لحفظ النطاق كصورة PNG** باستخدام Aspose.Cells for Java، وسنشرح لماذا كل سطر مهم. لا إطالة، مجرد حل قابل للتنفيذ يمكنك نسخه‑ولصقه اليوم.
@@ -202,8 +198,3 @@ public class ExportPivotAsPng {
 - [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [كيفية إنشاء جداول محورية في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

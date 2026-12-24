@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datenabhängigkeit und -Berechnung
-
 
 ## Einführung
 Einer der wichtigsten Aspekte der Excel-Automatisierung ist das Verständnis von Datenabhängigkeiten – wie der Wert einer Zelle von anderen beeinflusst werden kann. Aspose.Cells für .NET bietet hervorragende Funktionen für die Handhabung dieser Szenarien. Ob Sie an einfachen Berechnungen oder komplexen datengesteuerten Abhängigkeiten arbeiten, diese Tutorials helfen Ihnen weiter.
@@ -26,11 +19,3 @@ Haben Sie sich schon einmal gefragt, wie Sie die Abhängigkeiten von Zellen zu e
 ## Tutorials zu Datenabhängigkeiten und Berechnungen in Excel
 ### [Verfolgen abhängiger Zellen in Excel](./tracing-dependent-cells-in-excel/)
 Erfahren Sie in diesem leicht verständlichen Tutorial, wie Sie abhängige Zellen in Excel mit Aspose.Cells für .NET verfolgen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

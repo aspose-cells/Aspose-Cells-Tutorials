@@ -56,10 +56,6 @@ title: Spara Excel som HTML – Komplett guide med kodexempel
 url: /sv/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel som HTML – Komplett guide med kodexempel
 
 Har du någonsin undrat **hur man sparar Excel som HTML** utan att förlora formatering? Kanske har du provat att kopiera‑klistra från Excel till en webbsida och slutade med en röra av trasiga tabeller. Den goda nyheten? Med några rader C# kan du exportera en *.xlsx*-arbetsbok direkt till ren HTML, och behålla frysta rader, stilar och formler intakta.
@@ -287,8 +283,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Exportera Excel till HTML med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Hur man exporterar Excel till HTML med rutlinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hur man exporterar liknande kantstilar från Excel till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

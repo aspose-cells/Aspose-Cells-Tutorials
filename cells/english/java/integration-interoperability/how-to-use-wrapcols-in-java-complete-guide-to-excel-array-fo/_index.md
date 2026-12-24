@@ -43,10 +43,6 @@ title: How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas
 url: /java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas
 
 Ever wondered **how to use WRAPCOLS** when you’re automating spreadsheets from Java? You’re not alone. Whether you’re turning a flat list of values into a tidy 3‑column table or just need a quick way to reshape data, the WRAPCOLS function is a lifesaver.  
@@ -218,17 +214,10 @@ A: POI currently doesn’t evaluate array formulas out of the box, so you’d ne
 
 We’ve covered **how to use WRAPCOLS** in Java, shown you how to **apply array formula Excel** techniques, and demonstrated a practical **list to matrix Excel** conversion. The full runnable snippet also illustrates the complete process of **
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

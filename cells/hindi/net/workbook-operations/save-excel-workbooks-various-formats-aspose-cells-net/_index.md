@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel कार्यपुस्तिकाओं को एकाधिक प्रारूपों में सहेजें: एक व्यापक गाइड
 ## परिचय
 क्या आप एक्सेल वर्कबुक को PDF, HTML या एक्सेल के पुराने वर्शन जैसे फ़ॉर्मेट में बदलने में संघर्ष कर रहे हैं? आज के इंटरकनेक्टेड सिस्टम में, कुशल वर्कफ़्लो के लिए सहज फ़ाइल रूपांतरण महत्वपूर्ण है। यह व्यापक गाइड आपको .NET के लिए Aspose.Cells का उपयोग करने का तरीका दिखाएगा - एक शक्तिशाली लाइब्रेरी जिसे इन कार्यों को आसानी से संभालने के लिए डिज़ाइन किया गया है।
@@ -180,11 +173,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **डाउनलोड करना:** [Aspose.Cells विज्ञप्ति](https://releases.aspose.com/cells/net/)
 - **खरीदना:** [Aspose.Cells खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [Aspose.Cells का निःशुल्क परीक्षण प्राप्त करें](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

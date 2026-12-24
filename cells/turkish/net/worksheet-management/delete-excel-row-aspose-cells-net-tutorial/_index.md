@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Bir Excel Satırını Nasıl Silebilirsiniz: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -194,11 +187,3 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini 
 - **İndirmek**: En son sürümü şu adresten edinin: [Bültenler Sayfası](https://releases.aspose.com/cells/net/).
 - **Satın Alma ve Lisanslama**: Ziyaret etmek [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy) Daha fazla bilgi için.
 - **Ücretsiz Deneme ve Geçici Lisans**Ücretsiz denemeyle başlayın veya geçici bir lisans alın [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,12 +59,6 @@ url: /zh-hant/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Cells Java：將公式計算模式設定為手動
 
 ## 介紹
@@ -210,17 +204,8 @@ A: 請參考官方文件於 [Aspose Documentation](https://reference.aspose.com/
 **測試環境:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Aspose.Cells Java：自訂計算引擎指南](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [精通 Aspose.Cells Java：如何中斷 Excel 工作簿中的公式計算](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [如何在 Aspose.Cells Java 中實作遞迴儲存格計算以提升 Excel 自動化](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

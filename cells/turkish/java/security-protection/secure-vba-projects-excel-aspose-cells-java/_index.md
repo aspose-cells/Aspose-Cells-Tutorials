@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Güvenli Excel VBA Projeleri
 
 ## giriiş
@@ -211,12 +204,3 @@ Bu eğitimde, bir Excel çalışma kitabını nasıl yükleyeceğinizi, VBA proj
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

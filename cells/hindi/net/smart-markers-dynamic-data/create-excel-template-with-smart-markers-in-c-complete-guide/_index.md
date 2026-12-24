@@ -32,10 +32,6 @@ title: C# में स्मार्ट मार्कर्स के सा
 url: /hi/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Smart Markers के साथ Excel टेम्प्लेट बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **excel template** को इस तरह कैसे बनाएं कि वह डेटा के अनुसार तुरंत प्रतिक्रिया दे? आप अकेले नहीं हैं—कई डेवलपर्स को एक पुन: उपयोग योग्य स्प्रेडशीट चाहिए होती है जो इनपुट वैल्यूज़ के आधार पर अपनी सामग्री बदल दे।  
@@ -235,7 +231,6 @@ Open the file and you’ll see "High" in cell A1.
 
 Happy coding! 🚀
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों से निकटता से जुड़े हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -243,8 +238,3 @@ Happy coding! 🚀
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

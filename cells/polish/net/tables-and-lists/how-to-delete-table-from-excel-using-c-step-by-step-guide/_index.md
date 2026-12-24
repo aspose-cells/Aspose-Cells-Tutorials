@@ -34,10 +34,6 @@ title: Jak usunąć tabelę z Excela przy użyciu C# – przewodnik krok po krok
 url: /pl/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć tabelę z Excela przy użyciu C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **usunąć tabelę z Excela** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić w C#. Zobaczysz kompletny, gotowy do uruchomienia przykład, który ładuje skoroszyt Excel, usuwa pierwszą tabelę i zapisuje wynik. Ten sam schemat obejmuje również **read excel file c#** i **load excel workbook c#**, więc możesz go dostosować do dowolnego scenariusza automatyzacji.
@@ -242,8 +238,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [How to delete rows from an Excel table and change its name in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

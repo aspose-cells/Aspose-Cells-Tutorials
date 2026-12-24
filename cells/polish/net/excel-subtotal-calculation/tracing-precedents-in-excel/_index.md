@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Śledzenie precedensów w programie Excel
 
 ## Wstęp
@@ -94,12 +88,3 @@ Tak, możesz. Wystarczy przejść przez pętlę. `ReferredAreaCollection` aby uz
 Tak, Aspose.Cells obsługuje platformę .NET Core, co pozwala na używanie go w różnych środowiskach .NET.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?  
 Możesz uzyskać pomoc na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

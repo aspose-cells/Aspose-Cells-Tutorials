@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Office-bővítmények renderelése Excelben PDF-be az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Bár használhatja a próbaverziót, ideiglenes licenc is beszerezhető hosszabb
 Ellenőrizd, hogy hibátlanul importálhatod-e az Aspose.Cells névteret. A következőt is megtekintheted: [dokumentáció](https://reference.aspose.com/cells/net/) további részletekért.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Segítséget kérhetsz az Aspose közösségtől és a támogatói fórumtól, amely a következő címen található: [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'deki Hücrelere Doğrulama Alanı Ekleme
 
 ## giriiş
@@ -134,11 +128,3 @@ Aspose, C#, Java, Python ve daha fazlası dahil olmak üzere çeşitli programla
 
 ### Aspose.Cells için desteği nereden alabilirim?
 Onların aracılığıyla yardım isteyebilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: إنشاء ورقة عمل جديدة في C# – الدليل الكام
 url: /ar/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ورقة عمل جديدة في C# – دليل كامل لصيغ المصفوفات الديناميكية
 
 هل تساءلت يومًا كيف **تنشئ ورقة عمل جديدة** في C# دون فتح Excel يدويًا؟ لست وحدك. يحتاج العديد من المطورين إلى إنشاء تقارير، فرز البيانات في الوقت الفعلي، وإرسال النتيجة كملف .xlsx — كل ذلك من خلال الكود.  
@@ -269,8 +265,3 @@ Happy coding, and may your spreadsheets always stay sorted!
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

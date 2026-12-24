@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отобразить скрытые строки и столбцы в Excel с помощью Aspose.Cells Java: пошаговое руководство
 
 ## Введение
@@ -230,12 +223,3 @@ public class UnhideRowsColumns {
 
 **В5: Как устранить распространенные проблемы при работе с Aspose.Cells?**
 - Обратитесь к их [документация](https://reference.aspose.com/cells/java) и форумы сообщества для поддержки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

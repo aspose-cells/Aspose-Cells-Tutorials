@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa các tác vụ Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 Bạn có muốn hợp lý hóa các hoạt động Excel của mình bằng C# không? Cho dù đó là tạo báo cáo hay xử lý các tập dữ liệu lớn, **Aspose.Cells cho .NET** cung cấp một giải pháp mạnh mẽ. Hướng dẫn này sẽ hướng dẫn bạn cách thao tác sổ làm việc và bảng tính và trình bày cách sử dụng các đối tượng tùy chỉnh ẩn danh trong ứng dụng của bạn.
@@ -156,12 +149,3 @@ Bạn đã học cách thao tác các tệp Excel và sử dụng các nguồn d
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có kiến thức để tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET, hãy bắt đầu xây dựng ứng dụng của bạn và xem bạn có thể tiết kiệm được bao nhiêu thời gian!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

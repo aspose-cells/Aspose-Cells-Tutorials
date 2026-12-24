@@ -23,10 +23,6 @@ title: 템플릿에서 Excel 만들기 – .NET 개발자를 위한 단계별 �
 url: /ko/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 템플릿에서 Excel 만들기 – 완전 .NET 튜토리얼
 
 템플릿에서 **Excel을 만들** 필요는 있었지만 JSON 데이터와 워크시트 이름을 맞추느라 막혔던 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 보고서 프로젝트에서 템플릿은 레이아웃을 담당하고 JSON 페이로드가 실제 값을 제공하는데, 두 요소를 연결하는 것이 골칫거리가 될 수 있습니다.  
@@ -268,8 +264,3 @@ namespace ExcelTemplateDemo
 우리는 **템플릿에서 Excel 만들기**, **JSON을 Excel에 매핑**, **JSON으로 Excel 채우기**, **동적 워크시트 이름 지정**, 그리고 **JSON을 사용해 Excel 생성**에 필요한 모든 내용을 다루었습니다. 코드는 완전하고, 각 라인의 의미를 설명했으며, 이제 더 큰 보고 파이프라인을 구축할 탄탄한 기반을 갖추었습니다.
 
 특별히 구현하고 싶은 기능이 있나요? 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

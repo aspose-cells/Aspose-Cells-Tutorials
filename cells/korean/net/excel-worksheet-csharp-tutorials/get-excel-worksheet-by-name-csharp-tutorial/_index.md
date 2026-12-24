@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이름으로 Excel 워크시트 가져오기 C# 튜토리얼
 
 ## 소개
@@ -127,11 +121,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 당신은 그들을 통해 지원을 받을 수 있습니다 [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

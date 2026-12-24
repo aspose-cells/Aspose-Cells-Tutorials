@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Excel nyomtatási területének betöltése és exportálása HTML-be
 
 ## Bevezetés
@@ -228,11 +221,3 @@ Készen áll a megoldások megvalósítására? Merüljön el a(z) ... által bi
 - **Ingyenes próbaverzió:** Próbalicencek a funkciók teszteléséhez itt: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** Igényeljen ideiglenes engedélyt meghosszabbított értékelésre a következő címen: [Licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérjen segítséget a közösségtől vagy az Aspose támogató csapatától a [Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

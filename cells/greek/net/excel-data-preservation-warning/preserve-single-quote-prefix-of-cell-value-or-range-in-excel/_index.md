@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση προθέματος μονού εισαγωγικού τιμής κελιού ή εύρους στο Excel
 
 ## Εισαγωγή
@@ -205,11 +199,3 @@ Console.WriteLine("Quote Prefix of Cell A1: " + st.QuotePrefix);
 
 ### Μπορώ να δοκιμάσω το Aspose.Cells χωρίς να αγοράσω;  
 Απολύτως! Μπορείτε να αποκτήσετε πρόσβαση σε μια δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

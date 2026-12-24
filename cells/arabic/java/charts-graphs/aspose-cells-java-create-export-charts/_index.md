@@ -14,12 +14,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-create-export-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط وتصديره كصورة في جافا باستخدام Aspose.Cells – دليل كامل
 
 ## مقدمة
@@ -204,11 +198,3 @@ chart.toImage(dataDir + "chart.png", options);
 - [تحميل نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

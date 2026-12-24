@@ -47,10 +47,6 @@ title: C# ile Excel Çalışma Kitabı Oluşturma – EXPAND Kullanımına Tam K
 url: /tr/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel Çalışma Kitabı Oluşturma – EXPAND Kullanımına Tam Kılavuz
 
 Ever wondered how to **create excel workbook** from scratch using C#? In this tutorial we'll show you exactly that, plus **how to use expand** to build a **dynamic array formula**. We'll also cover **write excel file** steps and **add sample data** so you can see the result instantly.  
@@ -197,8 +193,3 @@ Got questions or want to share a cool use‑case? Drop a comment below, and happ
 - [Excel Otomasyonu: Aspose.Cells for .NET Kullanarak Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel'de Aspose.Cells for .NET Kullanarak Onay Kutuları Oluşturma | Veri Doğrulama Öğreticisi](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Excel'de Aspose.Cells .NET Kullanarak Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

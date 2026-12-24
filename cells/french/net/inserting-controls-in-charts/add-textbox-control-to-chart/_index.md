@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un contrôle de zone de texte au graphique
 
 ## Introduction
@@ -166,11 +160,3 @@ Vous pouvez accéder à une documentation complète [ici](https://reference.aspo
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez demander de l'aide via le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

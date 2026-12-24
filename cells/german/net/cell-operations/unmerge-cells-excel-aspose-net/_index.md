@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zusammengeführte Zellen in Excel mit Aspose.Cells für .NET aufheben
 
 ## Einführung
@@ -156,11 +149,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET verbun
 - **Kostenlose Testversion**: [Erste Schritte](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Hier bewerben](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

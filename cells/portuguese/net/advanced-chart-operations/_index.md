@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operações Avançadas de Gráficos
 
 ## Introdução
@@ -75,11 +69,3 @@ Aprenda a definir dados de gráfico usando o Aspose.Cells para .NET por meio de 
 Aprenda a definir o código de formato de valores de séries de gráficos no Aspose.Cells para .NET com este tutorial passo a passo detalhado. Perfeito para iniciantes.
 ### [Usando Sparklines](./using-sparklines/)
 Aprenda a usar minigráficos de forma eficaz no Excel com o Aspose.Cells para .NET. Guia passo a passo incluído para uma experiência tranquila.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

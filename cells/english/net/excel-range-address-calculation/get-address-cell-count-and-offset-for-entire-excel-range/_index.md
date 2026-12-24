@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Address, Cell Count, and Offset for Entire Excel Range
 
 ## Introduction
@@ -130,11 +124,3 @@ Yes, there are alternative libraries, such as EPPlus and ClosedXML, but Aspose.C
 You can check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for detailed guides and API references.
 ### How can I get support for Aspose.Cells?  
 For support and queries, visit the [Aspose forum](https://forum.aspose.com/c/cells/9) where you can find help from the community and the support team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

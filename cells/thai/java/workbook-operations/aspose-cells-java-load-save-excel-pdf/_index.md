@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # โหลดและบันทึก Excel เป็น PDF โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -153,11 +146,3 @@ System.out.println("Workbook saved as one-page-per-sheet PDF.");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มใช้งานฟีเจอร์ที่มีประสิทธิภาพเหล่านี้ตั้งแต่วันนี้ และปรับปรุงความสามารถในการประมวลผลเวิร์กบุ๊ก Excel ของคุณด้วย Aspose.Cells สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

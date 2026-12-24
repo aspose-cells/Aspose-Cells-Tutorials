@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak použít 3D formátování tvarů v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -170,12 +163,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí, které Aspose.Cells 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) 
 
 Využijte sílu Aspose.Cells v Javě a transformujte prezentaci dat v Excelu ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

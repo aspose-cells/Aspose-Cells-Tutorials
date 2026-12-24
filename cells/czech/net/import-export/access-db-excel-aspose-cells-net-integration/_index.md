@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrace databáze Access s Excelem pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -199,12 +192,3 @@ Jste připraveni začít? Zkuste implementovat toto řešení ještě dnes a uvi
 
 - **Dokumentace**: [Dokumentace k Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Stáhnout**: [Vydání Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,12 +15,6 @@ url: /es/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatización de Excel con Java: Crear Libros de Trabajo y Gráficos usando Aspose
 
 ## Introducción
@@ -236,11 +230,3 @@ R: Sí – puedes crear o conservar macros VBA en libros XLSM.
 **Última actualización:** 2026-04-11  
 **Probado con:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

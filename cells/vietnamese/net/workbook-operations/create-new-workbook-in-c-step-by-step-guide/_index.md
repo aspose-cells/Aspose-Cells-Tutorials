@@ -22,10 +22,6 @@ title: Tạo workbook mới trong C# – Hướng dẫn từng bước
 url: /vi/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook mới trong C# – Hướng dẫn từng bước
 
 Bạn muốn **tạo workbook mới trong C#** mà không phải đau đầu? Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quá trình, từ **thêm một hàng tiêu đề** đến **ghi lại thông báo lỗi** khi có sự cố. Dù bạn đang tự động hoá quy trình báo cáo hay chỉ cần một bảng tính nhanh cho một nhiệm vụ duy nhất, các bước dưới đây sẽ giúp bạn thực hiện nhanh chóng.
@@ -188,8 +184,3 @@ Chúng tôi vừa cho bạn thấy cách **tạo workbook mới** trong C#, **th
 Hãy chạy thử mã, chỉnh sửa tên tiêu đề, hoặc thêm nhiều sheet—bất cứ gì phù hợp với kịch bản của bạn. Tiếp theo bạn có thể khám phá định dạng ô, chèn công thức, hoặc xuất ra CSV. Những chủ đề này mở rộng tự nhiên từ những gì chúng tôi đã trình bày, vì vậy hãy tự do khám phá sâu hơn.
 
 Có câu hỏi về một thư viện cụ thể hoặc cần trợ giúp để điều chỉnh cho .NET 6? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

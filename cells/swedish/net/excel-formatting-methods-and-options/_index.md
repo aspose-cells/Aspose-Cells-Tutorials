@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-formateringsmetoder och alternativ
 
 ## Introduktion 
@@ -26,11 +20,3 @@ Ett av de mest framstående verktygen är kopieringsmetoden, som är fantastisk 
 ## Handledningar för formateringsmetoder och alternativ i Excel
 ### [Använda kopieringsmetoden programmatiskt i Excel](./using-copy-method/)
 Lär dig hur du använder kopieringsmetoden i Aspose.Cells för .NET för att effektivt hantera Excel-filer. Steg-för-steg-guide ingår.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 设置 Excel 工作表选项卡颜色：完整指南
 
 ## 介绍
@@ -164,12 +157,3 @@ workbook.save(outDir + "worksheettabcolor.xls");
 - [免费试用和临时许可证](https://releases.aspose.com/cells/java/)
 
 探索这些资源，加深您的理解，并扩展使用 Aspose.Cells for Java 操作 Excel 文件的功能。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

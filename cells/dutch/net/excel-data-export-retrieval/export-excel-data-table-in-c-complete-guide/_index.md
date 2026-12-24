@@ -23,10 +23,6 @@ title: Excel‑gegevens tabel exporteren in C# – Complete gids
 url: /nl/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel Data Table – Full C# Walkthrough
 
 Moet je **export excel data table** vanuit een werkmap naar een .NET `DataTable`? Je bent op de juiste plek—deze gids laat je precies zien hoe je dit doet, de kolomkoppen behoudt, decimalen beperkt, en alleen de eerste 100 rijen ophaalt.  
@@ -206,8 +202,3 @@ Voer het programma uit, en je ziet de eerste 100 rijen van je blad, mooi afgeron
 |-------|----------|
 | **Wat als mijn blad samengevoegde cellen heeft?** | `ExportDataTable` maakt samengevoegde cellen plat door de waarde van de boven‑linker cel te nemen. Als je aangepaste handling nodig hebt, splits dan eerst of lees de ruwe `Cell`‑objecten. |
 | **Kan ik in plaats daarvan exporteren naar een `DataSet`?** | Ja—gebruik `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

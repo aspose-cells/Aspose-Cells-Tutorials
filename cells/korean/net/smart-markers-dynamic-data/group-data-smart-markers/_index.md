@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 스마트 마커를 사용하여 데이터 그룹화
 
 ## 소개
@@ -132,11 +126,3 @@ Aspose.Cells for .NET에서 스마트 마커를 사용하면 Excel에서 데이�
 물론입니다! 무료 체험판을 다운로드하실 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 질문이나 문제가 있으면 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

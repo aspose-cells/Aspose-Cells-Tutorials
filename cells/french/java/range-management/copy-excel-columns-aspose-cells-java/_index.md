@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment copier efficacement des colonnes Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -176,12 +169,3 @@ Ce tutoriel vous explique comment automatiser la copie de colonnes dans Excel av
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez bien équipé pour implémenter la copie de colonnes dans Excel avec Aspose.Cells pour Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

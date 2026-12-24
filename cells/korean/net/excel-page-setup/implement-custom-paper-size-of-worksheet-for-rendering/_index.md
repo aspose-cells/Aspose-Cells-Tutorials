@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 렌더링을 위한 워크시트의 사용자 정의 용지 크기 구현
 
 ## 소개
@@ -145,11 +139,3 @@ Aspose 지원 포럼을 통해 문의하실 수 있습니다. [여기](https://f
 
 ### Aspose.Cells를 사용하여 워크시트의 다른 측면을 사용자 정의할 수 있나요?
 물론입니다! Aspose.Cells는 스타일, 수식 등 워크시트를 사용자 정의할 수 있는 강력한 기능 세트를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

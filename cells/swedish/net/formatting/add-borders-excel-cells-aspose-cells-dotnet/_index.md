@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till kantlinjer till Excel-celler med hjälp av Aspose.Cells för .NET
 dagens datadrivna värld är det avgörande att presentera information tydligt och effektivt. Oavsett om du skapar dashboards, finansiella rapporter eller projektplaner kan det avsevärt förbättra dina dokuments visuella attraktionskraft genom att lägga till ramar. Den här handledningen guidar dig genom att använda Aspose.Cells för .NET för att lägga till snygga ramar till Excel-celler med C#.
 
@@ -148,11 +141,3 @@ Att lägga till ramar runt celler med Aspose.Cells för .NET är en enkel proces
 - **Gratis provperiod**Testa biblioteket med en gratis provperiod tillgänglig [här](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**Begär en tillfällig licens för fullständig åtkomst till alla funktioner [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussioner eller ställ frågor om [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة فاصل صفحة محدد من ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 نعم! يمكنك تنزيل نسخة تجريبية مجانية من [صفحة إصدار Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشكلة؟
 يمكنك التواصل مع [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة بشأن أي استفسارات أو مشكلات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

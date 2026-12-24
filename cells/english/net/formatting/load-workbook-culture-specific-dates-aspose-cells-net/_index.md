@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Load Excel Workbooks with Culture-Specific Dates Using Aspose.Cells for .NET
 
 ## Introduction
@@ -189,11 +182,3 @@ Next steps include exploring more features of Aspose.Cells or integrating it wit
 
 5. **Where do I find more resources about Aspose.Cells?**
    - Visit the [official documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

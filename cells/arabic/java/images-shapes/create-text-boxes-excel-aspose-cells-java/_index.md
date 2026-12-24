@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء وتكوين مربعات النص في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -147,11 +140,3 @@ wb.save("output_directory/CTBoxHDLineAlignment_out.xlsx");
 - **مجتمع الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 من خلال اتباع هذا الدليل، يجب أن تكون الآن مجهزًا بشكل جيد لبدء دمج Aspose.Cells Java في مشاريعك لتحسين أتمتة Excel وإمكانيات التنسيق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

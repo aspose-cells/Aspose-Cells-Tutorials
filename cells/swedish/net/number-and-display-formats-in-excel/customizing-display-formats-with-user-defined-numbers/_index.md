@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa visningsformat med användardefinierade siffror
 
 ## Introduktion
@@ -126,12 +120,3 @@ Aspose.Cells stöder många format, inklusive XLSX, CSV och PDF. Ändra bara `Sa
 Absolut! Du kan använda anpassade talformat för att visa negativa tal med olika färger eller symboler.
 ### Är Aspose.Cells för .NET gratis?
 Aspose.Cells erbjuder en gratis provperiod, men för full funktionalitet behöver du en giltig licens. Du kan få en [tillfällig licens här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

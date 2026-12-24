@@ -49,10 +49,6 @@ title: Aspose.Cells में सेल एरिया निर्धारि
 url: /hi/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में सेल एरिया को परिभाषित करें और C# में Excel रेंज कॉपी करें
 
 यदि आपको किसी रेंज के लिए **सेल एरिया** परिभाषित करना है और फिर उसी वर्कशीट पर वह रेंज कॉपी करनी है, तो यह गाइड Aspose.Cells for .NET के साथ इसे करने का सटीक तरीका दिखाता है। चाहे आप एक पिवट‑ड्रिवेन रिपोर्ट को मूव कर रहे हों या डेटा ब्लॉक को डुप्लिकेट कर रहे हों, आप कुछ ही चरणों में पूरी प्रक्रिया सीखेंगे।
@@ -215,8 +211,3 @@ Happy coding!
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

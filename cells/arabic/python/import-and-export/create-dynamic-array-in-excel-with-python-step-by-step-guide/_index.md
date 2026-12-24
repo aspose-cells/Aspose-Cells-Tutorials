@@ -31,10 +31,6 @@ title: إنشاء مصفوفة ديناميكية في إكسل باستخدام
 url: /ar/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصفوفة ديناميكية في Excel باستخدام Python – دليل كامل
 
 هل تساءلت يومًا كيف يمكنك **إنشاء مصفوفة ديناميكية** في Excel دون مغادرة سكريبت Python الخاص بك؟ لست الوحيد. سواءً كنت تقوم بأتمتة تقرير شهري أو تبني محرك بيانات خفيف الوزن، فإن القدرة على إدراج صيغة `SEQUENCE` في مصنف، وإعادة الحساب، وسحب نطاق الانسكاب مرةً أخرى إلى Python تُغيّر قواعد اللعبة.
@@ -213,8 +209,3 @@ Matrix values:
 - [معالجة البيانات باستخدام دالة المصفوفة في Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [إنشاء مخططات خطية ديناميكية في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

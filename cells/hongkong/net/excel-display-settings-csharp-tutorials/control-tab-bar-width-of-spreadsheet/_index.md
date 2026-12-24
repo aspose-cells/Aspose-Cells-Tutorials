@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 控制電子表格的標籤欄寬度
 
 ## 介紹
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells 是否支援選項卡的其他自訂選項？
 是的，您也可以使用 Aspose.Cells for .NET 控制標籤顏色、可見性和其他顯示選項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

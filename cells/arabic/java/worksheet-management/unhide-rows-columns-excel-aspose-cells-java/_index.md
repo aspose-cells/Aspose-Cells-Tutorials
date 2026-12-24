@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إظهار الصفوف والأعمدة في Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -230,12 +223,3 @@ public class UnhideRowsColumns {
 
 **س5: كيف يمكنني استكشاف المشكلات الشائعة وإصلاحها عند العمل مع Aspose.Cells؟**
 - ارجع إلى [التوثيق](https://reference.aspose.com/cells/java) والمنتديات المجتمعية للدعم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

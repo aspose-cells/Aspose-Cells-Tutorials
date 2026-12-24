@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการดรอปดาวน์แบบไดนามิกใน Excel
-
 
 ## บทนำสู่รายการดรอปดาวน์แบบไดนามิกใน Excel
 
@@ -113,11 +106,3 @@ workbook.save("DynamicDropdownExample.xlsx");
 ### มีข้อจำกัดใด ๆ เกี่ยวกับจำนวนรายการในรายการดรอปดาวน์หรือไม่
 
 จำนวนรายการในรายการดรอปดาวน์ถูกจำกัดโดยขนาดเวิร์กชีตสูงสุดของ Excel อย่างไรก็ตาม ถือเป็นแนวทางที่ดีที่จะรักษารายการให้กระชับและเกี่ยวข้องกับบริบทเพื่อปรับปรุงประสบการณ์ของผู้ใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

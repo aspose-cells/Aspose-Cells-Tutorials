@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين تجربة استخدام Excel: قراءة XML وتخصيص الأشرطة باستخدام Aspose.Cells .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، غالبًا ما يتطلب تعظيم الإنتاجية تخصيص أدواتك لتناسب مهام عمل محددة. وهنا تبرز أهمية أتمتة تخصيص شريط Excel باستخدام ملفات XML. مع Aspose.Cells لـ .NET، يمكنك بسهولة قراءة تكوينات XML وتطبيقها على مصنفات Excel، مما يُحدث نقلة نوعية في طريقة تفاعلك مع جداول البيانات.
@@ -178,11 +171,3 @@ wb.Save(OutputFilePath);
 - [منتديات الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لتحسين تطبيقات Excel لديك باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Sắp xếp các giá trị duy nhất trong Excel – Hướng dẫn Jav
 url: /vi/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sắp Xếp Các Giá Trị Độc Nhất trong Excel – Hướng Dẫn Java Đầy Đủ Để Đặt Công Thức Mảng
 
 Bạn đã bao giờ tự hỏi làm thế nào để **sắp xếp các giá trị độc nhất trong Excel** mà không phải kéo công thức khắp nơi? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, bạn cần một danh sách sạch, được sắp xếp alphabetically của các mục riêng biệt, và việc làm thủ công thật là phiền phức.  
@@ -325,8 +321,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

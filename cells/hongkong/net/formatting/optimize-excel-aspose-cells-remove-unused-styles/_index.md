@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 優化您的 Excel 工作簿：刪除未使用的樣式
 
 ## 介紹
@@ -162,11 +155,3 @@ workbook.Save(outputDir + "/outputRemoveUnusedStyles.xlsx");
 - **免費試用**： [開始](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [在此申請](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [提出問題](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

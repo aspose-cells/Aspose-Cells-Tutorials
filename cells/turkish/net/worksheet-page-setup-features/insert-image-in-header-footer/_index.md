@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Üstbilgi Altbilgisine Resim Ekle
 
 ## giriiş
@@ -106,11 +100,3 @@ Aspose.Cells'in özelliklerini ve işlevlerini derinlemesine incelemek için şu
 Evet, .NET çalışma zamanı ortamına sahip olduğunuz sürece Aspose.Cells'i herhangi bir .NET uyumlu geliştirme ortamında kullanabilirsiniz.
 ### Sorunla karşılaşırsam ne yapmalıyım?
 Herhangi bir sorunla karşılaşırsanız veya desteğe ihtiyacınız olursa, [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve geliştiricilerden yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

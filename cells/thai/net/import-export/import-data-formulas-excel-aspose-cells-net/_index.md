@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำเข้าข้อมูลด้วยสูตรลงใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -206,12 +199,3 @@ class FeatureImportDataWithFormulas
 - **สนับสนุน**: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือนี้จะช่วยให้คุณสามารถนำข้อมูลเข้าด้วยสูตรต่างๆ โดยใช้ Aspose.Cells .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

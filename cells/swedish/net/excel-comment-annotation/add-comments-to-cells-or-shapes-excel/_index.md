@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kommentarer till celler eller former i Excel
 
 ## Introduktion
@@ -114,11 +108,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för att få tillgång till alla
 Du kan få stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?
 Ett tillfälligt körkort kan erhållas från [Aspose-licenssidan](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

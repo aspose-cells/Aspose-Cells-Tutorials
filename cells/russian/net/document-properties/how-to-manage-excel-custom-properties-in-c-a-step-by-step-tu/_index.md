@@ -57,10 +57,6 @@ title: Как управлять пользовательскими свойст
 url: /ru/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по пользовательским свойствам Excel – полный гид для разработчиков C#
 
 Если вам нужно хранить метаданные, такие как имена рецензентов, номера версий или идентификаторы проектов внутри книги Excel, это **excel custom properties tutorial** покажет, как сделать это с помощью C#. К концу руководства вы сможете добавлять, получать и сохранять пользовательские свойства в файле *.xlsb* с использованием библиотеки Aspose.Cells.
@@ -257,8 +253,3 @@ namespace ExcelCustomPropertiesDemo
 - [Создать книгу Excel – добавить пользовательские свойства и сохранить как XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Как получить доступ к пользовательским свойствам документа в Excel с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Мастерство пользовательских свойств Excel с использованием Aspose.Cells .NET для улучшенного управления данными](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

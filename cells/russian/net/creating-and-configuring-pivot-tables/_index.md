@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и настройка сводных таблиц
 
 ## Введение
@@ -93,11 +87,3 @@ Aspose.Cells также поддерживает автоматизацию сл
 Узнайте, как создавать и управлять рейтингами форматов отображения данных сводной таблицы в .NET с помощью Aspose.Cells с помощью этого пошагового руководства.
 
 ### [Как создать сводную таблицу в C# – Полное руководство с Aspose.Cells](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

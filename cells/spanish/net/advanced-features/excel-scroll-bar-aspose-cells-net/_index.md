@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Controlar las barras de desplazamiento de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -173,11 +166,3 @@ Ya domina el control de la visibilidad de la barra de desplazamiento en Excel co
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a optimizar sus flujos de trabajo de Excel hoy mismo con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

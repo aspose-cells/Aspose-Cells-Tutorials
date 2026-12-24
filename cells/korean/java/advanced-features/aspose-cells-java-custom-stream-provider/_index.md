@@ -71,10 +71,6 @@ url: /ko/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사용자 지정 스트림 제공자를 사용하여 Excel을 PNG로 변환
 
 현대 데이터‑드리븐 애플리케이션에서 **excel to png java** 변환은 스프레드시트의 웹‑친화적인 스냅샷을 생성하기 위한 일반적인 요구 사항입니다. 대시보드에 워크시트 이미지를 삽입하거나, 정적 보고서를 이메일로 보내거나, 시각적 기록을 보관해야 할 경우, Aspose.Cells for Java는 프로세스를 간단하게 만들어 줍니다. 이 튜토리얼에서는 연결된 이미지를 파일 시스템, 데이터베이스 또는 클라우드 스토리지와 같은 모든 소스에서 해결하도록 사용자 지정 스트림 제공자를 구현하는 방법을 보여줍니다—워크북을 고품질 PNG로 내보낼 때.
@@ -204,14 +200,6 @@ A: 피벗 테이블, 차트 렌더링, 데이터 검증 등과 같은 주제를 
 **테스트 환경:** Aspose.Cells 25.3 (Java)  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -275,11 +263,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: 효율적인 파일 관리를 위한 사용자 지정 스트림 제공자 초기화 방법](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: 사용자 지정 로드 필터 구현 및 Excel 시트를 이미지로 내보내기](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Aspose.Cells와 함께 Java Excel 로딩 최적화: 향상된 성능을 위한 사용자 지정 워크시트 필터 구현](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

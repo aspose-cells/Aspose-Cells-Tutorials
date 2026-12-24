@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come ignorare gli errori durante il rendering di Excel in PDF con Aspose.Cells .NET
 
 ## Introduzione
@@ -175,11 +168,3 @@ Come passo successivo, valuta la possibilità di esplorare altre funzionalità d
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, dovresti essere in grado di implementare Aspose.Cells per .NET nei tuoi progetti per gestire in modo efficiente le conversioni da Excel a PDF. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie Power Query-Formeln in Excel mit Aspose.Cells .NET
 
 ### Einführung
@@ -189,11 +182,3 @@ Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um Ihre Exc
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Tutorial sind Sie nun in der Lage, die Leistungsfähigkeit von Aspose.Cells für .NET beim Aktualisieren von Power Query-Formeln zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

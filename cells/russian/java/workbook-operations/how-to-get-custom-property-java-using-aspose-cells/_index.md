@@ -60,10 +60,6 @@ title: Как получить пользовательское свойство
 url: /ru/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить пользовательское свойство java с помощью Aspose.Cells
 
 Если вам нужно **получить пользовательское свойство java** для книги XLSB, этот учебник покажет полное решение. Мы пройдемся по тому, как **получить значение пользовательского свойства** из листа с помощью Aspose.Cells for Java.
@@ -233,8 +229,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [Как экспортировать пользовательские свойства Excel в PDF с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Управление пользовательскими свойствами книги Excel с помощью Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

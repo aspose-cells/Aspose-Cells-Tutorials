@@ -52,10 +52,6 @@ title: Como gerar nomes de planilhas dinâmicos no Excel com Java
 url: /pt/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar nomes de planilhas dinâmicos no Excel com Java
 
 Se você precisa de **nomes de planilhas dinâmicos** ao preencher um modelo do Excel em Java, este guia o conduzirá por todo o processo. Você verá como *gerar múltiplas planilhas* a partir de uma coleção de dados e como cada planilha recebe um nome exclusivo automaticamente. Ao final, você terá um exemplo executável que cria planilhas a partir dos dados e salva o resultado com a convenção de nomenclatura desejada.
@@ -217,8 +213,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

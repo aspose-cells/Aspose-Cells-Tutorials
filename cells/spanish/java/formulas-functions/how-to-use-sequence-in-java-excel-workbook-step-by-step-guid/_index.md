@@ -44,10 +44,6 @@ title: Cómo usar SEQUENCE en un libro de Excel con Java – Guía paso a paso
 url: /es/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar SEQUENCE en un libro de Excel con Java – Guía paso a paso
 
 ¿Alguna vez te has preguntado **cómo usar sequence** para rellenar un rango de celdas sin escribir un bucle? No eres el único. En el Excel moderno, la función `SEQUENCE` crea un rango de desbordamiento de números, y con Java puedes llevar ese poder directamente a un libro de trabajo.  
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar libro de Excel con Aspose.Cells para Java – Guía completa](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java: Cómo agregar mapas XML y guardar como XLSX (Guía 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

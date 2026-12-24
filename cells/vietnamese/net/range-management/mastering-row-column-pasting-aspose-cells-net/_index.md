@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc dán hàng và cột trong .NET với Aspose.Cells để quản lý dữ liệu Excel
 
 Bạn đang gặp khó khăn trong việc quản lý dữ liệu Excel hiệu quả trong các ứng dụng .NET của mình? Khám phá cách dán hàng và cột liền mạch bằng Aspose.Cells cho .NET. Hướng dẫn này đề cập đến các tùy chọn nâng cao như `PasteOptions` để xử lý dữ liệu tối ưu.
@@ -169,11 +162,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy tìm hiểu sâu hơn về [
 - **Mua**: Mua giấy phép thông qua [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Tải xuống và kiểm tra các tính năng tại [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: Lấy để thử nghiệm mở rộng từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

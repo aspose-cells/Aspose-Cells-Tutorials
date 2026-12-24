@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη φύλλου εργασίας Excel σε υπάρχον βιβλίο εργασίας - Εκμάθηση C#
 
 ## Εισαγωγή
@@ -152,11 +146,3 @@ fstream.Close();
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να ζητήσετε προσωρινή άδεια από τον ιστότοπο της Aspose [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

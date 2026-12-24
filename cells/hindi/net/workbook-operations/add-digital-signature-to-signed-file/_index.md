@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हस्ताक्षरित एक्सेल फ़ाइल में डिजिटल हस्ताक्षर जोड़ें
 
 ## परिचय
@@ -111,12 +105,3 @@ Console.WriteLine("AddDigitalSignatureToAnAlreadySignedExcelFile executed succes
 यदि आप किसी ऐसे दस्तावेज़ में डिजिटल हस्ताक्षर जोड़ने का प्रयास करते हैं, जिस पर पहले से हस्ताक्षर नहीं है, तो यह बिना किसी समस्या के काम करेगा, लेकिन मूल हस्ताक्षर मौजूद नहीं होगा।
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?
 आप जाँच कर सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शिका और API संदर्भ के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

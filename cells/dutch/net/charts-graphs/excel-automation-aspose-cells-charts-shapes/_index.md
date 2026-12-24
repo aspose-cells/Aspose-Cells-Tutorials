@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen: grafieken en vormen maken in Excel-werkmappen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -171,12 +164,3 @@ In deze tutorial hebt u geleerd hoe u het maken van Excel-werkmappen kunt automa
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu in staat om geavanceerde Excel-werkmappen te maken met Aspose.Cells voor .NET. Begin vandaag nog met het verkennen en uitbreiden van uw automatiseringsmogelijkheden!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

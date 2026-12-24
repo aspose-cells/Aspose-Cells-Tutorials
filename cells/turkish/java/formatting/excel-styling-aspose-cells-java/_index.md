@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Excel Stilinde Ustalaşma
 
 ## giriiş
@@ -216,11 +209,3 @@ A: Aspose kapsamlı bir hizmet sunuyor [destek forumu](https://forum.aspose.com/
 ## Kaynaklar
 
 - **Belgeler:** Tümünü keşfedin [Aspose.Cells belgeleri](https://docs.aspose.com/cells/java/) Daha gelişmiş özellikler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

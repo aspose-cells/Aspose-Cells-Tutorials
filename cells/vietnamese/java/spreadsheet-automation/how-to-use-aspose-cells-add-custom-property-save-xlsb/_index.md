@@ -34,10 +34,6 @@ title: 'Cách sử dụng Aspose.Cells: Thêm thuộc tính tùy chỉnh và lư
 url: /vi/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose.Cells – Thêm Thuộc Tính Tùy Chỉnh & Lưu XLSB
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Aspose.Cells** để chèn một chút siêu dữ liệu vào bảng tính và sau đó lưu chúng dưới dạng tệp nhị phân gọn gàng chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản doanh nghiệp, chúng ta cần gắn thẻ một workbook bằng một định danh dự án, rồi chuyển nó cho hệ thống hạ nguồn chỉ hiểu định dạng XLSB.
@@ -221,14 +217,8 @@ Có câu hỏi về giấy phép, tối ưu hiệu năng, hay xử lý thuộc t
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

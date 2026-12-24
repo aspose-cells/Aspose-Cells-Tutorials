@@ -38,10 +38,6 @@ title: Come creare un intervallo denominato Aspose e gestire le tabelle in una c
 url: /it/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un intervallo denominato aspose e gestire le tabelle in una cartella di lavoro Java
 
 Se hai bisogno di **create named range aspose** mentre lavori con file Excel in Java, questo tutorial ti mostra una soluzione pronta all'uso. Vedrai come aggiungere una tabella, assegnare alla tabella un nome visualizzato, definire un intervallo denominato separato, gestire un conflitto di denominazione e infine **save workbook xlsx**. Alla fine, avrai un **aspose workbook example** funzionale che potrai copiare nel tuo progetto.
@@ -195,8 +191,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come implementare un intervallo denominato con ambito cartella di lavoro in Aspose.Cells Java per una migliore gestione dei dati Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Creare un intervallo denominato con stile Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

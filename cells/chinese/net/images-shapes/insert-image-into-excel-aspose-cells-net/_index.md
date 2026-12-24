@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将图像插入 Excel
 
 在当今数据驱动的世界中，使用图像增强报告和演示文稿已是常态。无论您是在 Excel 中创建销售报告还是项目计划，嵌入图像都可以显著提升文档质量。本教程将指导您使用 Java 从 URL 下载图像，并使用 Aspose.Cells for .NET 将其插入 Excel 工作簿。遵循本指南，您将学习如何高效地自动化文档自定义。
@@ -164,11 +157,3 @@ A3：当然，Aspose.Cells 允许详细的放置选项，包括行、列索引�
 
 **Q4：图片下载或插入失败怎么办？**
 A4：在代码中实现错误处理机制。检查网络连接是否存在下载问题，并在插入前验证图片格式的兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

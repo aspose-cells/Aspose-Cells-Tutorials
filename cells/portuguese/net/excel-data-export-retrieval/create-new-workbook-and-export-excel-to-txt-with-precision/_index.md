@@ -23,10 +23,6 @@ title: Criar Nova Pasta de Trabalho e Exportar Excel para TXT com Precisão
 url: /pt/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho – Exportar Excel para TXT com Formatação Numérica Precisa
 
 Já se perguntou como **criar novos objetos workbook** em C# e exportá‑los instantaneamente para um arquivo de texto simples? Você não está sozinho. Em muitos cenários de pipelines de dados precisamos **exportar Excel para TXT** mantendo os números legíveis, o que significa limitar a quantidade de dígitos que aparecem após o ponto decimal.
@@ -217,8 +213,3 @@ Sinta‑se à vontade para experimentar — altere o valor de `SignificantDigits
 ---
 
 ![Criar novo exemplo de workbook](/images/create-new-workbook.png "Captura de tela mostrando um IDE C# com o código de criar nova workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

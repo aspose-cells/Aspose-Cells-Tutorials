@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Ocultar y guardar pestañas de Excel sin esfuerzo
 
 ## Introducción
@@ -165,12 +158,3 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells Java eficazmente para adm
 - [Apoyo](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, podrá administrar y personalizar eficazmente sus archivos de Excel con Aspose.Cells para Java. ¡Pruebe a implementar estas soluciones en sus proyectos hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

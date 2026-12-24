@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázási módszerek és beállítások az Excelben
 
 ## Bevezetés 
@@ -26,11 +20,3 @@ Az egyik kiemelkedő eszköz a másolás módszer, amely fantasztikus adatok, ce
 ## Excel formázási módszerek és beállítások oktatóanyagok
 ### [Másolási módszer programozott használata Excelben](./using-copy-method/)
 Tanuld meg, hogyan használhatod az Aspose.Cells for .NET másolási metódusát az Excel-fájlok hatékony kezeléséhez. Lépésről lépésre útmutató mellékelve.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

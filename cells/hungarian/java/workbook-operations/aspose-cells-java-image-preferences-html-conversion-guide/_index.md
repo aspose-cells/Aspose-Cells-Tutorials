@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Képbeállítások megadása HTML konverzióhoz
 
 ## Bevezetés
@@ -162,12 +155,3 @@ További információkért érdemes lehet megfontolni az Aspose.Cells által kí
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásodra még ma az Aspose.Cells for Java segítségével, és alakítsd át az Excel-adatok kezelését a digitális korban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

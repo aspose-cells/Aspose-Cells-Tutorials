@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 영역 설정
 
 ## 소개
@@ -183,11 +177,3 @@ Aspose.Cells 커뮤니티와 포럼에서 도움과 지원을 구할 수 있습�
 
 ### 라이센스를 어떻게 구매할 수 있나요?
 Aspose 웹사이트에서 직접 라이센스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

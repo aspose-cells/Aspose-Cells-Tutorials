@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแปลง HTML เป็น Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ A: แน่นอน! Aspose.Cells สามารถจัดการแท�
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดพิจารณาเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9). 
 
 ลองนำเทคนิคเหล่านี้ไปใช้ในโครงการถัดไปของคุณเพื่อสัมผัสกับความสามารถทั้งหมดของ Aspose.Cells สำหรับ .NET ด้วยตัวเอง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

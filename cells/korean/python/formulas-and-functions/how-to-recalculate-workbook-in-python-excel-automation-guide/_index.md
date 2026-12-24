@@ -50,10 +50,6 @@ title: Python에서 워크북 재계산하는 방법 – 엑셀 자동화 가이
 url: /ko/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 워크북 재계산하기 – 엑셀 자동화 가이드
 
 시트에 수식을 넣은 후 **how to recalculate workbook**이(가) 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 파이썬으로 데이터를 전달하고, 엑셀에 멋진 MAP/LAMBDA 조합을 넣은 뒤, 계산 엔진이 실행되지 않아 정체된 시트를 바라보게 됩니다.  
@@ -221,8 +217,3 @@ ws.cells["B1:B5"].style.number = "0 \"°F\""
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

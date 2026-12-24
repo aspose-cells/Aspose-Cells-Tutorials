@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir várias linhas em Aspose.Cells .NET
 
 ## Introdução
@@ -98,11 +92,3 @@ Sim, mas você precisará excluí-los individualmente ou em várias chamadas par
 Sim, você precisa de uma licença válida para uso comercial. Você pode comprar uma ou experimentar uma [licença temporária](https://purchase.aspose.com/temporary-license/) se você estiver avaliando a biblioteca.
 ### Como posso desfazer uma exclusão se eu remover acidentalmente as linhas erradas?  
 Não há função de desfazer integrada no Aspose.Cells. É melhor manter um backup do arquivo original antes de fazer qualquer modificação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

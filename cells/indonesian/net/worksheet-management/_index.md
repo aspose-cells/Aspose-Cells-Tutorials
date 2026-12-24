@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalapkezelés az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -156,11 +150,3 @@ Ismerje meg, hogyan használható az Aspose.Cells for .NET az Excel munkalappane
 
 ### [Cara membuat beberapa lembar dalam file Excel menggunakan C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 Pelajari cara membuat banyak lembar kerja dalam satu file Excel menggunakan bahasa C# dengan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

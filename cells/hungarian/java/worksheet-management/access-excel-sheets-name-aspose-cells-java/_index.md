@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkalapok hatékony elérése név szerint az Aspose.Cells használatával Java-ban
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Részletesebb információkért és dokumentációért:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Nyugodtan fedezd fel ezeket az anyagokat, miközben folytatod az Aspose.Cells és a Java világával kapcsolatos utadon. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

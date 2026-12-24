@@ -32,10 +32,6 @@ title: Uložení Excel sešitu z JSON – Kompletní C# průvodce
 url: /cs/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu Excel z JSON – Kompletní průvodce C#  
 
 Ever wondered how to **save Excel workbook** after you’ve merged JSON data into it? You’re not the only one. In many reporting or data‑export scenarios you have a JSON payload, you need to **convert JSON to Excel**, and the final step is persisting that sheet on disk.  
@@ -190,7 +186,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 > **Proč formát záleží?** Některé downstream nástroje (např. Power BI) očekávají CSV, zatímco jiné (např. právní týmy) mohou vyžadovat PDF. Stejný **uložit sešit Excel** volání může vyhovět všem s jedinou změnou řádku.  
 
-
 ## Co byste se měli naučit dál?  
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.  
@@ -198,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Import JSON dat do Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)  
 - [Import JSON dat do Excelu Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)  
 - [Import JSON dat do Excelu Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

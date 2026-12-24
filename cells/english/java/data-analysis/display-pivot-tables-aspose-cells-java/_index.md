@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Display Pivot Tables with Aspose.Cells Java: Compact, Outline, and Tabular Forms
 
 ## Introduction
@@ -190,12 +183,3 @@ Explore more advanced features of Aspose.Cells by diving into its comprehensive 
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/) 
 
 Try implementing these solutions in your projects and explore the powerful capabilities of Aspose.Cells Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

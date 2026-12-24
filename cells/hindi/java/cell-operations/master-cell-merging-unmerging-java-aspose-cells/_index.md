@@ -12,12 +12,6 @@ url: /hi/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ मर्ज्ड हेडर एक्सेल कैसे बनाएं
 
 ## परिचय
@@ -236,11 +230,3 @@ Aspose.Cells के साथ इष्टतम प्रदर्शन सु
 **अंतिम अपडेट:** 2026-03-28  
 **परीक्षित संस्करण:** Aspose.Cells 25.3 (Java)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

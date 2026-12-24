@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формулы Excel и параметры расчетов
 
 ## Введение
@@ -111,11 +105,3 @@ Excel поставляется с множеством встроенных фу
 ### [Как создать книгу Excel на C# с динамической формулой массива](./how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 Узнайте, как создать книгу Excel в C# с динамической формулой массива, используя Aspose.Cells.
 ### [Оценка формулы Excel с динамичным диапазоном суммы с использованием переменных](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

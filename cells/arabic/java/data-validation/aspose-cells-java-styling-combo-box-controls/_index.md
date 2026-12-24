@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في جافا: تنسيق الخلايا وإضافة عناصر تحكم ComboBox
 ## مقدمة
 هل تواجه صعوبة في أتمتة مهام Excel أو تحسين وظائف جدول البيانات باستخدام Java؟ **Aspose.Cells لـ Java** يتيح لك إنشاء جداول بيانات Excel وتنسيقها وإدارتها برمجيًا. يرشدك هذا البرنامج التعليمي إلى ميزات أساسية، مثل تنسيق الخلايا وإضافة عناصر تحكم مربعات التحرير والسرد في ورقة عمل Excel باستخدام Aspose.Cells لـ Java.
@@ -136,11 +129,3 @@ comboBox.setShadow(true);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ Java واكتشف الإمكانات الكاملة لأتمتة Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

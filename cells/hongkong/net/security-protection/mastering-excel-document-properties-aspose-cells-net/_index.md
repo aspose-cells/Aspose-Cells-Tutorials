@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 文件屬性
 
 在當今資料驅動的世界中，在 Excel 中管理文件屬性可以大大增強組織性和可存取性。本教學將教您如何使用 **Aspose.Cells for .NET**—一個旨在提高您的 Excel 文件管理能力的強大庫。
@@ -176,11 +169,3 @@ A5：雖然本指南重點介紹自訂屬性，但使用 `workbook.BuiltInDocume
 - **支援**：加入 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區支持和指導。
 
 透過掌握這些功能，您將能夠使用 Aspose.Cells 和 .NET 處理進階 Excel 檔案管理任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar las líneas de cuadrícula principales en el gráfico
 
 ## Introducción
@@ -199,11 +193,3 @@ Aspose.Cells admite múltiples formatos de archivos, incluidos XLSX, XLS, CSV y 
 
 ### ¿Dónde puedo encontrar documentación para Aspose.Cells?  
 Puede consultar la documentación detallada en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

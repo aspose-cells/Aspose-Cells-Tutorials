@@ -72,10 +72,6 @@ title: Copier le tableau croisé dynamique dans un nouveau classeur, exporter la
 url: /fr/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier un tableau croisé dynamique vers un nouveau classeur, exporter une forme vers PowerPoint
 
 Si vous devez **copier un tableau croisé dynamique vers un nouveau classeur** tout en conservant sa fonctionnalité, ce guide vous montre exactement comment le faire avec Aspose.Cells. Vous découvrirez également la façon la plus rapide d'**exporter une forme éditable vers PowerPoint**, afin que la zone de texte reste modifiable après la conversion.
@@ -238,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

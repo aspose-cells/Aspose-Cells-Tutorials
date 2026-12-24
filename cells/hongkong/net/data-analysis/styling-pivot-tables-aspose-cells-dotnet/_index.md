@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 建立並設定資料透視表單元格的樣式
 
 ## 介紹
@@ -186,11 +179,3 @@ workbook.save(outputDir + "/outputFormatPivotTableCells.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以有效地使用 Aspose.Cells for .NET 來增強資料透視表的顯示和功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

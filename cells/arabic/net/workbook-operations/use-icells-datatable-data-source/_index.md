@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم ICellsDataTableDataSource لمصمم المصنفات
 
 ## مقدمة
@@ -141,11 +135,3 @@ workbook.Save(outputDir + "dest.xlsx");
 بالتأكيد! ببساطة املأ الفراغات `CustomerList` مع إدخالات إضافية قبل تشغيل البرنامج.
 ### أين يمكنني الحصول على المساعدة إذا كنت عالقًا؟  
 Aspose لديه [منتدى الدعم](https://forum.aspose.com/c/cells/9) حيث يمكن للمستخدمين طرح الأسئلة والحصول على المساعدة من المجتمع وفريق Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Πώς να χρησιμοποιήσετε το SmartMarkerProcessor – 
 url: /el/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το SmartMarkerProcessor – Μετονομασία υπάρχοντος φύλλου στο Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το SmartMarkerProcessor** για να μετονομάσετε ένα υπάρχον φύλλο ενώ γεμίζετε δεδομένα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το πρότυπό τους περιέχει ήδη ένα φύλλο εργασίας “Detail” και η μηχανή SmartMarker προσπαθεί να δημιουργήσει ένα άλλο με το ίδιο όνομα. Τα καλά νέα; Με μερικές γραμμές κώδικα μπορείτε να **αυτοματοποιήσετε τη μετονομασία φύλλων Excel** χωρίς να διακόψετε τη ροή εργασίας σας.
@@ -292,8 +288,3 @@ Worksheets after processing:
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

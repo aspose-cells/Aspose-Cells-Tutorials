@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: filtrowanie i pobieranie ukrytych indeksów wierszy
 
 W dzisiejszym świecie opartym na danych wydajna praca z plikami Excela jest kluczowa zarówno dla firm, jak i deweloperów. Niezależnie od tego, czy automatyzujesz raporty, czy analizujesz zestawy danych, możliwość programowego manipulowania arkuszami kalkulacyjnymi Excela może zaoszczędzić niezliczone godziny. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells .NET w celu stosowania filtrów i pobierania ukrytych indeksów wierszy w wydajny sposób.
@@ -172,11 +165,3 @@ Gotowy na dalsze działania? Odkryj więcej funkcji Aspose.Cells, zagłębiając
 - **Zakup i wersja próbna**:Aby uzyskać licencję, odwiedź stronę [Zakup Aspose](https://purchase.aspose.com/buy) i spróbuj z [Bezpłatna licencja próbna](https://releases.aspose.com/cells/net/)
 
 Rozpocznij przygodę z opanowaniem manipulowania danymi w programie Excel przy użyciu Aspose.Cells for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

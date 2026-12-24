@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come inserire immagini e aggiungere righe di firma in Excel utilizzando Aspose.Cells per .NET
 
 Nell'era digitale odierna, automatizzare i flussi di lavoro documentali è fondamentale per gli sviluppatori che mirano ad aumentare la produttività. Che si tratti di generare fatture, report o contratti, l'integrazione di immagini e righe per la firma nelle cartelle di lavoro di Excel può semplificare notevolmente i processi. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells per .NET, una potente libreria, per inserire un'immagine in una cartella di lavoro e aggiungere una riga per la firma digitale in modo efficiente.
@@ -153,11 +146,3 @@ R: È disponibile una versione di prova, ma per usufruire di tutte le funzionali
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, hai compiuto il primo passo verso la padronanza dell'automazione dei documenti con Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

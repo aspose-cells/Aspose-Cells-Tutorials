@@ -10,12 +10,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-excel-charts-enum-handling-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 顯示 Aspose Cells 版本與圖表 Enum 處理於 Java
 
 ## 簡介
@@ -246,11 +240,3 @@ A: 有，透過 `chart.getNSeries().get(i).getValues()` 取得系列值，並使
 **Last Updated:** 2026-04-11  
 **測試於:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

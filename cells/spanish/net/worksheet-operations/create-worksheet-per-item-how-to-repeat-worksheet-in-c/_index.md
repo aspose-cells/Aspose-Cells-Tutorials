@@ -56,10 +56,6 @@ title: Crear hoja de cálculo por elemento – Cómo repetir la hoja de cálculo
 url: /es/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear hoja de cálculo por elemento – Cómo repetir hoja de cálculo en C#
 
 ¿Alguna vez te has preguntado cómo **crear hoja de cálculo por elemento** cuando exportas una lista de meses a Excel? No estás solo. La mayoría de los desarrolladores se topan con un obstáculo al intentar duplicar una hoja de plantilla para cada elemento de una colección, y los bucles habituales de copiar‑pegar rápidamente se convierten en una pesadilla de mantenimiento.
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

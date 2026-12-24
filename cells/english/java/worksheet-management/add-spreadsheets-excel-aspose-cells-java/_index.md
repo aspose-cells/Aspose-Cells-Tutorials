@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide
 
 In today's data-driven world, managing Excel spreadsheets programmatically can be crucial for developers. Whether you're automating reports or integrating spreadsheet functionalities into your applications, handling Excel files effectively is key. This tutorial will guide you through using Aspose.Cells for Java to add worksheets to an existing spreadsheet seamlessly.
@@ -196,11 +189,3 @@ A5: Check out the [Aspose documentation](https://reference.aspose.com/cells/java
 - **Free Trial**: Start with a free trial available at [Aspose releases](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Obtain temporary access from [here](https://purchase.aspose.com/temporary-license/).
 - **Support Forum**: Join discussions and get help on the [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

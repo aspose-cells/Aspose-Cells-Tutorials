@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 的 Excel 公式和函數教程
 
 透過我們為 Java 開發人員提供的全面的 Aspose.Cells 公式教學掌握 Excel 的計算功能。這些實用指南向您展示如何建立和管理計算表達式、實現內建 Excel 函數、處理公式參考以及控制重新計算行為。每個教程都提供了使用不同公式類型的詳細 Java 程式碼範例，從簡單的算術到複雜的財務、統計和邏輯函數，幫助您在應用程式中建立強大的資料處理功能。
@@ -22,7 +15,6 @@
 - 完整的程式碼範例逐步實現
 - 最佳實踐和優化技術
 - 公式和函數中常見問題的解決方案
-
 
 ## 可用教程
 
@@ -120,12 +112,3 @@ Aspose.Words Java 程式碼教程
 - [下載 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen kopiëren tussen Excel-werkbladen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -165,11 +158,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 - [Gratis proefversies downloaden](https://releases.aspose.com/cells/net/)
 - [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

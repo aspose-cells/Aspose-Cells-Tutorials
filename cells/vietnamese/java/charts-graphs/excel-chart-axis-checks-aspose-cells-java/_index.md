@@ -80,10 +80,6 @@ url: /vi/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra trục Excel một cách lập trình với Aspose.Cells cho Java
 
 ### Giới thiệu
@@ -271,12 +267,3 @@ A: Sử dụng `WorkbookSettings` để bật tải tối ưu bộ nhớ, và c�
 - [Cách thay đổi nhãn dữ liệu biểu đồ và chỉnh sửa biểu đồ Excel bằng Aspose.Cells cho Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Tạo Workbook Excel Java với Aspose.Cells – Tạo Workbook và Tùy chỉnh Biểu đồ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Phân tích Biểu đồ Excel với Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

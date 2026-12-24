@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為 DOCX
 
 您是否厭倦了手動將 Excel 電子表格轉換為 Word 文件？將 Excel 檔案轉換為 Word 可能非常耗時且容易出錯，尤其是對於大型資料集或複雜格式。本教學課程說明如何使用 C# 中的 Aspose.Cells for .NET 自動執行此程序。透過利用 Aspose.Cells 的強大功能，您可以輕鬆有效地將電子表格轉換為可編輯的 Word 文件。
@@ -149,11 +142,3 @@ A5：當然！透過與調度工具或腳本整合來實現轉換過程的自動
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源可以加深您的理解並擴展 Aspose.Cells 在您的應用程式中的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

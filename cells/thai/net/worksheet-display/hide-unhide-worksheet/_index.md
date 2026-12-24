@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนและแสดงเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 คุณสามารถตรวจสอบได้อย่างง่ายดาย `IsVisible` คุณสมบัติของเวิร์กชีต หากส่งคืน `false`, แผ่นงานถูกซ่อนอยู่
 ### ฉันจะได้รับการสนับสนุนสำหรับปัญหา Aspose.Cells ได้จากที่ไหน
 หากมีปัญหาหรือข้อสงสัยใด ๆ คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose.Cells](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

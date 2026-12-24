@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Compatibiliteit van Excel-draaitabellen beheren met Aspose.Cells voor .NET
 ## Invoering
 Werken met Excel-bestanden brengt vaak compatibiliteitsproblemen met zich mee bij het verwerken van draaitabellen in verschillende Excel-versies of -platforms. Verschillen in gegevensverwerking tussen oudere versies zoals Excel 2003 en nieuwere versies kunnen complicaties veroorzaken. Deze handleiding laat zien hoe u deze uitdagingen kunt aanpakken met Aspose.Cells voor .NET.
@@ -163,12 +156,3 @@ A: Ja, u kunt stijlen zoals lettergrootte en kleur aanpassen en tekstomloop toep
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het beheersen van Excel-bestandsbeheer met Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie eine Arbeitsmappe und legen mit Aspose.Cells für Java ein benutzerdefiniertes Papierformat fest
 
 ## Einführung
@@ -173,12 +166,3 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden, tauchen Sie ein in die [D
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Tauchen Sie ein in Aspose.Cells für Java und verbessern Sie Ihre Excel-Automatisierungsprojekte noch heute!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

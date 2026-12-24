@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni della cartella di lavoro Aspose.Cells
 
 ## Introduzione
@@ -599,13 +593,3 @@ Scopri come salvare i file Excel a livello di codice utilizzando Aspose.Cells pe
 
 ### [Imposta la versione del documento Excel con Aspose.Cells in C#](./set-excel-document-version-aspose-csharp)
 Un tutorial sul codice per Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

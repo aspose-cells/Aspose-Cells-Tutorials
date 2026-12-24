@@ -29,10 +29,6 @@ title: 在 C# 中建立 Excel 工作簿 – 套用自訂數字格式
 url: /zh-hant/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 Excel 工作簿 – 套用自訂數字格式
 
 在 C# 中建立 Excel 工作簿比你想像的更簡單。在本指南中，我們將逐步說明如何套用自訂數字格式、將儲存格以科學記號格式化、以程式方式設定儲存格樣式，最後將工作簿儲存為 xlsx 檔案。
@@ -228,8 +224,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [建立與儲存 Excel 工作簿（Aspose Cells .NET）](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [建立與儲存 Excel 工作簿為 PDF（Aspnet Aspose Cells）](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

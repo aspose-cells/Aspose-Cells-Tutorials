@@ -24,10 +24,6 @@ title: Comment créer un classeur – Fond bleu clair, importation de données
 url: /fr/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer Workbook – Fond bleu clair, importation de données
 
 Vous vous êtes déjà demandé **how to create workbook** en C# qui ait un aspect un peu plus joli dès le départ ? Peut-être avez‑vous extrait un `DataTable` d’une base de données et en avez‑vous assez des cellules blanches par défaut. Dans ce tutoriel, nous allons créer un nouveau workbook, ajouter un fond bleu clair à une colonne, et importer des données avec des en‑têtes — tout en utilisant le style par défaut fourni par Excel.
@@ -191,8 +187,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Exemple complet (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

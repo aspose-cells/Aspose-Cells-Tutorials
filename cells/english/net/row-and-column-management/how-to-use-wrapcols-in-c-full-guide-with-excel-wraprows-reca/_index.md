@@ -58,10 +58,6 @@ title: how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculat
 url: /net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas
 
 Ever wondered **how to use wrapcols** when you need to reshape a long list into a tidy grid? Maybe you’ve tried the manual copy‑paste trick, but it’s slow, error‑prone, and frankly, a pain. The good news? Excel’s `WRAPCOLS` (and its sibling `WRAPROWS`) can do the heavy lifting for you—*and* you can drive them from C# code.
@@ -277,17 +273,10 @@ Feel free to tweak the sample, add styling, or integrate it into a larger automa
 
 ![Diagram showing how wrapcols and wraprows transform a single column into a grid – how to use wrapcols example](wrapcols-wraprows-diagram.png "how to use wrapcols example")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

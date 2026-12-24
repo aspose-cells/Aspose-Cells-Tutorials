@@ -23,10 +23,6 @@ title: Cómo crear un libro de trabajo y convertir una cadena a fecha en C#
 url: /es/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de trabajo y convertir una cadena a fecha en C#
 
 ¿Alguna vez te has preguntado **cómo crear un libro de trabajo** que convierta un texto plano como `"R3-04-01"` en un valor real de `DateTime`? No eres el único—muchos desarrolladores se encuentran con este problema al extraer datos de sistemas heredados o de la entrada del usuario. ¿La buena noticia? Con unas pocas líneas de C# y Aspose.Cells puedes hacerlo en un instante, sin necesidad de análisis manual.
@@ -186,8 +182,3 @@ Desde aquí puedes extender la lógica a columnas completas, importar datos CSV,
 ¿Listo para subir de nivel? Prueba aplicar un formato numérico personalizado (`Number = 22`) para mostrar fechas como `yyyy-mm-dd`, o explora las utilidades `DateTimeConversion` de Aspose.Cells para escenarios más complejos.
 
 ¡Feliz codificación! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

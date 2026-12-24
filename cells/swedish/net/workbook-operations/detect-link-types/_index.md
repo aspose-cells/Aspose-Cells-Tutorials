@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera länktyper i arbetsboken
 
 ## Introduktion
@@ -90,11 +84,3 @@ Ja, du kan skapa områden som omfattar hela kalkylblad, specifika rader eller sp
 Se till att din Excel-fil har hyperlänkar och att du pekar på rätt område i kalkylbladet.
 ### Var kan jag hitta mer information om Aspose.Cells?
 De [dokumentation](https://reference.aspose.com/cells/net/) är en fantastisk resurs för att lära sig mer om dess funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

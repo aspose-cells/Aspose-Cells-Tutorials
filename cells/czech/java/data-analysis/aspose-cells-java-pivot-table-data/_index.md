@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells pro Javu: Přístup k datům kontingenčních tabulek v souborech Excelu
 
 ## Zavedení
@@ -180,11 +173,3 @@ Prozkoumejte další funkce a možnosti Aspose.Cells. Přejeme vám příjemné 
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/java/)
 
 Ponořte se hlouběji do Aspose.Cells, rozšiřte si své znalosti Javy a zrevolucionizujte způsob, jakým pracujete s daty z Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Zeilen im Arbeitsblatt mit Java löschen – Vollständige Anleitung
 url: /de/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen im Arbeitsblatt löschen – Vollständiges Java‑Tutorial
 
 Haben Sie jemals **Zeilen im Arbeitsblatt löschen** müssen, aber sind an eine Wand gestoßen, weil die Tabellenüberschrift sich weigert zu verschwinden? Sie sind nicht der Einzige. In vielen Excel‑Automatisierungsszenarien gehört die erste Zeile zu einer strukturierten Tabelle, und ein naiver Aufruf von `deleteRows` wirft eine Ausnahme oder lässt die Überschrift einfach unverändert.
@@ -276,8 +272,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Effizientes Zeilen‑Management in Excel mit Aspose.Cells for Java: Zeilen einfügen und löschen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Wie man leere Zeilen aus Excel‑Dateien mit Aspose.Cells for Java entfernt](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Wie man Zeilen in Excel mit Aspose.Cells for Java löscht | Anleitung & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

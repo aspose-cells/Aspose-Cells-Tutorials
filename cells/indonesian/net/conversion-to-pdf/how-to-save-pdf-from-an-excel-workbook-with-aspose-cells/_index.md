@@ -69,10 +69,6 @@ title: Cara menyimpan PDF dari buku kerja Excel dengan Aspose.Cells
 url: /id/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan PDF dari workbook Excel dengan Aspose.Cells
 
 Jika Anda perlu **cara menyimpan PDF** dari sebuah workbook Excel, panduan ini menunjukkan alur kerja siap produksi menggunakan Aspose.Cells untuk .NET. Anda akan belajar cara memperluas rentang secara dinamis, mempertahankan selector variasi font Unicode saat menyimpan, mengimpor dokumen Markdown langsung ke dalam worksheet, dan menerapkan logika Smart Marker dengan ekspresi bersyarat.
@@ -277,8 +273,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Simpan Workbook Excel sebagai PDF dengan Font Kustom menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Cara Mengekspor PDF dari Excel – Panduan Lengkap untuk Menyimpan Workbook sebagai PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

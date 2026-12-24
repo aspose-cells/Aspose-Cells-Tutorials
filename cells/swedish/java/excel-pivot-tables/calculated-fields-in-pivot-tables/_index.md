@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräknade fält i pivottabeller
 
 ## Introduktion
@@ -85,11 +79,3 @@ Grattis! Du har lärt dig hur man skapar beräknade fält i pivottabeller med hj
 
 ### Var kan jag hitta fler resurser om Aspose.Cells för Java?
    Du kan utforska API-dokumentationen på [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

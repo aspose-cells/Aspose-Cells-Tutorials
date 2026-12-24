@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro condivisa utilizzando Aspose.Cells
 
 ## Introduzione
@@ -89,11 +83,3 @@ Aspose.Cells offre una prova gratuita. Tuttavia, per continuare a utilizzarlo sa
 Assolutamente! Aspose.Cells è progettato per gestire in modo efficiente grandi set di dati.
 ### Dove posso ottenere supporto per Aspose.Cells?  
 Puoi accedere al forum di supporto [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

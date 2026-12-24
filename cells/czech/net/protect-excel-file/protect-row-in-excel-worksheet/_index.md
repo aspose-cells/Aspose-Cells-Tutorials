@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana řádku v listu aplikace Excel
 
 ## Zavedení
@@ -142,11 +136,3 @@ Rozhodně! Aspose.Cells dokáže převádět a ukládat sešity do různých for
 
 ### Kde mohu získat podporu pro Aspose.Cells?
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za pomoc a vedení komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

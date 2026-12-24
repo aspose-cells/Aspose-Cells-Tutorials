@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengelola dan memberi nama kotak teks di Excel menggunakan Aspose.Cells untuk Java
 
 Mengelola kotak teks secara efektif dalam buku kerja Excel Anda dapat memperlancar penyajian data dan meningkatkan interaksi pengguna. Tutorial ini akan memandu Anda menggunakan Aspose.Cells untuk Java guna mengelola dan memberi nama kotak teks, alat yang ampuh untuk mengotomatiskan manipulasi file Excel.
@@ -193,11 +186,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells 
 
 **5. Bagaimana cara mengatasi kesalahan runtime yang terkait dengan dependensi yang hilang?**
    - Periksa ulang konfigurasi build proyek Anda (Maven/Gradle) untuk memastikan semua dependensi Aspose.Cells yang diperlukan telah disertakan dengan benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

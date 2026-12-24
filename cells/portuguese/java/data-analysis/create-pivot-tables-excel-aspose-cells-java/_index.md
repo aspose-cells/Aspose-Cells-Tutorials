@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar tabelas dinâmicas no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -211,11 +204,3 @@ As próximas etapas incluem experimentar diferentes conjuntos de dados e explora
 - [Download de teste gratuito](https://releases.aspose.com/cells/java/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license)
 - [Página de compra da Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

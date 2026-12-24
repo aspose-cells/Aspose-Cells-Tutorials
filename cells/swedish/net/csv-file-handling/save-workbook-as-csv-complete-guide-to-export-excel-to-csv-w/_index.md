@@ -38,10 +38,6 @@ title: Spara arbetsbok som CSV – En komplett guide för att exportera Excel ti
 url: /sv/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som CSV – Komplett guide för att exportera Excel till CSV med kontrollerade siffror
 
 Har du någonsin funderat på **hur man begränsar CSV**-utdata när du exporterar en Excel-arbetsbok? Kanske har du försökt **skriva tal till cell** och den resulterande CSV-filen ser rörig ut, med en massa decimaler du inte behöver. Den goda nyheten är att du med Aspose.Cells kan **spara arbetsbok som CSV** samtidigt som du exakt styr antalet signifikanta siffror. I den här handledningen går vi igenom varje steg, från att skapa en arbetsbok till att konfigurera `CsvSaveOptions` så att filen innehåller exakt de data du vill ha.
@@ -203,8 +199,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ladda spara Excel Csv Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Ladda spara Excel Csv Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Ladda spara Excel Csv Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

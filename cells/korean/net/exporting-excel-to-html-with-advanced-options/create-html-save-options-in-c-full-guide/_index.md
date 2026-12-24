@@ -54,10 +54,6 @@ title: C#로 HTML 저장 옵션 만들기 – 전체 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 저장 옵션 만들기 – 완전 튜토리얼
 
 Excel에서와 똑같이 모든 글꼴이 보이도록 **HTML 저장 옵션을 만들**는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 내보낸 HTML에서 사용자 정의 글꼴이 사라져 페이지가 밋밋해지는 문제에 직면합니다. 좋은 소식은? C# 몇 줄만으로 **HTML에 모든 글꼴을 포함**하고 **워크북을 HTML로 저장**할 수 있다는 것입니다.
@@ -228,8 +224,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [Html Save Options로 테이블 요소 스타일 접두사 지정](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Aspose.Cells for .NET를 사용한 Excel‑to‑HTML 변환에서 기본 글꼴 설정 | 워크북 작업 가이드](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용해 Excel 워크북 및 워크시트 속성을 HTML로 내보내기](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

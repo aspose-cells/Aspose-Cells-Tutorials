@@ -57,10 +57,6 @@ title: Как обновить рабочие книги Excel в Java с пом
 url: /ru/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обновить книги Excel в Java с помощью Aspose.Cells
 
 Если вам нужно **how to refresh Excel** файлы программно, это руководство покажет, как сделать это с помощью Java и Aspose.Cells. К концу урока вы узнаете, как загрузить книгу Excel, запустить полное пересчитывание формул и сохранить обновлённый результат — всё за несколько коротких шагов.
@@ -221,8 +217,3 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 - [Как открыть файл Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Как загрузить файлы Excel без диаграмм с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Как сохранить книгу Excel в Java с помощью Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

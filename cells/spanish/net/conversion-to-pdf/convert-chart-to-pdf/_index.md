@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir gráficos a PDF en .NET
 
 ## Introducción
@@ -104,11 +98,3 @@ Si tiene algún problema, puede visitar el [Foro de soporte de Aspose](https://f
 Sí, además de XLS/XLSX, Aspose.Cells admite una variedad de formatos, incluidos CSV, PDF, HTML y más.
 ### ¿Puedo comprar una licencia para Aspose.Cells?
 ¡Por supuesto! Puedes. [comprar una licencia](https://purchase.aspose.com/buy) en el sitio web de Aspose para conocer los beneficios de la versión completa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

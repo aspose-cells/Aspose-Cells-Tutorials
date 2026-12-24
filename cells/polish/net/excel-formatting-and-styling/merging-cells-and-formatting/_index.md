@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie komórek i formatowanie w programie Excel
 
 ## Wstęp
@@ -95,11 +89,3 @@ Tak! Możesz otrzymać bezpłatną wersję próbną od [Tutaj](https://releases.
 Pomoc można znaleźć na stronie Aspose [forum wsparcia](https://forum.aspose.com/c/cells/9).
 ### Czy istnieje tymczasowa licencja na Aspose.Cells?
 Tak, możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

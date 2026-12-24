@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arkusz kalkulacyjny do kopiowania w programie Excel
 
 ## Wstęp
@@ -134,11 +128,3 @@ Tak, aby uniknąć znaków wodnych i odblokować pełny potencjał biblioteki, p
 
 ### Czy mogę uruchomić Aspose.Cells na platformie .NET Core?
 Tak, Aspose.Cells jest w pełni kompatybilny z .NET Framework i .NET Core, co czyni go uniwersalnym rozwiązaniem dla aplikacji wieloplatformowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

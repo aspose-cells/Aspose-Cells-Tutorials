@@ -22,10 +22,6 @@ title: كيفية إنشاء التسلسل الهرمي باستخدام SmartM
 url: /ar/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تسلسل هرمي باستخدام SmartMarker – دليل كامل
 
 هل تساءلت يومًا **كيف تنشئ تسلسلًا هرميًا** داخل قالب SmartMarker دون أن تفقد صبرك؟ لست وحدك. في العديد من سيناريوهات التقارير تحتاج إلى علاقة أب‑ابن—فكر في الأقسام والأشخاص الذين يعملون فيها. الخبر السار هو أن SmartMarker يجعل الأمر سهلًا بمجرد معرفة الخطوات الصحيحة.
@@ -229,8 +225,3 @@ class Program
 ![How to create hierarchy diagram](image.png){alt="مخطط إنشاء التسلسل الهرمي يوضح علاقة القسم‑الموظف"}
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أسفل هذه الصفحة—سأكون سعيدًا بالمساعدة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

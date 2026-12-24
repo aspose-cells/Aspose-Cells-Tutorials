@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar una extensión web al libro de trabajo mediante Aspose.Cells
 
 ## Introducción
@@ -98,12 +92,3 @@ Sí, necesita una licencia para obtener la funcionalidad completa, pero puede co
 Puede buscar ayuda en la comunidad de Aspose en su [foro de soporte](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?
 Puede acceder a la documentación completa de Aspose.Cells [aquí](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

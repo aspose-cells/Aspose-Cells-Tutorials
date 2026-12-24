@@ -36,10 +36,6 @@ title: Aangepaste celseparator instellen – Excel‑tabel exporteren naar TXT
 url: /nl/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste cel‑scheidingsteken instellen – Excel‑tabel exporteren naar TXT
 
 Aangepaste cel‑scheidingsteken is de geheime saus die je nodig hebt wanneer je een nette tekst‑dump uit een Excel‑blad wilt. Heb je je ooit afgevraagd hoe je **excel‑tabel naar txt kunt exporteren** zonder te eindigen met een wirwar van komma’s en regeleinden? In deze tutorial lopen we het volledige proces door met Aspose.Cells for Java, van het laden van een werkmap tot **werkblad opslaan als txt‑bestand** met een door jou gekozen scheidingsteken.
@@ -174,8 +170,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel opslaan als tekstbestand met aangepast scheidingsteken met Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel‑tekst aangepast scheidingsteken Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel‑tekst aangepast scheidingsteken Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

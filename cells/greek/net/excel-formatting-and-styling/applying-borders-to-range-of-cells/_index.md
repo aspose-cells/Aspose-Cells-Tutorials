@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή περιγραμμάτων σε περιοχή κελιών στο Excel
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Το Aspose.Cells μπορεί να λειτουργήσει με διάφορες μορφές Excel, όπως XLS, XLSX, ODS και άλλες.
 ### Πώς μπορώ να λάβω υποστήριξη για προβλήματα με το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη επισκεπτόμενοι την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

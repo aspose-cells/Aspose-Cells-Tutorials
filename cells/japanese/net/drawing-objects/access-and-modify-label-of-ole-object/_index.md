@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel の OLE オブジェクト ラベルを変更する
 
 この例では、.NET用のAspose.Cellsライブラリを使用して、Excelファイル内のOleオブジェクトのラベルにアクセスし、変更する方法を示します。提供されているコードスニペットに従うことで、開発者はOleオブジェクトを簡単に操作し、ラベルを更新し、変更を効率的に保存できます。この機能は、アプリケーション内でExcelファイルを動的に拡張するために不可欠です。
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 1. Aspose.Cells for .NET をインストールします。NuGet パッケージ マネージャーを使用して、プロジェクトに Aspose.Cells ライブラリをインストールします。
    ```
@@ -40,11 +29,3 @@
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

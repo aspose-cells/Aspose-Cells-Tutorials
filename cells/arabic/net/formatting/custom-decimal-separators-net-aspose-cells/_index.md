@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الفواصل العشرية المخصصة ومجموعات الفواصل في .NET Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -148,11 +141,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/CustomSeparator_out.pdf");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/net/)
 
 يجب أن يساعدك هذا الدليل الشامل على تخصيص الفواصل العشرية والمجموعية في ملفات Excel بشكل فعال باستخدام Aspose.Cells لـ .NET، مما يعزز قدرات إدارة البيانات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

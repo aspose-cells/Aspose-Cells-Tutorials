@@ -78,10 +78,6 @@ url: /zh/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 编程检查 Excel 坐标轴
 
 ### 介绍
@@ -269,12 +265,3 @@ A: 使用 `WorkbookSettings` 启用内存优化加载，并考虑使用 Java 的
 - [如何使用 Aspose.Cells for Java 更改图表数据标签并修改 Excel 图表](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [使用 Aspose.Cells 创建 Excel 工作簿（Java）——工作簿创建与图表自定义](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [使用 Aspose.Cells Java 进行 Excel 图表分析](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

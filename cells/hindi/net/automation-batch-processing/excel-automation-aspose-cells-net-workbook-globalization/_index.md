@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel स्वचालन: मास्टर कार्यपुस्तिका संचालन और वैश्वीकरण
 
 ## परिचय
@@ -186,12 +179,3 @@ ws.Cells.SetColumnWidth(0, 40);
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें और यदि आवश्यक हो तो सहायता के लिए संपर्क करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

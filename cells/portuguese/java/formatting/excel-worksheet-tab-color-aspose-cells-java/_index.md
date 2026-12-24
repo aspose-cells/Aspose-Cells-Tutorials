@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Definir a cor das guias da planilha do Excel usando Aspose.Cells para Java: um guia completo
 
 ## Introdução
@@ -164,12 +157,3 @@ Os próximos passos incluem experimentar outros recursos oferecidos pelo Aspose.
 - [Teste gratuito e licença temporária](https://releases.aspose.com/cells/java/)
 
 Explore estes recursos para aprofundar seu conhecimento e expandir as capacidades de manipulação de arquivos do Excel com o Aspose.Cells para Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

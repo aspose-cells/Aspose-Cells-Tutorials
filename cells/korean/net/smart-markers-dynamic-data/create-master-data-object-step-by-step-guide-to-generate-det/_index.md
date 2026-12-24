@@ -22,10 +22,6 @@ title: 마스터 데이터 객체 생성 – 상세 시트 생성을 위한 단�
 url: /ko/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마스터 데이터 객체 만들기 – 전체 튜토리얼
 
 Excel 워크시트용 **create master data object**가 필요했지만 SmartMarker 디테일 시트에 연결하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 마스터 객체는 동적 디테일 시트를 구동하며, 연결을 올바르게 설정하는 것은 그림 없이 퍼즐을 맞추는 느낌일 수 있습니다.  
@@ -209,8 +205,3 @@ SmartMarker는 데이터를 효율적으로 스트리밍하지만, 수십만 행
 - `workbook.SaveAsPdf(...)`를 사용하여 생성된 워크북을 PDF로 내보내기
 
 자유롭게 실험하고, 문제를 일으키고, 다시 합쳐 보세요. 이것이 워크시트 자동화를 마스터하는 가장 빠른 방법입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

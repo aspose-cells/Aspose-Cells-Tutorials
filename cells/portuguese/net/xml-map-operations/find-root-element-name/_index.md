@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encontre o nome do elemento raiz do mapa XML usando Aspose.Cells
 
 ## Introdução
@@ -79,11 +73,3 @@ Embora o Aspose.Cells não valide XML em relação a um esquema, ele oferece sup
 Não, o nome do elemento raiz é determinado pelo esquema XML e não pode ser modificado diretamente pelo Aspose.Cells.
 ### Existe uma versão gratuita do Aspose.Cells para testes?
 Sim, a Aspose oferece uma [teste gratuito](https://releases.aspose.com/) para você experimentar o Aspose.Cells antes de comprar uma licença.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

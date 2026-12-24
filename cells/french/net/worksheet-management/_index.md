@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des feuilles de calcul Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -157,11 +151,3 @@ Découvrez comment utiliser Aspose.Cells pour .NET pour diviser les volets des f
 
 ### [Comment utiliser SmartMarkerProcessor – Renommer une feuille existante dans Excel](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 Apprenez à renommer une feuille existante dans Excel à l'aide de SmartMarkerProcessor avec Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

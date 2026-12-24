@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टेक्स्टबॉक्स नियंत्रणों में हेरफेर करें
 
 ## परिचय
@@ -100,11 +94,3 @@ workbook.Save(dataDir + "output.out.xls");
 हां, आपको लाइसेंस खरीदना होगा, लेकिन Aspose भी एक ऑफर प्रदान करता है [मुफ्त परीक्षण](https://releases.aspose.com/).
 ### क्या मैं C# के अलावा अन्य प्रोग्रामिंग भाषाओं के साथ Aspose.Cells का उपयोग कर सकता हूँ?
 हां, Aspose.Cells का उपयोग किसी भी .NET समर्थित भाषा, जैसे VB.NET के साथ किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Breedte van tabbladbalk in werkblad bepalen met Aspose.Cells
 
 ## Invoering
@@ -86,12 +80,3 @@ Aspose.Cells richt zich primair op .NET-talen, maar heeft vergelijkbare biblioth
 Instelling `ShowTabs` Als u de waarde false instelt, worden alle tabbladen in de werkmap verborgen. Dit kan de visuele lay-out verbeteren als u ze niet nodig hebt.
 ### Hoe krijg ik technische ondersteuning voor Aspose.Cells?
 U kunt ondersteuning zoeken door de website te bezoeken [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

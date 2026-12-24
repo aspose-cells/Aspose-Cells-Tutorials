@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat a ověřit licenci Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -196,11 +189,3 @@ Jste připraveni implementovat tato řešení ve svých projektech? Přejděte n
 - **Nákup**Prozkoumejte možnosti nákupu a postupy upgradu na [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si vyžádejte dočasnou licenci prostřednictvím uvedených odkazů.
 - **Podpora**Potřebujete pomoc? [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) je váš klíčový zdroj.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

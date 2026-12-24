@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS और PDF संचालन
 
 ## परिचय
@@ -54,11 +48,3 @@ C# में Aspose.Cells का उपयोग करके Excel को XPS �
 Aspose.Cells के साथ फ़ॉन्ट एम्बेड करने के चरणों को सीखें और XPS आउटपुट की गुणवत्ता सुनिश्चित करें।
 ### [C# में Aspose.Cells का उपयोग करके Excel को XPS में बदलना](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Aspose.Cells का उपयोग करके C# में Excel को XPS में बदलने की चरण‑दर‑चरण गाइड।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

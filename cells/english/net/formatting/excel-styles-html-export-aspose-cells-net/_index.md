@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimizing Excel Workbooks with Aspose.Cells .NET: Managing Styles and HTML Export
 
 ## Introduction
@@ -213,11 +206,3 @@ A: Absolutely. Its versatility allows for integration into various automated rep
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start optimizing your Excel files with Aspose.Cells for .NET today and elevate your data management capabilities!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

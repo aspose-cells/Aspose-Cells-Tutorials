@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hivatkozások hozzáadása VBA projektekben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -142,11 +135,3 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá regisztrált hivatko
 - Ingyenes próbaverzió: [Ingyenes próbaverzió indítása](https://releases.aspose.com/cells/net/)
 - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - Támogatási fórum: [Aspose.Cells közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

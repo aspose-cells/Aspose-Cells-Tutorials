@@ -57,10 +57,6 @@ title: Zapisz dokument Word jako PDF – Kompletny przewodnik C#
 url: /pl/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument Word jako PDF – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś, jak **zapisz dokument Word jako PDF** bez otwierania Microsoft Word? Nie jesteś jedyny. W wielu pipeline'ach automatyzacji potrzebny jest niezawodny, bezgłowy sposób na przekształcenie pliku `.docx` w PDF, a zrobienie tego w C# jest zaskakująco proste, gdy masz odpowiednią bibliotekę.
@@ -322,8 +318,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać określone strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

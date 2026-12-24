@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Implementierung einer benutzerdefinierten Diagrammlokalisierung in Java mit Aspose.Cells
 
 ## Einführung
@@ -196,11 +189,3 @@ Entdecken Sie weitere Anpassungsmöglichkeiten und erwägen Sie die Integration 
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich auf die Reise, um Diagramme effektiv mit Aspose.Cells zu lokalisieren und so die Reichweite und Wirkung Ihrer Java-Anwendungen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: कस्टम प्रॉपर्टी के साथ XLSB को 
 url: /hi/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB को कस्टम प्रॉपर्टी के साथ कैसे सेव करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **XLSB को कैसे सेव करें** जब आप शीट में मेटाडाटा जोड़ते हैं? शायद आप एक फाइनेंस डैशबोर्ड बना रहे हैं और प्रत्येक वर्कशीट को उसके विभाग के साथ टैग करना चाहते हैं, या आप बस अतिरिक्त जानकारी एम्बेड करना चाहते हैं जो सेल डेटा का हिस्सा नहीं है। संक्षेप में, आपको **XLSB फ़ाइल खोलनी** है, **एक कस्टम प्रॉपर्टी बनानी** है, और फिर **वर्कबुक को सेव करना** है बिना बाइनरी फॉर्मेट को तोड़े।
@@ -234,8 +230,3 @@ A: उसी तरह प्राप्त करें: `var dept = worksheet
 यदि आपको यह ट्यूटोरियल उपयोगी लगा, तो इसे थंब्स‑अप दें, टीम के साथ शेयर करें, या नीचे अपनी उपयोग‑केस के साथ टिप्पणी छोड़ें। हैप्पी कोडिंग, और आपकी स्प्रेडशीट्स हमेशा अच्छी तरह से एनोटेटेड रहें!  
 
 ![XLSB फ़ाइल खोलने, कस्टम प्रॉपर्टी जोड़ने, और वर्कबुक सेव करने के प्रवाह को दर्शाता आरेख – कैसे XLSB सेव करें](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

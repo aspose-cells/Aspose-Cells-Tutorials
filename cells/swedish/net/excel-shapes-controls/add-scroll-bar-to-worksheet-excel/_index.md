@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till rullningslist i kalkylblad i Excel
 
 ## Introduktion
@@ -147,11 +141,3 @@ Du kan använda liknande metoder som visas för rullningslisten. Kolla bara doku
 Aspose.Cells stöder främst .NET-språk, inklusive C# och VB.NET.
 ### Var kan jag hitta hjälp om jag stöter på problem?
 Du kan söka hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/9) för eventuella frågor eller funderingar du har.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

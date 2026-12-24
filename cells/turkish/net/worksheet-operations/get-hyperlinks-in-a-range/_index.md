@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Bir Aralıktaki Hiper Bağlantıları Alın
 
 ## giriiş
@@ -113,11 +107,3 @@ Deneme sürümünde, kaydedilen dosyalarda filigran gibi bazı işlevsellik kıs
 Kütüphaneyi etkin bir şekilde kullanabilmek için C# veya .NET'te temel programlama bilgisine sahip olmanız önerilir.
 ### Aspose.Cells ile ilgili sorun yaşarsam nasıl destek alabilirim?
 Destek forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

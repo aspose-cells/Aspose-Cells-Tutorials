@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte Aspose.Cells pro .NET: Snadné operace v Excelu
 
 ## Začínáme s Aspose.Cells pro .NET
@@ -200,12 +193,3 @@ Nyní jste se naučili, jak využít Aspose.Cells pro .NET k vyhledání konkré
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Vyzkoušejte implementovat tato řešení ještě dnes a uvidíte, jak vám mohou zefektivnit úkoly související s Excelem v .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

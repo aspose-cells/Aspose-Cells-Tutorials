@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงข้อความเป็นคอลัมน์ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -100,12 +94,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่แข็งแก�
 แน่นอน! ด้วยตัวอย่างที่ตรงไปตรงมาและเอกสารประกอบที่ครอบคลุม แม้แต่ผู้เริ่มต้นก็สามารถเรียนรู้ได้อย่างรวดเร็ว
 ### Aspose.Cells มีฟีเจอร์อื่น ๆ อะไรอีกบ้าง?
 นอกเหนือจากการจัดการข้อความ Aspose.Cells ยังรองรับการสร้างแผนภูมิ การตรวจสอบข้อมูล การคำนวณสูตร และอื่นๆ อีกมากมาย!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

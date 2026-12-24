@@ -72,10 +72,6 @@ title: Çalışma Kitabı Oluşturma ve Excel Verilerini HTML Olarak Görüntül
 url: /tr/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Nasıl Oluşturulur ve Excel Verileri HTML Olarak Nasıl Render Edilir – Tam Kılavuz
 
 Hiç **çalışma kitabının nasıl programlı olarak oluşturulacağını** ve ardından bu elektronik tabloyu ağır bir Excel eklentisi olmadan bir tarayıcıda göstermeyi merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle gösterge panoları veya raporlama portalları oluştururken, *Excel'i HTML'e* anlık olarak dönüştürmeye ihtiyaç duyar. Bu öğreticide bir çalışma kitabı oluşturmayı, **çalışma sayfasını veriyle doldurmayı**, ve sonunda **Excel verilerini web‑dostu** bir şekilde lazy‑loading GridJs render'ı kullanarak **görüntülemeyi** adım adım göstereceğiz.
@@ -262,8 +258,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Cells Java Kullanarak Excel'i HTML'e Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells Java Kullanarak Excel Verilerini HTML5'e Dışa Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Aspose.Cells Java ile Excel Çalışma Kitaplarını Yüklerken Verileri Verimli Şekilde Filtreleme](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл в формате PDF
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Вы можете связаться с ними через [форум поддержки](https://forum.aspose.com/c/cells/9) за помощь.
 ### Где я могу найти больше примеров использования Aspose.Cells?
 The [Документация Aspose](https://reference.aspose.com/cells/net/) отличный ресурс с различными примерами кода и обучающими материалами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

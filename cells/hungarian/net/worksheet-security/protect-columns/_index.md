@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopok védelme a munkalapban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -118,12 +112,3 @@ A védelem eltávolításához egyszerűen hívja a `sheet.Unprotect()`Átadhat 
 Igen, paraméterként átadhatsz jelszót a következőnek: `sheet.Protect("yourPassword")` hogy csak a jogosult felhasználók oldhassák fel a munkalap védelmét.
 ### Lehetséges-e az egyes cellákat teljes oszlopok helyett védeni?  
 Igen, zárolhatsz egyes cellákat úgy, hogy hozzáférsz az egyes cellák stílusához, és alkalmazod rájuk a zárolás tulajdonságot.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

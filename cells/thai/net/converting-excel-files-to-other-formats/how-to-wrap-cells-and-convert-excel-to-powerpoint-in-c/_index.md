@@ -34,10 +34,6 @@ title: วิธีทำให้เซลล์ตัดบรรทัดแ�
 url: /th/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการห่อเซลล์และแปลง Excel เป็น PowerPoint ด้วย C#
 
 หากคุณต้องการ **วิธีการห่อเซลล์** ในแผ่นงาน Excel แล้วแปลงแผ่นงานนั้นเป็นงานนำเสนอ PowerPoint คู่มือฉบับนี้จะแสดงวิธีแก้ปัญหาแบบครบถ้วนพร้อมรันได้ทันที หลังจากอ่านสองประโยคแรกคุณจะรู้ว่า API ใดทำหน้าที่ห่อเซลล์และเมธอดใดบันทึกไฟล์เป็น PPTX
@@ -194,8 +190,3 @@ dotnet run
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

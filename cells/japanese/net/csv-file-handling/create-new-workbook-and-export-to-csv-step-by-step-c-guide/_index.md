@@ -21,10 +21,6 @@ title: 新しいワークブックを作成しCSVにエクスポートする –
 url: /ja/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいワークブックの作成とCSVへのエクスポート – 完全なC#チュートリアル
 
 C#で **create new workbook** が必要だったことはありませんか、そして *how to export CSV* で精度を失わない方法が気になったことは？ あなただけではありません。多くのデータパイプラインプロジェクトでは最終ステップがきれいなCSVファイルで、フォーマットを正しくするのは頭痛の種です。  
@@ -209,8 +205,3 @@ namespace CsvExportDemo
 ぜひこれらのアイデアを試してみて、問題があればコメントで教えてください。楽しいコーディングを！そして、CSV エクスポートが常に適切な有効数字を保てますように！
 
 ![Illustration of a C# workbook being saved as a CSV file – create new workbook](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

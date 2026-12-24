@@ -68,12 +68,6 @@ url: /vi/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ làm việc Excel Java – Tập tin lớn với Aspose.Cells
 
 Trong hướng dẫn này, bạn sẽ học cách **create excel workbook java** đồng thời xử lý hiệu quả các bảng tính khổng lồ. Quản lý các tệp Excel bằng chương trình có thể là một thách thức, đặc biệt khi bạn cần **handle large Excel files**. Với công cụ phù hợp—**Aspose.Cells for Java**—bạn có thể tự động tạo, sửa đổi và bảo vệ các sổ làm việc một cách tự tin. Chúng tôi sẽ hướng dẫn cách tạo một sổ làm việc Excel, tạo tệp trống, và bảo vệ nó bằng mật khẩu, đồng thời luôn chú ý đến hiệu năng cho các bộ dữ liệu lớn.
@@ -245,17 +239,8 @@ A: Khám phá [tài liệu chính thức của Aspose.Cells](https://reference.a
 **Kiểm tra với:** Aspose.Cells for Java 25.3  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Xử lý hiệu quả các tệp Excel lớn trong Java với Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [Quản lý sổ làm việc chuyên sâu trong Aspose.Cells cho Java&#58; Quản lý phiên bản và định dạng Excel một cách hiệu quả](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [Tự động hóa Excel với Aspose.Cells Java&#58; Quản lý thuộc tính sổ làm việc và lưu tệp một cách hiệu quả](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

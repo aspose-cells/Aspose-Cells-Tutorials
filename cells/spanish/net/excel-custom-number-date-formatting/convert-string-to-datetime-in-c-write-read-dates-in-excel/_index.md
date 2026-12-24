@@ -23,10 +23,6 @@ title: Convertir cadena a DateTime en C# – Escribir y leer fechas en Excel
 url: /es/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir cadena a DateTime – Escribir y leer fechas en Excel con C#
 
 ¿Alguna vez necesitaste **convertir cadena a DateTime** mientras trabajabas con archivos Excel en C#? Tal vez recibiste una fecha en el formato `"R3/04/01"` de un sistema externo y no sabes cómo convertirla en un objeto `DateTime` adecuado. La buena noticia es que la solución es bastante sencilla: solo unas pocas líneas de código y un pequeño truco de “forzar cálculo de fórmulas”.
@@ -182,8 +178,3 @@ Ahora dispones de un patrón sólido de extremo a extremo para **convertir caden
 Siéntete libre de experimentar: cambia la cadena de entrada, prueba diferentes configuraciones regionales o extiende la lógica a toda una columna. Cuando domines estos conceptos básicos, manejar fechas en Excel será pan comido.
 
 **Próximos pasos** – explora temas relacionados como **formatear celdas como fechas**, **usar formatos numéricos personalizados**, o **exportar el workbook a un stream para APIs web**. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

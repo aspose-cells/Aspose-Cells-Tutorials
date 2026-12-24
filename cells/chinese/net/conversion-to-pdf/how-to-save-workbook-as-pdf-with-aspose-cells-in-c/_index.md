@@ -35,10 +35,6 @@ title: 如何使用 Aspose.Cells 在 C# 中将工作簿保存为 PDF
 url: /zh/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 C# 中将工作簿保存为 PDF
 
 如果您需要快速 **save workbook as PDF**，本教程将向您展示每一步的完整代码和背后的原理。无论您是在构建报告服务、Web 应用的导出功能，还是自动化批处理任务，您都将学习如何使用 Aspose.Cells 可靠地将 Excel 转换为 PDF。
@@ -232,8 +228,3 @@ namespace ExcelToPdfDemo
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 스타일 가져오기 또는 스타일 설정을 사용하여 서식 지정
 
 ## 소개
@@ -136,11 +130,3 @@ Aspose.Cells는 주로 파일 조작을 위해 .NET, Java 및 기타 여러 프�
 셀 컬렉션을 반복하여 여러 셀에 스타일을 동시에 적용할 수 있습니다.
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 추가 리소스 및 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

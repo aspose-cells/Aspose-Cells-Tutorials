@@ -51,10 +51,6 @@ title: C#'ta Excel'i TXT'ye Aktarma – Tam Programlama Rehberi
 url: /tr/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i txt'ye Aktar C#'da – tam programlama rehberi
 
 Eğer **excel'i txt'ye aktarmanız** gerekiyorsa, bunu birkaç satır C# kodu ile başarabilirsiniz. Bu rehber, bir `.xlsx` çalışma kitabını, tanımladığınız veri formatını koruyarak düz metin dosyasına nasıl dönüştüreceğinizi gösterir.
@@ -242,8 +238,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [Aspose.Cells ile .NET'te Excel Dosyalarını Dışa Aktarma: Kapsamlı Rehber](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

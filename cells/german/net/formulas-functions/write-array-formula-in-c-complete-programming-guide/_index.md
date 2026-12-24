@@ -47,10 +47,6 @@ title: Array‑Formel in C# schreiben – Vollständiger Programmierleitfaden
 url: /de/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Array‑Formel in C# schreiben – Vollständiger Programmier‑Guide
 
 Haben Sie schon einmal **eine Array‑Formel** in C# schreiben müssen, waren sich aber nicht sicher, wie Sie Excel dazu bringen, eine schön formatierte Liste auszugeben? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie *Excel‑Array*‑Ergebnisse erzeugen wollen, ohne die Benutzeroberfläche zu öffnen. In diesem Tutorial führen wir Sie Schritt für Schritt durch ein kompaktes, durchgängiges Beispiel, das **eine Array‑Formel schreibt**, **eine Excel‑Zelle berechnet** und **eine Liste in Spalten aufteilt**, um **ein 2‑spaltiges Array** zu **erstellen**, das Sie speichern und prüfen können.
@@ -219,17 +215,10 @@ Jeder dieser Punkte baut auf der Kerntechnik auf, die wir behandelt haben, und e
 
 Probieren Sie es aus, ändern Sie die Spaltenanzahl, fügen Sie Ihre eigenen Daten ein und lassen Sie Excel die schwere Arbeit übernehmen. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

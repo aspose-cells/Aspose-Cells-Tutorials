@@ -28,10 +28,6 @@ title: تضمين الخطوط في HTML – تصدير مصنف Excel إلى HT
 url: /ar/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في HTML – تصدير مصنف Excel إلى HTML باستخدام Aspose.Cells
 
 هل تساءلت يومًا كيف **تضمين الخطوط في HTML** عند تصدير ورقة Excel؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يظهر HTML المُولد بخط عام sans‑serif بدلاً من تنسيق Excel الأصلي. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك **حفظ المصنف كـ HTML** والحفاظ على كل الخطوط كما هي.
@@ -179,8 +175,3 @@ saveOptions.CssClassPrefix = "myExcel_";
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [تعيين الخط الافتراضي في تحويل Excel إلى HTML باستخدام Aspose.Cells for .NET | دليل عمليات المصنف](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

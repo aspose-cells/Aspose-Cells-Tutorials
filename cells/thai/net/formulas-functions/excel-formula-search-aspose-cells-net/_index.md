@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำการค้นหาสูตรไปใช้งานในไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -152,11 +145,3 @@ Cell cell = worksheet.Cells.Find("=SUM(A5:A10)", null, findOptions);
 - **ฟอรั่มสนับสนุน**- [ชุมชน Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมอย่างเต็มที่ในการปรับปรุงความสามารถในการจัดการ Excel ของคุณโดยใช้ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

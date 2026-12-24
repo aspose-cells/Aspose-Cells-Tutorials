@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नाम से एक्सेल वर्कशीट हटाएं C# ट्यूटोरियल
 
 ## परिचय
@@ -117,11 +111,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 
 ### मैं Aspose.Cells पर और अधिक संसाधन कहां पा सकता हूं?
 आप विस्तृत जानकारी देख सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) अधिक सुविधाओं और कार्यात्मकताओं का पता लगाने के लिए उपलब्ध है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

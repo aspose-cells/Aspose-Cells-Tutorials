@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Excel 列印區域
 
 ## 介紹
@@ -123,11 +117,3 @@ Aspose.Cells 是一個 .NET 函式庫，用於建立、操作和轉換 Excel 電
 
 ### 我如何獲得 Aspose.Cells 的支援？
 如有任何疑問或問題，您可以聯繫 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen invoegen in Excel met behulp van Java en Aspose.Cells
 
 ## Invoering
@@ -235,11 +228,3 @@ A4: Zorg ervoor dat de directorypaden bestaan en de juiste schrijfrechten hebben
 
 **V5: Kan Aspose.Cells verschillende afbeeldingformaten verwerken?**
 A5: Ja, het ondersteunt verschillende formaten, waaronder JPEG, PNG, BMP, GIF en andere.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Parsování data s locale v Javě – Kompletní krok‑za‑krokem prův
 url: /cs/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsování data s locale v Javě – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **parsovat datum s locale** v Javě, ale nebyli jste si jisti, které třídy použít? Nejste v tom sami — práce s ne‑gregoriánskými kalendáři nebo regionálními formáty může připomínat dešifrování tajného jazyka. V tomto tutoriálu si projdeme reálný příklad: převod japonského řetězce éry jako `R5/04/01` na standardní gregoriánské `2023‑04‑01` `Date` objekt. Na konci budete mít znovupoužitelný vzor pro jakýkoli locale‑specifický formát data.
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství prezentace dat v Excelu: číselné a vlastní formátování data s Aspose.Cells pro Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efektivní převod Excelu do PDF s vlastními formáty data pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Ovládněte systém data 1904 v Excelu pomocí Aspose.Cells Java pro efektivní operace s buňkami](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

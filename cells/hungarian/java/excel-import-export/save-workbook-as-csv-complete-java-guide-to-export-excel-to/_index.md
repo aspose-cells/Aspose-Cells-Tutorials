@@ -53,10 +53,6 @@ title: Munkafüzet mentése CSV‑ként – Teljes Java útmutató az Excel CSV�
 url: /hu/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése CSV‑ként – Teljes Java útmutató az Excel CSV‑be exportálásához
 
 Valaha is szükséged volt **save workbook as csv**‑re, de a kerekítési problémákra mindig beleütköztél? Nem vagy egyedül. Amikor Excel‑t CSV‑be exportálsz, azok a bosszantó extra tizedesek egy tiszta jelentést számtalan számra változtathatnak.  
@@ -273,8 +269,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsünk be és mentsünk Excel‑t CSV‑be az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Munkafüzet mentése szöveges CSV formátumba](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

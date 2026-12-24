@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisches Formatieren von PivotTables in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -130,11 +123,3 @@ Durch die Beherrschung der Autoformatierungsfunktionen von PivotTables mit Aspos
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Experimentieren Sie mit diesen Ressourcen, um Ihr Verständnis und Ihre Fähigkeiten im programmgesteuerten Umgang mit Excel-Dateien mit Aspose.Cells für .NET zu vertiefen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

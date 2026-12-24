@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 차트 사용자 지정
 Excel 차트는 효과적인 데이터 시각화에 필수적입니다. 이 튜토리얼에서는 Excel 차트를 사용자 지정하는 방법을 안내합니다. **자바용 Aspose.Cells**데이터 레이블의 명확성을 높이기 위해 텍스트 줄바꿈을 비활성화하는 데 중점을 둡니다.
 
@@ -152,11 +145,3 @@ for (int i = 0; i < chart.getNSeries().getCount(); i++) {
 - **지원 포럼**: [Aspose.Cells 지원](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 사용하여 Excel 차트 사용자 지정을 마스터하는 여정을 시작하고 데이터 표현 방식을 한 단계 업그레이드하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Aspose.Cells を使用した C# でピボット付きワークシート�
 url: /ja/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Cells を使用したピボット付きワークシートのコピー
 
 Excel ファイル間で **copy worksheet with pivot** を行う必要がある場合、このガイドでは完全なソリューションを提供します。**copy pivot to new workbook** の方法、ソースファイルの読み込み、ピボットデータを手動で再作成せずにすべて保持する方法が確認できます。
@@ -243,8 +239,3 @@ Copy completed. Open the file to verify the pivot table.
 - [新しい Excel ブックの作成 – ピボットテーブルのコピーと複製](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Aspose.Cells を使用したブック間のワークシートコピー](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

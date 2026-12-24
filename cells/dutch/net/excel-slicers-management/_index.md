@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer van Excel Slicers
 
 ## Invoering
@@ -51,11 +45,3 @@ Leer hoe u eenvoudig slicers uit Excel-bestanden verwijdert met Aspose.Cells voo
 Beheers renderingslicers met Aspose.Cells voor .NET. Volg onze gedetailleerde handleiding en maak moeiteloos visueel aantrekkelijke Excel-presentaties.
 ### [Slicers bijwerken in Aspose.Cells .NET](./update-slicers/)
 Leer met deze stapsgewijze handleiding hoe u slicers in Excel kunt bijwerken met Aspose.Cells voor .NET en verbeter uw vaardigheden op het gebied van gegevensanalyse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

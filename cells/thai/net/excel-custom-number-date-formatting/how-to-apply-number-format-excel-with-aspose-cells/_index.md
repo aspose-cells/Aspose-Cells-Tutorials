@@ -35,10 +35,6 @@ title: วิธีการกำหนดรูปแบบตัวเลข�
 url: /th/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการกำหนดรูปแบบตัวเลขใน Excel ด้วย Aspose.Cells
 
 หากคุณต้องการ **กำหนดรูปแบบตัวเลขใน Excel** ขณะโหลดข้อมูลจาก `DataTable` คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้วิธี **กำหนดรูปแบบวันที่ใน Excel**, **กำหนดรูปแบบสกุลเงินใน Excel**, และ **คงแถวหัวตารางใน Excel** ระหว่างการนำเข้า เพื่อให้เวิร์กชีตที่ได้ดูเป็นมืออาชีพโดยไม่ต้องทำการปรับแต่งเพิ่มเติมหลังจากนั้น
@@ -224,8 +220,3 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 - [apply number format excel – Step‑by‑Step Guide to Formatting Columns](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Set date format in Excel with C# – Full Import Formatting Guide](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

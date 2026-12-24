@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter et valider des formats numériques personnalisés avec Aspose.Cells .NET
 
 ## Introduction
@@ -184,12 +177,3 @@ Pour une exploration plus approfondie, consultez ces liens :
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9) 
 
 L'implémentation d'Aspose.Cells pour .NET améliore non seulement vos capacités de gestion de fichiers Excel, mais garantit également une validation robuste des formats numériques personnalisés, pour des applications plus fiables. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

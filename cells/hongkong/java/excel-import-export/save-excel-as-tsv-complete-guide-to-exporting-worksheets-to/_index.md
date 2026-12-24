@@ -40,10 +40,6 @@ title: 將 Excel 另存為 TSV – 匯出工作表為文字的完整指南
 url: /zh-hant/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 儲存為 TSV – 完整指南：將工作表匯出為文字
 
 有沒有曾經需要 **save Excel as TSV** 但不確定該使用哪個 API 呼叫？你並不孤單。許多開發者在嘗試將試算表轉換為分頁符號分隔檔案以供下游處理時卡住了。好消息是？只要幾行 Java 程式碼搭配 Aspose.Cells，就能將工作表匯出為文字、匯出工作表純文字，甚至匯出 Excel 資料字串，輕鬆完成。
@@ -264,8 +260,3 @@ public class ExcelToTsv {
 - [如何使用 Aspose.Cells Java 匯出 Excel 資料至 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [使用 Aspose.Cells for Java 輕鬆匯出 Excel 資料](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [如何使用 Aspose.Cells Java 匯出 Excel 工作表為 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

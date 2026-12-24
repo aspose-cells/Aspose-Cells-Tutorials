@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel から埋め込まれた分子ファイルを抽出する方法
 
 ## 導入
@@ -171,12 +164,3 @@ Aspose は、包括的なドキュメントと、サポートを求めること�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドがお役に立てば幸いです。ソリューションを実装し、Aspose.Cells for .NET を使ったデータ処理能力をさらに強化するために、ぜひご活用ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

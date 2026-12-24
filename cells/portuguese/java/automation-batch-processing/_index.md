@@ -8,12 +8,6 @@ url: /pt/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel Java – Processamento com Aspose.Cells
 
 Nesta coleção, você aprenderá como **create Excel workbook Java** aplicações com Aspose.Cells for Java, permitindo que você **generate Excel report Java** e automatize o processamento em lote em escala. Estes guias práticos conduzem você através de cenários do mundo real—processamento em lote de dezenas de planilhas, integração de automação de fluxo de trabalho e agendamento de operações recorrentes do Excel—para que você possa construir soluções robustas e de baixa manutenção.
@@ -140,11 +134,3 @@ A: Sim—use `PdfSaveOptions options = new PdfSaveOptions(); workbook.save("outp
 **Última Atualização:** 2026-03-01  
 **Testado com:** Aspose.Cells for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

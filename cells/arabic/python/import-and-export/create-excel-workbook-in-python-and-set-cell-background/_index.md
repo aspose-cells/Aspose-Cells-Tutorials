@@ -68,10 +68,6 @@ title: إنشاء مصنف إكسل في بايثون وتعيين خلفية ا
 url: /ar/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel في بايثون وتعيين خلفية الخلية
 
 إنشاء مصنف Excel في بايثون وتطبيق تنسيق شرطي ببضع أسطر من الشيفرة فقط. يوضح لك هذا الدليل **كيفية إنشاء ملفات Excel** برمجياً، وتعيين لون خلفية الخلية، وضبط أعمدة Excel تلقائيًا، وإدخال تواريخ في Excel باستخدام مكتبة Aspose.Cells.
@@ -233,8 +229,3 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

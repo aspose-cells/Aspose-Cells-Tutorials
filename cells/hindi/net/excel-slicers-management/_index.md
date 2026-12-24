@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल स्लाइसर्स प्रबंधन
 
 ## परिचय
@@ -51,11 +45,3 @@
 .NET के लिए Aspose.Cells के साथ रेंडरिंग स्लाइसर में महारत हासिल करें। हमारे विस्तृत गाइड का पालन करें और आसानी से आकर्षक एक्सेल प्रेजेंटेशन बनाएँ।
 ### [Aspose.Cells .NET में स्लाइसर अपडेट करें](./update-slicers/)
 इस चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में स्लाइसर को अपडेट करना सीखें और अपने डेटा विश्लेषण कौशल को बढ़ाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

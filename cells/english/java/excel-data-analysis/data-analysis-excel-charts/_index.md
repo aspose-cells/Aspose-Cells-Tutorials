@@ -7,14 +7,7 @@ weight: 15
 url: /java/excel-data-analysis/data-analysis-excel-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Analysis Excel Charts
-
 
 ## Introduction
 
@@ -121,11 +114,3 @@ Aspose.Cells for Java supports a wide range of chart types, including bar charts
 ### Where can I find more resources and tutorials on Aspose.Cells for Java?
 
 For more resources and tutorials on Aspose.Cells for Java, visit the documentation at [here](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

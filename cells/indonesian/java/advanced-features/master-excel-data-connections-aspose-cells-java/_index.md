@@ -68,10 +68,6 @@ url: /id/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatisasi penyegaran data Excel dengan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -282,11 +278,3 @@ J: Versi evaluasi menambahkan watermark pada file yang dihasilkan dan mungkin me
 - [Aspose.Cells Java: Menguasai Koneksi Workbook Excel untuk Integrasi dan Analisis Data](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Otomatisasi Pivot Table Excel Menggunakan Aspose.Cells Java untuk Analisis Data](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Cara Memperbarui Sumber Pivot Table Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

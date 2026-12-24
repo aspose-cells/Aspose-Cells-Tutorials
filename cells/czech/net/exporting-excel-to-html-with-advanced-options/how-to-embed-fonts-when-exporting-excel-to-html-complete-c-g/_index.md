@@ -49,10 +49,6 @@ title: Jak vložit písma při exportu Excelu do HTML – Kompletní C# průvodc
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při exportu Excelu do HTML – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak vložit písma** do HTML, které generujete z Excel sešitu? Možná budujete portál pro reportování a potřebujete, aby exportované tabulky vypadaly přesně jako v původní tabulce – až po vlastní typy písma. V tomto tutoriálu projdeme celý proces, od načtení souboru `.xlsx` až po uložení jako HTML stránky se všemi písmy zabudovanými přímo v ní. Žádné externí CSS triky, žádné chybějící glyfy.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Jak exportovat podobné styly ohraničení z Excelu do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatok rendezése és exportálása
 
 ## Bevezetés
@@ -36,11 +30,3 @@ A [Cellák HTML karakterláncértékének exportálása DataTable-ba Excelben be
 Ebben az átfogó oktatóanyagban megtudhatja, hogyan rendezheti az adatokat Excelben egyéni rendezési lista használatával az Aspose.Cells for .NET segítségével.
 ### [Cellák HTML karakterláncértékének exportálása DataTable-ba Excelben](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Tanuld meg, hogyan exportálhatsz HTML karakterlánc értékeket Excel cellákból egy DataTable-ba az Aspose.Cells for .NET használatával egy egyszerű, lépésről lépésre szóló útmutatóban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

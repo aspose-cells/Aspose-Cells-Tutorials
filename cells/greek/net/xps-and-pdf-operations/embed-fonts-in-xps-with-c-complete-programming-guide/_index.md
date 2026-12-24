@@ -32,10 +32,6 @@ title: Ενσωμάτωση γραμματοσειρών σε XPS με C# – Π
 url: /el/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση Γραμματοσειρών σε XPS με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ να **ενσωματώσετε γραμματοσειρές σε XPS** αλλά δεν ήξερες ποια flags του API πρέπει να ενεργοποιήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν εξάγουν PDFs ή άλλα έγγραφα σε μορφή XPS. Τα καλά νέα; Με λίγες γραμμές C# και τις σωστές επιλογές, μπορείτε να κλειδώσετε τις γραμματοσειρές μέσα στο αρχείο XPS και να εξασφαλίσετε συνεπή απόδοση παντού.
@@ -220,8 +216,3 @@ class EmbedFontsInXpsDemo
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Create Excel Workbook C# – Complete Guide with Aspose.Cells
 url: /net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Complete Guide with Aspose.Cells
 
 Ever needed to **create Excel workbook C#** from scratch and wondered how to inject live formulas without opening Excel yourself? You're not the only one. Whether you're building a reporting engine, an invoice generator, or just automating data crunching, mastering how to **write Excel formulas** programmatically saves hours of manual work.
@@ -248,14 +244,8 @@ What’s next? You might:
 
 Feel free to experiment, and don’t hesitate to drop a comment if you hit a snag. Happy coding!
 
-
 ## What Should You Learn Next?
 
 - [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

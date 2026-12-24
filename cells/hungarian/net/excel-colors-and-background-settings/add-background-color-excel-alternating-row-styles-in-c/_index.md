@@ -25,10 +25,6 @@ title: Háttérszín hozzáadása Excelben – Váltakozó sorstílusok C#‑ban
 url: /hu/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel háttérszín hozzáadása – Váltakozó sorstílusok C#-ban
 
 Valaha szükséged volt **add background color excel** sorok hozzáadására, de nem tudtad, hogyan csináld ezer soros bonyolult kód nélkül? Nem vagy egyedül – a legtöbb fejlesztő ugyanebbe a falba ütközik, amikor először megpróbálja, hogy a táblázatai több legyen, mint egy nyers adathalom.  
@@ -275,8 +271,3 @@ class Program
 ```
 
 Futtasd a programot, nyisd meg a `Report.xlsx`-t, és a leírt módon fogod látni a váltakozó háttérszínt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 颜色和背景设置
 
 ## 介绍
@@ -44,11 +38,3 @@
 本指南展示如何使用 Aspose.Cells for .NET 在 C# 工作表中实现交替行颜色，以提升可读性和视觉效果。
 ### [在 Excel 中使用 C# 应用交替行颜色 – 完整指南](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 学习如何使用 Aspose.Cells for .NET 在 Excel 工作表中通过 C# 自动设置交替行颜色，以提升可读性和视觉效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel स्मार्ट मार्करों को क्रियान्वित करना
 
 जानें कि .NET के लिए Aspose.Cells का उपयोग करके आसानी से एक नई Excel कार्यपुस्तिका को कैसे आरंभ करें और स्मार्ट मार्करों को कैसे संसाधित करें। यह ट्यूटोरियल आपको सेटअप करने, डेटा प्रदान करने और संसाधित Excel फ़ाइलों को सहेजने के बारे में मार्गदर्शन करेगा।
@@ -182,11 +175,3 @@ CRM प्रणालियों या डेटाबेस के साथ
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

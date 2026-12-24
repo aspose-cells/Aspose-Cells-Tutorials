@@ -13,12 +13,6 @@ url: /vi/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ **aspose cells java**: Tách Tên thành Các Cột
 
 Chào mừng bạn đến với hướng dẫn toàn diện về **aspose cells java**. Trong hướng dẫn này, bạn sẽ học **cách tách tên** được lưu trong một cột Excel duy nhất thành hai cột riêng biệt — tên và họ — bằng tính năng text‑to‑columns mạnh mẽ. Dù bạn đang dọn dẹp danh sách liên hệ, chuẩn bị dữ liệu để nhập vào CRM, hay chỉ cần một cách nhanh chóng để tái cấu trúc bảng tính, hướng dẫn này sẽ chỉ cho bạn cách **save workbook xlsx** sau khi thực hiện chuyển đổi.
@@ -171,14 +165,6 @@ Khi làm việc với hàng ngàn dòng:
 - **Giấy phép tạm thời**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Chúc bạn lập trình vui vẻ và tận hưởng sức mạnh đầy đủ của **aspose cells java** trong các dự án của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

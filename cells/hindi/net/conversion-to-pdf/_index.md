@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ में रूपांतरण
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Cells का उपयोग करके Excel वर्कबुक क
 
 ### [C# के साथ Excel को PDF में निर्यात करते समय फ़ॉन्ट एम्बेड करना कैसे करें](./how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/)
 C# में Aspose.Cells का उपयोग करके Excel को PDF में निर्यात करते समय फ़ॉन्ट एम्बेड करने के चरण‑दर‑स्टेप निर्देश।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace se sešity v Javě s Aspose.Cells
 
 ## Zavedení
@@ -190,11 +183,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tyto funkce implementovat do své
 - [Fórum podpory komunity](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells a prozkoumejte plný potenciál automatizace Excelu v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

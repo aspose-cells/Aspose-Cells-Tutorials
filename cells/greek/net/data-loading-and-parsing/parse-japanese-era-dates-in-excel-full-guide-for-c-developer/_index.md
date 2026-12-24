@@ -24,10 +24,6 @@ title: Ανάλυση ημερομηνιών ιαπωνικής εποχής σ�
 url: /el/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση Ημερομηνιών Ιαπωνικής Εποχής – Πλήρης Εγχειρίδιο C#
 
 Έχετε ποτέ χρειαστεί να **αναλύσετε ημερομηνίες ιαπωνικής εποχής** από ένα φύλλο Excel και να αναρωτηθήκατε γιατί οι τιμές μετατρέπονται σε περίεργους αριθμούς; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν ο προεπιλεγμένος αναλυτής `DateTime` δεν αναγνωρίζει το στυλ “Reiwa 1/04/01” που χρησιμοποιείται στα ιαπωνικά ημερολόγια.  
@@ -226,8 +222,3 @@ Workbook saved as japan_dates_converted.xlsx
 Δοκιμάστε το, προσαρμόστε τις επιλογές, και αφήστε τη βιβλιοθήκη να κάνει τη σκληρή δουλειά. Καλό κώδικα!  
 
 ![Στιγμιότυπο οθόνης με αναλυμένες ημερομηνίες ιαπωνικής εποχής σε παράθυρο κονσόλας – παράδειγμα parse japanese era dates](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

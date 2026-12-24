@@ -23,10 +23,6 @@ title: บันทึกเวิร์กบุ๊กเป็น CSV ใน C
 url: /th/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก workbook เป็น CSV ใน C# – ส่งออก Excel เป็น CSV
 
 เคยต้อง **บันทึก workbook เป็น CSV** แต่ไม่แน่ใจว่าจะทำให้ตัวเลขเรียบร้อยได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายสถานการณ์ของ data‑pipeline เราต้อง **ส่งออก Excel เป็น CSV** พร้อมคงจำนวนหลักสำคัญที่ต้องการไว้ และไลบรารี Aspose.Cells ทำให้เรื่องนี้ง่ายดาย
@@ -248,8 +244,3 @@ class CsvExporter
 - สำรวจ `CsvLoadOptions` ของ Aspose.Cells หากต้องการอ่าน CSV กลับเข้า workbook  
 
 ปรับความแม่นยำ เพิ่มหัวเรื่องแบบกำหนดเอง หรือเชื่อมต่อ exporter ตามต้องการ  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

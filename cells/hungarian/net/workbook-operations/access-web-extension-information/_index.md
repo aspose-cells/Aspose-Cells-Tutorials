@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Excel webbővítmény adatainak elérése az Aspose.Cells használatával
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Abszolút! Az Aspose.Cells különféle adattípusokat képes kezelni, például
 Felfedezheted a [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és forrásokért.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Igen! Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

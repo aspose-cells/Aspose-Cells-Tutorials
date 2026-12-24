@@ -24,10 +24,6 @@ title: Excel Çalışma Kitabı Oluşturma C# – Adım Adım Rehber
 url: /tr/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# – Adım Adım Kılavuz
 
 Formüller yazan ve dosyayı kaydeden **create Excel workbook C#** koduna hiç ihtiyaç duydunuz mu, ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Bu öğreticide, popüler Aspose.Cells kütüphanesini kullanarak **how to use expand**, **how to calculate cotangent**, ve tam olarak **how to write formula to cell** gösteren eksiksiz, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz. Sonunda, Excel'de açıp sonuçları anında görebileceğiniz bir .xlsx dosyanız olacak.
@@ -212,8 +208,3 @@ Sonra, şunları keşfetmek isteyebilirsiniz:
 * Raporlama hatları için çalışma kitabını PDF veya CSV'ye dışa aktarma.
 
 Bu fikirleri deneyin, diğer Excel işlevleriyle deney yapın ve otomasyonun ağır işi üstlenmesine izin verin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

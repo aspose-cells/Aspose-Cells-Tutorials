@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 從 Excel 中的 SmartArt 提取文本
 
 在資料管理和演示領域，從 Microsoft Excel 的 SmartArt 等複雜形狀中提取文字可能具有挑戰性。本教學將引導您完成使用 Aspose.Cells for .NET 的流程，簡化 Excel 檔案中 SmartArt 形狀文字的存取和操作。
@@ -167,11 +160,3 @@ Aspose.Cells for .NET 可用於各種實際場景，包括：
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 現在您已經掌握了這些知識，請繼續在您的專案中實作 Aspose.Cells for .NET，以簡化 Excel 資料管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

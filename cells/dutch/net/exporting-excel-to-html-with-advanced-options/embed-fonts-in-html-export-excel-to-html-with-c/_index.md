@@ -60,10 +60,6 @@ title: Lettertypen insluiten in HTML – Export Excel naar HTML met C#
 url: /nl/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in HTML – Export Excel naar HTML met C#
 
 Heb je je ooit afgevraagd hoe je **lettertypen in HTML** kunt insluiten terwijl je een Excel-werkmap exporteert? Je bent niet de enige. Wanneer je een spreadsheet deelt als een webpagina, kunnen ontbrekende lettertypen een verzorgd rapport veranderen in een warboel—vooral als de kijker het oorspronkelijke lettertype niet geïnstalleerd heeft.  
@@ -245,8 +241,3 @@ Veel programmeerplezier, en moge je spreadsheets er altijd precies zo uitzien al
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

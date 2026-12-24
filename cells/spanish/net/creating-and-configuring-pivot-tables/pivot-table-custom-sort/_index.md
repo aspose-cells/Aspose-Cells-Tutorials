@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordenamiento personalizado de tablas dinámicas mediante programación en .NET
 
 ## Introducción
@@ -136,11 +130,3 @@ Puede instalarlo a través de NuGet en Visual Studio o descargarlo directamente 
 ¡Claro! Puedes agregar y ordenar varios campos según tus necesidades.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 La comunidad es bastante activa y puedes hacer preguntas en su foro. [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

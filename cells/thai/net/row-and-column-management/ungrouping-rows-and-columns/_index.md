@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการจัดกลุ่มแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 คุณสามารถหาการสนับสนุนได้โดยไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)ที่คุณสามารถสอบถามและหาคำตอบได้
 ### ฉันสามารถใช้ Aspose.Cells โดยไม่ต้องมีใบอนุญาตได้หรือไม่?
 ใช่ คุณสามารถใช้ Aspose.Cells ได้ฟรีโดยมีข้อจำกัดบางประการ และคุณสามารถเริ่มต้นด้วย [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อการใช้งานที่ครบครัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

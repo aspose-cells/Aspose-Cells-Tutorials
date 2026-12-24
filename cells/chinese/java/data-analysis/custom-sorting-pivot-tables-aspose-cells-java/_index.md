@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 在 Aspose.Cells 中实现自定义数据透视表排序
 
 ## 介绍
@@ -184,11 +177,3 @@ pivotTable.calculateData();
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始探索 Aspose.Cells 并使用 Java 增强您的数据处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

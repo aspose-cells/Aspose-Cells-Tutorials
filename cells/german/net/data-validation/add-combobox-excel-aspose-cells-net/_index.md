@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassende Anleitung zum Hinzufügen eines ComboBox-Steuerelements in .NET mit Aspose.Cells
 
 ### Einführung
@@ -183,11 +176,3 @@ Sind Sie bereit, diese Lösungen in Ihren eigenen Projekten zu implementieren? T
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Dieser umfassende Leitfaden vermittelt Ihnen das Wissen und die Werkzeuge, um ComboBox-Steuerelemente mithilfe von Aspose.Cells effektiv in Ihren .NET-Anwendungen zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wczytywanie pliku Excel w C# – Jak usuwać wiersze i usuwać określone
 url: /pl/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj plik Excel C# – Jak usuwać wiersze i usuwać określone wiersze
 
 Kiedykolwiek potrzebowałeś **load Excel file C#** i potem usunąć niepotrzebne wiersze? Być może porządkujesz zrzut danych lub masz szablon, w którym pewne wiersze muszą zniknąć przed wysłaniem skoroszytu do klienta. Niezależnie od przyczyny problem jest ten sam: masz plik `.xlsx` na dysku, chcesz go otworzyć w .NET i potrzebujesz **delete rows** bez uszkadzania ukrytych tabel czy obiektów listy.
@@ -215,8 +211,3 @@ Przeszliśmy przez praktyczny scenariusz **load excel file c#**, pokazaliśmy **
 Wypróbuj to na rzeczywistym zestawie danych — może wyczyścić raport sprzedaży lub usunąć wiersze testowe z szablonu. Gdy nabierzesz wprawy, eksperymentuj z usuwaniem warunkowym i operacjami na tabelach. API jest wystarczająco solidne zarówno dla prostych skryptów, jak i przetwarzania wsadowego w skali przedsiębiorstwa.
 
 Powodzenia w kodowaniu i daj znać w komentarzu, jeśli napotkasz trudności!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

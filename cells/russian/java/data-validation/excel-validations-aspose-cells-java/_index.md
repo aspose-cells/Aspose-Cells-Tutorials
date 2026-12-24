@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение проверки данных Excel на Java с помощью Aspose.Cells
 ## Введение
 Обеспечение целостности данных имеет решающее значение при управлении сложными наборами данных в Excel. Недействительные или непоследовательные записи могут привести к ошибкам в анализе и принятии решений. Aspose.Cells для Java — это мощная библиотека, которая позволяет автоматизировать задачи Excel непосредственно из приложений Java. Это руководство проведет вас через использование Aspose.Cells для загрузки рабочих книг, доступа к рабочим листам, управления правилами проверки, определения областей ячеек для проверки и сохранения изменений — все это с легкостью.
@@ -147,12 +140,3 @@ Aspose.Cells можно использовать в различных сцен�
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 Это руководство поможет вам реализовать проверки Excel с помощью Aspose.Cells в приложениях Java. Для получения дополнительных вопросов изучите FAQ или обратитесь в сообщество поддержки Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

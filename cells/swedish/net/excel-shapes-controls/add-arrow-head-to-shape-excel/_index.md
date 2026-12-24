@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till pilspets till form i Excel
 
 ## Introduktion
@@ -127,11 +121,3 @@ Nej, Aspose.Cells är ett fristående bibliotek. Se till att du refererar till d
 Absolut! Aspose.Cells stöder olika former, inklusive rektanglar, ellipser och mer.
 ### Var kan jag hitta ytterligare dokumentation?
 Du hittar omfattande dokumentation om hur du använder Aspose.Cells för .NET. [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

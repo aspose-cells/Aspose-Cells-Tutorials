@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Implementace inteligentních značek a vlastních popisků pro dynamické sestavy Excelu
 
 ## Zavedení
@@ -188,12 +181,3 @@ Chcete-li pokračovat v prozkoumávání funkcí Aspose.Cells, zvažte prostudov
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Jste připraveni udělat další krok? Ponořte se do Aspose.Cells pro .NET a začněte transformovat generování reportů v Excelu ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

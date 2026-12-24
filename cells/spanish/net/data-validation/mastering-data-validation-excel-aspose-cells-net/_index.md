@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la validación de datos en Excel usando Aspose.Cells .NET
 
 ## Introducción
@@ -204,11 +197,3 @@ En este tutorial, aprendió a crear directorios, configurar un nuevo libro de Ex
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya está preparado para implementar funciones avanzadas de validación de datos en sus libros de Excel con Aspose.Cells para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

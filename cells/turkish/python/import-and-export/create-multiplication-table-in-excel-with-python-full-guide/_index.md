@@ -32,10 +32,6 @@ title: Python ile Excel'de Çarpım Tablosu Oluşturma – Tam Kılavuz
 url: /tr/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Excel'de Çarpım Tablosu Oluşturma – Tam Kılavuz
 
 Hiç **çarpım tablosu** oluşturmak için Excel'de her hücreyi tek tek yazmak zorunda kaldınız mı? Yalnız değilsiniz. Birçok raporlama senaryosunda 5×5 (veya daha büyük) bir ürün ızgarasına hızlıca ihtiyacınız olur ve bunu elle yapmak zaman kaybıdır.  
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní kopírování jednoho sloupce v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -144,12 +137,3 @@ Další kroky by mohly zahrnovat prozkoumání pokročilejších funkcí Aspose.
 - Dočasná licence: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 
 Ponořte se do světa programové automatizace Excelu s Aspose.Cells v Javě a zefektivnite své úkoly zpracování dat jako nikdy předtím!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: สร้างเวิร์กบุ๊ก Excel ใน Python พร�
 url: /th/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook ด้วย Python พร้อมการจัดรูปแบบตามเงื่อนไข
 
 หากคุณต้องการ **create Excel workbook python** สำหรับงานรายงาน คู่มือนี้จะแสดงวิธีสร้าง workbook และใช้กฎการจัดรูปแบบตามเงื่อนไขที่ทำให้วันที่ของเมื่อวานโดดเด่น คุณจะได้เห็นโค้ดที่แน่นอน เหตุผลที่แต่ละบรรทัดมีอยู่ และวิธีปรับโซลูชันสำหรับช่วงวันที่อื่น
@@ -225,8 +221,6 @@ print(f"Workbook saved to {output_path}")
 
 หากต้องการยืนยันการจัดรูปแบบโดยไม่เปิด Excel คุณสามารถตรวจสอบสไตล์ของเซลล์หลังจากบันทึกได้:
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
@@ -234,8 +228,3 @@ print(f"Workbook saved to {output_path}")
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

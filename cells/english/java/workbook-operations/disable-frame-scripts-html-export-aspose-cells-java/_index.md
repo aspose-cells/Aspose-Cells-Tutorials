@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Disable Frame Scripts and Document Properties During HTML Export with Aspose.Cells for Java
 
 ## Introduction
@@ -161,11 +154,3 @@ Explore more features of Aspose.Cells by checking the [official documentation](h
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells today and enhance your Java applications by seamlessly handling Excel data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

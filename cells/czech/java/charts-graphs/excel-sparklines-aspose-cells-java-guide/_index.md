@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí sparklines v Excelu v Javě s Aspose.Cells
 Odemkněte plný potenciál svých dat v Excelu snadným vytvářením a správou minigrafů pomocí Aspose.Cells pro Javu. Tato komplexní příručka vás provede čtením, úpravou a ukládáním sešitů a zároveň přidá dynamické vizualizace pro lepší přehled o datech.
 
@@ -164,11 +157,3 @@ Dodržováním tohoto průvodce jste se naučili využívat sílu Aspose.Cells p
 - Bezplatná zkušební verze: [Vyzkoušejte Aspose Cells](https://releases.aspose.com/cells/java/)
 - Dočasná licence: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

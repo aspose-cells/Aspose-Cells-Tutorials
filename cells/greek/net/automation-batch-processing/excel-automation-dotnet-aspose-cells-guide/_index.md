@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό Excel σε .NET με το Aspose.Cells: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -192,12 +185,3 @@ fstream.Close();
 - "Μαζική επεξεργασία .NET Excel"
 - "Αυτοματοποίηση φύλλων εργασίας με .NET"
 - "Πάγωμα παραθύρων στο Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

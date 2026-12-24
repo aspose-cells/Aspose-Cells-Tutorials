@@ -13,12 +13,6 @@ keywords:
 - Java Excel integration
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Connect Java to Access DB & Populate Excel with Aspose.Cells
 
 **Introduction**
@@ -201,11 +195,3 @@ You now have a complete, end‑to‑end solution for **connect java to access da
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

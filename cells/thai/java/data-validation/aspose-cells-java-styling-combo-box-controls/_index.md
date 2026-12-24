@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells ใน Java: การจัดรูปแบบเซลล์และการเพิ่มตัวควบคุม ComboBox
 ## การแนะนำ
 กำลังดิ้นรนเพื่อทำให้ภารกิจ Excel เป็นอัตโนมัติหรือปรับปรุงการทำงานของสเปรดชีตด้วย Java หรือไม่ **Aspose.Cells สำหรับ Java** ช่วยให้คุณสร้าง กำหนดรูปแบบ และจัดการเวิร์กชีต Excel ได้ด้วยโปรแกรม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับฟีเจอร์ที่จำเป็น เช่น การกำหนดรูปแบบเซลล์และการเพิ่มตัวควบคุมกล่องรวมในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ Java
@@ -136,11 +129,3 @@ comboBox.setShadow(true);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells สำหรับ Java และปลดล็อกศักยภาพของระบบอัตโนมัติของ Excel อย่างเต็มรูปแบบ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

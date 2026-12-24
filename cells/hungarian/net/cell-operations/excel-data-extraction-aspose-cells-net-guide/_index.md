@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel adatkinyerésének elsajátítása: Átfogó útmutató az Aspose.Cells for .NET használatához
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Győződjön meg arról, hogy a cellaértékek kompatibilisek a `Double` típusk
 
 **2. Exportálhatok nem numerikus adatokat az Aspose.Cells segítségével?**
 Igen, használjon megfelelő adattípusokat, vagy alakítsa át őket karakterláncokká a kompatibilitás érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

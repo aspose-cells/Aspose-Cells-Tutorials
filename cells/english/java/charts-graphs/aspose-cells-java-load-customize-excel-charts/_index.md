@@ -55,10 +55,6 @@ schemas:
       quality.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export chart to PNG using Aspose.Cells Java
 
 ## Introduction
@@ -251,28 +247,12 @@ By mastering these steps, you can reliably **export chart to PNG** and integrate
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [How to Customize Excel Charts with Theme Colors Using Aspose.Cells Java](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
 
-
-
-
-
-
-
-
 ```text
 // Direct answer (no code block needed here as per preservation rules)
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

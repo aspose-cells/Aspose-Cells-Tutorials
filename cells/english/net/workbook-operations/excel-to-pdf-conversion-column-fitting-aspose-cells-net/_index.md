@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel to PDF Conversion: Aspose.Cells .NET for Perfect Column Fitting
 
 ## Introduction
@@ -148,11 +141,3 @@ Try experimenting with different configurations within `PdfSaveOptions` to tailo
 - **Free Trial**: Start with a trial to explore features [here](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Request a temporary license [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the Aspose community forums for help and discussions at [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

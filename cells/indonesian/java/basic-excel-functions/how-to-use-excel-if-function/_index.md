@@ -77,12 +77,6 @@ url: /id/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitung nilai excel dengan fungsi IF di Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -204,12 +198,3 @@ A: Ya. Perpustakaan ini menawarkan perhitungan formula berperforma tinggi, mendu
 - [Menguasai Fungsi Add-In Excel dengan Aspose.Cells untuk Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Hitung Formula Excel Java: Optimalkan dengan Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Menguasai Penyajian Data di Excel: Pemformatan Angka dan Tanggal Kustom dengan Aspose.Cells untuk Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

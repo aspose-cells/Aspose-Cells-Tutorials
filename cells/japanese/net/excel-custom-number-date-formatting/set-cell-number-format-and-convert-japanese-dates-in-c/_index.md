@@ -57,10 +57,6 @@ title: C#でセルの数値形式を設定し、日本の日付を変換する
 url: /ja/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でセルの数値形式を設定し、日本の日付を変換する
 
 C# の Excel 自動化プロジェクトで **セルの数値形式を設定** する必要がある場合、このガイドでは **Excel の日付形式を適用** し、日本の元号日付に対して **C# Excel 日付変換** を実行する方法を示します。`R3/04/01` のような令和元号文字列をグレゴリオ暦の日付 `2021‑04‑01` に変換する、完全な実行可能サンプルが得られます。
@@ -239,8 +235,3 @@ wb.CalculateFormula();
 - [C# で Excel の日付形式を設定 – 完全ステップバイステップガイド](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Aspose.Cells で Excel の数値形式を適用する方法](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [C# で Excel のカスタム数値形式を適用する方法](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

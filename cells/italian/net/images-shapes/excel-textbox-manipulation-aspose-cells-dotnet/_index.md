@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione delle caselle di testo di Excel con Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -151,11 +144,3 @@ Esplora ulteriori funzionalità offerte da Aspose.Cells, come la manipolazione d
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfrutta la potenza di Aspose.Cells per .NET e rivoluziona subito le tue attività di manipolazione dei file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

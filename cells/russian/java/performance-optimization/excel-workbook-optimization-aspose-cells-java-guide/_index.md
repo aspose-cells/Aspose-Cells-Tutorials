@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер оптимизации рабочих книг Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -190,12 +183,3 @@ Aspose.Cells для Java можно использовать в различны
 - **Купить или попробовать бесплатно:** Узнайте больше о вариантах покупки и бесплатных пробных версиях на сайте [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатные пробные версии](https://releases.aspose.com/cells/java/)
 
 Это руководство обеспечивает надежную основу для оптимизации ваших рабочих книг Excel с помощью Aspose.Cells в Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

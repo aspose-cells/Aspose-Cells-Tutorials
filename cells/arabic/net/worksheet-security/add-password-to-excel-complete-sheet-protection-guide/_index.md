@@ -22,10 +22,6 @@ title: إضافة كلمة مرور إلى إكسل – دليل شامل لحم
 url: /ar/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة كلمة مرور إلى Excel – دليل كامل لحماية الورقة
 
 هل تساءلت يومًا كيف **تضيف كلمة مرور إلى ملفات Excel** دون أن تشعر بالإحباط؟ لست وحدك—الكثير من المطورين يواجهون صعوبة عندما يحتاجون إلى تأمين البيانات الحساسة في جداول البيانات. الخبر السار؟ ببضع أسطر من C# و Aspose.Cells يمكنك تمكين حماية الورقة، اختيار خيارات حماية Excel التي تحتاجها بالضبط، وحتى السماح بخلايا غير مقفلة لتجربة مستخدم أكثر سلاسة.
@@ -212,8 +208,3 @@ class ProtectSheetDemo
 ---
 
 *برمجة سعيدة! إذا ساعدك هذا الدليل في إضافة كلمة مرور إلى Excel، أخبرنا في التعليقات أو شارك تعديلاتك. كلما تعلمنا معًا، كلما أصبحت جداولنا أكثر أمانًا.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

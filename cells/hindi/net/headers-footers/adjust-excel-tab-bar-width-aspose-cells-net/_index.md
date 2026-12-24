@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel टैब बार की चौड़ाई कैसे समायोजित करें
 
 ## परिचय
@@ -186,11 +179,3 @@ workbook.Save(dataDir + "output.xls");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह गाइड .NET के लिए Aspose.Cells का उपयोग करके Excel टैब बार की चौड़ाई को समायोजित करने में सहायक होगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

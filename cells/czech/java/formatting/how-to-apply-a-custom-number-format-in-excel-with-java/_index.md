@@ -35,10 +35,6 @@ title: Jak použít vlastní číselný formát v Excelu pomocí Javy
 url: /cs/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít vlastní formát čísel v Excelu pomocí Javy
 
 Pokud potřebujete **vlastní formát čísel** sloupce v listu Excelu, tento průvodce vám přesně ukáže, jak to provést pomocí Javy. Ať už generujete finanční zprávy nebo exportujete účetní data, formátování prvního sloupce jako měny činí výstup okamžitě čitelným.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Nastavení formátu čísel v Excelu v Javě – Kompletní průvodce](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Aplikace formátu čísel v Excelu v Javě – Kompletní průvodce Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Jak vytvořit Excel sešit s formátem měny a tučným písmem v Javě](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

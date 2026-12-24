@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń kolumnę w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -181,11 +175,3 @@ Jeśli zapomnisz hasła zabezpieczającego, możesz nie mieć dostępu do zablok
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?
 Pełną dokumentację Aspose.Cells dla .NET można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

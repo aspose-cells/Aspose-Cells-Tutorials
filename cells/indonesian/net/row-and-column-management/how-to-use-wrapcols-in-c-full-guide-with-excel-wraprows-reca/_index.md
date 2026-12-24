@@ -61,10 +61,6 @@ title: Cara menggunakan wrapcols di C# – Panduan Lengkap dengan Excel WRAPROWS
 url: /id/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan wrapcols di C# – Panduan Lengkap dengan Excel WRAPROWS & Recalculate Formulas
 
 Pernah bertanya-tanya **bagaimana cara menggunakan wrapcols** ketika Anda perlu mengubah daftar panjang menjadi kisi yang rapi? Mungkin Anda sudah mencoba trik salin‑tempel manual, tetapi itu lambat, rawan kesalahan, dan jujur saja, menyebalkan. Kabar baik? `WRAPCOLS` Excel (beserta saudaranya `WRAPROWS`) dapat melakukan pekerjaan berat untuk Anda—*dan* Anda dapat mengendalikan mereka dari kode C#.
@@ -283,8 +279,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menggunakan Aspose.Cells untuk .NET untuk Mengelompokkan Baris dan Kolom di Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Cara Menyembunyikan Baris dan Kolom di Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,12 +66,6 @@ url: /th/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มซูเปอร์สคริปต์ในเซลล์ Excel – บันทึกไฟล์ Excel ด้วย Java ด้วย Aspose.Cells
 
 ## บทนำ
@@ -263,17 +257,8 @@ A: The official [Aspose Support Forum](https://forum.aspose.com/c/cells/9) offer
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [การทำอัตโนมัติ Excel ด้วย Aspose.Cells for Java: คู่มือการจัดรูปแบบเวิร์กบุ๊กและเซลล์](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [เชี่ยวชาญการจัดการเซลล์เวิร์กบุ๊กด้วย Aspose.Cells ใน Java: คู่มือเต็มรูปแบบการทำอัตโนมัติ Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [การทำอัตโนมัติ Excel และการประมวลผลแบบแบตช์สำหรับ Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

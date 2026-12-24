@@ -10,12 +10,6 @@ url: /ja/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートの作成方法: Aspose.Cells for Java を使用した Excel バブルチャート
 
 Aspose.Cells for Java を使用して、動的なバブルチャートで Excel レポートを強化しましょう。このチュートリアルでは、データをバブルチャートとして可視化する **チャートの作成方法** を学び、プレゼンテーションをより洞察的でインタラクティブにします。開発環境の設定からチャートデータの構成、最終的なブックの保存まで、すべての手順を順を追って解説します。
@@ -201,11 +195,3 @@ A: [Aspose の一時ライセンスページ](https://purchase.aspose.com/tempor
 **最終更新日:** 2026-04-02  
 **テスト環境:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

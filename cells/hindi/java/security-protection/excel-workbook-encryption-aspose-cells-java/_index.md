@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel कार्यपुस्तिका एन्क्रिप्शन और सुरक्षा: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -179,11 +172,3 @@ Java के लिए Aspose.Cells के साथ काम करते स�
    - सुनिश्चित करें कि उनके पास सही पासवर्ड है और जाँच करें कि क्या कोई अतिरिक्त अनुमतियाँ सेट करने की आवश्यकता है।
 3. **क्या मैं फ़ाइलों के बैच प्रसंस्करण के लिए Aspose.Cells का उपयोग कर सकता हूँ?**
    - हां, यह बैच ऑपरेशन का समर्थन करता है जो एकाधिक फाइलों को संभालते समय उत्पादकता को काफी बढ़ा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

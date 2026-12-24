@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criptografia e proteção de pastas de trabalho do Excel usando Aspose.Cells Java: um guia completo
 
 ## Introdução
@@ -179,11 +172,3 @@ Em seguida, tente implementar essas técnicas em seus projetos ou mergulhe mais 
    - Certifique-se de que eles tenham a senha correta e verifique se alguma permissão adicional precisa ser definida.
 3. **Posso usar o Aspose.Cells para processamento em lote de arquivos?**
    - Sim, ele suporta operações em lote, o que pode melhorar significativamente a produtividade ao manipular vários arquivos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

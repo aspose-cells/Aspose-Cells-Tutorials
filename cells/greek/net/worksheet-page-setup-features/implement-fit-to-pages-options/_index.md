@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση επιλογών προσαρμογής σε σελίδες στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -86,12 +80,3 @@ workbook.Save(dataDir + "FitToPagesOptions_out.xls");
 Απολύτως! Μπορείτε να βρείτε τις επιλογές αγοράς [εδώ](https://purchase.aspose.com/buy).
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.Cells;
 Αν χρειάζεστε βοήθεια, μπορείτε να δημοσιεύσετε τα ερωτήματά σας στο Aspose. [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

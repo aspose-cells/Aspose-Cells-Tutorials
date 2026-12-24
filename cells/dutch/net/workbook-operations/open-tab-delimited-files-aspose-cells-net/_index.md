@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tab-gescheiden bestanden openen met Aspose.Cells voor .NET
 
 Het efficiënt openen van tab-gescheiden bestanden kan een uitdaging zijn, vooral bij grote datasets of specifieke configuraties. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om deze bestanden naadloos te openen in uw C#-applicaties.
@@ -147,12 +140,3 @@ Voor meer diepgaande informatie kunt u de volgende bronnen raadplegen:
 - **Gratis proefversie en tijdelijke licentie**: [Probeer Aspose gratis](https://releases.aspose.com/cells/net/) | [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 We hopen dat deze tutorial je op weg heeft geholpen met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

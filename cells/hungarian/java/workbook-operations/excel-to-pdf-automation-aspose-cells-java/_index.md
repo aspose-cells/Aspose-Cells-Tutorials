@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel PDF-be konvertálás automatizálása Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Készen állsz kipróbálni? Merülj el magabiztosan az automatizált Excel-szer
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Vedd át az irányítást Excel-adataid felett még ma az Aspose.Cells Java segítségével, és élvezd az automatizálás erejét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Como incorporar fontes ao salvar Excel em HTML com C#
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar fontes ao salvar Excel em HTML com C#
 
 Incorporar fontes ao salvar uma pasta de trabalho do Excel em HTML é uma necessidade comum para preservar a aparência exata das suas planilhas em diferentes navegadores. Se você precisa exportar Excel para HTML mantendo as tipografias originais, este guia mostra uma solução completa, pronta‑para‑executar.
@@ -278,8 +274,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Como incorporar fontes ao exportar Excel para HTML com C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [Como incorporar fontes ao exportar Excel para HTML – Guia Completo em C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [Como usar wrapcols e incorporar fontes ao salvar Excel em HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

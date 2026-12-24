@@ -24,10 +24,6 @@ title: Werkmap opslaan als pdf met Aspose.Cells – Complete stapsgewijze handle
 url: /nl/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboek opslaan als pdf – Complete stapsgewijze handleiding
 
 Heb je ooit moeten **werkboek opslaan als pdf** maar wist je niet welke bibliotheek je cijfers ongewijzigd houdt? Je bent niet de enige. In veel projecten moeten we Excel‑gegevens omzetten naar een nette PDF, en het op de juiste manier doen bespaart uren debuggen.  
@@ -241,8 +237,3 @@ Heb je een eigen twist die je wilt proberen? Misschien wil je de PDF met een wac
 ![screenshot van werkboek opslaan als pdf](/images/save-workbook-as-pdf.png){alt="voorbeeld van werkboek opslaan als pdf met het gegenereerde PDF‑bestand"}
 
 *Veel plezier met coderen! Als je ergens vastloopt, laat dan een reactie achter en we lossen het samen op.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

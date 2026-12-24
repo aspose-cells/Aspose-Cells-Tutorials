@@ -69,10 +69,6 @@ title: Hoe smart markers voor werkbladen te maken met Aspose.Cells
 url: /nl/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe werkbladen smart markers te maken met Aspose.Cells
 
 Als je **werkbladen smart markers** moet maken in een Java-werkmap, laat deze gids je de exacte stappen zien om dit te doen met Aspose.Cells. Je ziet hoe je `SmartMarkerOptions` configureert zodat elk detailblad een unieke, voorspelbare naam krijgt.
@@ -255,8 +251,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Beheersen van Aspose.Cells Java: Smart Markers gebruiken voor dynamische gegevens in werkbladen](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Dynamische diagrammen maken met Smart Markers in Aspose.Cells voor Java | Stapsgewijze gids](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Werkbladen](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

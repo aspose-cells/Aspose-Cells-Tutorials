@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 텍스트 상자 줄 간격 구성: 단계별 가이드
 
 ## 소개
@@ -157,11 +150,3 @@ Aspose.Cells를 CRM 시스템과 결합해 고객 상호작용을 기반으로 �
 
 5. **도형 내의 텍스트를 어떻게 서식화하나요?**
    - 접속하세요 `TextBody` 이 튜토리얼에서 보여준 것처럼, 줄 간격과 같은 텍스트 속성을 수정하기 위해 모양의 속성을 사용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

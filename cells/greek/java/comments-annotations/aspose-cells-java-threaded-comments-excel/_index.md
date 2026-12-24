@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική διαχείριση σχολίων σε νήματα στο Excel με το Aspose.Cells Java API
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ A1: Είναι μια βιβλιοθήκη που επιτρέπει στους 
 A2: Χρησιμοποιήστε εξαρτήσεις Maven ή Gradle όπως φαίνεται παραπάνω και βεβαιωθείτε ότι έχετε την κατάλληλη ρύθμιση JDK.
 **Ε3: Μπορώ να προσθέσω πολλούς συγγραφείς για σχόλια;**
 A3: Ναι, μπορείτε να προσθέσετε πολλούς συντάκτες για να χειρίζεστε διάφορους σχολιαστές στο βιβλίο εργασίας του Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

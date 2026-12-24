@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートからペインを削除する
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.CellsはXLS、XLSX、CSV、PDFなど、幅広いフォーマットをサ�
 訪問することができます [Aspose.Cells サポートフォーラム](https://forum.aspose.com/c/cells/9) 質問をして専門家から助けを得ることができます。
 ### Aspose.Cells は .NET Core で動作しますか?  
 はい、Aspose.Cells は .NET Core および .NET Framework と互換性があり、さまざまなプロジェクト設定に柔軟に対応できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

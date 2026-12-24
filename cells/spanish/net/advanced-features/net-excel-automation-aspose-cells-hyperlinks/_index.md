@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel .NET: Adición de hipervínculos con Aspose.Cells
 
 ## Introducción
@@ -199,11 +192,3 @@ Explora más funcionalidades de Aspose.Cells o integra esta solución en proyect
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con estos recursos, estarás bien preparado para profundizar en la automatización de Excel con Aspose.Cells. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

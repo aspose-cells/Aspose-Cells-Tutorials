@@ -45,10 +45,6 @@ title: C#에서 새 워크북 만들기 – 피벗 테이블 복사
 url: /ko/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – 피벗 테이블 복사
 
 C#에서 **create new workbook**을 만들어 피벗 테이블이 포함된 데이터 조각을 이동해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 몇 개의 행과 몇 개의 열을 가져오고 피벗이 그대로 유지되길 기대합니다—참조가 깨지지 않고, 계산이 누락되지 않도록.  
@@ -245,8 +241,3 @@ A: `CopyRows`/`CopyColumns` 중 `CopyOptions` 객체를 받는 오버로드를 �
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

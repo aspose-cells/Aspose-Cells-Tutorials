@@ -20,10 +20,6 @@ title: 自动命名Excel工作表——轻松生成工作表
 url: /zh/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自动命名 Excel 工作表 – 完整 C# 教程
 
 有没有想过如何在不编写手动重命名每个标签页的循环的情况下 **auto name excel sheets**？你并不是唯一有此困惑的人。在许多报表项目中，工作表数量会在运行时增加，保持名称整洁成为一个痛点。好消息是？使用 Aspose.Cells 的 **SmartMarkers**，你可以让库为你处理命名，甚至还能 **how to generate sheets** 动态生成工作表。
@@ -250,8 +246,3 @@ class AutoNameExcelSheetsDemo
 现在，你已经了解了使用 Aspose.Cells SmartMarkers **how to auto name excel sheets** 的方法，并且看到了在 C# 中动态 **how to generate sheets** 的可靠模式。核心思路很简单：配置 `SmartMarkerOptions.DetailSheetNewName`，提供集合，让库完成其余工作。此方法消除了冗余循环，确保名称唯一，并且能够平稳扩展。
 
 Ready for the next step? Try swapping the data source for a `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

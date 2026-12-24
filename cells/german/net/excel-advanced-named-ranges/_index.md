@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Operationen mit benannten Bereichen in Excel
 
 ## Einführung
@@ -46,11 +40,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel‑Arbeitsmappe in C#
 Erfahren Sie in diesem Schritt‑für‑Schritt‑Tutorial, wie Sie mit Aspose.Cells für .NET einer Excel‑Tabelle einen Namen zuweisen und Namenskonflikte vermeiden.
 ### [Wie Sie Excel‑Namen in C# umbenennen und Tabellennamenkonflikte vermeiden](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Erfahren Sie in diesem Schritt‑für‑Schritt‑Tutorial, wie Sie mit Aspose.Cells für .NET Excel‑Namen in C# umbenennen und Tabellennamenkonflikte vermeiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

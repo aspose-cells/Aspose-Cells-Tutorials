@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unire celle in Excel utilizzando Aspose.Cells per .NET
   
 Aspose.Cells per .NET è una potente libreria per lavorare con i file Excel a livello di programmazione. In questo tutorial, imparerai come unire le celle in un foglio di lavoro Excel utilizzando C#. Inizieremo creando una nuova cartella di lavoro, accedendo a un foglio di lavoro e unendo celle specifiche per formattare il documento in modo efficiente. Questa guida passo passo ti aiuterà a semplificare la manipolazione del foglio di calcolo utilizzando Aspose.Cells per .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 Per utilizzare Aspose.Cells per .NET nel tuo progetto, segui questi passaggi:  
 
@@ -49,11 +38,3 @@ Per utilizzare Aspose.Cells per .NET nel tuo progetto, segui questi passaggi:
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

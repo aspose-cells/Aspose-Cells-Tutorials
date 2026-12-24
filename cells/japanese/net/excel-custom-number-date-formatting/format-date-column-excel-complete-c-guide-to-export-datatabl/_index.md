@@ -51,10 +51,6 @@ title: Excelで日付列をフォーマット – DataTableエクスポートの
 url: /ja/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の日付列の書式設定 – DataTable エクスポートの完全 C# ガイド
 
 データベースからデータを取得する際に **format date column Excel** が必要だったことはありませんか？ しかしセルが生のタイムスタンプ（例: `2024‑03‑15 00:00:00`）のまま表示されてしまうことがあります。 多くの業務アプリでは、デフォルトのエクスポートがそのような `DateTime` 値をそのまま出力し、誰もがその乱雑さを嫌います。  
@@ -308,8 +304,3 @@ public class ExcelExporter
 - [Aspose.Cells for .NET を使用して DataTable を Excel にインポートする方法（ステップバイステップガイド）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel データの DataTable へのエクスポート：完全ガイド](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel から DataTable へ HTML 文字列をエクスポートする方法：ステップバイステップガイド](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

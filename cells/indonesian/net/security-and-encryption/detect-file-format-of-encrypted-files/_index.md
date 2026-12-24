@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendeteksi Format File dari File Terenkripsi di .NET
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Sayangnya, Anda tidak akan dapat mengakses format file tersebut tanpa kata sandi
 Ya, Anda dapat mengunduh versi uji coba gratis [itt](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Anda dapat menjelajahi dokumentasi lengkap di Aspose.Cells [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

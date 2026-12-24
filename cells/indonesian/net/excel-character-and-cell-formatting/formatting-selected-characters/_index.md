@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat Karakter Terpilih di Excel
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Ya, Aspose.Cells kompatibel dengan .NET Core, membuatnya serbaguna untuk berbaga
 Megnézheted a [Dokumentáció](https://reference.aspose.com/cells/net/) untuk contoh dan tutorial yang lebih mendalam.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Anda dapat memperoleh lisensi sementara melalui ini [Tautan lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

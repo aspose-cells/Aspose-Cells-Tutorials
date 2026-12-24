@@ -26,10 +26,6 @@ title: Comment rafraîchir le tableau croisé dynamique en C# – Exporter et in
 url: /fr/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rafraîchir un tableau croisé dynamique en C# – Exporter et insérer comme image
 
 Comment rafraîchir un tableau croisé dynamique en C# est un obstacle fréquent lorsque vous automatisez des rapports Excel. Dans ce guide, vous verrez exactement **comment rafraîchir le tableau croisé dynamique**, l’exporter en PNG et placer cette image dans un espace réservé d’une feuille de calcul—le tout avec un seul programme exécutable.
@@ -260,8 +256,3 @@ Vous savez maintenant **comment rafraîchir un tableau croisé dynamique** en C#
 Prêt pour le prochain défi ? Essayez de combiner **how to export pivot** avec le traitement par lots de plusieurs fichiers, ou explorez le **refresh pivot table code** pour des sources de données dynamiques comme des bases de données ou des flux CSV. Le même schéma s’applique : charger, rafraîchir, exporter, insérer, sauvegarder.
 
 Bon codage, et que vos automatisations Excel restent fraîches et impeccables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

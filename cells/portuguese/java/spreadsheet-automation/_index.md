@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automação de planilhas
-
 
 Descubra o poder do Aspose.Cells para Java em nossos Tutoriais de Automação de Planilhas. Aprenda a otimizar tarefas com dados, manipular planilhas e gerar relatórios sem esforço.
 
@@ -76,11 +69,3 @@ Aprenda a remover o autofiltro de tabelas no Excel programaticamente com Aspose.
 Aprenda a adicionar propriedades personalizadas a um arquivo XLSB e salvá‑lo usando Aspose.Cells para Java.
 ### [Como criar planilhas a partir de lista em Java usando Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Aprenda a gerar planilhas a partir de listas usando Smart Markers no Aspose.Cells para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

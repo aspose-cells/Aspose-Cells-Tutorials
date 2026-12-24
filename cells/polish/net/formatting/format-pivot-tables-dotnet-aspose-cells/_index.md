@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie formatowania tabeli przestawnej w .NET przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -161,12 +154,3 @@ Gotowy, aby to wdrożyć w życie? Wypróbuj i zobacz, jak może to przekształc
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells, możesz przenieść możliwości manipulacji Excelem w swojej aplikacji .NET na wyższy poziom. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

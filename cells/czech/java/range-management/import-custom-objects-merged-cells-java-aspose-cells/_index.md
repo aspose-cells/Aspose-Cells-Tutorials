@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Import vlastních objektů do sloučených buněk aplikace Excel pomocí Aspose.Cells pro Javu
 ## Zavedení
 Setkali jste se někdy s problémem efektivního importu dat do souborů Excelu, zejména při práci se sloučenými buňkami? Bez správných nástrojů může být tento úkol náročný. Naštěstí s Aspose.Cells pro Javu můžete tento proces bez námahy zjednodušit. Tato komplexní příručka vás provede importem vlastních objektů do sloučených oblastí v excelových listech pomocí Aspose.Cells. Zvládnutím této funkce si vylepšíte své schopnosti práce s daty v aplikacích Java.
@@ -164,12 +157,3 @@ Jste připraveni jít dál? Zkuste tyto techniky implementovat do svých projekt
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 Nyní, když máte znalosti a nástroje, se pusťte do svých projektů a podívejte se, jak Aspose.Cells dokáže transformovat vaše možnosti zpracování dat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

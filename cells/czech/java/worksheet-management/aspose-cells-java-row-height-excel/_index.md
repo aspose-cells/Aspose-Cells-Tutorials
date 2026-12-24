@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace úpravy výšky řádků v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -189,11 +182,3 @@ Jste připraveni to vyzkoušet? Využijte to, co jste se dnes naučili, ve svém
 - **Možnosti nákupu**Podrobnosti o licenci naleznete na [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Vyzkoušejte Aspose.Cells s bezplatnou zkušební verzí [zde](https://releases.aspose.com/cells/java/).
 - **Fóra podpory**Zapojte se do diskusí a klaďte otázky [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

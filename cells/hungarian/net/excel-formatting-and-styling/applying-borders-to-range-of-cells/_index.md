@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegélyek alkalmazása cellatartományra Excelben
 
 ## Bevezetés
@@ -96,11 +90,3 @@ A dokumentációt megtalálod [itt](https://reference.aspose.com/cells/net/).
 Az Aspose.Cells különféle Excel formátumokkal tud dolgozni, beleértve az XLS, XLSX, ODS és egyebeket.
 ### Hogyan kaphatok támogatást az Aspose.Cells-szel kapcsolatos problémákhoz?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

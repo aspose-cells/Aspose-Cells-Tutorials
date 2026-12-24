@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET
 Unlock the full potential of your Excel spreadsheets by mastering how to unlock columns, lock rows, and protect worksheets using Aspose.Cells for .NET. This comprehensive guide will walk you through implementing these features effectively, ensuring both flexibility and security in your data management tasks.
 
@@ -196,11 +189,3 @@ For further reading and resources:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel automation with Aspose.Cells for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

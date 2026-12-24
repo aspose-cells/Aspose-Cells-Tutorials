@@ -24,10 +24,6 @@ title: Wie man Schriftarten in C#‑Excel‑Exporten einbettet – Vollständige
 url: /de/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in C# Excel‑Exporten einbettet – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Schriftarten** in einem Excel‑Export einbettet, damit die Ausgabe auf jedem Rechner exakt gleich aussieht? Sie sind nicht allein. Wenn Sie ein Arbeitsblatt an einen Kunden senden, der nicht dieselben Schriftarten installiert hat, kann das Dokument besonders bei speziellen Unicode‑Symbolen verzerrt wirken. In diesem Tutorial führen wir Sie durch eine praxisnahe Lösung, die nicht nur **zeigt, wie man Schriftarten einbettet**, sondern auch **Excel nach SVG exportiert**, **Unicode schreibt** und **XPS exportiert** – alles mit Aspose.Cells.  
@@ -173,8 +169,3 @@ Wir haben gezeigt, **wie man Schriftarten** sowohl in XPS‑ als auch in SVG‑E
 Bereit für die nächste Herausforderung? Versuchen Sie, eine benutzerdefinierte TrueType‑Schrift einzubetten, die nicht auf dem Server installiert ist, oder experimentieren Sie mit dem Export nach PDF bei gleichzeitigem Erhalt eingebetteter Schriftarten. Beide Wege bauen auf den hier vorgestellten Prinzipien auf.
 
 Viel Spaß beim Coden und mögen Ihre exportierten Dokumente stets pixel‑perfekt aussehen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

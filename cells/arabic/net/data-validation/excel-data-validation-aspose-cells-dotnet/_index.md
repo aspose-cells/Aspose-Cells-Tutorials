@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التحقق من صحة البيانات في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -239,11 +232,3 @@ workbook.Save(outputDir + "/output.out.xlsx");
 
 2. **هل يمكن تطبيق التحقق بشكل ديناميكي بناءً على تغييرات البيانات؟**
    نعم، استخدم معالجات الأحداث للتعامل مع تغييرات البيانات الديناميكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

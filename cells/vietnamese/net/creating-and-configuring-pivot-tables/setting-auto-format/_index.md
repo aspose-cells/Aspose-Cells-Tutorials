@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Định dạng Tự động của Bảng Pivot theo Chương trình trong .NET
 
 ## Giới thiệu
@@ -99,11 +93,3 @@ Chắc chắn rồi! Bạn có thể bắt đầu với phiên bản dùng thử
 Đảm bảo rằng bảng trục được tham chiếu chính xác và có loại định dạng tự động—nếu không, bảng có thể trở về cài đặt mặc định.
 ### Tôi có thể tự động hóa quy trình này bằng các tác vụ đã lên lịch không?
 Có! Bằng cách kết hợp mã này vào tác vụ theo lịch trình, bạn có thể tự động tạo báo cáo và định dạng thường xuyên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

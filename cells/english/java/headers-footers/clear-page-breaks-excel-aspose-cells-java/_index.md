@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Clear Page Breaks in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -199,11 +192,3 @@ Throughout this guide, we've explored how to clear horizontal and vertical page 
 **Next Steps:**
 - Experiment with different worksheets and workbooks to practice these techniques.
 - Explore additional features of Aspose.Cells for Java to further enhance your Excel document handling capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

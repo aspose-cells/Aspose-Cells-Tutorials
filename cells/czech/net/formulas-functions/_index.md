@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vzorce a funkce v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -181,11 +174,3 @@ Naučte se, jak pomocí funkce SEQUENCE v C# vytvořit sešit Excel s dynamický
 
 ### [Zapsání maticového vzorce v C# – Kompletní programovací průvodce](./write-array-formula-in-c-complete-programming-guide/)
 Naučte se, jak v C# pomocí Aspose.Cells vytvořit a aplikovat maticové vzorce v Excelu pro pokročilé výpočty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

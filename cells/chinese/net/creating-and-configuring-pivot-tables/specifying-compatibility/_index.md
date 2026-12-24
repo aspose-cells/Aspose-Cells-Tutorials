@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式指定 Excel 文件的兼容性
 
 ## 介绍
@@ -248,11 +242,3 @@ Excel 兼容性对于确保文件可以在目标版本的 Excel 中打开和使�
 
 ### 除了行高和行宽之外，我还可以自定义单元格格式吗？  
 当然！Aspose.Cells 支持广泛的单元格格式设置。您可以通过以下方式更改字体样式、颜色、边框、数字格式等： `Style` 班级。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uložit sešit .NET ve formátu Strict Open XML pomocí Aspose.Cells
 
 ## Zavedení
@@ -174,11 +167,3 @@ Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro podporu komun
 - **Bezplatná zkušební verze**: [Vyzkoušejte bezplatnou verzi](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

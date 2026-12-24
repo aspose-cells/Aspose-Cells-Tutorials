@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления каталогами .NET и рабочими книгами Excel с помощью Aspose.Cells
 
 Управление каталогами и создание сложных рабочих книг Excel являются обычными задачами в разработке программного обеспечения, особенно при работе с приложениями, насыщенными данными. Это руководство проведет вас через процесс проверки существования каталога, создания каталогов при необходимости и управления рабочими книгами Excel с помощью Aspose.Cells для .NET.
@@ -202,11 +195,3 @@ Aspose.Cells для .NET можно использовать в различны
 - [Форум поддержки сообщества](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к управлению основными каталогами и рабочими книгами Excel уже сегодня с Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

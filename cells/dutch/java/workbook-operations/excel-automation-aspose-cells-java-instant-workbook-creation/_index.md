@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells Java: direct werkboeken maken
 
 ## Invoering
@@ -194,12 +187,3 @@ Ontdek geavanceerde functies zoals grafiekmanipulatie, formuleberekening en voor
 - **Steun:** Heeft u vragen? Bezoek de [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met uw Excel-automatiseringsreis en ontgrendel een wereld aan efficiëntie met Aspose.Cells voor Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

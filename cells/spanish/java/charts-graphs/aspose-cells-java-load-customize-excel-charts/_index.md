@@ -57,12 +57,6 @@ url: /es/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar gráfico a PNG usando Aspose.Cells Java
 
 ## Introducción
@@ -253,20 +247,11 @@ R: PNG, JPEG, BMP y TIFF son totalmente compatibles; elija PNG para calidad sin 
 **Probado con:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo exportar gráficos de Excel como SVG usando Aspose.Cells Java para gráficos vectoriales escalables](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Exportar gráficos de Excel a PDF usando Aspose.Cells for Java: Guía de tamaños de página personalizados](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Cómo personalizar gráficos de Excel con colores de tema usando Aspose.Cells Java](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

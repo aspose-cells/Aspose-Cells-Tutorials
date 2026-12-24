@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pasta Grafiğini Değiştir
 
 ## giriiş
@@ -183,11 +177,3 @@ Topluluk üyelerinin ve Aspose personelinin size yardımcı olabileceği Aspose 
 
 ### Aspose.Cells'i kullanmak için Microsoft Excel'in yüklü olması gerekir mi?  
 Hayır, Aspose.Cells Microsoft Excel'den bağımsız çalışır. Sisteminizde kurulu olmasına gerek yoktur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

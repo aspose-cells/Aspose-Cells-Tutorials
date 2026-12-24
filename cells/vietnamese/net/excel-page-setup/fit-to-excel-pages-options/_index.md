@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn Fit To Excel Pages
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Aspose cung cấp một diễn đàn nơi bạn có thể nhận được hỗ t
 
 ### Tôi có thể xin giấy phép tạm thời cho Aspose.Cells không?
 Có, Aspose cung cấp tùy chọn cấp phép tạm thời mà bạn có thể yêu cầu [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

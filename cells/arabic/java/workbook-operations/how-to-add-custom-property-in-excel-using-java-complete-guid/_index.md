@@ -63,10 +63,6 @@ title: كيفية إضافة خاصية مخصصة في إكسل باستخدا�
 url: /ar/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة خاصية مخصصة في Excel باستخدام Java – دليل شامل
 
 هل تساءلت يومًا **كيفية إضافة خاصية مخصصة** إلى مصنف Excel من خلال Java؟ ربما تقوم بإنشاء محرك تقارير وتحتاج إلى وضع علامة على كل ملف بمعرف مشروع، رقم نسخة، أو أي بيانات وصفية يمكن لعملية ما لاحقًا قراءتها. الخبر السار؟ الأمر بسيط جدًا بمجرد أن تتوفر لديك المكتبة المناسبة.
@@ -247,8 +243,3 @@ ProjectId = 12345
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

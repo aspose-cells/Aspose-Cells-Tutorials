@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace tiskového názvu v pracovním listu
 
 ## Zavedení
@@ -79,11 +73,3 @@ Můžete si prohlédnout dokumentaci [zde](https://reference.aspose.com/cells/ne
 Můžete si ho stáhnout z [tento odkaz](https://releases.aspose.com/cells/net/).
 ### Existuje způsob, jak získat podporu pro Aspose.Cells?
 Ano, pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

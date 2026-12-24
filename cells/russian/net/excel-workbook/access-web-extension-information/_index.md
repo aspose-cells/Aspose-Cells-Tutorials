@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к информации о веб-расширении
 
 ## Введение
@@ -131,11 +125,3 @@ Aspose.Cells поддерживает несколько языков, вклю�
 
 ### Могу ли я попробовать Aspose.Cells бесплатно?
 Конечно! Вы можете получить бесплатную пробную версию, посетив [эта ссылка](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

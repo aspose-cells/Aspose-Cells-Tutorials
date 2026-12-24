@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูลจากเซลล์ใน Excel
 
 ## การแนะนำ
@@ -46,7 +40,6 @@ using System;
 
 ขั้นตอนแรกคือการกำหนดเส้นทางไปยังไดเร็กทอรีเอกสารซึ่งไฟล์ Excel ของคุณตั้งอยู่ ขั้นตอนนี้มีความสำคัญมาก เนื่องจากขั้นตอนนี้จะแจ้งให้แอปพลิเคชันทราบว่าจะค้นหาไฟล์ที่คุณต้องการทำงานด้วยได้จากที่ใด
 
-
 ```csharp
 // เส้นทางไปยังไดเร็กทอรีเอกสาร
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## ขั้นตอนที่ 2: เปิดสมุดงานที่มีอยู่
 
 ตอนนี้คุณได้ตั้งค่าไดเร็กทอรีเอกสารแล้ว ขั้นตอนถัดไปคือเปิดเวิร์กบุ๊ก (ไฟล์ Excel) ที่คุณต้องการทำงานด้วย
-
 
 ```csharp
 // การเปิดสมุดงานที่มีอยู่
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 หลังจากเปิดเวิร์กบุ๊กแล้ว คุณจะต้องการเข้าถึงเวิร์กชีตที่ต้องการดึงข้อมูล ในกรณีนี้ เราจะเข้าถึงเวิร์กชีตแรก
 
-
 ```csharp
 // การเข้าถึงแผ่นงานแรก
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 ## ขั้นตอนที่ 4: วนซ้ำผ่านเซลล์
 
 ตอนนี้คุณมีเวิร์กชีตแล้ว ถึงเวลาวนซ้ำในแต่ละเซลล์เพื่อดึงข้อมูล นี่คือจุดที่ความมหัศจรรย์เกิดขึ้น!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 
 ### มีใบอนุญาตชั่วคราวให้ใช้หรือไม่?  
 ใช่ Aspose เสนอใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์ในการประเมินผล คุณสามารถค้นหาข้อมูลเพิ่มเติมได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

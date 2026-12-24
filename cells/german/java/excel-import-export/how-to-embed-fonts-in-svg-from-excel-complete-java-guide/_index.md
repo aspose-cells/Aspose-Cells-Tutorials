@@ -62,10 +62,6 @@ title: Wie man Schriftarten aus Excel in SVG einbettet – Vollständiger Java-L
 url: /de/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in SVG aus Excel einbettet – Vollständiger Java‑Leitfaden
 
 Wie man Schriftarten in SVG aus einer Excel‑Arbeitsmappe einbettet, ist eine häufige Frage unter Entwicklern, die scharfe, skalierbare Grafiken für das Web benötigen. Egal, ob Sie ein Vertriebs‑Dashboard in eine Vektorgrafik umwandeln oder einfach möchten, dass Ihre Excel‑basierten Diagramme im Browser identisch aussehen – die richtigen Schriftarten sind entscheidend. In diesem Tutorial führen wir Sie durch **export Excel to SVG**, wobei wir sicherstellen, dass jedes Glyph eingebettet bleibt, sodass die endgültige Datei wirklich eigenständig ist.
@@ -231,14 +227,8 @@ public class ExcelToSvg {
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step‑by‑Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

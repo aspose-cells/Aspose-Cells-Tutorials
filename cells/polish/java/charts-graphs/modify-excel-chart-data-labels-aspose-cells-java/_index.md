@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak modyfikować etykiety danych wykresu programu Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -202,11 +195,3 @@ Poznaj dodatkowe funkcje udostępniane przez Aspose.Cells, takie jak tworzenie w
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla Java, możesz zautomatyzować i udoskonalić swoje przepływy pracy związane z Excelem z precyzją i łatwością. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java: โหลดเวิร์กบุ๊กและดึงผลลัพธ์ของตารางแบบสอบถาม
 
 ## การแนะนำ
@@ -186,12 +179,3 @@ system.out.println("Result Range Address: " + resultRangeAddress);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ใช้ประโยชน์จากพลังของระบบอัตโนมัติด้วย Aspose.Cells Java และเปลี่ยนแปลงวิธีการโต้ตอบกับไฟล์ Excel ในแอปพลิเคชันของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

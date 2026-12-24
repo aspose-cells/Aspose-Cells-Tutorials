@@ -23,10 +23,6 @@ title: Hogyan töltsünk be Markdownot egy táblázatba – Base64 képek dekód
 url: /hu/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be Markdown-t egy táblázatba – Base64 képek dekódolása
 
 **Hogyan töltsünk be Markdown-t egy táblázatba** gyakori akadály, amikor a dokumentációt olyan adatokra kell átalakítani, amelyeket elemezni, szűrni vagy nem‑technikai érintettekkel megosztani lehet. Ha a Markdown beágyazott képeket tartalmaz, amelyek Base64 karakterláncokként vannak tárolva, a importálás során dekódolni kell a Base64 képeket, hogy a munkafüzet a tényleges képeket jelenítse meg a torz szöveg helyett.
@@ -183,8 +179,3 @@ Most már tudod, **hogyan töltsünk be Markdown‑t egy táblázatba**, **hogya
 Készen állsz a következő lépésre? Próbálj meg egyedi stílusokat hozzáadni a generált munkalapokhoz, kísérletezz különböző címsorszintekkel, vagy nézd meg, hogyan exportálhatod a munkafüzetet CSV‑be a további adatcsővezetékekhez. A most elsajátított koncepciók – Markdown betöltése, Base64 képek kezelése és munkalapok számolása – építőkövei számos automatizálási szcenáriónak.
 
 Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

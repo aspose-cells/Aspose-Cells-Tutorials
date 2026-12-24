@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezpieczeństwo i szyfrowanie
 
 ## Wstęp
@@ -38,11 +32,3 @@ Dowiedz się, jak skutecznie wykrywać format zaszyfrowanych plików w .NET przy
 Zabezpiecz swoje pliki Excela za pomocą ochrony hasłem za pomocą Aspose.Cells dla .NET. Ten przewodnik przeprowadzi Cię przez szyfrowanie krok po kroku.
 ### [Szyfrowanie plików ODS w .NET](./encrypting-ods-files/)
 Dowiedz się, jak szyfrować i deszyfrować pliki ODS za pomocą Aspose.Cells dla .NET. Przewodnik krok po kroku dotyczący zabezpieczania danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

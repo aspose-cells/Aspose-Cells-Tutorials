@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Obiekty OLE programu Excel i osadzona zawartość w Aspose.Cells .NET
 
 Praca z obiektami OLE (Object Linking and Embedding) i osadzoną zawartością jest niezbędna do tworzenia bogatych, interaktywnych dokumentów Excel. Aspose.Cells for .NET zapewnia potężne możliwości programowego zarządzania tymi elementami z precyzją i elastycznością. Te samouczki przeprowadzą Cię przez osadzanie różnych typów plików, wyodrębnianie obiektów OLE, zarządzanie niestandardowymi częściami XML i obsługę kontrolek ActiveX w skoroszytach Excela.
@@ -19,7 +12,6 @@ Praca z obiektami OLE (Object Linking and Embedding) i osadzoną zawartością j
 Technologia OLE umożliwia włączanie różnych typów treści — takich jak pliki audio, dokumenty lub aplikacje — bezpośrednio do arkuszy kalkulacyjnych, zachowując ich oryginalną funkcjonalność. Opanowując te techniki, będziesz tworzyć bardziej dynamiczne i interaktywne dokumenty Excela, ulepszyć prezentację danych i usprawnić przepływy pracy dokumentów. Niezależnie od tego, czy musisz osadzić pliki WAV, wyodrębnić osadzone obiekty, czy manipulować niestandardowymi częściami XML, Aspose.Cells for .NET oferuje kompleksowe rozwiązania do automatyzacji tych procesów bez konieczności instalacji programu Microsoft Excel.
 
 Skorzystaj z tych samouczków krok po kroku, aby dowiedzieć się, jak bezproblemowo pracować z obiektami OLE, osadzoną zawartością, plikami połączonymi i załącznikami w aplikacjach .NET.
-
 
 ## Samouczki dotyczące obiektów OLE i osadzonej zawartości
 
@@ -55,13 +47,3 @@ Dowiedz się, jak łatwo usunąć kontrolki ActiveX z programu Excel za pomocą 
 
 ### [Aktualizacja ActiveX ComboBox w programie Excel przy użyciu Aspose.Cells dla .NET — przewodnik krok po kroku](./update-active-x-combobox-aspose-cells-dotnet)
 Dowiedz się, jak zaktualizować kontrolkę ActiveX ComboBox w programie Excel przy użyciu Aspose.Cells dla .NET z tego kompleksowego przewodnika. Idealne dla programistów potrzebujących dynamicznych rozwiązań danych.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

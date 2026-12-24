@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação e estilização de células de tabela dinâmica com Aspose.Cells para .NET
 
 ## Introdução
@@ -186,11 +179,3 @@ Experimente implementar esta solução em seu próximo projeto e veja como ela m
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você poderá usar o Aspose.Cells para .NET com eficiência para aprimorar a apresentação e a funcionalidade das suas tabelas dinâmicas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

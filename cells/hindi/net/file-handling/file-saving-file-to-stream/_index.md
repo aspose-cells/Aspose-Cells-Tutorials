@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रीम में फ़ाइल सहेजना
 
 ## परिचय
@@ -93,11 +87,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 आप मदद ले सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 आप इसके लिए आवेदन कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) यदि आपको मूल्यांकन प्रयोजनों के लिए इसकी आवश्यकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

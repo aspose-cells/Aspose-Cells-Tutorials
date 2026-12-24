@@ -67,10 +67,6 @@ title: Generowanie pliku Excel w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie pliku Excel w Javie – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **generate Excel file Java** bez walki z niskopoziomowymi API POI? Nie jesteś sam. Wielu programistów napotyka trudności, gdy muszą stworzyć skoroszyt Excel, zastosować nowe funkcje i wyeksportować go jako *.xlsx* w jednym, czystym procesie.  
@@ -256,8 +252,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Zapisz plik Excel Java z Aspose.Cells – Mistrzostwo automatyzacji skoroszytu](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

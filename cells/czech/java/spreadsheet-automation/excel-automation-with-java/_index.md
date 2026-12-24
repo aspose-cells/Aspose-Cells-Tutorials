@@ -7,17 +7,9 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace Excelu s Javou
 
-
 Automatizace Excelu v Javě se stává snadnou s Aspose.Cells, všestrannou knihovnou, která umožňuje programově manipulovat se soubory Excelu. V této příručce se budeme zabývat různými úlohami automatizace Excelu s příklady zdrojového kódu.
-
 
 ## 1. Úvod
 
@@ -126,11 +118,3 @@ Aspose.Cells pro Javu vám umožňuje efektivně automatizovat úlohy v Excelu. 
 ---
 
 Tato podrobná příručka s příklady zdrojového kódu by vám měla poskytnout solidní základ pro automatizaci Excelu v Javě pomocí Aspose.Cells. Přejeme vám příjemné programování a automatizaci vašich úkolů v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

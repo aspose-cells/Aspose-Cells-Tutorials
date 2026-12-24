@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 保護工作表中的列
 
 ## 介紹
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 是的，您可以將密碼作為參數傳遞給 `sheet.Protect("yourPassword")` 確保只有授權使用者才能取消保護工作表。
 ### 是否可以保護單一單元格而不是整個列？  
 是的，您可以透過存取每個儲存格的樣式並對其套用鎖定屬性來鎖定單一儲存格。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

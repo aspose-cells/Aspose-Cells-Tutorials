@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول بيانات Excel إلى SVG باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -185,12 +178,3 @@ for (int i = 0; i < sheetCount; i++) {
    - بالإضافة إلى SVG، فهو يدعم تنسيقات الصور الأخرى المختلفة مثل PNG وJPEG وPDF.
 5. **كيف أتعامل مع ملفات Excel الكبيرة باستخدام Java؟**
    - تحسين إدارة الذاكرة والنظر في المعالجة الدفعية للتعامل بكفاءة مع الملفات الكبيرة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

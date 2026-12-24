@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penghapusan Baris Excel dengan Aspose.Cells Java: Panduan Lengkap
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Tutorial ini telah menunjukkan kepada Anda cara menghapus beberapa baris dari le
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan ini memberikan pemahaman menyeluruh tentang cara menghapus baris di Excel menggunakan Aspose.Cells untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

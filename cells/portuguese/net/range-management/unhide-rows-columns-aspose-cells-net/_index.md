@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como exibir linhas e colunas no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -124,11 +117,3 @@ A: Explore o [Repositório GitHub Aspose.Cells](https://github.com/aspose-cells)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para .NET hoje mesmo e libere todo o potencial da automação do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem liczb w Javie
 url: /pl/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem liczb w Javie
 
 Jeśli potrzebujesz **save workbook as CSV** i chcesz mieć kontrolę nad wartościami liczbowymi, ten przewodnik pokazuje dokładnie, jak to zrobić. Niezależnie od tego, czy eksportujesz Excel do CSV dla kolejnych potoków danych, czy konwertujesz skoroszyt na CSV do raportowania, poniższe kroki dostarczają kompletną, gotową do uruchomienia rozwiązanie.
@@ -216,8 +212,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz skoroszyt jako CSV – Kompletny przewodnik Java do eksportu Excel do CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Zapisz skoroszyt jako CSV przy użyciu Aspose.Cells for Java – przewodnik krok po kroku](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells for Java: Kompleksowy przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

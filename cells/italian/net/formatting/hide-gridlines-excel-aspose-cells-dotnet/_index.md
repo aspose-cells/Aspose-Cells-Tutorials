@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Nascondere le linee della griglia in Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -151,12 +143,3 @@ Seguendo questo tutorial, hai imparato a usare Aspose.Cells per .NET per nascond
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a sperimentare con Aspose.Cells e porta la tua manipolazione dei file Excel a un livello superiore!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

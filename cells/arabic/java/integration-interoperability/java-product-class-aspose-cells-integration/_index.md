@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ فئة منتج Java مع تكامل Aspose.Cells
 
 ## مقدمة
@@ -209,11 +202,3 @@ class Product implements Serializable {
 
 **س4:** كيف أقوم بتخصيص إخراج البيانات في Excel باستخدام Aspose.Cells؟
 - **أ4:** استخدم خيارات تنسيق الخلايا التي يوفرها Aspose.Cells لتنسيق الأرقام والنصوص والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

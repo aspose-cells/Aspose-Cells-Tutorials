@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρυθμίσεις χρωμάτων και προσαρμογή στο Excel
 
 ## Εισαγωγή
@@ -28,11 +22,3 @@
 ## Ρυθμίσεις χρωμάτων και προσαρμογή στο Excel - Εκπαιδευτικά βίντεο
 ### [Υπολογισμός χρώματος που επιλέχθηκε από το MS Excel μέσω προγραμματισμού](./compute-color-chosen-by-ms-excel/)
 Μάθετε πώς να υπολογίζετε το χρώμα που επιλέγεται από το MS Excel χρησιμοποιώντας το Aspose.Cells για .NET. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα για να αποκτήσετε πρόσβαση στο χρώμα μορφοποίησης υπό όρους του Excel μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

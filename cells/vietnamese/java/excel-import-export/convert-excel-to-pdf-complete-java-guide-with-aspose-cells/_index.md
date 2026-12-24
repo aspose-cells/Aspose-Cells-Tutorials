@@ -62,10 +62,6 @@ title: Chuyển đổi Excel sang PDF – Hướng dẫn Java đầy đủ với
 url: /vi/java/excel-import-export/convert-excel-to-pdf-complete-java-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang PDF – Hướng dẫn Java đầy đủ với Aspose.Cells
 
 Bạn đã bao giờ cần **convert Excel to PDF** nhưng liên tục gặp cảnh báo thiếu phông chữ hoặc ký tự bị lỗi không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo, một công cụ tạo hoá đơn, hay một tính năng xuất dữ liệu, việc chuyển một bảng tính thành PDF chính xác là yêu cầu hàng ngày của nhiều nhà phát triển Java.
@@ -282,17 +278,10 @@ Tất cả các mở rộng này dựa trên nền tảng **Aspose Cells PDF con
 
 *Chúc lập trình vui! Nếu bạn gặp khó khăn hoặc có một trường hợp sử dụng thú vị muốn chia sẻ, hãy để lại bình luận bên dưới. Chúng tôi sẽ cùng nhau khắc phục.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Chuyển đổi Excel sang PDF tối ưu bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Chuyển đổi Excel sang PDF tuân thủ chuẩn bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Chuyển đổi Excel sang PDF với cột vừa khít trong Java sử dụng Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

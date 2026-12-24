@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel फ़ाइलें बनाएँ और सहेजें
 यह ट्यूटोरियल दर्शाता है कि प्रोग्रामेटिक रूप से एक नई Excel फ़ाइल बनाने के लिए .NET के लिए Aspose.Cells का उपयोग कैसे करें। आप एक निर्देशिका के अस्तित्व की जाँच करना, एक वर्कबुक ऑब्जेक्ट को इंस्टेंटिएट करना, एक वर्कशीट जोड़ना, एक विशिष्ट सेल में एक छवि सम्मिलित करना और फ़ाइल को अपने इच्छित पथ पर सहेजना सीखेंगे। अपने Excel स्वचालन कार्यों को बढ़ाने के लिए दिए गए सरल कोड स्निपेट का पालन करें।
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 1. Aspose.Cells इंस्टॉल करें: सुनिश्चित करें कि आपके पास Aspose.Cells लाइब्रेरी इंस्टॉल है। आप NuGet पैकेज मैनेजर का उपयोग करके ऐसा कर सकते हैं:
    ```
@@ -35,11 +24,3 @@
 लाइसेंस खरीदने के लिए यहां जाएं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).  
 सम्पूर्ण दस्तावेज़ीकरण के लिए, यहां जाएं [.NET के लिए Aspose.Cells दस्तावेज़ीकरण](https://docs.aspose.com/cells/net/).  
 संपूर्ण API संदर्भ जानने के लिए, देखें [.NET API संदर्भ के लिए Aspose.Cells](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 使用 Java 凍結 Excel 前兩行 – 完整指南
 url: /zh-hant/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Java 凍結前兩行 – 完整指南
 
 有沒有曾經需要在程式生成報表時 **凍結前兩行** 在 Excel 工作表中？你並不孤單——沒有什麼比捲動過標題列而失去上下文更令人沮喪的了。好消息是，使用 Aspose.Cells for Java，你可以將這些頂部列鎖定，甚至 **save workbook as HTML**，讓凍結狀態在網頁檢視中得以保留。
@@ -201,8 +197,3 @@ public class HtmlFreezeTopRows {
 - [如何在 Excel 中使用 Java 凍結窗格 – Aspose.Cells](/cells/english/java/advanced-features/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [使用 Aspose.Cells Java 將 Excel 轉換為 HTML：逐步指南](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

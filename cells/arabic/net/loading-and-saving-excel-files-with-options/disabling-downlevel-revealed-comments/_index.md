@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعطيل التعليقات المكشوفة للمستوى الأدنى أثناء الحفظ بتنسيق HTML
 
 ## مقدمة
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 لا، تعطيل التعليقات المكشوفة من المستوى الأدنى لا يؤثر على المظهر المرئي لمخرجات HTML. إنه يمنع فقط عرض معلومات إضافية مخصصة للمتصفحات القديمة.
 ### هل يمكنني حفظ المصنف بتنسيقات أخرى غير HTML؟
 نعم، يدعم Aspose.Cells تنسيقات إخراج متنوعة مثل PDF وCSV وTXT. يمكنك استكشاف المزيد من الخيارات في [التوثيق](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

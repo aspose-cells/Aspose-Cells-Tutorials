@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel में कॉलम की चौड़ाई सेट करें
 
 ## परिचय
@@ -77,12 +71,3 @@ fstream.Close();
 पंक्ति की चौड़ाई निर्धारित करने के लिए आप इसका उपयोग कर सकते हैं `SetRowHeight` विधि के बजाय `SetColumnWidth` तरीका।
 ### क्या Aspose.Cells का उपयोग करके Excel फ़ाइल में किसी कॉलम को छिपाने का कोई तरीका है?
 हां, आप किसी कॉलम की चौड़ाई को 0 पर सेट करके उसे छिपा सकते हैं। `SetColumnWidth` तरीका।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

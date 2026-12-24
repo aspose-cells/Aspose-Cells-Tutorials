@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Retrieve Query Table Results Using Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -166,11 +159,3 @@ Ready to implement what you’ve learned? Try setting up a small project to see 
 - **Temporary License Application**: Apply for a temporary license at [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey with Aspose.Cells .NET, and unlock new possibilities in Excel data manipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

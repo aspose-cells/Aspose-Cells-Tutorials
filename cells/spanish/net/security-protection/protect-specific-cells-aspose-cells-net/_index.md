@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo proteger celdas específicas en Excel usando Aspose.Cells para .NET
 
 En el mundo actual, dominado por los datos, proteger la información confidencial de los archivos de Excel es fundamental. Ya sea que gestione registros financieros o datos personales, proteger celdas específicas de cambios no autorizados garantiza la confidencialidad. Este tutorial le guiará en el uso de Aspose.Cells para .NET para proteger celdas específicas en sus hojas de cálculo de forma eficaz.
@@ -170,12 +163,3 @@ R: Sí, está diseñado para el rendimiento y puede administrar grandes conjunto
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/cells/9)
 
 Esperamos que esta guía le ayude a implementar una protección de datos robusta en sus archivos de Excel. ¡Pruébela y explore todo el potencial de Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

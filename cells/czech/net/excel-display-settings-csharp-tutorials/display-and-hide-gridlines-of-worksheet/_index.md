@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení a skrytí mřížky pracovního listu
 
 ## Zavedení
@@ -142,11 +136,3 @@ Budete muset použít knihovnu Excel Interop, ale Aspose.Cells poskytuje efektiv
 
 ### Jaké formáty souborů podporuje Aspose.Cells?  
 Aspose.Cells podporuje širokou škálu formátů, včetně `.xls`, `.xlsx`, `.csv`, `.pdf`, a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

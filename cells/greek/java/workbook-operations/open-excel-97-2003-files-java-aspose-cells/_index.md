@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανοίξετε αρχεία Microsoft Excel 97/2003 σε Java χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -146,11 +139,3 @@ public class OpenExcel97File {
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε να διαχειρίζεστε αρχεία Excel σε Java με το Aspose.Cells σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

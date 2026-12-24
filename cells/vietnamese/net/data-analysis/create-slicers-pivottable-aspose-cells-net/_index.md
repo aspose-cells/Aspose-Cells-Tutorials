@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo Slicer trong PivotTables bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -195,12 +188,3 @@ Sẵn sàng triển khai những gì bạn đã học? Hãy bắt đầu bằng 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể nâng cao hơn nữa kỹ năng sử dụng Aspose.Cells để thao tác dữ liệu Excel động. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

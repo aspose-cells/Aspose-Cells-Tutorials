@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok kezelésének elsajátítása az Aspose.Cells .NET segítségével: Munkalapok másolása és áthelyezése munkafüzeteken belül és között
 
 ## Bevezetés
@@ -196,12 +189,3 @@ Fedezze fel az Aspose.Cells további funkcióit, például az adatkezelési és 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)
 - [Letöltések](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

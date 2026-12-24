@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'e WordArt Filigranı Nasıl Eklenir
 
 ## giriiş
@@ -235,11 +228,3 @@ Aspose.Cells'in diğer özelliklerini, diğer sistemlerle entegre ederek veya uy
 - **Ücretsiz Deneme**: Deneme lisansı almak için: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans**: Geçici erişim isteği [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu**: Toplulukla etkileşim kurun [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

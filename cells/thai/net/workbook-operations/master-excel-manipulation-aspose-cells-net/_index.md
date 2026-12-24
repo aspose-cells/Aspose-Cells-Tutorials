@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดการไฟล์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -133,11 +126,3 @@ A: ใช่ คุณสามารถใช้ลูปและวิธี�
 - **การจัดซื้อและการออกใบอนุญาต**- [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:สำรวจคุณสมบัติต่างๆ ก่อนที่จะตัดสินใจซื้อใบอนุญาตชั่วคราว
 - **สนับสนุน**: หากมีข้อสงสัย กรุณาเยี่ยมชม [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

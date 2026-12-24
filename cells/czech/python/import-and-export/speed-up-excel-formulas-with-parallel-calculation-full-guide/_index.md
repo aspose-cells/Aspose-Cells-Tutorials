@@ -55,10 +55,6 @@ title: Zrychlete vzorce v Excelu paralelním výpočtem – kompletní průvodce
 url: /cs/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zrychlete Excelové vzorce pomocí paralelního výpočtu – Kompletní průvodce
 
 **Zrychlete Excelové vzorce** zapnutím paralelního výpočtu v Aspose.Cells. V tomto tutoriálu uvidíte přesně **jak povolit paralelní** zpracování, **přepočítat všechny vzorce** a nakonec **zlepšit rychlost výpočtu v Excelu** pro obrovské sešity.  
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Пример создания книги Excel с использован�
 url: /ru/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование Lambda Function Java для создания книги Excel
 
 Хотите **use lambda function java** создать книгу Excel? В этом руководстве мы пройдем полный пример с использованием Aspose.Cells, который не только создает файл, но и показывает, как **use expand function excel**, **use reduce function excel** и **calculate array functions excel** в одном простом скрипте.
@@ -179,8 +175,3 @@ public class Office365FunctionsDemo {
 - [Как использовать Aspose Cells – учебники по Excel Engine для Java](/cells/english/java/calculation-engine/)
 - [Пользовательская функция SUM в Excel с использованием Aspose.Cells Java&#58; улучшите свои вычисления](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Как использовать Aspose.Cells для автоматизации Excel Slicer в Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

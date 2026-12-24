@@ -22,10 +22,6 @@ title: Hoe maak je werkbladen – Stapsgewijze gids voor dynamische Excel‑
 url: /nl/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe werkbladen – Complete C#‑tutorial te maken
 
 Heb je je ooit afgevraagd **hoe je werkbladen** on‑the‑fly kunt maken zonder elke keer Excel handmatig te openen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze **Excel‑bladen** moeten genereren vanuit gegevensbronnen en elk blad een betekenisvolle, dynamische naam willen geven. Het goede nieuws? Met Aspose.Cells kun je het hele proces automatiseren, **master‑sheet verwerken**, en uiteindelijk **werkmap opslaan als XLSX** in slechts een paar regels code.
@@ -270,8 +266,3 @@ Al deze uitbreidingen bouwen voort op hetzelfde **process master sheet**‑conce
 We hebben de volledige pijplijn behandeld: van het initialiseren van een werkmap, een smart‑marker invoegen, **dynamische werkbladnamen** configureren, de master‑sheet verwerken om **Excel‑bladen** te **genereren**, en uiteindelijk de werkmap **opslaan als XLSX**. Het voorbeeld is compleet, uitvoerbaar, en laat best practices zien voor zowel prestaties als onderhoudbaarheid.  
 
 Probeer het, pas het naamgevingspatroon aan, voed het met echte bedrijfsdata, en zie je Excel‑automatisering van de grond komen. Als je ergens vastloopt, laat een reactie achter—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

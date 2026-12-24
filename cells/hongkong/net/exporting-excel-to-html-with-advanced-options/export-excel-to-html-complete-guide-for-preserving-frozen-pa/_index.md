@@ -69,10 +69,6 @@ title: 將 Excel 匯出為 HTML – 完整指南：保留凍結窗格
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 為 HTML – 完整指南：保留凍結窗格
 
 是否曾經需要 **export Excel to HTML**，卻擔心凍結的列在瀏覽器中會消失？您並非唯一遇到此問題的人。在許多報告儀表板中，最上方的標題列在捲動時會保持可見，若失去此行為，使用者介面會顯得不完整。好消息是，只需幾行 C# 程式碼，即可 **convert xlsx to HTML**，保留這些凍結窗格，並產生乾淨、可直接在瀏覽器顯示的檔案。
@@ -308,8 +304,3 @@ A: 瀏覽器的列印樣式通常會忽略 `<thead>` 的黏性行為。您可以
 - [在 .NET 使用 Aspose.Cells 匯出 Excel 為 HTML：逐步指南](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [使用 Aspose.Cells for .NET 匯出帶格線的 Excel 為 HTML 的方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 匯出 Excel 為 HTML 時保留相似邊框樣式的方式](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

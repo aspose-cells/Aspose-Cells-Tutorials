@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chỉ tải các trang tính có thể nhìn thấy trong Excel bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Việc xử lý các sổ làm việc Excel lớn có thể trở nên cồng kềnh khi bạn không cần tất cả dữ liệu. Chỉ tải các trang tính có thể nhìn thấy sẽ nâng cao hiệu suất và hiệu quả đáng kể. Hướng dẫn này hướng dẫn bạn cách sử dụng **Aspose.Cells cho .NET** để đạt được điều này, cần có một thư viện mạnh mẽ cho phép tương tác liền mạch với các tệp Excel trong môi trường .NET.
@@ -130,11 +123,3 @@ Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

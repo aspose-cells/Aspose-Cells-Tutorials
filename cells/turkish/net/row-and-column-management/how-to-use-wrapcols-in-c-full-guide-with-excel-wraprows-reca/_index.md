@@ -61,10 +61,6 @@ title: C#'de wrapcols nasıl kullanılır – Excel WRAPROWS ve Formülleri Yeni
 url: /tr/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wrapcols nasıl kullanılır C#’ta – Excel WRAPROWS ve Formülleri Yeniden Hesaplama ile Tam Kılavuz
 
 Hiç **wrapcols nasıl kullanılır** sorusunu, uzun bir listeyi düzenli bir ızgaraya dönüştürmeniz gerektiğinde merak ettiniz mi? Belki manuel kopyala‑yapıştır yöntemini denediniz, ama bu yavaş, hataya açık ve gerçekten can sıkıcı. İyi haber? Excel’in `WRAPCOLS` (ve kardeşi `WRAPROWS`) bu işi sizin için halledebilir—*ve* bunları C# kodundan çalıştırabilirsiniz.
@@ -280,17 +276,10 @@ Sırada ne var? Şunları deneyin:
 
 ![wrapcols ve wraprows’un tek bir sütunu ızgaraya dönüştürmesini gösteren diyagram – how to use wrapcols örneği](wrapcols-wraprows-diagram.png "how to use wrapcols example")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

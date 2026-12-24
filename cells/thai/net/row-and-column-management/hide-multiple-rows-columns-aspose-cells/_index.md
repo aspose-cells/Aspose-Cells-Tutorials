@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนหลายแถวและหลายคอลัมน์ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ fstream.Close();
 Aspose.Cells รองรับรูปแบบไฟล์ต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ ตรวจสอบ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับรายการทั้งหมด
 ### ฉันจะทดลองใช้ Aspose.Cells ฟรีได้อย่างไร?  
 คุณสามารถดาวน์โหลด [ทดลองใช้งานฟรี](https://releases.aspose.com/) หรือสมัคร [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) สำหรับ Aspose.Cells
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

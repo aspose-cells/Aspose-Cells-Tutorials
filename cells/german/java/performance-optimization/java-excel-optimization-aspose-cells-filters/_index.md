@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie das Laden von Java Excel mit Aspose.Cells: Implementieren Sie benutzerdefinierte Arbeitsblattfilter für eine verbesserte Leistung
 
 ## Einführung
@@ -190,11 +183,3 @@ Sind Sie bereit, Ihre Java- und Excel-Kenntnisse zu verbessern? Setzen Sie diese
 - **Kostenlose Testversion:** Starten Sie mit einer kostenlosen Testversion von [Asposes Release-Seite](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz:** Erhalten Sie eine temporäre Lizenz zum Testen bei [Asposes temporäres Lizenzportal](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Holen Sie sich Hilfe und besprechen Sie Probleme auf der [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

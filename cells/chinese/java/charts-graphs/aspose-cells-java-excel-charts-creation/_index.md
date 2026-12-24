@@ -12,12 +12,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-excel-charts-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 创建和样式化 Excel 图表
 
 ## 介绍
@@ -267,11 +261,3 @@ A：会，Aspose.Cells 会写入原生 Excel 图表对象，所有样式、颜�
 **最后更新：** 2026-04-08  
 **测试环境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

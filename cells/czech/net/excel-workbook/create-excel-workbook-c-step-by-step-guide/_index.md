@@ -24,10 +24,6 @@ title: Vytvoření Excel sešitu v C# – krok za krokem průvodce
 url: /cs/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# – krok za krokem průvodce
 
 Už jste někdy potřebovali **create Excel workbook C#** kód, který zapisuje vzorce a ukládá soubor, ale nevedeli jste, kde začít? Nejste v tom sami. V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazuje **how to use expand**, **how to calculate cotangent**, a přesně **how to write formula to cell** pomocí populární knihovny Aspose.Cells. Na konci budete mít .xlsx, který můžete otevřít v Excelu a okamžitě vidět výsledky.
@@ -212,8 +208,3 @@ Dále byste mohli chtít prozkoumat:
 * Export sešitu do PDF nebo CSV pro reportingové pipeline.
 
 Vyzkoušejte tyto nápady, experimentujte s dalšími funkcemi Excelu a nechte automatizaci udělat těžkou práci. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

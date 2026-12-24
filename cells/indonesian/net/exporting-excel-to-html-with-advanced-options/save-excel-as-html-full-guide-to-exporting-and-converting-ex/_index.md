@@ -32,10 +32,6 @@ title: Simpan Excel sebagai HTML – Panduan Lengkap untuk Mengekspor dan Mengon
 url: /id/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai HTML – Tutorial Ekspor C# Lengkap
 
 Pernah mencoba **menyimpan Excel sebagai HTML** dan berakhir dengan halaman berantakan penuh gaya inline? Anda tidak sendirian. Dalam banyak proyek—bayangkan dasbor pelaporan atau penampil data berbasis web—kemampuan untuk **mengekspor Excel ke HTML** menjadi masalah harian. Kabar baik? Dengan beberapa baris C# dan perpustakaan yang tepat Anda dapat **mengonversi Excel ke HTML** secara bersih, mempertahankan tata letak, panel beku, dan bahkan rumus.
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

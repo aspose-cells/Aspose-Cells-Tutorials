@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort befintliga skrivarinställningar för kalkylblad
 
 ## Introduktion
@@ -167,11 +161,3 @@ Du kan besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhäl
 
 ### Finns det en tillfällig licens tillgänglig?  
 Absolut! Du kan ansöka om en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för att få tillgång till alla funktioner utan begränsningar under en begränsad tid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

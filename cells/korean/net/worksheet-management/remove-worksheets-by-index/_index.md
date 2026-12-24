@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 인덱스로 워크시트 제거
 
 ## 소개
@@ -87,12 +81,3 @@ fstream.Close();
 네, Aspose.Cells는 XLSX, CSV, PDF 등 다양한 파일 형식을 처리할 수 있습니다.
 ### Aspose.Cells에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?  
 당신은 얻을 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 제한된 기간 동안 모든 기능을 제공하는 평가용 버전입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

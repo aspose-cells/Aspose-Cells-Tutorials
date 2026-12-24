@@ -26,10 +26,6 @@ title: Come incorporare i font durante la conversione di Excel in PDF – Guida 
 url: /it/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i caratteri durante la conversione da Excel a PDF – Guida completa
 
 Ti sei mai chiesto **come incorporare i caratteri** in modo che la tua conversione da Excel a PDF abbia esattamente lo stesso aspetto su ogni macchina? Non sei l’unico. I caratteri mancanti sono i colpevoli silenziosi che trasformano un foglio di calcolo perfettamente formattato in un caos illeggibile una volta visualizzato in un lettore PDF.  
@@ -224,8 +220,3 @@ Provalo: prova a incorporare un carattere aziendale personalizzato, sperimenta l
 - Esamina la **conformità PDF/A** se ti servono PDF di livello archivistico.  
 
 Hai altre domande o un caso limite difficile? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

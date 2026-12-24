@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení řádku do Aspose.Cells .NET
 
 ## Zavedení
@@ -94,11 +88,3 @@ Aspose.Cells podporuje různé formáty souborů aplikace Excel, včetně XLS, X
 Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro produkční použití je vyžadována licence. Můžete si ji pořídit. [zde](https://purchase.aspose.com/buy).
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu a dotazy můžete získat v [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

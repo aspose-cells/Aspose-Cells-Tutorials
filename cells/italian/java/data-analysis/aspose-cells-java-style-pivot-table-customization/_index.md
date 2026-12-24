@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells per Java: personalizzazione dello stile e della tabella pivot
 ## Introduzione
 Quando si lavora con i dati in fogli di calcolo Excel utilizzando Java, l'applicazione di stili e la personalizzazione delle tabelle pivot possono trasformare i report da banali a visivamente accattivanti. Questa guida illustra come sfruttare Aspose.Cells per Java per creare stili personalizzati e applicarli alle tabelle pivot, migliorandone la leggibilità e l'aspetto professionale.
@@ -177,11 +170,3 @@ Seguendo questa guida, hai imparato a migliorare i tuoi report Excel utilizzando
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Scarica Aspose.Cells per Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

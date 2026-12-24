@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai tính năng ngắt dòng văn bản trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -220,11 +213,3 @@ A5: Bạn có thể tìm kiếm sự trợ giúp từ diễn đàn Aspose, nơi 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có đầy đủ các công cụ và kiến thức, hãy thử triển khai tính năng ngắt dòng văn bản trong các dự án Excel của bạn bằng Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

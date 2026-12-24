@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين تحويل Excel إلى TIFF باستخدام Aspose.Cells .NET وProgress Callbacks
 ## مقدمة
 هل تبحث عن تحويل ملفات Excel بكفاءة إلى صور TIFF عالية الجودة مع متابعة عملية التحويل؟ هذا الدليل مثالي لك! في عالمنا اليوم الذي يعتمد على البيانات، قد تكون إدارة تحويلات المستندات أمرًا صعبًا. ولكن باستخدام الأدوات والتقنيات المناسبة، تصبح العملية سلسة وفعالة.
@@ -136,11 +129,3 @@ wr.ToImage("DocumentConversionProgressForTiff_out.tiff");
 - **تحميل**:احصل على أحدث إصدار من [الإصدارات](https://releases.aspose.com/cells/net/)
 - **شراء**:تعرف على خيارات الشراء [هنا](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص**:جرب Aspose.Cells من خلال نسخة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا على [شراء Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

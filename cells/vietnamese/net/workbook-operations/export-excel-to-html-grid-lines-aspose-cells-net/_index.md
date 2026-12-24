@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất Excel sang HTML có đường lưới bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -181,12 +174,3 @@ Sẵn sàng để tự mình thử chưa? Hãy đến [Tài liệu Aspose](https
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúc bạn viết mã vui vẻ và tận hưởng sức mạnh của Aspose.Cells dành cho .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

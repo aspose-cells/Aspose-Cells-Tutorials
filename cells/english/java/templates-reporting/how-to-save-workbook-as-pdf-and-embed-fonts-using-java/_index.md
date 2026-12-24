@@ -37,10 +37,6 @@ title: How to save workbook as PDF and embed fonts using Java
 url: /java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save workbook as PDF and embed fonts using Java
 
 If you need to **save workbook as PDF** and guarantee that the resulting file displays the same fonts on any device, this tutorial shows you exactly how. Embedding fonts prevents missing‑glyph problems when the PDF is opened on a system that doesn’t have the original typefaces installed. In this guide you’ll also learn **how to embed fonts in PDF** while you **convert Excel workbook to PDF** with just three lines of code.
@@ -237,17 +233,10 @@ From here you can explore:
 
 Feel free to adapt the code for your own projects, replace the sample data with real worksheets, and share your results. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

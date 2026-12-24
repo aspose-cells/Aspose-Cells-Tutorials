@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijstgegevensvalidatie in Excel
-
 
 ## Inleiding tot lijstgegevensvalidatie in Excel
 
@@ -136,11 +129,3 @@ Ja, Aspose.Cells voor Java is veelzijdig en kan zowel eenvoudige als complexe da
 ### Kan ik de weergave van foutmeldingen in Excel aanpassen?
 
 Ja, u kunt de foutmeldingen aanpassen die worden weergegeven wanneer gebruikers ongeldige gegevens invoeren. Met Aspose.Cells voor Java kunt u aangepaste foutmeldingen instellen om gebruikers duidelijke instructies te geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Aspose.Cells kullanarak Excel tablo satırını güvenli bir şekilde nas
 url: /tr/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel tablo satırını güvenli bir şekilde silme
 
 If you need to **how to delete Excel table row** without breaking the table structure, this guide shows a reliable approach with Aspose.Cells for Java. You’ll see a full, runnable example that catches the safety exception and saves the workbook after the attempted deletion.
@@ -289,8 +285,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alan ve yak
 - [Aspose.Cells for .NET ile Excel'de Satır Ekleme ve Silme: Kapsamlı Bir Kılavuz](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET ile Excel'de Boş Satırları Silme: Veri Temizliği](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Aspose.Cells .NET ile C#'ta Excel'de Sütun Silme: Kapsamlı Bir Kılavuz](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

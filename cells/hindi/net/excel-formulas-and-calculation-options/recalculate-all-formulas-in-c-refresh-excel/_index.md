@@ -23,10 +23,6 @@ title: C# में सभी सूत्रों की पुनर्गण
 url: /hi/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सभी फ़ॉर्मूले पुनर्गणना – Excel रिफ्रेश
 
 क्या आपने कभी सोचा है कि Excel वर्कबुक में **सभी फ़ॉर्मूले पुनर्गणना** कैसे करें बिना उसे मैन्युअली खोले? आप अकेले नहीं हैं—डेवलपर्स को लगातार कोड से डायनामिक एरेज़ और अन्य गणनाओं को अपडेट रखने का तरीका चाहिए। इस ट्यूटोरियल में हम ठीक वही करेंगे: एक Excel फ़ाइल लोड करना, पूरी फ़ॉर्मूला रिफ्रेश को मजबूर करना, और फिर वर्कबुक को सेव या फिर से खोलना।  
@@ -223,8 +219,3 @@ A1 after recalculation: 12345
 <img src="placeholder.png" alt="C# का उपयोग करके Excel वर्कबुक में सभी फ़ॉर्मूले पुनर्गणना" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Marqueur intelligent de plage pour traiter des données imbriquées en C#
 url: /fr/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Range smart marker to process nested data in C# – Tutoriel complet  
 
 Vous êtes‑vous déjà demandé comment **range smart marker to process nested data** sans écrire des boucles infinies ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque leurs modèles Excel doivent refléter des objets hiérarchiques comme des commandes avec des lignes d'articles.  
@@ -299,8 +295,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Automatiser les classeurs Excel avec Aspose.Cells .NET : Utiliser les Smart Markers pour un traitement efficace des données](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Gérer les objets imbriqués avec les Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Maîtriser les Smart Markers Aspose.Cells .NET & l’intégration DataTable pour une gestion efficace des données dans Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

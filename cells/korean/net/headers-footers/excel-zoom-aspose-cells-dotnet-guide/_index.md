@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 워크시트 확대/축소 조정 마스터하기
 
 워크시트 확대/축소 비율을 조정하여 Excel 파일 프레젠테이션을 개선하고 싶으신가요? 이 가이드에서는 .NET 환경에서 강력한 Aspose.Cells 라이브러리를 사용하여 워크시트의 확대/축소 비율을 손쉽게 조정하는 방법을 보여줍니다. 이를 통해 데이터의 접근성과 시각적 효과를 더욱 향상할 수 있습니다.
@@ -159,11 +152,3 @@ A5: 확대/축소 수준은 일반적으로 10%에서 400% 사이입니다. 적�
 - [무료 체험판](https://releases.aspose.com/cells/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel से पारदर्शी PNG बनाना
 
 आज की डेटा-संचालित दुनिया में, प्रभावी संचार के लिए जानकारी को विज़ुअल रूप से प्रस्तुत करना महत्वपूर्ण है। अक्सर, आपको एक्सेल शीट को ऐसी छवियों में बदलने की आवश्यकता हो सकती है जो वेब पेजों या प्रस्तुतियों में सहजता से एकीकृत हो सकें। यह ट्यूटोरियल आपको .NET के लिए Aspose.Cells का उपयोग करके एक एक्सेल स्प्रेडशीट को पारदर्शी PNG छवि में बदलने के बारे में मार्गदर्शन करता है।
@@ -144,11 +137,3 @@ Aspose.Cells का उपयोग करते समय अपने एप�
 - **मुफ्त परीक्षण**: [Aspose.Cells निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

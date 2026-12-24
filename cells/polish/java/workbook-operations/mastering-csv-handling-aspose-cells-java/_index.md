@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie obsługi plików CSV za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -166,11 +159,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoim kolej
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do obsługi plików CSV z pewnością siebie, używając Aspose.Cells dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

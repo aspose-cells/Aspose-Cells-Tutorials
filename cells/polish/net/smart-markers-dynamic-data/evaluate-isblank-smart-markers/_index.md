@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oceń IsBlank za pomocą inteligentnych znaczników w Aspose.Cells
 
 ## Wstęp
@@ -118,11 +112,3 @@ Jeśli zbiór danych jest pusty, znaczniki inteligentne nie zostaną wypełnione
 Chociaż dostępna jest bezpłatna wersja próbna, dalsze korzystanie będzie wymagało zakupionej licencji. Więcej szczegółów można znaleźć [Tutaj](https://purchase.aspose.com/buy).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Wsparcie znajdziesz w [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie społeczność i wsparcie techniczne są aktywne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

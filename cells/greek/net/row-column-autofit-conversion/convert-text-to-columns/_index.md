@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή κειμένου σε στήλες στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -100,12 +94,3 @@ wb.Save(dataDir + "outputTextToColumns.xlsx");
 Απολύτως! Με απλά παραδείγματα και εκτενή τεκμηρίωση, ακόμη και οι αρχάριοι μπορούν να το κατανοήσουν γρήγορα.
 ### Ποιες άλλες δυνατότητες προσφέρει το Aspose.Cells;
 Πέρα από τον χειρισμό κειμένου, το Aspose.Cells υποστηρίζει τη δημιουργία γραφημάτων, την επικύρωση δεδομένων, τους υπολογισμούς τύπων και πολλά άλλα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

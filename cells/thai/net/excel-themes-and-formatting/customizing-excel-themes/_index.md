@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งธีม Excel ตามโปรแกรม
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 คุณสามารถบันทึกในรูปแบบต่างๆ เช่น XLSX, XLS, CSV และอื่นๆ อีกมากมาย!
 ### ฉันสามารถหาเอกสารเกี่ยวกับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

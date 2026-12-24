@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit a uložit kontingenční tabulku pomocí Aspose.Cells v Javě ve formátu ODS
 ## Nástroje pro analýzu dat
 rychle se měnícím světě analýzy dat je klíčové mít robustní nástroje pro správu a interpretaci rozsáhlých datových sad. Ať už pracujete na finančních reportech nebo analyzujete marketingové trendy, vytváření užitečných kontingenčních tabulek může transformovat nezpracovaná data do praktických poznatků. Tento tutoriál vás provede používáním knihovny Aspose.Cells pro Javu – výkonné knihovny, která zjednodušuje automatizaci Excelu v aplikacích Java – k vytvoření a uložení kontingenční tabulky jako souboru ODS.
@@ -155,11 +148,3 @@ Nyní jste zvládli vytváření a ukládání kontingenční tabulky pomocí kn
 - [Bezplatný zkušební přístup](https://releases.aspose.com/cells/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

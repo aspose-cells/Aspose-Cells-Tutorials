@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में चित्र की स्थिति (आनुपातिक)
 
 ## परिचय
@@ -111,11 +105,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 Aspose.Cells JPEG, PNG, BMP, GIF, और TIFF सहित विभिन्न प्रारूपों का समर्थन करता है।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 किसी भी प्रश्न के लिए, कृपया यहां जाएं [सहयता मंच](https://forum.aspose.com/c/cells/9) जहां आप अपने प्रश्न पूछ सकते हैं.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

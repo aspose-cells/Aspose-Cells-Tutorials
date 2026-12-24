@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como importar matrizes com eficiência para uma pasta de trabalho do Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -191,11 +184,3 @@ R: Familiarize-se com os conceitos básicos de Java e configure um ambiente de d
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Informações sobre teste gratuito e licença temporária](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

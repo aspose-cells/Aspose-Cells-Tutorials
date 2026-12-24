@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje w skoroszycie Aspose.Cells
 
 ## Wstęp
@@ -599,13 +593,3 @@ Dowiedz się, jak programowo utworzyć nowy skoroszyt Excel w C# przy użyciu As
 
 ### [Utwórz nowy skoroszyt w C# – Kompletny przewodnik programistyczny](./create-new-workbook-in-c-complete-programming-guide/)
 Dowiedz się, jak w pełni utworzyć nowy skoroszyt Excel w C# przy użyciu Aspose.Cells, krok po kroku.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

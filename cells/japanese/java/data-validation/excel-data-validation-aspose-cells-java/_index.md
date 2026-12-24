@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel のデータ検証リストを作成する方法
 
 ## 導入
@@ -203,11 +196,3 @@ Aspose.Cells で最適なパフォーマンスを得るには:
 - **購入：** ライセンスを取得するには [Aspose 購入ポータル](https://purchase。aspose.com/buy).
 - **無料トライアル:** Aspose のサイトで無料トライアルを使用して機能をテストしてください。
 - **一時ライセンス:** 延長評価のための一時ライセンスを申請するには、 [ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

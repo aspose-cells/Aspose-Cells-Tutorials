@@ -50,10 +50,6 @@ title: Docker Görüntüsü Oluşturma ve Docker Konteynerini Çalıştırma –
 url: /tr/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Görüntüsü Oluşturma ve Docker Konteyneri Çalıştırma – Tam Kılavuz
 
 Hiç **build docker image** bir basit web uygulaması için nasıl yapılır ve ardından sorunsuz bir şekilde nasıl çalıştırılır diye merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici konteynerle çalışmaya ilk adım attıklarında aynı duvara çarpar. Bu öğreticide, bir Dockerfile yazmaktan doğru portu açmaya ve son olarak `docker run` ile bu portu ana makinenize eşlemeye kadar tüm süreci adım adım inceleyeceğiz. Sonunda **run docker container** nasıl doğru port eşlemesiyle yapılır tam olarak bilecek ve Docker’da bir portun açılmasının neden önemli olduğunu göreceksiniz.
@@ -281,17 +277,10 @@ What’s next? Try swapping the Flask app for a Go binary, add environment varia
 
 Happy container
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

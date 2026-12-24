@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में शीट्स के बीच छवियों की प्रतिलिपि बनाना
 
 ## परिचय
@@ -203,11 +196,3 @@ workbook.save(outDir + "CPfOneWToAnother_out.xls");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों की खोज करके, आप Aspose.Cells for Java में गहराई से जा सकते हैं और अपनी Excel स्वचालन क्षमताओं को बढ़ा सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

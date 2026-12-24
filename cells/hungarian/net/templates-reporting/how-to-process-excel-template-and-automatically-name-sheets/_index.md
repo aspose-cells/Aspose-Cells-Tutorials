@@ -58,10 +58,6 @@ title: Hogyan dolgozzuk fel az Excel sablont, és automatikusan nevezzük el a l
 url: /hu/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan dolgozzuk fel az Excel sablont, és nevezze el automatikusan a lapokat C#‑ban
 
 Ha **Excel sablont** kell feldolgoznia egy .NET alkalmazásban, ez az útmutató megbízható módot mutat be munkafüzetek generálására és a **lapok automatikus elnevezésére**. A GroupDocs.Parser `SmartMarkerProcessor`‑ével adatot köthet a sablonhoz, részletes lapokat hozhat létre futás közben, és a munkafüzetet rendezetten tarthatja anélkül, hogy kézzel kellene átnevezni.
@@ -296,17 +292,10 @@ Most már tudja, hogyan **process excel template** fájlokat kezeljen C#‑ban, 
 
 Boldog kódolást, és élvezze az egyszerűsített Excel automatizálást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Áp dụng màu nền xen kẽ cho các hàng trong C# – Hướng dẫn
 url: /vi/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng màu nền xen kẽ cho các hàng trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **áp dụng màu nền xen kẽ cho các hàng** trong một bảng dữ liệu nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất — hầu hết các lập trình viên đều gặp khó khăn này khi lần đầu muốn làm cho bảng trông thân thiện hơn. Tin tốt là gì? Chỉ với vài dòng C# bạn đã có thể **đặt màu nền cho hàng**, thêm **nền màu vàng nhạt**, và tạo ra một lưới gọn gàng giúp cải thiện khả năng đọc ngay lập tức.
@@ -246,8 +242,3 @@ class Program
 
 **Hỏi: Nếu tôi cần **tô màu các hàng xen kẽ** trong một bảng PDF thay vì bảng Excel thì sao?**  
 Đáp: Hầu hết các trình tạo bảng PDF (ví dụ iTextSharp, PdfSharp) cho phép bạn đặt `BackgroundColor` cho mỗi hàng. Công thức modulo tương tự vẫn áp dụng—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

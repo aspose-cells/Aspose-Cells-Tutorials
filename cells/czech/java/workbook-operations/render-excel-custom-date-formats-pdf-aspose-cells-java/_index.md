@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní převod Excelu do PDF s vlastními formáty data pomocí Aspose.Cells pro Javu
 ## Zavedení
 Máte potíže s ručním převodem souborů Excel do PDF, které zachovávají vlastní formáty data? Zjednodušte si tento proces bez námahy s **Aspose.Cells pro Javu**Tato příručka ukazuje, jak efektivně automatizovat převod a zajistit tak, aby prezentace vašich dat zůstala neporušená.
@@ -139,11 +132,3 @@ A5: Navštivte fóra Aspose, kde vám pomohou komunity, nebo se obraťte přímo
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 Dodržováním tohoto průvodce jste nyní vybaveni k zefektivnění procesů konverze dokumentů pomocí Aspose.Cells pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

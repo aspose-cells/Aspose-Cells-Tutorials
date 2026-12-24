@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में पंक्तियाँ और कॉलम कैसे छिपाएँ
 
 Excel वर्कशीट में पंक्तियों और स्तंभों की दृश्यता को प्रबंधित करने के लिए .NET के लिए Aspose.Cells का उपयोग करने पर इस व्यापक गाइड में आपका स्वागत है। यदि आपको अपनी स्प्रेडशीट के प्रदर्शन पर सटीक नियंत्रण की आवश्यकता है, तो यह ट्यूटोरियल आपके लिए एकदम सही है। हम प्रदर्शित करेंगे कि Aspose.Cells के साथ Excel फ़ाइलों को कुशलतापूर्वक कैसे हेरफेर किया जाए।
@@ -172,11 +165,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

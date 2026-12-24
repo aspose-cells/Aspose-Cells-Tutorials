@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Bảng thành Phạm vi với Tùy chọn
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Mặc dù bạn có thể tải xuống bản dùng thử miễn phí để ki�
 Chắc chắn rồi! Với tài liệu phong phú và nhiều ví dụ, người mới bắt đầu có thể nhanh chóng làm quen với việc sử dụng thư viện.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy nhiều kiến thức, đặt câu hỏi và tương tác với cộng đồng trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

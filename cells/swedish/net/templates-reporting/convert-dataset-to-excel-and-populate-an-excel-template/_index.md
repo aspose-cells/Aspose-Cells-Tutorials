@@ -35,10 +35,6 @@ title: Konvertera dataset till Excel och fyll i en Excel‑mall
 url: /sv/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera dataset till Excel och fyll i en Excel-mall
 
 Om du behöver **konvertera dataset till Excel** och automatiskt fylla i en befintlig arbetsbok, visar den här guiden hur du gör det med Aspose.Cells för .NET. Du kommer att lära dig hur du **laddar Excel-mallen**, ersätter smarta markörer med data och **genererar Excel från mallen** på bara några kodrader.
@@ -212,8 +208,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Lägg till kommentar i Excel – Hur man fyller i en Excel-mall med smarta markörer i](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Hur man laddar mall och skapar Excel-rapport med SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel-mallar och rapporteringshandledningar för Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

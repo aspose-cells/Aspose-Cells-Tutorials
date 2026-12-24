@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suma częściowa i obliczenia w programie Excel
 
 ## Wstęp
@@ -34,11 +28,3 @@ Czy zastanawiałeś się kiedyś, skąd ta irytująca formuła pobiera swoje dan
 Dowiedz się, jak tworzyć sumy częściowe w programie Excel za pomocą pakietu Aspose.Cells dla platformy .NET, korzystając z tego prostego samouczka krok po kroku.
 ### [Śledzenie precedensów w programie Excel](./tracing-precedents-in-excel/)
 Dowiedz się, jak śledzić precedensy w programie Excel za pomocą Aspose.Cells dla .NET! Odkryj samouczki kodowania krok po kroku, które udoskonalą Twoje umiejętności arkusza kalkulacyjnego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

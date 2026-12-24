@@ -25,10 +25,6 @@ title: Dátum kinyerése Excelből C#‑ban – Teljes lépésről‑lépésre �
 url: /hu/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum kinyerése Excelből – Teljes programozási útmutató
 
 Valaha is szükséged volt **extract date from Excel**-re, de nem tudtad, hogyan kezeld a kultúra‑specifikus formátumokat? Nem vagy egyedül. Akár egy japán táblázatból kell kinyerned egy pénzügyi időszakot, akár csak a dátumokat normalizálod egy jelentéscsővezetékhez, a trükk, hogy helyesen töltsd be a munkafüzetet, olvasd ki a megfelelő cellát, és mondd meg a .NET‑nek, melyik kultúrát használja.
@@ -215,8 +211,3 @@ Boldog kódolást, és legyen minden táblázat, amivel találkozol, tiszta, hel
 ---  
 
 ![Excelből dátum kinyerése példa](image.png "Excelből dátum kinyerése"){: alt="excelből dátum kinyerése"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

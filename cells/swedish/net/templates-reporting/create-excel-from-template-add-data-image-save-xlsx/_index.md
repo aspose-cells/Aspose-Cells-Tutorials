@@ -29,10 +29,6 @@ title: Skapa Excel från mall – Lägg till data, bild, spara XLSX
 url: /sv/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel från mall – Komplett C#‑guide
 
 Behöver du **skapa Excel från mall** i C#? Du är inte ensam—många utvecklare stöter på exakt detta hinder när de automatiserar rapporter, fakturor eller instrumentpaneler. I den här handledningen går vi igenom en praktisk, end‑to‑end‑lösning som visar hur du laddar en mall, **lägger till data i Excel**, placerar ett **bild i Excel**, och slutligen **sparar arbetsboken som XLSX** så att du kan leverera filen till användare eller downstream‑system.
@@ -98,15 +94,8 @@ En mall låter designers arbeta i Excels UI, applicera stilar, skydda celler ell
 
 Med arbetsboken i minnet är nästa logiska steg att **lägga till data i Excel**. Föreställ dig att du har en lista med försäljningssiffror som du vill placera i en tabell som börjar i cell `A2`. Här är ett koncist sätt att göra det:
 
-
-
 ## Relaterade handledningar
 
 - [Hur du infogar bilder i Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

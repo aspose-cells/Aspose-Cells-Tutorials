@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートに印刷タイトルを実装する
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.Cells for .NETを使えば、ほんの数ステップでExcelワークシ
 ダウンロードはこちらから [このリンク](https://releases。aspose.com/cells/net/).
 ### Aspose.Cells のサポートを受ける方法はありますか?
 はい、サポートが必要な場合は、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

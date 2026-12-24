@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren der Seitenreihenfolge im Arbeitsblatt
 
 ## Einführung
@@ -75,12 +69,3 @@ Einige Funktionen können ohne Lizenz eingeschränkt sein. Sie können versuchen
 Während Aspose.Cells die Druckeinrichtung ermöglicht, müssen Sie die gespeicherte Datei in Excel öffnen, um eine Vorschau anzuzeigen, da in Aspose keine direkte Vorschau verfügbar ist.
 ### Ist diese Seitenreihenfolgeeinstellung mit anderen Formaten wie PDF kompatibel?
 Ja, sobald die Seitenreihenfolge festgelegt ist, wird sie auf PDF-Exporte oder andere unterstützte Formate angewendet, wodurch ein konsistenter Seitenfluss gewährleistet wird.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

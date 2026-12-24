@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstbestand opslaan met aangepaste scheidingsteken
 
 ## Invoering
@@ -87,11 +81,3 @@ Ja! U kunt bestaande Excel-bestanden maken, wijzigen en opslaan met de Aspose.Ce
 Controleer uw bestandspaden en zorg ervoor dat uw Excel-bestanden niet in een ander programma geopend zijn. Als de problemen aanhouden, kunt u hulp zoeken op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Kan ik in andere formaten dan CSV opslaan?
 Absoluut! Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS en zelfs PDF. Je hoeft alleen de bestandsextensie aan te passen bij het opslaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

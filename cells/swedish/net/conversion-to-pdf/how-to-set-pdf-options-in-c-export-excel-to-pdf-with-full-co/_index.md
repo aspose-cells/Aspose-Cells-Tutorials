@@ -25,10 +25,6 @@ title: Hur du ställer in PDF‑alternativ i C# – Exportera Excel till PDF med
 url: /sv/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in PDF‑alternativ i C# – Exportera Excel till PDF
 
 Har du någonsin undrat **hur man ställer in PDF**‑parametrar när du behöver exportera en Excel‑arbetsbok från C#? Du är inte ensam. Många utvecklare stöter på problem när standard‑PDF‑utdata ser bra ut men misslyckas med efterlevnadskontroller eller missar formateringsnyanser.  
@@ -276,8 +272,3 @@ Nästa steg kan du utforska:
 - Automatisera batch‑konverteringar för hela mappar med Excel‑filer
 
 Känn dig fri att experimentera med alternativen, och låt oss veta i kommentarerna vilken variant som sparade dig mest tid. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

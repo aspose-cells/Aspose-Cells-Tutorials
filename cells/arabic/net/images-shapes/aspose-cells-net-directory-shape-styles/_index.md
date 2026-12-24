@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء الدليل وتنسيق الأشكال في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -222,11 +215,3 @@ com.aspose.cells.Workbook.save(workbook, outputDir + "/book1.out.xls"); // حف�
 
 3. **هل يمكنني تخصيص نمط الشرطة بما يتجاوز الخيارات المحددة مسبقًا في Aspose.Cells؟**
    - على الرغم من وجود أنماط قياسية مثل الصلبة أو المتقطعة، إلا أن التخصيصات قد تتطلب منطقًا إضافيًا خارج الأساليب المضمنة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

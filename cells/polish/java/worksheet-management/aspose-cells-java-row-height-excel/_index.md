@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zautomatyzuj regulację wysokości wiersza w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -189,11 +182,3 @@ Gotowy, aby to wypróbować? Wdrażaj to, czego nauczyłeś się dzisiaj, w swoi
 - **Opcje zakupu**Szczegóły dotyczące licencji można znaleźć na stronie [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Cells dzięki dostępnej bezpłatnej wersji próbnej [Tutaj](https://releases.aspose.com/cells/java/).
 - **Fora wsparcia**:Dołącz do dyskusji i zadawaj pytania w [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

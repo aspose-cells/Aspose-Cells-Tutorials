@@ -54,10 +54,6 @@ title: 在 Java 中建立新工作簿並複製樞紐分析表 – 完整逐步�
 url: /zh-hant/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立新工作簿並複製樞紐分析表 – 完整步驟指南
 
 有沒有想過在保留現有檔案中複雜樞紐分析表的同時 **create new workbook**？如果你曾經盯著 Excel 表格，心想「我需要把這個樞紐分析表放到另一個工作簿」卻抓頭苦惱，你並不孤單。好消息是，使用 Aspose.Cells for Java，你只需幾行程式碼就能複製樞紐分析表。
@@ -249,8 +245,3 @@ public class CopyPivotTableDemo {
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

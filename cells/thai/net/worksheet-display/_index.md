@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงแผ่นงาน
 
 ## การแนะนำ
@@ -80,11 +74,3 @@
 เรียนรู้วิธีแบ่งแผงเวิร์กชีตโดยใช้ Aspose.Cells สำหรับ .NET ในคู่มือทีละขั้นตอน เหมาะอย่างยิ่งสำหรับการวิเคราะห์ข้อมูลที่ได้รับการปรับปรุงและการปรับแต่งมุมมอง
 ### [ใช้ปัจจัยการซูมกับเวิร์กชีต](./apply-zoom-factor/)
 เรียนรู้การปรับค่าการซูมของเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนเพื่อปรับปรุงการอ่านและการนำเสนอข้อมูล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सब स्क्रिप्ट प्रभाव के साथ कार्य करना
 
 ## परिचय
@@ -108,11 +102,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 आप सहायता पा सकते हैं और प्रश्न पूछ सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

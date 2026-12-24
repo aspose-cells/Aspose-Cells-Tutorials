@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar una marca de agua de WordArt a Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -235,11 +228,3 @@ Explore más funciones de Aspose.Cells integrándolo con otros sistemas o automa
 - **Prueba gratuita**:Obtenga una licencia de prueba a través de [Pruebas gratuitas de Aspose](https://releases.aspose.com/cells/java/).
 - **Licencia temporal**:Solicitar acceso temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Foro de soporte**: Interactuar con la comunidad en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

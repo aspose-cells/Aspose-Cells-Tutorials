@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí pivotních tabulek v Javě s Aspose.Cells
 
 ## Zavedení
@@ -218,11 +211,3 @@ A: Načtěte pouze nezbytné pracovní listy nebo použijte streamovací API pro
 
 **Otázka: Jaká jsou některá běžná úskalí při konfiguraci pivotních tabulek v Javě pomocí Aspose.Cells?
 A:** Abyste předešli chybám ve výpočtech, ujistěte se, že jsou nastaveny správné indexy a pozice. Před použitím konfigurací v produkčních sešitech je vždy otestujte s ukázkovými daty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

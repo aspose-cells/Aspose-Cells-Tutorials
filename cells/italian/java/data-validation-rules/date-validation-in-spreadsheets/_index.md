@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida della data nei fogli di calcolo
-
 
 ## Introduzione
 
@@ -115,11 +108,3 @@ Sì, Aspose.Cells per Java offre un'ampia gamma di funzionalità per lavorare co
 ### Dove posso trovare altre risorse ed esempi per Aspose.Cells per Java?
 
 Puoi fare riferimento al [Riferimento API Aspose.Cells per Java](https://reference.aspose.com/cells/java/) per documentazione ed esempi esaustivi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

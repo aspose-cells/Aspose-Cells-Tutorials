@@ -47,12 +47,6 @@ url: /ja/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelチャートにデータ ラベルを追加し、チャート タイプを変更する – Aspose.Cells Java
 
 インタラクティブなチャートは Excel レポートに新たな洞察レベルをもたらし、**ツールチップの追加方法** により情報が瞬時に読み取れます。このチュートリアルでは **Excelチャートにデータ ラベルを追加** し、**チャート タイプを変更** し、Aspose.Cells を使用したインタラクティブな Java ソリューションの作成方法を学びます。また、ツールチップの追加とシンプルなドリルダウン ハイパーリンクの設定方法も紹介します。
@@ -209,12 +203,3 @@ A: 完全なチャート関連クラスとメソッドの一覧は [Aspose.Cells
 - [How to Modify Excel Charts and Data Labels Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extract Excel Chart Axis Labels Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Create Bubble Charts in Excel Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

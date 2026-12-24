@@ -42,10 +42,6 @@ title: สร้างแผ่นงานจากรายการ – ค�
 url: /th/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง worksheets จากรายการ – คู่มือเทมเพลต Excel C#
 
 เคยต้องการ **create worksheets from list** แต่ไม่แน่ใจว่าจะเปลี่ยน collection ธรรมดาให้เป็นไฟล์ Excel ที่สมบูรณ์ได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายสถานการณ์เช่นการรายงานหรือ HR คุณเริ่มด้วยเทมเพลตเดียว, ป้อนรายการแผนก, และคาดหวังให้ได้ worksheet ใหม่สำหรับแต่ละรายการ—โดยไม่ต้องคัดลอกชีตด้วยตนเอง  
@@ -275,8 +271,3 @@ A: Yes. Aspose.Cells is cross‑platform; just ensure the native dependencies ar
 - [สร้างวัตถุ List Excel ด้วย Aspose.Cells .NET: คู่มือทีละขั้นตอน](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [วิธีรวม Worksheets ใน Excel ด้วย Aspose.Cells for .NET: คู่มือครบถ้วน](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [วิธีปลดล็อกและปกป้อง Worksheets ใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

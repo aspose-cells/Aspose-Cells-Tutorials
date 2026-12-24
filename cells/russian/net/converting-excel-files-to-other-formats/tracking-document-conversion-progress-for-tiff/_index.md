@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отслеживание процесса преобразования документа в формат TIFF программным способом в .NET
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь со стороны сообщества и команды Aspose.
 ### Как начать работу с Aspose.Cells?  
 Вы можете скачать библиотеку и ознакомиться с ней [документация](https://reference.aspose.com/cells/net/) для учебных пособий и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

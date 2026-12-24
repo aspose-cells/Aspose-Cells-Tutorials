@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tambahkan Kontrol Label ke Bagan Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -164,12 +157,3 @@ A5: Tentu saja. Gunakan logika kondisional dalam kode C# Anda untuk menempatkan 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai visualisasi data dengan Aspose.Cells, dan tingkatkan cara Anda menyajikan dan menganalisis data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 複製工作表
 
 ## 介紹
@@ -47,11 +41,3 @@ Aspose.Cells for .NET 提供了強大的操作 Excel 檔案的功能，包括複
 | [在 C# 中複製工作簿 – 匯出表格至另一工作表](./copy-workbook-in-c-export-table-to-another-worksheet/) |透過本逐步指南學習在 C# 中使用 Aspose.Cells for .NET 複製工作簿並將表格匯出至其他工作表。 |  
 | [使用 C# 建立重複的詳細工作表](./create-duplicated-detail-sheets-in-excel-using-c/) |透過本指南學習如何使用 C# 在 Excel 中建立並複製詳細工作表。 |  
 | [使用 Aspose.Cells 複製含樞紐分析表的工作表（C#）](./copy-worksheet-with-pivot-in-c-using-aspose-cells/) |了解如何在 C# 中使用 Aspose.Cells 複製包含樞紐分析表的工作表。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

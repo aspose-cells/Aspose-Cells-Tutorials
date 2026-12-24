@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # اكتشف الحد الأقصى لعدد الصفوف والأعمدة في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -172,11 +165,3 @@ Console.WriteLine("DiscoverMaxRowsColumns executed successfully.");
 ## موارد
 - **التوثيق:** [توثيق Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/)
 - **تحميل:** [احصل على أحدث إصدار](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

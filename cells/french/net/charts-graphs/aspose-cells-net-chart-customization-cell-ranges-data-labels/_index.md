@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la personnalisation des graphiques avec Aspose.Cells : afficher les plages de cellules sous forme d'étiquettes de données
 
 ## Introduction
@@ -164,11 +157,3 @@ Essayez de mettre en œuvre ces techniques et voyez comment elles peuvent améli
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Plongez dans la documentation et les ressources fournies pour améliorer vos compétences avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

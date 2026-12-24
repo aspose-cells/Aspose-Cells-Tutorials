@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में चार्ट टिक लेबल दिशा कैसे बदलें
 
 ## परिचय
@@ -181,11 +174,3 @@ Console.WriteLine("Tick label direction changed successfully.");
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस ट्यूटोरियल का अनुसरण करके, अब आप .NET के लिए Aspose.Cells के साथ अपने चार्ट को बेहतर बनाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

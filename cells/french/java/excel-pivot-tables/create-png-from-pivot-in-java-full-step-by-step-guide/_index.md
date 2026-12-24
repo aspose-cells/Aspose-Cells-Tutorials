@@ -47,10 +47,6 @@ title: Créer un PNG à partir d'un pivot en Java – Guide complet étape par �
 url: /fr/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG à partir d'un tableau croisé dynamique en Java – Guide complet étape par étape
 
 Vous vous êtes déjà demandé comment **créer un PNG à partir d'un tableau croisé dynamique** sans ouvrir Excel manuellement ? Peut-être devez‑vous intégrer un graphique croisé dynamique dans un rapport, ou vous construisez un tableau de bord qui récupère des données en temps réel depuis un fichier .xlsx. La bonne nouvelle, c’est que vous n’avez pas besoin de vous battre avec des objets COM ou du screen‑scraping — Java peut le faire proprement.
@@ -214,8 +210,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Exporter le classeur Excel en image avec Aspose.Cells pour Java : Guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Personnaliser la mondialisation du tableau croisé dynamique et l’export PDF en Java avec Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [Comment gérer la compatibilité des tableaux croisés dynamiques Excel avec Aspose.Cells pour .NET | Guide d’analyse de données](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

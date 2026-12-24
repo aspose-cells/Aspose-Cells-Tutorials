@@ -25,10 +25,6 @@ title: Excel को PowerPoint में बदलें – चरण‑दर�
 url: /hi/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में बदलें – चरण‑दर‑चरण C# गाइड
 
 क्या आपको कभी **Excel को PowerPoint में बदलने** की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब वे डेटा‑सम्पन्न स्प्रेडशीट्स को प्रस्तुति‑तैयार डेक्स में बदलने की कोशिश करते हैं।
@@ -254,8 +250,3 @@ namespace ExcelToPowerPointDemo
 ## निष्कर्ष
 
 अब आप जानते हैं **C# और Aspose.Cells का उपयोग करके Excel को PowerPoint में कैसे बदलें**। मुख्य चरण—वर्कबुक लोड करना, `PresentationSaveOptions` सेट करना, और `Save` कॉल करना—सरल हैं, फिर भी ट्यूटोरियल ने **Excel से PowerPoint उत्पन्न करने** के पहलुओं जैसे मेमोरी हैंडलिंग को भी कवर किया,  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

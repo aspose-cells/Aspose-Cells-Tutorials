@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 頁面設置
 
 在當今數據驅動的世界中，有效地呈現資訊至關重要。無論您是建立報告還是準備列印文檔，設定正確的頁面設定選項都可以顯著提高可讀性和專業性。使用 Aspose.Cells for .NET，您可以獲得強大的功能來調整工作表的頁面方向、跨多頁調整內容、設定自訂紙張尺寸等。在本教學中，我們將探討如何利用這些功能在 .NET 環境中使用 Aspose.Cells 優化您的 Excel 文件。
@@ -175,11 +168,3 @@ Aspose.Cells for .NET 提供了強大的功能來自訂 Excel 頁面設置，這
 - [免費試用和臨時許可證信息](https://releases.aspose.com/cells/net/)
 
 透過遵循本指南，您可以使用 Aspose.Cells for .NET 強大的頁面設定功能來增強您的 Excel 文件。探索這些選項以簡化您的文件準備過程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

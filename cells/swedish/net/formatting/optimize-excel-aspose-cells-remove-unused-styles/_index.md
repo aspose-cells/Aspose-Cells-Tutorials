@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera dina Excel-arbetsböcker med Aspose.Cells: Ta bort oanvända stilar
 
 ## Introduktion
@@ -162,11 +155,3 @@ Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) och ut
 - **Gratis provperiod**: [Kom igång](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

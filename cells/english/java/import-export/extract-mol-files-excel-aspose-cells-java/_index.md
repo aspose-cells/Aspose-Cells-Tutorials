@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract Embedded Molecule Files from Excel with Aspose.Cells for Java
 
 ## Introduction
@@ -173,11 +166,3 @@ Try implementing this extraction feature today, and take your data management sk
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and maximize the potential of Aspose.Cells for Java in your projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

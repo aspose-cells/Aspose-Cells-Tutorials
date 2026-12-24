@@ -33,10 +33,6 @@ title: Kopiowanie tabeli przestawnej między arkuszami w C# – przewodnik krok 
 url: /pl/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie tabeli przestawnej między arkuszami w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **copy pivot table** z jednego arkusza do drugiego w pliku .xlsx, ten przewodnik pokaże Ci dokładnie, jak to zrobić w C#. Dowiesz się, jak **load Excel workbook C#**, zdefiniować pasujące zakresy i **copy range to worksheet**, zachowując tabelę przestawną nienaruszoną. Rozwiązanie działa z Aspose.Cells .NET, biblioteką, która zachowuje definicje tabel przestawnych podczas operacji kopiowania.
@@ -167,8 +163,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz nowy skoroszyt – Jak skopiować arkusz z tabelą przestawną](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Utwórz nowy skoroszyt Excel – Kopiuj i duplikuj tabelę przestawną](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Jak skopiować zakres z tabelami przestawnymi w C# – Kompletny przewodnik](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

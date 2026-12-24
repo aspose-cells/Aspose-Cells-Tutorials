@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como desbloquear e proteger planilhas do Excel usando Aspose.Cells para .NET
 Libere todo o potencial das suas planilhas do Excel dominando como desbloquear colunas, bloquear linhas e proteger planilhas usando o Aspose.Cells para .NET. Este guia completo orientará você na implementação eficaz desses recursos, garantindo flexibilidade e segurança em suas tarefas de gerenciamento de dados.
 
@@ -191,11 +184,3 @@ Para leitura adicional e recursos:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque hoje mesmo em sua jornada para dominar a automação do Excel com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

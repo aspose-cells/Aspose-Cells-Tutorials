@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить выравнивание ячеек Excel без потери форматирования
 
 ## Введение
@@ -184,11 +178,3 @@ Aspose.Cells в первую очередь поддерживает .NET, Java 
 
 ### Могу ли я применить несколько стилей одновременно?
 Да, вы можете создать несколько объектов Style и применять их последовательно или условно по мере необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

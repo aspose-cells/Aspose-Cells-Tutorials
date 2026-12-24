@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyelaraskan Teks Secara Horizontal di Sel Excel
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Tentu saja! Aspose.Cells menyediakan berbagai opsi untuk pemformatan sel, termas
 Aspose.Cells mendukung berbagai format Excel, termasuk XLS, XLSX, dan banyak lagi.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat menemukan bantuan di [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص المجاميع الفرعية باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -156,11 +149,3 @@ GlobalizationSettings.setInstance(globalizationSettings);
 - **نسخة تجريبية مجانية**: https://releases.aspose.com/cells/java/
 - **رخصة مؤقتة**: https://purchase.aspose.com/temporary-license/
 - **يدعم**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

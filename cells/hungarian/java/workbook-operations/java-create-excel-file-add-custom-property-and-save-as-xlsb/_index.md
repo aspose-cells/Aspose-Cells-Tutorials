@@ -56,10 +56,6 @@ title: 'Java: Excel-fájl létrehozása, egyéni tulajdonság hozzáadása és m
 url: /hu/java/workbook-operations/java-create-excel-file-add-custom-property-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java create excel file, add custom property and save as XLSB
 
 Ha **java create excel file**-ra van szükséged, amely további metaadatokat tartalmaz, ez az útmutató pontosan megmutatja, hogyan. Az Aspose.Cells for Java használatával egy egyéni tulajdonságot adhat hozzá egy munkalaphoz, majd **save workbook as xlsb**-t három egyszerű lépésben.
@@ -223,8 +219,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése SVG formátumban az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel fájl létrehozása Java-val és formázása az Aspose.Cells segítségével](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

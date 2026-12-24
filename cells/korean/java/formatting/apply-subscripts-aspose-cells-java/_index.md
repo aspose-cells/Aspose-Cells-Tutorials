@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에 하위 첨자 적용
 
 오늘날 데이터 중심 세상에서는 정보를 명확하고 정확하게 표현하는 것이 매우 중요합니다. 개발자들이 Excel 작업을 자동화할 때 흔히 겪는 어려움 중 하나는 셀에 아래 첨자나 위 첨자와 같은 특수 텍스트 서식을 프로그래밍 방식으로 적용하는 것입니다. 이 종합 가이드에서는 Java에서 Aspose.Cells 라이브러리를 사용하여 아래 첨자 서식을 손쉽게 적용하는 방법을 보여줍니다.
@@ -148,11 +141,3 @@ Java의 구독자 서식 기능에 Aspose.Cells를 사용하면 다음과 같은
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 사용하여 강력한 Excel 자동화 기능을 활용해보세요. 더 자세한 정보를 얻으려면 포괄적인 설명서를 꼭 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření scénářů v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -183,11 +176,3 @@ Ujistěte se, že upravujete správný list a že váš kód správně přidáv�
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Stáhnout**Získejte nejnovější verzi z [Soubory ke stažení Aspose](https://releases.aspose.com/cells/java/)
 - **Nákup**Kupte si licenci přímo na [Nákup Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

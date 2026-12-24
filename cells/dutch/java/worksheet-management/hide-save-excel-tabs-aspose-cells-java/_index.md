@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: Excel-tabbladen moeiteloos verbergen en opslaan
 
 ## Invoering
@@ -165,12 +158,3 @@ Klaar voor de volgende stap? Ontdek meer functies van Aspose.Cells en integreer 
 - [Steun](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, kunt u uw Excel-bestanden effectief beheren en aanpassen met Aspose.Cells voor Java. Probeer deze oplossingen vandaag nog in uw projecten te implementeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

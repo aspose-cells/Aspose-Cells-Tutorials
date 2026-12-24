@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: HTML रूपांतरण के लिए छवि प्राथमिकताएँ सेट करना
 
 ## परिचय
@@ -162,12 +155,3 @@ System.out.println("PDF Creation Time successfully.");
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें, और डिजिटल युग में Excel डेटा को संभालने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

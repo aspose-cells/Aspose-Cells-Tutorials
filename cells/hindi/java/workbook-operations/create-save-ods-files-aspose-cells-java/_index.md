@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके ODS फ़ाइलें बनाएँ और सहेजें
 
 ## जावा के लिए Aspose.Cells का उपयोग करके ODS फ़ाइलें कैसे बनाएँ और सहेजें: एक डेवलपर गाइड
@@ -210,11 +203,3 @@ A5: हां, Aspose.Cells को विभिन्न जावा फ्र�
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें और अपने स्प्रेडशीट प्रबंधन कार्यों को सरल बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

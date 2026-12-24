@@ -23,10 +23,6 @@ title: C#에서 피벗 테이블을 이미지로 내보내는 방법 – 단계�
 url: /ko/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 테이블을 이미지로 내보내는 방법 – 완전 가이드
 
 서드파티 스크린샷 도구 없이 **C#에서 피벗 테이블을 이미지로 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 종종 피벗 차트의 깔끔한 이미지를 PDF, 웹 페이지, 또는 이메일 보고서에 삽입해야 합니다. 좋은 소식은? 몇 줄의 코드만으로 Excel 파일에서 피벗을 직접 추출하여 PNG로 저장할 수 있습니다.
@@ -275,8 +271,3 @@ namespace PivotExportDemo
 **C#에서 피벗 테이블을 이미지로 내보내는 방법**에 대해 알아야 할 모든 것을 다루었습니다: 워크북 로드, 피벗 범위 추출, 그리고 이미지 파일로 저장하기. 위의 완전한 실행 예제는 정확한 단계들을 보여주고, 각 호출 뒤에 숨은 “왜”를 설명하며, 흔히 발생하는 함정도 짚어줍니다.
 
 직접 Excel 파일로 시도해 보고, 해상도를 조정하거나 여러 피벗을 순회해 보세요—활용할 공간이 충분합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

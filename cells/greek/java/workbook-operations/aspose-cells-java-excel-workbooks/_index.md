@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Αυτοματοποίηση βιβλίων εργασίας Excel
 
 ## Εισαγωγή
@@ -214,11 +207,3 @@ public class SaveWorkbook {
 
 3. **Υπάρχει υποστήριξη για άλλες μορφές αρχείων Excel εκτός από το XLSX;**
    - Απολύτως! Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLS και CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

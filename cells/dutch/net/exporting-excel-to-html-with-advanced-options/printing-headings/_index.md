@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppen programmatisch afdrukken in Excel
 
 ## Invoering
@@ -79,11 +73,3 @@ Hoewel u Aspose.Cells kunt gebruiken met een gratis proefperiode, is voor langdu
 U kunt toegang krijgen tot het ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9) voor al uw vragen en probleemoplossingsbehoeften.
 ### Kan Aspose.Cells met andere programmeertalen gebruikt worden?  
 Ja, Aspose.Cells biedt versies voor Java, Python en andere talen, waardoor veelzijdige ontwikkeling op verschillende platformen mogelijk is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

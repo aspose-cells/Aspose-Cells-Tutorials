@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المصنف بتنسيق جدول بيانات XML المفتوح الصارم في .NET
 
 ## مقدمة
@@ -94,11 +88,3 @@ Console.WriteLine("SaveWorkbookToStrictOpenXMLSpreadsheetFormat executed success
 إذا كانت لديك أسئلة أو تحتاج إلى مساعدة، يمكنك زيارة منتدى الدعم [هنا](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني حفظ المصنف بتنسيقات مختلفة؟
 بالتأكيد! يتيح لك Aspose.Cells حفظ مصنفك بتنسيقات مختلفة، مثل PDF وCSV وغيرها، حسب احتياجاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

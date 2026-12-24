@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie inicjalizacji skoroszytu i stylów indeksów dolnych za pomocą Aspose.Cells .NET
 
 W dziedzinie manipulacji danymi programowe tworzenie i stylizowanie plików Excel może usprawnić przepływy pracy i zwiększyć produktywność. Dla programistów pracujących w ekosystemie .NET Aspose.Cells zapewnia potężne rozwiązanie do automatyzacji tych zadań. Ten samouczek przeprowadzi Cię przez inicjowanie skoroszytu i stosowanie stylów indeksów dolnych za pomocą Aspose.Cells dla .NET.
@@ -173,11 +166,3 @@ Nauczyłeś się, jak zainicjować skoroszyt i zastosować styl indeksu dolnego 
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te techniki w swoich aplikacjach .NET i już dziś zwiększ możliwości obsługi plików Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

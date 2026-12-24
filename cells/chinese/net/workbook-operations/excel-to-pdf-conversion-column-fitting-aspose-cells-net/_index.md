@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 到 PDF 的转换：Aspose.Cells .NET 实现完美列拟合
 
 ## 介绍
@@ -143,11 +136,3 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 - **免费试用**：先试用，探索功能 [这里](https://releases。aspose.com/cells/net/).
 - **临时执照**：申请临时执照 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入 Aspose 社区论坛寻求帮助和讨论 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

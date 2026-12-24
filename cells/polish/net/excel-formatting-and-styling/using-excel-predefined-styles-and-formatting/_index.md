@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z predefiniowanych stylów i formatowania programu Excel
 
 ## Wstęp
@@ -106,11 +100,3 @@ Wersja próbna może ograniczać niektóre funkcje, jednak jest to świetny spos
 Możesz stylizować czcionki, kolory, obramowania i wiele więcej, co pozwala na szerokie dostosowanie arkuszy kalkulacyjnych.
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Sprawdź kompleksowo [dokumentacja](https://reference.aspose.com/cells/net/) aby zobaczyć więcej przykładów i funkcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

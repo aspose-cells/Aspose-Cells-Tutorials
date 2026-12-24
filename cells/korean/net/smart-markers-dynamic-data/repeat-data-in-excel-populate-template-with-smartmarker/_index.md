@@ -22,10 +22,6 @@ title: Excel에서 데이터 반복 – SmartMarker로 템플릿 채우기
 url: /ko/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 데이터 반복 – SmartMarker로 템플릿 채우기
 
 Excel에서 **데이터를 반복**해야 하는데 수작업 복사‑붙여넣기를 피하고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고서 시나리오에서 항목 목록을 자동으로 행으로 확장해야 하는데, 손으로 일일이 처리하면 오류가 발생하기 쉽습니다.
@@ -208,8 +204,3 @@ class Program
 ## 결론
 
 이제 **SmartMarkerProcessor**를 활용해 **Excel에서 데이터를 효율적으로 반복**하는 방법을 알게 되었습니다. 간단한 데이터 객체를 정의하고, 템플릿 워크북을 로드한 뒤 `Process`를 호출하면 **Excel 템플릿을 채우고**, **Excel에서 행을 반복**하며, 전반적인 작업 흐름을 크게 간소화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

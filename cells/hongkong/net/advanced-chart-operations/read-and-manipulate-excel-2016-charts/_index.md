@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取和操作 Excel 2016 圖表
 
 ## 介紹
@@ -150,11 +144,3 @@ Aspose.Cells for .NET 是一個以程式設計方式處理 Excel 檔案的函式
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 您可以在 Aspose 論壇中找到支持和社區討論 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

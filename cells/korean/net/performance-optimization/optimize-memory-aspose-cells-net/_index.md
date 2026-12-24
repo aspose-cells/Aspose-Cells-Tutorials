@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET Excel 통합 문서의 메모리 사용량 최적화
 
 ## 소개
@@ -160,11 +153,3 @@ Aspose.Cells를 사용하여 메모리를 최적화하면 다양한 시나리오
 - **무료 체험:** 무료 평가판을 다운로드하세요 [Aspose 릴리스](https://releases.aspose.com/cells/net/).
 - **임시 면허:** 임시 면허 신청은 다음을 통해 가능합니다. [Aspose 구매](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 커뮤니티에 가입하여 도움을 구하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

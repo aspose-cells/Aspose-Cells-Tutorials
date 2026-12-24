@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή Excel σε PDF χρησιμοποιώντας το Aspose.Cells .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -175,11 +168,3 @@ t2.Join();
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ενσωματώνοντας το Aspose.Cells στα έργα σας, ξεκλειδώνετε ισχυρές δυνατότητες επεξεργασίας εγγράφων. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

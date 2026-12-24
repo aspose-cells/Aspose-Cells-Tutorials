@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestión eficiente de datos de Excel con Aspose.Cells .NET: Carga, acceso y validación de datos en archivos ODS
 
 ## Introducción
@@ -149,11 +142,3 @@ Para explorar más a fondo las características de Aspose.Cells, considere sumer
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Siguiendo esta guía, estarás en el camino correcto para dominar la gestión de datos de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

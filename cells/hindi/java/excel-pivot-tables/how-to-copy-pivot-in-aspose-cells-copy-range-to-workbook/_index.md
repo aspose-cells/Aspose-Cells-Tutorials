@@ -58,10 +58,6 @@ title: Aspose.Cells में पिवट को कैसे कॉपी क�
 url: /hi/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में पिवट कॉपी कैसे करें – रेंज को वर्कबुक में कॉपी करें
 
 यदि आपको Aspose.Cells का उपयोग करके Excel फ़ाइल में **how to copy pivot** की आवश्यकता है, तो यह गाइड आपको सटीक प्रक्रिया दिखाता है। ट्यूटोरियल के अंत तक आप **copy range to workbook** कर पाएँगे जबकि पिवट टेबल की परिभाषा को संरक्षित रखेंगे।
@@ -207,8 +203,3 @@ Aspose.Cells लक्ष्य कोशिकाओं को ओवररा�
 - [Aspose.Cells for Java का उपयोग करके Excel में पिवट टेबल बनाना: एक व्यापक गाइड](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्रोत को अपडेट करना: एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java में पिवट टेबल में स्लाइसर लागू करना: एक व्यापक गाइड](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java 的 ODS 檔案：工作簿操作綜合指南
 
 ## 介紹
@@ -234,11 +227,3 @@ ImageIO.write(image, "png", new File(outDir + "/background.png"));
 ## 結論
 
 現在，您已經掌握了使用 Aspose.Cells for Java 載入和操作 ODS 檔案。從訪問工作表到提取背景詳細信息，您可以使用複雜的電子表格處理功能來增強您的應用程式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

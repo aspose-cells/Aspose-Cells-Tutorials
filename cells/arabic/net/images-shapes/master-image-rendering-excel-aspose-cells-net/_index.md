@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # معالجة الصور الرئيسية في Excel باستخدام Aspose.Cells لـ .NET
 
 ## كيفية تعيين تنسيق البكسل وعرض الصور باستخدام Aspose.Cells لـ .NET
@@ -161,12 +154,3 @@ sr.ToImage(0, RunExamples.Get_OutputDirectory() + "outputSetPixelFormatRenderedI
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في تجربة الكود والإعدادات بما يناسب احتياجاتك، ولا تتردد في التواصل معنا عبر منتديات Aspose إذا واجهت أي مشاكل. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

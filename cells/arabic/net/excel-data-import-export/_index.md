@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد وتصدير بيانات Excel
 
 ## مقدمة
@@ -64,11 +58,3 @@
 تعرف على كيفية استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells لـ .NET في هذا الدليل البرمجي الشامل.
 ### [تحويل JSON إلى XLSX في C# – دليل خطوة بخطوة كامل](./convert-json-to-xlsx-in-c-complete-step-by-step-guide/)
 تعلم كيفية تحويل ملفات JSON إلى ملفات XLSX باستخدام Aspose.Cells لـ .NET في دليل شامل خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

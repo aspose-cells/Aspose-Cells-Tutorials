@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握图表定制：将单元格范围显示为数据标签
 
 ## 介绍
@@ -164,11 +157,3 @@ Console.WriteLine("ShowCellRangeAsDataLabels executed successfully.");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 深入了解我们提供的文档和资源，进一步提升您使用 Aspose.Cells for .NET 的技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

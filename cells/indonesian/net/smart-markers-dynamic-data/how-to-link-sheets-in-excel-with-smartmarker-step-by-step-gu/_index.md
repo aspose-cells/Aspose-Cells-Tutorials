@@ -51,10 +51,6 @@ title: Cara Menautkan Sheet di Excel dengan SmartMarker – Panduan Langkah demi
 url: /id/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menautkan Sheet di Excel dengan SmartMarker – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara menautkan sheet** di Excel tanpa menyalin baris secara manual atau menulis loop VBA yang tak berujung? Anda tidak sendirian. Kebanyakan pengembang menemui kendala ketika mereka membutuhkan laporan master‑detail yang bersih dan tetap sinkron saat data berubah. Kabar baiknya? SmartMarkerProcessor melakukan pekerjaan berat untuk Anda, mengubah beberapa baris C# menjadi workbook master‑detail yang lengkap.
@@ -198,7 +194,6 @@ Jika nama properti Anda tidak cocok (`MasterKey` vs `Id`), Anda dapat menggunaka
 processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -206,8 +201,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Menguasai Rumus Tautan Eksternal di Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Menguasai Sheet Excel Dinamis di Java dengan Aspose.Cells: Panduan Komprehensif](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Menguasai Laporan Excel Dinamis Menggunakan Aspose.Cells Java: Named Ranges & Rumus Kompleks](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

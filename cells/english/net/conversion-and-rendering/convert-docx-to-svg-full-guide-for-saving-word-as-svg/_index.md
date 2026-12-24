@@ -52,10 +52,6 @@ title: Convert docx to svg – Full Guide for Saving Word as SVG
 url: /net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to svg – Complete Step‑by‑Step Guide
 
 Ever wondered how to **convert docx to svg** without wrestling with third‑party converters? You're not alone. Many developers need to turn a Word file into a clean, scalable SVG for web‑friendly graphics, and the solution is actually pretty straightforward with Aspose.Words for .NET.
@@ -260,17 +256,10 @@ Feel free to experiment—swap out `SvgSaveOptions` properties, hook into callba
 
 Got more questions about **how to embed fonts in SVG** or need help with large‑scale conversions? Drop a comment or check out the Aspose.Words documentation for deeper customization options. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

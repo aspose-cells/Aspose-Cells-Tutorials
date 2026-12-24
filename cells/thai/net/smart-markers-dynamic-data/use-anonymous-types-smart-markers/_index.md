@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ประเภทที่ไม่ระบุชื่อกับ Smart Markers Aspose.Cells
 
 ## การแนะนำ
@@ -120,12 +114,3 @@ Aspose.Cells เป็นผลิตภัณฑ์ที่ต้องชำ�
 รองรับรูปแบบไฟล์หลากหลาย รวมถึง XLS, XLSX, CSV และอื่นๆ
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ไหน
 สำหรับรายละเอียดเพิ่มเติมโปรดตรวจสอบ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) หรือเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 'วิธีใช้ Aspose.Cells: เพิ่มคุณสมบั
 url: /th/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose.Cells – เพิ่ม Custom Property และบันทึกเป็น XLSB
 
 เคยสงสัย **how to use Aspose.Cells** ว่าจะใส่ metadata เล็กน้อยลงในสเปรดชีตของคุณแล้วส่งออกเป็นไฟล์ไบนารีแบบกะทัดรัดได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ระดับองค์กร เราต้องแท็ก workbook ด้วยตัวระบุโครงการ แล้วส่งต่อให้ระบบ downstream ที่เข้าใจเฉพาะรูปแบบ XLSB เท่านั้น  
@@ -224,8 +220,3 @@ ProjectId read from file: 12345
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [วิธีบันทึก Excel Workbook ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

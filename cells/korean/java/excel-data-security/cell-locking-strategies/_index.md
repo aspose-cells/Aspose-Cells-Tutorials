@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 잠금 전략
-
 
 ## 소개
 
@@ -140,11 +133,3 @@ Java용 Aspose.Cells를 호출하여 전체 Excel 워크시트를 보호할 수 
 ### 내 셀 잠금 전략을 어떻게 테스트할 수 있나요?
 
 셀 잠금 전략의 효과를 보장하려면 다양한 시나리오와 사용자 역할에 따라 철저하게 테스트하십시오. 잠금 규칙이 데이터 보안 목표에 부합하는지 확인하십시오.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Tabelas Dinâmicas em .NET com Aspose.Cells: Um Guia Completo
 
 Gerenciar conjuntos de dados complexos e relatórios dinâmicos no Excel pode ser desafiador, especialmente ao trabalhar com tabelas dinâmicas. No entanto, o Aspose.Cells para .NET oferece recursos robustos para simplificar essas tarefas. Neste guia completo, você aprenderá a carregar um arquivo do Excel, acessar e configurar as propriedades da tabela dinâmica, definir páginas de filtro de relatório por índice e nome e salvar suas alterações com eficiência usando o Aspose.Cells.
@@ -151,11 +144,3 @@ R: Sim, o Aspose.Cells suporta vários formatos como CSV, ODS e mais.
 - [Downloads de teste gratuitos](https://releases.aspose.com/cells/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

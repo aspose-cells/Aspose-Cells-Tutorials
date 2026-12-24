@@ -62,10 +62,6 @@ title: Trier les valeurs uniques dans Excel – Guide complet Java pour définir
 url: /fr/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trier les valeurs uniques Excel – Guide complet Java pour définir des formules de tableau
 
 Vous vous êtes déjà demandé comment **trier les valeurs uniques Excel** sans faire glisser les formules partout ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous avez besoin d'une liste propre, triée alphabétiquement, des entrées distinctes, et le faire manuellement est pénible.  
@@ -326,8 +322,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

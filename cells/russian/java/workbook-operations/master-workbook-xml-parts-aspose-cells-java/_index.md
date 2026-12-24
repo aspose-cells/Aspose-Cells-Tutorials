@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как управлять частями XML рабочей книги с помощью Aspose.Cells для Java: подробное руководство
 
 ## Введение
@@ -202,11 +195,3 @@ public class InitializeWorkbook {
 - **Покупка и лицензирование**: Изучите варианты покупки или получения временной лицензии на [Покупка Aspose](https://purchase.aspose.com/buy) и [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 
 Начните свое путешествие с Aspose.Cells для Java сегодня и измените способ обработки книг Excel в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

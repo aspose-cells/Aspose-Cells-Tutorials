@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace filtrování v Excelu pomocí Aspose.Cells .NET: Implementace automatického filtrování neprázdných položek
 
 **Automatizace analýzy kmenových dat**Efektivně filtrujte neprázdné položky v Excelu pomocí výkonné knihovny Aspose.Cells pro .NET.
@@ -133,11 +126,3 @@ Zvládli jste základy používání Aspose.Cells pro .NET k automatizaci úloh 
 - [Bezplatná zkušební verze Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

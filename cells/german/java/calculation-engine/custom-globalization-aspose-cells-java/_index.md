@@ -47,12 +47,6 @@ url: /de/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Globalisierung in Java mit Aspose.Cells hinzufügt
 
 ## Einführung
@@ -271,11 +265,3 @@ Wenn Sie benutzerdefinierte Globalisierung aktivieren, verarbeitet Aspose.Cells 
 - [Aspose.Cells Java: Leitfaden für benutzerdefinierte Berechnungs-Engine](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Wie man Aspose Cells verwendet – Excel‑Engine‑Tutorials für Java](/cells/java/calculation-engine/)
 - [Aspose Cells Maven‑Abhängigkeit – Excel‑Datenverbindungen mit Aspose.Cells in Java verwalten](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

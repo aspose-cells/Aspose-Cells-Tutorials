@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Congelar paneles de la hoja de cálculo
 
 ## Introducción
@@ -146,11 +140,3 @@ Puede obtener ayuda a través de [Foro de Aspose](https://forum.aspose.com/c/cel
 
 ### ¿Puedo usar Aspose.Cells en diferentes plataformas?
 Aspose.Cells para .NET está diseñado para funcionar con .NET Framework, .NET Core y .NET Standard, lo que lo hace versátil para diferentes aplicaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

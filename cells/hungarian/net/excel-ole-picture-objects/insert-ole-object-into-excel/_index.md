@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektum beszúrása Excelbe
 
 ## Bevezetés
@@ -132,11 +126,3 @@ Különböző formátumokat használhat, beleértve a képeket (JPEG, PNG), Word
 Az Aspose.Cells for .NET elsősorban a .NET platformra készült. A funkcionalitás azonban eltérő lehet a különböző Windows, Mac vagy felhőkörnyezetekben.
 ### Hogyan kaphatok segítséget, ha problémákba ütközöm?
 A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https://forum.aspose.com/c/cells/9) ahol a fejlesztők megosztják egymással a meglátásaikat és megoldásaikat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

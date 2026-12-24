@@ -22,10 +22,6 @@ title: ExcelからISO日付形式への変換 – 完全C#ガイド
 url: /ja/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # format date iso from Excel – Complete C# Guide
 
 Excel シートから日付を取得するときに **format date iso** が必要になったことはありませんか？日本の元号日付を扱っているか、API のペイロード用に `yyyy‑MM‑dd` 形式の文字列が欲しいだけかもしれません。このチュートリアルでは、**read Excel datetime** セルの取得方法、**extract datetime Excel** の値の抽出方法、そして ISO‑8601 形式への変換方法を、手順を追って丁寧に解説します。
@@ -209,8 +205,3 @@ Excel ブックから C# で **format date iso** するために必要な手順�
 次のステップとして、列全体をループして ISO 結果を新しいシートに書き戻す、あるいは Web サービス向けの JSON ペイロードに直接組み込むなど、実装を拡張してみてください。ヘブライ暦やイスラム暦など他のカレンダーシステムに興味がある場合も、Aspose.Cells と .NET の `CultureInfo` で同様に簡単に実験できます。
 
 質問や解決できない日付形式があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

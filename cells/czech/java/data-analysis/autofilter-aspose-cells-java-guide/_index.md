@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat automatický filtr v Aspose.Cells pro Javu: Kompletní průvodce
 
 ## Zavedení
@@ -200,12 +193,3 @@ Dodržováním tohoto průvodce jste se naučili, jak využít sílu automatick�
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji jste dobře vybaveni k tomu, abyste mohli pokračovat ve své cestě s Aspose.Cells pro Javu a odhalit jeho plný potenciál. Přejeme vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

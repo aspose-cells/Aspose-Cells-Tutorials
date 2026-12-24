@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ضبط عرض شريط علامات التبويب في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -186,11 +179,3 @@ workbook.Save(dataDir + "output.xls");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا الدليل مفيدًا في تعديل عرض شريط علامات تبويب Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

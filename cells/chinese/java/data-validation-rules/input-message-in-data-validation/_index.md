@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 数据验证中的输入信息
-
 
 ## 数据验证简介
 
@@ -151,11 +144,3 @@ Aspose.Cells for Java 提供了先进的数据验证技术，例如自定义公�
 ### 在哪里可以找到有关 Aspose.Cells for Java 的更多信息？
 
 有关 Aspose.Cells for Java 及其功能的更多信息，您可以访问以下文档 [这里](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

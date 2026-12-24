@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości dokumentu
 
 ## Wstęp
@@ -40,22 +36,8 @@ Dowiedz się, jak zapisać plik XLSB z niestandardowymi właściwościami w C# p
 ### [Jak dodać własne właściwości do skoroszytu Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Dowiedz się, jak dodać własne właściwości do skoroszytu Excel przy użyciu Aspose.Cells dla .NET.
 
-
-
-
-
-
-
-
 ### [Jak zapisać plik XLSB – dodać własną właściwość w C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Dowiedz się, jak zapisać plik XLSB i dodać własną właściwość przy użyciu Aspose.Cells w C#.
-
-
-
-
-
-
-
 
 ### [Jak zapisać plik XLSB z własną właściwością – przewodnik krok po kroku w C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Dowiedz się, jak zapisać plik XLSB z niestandardową właściwością w C# przy użyciu Aspose.Cells dla .NET, krok po kroku.
@@ -71,10 +53,3 @@ Dowiedz się, jak tworzyć własne właściwości w Excelu przy użyciu Aspose.C
 Dowiedz się, jak zapisać plik XLSB i dodać własne właściwości dokumentu w C# przy użyciu Aspose.Cells dla .NET.
 ### [Jak zarządzać niestandardowymi właściwościami Excela w C# – samouczek krok po kroku](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Dowiedz się, jak w C# zarządzać niestandardowymi właściwościami plików Excel przy użyciu Aspose.Cells, krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un gráfico circular
 
 ## Introducción
@@ -205,11 +199,3 @@ Sí, puedes aplicar diferentes colores a cada rebanada configurando el `IsColorV
 
 ### ¿Puedo automatizar la generación de múltiples gráficos en un solo libro de trabajo?
 Sí, puedes crear y personalizar tantos gráficos como necesites dentro de un solo archivo de Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 21
 url: /net/row-and-column-management/delete-multiple-rows-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Multiple Rows in Aspose.Cells .NET
 
 ## Introduction
@@ -98,11 +92,3 @@ Yes, but you’ll need to delete them individually or in multiple calls to `Dele
 Yes, you need a valid license for commercial use. You can purchase one or try a [temporary license](https://purchase.aspose.com/temporary-license/) if you're evaluating the library.
 ### How can I undo a deletion if I accidentally remove the wrong rows?  
 There’s no built-in undo function in Aspose.Cells. It’s best to keep a backup of the original file before making any modifications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cambiar la dirección del texto en los comentarios de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -170,12 +163,3 @@ A estas alturas, deberías sentirte cómodo cambiando la dirección del texto en
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Sumérjase en Aspose.Cells para .NET y transforme su forma de trabajar con archivos Excel hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

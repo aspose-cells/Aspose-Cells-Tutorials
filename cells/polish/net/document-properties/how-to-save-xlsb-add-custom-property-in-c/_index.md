@@ -23,10 +23,6 @@ title: Jak zapisać plik XLSB – Dodaj własną właściwość w C#
 url: /pl/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać XLSB – Dodaj własną właściwość w C#
 
 Zastanawiałeś się kiedyś **jak zapisać xlsb** pliki, jednocześnie ukrywając w nich fragment metadanych? Być może tworzysz silnik raportowania, który potrzebuje ukrytego ProjectId, lub po prostu chcesz oznaczyć arkusze kalkulacyjne do dalszego przetwarzania. **Jak zapisać xlsb** nie jest rocket science, ale połączenie tego z własną właściwością dodaje mały zwrot, którego wielu programistów nie zauważa.
@@ -267,8 +263,3 @@ Następnie możesz zbadać:
 Śmiało eksperymentuj, modyfikuj nazwy właściwości lub zamień format binarny na XLSX, jeśli potrzebujesz szerszej kompatybilności. Masz trudny scenariusz? Dodaj komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

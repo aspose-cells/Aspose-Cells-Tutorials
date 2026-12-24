@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du format des champs de données par programmation dans .NET
 
 ## Introduction
@@ -119,11 +113,3 @@ Il prend en charge divers formats, notamment XLS, XLSX, CSV, etc.
 Plusieurs options s'offrent à vous ! Vous pouvez acheter une licence sur le [Page d'achat](https://purchase.aspose.com/buy). Alternativement, un [Permis temporaire](https://purchase.aspose.com/temporary-license/) est également disponible.
 ### Où puis-je trouver de l’aide si j’ai des problèmes ?
 Vous pouvez trouver du soutien sur leur [Forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

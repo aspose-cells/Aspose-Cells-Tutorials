@@ -75,10 +75,6 @@ url: /hi/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में ट्रेंडलाइन जोड़ें और इसे छवि के रूप में निर्यात करें
 
 इस ट्यूटोरियल में आप सीखेंगे कि **चार्ट में ट्रेंडलाइन कैसे जोड़ें**, R‑squared मान कैसे प्रदर्शित करें, और Aspose.Cells for Java का उपयोग करके दृश्य को PNG या JPEG फ़ाइल के रूप में निर्यात करें। आप देखेंगे कि ट्रेंडलाइन क्यों महत्वपूर्ण हैं, वर्कबुक कैसे तैयार करें, और उच्च‑रिज़ॉल्यूशन छवि उत्पन्न करने के सटीक चरण क्या हैं, जिसे रिपोर्ट, ईमेल या वेब पेज में एम्बेड किया जा सकता है।
@@ -201,11 +197,3 @@ A: हाँ। आप `chart.toImage()` को कॉल करते समय
 - [Aspose.Cells Java के साथ Excel चार्ट में डेटा लेबल जोड़ें](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells Java का उपयोग करके Excel चार्ट को SVG के रूप में निर्यात करने का तरीका (स्केलेबल वेक्टर ग्राफ़िक्स)](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel चार्ट को PDF में निर्यात करें&#58; कस्टम पेज साइज गाइड](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till listruta i kalkylblad i Excel
 
 ## Introduktion
@@ -115,11 +109,3 @@ Du kan komma åt och ta bort listrutan från `Shapes` samling med hjälp av `she
 Ja, ändra bara `LinkedCell` egenskapen till en annan cell där du vill visa det valda värdet.
 ### Hur lägger jag till fler objekt i listrutan?  
 Uppdatera bara inmatningsområdet genom att infoga fler värden i de angivna cellerna, så uppdateras listrutan automatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

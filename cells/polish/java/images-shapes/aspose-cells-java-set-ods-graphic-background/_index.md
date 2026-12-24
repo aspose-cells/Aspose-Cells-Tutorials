@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustawianie tła graficznego w plikach ODS za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -192,11 +185,3 @@ A5: Bezpłatna wersja próbna zawiera znaki wodne do oceny i limity użytkowania
 - **Forum wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij tworzyć zachwycające wizualnie pliki ODS za pomocą Aspose.Cells już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

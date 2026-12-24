@@ -51,10 +51,6 @@ url: /es/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo pegar valores con las opciones de copiar y pegar de Aspose.Cells
 
 Automatizar la generación de informes de Excel en Java significa que puedes crear, consolidar y formatear libros de trabajo sin abrir Excel manualmente. Con **Aspose.Cells** obtienes control total sobre fórmulas, filas ocultas y valores de celdas, de modo que tus informes se mantengan precisos y ligeros. En este tutorial aprenderás a usar **CopyOptions.ReferToDestinationSheet** para mantener las fórmulas correctas y **PasteOptions** para pegar solo los valores visibles que necesitas.
@@ -223,10 +219,3 @@ A: Sí, puedes encadenarlos copiando primero con `CopyOptions` y luego aplicando
 - [Leer archivo Excel Java – Manipulación de celdas de libro de trabajo con Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Agregar datos a la celda en Excel usando Aspose.Cells para Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Convertir índices de fila y columna de celdas Excel con Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zaimportować tabelę danych do arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -184,12 +177,3 @@ Więcej informacji i zaawansowanych funkcji znajdziesz tutaj:
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Jeśli masz jakieś pytania, skontaktuj się z nami [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9). Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

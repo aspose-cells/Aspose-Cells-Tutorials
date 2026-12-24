@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों को HTML के रूप में निर्यात करें
 
 ## परिचय
@@ -215,12 +208,3 @@ A4: मेमोरी उपयोग को प्रभावी ढंग �
 - **सहयता मंच:** [Aspose.Cells समर्थन](https://forum.aspose.com/c/cells/9)
 
 अपनी समझ को गहरा करने और Java के लिए Aspose.Cells के अपने उपयोग को बढ़ाने के लिए इन संसाधनों का लाभ उठाएँ। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

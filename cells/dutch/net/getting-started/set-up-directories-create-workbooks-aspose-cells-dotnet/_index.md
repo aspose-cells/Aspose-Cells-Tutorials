@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mappen instellen en werkmappen maken met Aspose.Cells .NET
 
 In moderne softwareontwikkeling zijn het efficiënt beheren van bestandsmappen en het automatiseren van het aanmaken van Excel-werkmappen essentiële vaardigheden voor gegevensverwerkingstaken. Deze tutorial begeleidt u bij het programmatisch aanmaken van mappen en het gebruik van Aspose.Cells voor .NET om Excel-werkmappen te maken en te bewerken zonder dat u Microsoft Office hoeft te installeren.
@@ -244,11 +237,3 @@ Verken deze bronnen om uw kennis te verdiepen:
 - **Gratis proefperiode**: [Aspose.Cells gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

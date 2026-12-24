@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition de l'heure de création du PDF dans .NET
 
 ## Introduction
@@ -82,11 +76,3 @@ Vous pouvez définir diverses propriétés PDF à l’aide de l’ `PdfSaveOptio
 Oui, vous pouvez parcourir une liste de fichiers et appliquer le même processus de conversion à chacun d'eux.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir du soutien de la communauté Aspose sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

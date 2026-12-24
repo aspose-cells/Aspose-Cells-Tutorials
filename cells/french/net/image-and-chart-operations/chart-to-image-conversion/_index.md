@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de graphiques en images dans .NET
 
 ## Introduction
@@ -127,11 +121,3 @@ Oui, Aspose.Cells vous permet de contrôler les paramètres de résolution et de
 Oui, vous pouvez parcourir plusieurs graphiques dans un classeur et les convertir tous en images en quelques lignes de code.
 ### Existe-t-il une limite au nombre de graphiques que je peux convertir ?
 Il n'y a pas de limite inhérente imposée par Aspose.Cells, mais le traitement de grandes quantités de données peut dépendre de la mémoire et des capacités de performances de votre système.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

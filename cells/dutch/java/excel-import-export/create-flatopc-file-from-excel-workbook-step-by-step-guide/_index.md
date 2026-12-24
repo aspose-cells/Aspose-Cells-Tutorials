@@ -45,10 +45,6 @@ title: FlatOPC‑bestand maken vanuit Excel‑werkmap – Stapsgewijze handleidi
 url: /nl/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak FlatOPC-bestand van Excel-werkmap – Volledige tutorial
 
 Heb je je ooit afgevraagd hoe je **FlatOPC-bestand** direct vanuit een Excel-werkmap kunt **maken** zonder handmatig met XML te rommelen? Je bent niet de enige. In veel bedrijfsomgevingen heb je een flat OPC-representatie nodig voor versiebeheer of geautomatiseerde diffing, en dit handmatig doen is een pijn.
@@ -303,8 +299,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel-werkmap maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

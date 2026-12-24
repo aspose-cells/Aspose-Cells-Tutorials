@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre il file Mol incorporato
 
 ## Introduzione
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 In questo modo la cartella di lavoro viene inizializzata utilizzando il file Excel contenente i file MOL incorporati.
-
 
 Analizziamo nel dettaglio il processo di estrazione in semplici passaggi.
 
@@ -147,11 +140,3 @@ Anche se nella nostra dimostrazione abbiamo utilizzato Visual Studio, puoi utili
 
 ### Dove posso trovare supporto per Aspose.Cells?  
 Puoi accedere [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per assistenza e risoluzione dei problemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: 使用 C# 创建 Excel 工作簿 – 完整的数组插入单元格指南
 url: /zh/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 完整指南：将数组插入单元格
 
 是否曾经需要 **create excel workbook c#**，但不确定如何将整个数组放入单个 Excel 单元格？你并不孤单。在许多报表场景中，你会有一系列值——比如产品代码或标签——你希望它们以 `A, B, C` 的形式出现在一个单元格中，而不是分布在多行。好消息是 Aspose.Cells 的 SmartMarker 引擎可以轻松实现这一点。
@@ -255,8 +251,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [创建并保存 Excel 工作簿 Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

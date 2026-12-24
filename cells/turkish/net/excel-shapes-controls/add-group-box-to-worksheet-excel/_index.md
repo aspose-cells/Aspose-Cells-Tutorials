@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Grup Kutusu Ekleme
 
 ## giriiş
@@ -151,11 +145,3 @@ Kesinlikle! Aspose.Cells, renkler, boyutlar ve 3B efektler de dahil olmak üzere
 Evet! Ücretsiz olarak denemek için şu adresi ziyaret edebilirsiniz: [Aspose Ücretsiz Deneme](https://releases.aspose.com/).
 ### Aspose.Cells için daha fazla kaynak veya desteği nerede bulabilirim?
 The [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Toplulukla yardım aramak ve bilgi paylaşmak için mükemmel bir yerdir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

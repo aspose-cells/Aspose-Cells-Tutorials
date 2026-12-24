@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel w środowisku .NET z Aspose.Cells: kompleksowy przewodnik
 
 ## Wstęp
@@ -192,12 +185,3 @@ W celu uzyskania dalszych informacji i wsparcia:
 - „Przetwarzanie wsadowe .NET Excel”
 - „Automatyzacja arkuszy kalkulacyjnych za pomocą .NET”
 - „Zamrażanie okien w Aspose.Cells”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

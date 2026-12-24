@@ -69,10 +69,6 @@ title: Eksportuj Excel do PowerPointa z edytowalnymi wykresami w C#
 url: /pl/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj Excel do PowerPoint z edytowalnymi wykresami w C#
 
 Eksportowanie Excela do PowerPointa z edytowalnymi wykresami jest powszechnym wymaganiem, gdy potrzebujesz ponownie wykorzystać wizualizacje arkusza kalkulacyjnego w prezentacjach. Ten przewodnik pokazuje, jak **eksportować Excel do PowerPoint** zachowując możliwość edycji wykresów, używając Aspose.Cells dla .NET.
@@ -231,8 +227,3 @@ Od tego momentu możesz:
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

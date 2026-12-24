@@ -49,10 +49,6 @@ title: Como bloquear a linha de cabeçalho do Excel com Aspose.Cells em C#
 url: /pt/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como bloquear a linha de cabeçalho do Excel com Aspose.Cells em C#
 
 Se você precisar **bloquear a linha de cabeçalho do Excel** para que os usuários não possam editar os títulos das colunas, este guia mostra as etapas exatas. Você verá como proteger o cabeçalho de uma tabela, verificar a proteção e **salvar a pasta de trabalho protegida** sem configuração adicional.
@@ -205,8 +201,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Aspose Cells Delete Rows – Proteger a linha de cabeçalho no Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [como excluir linhas no Excel com C# – proteger cabeçalho da tabela](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Como bloquear células e proteger planilhas no Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

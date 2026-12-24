@@ -36,10 +36,6 @@ title: Cách áp dụng định dạng số trong Excel với Aspose.Cells
 url: /vi/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng định dạng số excel với Aspose.Cells
 
 Nếu bạn cần **apply number format excel** khi tải dữ liệu từ một `DataTable`, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn cũng sẽ học cách **set date format excel**, **set currency format excel**, và **preserve header row excel** trong quá trình nhập, để bảng tính kết quả trông chuyên nghiệp mà không cần xử lý thêm.
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [áp dụng định dạng số excel – Hướng dẫn từng bước để định dạng các cột](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Tạo Excel Workbook C# – Áp dụng định dạng tiền tệ và nhập DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Đặt định dạng ngày trong Excel bằng C# – Hướng dẫn định dạng nhập đầy đủ](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

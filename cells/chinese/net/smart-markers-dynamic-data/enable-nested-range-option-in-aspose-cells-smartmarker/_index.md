@@ -29,10 +29,6 @@ title: 在 Aspose.Cells SmartMarker 中启用嵌套范围选项
 url: /zh/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells SmartMarker 中启用嵌套范围选项
 
 是否曾想过如何 **enable nested range option** 在 Aspose.Cells SmartMarkerProcessor 中？启用此功能可让您轻松处理层次结构数据，如订单和行项目。
@@ -243,8 +239,3 @@ class Program
 - [处理嵌套对象的 Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [使用 Aspose.Cells for Java 填充嵌套数据的 Excel：全面指南](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

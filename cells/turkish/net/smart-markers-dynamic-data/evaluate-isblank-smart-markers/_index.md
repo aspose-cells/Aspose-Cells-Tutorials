@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Akıllı İşaretleyicilerle IsBlank'ı Değerlendirin
 
 ## giriiş
@@ -118,11 +112,3 @@ Veri kümesi boşsa, akıllı işaretçiler herhangi bir veriyle doldurulmaz ve 
 Ücretsiz deneme sürümü mevcut olsa da, sürekli kullanım için satın alınmış bir lisans gerekecektir. Daha fazla ayrıntı şurada bulunabilir: [Burada](https://purchase.aspose.com/buy).
 ### Aspose.Cells için desteği nereden alabilirim?
 Destek bulabilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve teknik desteğin aktif olduğu yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat a ověřit vlastní formáty čísel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -184,12 +177,3 @@ Pro další zkoumání se podívejte na tyto odkazy:
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9) 
 
 Implementace Aspose.Cells pro .NET nejen vylepšuje možnosti práce s Excelovými soubory, ale také zajišťuje robustní validaci vlastních číselných formátů, což vede k spolehlivějším aplikacím. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

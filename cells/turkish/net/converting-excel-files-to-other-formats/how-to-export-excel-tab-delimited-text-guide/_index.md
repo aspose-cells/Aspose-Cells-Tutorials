@@ -24,10 +24,6 @@ title: Excel'i nasıl dışa aktarılır – Sekme Ayrımlı Metin Kılavuzu
 url: /tr/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i dışa aktarma – Tam C# Öğreticisi
 
 Hiç **how to export excel** verilerini biçim kaybı olmadan düz‑metin dosyasına aktarmayı merak ettiniz mi? Belki bir veri‑hattı için hızlı bir TSV (tab‑separated values) ihtiyacınız var ya da yalnızca `.txt` okuyan eski bir sisteme veri gönderiyorsunuz. Her iki durumda da yalnız değilsiniz—geliştiriciler elektronik tablolardan veri çıkartırken sürekli bu duvara çarpıyor.
@@ -223,8 +219,3 @@ Deneyin, ayırıcıyı ayarlayın ve verinin ihtiyacınız olan yere akmasını 
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

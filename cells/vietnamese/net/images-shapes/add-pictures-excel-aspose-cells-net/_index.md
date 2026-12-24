@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm hình ảnh vào Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -167,12 +160,3 @@ A5: Aspose.Cells không áp đặt giới hạn rõ ràng, nhưng hãy cân nh�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình của bạn ngay hôm nay và khai thác sức mạnh của Aspose.Cells cho .NET để nâng cao khả năng xử lý tài liệu Excel của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

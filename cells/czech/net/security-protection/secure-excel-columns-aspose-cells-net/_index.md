@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zabezpečit specifické sloupce v listu aplikace Excel pomocí Aspose.Cells .NET
 
 Odemkněte sílu bezpečné správy dat v souborech Excelu tím, že se naučíte, jak chránit konkrétní sloupce listu pomocí knihovny Aspose.Cells pro .NET. Tato robustní knihovna je ideální pro manipulaci s tabulkami.
@@ -156,11 +149,3 @@ Navštivte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Bezplatná zkušební verze**: [Vyzkoušet zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

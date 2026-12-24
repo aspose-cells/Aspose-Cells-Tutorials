@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avgör om formen är Smart Art i Excel
 
 ## Introduktion
@@ -96,11 +90,3 @@ Ja, du kan manipulera Smart Art-former programmatiskt, inklusive att ändra stil
 Du kan söka hjälp på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 ### Var kan jag hitta mer dokumentation för Aspose.Cells?
 Omfattande dokumentation finns tillgänglig [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Masterbildrendering i Excel med Aspose.Cells för .NET
 
 ## Hur man ställer in pixelformat och renderar bilder med Aspose.Cells för .NET
@@ -161,12 +154,3 @@ Du har nu bemästrat konfigurationen av Aspose.Cells för .NET för att styra bi
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Experimentera gärna med koden och konfigurationerna för att passa dina specifika behov, och tveka inte att kontakta Aspose-forumen om du stöter på några problem. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

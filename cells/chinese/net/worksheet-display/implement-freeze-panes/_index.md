@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中实现冻结窗格
 
 ## 介绍
@@ -102,11 +96,3 @@ Aspose.Cells 将引发异常，因此请确保您的值在工作表的范围内�
 是的，冻结窗格将保留在 Aspose.Cells 支持的大多数 Excel 格式（例如 XLS、XLSX）中。
 ### 我可以解冻窗格吗？
 要删除冻结窗格，只需调用 `UnfreezePanes()` 在工作表上。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

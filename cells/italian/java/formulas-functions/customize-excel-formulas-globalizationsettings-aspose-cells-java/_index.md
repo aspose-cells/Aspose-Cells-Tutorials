@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizzazione delle formule di Excel con GlobalizationSettings utilizzando Aspose.Cells per Java
 ## Introduzione
 Nel mondo globalizzato di oggi, il software deve adattarsi perfettamente a diverse lingue e regioni. Quando si lavora con fogli di calcolo in Java utilizzando Aspose.Cells, potrebbe essere necessario adattare i nomi delle formule ai requisiti di localizzazione. Questo tutorial vi guiderà nella personalizzazione delle formule di Excel implementando `GlobalizationSettings` in Aspose.Cells per Java.
@@ -147,11 +140,3 @@ questo punto, dovresti avere una solida comprensione di come personalizzare le f
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 Approfitta di queste risorse per migliorare ulteriormente la tua comprensione e le tue capacità di implementazione con Aspose.Cells per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

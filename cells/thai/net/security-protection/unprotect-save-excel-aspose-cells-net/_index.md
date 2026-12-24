@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells .NET: ยกเลิกการป้องกันและบันทึกสมุดงาน Excel
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "/output.out.xls", SaveFormat.Excel97To2003);
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อเข้าถึงคุณสมบัติเต็มรูปแบบ [ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะจัดการไฟล์ Excel ด้วยความมั่นใจโดยใช้ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

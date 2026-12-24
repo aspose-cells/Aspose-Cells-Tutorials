@@ -24,10 +24,6 @@ title: Hogyan exportáljuk az Excelt PowerPointba – Lépésről lépésre útm
 url: /hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel‑t PowerPointba – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel‑t** PowerPointba anélkül, hogy a gyönyörű diagramjaid statikus képekké válnának? Nem vagy egyedül. Sok jelentéskészítési folyamatban naponta felmerül a **Excel‑t PowerPointba konvertálás** igénye, és a szokásos másol‑beillesztés trükkök vagy a layoutot rontják, vagy a diagram adatait lezárják.  
@@ -186,8 +182,3 @@ Nyugodtan módosítsd az útvonalakat, állítsd be az export opciókat, vagy á
 ---
 
 *Boldog kódolást! Ha bármi akadályba ütközöl a **Excel‑t PowerPointba mentés** közben, írj egy megjegyzést alább, vagy nézd meg az Aspose.Cells dokumentációt a legfrissebb frissítésekért.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

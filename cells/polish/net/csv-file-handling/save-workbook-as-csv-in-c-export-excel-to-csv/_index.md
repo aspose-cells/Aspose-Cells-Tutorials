@@ -25,10 +25,6 @@ title: Zapisz skoroszyt jako CSV w C# – Eksportuj Excel do CSV
 url: /pl/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako CSV w C# – Eksportuj Excel do CSV
 
 Czy kiedykolwiek potrzebowałeś **save workbook as CSV**, ale nie byłeś pewien, jak utrzymać liczby w porządku? Nie jesteś sam. W wielu scenariuszach pipeline'ów danych musimy **export Excel to CSV**, zachowując określoną liczbę cyfr znaczących, a biblioteka Aspose.Cells sprawia, że to pestka.
@@ -250,8 +246,3 @@ Masz teraz solidny, gotowy do produkcji przepis na **saving a workbook as CSV** 
 - Zbadaj `CsvLoadOptions` Aspose.Cells, jeśli kiedykolwiek będziesz potrzebował odczytać CSV z powrotem do skoroszytu.
 
 Śmiało dostosuj precyzję, dodaj własne nagłówki lub podłącz eksporter
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

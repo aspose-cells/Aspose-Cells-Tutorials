@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer la hora de creación de los comentarios enhebrados en la hoja de trabajo
 
 ## Introducción
@@ -92,11 +86,3 @@ Sí, puedes probar Aspose.Cells gratis visitando el sitio [página de prueba gra
 ¡Por supuesto! Puedes modificar la referencia de celda en el `GetThreadedComments` Método para acceder a los comentarios desde cualquier celda.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?
 Para obtener ayuda, puede visitar el sitio [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

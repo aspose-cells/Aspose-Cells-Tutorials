@@ -28,10 +28,6 @@ title: Embed Fonts in HTML – Export Excel Workbook to HTML with Aspose.Cells
 url: /net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts in HTML – Export Excel Workbook to HTML with Aspose.Cells
 
 Ever wondered how to **embed fonts in HTML** when you export an Excel sheet? You're not the only one. Many developers hit a wall when the generated HTML shows a generic sans‑serif instead of the original Excel styling. The good news? With a couple of lines of code you can **save workbook as HTML** and keep every font intact.
@@ -172,17 +168,10 @@ Feel free to experiment—swap fonts, change worksheet selections, or combine mu
 
 Happy coding, and may your HTML always look exactly like the original Excel sheet!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

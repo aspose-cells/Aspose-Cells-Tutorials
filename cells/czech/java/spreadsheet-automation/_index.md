@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace tabulkových procesorů
-
 
 Objevte sílu Aspose.Cells pro Javu v našich tutoriálech pro automatizaci tabulkových procesorů. Naučte se zefektivnit datové úlohy, manipulovat s tabulkami a bez námahy generovat reporty.
 
@@ -82,11 +75,3 @@ Naučte se, jak pomocí Aspose.Cells pro Javu odstranit automatický filtr z Exc
 ### [Jak používat Aspose.Cells: Přidat vlastní vlastnost a uložit XLSB](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 Naučte se, jak přidat vlastní vlastnost do souboru a uložit jej ve formátu XLSB pomocí Aspose.Cells pro Javu.
 ### [Jak vytvořit listy ze seznamu v Javě pomocí Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

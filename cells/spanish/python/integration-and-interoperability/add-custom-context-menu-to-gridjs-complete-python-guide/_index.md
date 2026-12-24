@@ -32,10 +32,6 @@ title: Agregar menú contextual personalizado a GridJs – Guía completa de Pyt
 url: /es/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar menú contextual personalizado a GridJs – Guía completa de Python
 
 ¿Alguna vez te has preguntado cómo **agregar elementos de menú contextual personalizado** a una tabla de GridJs que está respaldada por un libro de Excel? No estás solo. En muchas aplicaciones con muchos datos necesitas ese menú de clic derecho para permitir a los usuarios marcar filas, marcar elementos como revisados o iniciar una acción del lado del servidor—sin salir de la cuadrícula.  
@@ -217,8 +213,6 @@ Todo esto ocurre sin una recarga completa de la página, gracias a la carga dife
 
 A continuación tienes un script único que puedes colocar en una ruta Flask o ejecutar como proceso independiente. Reemplaza `YOUR_DIRECTORY` con la ruta real en tu servidor.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -226,8 +220,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Agregar propiedades de tipo de contenido personalizado a libros de Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Agregar partes XML personalizadas con ID al libro de trabajo](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java filtros de carga personalizados para exportar Excel](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

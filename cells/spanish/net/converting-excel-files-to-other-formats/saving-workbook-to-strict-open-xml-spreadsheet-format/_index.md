@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar un libro de trabajo en formato de hoja de cálculo XML abierto estricto en .NET
 
 ## Introducción
@@ -94,11 +88,3 @@ Puede consultar la documentación para obtener guías detalladas y referencias d
 Si tiene preguntas o necesita ayuda, puede visitar el foro de soporte. [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Puedo guardar el libro de trabajo en diferentes formatos?
 ¡Por supuesto! Aspose.Cells te permite guardar tu libro de trabajo en varios formatos, como PDF, CSV y más, según tus necesidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

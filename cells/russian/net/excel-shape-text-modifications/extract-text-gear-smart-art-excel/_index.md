@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из смарт-арта Gear Type в Excel
 
 ## Введение
@@ -121,11 +115,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Конечно! Вы можете найти поддержку сообщества на [Форум Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Можно ли извлечь другие типы SmartArt с помощью этого метода?
 Да, с небольшими изменениями вы можете извлекать текст из различных фигур SmartArt, изменяя условия в своем коде.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

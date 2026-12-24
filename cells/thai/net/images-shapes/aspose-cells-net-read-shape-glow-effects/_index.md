@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการอ่านเอฟเฟกต์ Shape Glow ใน Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการสร้างงานนำเสนอที่ดึงดูดสายตาเพื่อถ่ายทอดข้อมูลได้อย่างมีประสิทธิภาพ การแยกและปรับเปลี่ยนคุณสมบัติภาพ เช่น เอฟเฟกต์การเรืองแสงของรูปร่าง จากไฟล์ Excel ด้วยโปรแกรมอาจเป็นเรื่องท้าทาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่ออ่านสีของเอฟเฟกต์การเรืองแสงของรูปร่างใน C# เมื่ออ่านจบ คุณจะสามารถใช้ไลบรารีที่มีประสิทธิภาพนี้เพื่อปรับปรุงงานอัตโนมัติของ Excel ของคุณได้อย่างคล่องแคล่ว
@@ -144,12 +137,3 @@ A5: ใช่ ฟอรัม Aspose เป็นแหล่งข้อมู�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET วันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

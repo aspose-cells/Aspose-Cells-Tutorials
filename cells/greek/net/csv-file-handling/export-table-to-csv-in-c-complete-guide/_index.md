@@ -24,10 +24,6 @@ title: Εξαγωγή Πίνακα σε CSV με C# – Πλήρης Οδηγό�
 url: /el/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πίνακα σε CSV – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ να **εξάγετε πίνακα σε CSV** από ένα φύλλο εργασίας Excel αλλά δεν ήξερες ποιες ρυθμίσεις να ενεργοποιήσεις; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές θα βρείτε τον εαυτό σας να τραβά δεδομένα από έναν δομημένο πίνακα και να τα τροφοδοτεί σε άλλο σύστημα που καταλαβαίνει μόνο αρχεία CSV απλού κειμένου.
@@ -209,8 +205,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **File path not writable** | Εξαίρεση `UnauthorizedAccessException`. | Επαληθεύστε ότι ο φάκελος προορισμού υπάρχει και ότι η διαδικασία έχει δικαιώματα εγγραφής. |
 
 > **Θυμηθείτε:** Η λειτουργία **export table to csv** είναι I/O‑bound, όχι CPU‑bound.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

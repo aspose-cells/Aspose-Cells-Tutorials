@@ -69,10 +69,6 @@ title: ตัวทำเครื่องหมายอัจฉริยะ�
 url: /th/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Range smart marker เพื่อประมวลผลข้อมูลแบบซ้อนกันใน C# – บทเรียนเต็ม  
 
 เคยสงสัยไหมว่า **range smart marker เพื่อประมวลผลข้อมูลแบบซ้อนกัน** ทำอย่างไรโดยไม่ต้องเขียนลูปซ้ำซ้อน? คุณไม่ได้เป็นคนเดียวที่เจอปัญหาเมื่อต้องให้เทมเพลต Excel แสดงโครงสร้างข้อมูลแบบลำดับชั้น เช่น คำสั่งซื้อที่มีรายการสินค้า  
@@ -295,8 +291,3 @@ class Program
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

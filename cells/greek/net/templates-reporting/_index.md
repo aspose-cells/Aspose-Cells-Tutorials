@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρότυπα Excel και Δημιουργία Αναφορών
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@
 
 ### [Πώς να γεμίσετε πρότυπο Excel και να δημιουργήσετε πολλαπλά φύλλα με το Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Μάθετε πώς να γεμίσετε ένα πρότυπο Excel και να δημιουργήσετε πολλαπλά φύλλα αυτόματα με το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

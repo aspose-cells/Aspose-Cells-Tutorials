@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládání automatických jednotek osy grafu, jako je tomu v Microsoft Excelu
 
 ## Zavedení
@@ -160,11 +154,3 @@ Rozhodně! Aspose.Cells podporuje různé formáty, jako XLSX, HTML a obrázky.
 
 ### Kde mohu najít podporu, pokud narazím na problémy?
 Můžete požádat o pomoc komunitu Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

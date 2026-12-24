@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงแท็บในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ทรงพลั�
 ไม่ Aspose.Cells ได้รับการออกแบบให้ทำงานอย่างเป็นอิสระจาก Microsoft Excel
 ### ฉันสามารถค้นหาการสนับสนุนเพิ่มเติมสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถรับการสนับสนุนหรือถามคำถามได้ใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

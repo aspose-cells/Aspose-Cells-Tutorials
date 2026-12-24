@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中设置注释或形状的边距
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.Cells 是一个 .NET 库，旨在创建、操作和转换 Excel 文件，
 当然！Aspose.Cells 可以轻松集成到 .NET 项目中，而且它的 API 非常简单易用。
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以通过 Aspose 获得支持 [论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

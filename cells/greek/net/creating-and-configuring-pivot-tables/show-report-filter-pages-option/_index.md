@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση επιλογής σελίδων φίλτρου αναφοράς στο .NET
 
 ## Εισαγωγή
@@ -110,11 +104,3 @@ Console.WriteLine("ShowReportFilterPagesOption executed successfully.");
 Μπορείτε να λάβετε υποστήριξη μέσω του [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από την ιστοσελίδα τους [δικτυακός τόπος](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

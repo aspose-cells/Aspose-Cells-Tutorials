@@ -58,10 +58,6 @@ title: Aspose.Cells スマートマーカーでExcelにコメントセルを追�
 url: /ja/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で Aspose.Cells Smart Marker を使用してコメントセルを追加する
 
 プログラムで **コメントセル** の内容を追加したい、かつコメントテキストを柔軟にしたいと考えたことはありませんか？ 同じ悩みを抱える開発者は多く、レビューコメントや監査トレイルが必要なレポート作成時に壁にぶつかります。幸い、Aspose.Cells の **Smart Marker** 機能を使えば、**Excel のコメント** フィールドをその場で簡単に **populate**（自動入力）できます。
@@ -226,8 +222,3 @@ Happy coding, and may your spreadsheets always be as informative as they are bea
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

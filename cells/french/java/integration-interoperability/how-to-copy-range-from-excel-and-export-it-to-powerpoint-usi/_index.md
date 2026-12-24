@@ -35,10 +35,6 @@ title: Comment copier une plage depuis Excel et l’exporter vers PowerPoint ave
 url: /fr/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier une plage depuis Excel et l'exporter vers PowerPoint avec Java
 
 Si vous devez **comment copier une plage** depuis un classeur Excel et ensuite **exporter Excel vers PowerPoint**, ce guide vous fournit une solution complète, prête à l'emploi. Vous verrez exactement comment copier une plage contenant un tableau croisé dynamique, créer une nouvelle feuille de calcul pour la copie, et enfin **convert Excel to PPTX** avec un seul appel de méthode.
@@ -227,8 +223,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment exporter Excel vers PowerPoint – Guide pas à pas](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Comment copier plusieurs colonnes dans Excel en utilisant Aspose.Cells Java : Guide complet](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Comment convertir Excel en PowerPoint en utilisant Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

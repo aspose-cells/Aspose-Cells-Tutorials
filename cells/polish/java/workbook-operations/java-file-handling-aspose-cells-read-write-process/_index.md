@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie obsługi plików Java za pomocą Aspose.Cells: Odczyt, zapis i przetwarzanie danych w sposób wydajny
 
 ## Wstęp
@@ -191,11 +184,3 @@ Gotowy, aby przenieść swój rozwój Java na wyższy poziom? Wdrażaj te techni
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9) 
 
 Dzięki temu kompleksowemu przewodnikowi jesteś na dobrej drodze do opanowania obsługi plików w Javie z Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

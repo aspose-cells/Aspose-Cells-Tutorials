@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka File CSV dengan Preferred Parser
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Beállíthatja a `Encoding` tulajdona `TxtLoadOptions` ke skema pengkodean apa p
 Anda dapat menentukan format tanggal tertentu menggunakan parser khusus, memastikan penguraian nilai tanggal yang benar.
 ### Bisakah saya menyimpan buku kerja dalam format lain?
 Ya, Aspose.Cells memungkinkan Anda menyimpan buku kerja dalam berbagai format seperti XLSX, CSV, PDF, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

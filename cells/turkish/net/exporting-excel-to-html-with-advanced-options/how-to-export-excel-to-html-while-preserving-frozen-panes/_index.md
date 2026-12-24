@@ -36,10 +36,6 @@ title: Excel'i Donmuş Bölmeleri Koruyarak HTML'ye Nasıl Dışa Aktarılır
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'ye Dondurulmuş Bölmeleri Koruyarak Dışa Aktarma
 
 Excel'i HTML'ye dışa aktarmanız ve dondurulmuş bölmelerin görünür kalmasını istiyorsanız, bu rehber tam olarak nasıl yapılacağını gösterir. Excel'i HTML'ye dönüştürmeyi, çalışma kitabını HTML olarak kaydetmeyi ve dondurulmuş bölmeleri ekstra bir işlem yapmadan korumayı öğreneceksiniz.
@@ -180,17 +176,10 @@ Artık **Excel'i HTML'ye dışa aktarma** sırasında dondurulmuş bölmelerin b
 
 Gösterilen seçeneklerle denemeler yapın ve sonuçlarınızı yorumlarda paylaşın. İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Freeze Panes ile Excel'i HTML Olarak Kaydet – Tam C# Rehberi](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Bölmeleri Koru](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Satırları Koru](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

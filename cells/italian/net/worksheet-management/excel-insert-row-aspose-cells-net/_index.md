@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Inserire una riga in Excel utilizzando Aspose.Cells .NET: una guida completa per gli sviluppatori C#
 ## Introduzione
 Stai cercando di automatizzare la gestione dei file Excel con C#? Aspose.Cells per .NET è la potente libreria che semplifica queste attività offrendo funzionalità complete. Questa guida ti guiderà nell'inserimento di righe in un foglio di lavoro Excel utilizzando Aspose.Cells per .NET.
@@ -119,11 +112,3 @@ Ora hai imparato come inserire righe in modo efficiente in un foglio di lavoro E
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la manipolazione di Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

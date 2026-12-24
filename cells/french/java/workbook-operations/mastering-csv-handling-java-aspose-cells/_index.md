@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion efficace des fichiers CSV en Java avec Aspose.Cells : Guide du développeur
 
 ## Introduction
@@ -183,12 +176,3 @@ A4 : Oui, mais assurez-vous que votre version JDK est 8 ou supérieure pour des
 
 **Q5 : Puis-je automatiser les importations CSV selon un calendrier ?**
 A5 : Absolument. Intégrez ce processus à une tâche ou un service planifié pour automatiser les mises à jour des données.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Útmutató az OLE objektumok kezeléséhez Excelben az Aspose.Cells for .NET segítségével
 
 ## Beágyazott OLE objektumok osztályazonosítójának lekérése és beállítása az Aspose.Cells for .NET használatával
@@ -158,11 +151,3 @@ Az útmutató követésével megtanulta, hogyan kezelheti hatékonyan a beágyaz
 - **Ingyenes próbaverzió**Próbaverziók letöltése az Aspose.Cells funkcióinak teszteléséhez [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Ideiglenes engedély igénylése értékelési célokra [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**További segítségért látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

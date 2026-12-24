@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Экспорт данных Excel с помощью Aspose.Cells .NET: полное руководство по внедрению
 
 **Заголовок:** Экспорт данных Excel с помощью Aspose.Cells .NET — полное руководство по бесперебойному экспорту данных
@@ -175,12 +168,3 @@ DataTable dt = worksheet.Cells.ExportDataTable(0, 0, totalRows, totalColumns, op
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию всего потенциала Aspose.Cells для .NET в ваших задачах по экспорту данных. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

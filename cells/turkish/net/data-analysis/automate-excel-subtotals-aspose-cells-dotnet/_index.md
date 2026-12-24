@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells'i Kullanarak Excel Alt Toplamlarını Otomatikleştirin
 
 ## giriiş
@@ -172,11 +165,3 @@ Bu çözümü bugün uygulamaya çalışın ve veri işleme görevlerinizde ne k
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9) 
 
 Bu kaynakları inceleyerek Aspose.Cells'in işlevselliğini daha da karmaşık veri işleme ihtiyaçlarını karşılayacak şekilde genişletebilir ve anlayışınızı derinleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

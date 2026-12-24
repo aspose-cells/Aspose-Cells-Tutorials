@@ -22,10 +22,6 @@ title: ตั้งชื่อแผ่นงาน Excel อัตโนมั
 url: /th/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งชื่อแผ่นงาน Excel อัตโนมัติ – คำแนะนำเต็มรูปแบบ C#
 
 เคยสงสัยไหมว่าจะแนวทาง **auto name excel sheets** อย่างไรโดยไม่ต้องเขียนลูปเพื่อเปลี่ยนชื่อแท็บแต่ละอันด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ในหลายโครงการรายงานจำนวนแผ่นงานจะเพิ่มขึ้นในขณะทำงานและการจัดการชื่อให้เป็นระเบียบกลายเป็นปัญหา ข่าวดีคือ ด้วย **SmartMarkers** ของ Aspose.Cells คุณสามารถให้ไลบรารีจัดการการตั้งชื่อให้คุณได้ และยังช่วยให้คุณ **how to generate sheets** ได้แบบเรียลไทม์
@@ -234,8 +230,3 @@ class AutoNameExcelSheetsDemo
 ตอนนี้คุณรู้แล้วว่า **how to auto name excel sheets** ด้วย Aspose.Cells SmartMarkers และยังเห็นรูปแบบที่มั่นคงสำหรับ **how to generate sheets** อย่างไดนามิกใน C# แนวคิดหลักง่าย ๆ คือกำหนด `SmartMarkerOptions.DetailSheetNewName`, ป้อนคอลเลกชัน, แล้วให้ไลบรารีทำส่วนที่เหลือ วิธีนี้ช่วยลดโค้ดลูปที่ซ้ำซ้อน, รับประกันชื่อที่ไม่ซ้ำ, และขยายตัวได้อย่างราบรื่น
 
 พร้อมก้าวต่อไปหรือยัง? ลองสลับแหล่งข้อมูลเป็น `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

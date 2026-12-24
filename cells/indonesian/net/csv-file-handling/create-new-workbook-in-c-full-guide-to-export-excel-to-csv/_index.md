@@ -31,10 +31,6 @@ title: Buat Workbook Baru di C# – Panduan Lengkap Mengekspor Excel ke CSV
 url: /id/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Baru di C# – Panduan Lengkap untuk Mengekspor Excel ke CSV
 
 Pernah perlu **membuat workbook baru** di C# tetapi tidak yakin bagaimana menaruh angka kecil ke dalam sel dan kemudian mengekspornya sebagai CSV yang bersih? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika pertama kali berurusan dengan otomasi Excel dan format pertukaran data.
@@ -191,8 +187,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Membuat Workbook Excel dengan Grafik Menggunakan Aspose.Cells .NET | Panduan Langkah‑per‑Langkah](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Membuat & Menyimpan Workbook Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

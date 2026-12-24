@@ -7,12 +7,6 @@ weight: 16
 url: /net/manipulating-chart-types/modify-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify Pie Chart
 
 ## Introduction
@@ -183,11 +177,3 @@ You can find support in the Aspose forums, where community members and Aspose st
 
 ### Do I need to have Microsoft Excel installed to use Aspose.Cells?  
 No, Aspose.Cells works independently of Microsoft Excel. You don’t need it installed on your system.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

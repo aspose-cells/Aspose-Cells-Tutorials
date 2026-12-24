@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิการตั้งค่ารูปลักษณ์
 
 ## การแนะนำ
@@ -52,11 +46,3 @@
 เรียนรู้วิธีตั้งค่าชื่อและแกนในแผนภูมิโดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้ พร้อมด้วยตัวอย่างโค้ดและเคล็ดลับ
 ### [วิธีรักษาแผนภูมิ – รักษาการจัดรูปแบบแผนภูมิใน PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 เรียนรู้วิธีรักษาการจัดรูปแบบของแผนภูมิเมื่อแปลงเป็น PowerPoint ด้วย C# โดยใช้ Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

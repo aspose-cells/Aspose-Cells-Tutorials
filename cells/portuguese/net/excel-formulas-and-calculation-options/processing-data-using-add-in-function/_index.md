@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processando dados usando a função Add-In no Excel
 
 ## Introdução
@@ -115,11 +109,3 @@ Com certeza! Você pode obter uma avaliação gratuita do Aspose.Cells [aqui](ht
 Você pode encontrar suporte para Aspose.Cells por meio de seu [fórum de suporte](https://forum.aspose.com/c/cells/9).
 ### Onde posso comprar o Aspose.Cells?
 Você pode comprar Aspose.Cells diretamente do site [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

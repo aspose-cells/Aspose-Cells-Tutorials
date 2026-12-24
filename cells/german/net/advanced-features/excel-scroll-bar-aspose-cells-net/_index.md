@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Steuern Sie Excel-Bildlaufleisten mit Aspose.Cells .NET
 
 ## Einführung
@@ -173,11 +166,3 @@ Sie beherrschen nun die Steuerung der Scrollleisten-Sichtbarkeit in Excel mit As
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Optimieren Ihrer Excel-Workflows mit Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

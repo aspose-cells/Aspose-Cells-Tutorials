@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE và Đối tượng hình ảnh
 
 ## Giới thiệu
@@ -46,11 +40,3 @@ Tìm hiểu cách định vị hình ảnh tuyệt đối trong Excel bằng Asp
 Tìm hiểu cách định vị hình ảnh theo tỷ lệ trong Excel bằng Aspose.Cells cho .NET. Làm cho bảng tính của bạn hấp dẫn hơn về mặt thị giác.
 ### [Tham chiếu hình ảnh ô trong Excel](./reference-picture-cell-excel/)
 Tìm hiểu cách tham chiếu ô hình ảnh trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Cải thiện bảng tính của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

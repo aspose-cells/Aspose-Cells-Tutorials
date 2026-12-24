@@ -23,10 +23,6 @@ title: إنشاء صورة من إكسل – تصدير الجدول المحو�
 url: /ar/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة من Excel – تصدير Pivot إلى PNG في C#
 
 ## ما ستحتاجه
@@ -244,8 +240,3 @@ imageOptions.PrintArea = "A1:D20";
 الخطوات التالية؟ جرّب ربط هذا المُصدّر مع خدمة بريد إلكتروني لإرسال PNG تلقائيًا، أو جرب `ImageOrPrintOptions` لإنشاء ملفات PDF بدلاً من PNGs. النمط نفسه يعمل لمهام **convert excel to image** عبر العديد من الصيغ.
 
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

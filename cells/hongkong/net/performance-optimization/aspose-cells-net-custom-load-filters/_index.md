@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 創建一個富含 SEO 的標題：
 **使用 Aspose.Cells .NET 透過自訂過濾器優化工作簿加載**
 
@@ -211,11 +204,3 @@ for (int i = 0; i < workbook.Worksheets.Count; i++)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您應該能夠使用 Aspose.Cells for .NET 實現高效且選擇性的 Excel 工作簿載入。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

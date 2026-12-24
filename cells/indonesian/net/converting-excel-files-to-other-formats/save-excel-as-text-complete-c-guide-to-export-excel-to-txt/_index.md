@@ -23,10 +23,6 @@ title: Simpan Excel sebagai Teks – Panduan Lengkap C# untuk Mengekspor Excel k
 url: /id/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai Teks – Panduan Lengkap C#
 
 Pernah membutuhkan untuk **save Excel as text** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka mencoba **export Excel to txt** karena perpustakaan interop default terasa canggung dan lambat.  
@@ -192,8 +188,3 @@ Anda kini tahu cara **export Excel to txt**, **convert spreadsheet to txt**, dan
 Silakan bereksperimen—mengubah delimiter, menyesuaikan presisi digit, atau bahkan streaming output langsung ke socket jaringan. API ini fleksibel, dan setelah Anda menguasai dasar-dasarnya, memperluasnya menjadi sangat mudah.
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau hubungi forum komunitas Aspose. Kita semua bersama dalam hal ini.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

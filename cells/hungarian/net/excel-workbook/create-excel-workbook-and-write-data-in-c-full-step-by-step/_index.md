@@ -52,10 +52,6 @@ title: Excel munkafüzet létrehozása és adatok írása C#‑ban – Teljes l�
 url: /hu/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása és adat írása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál, hogyan **excel munkafüzet létrehozása és adat írása** anélkül, hogy magad nyitnád meg az Excelt? Nem vagy egyedül – a fejlesztőknek folyamatosan kell JSON‑t, naplókat vagy számított eredményeket közvetlenül egy táblázatba dumpolniuk. A jó hír? Néhány C# sorral fel tudsz generálni egy Excel fájlt, egy JSON tömböt egyetlen cellába helyezni, és a fájlt bárhová menteni, ahová csak szeretnéd.
@@ -264,8 +260,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

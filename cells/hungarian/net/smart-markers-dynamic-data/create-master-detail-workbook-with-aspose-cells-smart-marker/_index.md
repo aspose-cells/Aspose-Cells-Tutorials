@@ -28,10 +28,6 @@ title: Mester‑részlet munkafüzet létrehozása az Aspose.Cells Smart Markerr
 url: /hu/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mester‑részlet munkafüzet létrehozása Aspose.Cells Smart Markerrel
 
 Valaha is szükséged volt **mester‑részlet munkafüzet** létrehozására, de elakadtál azon a ponton, amikor minden adat‑sorhoz másolni kell a lapokat? Nem vagy egyedül. Sok jelentéskészítési helyzetben ismétlődő VBA‑t vagy kézi másol‑beillesztést írsz, ami hibára hajlamos és időigényes.  
@@ -263,17 +259,10 @@ namespace MasterDetailDemo
 
 ## Összegzés
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Master Excel File Manipulation Using Aspose.Cells for Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Excel Automation with Aspose.Cells Java: Master Workbook Creation and Column/Row Visibility](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

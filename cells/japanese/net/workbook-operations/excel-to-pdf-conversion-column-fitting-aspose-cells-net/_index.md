@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ExcelからPDFへの変換をマスターする：完璧な列合わせを実現するAspose.Cells .NET
 
 ## 導入
@@ -143,11 +136,3 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 - **無料トライアル**トライアルで機能を試す [ここ](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**一時ライセンスを申請する [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**Asposeコミュニティフォーラムに参加してヘルプやディスカッションに参加してください。 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vlastních datových tabulek v Excelu s Aspose.Cells pro .NET: Komplexní průvodce
 
 V dnešním světě založeném na datech je efektivní správa a prezentace tabulkových dat v aplikacích klíčová. Ať už jste vývojář pracující na nástrojích business intelligence nebo vytváříte finanční modely, zvládnutí programově manipulovat s excelovými soubory může výrazně zvýšit produktivitu. Tento tutoriál vás provede implementací vlastních datových tabulek pomocí Aspose.Cells pro .NET a umožní vám bezproblémově integrovat tuto funkci do vašich projektů.
@@ -229,12 +222,3 @@ Nyní byste měli mít solidní znalosti o tom, jak implementovat vlastní datov
 Pro další zkoumání a podporu:
 
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

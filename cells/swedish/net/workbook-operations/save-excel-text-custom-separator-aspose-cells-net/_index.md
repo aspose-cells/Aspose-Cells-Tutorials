@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sparar en Excel-fil som en textfil med en anpassad avgränsare med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -181,11 +174,3 @@ Redo att implementera den här lösningen i dina projekt? Börja idag!
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för .NET kan du effektivt hantera Excel-data och sömlöst integrera dem i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

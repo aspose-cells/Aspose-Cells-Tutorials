@@ -32,10 +32,6 @@ title: Salva cartella di lavoro Excel da JSON – Guida completa C#
 url: /it/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Cartella di Lavoro Excel da JSON – Guida Completa C#
 
 Ti sei mai chiesto come **salvare una cartella di lavoro Excel** dopo aver unito i dati JSON al suo interno? Non sei il solo. In molti scenari di reporting o esportazione dati hai un payload JSON, devi **convertire JSON in Excel**, e l'ultimo passo è persistere quel foglio su disco.  
@@ -202,8 +198,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 Di seguito trovi una versione rifinita che dimostra **convertire JSON in Excel**, aggiunge un'intestazione, gestisce array vuoti e salva in tre formati. Copia‑incolla questo in un nuovo progetto console e avvialo.
 
-
-
 ## Cosa Dovresti Imparare Dopo
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -211,8 +205,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Importa Dati JSON in Excel Usando Aspose.Cells Java: Guida Completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importa Dati Json Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importa Dati Json Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

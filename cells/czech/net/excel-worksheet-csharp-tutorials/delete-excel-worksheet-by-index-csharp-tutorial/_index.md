@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazání listu aplikace Excel podle indexu v C# tutoriálu
 
 ## Zavedení
@@ -135,11 +129,3 @@ Pokud jste sešit po jeho odstranění neuložili, můžete jednoduše znovu ote
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Cells?
 Můžete si prohlédnout dokumentaci [zde](https://reference.aspose.com/cells/net/) pro komplexní průvodce a další funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

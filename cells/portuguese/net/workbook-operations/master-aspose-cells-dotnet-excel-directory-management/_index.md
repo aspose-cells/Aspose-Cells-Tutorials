@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET para gerenciamento de pastas de trabalho e diretórios do Excel
 
 ## Introdução
@@ -194,12 +187,3 @@ A5: Obtenha sua licença por meio de um teste gratuito ou compra e, em seguida, 
 Para mais informações, consulte o [Recursos do Aspose.Cells](https://reference.aspose.com/cells/net/). 
 
 Boa codificação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

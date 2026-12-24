@@ -39,10 +39,6 @@ title: Comment enregistrer un fichier Excel en PowerPoint avec Aspose.Cells en C
 url: /fr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un fichier Excel en PowerPoint avec Aspose.Cells en C#
 
 Si vous devez **enregistrer Excel en PowerPoint** de façon programmatique, ce tutoriel vous fournit une solution complète, prête à l’emploi. Que vous construisiez un moteur de rapports ou un générateur de diapositives automatisé, les étapes ci‑dessous vous permettent de convertir une feuille Excel en une diapositive PPTX modifiable en quelques lignes de code seulement.
@@ -204,17 +200,10 @@ Expérimentez différentes zones d’impression, options de mise à l’échelle
 
 *Bon codage ! Si ce guide vous a aidé à **convertir Excel en PowerPoint**, n’hésitez pas à le partager avec vos collègues ou à ouvrir une issue sur le dépôt GitHub d’Aspose.Cells pour obtenir davantage d’assistance.*
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment enregistrer Excel en PowerPoint avec C# et Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Comment enregistrer PPTX depuis Excel – Guide complet pour exporter une feuille Excel vers PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Convertir Excel en PowerPoint – Guide complet étape par étape](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

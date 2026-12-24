@@ -53,10 +53,6 @@ title: How to copy range in Java – Copy Pivot Table with Aspose.Cells
 url: /java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy range in Java – Copy Pivot Table with Aspose.Cells
 
 Ever wondered **how to copy range** from one Excel workbook to another without losing the pivot table integrity? You're not the only one. In many reporting pipelines the need to *duplicate Excel range* while preserving pivot logic is a daily headache. Luckily, Aspose.Cells for Java makes this a breeze, and in this tutorial we’ll walk through a complete, runnable example that also shows you how to **load Excel workbook**, copy a pivot table, and save the result.
@@ -250,17 +246,10 @@ Got questions or want to share your own tweaks? Drop a comment below—happy cod
 
 ![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

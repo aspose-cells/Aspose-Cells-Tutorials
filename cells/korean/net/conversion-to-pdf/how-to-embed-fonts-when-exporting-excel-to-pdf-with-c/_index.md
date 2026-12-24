@@ -60,10 +60,6 @@ title: C#를 사용하여 Excel을 PDF로 내보낼 때 글꼴을 포함하는 �
 url: /ko/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel을 PDF로 내보낼 때 글꼴 포함 방법
 
 Excel 워크북을 PDF로 내보낼 때 **글꼴을 포함하는 방법**이 필요하다면, 이 가이드는 전체 과정을 보여줍니다. **Excel을 PDF로 내보내면서** 글꼴을 포함하여 결과 파일이 모든 장치에서 올바르게 표시되도록 하는 방법을 배울 수 있습니다.
@@ -183,17 +179,10 @@ Aspose.Cells를 사용할 수 없는 경우, **Microsoft.Office.Interop.Excel** 
 
 이제 C#를 사용해 **Excel을 PDF로 내보낼 때 글꼴을 포함**하는 방법을 알게 되었습니다. `PdfSaveOptions.EmbedStandardFonts`를 설정하고 `Save` 메서드로 워크북을 저장하면, 모든 뷰어에서 타이포그래피를 보존하는 신뢰성 높은 **save workbook as pdf** 작업을 수행할 수 있습니다. 체크리스트를 적용하고, 나열된 함정을 피하며, 제안된 다음 단계를 탐색해 자체 애플리케이션에서 PDF 생성 자동화를 구현해 보세요.
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

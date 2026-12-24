@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie odstępu między znakami w kształtach programu Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -180,11 +173,3 @@ Spróbuj zastosować te techniki w swoich projektach już dziś!
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zrób kolejny krok w opanowaniu narzędzia Aspose.Cells for Java i odkryj nowy potencjał w zakresie edycji plików Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

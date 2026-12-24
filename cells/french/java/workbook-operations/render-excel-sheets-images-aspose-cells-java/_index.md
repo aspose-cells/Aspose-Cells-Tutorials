@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment afficher des feuilles Excel sous forme d'images avec Aspose.Cells pour Java
 ## Introduction
 Vous avez du mal à visualiser des données Excel dans vos applications Java ? Ce guide vous apprendra à convertir des feuilles Excel en images grâce à la puissante bibliothèque Aspose.Cells pour Java. Que vous soyez développeur souhaitant améliorer les fonctionnalités de reporting ou intégrer des visuels Excel de manière fluide, ce tutoriel vous guidera pas à pas.
@@ -145,11 +138,3 @@ Vous avez appris à afficher des feuilles Excel sous forme d'images à l'aide d'
 - **Essai gratuit :** [Essais gratuits d'Aspose](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 Avec ces outils et conseils, vous êtes sur la bonne voie pour maîtriser le rendu des feuilles Excel en Java avec Aspose.Cells !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

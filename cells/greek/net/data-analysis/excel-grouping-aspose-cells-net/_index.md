@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για να ομαδοποιήσετε γραμμές και στήλες στο Excel
 
 ## Εισαγωγή
@@ -169,11 +162,3 @@ workbook.Save(dataDir + "output.xls");
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells δωρεάν](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

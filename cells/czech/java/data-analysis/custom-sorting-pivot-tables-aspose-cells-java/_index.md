@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace vlastního řazení kontingenčních tabulek v Aspose.Cells s Javou
 
 ## Zavedení
@@ -184,11 +177,3 @@ Pro další informace a podporu se podívejte na tyto zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Začněte s Aspose.Cells ještě dnes a vylepšete si své schopnosti manipulace s daty pomocí Javy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

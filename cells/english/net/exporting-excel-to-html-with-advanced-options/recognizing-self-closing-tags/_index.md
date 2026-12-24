@@ -7,12 +7,6 @@ weight: 19
 url: /net/exporting-excel-to-html-with-advanced-options/recognizing-self-closing-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recognizing Self-Closing Tags Programmatically in Excel
 
 ## Introduction
@@ -83,11 +77,3 @@ For support, visit the [Aspose forum](https://forum.aspose.com/c/cells/9).
 Yes, Aspose.Cells has compatibility with multiple .NET versions, including .NET Core.
 ### How can I purchase a license for Aspose.Cells?  
 You can [buy a license here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

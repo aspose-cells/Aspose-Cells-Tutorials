@@ -34,10 +34,6 @@ title: How to create XLSB workbook in Java – step‑by‑step guide
 url: /java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create XLSB workbook in Java – step‑by‑step guide
 
 If you need to **create XLSB workbook in Java**, this tutorial shows you the exact steps to do it with Aspose.Cells. You’ll also learn how to **save workbook as XLSB** while adding custom worksheet properties, so the file is ready for downstream processing or reporting.
@@ -181,17 +177,10 @@ When you open `CustomProps.xlsb` in Excel, you can view the custom properties vi
 
 You now know how to **create XLSB workbook in Java** and **save workbook as XLSB** while embedding custom worksheet properties. This end‑to‑end example demonstrates the core workflow required for Java‑based Excel automation using Aspose.Cells. Feel free to extend the code with formulas, charts, or additional worksheets to fit your project’s needs.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

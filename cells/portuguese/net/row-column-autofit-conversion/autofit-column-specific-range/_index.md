@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuste automático de coluna em intervalo específico Aspose.Cells .NET
 
 ## Introdução
@@ -105,12 +99,3 @@ Você pode usar o Aspose.Cells gratuitamente durante o período de teste, mas pa
 É uma prática recomendada encapsular seu código em blocos try-catch para lidar com quaisquer exceções que possam surgir ao trabalhar com fluxos de arquivos ou operações do Excel.
 ### Onde posso procurar ajuda se tiver problemas?
 O Aspose possui um amplo fórum de suporte. Você pode acessá-lo para solucionar problemas e tirar dúvidas. [aqui](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

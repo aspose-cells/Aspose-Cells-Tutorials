@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoofd draaitabellen in .NET met Aspose.Cells: een uitgebreide handleiding
 
 ## Invoering
@@ -193,12 +186,3 @@ A: Gebruik efficiënte geheugenbeheerpraktijken, zoals het verwijderen van objec
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)
 - **Downloaden:** [Aspose.Cells voor .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

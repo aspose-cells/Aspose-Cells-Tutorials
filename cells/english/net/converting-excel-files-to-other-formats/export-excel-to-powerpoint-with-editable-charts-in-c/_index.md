@@ -67,10 +67,6 @@ title: Export Excel to PowerPoint with editable charts in C#
 url: /net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to PowerPoint with editable charts in C#
 
 Export Excel to PowerPoint with editable charts is a common requirement when you need to reuse spreadsheet visuals in presentations. This guide shows you how to **export Excel to PowerPoint** while preserving chart editability, using Aspose.Cells for .NET.
@@ -224,15 +220,8 @@ From here you can:
 
 Feel free to experiment with different chart types, add data labels, or integrate this workflow into a larger reporting system. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

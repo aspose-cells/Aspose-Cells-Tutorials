@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET ile Excel Grafiği Oluşturun
 Bu örnek, bir Excel çalışma kitabının nasıl oluşturulacağını, örnek verilerle nasıl doldurulacağını ve .NET için Aspose.Cells kullanılarak bir sütun grafiğinin nasıl oluşturulacağını gösterir. Adım adım kılavuz, bir çalışma kitabı oluşturmayı, veri eklemeyi, kategori etiketlerini ayarlamayı ve grafiği yapılandırmayı kapsar. Aspose.Cells, .NET uygulamalarında Excel dosyası oluşturma ve düzenlemeyi otomatikleştirmek için güçlü bir API sağlar ve dinamik grafikleri programatik olarak oluşturmayı kolaylaştırır.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:  
@@ -46,11 +35,3 @@ Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อความแสดงข้อผิดพลาดการตรวจสอบข้อมูล
-
 
 ## บทนำสู่ข้อความแสดงข้อผิดพลาดในการตรวจสอบข้อมูล: คำแนะนำที่ครอบคลุม
 
@@ -109,11 +102,3 @@ validation.setErrorMessage("Please enter a number between 1 and 100.");
 ### ฉันจะจัดการกับข้อผิดพลาดในการตรวจสอบอย่างเหมาะสมในแอปพลิเคชันของฉันได้อย่างไร
 
 คุณสามารถตรวจจับข้อผิดพลาดในการตรวจสอบและแสดงข้อความแสดงข้อผิดพลาดที่กำหนดเองให้แก่ผู้ใช้เพื่อแนะนำให้พวกเขาแก้ไขข้อมูลที่ป้อนเข้าของตน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

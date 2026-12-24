@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖表中新增標籤控件
 
 ## 介紹
@@ -167,11 +161,3 @@ Aspose.Cells 是付費產品；但你可以從 [免費試用](https://releases.a
 
 ### 在哪裡可以找到更詳細的 Aspose.Cells 文件？
 查看 [文件](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

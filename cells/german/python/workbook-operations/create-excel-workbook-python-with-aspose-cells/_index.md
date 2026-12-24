@@ -32,10 +32,6 @@ title: Excel‑Arbeitsmappe mit Python und Aspose.Cells erstellen
 url: /de/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Python und Aspose.Cells erstellen
 
 Haben Sie sich jemals gefragt, wie man **create Excel workbook python** Stil erstellt, ohne sich mit COM‑Objekten herumzuschlagen oder CSV‑Tricks zu verwenden? Sie sind nicht allein. In vielen datenintensiven Projekten benötigen Sie eine saubere, programmatische Möglichkeit, eine Tabellenkalkulation zu erzeugen, Zeilen von Zahlen zu schreiben und Excel die schwere Arbeit erledigen zu lassen – zum Beispiel Spalten mit einer einzigen Formel zu summieren.  
@@ -203,8 +199,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET \| Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel-Arbeitsmappe mit Kreisdiagramm erstellen mit Aspose.Cells .NET – Umfassende Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für Java erstellt und zusammenführt \| Vollständige Anleitung](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

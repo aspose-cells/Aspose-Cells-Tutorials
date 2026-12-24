@@ -34,10 +34,6 @@ title: كيفية تصدير Excel إلى HTML مع الحفاظ على الأل
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Excel إلى HTML مع الحفاظ على الألواح المثبتة
 
 إذا كنت بحاجة إلى تصدير Excel إلى HTML مع إبقاء الألواح المثبتة مرئية، يوضح لك هذا الدليل كيفية القيام بذلك بالضبط. ستتعلم كيفية تحويل Excel إلى HTML، حفظ المصنف كملف HTML، والحفاظ على تثبيت الألواح دون أي معالجة لاحقة.
@@ -185,8 +181,3 @@ class Program
 - [Save Excel as HTML with Frozen Panes – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Export Excel to HTML – Preserve Frozen Rows in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

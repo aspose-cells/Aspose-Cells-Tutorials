@@ -68,10 +68,6 @@ title: Isi Template Excel dengan Data – Buat Laporan Excel dari Template
 url: /id/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Isi Template Excel dengan Data – Buat Laporan Excel dari Template
 
 Pernah perlu **populate Excel template with data** tetapi tidak yakin perpustakaan mana yang dapat menangani pekerjaan berat? Anda tidak sendirian. Ketika Anda membuat dasbor bulanan, faktur, atau spreadsheet berbasis data apa pun, melakukannya secara manual dengan cepat menjadi mimpi buruk.  
@@ -301,8 +297,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Isi Excel dengan Data Bersarang Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Ekspor Data XML dari Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

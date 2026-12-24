@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบรายการข้อมูลใน Excel
-
 
 ## บทนำสู่การตรวจสอบข้อมูลรายการใน Excel
 
@@ -136,11 +129,3 @@ Aspose.Cells สำหรับ Java รองรับเกณฑ์การ�
 ### ฉันสามารถปรับแต่งลักษณะที่ปรากฏของข้อความแสดงข้อผิดพลาดใน Excel ได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งข้อความแสดงข้อผิดพลาดที่แสดงเมื่อผู้ใช้ป้อนข้อมูลที่ไม่ถูกต้องได้ Aspose.Cells สำหรับ Java ช่วยให้คุณตั้งค่าข้อความแสดงข้อผิดพลาดที่กำหนดเองเพื่อให้คำแนะนำที่ชัดเจนแก่ผู้ใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

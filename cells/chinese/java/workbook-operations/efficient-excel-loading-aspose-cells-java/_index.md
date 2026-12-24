@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 高效加载不带图表的 Excel 文件
 
 ## 介绍
@@ -155,12 +148,3 @@ workbook.save(outDir + "LoadSourceExcelFile_out.pdf");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即利用 Aspose.Cells for Java 的强大功能来简化您的 Excel 文件处理任务！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

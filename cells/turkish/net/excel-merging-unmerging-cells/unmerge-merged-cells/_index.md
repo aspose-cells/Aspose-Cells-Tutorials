@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Birleştirilmiş Hücreleri Ayırma
 
 ## giriiş
@@ -151,11 +145,3 @@ Evet, Aspose.Cells .NET Core ile uyumludur ve bu sayede çeşitli .NET uygulamal
 
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?  
 Tam dokümantasyonu şu adreste inceleyebilirsiniz: [Aspose.Cells Referans Sayfası](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: C#でExcelをXPSに変換する – 完全ステップバイステップ�
 url: /ja/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel を XPS に変換する – 完全ステップバイステップガイド
 
 C# で **Excel を XPS に変換** したいと思ったことはありませんか？でも、どこから始めればいいか分からないこともあるでしょう。レポートエンジンを構築したり、コンプライアンスのためにスプレッドシートをアーカイブしたり、単に印刷可能なスナップショットが欲しいだけの場合でも、`.xlsx` を `.xps` ファイルに変換するのは便利なテクニックです。
@@ -211,8 +207,3 @@ A: PDF が主流ですが、XPS は一部のエンタープライズアーカイ
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

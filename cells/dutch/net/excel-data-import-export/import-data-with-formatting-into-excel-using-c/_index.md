@@ -22,10 +22,6 @@ title: Importeer gegevens met opmaak in Excel met C#
 url: /nl/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens importeren met opmaak in Excel met C#
 
 Heb je ooit **data met opmaak** moeten importeren in een Excel-werkmap, maar kreeg je steeds een saaie, eenvoudige sheet? Je bent niet de enige. De meeste ontwikkelaars lopen tegen die muur aan wanneer ze ontdekken dat de standaardimport alle kleuren en stijlen die ze zorgvuldig in hun brongegevens hebben ingesteld, verwijdert.
@@ -282,8 +278,3 @@ Voer het programma uit (`dotnet run`) en open het gegenereerde *Report.xlsx* om 
 ## Conclusie
 
 Je hebt nu een solide, einde
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

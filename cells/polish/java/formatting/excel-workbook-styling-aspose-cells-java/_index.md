@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie stylów skoroszytów w programie Excel z Aspose.Cells Java
 
 ## Wstęp
@@ -180,11 +173,3 @@ W tym samouczku zbadaliśmy, jak wykorzystać Aspose.Cells Java do efektywnej in
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -215,11 +208,3 @@ Accessing the slicer allows for further customization or checks.
 **Explanation:**
 - **Parameters & Return Values:** Takes a `Worksheet` and `PivotTable` as inputs and returns no value but modifies the worksheet by adding a slicer.
 - **Purpose:** Adds a slicer to enhance data interactivity within the pivot table.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

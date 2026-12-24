@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 显示数据透视表：紧凑型、大纲型和表格形式
 
 ## 介绍
@@ -185,12 +178,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/TabularForm.xlsx");
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/) 
 
 尝试在您的项目中实施这些解决方案，并探索 Aspose.Cells Java 的强大功能。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

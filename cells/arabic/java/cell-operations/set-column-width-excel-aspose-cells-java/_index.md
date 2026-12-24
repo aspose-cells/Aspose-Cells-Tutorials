@@ -13,12 +13,6 @@ url: /ar/java/cell-operations/set-column-width-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل عرض عمود Excel باستخدام Aspose.Cells للـ Java
 
 ## المقدمة
@@ -199,14 +193,6 @@ Aspose.Cells للـ Java هي مكتبة تمكّن المطورين من إنش
 - **التجربة المجانية**: [Aspose Free Trials](https://releases.aspose.com/cells/java/)  
 - **الترخيص المؤقت**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **الدعم**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

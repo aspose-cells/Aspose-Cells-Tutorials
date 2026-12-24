@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sortörések és szövegtördelések megvalósítása Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -163,11 +156,3 @@ További felfedezéshez kísérletezzen az Aspose.Cells-ben elérhető különb�
 - **Licenc vásárlása:** Fedezze fel a licencelési lehetőségeket a weboldalukon [vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Próbálja ki a funkciókat kötelezettség nélkül a következő címen: [Az Aspose ideiglenes engedélyrészlege](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozz a közösségi fórumhoz, ahol támogatást és az Aspose.Cells-szel kapcsolatos beszélgetéseket találhatsz a következő címen: [fórumoldal](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

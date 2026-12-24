@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ล็อคเซลล์ในเวิร์กชีต Excel
 
 ## การแนะนำ
@@ -121,11 +115,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### การใช้ Aspose.Cells ฟรีหรือไม่?
 Aspose.Cells เสนอให้ทดลองใช้งานฟรีสำหรับผู้ใช้ อย่างไรก็ตาม หากต้องการใช้งานอย่างต่อเนื่อง คุณจะต้องซื้อใบอนุญาต เยี่ยมชม [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) สำหรับรายละเอียดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

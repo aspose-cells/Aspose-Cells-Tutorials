@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญการจัดการหลายแถวใน Excel โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ A5: บันทึกและเปิดเวิร์กบุ๊กขอ�
 - **สนับสนุน**: หากมีปัญหาใดๆ โปรดติดต่อผ่าน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Cells สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

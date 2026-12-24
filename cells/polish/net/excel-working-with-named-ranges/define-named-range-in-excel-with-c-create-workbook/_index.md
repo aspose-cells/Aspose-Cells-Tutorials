@@ -37,10 +37,6 @@ title: Zdefiniuj nazwany zakres w Excelu przy użyciu C# – utwórz skoroszyt
 url: /pl/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zdefiniuj nazwany zakres w Excelu przy użyciu C# – utwórz skoroszyt
 
 Jeśli potrzebujesz **zdefiniować nazwany zakres w Excelu** z kodu C#, ten tutorial pokaże Ci dokładnie, jak to zrobić. Zobaczysz także, jak **dodać tabelę do arkusza**, utworzyć skoroszyt **programowo** oraz w końcu **zapisz skoroszyt do pliku** bez opuszczania IDE.
@@ -225,8 +221,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nazwany zakres komórek w Excelu](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Jak zaimplementować formuły z nazwanymi zakresami w .NET przy użyciu Aspose.Cells dla automatyzacji Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Jak utworzyć nazwane zakresy scoped do skoroszytu w Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

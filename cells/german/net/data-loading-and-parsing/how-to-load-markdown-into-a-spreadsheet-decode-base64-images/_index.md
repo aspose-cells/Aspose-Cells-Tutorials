@@ -22,10 +22,6 @@ title: Wie man Markdown in eine Tabellenkalkulation lädt – Base64‑Bilder de
 url: /de/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Markdown in eine Tabellenkalkulation lädt – Base64‑Bilder dekodieren
 
 **How to load markdown into a spreadsheet** ist ein häufiges Hindernis, wenn Sie Dokumentation in Daten umwandeln müssen, die analysiert, gefiltert oder mit nicht‑technischen Stakeholdern geteilt werden können. Wenn Ihr Markdown eingebettete Bilder enthält, die als Base64‑Zeichenketten gespeichert sind, sollten Sie Base64‑Bilder während des Imports dekodieren, damit die Arbeitsmappe die tatsächlichen Bilder anzeigt anstatt unleserlichen Textes.
@@ -182,8 +178,3 @@ Sie wissen jetzt, **wie man Markdown** in eine Tabellenkalkulation lädt, **Base
 Bereit für den nächsten Schritt? Versuchen Sie, benutzerdefinierte Formatierungen zu den erzeugten Arbeitsblättern hinzuzufügen, experimentieren Sie mit verschiedenen Überschriftenebenen oder erkunden Sie den Export der Arbeitsmappe nach CSV für nachgelagerte Datenpipelines. Die Konzepte, die Sie gerade gemeistert haben – Markdown laden, Base64‑Bilder verarbeiten und Arbeitsblätter zählen – sind Bausteine für viele Automatisierungsszenarien.
 
 Viel Spaß beim Coden und hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Creation and Styling with Aspose.Cells for Java
 
 ## Introduction
@@ -170,12 +163,3 @@ You've now mastered creating and styling Excel workbooks with Aspose.Cells for J
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and maximize the utility of Aspose.Cells in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

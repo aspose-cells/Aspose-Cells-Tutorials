@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで画像付きのコメントを追加する
 
 ## 導入
@@ -118,11 +112,3 @@ Aspose.Cells は無料試用版を提供していますが、完全な機能を�
 はい、コメントテキストのフォント、サイズ、色をカスタマイズできます。また、コメント自体の形状やサイズを変更することもできます。
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?
 Aspose.Cellsに関する包括的なドキュメントが見つかります [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

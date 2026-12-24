@@ -62,12 +62,6 @@ url: /hi/java/advanced-features/excel-master-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Excel फ़ाइल बनाना और Aspose.Cells के साथ इसे स्टाइल करना
 
 Excel फ़ाइलें प्रोग्रामेटिकली बनाना भारी लग सकता है, विशेषकर जब आपको रिपोर्टिंग, डेटा एंट्री, या दस्तावेज़ ऑटोमेशन के लिए **create excel file java** की आवश्यकता हो। इस गाइड में हम एक वर्कबुक जेनरेट करने, सेल वैल्यू सेट करने, रिच फ़ॉन्ट स्टाइल लागू करने, और अंत में **save excel workbook java** करने की प्रक्रिया को Aspose.Cells for Java के साथ दिखाएंगे। अंत तक आपके पास एक पुन: उपयोग योग्य टेम्प्लेट होगा जिसे आप किसी भी बिजनेस‑क्रिटिकल रिपोर्टिंग परिदृश्य के लिए विस्तारित कर सकते हैं।
@@ -243,17 +237,8 @@ workbook.save(outDir + "/SettingFontName_out.xls");
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Cells for Java के साथ Excel मैनिपुलेशन में महारत: वर्कबुक ऑपरेशन्स और सेल स्टाइलिंग ट्यूटोरियल](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java में उन्नत Excel स्टाइल & फ़ॉन्ट मैनेजमेंट गाइड](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [Aspose.Cells के साथ Java में Excel फ़ाइल सेव करें – वर्कबुक ऑटोमेशन में महारत](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

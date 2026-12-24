@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor Komentar sambil Menyimpan File Excel ke HTML
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Ya! Aspose.Cells mendukung berbagai format ekspor, termasuk PDF dan Word. Anda d
 Aspose.Cells secara otomatis menangani penempatan komentar, memastikan komentar muncul di lokasi yang tepat seperti dalam berkas Excel.
 ### Az Aspose.Cells kompatibilis az Excel összes verziójával?  
 Ya, Aspose.Cells dirancang untuk bekerja dengan semua versi utama Excel, memastikan kompatibilitas dengan file Anda, baik dalam format XLS, XLSX, atau format Excel lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

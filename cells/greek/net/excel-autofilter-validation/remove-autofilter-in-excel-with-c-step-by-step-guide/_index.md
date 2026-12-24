@@ -66,10 +66,6 @@ title: Αφαίρεση του AutoFilter στο Excel με C# – βήμα‑β
 url: /el/net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση AutoFilter στο Excel με C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **αφαίρεση AutoFilter στο Excel**, αυτός ο οδηγός σας δείχνει πώς να διαγράψετε το φίλτρο χρησιμοποιώντας C#. Θα μάθετε επίσης πώς να καθαρίσετε το φίλτρο πίνακα Excel, να αποθηκεύσετε το Excel μετά το φίλτρο και να φορτώσετε το Excel workbook C# χωρίς να χάσετε δεδομένα. Η λύση λειτουργεί με τη βιβλιοθήκη Aspose.Cells for .NET, η οποία παρέχει ένα πλούσιο API για τη διαχείριση του Excel.
@@ -262,8 +258,3 @@ Filter successfully removed.
 - [Καθαρισμός UI φίλτρου στο Excel με C# – Κουμπί Remove AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Αφαίρεση AutoFilter από το Excel – Πλήρης Οδηγός C#](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [Προσθήκη Πίνακα στο Excel με C# – Καθαρισμός Autofilter και Αποθήκευση Αρχείου](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

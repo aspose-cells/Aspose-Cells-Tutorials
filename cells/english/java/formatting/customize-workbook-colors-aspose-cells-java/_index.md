@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create an SEO-rich Tutorial: Customizing Workbook Colors with Aspose.Cells Java
 
 ## Introduction
@@ -234,11 +227,3 @@ Try implementing these customizations in your projects and see how they elevate 
 - [Support Forum](https://forum.aspose.com/c/cells/9) 
 
 Embark on your journey with Aspose.Cells today and transform the way you handle spreadsheet data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

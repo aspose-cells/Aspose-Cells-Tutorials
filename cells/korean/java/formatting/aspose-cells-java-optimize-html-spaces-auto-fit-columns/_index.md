@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 HTML 공백 최적화 및 열 자동 맞춤
 
 ## 소개
@@ -203,11 +196,3 @@ Java 프로젝트를 한 단계 더 발전시킬 준비가 되셨나요? 지금 
 ## 자원
 - [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)
 - [Java용 Aspose.Cells 다운로드](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineamento e formattazione dei dati di Excel
 
 ## Introduzione
@@ -40,11 +34,3 @@ Scopri come modificare l'allineamento delle celle di Excel senza perdere la form
 
 ### [Come avvolgere il testo in Excel: avvolgere il testo nella cella, adattamento automatico e salvataggio](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Impara a impostare l'avvolgimento del testo nelle celle di Excel, utilizzare l'adattamento automatico e salvare il file con Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

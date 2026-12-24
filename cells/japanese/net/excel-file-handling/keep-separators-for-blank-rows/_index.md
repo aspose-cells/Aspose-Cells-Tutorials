@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの空白行の区切り文字を保持する
 
 ## 導入
@@ -83,11 +77,3 @@ Aspose.Cells は、CSV、XLSX、PDF などさまざまな形式をサポート�
 包括的な [ドキュメント](https://reference.aspose.com/cells/net/) コミュニティサポートフォーラム [ここ](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 評価目的で一時ライセンスを取得できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Create Excel workbook with custom properties in Java – step‑by‑step
 url: /java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook with custom properties in Java – step‑by‑step guide
 
 If you need to **create Excel workbook** programmatically, this tutorial shows you exactly how. You’ll see how to add a custom property such as an author, save the file as an XLSB workbook, and verify that the property persists.  
@@ -235,17 +231,10 @@ You now know how to **create Excel workbook** in Java, **add custom property**, 
 
 Feel free to experiment with different property names, multiple worksheets, and other file formats like XLSX or CSV. Adding metadata early in your pipeline makes downstream processing, auditing, and user experience far smoother. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

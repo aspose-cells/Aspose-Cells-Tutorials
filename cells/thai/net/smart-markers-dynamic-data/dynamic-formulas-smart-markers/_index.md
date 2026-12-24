@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สูตรไดนามิกใน Smart Markers Aspose.Cells
 
 ## การแนะนำ 
@@ -82,11 +76,3 @@ Smart Markers เป็นตัวแทนพิเศษในเทมเพ
 ใช่! คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [หน้าดาวน์โหลด Aspose.Cells](https://releases-aspose.com/).
 ### ฉันควรทำอย่างไรหากประสบปัญหาขณะใช้ Aspose.Cells?  
 คุณสามารถขอความช่วยเหลือได้ผ่านทาง [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือเกี่ยวกับปัญหาหรือข้อสงสัยใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

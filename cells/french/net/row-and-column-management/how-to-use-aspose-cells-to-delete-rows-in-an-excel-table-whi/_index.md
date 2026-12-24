@@ -38,10 +38,6 @@ title: Comment utiliser Aspose.Cells pour supprimer des lignes dans un tableau E
 url: /fr/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose.Cells pour supprimer des lignes dans un tableau Excel tout en conservant l'en-tête
 
 Si vous devez **aspose cells delete rows** d'un tableau tout en conservant la ligne d'en-tête, ce guide présente une solution complète et exécutable. Vous verrez pourquoi un appel direct à `ListObject.DeleteRows` échoue lorsque le tableau est protégé, et comment contourner cette limitation sans compromettre l'intégrité des données.
@@ -274,8 +270,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Aspose Cells Delete Rows – Protéger la ligne d'en‑tête dans Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage de données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

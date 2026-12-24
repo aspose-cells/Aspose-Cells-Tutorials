@@ -21,10 +21,6 @@ title: 在 Excel 中添加背景颜色 – 使用 C# 实现交替行样式
 url: /zh/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中添加背景颜色 – C# 中的交替行样式
 
 是否曾经需要 **add background color excel** 行，但不确定如何在不写上千行繁琐代码的情况下实现？你并不孤单——大多数开发者在首次尝试让电子表格看起来不仅仅是原始数据时都会遇到这个难题。  
@@ -283,8 +279,3 @@ class Program
 ```
 
 运行程序，打开 `Report.xlsx`，你将看到如描述的交替背景效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

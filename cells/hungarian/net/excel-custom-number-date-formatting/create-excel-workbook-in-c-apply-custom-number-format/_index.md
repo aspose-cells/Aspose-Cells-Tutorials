@@ -33,10 +33,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Egyéni számformátum alkal
 url: /hu/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Egyéni számformátum alkalmazása
 
 Excel munkafüzet létrehozása C#‑ban könnyebb, mint gondolnád. Ebben az útmutatóban végigvezetünk egy egyéni számformátum alkalmazásán, egy cella tudományos jelölésben való formázásán, a cellastílus programozott beállításán, és végül a munkafüzet xlsx fájlba mentésén.
@@ -232,8 +228,3 @@ Mindkét cella félkövér, világosszürke kitöltéssel rendelkezik, és a sz�
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

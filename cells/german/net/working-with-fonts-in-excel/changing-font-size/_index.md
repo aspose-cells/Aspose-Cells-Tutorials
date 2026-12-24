@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern der Schriftgröße in Excel
 
 ## Einführung
@@ -123,11 +117,3 @@ Absolut! Hilfe und Unterstützung finden Sie auf der [Aspose-Forum](https://foru
 Sie können in verschiedenen Formaten speichern, darunter XLS, XLSX, CSV und andere.
 ### Wo kann ich Aspose.Cells kaufen?
 Sie können die Lizenz erwerben bei der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

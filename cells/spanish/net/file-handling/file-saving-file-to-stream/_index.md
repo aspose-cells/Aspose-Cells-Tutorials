@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar archivo en streaming
 
 ## Introducción
@@ -93,11 +87,3 @@ Sí, puedes usarlo con limitaciones registrándote en un [prueba gratuita](https
 Puedes buscar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Cells?
 Puedes solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/) Si lo necesita para fines de evaluación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

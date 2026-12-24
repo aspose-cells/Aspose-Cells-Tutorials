@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 设置所有列的宽度
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许 .NET 开发人员创�
 当然！你可以从 [此链接](https://releases。aspose.com/).
 ### 如何获得 Aspose.Cells 的支持？
 您可以通过以下方式寻求支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9)，这里有一个乐于助人的社区和团队随时准备提供帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

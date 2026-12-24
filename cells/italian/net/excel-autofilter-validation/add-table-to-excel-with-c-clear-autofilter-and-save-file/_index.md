@@ -49,10 +49,6 @@ title: Aggiungi tabella a Excel con C# – Cancella autofiltro e salva file
 url: /it/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere una tabella a Excel con C# – Cancella Autofilter e salva il file
 
 Ti sei mai chiesto **come aggiungere una tabella a Excel** usando C# senza impazzire? Non sei l'unico. La maggior parte degli sviluppatori incontra un ostacolo quando tenta di creare una tabella strutturata, aggiungere un AutoFilter, per poi rendersi conto in seguito che è necessario rimuovere quel filtro prima di salvare. In questo tutorial percorreremo l'intero processo—aggiungere una tabella a Excel, applicare un **excel autofilter example c#**, cancellare quel filtro e infine **save excel file c#** senza residui.
@@ -266,8 +262,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come implementare AutoFilter in Excel usando Aspose.Cells per .NET (Guida all'analisi dei dati)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Come aggiungere Slicer alle tabelle Excel usando Aspose.Cells per .NET: Guida completa](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Come aggiungere bordi alle celle Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

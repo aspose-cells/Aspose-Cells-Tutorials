@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Excel munkafüzetek betöltése és módosítása - Oktatóanyag
 
 ## Bevezetés
@@ -173,12 +166,3 @@ V: Igen, egy munkafüzeten belül több munkalapot is elérhet és módosíthat 
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdje el Excel-feladatainak automatizálását még ma az Aspose.Cells for .NET segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

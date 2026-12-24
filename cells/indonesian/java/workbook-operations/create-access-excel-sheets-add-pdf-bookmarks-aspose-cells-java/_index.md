@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Mengakses Lembar Excel & Menambahkan Bookmark PDF Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Tutorial ini telah menunjukkan cara menggunakan Aspose.Cells untuk Java untuk me
 - Lisensi sementara: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/) 
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini dan ubah cara Anda berinteraksi dengan data Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

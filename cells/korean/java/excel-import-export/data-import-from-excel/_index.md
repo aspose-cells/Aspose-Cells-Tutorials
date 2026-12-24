@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 데이터 가져오기
-
 
 이 포괄적인 가이드에서는 강력한 Aspose.Cells for Java 라이브러리를 사용하여 Excel 파일에서 데이터를 가져오는 과정을 안내합니다. 데이터 분석, 보고 또는 Excel 데이터 통합이 필요한 Java 애플리케이션 작업 시 Aspose.Cells는 작업을 간소화합니다. 시작해 볼까요?
 
@@ -79,7 +72,6 @@ IDE에서 Java 코드를 컴파일하고 실행하세요. 프로젝트 디렉터
 
 이제 Aspose.Cells for Java를 사용하여 Excel에서 데이터를 가져오는 방법을 알아보았습니다. 이 라이브러리는 Java 애플리케이션에서 Excel 파일을 다루는 데 필요한 다양한 기능을 제공하여 데이터 통합을 간편하게 만들어 줍니다.
 
-
 ## 자주 묻는 질문
 
 ### 1. 특정 Excel 시트에서 데이터를 가져올 수 있나요?
@@ -98,11 +90,3 @@ IDE에서 Java 코드를 컴파일하고 실행하세요. 프로젝트 디렉터
    Aspose.Cells 문서를 방문하세요 [여기](https://reference.aspose.com/cells/java/) 자세한 자료와 예시를 보려면 여기를 클릭하세요.
 
 자유롭게 탐색하고 특정 데이터 가져오기 요구 사항에 맞게 이 코드를 수정해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

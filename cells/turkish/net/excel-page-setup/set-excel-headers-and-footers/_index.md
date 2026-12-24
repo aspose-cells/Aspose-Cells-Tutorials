@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Başlıklarını ve Altbilgilerini Ayarla
 
 ## giriiş
@@ -167,11 +161,3 @@ Ayrıntılı dokümantasyonu şu adresten kontrol edebilirsiniz: [Aspose.Cells B
 
 ### Aspose.Cells için desteği nasıl alabilirim?
 Destek için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

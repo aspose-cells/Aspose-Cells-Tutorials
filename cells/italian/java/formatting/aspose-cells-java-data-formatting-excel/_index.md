@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la presentazione dei dati in Excel: applicazione di formati numerici e di data personalizzati con Aspose.Cells per Java
 
 ## Introduzione
@@ -174,11 +167,3 @@ Ora hai imparato come applicare formati numerici e di data personalizzati utiliz
 - [Accesso di prova gratuito](https://releases.aspose.com/cells/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول بيانات Excel إلى صور باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -173,12 +166,3 @@ sr.ToImage(0, OutputDir + "/outputWorksheetToImageDesiredSize.png");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بعرض بيانات Excel الخاصة بك كصور اليوم واكتشف إمكانيات جديدة لمشاركة أفكارك وتقديمها!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện Lỗi và Giá trị Boolean bằng Tiếng Nga hoặc Ngôn ngữ Khác
 
 ## Giới thiệu
@@ -110,12 +104,3 @@ Vâng, `RussianGlobalization` lớp có thể được sử dụng kết hợp v
 Vâng, `GlobalizationSettings` class là một tính năng chung trên nhiều sản phẩm Aspose khác nhau, bao gồm Aspose.Cells cho .NET, Aspose.Cells cho .NET và Aspose.PDF cho .NET. Bạn có thể tạo một lớp cài đặt toàn cầu hóa tùy chỉnh tương tự và sử dụng nó với các sản phẩm Aspose khác để đảm bảo trải nghiệm ngôn ngữ nhất quán trên các ứng dụng của bạn.
 ### Tôi có thể tìm thêm thông tin và tài nguyên về Aspose.Cells cho .NET ở đâu?
 Bạn có thể tìm thêm thông tin và tài nguyên về Aspose.Cells cho .NET trên [Trang web tài liệu Aspose](https://reference.aspose.com/cells/net/)Tại đây, bạn có thể tìm thấy các tài liệu tham khảo API chi tiết, hướng dẫn sử dụng, ví dụ và các tài nguyên hữu ích khác để hỗ trợ bạn trong hành trình phát triển của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

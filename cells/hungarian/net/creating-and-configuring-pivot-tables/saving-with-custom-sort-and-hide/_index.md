@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot táblázatok mentése egyéni rendezéssel és elrejtéssel .NET-ben
 
 ## Bevezetés
@@ -116,11 +110,3 @@ Ideiglenes engedélyt igényelhet a következő címen: [ideiglenes licencoldal]
 Bármilyen kérdés vagy probléma esetén látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9), ahol támogatást kaphatsz a közösségtől és az Aspose csapatától.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Igen! Letöltheti az Aspose.Cells ingyenes próbaverzióját, hogy kipróbálhassa a funkcióit vásárlás előtt. Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/) hogy elkezdhessük.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 C# 為 Excel 欄位設定樣式 – 匯入 DataTable
 url: /zh-hant/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 為 Excel 欄位設定樣式 – 匯入 DataTable
 
 有沒有想過 **如何為 Excel 工作表的欄位設定樣式**，同時直接從 `DataTable` 取得資料？你並非唯一有此疑問的人。許多開發者在需要快速加上顏色時會卡住——例如第一欄紅色、第二欄藍色——而不想在匯入後逐一手動調整每個儲存格。  
@@ -260,8 +256,3 @@ class Program
 - 使用 **條件格式** 動態突顯數值（與 “color second column excel” 相關）。  
 - 從單一 `DataTable` 集合匯出多個工作表（適合月度儀表板）。  
 - 結合 **CSV → DataTable** 轉換，構建端對端的……
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

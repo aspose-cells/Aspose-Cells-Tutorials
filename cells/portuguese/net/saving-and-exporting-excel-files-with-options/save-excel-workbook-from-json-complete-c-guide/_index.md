@@ -32,10 +32,6 @@ title: Salvar Pasta de Trabalho do Excel a partir de JSON – Guia Completo de C
 url: /pt/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho Excel a partir de JSON – Guia Completo em C#
 
 Já se perguntou como **salvar uma pasta de trabalho Excel** depois de mesclar dados JSON nela? Você não está sozinho. Em muitos cenários de relatórios ou exportação de dados você tem um payload JSON, precisa **converter JSON para Excel**, e o passo final é persistir essa planilha no disco.  
@@ -202,8 +198,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 Abaixo está uma versão polida que demonstra **converter JSON para Excel**, adiciona um cabeçalho, trata arrays vazios e salva em três formatos. Copie‑e‑cole isso em um novo projeto console e execute.
 
-
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -211,8 +205,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Importar Dados JSON para Excel Usando Aspose.Cells Java: Guia Abrangente](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importar Dados Json Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importar Dados Json Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

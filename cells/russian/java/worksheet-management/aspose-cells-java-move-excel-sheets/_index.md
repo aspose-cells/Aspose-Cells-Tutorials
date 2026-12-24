@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Легко перемещайте таблицы Excel в Java с помощью Aspose.Cells: подробное руководство
 ## Введение
 В современном мире, где все основано на данных, эффективное управление рабочими книгами Excel имеет важное значение для разработчиков, автоматизирующих отчеты или интегрирующих файлы Excel в приложения. В этом руководстве показано, как использовать Aspose.Cells для Java для эффективной загрузки, доступа, перемещения и сохранения рабочих листов Excel.
@@ -129,11 +122,3 @@ A5: Да, вы можете получить поддержку через [Фо
 - **Покупка:** Купить лицензию [сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы изучить функции [здесь](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** Получите временную лицензию для полной функциональности [здесь](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

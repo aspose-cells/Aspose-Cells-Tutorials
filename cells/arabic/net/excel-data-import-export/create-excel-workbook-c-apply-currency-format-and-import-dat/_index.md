@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل C# – تطبيق تنسيق العملة و
 url: /ar/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام C# – تطبيق تنسيق العملة واستيراد DataTable
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel C#** يبدو كأنه تقرير مصقول؟ ربما تقوم بجلب أرقام المبيعات من قاعدة بيانات وتريد أن يظهر عمود السعر بالدولار دون الحاجة إلى تعديل Excel يدوياً. هل هذا مألوف؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يبدأون بأتمتة تصدير Excel.
@@ -276,8 +272,3 @@ class Program
 جرّب ذلك، وستصبح الشخص المرجعي لتقارير Excel في فريقك. هل لديك تعديل ترغب بمشاركته؟ اترك تعليقًا أدناه—برمجة سعيدة!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

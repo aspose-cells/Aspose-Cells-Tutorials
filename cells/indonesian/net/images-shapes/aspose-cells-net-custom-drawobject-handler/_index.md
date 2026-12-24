@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penanganan Acara DrawObject Kustom di Aspose.Cells .NET
 
 Tingkatkan tampilan dokumen Excel Anda dengan menerapkan Custom DrawObject Event Handler di Aspose.Cells untuk .NET. Tutorial ini memandu Anda dalam membuat handler khusus untuk memproses dan menyesuaikan operasi menggambar, dengan fokus pada sel dan gambar.
@@ -170,11 +163,3 @@ A: Ubahlah `Draw` metode untuk menulis informasi ke file atau mekanisme pencatat
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

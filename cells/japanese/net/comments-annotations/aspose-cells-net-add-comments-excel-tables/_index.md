@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel テーブルにコメントを追加する: ステップバイステップ ガイド
 
 Excelスプレッドシートの明瞭性を高めることは、効果的なデータ管理とレポート作成に不可欠です。このチュートリアルでは、Aspose.Cells .NETを使用してExcelファイル内のテーブルやリストオブジェクトにコメントを追加し、明確で情報に富んだデータプレゼンテーションを実現する方法について説明します。
@@ -135,11 +128,3 @@ Excel オブジェクトにコメントを追加すると、次のようなシ�
 - [無料試用版](https://releases.aspose.com/cells/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

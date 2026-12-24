@@ -56,10 +56,6 @@ title: Tạo Workbook Excel C# – Hướng dẫn đầy đủ về chèn mảng
 url: /vi/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook C# – Hướng Dẫn Toàn Diện về Chèn Mảng vào Ô
 
 Bạn đã bao giờ cần **create excel workbook c#** nhưng không chắc làm sao đưa một mảng toàn bộ vào một ô Excel duy nhất? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, bạn có một danh sách các giá trị—ví dụ mã sản phẩm hoặc thẻ—và bạn muốn chúng hiển thị dưới dạng `A, B, C` trong một ô thay vì trải dài trên các hàng. Tin tốt là engine SmartMarker của Aspose.Cells giúp việc này trở nên dễ dàng.
@@ -257,8 +253,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách Tạo và Lưu Excel Workbook dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tạo và Lưu Excel Workbook dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Tạo Lưu Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak generovat pracovní listy pomocí Smart Markerů – Kompletní prův
 url: /cs/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat listy pomocí Smart Markers – Kompletní průvodce pro Java
 
 Už jste se někdy zamýšleli **jak generovat listy** automaticky z jediné šablony Excel? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují samostatný list pro každou položku v seznamu – například zprávy o zaměstnancích, měsíční výkazy nebo katalogy produktů. Dobrá zpráva? Smart markers vám to umožní pomocí několika řádků kódu.
@@ -227,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak automatizovat Excel Smart Markers pomocí Aspose.Cells pro Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Jak přidat listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: Krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

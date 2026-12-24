@@ -59,10 +59,6 @@ title: Aspose.Cells ile ayırıcıyı ayarlama ve CSV olarak kaydetme
 url: /tr/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ayırıcıyı Ayarlama ve CSV Olarak Kaydetme Aspose.Cells ile
 
 Eğer bir Excel çalışma kitabından veri dışa aktarırken **ayırıcıyı nasıl ayarlayacağınızı** öğrenmeniz gerekiyorsa, bu rehber Java için Aspose.Cells kullanarak eksiksiz, uçtan uca bir çözüm gösterir. CSV ayırıcıyı nasıl yapılandıracağınızı, anlamlı basamak sayısını nasıl sınırlayacağınızı, bir CSV dizesini nasıl dışa aktaracağınızı ve bir çalışma kitabı yüklendikten sonra dinamik‑dizi formüllerini nasıl yenileyeceğinizi öğreneceksiniz.
@@ -300,14 +296,8 @@ public class AsposeCsvFullDemo {
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Load a CSV File Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [How to Load CSV Files Using Custom Parsers in Java with Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

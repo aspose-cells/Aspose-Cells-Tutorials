@@ -43,10 +43,6 @@ title: كيفية إضافة بيانات تعريف إكسل – دليل شا�
 url: /ar/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة بيانات تعريف Excel – دليل كامل لإنشاء دفتر عمل C#
 
 هل تساءلت يومًا **كيفية إضافة بيانات تعريف Excel** إلى ملف دون فتح جدول البيانات يدويًا؟ لست الوحيد الذي يحيره هذا. في العديد من تطبيقات الأعمال تحتاج إلى وضع علامة على دفتر العمل بأشياء مثل معرف المشروع، اسم المالك، أو رقم الإصدار، وإن القيام بذلك برمجيًا يوفر ساعات من العمل المتكرر.
@@ -228,8 +224,3 @@ namespace ExcelMetadataDemo
 - [إضافة ورقة عمل Excel إلى دفتر عمل موجود – دليل C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: C#でフラットOPCファイルを作成する – 完全ガイド
 url: /ja/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でフラット OPC ファイルを作成 – 完全ガイド
 
 Ever wondered how to **create flat OPC file** without wrestling with XML manually? You're not the only one. Whether you need a lightweight representation of an Excel workbook for version control, automated testing, or just plain curiosity, the Flat OPC format is a handy tool.  
@@ -241,8 +237,3 @@ C# と Aspose.Cells を使用して、ゼロから **フラット OPC ファイ�
 - [Aspose Cells .NET で Excel ファイルを作成・保存](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose Cells .NET で Excel ファイルを作成・保存](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose Cells .NET で Excel ファイルを作成・保存](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

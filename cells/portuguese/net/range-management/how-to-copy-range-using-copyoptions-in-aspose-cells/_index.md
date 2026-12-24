@@ -57,10 +57,6 @@ title: Como copiar intervalo usando CopyOptions no Aspose.Cells
 url: /pt/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar intervalo usando CopyOptions no Aspose.Cells
 
 Se você precisar **copy range using CopyOptions** no Aspose.Cells, este guia mostra exatamente como duplicar um bloco de células mantendo toda a formatação e tabelas dinâmicas incorporadas intactas. Muitos desenvolvedores têm dificuldade em preservar o estilo ao mover dados entre planilhas, e a classe `CopyOptions` resolve esse problema sem etapas manuais adicionais.
@@ -266,8 +262,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

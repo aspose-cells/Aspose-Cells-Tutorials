@@ -23,10 +23,6 @@ title: Tính toán công thức Force trong C# – Hướng dẫn đầy đủ v
 url: /vi/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Force Formula Calculation in C# – Hướng Dẫn Toàn Diện về Tự Động Hóa Excel
 
 Bạn đã bao giờ cần **ép buộc tính toán công thức** trong một tệp Excel được tạo từ C# nhưng không biết bắt đầu từ đâu? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi muốn *tính toán công thức Excel* ngay lập tức, đặc biệt với các hàm Office‑365 mới như `REDUCE` hoặc khi chuyển đổi tài liệu Markdown thành bảng tính.  
@@ -255,8 +251,3 @@ Hãy thử nghiệm, tùy chỉnh các công thức, thay đổi nguồn Markdow
 ![sơ đồ tính toán công thức ép buộc](force-formula-calculation.png "Sơ đồ minh họa quy trình tính toán công thức ép buộc")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

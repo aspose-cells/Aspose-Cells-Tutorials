@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gitternetzlinien im Arbeitsblatt anzeigen oder ausblenden
 
 ## Einführung
@@ -86,12 +80,3 @@ Aspose.Cells bietet eine kostenlose Testversion an, für die umfangreiche Nutzun
 Absolut! Aspose.Cells ist äußerst vielseitig und bietet eine breite Palette von Eigenschaften zur Bearbeitung von Arbeitsblättern, wie z. B. das Formatieren von Zellen, das Hinzufügen von Formeln und vieles mehr.
 ### Wo erhalte ich Unterstützung bei der Verwendung von Aspose.Cells?
 Für Support und Fragen zu Aspose.Cells besuchen Sie bitte die [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

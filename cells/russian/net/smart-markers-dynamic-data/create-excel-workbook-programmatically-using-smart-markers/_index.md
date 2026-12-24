@@ -31,10 +31,6 @@ title: Создать рабочую книгу Excel программно с п
 url: /ru/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание рабочей книги Excel программно с использованием Smart Markers
 
 Если вам нужно **создать рабочую книгу Excel программно**, это руководство покажет, как сделать это с помощью Aspose.Cells .NET. Вы также узнаете, **как создать несколько листов‑деталей** из единого источника данных и, наконец, **сохранить рабочую книгу в файл xlsx** без каких‑либо ручных действий.  
@@ -249,8 +245,3 @@ namespace ExcelSmartMarkerDemo
 - [Создать рабочую книгу Excel C# – Добавить комментарий и сохранить как XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Создать новую рабочую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Создать рабочую книгу Excel C# – Вставить JSON и сохранить как XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

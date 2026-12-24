@@ -32,10 +32,6 @@ title: gridjs tutorial for beginners – Build Interactive Worksheets in Python
 url: /python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial for beginners – Build Interactive Worksheets in Python
 
 Ever wondered how to turn a plain Excel‑style worksheet into a slick, web‑ready grid without writing a single line of JavaScript? **gridjs tutorial for beginners** has you covered. In this guide we’ll spin up a `GridJs` instance, hook a worksheet, turn on the handy formula‑explanation feature, fine‑tune the tooltip delay, and finally pull the client‑side configuration JSON for debugging or embedding.
@@ -238,17 +234,10 @@ What’s next? Try adding column sorting, server‑side pagination, or even cust
 
 Got questions or a cool use‑case you’d like to share? Drop a comment below, and let’s keep the conversation rolling. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

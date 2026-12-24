@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zabezpieczyć arkusze Excela za pomocą Aspose.Cells dla Java
 
 ## Wstęp
@@ -173,12 +166,3 @@ Gotowy, aby chronić swoje arkusze Excela? Zacznij od wypróbowania dostarczonyc
 Aby uzyskać dodatkowe wsparcie, dołącz do [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9) aby nawiązać kontakt z innymi użytkownikami i ekspertami.
 
 Rozpocznij już dziś zabezpieczanie skoroszytów programu Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Circulaire verwijzingen in Excel programmatisch detecteren
 
 ## Invoering
@@ -125,11 +119,3 @@ U moet Visual Studio, .NET Framework en de Aspose.Cells-bibliotheek geïnstallee
 Ja, Aspose.Cells biedt een gratis proefperiode aan waarmee u de functies kunt uitproberen.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 U kunt de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde informatie en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

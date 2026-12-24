@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tableaux croisés dynamiques Excel
 
 Les tableaux croisés dynamiques Excel sont des outils puissants pour l'analyse de données et le reporting. Avec Aspose.Cells pour Java, vous pouvez exploiter tout leur potentiel et devenir un expert des tableaux croisés dynamiques. Dans ce tutoriel, nous vous guiderons à travers les concepts et opérations essentiels.
@@ -95,11 +89,3 @@ Apprenez à copier des tableaux croisés dynamiques d'un classeur Excel à un au
 Apprenez à copier un tableau croisé dynamique en Java avec Aspose.Cells grâce à ce guide complet étape par étape.
 ### [Comment copier un tableau croisé dynamique en Java avec Aspose.Cells](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Apprenez à copier un tableau croisé dynamique en Java avec Aspose.Cells grâce à un guide complet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

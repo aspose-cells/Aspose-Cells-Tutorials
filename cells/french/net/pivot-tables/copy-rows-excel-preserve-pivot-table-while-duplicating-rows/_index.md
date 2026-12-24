@@ -26,10 +26,6 @@ title: Copier des lignes Excel – Conserver le tableau croisé dynamique lors d
 url: /fr/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Préserver le tableau croisé dynamique lors de la duplication des lignes
 
 Vous avez déjà eu besoin de **copy rows excel** tout en conservant le tableau croisé dynamique intact ? Dans ce tutoriel, nous parcourrons une solution complète et exécutable qui vous montre **how to copy rows**, maintient le comportement **preserve pivot table**, et même **duplicate rows with pivot** entre les feuilles en utilisant Aspose.Cells pour .NET.
@@ -198,8 +194,3 @@ Prêt pour le prochain défi ? Essayez d’étendre le code pour :
 Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou contactez‑moi sur GitHub. Bon codage, et profitez du temps gagné en ne manipulant pas Excel manuellement !  
 
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

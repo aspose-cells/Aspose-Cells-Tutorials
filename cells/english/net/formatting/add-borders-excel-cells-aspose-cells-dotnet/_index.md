@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Borders to Excel Cells Using Aspose.Cells for .NET
 In today's data-driven world, presenting information clearly and effectively is crucial. Whether you're creating dashboards, financial statements, or project plans, adding borders can significantly improve your documents' visual appeal. This tutorial guides you through using Aspose.Cells for .NET to add stylish borders to Excel cells with C#.
 
@@ -153,11 +146,3 @@ Adding borders to cells using Aspose.Cells for .NET is a straightforward process
 - **Free Trial**: Test out the library with a free trial available [here](https://releases.aspose.com/cells/net/)
 - **Temporary License**: Request a temporary license for full access to all features [here](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join discussions or ask questions on the [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Aspose.Cells for Java を使用してカスタム プロパティ付き x
 url: /ja/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java を使用してカスタム プロパティ付き xlsb ファイルを保存する方法
 
 If you need to know **how to save xlsb** while preserving additional metadata, this tutorial gives you a complete, ready‑to‑run solution. You’ll learn to create a workbook, add a custom property, and write that property so it survives the XLSB conversion.  
@@ -267,8 +263,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells Java を使用したさまざまな形式での Excel ファイルの保存方法](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells を使用した Java での Excel ワークブックの保存方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [カスタムプロパティ付き XLSB の保存 – ステップバイステップ C# ガイド](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

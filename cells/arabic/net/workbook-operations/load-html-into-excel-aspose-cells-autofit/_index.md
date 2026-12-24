@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل HTML إلى Excel باستخدام Autofit باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -169,12 +162,3 @@ A5: بالنسبة لـ CSS المعقدة، فكر في تبسيط HTML أو ض
 - [منتديات الدعم](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وإتقانك لـ Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

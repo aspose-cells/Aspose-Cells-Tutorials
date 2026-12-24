@@ -51,10 +51,6 @@ title: Jak generovat dynamické názvy listů v Excelu pomocí Javy
 url: /cs/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat dynamické názvy listů v Excelu pomocí Javy
 
 Pokud potřebujete **dynamické názvy listů** při vyplňování šablony Excelu v Javě, tento průvodce vás provede kompletním procesem. Uvidíte, jak *generovat více listů* z kolekce dat a jak každý list automaticky získá jedinečný název. Na konci budete mít spustitelný příklad, který vytváří listy z dat a uloží výsledek s požadovanou konvencí pojmenování.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovské dynamické listy Excelu v Javě s Aspose.Cells: Kompletní průvodce](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamické listy Excelu Aspose Cells Java průvodce](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamické listy Excelu Aspose Cells Java průvodce](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

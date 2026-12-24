@@ -35,10 +35,6 @@ title: Uložení nového sešitu v Javě – Návod na kopírování rozsahu mez
 url: /cs/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení nového sešitu v Javě – Kopírování oblasti mezi sešity – Tutoriál
 
 Už jste někdy potřebovali **save new workbook** po přesunu dat z jednoho Excel souboru do druhého, ale nebyli si jisti, jak zachovat původní stylování? Nejste v tom sami. V mnoha podnikových aplikacích musíme **transfer Excel range** z šablony do souboru generovaného uživatelem a trik spočívá v tom, aby formátování přežilo cestu.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak implementovat pojmenovaný rozsah s rozsahem sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Uložení Excel sešitu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Uložení Excel souboru v Javě s Aspose.Cells – Ovládání automatizace sešitu](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Bật Kiểm tra Chính tả & Xuất Excel JSON với GridJs
 url: /vi/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật Kiểm Tra Chính Tả & Xuất Excel JSON với GridJs
 
 Bạn đã bao giờ cần **bật kiểm tra chính tả** trong giao diện bảng tính dựa trên web và tự hỏi làm sao để lấy dữ liệu ra dưới dạng JSON cùng lúc không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một khó khăn khi họ cố gắng **xuất Excel JSON** từ một workbook trong khi vẫn giữ các tính năng nâng cao như xác thực công thức.
@@ -263,17 +259,10 @@ Có thêm câu hỏi hoặc workbook khó khăn bạn đang vật lộn? Để l
 
 ![Enable spell check in GridJs](/images/enable-spell-check-gridjs.png "Screenshot showing spell check enabled in GridJs UI")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh với các ví dụ chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Xuất Excel sang JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Nhập Dữ Liệu JSON vào Excel Bằng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Cách Lọc Dữ Liệu Hiệu Quả Khi Tải Workbook Excel Bằng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

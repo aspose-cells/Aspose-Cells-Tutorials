@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met stijlen en opmaakobjecten
 
 ## Invoering
@@ -233,11 +227,3 @@ U kunt verschillende stijlen toepassen, waaronder lettertype-instellingen, kleur
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/cells/9) als u problemen ondervindt of vragen heeft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

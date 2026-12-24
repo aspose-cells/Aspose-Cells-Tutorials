@@ -50,10 +50,6 @@ title: كيفية إدراج تعليق في Excel باستخدام Aspose.Cells
 url: /ar/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج تعليق في Excel باستخدام Aspose.Cells
 
 هل تساءلت يومًا **كيفية إدراج تعليق** في ورقة Excel دون فتح الملف يدويًا؟ لست وحدك. يحتاج العديد من المطورين إلى إنشاء Excel من ملفات القالب، إضافة ملاحظات، وإرسال النتيجة إلى المستخدمين النهائيين — كل ذلك عبر الشيفرة. في هذا الدرس سنستعرض مثالًا عمليًا لا يوضح فقط **كيفية إدراج تعليق** بل يوضح أيضًا كيفية إنشاء Excel من قالب، إنشاء قالب دفتر عمل Excel، وتعبئة بيانات قالب Excel باستخدام علامات Aspose.Cells الذكية.
@@ -267,8 +263,3 @@ excelComment.IsVisible = false; // hide by default
 - [ملء Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [كيفية أتمتة العلامات الذكية في Excel باستخدام Aspose.Cells للـ Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [كيفية تنفيذ العلامات الذكية لـ Aspose.Cells في C# لتقارير Excel الديناميكية](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

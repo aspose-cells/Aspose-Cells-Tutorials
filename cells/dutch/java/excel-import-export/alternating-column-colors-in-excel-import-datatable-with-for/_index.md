@@ -75,10 +75,6 @@ title: Afwisselende kolomkleuren in Excel – DataTable importeren met opmaak
 url: /nl/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afwisselende kolomkleuren in Excel – DataTable importeren met opmaak
 
 Heb je je ooit afgevraagd hoe je je Excel‑export een visueel tintje kunt geven zonder de code te verlaten? **Afwisselende kolomkleuren** is een snelle manier om grote tabellen leesbaar te maken, en je kunt het doen terwijl je **datatabel naar Excel importeert**. In deze tutorial lopen we stap voor stap een volledige Java‑oplossing door die niet alleen je gegevens in een werkblad plaatst, maar ook een blauw‑groen lettertype‑patroon kolom voor kolom toepast.
@@ -265,17 +261,10 @@ Vervolgens kun je experimenteren met:
 
 Voel je vrij het patroon aan te passen aan je eigen rapportage‑pipeline – zodra je de basis onder de knie hebt, zijn de mogelijkheden eindeloos. Veel plezier met coderen!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengisi Tekstur Ubin di Excel dengan Aspose.Cells untuk .NET
   
 Contoh ini menunjukkan cara efektif menggunakan Aspose.Cells for .NET untuk memuat file Excel, mengakses lembar kerja tertentu, dan mengubah isian bentuk untuk menyertakan tekstur petak. Dengan mengikuti panduan langkah demi langkah ini, pengembang dapat dengan cepat memahami cara memanipulasi konten Excel secara terprogram, menyempurnakan aplikasi mereka dengan fitur-fitur canggih. Hasil akhir disimpan dalam direktori pilihan Anda, yang menunjukkan kekuatan Aspose.Cells dalam menangani file Excel.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/tile-picture-as-texture-inside-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Pastikan Anda telah menyiapkan lingkungan .NET di komputer Anda.
 2. Unduh dan instal pustaka Aspose.Cells dari situs web resmi Aspose atau gunakan NuGet Package Manager:
@@ -37,11 +26,3 @@ Contoh ini menunjukkan cara efektif menggunakan Aspose.Cells for .NET untuk memu
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

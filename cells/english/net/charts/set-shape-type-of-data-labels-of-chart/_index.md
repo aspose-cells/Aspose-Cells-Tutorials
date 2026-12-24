@@ -7,22 +7,11 @@ keywords: [Aspose.Cells, .NET, Excel Chart, Data Labels, Shape Type, Modify Char
 url: /net/charts/set-shape-type-of-data-labels-of-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify Chart Data Label Shape in Excel using Aspose.Cells
 In this tutorial, we will explore how to modify the shape type of data labels in an Excel chart using Aspose.Cells for .NET. Data labels in charts help provide better visualization, and changing their shape can improve readability. This example demonstrates how to access an existing Excel chart, retrieve the series data labels, and change their shape type to a Speech Bubble Oval (Wedge Ellipse Callout). With a few lines of C# code, you can enhance the visual appeal of your Excel charts efficiently.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions:  
 
 To use Aspose.Cells for .NET in your project, follow these steps:  
@@ -53,11 +42,3 @@ For a free trial, visit [Aspose Free Trial](https://releases.aspose.com/).
 To purchase a license, go to [Aspose Purchase Page](https://purchase.aspose.com/buy).  
 For complete documentation, visit [Aspose.Cells for .NET Documentation](https://docs.aspose.com/cells/net/).  
 To explore the full API reference, check out [Aspose.Cells for .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

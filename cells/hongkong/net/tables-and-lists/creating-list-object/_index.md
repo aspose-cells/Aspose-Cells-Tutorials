@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中建立清單對象
 
 ## 介紹
@@ -140,11 +134,3 @@ Aspose.Cells 是一個功能強大的 API，可以使用各種程式語言（包
 
 ### 在哪裡可以找到更多文件？  
 欲了解更多資訊和詳細文檔，請訪問網站 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

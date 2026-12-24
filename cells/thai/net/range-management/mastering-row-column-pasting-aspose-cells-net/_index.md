@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การวางแถวและคอลัมน์ใน .NET ด้วย Aspose.Cells สำหรับการจัดการข้อมูล Excel
 
 คุณกำลังประสบปัญหาในการจัดการข้อมูล Excel อย่างมีประสิทธิภาพในแอปพลิเคชัน .NET ของคุณอยู่หรือไม่ ค้นพบวิธีการวางแถวและคอลัมน์อย่างราบรื่นโดยใช้ Aspose.Cells สำหรับ .NET บทช่วยสอนนี้ครอบคลุมถึงตัวเลือกขั้นสูง เช่น `PasteOptions` เพื่อการจัดการข้อมูลที่เหมาะสมที่สุด
@@ -169,11 +162,3 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 - **ซื้อ**:ซื้อใบอนุญาตผ่านทาง [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:ดาวน์โหลดและทดสอบฟีเจอร์ได้ที่ [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**:ขอรับการทดสอบขยายเวลาได้จาก [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Java에서 WRAPCOLS 사용 방법 – Excel 배열 수식 완전 가이�
 url: /ko/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 WRAPCOLS 사용 방법 – Excel 배열 수식 완전 가이드
 
 Ever wondered **how to use WRAPCOLS** when you’re automating spreadsheets from Java? You’re not alone. Whether you’re turning a flat list of values into a tidy 3‑column table or just need a quick way to reshape data, the WRAPCOLS function is a lifesaver.  
@@ -229,8 +225,3 @@ A: 현재 POI는 기본적으로 배열 수식을 평가하지 않으므로, 사
 - [Aspose.Cells for Java: 효율적으로 Excel 워크북 만들고 서식 지정하기](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Aspose.Cells for Java로 Excel 데이터 유효성 검사 목록 만들기: 단계별 가이드](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 셀 스타일 적용하기 - 완전 가이드](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पासवर्ड संरक्षित एक्सेल वर्कशीट अनलॉक करें
 
 ## परिचय
@@ -154,11 +148,3 @@ Aspose.Cells विभिन्न एक्सेल प्रारूपो�
 
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?  
 आप समुदाय-संचालित समर्थन यहाँ पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fügen Sie mit Aspose.Cells für Java ein Textfeld hinzu und legen Sie den Zeilenabstand in Excel fest
 
 ## Einführung
@@ -280,12 +273,3 @@ Sie haben erfolgreich gelernt, wie Sie mit Aspose.Cells für Java ein Textfeld h
 - „Zeilenabstand in Excel festlegen“
 - „Excel-Arbeitsmappe mit formatiertem Text“
 - „Java und Aspose.Cells“
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

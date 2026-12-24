@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # मास्टर Aspose.Cells Java: लोड करें, Excel कार्यपुस्तिकाएँ सहेजें और वर्कशीट आकृतियों तक पहुँचें
 
 ## परिचय
@@ -196,11 +189,3 @@ Aspose.Cells Java विभिन्न प्रकार के वास्�
 - **सहायता**: समुदाय में शामिल हों और प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 
 अपने समाधान को लागू करने के लिए तैयार हैं? इन चरणों का पालन करें, उपलब्ध संसाधनों का पता लगाएं, और आज ही Aspose.Cells के साथ अपने जावा अनुप्रयोगों को बेहतर बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

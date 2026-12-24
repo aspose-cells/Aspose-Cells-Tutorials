@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees de aanmaaktijd van geneste opmerkingen in het werkblad
 
 ## Invoering
@@ -92,11 +86,3 @@ Ja, u kunt Aspose.Cells gratis uitproberen door de website te bezoeken [gratis p
 Absoluut! Je kunt de celverwijzing in de `GetThreadedComments` Methode om vanuit elke cel toegang te krijgen tot opmerkingen.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 Voor ondersteuning kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan töröljünk teljes sort egy Excel-fájlban C#-val
 url: /hu/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes sor törlése egy Excel-fájlban C#-val
 
 Ha **teljes sort** kell törölnie egy Excel munkafüzetben, ez az útmutató pontosan megmutatja, hogyan teheti ezt C#-ban. Akár importált adatokat tisztít, akár jelentéskészítő eszközt épít, az alábbi lépések lehetővé teszik, hogy egy sort az indexe alapján eltávolítson, és az eredményt anélkül mentse, hogy más adatokat elveszítene.
@@ -217,8 +213,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan töröljünk Excel sort Aspose.Cells .NET: Átfogó útmutató](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Sorok törlése – Fejléc sor védelme Excelben](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Hatékony sorkezelés Excelben Aspose.Cells for Java: Sorok beszúrása és törlése](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

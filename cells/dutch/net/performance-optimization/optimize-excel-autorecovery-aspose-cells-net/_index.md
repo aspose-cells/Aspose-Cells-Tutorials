@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer de instellingen voor automatisch herstel van werkmappen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -139,11 +132,3 @@ A5: Bezoek [Aspose's ondersteuningsforum](https://forum.aspose.com/c/cells/9) vo
 - **Aspose.Cellen downloaden:** Download de nieuwste versie van [Aspose's releasepagina](https://releases.aspose.com/cells/net/).
 - **Aankoop en licentie:** Voor volledige toegang, bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie:** Begin met een gratis proefperiode of verkrijg een tijdelijke licentie op [De licentiepagina van Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

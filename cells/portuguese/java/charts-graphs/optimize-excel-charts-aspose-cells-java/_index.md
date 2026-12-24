@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aprimore gráficos do Excel com títulos e estilos usando Aspose.Cells Java
 
 ## Introdução
@@ -212,11 +205,3 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para Java para aprimorar gr
 - **Teste grátis**: [Obtenha um teste gratuito](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose para Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

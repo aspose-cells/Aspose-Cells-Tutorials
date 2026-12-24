@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 소계 만들기: 포괄적인 가이드
 
 Excel 통합 문서에서 소계를 만드는 것은 대용량 데이터 세트를 효율적으로 요약하는 데 중요한 작업입니다. 강력한 Java용 Aspose.Cells 라이브러리를 사용하면 이 과정을 프로그래밍 방식으로 자동화할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 Java 애플리케이션에서 소계를 만드는 방법을 안내합니다.
@@ -154,11 +147,3 @@ A: 네, XLS, XLSX 등 다양한 Excel 형식을 지원합니다.
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 Aspose.Cells를 사용하여 Java 애플리케이션에 소계 기능을 통합할 수 있는 준비가 되었을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

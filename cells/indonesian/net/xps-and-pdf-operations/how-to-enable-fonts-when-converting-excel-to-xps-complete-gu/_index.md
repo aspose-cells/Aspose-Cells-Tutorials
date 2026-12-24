@@ -51,10 +51,6 @@ title: Cara Mengaktifkan Font Saat Mengonversi Excel ke XPS – Panduan Lengkap
 url: /id/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Font Saat Mengonversi Excel ke XPS – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara mengaktifkan font** sehingga konversi Excel‑ke‑XPS Anda terlihat persis seperti buku kerja aslinya? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika file XPS yang dihasilkan kehilangan variasi font khusus, membuat dokumen tampak kusam.  
@@ -196,8 +192,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Cara Mengekstrak Font dari File Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Cara Mengonversi Sheet Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

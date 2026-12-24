@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में Excel स्वचालन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -192,12 +185,3 @@ Aspose.Cells डिफ़ॉल्ट रूप से बड़ी संख्
 - ".NET Excel बैच प्रोसेसिंग"
 - ".NET के साथ वर्कशीट को स्वचालित करना"
 - "Aspose.Cells में पैन को फ़्रीज़ करना"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

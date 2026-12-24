@@ -47,10 +47,6 @@ url: /zh-hant/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 複製與貼上選項貼上值
 
 在 Java 中自動化 Excel 報告意味著您可以在不手動開啟 Excel 的情況下產生、合併與格式化活頁簿。使用 **Aspose.Cells** 您可以完整控制公式、隱藏列與儲存格值，讓報告保持精確且輕量。於本教學中，您將學習如何使用 **CopyOptions.ReferToDestinationSheet** 以保持公式正確，並使用 **PasteOptions** 只貼上所需的可見值。
@@ -218,11 +214,3 @@ A: 可以，先使用 `CopyOptions` 進行複製，然後在目標範圍上套�
 - [閱讀 Excel 檔案（Java） – 使用 Aspose.Cells 操作活頁簿儲存格](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [使用 Aspose.Cells for Java 向 Excel 儲存格新增資料](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [使用 Aspose.Cells Java 轉換 Excel 儲存格列與欄索引](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

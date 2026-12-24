@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение параметров печати Excel с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -215,11 +208,3 @@ A: Да, просто откройте нужный рабочий лист и �
 
 **В: Как обрабатывать большие файлы Excel с помощью Aspose.Cells?**
 A: Разбейте задачи обработки или увеличьте системные ресурсы для эффективного управления большими файлами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

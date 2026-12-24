@@ -60,10 +60,6 @@ title: 如何使用 Aspose.Cells 將 Excel 另存為文字檔 – 步驟教學
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 將 Excel 儲存為文字 – 步驟說明指南
 
 如果您需要快速 **將 Excel 儲存為文字**，本教學會示範如何在 C# 中使用 Aspose.Cells 完成。您將看到如何 **將 Excel 轉換為 txt**、控制數值精度，以及處理常見的邊緣案例——全部在一個可執行的範例中。
@@ -267,8 +263,3 @@ if (lines.Length > 0)
 - [使用自訂分隔符將 Excel 儲存為文字檔（Aspose.Cells）](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [將 Excel 儲存為 txt – 完整 C# 指南：以有效位數匯出數字](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [如何使用 Aspose.Cells .NET 將 Excel 檔案儲存為多種格式（2023 指南）](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

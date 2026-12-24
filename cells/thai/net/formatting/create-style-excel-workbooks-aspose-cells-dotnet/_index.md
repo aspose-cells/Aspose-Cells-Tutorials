@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดสไตล์เวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET (คู่มือปี 2023)
 
 ## การแนะนำ
@@ -215,11 +208,3 @@ A5: เดอะ [คลังเก็บ GitHub ของ Aspose.Cells](https:
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases.aspose.com/cells/net/)
 - **ซื้อ**:ซื้อใบอนุญาตหรือรับสิทธิ์ทดลองใช้ได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีบน [ดาวน์โหลด Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

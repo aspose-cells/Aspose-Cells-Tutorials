@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells .NET เพื่อใช้งานและตรวจสอบรูปแบบตัวเลขแบบกำหนดเอง
 
 ## การแนะนำ
@@ -184,12 +177,3 @@ cell.SetStyle(style);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9) 
 
 การนำ Aspose.Cells ไปใช้กับ .NET ไม่เพียงแต่ช่วยเพิ่มความสามารถในการจัดการไฟล์ Excel ของคุณเท่านั้น แต่ยังช่วยให้ตรวจสอบรูปแบบตัวเลขที่กำหนดเองได้อย่างมั่นคง ส่งผลให้แอพพลิเคชันมีความน่าเชื่อถือมากขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

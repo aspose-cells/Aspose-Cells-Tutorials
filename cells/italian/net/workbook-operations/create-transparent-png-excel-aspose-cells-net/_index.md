@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione di PNG trasparenti da Excel utilizzando Aspose.Cells .NET
 
 Nell'attuale mondo basato sui dati, presentare le informazioni visivamente è fondamentale per una comunicazione efficace. Spesso, potrebbe essere necessario trasformare fogli Excel in immagini che si integrano perfettamente in pagine web o presentazioni. Questo tutorial vi guiderà nella conversione di un foglio di calcolo Excel in un'immagine PNG trasparente utilizzando Aspose.Cells per .NET.
@@ -144,11 +137,3 @@ Prova a convertire diversi tipi di fogli ed esplora le funzionalità di personal
 - **Prova gratuita**: [Prove gratuite di Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

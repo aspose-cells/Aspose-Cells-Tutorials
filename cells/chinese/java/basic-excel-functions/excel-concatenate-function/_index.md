@@ -82,12 +82,6 @@ url: /zh/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Aspose.Cells for Java 合并文本字符串
 
 在本教程中，您将学习如何使用强大的 **Aspose.Cells for Java** 库 **在 Excel 中合并文本字符串**。我们将演示如何在 Java 中创建 Excel 工作簿、编写 `CONCATENATE` 公式、应用函数、重新计算公式，最后保存文件。完成后，您将拥有一个可在任何需要操作 Excel 文本的 Java 项目中直接使用的可复用代码片段。
@@ -208,11 +202,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Excel 公式和函数教程（Aspose.Cells Java）](/cells/java/formulas-functions/)
 - [使用 Aspose.Cells 优化 Java Excel 公式计算](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

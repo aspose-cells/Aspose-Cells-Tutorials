@@ -7,12 +7,6 @@ weight: 19
 url: /net/worksheet-operations/print-sheet-with-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Print Sheet with Additional Settings
 
 ## Introduction
@@ -97,11 +91,3 @@ Aspose.Cells offers a free trial, but to access all features, you may need to pu
 You can adjust print settings and options through the `ImageOrPrintOptions` and `PrinterSettings` classes as per your requirements.
 ### Where can I find support for Aspose.Cells?  
 You can seek assistance from the Aspose community by visiting their [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

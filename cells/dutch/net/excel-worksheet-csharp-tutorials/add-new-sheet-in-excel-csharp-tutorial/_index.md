@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuw blad toevoegen in Excel C#-zelfstudie
 
 ## Invoering
@@ -134,11 +128,3 @@ Absoluut! Je kunt stijlen, opmaak en zelfs formules op je werkbladen toepassen m
 
 ### Waar kan ik meer informatie en ondersteuning vinden?  
 Je kunt de [documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en sluit je aan bij de community support [forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

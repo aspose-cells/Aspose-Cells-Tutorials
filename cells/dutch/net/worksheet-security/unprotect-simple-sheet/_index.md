@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beveiliging van een eenvoudig werkblad opheffen met Aspose.Cells
 
 ## Invoering
@@ -75,12 +69,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar u hebt een licentie nodig o
 Ja, Aspose.Cells ondersteunt een breed scala aan Excel-indelingen, waaronder XLS, XLSX en nog veel meer. 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning vinden op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

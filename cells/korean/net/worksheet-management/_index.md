@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET을 사용한 Excel 워크시트 관리
 
 ## 소개
@@ -157,11 +151,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 워크시트 창을 분할하�
 
 ### [SmartMarkerProcessor 사용 방법 – Excel에서 기존 시트 이름 바꾸기](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 SmartMarkerProcessor를 활용해 Excel 파일 내 기존 워크시트의 이름을 변경하는 단계별 가이드.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 在 Excel 中加入註解 – 如何在 C# 中使用智慧標記填充 Ex
 url: /zh-hant/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – 使用 C# 完整填充 Excel 範本指南
 
 是否曾經需要即時 **add comment Excel** 檔案，但不確定如何將自訂文字注入預先設計好的工作表？您並不孤單。在許多報告或 QA 工作流程中，最簡單的解決方案就是在不手動開啟 Excel 的情況下，直接在儲存格中加入註解。  
@@ -213,8 +209,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 接下來可以怎麼做？嘗試將多個標記（註解、儲存格值、圖片）串接於同一範本，或將此流程整合至產生每日 QA 報告的背景服務。此模式具備良好擴充性，無論工作簿多複雜，原則皆相同。
 
 有未涵蓋的情境嗎？留下評論，我們一起探討。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

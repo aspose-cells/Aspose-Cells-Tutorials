@@ -27,10 +27,6 @@ title: applicare il formato numerico in Excel – Guida passo‑passo per format
 url: /it/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – Come formattare le colonne di Excel in C#
 
 Ti sei mai chiesto come **apply number format excel** mentre stai già iterando su un `DataTable`? Non sei l'unico. La maggior parte degli sviluppatori si trova in difficoltà quando ha bisogno di un'intestazione con carattere blu *e* di una colonna formattata come valuta nella stessa operazione di importazione. La buona notizia? Con poche righe di C# e gli oggetti style corretti, puoi farlo senza post‑processing del foglio.
@@ -271,8 +267,3 @@ Sentiti libero di estendere il modello: aggiungere formattazione condizionale, u
 - Prova **setting column number format** per date, percentuali o notazione scientifica personalizzata.
 
 Hai provato una variante? Condividila nei commenti—continuiamo a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

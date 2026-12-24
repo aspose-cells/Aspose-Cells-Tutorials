@@ -37,10 +37,6 @@ title: Adathalmaz konvertálása Excelbe és Excel sablon kitöltése
 url: /hu/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatkészlet átalakítása Excelbe és Excel sablon feltöltése
 
 Ha **adatkészletet szeretne Excelbe konvertálni** és automatikusan kitölteni egy meglévő munkafüzetet, ez az útmutató megmutatja, hogyan teheti ezt meg az Aspose.Cells for .NET segítségével. Megtanulja, hogyan **töltsön be egy Excel sablont**, cserélje le az okos jelzőket (smart markers) adatra, és **generáljon Excel fájlt a sablonból** néhány kódsorral.
@@ -207,17 +203,10 @@ Az **adatkészlet Excelbe konvertálása**, **Excel sablon feltöltése** és **
 
 ---
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

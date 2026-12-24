@@ -49,10 +49,6 @@ title: C#에서 워크북 복사 – 테이블을 다른 워크시트로 내보�
 url: /ko/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북 복사 – 테이블을 다른 워크시트로 내보내기
 
 특정 데이터 범위를 새로운 시트로 이동하면서 **C#에서 워크북 복사** 방법이 궁금하셨나요? 혼자만 그런 것이 아닙니다. 보고서, 청구서, 데이터 마이그레이션을 자동화할 때 많은 개발자가 이 문제에 부딪힙니다. 좋은 소식은, 몇 줄의 Aspose.Cells 코드만으로 워크북을 복제하고 **테이블을 다른 워크시트로 내보내기**를 한 번에 깔끔하게 수행할 수 있다는 것입니다.
@@ -201,8 +197,3 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 - [Aspose.Cells를 사용하여 한 워크북에서 다른 워크북으로 워크시트 복사](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Aspose.Cells for .NET을 이용한 워크북 내 시트 복사 – 단계별 가이드](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Aspose.Cells를 사용한 워크북 내 데이터 복사](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

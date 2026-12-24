@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar planilhas à planilha do Designer usando Aspose.Cells
 
 ## Introdução
@@ -103,12 +97,3 @@ Sim, você pode especificar a posição usando o `Insert` método em vez de `Add
 Com certeza! Basta definir o `Name` propriedade do `Worksheet` opor-se ao novo nome.
 ### 5. O Aspose.Cells requer a instalação do Microsoft Excel?
 Não, o Aspose.Cells é uma biblioteca autônoma, então não há necessidade de ter o Excel instalado na sua máquina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

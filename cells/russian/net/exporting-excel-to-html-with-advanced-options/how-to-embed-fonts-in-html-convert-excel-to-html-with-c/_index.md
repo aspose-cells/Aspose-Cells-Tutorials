@@ -23,10 +23,6 @@ title: Как встраивать шрифты в HTML – Конвертиро
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрить шрифты в HTML – Конвертировать Excel в HTML с помощью C#
 
 Когда‑нибудь задавались вопросом **как внедрить шрифты в HTML**, чтобы ваша конверсия Excel‑в‑HTML выглядела пиксель‑идеально? Вы не одиноки. При экспорте рабочей книги в HTML по умолчанию используются системные шрифты, что может нарушить макет на компьютерах, где эти шрифты не установлены.  
@@ -201,8 +197,3 @@ class EmbedFontsDemo
 Попробуйте, поиграйте с параметрами, и позвольте внедрённым шрифтам выполнить тяжёлую работу. Если возникнут проблемы, оставляйте комментарий — приятного кодинга!  
 
 ![Как внедрить шрифты в HTML пример](https://example.com/images/embed-fonts.png "Как внедрить шрифты в HTML пример")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

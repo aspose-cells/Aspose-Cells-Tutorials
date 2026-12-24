@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # نسخ الأشكال بين جداول بيانات Excel باستخدام Aspose.Cells لـ .NET: دليل كامل
 
 ## مقدمة
@@ -146,11 +139,3 @@ workbook.Save(outputDir + "outputCopyControls.xlsx");
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 استكشف هذه الموارد للحصول على وظائف ودعم أكثر تقدمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

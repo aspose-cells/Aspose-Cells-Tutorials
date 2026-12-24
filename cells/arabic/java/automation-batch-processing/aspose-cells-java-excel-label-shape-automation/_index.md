@@ -69,12 +69,6 @@ url: /ar/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel باستخدام Aspose.Cells للغة Java: إضافة شكل تسمية
 
 ## المقدمة
@@ -279,12 +273,3 @@ workbook.save(outDir + "/AddingLabelControl_out.xls");
 - [Aspose.Cells Java: إنشاء وحفظ مصنفات Excel - دليل خطوة بخطوة](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [إنشاء مصنف Excel مع زر باستخدام Aspose.Cells للغة Java: دليل شامل](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [إنشاء مصنف Excel باستخدام Aspose.Cells Java - دليل كامل](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

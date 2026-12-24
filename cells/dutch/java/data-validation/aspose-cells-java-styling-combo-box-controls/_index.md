@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: cellen stylen en combobox-besturingselementen toevoegen
 ## Invoering
 Hebt u moeite met het automatiseren van Excel-taken of het verbeteren van de functionaliteit van spreadsheets met Java? **Aspose.Cells voor Java** Hiermee kunt u Excel-werkbladen programmatisch maken, vormgeven en beheren. Deze tutorial leidt u door essentiële functies zoals het opmaken van cellen en het toevoegen van keuzelijsten met invoervakken in een Excel-werkblad met behulp van Aspose.Cells voor Java.
@@ -136,11 +129,3 @@ Probeer deze oplossingen in uw projecten te implementeren en ontdek hoe ze uw ge
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells voor Java en ontgrendel het volledige potentieel van Excel-automatisering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

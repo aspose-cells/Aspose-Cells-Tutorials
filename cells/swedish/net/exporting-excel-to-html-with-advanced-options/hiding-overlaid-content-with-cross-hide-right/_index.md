@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölja överlagrat innehåll med Cross Hide Right när du sparar till HTML
 
 ## Introduktion
@@ -88,11 +82,3 @@ Absolut! Aspose.Cells stöder en rad olika Excel-format, inklusive XLS, XLSX och
 Du kan hitta stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9) där du kan ställa frågor och dela erfarenheter.
 ### Hur köper jag Aspose.Cells?
 Du kan köpa Aspose.Cells genom att besöka [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

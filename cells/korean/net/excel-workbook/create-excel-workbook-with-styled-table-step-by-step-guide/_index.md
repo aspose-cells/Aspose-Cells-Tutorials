@@ -22,10 +22,6 @@ title: 스타일이 적용된 테이블이 있는 Excel 워크북 만들기 – 
 url: /ko/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 – 완전 프로그래밍 튜토리얼
 
 코드만으로도 깔끔하게 보이는 **create excel workbook**이 필요했던 적이 있나요? 데이터베이스에서 데이터를 가져오고, 나중에 Excel에서 손볼 필요 없이 날짜가 올바른 형식으로 표시되길 원한다면요. 이는 흔한 문제점이며—특히 결과물이 클라이언트의 메일함에 도착하고 모든 것이 바로 사용 가능하기를 기대할 때 더욱 그렇습니다.
@@ -265,8 +261,3 @@ workbook.CalculateFormula();
 이제 **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, 그리고 **format excel cells date**를 모두 한 번에 구현하는 완전한 엔드‑투‑엔드 레시피를 갖추었습니다—C# 코드 몇 줄만으로 가능합니다. 이 접근 방식은 빠르고 신뢰할 수 있으며, 포맷 관련 로직을 코드 안에 담아두어 사용자가 파일을 열자마자 바로 비즈니스에 활용할 수 있습니다.
 
 다음 도전 과제가 준비되셨나요? 조건부 서식 추가, 차트 삽입, 혹은 변환 작업을 시도해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

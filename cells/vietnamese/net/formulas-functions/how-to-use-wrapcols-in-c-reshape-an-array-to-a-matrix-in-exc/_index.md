@@ -49,10 +49,6 @@ title: Cách sử dụng WRAPCOLS trong C# – Chuyển đổi mảng thành ma 
 url: /vi/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng WRAPCOLS trong C# – Chuyển Đổi Mảng Thành Ma trận trong Excel
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** để biến một danh sách số phẳng thành một bảng gọn gàng trong Excel chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ báo cáo hay chỉ đơn giản là chơi với dữ liệu, việc chuyển đổi mảng thành ma trận có thể giúp bạn tiết kiệm rất nhiều công việc sao chép‑dán thủ công.
@@ -281,8 +277,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überprüfen Sie, ob die Papiergröße des Arbeitsblatts automatisch ist
 
 ## Einführung
@@ -94,11 +88,3 @@ Sie können eine Lizenz über die Kaufseite erwerben, die Sie finden [Hier](http
 Sie können mit verschiedenen Excel-Formaten arbeiten, darunter XLS, XLSX, CSV und viele andere.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie finden Support-Foren und Ressourcen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

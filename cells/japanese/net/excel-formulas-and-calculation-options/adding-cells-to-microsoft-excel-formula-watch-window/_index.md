@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel の数式ウォッチ ウィンドウにセルを追加する
 
 ## 導入
@@ -156,12 +150,3 @@ Aspose.Cellsの詳細なドキュメントをご覧ください。 [ここ](http
 
 ### Aspose.Cells に関する問題を報告したりサポートを求めたりするにはどうすればよいですか?  
 Asposeコミュニティからサポートを受けることができます。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

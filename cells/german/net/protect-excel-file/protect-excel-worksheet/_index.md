@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt schützen
 
 ## Einführung
@@ -133,11 +127,3 @@ Sie können verschiedene Elemente schützen, einschließlich aller Änderungen, 
 
 ### Wo finde ich weitere Beispiele?
 Sie können ausführliche Dokumentationen und Beispiele erkunden [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

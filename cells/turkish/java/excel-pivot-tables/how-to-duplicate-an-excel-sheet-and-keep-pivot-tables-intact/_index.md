@@ -61,10 +61,6 @@ title: Java'da bir Excel sayfasını nasıl çoğaltır ve pivot tablolarını b
 url: /tr/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Excel sayfasını nasıl çoğaltır ve pivot tablolarını bozulmadan tutarsınız
 
 Eğer **Excel sayfasını çoğaltmanız** ve tüm pivot tablolarının çalışır durumda kalmasını istiyorsanız, bu kılavuz tam olarak bunu nasıl yapacağınızı gösterir. Bir sayfayı, belirli bir aralığı ve hatta bir pivot tabloyu başka bir çalışma kitabına kopyalayan özlü bir çözümü, tamamen Java ve Aspose.Cells kullanarak göreceksiniz.
@@ -210,17 +206,10 @@ Artık Java’da **Excel sayfasını çoğaltma** ve tüm pivot tablolarını ko
 
 Daha fazlasını keşfetmeye hazır mısınız? Çoğaltılmış çalışma kitabını PDF’ye dışa aktarın ya da kopyalama sonrası pivot önbelleğini programatik olarak yenileyerek en güncel verilerin yansıtıldığından emin olun. İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde ek API özelliklerini öğrenmenize ve alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

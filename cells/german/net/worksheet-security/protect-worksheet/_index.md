@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie das gesamte Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -90,11 +84,3 @@ Auf jeden Fall! Sie können je nach Bedarf verschiedene Schutzmechanismen anwend
 Sie können die Arbeitsblätter in Ihrer Arbeitsmappe durchlaufen und auf jedes einzeln einen Schutz anwenden.
 ### Wie teste ich, ob ein Arbeitsblatt geschützt ist?  
 Sie können überprüfen, ob ein Arbeitsblatt geschützt ist, indem Sie das `IsProtected` Eigentum der `Worksheet` Klasse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

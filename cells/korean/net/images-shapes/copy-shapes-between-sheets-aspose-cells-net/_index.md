@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 워크시트 간 복사 도형을 구현하는 방법
 
 ## 소개
@@ -226,11 +219,3 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 4. **Aspose.Cells는 이미지나 차트와 같은 복잡한 모양을 처리할 수 있나요?**
    
    네, 이미지, 차트, 텍스트 상자 등 다양한 도형의 복사를 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Hoe je draaitabellen in Excel dupliceert met Java – stapsgewijze handle
 url: /nl/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe draaitabellen in Excel dupliceren met Java – stap‑voor‑stap gids
 
 Als je **how to duplicate pivot** tabellen in een Excel-werkmap moet dupliceren, laat deze tutorial je een complete, kant‑klaar oplossing zien. Met Aspose.Cells for Java kun je een draaitabel samen met de brongegevens kopiëren door het onderliggende bereik te kopiëren, en vervolgens het resultaat opslaan als een nieuwe werkmap.
@@ -227,8 +223,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 ## Volledige broncode (klaar om te compileren)
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -236,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe draaitabel kopiëren in Java – Complete Aspose.Cells-gids](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Hoe draaitabellen maken in Excel met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hoe de bron van een Excel‑draaitabel bijwerken met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

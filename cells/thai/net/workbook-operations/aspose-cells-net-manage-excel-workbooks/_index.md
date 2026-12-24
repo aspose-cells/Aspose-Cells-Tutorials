@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือการจัดการเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพ ไม่ว่าคุณจะกำลังสร้างรายงาน ทำงานอัตโนมัติ หรือผสานรวมระบบ การมีเครื่องมืออันทรงพลังอย่าง Aspose.Cells สำหรับ .NET จะช่วยประหยัดเวลาและลดข้อผิดพลาดได้ บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการสร้างและจัดการเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET ซึ่งเป็นไลบรารีที่มีความยืดหยุ่นสูงที่ช่วยลดความซับซ้อนของกระบวนการเหล่านี้ เมื่ออ่านบทช่วยสอนนี้จบ คุณจะสามารถสร้างเวิร์กบุ๊กใหม่ จัดการแผ่นงานและค่าเซลล์ รวมสูตร และอัปเดตข้อมูลอ้างอิงอย่างมีประสิทธิภาพ
@@ -155,11 +148,3 @@ Aspose.Cells สำหรับ .NET สามารถนำไปใช้ใ�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยเวอร์ชันทดลองใช้ได้ที่ [การเปิดตัว](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**:ขอการประเมินเพิ่มเติมได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: เข้าร่วมชุมชนและรับการสนับสนุนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

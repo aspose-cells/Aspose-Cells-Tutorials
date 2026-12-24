@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή στήλης στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ fstream.Close();
 Η διαγραφή μιας στήλης μετατοπίζει τις υπόλοιπες στήλες προς τα αριστερά, κάτι που μπορεί να επηρεάσει αναφορές ή τύπους.
 ### Είναι δυνατή η διαγραφή γραμμών αντί για στήλες;  
 Απολύτως! Χρησιμοποιήστε `DeleteRow()` για να αφαιρέσετε γραμμές με παρόμοιο τρόπο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

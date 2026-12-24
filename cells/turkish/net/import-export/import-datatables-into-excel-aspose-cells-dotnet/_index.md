@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak DataTable'lar Excel'e Nasıl Aktarılır
 
 ## giriiş
@@ -204,11 +197,3 @@ Daha fazla bilgi ve kaynak için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Artık gerekli tüm araçlara ve bilgiye sahip olduğunuza göre, neden denemiyorsunuz? Veri işleme verimliliğini artırmak için bu çözümü projelerinize uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

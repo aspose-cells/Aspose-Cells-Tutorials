@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och konfigurera arbetsböcker med Aspose.Cells Java
 
 ## Introduktion
@@ -251,11 +244,3 @@ För att ytterligare förbättra dina färdigheter, utforska ytterligare funktio
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Nu när du har alla verktyg och kunskaper till ditt förfogande kan du börja experimentera med Aspose.Cells för Java för att effektivisera dina Excel-relaterade uppgifter i Java-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

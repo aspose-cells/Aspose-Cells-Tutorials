@@ -62,10 +62,6 @@ title: รวมการส่งออกสูตรใน Java – แปล
 url: /th/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมการส่งออกสูตรใน Java – แปลงเซลล์ Excel เป็นข้อความ
 
 เคยต้องการ **include formulas export** ขณะดึงข้อมูลออกจากเวิร์กบุ๊ก Excel หรือไม่? บางทีคุณอาจกำลังสร้างบริการรายงานที่ต้องคงสูตรเดิมไว้ในขณะที่ยังส่งมอบข้อความที่เป็นระเบียบ. ในกรณีนั้น คุณอยู่ในที่ถูกต้อง คู่มือนี้จะพาคุณผ่านการแปลงเซลล์ Excel เป็นข้อความธรรมดา—*including* สูตรที่ฝังอยู่—โดยใช้ Aspose.Cells for Java.
@@ -274,8 +270,3 @@ eto.setSeparator(',');
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

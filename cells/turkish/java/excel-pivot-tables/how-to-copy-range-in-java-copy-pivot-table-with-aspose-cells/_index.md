@@ -55,10 +55,6 @@ title: Java’da aralığı nasıl kopyalanır – Aspose.Cells ile Pivot Tablo 
 url: /tr/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da aralık nasıl kopyalanır – Aspose.Cells ile Pivot Tablo Kopyalama
 
 Bir Excel çalışma kitabından diğerine pivot tablo bütünlüğünü kaybetmeden **aralık nasıl kopyalanır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama sürecinde pivot mantığını korurken *excel aralığını çoğaltma* ihtiyacı günlük bir baş ağrısıdır. Neyse ki, Java için Aspose.Cells bunu çocuk oyuncağı haline getiriyor ve bu öğreticide, **Excel çalışma kitabını yükleme**, bir pivot tabloyu kopyalama ve sonucu kaydetme işlemlerini gösteren tam, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz.
@@ -259,8 +255,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells Java’da Çalışma Kitabı Kapsamı ile Adlandırılmış Aralık Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel’de Birden Fazla Sütunu Kopyalama: Tam Kılavuz](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Aralık Verisini Kopyalama](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

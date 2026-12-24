@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा वर्कबुक ऑटोरिकवरी: Aspose.Cells के साथ एक्सेल फ़ाइलों का प्रबंधन
 
 **परिचय**
@@ -180,11 +173,3 @@ license.setLicense("path_to_your_license.lic");
 - **मुफ्त परीक्षण**: 30-दिन के पूर्ण-फीचर परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस**: मूल्यांकन के लिए एक प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

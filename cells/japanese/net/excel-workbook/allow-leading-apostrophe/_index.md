@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 先頭のアポストロフィを許可する
 
 ## 導入
@@ -162,11 +156,3 @@ Aspose.Cells は、XLS、XLSX、CSV など、さまざまな形式をサポー�
 
 ### Aspose.Cells のライセンスを購入するにはどうすればよいですか?
 Aspose.Cellsのライセンスは購入ページから直接購入できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

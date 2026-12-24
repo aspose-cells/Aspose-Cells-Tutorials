@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tambahkan Kontrol Spinner ke Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -157,12 +150,3 @@ A5: Pastikan penanganan kesalahan yang tepat dalam kode Anda untuk menangkap pen
 - **Támogatási fórum**: [Komunitas Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda sudah berada di jalur yang tepat untuk membuat aplikasi Excel yang dinamis dan interaktif menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

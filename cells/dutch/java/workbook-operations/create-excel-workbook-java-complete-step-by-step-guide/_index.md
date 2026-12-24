@@ -32,10 +32,6 @@ title: Excel-werkboek maken met Java – Complete stap‑voor‑stap gids
 url: /nl/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkboek maken met Java – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **Excel-werkboek maken met Java**‑toepassingen kunt maken zonder te worstelen met low‑level bestandsstreams? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze spreadsheets on‑the‑fly moeten genereren, vooral wanneer formules zoals `WRAPCOLS` betrokken zijn.  
@@ -269,8 +265,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Maak en sla Excel-werkboek op met Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Maak en sla Excel-werkboek op met Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

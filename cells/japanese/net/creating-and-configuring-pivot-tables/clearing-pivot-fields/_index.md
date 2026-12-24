@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にピボット フィールドをクリアする
 
 ## 導入
@@ -156,11 +150,3 @@ XLS、XLSX、CSV など、さまざまな Excel 形式を扱うことができ�
 
 ### Aspose.Cells に関するヘルプのコミュニティはありますか?
 もちろんです！Asposeコミュニティサポートは [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

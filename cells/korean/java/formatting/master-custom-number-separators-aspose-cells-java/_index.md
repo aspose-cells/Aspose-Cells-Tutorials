@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 사용자 정의 숫자 구분 기호 마스터하기
 ## 소개
 Excel 파일에서 대용량 데이터 세트를 다룰 때는 명확성을 유지하는 것이 필수적이며, 특히 숫자 서식을 지정할 때 더욱 그렇습니다. 기본 설정에서는 소수점 구분 기호로 쉼표가 사용되고, 천 단위는 마침표로 표시되는 경우가 많아 다양한 서식에 익숙한 해외 사용자에게 혼란을 줄 수 있습니다. Aspose.Cells for Java를 사용하여 사용자 지정 숫자 구분 기호를 사용하면 다양한 지역 표준에 맞춰 Excel 파일을 완벽하게 맞춤 설정할 수 있습니다.
@@ -125,12 +118,3 @@ Aspose.Cells에서 대용량 데이터 세트를 작업할 때 다음 사항을 
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 이 튜토리얼을 통해 Excel 기반 애플리케이션에 사용자 지정 숫자 서식을 적용하여 모든 사용자에게 가장 명확하고 관련성 높은 방식으로 데이터를 표시하는 방법을 익힐 수 있습니다. 지금 바로 사용해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

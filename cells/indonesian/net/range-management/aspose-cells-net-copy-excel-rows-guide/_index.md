@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Salin Baris Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Anda kini telah mempelajari cara menyalin baris secara efisien di Excel mengguna
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan sumber daya ini dan langkah-langkah yang diuraikan di atas, Anda siap memanfaatkan Aspose.Cells for .NET untuk menyempurnakan tugas otomatisasi Excel Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

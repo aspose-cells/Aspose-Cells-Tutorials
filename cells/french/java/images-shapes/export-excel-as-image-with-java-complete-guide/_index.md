@@ -36,10 +36,6 @@ title: Exporter Excel en image avec Java – guide complet
 url: /fr/java/images-shapes/export-excel-as-image-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter Excel en image avec Java – guide complet
 
 Si vous devez **exporter Excel en image** dans une application Java, ce tutoriel vous montre une solution prête à l'emploi. Vous verrez comment ajouter une image à la feuille de calcul, configurer les options d'exportation, et enfin **enregistrer Excel en fichier PNG** en quelques lignes de code.
@@ -191,8 +187,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Exporter un classeur Excel en image avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Exporter un classeur Excel en image avec Aspose Cells pour Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

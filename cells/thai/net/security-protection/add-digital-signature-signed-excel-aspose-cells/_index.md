@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มลายเซ็นดิจิทัลลงในไฟล์ Excel ที่ลงนามแล้วโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -164,12 +157,3 @@ workbook.Save(outputDir + "outputDigitallySignedByCells.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อมีทรัพยากรเหล่านี้แล้ว คุณก็พร้อมที่จะเริ่มผสานลายเซ็นดิจิทัลเข้ากับไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

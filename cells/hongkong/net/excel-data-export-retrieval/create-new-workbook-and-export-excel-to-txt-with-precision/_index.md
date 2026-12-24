@@ -20,10 +20,6 @@ title: 建立新活頁簿並精準匯出 Excel 為 TXT
 url: /zh-hant/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新工作簿 – 將 Excel 匯出為 TXT 並精確設定數值格式
 
 有沒有想過如何在 C# 中 **create new workbook** 物件，並立即將它們匯出為純文字檔？你並不是唯一有此需求的人。在許多資料管道情境下，我們需要 **export Excel to TXT**，同時保持數字易讀，這意味著要限制小數點後出現的位數。  
@@ -210,8 +206,3 @@ class Program
 歡迎自行實驗——變更 `SignificantDigits` 數值、加入更多工作表，或切換輸出格式。若遇到問題，請參考 Aspose.Cells 文件或在下方留言。祝開發愉快！
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

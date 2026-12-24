@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stop conversie of laden met behulp van Interrupt Monitor
 
 ## Invoering
@@ -126,11 +120,3 @@ Ja, wijzig de vertraging in `WaitForWhileAndThenInterrupt()` naar een kortere ti
 ### Heeft het interruptproces invloed op de prestaties?  
 De impact is minimaal en het is zeer nuttig voor het beheren van langlopende processen.
 Voor meer informatie, zie de [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)Als je hulp nodig hebt, bekijk dan de [Ondersteuningsforum](https://forum.aspose.com/c/cells/9) of krijg een [Gratis proefperiode](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

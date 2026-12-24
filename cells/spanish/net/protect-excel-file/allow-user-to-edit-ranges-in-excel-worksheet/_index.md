@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Permitir al usuario editar rangos en la hoja de cálculo de Excel
 
 ## Introducción
@@ -150,11 +144,3 @@ Sí, Aspose ofrece una prueba gratuita que puedes utilizar para explorar las fun
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?
 Puedes comprobarlo [documentación](https://reference.aspose.com/cells/net/) para guías detalladas y referencias.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

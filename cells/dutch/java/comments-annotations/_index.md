@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-opmerkingen en -annotaties: tutorials voor Aspose.Cells Java
 
 Onze tutorials over opmerkingen en annotaties laten zien hoe u samenwerkingsfuncties in Excel-documenten implementeert met Aspose.Cells voor Java. Deze stapsgewijze handleidingen behandelen het maken en opmaken van celopmerkingen, het beheren van discussies, het bepalen van de zichtbaarheid van opmerkingen en het programmatisch werken met reviewtools. Elke tutorial bevat praktische Java-codevoorbeelden die laten zien hoe u uw spreadsheets kunt verbeteren met uitleg en feedbackmechanismen ter ondersteuning van teamsamenwerking.
@@ -22,7 +15,6 @@ Onze tutorials over opmerkingen en annotaties laten zien hoe u samenwerkingsfunc
 - Stapsgewijze implementatie met volledige codevoorbeelden
 - Best practices en optimalisatietechnieken
 - Oplossingen voor veelvoorkomende problemen bij opmerkingen en annotaties
-
 
 ## Beschikbare tutorials
 
@@ -68,12 +60,3 @@ Leer hoe je met Aspose.Cells voor Java een opmerking toevoegt aan een Excel-werk
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

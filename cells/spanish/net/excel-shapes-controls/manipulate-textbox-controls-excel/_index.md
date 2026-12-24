@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipular controles de cuadro de texto en Excel
 
 ## Introducción
@@ -100,11 +94,3 @@ Sí, Aspose.Cells le permite agregar nuevos cuadros de texto usando el `AddTextB
 Sí, necesitarás comprar una licencia, pero Aspose también ofrece una [prueba gratuita](https://releases.aspose.com/).
 ### ¿Puedo usar Aspose.Cells con otros lenguajes de programación además de C#?
 Sí, Aspose.Cells se puede utilizar con cualquier lenguaje compatible con .NET, como VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

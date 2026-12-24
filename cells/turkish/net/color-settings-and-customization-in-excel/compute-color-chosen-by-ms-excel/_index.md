@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Excel Programlama ile Seçilen Rengi Hesapla
 
 ## giriiş
@@ -93,11 +87,3 @@ Evet, Aspose.Cells Java, C++ ve Java üzerinden Android de dahil olmak üzere ç
 Aspose.Cells for .NET'in ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
 ### Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?
 Aspose.Cells, büyük dosyalarla uğraşırken bile performans için optimize edilmiştir. Büyük verileri verimli bir şekilde işlemek için akış API'lerini kullanabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

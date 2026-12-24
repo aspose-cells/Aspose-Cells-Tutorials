@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel exporteren naar HTML met schaalbare kolommen met Aspose.Cells voor Java
 
 ## Invoering
@@ -209,11 +202,3 @@ Voor verdere verkenning en documentatie, bezoek de [Aspose.Cells voor Java-docum
 - **Steun**: https://forum.aspose.com/c/cells/9
 
 Ga vandaag nog aan de slag met het beheersen van Excel-bestandsmanipulaties met Aspose.Cells voor Java en verbeter uw gegevenspresentatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

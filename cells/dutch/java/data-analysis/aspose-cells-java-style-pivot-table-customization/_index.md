@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells voor Java: Stijl en draaitabel aanpassen
 ## Invoering
 Wanneer u met gegevens in Excel-spreadsheets met Java werkt, kunt u met de styling en aanpassing van draaitabellen uw rapporten van alledaags in visueel aantrekkelijk veranderen. Deze handleiding laat u zien hoe u Aspose.Cells voor Java kunt gebruiken om aangepaste stijlen te maken en deze toe te passen op draaitabellen, wat de leesbaarheid en professionele uitstraling verbetert.
@@ -177,11 +170,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u uw Excel-rapporten kunt ve
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

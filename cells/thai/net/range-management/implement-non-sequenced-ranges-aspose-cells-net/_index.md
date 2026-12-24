@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างช่วงที่ไม่เรียงลำดับโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ Workbook workbook = new Workbook();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามบทช่วยสอนนี้ คุณจะสามารถจัดการและใช้ประโยชน์จากช่วงที่ไม่เรียงลำดับใน Excel ได้อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

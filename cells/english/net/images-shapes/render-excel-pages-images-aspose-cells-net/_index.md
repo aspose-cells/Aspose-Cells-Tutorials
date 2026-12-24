@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Render Excel Pages as Images with Aspose.Cells for .NET
 In today's data-driven world, presenting information in a visually appealing manner is crucial. Converting Excel sheets into images enhances readability and accessibility, making it ideal for sharing reports or presentations. This comprehensive guide will show you how to render specific pages of an Excel file as images using the powerful Aspose.Cells library for .NET.
 
@@ -173,11 +166,3 @@ Ready to get started? Implement these steps and see how they can streamline your
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

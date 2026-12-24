@@ -36,10 +36,6 @@ title: C# ile Excel çalışma kitabı oluştur ve sütunu satıra dönüştür
 url: /tr/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# ve Sütunu Satıra Dönüştürme
 
 Eğer **create excel workbook c#** oluşturmanız ve dikey bir listeyi anında yatay bir satıra dönüştürmeniz gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Aspose.Cells kullanan, formülü hesaplamaya zorlayan ve çalışma kitabını gelecekteki değişiklikler için otomatik‑hesaplama ayarında bırakan eksiksiz, çalıştırmaya hazır bir örnek göreceksiniz.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Yeni Çalışma Kitabı Oluşturma – Formül Ekle ve Excel Dosyasını Kaydet](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Aspose.Cells .NET ile Excel'de Satır ve Sütun Stilini Ustalıkla Kullanma: Geliştiriciler İçin Kapsamlı Rehber](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Aspose.Cells .NET Kullanarak Pasta Grafikli Excel Çalışma Kitabı Oluşturma - Kapsamlı Rehber](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

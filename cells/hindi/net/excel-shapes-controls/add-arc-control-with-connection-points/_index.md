@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कनेक्शन पॉइंट के साथ आर्क नियंत्रण जोड़ें
 
 ## परिचय
@@ -115,11 +109,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 आप XLS, XLSX, CSV आदि सहित विभिन्न एक्सेल प्रारूपों को बना और उनमें परिवर्तन कर सकते हैं।
 ### क्या Aspose.Cells के लिए तकनीकी सहायता उपलब्ध है?
 बिल्कुल! आप इस तक पहुँच सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

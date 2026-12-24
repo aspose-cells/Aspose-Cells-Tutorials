@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Data Excel ke DataTable dengan Aspose.Cells untuk .NET
 
 Kelola data Excel secara efisien dengan mengekspornya ke format DataTable yang lebih fleksibel menggunakan Aspose.Cells for .NET. Baik Anda sedang mengerjakan laporan keuangan, daftar inventaris, atau kumpulan data apa pun yang disimpan dalam file Excel, panduan ini akan menunjukkan kepada Anda cara mengonversi data Excel Anda dengan mudah untuk analisis dan integrasi lebih lanjut.
@@ -169,11 +162,3 @@ Pastikan jalur berkas Anda benar, indeks lembar kerja tersedia, dan tinjau semua
 - **Ingyenes próbaverzió**: [Coba Aspose Cells Gratis](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Ajukan Pertanyaan di Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

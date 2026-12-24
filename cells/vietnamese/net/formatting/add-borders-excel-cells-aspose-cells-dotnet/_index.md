@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm đường viền vào ô Excel bằng Aspose.Cells cho .NET
 Trong thế giới dữ liệu ngày nay, việc trình bày thông tin một cách rõ ràng và hiệu quả là rất quan trọng. Cho dù bạn đang tạo bảng thông tin, báo cáo tài chính hay kế hoạch dự án, việc thêm đường viền có thể cải thiện đáng kể tính hấp dẫn trực quan của tài liệu. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để thêm đường viền phong cách vào các ô Excel bằng C#.
 
@@ -148,11 +141,3 @@ Thêm đường viền vào ô bằng Aspose.Cells cho .NET là một quy trình
 - **Dùng thử miễn phí**: Kiểm tra thư viện với bản dùng thử miễn phí có sẵn [đây](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: Yêu cầu giấy phép tạm thời để có quyền truy cập đầy đủ vào tất cả các tính năng [đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**Tham gia thảo luận hoặc đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

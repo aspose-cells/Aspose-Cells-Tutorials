@@ -64,10 +64,6 @@ title: C# 中的 Excel 数据合并 – 完整的 Smart Marker 指南
 url: /zh/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据合并 in C# – 完整 Smart Marker 指南
 
 是否曾需要在 C# 中执行 **Excel 数据合并** 而不编写繁琐的循环？你并非唯一——开发者经常问，*“如何将嵌套集合合并到单个工作簿中，同时保持整洁的明细表？”* 好消息是，Aspose.Cells 的 **Smart Marker** 引擎会为你处理所有这些，而本指南将逐步带你完成整个过程。
@@ -266,7 +262,6 @@ namespace ExcelDataMergingDemo
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
@@ -274,8 +269,3 @@ namespace ExcelDataMergingDemo
 - [使用 Aspose.Cells for Java 填充嵌套数据的 Excel：综合指南](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java：精通 Excel 工作簿连接以实现数据集成与分析](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [在 Aspose.Cells Java 中使用工作簿范围实现命名范围，以提升 Excel 数据管理](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: C#를 사용하여 Excel에서 이름이 지정된 범위 정의 – 워�
 url: /ko/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 이름이 지정된 범위 정의 – 워크북 만들기
 
 C# 코드에서 **Excel에서 이름이 지정된 범위 정의**가 필요하다면, 이 튜토리얼에서 정확히 어떻게 하는지 보여드립니다. 또한 **워크시트에 테이블 추가**, 워크북을 **프로그래밍 방식으로** 생성하고, IDE를 떠나지 않고 **워크북을 파일로 저장**하는 방법도 확인할 수 있습니다.
@@ -224,8 +220,3 @@ class Program
 - [Excel에서 셀의 이름이 지정된 범위 만들기](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [.NET에서 Aspose.Cells를 사용한 이름이 지정된 범위 수식 구현](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Aspose.Cells .NET을 사용해 워크북 범위 수준 이름이 지정된 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

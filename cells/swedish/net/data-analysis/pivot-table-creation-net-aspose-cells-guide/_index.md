@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar pivottabeller i .NET med hjälp av Aspose.Cells: En omfattande guide
 
 ## Introduktion
@@ -173,12 +166,3 @@ För vidare utforskning och stöd:
 - [Forum för samhällsstöd](https://forum.aspose.com/c/cells/9) 
 
 Utnyttja dessa resurser för att fördjupa din förståelse och förbättra dina applikationer med Aspose.Cells. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

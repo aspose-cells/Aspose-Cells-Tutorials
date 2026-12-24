@@ -47,12 +47,6 @@ url: /ar/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في دفاتر Excel
 
 ## مقدمة
@@ -211,11 +205,3 @@ public void Run() throws Exception {
 - [إتقان تحسين دفتر عمل Excel باستخدام Aspose.Cells Java: الأداء وتحسينات VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [حفظ ملف Excel Java باستخدام Aspose.Cells – إتقان أتمتة دفتر العمل](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [إتقان عمليات دفتر عمل Excel باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

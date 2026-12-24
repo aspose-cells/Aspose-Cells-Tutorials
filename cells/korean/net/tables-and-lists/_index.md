@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표와 목록
 
 ## 소개
@@ -67,10 +63,3 @@ Aspose.Words for .NET을 사용하여 Word 문서에서 표의 여러 행을 효
 
 ### [C#를 사용하여 Excel에서 테이블 삭제 – 단계별 가이드](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 C# 코드를 사용해 Excel 워크시트에서 테이블을 완전히 삭제하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

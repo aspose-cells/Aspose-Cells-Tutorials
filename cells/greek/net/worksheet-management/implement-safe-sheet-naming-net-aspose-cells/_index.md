@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε την ασφαλή ονομασία φύλλων στο .NET χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -146,11 +139,3 @@ A5: Υλοποιήστε πρόσθετη λογική για να προσθέ�
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Εφαρμόστε αυτήν τη λύση στο επόμενο έργο σας και εξερευνήστε πλήρως τις δυνατότητες του Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Değişkenler kullanarak dinamik bir toplam aralığıyla Excel formülü
 url: /tr/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Değişkenler Kullanarak Dinamik Toplam Aralığıyla Excel Formülünü Değerlendirme
 
 Eğer **evaluate Excel formula**'yu değişen verilere uyum sağlayacak şekilde kullanmanız gerekiyorsa, bu rehber **dinamik bir toplam aralığı** ile nasıl yapılacağını gösterir. Formülde **variables in the formula** kullanarak **automate sum formula** oluşturmayı hücre adreslerini sabit kodlamadan yapabilir, böylece elektronik tablolarınız daha sürdürülebilir ve kodunuz daha yeniden kullanılabilir hale gelir.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

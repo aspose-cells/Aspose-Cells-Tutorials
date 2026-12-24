@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกหลายแถวใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -86,11 +80,3 @@ Aspose.Cells เป็นผลิตภัณฑ์เชิงพาณิช�
 คุณสามารถซื้อใบอนุญาตได้จาก [หน้าสำหรับซื้อ](https://purchase.aspose.com/buy) หรือขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาข้อมูลและการสนับสนุนเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารรายละเอียดได้ [ที่นี่](https://reference.aspose.com/cells/net/) และถามคำถามในฟอรั่มสนับสนุน [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

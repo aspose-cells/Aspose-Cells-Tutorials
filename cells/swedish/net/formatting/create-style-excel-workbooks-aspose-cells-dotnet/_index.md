@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och formaterar Excel-arbetsböcker med Aspose.Cells för .NET (guide 2023)
 
 ## Introduktion
@@ -215,11 +208,3 @@ A5: Den [Aspose.Cells GitHub-arkiv](https://github.com/aspose-cells) tillhandah�
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/cells/net/)
 - **Köpa**Köp en licens eller skaffa en provperiod på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose-nedladdningar](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

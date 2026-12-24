@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa delsummor i Excel
 
 ## Introduktion
@@ -90,11 +84,3 @@ Absolut! Med Aspose.Cells kan du utföra olika Excel-operationer, som att skapa 
 Du kan [prova en gratis provperiod](https://releases.aspose.com/) av Aspose.Cells för att utforska dess funktioner innan du bestämmer dig för att köpa.
 ### Vilka supportalternativ finns tillgängliga?
 Vid eventuella problem kan du besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) för att få hjälp och dela insikter med en gemenskap av användare och utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose.CellsでEXPAND関数を使用した数式設定 – 完全なJava�
 url: /ja/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells の EXPAND 関数を使用した数式設定 – 完全な Java ガイド
 
 プログラムで **aspose cells set formula** が必要な場合、このチュートリアルで正確な手順を示します。Java コードだけで、開始セルから5 行 5 列に拡張する動的範囲を作成するために EXPAND 関数の使用方法を学びます。
@@ -229,8 +225,3 @@ public class ExpandFunctionDemo {
 - [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel dokumentumverziók elsajátítása Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -174,11 +167,3 @@ V: Nincsenek explicit korlátok, de számos egyéni tulajdonság beállításako
 - **Támogatási fórum**: Segítségkérés és információk megosztása a következő helyen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 
 Ezzel az átfogó útmutatóval mostantól hatékonyan kezelheted az Excel-dokumentumok verzióit az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

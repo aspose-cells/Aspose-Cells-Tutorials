@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中格式化列表对象
 
 ## 介绍
@@ -113,11 +107,3 @@ Aspose.Cells 提供多种 `TableStyleType` 选项来设置表格样式。尝试�
 当然！您可以使用 `ListColumn.TotalsCalculation` 属性来应用特定的计算，如总和、平均值或自定义公式。
 ### 不安装 Excel 是否可以自动化 Excel 文件？
 是的，Aspose.Cells 是一个独立的 API，不需要在运行代码的服务器或机器上安装 Microsoft Excel。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

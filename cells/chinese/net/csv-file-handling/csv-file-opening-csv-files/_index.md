@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打开 CSV 文件
 
 ## 介绍
@@ -76,11 +70,3 @@ Aspose.Cells 支持多种格式，包括 XLSX、XLS、ODS 等等！查看 [文�
 您可以浏览他们的 [支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助或与其他用户联系。这是一个很棒的社区，值得加入！
 ### 如果我决定使用 Aspose.Cells，我可以在哪里购买？
 要购买 Aspose.Cells，请访问 [此链接](https://purchase.aspose.com/buy) 适用于不同的许可选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

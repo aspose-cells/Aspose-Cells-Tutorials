@@ -55,10 +55,6 @@ title: Criar Pasta de Trabalho Excel em Python – Guia Completo Passo a Passo
 url: /pt/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Workbook Excel Python – Guia Completo Passo a Passo
 
 Precisa **criar workbook Excel python**? Neste tutorial vamos percorrer a criação de um workbook do zero, **adicionar fórmula a uma célula**, **concatenar um intervalo com vírgulas**, **calcular fórmulas do workbook** e, finalmente, **ler valor da célula python**.  
@@ -250,8 +246,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Excel Automation: Criar um Workbook e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Automation Criar Workbook Adicionar Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

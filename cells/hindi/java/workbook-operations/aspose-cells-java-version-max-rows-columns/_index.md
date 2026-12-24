@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java: संस्करण और Excel सीमा की जाँच करना
 
 ## परिचय
@@ -185,12 +178,3 @@ XLS फ़ाइलें 65,536 पंक्तियों और 256 स्�
 ## संसाधन
 - **प्रलेखन**: [जावा संदर्भ के लिए एस्पोज सेल](https://reference.aspose.com/cells/java/)
 - **डाउनलोड करना**: [एस्पोज सेल रिलीज](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

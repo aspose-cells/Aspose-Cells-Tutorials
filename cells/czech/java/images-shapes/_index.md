@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukové programy pro obrázky a tvary v Excelu pro Aspose.Cells v Javě
 
 Naše tutoriály o obrázcích a tvarech vám ukážou, jak vylepšit tabulky Excelu vizuálními prvky pomocí Aspose.Cells v Javě. Tyto praktické průvodce vás provedou vkládáním a formátováním obrázků, vytvářením vlastních tvarů, implementací diagramů a správou nakreslených objektů v pracovních listech. Každý tutoriál obsahuje podrobné příklady kódu Java pro běžné scénáře vizuálního vylepšení, které vám pomohou vytvářet poutavější tabulkové aplikace, které efektivně kombinují data s grafickými prvky.
@@ -22,7 +15,6 @@ Naše tutoriály o obrázcích a tvarech vám ukážou, jak vylepšit tabulky Ex
 - Podrobná implementace s kompletními příklady kódu
 - Nejlepší postupy a optimalizační techniky
 - Řešení běžných problémů s obrázky a tvary
-
 
 ## Dostupné tutoriály
 
@@ -147,12 +139,3 @@ Naučte se, jak vylepšit své excelovské sestavy přidáním obrázků na poza
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع السوابق في Excel
 
 ## مقدمة
@@ -94,12 +88,3 @@ Aspose.Cells هي مكتبة .NET تستخدم لإنشاء جداول بيان�
 نعم، يدعم Aspose.Cells .NET Core، لذا يمكنك استخدامه عبر أطر عمل .NET المختلفة.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 يمكنك الحصول على المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

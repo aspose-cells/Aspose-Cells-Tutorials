@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione e formattazione di intervalli denominati in Excel
 
 ## Introduzione
@@ -44,11 +38,3 @@ In conclusione, Aspose.Cells per .NET offre potenti strumenti per creare e forma
 Scopri come creare facilmente un intervallo di celle denominato in Excel utilizzando Aspose.Cells per .NET con questa guida passo passo. Semplifica la gestione dei dati.
 ### [Formato intervalli in Excel](./format-ranges/)
 Padroneggia l'arte della formattazione degli intervalli in Excel utilizzando Aspose.Cells per .NET con la nostra guida completa passo passo. Migliora la presentazione dei tuoi dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

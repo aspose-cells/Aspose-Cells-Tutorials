@@ -26,10 +26,6 @@ title: Excel generálása JSON‑ból C#‑ban – Lépésről lépésre útmuta
 url: /hu/net/excel-data-import-export/generate-excel-from-json-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel generálása JSON‑ból C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **generate Excel from JSON**‑ra, de nem tudtad, melyik könyvtár képes a nehéz munkát elvégezni? Nem vagy egyedül. Sok vállalati alkalmazásban JSON‑ként kapunk adatcsomagokat, és ezeket szép formázott táblázatokba kell betölteni – gondolj csak az értékesítési jelentésekre, készletkimutatásokra vagy audit naplókra. A jó hír? Az Aspose.Cells SmartMarker motorjával egy JSON szöveget néhány sor kóddal teljes értékű Excel‑fájllá alakíthatsz.
@@ -266,8 +262,3 @@ return File(ms, "application/vnd.openxmlformats-officedocument.spreadsheetml.she
 Most már van egy komplett, vég‑től‑végig recepted a **generate Excel from JSON** megvalósításához C#‑ban. A `SmartMarkerOptions` konfigurálásával bemutattuk, hogyan **allow duplicate sheet names**, hogyan irányítható a **detail sheet** elnevezése, és végül hogyan **save workbook C#**‑ként menthető. A megközelítés teljesen önálló – nincs külső szolgáltatás, csak egyetlen NuGet csomag.
 
 Következő lépés? Próbáld ki a JSON forrást egy valós API‑val helyettesíteni
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

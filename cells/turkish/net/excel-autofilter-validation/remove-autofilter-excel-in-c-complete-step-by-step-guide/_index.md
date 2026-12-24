@@ -25,10 +25,6 @@ title: C#'de Excel Otomatik Filtreyi Kaldırma – Tam Adım Adım Kılavuz
 url: /tr/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Excel'de otomatik filtreyi kaldırma – Tam Adım‑Adım Kılavuz
 
 Ever needed to **remove autofilter excel** from a table but weren’t sure which API call to use? You’re not the only one—many developers hit this snag when automating reports. The good news is that with a few lines of C# you can clear the filter, reset the view, and keep your workbook tidy.
@@ -223,8 +219,3 @@ Artık bu mantığı daha büyük veri işleme hatlarına ekleyebilir, temiz rap
 Denemekten çekinmeyin: birden fazla tabloda filtreleri temizlemeyi, şifre korumalı dosyaları işlemeyi veya kullanıcı girdisine göre filtreleri anlık olarak açıp kapamayı deneyin. Desen aynı kalır ve sonuç daha sorunsuz, öngörülebilir bir Excel otomasyon deneyimi olur.
 
 Kodlamaktan keyif alın, ve Excel tablolarınız ihtiyaç duyduğunuzda filtrelerden arınmış olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

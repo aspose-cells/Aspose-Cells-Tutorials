@@ -29,10 +29,6 @@ title: إنشاء دفتر عمل جديد في جافا – دليل خطوة �
 url: /ar/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في جافا – دليل برمجة شامل
 
 هل تساءلت يومًا كيف **تنشئ دفتر عمل جديد** في جافا دون التعامل مع تدفقات الملفات منخفضة المستوى؟ لست وحدك. سواءً كنت تبني محرك تقارير أو تحتاج إلى شحن ملف إكسل مخصص للمشروع، فإن القدرة على إنشاء دفتر إكسل برمجيًا هي مهارة أساسية.
@@ -205,8 +201,3 @@ Loaded ProjectId: 12345
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

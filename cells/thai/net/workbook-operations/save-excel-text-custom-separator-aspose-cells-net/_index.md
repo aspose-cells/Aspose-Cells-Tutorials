@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการบันทึกไฟล์ Excel เป็นไฟล์ข้อความด้วยตัวคั่นแบบกำหนดเองโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -181,11 +174,3 @@ wb.Save(outputFilePath, options);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การใช้ Aspose.Cells สำหรับ .NET ช่วยให้คุณจัดการข้อมูล Excel ได้อย่างมีประสิทธิภาพและผสานรวมเข้ากับแอปพลิเคชันของคุณได้อย่างราบรื่น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

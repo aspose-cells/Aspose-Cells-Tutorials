@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在工作表之间实现复制形状
 
 ## 介绍
@@ -226,11 +219,3 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 4. **Aspose.Cells 可以处理图像和图表等复杂形状吗？**
    
    是的，它支持复制各种形状，包括图像、图表和文本框。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

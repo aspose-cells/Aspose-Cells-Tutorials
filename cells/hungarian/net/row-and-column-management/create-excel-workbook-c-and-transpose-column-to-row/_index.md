@@ -37,10 +37,6 @@ title: Excel munkafüzet létrehozása C#-ban és oszlop sorba transzponálása
 url: /hu/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban és oszlop sorba transzponálása
 
 Ha **create excel workbook c#**‑ra van szükséged, és azonnal egy függőleges listát vízszintes sorba szeretnél átalakítani, ez a tutorial pontosan megmutatja, hogyan teheted. Egy teljes, azonnal futtatható példát láthatsz, amely az Aspose.Cells‑t használja, kényszeríti a képlet számítását, és a munkafüzetet auto‑calculate módra állítja a jövőbeni változásokhoz.
@@ -234,8 +230,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Új munkafüzet létrehozása C#‑ban – képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Sor‑ és oszlop‑stílusok mesteri kezelése Excelben az Aspose.Cells .NET‑vel: Átfogó útmutató fejlesztőknek](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Excel munkafüzet létrehozása kördiagrammal az Aspose.Cells .NET‑el – Átfogó útmutató](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

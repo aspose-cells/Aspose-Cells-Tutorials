@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java와 Aspose.Cells를 사용하여 Excel 이미지에 서명란을 추가하는 방법
 
 ## 소개
@@ -175,12 +168,3 @@ Aspose.Cells를 사용하는 동안 최적의 성능을 보장하려면:
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose 참조](https://reference.aspose.com/cells/java/).
 - **라이브러리 다운로드:** 최신 버전에 액세스하세요 [출시 페이지](https://releases.aspose.com/cells/java/).
 - **라이센스 구매:** 방문하다 [Aspose Cells 구매](https://purchase.aspose.com/buy) 영구면허를 취득하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

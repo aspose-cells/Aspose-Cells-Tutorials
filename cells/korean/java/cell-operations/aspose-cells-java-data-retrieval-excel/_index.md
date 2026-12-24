@@ -11,12 +11,6 @@ url: /ko/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells 성능: Java로 Excel 셀 데이터 가져오기
 
 ## 소개
@@ -228,11 +222,3 @@ A: `LoadOptions.setLoadFilter(new LoadFilter())`를 사용해 필요한 행/열�
 **마지막 업데이트:** 2026-03-07  
 **테스트 환경:** Aspose.Cells 25.3  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

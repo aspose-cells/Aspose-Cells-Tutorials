@@ -76,10 +76,6 @@ title: Como copiar uma tabela dinâmica para uma nova pasta de trabalho em C#
 url: /pt/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar uma tabela dinâmica para uma nova pasta de trabalho em C#
 
 Se você precisa **copiar uma tabela dinâmica** de um arquivo Excel para uma nova pasta de trabalho, este guia mostra os passos exatos. Você aprenderá como **carregar pasta de trabalho Excel c#**, definir o intervalo de origem e **copiar intervalo para nova pasta de trabalho** mantendo a tabela dinâmica intacta.
@@ -287,8 +283,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar nova pasta de trabalho em C# – Copiar Tabela Dinâmica](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [Como copiar tabela dinâmica no Excel com C# e Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copiar tabela dinâmica para nova pasta de trabalho, exportar forma para PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

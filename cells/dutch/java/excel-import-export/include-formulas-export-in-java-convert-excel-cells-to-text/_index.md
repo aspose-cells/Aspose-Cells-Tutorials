@@ -64,10 +64,6 @@ title: Formules Exporteren Insluiten in Java – Excelcellen Converteren naar Te
 url: /nl/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formules Exporteren in Java – Excel‑cellen naar Tekst Converteren
 
 Heb je ooit **formules export** nodig gehad bij het uitlezen van gegevens uit een Excel‑werkmap? Misschien bouw je een rapportageservice die de oorspronkelijke formules moet behouden terwijl hij toch een nette tekst‑blob levert. In dat geval ben je hier op de juiste plek. Deze gids leidt je door het converteren van Excel‑cellen naar platte tekst—*inclusief* eventuele ingesloten formules—met Aspose.Cells voor Java.
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hoe Excel naar PDF converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Excel‑werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

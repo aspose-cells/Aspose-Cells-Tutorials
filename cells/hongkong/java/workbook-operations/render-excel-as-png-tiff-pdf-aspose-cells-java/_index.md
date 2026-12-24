@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 將 Excel 檔案轉換為 PNG、TIFF 和 PDF
 
 在當今數據驅動的商業環境中，將 Excel 文件轉換為圖像或 PDF 等不同格式對於提高與利害關係人共享的報告品質至關重要。本綜合教學將指導您使用 Aspose.Cells for Java 將 Excel 電子表格無縫轉換為 PNG 和 TIFF 等影像格式或將其儲存為 PDF。
@@ -185,11 +178,3 @@ Workbook workbook = new Workbook(dataDir + "/sample.xlsx");
 - **支援論壇：** [Aspose 細胞支持](https://forum.aspose.com/c/cells/9)
 
 透過本指南，您現在可以使用 Aspose.Cells for Java 將 Excel 檔案轉換為 PNG、TIFF 和 PDF 格式。利用這些多功能的轉換技術增強您的資料共享能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Walidacja danych dla bezpieczeństwa
-
 
 ## Wstęp
 
@@ -154,11 +147,3 @@ Tak, możesz tworzyć niestandardowe reguły sprawdzania poprawności danych prz
 ### Jakie są zaawansowane techniki walidacji danych?
 
 Zaawansowane techniki obejmują kaskadowe listy rozwijane i stosowanie formuł do walidacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

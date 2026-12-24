@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την προστασία στηλών Excel με το Aspose.Cells για Java
 
 Ξεκλειδώστε όλες τις δυνατότητες των βιβλίων εργασίας του Excel σας, εξοικειώνοντας τις λειτουργίες προστασίας στηλών με το Aspose.Cells για Java. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στο ξεκλείδωμα και το κλείδωμα στηλών, καθώς και στην προστασία ολόκληρων φύλλων εργασίας.
@@ -223,11 +216,3 @@ wb.save(dataDir + "PColumnWorksheet_out.xls");
 - [Λήψη τελευταίας έκδοσης](https://releases.aspose.com/cells/java/)
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν Δοκιμαστικό Πακέτο](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

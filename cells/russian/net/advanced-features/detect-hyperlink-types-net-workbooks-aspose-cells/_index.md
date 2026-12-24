@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Определение и управление типами гиперссылок в книгах Excel .NET с помощью Aspose.Cells
 
 ## Введение
@@ -164,12 +157,3 @@ A5: Используйте `LinkType` свойство различать и о�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells сегодня и измените свой подход к работе с файлами Excel в .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

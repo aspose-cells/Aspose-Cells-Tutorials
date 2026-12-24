@@ -23,10 +23,6 @@ title: Utwórz nowy skoroszyt – Jak skopiować arkusz z tabelą przestawną
 url: /pl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt – kopiowanie arkusza i tabeli przestawnej w C#
 
 Czy kiedykolwiek potrzebowałeś **create new workbook**, które zawiera gotową tabelę przestawną bez konieczności budowania jej od podstaw? Nie jesteś jedyny. W wielu scenariuszach raportowania masz plik główny (`src.xlsx`) z złożoną tabelą przestawną i chcesz wysłać czystą kopię (`dest.xlsx`) do klienta lub innego systemu. Dobra wiadomość? Możesz to zrobić w zaledwie dwóch linijkach C# — a ten przewodnik pokaże Ci dokładnie, jak.
@@ -250,8 +246,3 @@ Teraz wiesz, jak **create new workbook** poprzez kopiowanie arkusza zawierające
 - Zanurz się w `WorkbookDesigner` Aspose.Cells w celu generowania raportów na podstawie szablonów.
 
 Spróbuj, dostosuj ścieżki i zobacz, jak łatwo jest dostarczyć czyste, gotowe do użycia skoroszyty z tabelą przestawną. Masz pytania dotyczące przypadków brzegowych lub licencjonowania? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

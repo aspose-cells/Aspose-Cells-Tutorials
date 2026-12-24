@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaigrafieken maken en configureren in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -188,11 +181,3 @@ Klaar om deze kennis in de praktijk te brengen? Probeer eens een oplossing op ma
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 U kunt deze bronnen bekijken voor meer gedetailleerde informatie en ondersteuning tijdens uw reis met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

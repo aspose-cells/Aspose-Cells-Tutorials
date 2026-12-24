@@ -24,10 +24,6 @@ title: Δημιουργία Word από Excel – Σύντομος Οδηγός 
 url: /el/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Word από Excel – Πλήρες Πρόγραμμα Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε word από excel** αλλά δεν ήξερες ποιο API να χρησιμοποιήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να μετατρέψουν ένα υπολογιστικό φύλλο σε μια επαγγελματική αναφορά Word.  
@@ -175,8 +171,3 @@ static void BatchConvert(string sourceFolder, string targetFolder)
 - **Εξαγωγή σε PDF** μετά το βήμα DOCX για μια έκδοση μόνο για ανάγνωση (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Πειραματιστείτε ελεύθερα, και μην διστάσετε να αφήσετε ένα σχόλιο αν συναντήσετε κάποιο σενάριο που δεν καλύψαμε. Καλή προγραμματιστική δουλειά και απολαύστε τη μετατροπή των υπολογιστικών φύλλων σε επαγγελματικές αναφορές Word!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

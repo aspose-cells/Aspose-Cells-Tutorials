@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial sugli oggetti OLE e sui contenuti incorporati di Excel per Aspose.Cells Java
 
 Padroneggia componenti di documenti complessi con i nostri tutorial Aspose.Cells per oggetti OLE e contenuti incorporati in Java. Queste guide dettagliate illustrano come inserire, estrarre e manipolare oggetti incorporati, gestire file collegati e lavorare con documenti composti a livello di programmazione. Ogni tutorial include esempi di codice Java funzionante che mostrano come implementare documenti Excel complessi con contenuti incorporati provenienti da diverse fonti, migliorando i fogli di calcolo con elementi multimediali e interattivi.
@@ -22,7 +15,6 @@ Padroneggia componenti di documenti complessi con i nostri tutorial Aspose.Cells
 - Implementazione passo passo con esempi di codice completi
 - Migliori pratiche e tecniche di ottimizzazione
 - Soluzioni alle sfide comuni negli oggetti ole e nei contenuti incorporati
-
 
 ## Tutorial disponibili
 
@@ -50,7 +42,6 @@ Scopri come incorporare i font nei documenti durante l'esportazione in HTML, XPS
 ### [Rimuovere i controlli ActiveX da Excel con Aspose.Cells Java](./remove-activex-controls-excel-aspose-cells-java/)
 Un tutorial sul codice per Aspose.Words Java
 
-
 ## Risorse aggiuntive
 
 - [Documentazione di Aspose.Cells per Java](https://docs.aspose.com/cells/java/)
@@ -58,12 +49,3 @@ Un tutorial sul codice per Aspose.Words Java
 - [Scarica Aspose.Cells per Java](https://releases.aspose.com/cells/java/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

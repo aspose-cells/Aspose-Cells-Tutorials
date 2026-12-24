@@ -24,10 +24,6 @@ title: Excel को कैसे एक्सपोर्ट करें – C#
 url: /hi/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel निर्यात कैसे करें – C# डेवलपर्स के लिए पूर्ण गाइड
 
 क्या आपने कभी **Excel निर्यात कैसे करें** C# एप्लिकेशन से बिना COM इंटरऑप या गंदे CSV हैक्स के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें तुरंत परिष्कृत स्प्रेडशीट्स जेनरेट करनी होती हैं, विशेष रूप से जब आउटपुट को पहले से डिज़ाइन किए गए टेम्पलेट से मेल खाना चाहिए।  
@@ -262,8 +258,3 @@ A: Smart Marker इंजन बस डिटेल ब्लॉक को ख�
 --- 
 
 ![Excel निर्यात उदाहरण](excel-export.png){alt="Excel निर्यात उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

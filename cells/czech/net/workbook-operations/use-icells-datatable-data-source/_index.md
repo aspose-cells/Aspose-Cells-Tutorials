@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití ICellsDataTableDataSource pro návrhář sešitů
 
 ## Zavedení
@@ -141,11 +135,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale plný přístup vyžaduje
 Rozhodně! Jednoduše vyplňte `CustomerList` s dalšími položkami před spuštěním programu.
 ### Kde můžu získat pomoc, když se ocitnu v pasti?  
 Aspose má [fórum podpory](https://forum.aspose.com/c/cells/9) kde se uživatelé mohou ptát a získat pomoc od komunity a týmu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

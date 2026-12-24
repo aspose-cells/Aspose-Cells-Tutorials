@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าขนาดกระดาษแบบกำหนดเองใน Aspose.Cells .NET สำหรับการเรนเดอร์ PDF
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการใช้ขนาดกระดาษเริ่มต้นเมื่อเรนเดอร์เวิร์กชีตเป็น PDF โดยใช้ไลบรารี .NET หรือไม่ ด้วย Aspose.Cells สำหรับ .NET คุณสามารถปรับแต่งขนาดกระดาษให้ตรงตามข้อกำหนดเฉพาะของธุรกิจหรือการพิมพ์ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าขนาดกระดาษแบบกำหนดเองสำหรับการเรนเดอร์เวิร์กชีต
@@ -144,11 +137,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 ควบคุมการเรนเดอร์เอกสารของคุณด้วย Aspose.Cells และเริ่มเพิ่มประสิทธิภาพเวิร์กโฟลว์ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

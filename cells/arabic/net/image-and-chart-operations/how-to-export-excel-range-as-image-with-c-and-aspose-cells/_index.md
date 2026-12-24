@@ -45,10 +45,6 @@ title: كيفية تصدير نطاق إكسل كصورة باستخدام C# و
 url: /ar/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير نطاق إكسل كصورة باستخدام C# و Aspose.Cells
 
 إذا كنت بحاجة إلى **تصدير نطاق إكسل كصورة** في تطبيق .NET، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. سواءً كنت تنشر لوحة معلومات، أو تدمج جدولًا محوريًا في صفحة ويب، أو تنشئ صورة مصغرة لتقرير، يمكنك تحويل أي مساحة من ورقة العمل إلى PNG (أو JPEG) ببضع أسطر فقط من كود C#.
@@ -268,8 +264,3 @@ class Program
 - [تصدير خلايا إكسل إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [تصدير دفتر عمل إكسل كصورة باستخدام Aspose.Cells للـ Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [كيفية تصدير ورقة عمل إكسل إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

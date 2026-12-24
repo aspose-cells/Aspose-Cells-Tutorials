@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc và ghi bảng với nguồn dữ liệu truy vấn
 
 ## Giới thiệu
@@ -97,11 +91,3 @@ Có giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-lice
 Bạn có thể tìm thấy tài liệu đầy đủ [đây](https://reference.aspose.com/cells/net/).
 ### Tôi có thể tìm kiếm sự hỗ trợ cho Aspose.Cells bằng cách nào?  
 Nếu có bất kỳ câu hỏi hoặc vấn đề nào, bạn có thể truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

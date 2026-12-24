@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何实现 Aspose.Cells Java 合并数据和通知
 
 ## 介绍
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## 结论
 
 通过本指南，您学习了如何有效地使用 Aspose.Cells for Java 将数据合并到 Excel 模板中，同时接收实时通知。此功能在需要动态内容更新并监督每个步骤的场景中非常有用。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

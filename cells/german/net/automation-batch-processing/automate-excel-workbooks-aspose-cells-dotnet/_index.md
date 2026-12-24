@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel-Arbeitsmappen effizient mit Aspose.Cells für .NET
 
 ## Einführung
@@ -200,11 +193,3 @@ A5: Erkunden [Asposes Dokumentation](https://reference.aspose.com/cells/net/) od
 - **Support-Forum**: [Treten Sie dem Aspose Community Forum bei](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie Ihre Reise mit Aspose.Cells für .NET und verbessern Sie noch heute Ihre Excel-Automatisierungsfunktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

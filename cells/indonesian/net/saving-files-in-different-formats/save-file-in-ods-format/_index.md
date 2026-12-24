@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File dalam Format ODS
 
 ## Bevezetés
@@ -77,11 +71,3 @@ Támogatásért látogassa meg a következőt: [Aspose fórum](https://forum.asp
 Ya, Anda bisa mendapatkan uji coba Aspose.Cells gratis dari [telek](https://releases.aspose.com/).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Anda dapat memperoleh lisensi sementara dari [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

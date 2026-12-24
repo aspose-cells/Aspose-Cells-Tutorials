@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Phông chữ Mặc định cho Tùy chọn Lưu PDF
 
 ## Giới thiệu
@@ -110,11 +104,3 @@ Chắc chắn rồi! Aspose.Cells cho phép bạn chuyển đổi các tệp Exc
 Aspose.Cells là một sản phẩm thương mại, nhưng bạn có thể dùng thử miễn phí với phiên bản dùng thử giới hạn. Để có đầy đủ chức năng, bạn sẽ cần mua giấy phép.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ cho Aspose.Cells bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9), nơi bạn có thể đặt câu hỏi và chia sẻ hiểu biết với những người dùng và nhà phát triển khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

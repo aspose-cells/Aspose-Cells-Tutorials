@@ -22,10 +22,6 @@ title: 在 C# 中移除 Excel 自动筛选 – 完整逐步指南
 url: /zh/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remove autofilter excel in C# – 完整分步指南
 
 是否曾需要 **remove autofilter excel**（删除 Excel 自动筛选）但不确定该使用哪个 API 调用？你并不孤单——许多开发者在自动化报表时都会遇到这个问题。好消息是，只需几行 C# 代码即可清除筛选、重置视图，并保持工作簿整洁。
@@ -222,8 +218,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 欢迎自行实验：尝试在多个表格上清除筛选、处理受密码保护的文件，或根据用户输入实时切换筛选。模式保持不变，而收益是更流畅、更可预测的 Excel 自动化体验。
 
 祝编码愉快，愿你的 Excel 表格在需要时保持无筛选状态！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

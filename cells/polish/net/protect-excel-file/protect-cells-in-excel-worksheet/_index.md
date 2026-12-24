@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń komórki w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -165,11 +159,3 @@ Dokumentację można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
 
 ### W jakich formatach plików mogę zapisywać pliki Excela?
 Aspose.Cells obsługuje wiele formatów, w tym XLSX, XLS, CSV i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

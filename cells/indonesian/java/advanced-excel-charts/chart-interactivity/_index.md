@@ -49,12 +49,6 @@ url: /id/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan label data ke diagram Excel dan ubah tipe diagram – Aspose.Cells Java
 
 Diagram interaktif memberikan laporan Excel Anda tingkat wawasan baru, dan **cara menambahkan tooltip** membuat informasi langsung dapat dibaca. Dalam tutorial ini Anda akan belajar cara **menambahkan label data ke diagram Excel**, **mengubah tipe diagram**, dan membuat solusi Java interaktif dengan Aspose.Cells. Kami juga akan menunjukkan cara menambahkan tooltip dan hyperlink drill‑down sederhana sehingga audiens Anda dapat menjelajahi data secara mendalam.
@@ -211,12 +205,3 @@ Anda sekarang tahu cara **menambahkan label data ke diagram Excel**, **mengubah 
 - [Cara Memodifikasi Diagram Excel dan Label Data Menggunakan Aspose.Cells untuk Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Ekstrak Label Sumbu Diagram Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Buat Diagram Bubble di Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑ demi‑ Langkah](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

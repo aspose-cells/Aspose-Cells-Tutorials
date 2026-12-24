@@ -59,10 +59,6 @@ title: Как дублировать лист Excel и сохранить сво
 url: /ru/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как дублировать лист Excel и сохранить сводные таблицы неизменными в Java
 
 Если вам нужно **дублировать лист Excel**, сохраняя все сводные таблицы, это руководство покажет, как именно это сделать. Вы увидите лаконичное решение, которое копирует лист, копирует определённый диапазон и даже копирует сводную таблицу в другую книгу — всё на чистом Java с использованием Aspose.Cells.
@@ -213,8 +209,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [Как дублировать лист и сохранить сводные таблицы в Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Как скопировать сводную таблицу в Java — полное руководство Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

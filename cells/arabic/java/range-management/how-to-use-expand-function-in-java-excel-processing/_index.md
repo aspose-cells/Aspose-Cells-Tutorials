@@ -34,10 +34,6 @@ title: كيفية استخدام دالة expand في معالجة Excel ب�
 url: /ar/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام دالة EXPAND في معالجة Excel باستخدام Java
 
 إذا كنت تحتاج إلى **كيفية استخدام دالة EXPAND** عند العمل مع ملفات Excel في Java، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. بنهاية البرنامج التعليمي ستكون قادرًا على قراءة وكتابة ملفات Excel في مشاريع Java التي توسّع نطاقات الخلايا ديناميكيًا باستخدام صيغة `EXPAND`.
@@ -226,8 +222,3 @@ public class ExpandFunctionDemo {
 - [كيفية استخدام SEQUENCE في مصنف Excel باستخدام Java – دليل خطوة بخطوة](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [كيفية استخدام WRAPCOLS في Java – مثال كامل على Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [كيفية استخدام Reduce في Excel مع Java – دليل صيغ Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

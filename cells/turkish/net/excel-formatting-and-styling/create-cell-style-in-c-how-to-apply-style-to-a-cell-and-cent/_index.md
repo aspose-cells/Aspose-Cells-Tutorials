@@ -23,10 +23,6 @@ title: C#'ta hücre stili oluşturma – Hücreye stil uygulama ve metni ortalam
 url: /tr/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta hücre stili oluşturma – Stilleri Uygulama ve Metni Ortalamaya Tam Kılavuz
 
 Bir Excel çalışma sayfasında **create cell style** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok otomasyon projesinde, **apply style to cell** nesnelerini uygulama yeteneği, sıradan bir elektronik tablo ile cilalı bir rapor arasındaki farktır.  
@@ -243,8 +239,3 @@ Bir sonraki adımları merak ediyorsanız, şunları deneyin:
 Unutmayın, stil oluşturma okunabilirlik kadar estetikle de ilgilidir. Deneyin, yineleyin ve yakında elektronik tablolarınız kodunuz kadar profesyonel görünecek.
 
 *Kodlamanın keyfini çıkarın!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

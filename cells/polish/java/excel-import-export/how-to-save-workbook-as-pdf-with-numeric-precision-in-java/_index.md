@@ -34,10 +34,6 @@ title: Jak zapisać skoroszyt jako PDF z precyzją numeryczną w Javie
 url: /pl/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako PDF z precyzją numeryczną w Javie
 
 Jeśli potrzebujesz **zapisać skoroszyt jako PDF** zachowując dokładny format liczbowy, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się **eksportować Excel do PDF**, kontrolować liczbę znaczących cyfr i zapewnić, że powstały PDF odpowiada precyzji Twojego arkusza kalkulacyjnego.
@@ -159,8 +155,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyeksportować PDF z Excela – Kompletny przewodnik po zapisywaniu skoroszytu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Jak ustawić opcje PDF w C# – Eksport Excel do PDF z pełną kontrolą](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Zapisz skoroszyt jako PDF w C# – Eksport Excel do PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में नामित श्रेणियों का प्रबंधन
 
 ## परिचय
@@ -32,11 +26,3 @@ Excel के साथ काम करते समय, नामित श्�
 हमारे विस्तृत चरण-दर-चरण गाइड के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में नामित श्रेणियों की प्रतिलिपि बनाना सीखें। शुरुआती लोगों के लिए बिल्कुल सही।
 ### [एक्सेल में नामित श्रेणी हटाएँ](./remove-named-range/)
 विस्तृत चरण-दर-चरण निर्देशों के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में नामित श्रेणियों को हटाने का तरीका जानें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

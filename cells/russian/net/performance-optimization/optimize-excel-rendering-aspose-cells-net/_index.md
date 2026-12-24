@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте рендеринг Excel с помощью Aspose.Cells .NET: выравнивание и точность текста
 
 ## Введение
@@ -206,11 +199,3 @@ using (FileStream pngStream = new FileStream(outputDir + "outputCrossType.png", 
 - **Бесплатная пробная версия**: Исследуйте Aspose.Cells бесплатно с [Пробная версия](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Получите временную лицензию от [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Взаимодействуйте с сообществом и получайте помощь по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

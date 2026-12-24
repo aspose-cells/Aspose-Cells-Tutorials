@@ -57,10 +57,6 @@ title: Как экспортировать данные в Excel с помощь
 url: /ru/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать данные в Excel с помощью шаблона C# – пошаговое руководство
 
 Если вам нужно **экспортировать данные в Excel** из .NET‑приложения, это руководство показывает полное решение, работающее от начала до конца. Загрузив шаблон Excel, уже содержащий теги Smart Marker, вы можете **автоматизировать генерацию Excel** и создать аккуратный **employee report Excel** без написания кода построчно‑по‑ячейкам.
@@ -282,8 +278,3 @@ namespace ExcelExportDemo
 - [Экспорт данных в Excel: заполнить шаблон из массива в C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Экспорт данных в Excel — Полное руководство по заполнению шаблона Excel с помощью Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Как загрузить шаблон и создать отчёт Excel с помощью SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

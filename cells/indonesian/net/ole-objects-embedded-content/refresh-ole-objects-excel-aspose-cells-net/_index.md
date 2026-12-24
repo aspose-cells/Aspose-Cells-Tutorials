@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyegarkan Objek OLE di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Siap menerapkan solusi ini? Cobalah menerapkannya di proyek Anda berikutnya untu
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengelola dan menyegarkan objek OLE di buku kerja Excel Anda secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

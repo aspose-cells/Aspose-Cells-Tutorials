@@ -40,10 +40,6 @@ title: JavaでExcelワークブックを作成する – 完全ステップバ�
 url: /ja/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で Excel ワークブックを作成する – 完全ステップバイステップガイド
 
 ゼロから **Excel ワークブックを作成** したいが、どこから始めればいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。最初の要件が「複雑な数式を適用した後にセルの値を出力する」ことだったとき、特にです。このチュートリアルでは、実際の例を通して **Excel の数式を設定** し、**配列を Excel の範囲に変換** し、最後に強力な `WRAPROWS` 関数を使って **セルの値を出力** する方法を詳しく解説します。
@@ -228,8 +224,3 @@ Happy coding, and feel free to drop a comment if anything feels fuzzy—you’ve
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

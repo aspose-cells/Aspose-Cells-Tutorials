@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie Spalten im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -118,12 +112,3 @@ Um den Schutz aufzuheben, rufen Sie einfach an `sheet.Unprotect()`Sie können ei
 Ja, Sie können ein Passwort als Parameter übergeben an `sheet.Protect("yourPassword")` um sicherzustellen, dass nur autorisierte Benutzer den Blattschutz aufheben können.
 ### Ist es möglich, einzelne Zellen statt ganzer Spalten zu schützen?  
 Ja, Sie können einzelne Zellen sperren, indem Sie auf den Stil jeder Zelle zugreifen und die Sperreigenschaft auf sie anwenden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

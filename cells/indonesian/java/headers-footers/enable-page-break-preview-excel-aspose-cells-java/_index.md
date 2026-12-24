@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengaktifkan Pratinjau Hentian Halaman di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengaktifkan pratinja
 - **Ingyenes próbaverzió és ideiglenes licenc:** Uji coba fitur dengan uji coba gratis atau lisensi sementara di [ezt a linket](https://releases.aspose.com/cells/java/)
 
 Dengan panduan lengkap ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan Aspose.Cells for Java dalam mengaktifkan pratinjau jeda halaman secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

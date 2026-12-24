@@ -31,10 +31,6 @@ title: Tạo mảng dọc trong Excel bằng Java – Hướng dẫn chi tiết 
 url: /vi/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mảng dọc Excel bằng Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo mảng dọc Excel** trực tiếp từ mã Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần một danh sách số động mà không phải nhập tay vào các ô. Tin tốt là gì? Chỉ với vài dòng Java và công thức phù hợp, bạn có thể tạo mảng đó trong chớp mắt.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn Thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

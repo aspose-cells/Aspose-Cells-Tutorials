@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την εκτύπωση Excel με το Aspose.Cells για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -171,11 +164,3 @@ using Aspose.Cells;
 - **Αγορά**Αποκτήστε άδεια μέσω [Πύλη αγορών της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**: Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμαστική περίοδο διαθέσιμη στο [σελίδα λήψης](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για ένα μέσω του [σελίδα προσωρινών αδειών](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

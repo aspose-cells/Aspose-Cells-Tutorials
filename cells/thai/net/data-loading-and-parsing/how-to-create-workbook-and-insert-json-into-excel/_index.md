@@ -23,10 +23,6 @@ title: วิธีสร้างสมุดงานและแทรก JSO
 url: /th/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Workbook และแทรก JSON ลงใน Excel
 
 เคยสงสัยไหมว่า **how to create workbook** ที่มีข้อมูลที่คุณต้องการอยู่แล้วโดยไม่ต้องคัดลอก‑วางแถวด้วยตนเอง? บางทีคุณอาจมี JSON payload มาจากเว็บเซอร์วิสและต้องการเห็นมันในแผ่น Excel ทันที ในบทเรียนนี้เราจะอธิบายขั้นตอนนั้น—**how to create workbook**, โหลด JSON ลงใน Excel, และแม้แต่ปรับแต่ง SmartMarker options เพื่อให้ array ทำงานตามที่คุณคาดหวัง
@@ -209,8 +205,3 @@ namespace JsonToExcelDemo
 มีคำถามหรือกรณีการใช้งานที่เจ๋งอยากแบ่งปันไหม? แสดงความคิดเห็นด้านล่าง แล้วเราจะสนทนาต่อไป ขอให้สนุกกับการเขียนโค้ด!  
 
 ![how to create workbook illustration](workbook-json.png){alt="ตัวอย่างการสร้าง workbook"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

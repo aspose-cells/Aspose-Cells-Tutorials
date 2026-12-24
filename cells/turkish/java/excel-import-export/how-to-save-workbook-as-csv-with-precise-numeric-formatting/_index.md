@@ -37,10 +37,6 @@ title: Java'da çalışma kitabını kesin sayısal formatlamayla CSV olarak kay
 url: /tr/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Sayısal Hassasiyetle CSV Olarak Çalışma Kitabı Kaydetme
 
 Eğer **workbook as CSV** kaydetmeniz ve sayısal değerleri kontrol altında tutmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Excel'i CSV'ye dışa aktararak veri hatları için ya da raporlama amacıyla bir çalışma kitabını CSV'ye dönüştürürken, aşağıdaki adımlar eksiksiz, çalıştırmaya hazır bir çözüm sunar.
@@ -218,8 +214,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация промежуточных итогов Excel в Java с помощью Aspose.Cells
 ## Введение
 Управление большими наборами данных часто требует эффективного суммирования данных. Программное применение промежуточных итогов — эффективный способ достижения этого, особенно при работе с электронными таблицами через Java. Это руководство поможет вам автоматизировать процесс добавления промежуточных итогов в файлы Excel с помощью **Aspose.Cells для Java**Используя надежный API Aspose.Cells, оптимизируйте задачи анализа данных непосредственно из приложений Java.
@@ -150,11 +143,3 @@ Aspose.Cells требует JDK 8 или выше.
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

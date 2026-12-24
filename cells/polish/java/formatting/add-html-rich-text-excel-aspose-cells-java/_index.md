@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać tekst HTML-Rich w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -149,12 +142,3 @@ O: Choć HTML umożliwia stylizowanie tekstu, w przypadku konkretnego formatowan
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Skorzystaj z mocy Aspose.Cells for Java, aby przekształcić obsługę i prezentację danych w programie Excel. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

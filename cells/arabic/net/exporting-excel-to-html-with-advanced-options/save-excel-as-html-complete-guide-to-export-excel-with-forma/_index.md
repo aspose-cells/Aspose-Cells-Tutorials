@@ -53,10 +53,6 @@ title: حفظ إكسل كـ HTML – دليل كامل لتصدير إكسل م�
 url: /ar/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كـ HTML – دليل كامل لتصدير Excel مع التنسيق
 
 هل تساءلت يوماً كيف **تحفظ Excel كـ HTML** دون فقدان الألوان أو الحدود أو تنسيقات الأرقام؟ لست وحدك. في العديد من سيناريوهات التقارير تحتاج إلى عرض جاهز للويب لدفتر عمل، وأسرع طريقة هي تصدير الملف مباشرةً إلى HTML.  
@@ -273,8 +269,3 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 - [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [تحويل HTML إلى Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seskupování dat v kontingenčních tabulkách
-
 
 Kontingenční tabulky jsou výkonným nástrojem pro analýzu a shrnování dat v tabulkách. Umožňují seskupovat a kategorizovat data a získávat tak cenné poznatky. V tomto článku se podíváme na to, jak efektivně seskupovat data v kontingenčních tabulkách pomocí Aspose.Cells pro Javu, a ukážeme si příklady zdrojového kódu.
 
@@ -110,11 +103,3 @@ Seskupení dat v kontingenční tabulce si můžete přizpůsobit pomocí `Pivot
 ### 3. Mohu automatizovat vytváření pivotních tabulek pomocí Aspose.Cells pro Javu?
 
 Ano, vytváření kontingenčních tabulek v Excelu můžete automatizovat pomocí Aspose.Cells pro Javu, jak je ukázáno v uvedených příkladech zdrojového kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

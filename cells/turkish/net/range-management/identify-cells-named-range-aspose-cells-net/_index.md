@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Adlandırılmış Bir Aralıktaki Hücreler Nasıl Tanımlanır
 
 ## giriiş
@@ -173,12 +166,3 @@ Uygulamanızın yeteneklerini daha da geliştirmek için Aspose.Cells'in adland�
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzla, .NET uygulamalarınızda Aspose.Cells'in gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

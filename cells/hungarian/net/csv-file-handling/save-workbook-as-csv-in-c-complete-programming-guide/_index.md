@@ -31,10 +31,6 @@ title: Munkafüzet mentése CSV-ként C#-ban – Teljes programozási útmutató
 url: /hu/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése CSV-ként C#-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **save workbook as CSV** anélkül, hogy elveszítenéd a fontos numerikus pontosságot? Nem vagy egyedül. Sok jelentési folyamatban naponta felmerül a **export worksheet to CSV** igénye, és a fejlesztők gyakran küzdenek a tizedesjegyek megőrzéséért.  
@@ -288,7 +284,6 @@ Total,9876.54
 
 ## Összegzés
 
-
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -296,8 +291,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

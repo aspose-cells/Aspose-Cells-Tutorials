@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Area Cetak ke HTML dengan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -195,11 +188,3 @@ Ambil langkah berikutnya: coba terapkan solusi ini di lingkungan Anda sendiri da
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda akan siap untuk mulai mengekspor area cetak dari file Excel ke HTML menggunakan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

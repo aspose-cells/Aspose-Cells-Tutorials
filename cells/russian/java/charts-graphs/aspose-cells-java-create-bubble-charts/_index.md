@@ -12,12 +12,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать диаграмму: Excel Bubble Chart с Aspose.Cells Java
 
 Улучшите свои Excel‑отчёты с помощью динамических пузырьковых диаграмм, используя Aspose.Cells for Java. В этом руководстве вы узнаете **how to create chart** объекты, визуализирующие данные в виде пузырьковых диаграмм, делая ваши презентации более информативными и интерактивными. Мы пройдём каждый шаг — от настройки среды разработки до конфигурирования данных диаграммы и, наконец, сохранения рабочей книги.
@@ -203,11 +197,3 @@ A: Перейдите на страницу [Aspose's temporary license page](ht
 **Последнее обновление:** 2026-04-02  
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

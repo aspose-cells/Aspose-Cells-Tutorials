@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar firmas digitales a archivos de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -189,11 +182,3 @@ Ya aprendió a agregar firmas digitales a libros de Excel con Aspose.Cells para 
 **Próximos pasos:**
 - Experimente con diferentes tipos de certificados
 - Explore las funciones adicionales que ofrece Aspose.Cells para una manipulación más avanzada de las hojas de cálculo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء مصنف Excel جديد في C# – دليل خطوة بخطو
 url: /ar/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel جديد في C# – دليل برمجة كامل
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel جديد** من الشيفرة ولم تعرف من أين تبدأ؟ لست وحدك؛ كثير من المطورين يواجهون هذه المشكلة عند أتمتة التقارير أو بناء خطوط البيانات. في هذا الدرس سنوضح لك بالضبط كيفية إنشاء مصنف Excel جديد، كتابة بعض الصيغ الرائعة، ثم **حفظ المصنف إلى ملف** لفحصه لاحقاً.
@@ -198,8 +194,3 @@ worksheet.Cells["F1"].Formula = "=EXPAND(D1:D10,4,4)";
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راسلني على Twitter @YourHandle. سأكون سعيدًا بالمساعدة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

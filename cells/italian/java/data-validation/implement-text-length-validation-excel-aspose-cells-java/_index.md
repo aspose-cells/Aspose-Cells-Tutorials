@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare la convalida della lunghezza del testo in Excel utilizzando Aspose.Cells per Java: una guida passo passo
 
 Benvenuti a questo tutorial completo sull'utilizzo della libreria Aspose.Cells in Java per implementare la convalida della lunghezza del testo in una cartella di lavoro di Excel. Questa guida vi aiuterà a gestire l'inserimento dati in modo efficace, garantendo che gli input utente siano conformi ai vincoli di lunghezza del testo specificati, migliorando così l'integrità dei dati e riducendo gli errori.
@@ -193,11 +186,3 @@ Sentiti libero di esplorare altre funzionalità di Aspose.Cells, come la creazio
 
 **D4: Posso applicare più tipi di convalide in un unico foglio di lavoro?**
 - Sì, Aspose.Cells supporta vari tipi di convalida dei dati, consentendoti di applicare regole diverse all'interno della cartella di lavoro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการกำหนดค่าการตั้งค่า Cross-Type ของ HTML ใน Aspose.Cells .NET สำหรับการแปลง Excel เป็น HTML
 
 ## การแนะนำ
@@ -192,12 +185,3 @@ wb.Save(outputDir + "out_FitToCell.htm", opts4);
 
 - **เอกสารประกอบ:** [เอกสารประกอบ Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **ดาวน์โหลด:** [รับ Aspose.Cells สำหรับ .NET](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Как сохранить рабочую книгу в PDF с число�
 url: /ru/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить рабочую книгу в PDF с числовой точностью в Java
 
 Если вам нужно **save workbook as PDF**, сохраняя точный числовой формат, это руководство покажет, как это сделать. Вы узнаете, как **export Excel to PDF**, контролировать количество значимых цифр и гарантировать, что полученный PDF соответствует точности вашей таблицы.
@@ -161,8 +157,3 @@ import com.aspose.cells.PdfSaveOptions;
 - [Как экспортировать PDF из Excel – Полное руководство по сохранению рабочей книги в PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Как задать параметры PDF в C# – Export Excel to PDF с полным контролем](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Save Workbook as PDF в C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

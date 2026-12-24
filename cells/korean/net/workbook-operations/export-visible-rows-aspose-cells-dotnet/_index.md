@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 표시되는 Excel 행을 내보내는 방법: 단계별 가이드
 
 ## 소개
@@ -151,11 +144,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 얻으려면:
 - **무료 체험**: 무료 체험으로 시작하세요 [여기](https://releases.aspose.com/cells/net/).
 - **임시 면허**제한 없이 고급 기능을 테스트해 볼 수 있는 프로그램에 지원하세요.
 - **지원하다**: 문의사항이 있으시면 공식 지원 포럼을 통해 문의해 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Subtotal dan Perhitungan Excel
 
 ## Bevezetés
@@ -34,11 +28,3 @@ Pernahkah Anda bertanya-tanya dari mana rumus yang menyebalkan itu menarik datan
 Pelajari cara membuat subtotal di Excel menggunakan Aspose.Cells untuk .NET dengan tutorial langkah demi langkah yang mudah ini.
 ### [Menelusuri Preseden di Excel](./tracing-precedents-in-excel/)
 Pelajari cara melacak preseden di Excel dengan Aspose.Cells untuk .NET! Temukan tutorial kode langkah demi langkah yang meningkatkan keterampilan spreadsheet Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování souborů v Excelu
 
 ## Zavedení
@@ -40,11 +34,3 @@ Naučte se, jak v Excelu pomocí Aspose.Cells pro .NET zachovat oddělovače pro
 Naučte se v tomto podrobném návodu, jak načíst pouze viditelné listy ze souborů aplikace Excel pomocí Aspose.Cells pro .NET.
 ### [Vytvořit soubor Excel programově v C# – tutoriál](./create-excel-file-programmatically-in-c-tutorial/)
 Naučte se, jak pomocí Aspose.Cells pro .NET programově vytvořit soubor Excel v jazyce C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

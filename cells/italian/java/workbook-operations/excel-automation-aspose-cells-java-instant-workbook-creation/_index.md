@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells Java: creazione istantanea di cartelle di lavoro
 
 ## Introduzione
@@ -194,12 +187,3 @@ Esplora funzionalità avanzate come la manipolazione dei grafici, il calcolo del
 - **Supporto:** Hai domande? Visita il [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio nell'automazione di Excel e scopri un mondo di efficienza con Aspose.Cells per Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

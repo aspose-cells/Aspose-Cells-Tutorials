@@ -56,10 +56,6 @@ title: Hoe een Excel-werkmap te maken en gegevens te splitsen met WRAPCOLS in C#
 url: /nl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑werkmap te maken en gegevens te splitsen met WRAPCOLS in C#
 
 Als je **een Excel‑werkmap** programmatisch wilt **maken**, laat deze gids je precies zien hoe je dat doet en hoe je **array‑gegevens** over kolommen kunt **splitsen** met de `WRAPCOLS`‑functie. Je krijgt een volledig, uitvoerbaar voorbeeld dat een `.xlsx`‑bestand produceert met de gegevens verdeeld over drie kolommen.
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

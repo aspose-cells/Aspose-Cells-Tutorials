@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποδώσετε φύλλα Excel ως εικόνες χρησιμοποιώντας το Aspose.Cells για Java
 ## Εισαγωγή
 Δυσκολεύεστε να οπτικοποιήσετε δεδομένα Excel στις εφαρμογές Java που χρησιμοποιείτε; Αυτός ο οδηγός θα σας διδάξει πώς να αποδίδετε φύλλα Excel σε εικόνες χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Cells για Java. Είτε είστε προγραμματιστής που βελτιώνει τις λειτουργίες αναφοράς είτε θέλετε να ενσωματώσετε απρόσκοπτα τα γραφικά του Excel, αυτό το σεμινάριο θα σας καθοδηγήσει σε κάθε βήμα.
@@ -145,11 +138,3 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 Με αυτά τα εργαλεία και τις συμβουλές, είστε σε καλό δρόμο για να τελειοποιήσετε την απόδοση φύλλων Excel σε Java με το Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

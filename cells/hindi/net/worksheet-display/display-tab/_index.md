@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में टैब प्रदर्शित करें
 
 ## परिचय
@@ -80,11 +74,3 @@ Aspose.Cells Microsoft Excel को स्थापित किए बिना
 नहीं, Aspose.Cells को Microsoft Excel से स्वतंत्र रूप से काम करने के लिए डिज़ाइन किया गया है।
 ### मैं Aspose.Cells के लिए अतिरिक्त सहायता कहां पा सकता हूं?
 आप सहायता प्राप्त कर सकते हैं या प्रश्न पूछ सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

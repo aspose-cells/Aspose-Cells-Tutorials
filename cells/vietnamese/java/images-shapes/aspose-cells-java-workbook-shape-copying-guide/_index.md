@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thao tác bảng tính chính và sao chép hình dạng với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Aspose.Cells for Java có thể được sử dụng trong nhiều tình huống
 Khi làm việc với bảng tính lớn hoặc hình dạng phức tạp:
 - Tối ưu hóa việc sử dụng bộ nhớ bằng cách tận dụng API phát trực tuyến của Aspose.Cells để xử lý các tệp lớn một cách hiệu quả.
 - Giảm thiểu số lượng thao tác định hình bằng cách nhóm chúng lại với nhau khi có thể, giảm thời gian xử lý và mức tiêu thụ tài nguyên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

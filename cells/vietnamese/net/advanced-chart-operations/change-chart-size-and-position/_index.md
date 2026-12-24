@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi kích thước và vị trí biểu đồ
 
 ## Giới thiệu
@@ -139,11 +133,3 @@ Bạn có thể tìm thấy sự hỗ trợ trong đội ngũ tận tâm của h
 
 ### Có giấy phép tạm thời không?  
 Có, bạn có thể mua giấy phép tạm thời để đánh giá Aspose.Cells trong thời gian ngắn, giấy phép này có sẵn [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

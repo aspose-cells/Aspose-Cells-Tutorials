@@ -34,10 +34,6 @@ title: Wie man ein Array in Excel erweitert und eine Vorlage ausfüllt
 url: /de/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Array in Excel erweitert und eine Vorlage ausfüllt
 
 Wenn Sie **wie man ein Array erweitert** in Excel benötigen, während Sie eine vorgefertigte Vorlage ausfüllen, zeigt Ihnen dieser Leitfaden eine vollständige End‑to‑End‑Lösung. Durch die Verwendung der `EXPAND`‑Funktion zusammen mit den Smart Markern von Aspose.Cells können Sie einen einzelnen Zellverweis in einen 5 × 5‑Bereich umwandeln und Marker wie `{IsActive}` automatisch durch Live‑Daten ersetzen.
@@ -195,8 +191,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Daten nach Excel exportieren: Vorlage aus einem Array in C# befüllen](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Wie man ein Array in Excel mit C# erstellt – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Datenverarbeitung mit der Array‑Funktion in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

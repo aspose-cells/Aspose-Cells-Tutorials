@@ -35,10 +35,6 @@ title: C#로 사용자 지정 서식을 적용한 Excel 워크북 만들고 XLSX
 url: /ko/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 서식으로 Excel 워크북을 만들고 XLSX로 저장하는 방법
 
 데이터를 가져오고, 사용자 지정 숫자 형식을 적용하며, 셀 글꼴 색상을 변경하는 **create Excel workbook C#**이 필요하다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 몇 초 만에 스타일이 적용된 `StyleArrayImport.xlsx` 파일을 생성하는 실행 가능한 예제를 얻을 수 있습니다.
@@ -299,8 +295,3 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 - [C#에서 Excel 워크북 만들기 – 사용자 지정 숫자 형식 적용](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Custom Format으로 Excel 워크북 만들기 – C# 가이드](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [C#에서 Excel 워크북 만들기 – 날짜 쓰기 및 XLSX로 저장하는 단계별 가이드](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

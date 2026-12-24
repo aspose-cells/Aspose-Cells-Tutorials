@@ -7,18 +7,10 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelデータセキュリティ
-
 
 ## 導入
 データが王様と言われる時代において、Excelスプレッドシートのセキュリティ確保は最優先事項です。機密性の高い財務データ、機密性の高い事業報告書、その他あらゆる重要情報を扱う場合、Excelファイルを不正アクセスや改ざんから保護することは極めて重要です。Aspose.Cells for Javaは、Excelデータのセキュリティを強化するための強力なツールを提供します。このチュートリアルでは、貴重なデータを保護するための基本的な手順を詳しく説明します。
-
 
 ## パスワード保護
 パスワード保護は、防御の最前線です。Aspose.Cells for Java を使えば、Excel ファイルを開くためのパスワードと変更するためのパスワードの両方を設定できます。この二重の保護により、許可されたユーザーだけがスプレッドシートにアクセスし、変更を加えることができます。このセキュリティ対策をシームレスに実装するためのコードサンプルをご提供します。
@@ -42,11 +34,3 @@ Aspose.Cells for Java を使用した効果的なデータマスキング手法�
 Aspose.Cells for Java APIを使用してファイルアクセスを監査する方法を学びましょう。ソースコードとFAQを含むステップバイステップガイドです。
 ### [セキュリティのためのデータ検証](./data-validation-for-security/)
 Aspose.Cells for Javaでデータセキュリティを強化しましょう。包括的なデータ検証テクニックを探求し、堅牢な検証と保護を実装する方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

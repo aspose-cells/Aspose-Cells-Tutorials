@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividi i riquadri nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -81,12 +75,3 @@ Assolutamente! Impostando celle attive diverse, è possibile creare suddivisioni
 Sì, usa il `RemoveSplit()` metodo per rimuovere i riquadri divisi dal foglio di lavoro.
 ### Ho bisogno di una licenza per utilizzare Aspose.Cells?  
 Sì, sebbene sia possibile provare Aspose.Cells gratuitamente, è necessaria una licenza per l'accesso illimitato. È possibile ottenere una licenza temporanea. [Qui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

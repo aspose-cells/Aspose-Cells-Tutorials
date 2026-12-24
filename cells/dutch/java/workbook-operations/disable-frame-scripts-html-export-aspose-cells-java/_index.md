@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Framescripts en documenteigenschappen uitschakelen tijdens HTML-export met Aspose.Cells voor Java
 
 ## Invoering
@@ -156,11 +149,3 @@ Ontdek meer functies van Aspose.Cells door de [officiële documentatie](https://
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Ga vandaag nog aan de slag met Aspose.Cells en verbeter uw Java-toepassingen door Excel-gegevens naadloos te verwerken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

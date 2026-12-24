@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tableaux croisés dynamiques Excel avec Aspose.Cells dans .NET : charger, trier et enregistrer
 
 ## Introduction
@@ -186,11 +179,3 @@ Vous avez appris à utiliser Aspose.Cells pour .NET pour gérer efficacement les
 - Essai gratuit : [Essayez Aspose.Cells](https://releases.aspose.com/cells/net/)
 - Licence temporaire : [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

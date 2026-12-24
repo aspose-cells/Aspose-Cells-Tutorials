@@ -7,12 +7,6 @@ weight: 15
 url: /net/creating-and-configuring-pivot-tables/disabling-pivot-table-ribbon/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disable Pivot Table Ribbon Programmatically in .NET
 
 ## Introduction
@@ -93,11 +87,3 @@ Absolutely! You can ask questions and get advice on the Aspose [forum](https://f
 Aspose.Cells supports a plethora of formats including XLS, XLSX, ODS, and many more.
 ### How can I acquire a temporary license for Aspose.Cells?
 You can obtain a temporary license by visiting the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

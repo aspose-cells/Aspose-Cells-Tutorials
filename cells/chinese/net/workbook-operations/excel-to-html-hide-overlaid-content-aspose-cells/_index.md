@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏覆盖内容
 
 在当今数据驱动的世界中，将复杂的 Excel 文件转换为 HTML 等 Web 友好格式至关重要。本教程重点介绍如何使用 Aspose.Cells for .NET 加载 Excel 文件并将其保存为 HTML，同时通过隐藏特定元素来管理叠加内容。您将学习如何配置 `HtmlSaveOptions` 为了实现此功能，请确保转换后的文件既具有视觉吸引力又具有功能性。
@@ -140,11 +133,3 @@ wb.Save(outputDir + "outputHidingOverlaidContentWithCrossHideRightWhileSavingToH
 - **免费试用：** [Aspose Cells 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

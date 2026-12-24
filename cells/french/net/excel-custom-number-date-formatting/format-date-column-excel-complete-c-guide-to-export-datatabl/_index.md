@@ -55,10 +55,6 @@ title: Format de la colonne de date Excel – Guide complet C# pour exporter un 
 url: /fr/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater la colonne de date Excel – Guide complet C# pour exporter DataTable
 
 Vous avez déjà eu besoin de **formater la colonne de date Excel** lors de l’extraction de données depuis une base de données, mais les cellules affichaient des horodatages bruts ? Vous n’êtes pas seul. Dans de nombreuses applications métier, l’exportation par défaut génère une valeur `DateTime` comme `2024‑03‑15 00:00:00` et personne ne veut ce désordre.  
@@ -305,17 +301,10 @@ Que pourriez‑vous explorer ensuite ?
 - **Mise en forme conditionnelle** pour mettre en évidence les dates en retard.  
 - **
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches alternatives dans vos propres projets.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

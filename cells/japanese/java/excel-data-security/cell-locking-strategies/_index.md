@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セルロック戦略
-
 
 ## 導入
 
@@ -140,11 +133,3 @@ Aspose.Cells for Javaを使用してExcelワークシート全体を保護する
 ### セルロック戦略をテストするにはどうすればいいですか?
 
 セルロック戦略の有効性を確認するには、様々なシナリオとユーザーロールで徹底的にテストしてください。ロックルールがデータセキュリティの目標と一致していることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

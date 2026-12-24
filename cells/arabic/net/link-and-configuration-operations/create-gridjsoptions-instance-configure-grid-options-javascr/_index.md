@@ -52,10 +52,6 @@ title: إنشاء مثيل GridJsOptions – تكوين خيارات الشبك�
 url: /ar/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن GridJsOptions – تكوين خيارات الشبكة باستخدام JavaScript
 
 هل تساءلت يوماً كيف **تنشئ كائن GridJsOptions** دون البحث في وثائق متفرقة؟ لست وحدك. عندما تحتاج إلى جدول أنيق وقابل للفرز على صفحة ويب، فإن إتقان طريقة **configure grid options JavaScript** هو الخطوة الأولى نحو واجهة مستخدم مصقولة.
@@ -258,8 +254,3 @@ grid.render(document.getElementById("grid-wrapper"));
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

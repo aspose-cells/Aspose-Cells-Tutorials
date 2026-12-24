@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar arquivo Excel no formato 97-2003
 
 ## Introdução
@@ -81,11 +75,3 @@ Sim, você pode experimentar com um teste gratuito disponível [aqui](https://re
 Você pode salvar arquivos do Excel em vários formatos, como XLS, XLSX, CSV, PDF e muito mais.
 ### Onde posso obter suporte para o Aspose.Cells?
 Visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

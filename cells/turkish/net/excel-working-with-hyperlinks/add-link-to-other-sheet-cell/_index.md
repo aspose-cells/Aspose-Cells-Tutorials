@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Diğer Sayfa Hücresine Bağlantı Ekleme
 
 ## giriiş
@@ -109,11 +103,3 @@ Hayır, Aspose.Cells Microsoft Excel'den bağımsız olarak çalışır.
 Kesinlikle! Aynı yaklaşımı kullanarak farklı sayfalara işaret eden birden fazla köprü metni oluşturabilirsiniz.
 ### Aspose.Cells için desteği nereden alabilirim?  
 Destek için Aspose topluluğuna ulaşabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

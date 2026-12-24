@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bentuk dan Kontrol Excel
 
 ## Bevezetés
@@ -50,7 +44,6 @@ Bayangkan lembar kerja Excel biasa. Lembar kerja ini fungsional tetapi mungkin a
 Dengan Aspose.Cells, Anda dapat melakukan lebih dari sekadar entri data dasar. Ingin menambahkan [Kotak Grup](./add-group-box-to-worksheet-excel/) untuk menjaga kontrol terkait tetap bersama atau [Kotak Centang](./add-checkbox-to-worksheet-excel/) menandai tugas sebagai selesai? Semuanya hanya beberapa baris kode saja. Dan jika Anda perlu membuat formulir interaktif, [Tombol Radio](./add-radio-button-to-worksheet-excel/) tutorial akan menunjukkan kepada Anda cara menambahkan opsi pilihan tunggal dengan mudah.
 
 ## Menyederhanakan Interaksi Data yang Kompleks
-
 
 A [Bilah Gulir](./add-scroll-bar-to-worksheet-excel/) Fitur ini sangat cocok untuk kumpulan data besar, di mana pengguna perlu menavigasi dengan cepat tanpa kehilangan jejak posisi mereka. Dan dengan tutorial terperinci pada setiap kontrol, dari bentuk dasar seperti [Anak panah](./add-arrow-head-to-shape-excel/) ke objek kompleks seperti [Kontrol Persegi Panjang](./add-rectangle-control-to-worksheet-excel/), Anda akan mempelajari cara menyempurnakan setiap aspek file Excel Anda.
 
@@ -97,11 +90,3 @@ Pelajari cara menambahkan kontrol persegi panjang ke lembar kerja Excel mengguna
 Pelajari cara menambahkan dan menyesuaikan kontrol garis dalam lembar kerja Excel menggunakan Aspose.Cells untuk .NET dalam tutorial komprehensif ini.
 ### [Tambahkan Kontrol Busur dengan Titik Koneksi](./add-arc-control-with-connection-points/)
 Temukan cara menambahkan kontrol busur dengan titik koneksi menggunakan Aspose.Cells untuk .NET dalam panduan terperinci ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

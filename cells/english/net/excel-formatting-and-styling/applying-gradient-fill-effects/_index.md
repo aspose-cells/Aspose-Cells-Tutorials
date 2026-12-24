@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-formatting-and-styling/applying-gradient-fill-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applying Gradient Fill Effects in Excel
 
 ## Introduction
@@ -137,11 +131,3 @@ You can access the support forum [here](https://forum.aspose.com/c/cells/9) if y
 The free trial has certain limitations, including a watermark on output files. Consider purchasing a license for full functionality.
 ### Where can I find Aspose.Cells documentation?
 You can find comprehensive documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して Java で影の効果を適用する方法
 
 Aspose.Cells for Java を使ってプロフェッショナルな影効果を適用し、Excel のグラフや図形を美しく仕上げましょう。この包括的なガイドでは、データを魅力的なビジュアルストーリーに変換するために必要な手順を詳しく説明します。
@@ -163,12 +156,3 @@ Aspose.Cells for Javaを使って影の効果を適用する方法を習得し�
 - **サポートフォーラム**コミュニティに参加して [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドでは、Aspose.Cells for Java を使用して Excel ドキュメントをクリエイティブかつ効果的に強化する方法を解説します。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

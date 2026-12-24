@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Implementing Custom Load Filters and Exporting Excel Sheets as Images
 
 ## Introduction
@@ -192,12 +185,3 @@ Next steps include experimenting with other features of Aspose.Cells or integrat
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're now ready to harness the power of Aspose.Cells for Java in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

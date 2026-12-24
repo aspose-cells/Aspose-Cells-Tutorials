@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Импорт данных в Excel с помощью пользовательского форматирования шаблона DB Num
 
 ## Введение
@@ -170,11 +164,3 @@ Aspose.Cells поддерживает множество форматов, вк�
 
 ### Где я могу найти дополнительную поддержку?  
 Если вам нужна помощь, посетите их [форум поддержки](https://forum.aspose.com/c/cells/9) за помощь со стороны сообщества и экспертов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excel adatokat HTML5-be Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -173,11 +166,3 @@ V: Csatlakozz a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi
 - **Dokumentáció:** Tekintse meg a részletes használati útmutatókat a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés:** Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás és licencelés:** Tudjon meg többet a licencekről és a vásárlásokról itt: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

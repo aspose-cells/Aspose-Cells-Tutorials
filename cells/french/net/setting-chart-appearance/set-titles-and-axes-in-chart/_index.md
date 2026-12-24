@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les titres et les axes dans le graphique
 
 ## Introduction
@@ -221,11 +215,3 @@ Vous trouverez une documentation complète sur le site [Page de référence d'As
 
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir du soutien communautaire à l'adresse [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

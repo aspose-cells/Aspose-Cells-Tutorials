@@ -12,12 +12,6 @@ url: /it/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare intestazioni unite in Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -237,11 +231,3 @@ R: Dopo l'unione, recupera la cella in alto a sinistra e modifica la sua proprie
 **Ultimo aggiornamento:** 2026-03-28  
 **Testato con:** Aspose.Cells 25.3 (Java)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 기존 프린터 설정 제거
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 아니요, 프린터 설정을 제거해도 워크시트의 실제 데이터에는 영향을 미치지 않습니다.
 ### Aspose.Cells에 대한 도움말은 어디에서 찾을 수 있나요?
 커뮤니티 지원 및 리소스는 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

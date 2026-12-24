@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Bảng sang ODS bằng Aspose.Cells
 
 ## Giới thiệu
@@ -124,11 +118,3 @@ Bạn có thể mua giấy phép vĩnh viễn trực tiếp từ trang mua hàng
 
 ### Tôi có thể chuyển đổi những định dạng tệp nào bằng Aspose.Cells?
 Với Aspose.Cells, bạn có thể chuyển đổi giữa nhiều định dạng khác nhau bao gồm XLSX, XLS, ODS, CSV và nhiều định dạng khác nữa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

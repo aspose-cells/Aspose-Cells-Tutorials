@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のワークシートに線コントロールを追加する
 
 ## 導入
@@ -135,11 +129,3 @@ Aspose.Cellsは有料のライブラリですが、 [無料トライアル](http
 もちろんです！線の色プロパティは、線の `LineColor` 財産。
 ### テクニカルサポートはどこで受けられますか?
 サポートを受けるには [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティ メンバーと Aspose チーム メンバーがユーザーを支援します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

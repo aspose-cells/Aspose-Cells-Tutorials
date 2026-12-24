@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Direktori & Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Jelajahi fitur-fitur canggih Aspose.Cells seperti pembuatan bagan, impor/ekspor 
 - **Letöltés:** [Szerezd meg az Aspose.Cells-t .NET-hez](https://releases.aspose.com/cells/net/)
 - **Pembelian dan Uji Coba:** Jelajahi opsi pembelian atau unduh uji coba gratis di [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ideiglenes engedély:** Ajukan permohonan lisensi sementara di [Aspose weboldala](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

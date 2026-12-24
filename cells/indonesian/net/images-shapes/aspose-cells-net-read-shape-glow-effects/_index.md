@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membaca Efek Shape Glow di Excel dengan Aspose.Cells .NET: Panduan Lengkap
 
 Dalam dunia yang digerakkan oleh data saat ini, membuat presentasi yang menarik secara visual sangat penting untuk menyampaikan informasi secara efektif. Mengekstrak dan memanipulasi properti visual seperti efek cahaya bentuk dari file Excel secara terprogram dapat menjadi tantangan. Tutorial ini memandu Anda menggunakan Aspose.Cells for .NET untuk membaca warna efek cahaya bentuk dalam C#. Pada akhirnya, Anda akan dengan cekatan memanfaatkan pustaka yang hebat ini untuk meningkatkan tugas otomatisasi Excel Anda.
@@ -144,12 +137,3 @@ A5: Ya, forum Aspose merupakan sumber yang sangat baik untuk mencari bantuan dar
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai otomatisasi Excel dengan Aspose.Cells untuk .NET hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

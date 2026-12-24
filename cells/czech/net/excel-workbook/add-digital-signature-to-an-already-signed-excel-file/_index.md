@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání digitálního podpisu do již podepsaného souboru aplikace Excel
 
 ## Zavedení
@@ -158,11 +152,3 @@ Zkontrolujte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net
 
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?
 O dočasnou licenci můžete požádat od [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

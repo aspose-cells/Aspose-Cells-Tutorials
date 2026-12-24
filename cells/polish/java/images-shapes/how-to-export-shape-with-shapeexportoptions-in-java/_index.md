@@ -68,10 +68,6 @@ title: Jak wyeksportować kształt przy użyciu ShapeExportOptions w Javie
 url: /pl/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować kształt przy użyciu ShapeExportOptions w Javie
 
 Jeśli potrzebujesz **eksportować kształt przy użyciu ShapeExportOptions** z skoroszytu Excel, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz, jak zachować edytowalność kształtu podczas konwersji do pliku PPTX, co jest niezbędne do dalszej edycji w PowerPoint.
@@ -256,8 +252,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak dostosować marginesy kształtu w Excelu przy użyciu Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [Jak zastosować formatowanie 3D kształtu w Excelu przy użyciu Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Przewodnik po kopiowaniu kształtów w skoroszycie Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

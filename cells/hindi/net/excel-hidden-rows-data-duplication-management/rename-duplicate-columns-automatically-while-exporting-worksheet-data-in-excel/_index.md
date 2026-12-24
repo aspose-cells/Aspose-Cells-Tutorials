@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल डेटा निर्यात करते समय डुप्लिकेट कॉलम का नाम स्वचालित रूप से बदलें
 
 ## परिचय
@@ -105,11 +99,3 @@ Aspose एक निःशुल्क परीक्षण प्रदान 
 समस्या निवारण और सलाह के लिए Aspose समुदाय मंच एक महान संसाधन है: [Aspose समर्थन](https://forum.aspose.com/c/cells/9).
 ### क्या Aspose.Cells के लिए कोई अस्थायी लाइसेंस उपलब्ध है?
 हाँ! आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/) बिना किसी प्रतिबंध के सभी सुविधाओं को आज़माने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn nhiều hàng và cột trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Không, việc ẩn hàng hoặc cột không ảnh hưởng đến kích thư�
 Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLS, XLSX, CSV, v.v. Kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để biết danh sách đầy đủ.
 ### Làm thế nào tôi có thể dùng thử Aspose.Cells miễn phí?  
 Bạn có thể tải xuống một [dùng thử miễn phí](https://releases.aspose.com/) hoặc nộp đơn xin một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) dành cho Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

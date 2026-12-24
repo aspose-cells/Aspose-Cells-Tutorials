@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare subtotali e totali generali in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -203,11 +196,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells, consulta [Document
 - [Forum di supporto](https://forum.aspose.com/c/cells/9) 
 
 Sfrutta la potenza di Aspose.Cells per Java e porta l'automazione di Excel a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /pl/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animować wykres w Javie
 
 Tworzenie przyciągających wzrok wizualizacji może zamienić statyczny arkusz kalkulacyjny w wciągającą historię. W tym samouczku nauczysz się **jak animować wykres** przy użyciu API Aspose.Cells for Java oraz zobaczysz dokładnie, jak **dodać animację do wykresu Excel**, które ożywią Twoje dane. Przejdziemy przez każdy krok, od konfiguracji projektu po zapisanie animowanego skoroszytu, abyś mógł z pewnością integrować animowane wykresy w raportach, pulpitach nawigacyjnych lub prezentacjach.
@@ -187,16 +181,8 @@ Postępując zgodnie z tymi krokami, teraz wiesz, jak **animować wykres** i **d
 **Testowano z:** Aspose.Cells for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Dodaj etykiety danych do wykresu Excel przy użyciu Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Utwórz dynamiczne wykresy ze smart markerami w Aspose.Cells for Java | Przewodnik krok po kroku](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Utwórz dynamiczne wykresy Excel z Aspose.Cells Java: Kompletny przewodnik dla programistów](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

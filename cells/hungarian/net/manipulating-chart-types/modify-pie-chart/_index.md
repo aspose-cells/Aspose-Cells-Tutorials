@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram módosítása
 
 ## Bevezetés
@@ -183,11 +177,3 @@ Támogatást találhatsz az Aspose fórumokon, ahol a közösségi tagok és az 
 
 ### Telepíteni kell a Microsoft Excelt az Aspose.Cells használatához?  
 Nem, az Aspose.Cells a Microsoft Exceltől függetlenül működik. Nem kell telepíteni a rendszerére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

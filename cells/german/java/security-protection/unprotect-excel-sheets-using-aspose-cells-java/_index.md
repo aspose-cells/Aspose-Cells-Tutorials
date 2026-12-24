@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So heben Sie den Schutz von Excel-Arbeitsblättern mit Aspose.Cells für Java auf: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -173,12 +166,3 @@ Bereit für neue Herausforderungen? Implementieren Sie diese Lösung und erleben
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

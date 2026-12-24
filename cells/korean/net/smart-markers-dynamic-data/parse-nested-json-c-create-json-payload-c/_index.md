@@ -19,10 +19,6 @@ title: 중첩 JSON 파싱 C# – JSON 페이로드 생성 C#
 url: /ko/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 중첩 JSON 파싱 C# – JSON 페이로드 생성 C#  
 
 Ever needed to **parse nested JSON C#** but weren’t sure where to start? You’re not alone—many developers hit a wall when their data contains arrays inside objects. The good news is that with a few lines of code you can both **create JSON payload C#** and let SmartMarkers walk through the nested structure for you.  
@@ -180,8 +176,3 @@ Order Id: 2
 자유롭게 실험해 보세요—`Orders` 배열을 고객, 청구서 또는 **parse nested json c#**가 필요한 다른 계층형 데이터로 교체하면 됩니다. 패턴은 동일합니다.
 
 코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

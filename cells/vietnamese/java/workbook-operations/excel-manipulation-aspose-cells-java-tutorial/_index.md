@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo mẫu sổ làm việc và định dạng ô với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ A: Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Bảo đảm giấy phép tạm thời của bạn tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia cộng đồng hoặc nhận trợ giúp qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

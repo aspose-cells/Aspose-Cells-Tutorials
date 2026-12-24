@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX फ़ाइल सहेजें
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 यदि आप वेब वातावरण में नहीं हैं, तो आप बिना किसी उपयोग के कार्यपुस्तिका को फ़ाइल पथ में सहेज सकते हैं. `HttpResponse`.
 ### मुझे अतिरिक्त सहायता कहां मिल सकती है?
 आप इस तक पहुंच सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न या समस्या के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

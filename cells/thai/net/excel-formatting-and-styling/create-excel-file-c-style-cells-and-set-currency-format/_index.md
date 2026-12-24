@@ -58,10 +58,6 @@ title: สร้างไฟล์ Excel ด้วย C# – กำหนดส�
 url: /th/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ excel c# – จัดรูปแบบเซลล์และตั้งค่ารูปแบบสกุลเงิน
 
 หากคุณต้องการ **create excel file c#** ที่ดูเป็นมืออาชีพ คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่า จะจัดรูปแบบเซลล์ excel อย่างไรและตั้งค่าคอลัมน์เป็นสกุลเงินอย่างไร คุณจะได้เห็นตัวอย่างครบวงจรตั้งแต่ต้นจนจบที่นำเข้า `DataTable` ใส่หัวตารางเป็นตัวหนา และตั้งค่ารูปแบบตัวเลข `$#,##0.00` สำหรับคอลัมน์ราคา
@@ -290,8 +286,3 @@ Console.WriteLine(isCurrency ? "Currency format applied." : "Currency format mis
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

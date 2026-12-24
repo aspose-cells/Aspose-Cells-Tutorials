@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε ένα βιβλίο εργασία
 url: /el/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας Excel και να αναλύσετε ιαπωνικές ημερομηνίες σε C#
 
 Αν χρειάζεστε να **create Excel workbook** από το μηδέν, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να **set cell value** με μια ημερομηνία ιαπωνικής εποχής, να **apply custom format** που κατανοεί την εποχή, και τελικά να **read date cell** για να αποκτήσετε ένα .NET `DateTime`. Το πλήρες παράδειγμα λειτουργεί με την τελευταία έκδοση του Aspose.Cells for .NET, ώστε να μπορείτε να αντιγράψετε‑επικολλήσετε τον κώδικα σε οποιοδήποτε έργο C#.
@@ -198,8 +194,3 @@ class JapaneseDateExample
 - [Δημιουργία Excel Workbook σε C# – Εφαρμογή Προσαρμοσμένης Μορφής Αριθμού](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Δημιουργία Excel Workbook με Προσαρμοσμένη Μορφή – Οδηγός C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

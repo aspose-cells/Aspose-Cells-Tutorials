@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meerdere kolommen kopiëren in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -166,12 +159,3 @@ Overweeg om de aanvullende functionaliteiten van Aspose.Cells te verkennen, zoal
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je kennis te verdiepen en je toepassingen met Aspose.Cells voor .NET te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

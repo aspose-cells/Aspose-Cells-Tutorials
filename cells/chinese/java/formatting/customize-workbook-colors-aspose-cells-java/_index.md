@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 创建 SEO 丰富的教程：使用 Aspose.Cells Java 自定义工作簿颜色
 
 ## 介绍
@@ -226,11 +219,3 @@ workbook.save("ColorsAndPalette_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - [支持论坛](https://forum.aspose.com/c/cells/9) 
 
 立即踏上 Aspose.Cells 之旅，改变您处理电子表格数据的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

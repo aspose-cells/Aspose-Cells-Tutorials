@@ -23,10 +23,6 @@ title: Criar planilha mestre em C# – Guia completo do Aspose.Cells
 url: /pt/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar planilha mestre em C# – Guia Completo do Aspose.Cells
 
 Já precisou **criar uma planilha mestre** em um arquivo Excel, mas não tinha certeza de como lidar com várias planilhas de detalhe que compartilham o mesmo nome base? Você não está sozinho. Em muitos cenários de relatórios, você acaba com dezenas de abas de detalhe, e o comportamento padrão da maioria das bibliotecas é lançar uma exceção quando duas planilhas teriam o mesmo nome.  
@@ -221,8 +217,3 @@ Absolutamente. O método `Save` grava o pacote Open XML que o Excel espera. Voc�
 | Dica | Por que é importante |
 |------|----------------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

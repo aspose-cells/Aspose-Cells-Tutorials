@@ -25,10 +25,6 @@ title: Excel Çalışma Kitabı Oluştur C# – Para Birimi Formatı Uygula ve D
 url: /tr/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluştur C# – Para Birimi Biçimi Uygula ve DataTable İçe Aktar
 
 Hiç **create Excel workbook C#** gibi zaten cilalı bir rapor gibi görünen bir dosya oluşturmanız gerekti mi? Belki bir veritabanından satış rakamlarını çekiyorsunuz ve fiyat sütununu dolar olarak göstermek istiyorsunuz, Excel’i manuel olarak ayarlamadan. Tanıdık geliyor mu? Yalnız değilsiniz—çoğu geliştirici, Excel dışa aktarmalarını otomatikleştirirken bu sorunu ilk kez yaşar.
@@ -279,8 +275,3 @@ Buradan ilerleyerek şunları keşfedebilirsiniz:
 Deneyin, ekibinizde Excel raporlamasının vazgeçilmez kişi haline gelin. Paylaşmak istediğiniz bir örnek var mı? Aşağıya yorum bırakın—mutlu kodlamalar!  
 
 ![excel çalışma kitabı oluştur c# ekran görüntüsü](image.png "excel çalışma kitabı oluştur c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

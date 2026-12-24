@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式將 Excel 檔案轉換為 Markdown
 
 ## 介紹
@@ -96,11 +90,3 @@ Aspose.Cells 提供免費試用，但要使用全部功能，您需要付費許�
 絕對地。您可以循環遍歷目錄中的多個 Excel 檔案並將其轉換為 Markdown 或任何其他格式。
 ### 該庫是否支援較舊的 Excel 格式？  
 是的，它支援舊格式，例如 `.xls` 以及較新的 `。xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

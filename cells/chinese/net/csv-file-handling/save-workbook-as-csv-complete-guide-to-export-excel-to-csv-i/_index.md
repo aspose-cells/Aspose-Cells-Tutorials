@@ -55,10 +55,6 @@ title: 将工作簿另存为 CSV – C# 中导出 Excel 为 CSV 的完整指南
 url: /zh/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存工作簿为 CSV – 使用 C# 完整导出 Excel 为 CSV 的指南
 
 有没有想过如何在不丢失精度的情况下 **save workbook as CSV**？也许你曾尝试将 Excel 文件拖入文本编辑器，结果数字被弄乱。这种挫败感真的很常见，尤其是当你需要保持科学计数法以供下游分析时。在本教程中，我们将逐步演示如何使用 C# **export Excel to CSV**，配置输出以使数字保持五位有效数字的精度，并彻底解答“如何将 Excel 保存为 CSV”的问题。
@@ -268,8 +264,3 @@ using (var ms = new MemoryStream())
 - [加载保存 Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java 加载保存 Excel CSV](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java 修剪保存 CSV](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ładować i drukować skoroszyty programu Excel jako pliki TIFF przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -180,12 +173,3 @@ Wypróbuj te rozwiązania już dziś i zobacz, jak mogą zrewolucjonizować Twoj
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Jeśli masz dalsze pytania lub potrzebujesz pomocy z Aspose.Cells dla .NET, skontaktuj się z nami na forum!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

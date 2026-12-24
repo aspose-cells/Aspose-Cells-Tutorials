@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatisieren mit Aspose.Cells .NET: Formeln in Bereichen festlegen
 
 ## Einführung
@@ -181,12 +174,3 @@ A5: Ja, besuchen [Aspose Forum](https://forum.aspose.com/c/cells/9) für die Unt
 - **Unterstützung**: Holen Sie sich Hilfe im Aspose-Forum
 
 Implementieren Sie diese Lösung und entdecken Sie, wie Aspose.Cells Ihre Datenmanipulationsaufgaben transformieren kann!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

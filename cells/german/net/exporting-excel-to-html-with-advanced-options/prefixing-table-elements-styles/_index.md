@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Speicheroptionen als Präfix für Tabellenelemente
 
 ## Einführung
@@ -105,11 +99,3 @@ Ja! Sie können einen Zellbereich durchlaufen und Formatvorlagen anwenden, ähnl
 Absolut! Sie können sich ein [kostenlose Testversion hier](https://releases.aspose.com/) um die Bibliothek zu testen.
 ### Kann ich Fragen zu Aspose.Cells stellen?  
 Ja, Sie können Community-Support erhalten, indem Sie Ihre Fragen auf der [Aspose-Foren](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

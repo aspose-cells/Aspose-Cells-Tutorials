@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta area grafico
 
 ## Introduzione
@@ -183,11 +177,3 @@ Puoi cercare aiuto e supporto nella comunità Aspose.Cells e nei forum disponibi
 
 ### Come posso acquistare una licenza?
 Puoi acquistare una licenza direttamente dal sito web di Aspose [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

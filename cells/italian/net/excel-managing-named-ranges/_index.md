@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione degli intervalli denominati in Excel
 
 ## Introduzione
@@ -32,11 +26,3 @@ A volte gli intervalli denominati diventano obsoleti o semplicemente creano conf
 Scopri come copiare intervalli denominati in Excel utilizzando Aspose.Cells per .NET con la nostra guida dettagliata passo passo. Perfetta per i principianti.
 ### [Rimuovere l'intervallo denominato in Excel](./remove-named-range/)
 Scopri come rimuovere intervalli denominati in Excel utilizzando Aspose.Cells per .NET con istruzioni dettagliate passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

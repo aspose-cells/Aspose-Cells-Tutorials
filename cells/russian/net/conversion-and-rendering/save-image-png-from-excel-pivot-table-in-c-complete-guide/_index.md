@@ -45,10 +45,6 @@ title: Сохранить изображение PNG из сводной таб�
 url: /ru/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить изображение PNG из сводной таблицы Excel на C# – Полное руководство
 
 Когда‑то задумывались, как **save image PNG** напрямую из сводной таблицы Excel с помощью C#? Вы не одиноки — разработчики постоянно спрашивают *how to export pivot* данные в переносимый формат изображения. В этом руководстве мы пройдем шаг за шагом чтение файла XLSX, поиск первой сводной таблицы, её рендеринг и, наконец, **save image PNG** на диск. Без лишних слов, только чёткое, готовое к запуску решение.
@@ -247,8 +243,3 @@ namespace PivotToPngDemo
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

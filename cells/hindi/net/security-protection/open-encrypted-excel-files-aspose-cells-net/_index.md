@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके एन्क्रिप्टेड Excel फ़ाइलें कैसे खोलें: एक सुरक्षित गाइड
 
 संवेदनशील डेटा को संभालने वाले डेवलपर्स के लिए एन्क्रिप्टेड एक्सेल फ़ाइलों को खोलना महत्वपूर्ण है। .NET के लिए Aspose.Cells के साथ, आप इस कार्य को कुशलतापूर्वक सुरक्षित रूप से प्रबंधित कर सकते हैं। यह गाइड आपको एन्क्रिप्टेड एक्सेल फ़ाइलों को खोलने के लिए Aspose.Cells का उपयोग करने के बारे में बताता है।
@@ -126,11 +119,3 @@ Aspose.Cells प्रदर्शन के लिए अनुकूलित 
 - **मुफ्त परीक्षण**: इसकी विशेषताओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें [यहाँ](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और समुदाय से सहायता प्राप्त करें [Aspose समर्थन फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

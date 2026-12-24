@@ -31,10 +31,6 @@ title: Hur man skapar en Excel-arbetsbok med smarta markörer för en dynamisk E
 url: /sv/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar excel-arbetsbok med smarta markörer för en dynamisk excel-rapport
 
 Om du behöver **skapa excel-arbetsbok** programatiskt, visar den här guiden exakt hur. Genom att använda smarta markörer kan du **infoga data i excel** utan att skriva kod cell‑för‑cell, vilket gör att generera en **dynamisk excel-rapport** blir snabbt och underhållbart.
@@ -211,8 +207,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa Excel-arbetsbok programatiskt med Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Skapa Excel-arbetsbok C# – Fullständig guide för att infoga arrayer i celler](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Skapa Excel-arbetsbok och skriv data i C# – Fullständig steg‑för‑steg‑guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

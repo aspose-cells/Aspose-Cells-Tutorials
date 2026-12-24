@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń określone kolumny w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -109,12 +103,3 @@ Tak, możesz zastosować ochronę do poszczególnych komórek, zmieniając styl 
 Tak, możesz przejść przez zakres komórek lub kolumn i odblokować je w podobny sposób, w jaki odblokowaliśmy wszystkie kolumny w arkuszu kalkulacyjnym.
 ### Czy mogę zastosować różne ustawienia ochrony dla różnych kolumn?
 Tak, możesz zastosować różne ustawienia ochrony do różnych kolumn lub komórek, używając kombinacji stylów i flag ochrony.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

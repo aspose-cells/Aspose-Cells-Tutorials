@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أوراق عمل إلى ملف Excel جديد باستخدام Aspose.Cells
 
 ## مقدمة
@@ -109,11 +103,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح لك بإنشاء ملف
 يستخدم `worksheet.Name = "New Name";` لإعطاء كل ورقة عمل اسمًا مخصصًا.
 ### 5. أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 لأي مشاكل، تحقق من [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

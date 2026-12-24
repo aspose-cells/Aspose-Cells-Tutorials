@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimice la representación de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -220,12 +213,3 @@ En este tutorial, hemos explorado cómo usar Aspose.Cells para Java para renderi
 - Prueba gratuita: [Enlace de prueba gratuita](https://releases.aspose.com/cells/java/)
 - Licencia temporal: [Página de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - Apoyo: [Foro de Aspose.Cells](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

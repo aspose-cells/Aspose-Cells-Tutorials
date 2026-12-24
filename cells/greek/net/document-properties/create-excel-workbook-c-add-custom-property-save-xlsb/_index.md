@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Προ�
 url: /el/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Προσθήκη Προσαρμοσμένης Ιδιότητας & Αποθήκευση XLSB
 
 Χρειάζεται να **δημιουργήσετε Excel workbook C#** και να ενσωματώσετε προσαρμοσμένα μεταδεδομένα; Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα την προσθήκη μιας προσαρμοσμένης ιδιότητας, **αποθήκευση του βιβλίου εργασίας ως XLSB**, και αργότερα **ανάκτηση της τιμής της προσαρμοσμένης ιδιότητας** — όλα με σύντομο, έτοιμο‑για‑εκτέλεση κώδικα.
@@ -200,8 +196,3 @@ namespace ExcelCustomPropDemo
 Αλλάξτε το παράδειγμα, αντικαταστήστε το αριθμητικό ID με GUID, ή πειραματιστείτε με διαφορετικές μορφές αρχείων. Το API είναι απλό· η πραγματική δύναμη προέρχεται από το πώς θα χρησιμοποιήσετε τα κρυφά μεταδεδομένα στη επιχειρηματική λογική σας.
 
 Καλή προγραμματιστική! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

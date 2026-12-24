@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funkcje ustawień strony arkusza kalkulacyjnego
 
 ## Wstęp
@@ -82,11 +76,3 @@ Dowiedz się, jak ustawić obszar wydruku w arkuszu kalkulacyjnym programu Excel
 Dowiedz się, jak wdrożyć jakość wydruku dla arkuszy kalkulacyjnych w Aspose.Cells dla .NET w tym łatwym do naśladowania przewodniku. Idealny do wydajnego zarządzania dokumentami Excel.
 ### [Wdrażanie tytułu wydruku w arkuszu kalkulacyjnym](./implement-print-title/)
 Dowiedz się, jak wdrażać tytuły wydruków w arkuszach kalkulacyjnych programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego prostego samouczka krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

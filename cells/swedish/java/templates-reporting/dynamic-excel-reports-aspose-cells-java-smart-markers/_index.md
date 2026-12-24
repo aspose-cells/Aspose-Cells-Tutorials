@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa dynamiska Excel-rapporter med Aspose.Cells Java och smarta markörer
 
 ## Introduktion
@@ -235,11 +228,3 @@ A: Smarta markörer möjliggör kapslade egenskaper, vilket gör att du enkelt k
 
 **F: Vilka licensalternativ finns det för Aspose.Cells?**
 A: Alternativen inkluderar en gratis provperiod, en tillfällig licens och ett fullständigt köp. Besök [Asposes webbplats](https://purchase.aspose.com/buy) för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

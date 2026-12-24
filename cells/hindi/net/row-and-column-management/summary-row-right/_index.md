@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ सारांश पंक्ति दाईं ओर बनाएँ
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Cells विभिन्न एक्सेल प्रारूपो�
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [Aspose.Cells समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### क्या मैं Aspose.Cells के साथ चार्ट बना सकता हूँ?
 बिल्कुल! Aspose.Cells चार्ट की एक विस्तृत श्रृंखला बनाने का समर्थन करता है, जिससे आप अपने डेटा को प्रभावी ढंग से देख सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

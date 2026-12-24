@@ -23,10 +23,6 @@ title: Japán korszak dátumok feldolgozása Excelben – Teljes útmutató C# f
 url: /hu/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japán era dátumok elemzése – Teljes C# útmutató
 
 Valaha is szükséged volt **japán era dátumok** elemzésére egy Excel táblázatból, és azon tűnődtél, miért változnak a értékek furcsa számokká? Nem vagy egyedül. Sok fejlesztő találkozik ezzel a problémával, amikor az alapértelmezett `DateTime` parser nem ismeri fel a japán naptárakban használt “Reiwa 1/04/01” stílust.
@@ -239,8 +235,3 @@ Van más era vagy vegyes‑naptáras táblázatod? Csak cseréld le a `DateTimeP
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a könyvtár végezze a nehéz munkát. Boldog kódolást!  
 
 ![A konzolablakban megjelenített elemzett japán era dátumok képernyőképe – japán era dátumok elemzése példa](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

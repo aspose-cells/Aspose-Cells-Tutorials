@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir a largura da coluna em pixels usando Aspose.Cells .NET
 
 ## Introdução
@@ -173,11 +166,3 @@ Neste guia, você aprendeu como definir larguras de colunas em pixels usando **A
 - **Apoiar**: Participe do fórum da comunidade para obter suporte e discussões.
 
 Seguindo este guia completo, você poderá definir com segurança a largura das colunas em pixels nos seus arquivos do Excel usando o Aspose.Cells .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

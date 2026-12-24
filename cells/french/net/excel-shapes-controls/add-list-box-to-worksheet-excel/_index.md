@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une zone de liste à une feuille de calcul dans Excel
 
 ## Introduction
@@ -115,11 +109,3 @@ Vous pouvez accéder à la liste déroulante et la supprimer de la `Shapes` coll
 Oui, changez simplement le `LinkedCell` propriété à n'importe quelle autre cellule dans laquelle vous souhaitez afficher la valeur sélectionnée.
 ### Comment ajouter plus d’éléments à la liste déroulante ?  
 Mettez simplement à jour la plage d'entrée en insérant plus de valeurs dans les cellules spécifiées et la zone de liste sera automatiquement mise à jour.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير منطقة الطباعة إلى HTML في Excel برمجيًا
 
 ## مقدمة
@@ -104,11 +98,3 @@ Aspose.Cells هي مكتبة قوية تسمح للمطورين بإنشاء م�
 بالتأكيد! يُتيح Aspose.Cells إمكانيات أتمتة قوية لمختلف عمليات Excel.
 ### أين يمكنني العثور على مزيد من المساعدة أو الوثائق؟
 تحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) أو قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

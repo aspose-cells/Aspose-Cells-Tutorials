@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie die Anpassung der Excel-Zeilenhöhen mit Aspose.Cells .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -172,12 +165,3 @@ Sie haben nun erfahren, wie Sie mit Aspose.Cells .NET Zeilenhöhen in einem gesa
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Beherrschung von Excel-Manipulationen mit Aspose.Cells .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

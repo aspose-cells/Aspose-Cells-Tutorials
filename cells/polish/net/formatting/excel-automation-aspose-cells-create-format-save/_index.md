@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel za pomocą Aspose.Cells .NET: Tworzenie, formatowanie i zapisywanie skoroszytów
 
 ## Wstęp
@@ -199,12 +192,3 @@ Aby lepiej poznać funkcje Aspose.Cells, zapoznaj się z jego kompleksowym [doku
 - **Pobierać**:Rozpocznij pracę z Aspose.Cells za pomocą [strona wydań](https://releases.aspose.com/cells/net/)
 - **Zakup**:Przeglądaj opcje licencjonowania na [strona zakupu](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Pobierz wersję próbną, aby przetestować funkcje na stronie [Wydania Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

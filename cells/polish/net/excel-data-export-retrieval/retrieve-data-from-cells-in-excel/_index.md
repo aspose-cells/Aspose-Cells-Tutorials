@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie danych z komórek w programie Excel
 
 ## Wstęp
@@ -46,7 +40,6 @@ Po zaimportowaniu tych przestrzeni nazw możesz zacząć kodować. Podzielmy pro
 
 Pierwszym krokiem jest zdefiniowanie ścieżki do katalogu dokumentów, w którym znajduje się plik Excel. Jest to kluczowe, ponieważ informuje aplikację, gdzie znaleźć plik, z którym chcesz pracować.
 
-
 ```csharp
 // Ścieżka do katalogu dokumentów.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Zastępować `"Your Document Directory"` z rzeczywistą ścieżką, gdzie jeste�
 ## Krok 2: Otwórz istniejący skoroszyt
 
 Teraz, gdy masz już skonfigurowany katalog dokumentów, następnym krokiem jest otwarcie skoroszytu (pliku Excela), z którym chcesz pracować.
-
 
 ```csharp
 // Otwieranie istniejącego skoroszytu
@@ -70,7 +62,6 @@ Tutaj tworzymy `Workbook` obiekt, przekazując pełną ścieżkę pliku Excel. T
 
 Po otwarciu skoroszytu, będziesz chciał uzyskać dostęp do konkretnego arkusza, z którego chcesz pobrać dane. W tym przypadku uzyskamy dostęp do pierwszego arkusza.
 
-
 ```csharp
 // Dostęp do pierwszego arkusza kalkulacyjnego
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Ten `Worksheets` kolekcja umożliwia dostęp do różnych arkuszy w skoroszycie.
 ## Krok 4: Pętla przez komórki
 
 Teraz, gdy masz arkusz kalkulacyjny, czas przejść przez każdą komórkę, aby pobrać dane. To tutaj dzieje się magia!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Możesz uzyskać pomoc odwiedzając stronę [Forum Aspose](https://forum.aspose.
 
 ### Czy jest dostępna licencja tymczasowa?  
 Tak, Aspose oferuje tymczasową licencję do celów ewaluacyjnych. Więcej informacji można znaleźć [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

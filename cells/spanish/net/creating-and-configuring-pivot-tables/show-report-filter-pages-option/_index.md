@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar la opción de páginas de filtro de informes en .NET
 
 ## Introducción
@@ -110,11 +104,3 @@ Sí, puedes probar Aspose.Cells con una prueba gratuita. Encuéntralo. [aquí](h
 Puede obtener ayuda a través de [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo comprar Aspose.Cells?
 Puede comprar una licencia directamente en su [sitio web](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

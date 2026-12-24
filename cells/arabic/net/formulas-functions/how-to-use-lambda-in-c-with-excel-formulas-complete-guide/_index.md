@@ -24,10 +24,6 @@ title: كيفية استخدام لامدا في C# مع صيغ إكسل – د�
 url: /ar/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Lambda في C# مع صيغ Excel – دليل شامل
 
 هل تساءلت يومًا **كيف تستخدم lambda** عندما تقوم بأتمتة Excel من C#؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى دمج قوة الدالات الديناميكية الجديدة في Excel مع قدرة C# على `LAMBDA`. الخبر السار؟ الأمر بسيط إلى حد ما بمجرد أن ترى كيف تتكامل الأجزاء معًا.
@@ -249,8 +245,3 @@ Hyperbolic cotangent of 1: 1.31303528549933
 - **حالة حافة:** عندما يحتوي المصنف على صيغ تعتمد على دوال متقلبة (مثل `NOW()`)، استدعِ `workbook.Calculate()` بعد ضبط جميع الصيغ لضمان تحديث كل شيء.
 - **ملاحظة الأداء:** بالنسبة للانسكابات الكبيرة، فكر في تحديد الحجم في استدعاء `EXPAND`؛ وإلا قد تُخصص ذاكرة أكثر من اللازم.
 - **التوافق:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

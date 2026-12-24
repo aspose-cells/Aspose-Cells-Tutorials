@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में गतिशील ड्रॉपडाउन सूचियाँ
-
 
 ## एक्सेल में डायनामिक ड्रॉपडाउन सूचियों का परिचय
 
@@ -113,11 +106,3 @@ workbook.save("DynamicDropdownExample.xlsx");
 ### क्या ड्रॉपडाउन सूची में आइटमों की संख्या पर कोई सीमाएं हैं?
 
 ड्रॉपडाउन सूची में आइटम की संख्या एक्सेल के अधिकतम वर्कशीट आकार द्वारा सीमित है। हालाँकि, उपयोगकर्ता अनुभव को बेहतर बनाने के लिए सूची को संक्षिप्त और संदर्भ के लिए प्रासंगिक रखना एक अच्छा अभ्यास है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

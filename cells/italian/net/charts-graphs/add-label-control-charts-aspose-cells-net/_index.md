@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere il controllo etichetta ai grafici utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -164,12 +157,3 @@ A5: Assolutamente. Utilizza la logica condizionale nel codice C# per posizionare
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per padroneggiare la visualizzazione dei dati con Aspose.Cells e migliora il modo in cui presenti e analizzi i dati!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

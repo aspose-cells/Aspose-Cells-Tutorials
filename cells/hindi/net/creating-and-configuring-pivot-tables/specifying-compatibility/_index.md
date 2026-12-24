@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से Excel फ़ाइल की संगतता निर्दिष्ट करें
 
 ## परिचय
@@ -248,11 +242,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे डे�
 
 ### क्या मैं पंक्ति की ऊंचाई और चौड़ाई से परे सेल स्वरूपण को अनुकूलित कर सकता हूं?  
 बिल्कुल! Aspose.Cells व्यापक सेल फ़ॉर्मेटिंग की अनुमति देता है। आप फ़ॉन्ट स्टाइल, रंग, बॉर्डर, संख्या प्रारूप और बहुत कुछ बदल सकते हैं `Style` कक्षा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

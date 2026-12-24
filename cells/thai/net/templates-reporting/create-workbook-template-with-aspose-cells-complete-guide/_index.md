@@ -29,10 +29,6 @@ title: สร้างเทมเพลตเวิร์กบุ๊กด้�
 url: /th/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเทมเพลตเวิร์กบุ๊กด้วย Aspose.Cells – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าอย่างไรจึงจะ **create workbook template** ที่สามารถขยายตัวเองได้อย่างมหัศจรรย์สำหรับแต่ละแผนก, ภูมิภาค, หรือสายผลิตภัณฑ์? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณต้องการไฟล์ Excel เดียวที่ทำซ้ำแผ่นงานสำหรับแต่ละแถวของข้อมูล — เช่น แผ่นงานยอดขายรายเดือนหรือรายการพนักงาน HR.  
@@ -239,8 +235,3 @@ Department: Finance    Employees: 12
 - [วิธีโหลด Excel Workbook โดยไม่มี Defined Names ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [วิธีโหลด Excel Workbook และตั้งขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

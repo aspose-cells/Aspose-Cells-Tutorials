@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie kategorii danych
 
 ## Wstęp
@@ -190,11 +184,3 @@ Możesz dodać wykresy, tworząc nowy obiekt wykresu i łącząc go z zakresami 
 
 ### Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?
 Więcej przykładów i szczegółową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

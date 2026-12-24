@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odeslat tvar dopředu nebo dozadu v Excelu
 
 ## Zavedení
@@ -117,11 +111,3 @@ Můžete manipulovat s různými tvary, jako jsou obdélníky, kruhy, čáry a o
 Pro jakoukoli podporu nebo dotazy můžete navštívit jejich komunitní fórum [zde](https://forum.aspose.com/c/cells/9).
 ### Je k dispozici dočasná licence pro Aspose.Cells?  
 Ano, můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

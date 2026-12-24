@@ -22,10 +22,6 @@ title: C#でデータをバインドする方法 – Excelワークブックの�
 url: /ja/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でデータをバインドする方法 – Excel ワークブックの作成
 
 C# でチャートに **データをバインド** する方法で、髪の毛をむしりたくなることはありませんか？ あなただけではありません。多くの開発者が、手作業で作るような見た目の Excel ファイルをプログラムで生成しようとすると壁にぶつかります。  
@@ -188,8 +184,3 @@ class WaterfallDemo
 次のステップに進みませんか？ 複数系列を追加したり、積み上げチャートで実験したり、月次レポートを自動生成してステークホルダーにメールで送信したりしてみましょう。Excel 自動化の基本をマスターすれば、可能性は無限大です。
 
 Happy coding, and may your spreadsheets always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

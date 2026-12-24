@@ -24,10 +24,6 @@ title: Comment créer un classeur avec des marqueurs intelligents – Sortie Hau
 url: /fr/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur avec des Smart Markers – Sortie Haute/Basse
 
 Vous vous êtes déjà demandé **comment créer un classeur** qui décide automatiquement si une valeur est « High » ou « Low » ? Peut‑être que vous construisez un tableau de bord financier et que vous avez besoin de cette logique intégrée directement dans le fichier Excel. Dans ce tutoriel, nous allons passer en revue exactement cela — en utilisant les smart markers d’Aspose.Cells pour **output high low**, **create Excel programmatically**, et enfin **save workbook xlsx** pour la distribution.
@@ -183,8 +179,3 @@ Vous disposez maintenant d’un modèle solide et réutilisable pour la généra
 - **Ajoutez du style** — utilisez les objets `Style` pour colorer les cellules « High » en rouge et « Low » en vert.  
 
 N’hésitez pas à expérimenter, à casser des choses, puis à revenir avec des questions. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

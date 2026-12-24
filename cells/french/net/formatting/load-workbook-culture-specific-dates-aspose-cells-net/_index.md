@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Charger des classeurs Excel avec des dates spécifiques à la culture à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -184,11 +177,3 @@ Les prochaines étapes incluent l’exploration de davantage de fonctionnalités
 
 5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
    - Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

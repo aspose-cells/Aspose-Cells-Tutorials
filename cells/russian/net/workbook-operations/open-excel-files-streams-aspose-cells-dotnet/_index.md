@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное открытие файлов Excel с использованием потоков в .NET с Aspose.Cells
 
 ## Введение
@@ -138,11 +131,3 @@ using (FileStream fstream = new FileStream(dataDir + "Book2.xls", FileMode.Open)
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: تحميل جداول البيانات المحورية والوصول إليها بكفاءة في Excel
 
 ## مقدمة
@@ -199,11 +192,3 @@ System.out.println("Last refreshed on: " + refreshDate);
 
 **س2: هل يمكنني استخدام Aspose.Cells لـ Java مع الخدمات السحابية؟**
 ج2: نعم، يمكن دمج Aspose.Cells في التطبيقات المستضافة على منصات سحابية مختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

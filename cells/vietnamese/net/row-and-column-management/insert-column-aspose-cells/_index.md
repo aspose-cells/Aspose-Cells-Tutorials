@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn một cột vào Aspose.Cells .NET
 
 ## Giới thiệu
@@ -99,11 +93,3 @@ Có, bạn có thể định dạng cột bằng cách áp dụng kiểu cho cá
 Dữ liệu trong các cột bên phải sẽ dịch chuyển sang một cột, giữ nguyên toàn bộ dữ liệu hiện có.
 ### Aspose.Cells có tương thích với .NET Core không?  
 Có, Aspose.Cells hỗ trợ .NET Core, khiến nó trở nên linh hoạt cho nhiều ứng dụng .NET khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

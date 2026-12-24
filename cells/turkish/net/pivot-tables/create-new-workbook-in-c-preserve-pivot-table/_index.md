@@ -23,10 +23,6 @@ title: C#'ta Yeni Çalışma Kitabı Oluştur – Pivot Tablosunu Koru
 url: /tr/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Yeni Çalışma Kitabı Oluştur – Pivot Tablosunu Koru
 
 Başka bir dosyadan bir pivot tablosunun tam bir kopyasını içeren **create new workbook**’a C#’ta ihtiyaç duyduğunuz oldu mu? Tek başınıza değilsiniz. Birçok raporlama sürecinde pivot tablosu analizlerin kalbidir ve veriyi taşıdığınızda tanımının kaybolması bir kabus olur.
@@ -189,8 +185,3 @@ Programı çalıştırın, `destination.xlsx` dosyasını açın ve aynı pivot 
 Sonraki adımlar? Kopyalanan aralığı, aynı pivot’a referans veren grafikleri de içerecek şekilde genişletin ya da biçimlendirmeyi tam olarak korumak için `PasteOptions` ile deneyler yapın. Aynı desen, tablolar ve adlandırılmış aralıklar gibi diğer Aspose.Cells nesneleri için de çalışır; genişletmekten çekinmeyin.
 
 Harici bir DB’den veri çeken bir pivot ya da bulutta yaşayan bir çalışma kitabı gibi bir sorunla karşılaştıysanız, aşağıya yorum bırakın; birlikte çözelim. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

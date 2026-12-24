@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyelarasan dan Pemformatan Data Excel
 
 ## Bevezetés
@@ -40,11 +34,3 @@ Pelajari cara mengubah perataan sel Excel tanpa kehilangan format menggunakan As
 
 ### [Cara Membungkus Teks di Excel: Membungkus Teks dalam Sel, Auto‑Fit & Simpan](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Pelajari cara membungkus teks dalam sel Excel, mengatur auto‑fit, dan menyimpan perubahan menggunakan Aspose.Cells untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

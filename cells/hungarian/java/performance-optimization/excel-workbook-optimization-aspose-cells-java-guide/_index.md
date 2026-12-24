@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet optimalizálás mesterképzése Aspose.Cells Java-val
 
 ## Bevezetés
@@ -190,12 +183,3 @@ Kísérletezz az Aspose.Cells különböző funkcióival, például a diagramok 
 - **Vásárold meg vagy próbáld ki ingyenesen:** Tudjon meg többet a vásárlási lehetőségekről és az ingyenes próbaverziókról a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverziók](https://releases.aspose.com/cells/java/)
 
 Ez az útmutató szilárd alapot nyújt Excel-munkafüzeteid optimalizálásához az Aspose.Cells segítségével Java nyelven. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

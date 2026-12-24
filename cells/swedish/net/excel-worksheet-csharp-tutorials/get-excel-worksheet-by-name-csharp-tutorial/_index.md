@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta Excel-arbetsblad efter namn C#-handledning
 
 ## Introduktion
@@ -127,11 +121,3 @@ Medan det finns en [gratis provperiod](https://releases.aspose.com/) tillgängli
 
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få stöd genom deras [supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

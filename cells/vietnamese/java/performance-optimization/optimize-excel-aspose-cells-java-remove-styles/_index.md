@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa các tệp Excel với Aspose.Cells Java: Xóa các kiểu không sử dụng để nâng cao hiệu suất
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ A5: Ghé thăm [Tài liệu chính thức của Aspose](https://reference.aspose
 - **Dùng thử miễn phí**Kiểm tra các tính năng với bản dùng thử miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời cho họ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**Tham gia diễn đàn cộng đồng để được hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

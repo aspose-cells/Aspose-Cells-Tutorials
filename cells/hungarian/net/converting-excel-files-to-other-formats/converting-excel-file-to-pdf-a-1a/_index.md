@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok programozott konvertálása PDF-be (A-1a) .NET-ben
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Az Aspose.Cells egy fizetős könyvtár, de kipróbálhatod egy [ingyenes próba
 A PDF/A-1a mellett az Aspose.Cells támogatja a PDF/A-1b-t is, amely egy másik szabvány a dokumentumok archiválására, bár kevésbé szigorú, mint az A-1a.
 ### Telepítenem kell a Microsoft Excelt az Aspose.Cells használatához?
 Nem, nincs szükség az Excel telepítésére. Az Aspose.Cells egy önálló .NET függvénytár, amely nem az Excelre támaszkodik az Excel-fájlok kezeléséhez vagy konvertálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

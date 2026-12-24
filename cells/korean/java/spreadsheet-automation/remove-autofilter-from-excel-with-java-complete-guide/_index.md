@@ -30,10 +30,6 @@ title: Java로 Excel에서 자동 필터 제거 – 완전 가이드
 url: /ko/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에서 자동 필터 제거 – 완전 가이드
 
 Excel UI를 직접 클릭하지 않고 **remove autofilter from Excel** 없이 수동으로 UI를 클릭하는 방법이 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 보고서 템플릿을 정리하거나 워크북을 배포용으로 준비할 때, 프로그래밍으로 **disable Excel table filter**를 비활성화할 수 있으면 시간도 절약되고 사용자 오류도 방지할 수 있습니다.
@@ -179,8 +175,3 @@ public class RemoveTableAutoFilter {
 - [Aspose.Cells Java를 사용한 Excel 자동 필터 'Begins With' 구현](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 자동 필터 'Ends With' 구현: 종합 가이드](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북 로드 시 데이터를 효율적으로 필터링하는 방법](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

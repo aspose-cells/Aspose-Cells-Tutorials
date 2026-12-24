@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stoppen Sie die Konvertierung oder das Laden mit dem Interrupt-Monitor
 
 ## Einführung
@@ -126,11 +120,3 @@ Ja, ändern Sie die Verzögerung in `WaitForWhileAndThenInterrupt()` auf eine k�
 ### Wird der Interrupt-Prozess die Leistung beeinträchtigen?  
 Die Auswirkungen sind minimal und es ist äußerst vorteilhaft für die Verwaltung lang andauernder Prozesse.
 Weitere Informationen finden Sie im [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)Wenn Sie Hilfe benötigen, schauen Sie sich die [Support-Forum](https://forum.aspose.com/c/cells/9) oder erhalten Sie eine [Kostenlose Testversion](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

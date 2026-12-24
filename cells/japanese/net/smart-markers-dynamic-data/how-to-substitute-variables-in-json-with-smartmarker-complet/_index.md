@@ -21,10 +21,6 @@ title: SmartMarkerでJSONの変数を置換する方法 – 完全ガイド
 url: /ja/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSONで変数を置換する方法 – SmartMarker 完全ガイド
 
 JSONペイロード内でカスタムパーサーを書かずに **変数を置換する方法** を考えたことはありませんか？ あなただけではありません。多くの統合シナリオ—請求書、価格エンジン、動的設定ファイルなど—では、実行時の値を注入し、シンプルな条件分岐を適用し、場合によっては簡単な掛け算さえ行う必要があります。このチュートリアルでは、SmartMarker ライブラリを使って **変数を置換する方法** を正確に示し、JSON をクリーンで読みやすく保ちます。
@@ -248,8 +244,3 @@ SmartMarker を使って JSON で **変数を置換する方法** を取り上�
 - 他のテンプレートライブラリ（例: Handlebars.NET）を比較検討し、特にリッチな構文が必要な場合に検討する。
 
 質問や特定のユースケースで悩んでいることがありますか？以下にコメントを残してください。一緒にトラブルシューティングしましょう。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

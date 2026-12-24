@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar hojas de cálculo entre libros de Excel
 
 ## Introducción
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Esta simple línea de código importa la biblioteca Aspose.Cells, que es su puerta de entrada a toda la magia de Excel en la que estamos a punto de trabajar.
-
 
 Ahora que ya tienes todo configurado, veamos el proceso de copiar hojas de cálculo entre libros de Excel. Cada paso está desglosado para facilitar su comprensión. Así, incluso si eres nuevo en Aspose.Cells, podrás seguirlo.
 
@@ -127,11 +120,3 @@ Si bien puede utilizar la versión gratuita de Aspose.Cells para la funcionalida
 ### ¿Cómo copio una hoja de trabajo a una posición específica en el nuevo libro de trabajo?
 
 Puede especificar el índice donde se debe colocar la hoja de cálculo copiada utilizando el `Worksheets.AddCopy` método, lo que permite un mayor control sobre dónde va la hoja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

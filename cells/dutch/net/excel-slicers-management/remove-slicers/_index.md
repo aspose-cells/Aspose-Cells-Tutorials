@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicers verwijderen in Aspose.Cells .NET
 
 ## Invoering
@@ -101,11 +95,3 @@ Absoluut! Met Aspose.Cells kunt u met verschillende Excel-formaten werken, waaro
 Aspose.Cells biedt een [gratis proefperiode](https://releases.aspose.com/) versie, maar voor volledige functionaliteit hebt u een betaalde licentie nodig.
 ### Kan ik Aspose.Cells gebruiken met .NET Core-toepassingen?
 Ja, Aspose.Cells ondersteunt .NET Core, dus u kunt het gebruiken met uw .NET Core-projecten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

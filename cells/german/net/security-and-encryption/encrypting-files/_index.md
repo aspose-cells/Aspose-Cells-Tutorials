@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschlüsseln von Dateien in .NET
 
 ## Einführung
@@ -90,11 +84,3 @@ Ja, Sie können eine kostenlose Testversion von ihrem herunterladen [Webseite](h
 Support erhalten Sie über das Aspose-Forum unter [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9).
 ### Wie kaufe ich Aspose.Cells?
 Sie können eine Lizenz erwerben bei der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

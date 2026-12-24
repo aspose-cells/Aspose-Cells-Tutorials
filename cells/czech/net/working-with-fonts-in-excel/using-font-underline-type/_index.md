@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití podtrženého písma v Excelu
 
 ## Zavedení
@@ -124,11 +118,3 @@ Ano! Aspose nabízí bezplatnou zkušební verzi a dočasnou licenci pro účely
 Aspose.Cells podporuje různé formáty včetně XLS, XLSX, CSV a mnoha dalších.
 ### Kde mohu najít pomoc nebo podporu pro Aspose.Cells?
 Na webových stránkách Aspose máte přístup k podpoře komunity a fórům.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij invoegen met opmaak in Aspose.Cells .NET
 
 ## Invoering
@@ -105,12 +99,3 @@ Ja, het is belangrijk om de bestandsstroom te sluiten om eventuele bronnen in de
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en PDF.
 ### Hoe kan ik meer te weten komen over de functies van Aspose.Cells?
 U kunt meer functies en functionaliteiten verkennen door de [documentatie](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

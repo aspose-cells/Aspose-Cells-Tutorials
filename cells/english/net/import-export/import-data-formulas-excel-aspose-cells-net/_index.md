@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importing Data with Formulas into Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -211,12 +204,3 @@ You've now learned how to import data with formulas into Excel worksheets using 
 - **Support**: Visit the [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 This guide equips you to implement data imports with formulas using Aspose.Cells .NET efficiently. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

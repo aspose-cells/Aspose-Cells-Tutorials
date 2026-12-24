@@ -54,10 +54,6 @@ title: Naprzemienne kolory wierszy w arkuszach C# – Kompletny przewodnik
 url: /pl/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternujące kolory wierszy w arkuszach C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak sprawić, by eksport do Excela wyglądał profesjonalnie, używając **alternujących kolorów wierszy**? Nie jesteś sam — programiści ciągle pytają, jak *dodać kolor tła* do wierszy bez pisania miliona linii kodu.  
@@ -225,8 +221,3 @@ Wypróbuj to w następnym procesie eksportu — Twoi użytkownicy podziękują C
 - [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

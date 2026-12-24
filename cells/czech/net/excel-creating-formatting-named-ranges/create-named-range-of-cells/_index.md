@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření pojmenované oblasti buněk v Excelu
 
 ## Zavedení
@@ -153,11 +147,3 @@ Aspose.Cells primárně podporuje jazyky .NET, jako je C#, VB.NET a další.
 
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Rozsáhlou dokumentaci a příklady naleznete na [Stránka s dokumentací k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

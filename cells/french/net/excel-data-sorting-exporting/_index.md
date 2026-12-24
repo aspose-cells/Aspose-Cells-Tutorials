@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tri et exportation de données Excel
 
 ## Introduction
@@ -36,11 +30,3 @@ Avec le [Tutoriel : Exporter la valeur de chaîne HTML des cellules vers DataTa
 Apprenez à trier des données dans Excel à l’aide d’une liste de tri personnalisée avec Aspose.Cells pour .NET dans ce didacticiel complet.
 ### [Exporter la valeur de la chaîne HTML des cellules vers DataTable dans Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Découvrez comment exporter des valeurs de chaîne HTML à partir de cellules Excel vers un DataTable à l'aide d'Aspose.Cells pour .NET dans un didacticiel simple étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

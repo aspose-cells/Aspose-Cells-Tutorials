@@ -7,12 +7,6 @@ weight: 11
 url: /net/worksheet-security/protect-cells-and-ranges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Cells and Ranges in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -104,11 +98,3 @@ To protect the entire sheet, you simply use the `Protect()` method with or witho
 Absolutely! You can add as many editable ranges as you need by calling `allowRanges.Add()` multiple times.
 ### What other security features does Aspose.Cells offer?
 Aspose.Cells supports various security features such as workbook encryption, setting file passwords, and protecting cells and sheets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: วิธีใช้ SmartMarkerProcessor – เปลี่ยนช�
 url: /th/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ SmartMarkerProcessor – เปลี่ยนชื่อแผ่นงานที่มีอยู่ใน Excel
 
 เคยสงสัย **how to use SmartMarkerProcessor** ว่าจะเปลี่ยนชื่อแผ่นงานที่มีอยู่ขณะกำลังเติมข้อมูลได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อเทมเพลตของพวกเขามีแผ่นงาน “Detail” อยู่แล้วและเครื่องมือ SmartMarker พยายามสร้างแผ่นงานใหม่ที่มีชื่อเดียวกัน ข่าวดีคือ? ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถ **automate Excel sheet rename** ได้โดยไม่ทำลายกระบวนการทำงานของคุณ
@@ -268,8 +264,3 @@ Happy coding, and may your Excel files always stay organized!
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

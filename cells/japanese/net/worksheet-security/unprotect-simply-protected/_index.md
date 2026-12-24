@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して、Simply Protected されたワークシートの保護を解除する
 
 ## 導入
@@ -82,12 +76,3 @@ Aspose.Cells for .NETは、.NETアプリケーションでExcelファイルを�
 はい、できます。Aspose.Cellsは複数の形式をサポートしています。 `XLSX`保存形式を適宜変更してください。 `Save` 方法。
 ### Aspose.Cells は .NET 以外のプラットフォームでも使用できますか?
 はい、Aspose.Cells には Java およびその他のプラットフォーム用のバージョンがあり、さまざまなプログラミング環境で同様の機能を実現できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

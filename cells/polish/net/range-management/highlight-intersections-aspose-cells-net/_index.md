@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Podświetlanie przecinających się zakresów w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -166,11 +159,3 @@ Opanowałeś już, jak wykrywać i wyróżniać przecinające się zakresy za po
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Teraz Twoja kolej na wdrożenie tego rozwiązania i usprawnienie zarządzania arkuszami kalkulacyjnymi Excel dzięki Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

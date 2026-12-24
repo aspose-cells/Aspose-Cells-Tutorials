@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中套用 3D 形狀格式
 
 ## 介紹
@@ -170,12 +163,3 @@ workbook.save(outputDir + "WorkingWithThreeDFormat_out.xlsx");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 
 
 利用 Aspose.Cells Java 的強大功能來立即改變您的 Excel 資料示範！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

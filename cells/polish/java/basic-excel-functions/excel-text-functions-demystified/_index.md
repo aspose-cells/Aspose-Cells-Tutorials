@@ -72,12 +72,6 @@ url: /pl/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak łączyć komórki przy użyciu funkcji tekstowych Excela w Javie
 
 W tym samouczku odkryjesz **jak łączyć komórki** i pracować z innymi niezbędnymi funkcjami tekstowymi Excela przy użyciu API Aspose.Cells dla Javy. Niezależnie od tego, czy musisz scalić nazwy, zbudować dynamiczne adresy URL, czy oczyścić importowane dane, opanowanie tych funkcji sprawi, że Twoje arkusze będą znacznie bardziej potężne, a kod Javy czystszy.
@@ -268,12 +262,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Jak przekonwertować tekst na liczby w Excelu przy użyciu Aspose.Cells dla Javy](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Mistrzowska manipulacja komórkami skoroszytu z Aspose.Cells w Javie: Kompletny przewodnik po automatyzacji Excela](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Mistrzowskie funkcje dodatków Excel z Aspose.Cells dla Javy](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

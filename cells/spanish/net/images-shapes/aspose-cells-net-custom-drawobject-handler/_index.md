@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando el controlador de eventos DrawObject personalizado en Aspose.Cells .NET
 
 Mejore la representación de sus documentos de Excel implementando un controlador de eventos DrawObject personalizado en Aspose.Cells para .NET. Este tutorial le guiará en la creación de un controlador personalizado para procesar y personalizar operaciones de dibujo, centrándose en celdas e imágenes.
@@ -170,11 +163,3 @@ A: Modificar el `Draw` método para escribir información en un archivo u otro m
 - [Obtenga una prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

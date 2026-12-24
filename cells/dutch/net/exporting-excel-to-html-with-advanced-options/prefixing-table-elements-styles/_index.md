@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijlen van tabelelementen voorafvoegen met HTML-opties voor opslaan
 
 ## Invoering
@@ -105,11 +99,3 @@ Jazeker! U kunt door een reeks cellen heen lussen en stijlen toepassen, net zoal
 Absoluut! Je kunt een [gratis proefperiode hier](https://releases.aspose.com/) om de bibliotheek uit te testen.
 ### Kan ik vragen stellen over Aspose.Cells?  
 Ja, u kunt ondersteuning van de community krijgen door uw vragen op de website te plaatsen. [Aspose-forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

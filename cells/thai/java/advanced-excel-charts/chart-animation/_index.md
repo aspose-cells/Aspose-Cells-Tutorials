@@ -68,12 +68,6 @@ url: /th/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำแอนิเมชันให้แผนภูมิใน Java
 
 การสร้างการแสดงผลที่ดึงดูดสายตาสามารถเปลี่ยนสเปรดชีตแบบคงที่ให้กลายเป็นเรื่องราวที่น่าสนใจได้ ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีทำแอนิเมชันให้แผนภูมิ** ด้วย Aspose.Cells for Java API และดูวิธี **เพิ่มแอนิเมชันให้แผนภูมิ Excel** อย่างละเอียด เราจะเดินผ่านทุกขั้นตอน ตั้งแต่การตั้งค่าโครงการจนถึงการบันทึกเวิร์กบุ๊กที่มีแอนิเมชัน เพื่อให้คุณสามารถผสานแผนภูมิที่เคลื่อนไหวเข้าไปในรายงาน, แดชบอร์ด หรือการนำเสนอได้อย่างมั่นใจ
@@ -185,17 +179,8 @@ A: ลิขสิทธิ์ชั่วคราวฟรีใช้ได�
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Add Data Labels to Excel Chart with Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java: A Comprehensive Guide for Developers](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

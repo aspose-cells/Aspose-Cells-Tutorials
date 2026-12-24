@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení pokročilé ochrany pro excelový list
 
 ## Zavedení
@@ -166,11 +160,3 @@ Pokud znáte heslo nastavené pro daný list, budete muset k programovému odebr
 
 ### Existuje fórum podpory pro Aspose.Cells?
 Rozhodně! Podporu a zdroje komunity najdete na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

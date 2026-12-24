@@ -22,10 +22,6 @@ title: Excelで数値書式を適用 – 列の書式設定ステップバイス
 url: /ja/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – C#でExcel列のスタイルを設定する方法
 
 Ever wondered how to **apply number format excel** while you’re already looping through a `DataTable`? You’re not the only one. Most developers hit a wall when they need a blue‑font header *and* a currency‑styled column in the same import operation. The good news? With a few lines of C# and the right style objects, you can do it without post‑processing the sheet.
@@ -268,8 +264,3 @@ class ExcelStyler
 - 日付、パーセンテージ、カスタム科学表記など、**set column number format** を使ったさまざまな書式設定に挑戦してください。
 
 試したカスタマイズがあれば、コメントで共有してください—続けて
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

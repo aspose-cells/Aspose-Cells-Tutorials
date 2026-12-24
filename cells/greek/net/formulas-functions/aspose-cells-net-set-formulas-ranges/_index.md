@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση του Excel με το Aspose.Cells .NET: Ορισμός τύπων σε εύρη
 
 ## Εισαγωγή
@@ -181,12 +174,3 @@ A5: Ναι, επισκεφθείτε [Φόρουμ Aspose](https://forum.aspose.
 - **Υποστήριξη**Λάβετε βοήθεια στο φόρουμ Aspose
 
 Εφαρμόστε αυτήν τη λύση και ανακαλύψτε πώς το Aspose.Cells μπορεί να μεταμορφώσει τις εργασίες χειρισμού δεδομένων σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odświeżanie i obliczanie elementów w tabeli przestawnej w .NET
 
 ## Wstęp
@@ -86,11 +80,3 @@ Pełną dokumentację można znaleźć na stronie [Podaj witrynę referencyjną]
 Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS, CSV, PDF i inne.
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz szukać pomocy na forach społecznościowych dostępnych dla Aspose.Cells [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

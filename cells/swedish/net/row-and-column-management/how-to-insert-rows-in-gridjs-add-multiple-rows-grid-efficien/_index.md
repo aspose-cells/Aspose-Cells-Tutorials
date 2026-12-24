@@ -23,10 +23,6 @@ title: Hur man infogar rader i GridJs – Lägg till flera rader i rutnätet eff
 url: /sv/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar rader i GridJs – Lägg till flera rader i rutnätet effektivt
 
 Har du någonsin undrat **hur man infogar rader** i en enorm GridJs‑tabell utan att frysa UI‑t? Kanske har du stött på problem när du försöker **lägga till rader** en efter en och prestandan bara faller sönder. Den goda nyheten är att GridJs erbjuder ett batch‑API som låter dig **lägga till flera rader i rutnätet** i ett enda anrop, vilket håller allt snabbt även när du hanterar miljontals poster.
@@ -253,8 +249,3 @@ Vi har gått igenom **hur man infogar rader** i GridJs med batch‑API:t, demons
 Nästa steg kan vara att utforska **hur man tar bort rader**, implementera **undo/redo** för batch‑redigeringar, eller integrera GridJs med en back‑end‑tjänst som strömmar data på begäran. Alla dessa ämnen bygger direkt på de koncept du just har lärt dig.
 
 Känn dig fri att experimentera—ändra batch‑storleken, prova att infoga i början av rutnätet, eller kombinera flera batcher i en enda transaktion. Ju mer du leker, desto bekvämare blir du med stora
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

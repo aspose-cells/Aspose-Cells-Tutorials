@@ -43,10 +43,6 @@ title: حفظ صورة PNG من جدول محوري في Excel باستخدام 
 url: /ar/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صورة PNG من جدول محوري Excel في C# – دليل كامل
 
 هل تساءلت يومًا كيف **حفظ صورة PNG** مباشرةً من جدول محوري Excel باستخدام C#؟ لست الوحيد—المطورون يسألون باستمرار *كيفية تصدير البيانات المحورية* إلى تنسيق صورة قابل للنقل. في هذا الدرس سنستعرض قراءة ملف XLSX، تحديد أول جدول محوري، تحويله إلى صورة، وأخيرًا **حفظ صورة PNG** على القرص. لا إضاعة وقت، مجرد حل واضح وقابل للتنفيذ.
@@ -245,8 +241,3 @@ namespace PivotToPngDemo
 - [كيفية إدارة توافق جدول المحور Excel مع Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [كيفية حفظ صفحات محددة من ملف Excel كملف PDF باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [تحويل Excel إلى PNG باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

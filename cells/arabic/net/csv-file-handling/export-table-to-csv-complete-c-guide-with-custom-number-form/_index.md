@@ -23,10 +23,6 @@ title: تصدير الجدول إلى CSV – دليل C# الكامل مع تن
 url: /ar/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الجدول إلى CSV – دليل C# كامل مع تنسيقات الأرقام المخصصة
 
 هل احتجت يومًا إلى **export table to CSV** لكن لم تكن متأكدًا من كيفية الحفاظ على تنسيق أرقامك بشكل أنيق؟ لست وحدك. في العديد من سيناريوهات تصدير البيانات تريد تنسيق الأرقام بشكل جميل، كتابة ملف CSV إلى القرص، والحفاظ على تزامن المصنف مع أي صيغ. يوضح لك هذا الدرس بالضبط **how to export table to CSV**، وكيفية **set custom number format**، وكيفية **write CSV to file**، وكيفية **enable automatic calculation** حتى يبقى كل شيء محدثًا.
@@ -268,8 +264,3 @@ class Program
 ## ملخص
 
 غطّينا كيفية **export table to csv** مع الحفاظ على **custom number format**، وكيفية **write csv to file**، وكيفية **enable automatic calculation** حتى يبقى المصنف متزامنًا. كما أضفنا عرضًا سريعًا لتحليل تاريخ ياباني‑  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

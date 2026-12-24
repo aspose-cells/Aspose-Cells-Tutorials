@@ -54,10 +54,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS για να χω
 url: /el/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το WRAPCOLS για να χωρίσετε μια σειρά σε στήλες σε C#
 
 Αν χρειάζεστε **πώς να χρησιμοποιήσετε το WRAPCOLS** σε ένα έργο C#, αυτός ο οδηγός σας δείχνει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να χωρίσετε μια σειρά σε στήλες, να αυτοματοποιήσετε ένα βιβλίο εργασίας Excel, να ενεργοποιήσετε τον υπολογισμό τύπων Excel και, τέλος, να αποθηκεύσετε το αρχείο Excel με τρόπο C#.
@@ -247,8 +243,3 @@ class WrapColsDemo
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Excel-Arbeitsmappe in C# erstellen – Vollständiger Leitfaden mit Expan
 url: /de/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit C# erstellen – Vollständige Anleitung mit der EXPAND-Funktion
 
 Haben Sie sich jemals gefragt, wie man **Excel-Arbeitsmappe C# erstellen** kann, ohne sich mit COM-Interop herumzuschlagen oder mit XML zu hantieren? Sie sind nicht allein. In vielen .NET-Projekten müssen wir eine Tabelle erzeugen, sie mit Formeln füllen und an nicht‑technische Benutzer übergeben. Die gute Nachricht? Mit einer modernen Bibliothek wie **Aspose.Cells** ist der gesamte Prozess ein Kinderspiel.
@@ -236,8 +232,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man arbeitsmappenbezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Wie man Union‑Bereiche in Excel mit Aspose.Cells .NET (C#‑Leitfaden) erstellt und verwendet](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Excel‑Arbeitsmappe mit Diagrammen mithilfe von Aspose.Cells .NET erstellen | Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

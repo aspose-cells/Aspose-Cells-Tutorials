@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie stylów i zarządzania programem Excel za pomocą Aspose.Cells dla platformy .NET: kompleksowy przewodnik
 
 **Wstęp**
@@ -166,11 +159,3 @@ Poznaj bardziej zaawansowane funkcje Aspose.Cells, zagłębiając się w [dokume
 - **Pobierz bibliotekę:** Uzyskaj dostęp do najnowszej wersji Aspose.Cells [Tutaj](https://releases.aspose.com/cells/net/).
 - **Kup licencję:** Uzyskaj pełną licencję do ciągłego użytkowania [Tutaj](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Oceń funkcje, pobierając bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera marginaler i kalkylblad
 
 ## Introduktion
@@ -90,11 +84,3 @@ Du kan hitta stöd via Aspose-forumet som är dedikerat till [Aspose.Cells](http
 Absolut! Aspose.Cells erbjuder omfattande formateringsalternativ utöver marginaler, inklusive teckensnitt, färger och ramar.
 ### Hur köper jag en licens för Aspose.Cells?  
 Du kan köpa en licens direkt från [Aspose köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

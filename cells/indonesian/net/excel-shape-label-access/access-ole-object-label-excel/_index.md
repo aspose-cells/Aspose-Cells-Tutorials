@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses Label Objek OLE di Excel
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Ya! Anda dapat mencobanya [itt](https://releases.aspose.com/).
 Abszolút! Át lehet ugrani `ws.OleObjects` untuk mengakses semua objek OLE yang tertanam dalam lembar kerja.
 ### Hogyan vásárolhatok licencet az Aspose.Cells-hez?  
 Anda dapat membeli lisensi langsung dari [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

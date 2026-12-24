@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 차트에 레이블 컨트롤 추가
 
 ## 소개
@@ -164,12 +157,3 @@ A5: 물론입니다. C# 코드에서 조건 논리를 사용하여 데이터 값
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells를 사용하여 데이터 시각화를 마스터하는 여정을 시작하고, 데이터를 표현하고 분석하는 방식을 한 단계 업그레이드하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

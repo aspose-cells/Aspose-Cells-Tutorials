@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Başlık: Aspose.Cells .NET Kullanarak Özel Görüntü Ayarlarıyla Excel'den HTML'ye Dönüşümde Ustalaşın
 
 ## giriiş
@@ -160,11 +153,3 @@ Sonraki adımlar arasında Aspose.Cells'in ek özelliklerini keşfetmek veya bu 
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzla artık Aspose.Cells for .NET ile yüksek kaliteli Excel-HTML dönüşümlerini uygulamak için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

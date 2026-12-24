@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تطبيق المؤشرات السفلية في Excel باستخدام Aspose.Cells لـ Java
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعد عرض المعلومات بوضوح ودقة أمرًا بالغ الأهمية. ومن التحديات الشائعة التي يواجهها المطورون عند أتمتة مهام Excel تطبيق تنسيقات نصية خاصة، مثل الأحرف السفلية والعلوية، في الخلايا برمجيًا. سيوضح لك هذا الدليل الشامل كيفية استخدام مكتبة Aspose.Cells في Java لتطبيق تنسيق الأحرف السفلية بسهولة.
@@ -148,11 +141,3 @@ workbook.save(dataDir + "ASubscript_out.xls");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 قم بتجربة Aspose.Cells for Java لفتح إمكانيات أتمتة Excel القوية، ولا تتردد في استكشاف وثائقها الشاملة للحصول على مزيد من الأفكار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

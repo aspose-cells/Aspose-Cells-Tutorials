@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Intelligens jelölők használata dinamikus adatokhoz munkalapokban
 
 Üdvözlünk a Java-ban futó Aspose.Cells erejének kiaknázását ismertető útmutatóban, amely segít az intelligens jelölők megvalósításában és a munkalapok zökkenőmentes elérésében. Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan automatizálhatja az Excel-fájlok dinamikus adatokkal történő generálását az Aspose.Cells robusztus funkcióinak használatával.
@@ -204,11 +197,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/
 - **Ingyenes próbaverzió**: [Próbaverziók letöltése](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

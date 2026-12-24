@@ -22,10 +22,6 @@ title: Cara Memuat Markdown ke Spreadsheet – Mendekode Gambar Base64
 url: /id/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Markdown ke Spreadsheet – Dekode Gambar Base64
 
 **Cara memuat markdown ke spreadsheet** adalah tantangan umum ketika Anda perlu mengubah dokumentasi menjadi data yang dapat dianalisis, difilter, atau dibagikan kepada pemangku kepentingan non‑teknis. Jika markdown Anda berisi gambar yang disematkan sebagai string Base64, Anda ingin mendekode gambar base64 selama proses impor sehingga workbook menampilkan gambar sebenarnya alih‑alih teks yang berantakan.
@@ -182,8 +178,3 @@ Anda kini tahu **cara memuat markdown** ke spreadsheet, **mendekode gambar base6
 Siap untuk langkah selanjutnya? Cobalah menambahkan styling khusus pada worksheet yang dihasilkan, bereksperimen dengan level heading yang berbeda, atau menjelajahi ekspor workbook ke CSV untuk pipeline data selanjutnya. Konsep yang baru saja Anda kuasai—memuat markdown, menangani gambar Base64, dan menghitung worksheet—adalah blok bangunan untuk banyak skenario otomasi.
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-bestand openen met Aspose.Cells voor Java
 
 Wilt u Excel-bestanden naadloos bewerken in uw Java-applicaties? Of u nu gegevens uit spreadsheets wilt lezen, wijzigen of analyseren, de Aspose.Cells-bibliotheek voor Java biedt een krachtige oplossing. Deze uitgebreide handleiding begeleidt u bij het openen van een Excel-bestand met Aspose.Cells in Java, waardoor u efficiënter en functioneler te werk kunt gaan.
@@ -146,11 +139,3 @@ Klaar om te beginnen? Probeer deze stappen eens in je volgende Java-project!
    - Aspose.Cells kan bestanden ontgrendelen met behulp van de juiste methodeaanroepen.
 
 Voor meer gedetailleerde informatie, zie [Aspose-documentatie](https://reference.aspose.com/cells/java/) en verken aanvullende bronnen om uw begrip van deze krachtige bibliotheek te vergroten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

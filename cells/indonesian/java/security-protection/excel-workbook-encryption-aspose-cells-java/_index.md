@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Enkripsi dan Proteksi Buku Kerja Excel Menggunakan Aspose.Cells Java: Panduan Lengkap
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Selanjutnya, coba terapkan teknik ini dalam proyek Anda atau pelajari lebih dala
    - Pastikan mereka memiliki kata sandi yang benar dan periksa apakah ada izin tambahan yang perlu ditetapkan.
 3. **Dapatkah saya menggunakan Aspose.Cells untuk pemrosesan file secara batch?**
    - Ya, ini mendukung operasi batch yang dapat meningkatkan produktivitas secara signifikan saat menangani banyak file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

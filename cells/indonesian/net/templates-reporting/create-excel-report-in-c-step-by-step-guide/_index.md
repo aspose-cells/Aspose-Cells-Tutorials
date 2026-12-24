@@ -23,10 +23,6 @@ title: Buat Laporan Excel di C# – Panduan Langkah demi Langkah
 url: /id/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Laporan Excel di C# – Panduan Langkah‑per‑Langkah
 
 Perlu **create excel report** dari data langsung? Anda bukan satu‑satunya yang kebingungan tentang itu. Dalam tutorial ini kami akan menjelaskan **how to populate excel** menggunakan template yang mendukung SmartMarker, lalu **export data to excel** sebagai workbook yang rapi yang dapat Anda berikan kepada pemangku kepentingan.  
@@ -214,8 +210,3 @@ Anda kini memiliki panduan lengkap yang siap disalin‑tempel untuk **create exc
 Cobalah, ubah sumber data, dan saksikan laporan terbarui dalam hitungan detik. Selanjutnya, Anda dapat menjelajahi penambahan grafik, pemformatan bersyarat, atau bahkan menghasilkan PDF langsung dari workbook—setiapnya merupakan ekstensi alami dari konsep yang baru saja Anda kuasai.
 
 Ada pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

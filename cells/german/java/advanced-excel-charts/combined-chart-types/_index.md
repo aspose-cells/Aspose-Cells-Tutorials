@@ -88,10 +88,6 @@ url: /de/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramm als PNG exportieren und Datenreihen für kombiniertes Diagramm hinzufügen
 
 In diesem Tutorial werden Sie **Datenreihen** zu einer Excel-Arbeitsmappe **hinzufügen**, **Linien‑ und Säulendiagramm**‑Elemente **kombinieren** und lernen, wie man **Diagramm als PNG exportiert** mit Aspose.Cells für Java. Wir gehen jeden Schritt durch – vom Einrichten der Arbeitsmappe, dem Hinzufügen des Diagramms zu einem Arbeitsblatt, dem Anpassen der Legende, bis zum **Speichern der Arbeitsmappe als XLSX** und dem Erzeugen eines PNG‑Bildes des Diagramms. Am Ende haben Sie ein einsatzbereites kombiniertes Diagramm, das Sie in Berichte oder Dashboards einbetten können.
@@ -239,10 +235,3 @@ A: Umfassende Dokumentation und weitere Beispiele finden Sie auf der Aspose‑Re
 - [Wie man Beschriftungen zu Excel‑Diagrammen mit Aspose.Cells für Java hinzufügt](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Wie man ein Excel‑Diagramm mit Trendlinie erstellt und als Bild exportiert mit Aspose.Cells für Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Excel‑Diagramme als PDF exportieren mit Aspose.Cells für Java: Leitfaden für benutzerdefinierte Seitengrößen](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

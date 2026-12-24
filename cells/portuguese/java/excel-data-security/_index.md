@@ -7,18 +7,10 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segurança de Dados do Excel
-
 
 ## Introdução
 Em uma era em que os dados são reis, garantir a segurança das suas planilhas do Excel é fundamental. Seja lidando com dados financeiros sensíveis, relatórios comerciais confidenciais ou qualquer outra informação crítica, é crucial proteger seus arquivos do Excel contra acesso não autorizado e adulteração. O Aspose.Cells para Java oferece ferramentas poderosas para reforçar a segurança dos seus dados do Excel e, neste tutorial, mostraremos as etapas essenciais para proteger seus dados valiosos.
-
 
 ## Proteção por senha
 proteção por senha é sua primeira linha de defesa. Com o Aspose.Cells para Java, você pode definir uma senha para abrir e modificar seus arquivos do Excel. Essa dupla camada de proteção garante que apenas pessoas autorizadas possam acessar e fazer alterações em suas planilhas. Forneceremos exemplos de código para implementar essa medida de segurança perfeitamente.
@@ -42,11 +34,3 @@ Aprenda técnicas eficazes de mascaramento de dados usando Aspose.Cells para Jav
 Aprenda a auditar o acesso a arquivos usando o Aspose.Cells para API Java. Guia passo a passo com código-fonte e perguntas frequentes.
 ### [Validação de dados para segurança](./data-validation-for-security/)
 Aprimore a segurança de dados com Aspose.Cells para Java. Explore técnicas abrangentes de validação de dados. Aprenda a implementar validação e proteção robustas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

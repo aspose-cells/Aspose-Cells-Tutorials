@@ -23,10 +23,6 @@ title: 在Excel中设置打印区域并导出至PowerPoint – 步骤指南
 url: /zh/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中设置打印区域并导出到 PowerPoint – 完整编程教程
 
 是否曾需要在 Excel 工作表中**设置打印区域**，然后将该部分转换为 PowerPoint 幻灯片？你并非唯一有此需求的人。在许多报告流程中，同样的数据既要打印得美观，也需要出现在演示文稿中，通常会将第一行重复作为标题。好消息是，只需几行 C# 代码，你就可以**convert excel to powerpoint**，保持所有文本框可编辑，甚至可以自动**repeat title row**。
@@ -175,8 +171,3 @@ namespace ExcelToPowerPointDemo
 准备好下一步了吗？尝试批量自动转换数十份报告，或在导出后使用 PowerPoint SDK 添加自定义幻灯片布局。没有限制——大胆实验、突破常规，尽情享受编程文档生成的强大力量。
 
 如果你觉得本教程有帮助，请分享出去，留下你自己的改进建议，或浏览我们关于**export excel to pptx**及相关自动化主题的其他指南。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Vytvořte kolekci Smart Marker v C# – Kompletní průvodce
 url: /cs/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření kolekce inteligentních značek – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **create smart marker collection** v tabulce, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když se snaží programově vložit proměnné a vzorce do listu Excel.  
@@ -231,8 +227,3 @@ Nyní víte, jak **create smart marker collection** v C# a **define discount var
 Jste připraveni na další krok? Zkuste přidat podmíněné formátování založené na slevě, nebo načíst sazby slev z JSON konfiguračního souboru. Prozkoumání těchto variant prohloubí vaši znalost Aspose.Cells inteligentních značek a učiní vaši automatizaci Excelu skutečně flexibilní.
 
 Šťastné programování a nebojte se experimentovat — neexistuje žádný limit, co můžete s inteligentními značkami automatizovat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

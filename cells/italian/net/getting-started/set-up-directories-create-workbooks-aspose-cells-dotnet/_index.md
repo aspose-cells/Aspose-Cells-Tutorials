@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare directory e creare cartelle di lavoro utilizzando Aspose.Cells .NET
 
 Nello sviluppo software moderno, la gestione efficiente delle directory dei file e l'automazione della creazione di cartelle di lavoro di Excel sono competenze essenziali per le attività di elaborazione dati. Questo tutorial vi guiderà nella creazione di directory a livello di codice e nell'utilizzo di Aspose.Cells per .NET per creare e gestire cartelle di lavoro di Excel senza dover installare Microsoft Office.
@@ -244,11 +237,3 @@ Esplora queste risorse per approfondire le tue conoscenze:
 - **Prova gratuita**: [Prova gratuita di Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

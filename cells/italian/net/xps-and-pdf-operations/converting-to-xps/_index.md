@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione in XPS in .NET
 
 ## Introduzione
@@ -91,11 +85,3 @@ Sì, puoi adattare il codice in modo che esegua un ciclo su più file nella dire
 È possibile specificare l'indice del foglio desiderato nel `SheetRender` oggetto come mostrato nei nostri passaggi.
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?
 Puoi esplorare il [documentazione](https://reference.aspose.com/cells/net/) per funzionalità e opzioni più avanzate disponibili con la libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

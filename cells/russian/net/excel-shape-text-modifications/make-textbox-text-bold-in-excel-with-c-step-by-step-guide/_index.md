@@ -22,10 +22,6 @@ title: Сделать текст в TextBox жирным в Excel с помощ�
 url: /ru/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сделать текст в TextBox жирным в Excel с помощью C# – Пошаговое руководство
 
 Нужно **сделать текст в TextBox жирным** в файле Excel с помощью C#? В этом руководстве мы покажем, как *загрузить книгу Excel*, **изменить размер шрифта TextBox** и отформатировать текст фигуры с помощью Aspose.Cells.  
@@ -211,8 +207,3 @@ class MakeTextboxBoldDemo
 Есть свой вариант, которым хотите поделиться, или столкнулись с неожиданной ошибкой? Оставьте комментарий, и давайте продолжать обсуждение. Счастливого кодинга! 
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

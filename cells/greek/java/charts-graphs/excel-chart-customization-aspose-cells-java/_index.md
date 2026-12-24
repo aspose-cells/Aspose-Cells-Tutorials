@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσαρμογή γραφήματος Excel σε Java χρησιμοποιώντας Aspose.Cells
 Τα γραφήματα Excel είναι απαραίτητα για την αποτελεσματική οπτικοποίηση δεδομένων. Αυτό το σεμινάριο θα σας καθοδηγήσει στην προσαρμογή γραφημάτων Excel χρησιμοποιώντας **Aspose.Cells για Java**, εστιάζοντας στην απενεργοποίηση της αναδίπλωσης κειμένου για τη βελτίωση της σαφήνειας των ετικετών δεδομένων.
 
@@ -152,11 +145,3 @@ for (int i = 0; i < chart.getNSeries().getCount(); i++) {
 - **Φόρουμ υποστήριξης**: [Υποστήριξη Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας προς την τελειοποίηση της προσαρμογής γραφημάτων Excel με το Aspose.Cells για Java και αναβαθμίστε τον τρόπο που παρουσιάζετε δεδομένα. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

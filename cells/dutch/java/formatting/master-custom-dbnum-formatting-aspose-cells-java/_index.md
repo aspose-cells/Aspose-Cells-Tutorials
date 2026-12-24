@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste decimale getallen opmaken met Aspose.Cells in Java
 Ontgrendel de kracht van getalnotatie in Excel-stijl in uw Java-applicaties met Aspose.Cells. Deze uitgebreide handleiding begeleidt u bij het implementeren van aangepaste decimale getalnotatie (DBNum), waardoor uw gegevenspresentatie nauwkeurig en professioneel wordt.
 
@@ -179,11 +172,3 @@ Klaar voor de volgende stap? Probeer deze functies in uw projecten te implemente
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells en verbeter de manier waarop u Excel-gegevens in Java verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

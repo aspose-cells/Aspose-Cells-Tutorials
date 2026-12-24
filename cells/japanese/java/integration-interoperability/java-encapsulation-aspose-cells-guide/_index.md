@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用した Java でのカプセル化データ オブジェクトの実装
 
 ## 導入
@@ -219,11 +212,3 @@ Aspose.Cells およびカプセル化されたデータ オブジェクトを使
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 さらに詳しい情報やサポートについては、これらのリソースを自由に参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

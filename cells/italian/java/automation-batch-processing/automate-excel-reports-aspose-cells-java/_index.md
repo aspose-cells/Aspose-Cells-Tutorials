@@ -12,12 +12,6 @@ url: /it/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Crea dashboard KPI in Excel – Icone semaforo con Aspose.Cells Java  
 
 Excel rimane lo strumento di riferimento per i dashboard KPI, ma aggiungere manualmente icone semaforo, regolare le larghezze delle colonne e mantenere il file performante è un grattacapo. In questo tutorial **creerai un dashboard KPI in Excel** da zero con Aspose.Cells per Java, imparando a configurare dinamicamente le larghezze delle colonne, applicare icone di formattazione condizionale e gestire file Excel di grandi dimensioni in modo efficiente. Alla fine, avrai una cartella di lavoro pronta per la produzione che può essere salvata con una singola riga di codice Java.  
@@ -224,11 +218,3 @@ Itera attraverso le celle di ogni colonna, calcola la lunghezza massima dei cara
 **Ultimo aggiornamento:** 2026-04-21  
 **Testato con:** Aspose.Cells Java 25.3  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

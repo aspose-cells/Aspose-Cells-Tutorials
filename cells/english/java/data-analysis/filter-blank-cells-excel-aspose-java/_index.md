@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide
 
 ## Introduction
@@ -197,12 +190,3 @@ We encourage you to [try implementing this solution](https://releases.aspose.com
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you can confidently implement blank cell filtering in your Java applications using Aspose.Cells. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

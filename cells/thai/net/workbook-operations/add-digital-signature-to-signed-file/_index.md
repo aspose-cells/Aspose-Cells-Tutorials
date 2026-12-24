@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายเซ็นดิจิทัลลงในไฟล์ Excel ที่ลงนามแล้ว
 
 ## การแนะนำ
@@ -111,12 +105,3 @@ Console.WriteLine("AddDigitalSignatureToAnAlreadySignedExcelFile executed succes
 หากคุณพยายามที่จะเพิ่มลายเซ็นดิจิทัลลงในเอกสารที่ยังไม่ได้ลงนาม ระบบจะทำงานโดยไม่มีปัญหา แต่ลายเซ็นเดิมจะไม่มีอยู่
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำโดยละเอียดและเอกสารอ้างอิง API
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

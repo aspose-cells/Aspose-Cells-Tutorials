@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 從 Excel 工作簿中篩選圖表以增強資料處理
 
 ## 介紹
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputFilteringObjects.pdf", pOptions);
 - **文件:** 探索指南 [Aspose 文檔](https://reference。aspose.com/cells/net/).
 - **下載：** 取得最新的 Aspose.Cells 版本 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **購買和試用：** 考慮透過以下方式購買或免費試用 [Aspose 購買](https://purchase.aspose.com/buy) 和 [免費試用](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

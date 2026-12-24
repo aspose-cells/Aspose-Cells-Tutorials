@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bảo mật sổ làm việc Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện
 Mở khóa sức mạnh bảo mật sổ làm việc Excel được chia sẻ một cách dễ dàng bằng Aspose.Cells cho .NET. Trong hướng dẫn này, bạn sẽ tìm hiểu cách bảo vệ và hủy bảo vệ sổ làm việc, quản lý thuộc tính và tối ưu hóa hiệu suất.
 
@@ -148,11 +141,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách bảo vệ v�
 - **Tải xuống:** Truy cập các phiên bản mới nhất của Aspose.Cells cho .NET [đây](https://releases.aspose.com/cells/net/).
 - **Mua giấy phép:** Mua giấy phép đầy đủ để mở khóa tất cả các tính năng mà không bị giới hạn.
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để đánh giá khả năng của Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

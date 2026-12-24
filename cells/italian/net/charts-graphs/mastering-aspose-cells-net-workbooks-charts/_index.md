@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: creazione e personalizzazione di cartelle di lavoro e grafici a linee
 
 Desideri migliorare le tue competenze di automazione di Excel utilizzando C#? Che tu stia sviluppando applicazioni aziendali, automatizzando report o esplorando le funzionalità di visualizzazione dei dati, padroneggiare Aspose.Cells per .NET può semplificare notevolmente il tuo flusso di lavoro. Questo tutorial ti guiderà nella creazione di una cartella di lavoro e nell'aggiunta di grafici a linee personalizzabili nei tuoi fogli di lavoro utilizzando Aspose.Cells per .NET.
@@ -220,12 +213,3 @@ Come passo successivo, valuta la possibilità di esplorare tipi di grafici più 
 
 5. **Dove posso trovare risorse aggiuntive per imparare Aspose.Cells?**
    - Visita il [documentazione ufficiale](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

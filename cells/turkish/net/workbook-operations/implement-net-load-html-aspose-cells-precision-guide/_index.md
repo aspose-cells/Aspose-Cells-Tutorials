@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel'e HTML Nasıl Yüklenir: Hassas Yapılandırma Kılavuzu
 
 ## giriiş
@@ -167,12 +160,3 @@ Daha fazla özellik ve olasılığı keşfetmek için ek kaynaklara göz atmayı
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Artık gerekli bilgiye sahip olduğunuza göre, bu çözümleri projelerinize uygulamayı deneyin ve HTML'den Excel'e sorunsuz dönüşümleri deneyimleyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

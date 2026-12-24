@@ -63,10 +63,6 @@ title: Neues Excel‑Arbeitsbuch erstellen – Unicode‑ und XPS‑Export‑Lei
 url: /de/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Excel‑Arbeitsbuch erstellen – Unicode‑ & XPS‑Export‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man ein neues Excel‑Arbeitsbuch** erstellt, das ausgefallene Zeichen verarbeiten kann und trotzdem als XPS‑Datei druckbar ist? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie ein Unicode‑Glyph – etwa ein japanisches Kanji mit einem Variations‑Selektor – in einer Excel‑Zelle speichern und anschließend als hochqualitative XPS‑Dokument ausgeben wollen.  
@@ -241,14 +237,8 @@ Haben Sie eine Frage oder ein cooles Anwendungsbeispiel? Hinterlassen Sie einen 
 
 ![Screenshot der XPS‑Ausgabe, die das spezielle Unicode‑Zeichen zeigt – neues Excel‑Arbeitsbuch](/images/xps-unicode-output.png)
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel‑Arbeitsbuch als PDF speichern in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel‑Arbeitsbuch als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

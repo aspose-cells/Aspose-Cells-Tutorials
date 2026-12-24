@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاءمة العمود تلقائيًا في نطاق محدد Aspose.Cells .NET
 
 ## مقدمة
@@ -105,12 +99,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة لإنشاء ملفا�
 من الأفضل أن تقوم بتغليف الكود الخاص بك في كتل try-catch للتعامل مع أي استثناءات قد تنشأ عند العمل مع تدفقات الملفات أو عمليات Excel.
 ### أين يمكنني طلب المساعدة إذا واجهت مشاكل؟
 لدى Aspose منتدى دعم شامل. يمكنك زيارته لاستكشاف الأخطاء وإصلاحها والاستفسارات. [هنا](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

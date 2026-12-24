@@ -22,10 +22,6 @@ title: Jak opakovat položky v Excelu – Dynamické generování řádků pomoc
 url: /cs/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opakovat položky v Excelu – Dynamické generování řádků pomocí C#
 
 Už jste se někdy zamysleli **jak opakovat položky v Excelu** bez ručního kopírování řádků? Možná máte seznam objednávek, každou s několika položkami, a potřebujete přehledný list, který se automaticky rozšiřuje. V tomto tutoriálu uvidíte přesně to: budeme dynamicky generovat řádky v Excelu a **naplnit šablonu Excelu C#** pomocí výkonné funkce Smart Marker knihovny Aspose.Cells.
@@ -231,8 +227,3 @@ Co dál? Zkuste přidat součty, podmíněné formátování nebo exportovat ste
 Pokud se vám tento návod líbil, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegy nebo zanechte komentář níže. Šťastné programování a užívejte si sílu automatizovaného generování Excelu! 
 
 ![Snímek obrazovky vygenerovaných řádků v Excelu ukazující, jak opakovat položky v Excelu](/images/repeat-items-excel.png "jak opakovat položky v Excelu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

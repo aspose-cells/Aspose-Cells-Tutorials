@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir cabeçalhos e rodapés do Excel
 
 ## Introdução
@@ -167,11 +161,3 @@ Você pode verificar a documentação detalhada em [Documentação do Aspose.Cel
 
 ### Como obtenho suporte para o Aspose.Cells?
 Para obter suporte, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

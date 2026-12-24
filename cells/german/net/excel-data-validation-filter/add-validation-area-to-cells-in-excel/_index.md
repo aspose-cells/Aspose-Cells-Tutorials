@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validierungsbereich zu Zellen in Excel hinzufügen
 
 ## Einführung
@@ -134,11 +128,3 @@ Aspose bietet Bibliotheken für verschiedene Programmiersprachen, darunter C#, J
 
 ### Wo erhalte ich Support für Aspose.Cells?
 Sie können Hilfe bei deren [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

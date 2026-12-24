@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa dynamiska Excel-rapporter och konfigurera PDF-bokmärken med Aspose.Cells Java
 
 ## Introduktion
@@ -197,11 +190,3 @@ För ytterligare utforskning kan du överväga att fördjupa dig i mer avancerad
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Köp en licens](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

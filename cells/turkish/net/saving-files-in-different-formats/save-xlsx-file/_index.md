@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX Dosyasını Kaydet
 
 ## giriiş
@@ -89,11 +83,3 @@ Kesinlikle! Mevcut XLSX dosyalarını, dosya yolunu ileterek yükleyebilirsiniz.
 Bir web ortamında değilseniz, çalışma kitabını kullanmadan bir dosya yoluna kaydedebilirsiniz. `HttpResponse`.
 ### Ek desteği nereden bulabilirim?
 Şuraya erişebilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Herhangi bir soru veya sorununuz için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

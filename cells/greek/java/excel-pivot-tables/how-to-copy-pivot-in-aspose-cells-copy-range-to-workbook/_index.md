@@ -60,10 +60,6 @@ title: Πώς να αντιγράψετε το pivot στο Aspose.Cells – α�
 url: /el/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε pivot σε Aspose.Cells – αντιγραφή περιοχής σε βιβλίο εργασίας
 
 Αν χρειάζεστε **how to copy pivot** σε ένα αρχείο Excel χρησιμοποιώντας Aspose.Cells, αυτός ο οδηγός σας δείχνει τη συγκεκριμένη διαδικασία. Στο τέλος του tutorial θα μπορείτε να **copy range to workbook** διατηρώντας τον ορισμό του πίνακα pivot.
@@ -209,8 +205,3 @@ public class CopyPivotTableRange {
 - [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Πώς να εφαρμόσετε Slicers σε πίνακες Pivot χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

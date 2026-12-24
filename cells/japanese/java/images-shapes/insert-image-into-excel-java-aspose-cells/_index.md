@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaとAspose.Cellsを使用してExcelに画像を挿入する方法
 
 ## 導入
@@ -235,11 +228,3 @@ A4: ディレクトリ パスが存在し、適切な書き込み権限がある
 
 **Q5: Aspose.Cells はさまざまな画像形式を処理できますか?**
 A5: はい、JPEG、PNG、BMP、GIF など、さまざまな形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

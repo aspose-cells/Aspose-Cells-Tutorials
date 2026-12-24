@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 設定列寬（以像素為單位）
 
 ## 介紹
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 Aspose.Cells 主要為 .NET 語言設計，但它也有 Java、Android 和其他平台的版本。
 ### 有沒有辦法恢復我所做的改變？
 如果您將變更儲存到新文件，原始文件將保持不變。進行修改時務必保留備份。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

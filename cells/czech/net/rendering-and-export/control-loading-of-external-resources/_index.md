@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání externích zdrojů v Excelu do PDF v Aspose.Cells
 
 ## Zavedení
@@ -115,11 +109,3 @@ Ano! Zkušební verzi zdarma můžete získat na [Stránka s bezplatnou zkušebn
 jakýmikoli dotazy týkajícími se podpory můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?  
 Můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

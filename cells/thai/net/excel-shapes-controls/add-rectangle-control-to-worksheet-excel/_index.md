@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตัวควบคุมสี่เหลี่ยมผืนผ้าลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 ใช่ คุณสามารถวางสี่เหลี่ยมผืนผ้าไว้ในแถวและคอลัมน์ที่ระบุ หรือใช้ `PlacementType` เพื่อควบคุมวิธีการยึดให้แน่น
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Cells หรือไม่  
 ใช่ คุณสามารถรับได้ [ทดลองใช้งานฟรี](https://releases.aspose.com/) จากเว็บไซต์เพื่อทดสอบคุณลักษณะของห้องสมุดก่อนการซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

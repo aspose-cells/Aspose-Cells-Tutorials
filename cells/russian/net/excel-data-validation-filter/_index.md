@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка и фильтрация данных Excel
 
 ## Введение
@@ -32,11 +26,3 @@ Excel — это мощный инструмент управления данн
 Узнайте, как применять расширенные фильтры в Excel с помощью C# и Aspose.Cells. Пошаговое руководство включено для легкой реализации.
 ### [Добавить область проверки в ячейки Excel](./add-validation-area-to-cells-in-excel/)
 Научитесь добавлять области проверки в Excel с помощью Aspose.Cells для .NET с помощью нашего пошагового руководства. Улучшите целостность своих данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

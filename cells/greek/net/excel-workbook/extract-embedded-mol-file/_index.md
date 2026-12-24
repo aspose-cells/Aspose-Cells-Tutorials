@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ενσωματωμένου αρχείου Mol
 
 ## Εισαγωγή
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Αυτό αρχικοποιεί το βιβλίο εργασίας χρησιμοποιώντας το αρχείο Excel που περιέχει τα ενσωματωμένα αρχεία MOL.
-
 
 Ας αναλύσουμε τη διαδικασία εξαγωγής σε εύκολα βήματα.
 
@@ -147,11 +140,3 @@ Console.WriteLine("ExtractEmbeddedMolFile executed successfully.");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να έχετε πρόσβαση [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για καθοδήγηση και αντιμετώπιση προβλημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

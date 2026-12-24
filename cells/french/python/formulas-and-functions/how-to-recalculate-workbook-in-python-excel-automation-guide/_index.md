@@ -52,10 +52,6 @@ title: Comment recalculer un classeur en Python – Guide d'automatisation Excel
 url: /fr/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment recalculer un classeur dans Python – Guide d'automatisation Excel
 
 Vous vous êtes déjà demandé **how to recalculate workbook** après avoir inséré une formule dans une feuille ? Vous n'êtes pas seul. Dans de nombreux projets réels, vous poussez des données depuis Python, ajoutez une combinaison sophistiquée MAP/LAMBDA dans Excel, puis vous fixez une feuille figée parce que le moteur n'a jamais exécuté le calcul.  
@@ -219,8 +215,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

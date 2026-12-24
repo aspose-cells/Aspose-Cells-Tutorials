@@ -70,10 +70,6 @@ title: كيفية نسخ جدول محوري مع الحفاظ على أوراق
 url: /ar/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري مع الحفاظ على أوراق العمل
 
 إذا كنت بحاجة إلى **how to copy pivot table** من مصنف إلى آخر دون فقدان ذاكرة التخزين المؤقت للجدول المحوري، فإن هذا الدليل يوفر حلاً جاهزًا للتنفيذ. ستتعرف أيضًا على كيفية **copy worksheet with pivot** وكيفية **save workbook as pptx** مع الحفاظ على صناديق النص القابلة للتحرير. جميع الأمثلة تستخدم أحدث Aspose.Cells for .NET، لذا يمكنك إدراج الشيفرة في أي مشروع C# ورؤية النتائج فورًا.
@@ -326,8 +322,3 @@ class Program
 - [إنشاء مصنف جديد – كيفية نسخ ورقة عمل مع جدول محوري](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [كيفية نسخ جدول محوري في C# – تحويل Excel إلى PPTX، نسخ نطاق وإضافة صندوق نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [نسخ أوراق داخل المصنف باستخدام Aspose.Cells for .NET - دليل خطوة بخطوة](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

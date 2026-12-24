@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自訂 Excel 資料標籤
 
 透過使用 Aspose.Cells for .NET 掌握資料標籤自訂，釋放 Excel 圖表的全部潛力。本教學將引導您載入工作簿、存取工作表和圖表以及使用富文本增強資料標籤以改善資料呈現。
@@ -167,11 +160,3 @@ A5：官方文檔 [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/n
 - **免費試用**： [Aspose.Cells 免費試用](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

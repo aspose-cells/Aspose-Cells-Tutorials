@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания диаграмм в .NET с помощью Aspose.Cells: подробное руководство
 
 ## Введение
@@ -210,11 +203,3 @@ Workbook workbook = new Workbook();
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим всеобъемлющим руководством вы готовы улучшить свои приложения на основе Excel с помощью мощных возможностей построения диаграмм с помощью Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

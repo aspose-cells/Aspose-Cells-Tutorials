@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải hiệu quả các tệp Excel không có biểu đồ với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Bạn đã sẵn sàng để bắt đầu tối ưu hóa quy trình xử lý Exc
 - **Tài liệu**: Khám phá hướng dẫn chuyên sâu tại [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/).
 - **Tải xuống Aspose.Cells**: Nhận phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/cells/net/).
 - **Mua giấy phép**: Mua giấy phép để truy cập đầy đủ vào [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีจัดการความเข้ากันได้ของตารางสรุปข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 การทำงานกับไฟล์ Excel มักเกี่ยวข้องกับปัญหาความเข้ากันได้เมื่อจัดการตารางสรุปข้อมูลระหว่าง Excel เวอร์ชันหรือแพลตฟอร์มต่างๆ ความแตกต่างในการจัดการข้อมูลระหว่างเวอร์ชันเก่า เช่น Excel 2003 และเวอร์ชันใหม่กว่าอาจทำให้เกิดความยุ่งยาก คู่มือนี้จะแสดงวิธีจัดการกับความท้าทายเหล่านี้โดยใช้ Aspose.Cells สำหรับ .NET
@@ -163,12 +156,3 @@ A: ใช่ คุณสามารถปรับเปลี่ยนรู�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นเรียนรู้การจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET วันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

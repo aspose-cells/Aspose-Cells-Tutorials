@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja az Excelt manuális képletszámítással az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -155,11 +148,3 @@ Ha az Excel-munkafüzet képletszámítási módját manuálisra állítja az As
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az oktatóanyag szilárd alapot kíván biztosítani az Excel-munkafüzetek Aspose.Cells használatával történő optimalizálásához, lehetővé téve az alkalmazások teljesítményének és funkcionalitásának javítását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

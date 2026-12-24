@@ -52,10 +52,6 @@ title: Thêm bình luận vào ô Excel bằng Aspose.Cells C#
 url: /vi/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bình Luận vào Ô Excel bằng Aspose.Cells C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thêm bình luận vào ô Excel** mà không cần mở file thủ công chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải khó khăn này khi tự động hoá việc tạo báo cáo hoặc các bảng kiểm tra chất lượng. Tin tốt là gì? Với công cụ Smart Marker của Aspose.Cells, bạn có thể chèn một bình luận vào bất kỳ ô nào chỉ bằng một dòng mã C#.
@@ -220,8 +216,3 @@ Bạn có những kịch bản khác muốn khám phá—như thêm hình ảnh 
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

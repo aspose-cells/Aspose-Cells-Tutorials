@@ -22,10 +22,6 @@ title: Pivot को रिफ्रेश करना और Excel में �
 url: /hi/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Pivot को रीफ़्रेश कैसे करें और इमेज डालें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **Pivot को रीफ़्रेश** कैसे किया जाए जब स्रोत डेटा बदलता है, और फिर उसी शीट में एक नया चार्ट या टेबल इमेज डाल दिया जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में डेटा डेटाबेस में रहता है, Pivot टेबल उसे खींचती है, और अंतिम Excel फ़ाइल को नवीनतम आंकड़े एक चित्र के रूप में दिखाना होता है—ताकि नीचे के उपयोगकर्ता गलती से स्रोत को एडिट न कर सकें।
@@ -234,8 +230,3 @@ A: बिलकुल। `sheet.Pictures.Add(row, column, pivotImg)` का उ�
 बेझिझक प्रयोग करें—PNG को JPEG से बदलें, DPI बदलें, या कई पिक्चर जोड़ें। मुख्य विचार वही रहता है: डेटा को ताज़ा रखें, उसे इमेज में कैप्चर करें, और जहाँ ज़रूरत हो वहाँ एम्बेड करें।
 
 हैप्पी कोडिंग! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить текст Word Art с помощью встроенных стилей Aspose.Cells .NET
 
 ## Введение
@@ -145,11 +138,3 @@ wb.Save(outputDir + "outputAddWordArtTextWithBuiltinStyle.xlsx");
 - **Форум поддержки**: Взаимодействуйте с сообществом на [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь по созданию потрясающих документов Excel уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

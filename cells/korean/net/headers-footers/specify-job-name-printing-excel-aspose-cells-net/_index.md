@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일을 인쇄할 때 작업 이름을 지정하는 방법
 
 ## 소개
@@ -167,11 +160,3 @@ A5: 대용량 데이터 세트를 처리하려면 청크 단위로 읽고 인쇄
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 기술을 익히면 Aspose.Cells를 사용하여 .NET 애플리케이션에서 복잡한 인쇄 작업을 처리하는 데 필요한 역량을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

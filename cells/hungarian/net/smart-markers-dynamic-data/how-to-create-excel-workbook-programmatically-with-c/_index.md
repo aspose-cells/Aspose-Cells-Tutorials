@@ -35,10 +35,6 @@ title: Hogyan hozhatunk létre Excel munkafüzetet programozottan C#-ban
 url: /hu/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre Excel munkafüzetet programozott módon C#‑ban
 
 Ha **programozott módon szeretne Excel munkafüzetet létrehozni**, ez a bemutató egy komplett megoldást mutat be az Aspose.Cells okos jelölők és egy JSON‑szerű adatobjektum segítségével. Megmutatjuk, hogyan szúrjon be egy jelölőt, kössön egy JSON tömböt, dolgozza fel a jelölőket, és mentse az eredményt – mindezt egyetlen, futtatható C# konzolalkalmazásban.
@@ -238,8 +234,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

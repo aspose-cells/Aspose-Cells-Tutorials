@@ -36,10 +36,6 @@ title: Hogyan távolítsuk el az automatikus szűrőt az Excel táblákból C#�
 url: /hu/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el az autofiltert az Excel táblázatokból C#-ban
 
 Ha **el szeretné távolítani az autofiltert az Excelből**, ez az útmutató megmutatja, hogyan teheti ezt programozottan C#-al. Megtanulja, hogyan rejtheti el a szűrőnyilakat az Excelben, és hogyan tilthatja le a táblázat szűrőjét, hogy a munkalap tiszta legyen.
@@ -221,8 +217,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [hide filter arrows excel with C# – Complete Guide](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

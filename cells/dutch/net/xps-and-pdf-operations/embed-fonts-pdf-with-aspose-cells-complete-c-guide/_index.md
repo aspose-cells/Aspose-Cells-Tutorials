@@ -31,10 +31,6 @@ title: Lettertypen insluiten in PDF met Aspose.Cells – Complete C#‑gids
 url: /nl/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed fonts PDF met Aspose.Cells – Complete C# Gids
 
 Heb je je ooit afgevraagd hoe je **embed fonts PDF** kunt insluiten wanneer je een Excel-werkmap converteert met Aspose.Cells? Je bent niet de enige—veel ontwikkelaars lopen tegen problemen aan wanneer de gegenereerde PDF er verkeerd uitziet op machines die de bronlettertypen niet geïnstalleerd hebben.  
@@ -225,8 +221,6 @@ Omdat de cache van de draaitabel zich in het werkblad bevindt, breekt het kopië
 
 Door alles samen te voegen, hier is het volledige programma dat je in een console‑app kunt plaatsen en direct kunt uitvoeren:
 
-
-
 ## Wat je hierna moet leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
@@ -234,8 +228,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

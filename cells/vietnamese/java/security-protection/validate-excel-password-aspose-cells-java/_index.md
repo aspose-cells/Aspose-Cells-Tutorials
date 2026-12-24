@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xác thực mật khẩu Excel bằng Aspose.Cells trong Java
 
 **Mở khóa sức mạnh của bảo mật Excel: Làm chủ Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5: Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/jav
 - **Ủng hộ**: https://forum.aspose.com/c/cells/9
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao việc triển khai Aspose.Cells trong các dự án Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

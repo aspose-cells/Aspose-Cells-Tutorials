@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja ustawień automatycznego odzyskiwania skoroszytu za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -139,11 +132,3 @@ A5: Wizyta [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Jeśli po
 - **Pobierz Aspose.Cells:** Pobierz najnowszą wersję z [Strona wydania Aspose](https://releases.aspose.com/cells/net/).
 - **Zakup i licencjonowanie:** Aby uzyskać pełny dostęp, odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Zacznij od bezpłatnego okresu próbnego lub uzyskaj tymczasową licencję na [Strona licencyjna Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

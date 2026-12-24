@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Aspose.Cells .NET to Read Threaded Comments in Excel Worksheets
 
 ## Introduction
@@ -136,11 +129,3 @@ Next steps could include exploring other features of Aspose.Cells or integrating
 - **Purchase**: For licensing options, visit [Aspose Purchase Page](https://purchase.aspose.com/buy)
 - **Free Trial**: Start with a trial version at [Aspose Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License**: Apply for a temporary license on the [License Page](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

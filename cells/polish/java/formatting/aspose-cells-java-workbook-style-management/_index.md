@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja Aspose.Cells dla Java: skoroszyt i zarządzanie stylami
 
 ## Wstęp
@@ -270,11 +263,3 @@ A5: Obiekt HtmlSaveOptions konfiguruje sposób zapisywania plików Excel w forma
 - **Wsparcie:** [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym samouczkiem, będziesz dobrze wyposażony do wykorzystania Aspose.Cells for Java w swoich projektach, zwiększając produktywność i wydajność. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

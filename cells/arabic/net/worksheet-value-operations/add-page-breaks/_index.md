@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة فواصل الصفحات في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -80,12 +74,3 @@ workbook.Save(dataDir + "AddingPageBreaks_out.xls");
 لا يوفر Aspose.Cells ميزة تلقائية لإضافة فواصل الصفحات استنادًا إلى حجم المحتوى، ولكن يمكنك حساب المكان الذي يجب أن تحدث فيه الفواصل برمجيًا استنادًا إلى عدد الصفوف/الأعمدة.
 ### هل يمكنني تعيين فواصل الصفحات استنادًا إلى نطاق محدد من الخلايا؟
 نعم، يمكنك تحديد فواصل الصفحات لأي خلية أو نطاق من خلال توفير مرجع الخلية المقابل، مثل "A1" أو "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

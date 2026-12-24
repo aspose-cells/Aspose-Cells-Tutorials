@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การกู้คืนอัตโนมัติของ Java Workbook: การจัดการไฟล์ Excel ด้วย Aspose.Cells
 
 **การแนะนำ**
@@ -180,11 +173,3 @@ license.setLicense("path_to_your_license.lic");
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟีเจอร์เต็มรูปแบบเป็นเวลา 30 วันผ่านทาง [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว**: ขอรับอันหนึ่งเพื่อประเมินผล [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

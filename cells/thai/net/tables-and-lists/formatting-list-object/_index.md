@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบรายการวัตถุใน Excel ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -113,11 +107,3 @@ Aspose.Cells นำเสนอผลิตภัณฑ์หลากหลา�
 แน่นอน! คุณสามารถกำหนดสูตรที่กำหนดเองได้โดยใช้ `ListColumn.TotalsCalculation` คุณสมบัติสำหรับใช้คำนวณแบบเฉพาะเจาะจง เช่น ผลรวม ค่าเฉลี่ย หรือสูตรที่กำหนดเอง
 ### เป็นไปได้ไหมที่จะสร้างไฟล์ Excel อัตโนมัติโดยไม่ต้องติดตั้ง Excel?
 ใช่ Aspose.Cells เป็น API แบบสแตนด์อโลนที่ไม่จำเป็นต้องติดตั้ง Microsoft Excel บนเซิร์ฟเวอร์หรือเครื่องที่รันโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

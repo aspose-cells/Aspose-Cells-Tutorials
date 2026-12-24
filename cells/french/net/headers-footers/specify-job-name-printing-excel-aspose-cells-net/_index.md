@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment spécifier un nom de tâche lors de l'impression de fichiers Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -167,11 +160,3 @@ A5 : Envisagez de lire et d’imprimer par morceaux ou d’utiliser des structu
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En maîtrisant ces techniques, vous serez parfaitement équipé pour gérer des tâches d'impression complexes dans vos applications .NET avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-datavalidering i Java med Aspose.Cells
 ## Introduktion
 Att säkerställa dataintegritet är avgörande när man hanterar komplexa datamängder i Excel. Ogiltiga eller inkonsekventa poster kan leda till fel i analys och beslutsfattande. Aspose.Cells för Java är ett kraftfullt bibliotek som låter dig automatisera Excel-uppgifter direkt från dina Java-applikationer. Den här handledningen guidar dig genom att använda Aspose.Cells för att läsa in arbetsböcker, komma åt kalkylblad, hantera valideringsregler, definiera cellområden för valideringar och spara ändringar – allt med lätthet.
@@ -147,12 +140,3 @@ Du har lärt dig hur du laddar Excel-arbetsböcker, öppnar kalkylblad, hanterar
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 Den här guiden hjälper dig att implementera Excel-valideringar med Aspose.Cells i Java-applikationer. För ytterligare frågor, utforska FAQ eller kontakta Asposes supportcommunity.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

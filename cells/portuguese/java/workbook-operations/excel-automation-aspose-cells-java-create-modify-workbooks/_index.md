@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel com Aspose.Cells Java: Crie e modifique pastas de trabalho com eficiência
 
 ## Introdução
@@ -195,11 +188,3 @@ Agora você tem uma base sólida para automatizar tarefas do Excel com o Aspose.
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você estará no caminho certo para dominar a automação do Excel com o Aspose.Cells para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

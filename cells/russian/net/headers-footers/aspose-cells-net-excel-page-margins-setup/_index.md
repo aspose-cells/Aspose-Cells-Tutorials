@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Установка полей страницы в Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -173,12 +166,3 @@ document.Save("HeaderAndFooterMargins_out.xls");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните использовать Aspose.Cells для .NET уже сегодня и расширьте свои возможности обработки документов Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

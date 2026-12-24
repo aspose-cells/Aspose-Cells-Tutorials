@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में वॉटरमार्क कैसे जोड़ें
 
 आज की डिजिटल दुनिया में, स्प्रेडशीट जैसे दस्तावेज़ों को साझा करते समय अपने संवेदनशील डेटा की सुरक्षा करना महत्वपूर्ण है। वॉटरमार्क जोड़ना - एक सूक्ष्म लेकिन शक्तिशाली दृश्य संकेत - गोपनीयता या स्वामित्व का संकेत दे सकता है। यह व्यापक गाइड आपको एक्सेल शीट में वॉटरमार्क टेक्स्ट इफ़ेक्ट जोड़ने और कस्टमाइज़ करने के लिए .NET के लिए Aspose.Cells का उपयोग करने के बारे में बताता है।
@@ -171,12 +164,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY\output_out.xlsx");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अब जब आपके पास ज्ञान है, तो इन तकनीकों को व्यवहार में लाने और अपने एक्सेल दस्तावेज़ों को प्रभावी ढंग से सुरक्षित करने का समय आ गया है!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

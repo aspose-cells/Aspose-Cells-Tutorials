@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java：如何初始化自訂流提供者以實現高效率的檔案管理
 
 ## 介紹
@@ -180,12 +173,3 @@ public class ExportStreamProvider implements IStreamProvider {
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以順利掌握 Aspose.Cells for Java 並增強應用程式的檔案管理功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde beveiligingsinstellingen implementeren met voorbeeldcode met behulp van Aspose.Cells
 
 ## Invoering
@@ -137,12 +131,3 @@ Ja! U kunt een [gratis proefperiode](https://releases.aspose.com/) om de functie
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLS, XLSX, CSV en andere.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt toegang krijgen tot community-ondersteuning via de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

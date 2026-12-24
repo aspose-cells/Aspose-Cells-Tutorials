@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำระยะขอบมาใช้ในเวิร์กชีต
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 แน่นอน! Aspose.Cells ช่วยให้มีตัวเลือกในการจัดรูปแบบมากมายนอกเหนือจากระยะขอบ รวมถึงแบบอักษร สี และเส้นขอบ
 ### ฉันจะซื้อใบอนุญาตสำหรับ Aspose.Cells ได้อย่างไร?  
 คุณสามารถซื้อใบอนุญาตโดยตรงจาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

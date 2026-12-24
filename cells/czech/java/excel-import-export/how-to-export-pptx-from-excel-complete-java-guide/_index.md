@@ -50,10 +50,6 @@ title: Jak exportovat PPTX z Excelu – kompletní Java průvodce
 url: /cs/java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat PPTX z Excelu – Kompletní průvodce v Javě
 
 Už jste se někdy zamýšleli **jak exportovat pptx** přímo z Excel sešitu, aniž byste přišli o možnost úprav? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují během běhu převést tabulky na prezentační snímky, zejména když grafy a tvary musí zůstat editovatelné. V tomto tutoriálu vás provedeme praktickým řešením pomocí Aspose.Cells a Aspose.Slides a ukážeme vám přesně **jak exportovat pptx** při zachování původního rozvržení.
@@ -256,14 +252,8 @@ Pokud máte chuť dozvědět se více, podívejte se na následující souvisej�
 
 ## Co byste se měli naučit dál?
 
-
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

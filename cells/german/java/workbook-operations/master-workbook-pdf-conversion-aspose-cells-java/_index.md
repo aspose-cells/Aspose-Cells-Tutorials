@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassende Anleitung zum Konvertieren von Arbeitsmappen in PDFs mit Aspose.Cells Java
 
 ## Einführung
@@ -194,11 +187,3 @@ Bereit, Ihre Fähigkeiten zu erweitern? Tauchen Sie ein in die [Aspose.Cells-Dok
 - **Herunterladen:** Zugriff auf die neuesten Veröffentlichungen von [Aspose-Downloadseite](https://releases.aspose.com/cells/java)
 - **Kauflizenz:** Direktkaufmöglichkeiten verfügbar bei [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** Entdecken Sie die Funktionen mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

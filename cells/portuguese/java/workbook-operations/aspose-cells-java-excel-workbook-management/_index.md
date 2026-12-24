@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Instanciando e Acessando Pastas de Trabalho do Excel
 
 ## Introdução
@@ -217,11 +210,3 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

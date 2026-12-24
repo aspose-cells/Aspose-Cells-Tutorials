@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor Array secara Efisien ke Buku Kerja Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -191,11 +184,3 @@ A: Biasakan diri Anda dengan konsep dasar Java dan siapkan lingkungan pengembang
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Informasi Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

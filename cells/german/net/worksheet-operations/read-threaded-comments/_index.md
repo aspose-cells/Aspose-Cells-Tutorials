@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thread-Kommentare im Arbeitsblatt lesen
 
 ## Einführung
@@ -92,12 +86,3 @@ Ja! Sie können Aspose.Cells kostenlos testen. Hier finden Sie die Testversion [
 Auf jeden Fall! Sie können Fragen stellen und Hilfe finden im [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Wo kann ich Aspose.Cells kaufen?
 Wenn Sie sich für den Kauf von Aspose.Cells entscheiden, können Sie dies tun [Hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

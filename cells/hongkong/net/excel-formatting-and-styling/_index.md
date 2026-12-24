@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 格式和樣式
 
 ## 介紹
@@ -82,11 +76,3 @@
 使用 Aspose.Cells for .NET 在 C# 中建立 Excel 工作簿，套用自訂格式並儲存為 XLSX。
 ### [建立 Excel 檔案 C# – 設定儲存格樣式與貨幣格式](./create-excel-file-c-style-cells-and-set-currency-format/)
 使用 Aspose.Cells for .NET 在 C# 中建立 Excel 檔案，設定儲存格樣式並套用貨幣格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

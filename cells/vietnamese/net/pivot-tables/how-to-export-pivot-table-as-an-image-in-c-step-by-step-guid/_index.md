@@ -24,10 +24,6 @@ title: Cách xuất Pivot Table thành hình ảnh trong C# – Hướng dẫn t
 url: /vi/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Pivot Table dưới dạng hình ảnh trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách xuất pivot table dưới dạng hình ảnh trong C#** mà không cần dùng các công cụ chụp màn hình của bên thứ ba chưa? Bạn không phải là người duy nhất—các nhà phát triển thường cần một hình ảnh sạch sẽ của biểu đồ pivot để nhúng vào PDF, trang web hoặc báo cáo email. Tin tốt là gì? Chỉ với vài dòng mã, bạn có thể lấy pivot trực tiếp từ tệp Excel và ghi nó thành PNG.
@@ -276,8 +272,3 @@ Tất cả các mở rộng này dựa trên cùng những khái niệm cốt l�
 Chúng ta đã bao phủ mọi thứ bạn cần biết về **cách xuất pivot table dưới dạng hình ảnh trong C#**: tải workbook, trích xuất vùng pivot, và lưu nó thành tệp ảnh. Ví dụ hoàn chỉnh, có thể chạy ngay ở trên minh họa các bước cụ thể, giải thích “tại sao” mỗi lệnh được gọi, và chỉ ra các cạm bẫy thường gặp.
 
 Hãy thử với các tệp Excel của bạn, điều chỉnh độ phân giải, hoặc lặp qua nhiều pivot—có rất nhiều không gian để sáng tạo.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

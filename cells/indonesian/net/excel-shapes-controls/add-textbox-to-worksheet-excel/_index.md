@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Kotak Teks ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Anda dapat mengakses dokumentasi lengkap di [Aspose.Cells dokumentáció](https:
 Tentu saja! Jika Anda butuh bantuan, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 ### Használhatom az Aspose.Cells-t licenc nélkül?
 Meskipun Anda dapat menggunakan versi uji coba gratis, untuk mengakses fungsionalitas penuh, Anda perlu membeli lisensi. Lihat harganya [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

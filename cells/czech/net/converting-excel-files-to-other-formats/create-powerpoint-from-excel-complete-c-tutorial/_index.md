@@ -24,10 +24,6 @@ title: Vytvořte PowerPoint z Excelu – kompletní C# tutoriál
 url: /cs/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PowerPointu z Excelu – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vytvořit PowerPoint z Excelu**, ale nebyli jste si jisti, kterou API použít? Nejste v tom sami. Mnoho vývojářů narazí na problém, když chtějí převést tabulku bohatou na data do vylepšené prezentace, zejména když potřebují, aby textová pole zůstala po konverzi editovatelná.  
@@ -216,8 +212,3 @@ Nyní víte, jak **vytvořit PowerPoint z Excelu** pomocí Aspose.Cells, s plnou
 Jste připraveni na další výzvu? Zkuste kombinovat tento přístup s **Aspose.Slides** a programově přidávat přechody, poznámky přednášejícího nebo dokonce vložit vygenerované snímky do větší prezentace. Nebo experimentujte s převodem celého sešitu na více‑snímkovou prezentaci – ideální pro automatizované reportovací pipeline.
 
 Máte otázky nebo jste objevili chytrý trik? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

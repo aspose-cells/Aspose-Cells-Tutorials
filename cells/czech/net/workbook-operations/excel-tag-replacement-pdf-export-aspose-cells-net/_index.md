@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace se sešity pomocí Aspose.Cells pro .NET: Nahrazení tagů v Excelu a export do PDF
 
 ## Zavedení
@@ -203,12 +196,3 @@ Pro další zkoumání Aspose.Cells:
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9) 
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a odemkněte si výkonné funkce pro manipulaci s Excelem ve svých aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

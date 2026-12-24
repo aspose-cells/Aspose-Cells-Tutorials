@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách áp dụng kiểu ô trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tùy chọn định
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường thành thạo việc áp dụng các kiểu ô trong Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

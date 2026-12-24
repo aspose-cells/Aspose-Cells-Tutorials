@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementare intestazione e piè di pagina nel foglio di lavoro
 
 ## Introduzione
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Qui abbiamo creato un `Workbook` oggetto, che rappresenta il nostro file Excel. L' `PageSetup` del foglio di lavoro è dove possiamo modificare le opzioni di intestazione e piè di pagina.
 
-
 ## Passaggio 2: accedere alle proprietà del foglio di lavoro e di PageSetup
 
 In Aspose.Cells, ogni foglio di lavoro ha un `PageSetup` proprietà che controlla le funzionalità di layout, tra cui intestazioni e piè di pagina. Otteniamo il `PageSetup` oggetto per il nostro foglio di lavoro.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Con questo, `pageSetup` ora contiene tutte le impostazioni necessarie per personalizzare intestazioni e piè di pagina.
 
-
 ## Passaggio 3: imposta la sezione sinistra dell'intestazione
 
 Le intestazioni in Excel sono divise in tre sezioni: sinistra, centro e destra. Iniziamo impostando la sezione sinistra in modo che visualizzi il nome del foglio di lavoro.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Utilizzo `&A` Permette di visualizzare dinamicamente il nome del foglio di lavoro. Questa funzionalità è particolarmente utile se si hanno più fogli in una cartella di lavoro e si desidera che ogni intestazione rifletta il titolo del foglio.
-
 
 ## Passaggio 4: aggiungere data e ora al centro dell'intestazione
 
@@ -96,7 +87,6 @@ In questo codice:
 - `&T` inserisce l'ora corrente.
 - `"Times New Roman,Bold"` applica il carattere Times New Roman in grassetto a questi elementi.
 
-
 ## Passaggio 5: visualizzare il nome del file nella sezione destra dell'intestazione
 
 Per completare l'intestazione, mostriamo il nome del file sul lato destro, insieme a una regolazione del carattere.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` rappresenta il nome del file, rendendo chiaro a quale file appartengono le pagine stampate.
 - `&12` modifica la dimensione del carattere a 12 per questa sezione.
 
-
 ## Passaggio 6: aggiungere testo con carattere personalizzato alla sezione del piè di pagina sinistro
 
 Passiamo ai piè di pagina! Inizieremo impostando la sezione del piè di pagina sinistro con testo personalizzato e uno stile di carattere specifico.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 IL `&\"Courier New\"&14` l'impostazione nel codice soprastante applica il font "Courier New" con dimensione 14 al testo specificato (`123`). Il resto del testo mantiene il carattere predefinito del piè di pagina.
-
 
 ## Passaggio 7: inserire il numero di pagina al centro del piè di pagina
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Qui, `&P` Aggiunge il numero di pagina corrente alla sezione centrale del piè di pagina. È un piccolo dettaglio, ma fondamentale per documenti dall'aspetto professionale.
 
-
 ## Passaggio 8: mostra il conteggio totale delle pagine nella sezione del piè di pagina destro
 
 Infine, completiamo il piè di pagina visualizzando il numero totale di pagine nella sezione giusta.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` fornisce il numero totale delle pagine, consentendo ai lettori di sapere quanto è lungo il documento.
 
-
 ## Passaggio 9: salvare la cartella di lavoro
 
 Dopo aver impostato intestazioni e piè di pagina, è il momento di salvare la cartella di lavoro. Questo è il passaggio finale per generare un file Excel con intestazioni e piè di pagina completamente personalizzati.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Questa riga salva il file nella directory designata con le intestazioni e i piè di pagina personalizzati.
-
 
 ## Conclusione
 
@@ -178,11 +163,3 @@ Sì, puoi utilizzare vari codici dinamici (come `&D` per data o `&P` per il nume
 
 ### Come posso regolare l'altezza dell'intestazione o del piè di pagina?  
 Aspose.Cells fornisce opzioni all'interno di `PageSetup` classe per regolare i margini dell'intestazione e del piè di pagina, dandoti il controllo sulla spaziatura.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

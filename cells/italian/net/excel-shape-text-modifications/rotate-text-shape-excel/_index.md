@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruotare il testo con una forma in Excel
 
 ## Introduzione
@@ -116,11 +110,3 @@ Sì, la funzionalità può essere applicata ai formati più vecchi supportati da
 Puoi esplorare la versione completa [documentazione](https://reference.aspose.com/cells/net/) per ulteriori approfondimenti.
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi chiedere supporto visitando il [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

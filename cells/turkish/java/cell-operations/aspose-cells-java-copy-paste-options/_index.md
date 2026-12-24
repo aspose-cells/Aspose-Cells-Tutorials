@@ -51,10 +51,6 @@ url: /tr/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kopyalama ve yapıştırma seçenekleriyle değerleri nasıl yapıştırılır
 
 Excel raporlamasını Java’da otomatikleştirmek, Excel’i manuel olarak açmadan çalışma kitapları oluşturmanıza, birleştirmenize ve biçimlendirmenize olanak tanır. **Aspose.Cells** ile formüller, gizli satırlar ve hücre değerleri üzerinde tam kontrol elde eder, böylece raporlarınız doğru ve hafif kalır. Bu öğreticide **CopyOptions.ReferToDestinationSheet** kullanarak formüllerin doğru kalmasını ve **PasteOptions** ile yalnızca görünür değerleri nasıl yapıştıracağınızı öğreneceksiniz.
@@ -223,11 +219,3 @@ C: Evet, önce `CopyOptions` ile kopyalayıp ardından hedef aralıkta `PasteOpt
 - [Read Excel File Java – Master Workbook Cell Manipulation with Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Add Data to Cell in Excel Using Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Convert Excel Cell Row Column Indices with Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

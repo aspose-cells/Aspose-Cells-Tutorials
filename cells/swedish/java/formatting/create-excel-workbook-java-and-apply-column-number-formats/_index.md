@@ -35,10 +35,6 @@ title: Skapa Excel-arbetsbok i Java och tillämpa kolumners nummerformat
 url: /sv/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok i Java och tillämpa kolumnnummerformat
 
 Om du behöver **create Excel workbook java** och formatera numeriska kolumner, visar den här guiden exakt hur. Du kommer att lära dig att importera SQL-data till Excel, ange ett talformat för varje kolumn och **save workbook as XLSX** med Aspose.Cells-biblioteket.
@@ -252,8 +248,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

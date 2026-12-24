@@ -23,10 +23,6 @@ title: Skapa Excel-arbetsbok i C# – Lägg till anpassad egenskap och spara XLS
 url: /sv/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Lägg till anpassad egenskap & spara XLSB
 
 Behöver du **create Excel workbook C#** och bädda in någon anpassad metadata? I den här guiden går vi igenom hur du lägger till en anpassad egenskap, **save workbook as XLSB**, och senare **retrieve the custom property value**—allt med kort, körklar kod.  
@@ -198,8 +194,3 @@ Du vet nu hur du **create Excel workbook C#**, bäddar in en anpassad egenskap, 
 Känn dig fri att justera exemplet, byta ut det numeriska ID:t mot ett GUID, eller experimentera med olika filformat. API‑et är enkelt; den verkliga kraften kommer från hur du använder den dolda metadata i din affärslogik.
 
 Lycka till med kodningen! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

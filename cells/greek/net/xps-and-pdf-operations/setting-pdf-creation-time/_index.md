@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση χρόνου δημιουργίας PDF στο .NET
 
 ## Εισαγωγή
@@ -82,11 +76,3 @@ workbook.Save(dataDir + "output.pdf", options); // Αποθήκευση ως PDF
 Ναι, μπορείτε να κάνετε επανάληψη σε μια λίστα αρχείων και να εφαρμόσετε την ίδια διαδικασία μετατροπής σε καθένα από αυτά.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

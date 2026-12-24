@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان لصق الصفوف والأعمدة في .NET باستخدام Aspose.Cells لإدارة بيانات Excel
 
 هل تواجه صعوبة في إدارة بيانات Excel بكفاءة في تطبيقات .NET؟ اكتشف كيفية لصق الصفوف والأعمدة بسلاسة باستخدام Aspose.Cells لـ .NET. يغطي هذا البرنامج التعليمي خيارات متقدمة مثل `PasteOptions` للتعامل الأمثل مع البيانات.
@@ -169,11 +162,3 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 - **شراء**: شراء ترخيص من خلال [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:قم بتنزيل الميزات واختبارها على [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:الحصول على الاختبار الموسع من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

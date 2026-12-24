@@ -30,10 +30,6 @@ title: Excel 테이블에 이름 지정 및 이름 충돌 방지
 url: /ko/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 테이블에 이름 지정 및 이름 충돌 방지
 
 C# 프로젝트에서 **Excel 테이블에 이름 지정**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 또한 **named range 정의 방법**을 올바르게 확인하고 **워크시트에 테이블 추가** 시의 영향을 이해하게 됩니다.
@@ -226,8 +222,3 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 - [C#으로 Excel 테이블 이름 바꾸기 – 단계별 가이드](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Excel에서 테이블을 범위로 변환](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [C#에서 피벗 테이블 복사 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

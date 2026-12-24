@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer un saut de page spécifique d'une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -81,11 +75,3 @@ Actuellement, Aspose.Cells est disponible pour .NET, Java et plusieurs autres la
 Oui ! Vous pouvez télécharger une version d'essai gratuite depuis le [Page de publication d'Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Comment puis-je obtenir de l’aide si je rencontre un problème ?
 Vous pouvez contacter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide concernant toute question ou tout problème.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

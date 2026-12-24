@@ -35,10 +35,6 @@ title: Aspose.Cells set formula with EXPAND function – complete Java guide
 url: /java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells set formula with EXPAND function – complete Java guide
 
 If you need to **aspose cells set formula** programmatically, this tutorial shows you exactly how. You’ll learn how to use the EXPAND function to create a dynamic range that grows five rows and five columns from a starting cell, all from Java code.
@@ -224,17 +220,10 @@ From here you might explore:
 
 Feel free to experiment with different start cells, variable sizes, or named ranges to fit your specific automation scenario. If you found this **expand function example** helpful, share it with your team or contribute improvements on GitHub. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

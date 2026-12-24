@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna zarovnání buněk v Excelu bez ztráty formátování
 
 ## Zavedení
@@ -184,11 +178,3 @@ V případě jakýchkoli dotazů nebo problémů s podporou navštivte [fórum p
 
 ### Mohu použít více stylů najednou?
 Ano, můžete vytvořit více objektů Style a aplikovat je postupně nebo podmíněně podle potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

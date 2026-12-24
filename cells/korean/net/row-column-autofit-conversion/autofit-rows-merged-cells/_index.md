@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 병합된 셀에 대한 행 자동 맞춤 Aspose.Cells .NET
 
 ## 소개
@@ -146,11 +140,3 @@ Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 만들고, 조작�
 Aspose.Cells는 주로 .NET용으로 설계되었지만 C#, VB.NET 등 다른 .NET 호환 언어와도 함께 사용할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose 포럼에서 도움말과 리소스를 찾을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

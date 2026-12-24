@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hiệu ứng gạch ngang trên văn bản trong Excel
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Bạn có thể mua giấy phép cho Aspose.Cells thông qua trang web của h�
 Có, bạn có thể tìm thấy rất nhiều ví dụ và đoạn mã trong [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được sự hỗ trợ và giúp đỡ của cộng đồng từ [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Odemčení a uložení sešitů aplikace Excel
 
 ## Zavedení
@@ -172,11 +165,3 @@ Dalšími kroky jsou prozkoumání pokročilejších funkcí, jako je formátov�
 - **Dočasná licence:** Požádejte o dočasnou licenci pro přístup k plným funkcím [zde](https://purchase.aspose.com/temporary-license/)
 
 S touto příručkou jste nyní vybaveni k sebevědomé práci s excelovými soubory pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีสร้างแผ่นงาน – คู่มื�
 url: /th/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Worksheet – Tutorial C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีสร้าง worksheet** อย่างรวดเร็วโดยไม่ต้องเปิด Excel ด้วยตนเองทุกครั้งหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนมักเจออุปสรรคเมื่อจำเป็นต้อง **สร้าง Excel sheets** จากแหล่งข้อมูลและต้องการให้แต่ละ sheet มีชื่อที่มีความหมายและเปลี่ยนแปลงได้ ข่าวดีคือ? ด้วย Aspose.Cells คุณสามารถอัตโนมัติกระบวนการทั้งหมด, **ประมวลผล master sheet**, และสุดท้าย **บันทึก workbook เป็น XLSX** เพียงไม่กี่บรรทัดของโค้ด
@@ -269,8 +265,3 @@ namespace ExcelDynamicSheetsDemo
 เราได้ครอบคลุมขั้นตอนทั้งหมด: ตั้งค่า workbook, แทรก smart‑marker, ตั้งค่าชื่อ worksheet แบบไดนามิก, ประมวลผล master sheet เพื่อ **สร้าง Excel sheets**, และสุดท้าย **บันทึก workbook เป็น XLSX** ตัวอย่างสมบูรณ์, รันได้ทันที, และแสดงแนวทางปฏิบัติที่ดีที่สุดทั้งด้านประสิทธิภาพและการบำรุงรักษา  
 
 ลองใช้, ปรับรูปแบบการตั้งชื่อ, ป้อนข้อมูลธุรกิจจริงของคุณ, แล้วดูการทำงานอัตโนมัติของ Excel ของคุณพุ่งทะยาน หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างได้เลย — ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Excel Çalışma Kitaplarını Yükleme ve Değiştirme Eğitimi
 
 ## giriiş
@@ -173,12 +166,3 @@ C: Evet, bir çalışma kitabındaki birden fazla çalışma sayfasına aynı an
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel görevlerinizi bugün otomatikleştirmeye başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

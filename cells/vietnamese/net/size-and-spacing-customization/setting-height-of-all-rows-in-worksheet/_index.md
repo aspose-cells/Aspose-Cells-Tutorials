@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chiều cao hàng trong trang tính với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Có, Aspose.Cells yêu cầu giấy phép sử dụng thương mại. Bạn có 
 Hoàn toàn có thể! Bạn có thể tính chiều cao dựa trên nội dung trong các ô và sau đó thiết lập bằng cách sử dụng vòng lặp để điều chỉnh từng hàng khi cần.
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu mở rộng [đây](https://reference.aspose.com/cells/net/) để giúp bạn thực hiện các thao tác Excel tiếp theo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

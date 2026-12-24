@@ -38,10 +38,6 @@ title: Hogyan menthetünk munkafüzetet PDF-ként az Aspose.Cells használatáva
 url: /hu/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a munkafüzetet PDF-ként az Aspose.Cells segítségével C#-ban
 
 Ha gyorsan **save workbook as PDF**-t kell elvégeznie, ez az útmutató megmutatja a pontos kódot és az egyes lépések mögötti gondolatmenetet. Akár jelentéskészítő szolgáltatást, egy webalkalmazás export funkcióját, vagy egy automatizált kötegelt feladatot épít, megtanulja, hogyan konvertáljon Excel-t PDF-re megbízhatóan az Aspose.Cells segítségével.
@@ -233,8 +229,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása és mentése PDF-ként ASP.NET-ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel munkafüzet mentése PDF-ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Munkafüzet mentése PDF-ként C#‑ban – Excel exportálása PDF/A‑3b formátumba](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

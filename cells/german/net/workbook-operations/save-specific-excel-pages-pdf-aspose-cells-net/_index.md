@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So speichern Sie bestimmte Seiten einer Excel-Datei als PDF mit Aspose.Cells für .NET
 
 ## Einführung
@@ -183,11 +176,3 @@ Sind Sie bereit, diese Fähigkeiten in die Tat umzusetzen? Testen Sie die Implem
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Diese umfassende Anleitung führt Sie durch den Prozess der Konvertierung bestimmter Seiten aus einem Excel-Dokument in ein PDF mit Aspose.Cells für .NET. Setzen Sie diese Kenntnisse jetzt in Ihren Projekten um!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีคัดลอกช่วงพร้อมตาราง 
 url: /th/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกช่วงที่มีตาราง Pivot ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีคัดลอกช่วง** ที่มีตาราง Pivot โดยไม่ทำลายการเชื่อมโยงกับข้อมูลต้นทางหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ฉันเคยเจอปัญหาแบบนี้—ไฟล์ Excel มาพร้อมกับตาราง Pivot ที่ซับซ้อน และความต้องการคือการย้ายตำแหน่งหรือทำสำเนาข้อมูลไปที่อื่น  
@@ -195,8 +191,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 ![แผนภาพแสดงช่วงต้นทาง A1:G20 ถูกคัดลอกไปยัง A25 ในแผ่นงานเดียวกัน – วิธีคัดลอกช่วงที่มีตาราง Pivot](/images/how-to-copy-range-diagram.png "วิธีคัดลอกช่วงที่มีตาราง Pivot")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

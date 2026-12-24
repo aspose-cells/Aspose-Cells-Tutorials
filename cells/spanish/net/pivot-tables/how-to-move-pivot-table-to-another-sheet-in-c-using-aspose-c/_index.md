@@ -59,10 +59,6 @@ title: Cómo mover una tabla dinámica a otra hoja en C# usando Aspose.Cells
 url: /es/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mover una tabla dinámica a otra hoja en C# usando Aspose.Cells
 
 Si necesita **mover una tabla dinámica a otra hoja** en un archivo .xlsx, esta guía le muestra los pasos exactos. También aprenderá cómo **cargar un libro de Excel en C#** con Aspose.Cells, copiar la tabla dinámica asociada y guardar el resultado sin perder ninguna conexión de datos.
@@ -282,8 +278,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

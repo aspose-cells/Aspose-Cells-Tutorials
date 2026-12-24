@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج صورة خلفية ODS باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -151,12 +144,3 @@ image.Save(outputDir + "/background.jpg");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/net/)
 
 للحصول على الدعم الإضافي، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Création de rapports Excel dynamiques et configuration de signets PDF avec Aspose.Cells Java
 
 ## Introduction
@@ -197,11 +190,3 @@ Pour approfondir vos recherches, explorez des fonctionnalités plus avancées co
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Télécharger Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Acheter une licence](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

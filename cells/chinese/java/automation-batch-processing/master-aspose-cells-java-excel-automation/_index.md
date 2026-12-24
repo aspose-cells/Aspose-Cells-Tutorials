@@ -73,10 +73,6 @@ url: /zh/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 和 Java 批量处理 Excel 文件
 
 在现代数据管道中，**batch process excel files** 是常见需求——无论是生成月度报告、迁移旧版工作簿，还是在数千个电子表格上应用相同的 VBA 宏。Aspose.Cells for Java 让您无需安装 Microsoft Office 即可自动化每一步，从简单的控制台应用到云原生微服务都能完全掌控。在本教程中，您将看到如何显示库版本、从头创建工作簿、加载包含 VBA 宏和用户窗体的文件、复制工作表、复制 VBA 项目元素、转移 VBA 模块，最后保存更新后的文件。所有这些都可以在支持 Java 8+ 的任何操作系统上运行。
@@ -301,11 +297,6 @@ public class SaveWorkbook {
 **测试环境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
 ```java
    // Load the Aspose.Cells for Java library
    import com.aspose.cells.*;
@@ -328,11 +319,3 @@ public class SaveWorkbook {
 - [处理多个 Excel 文件 – 使用 Aspose.Cells Java 编辑超链接](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [掌握 Aspose.Cells for Java 的 Excel 自动化：完整指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [掌握 Aspose.Cells Java 的 Excel 工作簿优化：性能与 VBA 增强](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

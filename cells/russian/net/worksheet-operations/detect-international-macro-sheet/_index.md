@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить международный макролист в рабочей книге
 
 ## Введение
@@ -84,11 +78,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Aspose.Cells поддерживает различные форматы Excel, включая `.xls`, `.xlsx`, `.xlsm`, `.csv`и многое другое.
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку через форум Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förhandsgranska arbetsboken med Aspose.Cells
 
 ## Introduktion
@@ -93,11 +87,3 @@ Ja, du kan börja med en gratis provperiod [här](https://releases.aspose.com/).
 Nej, Aspose.Cells fungerar oberoende och kräver inte Excel.
 ### Var kan jag hitta support för Aspose.Cells?
 Support finns tillgänglig på deras [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

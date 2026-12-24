@@ -53,10 +53,6 @@ title: วิธีสร้าง PowerPoint จาก Excel ด้วย Aspos
 url: /th/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PowerPoint จาก Excel ด้วย Aspose.Cells
 
 หากคุณต้องการสร้าง PowerPoint จาก Excel คำแนะนำนี้จะแสดงวิธีแก้ไขแบบสั้นและครบวงจร คุณจะได้เห็นวิธีคัดลอก Pivot Table, ส่งออกช่วงที่เลือก, และบันทึกผลลัพธ์เป็นไฟล์ PPTX ด้วยเพียงไม่กี่บรรทัดของ C#  
@@ -206,8 +202,3 @@ namespace ExcelToPowerPointDemo
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

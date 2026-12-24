@@ -33,10 +33,6 @@ title: C#에서 Excel 워크북을 만들고 워크시트에 날짜 추가
 url: /ko/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북 만들기 및 워크시트에 날짜 추가
 
 프로그래밍 방식으로 **excel 워크북 만들기**가 필요하다면, 이 가이드에서는 **excel에 날짜 쓰기**와 **excel 파일 저장**을 *.xlsx* 워크북으로 수행하는 방법을 보여줍니다. 일본 황제 연호 문자열을 파싱하고 결과 `DateTime`을 셀 A1에 저장하는 완전한 실행 가능한 예제를 확인할 수 있습니다.
@@ -226,8 +222,3 @@ class Program
 - [Excel 워크북 만들기 C# – 주석 추가 및 XLSX로 저장](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel 워크북 만들기 – 열 자동 줄바꿈 및 XLSX로 저장](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

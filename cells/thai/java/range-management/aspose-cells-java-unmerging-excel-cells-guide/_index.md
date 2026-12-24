@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีแยกเซลล์ใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -151,11 +144,3 @@ Aspose.Cells Java สามารถใช้งานได้ในสถา�
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อการทดสอบขยายเวลาจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 
 คู่มือนี้จะช่วยให้คุณจัดการการทำงานของ Excel ใน Java โดยใช้ Aspose.Cells ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

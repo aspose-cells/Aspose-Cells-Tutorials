@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak edytować wątkowe komentarze w programie Excel za pomocą Aspose.Cells .NET
 
 dzisiejszym dynamicznym środowisku biznesowym kluczowa jest skuteczna współpraca. Często członkowie zespołu pozostawiają komentarze w udostępnionych plikach Excela, aby wyjaśnić punkty danych lub zasugerować zmiany — co prowadzi do bałaganu wątkowych komentarzy w kluczowych komórkach. Jeśli szukasz wydajnego sposobu na zarządzanie i edycję tych wątkowych komentarzy programowo, Aspose.Cells .NET oferuje potężne rozwiązanie. Ten samouczek przeprowadzi Cię przez edycję wątkowych komentarzy w programie Excel przy użyciu Aspose.Cells dla .NET.
@@ -192,11 +185,3 @@ Edytowanie wątków komentarzy w programie Excel za pomocą Aspose.Cells upraszc
 - **Wsparcie:** Współpracuj z innymi programistami i uzyskaj wsparcie [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do wykorzystania Aspose.Cells .NET w celu ulepszenia swoich aplikacji opartych na Excelu. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

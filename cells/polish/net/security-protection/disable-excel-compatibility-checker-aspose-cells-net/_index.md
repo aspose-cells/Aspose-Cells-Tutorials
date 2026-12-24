@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyłączyć sprawdzanie zgodności programu Excel za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ A5: Sprawdź uprawnienia do katalogu, upewnij się, że określono prawidłowe �
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś usprawnianie zarządzania plikami Excela dzięki Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

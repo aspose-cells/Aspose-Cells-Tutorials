@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер группировки и суммирования рабочих книг в Excel с помощью Aspose.Cells .NET
 
 Excel — незаменимый инструмент для анализа данных, но управление большими наборами данных может быть сложным. С Aspose.Cells for .NET вы можете без усилий инициализировать рабочие книги, группировать строки или столбцы, устанавливать итоговые столбцы и эффективно сохранять файлы. Это руководство проведет вас через эти функции для улучшения управления файлами Excel.
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "/output.xls");
 ---
 
 Следуя этому руководству, вы на пути к освоению работы с файлами Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

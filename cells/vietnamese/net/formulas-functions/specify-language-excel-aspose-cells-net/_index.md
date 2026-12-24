@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chỉ định ngôn ngữ của tệp Excel bằng Aspose.Cells .NET
 Trong môi trường kinh doanh toàn cầu ngày nay, việc quản lý tài liệu bằng nhiều ngôn ngữ là rất quan trọng. Cho dù bạn đang chuẩn bị báo cáo cho các bên liên quan quốc tế hay đảm bảo tuân thủ các quy định của địa phương, việc thiết lập ngôn ngữ cho các tệp Excel của bạn có thể là một nhiệm vụ đơn giản nhưng thiết yếu. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để chỉ định ngôn ngữ của tệp Excel một cách dễ dàng.
 
@@ -141,11 +134,3 @@ A: Các vấn đề thường gặp bao gồm quên lưu thay đổi hoặc tham
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

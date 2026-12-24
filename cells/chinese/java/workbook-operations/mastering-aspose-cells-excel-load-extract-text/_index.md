@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：高效地从 Excel 工作簿中加载和提取文本
 
 ## 介绍
@@ -198,11 +191,3 @@ Aspose.Cells for Java可以集成到各种应用程序中：
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells for Java 之旅，释放 Excel 文件处理的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

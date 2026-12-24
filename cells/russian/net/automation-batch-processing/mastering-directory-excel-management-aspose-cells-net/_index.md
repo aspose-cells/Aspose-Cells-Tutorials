@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление главным каталогом и файлами Excel в .NET с помощью Aspose.Cells
 
 ## Введение
@@ -215,12 +208,3 @@ Aspose.Cells для .NET — это библиотека, которая поз�
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

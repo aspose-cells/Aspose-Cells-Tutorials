@@ -51,10 +51,6 @@ title: Java'da WRAPCOLS Nasıl Kullanılır – Tam Excel WRAPCOLS Örneği
 url: /tr/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da WRAPCOLS Kullanımı – Tam Excel WRAPCOLS Örneği
 
 Hiç **WRAPCOLS nasıl kullanılır** diye merak ettiniz mi, basit bir diziyi Excel’de düzenli bir tabloya dönüştürmeniz gerektiğinde? Tek başınıza değilsiniz. Birçok geliştirici `WRAPCOLS` fonksiyonunu ilk gördüklerinde bir duvara çarpar ve “Bu formülü Java’dan bir hücreye nasıl yazarım?” diye düşünür. İyi haber? Doğru adımları bildiğinizde oldukça basit.
@@ -238,17 +234,10 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspo
 
 ![how to use wrapcols example](/images/wrapcols-demo.png "how to use wrapcols in Java – screenshot of spilled data")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Java için Aspose.Cells ile Excel’de Hücre Aralıklarını Nasıl Seçilir (2023 Rehberi)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Java için Aspose.Cells ile Excel’de Aktif Hücreyi Nasıl Ayarlarsınız: Tam Rehber](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Java için Aspose.Cells ile Excel Çalışma Kitaplarına Satır Nasıl Eklenir](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

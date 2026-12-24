@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des classeurs et des feuilles de calcul avec Aspose.Cells pour .NET
 
 Gérez efficacement vos classeurs Excel dans vos applications .NET grâce à la puissante bibliothèque Aspose.Cells. Ce guide complet vous guidera dans la création de classeurs, l'accès aux feuilles de calcul, la gestion des plages de cellules, l'insertion de valeurs, l'habillage du texte, l'ajustement automatique des lignes et l'enregistrement des classeurs.
@@ -192,11 +185,3 @@ Aspose.Cells prend en charge divers formats de feuille de calcul tels que CSV, O
 - **Essai gratuit :** [Obtenez un essai gratuit](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Forum communautaire Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

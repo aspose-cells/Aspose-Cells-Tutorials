@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize o Excel com cálculo de fórmula manual usando Aspose.Cells para .NET
 
 ## Introdução
@@ -155,11 +148,3 @@ Ao definir o modo de cálculo de fórmulas da sua pasta de trabalho do Excel com
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Este tutorial tem como objetivo fornecer uma base sólida para otimizar pastas de trabalho do Excel usando o Aspose.Cells, permitindo que você melhore o desempenho e a funcionalidade dos seus aplicativos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

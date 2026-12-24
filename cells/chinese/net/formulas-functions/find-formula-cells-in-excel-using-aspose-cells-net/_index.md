@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中查找和管理公式单元格
 
 欢迎阅读我们关于使用 Aspose.Cells for .NET 的全面指南。探索这个强大的库如何帮助您以编程方式操作 Excel 文件，尤其是在处理大型数据集和复杂公式时。
@@ -119,11 +112,3 @@ Aspose.Cells .NET 提供多种应用程序：
 - [临时执照](https://purchase.aspose.com/temporary-license/) 
 
 立即开始使用 Aspose.Cells for .NET 简化您的 Excel 文件操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

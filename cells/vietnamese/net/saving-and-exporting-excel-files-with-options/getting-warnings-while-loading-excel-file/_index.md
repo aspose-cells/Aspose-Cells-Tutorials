@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận cảnh báo khi tải tệp Excel trong .NET
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Bạn có thể mua Aspose.Cells trực tiếp từ [trang mua hàng](https://pu
 Bạn có thể xử lý nhiều cảnh báo khác nhau như tên trùng lặp được xác định, cảnh báo công thức và cảnh báo kiểu bằng cách sử dụng `WarningCallback`.
 ### Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể kiểm tra toàn diện [tài liệu ở đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

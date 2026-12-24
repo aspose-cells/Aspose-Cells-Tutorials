@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Учебники по проверке данных Excel для Aspose.Cells Java
 
 Наши руководства по проверке данных показывают, как обеспечить целостность данных в таблицах Excel с помощью Aspose.Cells для Java. Эти пошаговые руководства научат вас создавать различные правила проверки, настраивать сообщения ввода, настраивать оповещения об ошибках и программно управлять поведением проверки. Каждое руководство включает полные примеры кода Java для распространенных сценариев проверки, помогая вам создавать приложения, которые направляют пользователей к правильному вводу данных, предотвращая недопустимые входные данные.
@@ -22,7 +15,6 @@
 - Пошаговая реализация с полными примерами кода
 - Лучшие практики и методы оптимизации
 - Решения распространенных проблем при проверке данных
-
 
 ## Доступные обучающие материалы
 
@@ -56,8 +48,6 @@
 ### [Как проверить раскрывающиеся списки Excel с помощью Aspose.Cells для Java](./validate-excel-dropdowns-aspose-cells-java/)
 Узнайте, как проверять раскрывающиеся списки в ячейках Excel с помощью Aspose.Cells для Java. Оптимизируйте процесс проверки данных с помощью нашего всеобъемлющего руководства.
 
-
-
 ## Дополнительные ресурсы
 
 - [Документация по Aspose.Cells для Java](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@
 - [Загрузить Aspose.Cells для Java](https://releases.aspose.com/cells/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

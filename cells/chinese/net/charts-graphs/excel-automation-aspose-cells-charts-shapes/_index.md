@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 自动化：使用 Aspose.Cells for .NET 在 Excel 工作簿中创建图表和形状
 
 ## 介绍
@@ -171,12 +164,3 @@ Aspose.Cells 还可以与数据库或云存储等其他系统无缝集成，增�
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南，您现在可以使用 Aspose.Cells for .NET 创建复杂的 Excel 工作簿。立即开始探索和扩展您的自动化功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

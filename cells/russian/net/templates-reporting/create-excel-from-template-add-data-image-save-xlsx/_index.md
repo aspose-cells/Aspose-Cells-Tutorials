@@ -31,10 +31,6 @@ title: Создать Excel из шаблона – добавить данны�
 url: /ru/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать Excel из шаблона – Полное руководство на C#
 
 Нужно **создать Excel из шаблона** на C#? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации отчётов, счетов‑фактур или панелей мониторинга. В этом руководстве мы пошагово пройдём через практическое, сквозное решение, которое покажет, как загрузить шаблон, **добавить данные в Excel**, вставить **изображение в Excel**, а затем **сохранить книгу как XLSX**, чтобы вы могли отправить файл пользователям или в downstream‑системы.
@@ -100,15 +96,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 Имея книгу в памяти, следующий логичный шаг — **добавить данные в Excel**. Представьте, что у вас есть список продаж, который нужно поместить в таблицу, начинающуюся с ячейки `A2`. Вот лаконичный способ сделать это:
 
-
-
 ## Related Tutorials
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

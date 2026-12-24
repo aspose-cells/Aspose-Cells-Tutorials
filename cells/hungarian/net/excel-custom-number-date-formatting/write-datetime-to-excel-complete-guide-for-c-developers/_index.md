@@ -23,10 +23,6 @@ title: Dátum és idő írása Excelbe – Teljes útmutató C# fejlesztőknek
 url: /hu/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum és idő írása Excelbe – Teljes útmutató C# fejlesztőknek
 
 Valaha is szükséged volt **write datetime to Excel**-re, de nem tudtad, melyik API hívás tárolja valóban az Excel dátumot? Nem vagy egyedül. Sok vállalati eszközben egy C# `DateTime`-ot kell egy táblázatba helyezni, és az eredménynek úgy kell viselkednie, mint egy valódi Excel dátum – rendezhető, szűrhető, és készen áll a pivot táblákra.  
@@ -180,8 +176,3 @@ Ezekkel a négy lépéssel biztonságosan **insert date into worksheet** tudsz v
 Nyugodtan kísérletezz—cseréld le a japán erát a gregorián naptárra, módosítsd a célcellát, vagy exportálj más fájlformátumba (CSV, ODS). A lényeg ugyanaz: elemezd, konvertáld, és **write datetime to Excel** magabiztosan.
 
 Boldog kódolást, és legyenek a táblázataid mindig helyesen rendezhetők!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

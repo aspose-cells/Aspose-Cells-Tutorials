@@ -51,10 +51,6 @@ title: Aspose.Cells C#를 사용하여 Excel 셀에 주석 추가
 url: /ko/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells C#를 사용하여 Excel 셀에 주석 추가
 
 파일을 직접 열지 않고 **Excel 셀에 주석을 추가**하는 방법이 궁금하셨나요? 혼자가 아닙니다—보고서 생성이나 품질‑검사 시트를 자동화할 때 많은 개발자들이 이 문제에 부딪힙니다. 좋은 소식은? Aspose.Cells의 Smart Marker 엔진을 사용하면 C# 코드 한 줄로 어떤 셀에도 주석을 삽입할 수 있습니다.
@@ -219,8 +215,3 @@ Smart Marker 엔진은 Aspose.Cells가 읽을 수 있는 모든 형식을 지원
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

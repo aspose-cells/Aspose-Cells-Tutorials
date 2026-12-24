@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 文档版本
 
 ## 介绍
@@ -174,11 +167,3 @@ workbook.Save(outputDir + "outputSpecifyDocumentVersionOfExcelFile.xlsx", SaveFo
 - **支持论坛**：获取帮助并分享见解 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 
 通过这份全面的指南，您现在可以使用 Aspose.Cells for .NET 有效地管理 Excel 文档版本。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

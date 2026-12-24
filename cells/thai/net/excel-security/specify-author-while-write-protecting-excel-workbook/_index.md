@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุผู้เขียนขณะเขียนปกป้องสมุดงาน Excel
 
 ## การแนะนำ
@@ -119,11 +113,3 @@ Aspose.Cells เป็นไลบรารีที่ต้องเสีย�
 
 ### ฉันควรทำอย่างไรหากต้องการความช่วยเหลือ?  
 หากมีคำถามหรือต้องการความช่วยเหลือในการแก้ไขปัญหา ชุมชน Aspose จะให้ความช่วยเหลือคุณเป็นอย่างดี คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So geben Sie beim Drucken von Excel-Dateien mit Aspose.Cells für .NET einen Auftragsnamen an
 
 ## Einführung
@@ -167,11 +160,3 @@ A5: Erwägen Sie das Lesen und Drucken in Blöcken oder die Verwendung speichere
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie diese Techniken beherrschen, sind Sie bestens gerüstet, um komplexe Druckaufgaben in Ihren .NET-Anwendungen mit Aspose.Cells zu bewältigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

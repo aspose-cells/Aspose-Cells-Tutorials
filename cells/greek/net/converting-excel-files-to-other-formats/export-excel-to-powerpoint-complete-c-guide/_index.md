@@ -24,10 +24,6 @@ title: Εξαγωγή Excel σε PowerPoint – Πλήρης Οδηγός C#
 url: /el/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε PowerPoint – Πλήρης Οδηγός C#
 
 Χρειάζεστε **export Excel to PowerPoint**; Βρίσκεστε στο σωστό μέρος. Είτε δημιουργείτε μια εβδομαδιαία παρουσίαση πωλήσεων είτε αυτοματοποιείτε μια διαδικασία αναφοράς, η μετατροπή ενός φύλλου εργασίας Excel σε μια παρουσίαση PowerPoint μπορεί να σας εξοικονομήσει ώρες εργασίας αντιγραφής‑και‑επικόλλησης.  
@@ -241,8 +237,3 @@ A: Απόλυτα. Το Aspose.Cells είναι μια καθαρή βιβλιο
 Δοκιμάστε τον κώδικα, προσαρμόστε την περιοχή εκτύπωσης και παρακολουθήστε τα δεδομένα Excel να εμφανίζονται μαγικά στο PowerPoint—χωρίς χειροκίνητη αντιγραφή‑επικόλληση. Εάν αντιμετωπίσετε προβλήματα, ελέγξτε την τεκμηρίωση του Aspose.Cells ή αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική!  
 
 ![Διάγραμμα που δείχνει τη ροή εξαγωγής excel σε powerpoint](/images/export-excel-to-powerpoint.png "ροή εξαγωγής excel σε powerpoint")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi sổ làm việc Excel thành PDF có kiểu dáng bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -180,12 +173,3 @@ Hướng dẫn này hướng dẫn bạn cách tạo và định dạng sổ là
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn sử dụng chi tiết tại [Tài liệu Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: คัดลอกแถวใน Excel – รักษาตารา�
 url: /th/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกแถวใน Excel – รักษาตาราง Pivot ขณะทำสำเนาแถว
 
 เคยต้องการ **copy rows excel** ขณะรักษาตาราง pivot ไม่ให้เสียหายหรือไม่? ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันที่สมบูรณ์และสามารถรันได้ ซึ่งจะแสดงให้คุณเห็น **วิธีคัดลอกแถว**, รักษาพฤติกรรม **preserve pivot table**, และแม้กระทั่ง **duplicate rows with pivot** ข้ามชีตโดยใช้ Aspose.Cells for .NET
@@ -194,8 +190,3 @@ A: ไม่ได้โดยตรงกับ `CopyRows`. ให้วนล�
 หากเจอปัญหาใด ๆ แสดงความคิดเห็นด้านล่างหรือทักมาที่ GitHub ของฉัน โค้ดดิ้งสนุก ๆ และขอให้คุณเพลิดเพลินกับเวลาที่ประหยัดได้จากการไม่ต้องลาก Excel ด้วยมือ!
 
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

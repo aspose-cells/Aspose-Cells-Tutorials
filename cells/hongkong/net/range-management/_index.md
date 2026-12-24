@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 進行範圍管理
 
 ## 介紹
@@ -164,11 +157,3 @@ Excel 範圍是儲存格的集合，構成了電子表格中資料組織和操�
 - **允許編輯範圍**：在受保護的工作表中定義特定的可編輯區域
 
 透過掌握這些先進的範圍管理技術，您可以創建更有效率的 Excel 自動化解決方案，該解決方案處理邏輯資料組而不是單一單元格，從而降低程式碼複雜性並提高效能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

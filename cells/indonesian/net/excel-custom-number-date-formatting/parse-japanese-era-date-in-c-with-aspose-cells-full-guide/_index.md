@@ -60,10 +60,6 @@ title: Mengurai Tanggal Era Jepang di C# dengan Aspose.Cells – Panduan Lengkap
 url: /id/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai Tanggal Era Jepang di C# dengan Aspose.Cells – Panduan Lengkap
 
 Pernahkah Anda perlu **mengurai tanggal era Jepang** langsung dari lembar Excel? Mungkin Anda menarik data dari sistem warisan yang masih menggunakan “令和3年5月12日” dan Anda menginginkan `DateTime` yang bersih untuk menjalankan laporan. Dalam tutorial ini kami akan membahas contoh lengkap yang siap dijalankan yang mengubah string bergaya era tersebut menjadi tanggal C# yang tepat—tanpa tebak‑tebakan.
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang 
 - [Cara Menerapkan Validasi Tanggal di .NET Menggunakan Aspose.Cells: Panduan Komprehensif](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Ubah Sistem Tanggal Excel ke 1904 menggunakan Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Konversi Excel ke PDF secara Efisien dengan Format Tanggal Kustom Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

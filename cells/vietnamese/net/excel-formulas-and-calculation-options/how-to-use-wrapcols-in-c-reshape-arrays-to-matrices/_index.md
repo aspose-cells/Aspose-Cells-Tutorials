@@ -47,10 +47,6 @@ title: Cách sử dụng WRAPCOLS trong C# – Chuyển đổi mảng thành ma 
 url: /vi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng WRAPCOLS trong C# – Chuyển Đổi Mảng Thành Ma trận
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** khi cần chuyển một danh sách số phẳng thành một bảng gọn gàng chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cố gắng chuyển đổi một danh sách 1‑chiều thành lưới 2‑chiều mà không phải viết nhiều đoạn vòng lặp. Tin tốt là gì? Hàm WRAPCOLS (đôi khi được gọi là hàm wrap columns) thực hiện toàn bộ công việc chỉ trong một dòng, và bạn có thể chèn nó trực tiếp vào một workbook Excel từ C#.
@@ -205,15 +201,8 @@ Bây giờ bạn đã **converted 1d to 2d** cho bất kỳ độ dài nào, và
 
 ## Ví Dụ Hoàn Chỉnh (Sẵn Sàng Sao Chép‑Dán)
 
-
-
 ## Hướng Dẫn Liên Quan
 
 - [Cách Sử Dụng Aspose.Cells cho .NET để Hiển Thị Dải Ô dưới Dạng Nhãn Dữ Liệu trong Biểu Đồ](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Cách Sử Dụng Aspose.Cells cho .NET để Nhóm Hàng và Cột trong Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Cách Sử Dụng Hàm IF trong Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

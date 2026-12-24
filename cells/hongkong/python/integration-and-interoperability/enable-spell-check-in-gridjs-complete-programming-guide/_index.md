@@ -58,10 +58,6 @@ title: 在 GridJs 中啟用拼寫檢查 – 完整程式設計指南
 url: /zh-hant/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 GridJs 中啟用拼寫檢查 – 完整程式指南
 
 有沒有想過 **如何在 GridJs 工作表中啟用拼寫檢查**，卻不想翻閱無盡的文件？你並不孤單。在本教學中，我們將一步步說明如何開啟拼寫檢查、啟用語法檢查、設定拼寫檢查的語言，最後取得客戶端設定的 JSON，以便檢視或持久化這些設定。
@@ -281,7 +277,6 @@ python gridjs_helpers.py
 
 ![已啟用拼寫檢查的 GridJs 設定面板截圖](https://example.com/images/enable-spell-check.png "在 GridJs 設定中啟用拼寫檢查")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
@@ -289,8 +284,3 @@ python gridjs_helpers.py
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera utsnitt i Aspose.Cells .NET
 
 ## Introduktion
@@ -114,11 +108,3 @@ Du kan köpa en licens [här](https://purchase.aspose.com/buy) eller skaffa ett 
 Absolut! Med utskärare kan användare interaktivt filtrera och utforska data i dina Excel-filer.
 ### I vilka format kan jag spara min arbetsbok?  
 Aspose.Cells stöder olika format som XLSX, XLS och CSV, bland andra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak zkopírovat písmo z buňky v Excelu do TextBoxu – krok za krokem
 url: /cs/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat písmo z buňky Excel do TextBoxu – kompletní C# tutoriál
 
 Už jste někdy potřebovali **kopírovat písmo** z buňky tabulky a udělat, aby UI textové pole vypadalo naprosto stejně? Nejste v tom sami. V mnoha nástrojích pro reportování nebo vlastních dashboardech se setkáte s tím, že načítáte data z Excelu a snažíte se zachovat vizuální věrnost — rodinu písma, velikost a barvu — beze změny.  
@@ -260,8 +256,3 @@ Máte další otázky? Zanechte komentář nebo prozkoumejte související téma
 ---
 
 ![příklad kopírování písma](placeholder-image.jpg "jak kopírovat písmo z buňky Excel do TextBoxu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

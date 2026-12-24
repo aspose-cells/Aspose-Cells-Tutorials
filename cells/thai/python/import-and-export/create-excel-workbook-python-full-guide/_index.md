@@ -72,10 +72,6 @@ title: สร้างสมุดงาน Excel ด้วย Python – คู
 url: /th/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย Python – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **create excel workbook python**‑style ทำอย่างไรโดยไม่ต้องเปิด Excel เอง? บางทีคุณอาจต้องแปลงรายการอุณหภูมิจากเซลเซียสเป็นฟาเรนไฮต์แบบเรียลไทม์ และไม่อยากคัดลอก‑วางสูตรด้วยตนเอง ในบทแนะนำนี้เราจะทำให้คุณเห็นวิธีสร้างไฟล์ Excel ใส่คอลัมน์ข้อมูลเซลเซียส แล้ว **convert celsius to fahrenheit** ด้วยสูตรเดียวที่ใช้ **MAP function** และ **lambda** อย่างสวยงาม
@@ -213,8 +209,3 @@ print(fahrenheit)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Dosyaları Şifreleme
 
 ## giriiş
@@ -90,11 +84,3 @@ Evet, ücretsiz deneme sürümünü buradan indirebilirsiniz [web sitesi](https:
 Desteğe Aspose forumundan erişilebilir: [Aspose Desteği](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nasıl satın alabilirim?
 Lisansı şuradan satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

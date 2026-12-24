@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemformatan Tabel Pivot di .NET menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -161,12 +154,3 @@ Siap untuk mempraktikkannya? Cobalah dan lihat bagaimana ia dapat mengubah aplik
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan Aspose.Cells, Anda dapat membawa kemampuan manipulasi Excel pada aplikasi .NET Anda ke tingkat berikutnya. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

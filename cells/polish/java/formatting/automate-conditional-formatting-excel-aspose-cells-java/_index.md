@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja formatowania warunkowego w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -182,11 +175,3 @@ Kolejne kroki obejmują eksperymentowanie z różnymi typami warunków i eksplor
 - Bezpłatna wersja próbna: [Wypróbuj Aspose za darmo](https://releases.aspose.com/cells/java/)
 - Licencja tymczasowa: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - Wsparcie: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

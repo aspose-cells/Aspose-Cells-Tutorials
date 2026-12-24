@@ -45,10 +45,6 @@ title: Java'da WRAPCOLS Nasıl Kullanılır – Excel Dizi Formüllerine Tam Reh
 url: /tr/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da WRAPCOLS Nasıl Kullanılır – Excel Dizi Formüllerine Tam Kılavuz
 
 Java'dan elektronik tabloları otomatikleştirirken **WRAPCOLS nasıl kullanılır** diye hiç merak ettiniz mi? Yalnız değilsiniz. Düz bir değer listesini düzenli bir 3‑sütun tabloya dönüştürüyor olun ya da verileri hızlıca yeniden şekillendirmek istiyor olun, WRAPCOLS işlevi bir cankurtaran.  
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [Aspose.Cells for Java&#58; Excel Çalışma Kitaplarını Verimli Oluşturma ve Biçimlendirme](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Aspose.Cells for Java ile Excel Veri Doğrulama Listesi Oluşturma&#58; Adım Adım Kılavuz](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel Hücrelerine Stil Uygulama - Tam Kılavuz](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как скрыть строки и столбцы в Excel с помощью Aspose.Cells для Java
 
 В динамичном деловом мире эффективное управление электронными таблицами имеет решающее значение. Независимо от того, создаете ли вы отчеты или организуете данные, скрытие определенных строк или столбцов может значительно улучшить читаемость и оптимизировать процессы. Это всеобъемлющее руководство проведет вас через использование библиотеки Aspose.Cells с Java для бесшовного скрытия строк и столбцов в файлах Excel.
@@ -147,11 +140,3 @@ workbook.save(outDir + "/HidingRowsandColumns_out.xls");
 - [Приобретите лицензию или получите бесплатную пробную версию](https://purchase.aspose.com/buy)
 
 Готовы улучшить управление файлами Excel? Внедрите эти решения в свои проекты уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

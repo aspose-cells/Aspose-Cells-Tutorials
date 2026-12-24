@@ -20,10 +20,6 @@ title: Analysera nästlad JSON C# – Skapa JSON‑payload C#
 url: /sv/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analysera nästlad JSON C# – Skapa JSON‑payload C#  
 
 Har du någonsin behövt **parse nested JSON C#** men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på problem när deras data innehåller arrayer i objekt. Den goda nyheten är att med några rader kod kan du både **create JSON payload C#** och låta SmartMarkers gå igenom den nästlade strukturen åt dig.  
@@ -181,8 +177,3 @@ Vi har gått igenom ett komplett **parse nested json c#**‑exempel, från **cre
 Känn dig fri att experimentera—byt ut `Orders`‑arrayen mot kunder, fakturor eller någon hierarkisk data du behöver **parse nested json c#**. Mönstret förblir detsamma.
 
 Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pratinjau Cetak Buku Kerja
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Anda dapat menjelajahi dokumentasi lengkap di [Aspose.Cells dokumentáció](http
 
 ### Bagaimana jika saya menghadapi masalah saat menggunakan Aspose.Cells?
 Jika Anda mengalami masalah atau memiliki pertanyaan, Anda dapat mencari dukungan melalui forum Aspose: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

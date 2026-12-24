@@ -30,10 +30,6 @@ title: Tạo Workbook Lịch Nhật Bản – Hướng Dẫn Java Toàn Diện
 url: /vi/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Japanese Calendar – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create workbook japanese calendar** mà không gặp rắc rối về locale? Bạn không phải là người duy nhất. Khi bạn cần lưu trữ ngày như *Reiwa 3/05/01* trong một tệp Excel, việc phân tích Gregorian thông thường sẽ không đủ.  
@@ -186,8 +182,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

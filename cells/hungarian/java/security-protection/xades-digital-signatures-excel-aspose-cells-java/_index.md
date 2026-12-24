@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XAdES digitális aláírások megvalósítása Excelben Aspose.Cells for Java használatával
 
 A mai digitális korban a dokumentumok hitelességének és integritásának biztosítása kulcsfontosságú. Akár fejlesztő, akár érzékeny adatokat kezelő szervezet, a digitális aláírás hozzáadása extra biztonsági réteget biztosíthat. Ez az átfogó útmutató végigvezeti Önt az XAdES (XML fejlett elektronikus aláírások) digitális aláírások Excel-fájlokban való megvalósításán az Aspose.Cells for Java használatával.
@@ -179,12 +172,3 @@ Készen áll dokumentumai biztonságának fokozására? Kezdje el a megvalósít
 - Ideiglenes engedély: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Ezzel az átfogó útmutatóval felvértezve magát a Java-alkalmazások biztonságának és megbízhatóságának javításához szükséges tudással rendelkezik az Excel-fájlokban található digitális aláírások használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

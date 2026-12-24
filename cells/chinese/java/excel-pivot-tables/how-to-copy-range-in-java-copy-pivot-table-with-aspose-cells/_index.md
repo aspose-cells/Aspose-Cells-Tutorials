@@ -52,10 +52,6 @@ title: 如何在 Java 中复制范围 – 使用 Aspose.Cells 复制数据透视
 url: /zh/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中复制范围 – 使用 Aspose.Cells 复制数据透视表
 
 是否曾经想过 **how to copy range** 从一个 Excel 工作簿复制到另一个工作簿而不破坏数据透视表的完整性？你并不是唯一有此困惑的人。在许多报表流水线中，需要 *duplicate Excel range* 并保持数据透视逻辑是一件日常头疼的事。幸运的是，Aspose.Cells for Java 让这变得轻而易举，在本教程中我们将演示一个完整、可运行的示例，展示如何 **load Excel workbook**、复制数据透视表并保存结果。
@@ -249,7 +245,6 @@ public class CopyPivotDemo {
 
 ![示意图：如何将包含数据透视表的范围从一个工作簿复制到另一个工作簿](https://example.com/images/how-to-copy-range-diagram.png "如何复制范围示意图")
 
-
 ## 接下来你应该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展了本篇演示的技术。每篇资源都提供完整的代码示例和逐步说明，帮助你掌握更多 API 功能并探索在项目中的替代实现方案。
@@ -257,8 +252,3 @@ public class CopyPivotDemo {
 - [如何在 Aspose.Cells Java 中实现工作簿范围的命名范围，以提升 Excel 数据管理](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 复制 Excel 中的多列：完整指南](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet 复制范围数据](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

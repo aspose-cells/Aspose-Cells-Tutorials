@@ -35,10 +35,6 @@ title: C# में Excel वर्कबुक कैसे बनाएं औ
 url: /hi/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel वर्कबुक बनाना और फ़ॉर्मूला सेट करना
 
 यदि आपको **create Excel workbook C#** कोड चाहिए जो किसी सेल में फ़ॉर्मूला लिखता है, तो यह गाइड आपको ठीक‑ठीक दिखाएगा। आप देखेंगे कि वर्कशीट में फ़ॉर्मूला कैसे सेट करें, बिल्ट‑इन PI फ़ंक्शन का उपयोग करें, और किसी कोण का कोटैन्जेंट कैसे निकालें—सब Aspose.Cells के साथ।
@@ -178,8 +174,3 @@ Cotangent of PI/4 = 1
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzanie zakresem za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -164,11 +157,3 @@ Zarządzaj tym, co użytkownicy mogą zobaczyć:
 - **Zezwalaj na edycję zakresów**:Definiowanie określonych obszarów edytowalnych w chronionych arkuszach kalkulacyjnych
 
 Dzięki opanowaniu tych zaawansowanych technik zarządzania zakresami możesz tworzyć wydajniejsze rozwiązania automatyzacji w programie Excel, które działają na logicznych grupach danych, a nie na pojedynczych komórkach, zmniejszając złożoność kodu i zwiększając wydajność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

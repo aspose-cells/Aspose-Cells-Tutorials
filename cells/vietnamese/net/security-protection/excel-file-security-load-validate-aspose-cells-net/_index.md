@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bảo mật tệp Excel: Tải và xác thực mật khẩu bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Trong môi trường dữ liệu ngày nay, việc bảo mật thông tin nhạy cảm là rất quan trọng. Cho dù quản lý báo cáo tài chính hay tài liệu dự án bí mật, việc bảo vệ các tệp Excel của bạn khỏi truy cập trái phép là tối quan trọng. Hướng dẫn này hướng dẫn bạn cách tải sổ làm việc Excel được mã hóa và xác thực mật khẩu bằng Aspose.Cells cho .NET để tăng cường bảo mật một cách liền mạch.
@@ -122,11 +115,3 @@ Sẵn sàng triển khai? Hãy thử các kỹ thuật này và nâng cao tính 
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

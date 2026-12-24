@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Перемещение рабочего листа в пределах рабочей книги с помощью Aspose.Cells
 
 ## Введение
@@ -91,11 +85,3 @@ Aspose.Cells — это мощная библиотека .NET, предназн
 Aspose.Cells поддерживает различные форматы Excel, включая XLS, XLSX, CSV и многие другие.
 ### Существует ли бесплатная версия Aspose.Cells?  
 Да, Aspose.Cells предлагает бесплатную пробную версию, которую вы можете изучить перед покупкой. Проверьте [Бесплатная пробная ссылка](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

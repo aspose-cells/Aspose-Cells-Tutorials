@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Implementacja niestandardowych filtrów ładowania i eksportowanie arkuszy Excela jako obrazów
 
 ## Wstęp
@@ -187,12 +180,3 @@ Kolejne kroki obejmują eksperymentowanie z innymi funkcjami pakietu Aspose.Cell
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz gotowy, aby wykorzystać moc Aspose.Cells dla Java w swoich projektach. Szczęśliwego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

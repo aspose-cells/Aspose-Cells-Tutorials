@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με επώνυμα εύρη στο Excel με το Aspose.Cells για Java
 
 Ξεκλειδώστε τη δύναμη των ονομασμένων περιοχών στο Excel χρησιμοποιώντας το Aspose.Cells για Java για να βελτιστοποιήσετε τις εργασίες διαχείρισης δεδομένων σας.
@@ -192,11 +185,3 @@ book.save(outDir + "/SetSimpleFormulaNamedRange_out.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη των ονομασμένων περιοχών με το Aspose.Cells για Java στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

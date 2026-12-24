@@ -7,12 +7,6 @@ weight: 33
 url: /net/worksheet-operations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Worksheet Operations
 
 ## Introduction
@@ -78,11 +72,3 @@ Unlock the power of Excel with Aspose.Cells for .NET. Learn to manipulate Sheet 
 Learn how to rename an Excel worksheet using Aspose.Cells for .NET with C# in this comprehensive step-by-step guide.
 ### [Create Worksheet Per Item – How to Repeat Worksheet in C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Learn how to create a separate worksheet for each item in a collection using Aspose.Cells for .NET, automating repetitive worksheet generation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

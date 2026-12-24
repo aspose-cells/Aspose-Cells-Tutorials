@@ -36,10 +36,6 @@ title: Hogyan kényszeríthető a képlet számítása Java-ban az Aspose.Cells 
 url: /hu/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kényszerítsük a képlet számítását Java-ban az Aspose.Cells segítségével
 
 Ha **kényszeríteni szeretnéd a képlet számítását** egy Java munkafüzetben, ez az útmutató pontosan megmutatja, hogyan. Megtanulod a **cellaképlet beállítását**, az **EXPAND** függvény meghívását, valamint az **Excel fájl írását Java‑ban** az Aspose.Cells használatával néhány egyszerű lépésben.
@@ -176,14 +172,8 @@ Nyugodtan adaptáld a kódot nagyobb adathalmazokra, integráld webszolgáltatá
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chữ ký số vào tệp Excel đã ký
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Kiểm tra [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) �
 
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể yêu cầu giấy phép tạm thời từ [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

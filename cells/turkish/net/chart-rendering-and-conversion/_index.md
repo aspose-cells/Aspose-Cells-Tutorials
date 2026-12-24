@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Oluşturma ve Dönüştürme
 
 ## giriiş
@@ -54,11 +48,3 @@ Aspose kullanarak C# ile Excel grafiğini Word belgesine gömerek nasıl ekleyec
 Aspose.Cells for .NET kullanarak C# ile Excel grafiğinizi PowerPoint sunumuna nasıl aktaracağınızı adım adım öğrenin.
 ### [C# ile Excel grafiğini PNG olarak dışa aktar](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Aspose.Cells for .NET kullanarak C# ile Excel grafiğinizi PNG görüntüsü olarak dışa aktarmayı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

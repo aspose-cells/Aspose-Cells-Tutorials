@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 VBA 코드를 수정하는 방법
 
 ## 소개
@@ -180,12 +173,3 @@ Console.WriteLine("Is reloaded VBA signed: " + isReloadedSignatureValid);
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 활용하면 .NET 애플리케이션에서 Aspose.Cells의 강력한 기능을 활용할 준비가 완료되었습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

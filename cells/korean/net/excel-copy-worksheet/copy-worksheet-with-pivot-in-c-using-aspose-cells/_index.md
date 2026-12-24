@@ -47,10 +47,6 @@ title: C#에서 Aspose.Cells를 사용해 피벗이 포함된 워크시트 복�
 url: /ko/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Cells를 사용하여 피벗이 포함된 워크시트 복사
 
 한 Excel 파일에서 다른 파일로 **copy worksheet with pivot**(피벗이 포함된 워크시트 복사)가 필요하다면, 이 가이드는 완전한 솔루션을 제공합니다. **copy pivot to new workbook**(새 워크북에 피벗 복사) 방법, 소스 파일 로드, 피벗 데이터를 수동으로 재작성하지 않고 모두 보존하는 방법을 확인할 수 있습니다.
@@ -243,8 +239,3 @@ Copy completed. Open the file to verify the pivot table.
 - [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 중복](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Aspose.Cells를 사용하여 한 워크북에서 다른 워크북으로 워크시트 복사](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [C#에서 피벗 테이블 복사 방법 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

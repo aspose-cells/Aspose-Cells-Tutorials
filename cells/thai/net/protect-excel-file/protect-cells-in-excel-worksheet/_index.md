@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การป้องกันเซลล์ในเวิร์กชีต Excel
 
 ## การแนะนำ
@@ -165,11 +159,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 
 ### ฉันสามารถบันทึกไฟล์ Excel ในรูปแบบไฟล์ใดได้บ้าง
 Aspose.Cells รองรับหลายรูปแบบรวมทั้ง XLSX, XLS, CSV และอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

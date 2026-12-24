@@ -36,10 +36,6 @@ title: Hogyan használjuk a wrapcols‑t C#‑ban az adatok Excelben való törd
 url: /hu/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a wrapcols-ot C#-ban az adatok Excelben történő körbefuttatásához
 
 Ha szükséged van arra, hogy **how to use wrapcols**-ot használj egy függőleges lista több oszlopba rendezéséhez, ez az útmutató megmutatja a pontos lépéseket. Emellett megtanulod, hogyan **calculate Excel formulas**, hogy az eredmény a mentett fájlban legyen tárolva.
@@ -201,8 +197,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan használjuk a WRAPCOLS-ot C#-ban Excel tömbökhöz és munkafüzet mentéshez](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Hogyan hozzunk létre Excel munkafüzetet és válasszuk szét az adatokat WRAPCOLS-szal C#-ban](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

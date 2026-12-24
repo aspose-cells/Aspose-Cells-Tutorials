@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να αποκτήσετε πρόσβαση σε φύλλα Excel και να προσθέσετε σελιδοδείκτες PDF χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -198,11 +191,3 @@ workbook.save(outDir + "/outputCreatePdfBookmarkEntryForChartSheet.pdf", save_op
 - Προσωρινή άδεια: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/) 
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells σήμερα και μεταμορφώστε τον τρόπο που αλληλεπιδράτε με τα δεδομένα του Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

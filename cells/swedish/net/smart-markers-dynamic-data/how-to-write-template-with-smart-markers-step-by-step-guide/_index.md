@@ -22,10 +22,6 @@ title: Hur man skriver mall med smarta markörer – Steg‑för‑steg‑guide
 url: /sv/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skriver mall med Smart Markers – Fullständig handledning  
 
 Har du någonsin undrat **how to write template** som expanderar automatiskt baserat på dina data? Du är inte ensam—många utvecklare stöter på problem när de behöver en dynamisk Excel-rapport men inte vet vilken API‑funktion de ska använda. Den goda nyheten? Med Aspose.Cells Smart Markers kan du skapa en mall i en enda cell, binda hierarkiska data och låta biblioteket upprepa rader åt dig. I den här guiden täcker vi också **how to repeat rows**, **how to bind data** och även **how to generate report**‑filer utan att manuellt loopa igenom kalkylblad.
@@ -288,8 +284,3 @@ Vi har svarat på **how to write template** med Aspose.Cells Smart Markers, de
 Känn dig fri att experimentera—byt datakällan, lägg till fler inbäddade nivåer eller kombinera med formler. Flexibiliteten i Smart Markers betyder att du spenderar mindre tid på att koda loopar och mer tid på att leverera värde.
 
 *Lycklig kodning! Om du stöter på problem, lämna en kommentar nedan eller kontakta mig på Stack Overflow med taggen `aspose-cells`. Låt oss hålla konversationen igång.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

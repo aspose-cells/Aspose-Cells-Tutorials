@@ -7,12 +7,6 @@ weight: 26
 url: /net/smart-markers-dynamic-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers in Aspose.Cells for Dynamic Data
 
 ## Introduction
@@ -209,10 +203,3 @@ Learn how to populate an Excel template from an array using Aspose.Cells in C#, 
 ### [Create Excel from JSON with SmartMarker in C#](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-smartmarker-in-c/)
 
 ### [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

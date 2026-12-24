@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása JSON‑ból – Lépésről‑lépésre �
 url: /hu/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása JSON‑ból – Teljes C# oktatóanyag
 
 Valaha is szükséged volt **excel munkafüzet** létrehozására egy JSON payload‑ból, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor API‑adatokat szeretne rendezett táblázatba átalakítani. A jó hír? Néhány C# sor és az Aspose.Cells segítségével **export json to xlsx**, **generate excel from json**, és **populate excel from json** funkciókat valósíthatsz meg külső konverterek nélkül.
@@ -262,8 +258,3 @@ Most már tudod, **hogyan hozz létre excel munkafüzetet** egy JSON szövegből
 Mi a következő lépés? Próbáld ki a statikus JSON helyett egy API‑hívást, adj hozzá feltételes formázást a pontszámok alapján, vagy generálj több lapot különböző adatcsoportokhoz. Ugyanez a minta működik CSV, XML vagy akár adatbázis lekérdezés eredményeihez – csak cseréld ki a forrás stringet, és állítsd be a SmartMarker token‑t.
 
 Boldog kódolást, és legyenek mindig rendezettek a táblázataid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

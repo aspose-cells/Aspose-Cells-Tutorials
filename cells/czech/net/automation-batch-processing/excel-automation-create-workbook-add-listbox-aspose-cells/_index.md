@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace v Excelu: Vytvoření sešitu a přidání seznamu ListBox pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -207,12 +200,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tyto koncepty implementovat ve sv
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí automatizace Excelu s Aspose.Cells pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

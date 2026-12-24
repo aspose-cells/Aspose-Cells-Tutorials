@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Δημιουργία και αποθήκευση βιβλίων εργασίας Excel - Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -202,11 +195,3 @@ workbook.save(outDir + "/SettingPageSetupProperties_out.xls");
 
 2. **Μπορώ να χρησιμοποιήσω το Aspose.Cells με άλλα εργαλεία δημιουργίας εκτός από το Maven/Gradle;**
    - Ναι, μπορείτε να κατεβάσετε και να προσθέσετε αρχεία JAR χειροκίνητα στη διαδρομή κλάσεων του έργου σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

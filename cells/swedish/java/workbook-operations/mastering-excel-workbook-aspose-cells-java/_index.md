@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och utforma Excel-arbetsböcker i Java med Aspose.Cells
 
 ## Introduktion
@@ -254,12 +247,3 @@ För ytterligare utforskning kan du överväga att utforska mer avancerade funkt
 - Primärt nyckelord: "Aspose.Cells Java"
 - Sekundärt nyckelord 1: "Skapa Excel-arbetsbok"
 - Sekundärt nyckelord 2: "formatera Excel-celler med Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

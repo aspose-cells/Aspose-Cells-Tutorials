@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 OLE 对象插入 Excel
 
 ## 介绍
@@ -132,11 +126,3 @@ OLE 对象是一种可以嵌入文档的文件，允许不同的应用程序相�
 Aspose.Cells for .NET 主要针对 .NET 平台设计。然而，其功能在不同的 Windows、Mac 或云环境中可能会有所不同。
 ### 如果我遇到问题，如何获得帮助？
 您可以通过以下方式获得支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 开发人员在这里分享见解和解决方案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

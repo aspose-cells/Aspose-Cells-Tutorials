@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la larghezza e l'altezza della carta del foglio di lavoro
 
 ## Introduzione
@@ -114,11 +108,3 @@ Una conoscenza di base della programmazione è utile, ma puoi seguire dei tutori
 
 ### Dove posso trovare altri esempi?
 IL [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) offre una vasta gamma di esempi e tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

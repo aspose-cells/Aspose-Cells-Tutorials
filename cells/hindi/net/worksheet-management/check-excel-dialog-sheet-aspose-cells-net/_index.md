@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में डायलॉग शीट की पहचान कैसे करें: एक व्यापक गाइड
 
 ## परिचय
@@ -162,11 +155,3 @@ Console.WriteLine("FindIfWorksheetIsDialogSheet executed successfully.");
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण के साथ आरंभ करें या दिए गए संबंधित लिंक पर अस्थायी लाइसेंस का अनुरोध करें।
 
 इस व्यापक गाइड के साथ, आप अपनी परियोजनाओं में Aspose.Cells .NET को प्रभावी ढंग से एकीकृत और लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

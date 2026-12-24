@@ -50,10 +50,6 @@ title: 'Aspose Cells Smart Markers: C# में मॉडल से Excel उ�
 url: /hi/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: C# में मॉडल से Excel उत्पन्न करें
 
 क्या आप कभी सोचते रहे हैं कि **aspose cells smart markers** कैसे एक साधारण C# ऑब्जेक्ट को पूरी तरह से भरा हुआ Excel वर्कबुक बना सकता है? आप अकेले नहीं हैं। जब आपको जल्दी से *c# generate excel file* बनाना हो—जैसे मासिक रिपोर्ट या कर्मचारी सूची—तो स्मार्ट मार्कर्स वह गुप्त सॉस हैं जो आपको अनंत लूप और सेल‑दर‑सेल असाइनमेंट से बचाते हैं।
@@ -293,8 +289,3 @@ Aspose.Cells स्मार्ट मार्कर्स को स्ट्�
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

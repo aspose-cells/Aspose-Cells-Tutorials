@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'implementazione di classi Java Teacher con l'integrazione di Aspose.Cells
 
 ## Introduzione
@@ -148,12 +141,3 @@ Seguendo questa guida, hai imparato a implementare un `Teacher` classe che si es
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Padroneggiando questi concetti e utilizzando Aspose.Cells, sarai pronto ad affrontare complesse attività di gestione dei dati nelle applicazioni Java. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

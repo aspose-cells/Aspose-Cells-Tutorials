@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 最佳化多執行緒：高效率讀取單元格值
 
 在 .NET 開發領域，高效處理大型資料集至關重要，尤其是在處理財務模型或大量資料分析任務時。從電子表格中的大量儲存格讀取值時，效能可能會迅速下降。本教學將引導您利用 Aspose.Cells for .NET 透過多執行緒同時讀取儲存格值。閱讀本文後，您將能夠優化您的應用程式並顯著提高其響應能力。
@@ -162,11 +155,3 @@ public static void TestMultiThreadingRead()
 - **免費試用**： [試試 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

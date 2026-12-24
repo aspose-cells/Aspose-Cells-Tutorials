@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 查明 VBA 项目是否受到保护
 
 ## 介绍
@@ -81,11 +75,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，旨在轻松创建、操作和�
 Aspose.Cells 提供免费试用版，但长期使用则需购买许可证。您可以查看 [此处的定价选项](https://purchase。aspose.com/buy).
 ### 我可以在哪里找到进一步的支持？  
 您可以联系 Aspose.Cells 支持社区 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

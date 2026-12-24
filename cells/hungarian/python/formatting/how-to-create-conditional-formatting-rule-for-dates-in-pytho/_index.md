@@ -37,10 +37,6 @@ title: Hogyan hozzunk létre feltételes formázási szabályt dátumokhoz Pytho
 url: /hu/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre feltételes formázási szabályt dátumokhoz Pythonban
 
 Ha **create conditional formatting rule**-t kell létrehoznod, amely a dátumokra reagál, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Cells for Python segítségével. Akár jelentéskészítő irányítópultot, akár automatizált táblázatot építesz, láthatod, hogyan emelheted ki a tegnapi dátumokat, alkalmazhatsz egy egyedi háttérszínt, és **auto fit column** szélességeket, hogy az eredmény kifinomult legyen.
@@ -227,8 +223,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Az Excel feltételes formázásának mestersége Aspose.Cells .NET használatával: Átfogó útmutató](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Hogyan nyerjünk ki feltételes formázási színeket az Aspose.Cells for .NET használatával](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Feltételes formázás mestersége egyedi betűtípusokkal Excelben az Aspose.Cells for .NET és C# használatával](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

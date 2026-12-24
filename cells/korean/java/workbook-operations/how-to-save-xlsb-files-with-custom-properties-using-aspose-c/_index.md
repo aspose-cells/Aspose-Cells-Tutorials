@@ -55,10 +55,6 @@ title: Aspose.Cells for Java를 사용하여 사용자 정의 속성이 있는 x
 url: /ko/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 사용자 정의 속성이 있는 xlsb 파일 저장 방법
 
 추가 메타데이터를 보존하면서 **how to save xlsb** 방법을 알아야 한다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 워크북을 생성하고, 사용자 정의 속성을 추가하며, 해당 속성이 XLSB 변환 후에도 유지되도록 작성하는 방법을 배울 수 있습니다.  
@@ -268,8 +264,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [Aspose.Cells Java를 사용하여 다양한 형식으로 Excel 파일 저장 방법](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장 방법](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [사용자 정의 속성이 있는 XLSB 저장 – 단계별 C# 가이드](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

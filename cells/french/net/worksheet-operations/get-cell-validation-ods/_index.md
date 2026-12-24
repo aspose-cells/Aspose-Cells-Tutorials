@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la validation des cellules dans le fichier ODS
 
 ## Introduction
@@ -85,12 +79,3 @@ Aspose.Cells prend principalement en charge les langages .NET, notamment C# et V
 Vous pouvez trouver de l'aide dans le forum communautaire [ici](https://forum.aspose.com/c/cells/9).
 ### Comment appliquer la validation cellulaire dans un fichier ODS ?
 Vous pouvez appliquer la validation en utilisant le `Validation` propriété de la `Cell` classe dans la bibliothèque Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
